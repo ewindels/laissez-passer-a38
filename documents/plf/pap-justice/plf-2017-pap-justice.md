@@ -146,7 +146,7 @@ Enfin, il a également pour mission de fournir aux juridictions et aux services 
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p008-t465 pages=8 -->
-Plafonds de la mission (en millions d’euros)
+- **Titre** : Plafonds de la mission (en millions d’euros)
 
 |  | LFI 2015 hors contribution de l’État au CAS pensions | LFI 2016 hors contribution de l’État au CAS pensions | PLF 2017 hors contribution de l’État au CAS pensions | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Il convient enfin de noter que pour les indicateurs de programme, sauf exception
 ### OBJECTIF MJA.1 (P166.1) : Améliorer la qualité et l’efficacité de la justice
 
 <!-- tableau id=p010-t266 pages=10 -->
-Indicateur P166.1.1 : Délai moyen de traitement des procédures civiles, hors procédures courtes (du point de vue de l’usager)
+- **Titre** : Indicateur P166.1.1 : Délai moyen de traitement des procédures civiles, hors procédures courtes (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ Indicateur P166.1.1 : Délai moyen de traitement des procédures civiles, hors p
 ### Indicateur P107.1.1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un
 
 <!-- tableau id=p010-t502 pages=10 -->
-aménagement de peine ou d’une libération sous contrainte (du point de vue du citoyen)
+- **Titre** : aménagement de peine ou d’une libération sous contrainte (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -232,7 +232,7 @@ aménagement de peine ou d’une libération sous contrainte (du point de vue du
 ### OBJECTIF MJA.3 : Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de sécurité et de travail des personnels pénitentiaires
 
 <!-- tableau id=p011-t176 pages=11 -->
-Indicateur P107.2.1 : Taux d’occupation des places en maison d’arrêt (du point de vue du citoyen)
+- **Titre** : Indicateur P107.2.1 : Taux d’occupation des places en maison d’arrêt (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -244,7 +244,7 @@ Indicateur P107.2.1 : Taux d’occupation des places en maison d’arrêt (du po
 ### Indicateur P182.1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni
 
 <!-- tableau id=p011-t334 pages=11 -->
-récidivé, ni réitéré dans l’année qui a suivi (du point de vue du citoyen)
+- **Titre** : récidivé, ni réitéré dans l’année qui a suivi (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,7 +384,9 @@ Pour la mission Justice, les actions soutien se déversent vers les actions de p
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p016-t369 pages=16-17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p016-t369 pages=16-17 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P101 – Accès au droit et à la justice | 411 297 |  | \+29 570 | 440 867 | \+7,2 % |
@@ -624,7 +626,7 @@ La qualité et l’efficacité de la justice sont notamment appréciées à l’
 ### INDICATEUR 1.1 mission Délai moyen de traitement des procédures civiles, hors procédures courtes
 
 <!-- tableau id=p024-t413 pages=24 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -844,7 +846,7 @@ Concernant les procédures collectives on note une activité relativement stable
 ### INDICATEUR 1.2 Pourcentage des juridictions dépassant de 15 % le délai moyen de traitement (cible) des procédures civiles
 
 <!-- tableau id=p030-t283 pages=30 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -919,7 +921,7 @@ Au vu de l’amélioration dans le traitement du contentieux général, et malgr
 ### INDICATEUR 1.3 Délai moyen de traitement des procédures pénales
 
 <!-- tableau id=p031-t587 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,7 +1009,7 @@ On relève, en effet, le poids toujours plus important des mesures pré-sententi
 ### INDICATEUR 1.4 Nombre d’affaires civiles traitées par magistrat du siège
 
 <!-- tableau id=p033-t584 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,7 +1117,7 @@ Il convient cependant de souligner que le périmètre de l’activité des tribu
 ### INDICATEUR 1.5 Nombre d’affaires pénales traitées par magistrat du siège et du parquet
 
 <!-- tableau id=p035-t737 pages=35-36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1216,7 +1218,7 @@ Dans ce contexte plus favorable, la trajectoire 2015-2017 prévoit une améliora
 ### INDICATEUR 1.6 Nombre d’affaires civiles et pénales traitées par fonctionnaire
 
 <!-- tableau id=p038-t508 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1309,7 +1311,7 @@ Les chiffres ne sont pas disponibles en raison d’une transmission partielle de
 ### INDICATEUR 1.7 Taux de cassation (affaires civiles et pénales)
 
 <!-- tableau id=p040-t608 pages=40 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1343,7 +1345,7 @@ La justice pénale, pour être efficace, doit se concentrer en priorité sur les
 ### INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI)
 
 <!-- tableau id=p041-t354 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,7 +1400,7 @@ Pour autant les alternatives restent les mesures prioritaires concernant les min
 ### INDICATEUR 2.2 Délai moyen de transmission des décisions au Casier judiciaire national
 
 <!-- tableau id=p042-t482 pages=42 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,7 +1430,7 @@ La cible 2017 est atteinte. La trajectoire 2015-2017 prend en compte une légèr
 ### INDICATEUR 2.3 Taux de mise à exécution
 
 <!-- tableau id=p043-t171 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,7 +1456,7 @@ L’efficacité de la justice nécessite, notamment, de refonder la lutte contre
 ### INDICATEUR 2.4 Délai moyen de mise à exécution
 
 <!-- tableau id=p043-t623 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1497,7 @@ L’institution judiciaire doit également se moderniser en optimisant le temps 
 ### INDICATEUR 3.1 Dépense moyenne de frais de justice par affaire faisant l’objet d’une réponse pénale
 
 <!-- tableau id=p044-t523 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1565,7 +1567,7 @@ Pour rester à périmètre identique, le calcul de ce ratio n’intègre pas le 
 ### INDICATEUR 3.2 Nombre d’échanges dématérialisés des juridictions avec leurs partenaires
 
 <!-- tableau id=p046-t171 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1647,10 +1649,8 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t255 pages=48 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1664,10 +1664,8 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 | Total | 2 309 072 144 | 879 459 607 | 244 200 365 | 2 200 000 | 3 434 932 116 | 7 435 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t466 pages=48 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,10 +1684,8 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p049-t255 pages=49 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1703,10 +1699,8 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 | Total | 2 229 348 827 | 895 016 803 | 119 988 198 | 3 235 664 | 3 247 589 492 | 6 265 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t466 pages=49 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1723,10 +1717,8 @@ C’est pour cette raison que les évolutions futures du nombre d’échanges se
 <!-- p. 50 -->
 <!-- entete-page: 50 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p050-t237 pages=50 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -1751,10 +1743,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p051-t224 pages=51 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1781,7 +1771,7 @@ Les crédits de titre 2 au titre de l’année 2017 s’élèvent à 2 309 072 1
 - 2 ETPT de la catégorie des personnels de catégorie C.
 
 <!-- tableau id=p051-t580 pages=51 -->
-Le tableau ci-dessous détaille les transferts
+- **Titre** : Le tableau ci-dessous détaille les transferts
 
 | Programme sortant | Programme entrant | Montant du transfert › T2 | Montant du transfert › Dont hors CAS | Montant du transfert › Dont CAS | Montant du transfert › ETPT | Intitulé | Motif du transfert › Transfert d’un greffier pour assurer le bon fonctionnement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1800,7 +1790,7 @@ Le tableau ci-dessous détaille les transferts
 ### Crédits hors titre 2
 
 <!-- tableau id=p052-t160 pages=52 -->
-Les crédits des autres titres, hors prévision de fonds de concours et d’attributions de produits, se décomposent de la manière suivante :
+- **Titre** : Les crédits des autres titres, hors prévision de fonds de concours et d’attributions de produits, se décomposent de la manière suivante :
 
 |  | Titre 3 › AE | Titre 3 › CP | Titre 5 › AE | Titre 5 › CP | Titre 6 › AE | Titre 6 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,7 +1870,7 @@ Les crédits associés concernent :
 <!-- entete-page: 54 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p054-t131 pages=54 -->
-La prévision des fonds de concours (FDC) et des attributions de produits (ADP) s’établit de la manière suivante :
+- **Titre** : La prévision des fonds de concours (FDC) et des attributions de produits (ADP) s’établit de la manière suivante :
 
 | Nom du FDC ou de l’ADP | + | Titre | Objet | Montant AE = CP |
 | --- | --- | --- | --- | --- |
@@ -1898,10 +1888,8 @@ La prévision des fonds de concours (FDC) et des attributions de produits (ADP) 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p054-t624 pages=54 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1923,10 +1911,8 @@ MESURES DE TRANSFERTS
 
 -1 ETPT et 75 600 € de titre 2 hors CAS Pensions sont transférés au programme 218 « Conduite et pilotage des politiques économiques et financières » au titre de la création de la direction des achats de l’État (DAE).
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p055-t272 pages=55 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d’emplois 2016 sur 2017 | dont impact des schémas d’emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1965,10 +1951,9 @@ En outre, les effectifs concernant les assesseurs, les conseillers prud’homaux
 <!-- p. 56 -->
 <!-- entete-page: 56 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p056-t148 pages=56 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p056-t148 pages=56 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2018,10 +2003,8 @@ Le solde positif du schéma d’emplois à +600 ETP se décompose comme suit :
 <!-- p. 57 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 57 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p057-t136 pages=57 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -2038,10 +2021,8 @@ La catégorie « Autres » inclut les personnels du casier judiciaire national (
 
 La hausse constatée sur la ligne « Opérateurs » correspond à un accroissement sensible du nombre d’auditeurs en scolarité à l’ENM, liée pour l’essentiel au recrutement de 205 magistrats supplémentaires dans le cadre du plan de lutte antiterroriste.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p057-t352 pages=57 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -2059,10 +2040,8 @@ Le rattachement des ETPT aux différentes actions du programme est réalisé lor
 
 Les prévisions de consommation d’ETPT des actions 1, 2, 6 et 8 sont établies sur la base de l’exécution constatée sur l’exercice 2016. Les consommations d’ETPT des actions 3, 5 et 7 sont établies respectivement sur la base des prévisions de consommation de la Cour de Cassation, du casier judiciaire national et des effectifs de l’École nationale des greffes additionnés de la consommation d’ETPT au titre des auditeurs de justice.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p057-t622 pages=57 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -2136,10 +2115,8 @@ Au regard du RAP 2015 (2,11 %), le ratio pour 2017 est stable mais avec une haus
 
 Cette évolution illustre la volonté de la direction des services judiciaires de consolider sa politique visant, d’une part, à renforcer le développement qualitatif de la gestion des ressources humaines (gestion prévisionnelle des emplois et des compétences, accompagnement des carrières, meilleure articulation entre le déroulement des carrières, la formation et l’évaluation) et, d’autre part, à améliorer les conditions de travail des magistrats et des fonctionnaires.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p059-t323 pages=59 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -2158,10 +2135,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p059-t561 pages=59-60 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p059-t561 pages=59-60 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -2231,10 +2207,8 @@ La ligne « Autres » des autres variations des dépenses de personnel (-1,20 M�
 
 - à l’extension année pleine d’un transfert effectué en gestion 2016 (-0,7 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p060-t658 pages=60 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,10 +2235,8 @@ L’impact total de ces augmentations est estimé à 11,94 M€, dont 4,21 M€ 
 
 Une mesure « bas salaires » d’un montant de 0,06 M€ est prévue au titre de l’évolution de la rémunération des assistants en conséquence de la revalorisation du SMIC au 1 er janvier 2017.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p061-t349 pages=61 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,10 +2277,8 @@ Le GVT négatif ou « effet de noria » représente une évolution de la masse s
 
 Le GVT solde est en conséquence de 4,88 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p062-t318 pages=62 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -2331,10 +2301,9 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### MARCHÉS DE PARTENARIAT
 
-### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
-
-<!-- tableau id=p062-t685 pages=62 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
+<!-- tableau id=p062-t685 pages=62 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
+- **Unité** : (en millions d’euros)
 
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,10 +2324,9 @@ S’agissant des coûts d’investissement, 889 498 644 € ont été engagés d
 
 S’agissant des coûts de fonctionnement et financement, l’échéancier de règlement prévu au contrat prévoit que les paiements n’interviennent qu’à compter de la prise de possession.
 
-### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
-
-<!-- tableau id=p063-t299 pages=63 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
+<!-- tableau id=p063-t299 pages=63 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE CAEN
+- **Unité** : (en millions d’euros)
 
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2382,10 +2350,8 @@ S’agissant des coûts de fonctionnement et de financement, l’échéancier de
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p063-t647 pages=63 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Services déconcentrés | Services déconcentrés |
 | --- | --- | --- | --- | --- | --- |
@@ -2429,10 +2395,9 @@ Les opérations financées sur le programme 309 au bénéfice des services judic
 <!-- p. 65 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 65 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p065-t155 pages=65 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p065-t155 pages=65 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -2451,20 +2416,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p066-t191 pages=66 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 1 584 450 450 |  | 1 269 076 466 | 998 677 354 | 1 733 804 761 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p066-t322 pages=66 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -2476,10 +2437,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 1 027 091 303 | 411 052 669 | 232 795 594 | 1 196 160 167 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p066-t542 pages=66 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -2494,7 +2453,7 @@ Le montant estimé des engagements juridiques en cours non couverts par des cré
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Justice judiciaire Programme n° 166 67 -->
 
 <!-- tableau id=p067-t131 pages=67 -->
-L’estimation des engagements non soldés au 31 décembre 2016 se répartit comme suit :
+- **Titre** : L’estimation des engagements non soldés au 31 décembre 2016 se répartit comme suit :
 
 | Brique de budgétisation | En M€ | En % |
 | --- | --- | --- |
@@ -2520,7 +2479,7 @@ Opérations relevant de contrats de partenariat public-privé
 S’agissant de la seule part investissement des contrats de PPP, le montant prévisionnel des RAP 2016 s’élève à 928,73 M€.
 
 <!-- tableau id=p067-t506 pages=67 -->
-L’échéancier d’apurement des engagements est le suivant :
+- **Titre** : L’échéancier d’apurement des engagements est le suivant :
 
 | en M€ | 2017 | 2018 | 2019 | 2020 et plus |
 | --- | --- | --- | --- | --- |
@@ -2543,7 +2502,7 @@ Le montant prévisionnel des restes à payer 2016 s’élève à 550,04 M€.
 <!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p068-t131 pages=68 -->
-L’échéancier de paiement présente le rythme prévisionnel d’apurement suivant :
+- **Titre** : L’échéancier de paiement présente le rythme prévisionnel d’apurement suivant :
 
 | en M€ | 2017 | 2018 | 2019 | 2020 et plus |
 | --- | --- | --- | --- | --- |
@@ -2567,7 +2526,7 @@ Les dépenses les plus significatives sont liées aux loyers nouveaux ou renouve
 Par ailleurs, l’augmentation du nombre de marchés pluriannuels, notamment dans le domaine des fluides, aboutit à une augmentation des dépenses avec engagement préalable (flux 1 dans Chorus) et donc mécaniquement à celle des restes à payer, les AE étant consommées au moment de la signature du contrat de prestation. Cette augmentation des restes à payer traduit donc une amélioration du pilotage par les engagements.
 
 <!-- tableau id=p068-t449 pages=68 -->
-L’échéancier suivant présente le rythme prévisionnel d’apurement de ces restes à payer :
+- **Titre** : L’échéancier suivant présente le rythme prévisionnel d’apurement de ces restes à payer :
 
 | En M€ | 2017 | 2018 | 2019 | 2020 et suivantes |
 | --- | --- | --- | --- | --- |
@@ -2583,7 +2542,7 @@ La méthode de calcul adoptée dans le cadre du PAP 2016 a été reprise dans le
 Le montant de 73,8 M€ intègre les restes à payer matérialisés dans Chorus.
 
 <!-- tableau id=p068-t672 pages=68 -->
-Ces restes à payer sont majoritairement payés l’année qui suit l’engagement. L’échéancier prévisionnel des décaissements envisagé est donc le suivant :
+- **Titre** : Ces restes à payer sont majoritairement payés l’année qui suit l’engagement. L’échéancier prévisionnel des décaissements envisagé est donc le suivant :
 
 | En M€ | 2017 | 2018 | 2019 | 2012 et suivantes |
 | --- | --- | --- | --- | --- |
@@ -2600,7 +2559,7 @@ Il est à noter que le montant des restes à payer est aussi influencé par le v
 La part des crédits de paiement 2017 relatifs à des engagements juridiques relevant d’années antérieures, rapportée aux crédits hors titre 2, est estimée à 36,7 %. Cette part est en diminution par rapport au taux estimé pour 2016 (41,2 %) et au taux constaté en 2015 (39,0 %).
 
 <!-- tableau id=p069-t220 pages=69 -->
-L’estimation des paiements 2017 relatifs à des engagements antérieurs est ventilée par brique de budgétisation comme suit :
+- **Titre** : L’estimation des paiements 2017 relatifs à des engagements antérieurs est ventilée par brique de budgétisation comme suit :
 
 | Brique de budgétisation | En M€ | En % |
 | --- | --- | --- |
@@ -2640,10 +2599,8 @@ Ce niveau important prévu en 2017 traduit la volonté des services judiciaires 
 
 ACTION N° 01 28,2 %
 
-### Traitement et jugement des contentieux civils
-
 <!-- tableau id=p070-t222 pages=70 -->
-Traitement et jugement des contentieux civils
+- **Titre** : Traitement et jugement des contentieux civils
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2655,10 +2612,8 @@ Cette action concerne l’ensemble des moyens humains et budgétaires permettant
 
 Les crédits hors titre 2 ne comprennent que les frais de justice. Les moyens en fonctionnement courant des services judiciaires sont inscrits sur l’action support du programme (action n°6 « soutien »).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t418 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2686,10 +2641,8 @@ En termes de mesures nouvelles, la dotation tient compte de la mise en œuvre po
 
 ACTION N° 02 35,2 %
 
-### Conduite de la politique pénale et jugement des affaires pénales
-
 <!-- tableau id=p071-t164 pages=71 -->
-Conduite de la politique pénale et jugement des affaires pénales
+- **Titre** : Conduite de la politique pénale et jugement des affaires pénales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2715,10 +2668,8 @@ Les crédits hors titre 2 ne comprennent que les frais de justice. Il convient d
 
 En ce qui concerne les moyens de fonctionnement courant des services judiciaires, ils sont inscrits sur l’action support du programme (action n° 6).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t604 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2762,10 +2713,8 @@ Enfin, des crédits à hauteur de 16 M€ ont été alloués au programme 166 da
 
 ACTION N° 03 1,5 %
 
-### Cassation
-
 <!-- tableau id=p072-t702 pages=72 -->
-Cassation
+- **Titre** : Cassation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2784,10 +2733,8 @@ Les frais de justice engagés par la cour relèvent des actions n° 1 et 2.
 
 ACTION N° 05 0,3 %
 
-### Enregistrement des décisions judiciaires
-
 <!-- tableau id=p073-t254 pages=73 -->
-Enregistrement des décisions judiciaires
+- **Titre** : Enregistrement des décisions judiciaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2803,10 +2750,8 @@ Ses moyens sont constitués de crédits de rémunération. Ses dépenses de fonc
 
 ACTION N° 06 29,7 %
 
-### Soutien
-
 <!-- tableau id=p073-t489 pages=73 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2827,10 +2772,8 @@ Sont imputés à ce titre les moyens qui ne se rattachent directement à aucune 
 <!-- p. 74 -->
 <!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t156 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2953,10 +2896,8 @@ Le crédits de titre 6 programmés permettent de financer :
 
 ACTION N° 07 4,4 %
 
-### Formation
-
 <!-- tableau id=p076-t562 pages=76 -->
-Formation
+- **Titre** : Formation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2981,10 +2922,8 @@ La formation continue des agents est partagée entre la formation dispensée à 
 
 Ses moyens sont constitués des crédits de rémunération des magistrats, fonctionnaires et autres personnels qui y sont affectés et des crédits de fonctionnement correspondant aux dépenses de formation (frais de déplacement, locations de locaux).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p077-t269 pages=77 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3010,10 +2949,8 @@ Un montant de 32,9 M€ en AE et en CP est programmé pour la subvention pour ch
 
 ACTION N° 08 0,7 %
 
-### Support à l’accès au droit et à la justice
-
 <!-- tableau id=p077-t619 pages=77 -->
-Support à l’accès au droit et à la justice
+- **Titre** : Support à l’accès au droit et à la justice
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3032,10 +2969,9 @@ L’action porte sur la mise en œuvre de la politique de l’accès au droit et
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p078-t294 pages=78 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p078-t294 pages=78 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3047,10 +2983,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p078-t522 pages=78 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3063,10 +2997,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 79 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Justice judiciaire Programme n° 166 79 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p079-t150 pages=79 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -3121,10 +3053,9 @@ La subvention allouée à l’école en 2017 intègre une enveloppe de 7 M€ de
 
 - 1,7 M€ au titre de la rémunération des effectifs.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p081-t394 pages=81 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p081-t394 pages=81 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,7 +3076,7 @@ Pour l’exercice 2017, la subvention prévue s’élève à 32,92 M€ (dont 7 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p082-t168 pages=82 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3161,7 +3092,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p082-t373 pages=82 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3182,7 +3113,7 @@ Le compte de résultat prévisionnel 2016 est déséquilibré en fonctionnement 
 <!-- entete-page: PLF 2017 OPÉRATEURS Justice judiciaire Programme n° 166 83 -->
 
 <!-- tableau id=p083-t130 pages=83 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -3199,13 +3130,13 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 29 779 | 29 679 | Total des recettes | 27 479 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 2 200 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 Le montant des autorisations budgétaires est conforme aux demandes de l’ENM pour assurer les missions nouvelles dans le cadre du plan de lutte contre le terrorisme.
 
 <!-- tableau id=p083-t381 pages=83 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3222,10 +3153,9 @@ Le montant des autorisations budgétaires est conforme aux demandes de l’ENM p
 
 Le solde budgétaire de -2,2 M€ (déficit) a nécessité un prélèvement sur la trésorerie.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p083-t619 pages=83 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p083-t619 pages=83 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,10 +3230,9 @@ Les charges de personnel sont constituées de la masse salariale des personnels 
 
 Les charges de fonctionnement comprennent les dépenses d’activité (fournitures, télécommunications) et de structure (fluides, nettoyage, maintenance) qui ne peuvent être imputées directement sur une autre action. Les dépenses d’équipement et d’investissement sont affectées à cette action, qui comprend également les dépenses d’entretien immobilier, d’agencements et installations ainsi que toutes les charges liées à l’informatique et à l’acquisition de petits équipements.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p085-t532 pages=85 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p085-t532 pages=85 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3511,7 +3440,7 @@ Le rôle de l’administration est enfin d’effectuer un repérage efficace des
 ### Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d’une libération sous contrainte
 
 <!-- tableau id=p093-t183 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3564,7 +3493,7 @@ Le quatrième indicateur de contexte couvre un périmètre plus large en prenant
 ### INDICATEUR 1.2 Mesure de l’activité des services pénitentiaires d’insertion et de probation
 
 <!-- tableau id=p094-t586 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3635,7 +3564,7 @@ La DAP envisage toutefois le maintien d’un niveau élevé de cet indicateur au
 ### INDICATEUR 1.3 Pourcentage de détenus bénéficiant d’une formation générale ou professionnelle
 
 <!-- tableau id=p096-t606 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3691,7 +3620,7 @@ La prévision 2015 et les cibles 2016 et 2017 du nombre moyen d’heures profess
 ### INDICATEUR 1.4 Pourcentage de détenus à l’intérieur des établissements bénéficiant d’une activité rémunérée (travail et formation professionnelle)
 
 <!-- tableau id=p098-t366 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3726,7 +3655,7 @@ Pour l’ensemble de ces raisons, la prévision 2016 et la cible 2017 du pourcen
 ### INDICATEUR 1.5 Pourcentage de personnes condamnées à un SME ayant respecté l’obligation d’indemniser les victimes
 
 <!-- tableau id=p099-t266 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3771,7 +3700,7 @@ Le maintien des liens familiaux des personnes détenues contribue à la réinser
 ### INDICATEUR 2.1 mission Taux d’occupation des places en maison d’arrêt
 
 <!-- tableau id=p100-t542 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3796,7 +3725,7 @@ Les maisons d’arrêt (MA) et quartiers maison d’arrêt (QMA) connaissent un 
 ### INDICATEUR 2.2 Nombre de détenus par cellule
 
 <!-- tableau id=p101-t245 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3818,7 +3747,7 @@ Le développement de l’encellulement individuel, mesuré par l’indicateur 2.
 ### INDICATEUR 2.3 Taux d’établissements pénitentiaires labellisés dans le processus de « prise en charge et accompagnement des personnes détenues »
 
 <!-- tableau id=p101-t612 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3848,7 +3777,7 @@ Par ailleurs, 39 établissements (23 %) se sont portés candidats à l’extensi
 ### INDICATEUR 2.4 Taux de places spécialisées créées depuis 2008
 
 <!-- tableau id=p102-t436 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3875,7 +3804,7 @@ Les places spécialisées correspondent aux places de semi-liberté, de peine am
 ### INDICATEUR 2.5 Taux d’occupation des structures dédiées au maintien des liens familiaux
 
 <!-- tableau id=p103-t171 pages=103 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3929,7 +3858,7 @@ Il est donc essentiel de connaître l’efficacité des dispositifs innovants mi
 ### INDICATEUR 3.1 Nombre d’évasions pour 10 000 détenus (sous garde pénitentiaire directe/hors de l’établissement)
 
 <!-- tableau id=p104-t456 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3964,7 +3893,7 @@ En ce qui concerne le taux d’évasion à l’occasion d’extractions judiciai
 ### INDICATEUR 3.2 Taux d’incidents pour 10 000 détenus
 
 <!-- tableau id=p105-t586 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3998,10 +3927,8 @@ Pour le sous-indicateur « Taux d’agressions (physiques et verbales) contre le
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t255 pages=107 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4011,10 +3938,8 @@ Pour le sous-indicateur « Taux d’agressions (physiques et verbales) contre le
 | Total | 2 350 149 512 | 1 517 934 171 | 1 757 100 000 | 149 600 200 | 5 140 000 | 5 779 923 883 | 400 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t420 pages=107 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4029,10 +3954,8 @@ Pour le sous-indicateur « Taux d’agressions (physiques et verbales) contre le
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p108-t255 pages=108 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4042,10 +3965,8 @@ Pour le sous-indicateur « Taux d’agressions (physiques et verbales) contre le
 | Total | 2 222 821 647 | 717 009 920 | 678 872 003 | 108 616 800 | 3 727 320 370 | 400 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t416 pages=108 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4058,10 +3979,8 @@ Pour le sous-indicateur « Taux d’agressions (physiques et verbales) contre le
 <!-- p. 109 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration pénitentiaire Programme n° 107 109 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p109-t237 pages=109 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -4089,10 +4008,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t224 pages=110 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4111,7 +4028,7 @@ Les crédits de titre 2 pour 2017 s’élèvent à 2 350,15 M€ en AE et en CP.
 ### Les crédits du « hors titre 2 »
 
 <!-- tableau id=p110-t575 pages=110 -->
-En 2017, les crédits hors titre 2 s’élèvent à 3 429,77 M€ en AE et 1 286,30 M€ en CP (hors fonds de concours et attribution de produits).
+- **Titre** : En 2017, les crédits hors titre 2 s’élèvent à 3 429,77 M€ en AE et 1 286,30 M€ en CP (hors fonds de concours et attribution de produits).
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4172,10 +4089,8 @@ Dans ce cadre l’administration pénitentiaire bénéficie de 18,2 M€ en AE e
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p112-t495 pages=112 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4195,10 +4110,8 @@ Les 4 transferts concernant le programme 107 en 2017 ont pour objet :
 <!-- p. 113 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 113 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p113-t145 pages=113 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d’emplois 2016 sur 2017 | dont impact des schémas d’emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4214,7 +4127,7 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 Le plafond d’autorisation d’emplois (PAE) 2017 du programme 107 est de 39 207 ETPT. Il est déterminé à partir du PAE 2016 (38 074 ETPT) et tient compte : — de l’impact en ETPT du schéma d’emplois 2017 soit 505 ETPT ; — de l’extension en année pleine du schéma d’emplois 2016 (436 ETPT) et de l’extension en année pleine des créations d’emplois en 2016 au titre du plan de lutte anti terrorisme (249 ETPT), soit un total de 685 ETPT ; — des corrections techniques (-255 ETPT) incluant l’impact des créations d’emplois d’aumôniers dans le cadre du PLAT non prévues initialement (15 ETPT), les recrutements d’apprentis en 2016 (76 ETPT) ainsi que leur impact en EAP sur 2017 (49 ETPT) et une correction du double-compte en ETPT des emplois créés au titre de la résorption de vacance (-395 ETPT) ; — des transferts (198 ETPT).
 
 <!-- tableau id=p113-t472 pages=113 -->
-Les transferts ayant une incidence sur le programme 107 sont détaillés ci-dessous :
+- **Titre** : Les transferts ayant une incidence sur le programme 107 sont détaillés ci-dessous :
 
 | Origine des transferts | ETPT transférés |
 | --- | --- |
@@ -4230,10 +4143,9 @@ Par ailleurs, des corrections entre les différentes catégories d’emplois ont
 <!-- p. 114 -->
 <!-- entete-page: 114 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p114-t148 pages=114 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p114-t148 pages=114 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4256,10 +4168,8 @@ Les prévisions de sorties pour le programme 107 s’élèvent à 2 436 ETP. Les
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p114-t606 pages=114 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -4277,10 +4187,8 @@ Les « services régionaux », où se concentreront la majorité des ETPT allou�
 <!-- p. 115 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 115 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p115-t136 pages=115 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -4290,10 +4198,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 39 207 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p115-t275 pages=115 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -4318,10 +4224,8 @@ NB : le calcul des effectifs gérés est établi à partir des données du RAP 2
 <!-- p. 116 -->
 <!-- entete-page: 116 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p116-t138 pages=116 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -4348,10 +4252,9 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement est de 4,5 M€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p116-t503 pages=116 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p116-t503 pages=116 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -4414,10 +4317,8 @@ Au total, les crédits du titre 2 hors CAS Pensions du programme s’élèvent �
 <!-- p. 118 -->
 <!-- entete-page: 118 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p118-t136 pages=118 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4437,10 +4338,8 @@ Le financement de la garantie individuelle du pouvoir d’achat (GIPA) est prév
 
 L’impact financier de l’augmentation de la valeur du point fonction publique (+0,6 % le 1er juillet 2016 et +0,6 % le 1er février 2017) est estimé à 11,4 M€ hors CAS pensions.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p118-t422 pages=118 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4481,10 +4380,8 @@ Le GVT négatif (ou effet de noria) est estimé à 1,5 % en 2017, ce qui représ
 
 Le GVT solde s’élève à 2 578 040 €.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p119-t492 pages=119 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -4587,10 +4484,8 @@ Les établissements du NPI atteindront leur rythme normal de consommation en 201
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p122-t339 pages=122 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Services déconcentrés | Services déconcentrés |
 | --- | --- | --- | --- | --- | --- |
@@ -4605,7 +4500,7 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE | 10,39 € |
 |  |  |  |  | CP | 20,72 € |
 
-* Y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 Explications suivant les repères du tableau ci-dessus :
@@ -4621,10 +4516,9 @@ Les indicateurs immobiliers concernent uniquement les services déconcentrés, l
 <!-- p. 123 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 123 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p123-t168 pages=123 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p123-t168 pages=123 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -4642,20 +4536,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p124-t191 pages=124 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 4 266 030 133 |  | 1 824 174 018 | 1 240 242 894 | 4 041 643 911 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p124-t322 pages=124 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -4667,10 +4557,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 1 286 700 222 | 633 597 275 | 675 661 999 | 4 875 858 786 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p124-t542 pages=124 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -4697,7 +4585,7 @@ S’agissant des marchés de gestion déléguée (MGD), les engagements restant 
 La part investissement et les intérêts intercalaires des loyers des établissements construits en contrat de partenariat ont vocation à être couverts par des CP au fur et à mesure du paiement des loyers des établissements. Les loyers étant payés en PPP pendant vingt-sept ans, les dernières AE devraient être couvertes en 2042. Le total des engagements non couverts par des crédits de paiement au 31 décembre 2016 s’élève, pour les PPP à 1 565,5 M€. Ce montant inclut, d’une part les AE de dédit, qui n’auront pas à être couvertes par des CP dans le cas où les contrats sont menés à leur terme et d’autre part, les AE qui ont été engagées au titre de la restructuration de la maison d’arrêt Paris La Santé (259,5 M€) et du fonctionnement du centre de semi-liberté rattaché (5,2 M€). La part investissement de la maison d’arrêt Paris La Santé ne sera payée qu’à partir de la livraison de l’ouvrage en 2018. Pour le fonctionnement du CSL, 1,8 M€ sont prévus en 2017.
 
 <!-- tableau id=p125-t337 pages=125 -->
-Les restes à payer se répartissent entre les différents contrats de la manière suivante :
+- **Titre** : Les restes à payer se répartissent entre les différents contrats de la manière suivante :
 
 | Contrats de partenariat | Restes à payer au 31 décembre 2016 (estimation) |
 | --- | --- |
@@ -4719,10 +4607,8 @@ Enfin, 16,2 M€ ont été engagées en 2012 afin de notifier le marché relatif
 
 ACTION N° 01 62,8 %
 
-### Garde et contrôle des personnes placées sous main de justice
-
 <!-- tableau id=p126-t222 pages=126 -->
-Garde et contrôle des personnes placées sous main de justice
+- **Titre** : Garde et contrôle des personnes placées sous main de justice
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4743,10 +4629,8 @@ Le développement des alternatives à l’incarcération, et notamment du placem
 <!-- p. 127 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Administration pénitentiaire Programme n° 107 127 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p127-t156 pages=127 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4971,10 +4855,8 @@ Les crédits sollicités pour la gestion 2017 permettront de financer :
 
 ACTION N° 02 31,1 %
 
-### Accueil et accompagnement des personnes placées sous main de justice
-
 <!-- tableau id=p133-t164 pages=133 -->
-Accueil et accompagnement des personnes placées sous main de justice
+- **Titre** : Accueil et accompagnement des personnes placées sous main de justice
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5013,10 +4895,8 @@ L’administration pénitentiaire met également en application le « parcours d
 
 Le programme 107 s’est vu accorder des moyens supplémentaires au titre du plan de lutte anti-terrorisme pour la période 2015-2017. Ces crédits financent les activités en détention proposées aux détenus (5,7 M€ en AE et en CP sur le titre 6) et des actions de réinsertion spécifiques à destination des personnes détenues dans le cadre de la lutte contre la radicalisation (2,4 M€ en AE et en CP), les coûts de fonctionnement liés à l’arrivée des personnels complémentaires recrutés au titre du PLAT (0,5 M€ en AE et en CP) et le financement des recherches-actions (0,2 M€ en CP). Ils s’élèvent au total à 8,6 M€ en AE et 8,8 en CP tous titres confondus (5,7 M€ en AE et CP de crédits de titre 6, et le solde en crédits de titre 3).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p134-t568 pages=134 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5227,10 +5107,8 @@ La dotation globale de ce poste de dépense s’élève à 13,1 M€ en 2017, gr
 
 ACTION N° 04 6,1 %
 
-### Soutien et formation
-
 <!-- tableau id=p141-t164 pages=141 -->
-Soutien et formation
+- **Titre** : Soutien et formation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5244,10 +5122,8 @@ Cette action recouvre essentiellement les crédits de rémunération des personn
 
 Elle recouvre la formation initiale et continue des personnels de l’administration pénitentiaire, autour de deux axes : — la formation initiale, prise en charge par l’École nationale de l’administration pénitentiaire (ENAP) ; — la formation continue, essentiellement assurée par les directions interrégionales, ainsi que par l’ENAP, pour certains publics ciblés ou certaines actions relevant de la mise en œuvre des politiques nationales.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p141-t466 pages=141 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5318,10 +5194,9 @@ L’enveloppe dédiée à l’école comprend deux mesures nouvelles :
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p144-t294 pages=144 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p144-t294 pages=144 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5333,10 +5208,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p144-t509 pages=144 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5349,10 +5222,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 145 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Administration pénitentiaire Programme n° 107 145 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p145-t150 pages=145 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -5403,10 +5274,9 @@ Enfin, la subvention de l’école comprend une mesure nouvellement financée en
 <!-- p. 147 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Administration pénitentiaire Programme n° 107 147 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p147-t158 pages=147 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p147-t158 pages=147 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5421,7 +5291,7 @@ L’établissement reçoit une dotation qui lui permet de couvrir ses dépenses 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p147-t398 pages=147 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -5437,7 +5307,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p147-t604 pages=147 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -5454,7 +5324,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 148 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p148-t130 pages=148 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -5468,11 +5338,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 26 257 | 29 056 | Total des recettes | 25 669 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 3 387 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p148-t349 pages=148 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -5487,10 +5357,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 3 387 | Total des financements | 3 387 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p148-t561 pages=148 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p148-t561 pages=148 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5504,10 +5373,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 149 -->
 <!-- entete-page: PLF 2017 OPÉRATEURS Administration pénitentiaire Programme n° 107 149 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p149-t148 pages=149 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p149-t148 pages=149 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -5583,10 +5451,8 @@ Ces orientations sont portées par une gouvernance réaffirmée et une politique
 
 En outre, la DPJJ poursuivra en 2017 la mise en œuvre des actions ciblées de lutte contre la radicalisation.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p153-t592 pages=153 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -5628,7 +5494,7 @@ L’efficacité finale de l’intervention éducative au pénal se mesure à la 
 ### INDICATEUR 1.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité)
 
 <!-- tableau id=p155-t268 pages=155 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5664,7 +5530,7 @@ L’indicateur 1.1 mesure la réactivité des services de la PJJ dans la mise en
 ### INDICATEUR 1.2 Taux d’inscription des jeunes pris en charge dans un dispositif d’insertion sociale et professionnelle ou de formation
 
 <!-- tableau id=p156-t266 pages=156 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5693,7 +5559,7 @@ Dans le prolongement de sa note d’orientation publiée le 30 septembre 2014, l
 ### Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
 <!-- tableau id=p157-t170 pages=157 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5738,7 +5604,7 @@ De façon plus générale, l’élaboration et la généralisation de normes nat
 ### INDICATEUR 2.1 Taux d’occupation et de prescription des établissements
 
 <!-- tableau id=p158-t466 pages=158 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5778,7 +5644,7 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 ### INDICATEUR 2.2 Prix des mesures judiciaires par journée
 
 <!-- tableau id=p159-t408 pages=159 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5810,10 +5676,8 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p161-t255 pages=161 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5823,10 +5687,8 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 | Total | 500 076 262 | 91 489 730 | 20 465 523 | 237 242 222 | 849 273 737 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p161-t400 pages=161 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5841,10 +5703,8 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p162-t255 pages=162 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5854,10 +5714,8 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 | Total | 477 777 693 | 313 702 903 | 11 650 000 | 6 079 435 | 809 210 031 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p162-t400 pages=162 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5870,10 +5728,8 @@ La masse salariale représente, de très loin, l’essentiel des dépenses. Pour
 <!-- p. 163 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection judiciaire de la jeunesse Programme n° 182 163 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p163-t237 pages=163 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -5896,10 +5752,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p164-t224 pages=164 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5920,7 +5774,7 @@ Les crédits de titre 2 au titre de l’année 2017 s’élèvent à 500 076 262
 - 1 ETPT de la catégorie des personnels de catégorie C.
 
 <!-- tableau id=p164-t522 pages=164 -->
-Les crédits hors titre 2 s’élèvent quant à eux à 349 197 475 € en AE et 334 863 483 € en CP. Les crédits alloués au programme 182 hors dépenses de personnel se répartissent de la façon suivante :
+- **Titre** : Les crédits hors titre 2 s’élèvent quant à eux à 349 197 475 € en AE et 334 863 483 € en CP. Les crédits alloués au programme 182 hors dépenses de personnel se répartissent de la façon suivante :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5957,10 +5811,8 @@ En termes d’emplois, le plan d’action contre la radicalisation et le terrori
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p165-t482 pages=165 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5974,10 +5826,8 @@ Dans le cadre du projet de fusion des inspections du ministère de la justice, l
 <!-- p. 166 -->
 <!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p166-t145 pages=166 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d’emplois 2016 sur 2017 | dont impact des schémas d’emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5997,10 +5847,9 @@ La création des 145 emplois au titre du plan d’action contre la radicalisatio
 
 -30 psychologues dans les zones où apparaissent des risques de radicalisation ; - 115 éducateurs en complément du plan de lutte contre le terrorisme mis en œuvre en 2016.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p166-t526 pages=166 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p166-t526 pages=166 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6030,10 +5879,8 @@ Toutes catégories confondues, 1 297 entrées sont prévues, dont 419 au titre d
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p167-t248 pages=167 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -6050,10 +5897,8 @@ La baisse des effectifs en administration centrale est consécutive au transfert
 
 Les effectifs régionaux comprennent les services éducatifs des 9 directions interrégionales ainsi que les effectifs de l’École nationale de protection judiciaire de la jeunesse.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p167-t470 pages=167 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -6063,10 +5908,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 9 092 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p167-t623 pages=167 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -6081,10 +5924,8 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- p. 168 -->
 <!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p168-t138 pages=168 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -6103,10 +5944,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p168-t363 pages=168 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p168-t363 pages=168 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -6150,10 +5990,8 @@ La ligne « Autres prestations des dépenses de personnel » (-0,76 M€) corres
 <!-- p. 169 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 169 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p169-t136 pages=169 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6178,10 +6016,8 @@ S’agissant des éducateurs, le coût de sortie est inférieur au coût global 
 
 La prévision de dépense au titre de la garantie individuelle du pouvoir d’achat (GIPA) s’élève à 0,2 M€ en 2017. Le coût de la revalorisation du point d’indice de 0,6 % à compter du 1er février 2017 représente 1,58 M€. Le coût total, y compris la revalorisation de 0,6 % au 1er juillet de 2016, est de 2,4 M€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p169-t486 pages=169 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6202,10 +6038,8 @@ Le taux de GVT positif est estimé à 2,70 %, ce qui représente une augmentatio
 <!-- p. 170 -->
 <!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p170-t150 pages=170 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -6224,10 +6058,8 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p170-t420 pages=170 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Services déconcentrés Exécution 2014 | Services déconcentrés Exécution 2014 | Services déconcentrés Exécution 2015 | Services déconcentrés Exécution 2015 | Services déconcentrés Prévision 2017 | Services déconcentrés Prévision 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6242,7 +6074,7 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE | 14,14 | AE | 3,76 | AE | 26,81 |
 | + |  |  |  | CP | 12,51 | CP | 9,09 | CP | 23,65 |
 
-* Non compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309.
+- **Note** : * Non compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 \1. Surface utile brute totale (parc domanial et locatif) : données issues de l’inventaire du patrimoine PJJ. Il s’agit du parc immobilier total comprenant également les biens immobiliers remis à France Domaine et non encore vendus (12 044 m²SUB). 2. Surface utile nette. Elle intègre 6 982 m² remis à France Domaine et non encore vendus. 3. Comprend les propriétés domaniales qu’utilise la PJJ (210 314 m² SUB) et qu’elle met à disposition (2 934 m² SUB). 4. Le ratio SUN / Poste de travail n’est pas renseigné, car il n’est pas parlant pour la PJJ dont le parc n’est que très minoritairement constitué d’immeuble de bureau. 5. Le coût prévisionnel de l’entretien courant comprend les travaux d’entretien d’infrastructure et de l’immobilier, l’achat de matériels consommables nécessaires à ces opérations, les contrôles réglementaires, ainsi que les dépenses de fluides et de nettoyage des locaux. 7. L’entretien lourd correspond aux travaux de réhabilitation que réalise la PJJ sur des emprises en propriété de l’État.
@@ -6261,20 +6093,16 @@ L’augmentation très sensible des dépenses et du ratio de l’entretien lourd
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p172-t191 pages=172 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 | 55 783 861 |  | 335 690 817 | 324 525 802 | 34 007 488 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p172-t322 pages=172 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -6285,10 +6113,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 334 863 483 | 31 810 957 | 10 425 000 | 6 105 523 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p172-t542 pages=172 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -6331,10 +6157,8 @@ Au-delà de l’année 2019, il restera 5,1 M€ de reste à payer en matière i
 
 ACTION N° 01 84,2 %
 
-### Mise en œuvre des décisions judiciaires
-
 <!-- tableau id=p174-t222 pages=174 -->
-Mise en œuvre des décisions judiciaires
+- **Titre** : Mise en œuvre des décisions judiciaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6360,10 +6184,8 @@ La MJIE est mise en œuvre par les services du secteur public comme ceux du sect
 <!-- p. 175 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 175 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p175-t156 pages=175 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6378,7 +6200,7 @@ La MJIE est mise en œuvre par les services du secteur public comme ceux du sect
 <!-- /tableau -->
 
 <!-- tableau id=p175-t323 pages=175 -->
-Les crédits hors titre 2 de l’action 1 sont détaillés dans le tableau ci-dessous par titre :
+- **Titre** : Les crédits hors titre 2 de l’action 1 sont détaillés dans le tableau ci-dessous par titre :
 
 | Titres | AE | CP |
 | --- | --- | --- |
@@ -6420,7 +6242,7 @@ Prévision 2016 réajustée
 <!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p176-t143 pages=176 -->
-Prévision de charges rattachées à l’exercice 2017
+- **Titre** : Prévision de charges rattachées à l’exercice 2017
 
 |  | Unité | Volume | Prix * › € | Coût › AE | Coût › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -6432,7 +6254,7 @@ Prévision de charges rattachées à l’exercice 2017
 | Mesures Judiciaires d’investigation Éducatives (MJIE) | jeune | 24 850 | 2 677 | 66 521 440 | 66 521 440 |
 |  |  |  |  | 229 242 222 | 229 242 222 |
 
-* les prix affichés sont des arrondis ; les calculs de coût ne peuvent donc pas être effectués à partir des prix affichés.
+- **Note** : * les prix affichés sont des arrondis ; les calculs de coût ne peuvent donc pas être effectués à partir des prix affichés.
 <!-- /tableau -->
 
 Les crédits du SAH s’élèvent à 5,3 M€ de plus qu’en 2016. La programmation 2017 tient compte d’une progression de 1 % du GVT par rapport au projet de loi de finances 2016 ainsi que d’une revalorisation salariale escomptée en 2017 suite à l’augmentation de la valeur du point fonction publique. Les crédits prévus permettent de maintenir l’activité des établissements et services du SAH financés exclusivement par l’État à un niveau comparable à celui des années précédentes. Un abondement de 1,22 M€ permettra en outre d’ouvrir deux CER dans la DIR Sud-Est (un dans les Hautes-Alpes début 2017 et un dans les Bouches-du-Rhône au cours de l’exercice 2017). Il convient de rappeler que, suivant la nature des établissements, entre 70 % et 84 % de ces crédits couvrent des charges de personnel.
@@ -6495,10 +6317,8 @@ Par ailleurs, elle consacrera 9,4 M€ d’AE et 3 M€ de CP pour des travaux s
 
 ACTION N° 03 11,6 %
 
-### Soutien
-
 <!-- tableau id=p178-t345 pages=178 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6514,10 +6334,8 @@ Les directions territoriales pilotent la mise en œuvre des orientations, assure
 
 Les services déconcentrés jouent un rôle important dans le domaine des politiques publiques partenariales : cela concerne les dispositifs départementaux (Cellule justice ville, Conseil départemental de prévention de la délinquance, Comité départemental de sécurité, opération ville-vie-vacances, Plan départemental de prévention de la délinquance), et les dispositifs locaux (Conseil local de sécurité et prévention de la délinquance, Contrat local de sécurité, Cellule de veille éducative, Comité d’éducation à la santé et à la citoyenneté, Contrat urbain de cohésion sociale, Programme de réussite éducative, etc.).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p178-t716 pages=178 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6532,7 +6350,7 @@ Les services déconcentrés jouent un rôle important dans le domaine des politi
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Protection judiciaire de la jeunesse Programme n° 182 179 -->
 
 <!-- tableau id=p179-t152 pages=179 -->
-Les crédits hors titre 2 de l’action 3 sont détaillés dans le tableau ci-dessous par titre :
+- **Titre** : Les crédits hors titre 2 de l’action 3 sont détaillés dans le tableau ci-dessous par titre :
 
 | Titres | AE | CP |
 | --- | --- | --- |
@@ -6576,10 +6394,8 @@ Les opérations sur les sites de la DIR Île-de-France – Outre-mer, de la DIR 
 
 ACTION N° 04 4,2 %
 
-### Formation
-
 <!-- tableau id=p180-t229 pages=180 -->
-Formation
+- **Titre** : Formation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6595,10 +6411,8 @@ La durée de formation statutaire pour les directeurs de services de la PJJ est 
 
 En matière d’enseignement supérieur, la PJJ met actuellement en œuvre trois programmes de formation qui relèvent de l’enseignement supérieur. Il s’agit : — d’un master de niveau 1 optionnel « sciences de l’éducation, spécialité travail éducatif et social », délivré aux éducateurs de la PJJ par l’université de Lille 3 ; — d’un master niveau 2 optionnel « direction et responsabilités dans le champ social » délivré aux directeurs des services de la PJJ par l’université de Lille 2 ; — du diplôme universitaire « adolescents difficiles » proposé par plusieurs universités.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p180-t632 pages=180 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6715,10 +6529,8 @@ Les crédits inscrits au PLF pour 2017 sont supérieurs de 0,8 million d’euros
 
 L’engagement du ministère de la justice dans la politique partenariale de soutien à la parentalité se manifeste également par la convention d’objectifs État-CNAF, conclue pour la période 2013-2017, qui prévoit le développement de la médiation familiale, l’augmentation de la prestation de service de la CNAF de 66 % à 75 % et la mise en place, à partir de 2015, d’une prestation de service de la CNAF de 30 % pour les espaces de rencontre.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p186-t504 pages=186 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -6753,7 +6565,7 @@ L’admission conditionne l’ouverture du droit à la prise en charge par l’�
 ### INDICATEUR 1.1 Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen de traitement des demandes d’aide juridictionnelle est supérieur à 60 jours
 
 <!-- tableau id=p187-t527 pages=187 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6794,7 +6606,7 @@ Le second indicateur porte sur le recouvrement des sommes avancées par l’Éta
 ### INDICATEUR 2.1 Coût de traitement d’une décision d’aide juridictionnelle
 
 <!-- tableau id=p188-t628 pages=188 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6817,7 +6629,7 @@ La prévision pour 2017 correspond aux effectifs strictement suffisants pour év
 ### INDICATEUR 2.2 Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle
 
 <!-- tableau id=p189-t248 pages=189 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6856,7 +6668,7 @@ Après une phase d’expérimentation de 2009 à 2012, l’existence des BAV a �
 ### INDICATEUR 3.1 Taux de fréquentation des bureaux d’aide aux victimes (BAV) par les victimes d’infractions pénales
 
 <!-- tableau id=p190-t444 pages=190 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6888,10 +6700,8 @@ Le premier sous-indicateur devrait se stabiliser malgré l’augmentation prévi
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p192-t255 pages=192 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6903,10 +6713,8 @@ Le premier sous-indicateur devrait se stabiliser malgré l’augmentation prévi
 | Total | 1 019 000 | 410 278 146 | 411 297 146 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p192-t441 pages=192 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6923,10 +6731,8 @@ Le premier sous-indicateur devrait se stabiliser malgré l’augmentation prévi
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p193-t255 pages=193 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -6938,10 +6744,8 @@ Le premier sous-indicateur devrait se stabiliser malgré l’augmentation prévi
 | Total | 255 000 | 365 684 483 | 365 939 483 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p193-t441 pages=193 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -6956,10 +6760,8 @@ Le premier sous-indicateur devrait se stabiliser malgré l’augmentation prévi
 <!-- p. 194 -->
 <!-- entete-page: 194 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p194-t237 pages=194 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -6981,10 +6783,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L’impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l’annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p195-t352 pages=195 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
+<!-- tableau id=p195-t352 pages=195 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -7002,10 +6803,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p196-t224 pages=196 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7036,20 +6835,16 @@ Le programme 101 ne comporte pas de crédits titre 2 « dépenses de personnel �
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p197-t187 pages=197 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 340 570 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 354 173 218 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 353 555 233 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 958 555 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p197-t319 pages=197 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2017 |  | CP 2018 |  | CP 2019 |  | CP au-delà de 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7061,10 +6856,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 Totaux 411 297 146 550 000 350 000 58 555
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p197-t542 pages=197 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -7080,10 +6873,8 @@ Les AE nouvelles 2017 qui n’entraîneront pas de paiements en 2017 concernent 
 
 ACTION N° 01 90,2 %
 
-### Aide juridictionnelle
-
 <!-- tableau id=p198-t222 pages=198 -->
-Aide juridictionnelle
+- **Titre** : Aide juridictionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7132,10 +6923,8 @@ Le volet réglementaire de la réforme permettra :
 
 La dépense totale de l’action 01 en 2017 atteindra 453,9 M€, financés par 370,9 M€ de crédits budgétaires (+40,1 M€ par rapport à la LFI de 2016) et 83 M€ de ressources extra-budgétaires (+ 20 M€ par rapport à 2016), conformément aux dispositions de la LFI pour 2016.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p199-t584 pages=199 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7167,7 +6956,7 @@ Les dépenses de l’action « aide juridictionnelle » concernent :
 ### 1 – AIDE JURIDICTIONNELLE (dépense : 304 M€)
 
 <!-- tableau id=p200-t408 pages=200 -->
-Nombre de personnes admises au bénéfice de l’aide juridictionnelle :
+- **Titre** : Nombre de personnes admises au bénéfice de l’aide juridictionnelle :
 
 | Nombre d’admissions | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 prévision | 2017 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7229,10 +7018,8 @@ Le coût des aides accordées par voie contractuelle est estimé à 8,1 M€, so
 
 ACTION N° 02 2,0 %
 
-### Développement de l’accès au droit et du réseau judiciaire de proximité
-
 <!-- tableau id=p202-t164 pages=202 -->
-Développement de l’accès au droit et du réseau judiciaire de proximité
+- **Titre** : Développement de l’accès au droit et du réseau judiciaire de proximité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7250,10 +7037,8 @@ Les MJD assurent une présence judiciaire de proximité et concourent à la pré
 
 Les crédits de cette action constituent des leviers financiers au niveau local, les actions pouvant bénéficier de cofinancements dans le cadre de la politique de la ville ou être soutenues par des partenaires locaux particulièrement impliqués dans la politique d’accès au droit.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p202-t608 pages=202 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7317,10 +7102,8 @@ Il est prévu de soutenir des associations spécialisées réalisant des actions
 
 ACTION N° 03 6,8 %
 
-### Aide aux victimes
-
 <!-- tableau id=p204-t237 pages=204 -->
-Aide aux victimes
+- **Titre** : Aide aux victimes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7349,10 +7132,8 @@ Outre le numéro « 08 Victimes », service d’assistance téléphonique social
 
 S’agissant des victimes d’actes de terrorisme, l’instruction interministérielle du Premier ministre du 13 avril 2016 met l’accent sur une prise en charge globale des victimes ou de leurs proches depuis la survenance des faits jusqu’à la période post-crise. Dès l’activation de la Cellule interministérielle d’aide aux victimes (CIAV), le secteur associatif contribue à cette prise en charge. La réactivité dans le temps de la gestion de la crise puis l’accompagnement dans la durée sous l’autorité du Comité interministériel de suivi des victimes présidé par le Secrétariat d’État chargé de l’aide aux victimes impliquent de disposer de professionnels qualifiés et aptes à agir avec les autres intervenants compétents, en lien avec le Service de l’accès au droit et à la justice et de l’aide aux victimes (SADJAV) du ministère de la justice. Le plan de lutte anti-terroriste inclut 10 millions d’euros pour les victimes. Une partie de ces crédits contribue à des actions duales comme la première orientation téléphonique, la mise en place sur tout le territoire de dispositifs pluridisciplinaires d’aide aux victimes en urgence, ou encore le renforcement des effectifs et des compétences du personnel associatif : en bénéficient les victimes d’attentats comme les autres victimes très gravement traumatisées. Simultanément, au-delà de la communauté d’intervenants aux métiers divers effectuant le suivi post-crise et sur le long terme des victimes des attentats passés, des dispositifs spécifiques, qu’ils soient humains (par exemple, le réseau de référents « actes de terrorisme » prêts à intervenir à tout moment, dont l’animation incombe au niveau central et dont la couverture est nationale, l’expérience ayant démontré que les victimes et leurs familles sont originaires de tout le territoire) ou techniques (partage d’information sur les victimes entre les différents intervenants), doivent être constitués de manière permanente pour être mobilisés le plus rapidement possible en cas de besoin. Le projet de loi de financement de la sécurité sociale pour 2017 complète ces mesures par la prise en charge immédiate par l’assurance maladie de tous les actes et prestations de santé rendus nécessaires par un acte de terrorisme, ainsi qu’une amélioration de l’articulation entre dispositifs (indemnisation par le FGTI, gratuité des soins attachée au bénéfice des pensions militaires d’invalidité).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p205-t622 pages=205 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7416,10 +7197,8 @@ Il s’agira : — de renouveler pour un an, les conventions d’objectifs concl
 
 ACTION N° 04 1,1 %
 
-### Médiation familiale et espaces de rencontre
-
 <!-- tableau id=p207-t472 pages=207 -->
-Médiation familiale et espaces de rencontre
+- **Titre** : Médiation familiale et espaces de rencontre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7446,10 +7225,8 @@ La convention d’objectifs et de gestion liant l’État et la CNAF de 2013 à 
 
 Les crédits de l’action sont uniquement des crédits d’intervention destinés essentiellement à soutenir un réseau d’associations locales sur lesquelles reposent ces dispositifs. Fin 2015, ce réseau national était composé de 106 associations gérant un service de médiation familiale, 79 associations gérant un espace de rencontre parent(s)/enfant(s) et 89 associations gérant les deux types d’activité.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p208-t368 pages=208 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7565,7 +7342,7 @@ La maquette de performance est inchangée par rapport au PAP 2016.
 ### INDICATEUR 1.1 Respect des coûts et des délais des grands projets immobiliers
 
 <!-- tableau id=p212-t330 pages=212 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7590,10 +7367,8 @@ Source des données : APIJ
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-#### Liste des projets concernés pour l’année 2017 :
-
 <!-- tableau id=p213-t160 pages=213 -->
-Liste des projets concernés pour l’année 2017 :
+- **Titre** : Liste des projets concernés pour l’année 2017 :
 
 |  | Coût prévisionnel TTC (1) | Coût révisé TTC (2) | [(2) – (1)] / (1) | Durée prévisionnelle (3) | Durée révisée (4) | [(4) – (3)] / (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7647,7 +7422,7 @@ Opérations pénitentiaires : les opérations pénitentiaires qui avaient origin
 ### INDICATEUR 1.2 Dépense de soutien logistique par agent d’administration centrale
 
 <!-- tableau id=p214-t293 pages=214 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7696,7 +7471,7 @@ L’objectif global pour l’ensemble des ministères étant croissant selon la 
 ### INDICATEUR 1.4 transversal Respect des coûts et des délais des grands projets informatiques
 
 <!-- tableau id=p215-t440 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7741,7 +7516,7 @@ Les dépassements budgétaires et calendaires figurant dans la prévision estim�
 ### INDICATEUR 1.5 transversal Performance des SIC
 
 <!-- tableau id=p217-t171 pages=217 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7771,7 +7546,7 @@ Une légère augmentation du ratio peut être attendue pour les 2 années à ven
 <!-- entete-page: 218 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 <!-- tableau id=p218-t144 pages=218 -->
-INDICATEUR 1.6 transversal Ratio d’efficience de la gestion des ressources humaines
+- **Titre** : INDICATEUR 1.6 transversal Ratio d’efficience de la gestion des ressources humaines
 
 | (du point de vue du contribuable) | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7795,7 +7570,7 @@ L’indicateur d’efficience de la gestion des ressources humaines traduit les 
 ### INDICATEUR 1.7 transversal Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p218-t586 pages=218 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7836,10 +7611,8 @@ Dans ce contexte, la cible 2018 devrait, avec 5,60 %, se rapprocher très sensib
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p220-t255 pages=220 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7852,10 +7625,8 @@ Dans ce contexte, la cible 2018 devrait, avec 5,60 %, se rapprocher très sensib
 | Total | 160 918 538 | 134 773 110 | 61 200 000 | 1 100 000 | 357 991 648 | 2 850 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p220-t446 pages=220 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7873,10 +7644,8 @@ Dans ce contexte, la cible 2018 devrait, avec 5,60 %, se rapprocher très sensib
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p221-t255 pages=221 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7889,10 +7658,8 @@ Dans ce contexte, la cible 2018 devrait, avec 5,60 %, se rapprocher très sensib
 | Total | 141 927 876 | 129 389 348 | 139 781 083 | 1 040 000 | 412 138 307 | 2 229 179 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p221-t446 pages=221 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7908,10 +7675,8 @@ Dans ce contexte, la cible 2018 devrait, avec 5,60 %, se rapprocher très sensib
 <!-- p. 222 -->
 <!-- entete-page: 222 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p222-t237 pages=222 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -7937,10 +7702,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p223-t224 pages=223 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7964,7 +7727,7 @@ Les crédits du titre 2 au titre de l’année 2017 s’élèvent à 160 918 538
 Au titre de l’année 2017, les crédits « autres titres » s’élèvent (hors fonds de concours et attributions de produits) à 197 073 110 en AE et 207 388 606 € en CP.
 
 <!-- tableau id=p223-t634 pages=223 -->
-Ils se décomposent de la manière suivante :
+- **Titre** : Ils se décomposent de la manière suivante :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -7987,10 +7750,8 @@ L’année 2017 sera marquée par l’achèvement de la mise en œuvre des mesur
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p224-t308 pages=224 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8014,10 +7775,8 @@ Le programme 310 bénéficie de 15 emplois transférés pour un montant total de
 <!-- p. 225 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 225 -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p225-t145 pages=225 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d’emplois 2016 sur 2017 | dont impact des schémas d’emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8035,10 +7794,9 @@ Il convient de noter que tous les magistrats sont classés dans la catégorie «
 
 La répartition des 2 157 ETPT s’établit comme suit : 9,69 % de magistrats de l’ordre judiciaire ; 46,36 % de personnels d’encadrement ; 3,85 % de personnels de catégorie B, métiers du greffe, de l’insertion et de l’éducatif ; 13,28 % de personnels de catégorie B, administratifs et techniques ; 26,82 % de personnels de catégorie C, administratifs et techniques.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p225-t651 pages=225 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p225-t651 pages=225 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8055,10 +7813,8 @@ Le schéma d’emplois du programme 310 s’établit à +80 ETP, dont 30 ETP au 
 <!-- p. 226 -->
 <!-- entete-page: 226 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p226-t162 pages=226 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -8073,10 +7829,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les effectifs des unités opérationnelles délocalisées (les départements des ressources humaines et de l’action sociale, les départements de l’immobilier, les départements de l’informatique et des télécommunications, les départements de l’exécution budgétaire et comptable) sont gérés par l’administration centrale et donc comptabilisés dans ce service.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p226-t359 pages=226 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -8094,7 +7848,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 En tenant compte des effectifs globaux de l’administration centrale (programme 310 et hors 310 3), le taux des effectifs gérants/gérés est de 1,77 %.
 
 <!-- tableau id=p226-t600 pages=226 -->
-Concernant le périmètre du programme 310, le ratio des effectifs gérants/gérés de 2,24 % s’interprète de la manière suivante :
+- **Titre** : Concernant le périmètre du programme 310, le ratio des effectifs gérants/gérés de 2,24 % s’interprète de la manière suivante :
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -8127,10 +7881,8 @@ Effectifs gérés : seuls les effectifs consommant le plafond d’autorisation d
 
 L’augmentation des détachements sortants s’explique notamment par le déménagement sur le site du Millénaire.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p227-t475 pages=227 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -8158,10 +7910,9 @@ Le montant de la cotisation employeur au fonds national d’aide au logement est
 <!-- p. 228 -->
 <!-- entete-page: 228 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p228-t140 pages=228 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p228-t140 pages=228 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -8202,10 +7953,8 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 <!-- p. 229 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 229 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p229-t136 pages=229 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8222,10 +7971,8 @@ Les coûts d’entrées et de sorties du tableau ci-dessus ne prennent pas en co
 
 L’impact de la garantie individuelle du pouvoir d’achat (GIPA) est estimé à 0,10 M€. L’augmentation du point d’indice (+0,6 % au 1er juillet 2016 et +0,6 % au 1er février 2017) est estimée à 0,8 M€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p229-t435 pages=229 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2017 | Coût 2017 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8249,10 +7996,8 @@ Le GVT positif est estimé à 2,60 %, ce qui représente une évolution de la ma
 <!-- p. 230 -->
 <!-- entete-page: 230 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p230-t138 pages=230 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -8267,10 +8012,8 @@ PRESTATIONS SOCIALES
 
 La ligne « Autres » contient principalement la dotation de l’action sociale d’un montant de 1 250 000 € au titre de la prise en charge des enfants handicapés et des séjours d’enfants et diverses allocations familiales.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p230-t338 pages=230 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -8314,7 +8057,7 @@ De surcroît, des extensions fonctionnelles et de capacité de traitement doiven
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p231-t468 pages=231 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8324,7 +8067,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p231-t571 pages=231 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8354,7 +8097,7 @@ CASSIOPÉE permet également depuis 2013 d’interroger le casier judiciaire pou
 De telles interfaces ont désormais vocation à s’étendre à la douane judiciaire, aux échanges avec les autres briques du système d’information pénitentiaire (gestion du milieu fermé et des extractions judiciaires), aux interceptions judiciaires, à la protection judiciaire de la jeunesse, au retour d’informations d’APPI, notamment, mais aussi avec des SI d’autres administrations nationales (trésor public, permis de conduire,…) et européennes (EUROJUST).
 
 <!-- tableau id=p232-t648 pages=232 -->
-Les coûts du projet présenté correspondent à l’intégralité du programme informatique dont Cassiopée Cour d’appel.
+- **Titre** : Les coûts du projet présenté correspondent à l’intégralité du programme informatique dont Cassiopée Cour d’appel.
 
 | Année de lancement du projet | 2014 |
 | --- | --- |
@@ -8368,7 +8111,7 @@ Les coûts du projet présenté correspondent à l’intégralité du programme 
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p233-t150 pages=233 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8378,7 +8121,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p233-t254 pages=233 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8409,7 +8152,7 @@ Les coûts du projet présentés sont limités au périmètre du programme 310. 
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p234-t150 pages=234 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8419,7 +8162,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p234-t254 pages=234 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8452,7 +8195,7 @@ Toutefois, les travaux afférents ont été ralentis du fait de la nécessité d
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p235-t150 pages=235 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8462,7 +8205,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p235-t254 pages=235 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8477,7 +8220,7 @@ Avec le déploiement d’Harmonie, achevé depuis 2012 pour l’ensemble des age
 Les objectifs de la direction de projet sont désormais d’enrichir les fonctionnalités communes à tous les corps, notamment en matière de gestion de la formation continue, de gestion des congés, et de gestion des temps, de mieux prendre en compte la phase de recrutement et de formation initiale en école, d’interfacer le système avec l’annuaire « Pages Blanches » qui délivre les identités numériques et les habilitations permettant les accès au système d’information, d’étudier la prise en compte des collaborateurs occasionnels du service public lorsqu’ils ont vocation à être rémunérés en titre 2, et surtout d’intégrer des fonctionnalités de pré-liquidation de la paie afin de permettre la convergence des métiers de la gestion administrative et de la gestion financière, qui est génératrice d’importantes économies de fonctionnement (déploiement du pilote à l’administration centrale depuis août 2016), et de permettre l’interconnexion au futur SI-Paie de l’État qui a été défini en remplacement de l’ONP.
 
 <!-- tableau id=p235-t580 pages=235 -->
-Le coût ici présenté reprend la totalité du programme Harmonie. Les documents budgétaires intégraient jusqu’à aujourd’hui la seule part réservée à la pré-liquidation.
+- **Titre** : Le coût ici présenté reprend la totalité du programme Harmonie. Les documents budgétaires intégraient jusqu’à aujourd’hui la seule part réservée à la pré-liquidation.
 
 | Année de lancement du projet | 2014 |
 | --- | --- |
@@ -8488,7 +8231,7 @@ Le coût ici présenté reprend la totalité du programme Harmonie. Les document
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p235-t678 pages=235 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8501,7 +8244,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- entete-page: 236 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p236-t126 pages=236 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8518,7 +8261,7 @@ PORTALIS est donc le vecteur d’une réforme de l’organisation judiciaire, en
 Le projet est découpé en une demi-douzaine de versions successives apportant chacune son lot d’améliorations fonctionnelles. La première version consiste en un portail d’information pour le justiciable, ouvert le 12 mai 2016. Les versions ultérieures permettront de rendre ce portail plus interactif, et de l’interfacer avec le système d’information existant des juridictions, avant de remplacer progressivement celui-ci tout en intégrant des échanges dématérialisés avec le justiciable et les auxiliaires de justice. En particulier, la version 2, attendue pour l’été 2017, a vocation à améliorer considérablement le fonctionnement des SAUJ, puisqu’elle permettra au greffe de toute juridiction d’obtenir des informations sur toute procédure traitée par une autre juridiction, et ainsi de renseigner plus efficacement les justiciables.
 
 <!-- tableau id=p236-t561 pages=236 -->
-Les coûts du projet présentés sont limités au périmètre du programme 310. Le coût global du projet PORTALIS tous programmes confondus est de 52 M€.
+- **Titre** : Les coûts du projet présentés sont limités au périmètre du programme 310. Le coût global du projet PORTALIS tous programmes confondus est de 52 M€.
 
 | Année de lancement du projet | 2014 |
 | --- | --- |
@@ -8529,7 +8272,7 @@ Les coûts du projet présentés sont limités au périmètre du programme 310. 
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p236-t662 pages=236 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2014 et années précédentes en cumul › AE | 2014 et années précédentes en cumul › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 prévision › AE | 2016 prévision › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 et années suivantes en cumul › AE | 2018 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8542,7 +8285,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 237 -->
 
 <!-- tableau id=p237-t126 pages=237 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8552,10 +8295,9 @@ Coût détaillé par nature (en millions d’euros)
 
 ### MARCHÉS DE PARTENARIAT
 
-### CONTRAT DE PARTENARIAT / CONTRAT DE CRÉDIT-BAIL : MILLENAIRE – SITE OLYMPE DE GOUGES
-
-<!-- tableau id=p237-t296 pages=237 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-CONTRAT DE PARTENARIAT / CONTRAT DE CRÉDIT-BAIL : MILLENAIRE – SITE OLYMPE DE GOUGES
+<!-- tableau id=p237-t296 pages=237 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : CONTRAT DE PARTENARIAT / CONTRAT DE CRÉDIT-BAIL : MILLENAIRE – SITE OLYMPE DE GOUGES
+- **Unité** : (en millions d’euros)
 
 |  |  | Années antérieures | 2016 | 2017 | 2018 | 2019 | 2020 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8578,10 +8320,8 @@ Une avance preneur initiale de 21 M€ a été versée suite à la vente du bât
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p238-t182 pages=238 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8596,7 +8336,7 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE | 114,40 | AE | AE | 114,40 |
 | + |  |  |  | CP | 62,75 | CP | CP | 62,75 |
 
-* Y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 Méthode de calcul : Les immeubles pris en compte dans le calcul des surfaces sont, le 13 place Vendôme, le Millénaire 3, le Millénaire 2 (deux demi-plateaux) et Thoréton. En 2015 une confusion SUN/SUB pour le parc domanial a été faite, ce qui explique une augmentation de la surface à parc équivalent (Vendôme). Les effectifs exprimés en ETPT sont ceux exerçant leur activité en administration centrale et non les effectifs stricto sensu du programme 310. Le coût de l’entretien lourd comprend les travaux prévus sur la façade de l’hôtel de Bourvallais. Le ratio « entretien lourd/sub » prend en compte le parc domanial et le Millénaire 3 qui fait l’objet d’un crédit bail.
@@ -8609,10 +8349,9 @@ En 2016, 2 sites ont été libérés : Michelet et Madeleine. Le regroupement de
 
 Enfin des locaux modernes et conçus dès l’origine pour l’installation de bureaux permettent d’optimiser le taux d’occupation.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p238-t580 pages=238 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p238-t580 pages=238 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -8633,20 +8372,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p239-t187 pages=239 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 335 888 781 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 311 406 365 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 215 909 946 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 316 788 310 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p239-t322 pages=239 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -8658,10 +8393,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 210 238 606 | 79 200 000 | 71 711 000 | 155 561 814 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p239-t542 pages=239 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -8685,10 +8418,8 @@ Les engagements sur années antérieures non couverts par des crédits de paieme
 
 ACTION N° 01 3,1 %
 
-### État major
-
 <!-- tableau id=p240-t222 pages=240 -->
-État major
+- **Titre** : État major
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8702,10 +8433,8 @@ Cette action regroupe les fonctions d’état-major du ministère exercées par 
 
 Les personnels de l’action 01 se répartissent entre le cabinet du ministre de la Justice et le bureau du cabinet, soit 135 ETPT.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p240-t436 pages=240 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8724,10 +8453,8 @@ Le soutien du garde des sceaux aux associations se traduit par l’allocation de
 
 ACTION N° 02 7,1 %
 
-### Activité normative
-
 <!-- tableau id=p240-t722 pages=240 -->
-Activité normative
+- **Titre** : Activité normative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8748,10 +8475,8 @@ Il est à noter que 14 emplois correspondant aux pôles d’évaluation, d’ét
 
 ACTION N° 03 5,3 %
 
-### Évaluation, contrôle, études et recherche
-
 <!-- tableau id=p241-t357 pages=241 -->
-Évaluation, contrôle, études et recherche
+- **Titre** : Évaluation, contrôle, études et recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8774,10 +8499,8 @@ Les personnels de l’action n° 03 se répartissent entre l’inspection géné
 <!-- p. 242 -->
 <!-- entete-page: 242 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p242-t156 pages=242 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8799,10 +8522,8 @@ Il s’agit notamment des financements de projets européens dans le cadre des a
 
 ACTION N° 04 32,3 %
 
-### Gestion de l’administration centrale
-
 <!-- tableau id=p242-t531 pages=242 -->
-Gestion de l’administration centrale
+- **Titre** : Gestion de l’administration centrale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8815,10 +8536,8 @@ Les personnels de l’action 04 représentent 865 ETPT et se répartissent entre
 <!-- p. 243 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 243 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p243-t156 pages=243 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8866,10 +8585,8 @@ Les dépenses d’intervention (0,24 M€ en AE=CP) correspondent aux convention
 
 ACTION N° 09 41,9 %
 
-### Action informatique ministérielle
-
 <!-- tableau id=p244-t324 pages=244 -->
-Action informatique ministérielle
+- **Titre** : Action informatique ministérielle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8894,10 +8611,8 @@ Effectifs Les personnels de l’action n° 09 « action informatique ministérie
 <!-- p. 245 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice JUSTIFICATION AU PREMIER EURO Programme n° 310 245 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p245-t156 pages=245 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9014,10 +8729,8 @@ Le déploiement de nouveaux terminaux mobiles (ultra-portables, hybrides, tablet
 
 ACTION N° 10 10,4 %
 
-### Action sociale ministérielle
-
 <!-- tableau id=p249-t164 pages=249 -->
-Action sociale ministérielle
+- **Titre** : Action sociale ministérielle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9037,10 +8750,8 @@ Les crédits de l’action sociale en faveur des personnels du ministère de la 
 
 Le nombre d’ETPT prévu pour 2017 est de 199.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p249-t538 pages=249 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9143,10 +8854,9 @@ Les actions en faveur des personnels du ministère de la justice se rapportent �
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p253-t294 pages=253 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p253-t294 pages=253 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9156,10 +8866,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p253-t509 pages=253 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9174,10 +8882,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 254 -->
 <!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2017 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p254-t150 pages=254 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -9243,10 +8949,9 @@ Les faits marquants et démarches de progrès mis en œuvre par l’APIJ jusqu�
 <!-- p. 257 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 257 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p257-t158 pages=257 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p257-t158 pages=257 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9258,7 +8963,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p257-t321 pages=257 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9274,7 +8979,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p257-t527 pages=257 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9291,7 +8996,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p258-t130 pages=258 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9308,11 +9013,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 9 702 | 11 618 | Total des recettes | 11 968 |
 | Solde budgétaire (excédent) |  | 350 | Solde budgétaire (déficit) |  |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p258-t349 pages=258 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -9328,10 +9033,9 @@ Autorisations budgétaires (en milliers d’euros)
 
 Les opérations pour compte de tiers correspondent à la mission de l’APIJ, pour le compte du ministère de la justice, de réaliser toute étude et analyse préalable relative aux investissements immobiliers, d’assurer la réalisation des principales opérations de construction ou de réhabilitation et de mener à bien toute mission d’assistance dans le domaine de la gestion et de la valorisation du patrimoine immobilier.
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p258-t623 pages=258 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p258-t623 pages=258 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9343,10 +9047,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 259 -->
 <!-- entete-page: PLF 2017 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 259 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p259-t148 pages=259 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p259-t148 pages=259 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9389,10 +9092,9 @@ Le contrat de partenariat et la documentation financière sont purgés de tout r
 
 Les travaux ont consisté, pour l’année 2014, en la réalisation des fondations et parois moulées du bâtiment, ainsi qu’au terrassement du terrain. Grâce à l’installation de la première grue, intervenue le 30 décembre 2014, les travaux de gros-œuvre ont pu démarrer dès le début de l’année 2015 : le premier trimestre a été consacré au coulage du radier et à la réalisation du gros-œuvre des premiers sous-sols. Le constructeur a pu débuter dès le début du second trimestre 2015 la réalisation des noyaux de structure de l’immeuble de grande hauteur, pour atteindre son sommet début 2016. Dans le même temps, les travaux de gros-œuvre du socle, l’espace destiné à accueillir le public, puis du bâtiment « bastion » et de la partie « immeuble de grande hauteur » ont été menée. Le gros œuvre s’est terminé en juillet 2016. A l’été 2016, la pose des façades engagée depuis plusieurs mois est désormais bien avancée, permettant ainsi de mener en parallèle les travaux de second œuvre dans une bonne partie du bâtiment. Parallèlement, conformément au contrat de partenariat, le partenaire privé a construit et présenté au cours du dernier trimestre 2015 des prototypes de locaux pour permettre une démonstration à la personne publique. Ces espaces restituant en taille réelle plusieurs locaux emblématiques du palais de justice (salles d’audience, salle des pas perdus, accueils, bureaux des personnels, etc.) ont permis de préciser les conditions de mise en œuvre lors de la réalisation et une première appropriation par les personnels.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p260-t636 pages=260 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p260-t636 pages=260 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9407,7 +9109,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p261-t168 pages=261 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges › Personnel dont charges de pensions civiles | Compte financier 2015 | Budget initial 2016 | Produits › Subventions de l’État : — subvention pour charge de service public (SCSP) — crédits d’intervention (transfert) | Compte financier 2015 › 1 658 1 658 | Budget initial 2016 › 1 831 1 831 |
 | --- | --- | --- | --- | --- | --- |
@@ -9420,7 +9122,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p261-t373 pages=261 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9434,7 +9136,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p261-t553 pages=261 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9451,14 +9153,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 3 531 | 3 531 | Total des recettes | 3 436 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 95 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 262 -->
 <!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p262-t130 pages=262 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -9473,10 +9175,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 95 | Total des financements | 95 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p262-t361 pages=262 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p262-t361 pages=262 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9484,10 +9185,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 0 | 0 | 1 931 | 1 931 | 0 | 0 | 1 600 | 1 600 | 3 531 | 3 531 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p262-t493 pages=262 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p262-t493 pages=262 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9510,10 +9210,9 @@ Le Groupement d’intérêt public “Mission de recherche Droit et Justice”, 
 
 Le soutien – scientifique, technique, administratif et budgétaire – du GIP est accordé non seulement à des recherches “classiques” mais également à des colloques ou des publications. Ce soutien présente, le plus souvent, une dimension pluriannuelle (généralement de 2 ans), laquelle doit se concilier avec le caractère annuel de la subvention. Toute demande de financement d’une opération est soumise à l’évaluation d’un Conseil Scientifique composé de 20 membres (professionnels de la justice, enseignants, chercheurs). La programmation scientifique 2017 sera arrêtée fin novembre 2016 par l’Assemblée Générale après avis du Conseil Scientifique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p263-t258 pages=263 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p263-t258 pages=263 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9525,7 +9224,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p263-t420 pages=263 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9541,7 +9240,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p263-t626 pages=263 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -9561,8 +9260,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2016 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et provisions
 
-<!-- tableau id=p264-t168 pages=264 unite="(En milliers d’euros)" -->
-pour risques et charges.
+<!-- tableau id=p264-t168 pages=264 -->
+- **Titre** : pour risques et charges.
+- **Unité** : (En milliers d’euros)
 
 | Destination Prévsion 2016 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9570,10 +9270,9 @@ pour risques et charges.
 | Total | 4 | 1 125 | 0 | 0 | 1 129 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p264-t279 pages=264 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p264-t279 pages=264 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -9697,7 +9396,7 @@ Des contraintes demeurent cependant, tenant à la gestion du calendrier des nomi
 ### INDICATEUR 1.1 Délai utile d’examen des propositions de nomination du garde des Sceaux
 
 <!-- tableau id=p268-t575 pages=268 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9733,10 +9432,8 @@ La prévision et la cible pour 2016 et 2017 ont donc été actualisées en cons�
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p270-t255 pages=270 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9744,10 +9441,8 @@ La prévision et la cible pour 2016 et 2017 ont donc été actualisées en cons�
 | Total | 2 651 126 | 1 152 448 | 3 803 574 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p270-t375 pages=270 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9760,10 +9455,8 @@ La prévision et la cible pour 2016 et 2017 ont donc été actualisées en cons�
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p271-t255 pages=271 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -9771,10 +9464,8 @@ La prévision et la cible pour 2016 et 2017 ont donc été actualisées en cons�
 | Total | 2 629 003 | 822 829 | 3 451 832 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p271-t375 pages=271 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -9785,10 +9476,8 @@ La prévision et la cible pour 2016 et 2017 ont donc été actualisées en cons�
 <!-- p. 272 -->
 <!-- entete-page: 272 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p272-t237 pages=272 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -9806,10 +9495,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p273-t224 pages=273 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9817,10 +9504,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total | 2 651 126 | 1 152 448 | 3 803 574 | 2 651 126 | 1 923 972 | 4 575 098 |
 <!-- /tableau -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p273-t358 pages=273 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d’emplois 2016 sur 2017 | dont impact des schémas d’emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9840,10 +9525,9 @@ Le titre 2 du programme 335 comprend, d’une part, la rémunération des 22 mem
 
 Les dépenses relatives aux vacations des membres sont estimées à 1,35 M€ pour 2017 ; celles relatives à la rémunération des effectifs du secrétariat général à 1,3 M€.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p273-t711 pages=273 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p273-t711 pages=273 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties dont départs prévues en retraite | Mois moyen des sorties | Entrées dont primo prévues recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
@@ -9854,10 +9538,8 @@ Les dépenses relatives aux vacations des membres sont estimées à 1,35 M€ po
 <!-- p. 274 -->
 <!-- entete-page: 274 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p274-t162 pages=274 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -9872,10 +9554,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 En 2017, le plafond des emplois du Conseil supérieur de la magistrature ne devrait pas connaître d’évolution.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p274-t374 pages=274 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -9883,10 +9563,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 22 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p274-t476 pages=274 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -9908,10 +9586,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 275 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Conseil supérieur de la magistrature Programme n° 335 275 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p275-t140 pages=275 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p275-t140 pages=275 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -9941,10 +9618,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | Total | 2,3 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p275-t520 pages=275 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9960,10 +9635,8 @@ Les variations importantes des coûts sont dues au faible effectif du Conseil. A
 <!-- p. 276 -->
 <!-- entete-page: 276 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p276-t150 pages=276 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -9985,20 +9658,16 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p277-t187 pages=277 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 2 208 887 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 1 746 829 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 2 691 962 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 1 263 754 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p277-t322 pages=277 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -10009,10 +9678,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 1 923 972 | 413 441 | 78 789 | 0 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p277-t542 pages=277 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -10047,10 +9714,8 @@ Les crédits de paiement de 2018 (78 790 euros) et de 2019 (78 789 euros) sur le
 
 ACTION N° 01 100,0 %
 
-### Conseil supérieur de la magistrature
-
 <!-- tableau id=p279-t222 pages=279 -->
-Conseil supérieur de la magistrature
+- **Titre** : Conseil supérieur de la magistrature
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10070,10 +9735,8 @@ Il met en œuvre des missions d’information auprès de la Cour de cassation, d
 
 L’action couvre les moyens humains et budgétaires permettant au Conseil supérieur de remplir l’ensemble de ses missions. Ces moyens sont constitués des crédits relatifs à la rémunération des personnels titulaires et mis à disposition, ainsi qu’aux vacations des membres, et de crédits de fonctionnement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p279-t658 pages=279 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

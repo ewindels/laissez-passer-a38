@@ -196,10 +196,8 @@ La consommation de CP est en hausse constante depuis 2012, passant de 7 300 M€
 
 Les tableaux suivants présentent l’exécution des crédits de la mission Justice en 2014 :
 
-###### Exécution des AE de la mission Justice (en M€)
-
 <!-- tableau id=p010-t312 pages=10 -->
-Exécution des AE de la mission Justice (en M€)
+- **Titre** : Exécution des AE de la mission Justice (en M€)
 
 |  | programme 101 | programme 107 | programme 166 | programme 182 | programme 310 | programme 335 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -214,9 +212,9 @@ Exécution des AE de la mission Justice (en M€)
 | Fonds de concours et att. produits |  | 1,04 | 3,03 | 0,29 | 2,63 | 0,00 | 6,99 |
 | Total des crédits disponibles | 384,13 | 3 654,43 | 3 284,40 | 771,62 | 419,42 | 5,54 | 8 519,53 |
 | Crédits consommés | 381,71 | 2 943,07 | 2 992,68 | 758,66 | 308,83 | 3,22 | 7 388,17 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 11 -->
@@ -224,7 +222,7 @@ Source : ministère de la justice
 ###### Exécution des CP de la mission Justice
 
 <!-- tableau id=p011-t206 pages=11 -->
-En M€
+- **Titre** : En M€
 
 |  | programme 101 | programme 107 | programme 166 | programme 182 | programme 310 | programme 335 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -241,9 +239,9 @@ En M€
 | Fonds de concours et att. produits |  | 1,04 | 3,03 | 0,29 | 2,63 |  | 6,99 |
 | Total des crédits disponibles | 383,93 | 3 191,56 | 3 062,40 | 761,20 | 307,79 | 5,18 | 7 712,06 |
 | Crédits consommés | 381,57 | 3 171,29 | 3 053,58 | 757,89 | 293,36 | 3,49 | 7 661,18 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### B - La programmation des crédits
 
@@ -312,8 +310,9 @@ De plus, l’engagement juridique de l’Etat étant complet pour toute la duré
 
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS
 
-<!-- tableau id=p016-t207 pages=16 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-DE JUSTICE DE PARIS
+<!-- tableau id=p016-t207 pages=16 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : DE JUSTICE DE PARIS
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -323,9 +322,9 @@ DE JUSTICE DE PARIS
 | + | Crédits de paiement |  |  |  |  | 8 | 951,4 |  | 959,4 |
 | Financement | Autorisations d’engagement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
 | + | Crédits de paiement |  |  |  |  | 12,7 | 630,1 |  | 642,8 |
-<!-- /tableau -->
 
-Source : PAP 2015 de la mission Justice
+- **Source** : PAP 2015 de la mission Justice
+<!-- /tableau -->
 
 La présentation au compte général de l’Etat (2013) de la dette financière associée à ce PPP est différente. Le montant total estimé de la dette financière, qui résulte du paiement des loyers annuels, s’élèverait à 107 M€ par an sur une période de 27 ans, soit un montant total de 2 889 M€. La différence entre les deux montants s’expliquerait par la « cristallisation des taux », intervenue au cours de l’année, qui a réduit le coût complet du PPP.
 
@@ -368,7 +367,7 @@ Le compte n° 909 – RIEP retrace les opérations relatives à l’activité de
 Pour la première fois depuis plusieurs années, le solde de ce compte de commerce se dégrade en 2014. La baisse de la commande publique, partiellement compensée par une hausse des commandes privées liées à des partenariats public-privé (PPP), a entraîné une baisse du chiffre d’affaires. Malgré une forte baisse des dépenses, portant en particulier sur les achats, les dépenses de renouvellement des matériels et installations d’exploitation et la rémunération du travail des détenus, le montant élevé des sommes restant dues par certains clients à la clôture de l’exercice 2014 provoque une dégradation du solde de ce compte de commerce. Cette évolution traduit les lacunes du système de recouvrement des produits divers de l’Etat, qui incombe aux services du Trésor.
 
 <!-- tableau id=p018-t369 pages=18 -->
-En M€
+- **Titre** : En M€
 
 | CC n° 909 – RIEP | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -377,9 +376,9 @@ En M€
 | Exécution 2013 | 26,1 | 27,7 | 1,6 |
 | LFI 2014 | 23,4 | 23,3 | 0,1 |
 | Exécution 2014 | 20,8 | 21,2 | - 0,4 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 L’autorisation de découvert du compte de commerce n° 909, qui sert à gérer les besoins de trésorerie créés par le décalage entre le paiement des dépenses et l’encaissement des recettes, s’élève à 609 800 €. Ce montant, inchangé depuis de nombreuses années, représente moins de dix jours de dépenses courantes. En gestion 2014, il n’a pas été nécessaire d’utiliser l’autorisation de découvert, étant entendu que, contrairement à ce que prévoit l’article 23 de la loi du 31 décembre 1950 créant la RIEP, le compte n’a pas procédé au remboursement intégral au programme 107 – Administration pénitentiaire, du traitement des agents affectés à la régie industrielle. Cette question est examinée dans la troisième partie.
 
@@ -395,16 +394,16 @@ dans le cadre pénitentiaire
 Le compte de commerce n° 912 est divisé en deux sections. En vertu de l’article 39 de la loi de finances pour 2007 créant ce compte, la première section, dénommée « Cantine des détenus », retrace les opérations d’achat de biens et services par l’administration pénitentiaire, et leur revente aux détenus, tandis que la seconde, dénommée « Travail des détenus en milieu pénitentiaire », retrace les opérations liées au travail des détenus accompli dans les conditions fixées par le code de procédure pénale.
 
 <!-- tableau id=p019-t328 pages=19 -->
-En M€
+- **Titre** : En M€
 
 | CC n° 912 – Cantine & travail | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Section 1 – Cantine | 99,6 | 99,1 | 0,5 |
 | Section 2 – Travail | 59,5 | 60,8 | - 1,3 |
 | Total exécution 2014 | 159,1 | 159,9 | - 0,8 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 L’autorisation de découvert du compte de commerce n° 912 s’élève toujours à 23 M€. Il est réputé compenser : s’agissant de l’activité « Cantine », le décalage de trésorerie entre la date d’achat des biens et le moment de leur revente aux personnes détenues ; s’agissant de la main-d’œuvre pénale, le décalage entre le paiement mensuel des personnes détenues au titre du travail fourni et le remboursement de ces salaires par les concessionnaires et la RIEP.
 
@@ -419,10 +418,8 @@ Ces difficultés de trésorerie trouvent en bonne part leur origine dans des dif
 
 La progression de l’enveloppe de crédits de paiement au cours de trois années du budget triennal traduit le caractère prioritaire des politiques portées par la mission Justice. L’exécution au sein du budget triennal est maîtrisée, tant en AE qu’en CP, cette dernière étant systématiquement inférieure aux montants prévus dans le triennal. Au cours des deux exercices écoulés, es différences s’expliquent par les crédits mis en réserve et annulés.
 
-###### Évolution des dépenses de la mission Justice au sein de celles de l’État sur la période 2013-2015
-
 <!-- tableau id=p020-t356 pages=20 -->
-Évolution des dépenses de la mission Justice au sein de celles de l’État sur la période 2013-2015
+- **Titre** : Évolution des dépenses de la mission Justice au sein de celles de l’État sur la période 2013-2015
 
 | En M€ | 2013 | 2014 | En M€ › 2015 |
 | --- | --- | --- | --- |
@@ -450,10 +447,8 @@ Comme en 2012 et 2013, les missions du ministère de la justice ont été jugée
 
 Indépendamment de l’impact de cet arbitrage intermédiaire, il convient toutefois de relever l’écart statistique entre le niveau des sorties et des entrées autorisées en LFI et leur exécution les années précédentes. Au final, l’exécution 2014 des entrées et des sorties atteint un niveau très proche de celui de l’exécution précédente. Le volume des sorties pour retraite semble en revanche mieux maîtrisé que les années précédentes.
 
-###### Schéma d’emplois 2012-2014
-
 <!-- tableau id=p021-t342 pages=21 -->
-Schéma d’emplois 2012-2014
+- **Titre** : Schéma d’emplois 2012-2014
 
 | Schéma d'emplois en ETP | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -461,25 +456,24 @@ Schéma d’emplois 2012-2014
 | dont sorties pour retraite | 1 358 | 1 556 | 1 683 | 1 620 |
 | Entrées | 7 395 | 6 894 | 4 223 | 7 522 |
 | Variation des ETP (entrées moins sorties totales) | 855 | 127 | 555 | 744 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 L’augmentation des entrées nettes n’a toutefois pas permis à la mission Justice d’atteindre son plafond d’emplois, même si l’écart entre la prévision et l’exécution se réduit en 2014 par rapport à 2013.
 
-###### Exécution du plafond d’emplois 2012-2014
-
-<!-- tableau id=p021-t574 pages=21 unite="(en ETPT)" -->
-Exécution du plafond d’emplois 2012-2014
+<!-- tableau id=p021-t574 pages=21 -->
+- **Titre** : Exécution du plafond d’emplois 2012-2014
+- **Unité** : (en ETPT)
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 76 887 | 77 542 | 77 951 |
 | Exécution du plafond d'emplois | 75 526 | 75 833 | 76 508 |
 | Ecart entre plafond et exécution | -1 401 | -1 747 | -1 484 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -578,7 +572,7 @@ Le montant total des dépenses de fonctionnement de la mission s’élève à 1 
 ###### Évolution de l’exécution des dépenses de fonctionnement
 
 <!-- tableau id=p027-t206 pages=27 -->
-En M€
+- **Titre** : En M€
 
 |  | Exec. 2012 | Exec. 2013 | LFI 2014 | Exec. 2014 |
 | --- | --- | --- | --- | --- |
@@ -589,9 +583,9 @@ En M€
 | Programme 310 - Conduite et pilotage de la politique de la justice | 131,55 | 155,43 | 123,12 | 145,11 |
 | Programme 335 - Conseil supérieur de la magistrature | 0,58 | 0,96 | 1,39 | 1,14 |
 | Total mission | 1 855,32 | 1 956,03 | 1 921,90 | 1 908,31 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Des gains d’efficience ont pu être trouvés, grâce à la poursuite des chantiers de modernisation tels que l’assistance aux prescripteurs dans les domaines à fort enjeu (traduction et interprétariat, analyses génétiques, expertises financières), la rationalisation des frais de fourrières, le recours accru aux visio-conférences pour réduire les coûts d’extractions judiciaires, la rationalisation des implantations immobilières ou l’extension des domaines de mise en concurrence. Des mesures volontaristes pour réduire les dépenses d’affranchissement ont été engagées en juin 2014 par la direction des services judicaires. Des bonifications de crédits récompensent les juridictions les plus respectueuses de ces consignes.
 
@@ -631,7 +625,7 @@ Pour garantir, à moyen terme, l’équilibre du fonds, la loi de finances pour 
 ###### Évolution des dépenses d’intervention
 
 <!-- tableau id=p030-t206 pages=30 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie | Liste | Exec. 2014 |
 | --- | --- | --- |
@@ -656,9 +650,9 @@ En M€
 |  | Autres dépenses | 217 876 |
 | Total DD |  | 61 677 006 |
 | Total des dépenses d’intervention |  | 485 935 672 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Hors FIDA, l’évolution des dépenses d’intervention, et notamment celle des dépenses discrétionnaires, semble maîtrisée.
 
@@ -668,16 +662,16 @@ Hors FIDA, l’évolution des dépenses d’intervention, et notamment celle des
 ###### Évolution des dépenses d’intervention (exécution)
 
 <!-- tableau id=p031-t206 pages=31 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie | Exec. 2012 | Exec. 2013 | LFI 2014 | Exec. 2014 | Évolution 2014/2012 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 427,3 | 404,9 | 442,6 | 424,3 | - 1 % |
 | Dépenses discrétionnaires | 49,2 | 42,8 | 31,3 | 61,7 | 25 % |
 | Total des dépenses d'intervention | 476,5 | 447,7 | 473,9 | 485,9 | 2 % |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### D - La baisse des dépenses d’investissement traduit un renoncement à certains projets structurants
 
@@ -693,7 +687,7 @@ A contrario, sur le programme 107- Administration pénitentiaire, les dépenses 
 ###### Dépenses d’investissement
 
 <!-- tableau id=p032-t332 pages=32 -->
-En M€
+- **Titre** : En M€
 
 | Programme | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,9 +697,9 @@ En M€
 | 310 - Conduite et pilotage de la politique de la justice | 224 | 9 | 8 | 9 | 40 | 41 | 3 | 7 |
 | 335 - Conseil supérieur de la magistrature | 0,00 | 0,00 | 0,02 | 0,02 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total | 2 499 | 415 | 260 | 444 | 423 | 580 | 254 | 427 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Aucun rapport d’évaluation socio-économique préalable n’a été réalisé en application de l’article 17 de la loi de programmation de finances publiques pour 2012-2017. Le ministère justifie cette situation en faisant valoir que la maîtrise d’ouvrage des opérations était déjà confiée à l’APIJ lors de l’entrée en vigueur de cette disposition. Mais cette justification n’apparaît pas satisfaisante.
 
@@ -733,10 +727,8 @@ Les dispositifs généraux de maîtrise des dépenses de l’Etat se sont tradui
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Évolution des effectifs des opérateurs (ETPT)
-
 <!-- tableau id=p034-t191 pages=34 -->
-Évolution des effectifs des opérateurs (ETPT)
+- **Titre** : Évolution des effectifs des opérateurs (ETPT)
 
 | Opérateurs | Exec.2013 | Exec. 2014 | Évolution |
 | --- | --- | --- | --- |
@@ -745,9 +737,9 @@ Les dispositifs généraux de maîtrise des dépenses de l’Etat se sont tradui
 | APIJ-EPPJP | 109 | 109 | 0 |
 | Mission droit | 0 | 1 | 1 |
 | Total | 508 | 503 | -5 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Aucun opérateur de la mission justice ne bénéficie de taxes affectées. L’AGRASC, établissement public placée sous la tutelle conjointe des ministres de la justice et du budget et partiellement financé par une recette affectée, n’est pas présentée comme un opérateur dans les documents budgétaires. Ce choix paraît contestable compte tenu des caractéristiques de cet établissement, qui répondent aux critères de qualification des opérateurs. Cet EPA (établissement public administratif) contribue en effet directement aux objectifs de la mission Justice, il exerce une activité de service public et l’État assure son contrôle direct. Il bénéfice de ressources publiques affectées. Son action vise à renforcer l’effet dissuasif de la sanction pénale. Cet établissement, dont la création résulte de la loi n° 2010-768 du 9 juillet 2010 visant à faciliter la saisie et la confiscation en matière pénale est dirigée par un magistrat de l’ordre judiciaire, dotée d’un conseil d’administration également présidé par un magistrat de l’ordre judiciaire. Les PAP et les RAP devraient en conséquence être enrichis d’informations relatives aux moyens et aux résultats de cet établissement.
 
@@ -813,14 +805,14 @@ L’analyse de l’écart à la programmation pluriannuelle présente un caract�
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 39 -->
 
 <!-- tableau id=p039-t188 pages=39 -->
-En M€
+- **Titre** : En M€
 
 |  | Autorisations d'engagement › 2011 | Autorisations d'engagement › 2012 | Autorisations d'engagement › 2013 | Autorisations d'engagement › 2014 | Crédits de paiement › 2011 | Crédits de paiement › 2012 | Crédits de paiement › 2013 | Crédits de paiement › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation | 7 252 | 9 215 | 7 042 | 7 388 | 7 107 | 7 300 | 7 574 | 7 661 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette croissance des dépenses de la mission Justice se poursuit en 2015 avec des ouvertures de crédits en loi de finances 2015 nettement supérieures à celles de 2014, tant en AE (9,23 Md€ contre 7,57 Md€), qu’en CP (7,93 Md€ contre 7,80 Md€). Cette progression s’explique par la nécessité de financer les réformes votées par le Parlement et par la poursuite des investissements immobiliers.
 
@@ -831,10 +823,8 @@ La mission est également marquée par le fort volume des restes à payer, c’e
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau de suivi des restes à payer
-
 <!-- tableau id=p040-t191 pages=40 -->
-Tableau de suivi des restes à payer
+- **Titre** : Tableau de suivi des restes à payer
 
 | En M€ | Restes à payer au 31/12/2012 | Restes à payer au 31/12/2013 | Restes à payer au 31/12/2014 |
 | --- | --- | --- | --- |
@@ -845,9 +835,9 @@ Tableau de suivi des restes à payer
 | Programme 310 - Conduite et pilotage de la politique de la justice | 343 | 332 | 347 |
 | Programme 335 - Conseil supérieur de la magistrature | 0 | 3 | 3 |
 | Total mission | 6 625,4 | 6 110,8 | 5 828,0 |
-<!-- /tableau -->
 
-Sources : RAP 2012, RAP 2013 et Chorus (données provisoires)
+- **Source** : RAP 2012, RAP 2013 et Chorus (données provisoires)
+<!-- /tableau -->
 
 Les modalités de budgétisation des AE/CP pour les PPP conduisent cependant à fortement sous-estimer l’importance des CP dont le décaissement peut d’ores et déjà être estimé et relativise la portée de l’examen des restes à payer. En effet, faute de budgétisation en AE pour l’intégralité de la durée du contrat l’année de sa signature, les restes à payer n’intègrent ni la partie fonctionnement ni la partie financement des PPP, alors que celles-ci représentent une part majoritaire du coût total du contrat et que l’emploi de ces crédits est quasi-certain. A titre d’exemple, la partie financement du PPP du futur palais de justice de Paris représente 88 % de la part investissement de ce PPP (supra).
 
