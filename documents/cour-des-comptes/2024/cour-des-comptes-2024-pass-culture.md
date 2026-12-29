@@ -1220,15 +1220,10 @@ UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUE
 69
 
 <!-- tableau id=p069-t210 pages=69 -->
-- **Titre** : Tableau n° 9 :  données clés du déploiement de la part collective du pass Culture
+- **Titre** : Tableau n° 9 : données clés du déploiement de la part collective du pass Culture
 
-| Tous ministères confondus | Nombre d’élèves ayant | % d’élèves par rapport au nombre | Nombre d’établissements ayant pré-réservé au moins une offre | Part d’établissements par |
+| Tous ministères confondus › Année scolaire 2023-24 | Nombre d’élèves ayant bénéficié d’au moins une offre | % d’élèves par rapport au nombre total d’élèves de la 6e à la Terminale | Nombre d’établissements ayant pré-réservé au moins une offre | Part d’établissements par rapport au nombre total de collèges et lycées |
 | --- | --- | --- | --- | --- |
-|  |  |  |  | ra ortaunombre |
-| Année scolaire | bénéficié | total d’élèves |  | pp total de collèges et |
-|  | d’au moins | de la 6e |  |  |
-| 2023-24 |  |  |  | lycées |
-|  | une offre | à la Terminale |  |  |
 | Total | 4 189 236 | 72 % | 10 820 | 93 % |
 
 - **Source** : ADAGE

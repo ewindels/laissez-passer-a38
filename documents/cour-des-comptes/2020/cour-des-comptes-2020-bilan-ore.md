@@ -2963,27 +2963,23 @@ Cette annexe présente les comptages détaillés nécessaires au calcul de la pe
 <!-- tableau id=p160-t232 pages=160 -->
 - **Titre** : Tableau n° 19 : évolution du ratio du nombre d’affectés sur le nombre de candidats de 2017 à 2019.
 
-|  |  | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
+|  | + | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
 | --- | --- | --- | --- | --- |
-|  | Ensemble des formations proposées | 477 281 | 583 274 | 638 896 |
-| Nombre d’affectés |  |  |  |  |
-| › (A) – Tables pour les SAIO | Formations communes aux trois années uniquement | 430 755 | 529 237 | 542 239 |
-| › | Universités uniquement | 254 248 | 313 643 | 329 567 |
-| › | Ensemble des formations proposées | 555 306 | 583 274 | 639 043 |
-| Nombre d’affectés |  |  |  |  |
-| › (A’) – Calculs directs de la Cour | Formations communes aux trois années uniquement | 499 979 | 529 237 | 542 358 |
-| › | Universités uniquement | 306 669 | 313 643 | 329 648 |
-| › | Ensemble des formations proposées | 869 637 | 918 460 | 1 012 838 |
-| Nombre de |  |  |  |  |
-| › candidats (C) | Formations communes aux trois années uniquement | 854 634 | 898 697 | 943 156 |
-| › | Universités uniquement | 641 668 | 615 193 | 663 690 |
-| ›› Ratio affectés sur candidats (A/C ; | Ensemble des formations proposées | 55 % | 64 % | 63 % |
-| ›› tables pour les SAIO pour A) | Formations communes aux trois années uniquement | 50 % | 59 % | 58 % |
-| › | Universités uniquement | 40 % | 51 % | 50 % |
-| ›› Ratio affectés sur candidats (A’/C ; | Ensemble des formations proposées | 64 % | 64 % | 64 % |
-| › calculs directs de la | Formations communes aux trois années uniquement | 59 % | 59 % | 59 % |
-| Cour pour A’) |  |  |  |  |
-|  | Universités uniquement | 48 % | 51 % | 49 % |
+| Nombre d’affectés (A) – Tables pour les SAIO | Ensemble des formations proposées | 477 281 | 583 274 | 638 896 |
+| Nombre d’affectés (A) – Tables pour les SAIO | Formations communes aux trois années uniquement | 430 755 | 529 237 | 542 239 |
+| Nombre d’affectés (A) – Tables pour les SAIO | Universités uniquement | 254 248 | 313 643 | 329 567 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Ensemble des formations proposées | 555 306 | 583 274 | 639 043 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Formations communes aux trois années uniquement | 499 979 | 529 237 | 542 358 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Universités uniquement | 306 669 | 313 643 | 329 648 |
+| Nombre de candidats (C) | Ensemble des formations proposées | 869 637 | 918 460 | 1 012 838 |
+| Nombre de candidats (C) | Formations communes aux trois années uniquement | 854 634 | 898 697 | 943 156 |
+| Nombre de candidats (C) | Universités uniquement | 641 668 | 615 193 | 663 690 |
+| Ratio affectés sur candidats (A/C ; tables pour les SAIO pour A) | Ensemble des formations proposées | 55 % | 64 % | 63 % |
+| Ratio affectés sur candidats (A/C ; tables pour les SAIO pour A) | Formations communes aux trois années uniquement | 50 % | 59 % | 58 % |
+| Ratio affectés sur candidats (A/C ; tables pour les SAIO pour A) | Universités uniquement | 40 % | 51 % | 50 % |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Ensemble des formations proposées | 64 % | 64 % | 64 % |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Formations communes aux trois années uniquement | 59 % | 59 % | 59 % |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Universités uniquement | 48 % | 51 % | 49 % |
 
 - **Source** : Cour des comptes à partir des données d’APB et Parcoursup (les trois tables d’indicateurs « tsp_sui_adm_saio » réalisées par le SCN au profit des SAIO sont combinées pour les trois années et sont mises en regard avec les trois tables « i_ins » des candidatures. Les affectés correspondent ici à la somme des variables « oui_def » et « oui_mais ». La correction de périmètre revient à ne prendre en compte que les seules formations communes aux trois années sous revue. Quant aux universités, elles sont identifiées en joignant les codes des formations avec leurs descriptions (tables « sp_g_tri_ins » et « sp_g_tri_aff »). Les bases de calcul des affectés communiquées aux SAIO étant différentes entre APB et Parcoursup, la Cour a procédé à des calculs directs des affectés à partir des tables des admissions pour disposer de données parfaitement comparables pour les trois années (voir encadré).
 <!-- /tableau -->
@@ -3011,19 +3007,17 @@ En regroupant l’ensemble des procédures d’admission d’APB 2017 sur les m�
 <!-- tableau id=p162-t137 pages=162 -->
 - **Titre** : Tableau n° 20 : évolution du ratio du nombre d’inscrits à la rentrée académique sur le nombre d’affectés de 2017 à 2019.
 
-|  |  | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
+|  | + | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
 | --- | --- | --- | --- | --- |
-|  | Ensemble des | 412 474 | 432 896 |  |
-|  | formations proposées |  |  | ND |
-| › Nombre d’inscrits à la rentrée | Formations communes | 406 949 | 426 689 |  |
-| › académique (I) | aux trois années uniquement |  |  | ND |
-|  | Universités uniquement | 252 066 | 270 630 | ND |
-|  | Ensemble des formations proposées | 555 306 | 583 274 | 639 043 |
-| › Nombre d’affectés (A’) – Calculs directs de la Cour | Formations communes aux trois années uniquement | 499 979 | 529 237 | 542 358 |
-|  | Universités uniquement | 306 669 | 313 643 | 329 648 |
-|  | Ensemble des formations proposées | 74 % | 74 % | ND |
-| › Ratio inscrits sur affectés (I/A’) | Formations communes aux trois années uniquement | 81 % | 81 % | ND |
-|  | Universités uniquement | 82 % | 86 % | ND |
+| Nombre d’inscrits à la rentrée académique (I) | Ensemble des formations proposées | 412 474 | 432 896 | ND |
+| Nombre d’inscrits à la rentrée académique (I) | Formations communes aux trois années uniquement | 406 949 | 426 689 | ND |
+| Nombre d’inscrits à la rentrée académique (I) | Universités uniquement | 252 066 | 270 630 | ND |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Ensemble des formations proposées | 555 306 | 583 274 | 639 043 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Formations communes aux trois années uniquement | 499 979 | 529 237 | 542 358 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Universités uniquement | 306 669 | 313 643 | 329 648 |
+| Ratio inscrits sur affectés (I/A’) | Ensemble des formations proposées | 74 % | 74 % | ND |
+| Ratio inscrits sur affectés (I/A’) | Formations communes aux trois années uniquement | 81 % | 81 % | ND |
+| Ratio inscrits sur affectés (I/A’) | Universités uniquement | 82 % | 86 % | ND |
 
 - **Source** : Cour des comptes à partir des données de SISE « inscriptions » pour le calcul des inscrits, ainsi que les données d’APB et Parcoursup pour le calcul des affectés (voir tableau précédant pour les modalités de calcul). ND : non déterminé (non calculable à cette date).
 <!-- /tableau -->
@@ -3059,59 +3053,59 @@ La performance P1, qui mesure le taux d’affectation, est ici calculée de faç
 <!-- tableau id=p164-t220 pages=164-165 -->
 - **Titre** : Tableau n° 22 : évolution de 2017 à 2019 du ratio du nombre d’affectés rapporté au nombre de candidats suivant les différents profils de candidats.
 
-|  | Catégories de candidats | APB 2017 | Effectifs annuels et performances d’affectation associées | Effectifs annuels et performances d’affectation associées › Parcoursup 2018 | Effectifs annuels et performances d’affectation associées › Parcoursup 2019 (à jour) |
-| --- | --- | --- | --- | --- | --- |
-| Nombre d’affectés (A’) – Calculs directs de la Cour | Nouveaux entrants dans le supérieur | 435 584 |  | 464 322 | 480 622 |
-| › | Réorientés du supérieur | 57 400 |  | 58 642 | 75 736 |
-| › | Candidats en reprise d’études | 30 365 |  | 30 682 | 40 519 |
-| › | Candidats en année de transition vers le supérieur | 10 740 |  | 9 311 | 19 112 |
-| › | Bacheliers généraux S | 189 033 |  | 196 789 | 210 235 |
-| › | Bacheliers généraux ES | 105 099 |  | 112 855 | 123 656 |
-| › | Bacheliers généraux L | 56121 |  | 56 074 | 59 280 |
-| › | Bacheliers technologiques | 111 717 |  | 118 067 | 133 643 |
-| › | Bacheliers professionnels | 65 605 |  | 71 801 | 78 956 |
-| › | Candidats boursiers du secondaire | 86 619 |  | 98 205 | 107 473 |
-| › | Candidats boursiers du supérieur | 32 957 |  | 34 339 | 43 185 |
-| › | Candidats des grandes villes | 259 113 |  | 270 714 | 297 040 |
-| › | Candidats des villes petites à intermédiaires | 159 516 |  | 169 271 | 184 314 |
-| › | Candidats des zones rurales | 104 270 |  | 111 406 | 121 614 |
-| › | Candidats de l’Outre-Mer | 25 385 |  | 27 154 | 30 368 |
-| › | Candidats handicapés | 3 822 |  | 5 293 | 6 170 |
-| › | Totalité des candidats | 555 306 |  | 583 274 | 639 043 |
-| › Nombre de candidats (C) | Nouveaux entrants dans le supérieur | 647 155 |  | 687 837 | 689 828 |
-| › | Réorientés du supérieur | 125 582 |  | 130 244 | 172 359 |
-| › | Candidats en reprise d’études | 64 836 |  | 67 503 | 104 731 |
-| › | Candidats en année de transition vers le supérieur | 19 842 |  | 18 630 | 32 152 |
-| › | Bacheliers généraux S | 261 761 |  | 278 054 | 296 907 |
-| › | Bacheliers généraux ES | 159 286 |  | 170 431 | 184 246 |
-| › | Bacheliers généraux L | 79 331 |  | 80 287 | 85 380 |
-| › | Bacheliers technologiques | 186 525 |  | 199 351 | 227 396 |
-|  | Bacheliers professionnels | 159 218 |  | 162 644 | 183 766 |
-|  | Candidats boursiers du secondaire | 128 582 |  | 143 990 | 153 996 |
-|  | Candidats boursiers du supérieur | 68 482 |  | 70 721 | 92 385 |
-|  | Candidats des grandes villes | 423 692 |  | 446 643 | 498 969 |
-|  | Candidats des villes petites à intermédiaires | 252 577 |  | 266 669 | 292 337 |
-|  | Candidats des zones rurales | 164 904 |  | 174 167 | 189 171 |
-|  | Candidats de l’Outre-Mer | 41 861 |  | 44 302 | 51 530 |
-| › | Candidats handicapés | 7 128 |  | 9 465 | 11 407 |
-| › | Totalité des candidats | 869 637 |  | 918 460 | 1 012 838 |
-| › Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Nouveaux entrants dans le supérieur | 0,67 |  | 0,68 | 0,70 |
-| › | Réorientés du supérieur | 0,46 |  | 0,45 | 0,44 |
-| › | Candidats en reprise d’études | 0,47 |  | 0,45 | 0,39 |
-| › | Candidats en année de transition vers le supérieur | 0,54 |  | 0,50 | 0,59 |
-| › | Bacheliers généraux S | 0,72 |  | 0,71 | 0,71 |
-| › | Bacheliers généraux ES | 0,66 |  | 0,66 | 0,67 |
-| › | Bacheliers généraux L | 0,71 |  | 0,70 | 0,69 |
-| › | Bacheliers technologiques | 0,60 |  | 0,59 | 0,59 |
-| › | Bacheliers professionnels | 0,41 |  | 0,44 | 0,43 |
-| › | Candidats boursiers du secondaire | 0,67 |  | 0,68 | 0,70 |
-| › | Candidats boursiers du supérieur | 0,48 |  | 0,49 | 0,47 |
-| › | Candidats des grandes villes | 0,61 |  | 0,61 | 0,60 |
-| › | Candidats des villes petites à intermédiaires | 0,63 |  | 0,63 | 0,63 |
-| › | Candidats des zones rurales | 0,63 |  | 0,64 | 0,64 |
-| › | Candidats de l’Outre-Mer | 0,61 |  | 0,61 | 0,59 |
-| › | Candidats handicapés | 0,54 |  | 0,56 | 0,54 |
-| › | Totalité des candidats | 0,64 |  | 0,64 | 0,63 |
+|  | Catégories de candidats | Effectifs annuels et performances d’affectation associées › APB 2017 | Effectifs annuels et performances d’affectation associées › Parcoursup 2018 | Effectifs annuels et performances d’affectation associées › Parcoursup 2019 (à jour) |
+| --- | --- | --- | --- | --- |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Nouveaux entrants dans le supérieur | 435 584 | 464 322 | 480 622 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Réorientés du supérieur | 57 400 | 58 642 | 75 736 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats en reprise d’études | 30 365 | 30 682 | 40 519 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats en année de transition vers le supérieur | 10 740 | 9 311 | 19 112 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Bacheliers généraux S | 189 033 | 196 789 | 210 235 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Bacheliers généraux ES | 105 099 | 112 855 | 123 656 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Bacheliers généraux L | 56121 | 56 074 | 59 280 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Bacheliers technologiques | 111 717 | 118 067 | 133 643 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Bacheliers professionnels | 65 605 | 71 801 | 78 956 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats boursiers du secondaire | 86 619 | 98 205 | 107 473 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats boursiers du supérieur | 32 957 | 34 339 | 43 185 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats des grandes villes | 259 113 | 270 714 | 297 040 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats des villes petites à intermédiaires | 159 516 | 169 271 | 184 314 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats des zones rurales | 104 270 | 111 406 | 121 614 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats de l’Outre-Mer | 25 385 | 27 154 | 30 368 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Candidats handicapés | 3 822 | 5 293 | 6 170 |
+| Nombre d’affectés (A’) – Calculs directs de la Cour | Totalité des candidats | 555 306 | 583 274 | 639 043 |
+| Nombre de candidats (C) | Nouveaux entrants dans le supérieur | 647 155 | 687 837 | 689 828 |
+| Nombre de candidats (C) | Réorientés du supérieur | 125 582 | 130 244 | 172 359 |
+| Nombre de candidats (C) | Candidats en reprise d’études | 64 836 | 67 503 | 104 731 |
+| Nombre de candidats (C) | Candidats en année de transition vers le supérieur | 19 842 | 18 630 | 32 152 |
+| Nombre de candidats (C) | Bacheliers généraux S | 261 761 | 278 054 | 296 907 |
+| Nombre de candidats (C) | Bacheliers généraux ES | 159 286 | 170 431 | 184 246 |
+| Nombre de candidats (C) | Bacheliers généraux L | 79 331 | 80 287 | 85 380 |
+| Nombre de candidats (C) | Bacheliers technologiques | 186 525 | 199 351 | 227 396 |
+| Nombre de candidats (C) | Bacheliers professionnels | 159 218 | 162 644 | 183 766 |
+| Nombre de candidats (C) | Candidats boursiers du secondaire | 128 582 | 143 990 | 153 996 |
+| Nombre de candidats (C) | Candidats boursiers du supérieur | 68 482 | 70 721 | 92 385 |
+| Nombre de candidats (C) | Candidats des grandes villes | 423 692 | 446 643 | 498 969 |
+| Nombre de candidats (C) | Candidats des villes petites à intermédiaires | 252 577 | 266 669 | 292 337 |
+| Nombre de candidats (C) | Candidats des zones rurales | 164 904 | 174 167 | 189 171 |
+| Nombre de candidats (C) | Candidats de l’Outre-Mer | 41 861 | 44 302 | 51 530 |
+| Nombre de candidats (C) | Candidats handicapés | 7 128 | 9 465 | 11 407 |
+| Nombre de candidats (C) | Totalité des candidats | 869 637 | 918 460 | 1 012 838 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Nouveaux entrants dans le supérieur | 0,67 | 0,68 | 0,70 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Réorientés du supérieur | 0,46 | 0,45 | 0,44 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats en reprise d’études | 0,47 | 0,45 | 0,39 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats en année de transition vers le supérieur | 0,54 | 0,50 | 0,59 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Bacheliers généraux S | 0,72 | 0,71 | 0,71 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Bacheliers généraux ES | 0,66 | 0,66 | 0,67 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Bacheliers généraux L | 0,71 | 0,70 | 0,69 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Bacheliers technologiques | 0,60 | 0,59 | 0,59 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Bacheliers professionnels | 0,41 | 0,44 | 0,43 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats boursiers du secondaire | 0,67 | 0,68 | 0,70 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats boursiers du supérieur | 0,48 | 0,49 | 0,47 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats des grandes villes | 0,61 | 0,61 | 0,60 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats des villes petites à intermédiaires | 0,63 | 0,63 | 0,63 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats des zones rurales | 0,63 | 0,64 | 0,64 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats de l’Outre-Mer | 0,61 | 0,61 | 0,59 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Candidats handicapés | 0,54 | 0,56 | 0,54 |
+| Ratio affectés sur candidats (A’/C ; calculs directs de la Cour pour A’) | Totalité des candidats | 0,64 | 0,64 | 0,63 |
 <!-- /tableau -->
 
 <!-- p. 165 -->
@@ -3401,16 +3395,13 @@ Les bousiers ont bien reçu davantage de propositions en 2019 en comparaison de 
 <!-- tableau id=p177-t137 pages=177 -->
 - **Titre** : Tableau n° 32 : analyse de l’évolution des propositions faites aux boursiers d’APB 2017 à Parcoursup 2019
 
-|  | Boursiers du secondaire en 2017 | Boursiers du secondaire en 2018 | Boursiers du secondaire en 2019 | Évolution 2019 / 2018 |  |
-| --- | --- | --- | --- | --- | --- |
-| Nombre de propositions | NE | 388 635 | 474 028 | \+22 % | Nombre de propositions |
-| Nombre d’acceptations | 86 619 | 98 201 | 107 473 | \+9 % | Nombre d’acceptations |
-| Nombre de |  |  |  |  | Nombre de |
-| candidats uniques | 128 582 | 143 990 | 153 996 | \+7 % | candidats uniques |
-| Nombre de |  |  |  |  | Nombre de |
-| propositions par candidat | NE | 2,7 | 3,1 | \+15 % | propositions par candidat |
-| Taux |  |  |  |  | Taux |
-| d’acceptation par candidat | 67 % | 68 % | 70 % | \+2 points | d’acceptation par candidat |
+|  | Boursiers du secondaire en 2017 | Boursiers du secondaire en 2018 | Boursiers du secondaire en 2019 | Évolution 2019 / 2018 |
+| --- | --- | --- | --- | --- |
+| Nombre de propositions | NE | 388 635 | 474 028 | \+22 % |
+| Nombre d’acceptations | 86 619 | 98 201 | 107 473 | \+9 % |
+| Nombre de candidats uniques | 128 582 | 143 990 | 153 996 | \+7 % |
+| Nombre de propositions par candidat | NE | 2,7 | 3,1 | \+15 % |
+| Taux d’acceptation par candidat | 67 % | 68 % | 70 % | \+2 points |
 
 - **Source** : Cour des comptes à partir des données d’APB 2017, Parcoursup 2018 et 2019 (table « g_can », variable « g_cn_flc_pro » et « g_cn_flc_oui »). Le périmètre retenu pour les comptages sur les candidats correspond à celui de la table « i_ins ». NE : non-existant dans APB.
 <!-- /tableau -->

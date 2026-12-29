@@ -85,50 +85,18 @@ Sur l’ensemble de la période 2019-2024, le total des AFD établies est majori
 
 <!-- p. 3 -->
 
-# Figure 1 – Nombre d’amendes forfaitaires délictuelles (AFD) établies chaque année entre 2019 et 2024, en valeur absolue et rapporté à l’ensemble des délits enregistrés (en %)
+<!-- figure id=p003-t094 pages=3 -->
+- **Titre** : Figure 1 – Nombre d’amendes forfaitaires délictuelles (AFD) établies chaque année entre 2019 et 2024, en valeur absolue et rapporté à l’ensemble des délits enregistrés (en %)
 
-600 000
-
-12 %
-
-<!-- tableau id=p003-t094 pages=3 -->
-|  |  |  |  |  |  |  |
+|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 7 % | 10 % |  |
-|  |  |  | 6 % |  |  |  |
-|  |  | 5 % |  | 375 500 |  | 499 900 |
-| 1 % | 3 % | 232 900 | 301 300 |  |  |  |
-| 57 300 | 121 400 |  |  |  |  |  |
-| 2019 | 2020 | 2021 | 2022 | 2023 |  | 2024 |
-<!-- /tableau -->
+| Nombre d’AFD enregistrées | 57 300 | 121 400 | 232 900 | 301 300 | 375 500 | 499 900 |
+| Part des AFD parmi l’ensemble des délits enregistrés | 1 % | 3 % | 5 % | 6 % | 7 % | 10 % |
 
-500 000
-
-400 000
-
-300 000
-
-200 000
-
-100 000
-
-###### -
-
-10 %
-
-8 %
-
-6 %
-
-4 %
-
-2 %
-
-0 %
-
-###### Nombre d’AFD enregistrées Part des AFD parmi l’ensemble des délits enregistrés
-
-Lecture : En 2024, 499 900 AFD ont été établies soit 10 % du total des délits enregistrés en France. Les effectifs ont été arrondis. Champ : France, délits enregistrés (routiers et non-routiers). Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+- **Champ** : France, délits enregistrés (routiers et non-routiers).
+- **Lecture** : En 2024, 499 900 AFD ont été établies soit 10 % du total des délits enregistrés en France. Les effectifs ont été arrondis.
+- **Source** : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+<!-- /figure -->
 
 <!-- tableau id=p003-t293 pages=3 -->
 - **Titre** : Figure 2 – Répartition des catégories de délits AFD enregistrées par la police et la gendarmerie depuis 2019 et en 2024
@@ -175,23 +143,25 @@ Le recours à la procédure AFD dans le cadre d’un usage illicite de stupéfia
 
 Au total, cette hétérogénéité territoriale dans l’utilisation des AFD s’explique en partie par leur concentration dans certaines zones géographiques plus denses, comme Paris ou les Bouches-du-Rhône. Elle traduit également des straté-gies de mise en œuvre des AFD différentes par les services de sécurité intérieure, comme par les parquets. Par ailleurs, elle pourrait aussi s’expliquer par un degré de familiarité variable avec le dispositif, souvent lié à des expérimen-tations locales menées avant son déploiement national. Mais cette dernière hypothèse n’est pas vérifiée pour les AFD dans le cadre d’un usage illicite de stupéfiants.
 
-<!-- tableau id=p004-t456 pages=4 -->
-- **Titre** : Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque année, entre 2019 et 2024, et par catégorie de délit (en %)
+<!-- figure id=p004-t456 pages=4 -->
+- **Titre** : Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque année, entre 2019 et 2024, et par catégorie de délit (en %)
 
-|  | 2019 | 2019 | 2020 | 2021 | 2021 |  | 2022 |  | 2023 | 2023 |  | 2024 |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Défaut d’assurance |  | 41 | 55 | 61 |  |  | 65 |  | 70 |  |  | 77 |  |
-| Défaut de permis | 20 |  | 25 | 27 |  |  | 29 |  | 36 |  |  | 45 |  |
-| Dépôt illégal de déchets |  |  |  |  |  |  |  | 1 |  |  |  |  |  |
-| Détention/usage de fumigènes dans une enceinte sportive |  |  |  |  |  |  |  | 6 |  |  |  | 41 |  |
-| Installation en réunion sur le terrain d’autrui |  |  |  |  |  | 1 |  |  |  |  | 2 |  |  |
-| Occupation en réunion d'espaces communs d’immeuble |  |  |  |  | 48 |  | 90 |  |  | 93 |  |  | 95 |
-| Usage illicite de stupéfiants |  |  | 26 | 59 |  |  | 67 |  | 71 |  |  | 76 |  |
-| Vente à la sauvette |  |  |  |  |  |  |  |  | 40 |  |  | 69 |  |
-| Vol simple |  |  |  |  |  |  |  | 1 |  |  | 5 |  |  |
+|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Défaut d’assurance | 41 | 55 | 61 | 65 | 70 | 77 |
+| Défaut de permis | 20 | 25 | 27 | 29 | 36 | 45 |
+| Dépôt illégal de déchets |  |  |  |  | 1 |  |
+| Détention/usage de fumigènes dans une enceinte sportive |  |  |  |  | 6 | 41 |
+| Installation en réunion sur le terrain d’autrui |  |  |  | 1 |  | 2 |
+| Occupation en réunion d'espaces communs d’immeuble |  |  | 48 | 90 | 93 | 95 |
+| Usage illicite de stupéfiants |  | 26 | 59 | 67 | 71 | 76 |
+| Vente à la sauvette |  |  |  |  | 40 | 69 |
+| Vol simple |  |  |  |  | 1 | 5 |
 
-- **Lecture** : Entre 2021 et 2024, la part d’AFD parmi les délits pour occupation en réunion d’espaces communs d’immeuble enregistrés est passée de 48 % à 95 %. Champ : France, délits éligibles à l’AFD. Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
-<!-- /tableau -->
+- **Champ** : France, délits éligibles à l’AFD.
+- **Lecture** : Entre 2021 et 2024, la part d’AFD parmi les délits pour occupation en réunion d’espaces communs d’immeuble enregistrés est passée de 48 % à 95 %.
+- **Source** : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+<!-- /figure -->
 
 # Encadré 2 – Dans la majorité des cas, les amendes forfaitaires délictuelles pour vol simple sont des vols à l’étalage
 

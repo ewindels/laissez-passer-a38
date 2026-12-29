@@ -204,45 +204,20 @@ Source : Données Arcom et baromètre de l’impact de la réponse graduée 2025
 <!-- p. 9 -->
 <!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
 
-#### Chiffres clés
+<!-- figure id=p009-f01 pages=9 -->
+- **Titre** : Chiffres clés
 
-Activité 2025 Activité cumulée 2010-2025
+|  | Activité cumulée 2010-2025 | Activité 2025 | Activité 2025 › Par rapport à 2024 | Activité 2025 › Taux de passage à la phase suivante |
+| --- | --- | --- | --- | --- |
+| premiers avertissements | 12 497 835 | 79 188 | - 36 %* | 21 % |
+| deuxièmes avertissements | 1 460 000 | 16 731 | - 50 % | 20 % |
+| constats de négligence caractérisée | 37 266 | 3 405 | - 10% | 39 % |
+| décisions de transmission | 14 347 | 1 338 | - 17 % |  |
 
-#### 79 188 premiers avertissements
-
-#### 12 497 835 premiers avertissements
-
-(- 36 %*)
-
-21 %
-
-##### 1 460 000 deuxièmes avertissements
-
-##### 16 731 deuxièmes avertissements
-
-(- 50 %)
-
-20 %
-
-caractérisée
-
-(- 10%)
-
-39 %
-
-(- 17 %)
-
-* Par rapport à 2024.
+- **Note** : * Par rapport à 2024.
+<!-- /figure -->
 
 A chaque phase de la procédure, près de 75 % des abonnés ne réitèrent pas
-
-[^3]: 3 405 constats de négligence caractérisée
-
-[^37]: 37 266 constats de négligence
-
-[^1]: 1 338 décisions de transmission
-
-[^14]: 14 347 décisions de transmission
 
 <!-- p. 10 -->
 <!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
@@ -312,25 +287,18 @@ Avertissements pénaux probatoires
 
 bloqués depuis 2022 en tout (incluant la demande du tribunal judiciaire)
 
-6 496
+<!-- figure id=p012-f01 pages=12 -->
+|  | 2022 | 2023 | 2024 | 2025 | 2025 › Évolution |
+| --- | --- | --- | --- | --- | --- |
+| Services sportifs notifiés | 772 | 1 544 | 3 794 | 6 496 | \+ 71 % |
+| Services culturels notifiés | 45 | 549 | 838 | 1 154 | \+ 37 % |
 
-Services sportifs notifiés Services culturels notifiés
+- **Source** : Arcom
+<!-- /figure -->
 
-+ 71 % 8 fois plus de blocages sportifs entre 2022 et 2025
+8 fois plus de blocages sportifs entre 2022 et 2025
 
-45 549 838 1 154
-
-772
-
-+ 37 %
-
-2022 2023 2024 2025
-
-[^3]: 3 794
-
-[^2]: 2 fois plus de blocages miroirs entre 2023 et 2025
-
-[^1]: 1 544
+2 fois plus de blocages miroirs entre 2023 et 2025
 
 <!-- p. 13 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
