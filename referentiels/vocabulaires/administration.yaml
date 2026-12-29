@@ -42,3 +42,9 @@ valeurs:
     nom: "Fonds national d'aide au logement (Fnal)"
   cnaf:
     nom: "Caisse nationale des allocations familiales (Cnaf)"
+  antai:
+    nom: "Agence nationale de traitement automatisé des infractions (ANTAI)"
+  arcom:
+    nom: "Autorité de régulation de la communication audiovisuelle et numérique (Arcom)"
+  societe-pass-culture:
+    nom: "Société pass Culture"

@@ -633,6 +633,21 @@ p189-t238	4	3	737642989
 p189-t238	4	4	0		
 p189-t238	4	5	722574664		
 p189-t238	4	6	722574664		
+p220-t188	*	*			budget:budget-general dispositif:pass-culture mission:culture programme:p361 unite:euro
+p220-t188	*	1			etape:lfi exercice:2025 grandeur:ae maquette:2026
+p220-t188	*	2			etape:lfi exercice:2025 grandeur:cp maquette:2026
+p220-t188	*	3			etape:plf exercice:2026 grandeur:ae
+p220-t188	*	4			etape:plf exercice:2026 grandeur:cp
+p220-t188	45	*			titre:t6
+p220-t188	44	1	0		
+p220-t188	44	2	0		
+p220-t188	44	3	127500000		
+p220-t188	44	4	127500000		
+p220-t188	45	1	0		
+p220-t188	45	2	0		
+p220-t188	45	3	127500000		
+p220-t188	45	4	127500000		
+p221-t384	12	9	176		budget:budget-general dispositif:pass-culture etape:plf exercice:2026 grandeur:effectifs mission:culture programme:p361 unite:etpt
 p257-t251	*	*			budget:budget-general grandeur:ae mission:culture programme:p224 unite:euro
 p257-t251	*	2			titre:t2
 p257-t251	*	3			titre:t3

@@ -1,0 +1,300 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p018-t443	*	*			dispositif:pass-culture-part-individuelle exercice:2024 grandeur:credit-par-beneficiaire statut:realisation unite:euro
+p018-t443	0	1	20		age:15-15
+p018-t443	1	1	30		age:16-16
+p018-t443	2	1	30		age:17-17
+p018-t443	3	1	300		age:18-18
+p023-t451	*	*			dispositif:pass-culture-part-individuelle exercice:2024 grandeur:taux-de-couverture statut:realisation unite:pourcentage
+p023-t451	*	1			age:15-15
+p023-t451	*	2			age:16-16
+p023-t451	*	3			age:17-17
+p023-t451	*	4			age:18-18
+p023-t451	0	*			territoire:bas-rhin
+p023-t451	1	*			territoire:bouches-du-rhone
+p023-t451	2	*			territoire:cantal
+p023-t451	3	*			territoire:finistere
+p023-t451	4	*			territoire:seine-saint-denis
+p023-t451	5	*			territoire:nord
+p023-t451	0	1	64		
+p023-t451	0	2	76		
+p023-t451	0	3	76		
+p023-t451	0	4	72		
+p023-t451	1	1	38		
+p023-t451	1	2	53		
+p023-t451	1	3	66		
+p023-t451	1	4	78		
+p023-t451	2	1	29		
+p023-t451	2	2	44		
+p023-t451	2	3	65		
+p023-t451	2	4	72		
+p023-t451	3	1	57		
+p023-t451	3	2	73		
+p023-t451	3	3	83		
+p023-t451	3	4	90		
+p023-t451	4	1	50		
+p023-t451	4	2	66		
+p023-t451	4	3	74		
+p023-t451	4	4	81		
+p023-t451	5	1	57		
+p023-t451	5	2	71		
+p023-t451	5	3	74		
+p023-t451	5	4	80		
+p033-t210	*	*			dispositif:pass-culture-part-individuelle grandeur:offres-proposees statut:realisation unite:nombre
+p033-t210	*	1			exercice:2019
+p033-t210	*	2			exercice:2020
+p033-t210	*	3			exercice:2021
+p033-t210	*	4			exercice:2022
+p033-t210	*	5			exercice:2023
+p033-t210	*	6			exercice:2024 mois:janvier-a-septembre
+p033-t210	0	*			situation:offres-gratuites
+p033-t210	1	*			situation:offres-payantes
+p033-t210	0	1	2490		
+p033-t210	0	2	2494		
+p033-t210	0	3	14886		
+p033-t210	0	4	12571		
+p033-t210	0	5	13504		
+p033-t210	0	6	12686		
+p033-t210	1	1	236833		
+p033-t210	1	2	1253216		
+p033-t210	1	3	35635830		
+p033-t210	1	4	26243065		
+p033-t210	1	5	32212988		
+p033-t210	1	6	140000000		
+p048-t416	*	*			dispositif:pass-culture periode:2019-2024 statut:realisation
+p048-t416	11	1	708660000	1000000	grandeur:volume-d-affaires unite:euro
+p048-t416	11	2	100		calcul:part grandeur:volume-d-affaires unite:pourcentage
+p048-t416	11	3	-30530000	1000000	grandeur:contributions-des-offreurs unite:euro
+p048-t416	11	4	678130000	1000000	grandeur:remboursements-aux-offreurs unite:euro
+p069-t210	*	*			dispositif:pass-culture-part-collective periode:2023-2024 statut:realisation
+p069-t210	0	1	4189236		grandeur:beneficiaires unite:personne
+p069-t210	0	2	72		grandeur:taux-de-couverture unite:pourcentage
+p069-t210	0	3	10820		grandeur:etablissements-participants unite:etablissement
+p069-t210	0	4	93		grandeur:part-d-etablissements-participants unite:pourcentage
+p075-t589	*	*			dispositif:pass-culture-part-individuelle grandeur:depense programme:p361 unite:euro
+p075-t589	0	0	24700000	1000000	etape:lfi exercice:2020
+p075-t589	0	1	39000000	1000000	etape:execution exercice:2020
+p075-t589	0	2	59000000	1000000	etape:lfi exercice:2021
+p075-t589	0	3	93700000	1000000	etape:execution exercice:2021
+p075-t589	0	4	199000000	1000000	etape:lfi exercice:2022
+p075-t589	0	5	199600000	1000000	etape:execution exercice:2022
+p075-t589	0	6	209500000	1000000	etape:lfi exercice:2023
+p075-t589	0	7	240100000	1000000	etape:execution exercice:2023
+p075-t589	0	8	210500000	1000000	etape:lfi exercice:2024
+p075-t589	0	9	244400000	1000000	edition:2024 exercice:2024 publication:rapport statut:prevision
+p076-t379	*	*			age:18-18 dispositif:pass-culture-part-individuelle statut:realisation
+p076-t379	*	1			grandeur:inscrits unite:personne
+p076-t379	*	2			grandeur:population-eligible unite:personne
+p076-t379	*	3			grandeur:taux-d-inscription unite:pourcentage
+p076-t379	0	*			exercice:2023
+p076-t379	1	*			exercice:2024
+p076-t379	0	1	724155		
+p076-t379	0	2	851148		
+p076-t379	0	3	85.1		
+p076-t379	1	1	749016		
+p076-t379	1	2	870247		
+p076-t379	1	3	86.1		
+p080-t259	*	*			administration:societe-pass-culture statut:realisation
+p080-t259	*	1			exercice:2019
+p080-t259	*	2			exercice:2020
+p080-t259	*	3			exercice:2021
+p080-t259	*	4			exercice:2022
+p080-t259	*	5			exercice:2023
+p080-t259	0	*			grandeur:recette unite:euro
+p080-t259	1	*			grandeur:recette poste:subvention-de-l-etat unite:euro
+p080-t259	2	*			grandeur:depense unite:euro
+p080-t259	3	*			age:18-et-plus dispositif:pass-culture-part-individuelle grandeur:remboursements-aux-offreurs unite:euro
+p080-t259	4	*			age:moins-de-18 dispositif:pass-culture-part-individuelle grandeur:remboursements-aux-offreurs unite:euro
+p080-t259	5	*			dispositif:pass-culture-part-collective grandeur:remboursements-aux-offreurs unite:euro
+p080-t259	6	*			grandeur:depense poste:intervention unite:euro
+p080-t259	7	*			grandeur:depense poste:investissement unite:euro
+p080-t259	8	*			grandeur:depense poste:fonctionnement unite:euro
+p080-t259	9	*			grandeur:depense poste:fonctionnement-des-directions unite:euro
+p080-t259	10	*			grandeur:depense poste:personnel unite:euro
+p080-t259	11	*			grandeur:depense poste:structure unite:euro
+p080-t259	12	*			grandeur:taux-de-structure unite:pourcentage
+p080-t259	0	1	2150000	1000000	
+p080-t259	0	2	19970000	1000000	
+p080-t259	0	3	114580000	1000000	
+p080-t259	0	4	219490000	1000000	
+p080-t259	0	5	292740000	1000000	
+p080-t259	1	1	2150000	1000000	
+p080-t259	1	2	18950000	1000000	
+p080-t259	1	3	111100000	1000000	
+p080-t259	1	4	199680000	1000000	
+p080-t259	1	5	231500000	1000000	
+p080-t259	2	1	2150000	1000000	
+p080-t259	2	2	19970000	1000000	
+p080-t259	2	3	114580000	1000000	
+p080-t259	2	4	219490000	1000000	
+p080-t259	2	5	292740000	1000000	
+p080-t259	3	1	1520000	1000000	
+p080-t259	3	2	7960000	1000000	
+p080-t259	3	3	92010000	1000000	
+p080-t259	3	4	151760000	1000000	
+p080-t259	3	5	177900000	1000000	
+p080-t259	4	3	30000	1000000	
+p080-t259	4	4	21790000	1000000	
+p080-t259	4	5	29220000	1000000	
+p080-t259	5	4	14320000	1000000	
+p080-t259	5	5	54520000	1000000	
+p080-t259	6	1	1520000	1000000	
+p080-t259	6	2	7960000	1000000	
+p080-t259	6	3	92040000	1000000	
+p080-t259	6	4	187870000	1000000	
+p080-t259	6	5	261640000	1000000	
+p080-t259	7	1	80000	1000000	
+p080-t259	7	2	6850000	1000000	
+p080-t259	7	3	6660000	1000000	
+p080-t259	7	4	7500000	1000000	
+p080-t259	7	5	3750000	1000000	
+p080-t259	8	1	520000	1000000	
+p080-t259	8	2	4140000	1000000	
+p080-t259	8	3	12420000	1000000	
+p080-t259	8	4	18620000	1000000	
+p080-t259	8	5	20650000	1000000	
+p080-t259	9	1	180000	1000000	
+p080-t259	9	2	1820000	1000000	
+p080-t259	9	3	7520000	1000000	
+p080-t259	9	4	10850000	1000000	
+p080-t259	9	5	9370000	1000000	
+p080-t259	10	1	340000	1000000	
+p080-t259	10	2	2320000	1000000	
+p080-t259	10	3	4890000	1000000	
+p080-t259	10	4	7770000	1000000	
+p080-t259	10	5	11280000	1000000	
+p080-t259	11	1	630000	1000000	
+p080-t259	11	2	12000000	1000000	
+p080-t259	11	3	22540000	1000000	
+p080-t259	11	4	31620000	1000000	
+p080-t259	11	5	31100000	1000000	
+p080-t259	12	1	29		
+p080-t259	12	2	55		
+p080-t259	12	3	17		
+p080-t259	12	4	12		
+p080-t259	12	5	8		
+p083-t300	*	*			dispositif:pass-culture-part-individuelle
+p083-t300	*	2			exercice:2022 statut:realisation
+p083-t300	*	3			edition:2024 exercice:2023 publication:rapport statut:objectif
+p083-t300	*	4			exercice:2023 statut:realisation
+p083-t300	*	5			edition:2024 exercice:2024 publication:rapport statut:objectif
+p083-t300	*	6			exercice:2024 mois:janvier-a-mai statut:realisation
+p083-t300	*	7			edition:2024 exercice:2025 publication:rapport statut:objectif
+p083-t300	0	*			age:18-et-plus grandeur:taux-de-couverture unite:pourcentage
+p083-t300	1	*			age:moins-de-18 grandeur:taux-de-couverture unite:pourcentage
+p083-t300	2	*			age:18-et-plus grandeur:taux-d-activation unite:pourcentage
+p083-t300	3	*			age:moins-de-18 grandeur:taux-d-activation unite:pourcentage
+p083-t300	4	*			age:18-et-plus calcul:moyenne grandeur:depense unite:euro
+p083-t300	5	*			age:18-et-plus grandeur:score-de-diversification unite:point
+p083-t300	6	*			calcul:part grandeur:etablissements-participants unite:pourcentage
+p083-t300	0	2	72		
+p083-t300	0	3	74		
+p083-t300	0	4	79		
+p083-t300	0	5	76		
+p083-t300	0	6	82		
+p083-t300	0	7	78		
+p083-t300	1	2	45		
+p083-t300	1	3	50		
+p083-t300	1	4	58		
+p083-t300	1	5	55		
+p083-t300	1	6	62		
+p083-t300	1	7	60		
+p083-t300	2	2	60		
+p083-t300	2	3	65		
+p083-t300	2	4	82		
+p083-t300	2	5	68		
+p083-t300	2	6	85		
+p083-t300	2	7	70		
+p083-t300	3	2	30		
+p083-t300	3	3	35		
+p083-t300	3	4	45		
+p083-t300	3	5	40		
+p083-t300	3	6	45		
+p083-t300	3	7	50		
+p083-t300	4	3	220		
+p083-t300	4	4	254		
+p083-t300	4	5	230		
+p083-t300	4	6	254		
+p083-t300	4	7	240		
+p083-t300	5	2	9		
+p083-t300	5	3	10		
+p083-t300	5	4	12		
+p083-t300	5	5	11		
+p083-t300	5	7	12		
+p083-t300	6	2	70		
+p083-t300	6	3	73		
+p083-t300	6	4	85		
+p083-t300	6	5	76		
+p083-t300	6	6	85		
+p083-t300	6	7	78		
+p094-t587	*	*			dispositif:pass-culture-part-individuelle exercice:2024 grandeur:taux-de-couverture statut:realisation unite:pourcentage
+p094-t587	*	1			age:15-17
+p094-t587	*	2			age:18-et-plus
+p094-t587	0	*			territoire:guadeloupe
+p094-t587	1	*			territoire:guyane
+p094-t587	2	*			territoire:martinique
+p094-t587	3	*			territoire:la-reunion
+p094-t587	0	1	44		
+p094-t587	0	2	93		
+p094-t587	1	1	34		
+p094-t587	1	2	42		
+p094-t587	2	1	69		
+p094-t587	2	2	93		
+p094-t587	3	1	52		
+p094-t587	3	2	84		
+p097-t322	*	*			dispositif:pass-culture exercice:2021 statut:realisation unite:euro
+p097-t322	*	1			grandeur:volume-d-affaires
+p097-t322	*	2			grandeur:contributions-des-offreurs
+p097-t322	*	3			grandeur:remboursements-aux-offreurs
+p097-t322	1	*			produit:livres
+p097-t322	2	*			produit:cinema
+p097-t322	3	*			produit:spectacle-et-musique-live
+p097-t322	0	1	101291477.37		
+p097-t322	0	2	8757764.52		
+p097-t322	0	3	92533712.85		
+p097-t322	1	1	55856159.43		
+p097-t322	1	2	1734131.85		
+p097-t322	1	3	54122027.58		
+p097-t322	2	1	17836904.27		
+p097-t322	2	2	2132320.22		
+p097-t322	2	3	15704584.05		
+p097-t322	3	1	2861443.8		
+p097-t322	3	2	65227.86		
+p097-t322	3	3	2796215.94		
+p097-t472	*	*			dispositif:pass-culture exercice:2022 statut:realisation unite:euro
+p097-t472	*	1			grandeur:volume-d-affaires
+p097-t472	*	2			grandeur:contributions-des-offreurs
+p097-t472	*	3			grandeur:remboursements-aux-offreurs
+p097-t472	1	*			produit:livres
+p097-t472	2	*			produit:cinema
+p097-t472	3	*			produit:spectacle-et-musique-live
+p097-t472	0	1	186406148.14		
+p097-t472	0	2	13126448.21		
+p097-t472	0	3	173279699.93		
+p097-t472	1	1	92215379.63		
+p097-t472	1	2	3314363.69		
+p097-t472	1	3	88901015.94		
+p097-t472	2	1	34540708.93		
+p097-t472	2	2	3582906.63		
+p097-t472	2	3	30957802.3		
+p097-t472	3	1	20658456.21		
+p097-t472	3	2	1135512.39		
+p097-t472	3	3	19522943.82		
+p098-t210	*	*			dispositif:pass-culture exercice:2023 statut:realisation unite:euro
+p098-t210	*	1			grandeur:volume-d-affaires
+p098-t210	*	2			grandeur:contributions-des-offreurs
+p098-t210	*	3			grandeur:remboursements-aux-offreurs
+p098-t210	1	*			produit:livres
+p098-t210	2	*			produit:cinema
+p098-t210	3	*			produit:spectacle-et-musique-live
+p098-t210	0	1	221948664.29		
+p098-t210	0	2	13900067.51		
+p098-t210	0	3	208048596.78		
+p098-t210	1	1	96572987.5		
+p098-t210	1	2	3506940.89		
+p098-t210	1	3	93066046.61		
+p098-t210	2	1	54883249.86		
+p098-t210	2	2	5534943.1		
+p098-t210	2	3	49348306.76		
+p098-t210	3	1	30899643.22		
+p098-t210	3	2	1363478.12		
+p098-t210	3	3	29536165.1		

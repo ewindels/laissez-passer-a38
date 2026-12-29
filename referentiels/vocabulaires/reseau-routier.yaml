@@ -1,0 +1,18 @@
+cle: reseau-routier
+sens: "la partie du réseau routier sur laquelle porte la valeur"
+absent: "tout le réseau routier"
+valeurs:
+  routes-passees-a-80-km-h:
+    nom: "Routes passées à 80 km/h"
+    # le « réseau considéré » du Cerema : bidirectionnel, hors agglomération, sans séparateur central
+  hors-routes-passees-a-80-km-h:
+    nom: "Hors routes passées à 80 km/h"
+    # le « reste du réseau » du Cerema
+  hors-agglomeration-hors-autoroute:
+    nom: "Hors agglomération, hors autoroute"
+  routes-departementales:
+    nom: "Routes départementales"
+  routes-departementales-principales:
+    nom: "Routes départementales principales"
+  routes-departementales-relevees-a-90-km-h:
+    nom: "Routes départementales relevées à 90 km/h"

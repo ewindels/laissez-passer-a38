@@ -62,12 +62,12 @@ au pass Culture, en fonction de leur année de naissance et du montant des créd
 <!-- tableau id=p005-t100 pages=5 -->
 - **Titre** : En %
 
-| Taux de recours | 2003 | Année de naissance › 2004 | Année de naissance › 2005 | 2003-2005 |
+| Taux de recours | Année de naissance › 2003 | Année de naissance › 2004 | Année de naissance › 2005 | Année de naissance › 2003-2005 |
 | --- | --- | --- | --- | --- |
 | Au moins un crédit, quel que soit son montant | 73 | 81 | 86 | 80 |
 | Au crédit de 300 euros | 73 | 79 | 83 | 78 |
-| Au crédit de 300 euros et au moins un crédit | 0 | 43 | 64 | 36 |
-| de 20 euros ou 30 euros Au moins un crédit de 20 euros ou 30 euros, mais pas le crédit de 300 euros | 0 | 2 | 3 | 2 |
+| Au crédit de 300 euros et au moins un crédit de 20 euros ou 30 euros | 0 | 43 | 64 | 36 |
+| Au moins un crédit de 20 euros ou 30 euros, mais pas le crédit de 300 euros | 0 | 2 | 3 | 2 |
 
 - **Lecture** : 78 % des jeunes nés entre 2003 et 2005 ont recouru au crédit de 300 euros. Champ : jeunes nés entre 2003 et 2005. Crédits créés entre le 21 mai 2021 et le 28 février 2025.
 - **Source** : opérateur de l’État pass Culture, Insee, calculs DEPS.
@@ -194,7 +194,7 @@ des bénéficiaires
 <!-- tableau id=p009-t091 pages=9 -->
 - **Titre** : En %
 
-| Année de naissance | Filles | Taux de recours › Garçons |
+| Année de naissance | Taux de recours › Filles | Taux de recours › Garçons |
 | --- | --- | --- |
 | 2003 | 75 | 66 |
 | 2004 | 81 | 71 |

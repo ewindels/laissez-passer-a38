@@ -256,78 +256,38 @@ L’élargissement des outils de lutte contre les usages illicites, qui a été 
 <!-- p. 24 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
 
-##### Figure 5 : Evolution de l’audience annuelle des sites et applications illicites par
+<!-- figure id=p024-f05 pages=24 -->
+- **Titre** : Figure 5 : Evolution de l’audience annuelle des sites et applications illicites par protocole d’accès (2018 à 2025), en millions d’internautes -
 
-protocole d’accès (2018 à 2025), en millions d’internautes -
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (7M) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total illicite | 15,0 | 13,7 | 12,4 | 11,7 | 9,1 | 8,8 | 7,9 | 7,6 |
+| Streaming ou téléchargement | 13,1 | 11,9 | 10,5 | 9,4 | 7,4 | 6,9 | 6,2 | 6,0 |
+| Live streaming | 2,4 | 2,1 | 1,7 | 2,3 | 1,3 | 1,2 | 0,8 | 0,7 |
+| Pair à pair | 3,8 | 3,0 | 2,5 | 2,3 | 1,6 | 1,8 | 1,4 | 1,3 |
+| IPTV (applications et sites web) | 0,0 | 0,4 | 0,5 | 0,7 | 0,8 | 1,0 | 1,0 | 0,9 |
 
-15,0
+- **Source** : Arcom, retraitement données Médiamétrie / NetRatings
+<!-- /figure -->
 
-13,7
-
-13,1
-
-12,4 11,7
-
-11,9
-
-10,5
-
-9,4
-
-9,1 8,8
-
-7,9 7,6
-
-7,4 6,9 6,2 6,0
-
-Total illicite
-
-Streaming ou téléchargement
-
-3,8
-
-Live streaming
-
-3,0 2,5 2,3
-
-2,4 2,1 1,7
-
-2,3
-
-Pair à pair
-
-1,6 1,8 1,4 1,3
-
-1,3 1,2
-
-1,0 0,9
-
-0,0 0,4 0,5
-
-IPTV (applications et sites web)
-
-0,7 0,8 1,0
-
-0,8 0,7
-
-2018 2019 2020 2021 2022 2023 2024 2025 (7M)
-
-Source : Arcom, retraitement données Médiamétrie / NetRatings La comparaison détaillée de l’évolution de l’audience illicite de ces services, entre la période 2018-2021 et la période 2021–2025, atteste de l’impact conséquent des actions de l’Autorité depuis 2022 (Tableau 1) :
+La comparaison détaillée de l’évolution de l’audience illicite de ces services, entre la période 2018-2021 et la période 2021–2025, atteste de l’impact conséquent des actions de l’Autorité depuis 2022 (Tableau 1) :
 
 − le recours au streaming et au téléchargement direct, que seuls les titulaires de droits en matière culturelle pouvaient combattre, a poursuivi sa baisse sensible, du fait de la possibilité pour l’Autorité de lutter contre les sites miroirs (baisse de 36 % depuis 2021 contre 28 % durant les quatre années précédentes) ; − la très forte diminution des usages illicites du live streaming est patente, ce protocole, massivement utilisé afin de visionner illégalement des contenus sportifs en direct, ayant subi les milliers de blocage sportifs notifiés aux FAI par l’Autorité (diminution de 70 % contre 4 % avant la loi de 2021) ; − et même la diminution de l’usage illicite du pair à pair se poursuit.
 
 <!-- tableau id=p024-t594 pages=24 -->
 - **Titre** : Tableau 1 : évolution de l’audience illicite, par protocole, en millions d’individus
 
-|  | Audience illicite, en d’individus › 2018 | Audience illicite, en d’individus › 2021 | millions › 2025 | Evolution, en › 2018-2021 | Evolution, en › 2021-2025 | % › 2018-2025 |
+|  | Audience illicite, en millions d’individus › 2018 | Audience illicite, en millions d’individus › 2021 | Audience illicite, en millions d’individus › 2025 | Evolution, en % › 2018-2021 | Evolution, en % › 2021-2025 | Evolution, en % › 2018-2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Audience totale | 15,0 | 11,7 | 7,6 | -22% | -35% | -49% |
-| › Streaming + téléchargement direct | 13,1 | 9,4 | 6,0 | -28% | -36% | -54% |
-| › Pair à pair | 3,8 | 2,3 | 1,3 | -39% | -43% | -66% |
+| Streaming + téléchargement direct | 13,1 | 9,4 | 6,0 | -28% | -36% | -54% |
+| Pair à pair | 3,8 | 2,3 | 1,3 | -39% | -43% | -66% |
 | Live streaming | 2,4 | 2,3 | 0,7 | -4% | -70% | -71% |
 
-- **Source** : données Médiamétrie NetRatings, retraitement Arcom La mesure de l’audience des sites et applications illicites, si elle permet de suivre finement les usages des principaux protocoles utilisés pour accéder aux biens culturels dématérialisés et retransmissions sportives, n’offre cependant pas une vision exhaustive des usages illicites. Certains usages ne sont pas, ou de manière incomplète, pris en compte par les mesures d’audience internet : c’est le cas des pratiques physiques (telle que l’échange entre individus de clés USB ou de disques durs externes) mais surtout du recours à l’IPTV illicite (cf. annexe), dont la mesure d’audience (environ 900 000 utilisateurs comptabilisés sur les sept premiers mois de l’année 2025) n’intègre pas les usages de consommation illicite sur les téléviseurs au moyen de boitiers spécifiques ou directement sur un téléviseur connecté. Le recours aux études déclaratives permet d’appréhender plus finement l’usage de l’IPTV illicite : d’après l’étude33 de l’Arcom réalisée sur ce sujet en 2024, 11 % des internautes déclarent y avoir déjà recouru. Ce phénomène est plutôt récent, puisque les deux tiers (66 %) des utilisateurs d’IPTV illicite ont débuté cette pratique il y a moins de trois ans et concerne plus particulièrement des internautes ayant un profil plutôt masculin, issu des catégories socioprofessionnelles supérieures et un peu plus jeunes que la moyenne (35 ans en moyenne contre 38 ans pour les autres utilisateurs ayant des pratiques de consommation illicite de contenus audiovisuels). Si l’Arcom peut lutter avec une réelle efficacité contre le pair à pair ou le live streaming, les usages IPTV illicites s’avèrent plus complexes à neutraliser (malgré une augmentation significative du nombre de blocages de noms de domaine permettant d’accéder à des services IPTV sur les 12 derniers mois). Ainsi, en considérant l’ensemble des méthodes d’évaluation du piratage en France – mesures dite passives avec le suivi de l’audience illicite, mesures déclaratives avec des enquêtes quantitatives par sondage – ce sont environ 24 à 25 % des internautes français qui ont eu des pratiques illicites34 durant les 12 derniers mois, les pratiques illicites « historiques » (13,5 % d’internautes y ayant recours) diminuant sur le long terme au profit de l’IPTV (11 % des internautes).
+- **Source** : données Médiamétrie NetRatings, retraitement Arcom
 <!-- /tableau -->
+
+La mesure de l’audience des sites et applications illicites, si elle permet de suivre finement les usages des principaux protocoles utilisés pour accéder aux biens culturels dématérialisés et retransmissions sportives, n’offre cependant pas une vision exhaustive des usages illicites. Certains usages ne sont pas, ou de manière incomplète, pris en compte par les mesures d’audience internet : c’est le cas des pratiques physiques (telle que l’échange entre individus de clés USB ou de disques durs externes) mais surtout du recours à l’IPTV illicite (cf. annexe), dont la mesure d’audience (environ 900 000 utilisateurs comptabilisés sur les sept premiers mois de l’année 2025) n’intègre pas les usages de consommation illicite sur les téléviseurs au moyen de boitiers spécifiques ou directement sur un téléviseur connecté. Le recours aux études déclaratives permet d’appréhender plus finement l’usage de l’IPTV illicite : d’après l’étude33 de l’Arcom réalisée sur ce sujet en 2024, 11 % des internautes déclarent y avoir déjà recouru. Ce phénomène est plutôt récent, puisque les deux tiers (66 %) des utilisateurs d’IPTV illicite ont débuté cette pratique il y a moins de trois ans et concerne plus particulièrement des internautes ayant un profil plutôt masculin, issu des catégories socioprofessionnelles supérieures et un peu plus jeunes que la moyenne (35 ans en moyenne contre 38 ans pour les autres utilisateurs ayant des pratiques de consommation illicite de contenus audiovisuels). Si l’Arcom peut lutter avec une réelle efficacité contre le pair à pair ou le live streaming, les usages IPTV illicites s’avèrent plus complexes à neutraliser (malgré une augmentation significative du nombre de blocages de noms de domaine permettant d’accéder à des services IPTV sur les 12 derniers mois). Ainsi, en considérant l’ensemble des méthodes d’évaluation du piratage en France – mesures dite passives avec le suivi de l’audience illicite, mesures déclaratives avec des enquêtes quantitatives par sondage – ce sont environ 24 à 25 % des internautes français qui ont eu des pratiques illicites34 durant les 12 derniers mois, les pratiques illicites « historiques » (13,5 % d’internautes y ayant recours) diminuant sur le long terme au profit de l’IPTV (11 % des internautes).
 
 <!-- p. 25 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
@@ -1142,7 +1102,7 @@ Notes de lecture : 25 % des déclarent avoir des usages illicites pour accéder 
 <!-- tableau id=p089-t230 pages=89 -->
 - **Titre** : Tableau 7 : Statistiques blocage (culture)
 
-| 2022 (oct. – déc.) | 2022 (oct. – déc.) | 2023 | 2024 | 2025 (MAJ : 30 sept.) | TOTAL |
+|  | 2022 (oct. – déc.) | 2023 | 2024 | 2025 (MAJ : 30 sept.) | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Noms de domaine bloqués (sur notification du juge) | 408 | 520 | 511 | 688 | 2 127 |
 | Noms de domaine bloqués (sur notification de l’Arcom) | 45 | 549 | 838 | 919 | 2 351 |
@@ -1204,7 +1164,7 @@ La durée des mesures pour l’ensemble des décisions ci-dessous est de 18 mois
 <!-- tableau id=p091-t202 pages=91 -->
 - **Titre** : Tableau 9 : Statistiques blocages (sport)
 
-| 2022 | 2022 | 2023 | 2024 | 2025 (30 septembre 2025) | Total |
+|  | 2022 | 2023 | 2024 | 2025 (30 septembre 2025) | Total |
 | --- | --- | --- | --- | --- | --- |
 | Noms de domaine bloqués sur notification du juge | 512 | 542 | 422 | 500 | 1 976 |
 | Noms de domaine bloqués sur notification de l’Arcom | 772 | 1 544 | 3 794 | 4 762 | 10 872 |

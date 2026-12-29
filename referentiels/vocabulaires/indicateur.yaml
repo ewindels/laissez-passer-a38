@@ -338,3 +338,13 @@ valeurs:
     - ^proportion de surfaces de bureaux remis au domaine inoccupees depuis 36 mois ou plus\b
     implique:
       unite: pourcentage
+  evolution-des-vitesses-moyennes:
+    nom: "Évolution des vitesses moyennes"
+  taux-de-disponibilite-des-radars:
+    nom: "Taux de disponibilité des radars"
+  taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises:
+    nom: "Taux de transformation des messages d'infraction de vitesse en avis de contravention, immatriculations françaises"
+  taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres:
+    nom: "Taux de transformation des messages d'infraction de vitesse en avis de contravention, immatriculations étrangères"
+  taux-de-transformation-des-infractions-relevees-par-verbalisation-electronique-en-avis-de-contravention:
+    nom: "Taux de transformation des infractions relevées par verbalisation électronique en avis de contravention"

@@ -81,3 +81,7 @@ valeurs:
     nom: Mégawattheure
   euro-par-tonne-de-co2:
     nom: Euro par tonne de CO2
+  kilometre-par-heure:
+    nom: "Kilomètre par heure"
+  kilometre:
+    nom: "Kilomètre"

@@ -118,3 +118,63 @@ valeurs:
     # tous niveaux
   concepteur-designer-ui:
     nom: "Titre professionnel « concepteur designer UI »"
+  formations-communes-a-apb-et-parcoursup:
+    nom: "Formations communes à APB et Parcoursup"
+  universites:
+    nom: "Universités"
+  bts:
+    nom: "BTS"
+  licence:
+    nom: "Licence"
+  licence-hors-paces:
+    nom: "Licence hors PACES"
+  paces:
+    nom: "PACES"
+  cpge:
+    nom: "CPGE"
+  but:
+    nom: "BUT"
+  dut:
+    nom: "DUT"
+  du:
+    nom: "DU"
+  deust:
+    nom: "DEUST"
+  certificat-de-specialisation:
+    nom: "Certificat de spécialisation"
+  certificat-de-specialisation-agricole:
+    nom: "Certificat de spécialisation agricole"
+  formation-professionnelle:
+    nom: "Formation professionnelle"
+  formation-d-ingenieur-bac-5:
+    nom: "Formation d'ingénieur bac + 5"
+  diplome-d-etat-infirmier:
+    nom: "Diplôme d'État infirmier"
+  dn-made:
+    nom: "DN MADE"
+  double-licence:
+    nom: "Double licence"
+  diplome-de-comptabilite-et-de-gestion:
+    nom: "Diplôme de comptabilité et de gestion"
+  diplome-d-etat-educateur-specialise:
+    nom: "Diplôme d'État éducateur spécialisé"
+  bpjeps:
+    nom: "BPJEPS"
+  ecoles-de-commerce:
+    nom: "Écoles de commerce"
+  diplome-d-etat-assistant-de-service-social:
+    nom: "Diplôme d'État assistant de service social"
+  diplome-d-etat-educateur-de-jeunes-enfants:
+    nom: "Diplôme d'État éducateur de jeunes enfants"
+  fcil:
+    nom: "FCIL"
+  ecoles-superieures-d-art:
+    nom: "Écoles supérieures d'art"
+  formation-en-ingenierie:
+    nom: "Formation en ingénierie"
+  ecoles-d-architecture:
+    nom: "Écoles d'architecture"
+  formations-d-ingenieurs:
+    nom: "Formations d'ingénieurs"
+  diplomes-des-metiers-d-art:
+    nom: "Diplômes des métiers d'art"

@@ -1,0 +1,19 @@
+cle: mode-d-acces
+sens: "le protocole ou le service par lequel on accède à un contenu en ligne"
+absent: "tous les modes d'accès"
+# Sert à l'audience illicite comme aux mesures de blocage.
+valeurs:
+  streaming-ou-telechargement-direct:
+    nom: "Streaming ou téléchargement direct"
+  live-streaming:
+    nom: "Live streaming"
+  pair-a-pair:
+    nom: "Pair à pair"
+  iptv:
+    nom: "IPTV"
+  dns-alternatifs:
+    nom: "DNS alternatifs"
+  vpn:
+    nom: "VPN"
+  moteurs-de-recherche:
+    nom: "Moteurs de recherche"

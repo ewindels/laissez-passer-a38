@@ -633,6 +633,28 @@ p190-t254	4	3	721933265
 p190-t254	4	4	0		
 p190-t254	4	5	712039934		
 p190-t254	4	6	712039934		
+p222-t199	*	*			budget:budget-general dispositif:pass-culture mission:culture programme:p361 unite:euro
+p222-t199	*	1			etape:lfi exercice:2026 grandeur:ae maquette:2027
+p222-t199	*	2			etape:lfi exercice:2026 grandeur:cp maquette:2027
+p222-t199	*	3			etape:plf exercice:2027 grandeur:ae
+p222-t199	*	4			etape:plf exercice:2027 grandeur:cp
+p222-t199	45	*			categorie-depense:subventions-pour-charges-de-service-public titre:t3
+p222-t199	46	*			titre:t6
+p222-t199	44	1	157500000		
+p222-t199	44	2	157500000		
+p222-t199	44	3	137500000		
+p222-t199	44	4	137500000		
+p222-t199	45	1	0		
+p222-t199	45	2	0		
+p222-t199	45	3	26378513		
+p222-t199	45	4	26378513		
+p222-t199	46	1	157500000		
+p222-t199	46	2	157500000		
+p222-t199	46	3	111121487		
+p222-t199	46	4	111121487		
+p223-t483	*	*			budget:budget-general dispositif:pass-culture grandeur:effectifs mission:culture programme:p361 unite:etpt
+p223-t483	12	3	176		etape:lfi exercice:2026 maquette:2027
+p223-t483	12	9	173		etape:plf exercice:2027
 p262-t267	*	*			budget:budget-general grandeur:ae mission:culture programme:p224 unite:euro
 p262-t267	*	2			titre:t2
 p262-t267	*	3			titre:t3

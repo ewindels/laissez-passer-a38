@@ -74,3 +74,279 @@ valeurs:
     nom: "Plaine Commune"
   est-ensemble:
     nom: "Est Ensemble"
+  academie-de-aix-marseille:
+    nom: "Académie de Aix-Marseille"
+  academie-de-amiens:
+    nom: "Académie de Amiens"
+  academie-de-besancon:
+    nom: "Académie de Besançon"
+  academie-de-bordeaux:
+    nom: "Académie de Bordeaux"
+  academie-de-clermont-ferrand:
+    nom: "Académie de Clermont-Ferrand"
+  academie-de-creteil:
+    nom: "Académie de Créteil"
+  academie-de-dijon:
+    nom: "Académie de Dijon"
+  academie-de-grenoble:
+    nom: "Académie de Grenoble"
+  academie-de-lille:
+    nom: "Académie de Lille"
+  academie-de-limoges:
+    nom: "Académie de Limoges"
+  academie-de-lyon:
+    nom: "Académie de Lyon"
+  academie-de-montpellier:
+    nom: "Académie de Montpellier"
+  academie-de-nancy-metz:
+    nom: "Académie de Nancy-Metz"
+  academie-de-nice:
+    nom: "Académie de Nice"
+  academie-de-poitiers:
+    nom: "Académie de Poitiers"
+  academie-de-reims:
+    nom: "Académie de Reims"
+  academie-de-strasbourg:
+    nom: "Académie de Strasbourg"
+  academie-de-toulouse:
+    nom: "Académie de Toulouse"
+  academie-de-versailles:
+    nom: "Académie de Versailles"
+  ain:
+    nom: "Ain"
+  aisne:
+    nom: "Aisne"
+  allier:
+    nom: "Allier"
+  alpes-de-haute-provence:
+    nom: "Alpes-de-Haute-Provence"
+  alpes-maritimes:
+    nom: "Alpes-Maritimes"
+  ardeche:
+    nom: "Ardèche"
+  ardennes:
+    nom: "Ardennes"
+  ariege:
+    nom: "Ariège"
+  aube:
+    nom: "Aube"
+  aude:
+    nom: "Aude"
+  auvergne-rhone-alpes:
+    nom: "Auvergne-Rhône-Alpes"
+  aveyron:
+    nom: "Aveyron"
+  bas-rhin:
+    nom: "Bas-Rhin"
+  bouches-du-rhone:
+    nom: "Bouches du Rhône"
+  bourgogne-franche-comte:
+    nom: "Bourgogne-Franche-Comté"
+  bretagne:
+    nom: "Bretagne"
+  calvados:
+    nom: "Calvados"
+  cantal:
+    nom: "Cantal"
+  centre-val-de-loire:
+    nom: "Centre-Val de Loire"
+  charente:
+    nom: "Charente"
+  charente-maritime:
+    nom: "Charente-Maritime"
+  cher:
+    nom: "Cher"
+  correze:
+    nom: "Corrèze"
+  corse:
+    nom: "Corse"
+  corse-du-sud:
+    nom: "Corse-du-Sud"
+  cote-d-or:
+    nom: "Côte-d'Or"
+  cotes-d-armor:
+    nom: "Côtes-d'Armor"
+  creuse:
+    nom: "Creuse"
+  departements-a-ruralite-dominante:
+    nom: "Départements à ruralité dominante"
+  departements-avec-poles-urbains:
+    nom: "Départements avec pôles urbains"
+  departements-et-regions-d-outre-mer:
+    nom: "Départements et régions d'outre-mer"
+  departements-tres-urbains:
+    nom: "Départements très urbains"
+  deux-sevres:
+    nom: "Deux-Sèvres"
+  dordogne:
+    nom: "Dordogne"
+  doubs:
+    nom: "Doubs"
+  drome:
+    nom: "Drôme"
+  essonne:
+    nom: "Essonne"
+  eure:
+    nom: "Eure"
+  eure-et-loir:
+    nom: "Eure-et-Loir"
+  finistere:
+    nom: "Finistère"
+  gard:
+    nom: "Gard"
+  gers:
+    nom: "Gers"
+  gironde:
+    nom: "Gironde"
+  grand-est:
+    nom: "Grand Est"
+  grandes-villes:
+    nom: "Grandes villes"
+  guadeloupe:
+    nom: "Guadeloupe"
+  guyane:
+    nom: "Guyane"
+  haut-rhin:
+    nom: "Haut-Rhin"
+  haute-corse:
+    nom: "Haute-Corse"
+  haute-garonne:
+    nom: "Haute-Garonne"
+  haute-loire:
+    nom: "Haute-Loire"
+  haute-marne:
+    nom: "Haute-Marne"
+  haute-saone:
+    nom: "Haute-Saône"
+  haute-savoie:
+    nom: "Haute-Savoie"
+  haute-vienne:
+    nom: "Haute-Vienne"
+  hautes-alpes:
+    nom: "Hautes-Alpes"
+  hautes-pyrenees:
+    nom: "Hautes-Pyrénées"
+  hauts-de-france:
+    nom: "Hauts-de-France"
+  hauts-de-seine:
+    nom: "Hauts-de-Seine"
+  herault:
+    nom: "Hérault"
+  ille-et-vilaine:
+    nom: "Ille-et-Vilaine"
+  indre:
+    nom: "Indre"
+  indre-et-loire:
+    nom: "Indre-et-Loire"
+  isere:
+    nom: "Isère"
+  jura:
+    nom: "Jura"
+  la-reunion:
+    nom: "La Réunion"
+  landes:
+    nom: "Landes"
+  loir-et-cher:
+    nom: "Loir-et-Cher"
+  loire:
+    nom: "Loire"
+  loire-atlantique:
+    nom: "Loire-Atlantique"
+  loiret:
+    nom: "Loiret"
+  lot:
+    nom: "Lot"
+  lot-et-garonne:
+    nom: "Lot-et-Garonne"
+  lozere:
+    nom: "Lozère"
+  maine-et-loire:
+    nom: "Maine-et-Loire"
+  manche:
+    nom: "Manche"
+  marne:
+    nom: "Marne"
+  martinique:
+    nom: "Martinique"
+  mayenne:
+    nom: "Mayenne"
+  meurthe-et-moselle:
+    nom: "Meurthe-et-Moselle"
+  meuse:
+    nom: "Meuse"
+  morbihan:
+    nom: "Morbihan"
+  moselle:
+    nom: "Moselle"
+  nievre:
+    nom: "Nièvre"
+  nord:
+    nom: "Nord"
+  normandie:
+    nom: "Normandie"
+  nouvelle-aquitaine:
+    nom: "Nouvelle-Aquitaine"
+  occitanie:
+    nom: "Occitanie"
+  oise:
+    nom: "Oise"
+  orne:
+    nom: "Orne"
+  outre-mer:
+    nom: "Outre-mer"
+  pas-de-calais:
+    nom: "Pas-de-Calais"
+  pays-de-la-loire:
+    nom: "Pays de la Loire"
+  provence-alpes-cote-d-azur:
+    nom: "Provence-Alpes-Côte d'Azur"
+  puy-de-dome:
+    nom: "Puy-de-Dôme"
+  pyrenees-atlantiques:
+    nom: "Pyrénées-Atlantiques"
+  pyrenees-orientales:
+    nom: "Pyrénées-Orientales"
+  rhone:
+    nom: "Rhône"
+  saone-et-loire:
+    nom: "Saône-et-Loire"
+  sarthe:
+    nom: "Sarthe"
+  savoie:
+    nom: "Savoie"
+  seine-et-marne:
+    nom: "Seine-et-Marne"
+  seine-maritime:
+    nom: "Seine-Maritime"
+  seine-saint-denis:
+    nom: "Seine-Saint-Denis"
+  somme:
+    nom: "Somme"
+  tarn:
+    nom: "Tarn"
+  tarn-et-garonne:
+    nom: "Tarn-et-Garonne"
+  territoire-de-belfort:
+    nom: "Territoire-de-Belfort"
+  val-d-oise:
+    nom: "Val-d'Oise"
+  val-de-marne:
+    nom: "Val-de-Marne"
+  var:
+    nom: "Var"
+  vaucluse:
+    nom: "Vaucluse"
+  vendee:
+    nom: "Vendée"
+  vienne:
+    nom: "Vienne"
+  villes-petites-a-intermediaires:
+    nom: "Villes petites à intermédiaires"
+  vosges:
+    nom: "Vosges"
+  yonne:
+    nom: "Yonne"
+  yvelines:
+    nom: "Yvelines"
+  zones-rurales:
+    nom: "Zones rurales"

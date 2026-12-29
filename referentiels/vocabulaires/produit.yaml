@@ -20,3 +20,25 @@ valeurs:
     nom: Autres tabacs
   voitures-particulieres:
     nom: Voitures particulières
+  livres:
+    nom: "Livres"
+  cinema:
+    nom: "Cinéma"
+  spectacle-vivant:
+    nom: "Spectacle vivant"
+  concerts-et-festivals:
+    nom: "Concerts et festivals"
+  musique-enregistree:
+    nom: "Musique enregistrée"
+  instruments-de-musique:
+    nom: "Instruments de musique"
+  materiel-de-beaux-arts:
+    nom: "Matériel de beaux-arts"
+  jeux:
+    nom: "Jeux"
+  films:
+    nom: "Films"
+  autres-biens-culturels:
+    nom: "Autres biens culturels"
+  spectacle-et-musique-live:
+    nom: "Spectacle et musique live"

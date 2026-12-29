@@ -1,0 +1,227 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p024-f05	*	*			grandeur:audience-illicite statut:realisation unite:personne
+p024-f05	*	1			exercice:2018
+p024-f05	*	2			exercice:2019
+p024-f05	*	3			exercice:2020
+p024-f05	*	4			exercice:2021
+p024-f05	*	5			exercice:2022
+p024-f05	*	6			exercice:2023
+p024-f05	*	7			exercice:2024
+p024-f05	*	8			exercice:2025 mois:janvier-a-juillet
+p024-f05	1	*			mode-d-acces:streaming-ou-telechargement-direct
+p024-f05	2	*			mode-d-acces:live-streaming
+p024-f05	3	*			mode-d-acces:pair-a-pair
+p024-f05	4	*			mode-d-acces:iptv
+p024-f05	0	1	15000000	1000000	
+p024-f05	0	2	13700000	1000000	
+p024-f05	0	3	12400000	1000000	
+p024-f05	0	4	11700000	1000000	
+p024-f05	0	5	9100000	1000000	
+p024-f05	0	6	8800000	1000000	
+p024-f05	0	7	7900000	1000000	
+p024-f05	0	8	7600000	1000000	
+p024-f05	1	1	13100000	1000000	
+p024-f05	1	2	11900000	1000000	
+p024-f05	1	3	10500000	1000000	
+p024-f05	1	4	9400000	1000000	
+p024-f05	1	5	7400000	1000000	
+p024-f05	1	6	6900000	1000000	
+p024-f05	1	7	6200000	1000000	
+p024-f05	1	8	6000000	1000000	
+p024-f05	2	1	2400000	1000000	
+p024-f05	2	2	2100000	1000000	
+p024-f05	2	3	1700000	1000000	
+p024-f05	2	4	2300000	1000000	
+p024-f05	2	5	1300000	1000000	
+p024-f05	2	6	1200000	1000000	
+p024-f05	2	7	800000	1000000	
+p024-f05	2	8	700000	1000000	
+p024-f05	3	1	3800000	1000000	
+p024-f05	3	2	3000000	1000000	
+p024-f05	3	3	2500000	1000000	
+p024-f05	3	4	2300000	1000000	
+p024-f05	3	5	1600000	1000000	
+p024-f05	3	6	1800000	1000000	
+p024-f05	3	7	1400000	1000000	
+p024-f05	3	8	1300000	1000000	
+p024-f05	4	1	0	1000000	
+p024-f05	4	2	400000	1000000	
+p024-f05	4	3	500000	1000000	
+p024-f05	4	4	700000	1000000	
+p024-f05	4	5	800000	1000000	
+p024-f05	4	6	1000000	1000000	
+p024-f05	4	7	1000000	1000000	
+p024-f05	4	8	900000	1000000	
+p024-t594	*	*			grandeur:audience-illicite statut:realisation
+p024-t594	*	1			exercice:2018 unite:personne
+p024-t594	*	2			exercice:2021 unite:personne
+p024-t594	*	3			exercice:2025 mois:janvier-a-juillet unite:personne
+p024-t594	*	4			calcul:evolution periode:2018-2021 unite:pourcentage
+p024-t594	*	5			calcul:evolution periode:2021-2025 unite:pourcentage
+p024-t594	*	6			calcul:evolution periode:2018-2025 unite:pourcentage
+p024-t594	1	*			mode-d-acces:streaming-ou-telechargement-direct
+p024-t594	2	*			mode-d-acces:pair-a-pair
+p024-t594	3	*			mode-d-acces:live-streaming
+p024-t594	0	1	15000000	1000000	
+p024-t594	0	2	11700000	1000000	
+p024-t594	0	3	7600000	1000000	
+p024-t594	0	4	-22		
+p024-t594	0	5	-35		
+p024-t594	0	6	-49		
+p024-t594	1	1	13100000	1000000	
+p024-t594	1	2	9400000	1000000	
+p024-t594	1	3	6000000	1000000	
+p024-t594	1	4	-28		
+p024-t594	1	5	-36		
+p024-t594	1	6	-54		
+p024-t594	2	1	3800000	1000000	
+p024-t594	2	2	2300000	1000000	
+p024-t594	2	3	1300000	1000000	
+p024-t594	2	4	-39		
+p024-t594	2	5	-43		
+p024-t594	2	6	-66		
+p024-t594	3	1	2400000	1000000	
+p024-t594	3	2	2300000	1000000	
+p024-t594	3	3	700000	1000000	
+p024-t594	3	4	-4		
+p024-t594	3	5	-70		
+p024-t594	3	6	-71		
+p035-t496	*	*			dispositif:lutte-contre-le-piratage-sportif mois:janvier-a-septembre statut:realisation unite:nombre
+p035-t496	*	1			exercice:2024
+p035-t496	*	2			exercice:2025
+p035-t496	0	*			grandeur:noms-de-domaine-bloques situation:blocage-demande-par-l-arcom
+p035-t496	1	*			grandeur:dereferencements
+p035-t496	0	1	2351		
+p035-t496	0	2	4762		
+p035-t496	1	1	625		
+p035-t496	1	2	1663		
+p035-t496	2	2	3792		grandeur:noms-de-domaine-bloques mode-d-acces:dns-alternatifs situation:blocage-demande-par-l-arcom
+p035-t496	3	2	494		grandeur:noms-de-domaine-bloques mode-d-acces:vpn situation:blocage-demande-par-l-arcom
+p041-t144	*	*			administration:arcom exercice:2024 statut:realisation
+p041-t144	*	1			grandeur:effectifs
+p041-t144	*	2			grandeur:depense poste:personnel
+p041-t144	*	3			grandeur:depense poste:couts-externes unite:euro
+p041-t144	*	4			grandeur:depense
+p041-t144	0	*			dispositif:reponse-graduee
+p041-t144	1	*			dispositif:lutte-contre-le-piratage-sportif
+p041-t144	2	*			dispositif:lutte-contre-les-sites-miroirs
+p041-t144	3	*			dispositif:caracterisation-des-sites-illicites
+p041-t144	4	*			dispositif:evaluation-des-mesures-techniques-d-identification
+p041-t144	5	*			dispositif:lutte-contre-le-piratage
+p041-t144	7	*			calcul:part dispositif:lutte-contre-le-piratage unite:pourcentage
+p041-t144	0	1	9		unite:etp
+p041-t144	0	2	600000	1000	unite:euro
+p041-t144	0	4	1330000	1000	unite:euro
+p041-t144	1	1	8		unite:etp
+p041-t144	1	2	620000	1000	unite:euro
+p041-t144	1	3	50000	1000	
+p041-t144	1	4	670000	1000	unite:euro
+p041-t144	2	1	2.2		unite:etp
+p041-t144	2	2	150000	1000	unite:euro
+p041-t144	2	4	150000	1000	unite:euro
+p041-t144	3	1	0.4		unite:etp
+p041-t144	3	2	30000	1000	unite:euro
+p041-t144	3	4	30000	1000	unite:euro
+p041-t144	4	1	1.2		unite:etp
+p041-t144	4	2	90000	1000	unite:euro
+p041-t144	4	4	90000	1000	unite:euro
+p041-t144	5	1	20.8		unite:etp
+p041-t144	5	2	1490000	1000	unite:euro
+p041-t144	5	3	780000	1000	
+p041-t144	5	4	2270000	1000	unite:euro
+p041-t144	6	1	363		unite:etp
+p041-t144	6	2	32400000	1000	unite:euro
+p041-t144	6	4	56650000	1000	unite:euro
+p041-t144	7	1	5.7		
+p041-t144	7	2	4.6		
+p041-t144	7	4	4		
+p089-t230	*	*			dispositif:lutte-contre-les-sites-miroirs grandeur:noms-de-domaine-bloques statut:realisation unite:nombre
+p089-t230	*	1			exercice:2022 mois:octobre-a-decembre
+p089-t230	*	2			exercice:2023
+p089-t230	*	3			exercice:2024
+p089-t230	*	4			exercice:2025 mois:janvier-a-septembre
+p089-t230	*	5			edition:2025 periode:2022-2025 publication:rapport
+p089-t230	0	*			situation:blocage-ordonne-par-le-juge
+p089-t230	1	*			situation:blocage-demande-par-l-arcom
+p089-t230	2	*			mode-d-acces:iptv situation:blocage-demande-par-l-arcom
+p089-t230	3	*			mode-d-acces:live-streaming situation:blocage-demande-par-l-arcom
+p089-t230	4	*			calcul:moyenne-mensuelle situation:blocage-demande-par-l-arcom
+p089-t230	0	1	408		
+p089-t230	0	2	520		
+p089-t230	0	3	511		
+p089-t230	0	4	688		
+p089-t230	0	5	2127		
+p089-t230	1	1	45		
+p089-t230	1	2	549		
+p089-t230	1	3	838		
+p089-t230	1	4	919		
+p089-t230	1	5	2351		
+p089-t230	2	2	34		
+p089-t230	2	3	236		
+p089-t230	2	4	358		
+p089-t230	2	5	638		
+p089-t230	3	1	45		
+p089-t230	3	2	515		
+p089-t230	3	3	602		
+p089-t230	3	4	561		
+p089-t230	3	5	1713		
+p089-t230	4	1	15		
+p089-t230	4	2	46		
+p089-t230	4	3	70		
+p089-t230	4	4	97		
+p089-t230	5	1	453		
+p089-t230	5	2	1069		
+p089-t230	5	3	1349		
+p089-t230	5	4	1607		
+p089-t230	5	5	4478		
+p091-t202	*	*			dispositif:lutte-contre-le-piratage-sportif statut:realisation unite:nombre
+p091-t202	*	1			exercice:2022 grandeur:noms-de-domaine-bloques
+p091-t202	*	2			exercice:2023 grandeur:noms-de-domaine-bloques
+p091-t202	*	3			exercice:2024
+p091-t202	*	4			exercice:2025 mois:janvier-a-septembre
+p091-t202	*	5			edition:2025 periode:2022-2025 publication:rapport
+p091-t202	0	*			situation:blocage-ordonne-par-le-juge
+p091-t202	1	*			situation:blocage-demande-par-l-arcom
+p091-t202	2	*			mode-d-acces:iptv situation:blocage-demande-par-l-arcom
+p091-t202	3	*			mode-d-acces:live-streaming situation:blocage-demande-par-l-arcom
+p091-t202	4	*			grandeur:noms-de-domaine-bloques mode-d-acces:dns-alternatifs situation:blocage-demande-par-l-arcom
+p091-t202	5	*			grandeur:noms-de-domaine-bloques mode-d-acces:vpn situation:blocage-demande-par-l-arcom
+p091-t202	6	*			grandeur:dereferencements
+p091-t202	7	*			calcul:moyenne-mensuelle situation:blocage-demande-par-l-arcom
+p091-t202	0	1	512		
+p091-t202	0	2	542		
+p091-t202	0	3	422		grandeur:noms-de-domaine-bloques
+p091-t202	0	4	500		grandeur:noms-de-domaine-bloques
+p091-t202	0	5	1976		grandeur:noms-de-domaine-bloques
+p091-t202	1	1	772		
+p091-t202	1	2	1544		
+p091-t202	1	3	3794		grandeur:noms-de-domaine-bloques
+p091-t202	1	4	4762		grandeur:noms-de-domaine-bloques
+p091-t202	1	5	10872		grandeur:noms-de-domaine-bloques
+p091-t202	2	1	16		
+p091-t202	2	2	77		
+p091-t202	2	3	1766		grandeur:noms-de-domaine-bloques
+p091-t202	2	4	2628		grandeur:noms-de-domaine-bloques
+p091-t202	2	5	4487		grandeur:noms-de-domaine-bloques
+p091-t202	3	1	756		
+p091-t202	3	2	1467		
+p091-t202	3	3	2028		grandeur:noms-de-domaine-bloques
+p091-t202	3	4	2134		grandeur:noms-de-domaine-bloques
+p091-t202	3	5	6385		grandeur:noms-de-domaine-bloques
+p091-t202	4	3	439		
+p091-t202	4	4	3792		
+p091-t202	4	5	4231		
+p091-t202	5	4	494		
+p091-t202	5	5	494		
+p091-t202	6	3	1085		
+p091-t202	6	4	1663		
+p091-t202	6	5	2748		
+p091-t202	7	1	70		
+p091-t202	7	2	129		
+p091-t202	7	3	316		grandeur:noms-de-domaine-bloques
+p091-t202	7	4	529		grandeur:noms-de-domaine-bloques
+p091-t202	8	1	1284		
+p091-t202	8	2	2086		
+p091-t202	8	3	4216		grandeur:noms-de-domaine-bloques
+p091-t202	8	4	5262		grandeur:noms-de-domaine-bloques
+p091-t202	8	5	12848		grandeur:noms-de-domaine-bloques

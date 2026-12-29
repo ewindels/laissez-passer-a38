@@ -31,3 +31,27 @@ valeurs:
     nom: Personnes physiques
   personnes-morales:
     nom: Personnes morales
+  nouveaux-entrants-dans-le-superieur:
+    nom: "Nouveaux entrants dans le supérieur"
+  reorientes-du-superieur:
+    nom: "Réorientés du supérieur"
+  candidats-en-reprise-d-etudes:
+    nom: "Candidats en reprise d'études"
+  candidats-en-annee-de-transition:
+    nom: "Candidats en année de transition"
+  boursiers-du-secondaire:
+    nom: "Boursiers du secondaire"
+  boursiers-du-superieur:
+    nom: "Boursiers du supérieur"
+  personnes-handicapees:
+    nom: "Personnes handicapées"
+  bacheliers-generaux-s:
+    nom: "Bacheliers généraux S"
+  bacheliers-generaux-es:
+    nom: "Bacheliers généraux ES"
+  bacheliers-generaux-l:
+    nom: "Bacheliers généraux L"
+  bacheliers-technologiques:
+    nom: "Bacheliers technologiques"
+  bacheliers-professionnels:
+    nom: "Bacheliers professionnels"

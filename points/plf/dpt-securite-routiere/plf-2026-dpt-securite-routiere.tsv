@@ -1,0 +1,44 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p069-t646	*	*			edition:2026 indicateur:evolution-des-vitesses-moyennes point-de-vue:citoyen publication:plf statut:realisation unite:kilometre-par-heure
+p069-t646	0	2	76.1		exercice:2023
+p069-t646	0	3	77.2		exercice:2024
+p070-t224	*	*			edition:2026 indicateur:taux-de-disponibilite-des-radars point-de-vue:citoyen publication:plf unite:pourcentage
+p070-t224	0	2	90.59		exercice:2023 statut:realisation
+p070-t224	0	3	85.52		exercice:2024 statut:realisation
+p070-t224	0	4	93		exercice:2025 statut:objectif
+p070-t224	0	5	93		exercice:2026 statut:objectif
+p070-t224	0	6	93		exercice:2027 statut:objectif
+p070-t224	0	7	93		exercice:2028 statut:objectif
+p070-t579	*	*			edition:2026 point-de-vue:citoyen publication:plf unite:pourcentage
+p070-t579	*	2			exercice:2023 statut:realisation
+p070-t579	*	3			exercice:2024 statut:realisation
+p070-t579	*	4			exercice:2025 statut:objectif
+p070-t579	*	5			exercice:2026 statut:objectif
+p070-t579	*	6			exercice:2027 statut:objectif
+p070-t579	*	7			exercice:2028 statut:objectif
+p070-t579	0	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
+p070-t579	1	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
+p070-t579	0	2	75.3		
+p070-t579	0	3	73.6		
+p070-t579	0	4	75		
+p070-t579	0	5	75		
+p070-t579	0	6	75		
+p070-t579	0	7	75		
+p070-t579	1	2	67.5		
+p070-t579	1	3	69.9		
+p070-t579	1	4	70		
+p070-t579	1	5	70		
+p070-t579	1	6	70		
+p070-t579	1	7	70		
+p110-t140	*	*			dispositif:amende-forfaitaire-delictuelle exercice:2023 statut:realisation unite:nombre
+p110-t140	*	1			grandeur:amendes
+p110-t140	*	2			grandeur:amendes-recues
+p110-t140	0	*			infraction:conduite-sans-assurance
+p110-t140	1	*			infraction:conduite-sans-permis
+p110-t140	2	*			infraction:conduite-avec-un-permis-d-une-autre-categorie
+p110-t140	0	1	159114		
+p110-t140	0	2	137263		
+p110-t140	1	1	28305		
+p110-t140	1	2	22601		
+p110-t140	2	1	3420		
+p110-t140	2	2	3072		

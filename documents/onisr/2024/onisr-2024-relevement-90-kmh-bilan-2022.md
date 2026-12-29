@@ -374,20 +374,18 @@ Elle s’élève notamment à 71 décès supplémentaires pour les occupants de 
 
 ## III.1 Mortalité routière selon le mode de déplacement sur les routes hors agglomération hors autoroute
 
-<!-- tableau id=p022-t453 pages=22 -->
-- **Titre** : La mortalité (voir Tableau 1) diminue très légèrement sur les routes hors agglomération hors autoroute entre 2019 et 2022 (-0,5 % soit 10 vies épargnées).
+La mortalité (voir Tableau 1) diminue très légèrement sur les routes hors agglomération hors autoroute entre 2019 et 2022 (-0,5 % soit 10 vies épargnées).
 
-| Tués Piéton | Tués Piéton | Tués Piéton | Vélo | Mode de déplacement EDPm 2RM VT VU | Mode de déplacement EDPm 2RM VT VU | Mode de déplacement EDPm 2RM VT VU | Mode de déplacement EDPm 2RM VT VU | PL | Autre |
+<!-- tableau id=p022-t453 pages=22 -->
+- **Titre** : Tableau 1 :Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon la catégorie d'usagers
+
+|  | Tués | Mode de déplacement › Piéton | Mode de déplacement › Vélo | Mode de déplacement › EDPm | Mode de déplacement › 2RM | Mode de déplacement › VT | Mode de déplacement › VU | Mode de déplacement › PL | Mode de déplacement › Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | 1944 | 98 | 94 | 1 | 426 | 1205 | 69 | 14 | 37 |
 | 2022 | 1934 | 128 | 135 | 9 | 438 | 1074 | 73 | 30 | 47 |
 | 2022-2019 | -10 | 30 | 41 | 8 | 12 | -131 | 4 | 16 | 10 |
 | Évolution | -0,5% | 31% | 44% | \+8 tués | 2,8% | -11% | 6% | 114% | 27% |
 <!-- /tableau -->
-
-Tableau 1 :Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon la
-
-catégorie d'usagers
 
 Les occupants de VT apparaissent comme les uniques bénéficiaires de cette amélioration (- 11 %) alors que la mortalité des autres modes de déplacement progresse sur cette période dans des proportions parfois importantes :
 
@@ -406,29 +404,21 @@ La mortalité globale connaît des évolutions contrastées selon le degré d’
 
 Les changements de mobilité post-pandémie expliquent vraisemblablement une partie des tendances observées avec un accroissement des modes de déplacement doux tels que le vélo et une évolution différenciée des mobilités selon les territoires.
 
-Figure 17 : Évolution de la mortalité par catégorie d'usager sur les routes hors agglomération hors autoroute entre
+Figure 17 : Évolution de la mortalité par catégorie d'usager sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le degré d'urbanité des départements
 
 <!-- tableau id=p023-t550 pages=23 -->
-- **Titre** : 2019 et 2022 selon le degré d'urbanité des départements
+- **Titre** : Tableau 2 : Évolution de la mortalité par catégorie d'usager sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le degré d'urbanité des départements
 
-| Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité |
+| Catégorie d'usagers | Mortalité › Ruralité dominante › 2019 | Mortalité › Ruralité dominante › 2022 | Mortalité › Ruralité dominante › Évol. | Mortalité › Avec pôles urbains › 2019 | Mortalité › Avec pôles urbains › 2022 | Mortalité › Avec pôles urbains › Évol. | Mortalité › Très urbains › 2019 | Mortalité › Très urbains › 2022 | Mortalité › Très urbains › Évol. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Catégorie |  |  |  |  |  |  |  |  |  |
-|  | Ruralité dominante |  |  | Avec pôles urbains |  |  | Très urbains |  |  |
-| › d'usagers |  |  |  |  |  |  |  |  |  |
-| › | 2019 | 2022 | Évol. | 2019 | 2022 | Évol. | 2019 | 2022 | Évol. |
-| › Ensemble | 768 | 760 | -1% | 1 031 | 991 | -4% | 145 | 183 | 26% |
-| › Piéton | 35 | 39 | 11% | 50 | 73 | 46% | 13 | 16 | 23% |
-| › Cycliste | 37 | 61 | 65% | 51 | 64 | 25% | 6 | 10 | 67% |
-| › EDPm | 0 | 0 | - | 0 | 7 | na | 1 | 2 | 100% |
-| › 2RM | 171 | 176 | 3% | 215 | 212 | -1% | 40 | 50 | 25% |
-| › VT | 479 | 423 | -12% | 650 | 558 | -14% | 76 | 93 | 22% |
-| › VU | 28 | 29 | 4% | 35 | 38 | 9% | 6 | 6 | 0% |
+| Ensemble | 768 | 760 | -1% | 1 031 | 991 | -4% | 145 | 183 | 26% |
+| Piéton | 35 | 39 | 11% | 50 | 73 | 46% | 13 | 16 | 23% |
+| Cycliste | 37 | 61 | 65% | 51 | 64 | 25% | 6 | 10 | 67% |
+| EDPm | 0 | 0 | - | 0 | 7 | na | 1 | 2 | 100% |
+| 2RM | 171 | 176 | 3% | 215 | 212 | -1% | 40 | 50 | 25% |
+| VT | 479 | 423 | -12% | 650 | 558 | -14% | 76 | 93 | 22% |
+| VU | 28 | 29 | 4% | 35 | 38 | 9% | 6 | 6 | 0% |
 <!-- /tableau -->
-
-Tableau 2 : Évolution de la mortalité par catégorie d'usager sur les routes hors agglomération hors autoroute
-
-entre 2019 et 2022 selon le degré d'urbanité des départements
 
 <!-- p. 24 -->
 
@@ -438,12 +428,12 @@ La Figure 18 et les Tableaux 3 et 4 présentent les évolutions de l’accidenta
 
 La dégradation observée sur la mortalité des usagers vulnérables est plus importante pour le Groupe 90 (+ 17 %) que pour le Groupe 80 (+ 13 %). Parmi ces usagers vulnérables, les usagers des modes doux connaissent une augmentation importante mais légèrement plus modérée pour le Groupe 80 (+ 39 %) que pour le Groupe 90 (+ 45 %).
 
-Figure 18 : Évolution relative de la mortalité routière sur les routes hors agglomération hors autoroute entre 2019
+Figure 18 : Évolution relative de la mortalité routière sur les routes hors agglomération hors autoroute entre 2019 (départ des flèches) et 2022 (pointe des flèches) par type d’usagers du Groupe 80 et Groupe 90
 
 <!-- tableau id=p024-t553 pages=24 -->
-- **Titre** : (départ des flèches) et 2022 (pointe des flèches) par type d’usagers du Groupe 80 et Groupe 90
+- **Titre** : Tableau 3 : Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le mode de déplacement pour le Groupe 80
 
-| Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre |
+| Groupe 80 | Tués | Mode de déplacement › Piéton | Mode de déplacement › Vélo | Mode de déplacement › EDPm | Mode de déplacement › 2RM | Mode de déplacement › VT | Mode de déplacement › VU | Mode de déplacement › PL | Mode de déplacement › Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | 1181 | 67 | 59 | 1 | 268 | 722 | 37 | 10 | 17 |
 | 2022 | 1160 | 88 | 80 | 8 | 271 | 618 | 46 | 15 | 34 |
@@ -451,25 +441,19 @@ Figure 18 : Évolution relative de la mortalité routière sur les routes hors a
 | Évolution | -1,8% | 31% | 36% | \+7 tues | 1,1% | -14% | 24% | 50% | 100% |
 <!-- /tableau -->
 
-Tableau 3 : Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le
-
-mode de déplacement pour le Groupe 80
-
 <!-- p. 25 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
 
 <!-- tableau id=p025-t072 pages=25 -->
-| Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre |
+- **Titre** : Tableau 4 : Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le mode de déplacement pour le Groupe 90
+
+| Groupe 90 | Tués | Mode de déplacement › Piéton | Mode de déplacement › Vélo | Mode de déplacement › EDPm | Mode de déplacement › 2RM | Mode de déplacement › VT | Mode de déplacement › VU | Mode de déplacement › PL | Mode de déplacement › Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | 763 | 31 | 35 | 0 | 158 | 483 | 32 | 4 | 20 |
 | 2022 | 774 | 40 | 55 | 1 | 167 | 456 | 27 | 15 | 13 |
 | 2022-2019 | 11 | 9 | 20 | 1 | 9 | -27 | -5 | 11 | -7 |
 | Évolution | 1,4% | 29% | 57% | na | 5,7% | -5,6% | -16% | 275% | -35% |
 <!-- /tableau -->
-
-Tableau 4 : Évolution de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022 selon le
-
-mode de déplacement pour le Groupe 90
 
 ## III.3 Comparaison selon le relèvement de la VMA à 90 km/h et la typologie de départements (3 zones)
 
@@ -484,10 +468,10 @@ Figure 19 : Évolution de la mortalité entre 2019 et 2022 pour les département
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans les départements du Groupe 80, 83 vies auraient pu être épargnées, dont 57 occupants de VT et 22 cyclistes (Tableau 5).
 
 <!-- tableau id=p026-t132 pages=26 -->
-| Catégorie | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Groupe 90 évoluant comme › Groupe 80 | Groupe 90 évoluant comme › Groupe 80 |
+- **Titre** : Tableau 5 : Évolution de la mortalité pour les départements à Ruralité dominante entre 2019 et 2022
+
+| Catégorie d'usager | Mortalité › Groupe 80 › 2019 | Mortalité › Groupe 80 › 2022 | Mortalité › Groupe 80 › Évol. | Mortalité › Groupe 90 › 2019 | Mortalité › Groupe 90 › 2022 | Mortalité › Groupe 90 › Évol. | Groupe 90 évoluant comme Groupe 80 › Simulé | Groupe 90 évoluant comme Groupe 80 › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| d'usager |  |  |  |  |  |  |  |  |
-|  | 2019 | 2022 | Évol. | 2019 | 2022 | Évol. | Simulé | Écart |
 | Ensemble | 365 | 323 | -12 % | 403 | 437 | 8 % |  | -83 |
 | Piéton | 19 | 21 | 11 % | 16 | 18 | 12 % | 18 | 0 |
 | Cycliste | 22 | 23 | 5 % | 15 | 38 | 153 % | 16 | -22 |
@@ -497,8 +481,6 @@ Si la mortalité selon le mode de déplacement avait évolué dans les départem
 | VU | 9 | 11 | 22 % | 19 | 18 | -5 % | 23 | 5 |
 | PL | 1 | 4 | 300 % | 3 | 7 | 133 % | 12 | 5 |
 <!-- /tableau -->
-
-Tableau 5 : Évolution de la mortalité pour les départements à Ruralité dominante entre 2019 et 2022
 
 Les départements avec pôles urbains (Figure 20) présentent une légère amélioration de la mortalité routière tant pour le Groupe 90 (-6 %) que pour le Groupe 80 (-3 %). Il s’agit de départements pour lesquels la mortalité piétonne se dégrade fortement entre les deux périodes (+23 tués) et dans lesquels la mortalité cycliste augmente pour le Groupe 80 (+16 tués) alors qu’elle diminue pour le Groupe 90 (-3 tués).
 
@@ -510,10 +492,10 @@ Figure 20 : Évolution de la mortalité entre 2019 et 2022 pour les département
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans le Groupe 80, le résultat global aurait été équivalent, l’augmentation estimée du nombre de décès chez les cyclistes étant compensée par les gains de vie chez les occupants de VT (Tableau 6). Il semble que le télétravail4 s’est plus souvent développé dans les départements urbains que dans ceux à ruralité dominante, introduisant plus de déplacements5 de proximité et de loisirs (facilitant les modes doux) et moins de déplacements domicile-travail (souvent réalisés en voiture).
 
 <!-- tableau id=p027-t174 pages=27 -->
-| Catégorie | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Groupe 90 évoluant comme › Groupe 80 | Groupe 90 évoluant comme › Groupe 80 |
+- **Titre** : Tableau 6 : Évolution de la mortalité pour les départements avec pôles urbains entre 2019 et 2022
+
+| Catégorie d'usager | Mortalité › Groupe 80 › 2019 | Mortalité › Groupe 80 › 2022 | Mortalité › Groupe 80 › Évol. | Mortalité › Groupe 90 › 2019 | Mortalité › Groupe 90 › 2022 | Mortalité › Groupe 90 › Évol. | Groupe 90 évoluant comme Groupe 80 › Simulé | Groupe 90 évoluant comme Groupe 80 › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| d'usager |  |  |  |  |  |  |  |  |
-|  | 2019 | 2022 | Évol. | 2019 | 2022 | Évol. | Simulé | Écart |
 | Ensemble | 671 | 654 | -3 % | 360 | 337 | -6 % |  | 0 |
 | Piéton | 35 | 51 | 46 % | 15 | 22 | 47 % | 22 | 0 |
 | Cycliste | 31 | 47 | 52 % | 20 | 17 | -15 % | 30 | 13 |
@@ -523,8 +505,6 @@ Si la mortalité selon le mode de déplacement avait évolué dans les départem
 | VU | 22 | 29 | 32 % | 13 | 9 | -31 % | 17 | 8 |
 | PL | 9 | 8 | -11 % | 1 | 8 | 700 % | 1 | -7 |
 <!-- /tableau -->
-
-Tableau 6 : Évolution de la mortalité pour les départements avec pôles urbains entre 2019 et 2022
 
 En cumulant ces résultats avec ceux des départements à ruralité dominante, la surmortalité attribuée au Groupe 90 est estimée à 83 usagers. Elle est de 71 victimes pour les seuls occupants de VT.
 
@@ -652,71 +632,122 @@ Figure 22 : Typologie ONISR pour les départements de France métropolitaine
 Le tableau, ci-après, présente une partie des données utilisées pour l’étude. Chaque ligne correspond à un département selon son appartenance au Groupe 80 ou Groupe 90. En conséquence, les départements ayant, pour la première fois ou non, relevé la VMA à 90 km/h en 2022 apparaissent sur deux lignes. Les départements n’ayant pas relevé la VMA au 31 décembre 2022 apparaissent sur fond bleu Les départements ayant relevé la VMA avant le 1er janvier 2022 apparaissent en rose clair. Les départements ayant relevé la VMA après le 1er janvier 2022 apparaissent en rose foncé.
 
 <!-- tableau id=p031-t196 pages=31 -->
-| Département | Typologie1 | Groupe | Date relèvement | Linéaire de RD (km) | Linéaire de RD (km) › Réseau | Linéaire de RD (km) › Relevé à | Tués | Tués |
+| Département | Typologie | Groupe VMA | Date relèvement 90 km/h | Linéaire de RD (km) › Total | Linéaire de RD (km) › Réseau principal | Linéaire de RD (km) › Relevé à 90 km/h | Tués › 2019 | Tués › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  | VMA |  | Total |  |  | 2019 | 2022 |
-|  |  |  | 90 km/h |  |  |  |  |  |
-|  |  |  |  |  | principal | 90 km/h |  |  |
-| › 01 - Ain | z5 | G80 | - | 4 453 | 1 562 | 0 | 28 | 31 |
-| › 02 - Aisne | z5 | G80 | - | 5 430 | 1 037 | 0 | 23 | 22 |
-| › 03 - Allier | z2 | G90 | 11-12-20 | 5 284 | 1 690 | 5 284 | 14 | 12 |
-| › 04 - Alpes-de-Hautes-Provence | z1 | G80 | - | 2 506 | 752 | 0 | 16 | 14 |
-| › 05 - Hautes-Alpes | z1 | G90 | 15-06-20 | 1 933 | 694 | 308 | 12 | 7 |
-| › 06 - Alpes-Maritimes | z3 | G80 | - | 1 713 | 735 | 0 | 12 | 19 |
-| › 07 - Ardèche | z1 | G80 | - | 3 792 | 892 | 0 | 19 | 8 |
-| › 07 - Ardèche | z1 | G90 | 01-09-22 | 3 792 | 892 | 3 218 | 8 | 3 |
-| › 08 - Ardennes | z5 | G80 | - | 3 376 | 1 189 | 0 | 17 | 11 |
-| › 09 - Ariège | z1 | G80 | - | 2 669 | 332 | 0 | 5 | 16 |
-| › 10 - Aube | z5 | G90 | 04-01-21 | 4 497 | 635 | 225 | 14 | 11 |
-| › 11 - Aude | z3 | G80 | - | 4 300 | 1 083 | 0 | 26 | 14 |
-| › 12 - Aveyron | z1 | G90 | 20-05-21 | 5 908 | 552 | 1 040 | 5 | 8 |
-| › 12 - Aveyron | z1 | G90 | 01-07-22 | 5 908 | 552 | 5 908 | 10 | 22 |
-| › 13 - Bouches du Rhône | z6 | G80 | - | 3 001 | 761 | 0 | 43 | 61 |
-| › 14 - Calvados | z5 | G90 | 17-08-20 | 5 737 | 973 | 393 | 24 | 22 |
-| › 15 - Cantal | z1 | G90 | 01-02-20 | 3 975 | 1 225 | 3 520 | 7 | 10 |
-| › 16 - Charente | z2 | G90 | 15-07-20 | 5 144 | 1 430 | 449 | 12 | 17 |
-| › 17 - Charente-Maritime | z2 | G90 | 01-02-21 | 6 080 | 1 807 | 228 | 44 | 45 |
-| › 18 - Cher | z2 | G90 | 31-07-20 | 4 604 | 556 | 337 | 14 | 11 |
-| › 19 - Corrèze | z1 | G90 | 01-02-20 | 4 754 | 995 | 4 000 | 4 | 9 |
-| › 21 - Côte-d'Or | z5 | G90 | 02-03-20 | 5 673 | 2 209 | 1 135 | 17 | 20 |
-| › 22 - Côtes-d'Armor | z2 | G80 | - | 4 617 | 974 | 0 | 25 | 36 |
-| › 23 - Creuse | z1 | G90 | 17-10-20 | 4 395 | 933 | 4 394 | 6 | 8 |
-| › 24 - Dordogne | z2 | G90 | 15-03-21 | 4 985 | 1 413 | 287 | 18 | 22 |
-| › 25 - Doubs | z4 | G80 | - | 3 690 | 1 093 | 0 | 27 | 13 |
-| › 26 - Drôme | z2 | G80 | - | 4 216 | 865 | 0 | 24 | 19 |
-| › 27 - Eure | z5 | G80 | - | 4 325 | 1 234 | 0 | 21 | 19 |
-| › 28 - Eure-et-Loir | z5 | G90 | 01-12-20 | 7 438 | 1 408 | 240 | 21 | 15 |
-| › 29 - Finistère | z4 | G80 | - | 3 503 | 1 300 | 0 | 25 | 32 |
-| › 2A - Corse-du-Sud | z3 | G80 | - | 1 959 | 761 | 0 | 7 | 11 |
-| › 2B - Haute-Corse | z3 | G80 | - | 2 448 | 310 | 0 | 20 | 13 |
-| › 30 - Gard | z3 | G80 | - | 4 726 | 1 599 | 0 | 27 | 40 |
-| › 31 - Haute-Garonne | z4 | G80 | - | 6 149 | 2 745 | 0 | 21 | 24 |
-| › 32 - Gers | z2 | G80 | - | 3 558 | 440 | 0 | 9 | 2 |
-| › 32 - Gers | z2 | G90 | 01-06-22 | 3 558 | 440 | 350 | 10 | 6 |
-| › 33 - Gironde | z4 | G80 | - | 6 373 | 1 100 | 0 | 43 | 41 |
-| › 34 - Hérault | z3 | G90 | 01-09-20 | 4 685 | 628 | 350 | 36 | 42 |
-| › 35 - Ille-et-Vilaine | z4 | G80 | - | 4 653 | 715 | 0 | 35 | 34 |
-| › 36 - Indre | z2 | G90 | 01-07-20 | 4 982 | 1 426 | 220 | 0 | 2 |
-| › 36 - Indre | z2 | G90 | 17-01-22 | 4 982 | 1 426 | 400 | 14 | 10 |
-| › 37 - Indre-et-Loire | z4 | G90 | 07-09-20 | 3 650 | 1 158 | 292 | 19 | 20 |
-| › 38 - Isère | z4 | G80 | - | 4 649 | 1 248 | 0 | 15 | 7 |
-| › 38 - Isère | z4 | G90 | 07-04-22 | 4 649 | 1 248 | 165 | 33 | 21 |
-| › 39 - Jura | z2 | G90 | 01-09-20 | 3 539 | 966 | 300 | 12 | 26 |
-| › 40 - Landes | z2 | G80 | - | 4 289 | 1 634 | 0 | 19 | 24 |
-| › 41 - Loir-et-Cher | z2 | G90 | 02-06-20 | 3 424 | 1 143 | 330 | 23 | 18 |
-| › 42 - Loire | z4 | G80 | - | 3 799 | 1 015 | 0 | 17 | 23 |
-| › 43 - Haute-Loire | z1 | G90 | 30-06-20 | 3 411 | 813 | 270 | 9 | 23 |
-| › 44 - Loire-Atlantique | z4 | G80 | - | 4 291 | 1 137 | 0 | 38 | 41 |
-| › 45 - Loiret | z5 | G90 | 02-11-20 | 3 613 | 1 050 | 363 | 23 | 17 |
-| › 46 - Lot | z2 | G80 | - | 4 017 | 799 | 0 | 10 | 6 |
+| 01 - Ain | z5 | G80 | - | 4 453 | 1 562 | 0 | 28 | 31 |
+| 02 - Aisne | z5 | G80 | - | 5 430 | 1 037 | 0 | 23 | 22 |
+| 03 - Allier | z2 | G90 | 11-12-20 | 5 284 | 1 690 | 5 284 | 14 | 12 |
+| 04 - Alpes-de-Hautes-Provence | z1 | G80 | - | 2 506 | 752 | 0 | 16 | 14 |
+| 05 - Hautes-Alpes | z1 | G90 | 15-06-20 | 1 933 | 694 | 308 | 12 | 7 |
+| 06 - Alpes-Maritimes | z3 | G80 | - | 1 713 | 735 | 0 | 12 | 19 |
+| 07 - Ardèche | z1 | G80 | - | 3 792 | 892 | 0 | 19 | 8 |
+| 07 - Ardèche | z1 | G90 | 01-09-22 | 3 792 | 892 | 3 218 | 8 | 3 |
+| 08 - Ardennes | z5 | G80 | - | 3 376 | 1 189 | 0 | 17 | 11 |
+| 09 - Ariège | z1 | G80 | - | 2 669 | 332 | 0 | 5 | 16 |
+| 10 - Aube | z5 | G90 | 04-01-21 | 4 497 | 635 | 225 | 14 | 11 |
+| 11 - Aude | z3 | G80 | - | 4 300 | 1 083 | 0 | 26 | 14 |
+| 12 - Aveyron | z1 | G90 | 20-05-21 | 5 908 | 552 | 1 040 | 5 | 8 |
+| 12 - Aveyron | z1 | G90 | 01-07-22 | 5 908 | 552 | 5 908 | 10 | 22 |
+| 13 - Bouches du Rhône | z6 | G80 | - | 3 001 | 761 | 0 | 43 | 61 |
+| 14 - Calvados | z5 | G90 | 17-08-20 | 5 737 | 973 | 393 | 24 | 22 |
+| 15 - Cantal | z1 | G90 | 01-02-20 | 3 975 | 1 225 | 3 520 | 7 | 10 |
+| 16 - Charente | z2 | G90 | 15-07-20 | 5 144 | 1 430 | 449 | 12 | 17 |
+| 17 - Charente-Maritime | z2 | G90 | 01-02-21 | 6 080 | 1 807 | 228 | 44 | 45 |
+| 18 - Cher | z2 | G90 | 31-07-20 | 4 604 | 556 | 337 | 14 | 11 |
+| 19 - Corrèze | z1 | G90 | 01-02-20 | 4 754 | 995 | 4 000 | 4 | 9 |
+| 21 - Côte-d'Or | z5 | G90 | 02-03-20 | 5 673 | 2 209 | 1 135 | 17 | 20 |
+| 22 - Côtes-d'Armor | z2 | G80 | - | 4 617 | 974 | 0 | 25 | 36 |
+| 23 - Creuse | z1 | G90 | 17-10-20 | 4 395 | 933 | 4 394 | 6 | 8 |
+| 24 - Dordogne | z2 | G90 | 15-03-21 | 4 985 | 1 413 | 287 | 18 | 22 |
+| 25 - Doubs | z4 | G80 | - | 3 690 | 1 093 | 0 | 27 | 13 |
+| 26 - Drôme | z2 | G80 | - | 4 216 | 865 | 0 | 24 | 19 |
+| 27 - Eure | z5 | G80 | - | 4 325 | 1 234 | 0 | 21 | 19 |
+| 28 - Eure-et-Loir | z5 | G90 | 01-12-20 | 7 438 | 1 408 | 240 | 21 | 15 |
+| 29 - Finistère | z4 | G80 | - | 3 503 | 1 300 | 0 | 25 | 32 |
+| 2A - Corse-du-Sud | z3 | G80 | - | 1 959 | 761 | 0 | 7 | 11 |
+| 2B - Haute-Corse | z3 | G80 | - | 2 448 | 310 | 0 | 20 | 13 |
+| 30 - Gard | z3 | G80 | - | 4 726 | 1 599 | 0 | 27 | 40 |
+| 31 - Haute-Garonne | z4 | G80 | - | 6 149 | 2 745 | 0 | 21 | 24 |
+| 32 - Gers | z2 | G80 | - | 3 558 | 440 | 0 | 9 | 2 |
+| 32 - Gers | z2 | G90 | 01-06-22 | 3 558 | 440 | 350 | 10 | 6 |
+| 33 - Gironde | z4 | G80 | - | 6 373 | 1 100 | 0 | 43 | 41 |
+| 34 - Hérault | z3 | G90 | 01-09-20 | 4 685 | 628 | 350 | 36 | 42 |
+| 35 - Ille-et-Vilaine | z4 | G80 | - | 4 653 | 715 | 0 | 35 | 34 |
+| 36 - Indre | z2 | G90 | 01-07-20 | 4 982 | 1 426 | 220 | 0 | 2 |
+| 36 - Indre | z2 | G90 | 17-01-22 | 4 982 | 1 426 | 400 | 14 | 10 |
+| 37 - Indre-et-Loire | z4 | G90 | 07-09-20 | 3 650 | 1 158 | 292 | 19 | 20 |
+| 38 - Isère | z4 | G80 | - | 4 649 | 1 248 | 0 | 15 | 7 |
+| 38 - Isère | z4 | G90 | 07-04-22 | 4 649 | 1 248 | 165 | 33 | 21 |
+| 39 - Jura | z2 | G90 | 01-09-20 | 3 539 | 966 | 300 | 12 | 26 |
+| 40 - Landes | z2 | G80 | - | 4 289 | 1 634 | 0 | 19 | 24 |
+| 41 - Loir-et-Cher | z2 | G90 | 02-06-20 | 3 424 | 1 143 | 330 | 23 | 18 |
+| 42 - Loire | z4 | G80 | - | 3 799 | 1 015 | 0 | 17 | 23 |
+| 43 - Haute-Loire | z1 | G90 | 30-06-20 | 3 411 | 813 | 270 | 9 | 23 |
+| 44 - Loire-Atlantique | z4 | G80 | - | 4 291 | 1 137 | 0 | 38 | 41 |
+| 45 - Loiret | z5 | G90 | 02-11-20 | 3 613 | 1 050 | 363 | 23 | 17 |
+| 46 - Lot | z2 | G80 | - | 4 017 | 799 | 0 | 10 | 6 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
 
 <!-- tableau id=p032-t071 pages=32 -->
-| Département | Typologie1 Groupe VMA | Typologie1 Groupe VMA | Date relèvement 90 km/h | Linéaire de RD (km) Réseau Relevé à Total principal 90 km/h | Linéaire de RD (km) Réseau Relevé à Total principal 90 km/h | Linéaire de RD (km) Réseau Relevé à Total principal 90 km/h | Tués 2019 2022 | Tués 2019 2022 |
+- **Titre** : Tableau 8 : Classification et données par département
+
+| Département | Typologie | Groupe VMA | Date relèvement 90 km/h | Linéaire de RD (km) › Total | Linéaire de RD (km) › Réseau principal | Linéaire de RD (km) › Relevé à 90 km/h | Tués › 2019 | Tués › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 47 - Lot-et-Garonne 48 - Lozère 49 - Maine-et-Loire 50 - Manche 51 - Marne 52 - Haute-Marne 53 - Mayenne 54 - Meurthe-et-Moselle 55 - Meuse 56 - Morbihan 57 - Moselle 58 - Nièvre 59 - Nord 60 - Oise 61 - Orne 62 - Pas-de-Calais 63 - Puy-de-dôme 63 - Puy-de-dôme 64 - Pyrénées-Atlantiques 65 - Hautes-Pyrénées 66 - Pyrénées-Orientales 67 - Bas-Rhin 68 - Haut-Rhin 69 - Rhône 70 - Haute-Saône 70 - Haute-Saône 71 - Saône-et-Loire 72 - Sarthe 73 - Savoie 74 - Haute-Savoie 76 - Seine-Maritime 77 - Seine-et-Marne 77 - Seine-et-Marne 78 - Yvelines 79 - Deux-Sèvres 80 - Somme 81 - Tarn 81 - Tarn 82 - Tarn-et-Garonne 83 - Var 84 - Vaucluse 85 - Vendée 86 - Vienne 87 - Haute-Vienne 88 - Vosges 89 - Yonne 89 - Yonne 90 - Territoire-de-Belfort 91 - Essonne 92 - Hauts-de-Seine 93 - Seine-Saint-Denis 94 - Val-de-Marne 95 - Val-d'Oise | z2 z1 z4 z2 z5 z2 z2 z5 z2 z2 z5 z2 z6 z5 z2 z5 z4 z4 z4 z1 z3 z5 z5 z6 z2 z2 z2 z5 z1 z1 z5 z4 z4 z6 z2 z5 z2 z2 z2 z3 z3 z2 z2 z4 z2 z2 z2 z5 z6 z7 z7 z7 z6 | G80 G90 G90 G80 G90 G90 G90 G80 G90 G80 G80 G80 G80 G80 G90 G80 G80 G90 G80 G90 G80 G90 G90 G80 G80 G90 G90 G90 G80 G80 G80 G90 G90 G80 G90 G80 G90 G90 G80 G80 G80 G80 G90 G90 G90 G80 G90 G80 G80 G80 G80 G80 G80 | -01-10-20 21-07-20 - 02-07-21 09-01-20, 31-07-20 01-02-21 - 01-12-21 - - - - - 12-06-20 - - 01-08-22 - 03-07-20 - 08-03-20 15-09-20 - - 01-03-22 22-12-21 04-07-20 - - - 09-03-20 15-02-22 - 10-07-20 - 01-02-21 01-02-22 - - - - 18-09-20, 01-04-21, 20-05-21 25-05-21 20-01-21 - 07-11-22 - - - - - - | 2 954 2 262 4 759 7 767 4 166 3 895 3 675 3 217 3 529 4 172 4 300 4 362 4 494 4 264 5 860 6 204 6 964 6 964 4 446 2 962 2 155 3 446 2 675 2 873 3 423 3 423 5 487 4 275 3 121 2 984 5 791 4 317 4 317 1 577 4 010 4 521 4 154 4 154 2 542 2 965 2 321 4 681 4 780 3 998 3 244 5 071 5 071 547 1 490 332 344 407 1 080 | 1 000 746 754 1 676 915 670 1 278 787 1 060 1 291 1 463 450 1 248 589 1 502 2 200 1 226 1 226 856 840 776 1 019 913 924 516 516 1 625 1 629 895 1 050 1 834 1 064 1 064 587 940 1 022 1 542 1 542 759 1 108 623 363 454 1 066 682 983 983 84 262 332 344 407 409 | 0 2 050 410 0 530 476, 766 228 0 1 000 0 0 0 0 0 2 046 0 0 6 965 0 227 0 54 16 0 0 438 157 930 0 0 0 487 1 121 0 247 0 177 365 0 0 0 0 195, 280, 429 400 235 0 450 0 0 0 0 0 0 | 19 2 19 29 19 10 6 17 12 40 23 15 36 26 24 30 23 13 25 4 17 20 13 15 2 9 29 26 21 42 21 8 39 17 25 16 2 24 19 50 17 31 17 13 14 20 3 7 16 3 1 3 11 | 20 5 28 23 26 11 16 19 10 27 24 14 38 21 15 31 9 16 24 9 22 22 11 29 0 12 32 24 18 25 25 4 30 17 14 21 3 14 18 37 23 33 18 8 17 20 2 3 19 1 1 0 17 |
-| 1Typologie de départements z1 : Montagneux z2 : Ruraux à faible densité z3 : Méditerranéens z4 : Monopolarisés z5 : Multipolarisés z6 : A forte densité z7 : Paris et petite couronne |  |  |  |  |  |  |  |  |
-| Tableau 8 : Classification et données par département |  |  |  |  |  |  |  |  |
+| 47 - Lot-et-Garonne | z2 | G80 | - | 2 954 | 1 000 | 0 | 19 | 20 |
+| 48 - Lozère | z1 | G90 | 01-10-20 | 2 262 | 746 | 2 050 | 2 | 5 |
+| 49 - Maine-et-Loire | z4 | G90 | 21-07-20 | 4 759 | 754 | 410 | 19 | 28 |
+| 50 - Manche | z2 | G80 | - | 7 767 | 1 676 | 0 | 29 | 23 |
+| 51 - Marne | z5 | G90 | 02-07-21 | 4 166 | 915 | 530 | 19 | 26 |
+| 52 - Haute-Marne | z2 | G90 | 09-01-20, 31-07-20 | 3 895 | 670 | 476, 766 | 10 | 11 |
+| 53 - Mayenne | z2 | G90 | 01-02-21 | 3 675 | 1 278 | 228 | 6 | 16 |
+| 54 - Meurthe-et-Moselle | z5 | G80 | - | 3 217 | 787 | 0 | 17 | 19 |
+| 55 - Meuse | z2 | G90 | 01-12-21 | 3 529 | 1 060 | 1 000 | 12 | 10 |
+| 56 - Morbihan | z2 | G80 | - | 4 172 | 1 291 | 0 | 40 | 27 |
+| 57 - Moselle | z5 | G80 | - | 4 300 | 1 463 | 0 | 23 | 24 |
+| 58 - Nièvre | z2 | G80 | - | 4 362 | 450 | 0 | 15 | 14 |
+| 59 - Nord | z6 | G80 | - | 4 494 | 1 248 | 0 | 36 | 38 |
+| 60 - Oise | z5 | G80 | - | 4 264 | 589 | 0 | 26 | 21 |
+| 61 - Orne | z2 | G90 | 12-06-20 | 5 860 | 1 502 | 2 046 | 24 | 15 |
+| 62 - Pas-de-Calais | z5 | G80 | - | 6 204 | 2 200 | 0 | 30 | 31 |
+| 63 - Puy-de-dôme | z4 | G80 | - | 6 964 | 1 226 | 0 | 23 | 9 |
+| 63 - Puy-de-dôme | z4 | G90 | 01-08-22 | 6 964 | 1 226 | 6 965 | 13 | 16 |
+| 64 - Pyrénées-Atlantiques | z4 | G80 | - | 4 446 | 856 | 0 | 25 | 24 |
+| 65 - Hautes-Pyrénées | z1 | G90 | 03-07-20 | 2 962 | 840 | 227 | 4 | 9 |
+| 66 - Pyrénées-Orientales | z3 | G80 | - | 2 155 | 776 | 0 | 17 | 22 |
+| 67 - Bas-Rhin | z5 | G90 | 08-03-20 | 3 446 | 1 019 | 54 | 20 | 22 |
+| 68 - Haut-Rhin | z5 | G90 | 15-09-20 | 2 675 | 913 | 16 | 13 | 11 |
+| 69 - Rhône | z6 | G80 | - | 2 873 | 924 | 0 | 15 | 29 |
+| 70 - Haute-Saône | z2 | G80 | - | 3 423 | 516 | 0 | 2 | 0 |
+| 70 - Haute-Saône | z2 | G90 | 01-03-22 | 3 423 | 516 | 438 | 9 | 12 |
+| 71 - Saône-et-Loire | z2 | G90 | 22-12-21 | 5 487 | 1 625 | 157 | 29 | 32 |
+| 72 - Sarthe | z5 | G90 | 04-07-20 | 4 275 | 1 629 | 930 | 26 | 24 |
+| 73 - Savoie | z1 | G80 | - | 3 121 | 895 | 0 | 21 | 18 |
+| 74 - Haute-Savoie | z1 | G80 | - | 2 984 | 1 050 | 0 | 42 | 25 |
+| 76 - Seine-Maritime | z5 | G80 | - | 5 791 | 1 834 | 0 | 21 | 25 |
+| 77 - Seine-et-Marne | z4 | G90 | 09-03-20 | 4 317 | 1 064 | 487 | 8 | 4 |
+| 77 - Seine-et-Marne | z4 | G90 | 15-02-22 | 4 317 | 1 064 | 1 121 | 39 | 30 |
+| 78 - Yvelines | z6 | G80 | - | 1 577 | 587 | 0 | 17 | 17 |
+| 79 - Deux-Sèvres | z2 | G90 | 10-07-20 | 4 010 | 940 | 247 | 25 | 14 |
+| 80 - Somme | z5 | G80 | - | 4 521 | 1 022 | 0 | 16 | 21 |
+| 81 - Tarn | z2 | G90 | 01-02-21 | 4 154 | 1 542 | 177 | 2 | 3 |
+| 81 - Tarn | z2 | G90 | 01-02-22 | 4 154 | 1 542 | 365 | 24 | 14 |
+| 82 - Tarn-et-Garonne | z2 | G80 | - | 2 542 | 759 | 0 | 19 | 18 |
+| 83 - Var | z3 | G80 | - | 2 965 | 1 108 | 0 | 50 | 37 |
+| 84 - Vaucluse | z3 | G80 | - | 2 321 | 623 | 0 | 17 | 23 |
+| 85 - Vendée | z2 | G80 | - | 4 681 | 363 | 0 | 31 | 33 |
+| 86 - Vienne | z2 | G90 | 18-09-20, 01-04-21, 20-05-21 | 4 780 | 454 | 195, 280, 429 | 17 | 18 |
+| 87 - Haute-Vienne | z4 | G90 | 25-05-21 | 3 998 | 1 066 | 400 | 13 | 8 |
+| 88 - Vosges | z2 | G90 | 20-01-21 | 3 244 | 682 | 235 | 14 | 17 |
+| 89 - Yonne | z2 | G80 | - | 5 071 | 983 | 0 | 20 | 20 |
+| 89 - Yonne | z2 | G90 | 07-11-22 | 5 071 | 983 | 450 | 3 | 2 |
+| 90 - Territoire-de-Belfort | z5 | G80 | - | 547 | 84 | 0 | 7 | 3 |
+| 91 - Essonne | z6 | G80 | - | 1 490 | 262 | 0 | 16 | 19 |
+| 92 - Hauts-de-Seine | z7 | G80 | - | 332 | 332 | 0 | 3 | 1 |
+| 93 - Seine-Saint-Denis | z7 | G80 | - | 344 | 344 | 0 | 1 | 1 |
+| 94 - Val-de-Marne | z7 | G80 | - | 407 | 407 | 0 | 3 | 0 |
+| 95 - Val-d'Oise | z6 | G80 | - | 1 080 | 409 | 0 | 11 | 17 |
+
+- **Note** : Typologie de départements z1 : Montagneux z2 : Ruraux à faible densité z3 : Méditerranéens z4 : Monopolarisés z5 : Multipolarisés z6 : A forte densité z7 : Paris et petite couronne
 <!-- /tableau -->

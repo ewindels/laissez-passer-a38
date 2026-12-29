@@ -22,3 +22,6 @@ valeurs:
     nom: Moyenne mensuelle
   moyenne-horaire:
     nom: Moyenne horaire
+  ecart-a-la-moyenne-2013-2017:
+    nom: "Écart à la moyenne des années 2013 à 2017"
+    # la période de référence de l'évaluation des 80 km/h

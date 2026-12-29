@@ -1,12 +1,11 @@
 {"controle": "chevron-seul", "tableau": "p006-t380"}
 {"controle": "chevron-seul", "tableau": "p006-t603"}
-{"controle": "en-tete-repete", "tableau": "p004-t456"}
-{"controle": "nombres-isoles", "page": 3}
+{"controle": "contradiction", "tableaux": ["plf-2027-dpt-securite-routiere#p098-t153", "ssmsi-2025-interstats-analyse-76#p003-t293"]}
+{"controle": "contradiction", "tableaux": ["ssmsi-2025-interstats-analyse-76#p003-t094", "ssmsi-2025-interstats-analyse-76#p003-t293"]}
 {"controle": "nombres-isoles", "page": 6}
 {"controle": "nombres-isoles", "page": 9}
 {"controle": "saut-niveau-titre", "page": 10}
 {"controle": "saut-niveau-titre", "page": 2}
-{"controle": "saut-niveau-titre", "page": 3}
 {"controle": "saut-niveau-titre", "page": 6}
 {"controle": "saut-niveau-titre", "page": 7}
 {"controle": "saut-niveau-titre", "page": 8}

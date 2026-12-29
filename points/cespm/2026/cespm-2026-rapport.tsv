@@ -1,0 +1,71 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p027-t127	*	*			dispositif:parcoursup exercice:2025 grandeur:formations-proposees statut:realisation unite:nombre
+p027-t127	0	1	14810		formation:bts
+p027-t127	1	1	3674		formation:licence
+p027-t127	2	1	986		formation:cpge
+p027-t127	3	1	962		formation:but
+p027-t127	4	1	798		formation:certificat-de-specialisation
+p027-t127	5	1	662		formation:formation-professionnelle
+p027-t127	6	1	513		formation:formation-d-ingenieur-bac-5
+p027-t127	7	1	344		formation:diplome-d-etat-infirmier
+p027-t127	8	1	330		formation:dn-made
+p027-t127	9	1	248		formation:certificat-de-specialisation-agricole
+p027-t127	10	1	243		formation:double-licence
+p027-t127	11	1	200		formation:diplome-de-comptabilite-et-de-gestion
+p027-t127	12	1	167		formation:diplome-d-etat-educateur-specialise
+p027-t127	13	1	159		formation:deust
+p027-t127	14	1	149		formation:bpjeps
+p027-t127	15	1	141		formation:ecoles-de-commerce
+p027-t127	16	1	126		formation:diplome-d-etat-assistant-de-service-social
+p027-t127	17	1	119		formation:diplome-d-etat-educateur-de-jeunes-enfants
+p027-t127	18	1	107		formation:fcil
+p095-t279	*	*			dispositif:saisine-du-recteur-pour-un-master statut:realisation unite:nombre
+p095-t279	*	1			exercice:2017
+p095-t279	*	2			exercice:2018
+p095-t279	*	3			exercice:2019
+p095-t279	*	4			exercice:2020
+p095-t279	*	5			exercice:2021
+p095-t279	*	6			exercice:2022
+p095-t279	*	7			exercice:2023
+p095-t279	*	8			exercice:2024
+p095-t279	*	9			exercice:2025
+p095-t279	0	*			grandeur:saisines
+p095-t279	1	*			grandeur:saisines-restees-au-stade-de-brouillon
+p095-t279	2	*			grandeur:saisines-abandonnees
+p095-t279	3	*			grandeur:saisines-recevables
+p095-t279	0	1	4069		
+p095-t279	0	2	4942		
+p095-t279	0	3	5322		
+p095-t279	0	4	12042		
+p095-t279	0	5	11612		
+p095-t279	0	6	7663		
+p095-t279	0	7	8919		
+p095-t279	0	8	6430		
+p095-t279	0	9	9180		
+p095-t279	1	1	162		
+p095-t279	1	2	212		
+p095-t279	1	3	270		
+p095-t279	1	4	486		
+p095-t279	1	5	1641		
+p095-t279	1	6	909		
+p095-t279	1	7	847		
+p095-t279	1	8	418		
+p095-t279	1	9	529		
+p095-t279	2	1	641		
+p095-t279	2	2	836		
+p095-t279	2	3	1031		
+p095-t279	2	4	2363		
+p095-t279	2	5	1873		
+p095-t279	2	6	1306		
+p095-t279	2	7	1237		
+p095-t279	2	8	693		
+p095-t279	2	9	947		
+p095-t279	3	1	2094		
+p095-t279	3	2	2784		
+p095-t279	3	3	2887		
+p095-t279	3	4	7201		
+p095-t279	3	5	6434		
+p095-t279	3	6	4281		
+p095-t279	3	7	4805		
+p095-t279	3	8	3336		
+p095-t279	3	9	5298		

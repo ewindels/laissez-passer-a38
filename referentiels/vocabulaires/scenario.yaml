@@ -27,3 +27,10 @@ valeurs:
     nom: "DPE après la réforme des petites surfaces (juillet 2024)"
   dpe-avec-le-coefficient-de-l-electricite-a-1-9:
     nom: "DPE avec le coefficient de conversion de l'électricité à 1,9 (janvier 2026)"
+  evolution-du-groupe-reste-a-80-km-h:
+    nom: "Évolution du groupe resté à 80 km/h"
+    # les tués de 2022 si chaque mode avait suivi la tendance des départements restés à 80 km/h
+  circulation-basse:
+    nom: "Hypothèse basse de circulation"
+  circulation-haute:
+    nom: "Hypothèse haute de circulation"

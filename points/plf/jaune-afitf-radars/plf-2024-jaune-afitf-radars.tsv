@@ -1,0 +1,45 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p008-t134	*	*			exercice:2022 grandeur:recette statut:realisation
+p008-t134	*	1			unite:euro
+p008-t134	*	2			calcul:part unite:pourcentage
+p008-t134	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
+p008-t134	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
+p008-t134	2	*			dispositif:controle-automatise
+p008-t134	3	*			dispositif:amendes-hors-controle-automatise
+p008-t134	4	*			dispositif:amendes-de-la-police-de-circulation
+p008-t134	0	1	707000000	1000000	
+p008-t134	0	2	37.7		
+p008-t134	1	1	221000000	1000000	
+p008-t134	1	2	11.8		
+p008-t134	2	1	928000000	1000000	
+p008-t134	2	2	49.5		
+p008-t134	3	1	946000000	1000000	
+p008-t134	3	2	50.5		
+p008-t134	4	1	1874000000	1000000	
+p008-t134	4	2	100		
+p012-t134	*	*			dispositif:amendes-de-la-police-de-circulation exercice:2022 grandeur:recette statut:realisation
+p012-t134	*	1			unite:euro
+p012-t134	*	2			calcul:part unite:pourcentage
+p012-t134	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
+p012-t134	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
+p012-t134	2	*			administration:afitf affectation:infrastructures-de-transport
+p012-t134	3	*			affectation:modernisation-des-etablissements-de-sante
+p012-t134	4	*			affectation:desendettement-de-l-etat
+p012-t134	5	*			affectation:budget-general
+p012-t134	6	*			affectation:proces-verbal-electronique
+p012-t134	0	1	333000000	1000000	
+p012-t134	0	2	17.8		
+p012-t134	1	1	652000000	1000000	
+p012-t134	1	2	34.8		
+p012-t134	2	1	178000000	1000000	
+p012-t134	2	2	9.5		
+p012-t134	3	1	26000000	1000000	
+p012-t134	3	2	1.4		
+p012-t134	4	1	614000000	1000000	
+p012-t134	4	2	32.8		
+p012-t134	5	1	45000000	1000000	
+p012-t134	5	2	2.4		
+p012-t134	6	1	26000000	1000000	
+p012-t134	6	2	1.4		
+p012-t134	7	1	1874000000	1000000	
+p012-t134	7	2	100		

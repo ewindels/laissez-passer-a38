@@ -1475,11 +1475,12 @@ Dans un premier temps, sont comparées les sommes cumulées des données corrig�
 Pour ce faire, la comparaison est menée en prenant pour base 100 les valeurs des 18 mois correspondants des périodes de référence 2013-2017 pour chacun des réseaux pris séparément, à savoir K et M figurant dans le Tableau 5 :
 
 <!-- tableau id=p044-t403 pages=44 -->
-|  |
-| --- |
-| Année 2nd semestres Total période de moyenne 2013-2017 référence 2013-2017 |
-| Reseau K 1087,5 2151,0 3238,5 considéré Reste du M 635,9 1256,6 1892,5 réseau |
-| Tableau 5 - Données moyennes CVS du nombre de tués de référence pour une période de 18 mois, établis sur les données CVS de la période 2013-2017 |
+- **Titre** : Tableau 5 - Données moyennes CVS du nombre de tués de référence pour une période de 18 mois, établis sur les données CVS de la période 2013-2017
+
+|  |  | 2nd semestres 2013-2017 | Année moyenne 2013-2017 | Total période de référence |
+| --- | --- | --- | --- | --- |
+| Reseau considéré | K | 1087,5 | 2151,0 | 3238,5 |
+| Reste du réseau | M | 635,9 | 1256,6 | 1892,5 |
 <!-- /tableau -->
 
 Le graphique comparé des deux réseaux (Illustration 18) confirme la tendance vue dans l’approche par semestre, cette fois à la précision du mois.
@@ -2750,19 +2751,19 @@ Les données sont celles du BAAC, données validées pour les deux années (part
 
 Comme évoqué dans la partie 3.2.3, la répartition entre blessés hospitalisés (BH) et blessés légers (BL) ne peut pas être issue directement des données validées du BAAC. Le taux BH/BL de 2017 est utilisé comme référence et appliqué au nombre réel de blessés en 2019. Ce taux est de 55,2 % de blessés hospitalisés et de 44,8 % de blessés légers.
 
+Le tableau 12 récapitule l’évolution du nombre de tués, blessés hospitalisés et blessés légers entre 2017 et 2019, calculés selon les hypothèses décrites précédemment.
+
 <!-- tableau id=p072-t578 pages=72 -->
-- **Titre** : Le tableau 12 récapitule l’évolution du nombre de tués, blessés hospitalisés et blessés légers entre 2017 et 2019, calculés selon les hypothèses décrites précédemment.
+- **Titre** : Tableau 12 : Evolution du nombre de tués, BH et BL entre 2017 et 2019
 
 |  | Écart entre 2017 et 2019 |
 | --- | --- |
 | Nombre de tués | - 216 |
 | Nombre de blessés hospitalisés | - 1 165 |
 | Nombre de blessés légers | - 945 |
+
+- **Source** : BAAC officiel et calcul pour le taux BH/BL
 <!-- /tableau -->
-
-Tableau 12 : Evolution du nombre de tués, BH et BL entre 2017 et 2019 (Source : BAAC
-
-officiel et calcul pour le taux BH/BL)
 
 26Les blessés légers sont les victimes ayant reçu des soins médicaux mais non hospitalisées ou hospitalisées moins de 24 h.
 
@@ -3638,24 +3639,24 @@ Tableau 23 : V15 et V85 mensuelles de l’ensemble des véhicules de juin 2018 �
 | Véhicules légers | > 80 km/h | > 90 km/h | > 100 km/h | >110 km/h |
 | --- | --- | --- | --- | --- |
 | juin-18 | 72,3% | 35,4% | 12,5% | 4,7% |
-| › juil-18 | 52,4% | 20,5% | 8,3% | 3,2% |
-| › août-18 | 54,0% | 21,2% | 8,7% | 3,4% |
-| › sept-18 | 55,5% | 21,5% | 8,6% | 3,4% |
-| › oct-18 | 54,0% | 21,1% | 9,1% | 4,0% |
-| › nov-18 | 55,8% | 21,8% | 8,9% | 3,6% |
-| › déc-18 | 57,6% | 23,5% | 9,4% | 3,7% |
-| › janv-19 | 58,3% | 23,6% | 9,4% | 3,7% |
-| › févr-19 | 59,0% | 23,7% | 9,4% | 3,6% |
-| › mars-19 | 59,3% | 24,0% | 9,5% | 3,7% |
-| › avril-19 | 59,5% | 23,8% | 9,3% | 3,6% |
-| › mai-19 | 58,2% | 23,0% | 9,1% | 3,5% |
-| › juin-19 | 59,0% | 24,6% | 9,7% | 3,7% |
-| › juil-19 | 58,2% | 24,7% | 9,6% | 3,6% |
-| › août-19 | 58,5% | 24,4% | 9,6% | 3,6% |
-| › sept-19 | 58,2% | 23,6% | 9,1% | 3,5% |
-| › oct-19 | 57,2% | 22,9% | 8,8% | 3,4% |
-| › nov-19 | 57,7% | 22,8% | 8,6% | 3,3% |
-| › déc-19 | 57,9% | 23,1% | 8,8% | 3,4% |
+| juil-18 | 52,4% | 20,5% | 8,3% | 3,2% |
+| août-18 | 54,0% | 21,2% | 8,7% | 3,4% |
+| sept-18 | 55,5% | 21,5% | 8,6% | 3,4% |
+| oct-18 | 54,0% | 21,1% | 9,1% | 4,0% |
+| nov-18 | 55,8% | 21,8% | 8,9% | 3,6% |
+| déc-18 | 57,6% | 23,5% | 9,4% | 3,7% |
+| janv-19 | 58,3% | 23,6% | 9,4% | 3,7% |
+| févr-19 | 59,0% | 23,7% | 9,4% | 3,6% |
+| mars-19 | 59,3% | 24,0% | 9,5% | 3,7% |
+| avril-19 | 59,5% | 23,8% | 9,3% | 3,6% |
+| mai-19 | 58,2% | 23,0% | 9,1% | 3,5% |
+| juin-19 | 59,0% | 24,6% | 9,7% | 3,7% |
+| juil-19 | 58,2% | 24,7% | 9,6% | 3,6% |
+| août-19 | 58,5% | 24,4% | 9,6% | 3,6% |
+| sept-19 | 58,2% | 23,6% | 9,1% | 3,5% |
+| oct-19 | 57,2% | 22,9% | 8,8% | 3,4% |
+| nov-19 | 57,7% | 22,8% | 8,6% | 3,3% |
+| déc-19 | 57,9% | 23,1% | 8,8% | 3,4% |
 <!-- /tableau -->
 
 Tableau 24 : Taux mensuels de dépassement de seuils de vitesse par les VL de juin 2018 à décembre 2019, données de l’observatoire VMA80 (Source : Cerema)
@@ -3668,24 +3669,24 @@ Tableau 24 : Taux mensuels de dépassement de seuils de vitesse par les VL de ju
 | Poids lourds | > 80 km/h | > 90 km/h |
 | --- | --- | --- |
 | juin-18 | 48,6% | 7,6% |
-| › juil-18 | 35,0% | 4,1% |
-| › août-18 | 37,5% | 5,6% |
-| › sept-18 | 37,5% | 4,5% |
-| › oct-18 | 37,0% | 5,9% |
-| › nov-18 | 38,6% | 5,7% |
-| › déc-18 | 38,3% | 4,8% |
-| › janv-19 | 36,9% | 4,9% |
-| › févr-19 | 37,7% | 3,6% |
-| › mars-19 | 38,0% | 3,8% |
-| › avril-19 | 38,0% | 3,8% |
-| › mai-19 | 38,8% | 3,8% |
-| › juin-19 | 40,1% | 4,2% |
-| › juil-19 | 38,5% | 4,1% |
-| › août-19 | 38,9% | 4,2% |
-| › sept-19 | 38,5% | 4,4% |
-| › oct-19 | 36,9% | 4,2% |
-| › nov-19 | 36,6% | 4,0% |
-| › déc-19 | 36,5% | 4,0% |
+| juil-18 | 35,0% | 4,1% |
+| août-18 | 37,5% | 5,6% |
+| sept-18 | 37,5% | 4,5% |
+| oct-18 | 37,0% | 5,9% |
+| nov-18 | 38,6% | 5,7% |
+| déc-18 | 38,3% | 4,8% |
+| janv-19 | 36,9% | 4,9% |
+| févr-19 | 37,7% | 3,6% |
+| mars-19 | 38,0% | 3,8% |
+| avril-19 | 38,0% | 3,8% |
+| mai-19 | 38,8% | 3,8% |
+| juin-19 | 40,1% | 4,2% |
+| juil-19 | 38,5% | 4,1% |
+| août-19 | 38,9% | 4,2% |
+| sept-19 | 38,5% | 4,4% |
+| oct-19 | 36,9% | 4,2% |
+| nov-19 | 36,6% | 4,0% |
+| déc-19 | 36,5% | 4,0% |
 <!-- /tableau -->
 
 Tableau 25 : Taux mensuels de dépassement de
@@ -3766,10 +3767,12 @@ de l’observatoire VMA80 (Source : Cerema)
 
 ### A 4.1 - Nombre de tués
 
-<!-- tableau id=p102-t159 pages=102 -->
-- **Titre** : Réseau considéré
+#### Réseau considéré
 
-|  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne |
+<!-- tableau id=p102-t159 pages=102 -->
+- **Titre** : Tableau 28 - Nombre de tués mensuels sur le réseau considéré, par année
+
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires (estimation ONISR) › 2020 | BAAC données provisoires (estimation ONISR) › 2020 › Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Janvier | 158 | 147 | 158 | 144 | 141 | 150 | 138 | -12 | 133 | -17 | 156 | 6 |
 | Février | 139 | 143 | 142 | 167 | 129 | 144 | 121 | -23 | 142 | -2 | 120 | -24 |
@@ -3786,203 +3789,158 @@ de l’observatoire VMA80 (Source : Cerema)
 | Décembre | 203 | 184 | 194 | 200 | 168 | 190 | 177 | -13 | 161 | -29 | ND |  |
 | Total second semestre | 1189 | 1179 | 1221 | 1198 | 1154 | 1188 | 1063 | -125 | 1058 | -130 | ND |  |
 | TOTAL ANNUEL | 2078 | 2152 | 2175 | 2189 | 2161 | 2151 | 2019 | -132 | 1945 | -206 | ND |  |
-| Tableau 28 - Nombre de tués mensuels sur le réseau considéré, par année - Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
-<!-- tableau id=p102-t450 pages=102 -->
-- **Titre** : Reste du réseau
+#### Reste du réseau
 
-| Tableau 29 - Nombre de tués mensuels sur le reste du réseau, par année - Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Janvier | 85 | 88 | 104 | 92 | 114 | 97 | 91 | -6 | 106 | 9 | 104 | 7 |
-|  | Février | 82 | 82 | 93 | 96 | 75 | 86 | 97 | 11 | 112 | 26 | 102 | 16 |
-|  | Mars | 67 | 103 | 81 | 87 | 103 | 88 | 79 | -9 | 97 | 9 | 63 | -25 |
-|  | Avril | 87 | 96 | 98 | 94 | 108 | 97 | 106 | 9 | 101 | 4 | 38 | -59 |
-|  | Mai | 102 | 100 | 97 | 110 | 105 | 103 | 98 | -5 | 97 | -6 | 70 | -33 |
-|  | Juin | 105 | 104 | 113 | 106 | 116 | 109 | 97 | -12 | 118 | 9 | ND |  |
-|  | Total premier semestre | 528 | 573 | 586 | 585 | 621 | 579 | 568 | -11 | 631 | 52 | ND |  |
-|  | Juillet | 122 | 101 | 132 | 126 | 123 | 121 | 126 | 5 | 119 | -2 |  |  |
-|  | Août | 110 | 101 | 127 | 104 | 107 | 110 | 87 | -23 | 115 | 5 |  |  |
-|  | Septembre | 116 | 121 | 92 | 122 | 109 | 112 | 128 | 16 | 123 | 11 |  |  |
-|  | Octobre | 115 | 125 | 128 | 105 | 113 | 117 | 119 | 2 | 92 | -25 |  |  |
-|  | Novembre | 89 | 109 | 110 | 109 | 90 | 101 | 92 | -9 | 96 | -5 |  |  |
-|  | Décembre | 110 | 102 | 111 | 137 | 124 | 117 | 109 | -8 | 123 | 6 |  |  |
-|  | Total second semestre | 662 | 659 | 700 | 703 | 666 | 678 | 661 | -17 | 668 | -10 |  |  |
-|  | TOTAL ANNUEL | 1190 | 1232 | 1286 | 1288 | 1287 | 1257 | 1229 | -28 | 1299 | 42 | ND |  |
+<!-- tableau id=p102-t450 pages=102 -->
+- **Titre** : Tableau 29 - Nombre de tués mensuels sur le reste du réseau, par année
+
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires (estimation ONISR) › 2020 | BAAC données provisoires (estimation ONISR) › 2020 › Ecart à la moyenne |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Janvier | 85 | 88 | 104 | 92 | 114 | 97 | 91 | -6 | 106 | 9 | 104 | 7 |
+| Février | 82 | 82 | 93 | 96 | 75 | 86 | 97 | 11 | 112 | 26 | 102 | 16 |
+| Mars | 67 | 103 | 81 | 87 | 103 | 88 | 79 | -9 | 97 | 9 | 63 | -25 |
+| Avril | 87 | 96 | 98 | 94 | 108 | 97 | 106 | 9 | 101 | 4 | 38 | -59 |
+| Mai | 102 | 100 | 97 | 110 | 105 | 103 | 98 | -5 | 97 | -6 | 70 | -33 |
+| Juin | 105 | 104 | 113 | 106 | 116 | 109 | 97 | -12 | 118 | 9 | ND |  |
+| Total premier semestre | 528 | 573 | 586 | 585 | 621 | 579 | 568 | -11 | 631 | 52 | ND |  |
+| Juillet | 122 | 101 | 132 | 126 | 123 | 121 | 126 | 5 | 119 | -2 |  |  |
+| Août | 110 | 101 | 127 | 104 | 107 | 110 | 87 | -23 | 115 | 5 |  |  |
+| Septembre | 116 | 121 | 92 | 122 | 109 | 112 | 128 | 16 | 123 | 11 |  |  |
+| Octobre | 115 | 125 | 128 | 105 | 113 | 117 | 119 | 2 | 92 | -25 |  |  |
+| Novembre | 89 | 109 | 110 | 109 | 90 | 101 | 92 | -9 | 96 | -5 |  |  |
+| Décembre | 110 | 102 | 111 | 137 | 124 | 117 | 109 | -8 | 123 | 6 |  |  |
+| Total second semestre | 662 | 659 | 700 | 703 | 666 | 678 | 661 | -17 | 668 | -10 |  |  |
+| TOTAL ANNUEL | 1190 | 1232 | 1286 | 1288 | 1287 | 1257 | 1229 | -28 | 1299 | 42 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
 <!-- p. 103 -->
 
 ### A 4.2 - Nombre d’accidents corporels
 
-###### Réseau considéré
-
-BAAC données provisoires
-
-BAAC BAAC
-
-(estimation ONISR)
-
-moyenne 2013-2017 Ecart à la moyenne
-
-Ecart à la moyenne
-
-Ecart à la moyenne
-
-2013 2014 2015 2016 2017 2018 2019 2020
-
-Janvier 905 989 925 1022 1098 988 947 -41 892 -96 1013 25
-
-Février 765 860 825 933 1021 881 816 -65 1028 147 934 53
-
-Mars 841 960 975 1024 1296 1019 979 -40 1076 57 619 -400
-
-Avril 938 1006 1174 1014 1418 1110 1206 96 1088 -22 359 -751
-
-Mai 1006 1127 1242 1269 1444 1218 1282 64 1132 -86 941 -277
-
-Juin 1273 1325 1464 1282 1645 1398 1398 0 1360 -38 ND
+#### Réseau considéré
 
 <!-- tableau id=p103-t256 pages=103 -->
-- **Titre** : Total premier semestre 5728 6267 6605 6544 7922 6613 6628 15 6576 -37 ND
+- **Titre** : Tableau 30 - Nombre d’accidents corporels mensuels sur le réseau considéré, par année
 
-|  |
-| --- |
-| Juillet 1431 1225 1426 1473 1527 1416 1535 119 1494 78 ND Août 1276 1153 1367 1258 1363 1283 1329 46 1384 101 ND Septembre 1227 1191 1315 1328 1343 1281 1368 87 1294 13 ND Octobre 1137 1250 1228 1392 1360 1273 1333 60 1296 23 ND Novembre 990 1088 1142 1291 1150 1132 1134 2 1065 -67 ND Décembre 1093 1053 1125 1335 1107 1143 1194 51 1091 -52 ND Total second semestre 7154 6960 7603 8077 7850 7529 7893 364 7624 95 ND |
-| TOTAL ANNUEL 12882 13227 14208 14621 15772 14142 14521 379 14200 58 ND Tableau 30 - Nombre d’accidents corporels mensuels sur le réseau considéré, par année – Source : BAAC officiel pour 2013-2019  – ONISR données estimées pour 2020 |
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires (estimation ONISR) › 2020 | BAAC données provisoires (estimation ONISR) › 2020 › Ecart à la moyenne |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Janvier | 905 | 989 | 925 | 1022 | 1098 | 988 | 947 | -41 | 892 | -96 | 1013 | 25 |
+| Février | 765 | 860 | 825 | 933 | 1021 | 881 | 816 | -65 | 1028 | 147 | 934 | 53 |
+| Mars | 841 | 960 | 975 | 1024 | 1296 | 1019 | 979 | -40 | 1076 | 57 | 619 | -400 |
+| Avril | 938 | 1006 | 1174 | 1014 | 1418 | 1110 | 1206 | 96 | 1088 | -22 | 359 | -751 |
+| Mai | 1006 | 1127 | 1242 | 1269 | 1444 | 1218 | 1282 | 64 | 1132 | -86 | 941 | -277 |
+| Juin | 1273 | 1325 | 1464 | 1282 | 1645 | 1398 | 1398 | 0 | 1360 | -38 | ND |  |
+| Total premier semestre | 5728 | 6267 | 6605 | 6544 | 7922 | 6613 | 6628 | 15 | 6576 | -37 | ND |  |
+| Juillet | 1431 | 1225 | 1426 | 1473 | 1527 | 1416 | 1535 | 119 | 1494 | 78 | ND |  |
+| Août | 1276 | 1153 | 1367 | 1258 | 1363 | 1283 | 1329 | 46 | 1384 | 101 | ND |  |
+| Septembre | 1227 | 1191 | 1315 | 1328 | 1343 | 1281 | 1368 | 87 | 1294 | 13 | ND |  |
+| Octobre | 1137 | 1250 | 1228 | 1392 | 1360 | 1273 | 1333 | 60 | 1296 | 23 | ND |  |
+| Novembre | 990 | 1088 | 1142 | 1291 | 1150 | 1132 | 1134 | 2 | 1065 | -67 | ND |  |
+| Décembre | 1093 | 1053 | 1125 | 1335 | 1107 | 1143 | 1194 | 51 | 1091 | -52 | ND |  |
+| Total second semestre | 7154 | 6960 | 7603 | 8077 | 7850 | 7529 | 7893 | 364 | 7624 | 95 | ND |  |
+| TOTAL ANNUEL | 12882 | 13227 | 14208 | 14621 | 15772 | 14142 | 14521 | 379 | 14200 | 58 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
-###### Reste du réseau
-
-BAAC données provisoires
-
-BAAC BAAC
-
-(estimation ONISR)
-
-moyenne 2013-2017 Ecart à la moyenne
-
-Ecart à la moyenne
-
-Ecart à la moyenne
-
-2013 2014 2015 2016 2017 2018 2019 2020
-
-Janvier 3354 3660 3352 3633 3322 3464 3281 -183 3085 -379 3409 -55
-
-Février 2990 3231 2884 3025 2855 2997 2523 -474 3054 57 3010 13
-
-Mars 3046 3649 3298 3390 3650 3407 2995 -412 3379 -28 1824 -1583
-
-Avril 3482 3819 3463 3279 3530 3515 3468 -47 3259 -256 740 -2775
-
-Mai 3497 3831 3499 3698 3668 3639 3592 -47 3532 -107 2135 -1504
-
-Juin 4103 4110 4064 3900 4102 4056 4022 -34 3875 -181 ND
+#### Reste du réseau
 
 <!-- tableau id=p103-t561 pages=103 -->
-- **Titre** : Total premier semestre 20472 22300 20560 20925 21127 21077 19881 -1196 20184 -893 ND
+- **Titre** : Tableau 31 - Nombre d’accidents corporels mensuels sur le reste du réseau, par année
 
-|  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Juillet Août Septembre Octobre Novembre Décembre Total second semestre | 4078 3065 4266 4244 3999 3806 23458 | 3544 2947 4133 4377 3967 3696 22664 | 3615 2912 3885 3857 3856 3710 21835 | 3607 2908 3927 4059 3910 3565 21976 | 3621 2928 3745 3991 3837 3592 21714 | 3693 2952 3991 4106 3914 3674 22329 | 3526 2827 4002 4168 3564 3277 21364 | -167 -125 11 62 -350 -397 -965 | 3793 2869 3833 3839 3560 3738 21632 | 100 -83 -158 -267 -354 64 -697 | ND ND ND ND ND ND ND |
-| TOTAL ANNUEL | 43930 | 44964 | 42395 | 42901 | 42841 | 43406 | 41245 | -2161 | 41816 | -1590 | ND |
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires (estimation ONISR) › 2020 | BAAC données provisoires (estimation ONISR) › 2020 › Ecart à la moyenne |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Janvier | 3354 | 3660 | 3352 | 3633 | 3322 | 3464 | 3281 | -183 | 3085 | -379 | 3409 | -55 |
+| Février | 2990 | 3231 | 2884 | 3025 | 2855 | 2997 | 2523 | -474 | 3054 | 57 | 3010 | 13 |
+| Mars | 3046 | 3649 | 3298 | 3390 | 3650 | 3407 | 2995 | -412 | 3379 | -28 | 1824 | -1583 |
+| Avril | 3482 | 3819 | 3463 | 3279 | 3530 | 3515 | 3468 | -47 | 3259 | -256 | 740 | -2775 |
+| Mai | 3497 | 3831 | 3499 | 3698 | 3668 | 3639 | 3592 | -47 | 3532 | -107 | 2135 | -1504 |
+| Juin | 4103 | 4110 | 4064 | 3900 | 4102 | 4056 | 4022 | -34 | 3875 | -181 | ND |  |
+| Total premier semestre | 20472 | 22300 | 20560 | 20925 | 21127 | 21077 | 19881 | -1196 | 20184 | -893 | ND |  |
+| Juillet | 4078 | 3544 | 3615 | 3607 | 3621 | 3693 | 3526 | -167 | 3793 | 100 | ND |  |
+| Août | 3065 | 2947 | 2912 | 2908 | 2928 | 2952 | 2827 | -125 | 2869 | -83 | ND |  |
+| Septembre | 4266 | 4133 | 3885 | 3927 | 3745 | 3991 | 4002 | 11 | 3833 | -158 | ND |  |
+| Octobre | 4244 | 4377 | 3857 | 4059 | 3991 | 4106 | 4168 | 62 | 3839 | -267 | ND |  |
+| Novembre | 3999 | 3967 | 3856 | 3910 | 3837 | 3914 | 3564 | -350 | 3560 | -354 | ND |  |
+| Décembre | 3806 | 3696 | 3710 | 3565 | 3592 | 3674 | 3277 | -397 | 3738 | 64 | ND |  |
+| Total second semestre | 23458 | 22664 | 21835 | 21976 | 21714 | 22329 | 21364 | -965 | 21632 | -697 | ND |  |
+| TOTAL ANNUEL | 43930 | 44964 | 42395 | 42901 | 42841 | 43406 | 41245 | -2161 | 41816 | -1590 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
-
-Tableau 31 - Nombre d’accidents corporels mensuels sur le reste du réseau, par année –  Source : BAAC officiel pour 2013-
-
-2019  – ONISR données estimées pour 2020
 
 <!-- p. 104 -->
 
 ### A 4.3 - Nombre de blessés
 
-###### Réseau considéré
-
-BAAC données provisoires
-
-BAAC BAAC
-
-(estimation ONISR)
-
-moyenne 2013-2017 Ecart à la moyenne
-
-Ecart à la moyenne
-
-Ecart à la moyenne
-
-2013 2014 2015 2016 2017 2018 2019 2020
-
-Janvier 1222 1391 1318 1435 1529 1379 1302 -77 1226 -153 1448 69
-
-Février 1042 1198 1168 1250 1360 1204 1153 -51 1333 129 1256 52
-
-Mars 1161 1274 1316 1369 1740 1372 1344 -28 1431 59 816 -556
-
-Avril 1313 1354 1594 1405 1922 1518 1640 122 1471 -47 384 -1134
-
-Mai 1403 1593 1651 1783 1945 1675 1803 128 1558 -117 1137 -538
-
-Juin 1708 1838 1969 1827 2296 1928 1871 -57 1914 -14 ND
+#### Réseau considéré
 
 <!-- tableau id=p104-t248 pages=104 -->
-- **Titre** : Total premier semestre 7849 8648 9016 9069 10792 9075 9113 38 8933 -142 ND
+- **Titre** : Tableau 32 - Nombre de blessés mensuels sur le réseau considéré, par année
 
-|  |
-| --- |
-| Juillet 1998 1773 2030 2125 2171 2019 2073 54 2073 54 ND Août 1804 1681 1884 1792 1845 1801 1809 8 1927 126 ND Septembre 1649 1619 1830 1759 1777 1727 1800 73 1682 -45 ND Octobre 1509 1664 1643 1922 1785 1705 1726 21 1804 99 ND Novembre 1264 1521 1475 1808 1569 1527 1489 -38 1426 -101 ND Décembre 1441 1517 1529 1868 1592 1589 1637 48 1576 -13 ND Total second semestre 9665 9775 10391 11274 10739 10369 10534 165 10488 119 ND |
-| TOTAL ANNUEL 17514 18423 19407 20343 21531 19444 19647 203 19421 -23 ND Tableau 32 - Nombre de blessés mensuels sur le réseau considéré, par année – Source : BAAC officiel pour 2013-2019  – ONISR données estimées pour 2020 |
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires (estimation ONISR) › 2020 | BAAC données provisoires (estimation ONISR) › 2020 › Ecart à la moyenne |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Janvier | 1222 | 1391 | 1318 | 1435 | 1529 | 1379 | 1302 | -77 | 1226 | -153 | 1448 | 69 |
+| Février | 1042 | 1198 | 1168 | 1250 | 1360 | 1204 | 1153 | -51 | 1333 | 129 | 1256 | 52 |
+| Mars | 1161 | 1274 | 1316 | 1369 | 1740 | 1372 | 1344 | -28 | 1431 | 59 | 816 | -556 |
+| Avril | 1313 | 1354 | 1594 | 1405 | 1922 | 1518 | 1640 | 122 | 1471 | -47 | 384 | -1134 |
+| Mai | 1403 | 1593 | 1651 | 1783 | 1945 | 1675 | 1803 | 128 | 1558 | -117 | 1137 | -538 |
+| Juin | 1708 | 1838 | 1969 | 1827 | 2296 | 1928 | 1871 | -57 | 1914 | -14 | ND |  |
+| Total premier semestre | 7849 | 8648 | 9016 | 9069 | 10792 | 9075 | 9113 | 38 | 8933 | -142 | ND |  |
+| Juillet | 1998 | 1773 | 2030 | 2125 | 2171 | 2019 | 2073 | 54 | 2073 | 54 | ND |  |
+| Août | 1804 | 1681 | 1884 | 1792 | 1845 | 1801 | 1809 | 8 | 1927 | 126 | ND |  |
+| Septembre | 1649 | 1619 | 1830 | 1759 | 1777 | 1727 | 1800 | 73 | 1682 | -45 | ND |  |
+| Octobre | 1509 | 1664 | 1643 | 1922 | 1785 | 1705 | 1726 | 21 | 1804 | 99 | ND |  |
+| Novembre | 1264 | 1521 | 1475 | 1808 | 1569 | 1527 | 1489 | -38 | 1426 | -101 | ND |  |
+| Décembre | 1441 | 1517 | 1529 | 1868 | 1592 | 1589 | 1637 | 48 | 1576 | -13 | ND |  |
+| Total second semestre | 9665 | 9775 | 10391 | 11274 | 10739 | 10369 | 10534 | 165 | 10488 | 119 | ND |  |
+| TOTAL ANNUEL | 17514 | 18423 | 19407 | 20343 | 21531 | 19444 | 19647 | 203 | 19421 | -23 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
-###### Reste du réseau
-
-BAAC données provisoires
-
-BAAC BAAC
-
-(estimation ONISR)
-
-moyenne 2013-2017 Ecart à la moyenne
-
-Ecart à la moyenne
-
-Ecart à la moyenne
-
-2013 2014 2015 2016 2017 2018 2019 2020
-
-Janvier 3956 4329 3942 4480 3890 4119 3899 -220 3733 -386 4180 61
-
-Février 3551 3893 3517 3589 3427 3595 2995 -600 3649 54 3526 -69
-
-Mars 3717 4423 3980 4090 4416 4125 3668 -457 4069 -56 2149 -1976
-
-Avril 4168 4599 4177 3949 4311 4241 4244 3 3956 -285 863 -3378
-
-Mai 4275 4723 4317 4490 4422 4445 4452 7 4296 -149 2567 -1878
-
-Juin 4868 5012 4888 4800 4897 4893 4844 -49 4757 -136 ND
+#### Reste du réseau
 
 <!-- tableau id=p104-t554 pages=104 -->
-- **Titre** : Total premier semestre 24535 26979 24821 25398 25363 25419 24102 -1317 24460 -959 ND
+- **Titre** : Tableau 33 - Nombre de blessés mensuels sur le reste du réseau, par année
 
-|  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Juillet Août Septembre Octobre Novembre Décembre Total second semestre | 5019 3931 5110 5093 4789 4616 28558 | 4373 3752 4989 5269 4791 4472 27646 | 4515 3686 4704 4642 4547 4480 26574 | 4497 3671 4771 4933 4719 4313 26904 | 4624 3678 4518 4712 4623 4335 26490 | 4606 3744 4818 4930 4694 4443 27234 | 4459 3598 4814 4962 4314 3991 26138 | -147 -146 -4 32 -380 -452 -1096 | 4719 3685 4638 4689 4317 4561 26609 | 113 -59 -180 -241 -377 118 -625 | ND ND ND ND ND ND ND |
-| TOTAL ANNUEL | 53093 | 54625 | 51395 | 52302 | 51853 | 52654 | 50240 | -2414 | 51069 | -1585 | ND |
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires (estimation ONISR) › 2020 | BAAC données provisoires (estimation ONISR) › 2020 › Ecart à la moyenne |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Janvier | 3956 | 4329 | 3942 | 4480 | 3890 | 4119 | 3899 | -220 | 3733 | -386 | 4180 | 61 |
+| Février | 3551 | 3893 | 3517 | 3589 | 3427 | 3595 | 2995 | -600 | 3649 | 54 | 3526 | -69 |
+| Mars | 3717 | 4423 | 3980 | 4090 | 4416 | 4125 | 3668 | -457 | 4069 | -56 | 2149 | -1976 |
+| Avril | 4168 | 4599 | 4177 | 3949 | 4311 | 4241 | 4244 | 3 | 3956 | -285 | 863 | -3378 |
+| Mai | 4275 | 4723 | 4317 | 4490 | 4422 | 4445 | 4452 | 7 | 4296 | -149 | 2567 | -1878 |
+| Juin | 4868 | 5012 | 4888 | 4800 | 4897 | 4893 | 4844 | -49 | 4757 | -136 | ND |  |
+| Total premier semestre | 24535 | 26979 | 24821 | 25398 | 25363 | 25419 | 24102 | -1317 | 24460 | -959 | ND |  |
+| Juillet | 5019 | 4373 | 4515 | 4497 | 4624 | 4606 | 4459 | -147 | 4719 | 113 | ND |  |
+| Août | 3931 | 3752 | 3686 | 3671 | 3678 | 3744 | 3598 | -146 | 3685 | -59 | ND |  |
+| Septembre | 5110 | 4989 | 4704 | 4771 | 4518 | 4818 | 4814 | -4 | 4638 | -180 | ND |  |
+| Octobre | 5093 | 5269 | 4642 | 4933 | 4712 | 4930 | 4962 | 32 | 4689 | -241 | ND |  |
+| Novembre | 4789 | 4791 | 4547 | 4719 | 4623 | 4694 | 4314 | -380 | 4317 | -377 | ND |  |
+| Décembre | 4616 | 4472 | 4480 | 4313 | 4335 | 4443 | 3991 | -452 | 4561 | 118 | ND |  |
+| Total second semestre | 28558 | 27646 | 26574 | 26904 | 26490 | 27234 | 26138 | -1096 | 26609 | -625 | ND |  |
+| TOTAL ANNUEL | 53093 | 54625 | 51395 | 52302 | 51853 | 52654 | 50240 | -2414 | 51069 | -1585 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
-
-Tableau 33 - Nombre de blessés mensuels sur le reste du réseau, par année – Source : BAAC officiel pour 2013-2019  – ONISR
-
-données estimées pour 2020
 
 <!-- p. 105 -->
 
 ### A 4.4 - Taux de tués et de victimes par accident
 
-<!-- tableau id=p105-t121 pages=105 -->
-- **Titre** : Réseau considéré
+#### Réseau considéré
 
-|  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne |
+<!-- tableau id=p105-t121 pages=105 -->
+- **Titre** : Tableau 34 - Taux de tués pour 100 accidents mensuels sur réseau considéré par année
+
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires – BAAC+PREBAAC › 2020 | BAAC données provisoires – BAAC+PREBAAC › 2020 › Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Janvier | 17,5 | 14,9 | 17,1 | 14,1 | 12,8 | 15,1 | 14,6 | -0,6 | 14,9 | -0,2 | 15,4 | 0,3 |
 | Février | 18,2 | 16,6 | 17,2 | 17,9 | 12,6 | 16,3 | 14,8 | -1,5 | 13,8 | -2,5 | 12,8 | -3,5 |
@@ -3998,12 +3956,15 @@ données estimées pour 2020
 | Novembre | 16,5 | 15,7 | 16,3 | 11,5 | 15,8 | 15,0 | 15,5 | 0,5 | 15,1 | 0,1 | ND |  |
 | Décembre | 18,6 | 17,5 | 17,2 | 15,0 | 15,2 | 16,6 | 14,8 | -1,8 | 14,8 | -1,9 | ND |  |
 | Taux second semestre | 16,6 | 16,9 | 16,1 | 14,8 | 14,7 | 15,8 | 13,5 | -2,3 | 13,9 | -1,9 | ND |  |
-| › TAUX ANNUEL | 16,1 | 16,3 | 15,3 | 15,0 | 13,7 | 15,2 | 13,9 | -1,3 | 13,7 | -1,5 | ND |  |
-| Tableau 34 - Taux de tués pour 100 accidents mensuels su r réseau considéré par année – Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
+| TAUX ANNUEL | 16,1 | 16,3 | 15,3 | 15,0 | 13,7 | 15,2 | 13,9 | -1,3 | 13,7 | -1,5 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
 <!-- tableau id=p105-t421 pages=105 -->
-|  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne |
+- **Titre** : Tableau 35 - Taux de victimes pour 100 accidents mensuels sur réseau considéré par année
+
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires – BAAC+PREBAAC › 2020 | BAAC données provisoires – BAAC+PREBAAC › 2020 › Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Janvier | 152,5 | 155,5 | 159,6 | 154,5 | 152,1 | 154,7 | 152,1 | -2,7 | 152,4 | -2,4 | 158,3 | 3,6 |
 | Février | 154,4 | 155,9 | 158,8 | 151,9 | 145,8 | 153,0 | 156,1 | 3,1 | 143,5 | -9,5 | 147,3 | -5,7 |
@@ -4019,16 +3980,19 @@ données estimées pour 2020
 | Novembre | 144,1 | 155,5 | 145,4 | 151,6 | 152,3 | 149,9 | 146,8 | -3,1 | 149,0 | -0,9 | ND |  |
 | Décembre | 150,4 | 161,5 | 153,2 | 154,9 | 159,0 | 155,7 | 151,9 | -3,8 | 159,2 | 3,5 | ND |  |
 | Taux second semestre | 151,7 | 157,4 | 152,7 | 154,4 | 151,5 | 153,5 | 146,9 | -6,6 | 151,4 | -2,1 | ND |  |
-| › TAUX ANNUEL | 152,1 | 155,6 | 151,9 | 154,1 | 150,2 | 152,7 | 149,2 | -3,5 | 150,5 | -2,2 | ND |  |
-| Tableau 35 - Taux de victimes pour 100 accidents mensuels su r réseau considéré par année – Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
+| TAUX ANNUEL | 152,1 | 155,6 | 151,9 | 154,1 | 150,2 | 152,7 | 149,2 | -3,5 | 150,5 | -2,2 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
 <!-- p. 106 -->
 
-<!-- tableau id=p106-t094 pages=106 -->
-- **Titre** : Reste du réseau
+#### Reste du réseau
 
-|  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne |
+<!-- tableau id=p106-t094 pages=106 -->
+- **Titre** : Tableau 36 - Taux de tués pour 100 accidents mensuels sur le reste du réseau par année
+
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires – BAAC+PREBAAC › 2020 | BAAC données provisoires – BAAC+PREBAAC › 2020 › Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Janvier | 2,5 | 2,4 | 3,1 | 2,5 | 3,4 | 2,8 | 2,8 | 0,0 | 3,4 | 0,6 | 3,1 | 0,3 |
 | Février | 2,7 | 2,5 | 3,2 | 3,2 | 2,6 | 2,9 | 3,8 | 1,0 | 3,7 | 0,8 | 3,4 | 0,5 |
@@ -4044,12 +4008,15 @@ données estimées pour 2020
 | Novembre | 2,2 | 2,7 | 2,9 | 2,8 | 2,3 | 2,6 | 2,6 | 0,0 | 2,7 | 0,1 | ND |  |
 | Décembre | 2,9 | 2,8 | 3,0 | 3,8 | 3,5 | 3,2 | 3,3 | 0,1 | 3,3 | 0,1 | ND |  |
 | Taux second semestre | 2,8 | 2,9 | 3,2 | 3,2 | 3,1 | 3,0 | 3,1 | 0,1 | 3,1 | 0,1 | ND |  |
-| › TAUX ANNUEL | 2,7 | 2,7 | 3,0 | 3,0 | 3,0 | 2,9 | 3,0 | 0,1 | 3,1 | 0,2 | ND |  |
-| Tableau 36 - Taux de tués pour 100 accidents mensuels su r le reste du réseau par année – Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
+| TAUX ANNUEL | 2,7 | 2,7 | 3,0 | 3,0 | 3,0 | 2,9 | 3,0 | 0,1 | 3,1 | 0,2 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
 <!-- tableau id=p106-t380 pages=106 -->
-|  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne |
+- **Titre** : Tableau 37 - Taux de victimes pour 100 accidents mensuels sur le reste du réseau par année
+
+|  | BAAC › 2013 | BAAC › 2014 | BAAC › 2015 | BAAC › 2016 | BAAC › 2017 | BAAC › moyenne 2013-2017 | BAAC › 2018 | BAAC › 2018 › Ecart à la moyenne | BAAC › 2019 | BAAC › 2019 › Ecart à la moyenne | BAAC données provisoires – BAAC+PREBAAC › 2020 | BAAC données provisoires – BAAC+PREBAAC › 2020 › Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Janvier | 120,5 | 120,7 | 120,7 | 125,8 | 120,5 | 121,7 | 121,6 | -0,1 | 124,4 | 2,7 | 125,7 | 4,0 |
 | Février | 121,5 | 123,0 | 125,2 | 121,8 | 122,7 | 122,8 | 122,6 | -0,3 | 123,1 | 0,3 | 120,5 | -2,3 |
@@ -4065,8 +4032,9 @@ données estimées pour 2020
 | Novembre | 122,0 | 123,5 | 120,8 | 123,5 | 122,8 | 122,5 | 123,6 | 1,1 | 124,0 | 1,4 | ND |  |
 | Décembre | 124,2 | 123,8 | 123,7 | 124,8 | 124,1 | 124,1 | 125,1 | 1,0 | 125,3 | 1,2 | ND |  |
 | Taux second semestre | 124,6 | 124,9 | 124,9 | 125,6 | 125,1 | 125,0 | 125,4 | 0,4 | 126,1 | 1,1 | ND |  |
-| › TAUX ANNUEL | 123,6 | 124,2 | 124,3 | 124,9 | 124,0 | 124,2 | 124,8 | 0,6 | 125,2 | 1,0 | ND |  |
-| Tableau 37 - Taux de victimes pour 100 accidents mensuels su r le reste du réseau par année – Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
+| TAUX ANNUEL | 123,6 | 124,2 | 124,3 | 124,9 | 124,0 | 124,2 | 124,8 | 0,6 | 125,2 | 1,0 | ND |  |
+
+- **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
 <!-- p. 107 -->
