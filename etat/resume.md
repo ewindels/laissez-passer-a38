@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129796 anomalies dans 3613 documents : 129796 à examiner, 0 venant de la source (`errata` sans `correct`).
+129795 anomalies dans 3613 documents : 129795 à examiner, 0 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@
 | `contradiction` | 99 | 0 | 83 |
 | `couverture-en-titres` | 2675 | 0 | 2675 |
 | `donnee-en-tete` | 208 | 0 | 35 |
-| `en-tete-repete` | 25929 | 0 | 2371 |
+| `en-tete-repete` | 25928 | 0 | 2371 |
 | `folio-en-entete` | 2995 | 0 | 2995 |
 | `hors-vocabulaire` | 144 | 0 | 32 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
