@@ -1,0 +1,26 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p147-t077	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif regime:regime-general
+p147-t077	77	1	3400000000	1000000	exercice:2015 statut:realisation unite:euro
+p147-t077	77	2	0		calcul:evolution-annuelle exercice:2015 statut:realisation unite:pourcentage
+p147-t077	77	3	3093000000	1000000	exercice:2016 statut:realisation unite:euro
+p147-t077	77	4	-9		calcul:evolution-annuelle exercice:2016 statut:realisation unite:pourcentage
+p147-t077	77	5	2225000000	1000000	edition:2017 exercice:2017 publication:ccss statut:prevision unite:euro
+p147-t077	77	6	-28		calcul:evolution-annuelle edition:2017 exercice:2017 publication:ccss statut:prevision unite:pourcentage
+p147-t077	77	7	1538000000	1000000	edition:2017 exercice:2018 publication:ccss statut:prevision unite:euro
+p147-t077	77	8	-30.9		calcul:evolution-annuelle edition:2017 exercice:2018 publication:ccss statut:prevision unite:pourcentage
+p155-t350	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
+p155-t350	12	1	3900000000	1000000	exercice:2015 statut:realisation unite:euro
+p155-t350	12	2	3494000000	1000000	exercice:2016 statut:realisation unite:euro
+p155-t350	12	3	-10.4		calcul:evolution-annuelle exercice:2016 statut:realisation unite:pourcentage
+p155-t350	12	4	2514000000	1000000	edition:2017 exercice:2017 publication:ccss statut:prevision unite:euro
+p155-t350	12	5	-28		calcul:evolution-annuelle edition:2017 exercice:2017 publication:ccss statut:prevision unite:pourcentage
+p155-t350	12	6	1737000000	1000000	edition:2017 exercice:2018 publication:ccss statut:prevision unite:euro
+p155-t350	12	7	-30.9		calcul:evolution-annuelle edition:2017 exercice:2018 publication:ccss statut:prevision unite:pourcentage
+p201-t078	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif regime:independants
+p201-t078	42	1	100000000	1000000	exercice:2015 statut:realisation unite:euro
+p201-t078	42	2	102000000	1000000	exercice:2016 statut:realisation unite:euro
+p201-t078	42	3	2		calcul:evolution-annuelle exercice:2016 statut:realisation unite:pourcentage
+p201-t078	42	4	74000000	1000000	edition:2017 exercice:2017 publication:ccss statut:prevision unite:euro
+p201-t078	42	5	-27.9		calcul:evolution-annuelle edition:2017 exercice:2017 publication:ccss statut:prevision unite:pourcentage
+p201-t078	42	6	51000000	1000000	edition:2017 exercice:2018 publication:ccss statut:prevision unite:euro
+p201-t078	42	7	-30.6		calcul:evolution-annuelle edition:2017 exercice:2018 publication:ccss statut:prevision unite:pourcentage

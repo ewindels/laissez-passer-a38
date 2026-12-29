@@ -26,5 +26,9 @@ valeurs:
     nom: "Titulaire du compte, hors participation forfaitaire obligatoire"
   employeur:
     nom: "Employeur"
+  fonds-de-solidarite-vieillesse:
+    nom: Fonds de solidarité vieillesse (FSV)
+    # pour le minimum contributif, la part que le fonds rembourse aux régimes, pas la dépense totale : un forfait
+    # de 2011 à 2015, puis un taux fixé par décret, en baisse jusqu'à la fin de la prise en charge en 2020
   autre-financeur:
     nom: "Autre financeur"

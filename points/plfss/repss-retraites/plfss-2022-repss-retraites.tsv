@@ -1,0 +1,56 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p052-t064	*	*			edition:2022 prestation:minimum-contributif publication:plfss statut:realisation
+p052-t064	*	1			exercice:2012 regime:regime-general
+p052-t064	*	2			exercice:2013 regime:regime-general
+p052-t064	*	3			exercice:2014 regime:regime-general
+p052-t064	*	4			exercice:2015 regime:regime-general
+p052-t064	*	5			exercice:2016 regime:regime-general
+p052-t064	*	6			exercice:2017 regime:regime-general
+p052-t064	*	7			exercice:2018 regime:regime-general
+p052-t064	*	8			exercice:2019 regime:regime-general
+p052-t064	*	9			exercice:2019 regime:regime-general-et-independants
+p052-t064	*	10			exercice:2020 regime:regime-general
+p052-t064	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
+p052-t064	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p052-t064	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
+p052-t064	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p052-t064	0	1	254900		
+p052-t064	0	2	290200		
+p052-t064	0	3	275200		
+p052-t064	0	4	237800		
+p052-t064	0	5	234400		
+p052-t064	0	6	232600		
+p052-t064	0	7	238200		
+p052-t064	0	8	223700		
+p052-t064	0	9	254700		
+p052-t064	0	10	199800		
+p052-t064	1	1	67		
+p052-t064	1	2	66		
+p052-t064	1	3	65		
+p052-t064	1	4	66		
+p052-t064	1	5	64		
+p052-t064	1	6	64		
+p052-t064	1	7	67		
+p052-t064	1	8	66		
+p052-t064	1	9	62		
+p052-t064	1	10	64		
+p052-t064	2	1	64		
+p052-t064	2	2	61		
+p052-t064	2	3	61		
+p052-t064	2	4	63		
+p052-t064	2	5	58		
+p052-t064	2	6	55		
+p052-t064	2	7	57		
+p052-t064	2	8	54		
+p052-t064	2	9	48		
+p052-t064	2	10	42		
+p052-t064	3	1	77		
+p052-t064	3	2	76		
+p052-t064	3	3	76		
+p052-t064	3	4	77		
+p052-t064	3	5	75		
+p052-t064	3	6	75		
+p052-t064	3	7	77		
+p052-t064	3	8	75		
+p052-t064	3	9	75		
+p052-t064	3	10	76		

@@ -72,11 +72,11 @@ p215-t134	*	7			exercice:2016
 p215-t134	*	8			exercice:2017
 p215-t134	*	9			exercice:2018
 p215-t134	*	10			exercice:2019
-p215-t134	*	11			edition:2024 exercice:2020 publication:plfss
-p215-t134	*	12			edition:2024 exercice:2021 publication:plfss
-p215-t134	*	13			edition:2024 exercice:2022 publication:plfss
-p215-t134	*	14			edition:2024 exercice:2023 publication:plfss
-p215-t134	*	15			edition:2024 exercice:2024 publication:plfss
+p215-t134	*	11			edition:2024 exercice:2020 publication:placss
+p215-t134	*	12			edition:2024 exercice:2021 publication:placss
+p215-t134	*	13			edition:2024 exercice:2022 publication:placss
+p215-t134	*	14			edition:2024 exercice:2023 publication:placss
+p215-t134	*	15			edition:2024 exercice:2024 publication:placss
 p215-t134	0	*			dispositif:participations-forfaitaires
 p215-t134	1	*			dispositif:franchises-medicales
 p215-t134	2	*			dispositif:franchises-et-participations-forfaitaires
@@ -135,12 +135,12 @@ p215-t200	*	6			exercice:2015
 p215-t200	*	7			exercice:2016
 p215-t200	*	8			exercice:2017
 p215-t200	*	9			exercice:2018
-p215-t200	*	10			edition:2024 exercice:2019 publication:plfss
-p215-t200	*	11			edition:2024 exercice:2020 publication:plfss
-p215-t200	*	12			edition:2024 exercice:2021 publication:plfss
-p215-t200	*	13			edition:2024 exercice:2022 publication:plfss
-p215-t200	*	14			edition:2024 exercice:2023 publication:plfss
-p215-t200	*	15			edition:2024 exercice:2024 publication:plfss
+p215-t200	*	10			edition:2024 exercice:2019 publication:placss
+p215-t200	*	11			edition:2024 exercice:2020 publication:placss
+p215-t200	*	12			edition:2024 exercice:2021 publication:placss
+p215-t200	*	13			edition:2024 exercice:2022 publication:placss
+p215-t200	*	14			edition:2024 exercice:2023 publication:placss
+p215-t200	*	15			edition:2024 exercice:2024 publication:placss
 p215-t200	1	*			dispositif:participations-forfaitaires grandeur:montant-constate
 p215-t200	2	*			dispositif:participations-forfaitaires grandeur:montant-recouvre
 p215-t200	4	*			dispositif:franchises-medicales grandeur:montant-constate

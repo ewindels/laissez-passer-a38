@@ -1,0 +1,36 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p052-t311	*	*			edition:2019 prestation:minimum-contributif publication:plfss regime:regime-general statut:realisation
+p052-t311	*	1			exercice:2012
+p052-t311	*	2			exercice:2013
+p052-t311	*	3			exercice:2014
+p052-t311	*	4			exercice:2015
+p052-t311	*	5			exercice:2016
+p052-t311	*	6			exercice:2017
+p052-t311	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
+p052-t311	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p052-t311	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
+p052-t311	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p052-t311	0	1	254703		
+p052-t311	0	2	290127		
+p052-t311	0	3	274704		
+p052-t311	0	4	237301		
+p052-t311	0	5	231306		
+p052-t311	0	6	207638		
+p052-t311	1	1	67		
+p052-t311	1	2	66		
+p052-t311	1	3	65		
+p052-t311	1	4	66		
+p052-t311	1	5	64		
+p052-t311	1	6	65		
+p052-t311	2	1	63		
+p052-t311	2	2	61		
+p052-t311	2	3	60		
+p052-t311	2	4	62		
+p052-t311	2	5	55		
+p052-t311	2	6	44		
+p052-t311	3	1	77		
+p052-t311	3	2	76		
+p052-t311	3	3	76		
+p052-t311	3	4	77		
+p052-t311	3	5	76		
+p052-t311	3	6	77		
