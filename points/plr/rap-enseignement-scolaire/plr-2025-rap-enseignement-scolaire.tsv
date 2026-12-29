@@ -2301,6 +2301,9 @@ p152-t254	17:4	7957613123
 p152-t254	17:5	5419402059		
 p152-t254	17:6	2529569463		
 p152-t254	17:7	7948971523		
+p181	*			action:p230-06 budget:budget-general dispositif:pass-culture etape:execution exercice:2025 titre:t6 unite:euro
+p181	Part collective du Pass Culture : [71 871 785 €] en AE	71871785		grandeur:ae
+p181	Part collective du Pass Culture : [71 871 785 €] en AE=CP	71871785		grandeur:cp
 p194-t366	*			edition:2025 point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
 p194-t366	*:2			exercice:2023 statut:realisation
 p194-t366	*:3			exercice:2024 statut:realisation

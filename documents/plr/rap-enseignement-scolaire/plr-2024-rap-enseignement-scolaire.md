@@ -6815,7 +6815,9 @@ Les autres dépenses retracées sur la catégorie 31 correspondent à des erreur
 
 Prévues en LFI 2024 pour un montant de 197 864 923 € en AE=CP, les dépenses d’intervention corrigées des erreurs d’imputation ont été exécutées à hauteur de 238 550 032 € en AE et 240 361 642 € en CP.
 
-##### TRANSFERTS AUX MÉNAGES : 94 000 000 € en AE=CP Le Pass Culture : 94 000 000 € en AE=CP
+##### TRANSFERTS AUX MÉNAGES : 94 000 000 € en AE=CP
+
+##### Le Pass Culture : 94 000 000 € en AE=CP
 
 Le dispositif se compose d’un volet individuel géré par le ministère de la Culture et d’un volet collectif financé par le MENESR. La part collective est constituée d’un crédit de dépenses, ouvert auprès de la SAS Pass Culture (structure privée à capitaux publics créée pour la mise en œuvre du Pass culture individuel et scolaire dont l’actionnaire est l’État) à chaque établissement public et privé sous contrat, et proportionnel à l’effectif d’élèves scolarisés initialement dans les classes de 4e jusqu’à la terminale. Depuis la rentrée scolaire 2023, le bénéfice du Pass Culture collectif a été étendu aux élèves scolarisés dans les classes de 6e et de 5e de l’enseignement public et privé sous contrat. Une convention de gestion signée le 14 janvier 2022 fixe les modalités d’exécution et les obligations réciproques de la SAS Pass Culture et du MENESR. Elle permet notamment de définir les conditions de versement des crédits et de transmission des effectifs par le MENJ et de compte rendu de mise en œuvre des projets par la SAS Pass Culture. TRANSFERTS AUX COLLECTIVITÉS LOCALES : 79 439 830 € en AE et 81 245 869 € en CP
 

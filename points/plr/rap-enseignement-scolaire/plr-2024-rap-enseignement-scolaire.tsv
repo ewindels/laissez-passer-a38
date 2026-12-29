@@ -2252,6 +2252,9 @@ p161-t241	17:4	7933353240
 p161-t241	17:5	4873261933		
 p161-t241	17:6	3060611948		
 p161-t241	17:7	7933873880		
+p189	*			action:p230-06 budget:budget-general dispositif:pass-culture etape:execution exercice:2024 titre:t6 unite:euro
+p189	Le Pass Culture : [94 000 000 €] en AE	94000000		grandeur:ae
+p189	Le Pass Culture : [94 000 000 €] en AE=CP	94000000		grandeur:cp
 p213-t230	*			budget:budget-general exercice:2024 grandeur:ae programme:p139 unite:euro
 p213-t230	*:2			titre:t2
 p213-t230	*:3			titre:t3

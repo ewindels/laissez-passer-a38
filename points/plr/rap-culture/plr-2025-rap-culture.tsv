@@ -1035,6 +1035,9 @@ p327-t254	11:4	772248823		programme:p361
 p327-t254	11:5	0		
 p327-t254	11:6	755959592		programme:p361
 p327-t254	11:7	755959592		programme:p361
+p344	*			action:p361-02 budget:budget-general dispositif:pass-culture etape:execution exercice:2025 titre:t6 unite:euro
+p344	Pass Culture : [187,99 M€] en AE	187990000	1000000	grandeur:ae
+p344	Pass Culture : [187,99 M€] en AE et en CP	187990000	1000000	grandeur:cp
 p444-t244	*			budget:budget-general exercice:2025 grandeur:ae unite:euro
 p444-t244	*:2			action:p224-07 titre:t2
 p444-t244	*:3			titre:t3
