@@ -1,141 +1,141 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p269-t117	*	*			dispositif:maprimerenov-par-geste grandeur:dossiers territoire:france-metropolitaine
-p269-t117	*	1			exercice:2020 unite:nombre
-p269-t117	*	2			exercice:2021 unite:nombre
-p269-t117	*	3			exercice:2022 unite:nombre
-p269-t117	*	4			exercice:2023 unite:nombre
-p269-t117	*	5			exercice:2024 unite:nombre
-p269-t117	*	6			periode:2020-2024 unite:nombre
-p269-t117	*	7			calcul:part periode:2020-2024
-p269-t117	0	*			avancement:depose
-p269-t117	1	*			avancement:engage
-p269-t117	2	*			avancement:solde-demande
-p269-t117	3	*			avancement:solde
-p269-t117	0	1	191000		
-p269-t117	0	2	750000		
-p269-t117	0	3	739000		
-p269-t117	0	4	584000		
-p269-t117	0	5	271000		
-p269-t117	0	6	2535000		
-p269-t117	0	7	100		
-p269-t117	1	1	140000		
-p269-t117	1	2	648000		
-p269-t117	1	3	623000		
-p269-t117	1	4	505000		
-p269-t117	1	5	251000		
-p269-t117	1	6	2167000		
-p269-t117	1	7	86		
-p269-t117	2	1	75000		
-p269-t117	2	2	458000		
-p269-t117	2	3	579000		
-p269-t117	2	4	485000		
-p269-t117	2	5	265000		
-p269-t117	2	6	1862000		
-p269-t117	2	7	73		
-p269-t117	3	1	53000		
-p269-t117	3	2	362000		
-p269-t117	3	3	525000		
-p269-t117	3	4	504000		
-p269-t117	3	5	246000		
-p269-t117	3	6	1690000		
-p269-t117	3	7	67		
-p270-t099	6	3	779600000	1000	avancement:solde dispositif:maprimerenov-par-geste exercice:2024 grandeur:montant unite:euro
-p271-t133	*	*			avancement:solde dispositif:maprimerenov-par-geste exercice:2024 territoire:france-metropolitaine
-p271-t133	*	1			grandeur:beneficiaires unite:menage
-p271-t133	*	2			calcul:part grandeur:beneficiaires
-p271-t133	*	3			grandeur:montant-des-travaux unite:euro
-p271-t133	*	4			calcul:part grandeur:montant-des-travaux
-p271-t133	*	5			grandeur:montant unite:euro
-p271-t133	*	6			calcul:part grandeur:montant
-p271-t133	*	7			calcul:moyenne grandeur:montant-des-travaux unite:euro
-p271-t133	*	8			calcul:moyenne grandeur:montant unite:euro
-p271-t133	*	9			grandeur:taux-de-subvention unite:pourcentage
-p271-t133	0	*			revenu:quintile-1-de-revenu-disponible-par-uc
-p271-t133	1	*			revenu:quintile-2-de-revenu-disponible-par-uc
-p271-t133	2	*			revenu:quintile-3-de-revenu-disponible-par-uc
-p271-t133	3	*			revenu:quintile-4-de-revenu-disponible-par-uc
-p271-t133	4	*			revenu:quintile-5-de-revenu-disponible-par-uc
-p271-t133	0	1	32100		
-p271-t133	0	2	13.1		
-p271-t133	0	3	394400000	1000000	
-p271-t133	0	4	13.3		
-p271-t133	0	5	149100000	1000000	
-p271-t133	0	6	19		
-p271-t133	0	7	12300		
-p271-t133	0	8	4600		
-p271-t133	0	9	37.5		
-p271-t133	1	1	57900		
-p271-t133	1	2	23.5		
-p271-t133	1	3	679500000	1000000	
-p271-t133	1	4	22.9		
-p271-t133	1	5	223100000	1000000	
-p271-t133	1	6	28.4		
-p271-t133	1	7	11700		
-p271-t133	1	8	3800		
-p271-t133	1	9	32.6		
-p271-t133	2	1	72400		
-p271-t133	2	2	29.4		
-p271-t133	2	3	848400000	1000000	
-p271-t133	2	4	28.5		
-p271-t133	2	5	209600000	1000000	
-p271-t133	2	6	26.7		
-p271-t133	2	7	11700		
-p271-t133	2	8	2900		
-p271-t133	2	9	24.5		
-p271-t133	3	1	63400		
-p271-t133	3	2	25.8		
-p271-t133	3	3	773600000	1000000	
-p271-t133	3	4	26		
-p271-t133	3	5	153600000	1000000	
-p271-t133	3	6	19.6		
-p271-t133	3	7	12200		
-p271-t133	3	8	2400		
-p271-t133	3	9	19.7		
-p271-t133	4	1	20100		
-p271-t133	4	2	8.2		
-p271-t133	4	3	276100000	1000000	
-p271-t133	4	4	9.3		
-p271-t133	4	5	49300000	1000000	
-p271-t133	4	6	6.3		
-p271-t133	4	7	13700		
-p271-t133	4	8	2400		
-p271-t133	4	9	17.7		
-p271-t133	5	1	245900		
-p271-t133	5	2	100		
-p271-t133	5	3	2972000000	1000000	
-p271-t133	5	4	100		
-p271-t133	5	5	784700000	1000000	
-p271-t133	5	6	100		
-p271-t133	5	7	12700		
-p271-t133	5	8	3200		
-p271-t133	5	9	26.4		
-p272-t353	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
-p272-t353	0	1	200000		grandeur:beneficiaires unite:vehicule
-p272-t353	1	1	1031000000	1000000	grandeur:depense unite:euro
-p273-t071	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
-p273-t071	*	1			calcul:part grandeur:beneficiaires
-p273-t071	*	2			calcul:moyenne grandeur:montant unite:euro
-p273-t071	0	*			situation:bonus-avec-majoration
-p273-t071	1	*			situation:bonus-sans-majoration
-p273-t071	2	*			population:personnes-morales
-p273-t071	0	1	22.1		
-p273-t071	0	2	5900		
-p273-t071	1	1	66.1		
-p273-t071	1	2	4010		
-p273-t071	2	1	11.8		
-p273-t071	2	2	3040		
-p273-t071	3	1	100		
-p273-t071	3	2	5150		
-p299-t519	*	*			dispositif:composante-carbone edition:2026 grandeur:recette-nette impot:accise-sur-les-energies publication:plf unite:euro
-p299-t519	0	1	1300000000	1000000000	exercice:2014
-p299-t519	0	2	2600000000	1000000000	exercice:2015
-p299-t519	0	3	4100000000	1000000000	exercice:2016
-p299-t519	0	4	5800000000	1000000000	exercice:2017
-p299-t519	0	5	8100000000	1000000000	exercice:2018
-p299-t519	0	6	8199999999.999999	1000000000	exercice:2019
-p299-t519	0	7	6900000000	1000000000	exercice:2020
-p299-t519	0	8	7900000000	1000000000	exercice:2021
-p299-t519	0	9	7700000000	1000000000	exercice:2022
-p299-t519	0	10	7300000000	1000000000	exercice:2023
-p299-t519	0	11	6900000000	1000000000	exercice:2024
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p269-t117	*			dispositif:maprimerenov-par-geste grandeur:dossiers territoire:france-metropolitaine
+p269-t117	*:1			exercice:2020 unite:nombre
+p269-t117	*:2			exercice:2021 unite:nombre
+p269-t117	*:3			exercice:2022 unite:nombre
+p269-t117	*:4			exercice:2023 unite:nombre
+p269-t117	*:5			exercice:2024 unite:nombre
+p269-t117	*:6			periode:2020-2024 unite:nombre
+p269-t117	*:7			calcul:part periode:2020-2024
+p269-t117	0:*			avancement:depose
+p269-t117	1:*			avancement:engage
+p269-t117	2:*			avancement:solde-demande
+p269-t117	3:*			avancement:solde
+p269-t117	0:1	191000		
+p269-t117	0:2	750000		
+p269-t117	0:3	739000		
+p269-t117	0:4	584000		
+p269-t117	0:5	271000		
+p269-t117	0:6	2535000		
+p269-t117	0:7	100		
+p269-t117	1:1	140000		
+p269-t117	1:2	648000		
+p269-t117	1:3	623000		
+p269-t117	1:4	505000		
+p269-t117	1:5	251000		
+p269-t117	1:6	2167000		
+p269-t117	1:7	86		
+p269-t117	2:1	75000		
+p269-t117	2:2	458000		
+p269-t117	2:3	579000		
+p269-t117	2:4	485000		
+p269-t117	2:5	265000		
+p269-t117	2:6	1862000		
+p269-t117	2:7	73		
+p269-t117	3:1	53000		
+p269-t117	3:2	362000		
+p269-t117	3:3	525000		
+p269-t117	3:4	504000		
+p269-t117	3:5	246000		
+p269-t117	3:6	1690000		
+p269-t117	3:7	67		
+p270-t099	6:3	779600000	1000	avancement:solde dispositif:maprimerenov-par-geste exercice:2024 grandeur:montant unite:euro
+p271-t133	*			avancement:solde dispositif:maprimerenov-par-geste exercice:2024 territoire:france-metropolitaine
+p271-t133	*:1			grandeur:beneficiaires unite:menage
+p271-t133	*:2			calcul:part grandeur:beneficiaires
+p271-t133	*:3			grandeur:montant-des-travaux unite:euro
+p271-t133	*:4			calcul:part grandeur:montant-des-travaux
+p271-t133	*:5			grandeur:montant unite:euro
+p271-t133	*:6			calcul:part grandeur:montant
+p271-t133	*:7			calcul:moyenne grandeur:montant-des-travaux unite:euro
+p271-t133	*:8			calcul:moyenne grandeur:montant unite:euro
+p271-t133	*:9			grandeur:taux-de-subvention unite:pourcentage
+p271-t133	0:*			revenu:quintile-1-de-revenu-disponible-par-uc
+p271-t133	1:*			revenu:quintile-2-de-revenu-disponible-par-uc
+p271-t133	2:*			revenu:quintile-3-de-revenu-disponible-par-uc
+p271-t133	3:*			revenu:quintile-4-de-revenu-disponible-par-uc
+p271-t133	4:*			revenu:quintile-5-de-revenu-disponible-par-uc
+p271-t133	0:1	32100		
+p271-t133	0:2	13.1		
+p271-t133	0:3	394400000	1000000	
+p271-t133	0:4	13.3		
+p271-t133	0:5	149100000	1000000	
+p271-t133	0:6	19		
+p271-t133	0:7	12300		
+p271-t133	0:8	4600		
+p271-t133	0:9	37.5		
+p271-t133	1:1	57900		
+p271-t133	1:2	23.5		
+p271-t133	1:3	679500000	1000000	
+p271-t133	1:4	22.9		
+p271-t133	1:5	223100000	1000000	
+p271-t133	1:6	28.4		
+p271-t133	1:7	11700		
+p271-t133	1:8	3800		
+p271-t133	1:9	32.6		
+p271-t133	2:1	72400		
+p271-t133	2:2	29.4		
+p271-t133	2:3	848400000	1000000	
+p271-t133	2:4	28.5		
+p271-t133	2:5	209600000	1000000	
+p271-t133	2:6	26.7		
+p271-t133	2:7	11700		
+p271-t133	2:8	2900		
+p271-t133	2:9	24.5		
+p271-t133	3:1	63400		
+p271-t133	3:2	25.8		
+p271-t133	3:3	773600000	1000000	
+p271-t133	3:4	26		
+p271-t133	3:5	153600000	1000000	
+p271-t133	3:6	19.6		
+p271-t133	3:7	12200		
+p271-t133	3:8	2400		
+p271-t133	3:9	19.7		
+p271-t133	4:1	20100		
+p271-t133	4:2	8.2		
+p271-t133	4:3	276100000	1000000	
+p271-t133	4:4	9.3		
+p271-t133	4:5	49300000	1000000	
+p271-t133	4:6	6.3		
+p271-t133	4:7	13700		
+p271-t133	4:8	2400		
+p271-t133	4:9	17.7		
+p271-t133	5:1	245900		
+p271-t133	5:2	100		
+p271-t133	5:3	2972000000	1000000	
+p271-t133	5:4	100		
+p271-t133	5:5	784700000	1000000	
+p271-t133	5:6	100		
+p271-t133	5:7	12700		
+p271-t133	5:8	3200		
+p271-t133	5:9	26.4		
+p272-t353	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
+p272-t353	0:1	200000		grandeur:beneficiaires unite:vehicule
+p272-t353	1:1	1031000000	1000000	grandeur:depense unite:euro
+p273-t071	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
+p273-t071	*:1			calcul:part grandeur:beneficiaires
+p273-t071	*:2			calcul:moyenne grandeur:montant unite:euro
+p273-t071	0:*			situation:bonus-avec-majoration
+p273-t071	1:*			situation:bonus-sans-majoration
+p273-t071	2:*			population:personnes-morales
+p273-t071	0:1	22.1		
+p273-t071	0:2	5900		
+p273-t071	1:1	66.1		
+p273-t071	1:2	4010		
+p273-t071	2:1	11.8		
+p273-t071	2:2	3040		
+p273-t071	3:1	100		
+p273-t071	3:2	5150		
+p299-t519	*			dispositif:composante-carbone edition:2026 grandeur:recette-nette impot:accise-sur-les-energies publication:plf unite:euro
+p299-t519	0:1	1300000000	1000000000	exercice:2014
+p299-t519	0:2	2600000000	1000000000	exercice:2015
+p299-t519	0:3	4100000000	1000000000	exercice:2016
+p299-t519	0:4	5800000000	1000000000	exercice:2017
+p299-t519	0:5	8100000000	1000000000	exercice:2018
+p299-t519	0:6	8199999999.999999	1000000000	exercice:2019
+p299-t519	0:7	6900000000	1000000000	exercice:2020
+p299-t519	0:8	7900000000	1000000000	exercice:2021
+p299-t519	0:9	7700000000	1000000000	exercice:2022
+p299-t519	0:10	7300000000	1000000000	exercice:2023
+p299-t519	0:11	6900000000	1000000000	exercice:2024

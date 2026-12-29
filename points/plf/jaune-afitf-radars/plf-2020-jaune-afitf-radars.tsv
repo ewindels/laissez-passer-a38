@@ -1,42 +1,42 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			exercice:2018 grandeur:recette statut:realisation
-p007-t147	*	1			unite:euro
-p007-t147	*	2			calcul:part
-p007-t147	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
-p007-t147	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
-p007-t147	2	*			dispositif:controle-automatise
-p007-t147	3	*			dispositif:amendes-hors-controle-automatise
-p007-t147	4	*			dispositif:amendes-de-la-police-de-circulation
-p007-t147	0	1	682700000	1000000	
-p007-t147	0	2	39		
-p007-t147	1	1	181700000	1000000	
-p007-t147	1	2	10.4		
-p007-t147	2	1	864350000	1000000	
-p007-t147	2	2	49.4		
-p007-t147	3	1	886550000	1000000	
-p007-t147	3	2	50.6		
-p007-t147	4	1	1750900000	1000000	
-p007-t147	4	2	100		
-p010-t576	*	*			dispositif:amendes-de-la-police-de-circulation
-p010-t576	*	1			unite:euro
-p010-t576	*	2			calcul:part
-p010-t576	0	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
-p010-t576	1	*			affectation:desendettement-de-l-etat
-p010-t576	2	*			administration:afitf affectation:infrastructures-de-transport
-p010-t576	3	*			affectation:radars-et-fichier-national-du-permis-de-conduire
-p010-t576	4	*			affectation:dotation-au-budget-general
-p010-t576	5	*			affectation:proces-verbal-electronique
-p010-t576	0	1	603400000	1000000	
-p010-t576	0	2	34.5		
-p010-t576	1	1	563600000	1000000	
-p010-t576	1	2	32.2		
-p010-t576	2	1	243100000	1000000	
-p010-t576	2	2	13.9		
-p010-t576	3	1	269600000	1000000	
-p010-t576	3	2	15.4		
-p010-t576	4	1	45000000	1000000	
-p010-t576	4	2	2.6		
-p010-t576	5	1	26200000	1000000	
-p010-t576	5	2	1.5		
-p010-t576	6	1	1750900000	1000000	
-p010-t576	6	2	100		
+lieu	position	valeur	facteur	tags
+*	*			exercice:2018 grandeur:recette statut:realisation
+p007-t147	*:1			unite:euro
+p007-t147	*:2			calcul:part
+p007-t147	0:*			dispositif:controle-automatise poste:amendes-forfaitaires
+p007-t147	1:*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
+p007-t147	2:*			dispositif:controle-automatise
+p007-t147	3:*			dispositif:amendes-hors-controle-automatise
+p007-t147	4:*			dispositif:amendes-de-la-police-de-circulation
+p007-t147	0:1	682700000	1000000	
+p007-t147	0:2	39		
+p007-t147	1:1	181700000	1000000	
+p007-t147	1:2	10.4		
+p007-t147	2:1	864350000	1000000	
+p007-t147	2:2	49.4		
+p007-t147	3:1	886550000	1000000	
+p007-t147	3:2	50.6		
+p007-t147	4:1	1750900000	1000000	
+p007-t147	4:2	100		
+p010-t576	*			dispositif:amendes-de-la-police-de-circulation
+p010-t576	*:1			unite:euro
+p010-t576	*:2			calcul:part
+p010-t576	0:*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
+p010-t576	1:*			affectation:desendettement-de-l-etat
+p010-t576	2:*			administration:afitf affectation:infrastructures-de-transport
+p010-t576	3:*			affectation:radars-et-fichier-national-du-permis-de-conduire
+p010-t576	4:*			affectation:dotation-au-budget-general
+p010-t576	5:*			affectation:proces-verbal-electronique
+p010-t576	0:1	603400000	1000000	
+p010-t576	0:2	34.5		
+p010-t576	1:1	563600000	1000000	
+p010-t576	1:2	32.2		
+p010-t576	2:1	243100000	1000000	
+p010-t576	2:2	13.9		
+p010-t576	3:1	269600000	1000000	
+p010-t576	3:2	15.4		
+p010-t576	4:1	45000000	1000000	
+p010-t576	4:2	2.6		
+p010-t576	5:1	26200000	1000000	
+p010-t576	5:2	1.5		
+p010-t576	6:1	1750900000	1000000	
+p010-t576	6:2	100		

@@ -1,1345 +1,1345 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			edition:2020 publication:plf
-p040-c01	4	0	181042		depense-fiscale:100101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p040-c03	4	0	3988		depense-fiscale:100105 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p040-t274	*	*			depense-fiscale:100101 grandeur:cout unite:euro
-p040-t274	0	0	44000000	1000000	exercice:2018 statut:realisation
-p040-t274	0	1	44000000	1000000	exercice:2019 statut:prevision
-p040-t274	0	2	44000000	1000000	exercice:2020 statut:prevision
-p040-t470	*	*			depense-fiscale:100102 grandeur:cout unite:euro
-p040-t470	0	0	40000000	1000000	exercice:2018 statut:realisation
-p040-t470	0	1	40000000	1000000	exercice:2019 statut:prevision
-p040-t470	0	2	40000000	1000000	exercice:2020 statut:prevision
-p040-t657	*	*			depense-fiscale:100105 grandeur:cout unite:euro
-p040-t657	0	0	2000000	1000000	exercice:2018 statut:realisation
-p040-t657	0	1	2000000	1000000	exercice:2019 statut:prevision
-p040-t657	0	2	2000000	1000000	exercice:2020 statut:prevision
-p041-c01	4	0	18987		depense-fiscale:100114 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p041-c02	4	0	6300909		depense-fiscale:100201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p041-c03	4	0	3386		depense-fiscale:100202 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p041-t158	*	*			depense-fiscale:100114 grandeur:cout unite:euro
-p041-t158	0	0	13000000	1000000	exercice:2018 statut:realisation
-p041-t158	0	1	3000000	1000000	exercice:2019 statut:prevision
-p041-t357	*	*			depense-fiscale:100201 grandeur:cout unite:euro
-p041-t357	0	0	369000000	1000000	exercice:2018 statut:realisation
-p041-t357	0	1	385000000	1000000	exercice:2019 statut:prevision
-p041-t357	0	2	393000000	1000000	exercice:2020 statut:prevision
-p041-t545	*	*			depense-fiscale:100202 grandeur:cout unite:euro
-p041-t545	0	0	5000000	1000000	exercice:2018 statut:realisation
-p041-t545	0	1	4000000	1000000	exercice:2019 statut:prevision
-p041-t545	0	2	4000000	1000000	exercice:2020 statut:prevision
-p042-c01	4	0	1130080		depense-fiscale:110102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p042-c02	4	0	900714		depense-fiscale:110103 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p042-c03	4	0	1381268		depense-fiscale:110104 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p042-t181	*	*			depense-fiscale:110102 grandeur:cout unite:euro
-p042-t181	0	0	600000000	1000000	exercice:2018 statut:realisation
-p042-t181	0	1	610000000	1000000	exercice:2019 statut:prevision
-p042-t181	0	2	615000000	1000000	exercice:2020 statut:prevision
-p042-t369	*	*			depense-fiscale:110103 grandeur:cout unite:euro
-p042-t369	0	0	560000000	1000000	exercice:2018 statut:realisation
-p042-t369	0	1	540000000	1000000	exercice:2019 statut:prevision
-p042-t369	0	2	540000000	1000000	exercice:2020 statut:prevision
-p042-t556	*	*			depense-fiscale:110104 grandeur:cout unite:euro
-p042-t556	0	0	433000000	1000000	exercice:2018 statut:realisation
-p042-t556	0	1	450000000	1000000	exercice:2019 statut:prevision
-p042-t556	0	2	450000000	1000000	exercice:2020 statut:prevision
-p043-c01	4	0	148265		depense-fiscale:110107 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p043-c02	4	0	289660		depense-fiscale:110109 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p043-c03	4	0	1759656		depense-fiscale:110110 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p043-c04	4	0	5466211		depense-fiscale:110201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p043-t133	*	*			depense-fiscale:110107 grandeur:cout unite:euro
-p043-t133	0	0	115000000	1000000	exercice:2018 statut:realisation
-p043-t133	0	1	110000000	1000000	exercice:2019 statut:prevision
-p043-t133	0	2	110000000	1000000	exercice:2020 statut:prevision
-p043-t330	*	*			depense-fiscale:110109 grandeur:cout unite:euro
-p043-t330	0	0	146000000	1000000	exercice:2018 statut:realisation
-p043-t330	0	1	150000000	1000000	exercice:2019 statut:prevision
-p043-t330	0	2	150000000	1000000	exercice:2020 statut:prevision
-p043-t518	*	*			depense-fiscale:110110 grandeur:cout unite:euro
-p043-t518	0	0	670000000	1000000	exercice:2018 statut:realisation
-p043-t518	0	1	650000000	1000000	exercice:2019 statut:prevision
-p043-t518	0	2	650000000	1000000	exercice:2020 statut:prevision
-p043-t717	*	*			depense-fiscale:110201 grandeur:cout unite:euro
-p043-t717	0	0	1518000000	1000000	exercice:2018 statut:realisation
-p043-t717	0	1	1500000000	1000000	exercice:2019 statut:prevision
-p043-t717	0	2	1500000000	1000000	exercice:2020 statut:prevision
-p044-c02	4	0	1540151		depense-fiscale:110202 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p044-c03	4	0	1753832		depense-fiscale:110203 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p044-c04	4	0	45567		depense-fiscale:110205 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p044-t217	*	*			depense-fiscale:110202 grandeur:cout unite:euro
-p044-t217	0	0	152000000	1000000	exercice:2018 statut:realisation
-p044-t217	0	1	152000000	1000000	exercice:2019 statut:prevision
-p044-t217	0	2	152000000	1000000	exercice:2020 statut:prevision
-p044-t396	*	*			depense-fiscale:110203 grandeur:cout unite:euro
-p044-t396	0	0	1184000000	1000000	exercice:2018 statut:realisation
-p044-t396	0	1	1200000000	1000000	exercice:2019 statut:prevision
-p044-t396	0	2	1200000000	1000000	exercice:2020 statut:prevision
-p044-t574	*	*			depense-fiscale:110205 grandeur:cout unite:euro
-p044-t574	0	0	8000000	1000000	exercice:2018 statut:realisation
-p044-t574	0	1	8000000	1000000	exercice:2019 statut:prevision
-p044-t574	0	2	8000000	1000000	exercice:2020 statut:prevision
-p045-c01	4	0	23591		depense-fiscale:110210 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p045-c02	4	0	169715		depense-fiscale:110211 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p045-c03	4	0	465644		depense-fiscale:110213 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p045-c04	4	0	2299528		depense-fiscale:110215 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p045-t160	*	*			depense-fiscale:110210 grandeur:cout unite:euro
-p045-t160	0	0	94000000	1000000	exercice:2018 statut:realisation
-p045-t160	0	1	70000000	1000000	exercice:2019 statut:prevision
-p045-t160	0	2	72000000	1000000	exercice:2020 statut:prevision
-p045-t339	*	*			depense-fiscale:110211 grandeur:cout unite:euro
-p045-t339	0	0	80000000	1000000	exercice:2018 statut:realisation
-p045-t339	0	1	89000000	1000000	exercice:2019 statut:prevision
-p045-t339	0	2	90000000	1000000	exercice:2020 statut:prevision
-p045-t535	*	*			depense-fiscale:110213 grandeur:cout unite:euro
-p045-t535	0	0	325000000	1000000	exercice:2018 statut:realisation
-p045-t535	0	1	302000000	1000000	exercice:2019 statut:prevision
-p045-t535	0	2	315000000	1000000	exercice:2020 statut:prevision
-p045-t714	*	*			depense-fiscale:110215 grandeur:cout unite:euro
-p045-t714	0	0	173000000	1000000	exercice:2018 statut:realisation
-p045-t714	0	1	173000000	1000000	exercice:2019 statut:prevision
-p045-t714	0	2	175000000	1000000	exercice:2020 statut:prevision
-p046-c02	4	0	43790		depense-fiscale:110216 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p046-c03	4	0	32743		depense-fiscale:110218 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p046-c04	4	0	762		depense-fiscale:110221 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p046-t217	*	*			depense-fiscale:110216 grandeur:cout unite:euro
-p046-t217	0	0	58000000	1000000	exercice:2018 statut:realisation
-p046-t217	0	1	50000000	1000000	exercice:2019 statut:prevision
-p046-t217	0	2	51000000	1000000	exercice:2020 statut:prevision
-p046-t396	*	*			depense-fiscale:110218 grandeur:cout unite:euro
-p046-t396	0	0	43000000	1000000	exercice:2018 statut:realisation
-p046-t396	0	1	31000000	1000000	exercice:2019 statut:prevision
-p046-t396	0	2	32000000	1000000	exercice:2020 statut:prevision
-p046-t582	*	*			depense-fiscale:110221 grandeur:cout unite:euro
-p046-t582	0	0	1000000	1000000	exercice:2018 statut:realisation
-p046-t582	0	1	1000000	1000000	exercice:2019 statut:prevision
-p047-c01	4	0	1419100		depense-fiscale:110222 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p047-c02	4	0	20451		depense-fiscale:110223 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p047-c03	4	0	22145		depense-fiscale:110224 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p047-c04	4	0	8901		depense-fiscale:110226 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p047-t133	*	*			depense-fiscale:110222 grandeur:cout unite:euro
-p047-t133	0	0	1948000000	1000000	exercice:2018 statut:realisation
-p047-t133	0	1	1135000000	1000000	exercice:2019 statut:prevision
-p047-t133	0	2	1100000000	1000000	exercice:2020 statut:prevision
-p047-t321	*	*			depense-fiscale:110223 grandeur:cout unite:euro
-p047-t321	0	0	54000000	1000000	exercice:2018 statut:realisation
-p047-t321	0	1	48000000	1000000	exercice:2019 statut:prevision
-p047-t321	0	2	49000000	1000000	exercice:2020 statut:prevision
-p047-t509	*	*			depense-fiscale:110224 grandeur:cout unite:euro
-p047-t509	0	0	352000000	1000000	exercice:2018 statut:realisation
-p047-t509	0	1	313000000	1000000	exercice:2019 statut:prevision
-p047-t509	0	2	313000000	1000000	exercice:2020 statut:prevision
-p047-t697	*	*			depense-fiscale:110226 grandeur:cout unite:euro
-p047-t697	0	0	5000000	1000000	exercice:2018 statut:realisation
-p047-t697	0	1	5000000	1000000	exercice:2019 statut:prevision
-p047-t697	0	2	5000000	1000000	exercice:2020 statut:prevision
-p048-c02	4	0	21230		depense-fiscale:110228 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p048-c03	4	0	1009		depense-fiscale:110229 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p048-c04	4	0	80017		depense-fiscale:110236 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p048-t201	*	*			depense-fiscale:110228 grandeur:cout unite:euro
-p048-t201	0	0	24000000	1000000	exercice:2018 statut:realisation
-p048-t201	0	1	15000000	1000000	exercice:2019 statut:prevision
-p048-t201	0	2	15000000	1000000	exercice:2020 statut:prevision
-p048-t568	*	*			depense-fiscale:110236 grandeur:cout unite:euro
-p048-t568	0	0	64000000	1000000	exercice:2018 statut:realisation
-p048-t568	0	1	50000000	1000000	exercice:2019 statut:prevision
-p048-t568	0	2	52000000	1000000	exercice:2020 statut:prevision
-p049-c01	4	0	3511		depense-fiscale:110238 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p049-c02	4	0	10		depense-fiscale:110239 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p049-c03	4	0	33195		depense-fiscale:110240 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p049-c04	4	0	5945		depense-fiscale:110241 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p049-t517	*	*			depense-fiscale:110240 grandeur:cout unite:euro
-p049-t517	0	0	18000000	1000000	exercice:2018 statut:realisation
-p049-t517	0	1	18000000	1000000	exercice:2019 statut:prevision
-p049-t517	0	2	18000000	1000000	exercice:2020 statut:prevision
-p050-c02	4	0	1134403		depense-fiscale:110242 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p050-c03	4	0	7466		depense-fiscale:110244 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p050-c04	4	0	13480		depense-fiscale:110245 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p050-t216	*	*			depense-fiscale:110242 grandeur:cout unite:euro
-p050-t216	0	0	165000000	1000000	exercice:2018 statut:realisation
-p050-t216	0	1	160000000	1000000	exercice:2019 statut:prevision
-p050-t216	0	2	160000000	1000000	exercice:2020 statut:prevision
-p050-t413	*	*			depense-fiscale:110244 grandeur:cout unite:euro
-p050-t413	0	0	29000000	1000000	exercice:2018 statut:realisation
-p050-t413	0	1	29000000	1000000	exercice:2019 statut:prevision
-p050-t413	0	2	29000000	1000000	exercice:2020 statut:prevision
-p050-t601	*	*			depense-fiscale:110245 grandeur:cout unite:euro
-p050-t601	0	0	35000000	1000000	exercice:2018 statut:realisation
-p050-t601	0	1	21000000	1000000	exercice:2019 statut:prevision
-p050-t601	0	2	22000000	1000000	exercice:2020 statut:prevision
-p051-c01	4	0	4094075		depense-fiscale:110246 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p051-c02	4	0	68443		depense-fiscale:110247 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p051-c03	4	0	804		depense-fiscale:110248 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p051-c04	4	0	4764		depense-fiscale:110249 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p051-t142	*	*			depense-fiscale:110246 grandeur:cout unite:euro
-p051-t142	0	0	4725000000	1000000	exercice:2018 statut:realisation
-p051-t142	0	1	4945000000	1000000	exercice:2019 statut:prevision
-p051-t142	0	2	5175000000	1000000	exercice:2020 statut:prevision
-p051-t330	*	*			depense-fiscale:110247 grandeur:cout unite:euro
-p051-t330	0	0	48000000	1000000	exercice:2018 statut:realisation
-p051-t330	0	1	5000000	1000000	exercice:2019 statut:prevision
-p051-t518	*	*			depense-fiscale:110248 grandeur:cout unite:euro
-p051-t518	0	0	1000000	1000000	exercice:2018 statut:realisation
-p051-t518	0	1	1000000	1000000	exercice:2019 statut:prevision
-p051-t518	0	2	1000000	1000000	exercice:2020 statut:prevision
-p051-t715	*	*			depense-fiscale:110249 grandeur:cout unite:euro
-p051-t715	0	0	31000000	1000000	exercice:2018 statut:realisation
-p051-t715	0	1	26000000	1000000	exercice:2019 statut:prevision
-p051-t715	0	2	26000000	1000000	exercice:2020 statut:prevision
-p052-c02	4	0	61369		depense-fiscale:110250 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p052-c03	4	0	180922		depense-fiscale:110251 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p052-c04	4	0	82379		depense-fiscale:110252 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p052-t217	*	*			depense-fiscale:110250 grandeur:cout unite:euro
-p052-t217	0	0	178000000	1000000	exercice:2018 statut:realisation
-p052-t217	0	1	156000000	1000000	exercice:2019 statut:prevision
-p052-t217	0	2	157000000	1000000	exercice:2020 statut:prevision
-p052-t414	*	*			depense-fiscale:110251 grandeur:cout unite:euro
-p052-t414	0	0	748000000	1000000	exercice:2018 statut:realisation
-p052-t414	0	1	700000000	1000000	exercice:2019 statut:prevision
-p052-t414	0	2	700000000	1000000	exercice:2020 statut:prevision
-p052-t630	*	*			depense-fiscale:110252 grandeur:cout unite:euro
-p052-t630	0	0	374000000	1000000	exercice:2018 statut:realisation
-p052-t630	0	1	350000000	1000000	exercice:2019 statut:prevision
-p052-t630	0	2	350000000	1000000	exercice:2020 statut:prevision
-p053-c01	4	0	6610		depense-fiscale:110256 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p053-c02	4	0	74		depense-fiscale:110257 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p053-c03	4	0	11441		depense-fiscale:110258 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p053-c04	4	0	2212		depense-fiscale:110259 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p053-t142	*	*			depense-fiscale:110256 grandeur:cout unite:euro
-p053-t142	0	0	148000000	1000000	exercice:2018 statut:realisation
-p053-t142	0	1	68000000	1000000	exercice:2019 statut:prevision
-p053-t142	0	2	70000000	1000000	exercice:2020 statut:prevision
-p053-t518	*	*			depense-fiscale:110258 grandeur:cout unite:euro
-p053-t518	0	0	35000000	1000000	exercice:2018 statut:realisation
-p053-t518	0	1	35000000	1000000	exercice:2019 statut:prevision
-p053-t518	0	2	35000000	1000000	exercice:2020 statut:prevision
-p053-t715	*	*			depense-fiscale:110259 grandeur:cout unite:euro
-p053-t715	0	0	17000000	1000000	exercice:2018 statut:realisation
-p053-t715	0	1	17000000	1000000	exercice:2019 statut:prevision
-p053-t715	0	2	17000000	1000000	exercice:2020 statut:prevision
-p054-c02	4	0	3196		depense-fiscale:110260 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p054-c03	4	0	156724		depense-fiscale:110261 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p054-c04	4	0	8550		depense-fiscale:110262 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p054-t217	*	*			depense-fiscale:110260 grandeur:cout unite:euro
-p054-t217	0	0	8000000	1000000	exercice:2018 statut:realisation
-p054-t217	0	1	6000000	1000000	exercice:2019 statut:prevision
-p054-t217	0	2	6000000	1000000	exercice:2020 statut:prevision
-p054-t396	*	*			depense-fiscale:110261 grandeur:cout unite:euro
-p054-t396	0	0	555000000	1000000	exercice:2018 statut:realisation
-p054-t396	0	1	784000000	1000000	exercice:2019 statut:prevision
-p054-t396	0	2	1009000000	1000000	exercice:2020 statut:prevision
-p054-t584	*	*			depense-fiscale:110262 grandeur:cout unite:euro
-p054-t584	0	0	6000000	1000000	exercice:2018 statut:realisation
-p054-t584	0	1	4000000	1000000	exercice:2019 statut:prevision
-p054-t584	0	2	4000000	1000000	exercice:2020 statut:prevision
-p055-c01	4	0	332		depense-fiscale:110263 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p055-c02	4	0	946		depense-fiscale:110264 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p055-t321	*	*			depense-fiscale:110264 grandeur:cout unite:euro
-p055-t321	0	0	1000000	1000000	exercice:2018 statut:realisation
-p055-t321	0	1	1000000	1000000	exercice:2019 statut:prevision
-p055-t321	0	2	1000000	1000000	exercice:2020 statut:prevision
-p055-t500	0	2	2000000	1000000	depense-fiscale:110265 exercice:2020 grandeur:cout statut:prevision unite:euro
-p056-c01	4	0	499344		depense-fiscale:110302 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p056-c03	4	0	7		depense-fiscale:110308 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p056-t174	*	*			depense-fiscale:110302 grandeur:cout unite:euro
-p056-t174	0	0	428000000	1000000	exercice:2018 statut:realisation
-p056-t174	0	1	362000000	1000000	exercice:2019 statut:prevision
-p056-t174	0	2	362000000	1000000	exercice:2020 statut:prevision
-p057-t181	*	*			depense-fiscale:120101 grandeur:cout unite:euro
-p057-t181	0	0	1000000	1000000	exercice:2018 statut:realisation
-p057-t181	0	1	1000000	1000000	exercice:2019 statut:prevision
-p057-t181	0	2	1000000	1000000	exercice:2020 statut:prevision
-p057-t556	*	*			depense-fiscale:120108 grandeur:cout unite:euro
-p057-t556	0	0	1740000000	1000000	exercice:2018 statut:realisation
-p057-t556	0	1	1785000000	1000000	exercice:2019 statut:prevision
-p057-t556	0	2	1785000000	1000000	exercice:2020 statut:prevision
-p057-t744	*	*			depense-fiscale:120109 grandeur:cout unite:euro
-p057-t744	0	0	465000000	1000000	exercice:2018 statut:realisation
-p057-t744	0	1	470000000	1000000	exercice:2019 statut:prevision
-p057-t744	0	2	470000000	1000000	exercice:2020 statut:prevision
-p058-c02	4	0	4200000		depense-fiscale:120111 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p058-c03	4	0	4408938		depense-fiscale:120112 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p058-t237	*	*			depense-fiscale:120111 grandeur:cout unite:euro
-p058-t237	0	0	390000000	1000000	exercice:2018 statut:realisation
-p058-t237	0	1	400000000	1000000	exercice:2019 statut:prevision
-p058-t237	0	2	400000000	1000000	exercice:2020 statut:prevision
-p058-t425	*	*			depense-fiscale:120112 grandeur:cout unite:euro
-p058-t425	0	0	70000000	1000000	exercice:2018 statut:realisation
-p058-t425	0	1	70000000	1000000	exercice:2019 statut:prevision
-p058-t425	0	2	70000000	1000000	exercice:2020 statut:prevision
-p058-t613	*	*			depense-fiscale:120113 grandeur:cout unite:euro
-p058-t613	0	0	145000000	1000000	exercice:2018 statut:realisation
-p058-t613	0	1	145000000	1000000	exercice:2019 statut:prevision
-p058-t613	0	2	145000000	1000000	exercice:2020 statut:prevision
-p059-c04	4	0	194975		depense-fiscale:120123 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p059-t133	*	*			depense-fiscale:120116 grandeur:cout unite:euro
-p059-t133	0	0	10000000	1000000	exercice:2018 statut:realisation
-p059-t133	0	1	10000000	1000000	exercice:2019 statut:prevision
-p059-t133	0	2	10000000	1000000	exercice:2020 statut:prevision
-p059-t321	*	*			depense-fiscale:120117 grandeur:cout unite:euro
-p059-t321	0	0	415000000	1000000	exercice:2018 statut:realisation
-p059-t321	0	1	430000000	1000000	exercice:2019 statut:prevision
-p059-t321	0	2	450000000	1000000	exercice:2020 statut:prevision
-p059-t687	*	*			depense-fiscale:120123 grandeur:cout unite:euro
-p059-t687	0	0	56000000	1000000	exercice:2018 statut:realisation
-p059-t687	0	1	56000000	1000000	exercice:2019 statut:prevision
-p059-t687	0	2	56000000	1000000	exercice:2020 statut:prevision
-p060-c03	4	0	1595772		depense-fiscale:120126 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p060-t178	*	*			depense-fiscale:120124 grandeur:cout unite:euro
-p060-t178	0	0	139000000	1000000	exercice:2018 statut:realisation
-p060-t178	0	1	139000000	1000000	exercice:2019 statut:prevision
-p060-t178	0	2	139000000	1000000	exercice:2020 statut:prevision
-p060-t394	*	*			depense-fiscale:120126 grandeur:cout unite:euro
-p060-t394	0	0	170000000	1000000	exercice:2018 statut:realisation
-p060-t394	0	1	165000000	1000000	exercice:2019 statut:prevision
-p060-t394	0	2	160000000	1000000	exercice:2020 statut:prevision
-p060-t590	*	*			depense-fiscale:120127 grandeur:cout unite:euro
-p060-t590	0	0	74000000	1000000	exercice:2018 statut:realisation
-p060-t590	0	1	77000000	1000000	exercice:2019 statut:prevision
-p060-t590	0	2	81000000	1000000	exercice:2020 statut:prevision
-p061-c02	4	0	5475		depense-fiscale:120129 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p061-c03	4	0	12864		depense-fiscale:120131 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p061-t542	*	*			depense-fiscale:120131 grandeur:cout unite:euro
-p061-t542	0	0	173000000	1000000	exercice:2018 statut:realisation
-p061-t542	0	1	177000000	1000000	exercice:2019 statut:prevision
-p061-t542	0	2	178000000	1000000	exercice:2020 statut:prevision
-p061-t730	*	*			depense-fiscale:120132 grandeur:cout unite:euro
-p061-t730	0	0	332000000	1000000	exercice:2018 statut:realisation
-p061-t730	0	1	335000000	1000000	exercice:2019 statut:prevision
-p061-t730	0	2	335000000	1000000	exercice:2020 statut:prevision
-p062-c02	4	0	18504		depense-fiscale:120133 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p062-t222	*	*			depense-fiscale:120133 grandeur:cout unite:euro
-p062-t222	0	0	7000000	1000000	exercice:2018 statut:realisation
-p062-t222	0	1	7000000	1000000	exercice:2019 statut:prevision
-p062-t222	0	2	7000000	1000000	exercice:2020 statut:prevision
-p062-t410	*	*			depense-fiscale:120134 grandeur:cout unite:euro
-p062-t410	0	0	28000000	1000000	exercice:2018 statut:realisation
-p062-t410	0	1	28000000	1000000	exercice:2019 statut:prevision
-p062-t410	0	2	28000000	1000000	exercice:2020 statut:prevision
-p062-t608	0	0	5000000	1000000	depense-fiscale:120137 exercice:2018 grandeur:cout statut:realisation unite:euro
-p063-c01	4	0	421522		depense-fiscale:120138 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p063-c02	4	0	8112		depense-fiscale:120139 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p063-c04	4	0	141		depense-fiscale:120141 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p063-t142	*	*			depense-fiscale:120138 grandeur:cout unite:euro
-p063-t142	0	0	300000000	1000000	exercice:2018 statut:realisation
-p063-t142	0	1	315000000	1000000	exercice:2019 statut:prevision
-p063-t142	0	2	320000000	1000000	exercice:2020 statut:prevision
-p063-t330	*	*			depense-fiscale:120139 grandeur:cout unite:euro
-p063-t330	0	0	4000000	1000000	exercice:2018 statut:realisation
-p063-t330	0	1	4000000	1000000	exercice:2019 statut:prevision
-p063-t330	0	2	4000000	1000000	exercice:2020 statut:prevision
-p063-t509	*	*			depense-fiscale:120140 grandeur:cout unite:euro
-p063-t509	0	0	6000000	1000000	exercice:2018 statut:realisation
-p063-t509	0	1	4000000	1000000	exercice:2019 statut:prevision
-p063-t509	0	2	3000000	1000000	exercice:2020 statut:prevision
-p063-t697	*	*			depense-fiscale:120141 grandeur:cout unite:euro
-p063-t697	0	0	1000000	1000000	exercice:2018 statut:realisation
-p063-t697	0	1	1000000	1000000	exercice:2019 statut:prevision
-p063-t697	0	2	1000000	1000000	exercice:2020 statut:prevision
-p064-c03	4	0	37		depense-fiscale:120143 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p064-t212	*	*			depense-fiscale:120142 grandeur:cout unite:euro
-p064-t212	0	0	20000000	1000000	exercice:2018 statut:realisation
-p064-t212	0	1	20000000	1000000	exercice:2019 statut:prevision
-p064-t212	0	2	20000000	1000000	exercice:2020 statut:prevision
-p064-t390	*	*			depense-fiscale:120143 grandeur:cout unite:euro
-p064-t390	0	0	1000000	1000000	exercice:2018 statut:realisation
-p064-t390	0	1	1000000	1000000	exercice:2019 statut:prevision
-p064-t390	0	2	1000000	1000000	exercice:2020 statut:prevision
-p064-t595	*	*			depense-fiscale:120144 grandeur:cout unite:euro
-p064-t595	0	0	27000000	1000000	exercice:2018 statut:realisation
-p064-t595	0	1	31000000	1000000	exercice:2019 statut:prevision
-p064-t595	0	2	28000000	1000000	exercice:2020 statut:prevision
-p065-c01	4	0	23455		depense-fiscale:120145 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p065-c03	4	0	5263000		depense-fiscale:120201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p065-t142	*	*			depense-fiscale:120145 grandeur:cout unite:euro
-p065-t142	0	0	10000000	1000000	exercice:2018 statut:realisation
-p065-t142	0	1	11000000	1000000	exercice:2019 statut:prevision
-p065-t142	0	2	12000000	1000000	exercice:2020 statut:prevision
-p065-t330	*	*			depense-fiscale:120146 grandeur:cout statut:prevision unite:euro
-p065-t330	0	1	1030000000	1000000	exercice:2019
-p065-t330	0	2	1880000000	1000000	exercice:2020
-p065-t529	*	*			depense-fiscale:120201 grandeur:cout unite:euro
-p065-t529	0	0	63000000	1000000	exercice:2018 statut:realisation
-p065-t529	0	1	60000000	1000000	exercice:2019 statut:prevision
-p065-t529	0	2	60000000	1000000	exercice:2020 statut:prevision
-p065-t726	*	*			depense-fiscale:120202 grandeur:cout unite:euro
-p065-t726	0	0	1902000000	1000000	exercice:2018 statut:realisation
-p065-t726	0	1	1916000000	1000000	exercice:2019 statut:prevision
-p065-t726	0	2	1916000000	1000000	exercice:2020 statut:prevision
-p066-c04	4	0	1309916		depense-fiscale:120205 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p066-t222	*	*			depense-fiscale:120203 grandeur:cout unite:euro
-p066-t222	0	0	15000000	1000000	exercice:2018 statut:realisation
-p066-t222	0	1	15000000	1000000	exercice:2019 statut:prevision
-p066-t222	0	2	15000000	1000000	exercice:2020 statut:prevision
-p066-t401	*	*			depense-fiscale:120204 grandeur:cout unite:euro
-p066-t401	0	0	420000000	1000000	exercice:2018 statut:realisation
-p066-t401	0	1	430000000	1000000	exercice:2019 statut:prevision
-p066-t401	0	2	440000000	1000000	exercice:2020 statut:prevision
-p066-t580	*	*			depense-fiscale:120205 grandeur:cout unite:euro
-p066-t580	0	0	118000000	1000000	exercice:2018 statut:realisation
-p066-t580	0	1	118000000	1000000	exercice:2019 statut:prevision
-p066-t580	0	2	118000000	1000000	exercice:2020 statut:prevision
-p067-c01	4	0	169000		depense-fiscale:120206 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p067-c02	4	0	39017		depense-fiscale:120207 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p067-c04	4	0	571582		depense-fiscale:120306 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p067-t142	*	*			depense-fiscale:120206 grandeur:cout unite:euro
-p067-t142	0	0	77000000	1000000	exercice:2018 statut:realisation
-p067-t142	0	1	80000000	1000000	exercice:2019 statut:prevision
-p067-t142	0	2	80000000	1000000	exercice:2020 statut:prevision
-p067-t321	0	0	1000000	1000000	depense-fiscale:120207 exercice:2018 grandeur:cout statut:realisation unite:euro
-p067-t717	0	0	2000000	1000000	depense-fiscale:120306 exercice:2018 grandeur:cout statut:realisation unite:euro
-p068-c02	4	0	14497779		depense-fiscale:120401 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p068-c03	4	0	128		depense-fiscale:120402 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p068-t228	*	*			depense-fiscale:120401 grandeur:cout unite:euro
-p068-t228	0	0	4376000000	1000000	exercice:2018 statut:realisation
-p068-t228	0	1	4383000000	1000000	exercice:2019 statut:prevision
-p068-t228	0	2	4515000000	1000000	exercice:2020 statut:prevision
-p068-t425	*	*			depense-fiscale:120402 grandeur:cout unite:euro
-p068-t425	0	0	1000000	1000000	exercice:2018 statut:realisation
-p068-t425	0	1	7000000	1000000	exercice:2019 statut:prevision
-p068-t633	*	*			depense-fiscale:120501 grandeur:cout unite:euro
-p068-t633	0	0	300000000	1000000	exercice:2018 statut:realisation
-p068-t633	0	1	300000000	1000000	exercice:2019 statut:prevision
-p068-t633	0	2	300000000	1000000	exercice:2020 statut:prevision
-p069-c01	4	0	5247		depense-fiscale:120503 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p069-c02	4	0	614		depense-fiscale:120504 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p069-c03	4	0	4681		depense-fiscale:120506 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p069-t142	0	0	63000000	1000000	depense-fiscale:120503 exercice:2018 grandeur:cout statut:realisation unite:euro
-p069-t356	0	0	32000000	1000000	depense-fiscale:120504 exercice:2018 grandeur:cout statut:realisation unite:euro
-p069-t552	0	0	31000000	1000000	depense-fiscale:120506 exercice:2018 grandeur:cout statut:realisation unite:euro
-p070-c02	4	0	35043		depense-fiscale:120508 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p070-t356	*	*			depense-fiscale:120508 grandeur:cout unite:euro
-p070-t356	0	0	148000000	1000000	exercice:2018 statut:realisation
-p070-t356	0	1	129000000	1000000	exercice:2019 statut:prevision
-p070-t356	0	2	132000000	1000000	exercice:2020 statut:prevision
-p071-c02	4	0	1797000		depense-fiscale:130201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p071-c03	4	0	51000		depense-fiscale:130203 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p071-t380	0	0	1840000000	1000000	depense-fiscale:130201 exercice:2018 grandeur:cout statut:realisation unite:euro
-p071-t576	0	0	41000000	1000000	depense-fiscale:130203 exercice:2018 grandeur:cout statut:realisation unite:euro
-p072-c01	4	0	65600		depense-fiscale:130204 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p072-c02	4	0	4500		depense-fiscale:130207 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p072-c03	4	0	168500		depense-fiscale:130208 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p072-t142	*	*			depense-fiscale:130204 grandeur:cout unite:euro
-p072-t142	0	0	44000000	1000000	exercice:2018 statut:realisation
-p072-t142	0	1	44000000	1000000	exercice:2019 statut:prevision
-p072-t142	0	2	44000000	1000000	exercice:2020 statut:prevision
-p072-t338	0	0	4000000	1000000	depense-fiscale:130207 exercice:2018 grandeur:cout statut:realisation unite:euro
-p072-t534	0	0	192000000	1000000	depense-fiscale:130208 exercice:2018 grandeur:cout statut:realisation unite:euro
-p072-t739	*	*			depense-fiscale:130209 grandeur:cout unite:euro
-p072-t739	0	0	10000000	1000000	exercice:2018 statut:realisation
-p072-t739	0	1	5000000	1000000	exercice:2019 statut:prevision
-p073-c01	0	0	14000		depense-fiscale:130209 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p073-c02	4	0	12000		depense-fiscale:130211 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p073-c03	4	0	235		depense-fiscale:130213 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p073-c04	4	0	28000		depense-fiscale:130214 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p073-t254	*	*			depense-fiscale:130211 grandeur:cout unite:euro
-p073-t254	0	0	15000000	1000000	exercice:2018 statut:realisation
-p073-t254	0	1	15000000	1000000	exercice:2019 statut:prevision
-p073-t254	0	2	15000000	1000000	exercice:2020 statut:prevision
-p073-t637	*	*			depense-fiscale:130214 grandeur:cout unite:euro
-p073-t637	0	0	51000000	1000000	exercice:2018 statut:realisation
-p073-t637	0	1	51000000	1000000	exercice:2019 statut:prevision
-p073-t637	0	2	51000000	1000000	exercice:2020 statut:prevision
-p074-c01	4	0	52000		depense-fiscale:130215 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p074-c02	4	0	1500		depense-fiscale:130217 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p074-c03	4	0	3400		depense-fiscale:130218 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p074-t142	*	*			depense-fiscale:130215 grandeur:cout unite:euro
-p074-t142	0	0	62000000	1000000	exercice:2018 statut:realisation
-p074-t142	0	1	62000000	1000000	exercice:2019 statut:prevision
-p074-t142	0	2	62000000	1000000	exercice:2020 statut:prevision
-p074-t338	*	*			depense-fiscale:130217 grandeur:cout unite:euro
-p074-t338	0	0	3000000	1000000	exercice:2018 statut:realisation
-p074-t338	0	1	3000000	1000000	exercice:2019 statut:prevision
-p074-t338	0	2	3000000	1000000	exercice:2020 statut:prevision
-p074-t534	*	*			depense-fiscale:130218 grandeur:cout unite:euro
-p074-t534	0	0	5000000	1000000	exercice:2018 statut:realisation
-p074-t534	0	1	25000000	1000000	exercice:2019 statut:prevision
-p074-t534	0	2	38000000	1000000	exercice:2020 statut:prevision
-p075-c02	4	0	24000000		depense-fiscale:140101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p075-c03	4	0	60500000		depense-fiscale:140102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p075-t165	*	*			depense-fiscale:130302 grandeur:cout unite:euro
-p075-t165	0	0	62000000	1000000	exercice:2018 statut:realisation
-p075-t165	0	1	62000000	1000000	exercice:2019 statut:prevision
-p075-t165	0	2	62000000	1000000	exercice:2020 statut:prevision
-p075-t452	*	*			depense-fiscale:140101 grandeur:cout unite:euro
-p075-t452	0	0	854000000	1000000	exercice:2018 statut:realisation
-p075-t452	0	1	437000000	1000000	exercice:2019 statut:prevision
-p075-t452	0	2	441000000	1000000	exercice:2020 statut:prevision
-p075-t631	*	*			depense-fiscale:140102 grandeur:cout unite:euro
-p075-t631	0	0	277000000	1000000	exercice:2018 statut:realisation
-p075-t631	0	1	153000000	1000000	exercice:2019 statut:prevision
-p075-t631	0	2	163000000	1000000	exercice:2020 statut:prevision
-p076-c02	4	0	24100000		depense-fiscale:140104 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p076-c03	4	0	8500000		depense-fiscale:140105 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p076-t133	*	*			depense-fiscale:140103 grandeur:cout unite:euro
-p076-t133	0	0	30000000	1000000	exercice:2018 statut:realisation
-p076-t133	0	1	16000000	1000000	exercice:2019 statut:prevision
-p076-t133	0	2	16000000	1000000	exercice:2020 statut:prevision
-p076-t312	*	*			depense-fiscale:140104 grandeur:cout unite:euro
-p076-t312	0	0	127000000	1000000	exercice:2018 statut:realisation
-p076-t312	0	1	69000000	1000000	exercice:2019 statut:prevision
-p076-t312	0	2	72000000	1000000	exercice:2020 statut:prevision
-p076-t490	*	*			depense-fiscale:140105 grandeur:cout unite:euro
-p076-t490	0	0	30000000	1000000	exercice:2018 statut:realisation
-p076-t490	0	1	16000000	1000000	exercice:2019 statut:prevision
-p076-t490	0	2	15000000	1000000	exercice:2020 statut:prevision
-p076-t669	*	*			depense-fiscale:140106 grandeur:cout unite:euro
-p076-t669	0	0	11000000	1000000	exercice:2018 statut:realisation
-p076-t669	0	1	5000000	1000000	exercice:2019 statut:prevision
-p076-t669	0	2	5000000	1000000	exercice:2020 statut:prevision
-p077-c03	4	0	10600000		depense-fiscale:140109 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p077-t352	*	*			depense-fiscale:140109 grandeur:cout unite:euro
-p077-t352	0	0	300000000	1000000	exercice:2018 statut:realisation
-p077-t352	0	1	290000000	1000000	exercice:2019 statut:prevision
-p077-t352	0	2	290000000	1000000	exercice:2020 statut:prevision
-p077-t709	0	0	165000000	1000000	depense-fiscale:140117 exercice:2018 grandeur:cout statut:realisation unite:euro
-p078-t217	*	*			depense-fiscale:140119 grandeur:cout unite:euro
-p078-t217	0	0	1596000000	1000000	exercice:2018 statut:realisation
-p078-t217	0	1	1464000000	1000000	exercice:2019 statut:prevision
-p078-t217	0	2	1466000000	1000000	exercice:2020 statut:prevision
-p078-t405	*	*			depense-fiscale:140120 grandeur:cout unite:euro
-p078-t405	0	0	10000000	1000000	exercice:2018 statut:realisation
-p078-t405	0	1	10000000	1000000	exercice:2019 statut:prevision
-p078-t405	0	2	10000000	1000000	exercice:2020 statut:prevision
-p079-t142	*	*			depense-fiscale:140122 grandeur:cout unite:euro
-p079-t142	0	0	17000000	1000000	exercice:2018 statut:realisation
-p079-t142	0	1	7000000	1000000	exercice:2019 statut:prevision
-p079-t142	0	2	7000000	1000000	exercice:2020 statut:prevision
-p079-t321	*	*			depense-fiscale:140123 grandeur:cout unite:euro
-p079-t321	0	0	252000000	1000000	exercice:2018 statut:realisation
-p079-t321	0	1	91000000	1000000	exercice:2019 statut:prevision
-p079-t321	0	2	89000000	1000000	exercice:2020 statut:prevision
-p079-t695	0	0	1000000	1000000	depense-fiscale:140125 exercice:2018 grandeur:cout statut:realisation unite:euro
-p080-c02	4	0	13260		depense-fiscale:140126 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p080-t202	*	*			depense-fiscale:140126 grandeur:cout unite:euro
-p080-t202	0	0	3000000	1000000	exercice:2018 statut:realisation
-p080-t202	0	1	3000000	1000000	exercice:2019 statut:prevision
-p080-t202	0	2	3000000	1000000	exercice:2020 statut:prevision
-p081-t142	*	*			depense-fiscale:140309 grandeur:cout unite:euro
-p081-t142	0	0	1000000	1000000	exercice:2018 statut:realisation
-p081-t142	0	1	1000000	1000000	exercice:2019 statut:prevision
-p081-t142	0	2	2000000	1000000	exercice:2020 statut:prevision
-p081-t424	*	*			depense-fiscale:150114 grandeur:cout unite:euro
-p081-t424	0	0	10000000	1000000	exercice:2018 statut:realisation
-p081-t424	0	1	10000000	1000000	exercice:2019 statut:prevision
-p081-t424	0	2	10000000	1000000	exercice:2020 statut:prevision
-p081-t612	*	*			depense-fiscale:150117 grandeur:cout unite:euro
-p081-t612	0	0	10000000	1000000	exercice:2018 statut:realisation
-p081-t612	0	1	10000000	1000000	exercice:2019 statut:prevision
-p081-t612	0	2	10000000	1000000	exercice:2020 statut:prevision
-p082-t151	*	*			depense-fiscale:150118 grandeur:cout unite:euro
-p082-t151	0	0	10000000	1000000	exercice:2018 statut:realisation
-p082-t151	0	1	10000000	1000000	exercice:2019 statut:prevision
-p082-t151	0	2	10000000	1000000	exercice:2020 statut:prevision
-p082-t546	*	*			depense-fiscale:150120 grandeur:cout unite:euro
-p082-t546	0	0	45000000	1000000	exercice:2018 statut:realisation
-p082-t546	0	1	45000000	1000000	exercice:2019 statut:prevision
-p082-t546	0	2	45000000	1000000	exercice:2020 statut:prevision
-p083-t261	0	0	20000000	1000000	depense-fiscale:150201 exercice:2018 grandeur:cout statut:realisation unite:euro
-p083-t457	0	0	30000000	1000000	depense-fiscale:150203 exercice:2018 grandeur:cout statut:realisation unite:euro
-p084-t188	*	*			depense-fiscale:150403 grandeur:cout unite:euro
-p084-t188	0	0	5000000	1000000	exercice:2018 statut:realisation
-p084-t188	0	1	5000000	1000000	exercice:2019 statut:prevision
-p084-t188	0	2	5000000	1000000	exercice:2020 statut:prevision
-p084-t376	*	*			depense-fiscale:150405 grandeur:cout unite:euro
-p084-t376	0	0	5000000	1000000	exercice:2018 statut:realisation
-p084-t376	0	1	5000000	1000000	exercice:2019 statut:prevision
-p084-t376	0	2	5000000	1000000	exercice:2020 statut:prevision
-p085-c01	4	0	4303		depense-fiscale:150515 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p085-c02	4	0	9548		depense-fiscale:150518 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p085-t159	*	*			depense-fiscale:150515 grandeur:cout unite:euro
-p085-t159	0	0	387000000	1000000	exercice:2018 statut:realisation
-p085-t159	0	1	130000000	1000000	exercice:2019 statut:prevision
-p085-t347	*	*			depense-fiscale:150518 grandeur:cout unite:euro
-p085-t347	0	0	239000000	1000000	exercice:2018 statut:realisation
-p085-t347	0	1	134000000	1000000	exercice:2019 statut:prevision
-p085-t347	0	2	120000000	1000000	exercice:2020 statut:prevision
-p085-t564	*	*			depense-fiscale:150701 grandeur:cout unite:euro
-p085-t564	0	0	125000000	1000000	exercice:2018 statut:realisation
-p085-t564	0	1	125000000	1000000	exercice:2019 statut:prevision
-p087-c03	4	0	507		depense-fiscale:150712 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p087-t142	0	0	75000000	1000000	depense-fiscale:150708 exercice:2018 grandeur:cout statut:realisation unite:euro
-p087-t518	*	*			depense-fiscale:150712 grandeur:cout unite:euro
-p087-t518	0	0	4000000	1000000	exercice:2018 statut:realisation
-p087-t518	0	1	3000000	1000000	exercice:2019 statut:prevision
-p087-t518	0	2	3000000	1000000	exercice:2020 statut:prevision
-p087-t706	0	0	1000000	1000000	depense-fiscale:150713 exercice:2018 grandeur:cout statut:realisation unite:euro
-p088-c04	4	0	7800		depense-fiscale:160204 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p088-t682	*	*			depense-fiscale:160204 grandeur:cout unite:euro
-p088-t682	0	0	26000000	1000000	exercice:2018 statut:realisation
-p088-t682	0	1	26000000	1000000	exercice:2019 statut:prevision
-p088-t682	0	2	26000000	1000000	exercice:2020 statut:prevision
-p089-c03	4	0	229		depense-fiscale:160206 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p089-t188	*	*			depense-fiscale:160205 grandeur:cout unite:euro
-p089-t188	0	0	22000000	1000000	exercice:2018 statut:realisation
-p089-t188	0	1	22000000	1000000	exercice:2019 statut:prevision
-p089-t188	0	2	22000000	1000000	exercice:2020 statut:prevision
-p089-t584	*	*			depense-fiscale:160301 grandeur:cout unite:euro
-p089-t584	0	0	7000000	1000000	exercice:2018 statut:realisation
-p089-t584	0	1	7000000	1000000	exercice:2019 statut:prevision
-p089-t584	0	2	7000000	1000000	exercice:2020 statut:prevision
-p090-c03	4	0	463		depense-fiscale:160406 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p090-t133	*	*			depense-fiscale:160302 grandeur:cout unite:euro
-p090-t133	0	0	13000000	1000000	exercice:2018 statut:realisation
-p090-t133	0	1	13000000	1000000	exercice:2019 statut:prevision
-p090-t133	0	2	13000000	1000000	exercice:2020 statut:prevision
-p090-t520	*	*			depense-fiscale:160406 grandeur:cout unite:euro
-p090-t520	0	0	1000000	1000000	exercice:2018 statut:realisation
-p090-t520	0	1	1000000	1000000	exercice:2019 statut:prevision
-p090-t520	0	2	1000000	1000000	exercice:2020 statut:prevision
-p091-c01	4	0	38200		depense-fiscale:170103 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p091-c02	4	0	4700		depense-fiscale:170105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p091-t172	0	0	87000000	1000000	depense-fiscale:170103 exercice:2018 grandeur:cout statut:realisation unite:euro
-p091-t359	0	0	12000000	1000000	depense-fiscale:170105 exercice:2018 grandeur:cout statut:realisation unite:euro
-p091-t545	*	*			depense-fiscale:170106 grandeur:cout statut:prevision unite:euro
-p091-t545	0	1	90000000	1000000	exercice:2019
-p091-t545	0	2	120000000	1000000	exercice:2020
-p091-t752	*	*			depense-fiscale:170201 grandeur:cout unite:euro
-p091-t752	0	0	38000000	1000000	exercice:2018 statut:realisation
-p091-t752	0	1	42000000	1000000	exercice:2019 statut:prevision
-p091-t752	0	2	32000000	1000000	exercice:2020 statut:prevision
-p092-c01	0	0	14053		depense-fiscale:170201 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p092-t274	0	0	30000000	1000000	depense-fiscale:170306 exercice:2018 grandeur:cout statut:realisation unite:euro
-p093-c02	4	0	15		depense-fiscale:180101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p093-t640	*	*			depense-fiscale:180105 grandeur:cout unite:euro
-p093-t640	0	0	1000000	1000000	exercice:2018 statut:realisation
-p093-t640	0	1	1000000	1000000	exercice:2019 statut:prevision
-p093-t640	0	2	1000000	1000000	exercice:2020 statut:prevision
-p094-c02	4	0	2708		depense-fiscale:190208 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p094-t156	0	0	5000000	1000000	depense-fiscale:180309 exercice:2018 grandeur:cout statut:realisation unite:euro
-p094-t460	*	*			depense-fiscale:190208 grandeur:cout unite:euro
-p094-t460	0	0	106000000	1000000	exercice:2018 statut:realisation
-p094-t460	0	1	77000000	1000000	exercice:2019 statut:prevision
-p095-t142	0	0	18000000	1000000	depense-fiscale:190212 exercice:2018 grandeur:cout statut:realisation unite:euro
-p096-t296	0	0	3000000	1000000	depense-fiscale:200214 exercice:2018 grandeur:cout statut:realisation unite:euro
-p096-t483	*	*			depense-fiscale:200215 grandeur:cout unite:euro
-p096-t483	0	0	1000000	1000000	exercice:2018 statut:realisation
-p096-t483	0	1	1000000	1000000	exercice:2019 statut:prevision
-p096-t679	0	0	1000000	1000000	depense-fiscale:200216 exercice:2018 grandeur:cout statut:realisation unite:euro
-p097-c03	4	0	21087		depense-fiscale:200302 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p097-t196	*	*			depense-fiscale:200217 grandeur:cout unite:euro
-p097-t196	0	0	6000000	1000000	exercice:2018 statut:realisation
-p097-t196	0	1	8000000	1000000	exercice:2019 statut:prevision
-p097-t196	0	2	8000000	1000000	exercice:2020 statut:prevision
-p097-t411	*	*			depense-fiscale:200302 grandeur:cout unite:euro
-p097-t411	0	0	6200000000	1000000	exercice:2018 statut:realisation
-p097-t411	0	1	6500000000	1000000	exercice:2019 statut:prevision
-p097-t411	0	2	6500000000	1000000	exercice:2020 statut:prevision
-p098-t133	*	*			depense-fiscale:200310 grandeur:cout unite:euro
-p098-t133	0	0	190000000	1000000	exercice:2018 statut:realisation
-p098-t133	0	1	195000000	1000000	exercice:2019 statut:prevision
-p098-t133	0	2	200000000	1000000	exercice:2020 statut:prevision
-p099-c01	4	0	202000		depense-fiscale:200401 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p099-t142	*	*			depense-fiscale:200401 grandeur:cout unite:euro
-p099-t142	0	0	750000000	1000000	exercice:2018 statut:realisation
-p099-t142	0	1	740000000	1000000	exercice:2019 statut:prevision
-p099-t142	0	2	715000000	1000000	exercice:2020 statut:prevision
-p099-t347	*	*			depense-fiscale:200402 grandeur:cout unite:euro
-p099-t347	0	0	8000000	1000000	exercice:2018 statut:realisation
-p099-t347	0	1	13000000	1000000	exercice:2019 statut:prevision
-p099-t347	0	2	26000000	1000000	exercice:2020 statut:prevision
-p100-c01	4	0	1295		depense-fiscale:210102 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p100-t185	0	0	12000000	1000000	depense-fiscale:210102 exercice:2018 grandeur:cout statut:realisation unite:euro
-p100-t384	*	*			depense-fiscale:210203 grandeur:cout unite:euro
-p100-t384	0	0	5000000	1000000	exercice:2018 statut:realisation
-p100-t384	0	1	5000000	1000000	exercice:2019 statut:prevision
-p100-t384	0	2	5000000	1000000	exercice:2020 statut:prevision
-p101-c01	4	0	5504		depense-fiscale:210305 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p101-c04	4	0	10874		depense-fiscale:210308 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p101-t133	*	*			depense-fiscale:210305 grandeur:cout unite:euro
-p101-t133	0	0	82000000	1000000	exercice:2018 statut:realisation
-p101-t133	0	1	100000000	1000000	exercice:2019 statut:prevision
-p101-t678	*	*			depense-fiscale:210308 grandeur:cout unite:euro
-p101-t678	0	0	110000000	1000000	exercice:2018 statut:realisation
-p101-t678	0	1	115000000	1000000	exercice:2019 statut:prevision
-p102-c02	4	0	77086		depense-fiscale:210309 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p102-c03	4	0	128070		depense-fiscale:210311 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p102-c04	4	0	1623		depense-fiscale:210312 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p102-t164	0	0	817000000	1000000	depense-fiscale:210309 exercice:2018 grandeur:cout statut:realisation unite:euro
-p102-t343	*	*			depense-fiscale:210311 grandeur:cout unite:euro
-p102-t343	0	0	198000000	1000000	exercice:2018 statut:realisation
-p102-t343	0	1	180000000	1000000	exercice:2019 statut:prevision
-p102-t521	0	0	26000000	1000000	depense-fiscale:210312 exercice:2018 grandeur:cout statut:realisation unite:euro
-p102-t700	*	*			depense-fiscale:210313 grandeur:cout unite:euro
-p102-t700	0	0	899000000	1000000	exercice:2018 statut:realisation
-p102-t700	0	1	1062000000	1000000	exercice:2019 statut:prevision
-p102-t700	0	2	1284000000	1000000	exercice:2020 statut:prevision
-p103-c02	4	0	215050		depense-fiscale:210315 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p103-c03	4	0	15255		depense-fiscale:210316 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p103-c04	4	0	1773		depense-fiscale:210318 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p103-t201	*	*			depense-fiscale:210315 grandeur:cout unite:euro
-p103-t201	0	0	52000000	1000000	exercice:2018 statut:realisation
-p103-t201	0	1	52000000	1000000	exercice:2019 statut:prevision
-p103-t201	0	2	52000000	1000000	exercice:2020 statut:prevision
-p103-t380	*	*			depense-fiscale:210316 grandeur:cout unite:euro
-p103-t380	0	0	37000000	1000000	exercice:2018 statut:realisation
-p103-t380	0	1	54000000	1000000	exercice:2019 statut:prevision
-p103-t380	0	2	54000000	1000000	exercice:2020 statut:prevision
-p103-t567	*	*			depense-fiscale:210318 grandeur:cout unite:euro
-p103-t567	0	0	25000000	1000000	exercice:2018 statut:realisation
-p103-t567	0	1	25000000	1000000	exercice:2019 statut:prevision
-p103-t567	0	2	25000000	1000000	exercice:2020 statut:prevision
-p103-t745	0	0	5000000	1000000	depense-fiscale:210320 exercice:2018 grandeur:cout statut:realisation unite:euro
-p104-c01	0	0	1419		depense-fiscale:210320 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p104-c03	4	0	6300		depense-fiscale:210322 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p104-t237	*	*			depense-fiscale:210321 grandeur:cout unite:euro
-p104-t237	0	0	46000000	1000000	exercice:2018 statut:realisation
-p104-t237	0	1	39000000	1000000	exercice:2019 statut:prevision
-p104-t237	0	2	35000000	1000000	exercice:2020 statut:prevision
-p104-t425	*	*			depense-fiscale:210322 grandeur:cout unite:euro
-p104-t425	0	0	64000000	1000000	exercice:2018 statut:realisation
-p104-t425	0	1	64000000	1000000	exercice:2019 statut:prevision
-p104-t425	0	2	68000000	1000000	exercice:2020 statut:prevision
-p105-c01	4	0	1244916		depense-fiscale:210324 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p105-c02	4	0	1284		depense-fiscale:210325 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p105-c03	4	0	3300		depense-fiscale:220101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p105-t133	*	*			depense-fiscale:210324 grandeur:cout unite:euro
-p105-t133	0	0	19414000000	1000000	exercice:2018 statut:realisation
-p105-t133	0	1	19178000000	1000000	exercice:2019 statut:prevision
-p105-t133	0	2	9019000000	1000000	exercice:2020 statut:prevision
-p105-t321	*	*			depense-fiscale:210325 grandeur:cout unite:euro
-p105-t321	0	0	110000000	1000000	exercice:2018 statut:realisation
-p105-t321	0	1	110000000	1000000	exercice:2019 statut:prevision
-p105-t607	*	*			depense-fiscale:220101 grandeur:cout unite:euro
-p105-t607	0	0	28000000	1000000	exercice:2018 statut:realisation
-p105-t607	0	1	25000000	1000000	exercice:2019 statut:prevision
-p105-t607	0	2	15000000	1000000	exercice:2020 statut:prevision
-p106-c01	4	0	17800		depense-fiscale:220102 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p106-c02	4	0	23800		depense-fiscale:220104 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p106-c03	4	0	500		depense-fiscale:220105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p106-t151	*	*			depense-fiscale:220102 grandeur:cout unite:euro
-p106-t151	0	0	175000000	1000000	exercice:2018 statut:realisation
-p106-t151	0	1	176000000	1000000	exercice:2019 statut:prevision
-p106-t151	0	2	183000000	1000000	exercice:2020 statut:prevision
-p106-t339	*	*			depense-fiscale:220104 grandeur:cout unite:euro
-p106-t339	0	0	144000000	1000000	exercice:2018 statut:realisation
-p106-t339	0	1	146000000	1000000	exercice:2019 statut:prevision
-p106-t339	0	2	151000000	1000000	exercice:2020 statut:prevision
-p106-t527	*	*			depense-fiscale:220105 grandeur:cout unite:euro
-p106-t527	0	0	2000000	1000000	exercice:2018 statut:realisation
-p106-t527	0	1	1000000	1000000	exercice:2019 statut:prevision
-p107-t185	*	*			depense-fiscale:230102 grandeur:cout statut:prevision unite:euro
-p107-t185	0	1	3000000	1000000	exercice:2019
-p107-t185	0	2	16000000	1000000	exercice:2020
-p107-t372	0	2	2000000	1000000	depense-fiscale:230103 exercice:2020 grandeur:cout statut:prevision unite:euro
-p108-c01	4	0	632		depense-fiscale:230202 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p108-c02	4	0	1495		depense-fiscale:230203 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p108-c03	4	0	140		depense-fiscale:230303 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p108-c04	4	0	68		depense-fiscale:230403 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p108-t326	*	*			depense-fiscale:230203 grandeur:cout unite:euro
-p108-t326	0	0	5000000	1000000	exercice:2018 statut:realisation
-p108-t326	0	1	4000000	1000000	exercice:2019 statut:prevision
-p108-t326	0	2	3000000	1000000	exercice:2020 statut:prevision
-p108-t534	*	*			depense-fiscale:230303 grandeur:cout unite:euro
-p108-t534	0	0	2000000	1000000	exercice:2018 statut:realisation
-p108-t534	0	1	2000000	1000000	exercice:2019 statut:prevision
-p108-t534	0	2	2000000	1000000	exercice:2020 statut:prevision
-p108-t732	*	*			depense-fiscale:230403 grandeur:cout unite:euro
-p108-t732	0	0	1000000	1000000	exercice:2018 statut:realisation
-p108-t732	0	1	1000000	1000000	exercice:2019 statut:prevision
-p108-t732	0	2	1000000	1000000	exercice:2020 statut:prevision
-p109-c03	4	0	200		depense-fiscale:230409 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p109-t420	0	0	7000000	1000000	depense-fiscale:230409 exercice:2018 grandeur:cout statut:realisation unite:euro
-p109-t608	*	*			depense-fiscale:230410 grandeur:cout unite:euro
-p109-t608	0	0	5000000	1000000	exercice:2018 statut:realisation
-p109-t608	0	1	5000000	1000000	exercice:2019 statut:prevision
-p109-t608	0	2	5000000	1000000	exercice:2020 statut:prevision
-p110-c01	4	0	1		depense-fiscale:230411 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p110-t133	0	0	1000000	1000000	depense-fiscale:230411 exercice:2018 grandeur:cout statut:realisation unite:euro
-p111-c04	4	0	19500		depense-fiscale:230602 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p111-t142	0	0	3000000	1000000	depense-fiscale:230509 exercice:2018 grandeur:cout statut:realisation unite:euro
-p111-t734	*	*			depense-fiscale:230602 grandeur:cout unite:euro
-p111-t734	0	0	89000000	1000000	exercice:2018 statut:realisation
-p111-t734	0	1	90000000	1000000	exercice:2019 statut:prevision
-p111-t734	0	2	94000000	1000000	exercice:2020 statut:prevision
-p112-c02	4	0	420		depense-fiscale:230604 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p112-c03	4	0	550		depense-fiscale:230605 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p112-c04	4	0	800		depense-fiscale:230606 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p112-t232	*	*			depense-fiscale:230604 grandeur:cout unite:euro
-p112-t232	0	0	13000000	1000000	exercice:2018 statut:realisation
-p112-t232	0	1	13000000	1000000	exercice:2019 statut:prevision
-p112-t232	0	2	14000000	1000000	exercice:2020 statut:prevision
-p112-t418	*	*			depense-fiscale:230605 grandeur:cout unite:euro
-p112-t418	0	0	4000000	1000000	exercice:2018 statut:realisation
-p112-t418	0	1	4000000	1000000	exercice:2019 statut:prevision
-p112-t418	0	2	4000000	1000000	exercice:2020 statut:prevision
-p112-t606	*	*			depense-fiscale:230606 grandeur:cout unite:euro
-p112-t606	0	0	6000000	1000000	exercice:2018 statut:realisation
-p112-t606	0	1	6000000	1000000	exercice:2019 statut:prevision
-p112-t606	0	2	7000000	1000000	exercice:2020 statut:prevision
-p113-t339	*	*			depense-fiscale:230608 grandeur:cout statut:prevision unite:euro
-p113-t339	0	1	1000000	1000000	exercice:2019
-p113-t339	0	2	1000000	1000000	exercice:2020
-p113-t527	0	2	1000000	1000000	depense-fiscale:230609 exercice:2020 grandeur:cout statut:prevision unite:euro
-p114-c01	4	0	1077		depense-fiscale:300101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p114-t302	*	*			depense-fiscale:300101 grandeur:cout unite:euro
-p114-t302	0	0	125000000	1000000	exercice:2018 statut:realisation
-p114-t302	0	1	140000000	1000000	exercice:2019 statut:prevision
-p114-t302	0	2	140000000	1000000	exercice:2020 statut:prevision
-p114-t489	*	*			depense-fiscale:300102 grandeur:cout unite:euro
-p114-t489	0	0	1250000000	1000000	exercice:2018 statut:realisation
-p114-t489	0	1	1240000000	1000000	exercice:2019 statut:prevision
-p114-t489	0	2	1160000000	1000000	exercice:2020 statut:prevision
-p115-c04	4	0	193		depense-fiscale:300111 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p115-t352	*	*			depense-fiscale:300110 grandeur:cout unite:euro
-p115-t352	0	0	8000000	1000000	exercice:2018 statut:realisation
-p115-t352	0	1	8000000	1000000	exercice:2019 statut:prevision
-p115-t352	0	2	8000000	1000000	exercice:2020 statut:prevision
-p115-t554	*	*			depense-fiscale:300111 grandeur:cout unite:euro
-p115-t554	0	0	10000000	1000000	exercice:2018 statut:realisation
-p115-t554	0	1	10000000	1000000	exercice:2019 statut:prevision
-p115-t554	0	2	10000000	1000000	exercice:2020 statut:prevision
-p116-c02	4	0	50		depense-fiscale:300203 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p116-t335	*	*			depense-fiscale:300203 grandeur:cout unite:euro
-p116-t335	0	0	150000000	1000000	exercice:2018 statut:realisation
-p116-t335	0	1	180000000	1000000	exercice:2019 statut:prevision
-p117-t259	0	0	520000000	1000000	depense-fiscale:300206 exercice:2018 grandeur:cout statut:realisation unite:euro
-p117-t652	*	*			depense-fiscale:300208 grandeur:cout unite:euro
-p117-t652	0	0	5000000	1000000	exercice:2018 statut:realisation
-p117-t652	0	1	5000000	1000000	exercice:2019 statut:prevision
-p117-t652	0	2	5000000	1000000	exercice:2020 statut:prevision
-p118-c03	4	0	3787		depense-fiscale:300211 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p118-t149	*	*			depense-fiscale:300209 grandeur:cout unite:euro
-p118-t149	0	0	6000000	1000000	exercice:2018 statut:realisation
-p118-t149	0	1	6000000	1000000	exercice:2019 statut:prevision
-p118-t149	0	2	6000000	1000000	exercice:2020 statut:prevision
-p118-t328	0	0	650000000	1000000	depense-fiscale:300210 exercice:2018 grandeur:cout statut:realisation unite:euro
-p118-t516	*	*			depense-fiscale:300211 grandeur:cout unite:euro
-p118-t516	0	0	97000000	1000000	exercice:2018 statut:realisation
-p118-t516	0	1	97000000	1000000	exercice:2019 statut:prevision
-p118-t516	0	2	97000000	1000000	exercice:2020 statut:prevision
-p119-t566	*	*			depense-fiscale:320105 grandeur:cout unite:euro
-p119-t566	0	0	15000000	1000000	exercice:2018 statut:realisation
-p119-t566	0	1	15000000	1000000	exercice:2019 statut:prevision
-p119-t566	0	2	15000000	1000000	exercice:2020 statut:prevision
-p120-c02	4	0	1550		depense-fiscale:320113 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p120-t330	*	*			depense-fiscale:320113 grandeur:cout unite:euro
-p120-t330	0	0	67000000	1000000	exercice:2018 statut:realisation
-p120-t330	0	1	65000000	1000000	exercice:2019 statut:prevision
-p120-t536	*	*			depense-fiscale:320115 grandeur:cout unite:euro
-p120-t536	0	0	20000000	1000000	exercice:2018 statut:realisation
-p120-t536	0	1	20000000	1000000	exercice:2019 statut:prevision
-p120-t536	0	2	20000000	1000000	exercice:2020 statut:prevision
-p121-c02	4	0	8		depense-fiscale:320118 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p121-c03	4	0	60		depense-fiscale:320119 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p121-c04	4	0	319		depense-fiscale:320121 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p121-t232	*	*			depense-fiscale:320118 grandeur:cout unite:euro
-p121-t232	0	0	7000000	1000000	exercice:2018 statut:realisation
-p121-t232	0	1	7000000	1000000	exercice:2019 statut:prevision
-p121-t410	0	0	32000000	1000000	depense-fiscale:320119 exercice:2018 grandeur:cout statut:realisation unite:euro
-p121-t597	0	0	169000000	1000000	depense-fiscale:320121 exercice:2018 grandeur:cout statut:realisation unite:euro
-p122-c02	4	0	203		depense-fiscale:320128 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p122-c03	4	0	184		depense-fiscale:320129 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p122-c04	4	0	52		depense-fiscale:320134 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p122-t142	*	*			depense-fiscale:320122 grandeur:cout unite:euro
-p122-t142	0	0	10000000	1000000	exercice:2018 statut:realisation
-p122-t142	0	1	10000000	1000000	exercice:2019 statut:prevision
-p122-t142	0	2	10000000	1000000	exercice:2020 statut:prevision
-p122-t329	0	0	11000000	1000000	depense-fiscale:320128 exercice:2018 grandeur:cout statut:realisation unite:euro
-p122-t508	0	0	90000000	1000000	depense-fiscale:320129 exercice:2018 grandeur:cout statut:realisation unite:euro
-p122-t686	*	*			depense-fiscale:320134 grandeur:cout unite:euro
-p122-t686	0	0	1000000	1000000	exercice:2018 statut:realisation
-p122-t686	0	1	1000000	1000000	exercice:2019 statut:prevision
-p122-t686	0	2	1000000	1000000	exercice:2020 statut:prevision
-p123-c02	4	0	28		depense-fiscale:320135 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p123-c03	4	0	17		depense-fiscale:320136 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p123-c04	4	0	20		depense-fiscale:320138 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p123-t178	0	0	19000000	1000000	depense-fiscale:320135 exercice:2018 grandeur:cout statut:realisation unite:euro
-p123-t366	0	0	70000000	1000000	depense-fiscale:320136 exercice:2018 grandeur:cout statut:realisation unite:euro
-p123-t554	*	*			depense-fiscale:320138 grandeur:cout unite:euro
-p123-t554	0	0	7000000	1000000	exercice:2018 statut:realisation
-p123-t554	0	1	4000000	1000000	exercice:2019 statut:prevision
-p123-t554	0	2	4000000	1000000	exercice:2020 statut:prevision
-p123-t742	*	*			depense-fiscale:320139 grandeur:cout unite:euro
-p123-t742	0	0	387000000	1000000	exercice:2018 statut:realisation
-p123-t742	0	1	566000000	1000000	exercice:2019 statut:prevision
-p124-c02	4	0	40		depense-fiscale:320140 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p124-c04	4	0	211		depense-fiscale:320142 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p124-t254	0	0	53000000	1000000	depense-fiscale:320140 exercice:2018 grandeur:cout statut:realisation unite:euro
-p124-t452	*	*			depense-fiscale:320141 grandeur:cout unite:euro
-p124-t452	0	0	3000000	1000000	exercice:2018 statut:realisation
-p124-t452	0	1	3000000	1000000	exercice:2019 statut:prevision
-p124-t452	0	2	3000000	1000000	exercice:2020 statut:prevision
-p124-t630	0	0	15000000	1000000	depense-fiscale:320142 exercice:2018 grandeur:cout statut:realisation unite:euro
-p125-c01	4	0	211		depense-fiscale:320143 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p127-c01	4	0	20925		depense-fiscale:440102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p127-t142	*	*			depense-fiscale:440102 grandeur:cout unite:euro
-p127-t142	0	0	33000000	1000000	exercice:2018 statut:realisation
-p127-t142	0	1	39000000	1000000	exercice:2019 statut:prevision
-p127-t347	*	*			depense-fiscale:440103 grandeur:cout unite:euro
-p127-t347	0	0	8000000	1000000	exercice:2018 statut:realisation
-p127-t347	0	1	8000000	1000000	exercice:2019 statut:prevision
-p127-t347	0	2	8000000	1000000	exercice:2020 statut:prevision
-p128-c01	4	0	19991		depense-fiscale:440201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p128-t147	*	*			depense-fiscale:440201 grandeur:cout unite:euro
-p128-t147	0	0	77000000	1000000	exercice:2018 statut:realisation
-p128-t147	0	1	99000000	1000000	exercice:2019 statut:prevision
-p129-t273	*	*			depense-fiscale:500101 grandeur:cout unite:euro
-p129-t273	0	0	1000000	1000000	exercice:2018 statut:realisation
-p129-t273	0	1	1000000	1000000	exercice:2019 statut:prevision
-p129-t273	0	2	1000000	1000000	exercice:2020 statut:prevision
-p129-t460	*	*			depense-fiscale:500102 grandeur:cout unite:euro
-p129-t460	0	0	4000000	1000000	exercice:2018 statut:realisation
-p129-t460	0	1	4000000	1000000	exercice:2019 statut:prevision
-p129-t460	0	2	4000000	1000000	exercice:2020 statut:prevision
-p131-t417	*	*			depense-fiscale:520109 grandeur:cout unite:euro
-p131-t417	0	0	50000000	1000000	exercice:2018 statut:realisation
-p131-t417	0	1	50000000	1000000	exercice:2019 statut:prevision
-p131-t417	0	2	50000000	1000000	exercice:2020 statut:prevision
-p131-t613	*	*			depense-fiscale:520110 grandeur:cout unite:euro
-p131-t613	0	0	500000000	1000000	exercice:2018 statut:realisation
-p131-t613	0	1	500000000	1000000	exercice:2019 statut:prevision
-p131-t613	0	2	500000000	1000000	exercice:2020 statut:prevision
-p132-t142	*	*			depense-fiscale:520111 grandeur:cout unite:euro
-p132-t142	0	0	1000000	1000000	exercice:2018 statut:realisation
-p132-t142	0	1	1000000	1000000	exercice:2019 statut:prevision
-p132-t142	0	2	1000000	1000000	exercice:2020 statut:prevision
-p132-t338	*	*			depense-fiscale:520112 grandeur:cout unite:euro
-p132-t338	0	0	20000000	1000000	exercice:2018 statut:realisation
-p132-t338	0	1	20000000	1000000	exercice:2019 statut:prevision
-p132-t338	0	2	20000000	1000000	exercice:2020 statut:prevision
-p133-t235	*	*			depense-fiscale:520118 grandeur:cout unite:euro
-p133-t235	0	0	9000000	1000000	exercice:2018 statut:realisation
-p133-t235	0	1	9000000	1000000	exercice:2019 statut:prevision
-p133-t235	0	2	9000000	1000000	exercice:2020 statut:prevision
-p133-t423	*	*			depense-fiscale:520121 grandeur:cout unite:euro
-p133-t423	0	0	70000000	1000000	exercice:2018 statut:realisation
-p133-t423	0	1	90000000	1000000	exercice:2019 statut:prevision
-p133-t423	0	2	90000000	1000000	exercice:2020 statut:prevision
-p135-c03	4	0	11000		depense-fiscale:520201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p135-c04	4	0	1182		depense-fiscale:520209 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p135-t547	*	*			depense-fiscale:520201 grandeur:cout unite:euro
-p135-t547	0	0	100000000	1000000	exercice:2018 statut:realisation
-p135-t547	0	1	100000000	1000000	exercice:2019 statut:prevision
-p135-t547	0	2	100000000	1000000	exercice:2020 statut:prevision
-p135-t735	*	*			depense-fiscale:520209 grandeur:cout unite:euro
-p135-t735	0	0	20000000	1000000	exercice:2018 statut:realisation
-p135-t735	0	1	20000000	1000000	exercice:2019 statut:prevision
-p135-t735	0	2	20000000	1000000	exercice:2020 statut:prevision
-p138-c04	4	0	3800		depense-fiscale:530206 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p138-t372	*	*			depense-fiscale:530203 grandeur:cout unite:euro
-p138-t372	0	0	25000000	1000000	exercice:2018 statut:realisation
-p138-t372	0	1	25000000	1000000	exercice:2019 statut:prevision
-p138-t372	0	2	25000000	1000000	exercice:2020 statut:prevision
-p138-t560	*	*			depense-fiscale:530206 grandeur:cout unite:euro
-p138-t560	0	0	6000000	1000000	exercice:2018 statut:realisation
-p138-t560	0	1	6000000	1000000	exercice:2019 statut:prevision
-p138-t560	0	2	6000000	1000000	exercice:2020 statut:prevision
-p139-t151	*	*			depense-fiscale:530207 grandeur:cout unite:euro
-p139-t151	0	0	5000000	1000000	exercice:2018 statut:realisation
-p139-t151	0	1	5000000	1000000	exercice:2019 statut:prevision
-p139-t151	0	2	5000000	1000000	exercice:2020 statut:prevision
-p139-t330	*	*			depense-fiscale:530208 grandeur:cout unite:euro
-p139-t330	0	0	1000000	1000000	exercice:2018 statut:realisation
-p139-t330	0	1	1000000	1000000	exercice:2019 statut:prevision
-p139-t330	0	2	1000000	1000000	exercice:2020 statut:prevision
-p139-t723	*	*			depense-fiscale:530212 grandeur:cout unite:euro
-p139-t723	0	0	2000000	1000000	exercice:2018 statut:realisation
-p139-t723	0	1	2000000	1000000	exercice:2019 statut:prevision
-p139-t723	0	2	2000000	1000000	exercice:2020 statut:prevision
-p140-t714	*	*			depense-fiscale:550103 grandeur:cout unite:euro
-p140-t714	0	0	32000000	1000000	exercice:2018 statut:realisation
-p140-t714	0	1	32000000	1000000	exercice:2019 statut:prevision
-p142-c02	4	0	450		depense-fiscale:570102 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p142-t188	*	*			depense-fiscale:570102 grandeur:cout unite:euro
-p142-t188	0	0	16000000	1000000	exercice:2018 statut:realisation
-p142-t188	0	1	16000000	1000000	exercice:2019 statut:prevision
-p142-t188	0	2	16000000	1000000	exercice:2020 statut:prevision
-p142-t410	*	*			depense-fiscale:570202 grandeur:cout unite:euro
-p142-t410	0	0	11000000	1000000	exercice:2018 statut:realisation
-p142-t410	0	1	11000000	1000000	exercice:2019 statut:prevision
-p142-t410	0	2	11000000	1000000	exercice:2020 statut:prevision
-p143-t161	*	*			depense-fiscale:580102 grandeur:cout unite:euro
-p143-t161	0	0	50000000	1000000	exercice:2018 statut:realisation
-p143-t161	0	1	50000000	1000000	exercice:2019 statut:prevision
-p143-t161	0	2	50000000	1000000	exercice:2020 statut:prevision
-p144-c02	4	0	70		depense-fiscale:710101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p144-t273	*	*			depense-fiscale:700102 grandeur:cout unite:euro
-p144-t273	0	0	2000000	1000000	exercice:2018 statut:realisation
-p144-t273	0	1	2000000	1000000	exercice:2019 statut:prevision
-p144-t273	0	2	2000000	1000000	exercice:2020 statut:prevision
-p144-t526	*	*			depense-fiscale:710101 grandeur:cout unite:euro
-p144-t526	0	0	1000000	1000000	exercice:2018 statut:realisation
-p144-t526	0	1	1000000	1000000	exercice:2019 statut:prevision
-p144-t526	0	2	1000000	1000000	exercice:2020 statut:prevision
-p144-t722	*	*			depense-fiscale:710102 grandeur:cout unite:euro
-p144-t722	0	0	180000000	1000000	exercice:2018 statut:realisation
-p144-t722	0	1	180000000	1000000	exercice:2019 statut:prevision
-p144-t722	0	2	180000000	1000000	exercice:2020 statut:prevision
-p145-c02	4	0	49000		depense-fiscale:710103 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p145-t217	*	*			depense-fiscale:710103 grandeur:cout unite:euro
-p145-t217	0	0	2070000000	1000000	exercice:2018 statut:realisation
-p145-t217	0	1	2130000000	1000000	exercice:2019 statut:prevision
-p145-t217	0	2	2185000000	1000000	exercice:2020 statut:prevision
-p145-t420	0	0	100000000	1000000	depense-fiscale:710104 exercice:2018 grandeur:cout statut:realisation unite:euro
-p145-t598	*	*			depense-fiscale:710105 grandeur:cout unite:euro
-p145-t598	0	0	200000000	1000000	exercice:2018 statut:realisation
-p145-t598	0	1	200000000	1000000	exercice:2019 statut:prevision
-p145-t598	0	2	200000000	1000000	exercice:2020 statut:prevision
-p146-c02	4	0	860000		depense-fiscale:710107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p146-c03	4	0	676		depense-fiscale:720106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p146-t312	*	*			depense-fiscale:710107 grandeur:cout unite:euro
-p146-t312	0	0	1000000	1000000	exercice:2018 statut:realisation
-p146-t312	0	1	1000000	1000000	exercice:2019 statut:prevision
-p146-t312	0	2	1000000	1000000	exercice:2020 statut:prevision
-p146-t585	*	*			depense-fiscale:720106 grandeur:cout unite:euro
-p146-t585	0	0	90000000	1000000	exercice:2018 statut:realisation
-p146-t585	0	1	90000000	1000000	exercice:2019 statut:prevision
-p146-t585	0	2	90000000	1000000	exercice:2020 statut:prevision
-p147-c01	4	0	4580		depense-fiscale:720107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p147-t142	*	*			depense-fiscale:720107 grandeur:cout unite:euro
-p147-t142	0	0	550000000	1000000	exercice:2018 statut:realisation
-p147-t142	0	1	490000000	1000000	exercice:2019 statut:prevision
-p147-t142	0	2	480000000	1000000	exercice:2020 statut:prevision
-p147-t339	*	*			depense-fiscale:720108 grandeur:cout unite:euro
-p147-t339	0	0	70000000	1000000	exercice:2018 statut:realisation
-p147-t339	0	1	70000000	1000000	exercice:2019 statut:prevision
-p147-t339	0	2	70000000	1000000	exercice:2020 statut:prevision
-p147-t547	*	*			depense-fiscale:720201 grandeur:cout unite:euro
-p147-t547	0	0	5000000	1000000	exercice:2018 statut:realisation
-p147-t547	0	1	5000000	1000000	exercice:2019 statut:prevision
-p147-t547	0	2	6000000	1000000	exercice:2020 statut:prevision
-p148-t237	*	*			depense-fiscale:720203 grandeur:cout unite:euro
-p148-t237	0	0	1000000	1000000	exercice:2018 statut:realisation
-p148-t237	0	1	1000000	1000000	exercice:2019 statut:prevision
-p148-t237	0	2	1000000	1000000	exercice:2020 statut:prevision
-p148-t416	*	*			depense-fiscale:720206 grandeur:cout unite:euro
-p148-t416	0	0	5000000	1000000	exercice:2018 statut:realisation
-p148-t416	0	1	5000000	1000000	exercice:2019 statut:prevision
-p148-t416	0	2	5000000	1000000	exercice:2020 statut:prevision
-p148-t698	*	*			depense-fiscale:730212 grandeur:cout unite:euro
-p148-t698	0	0	24000000	1000000	exercice:2018 statut:realisation
-p148-t698	0	1	24000000	1000000	exercice:2019 statut:prevision
-p148-t698	0	2	24000000	1000000	exercice:2020 statut:prevision
-p149-c02	4	0	370000		depense-fiscale:730213 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p149-t220	*	*			depense-fiscale:730213 grandeur:cout unite:euro
-p149-t220	0	0	3300000000	1000000	exercice:2018 statut:realisation
-p149-t220	0	1	3400000000	1000000	exercice:2019 statut:prevision
-p149-t220	0	2	3500000000	1000000	exercice:2020 statut:prevision
-p149-t487	*	*			depense-fiscale:730214 grandeur:cout unite:euro
-p149-t487	0	0	246000000	1000000	exercice:2018 statut:realisation
-p149-t487	0	1	249000000	1000000	exercice:2019 statut:prevision
-p149-t487	0	2	250000000	1000000	exercice:2020 statut:prevision
-p149-t702	0	0	1460000000	1000000	depense-fiscale:730216 exercice:2018 grandeur:cout statut:realisation unite:euro
-p150-t208	*	*			depense-fiscale:730218 grandeur:cout unite:euro
-p150-t208	0	0	67000000	1000000	exercice:2018 statut:realisation
-p150-t208	0	1	67000000	1000000	exercice:2019 statut:prevision
-p150-t208	0	2	67000000	1000000	exercice:2020 statut:prevision
-p151-c01	4	0	5290		depense-fiscale:730230 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p151-c03	4	0	39000		depense-fiscale:730205 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p151-c04	4	0	8000		depense-fiscale:730206 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p151-t142	*	*			depense-fiscale:730230 grandeur:cout unite:euro
-p151-t142	0	0	220000000	1000000	exercice:2018 statut:realisation
-p151-t142	0	1	220000000	1000000	exercice:2019 statut:prevision
-p151-t142	0	2	225000000	1000000	exercice:2020 statut:prevision
-p151-t321	*	*			depense-fiscale:730233 grandeur:cout unite:euro
-p151-t321	0	0	340000000	1000000	exercice:2018 statut:realisation
-p151-t321	0	1	350000000	1000000	exercice:2019 statut:prevision
-p151-t321	0	2	360000000	1000000	exercice:2020 statut:prevision
-p151-t500	*	*			depense-fiscale:730205 grandeur:cout unite:euro
-p151-t500	0	0	820000000	1000000	exercice:2018 statut:realisation
-p151-t500	0	1	850000000	1000000	exercice:2019 statut:prevision
-p151-t500	0	2	870000000	1000000	exercice:2020 statut:prevision
-p151-t693	*	*			depense-fiscale:730206 grandeur:cout unite:euro
-p151-t693	0	0	207000000	1000000	exercice:2018 statut:realisation
-p151-t693	0	1	213000000	1000000	exercice:2019 statut:prevision
-p151-t693	0	2	219000000	1000000	exercice:2020 statut:prevision
-p152-t206	*	*			depense-fiscale:730207 grandeur:cout unite:euro
-p152-t206	0	0	909000000	1000000	exercice:2018 statut:realisation
-p152-t206	0	1	937000000	1000000	exercice:2019 statut:prevision
-p152-t206	0	2	963000000	1000000	exercice:2020 statut:prevision
-p152-t385	*	*			depense-fiscale:730208 grandeur:cout unite:euro
-p152-t385	0	0	31000000	1000000	exercice:2018 statut:realisation
-p152-t385	0	1	32000000	1000000	exercice:2019 statut:prevision
-p152-t385	0	2	33000000	1000000	exercice:2020 statut:prevision
-p152-t564	0	0	950000000	1000000	depense-fiscale:730210 exercice:2018 grandeur:cout statut:realisation unite:euro
-p153-c03	4	0	315000		depense-fiscale:730223 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p153-c04	4	0	1700		depense-fiscale:730224 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p153-t133	*	*			depense-fiscale:730221 grandeur:cout unite:euro
-p153-t133	0	0	2892000000	1000000	exercice:2018 statut:realisation
-p153-t133	0	1	2982000000	1000000	exercice:2019 statut:prevision
-p153-t133	0	2	3062000000	1000000	exercice:2020 statut:prevision
-p153-t348	*	*			depense-fiscale:730222 grandeur:cout unite:euro
-p153-t348	0	0	45000000	1000000	exercice:2018 statut:realisation
-p153-t348	0	1	70000000	1000000	exercice:2019 statut:prevision
-p153-t348	0	2	70000000	1000000	exercice:2020 statut:prevision
-p153-t536	*	*			depense-fiscale:730223 grandeur:cout unite:euro
-p153-t536	0	0	1150000000	1000000	exercice:2018 statut:realisation
-p153-t536	0	1	1200000000	1000000	exercice:2019 statut:prevision
-p153-t536	0	2	1250000000	1000000	exercice:2020 statut:prevision
-p153-t730	*	*			depense-fiscale:730224 grandeur:cout unite:euro
-p153-t730	0	0	90000000	1000000	exercice:2018 statut:realisation
-p153-t730	0	1	92000000	1000000	exercice:2019 statut:prevision
-p153-t730	0	2	94000000	1000000	exercice:2020 statut:prevision
-p154-c02	4	0	10		depense-fiscale:730225 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p154-c03	4	0	600		depense-fiscale:730229 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p154-c04	4	0	9580		depense-fiscale:730231 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p154-t232	*	*			depense-fiscale:730225 grandeur:cout unite:euro
-p154-t232	0	0	65000000	1000000	exercice:2018 statut:realisation
-p154-t232	0	1	65000000	1000000	exercice:2019 statut:prevision
-p154-t232	0	2	65000000	1000000	exercice:2020 statut:prevision
-p154-t420	*	*			depense-fiscale:730229 grandeur:cout unite:euro
-p154-t420	0	0	46000000	1000000	exercice:2018 statut:realisation
-p154-t420	0	1	47000000	1000000	exercice:2019 statut:prevision
-p154-t420	0	2	48000000	1000000	exercice:2020 statut:prevision
-p154-t608	*	*			depense-fiscale:730231 grandeur:cout unite:euro
-p154-t608	0	0	475000000	1000000	exercice:2018 statut:realisation
-p154-t608	0	1	486000000	1000000	exercice:2019 statut:prevision
-p154-t608	0	2	501000000	1000000	exercice:2020 statut:prevision
-p155-c03	4	0	2500		depense-fiscale:730301 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p155-t133	*	*			depense-fiscale:730232 grandeur:cout unite:euro
-p155-t133	0	0	134000000	1000000	exercice:2018 statut:realisation
-p155-t133	0	1	138000000	1000000	exercice:2019 statut:prevision
-p155-t133	0	2	142000000	1000000	exercice:2020 statut:prevision
-p155-t546	*	*			depense-fiscale:730301 grandeur:cout unite:euro
-p155-t546	0	0	78000000	1000000	exercice:2018 statut:realisation
-p155-t546	0	1	80000000	1000000	exercice:2019 statut:prevision
-p155-t546	0	2	82000000	1000000	exercice:2020 statut:prevision
-p155-t748	*	*			depense-fiscale:730302 grandeur:cout unite:euro
-p155-t748	0	0	10000000	1000000	exercice:2018 statut:realisation
-p155-t748	0	1	11000000	1000000	exercice:2019 statut:prevision
-p155-t748	0	2	11000000	1000000	exercice:2020 statut:prevision
-p156-c01	0	0	1700		depense-fiscale:730302 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p156-c02	4	0	1600		depense-fiscale:730305 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p156-c03	4	0	10000		depense-fiscale:730306 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p156-t268	*	*			depense-fiscale:730305 grandeur:cout unite:euro
-p156-t268	0	0	190000000	1000000	exercice:2018 statut:realisation
-p156-t268	0	1	170000000	1000000	exercice:2019 statut:prevision
-p156-t268	0	2	170000000	1000000	exercice:2020 statut:prevision
-p156-t447	*	*			depense-fiscale:730306 grandeur:cout unite:euro
-p156-t447	0	0	200000000	1000000	exercice:2018 statut:realisation
-p156-t447	0	1	210000000	1000000	exercice:2019 statut:prevision
-p156-t447	0	2	215000000	1000000	exercice:2020 statut:prevision
-p156-t658	*	*			depense-fiscale:730307 grandeur:cout unite:euro
-p156-t658	0	0	30000000	1000000	exercice:2018 statut:realisation
-p156-t658	0	1	30000000	1000000	exercice:2019 statut:prevision
-p157-t213	*	*			depense-fiscale:740102 grandeur:cout unite:euro
-p157-t213	0	0	14000000	1000000	exercice:2018 statut:realisation
-p157-t213	0	1	15000000	1000000	exercice:2019 statut:prevision
-p157-t213	0	2	15000000	1000000	exercice:2020 statut:prevision
-p157-t416	*	*			depense-fiscale:740103 grandeur:cout unite:euro
-p157-t416	0	0	7000000	1000000	exercice:2018 statut:realisation
-p157-t416	0	1	7000000	1000000	exercice:2019 statut:prevision
-p157-t416	0	2	7000000	1000000	exercice:2020 statut:prevision
-p157-t628	*	*			depense-fiscale:740105 grandeur:cout unite:euro
-p157-t628	0	0	175000000	1000000	exercice:2018 statut:realisation
-p157-t628	0	1	175000000	1000000	exercice:2019 statut:prevision
-p157-t628	0	2	175000000	1000000	exercice:2020 statut:prevision
-p158-c01	4	0	26320		depense-fiscale:800103 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p158-t298	*	*			depense-fiscale:800103 grandeur:cout unite:euro
-p158-t298	0	0	45000000	1000000	exercice:2018 statut:realisation
-p158-t298	0	1	58000000	1000000	exercice:2019 statut:prevision
-p158-t298	0	2	58000000	1000000	exercice:2020 statut:prevision
-p159-c02	4	0	57		depense-fiscale:800114 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p159-t212	*	*			depense-fiscale:800114 grandeur:cout unite:euro
-p159-t212	0	0	32000000	1000000	exercice:2018 statut:realisation
-p159-t212	0	1	32000000	1000000	exercice:2019 statut:prevision
-p159-t212	0	2	32000000	1000000	exercice:2020 statut:prevision
-p159-t400	*	*			depense-fiscale:800117 grandeur:cout unite:euro
-p159-t400	0	0	45000000	1000000	exercice:2018 statut:realisation
-p159-t400	0	1	45000000	1000000	exercice:2019 statut:prevision
-p159-t400	0	2	48000000	1000000	exercice:2020 statut:prevision
-p160-t151	*	*			depense-fiscale:800119 grandeur:cout unite:euro
-p160-t151	0	0	27000000	1000000	exercice:2018 statut:realisation
-p160-t151	0	1	27000000	1000000	exercice:2019 statut:prevision
-p160-t151	0	2	27000000	1000000	exercice:2020 statut:prevision
-p160-t359	*	*			depense-fiscale:800201 grandeur:cout unite:euro
-p160-t359	0	0	1250000000	1000000	exercice:2018 statut:realisation
-p160-t359	0	1	1250000000	1000000	exercice:2019 statut:prevision
-p160-t359	0	2	1000000000	1000000	exercice:2020 statut:prevision
-p160-t563	*	*			depense-fiscale:800203 grandeur:cout unite:euro
-p160-t563	0	0	75000000	1000000	exercice:2018 statut:realisation
-p160-t563	0	1	75000000	1000000	exercice:2019 statut:prevision
-p160-t563	0	2	75000000	1000000	exercice:2020 statut:prevision
-p161-c01	4	0	3		depense-fiscale:800209 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p161-t356	*	*			depense-fiscale:800210 grandeur:cout unite:euro
-p161-t356	0	0	903000000	1000000	exercice:2018 statut:realisation
-p161-t356	0	1	903000000	1000000	exercice:2019 statut:prevision
-p161-t356	0	2	903000000	1000000	exercice:2020 statut:prevision
-p161-t554	*	*			depense-fiscale:800211 grandeur:cout unite:euro
-p161-t554	0	0	49000000	1000000	exercice:2018 statut:realisation
-p161-t554	0	1	49000000	1000000	exercice:2019 statut:prevision
-p161-t554	0	2	49000000	1000000	exercice:2020 statut:prevision
-p161-t741	*	*			depense-fiscale:800212 grandeur:cout unite:euro
-p161-t741	0	0	90000000	1000000	exercice:2018 statut:realisation
-p161-t741	0	1	90000000	1000000	exercice:2019 statut:prevision
-p161-t741	0	2	90000000	1000000	exercice:2020 statut:prevision
-p163-t142	*	*			depense-fiscale:800216 grandeur:cout unite:euro
-p163-t142	0	0	100000000	1000000	exercice:2018 statut:realisation
-p163-t142	0	1	100000000	1000000	exercice:2019 statut:prevision
-p163-t142	0	2	100000000	1000000	exercice:2020 statut:prevision
-p163-t529	*	*			depense-fiscale:800302 grandeur:cout unite:euro
-p163-t529	0	0	1000000	1000000	exercice:2018 statut:realisation
-p163-t529	0	1	1000000	1000000	exercice:2019 statut:prevision
-p163-t529	0	2	1000000	1000000	exercice:2020 statut:prevision
-p163-t737	*	*			depense-fiscale:800401 grandeur:cout unite:euro
-p163-t737	0	0	1534000000	1000000	exercice:2018 statut:realisation
-p163-t737	0	1	1534000000	1000000	exercice:2019 statut:prevision
-p163-t737	0	2	1534000000	1000000	exercice:2020 statut:prevision
-p164-c02	4	0	27885		depense-fiscale:800403 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p164-c03	4	0	1672		depense-fiscale:800404 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p164-c04	4	0	156137		depense-fiscale:800405 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p164-t240	*	*			depense-fiscale:800403 grandeur:cout unite:euro
-p164-t240	0	0	1143000000	1000000	exercice:2018 statut:realisation
-p164-t240	0	1	1553000000	1000000	exercice:2019 statut:prevision
-p164-t428	*	*			depense-fiscale:800404 grandeur:cout unite:euro
-p164-t428	0	0	168000000	1000000	exercice:2018 statut:realisation
-p164-t428	0	1	219000000	1000000	exercice:2019 statut:prevision
-p164-t428	0	2	219000000	1000000	exercice:2020 statut:prevision
-p164-t616	*	*			depense-fiscale:800405 grandeur:cout unite:euro
-p164-t616	0	0	984000000	1000000	exercice:2018 statut:realisation
-p164-t616	0	1	1057000000	1000000	exercice:2019 statut:prevision
-p164-t616	0	2	1057000000	1000000	exercice:2020 statut:prevision
-p165-t181	*	*			depense-fiscale:820201 grandeur:cout unite:euro
-p165-t181	0	0	210000000	1000000	exercice:2018 statut:realisation
-p165-t181	0	1	210000000	1000000	exercice:2019 statut:prevision
-p165-t181	0	2	210000000	1000000	exercice:2020 statut:prevision
-p165-t378	*	*			depense-fiscale:820205 grandeur:cout statut:prevision unite:euro
-p165-t378	0	1	5000000	1000000	exercice:2019
-p165-t378	0	2	5000000	1000000	exercice:2020
-p165-t566	*	*			depense-fiscale:820204 grandeur:cout unite:euro
-p165-t566	0	0	198000000	1000000	exercice:2018 statut:realisation
-p165-t566	0	1	198000000	1000000	exercice:2019 statut:prevision
-p165-t566	0	2	198000000	1000000	exercice:2020 statut:prevision
-p166-t330	*	*			depense-fiscale:820202 grandeur:cout unite:euro
-p166-t330	0	0	75000000	1000000	exercice:2018 statut:realisation
-p166-t330	0	1	75000000	1000000	exercice:2019 statut:prevision
-p166-t330	0	2	75000000	1000000	exercice:2020 statut:prevision
-p166-t527	*	*			depense-fiscale:820203 grandeur:cout unite:euro
-p166-t527	0	0	1035000000	1000000	exercice:2018 statut:realisation
-p166-t527	0	1	1035000000	1000000	exercice:2019 statut:prevision
-p166-t527	0	2	1035000000	1000000	exercice:2020 statut:prevision
-p168-c02	4	0	4426000		depense-fiscale:950101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p168-c03	4	0	105000		depense-fiscale:950102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p168-c04	4	0	10		depense-fiscale:950103 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p168-t311	*	*			depense-fiscale:950101 grandeur:cout unite:euro
-p168-t311	0	0	604000000	1000000	exercice:2018 statut:realisation
-p168-t311	0	1	545000000	1000000	exercice:2019 statut:prevision
-p168-t311	0	2	549000000	1000000	exercice:2020 statut:prevision
-p168-t489	*	*			depense-fiscale:950102 grandeur:cout unite:euro
-p168-t489	0	0	15000000	1000000	exercice:2018 statut:realisation
-p168-t489	0	1	12000000	1000000	exercice:2019 statut:prevision
-p168-t489	0	2	10000000	1000000	exercice:2020 statut:prevision
-p171-c01	4	0	1610		depense-fiscale:040101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p171-c02	4	0	120		depense-fiscale:040105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p171-c03	4	0	150		depense-fiscale:040106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p172-c02	4	0	5210		depense-fiscale:040107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p172-c03	4	0	3300		depense-fiscale:040108 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p172-c04	4	0	4080		depense-fiscale:040109 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p172-t192	*	*			depense-fiscale:040107 grandeur:cout unite:euro
-p172-t192	0	0	1000000	1000000	exercice:2018 statut:realisation
-p172-t192	0	1	1000000	1000000	exercice:2019 statut:prevision
-p172-t192	0	2	1000000	1000000	exercice:2020 statut:prevision
-p172-t389	*	*			depense-fiscale:040108 grandeur:cout unite:euro
-p172-t389	0	0	22000000	1000000	exercice:2018 statut:realisation
-p172-t389	0	1	23000000	1000000	exercice:2019 statut:prevision
-p172-t389	0	2	23000000	1000000	exercice:2020 statut:prevision
-p172-t595	*	*			depense-fiscale:040109 grandeur:cout unite:euro
-p172-t595	0	0	3000000	1000000	exercice:2018 statut:realisation
-p172-t595	0	1	3000000	1000000	exercice:2019 statut:prevision
-p172-t595	0	2	3000000	1000000	exercice:2020 statut:prevision
-p173-c01	4	0	1370		depense-fiscale:040110 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p173-t151	0	1	4000000	1000000	depense-fiscale:040110 exercice:2019 grandeur:cout statut:prevision unite:euro
-p173-t339	0	2	1000000	1000000	depense-fiscale:040111 exercice:2020 grandeur:cout statut:prevision unite:euro
-p174-c01	4	0	1300000		depense-fiscale:050101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p174-c02	4	0	1900000		depense-fiscale:050102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p174-c03	4	0	1600000		depense-fiscale:050106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p174-t172	*	*			depense-fiscale:050101 grandeur:cout unite:euro
-p174-t172	0	0	26000000	1000000	exercice:2018 statut:realisation
-p174-t172	0	1	28000000	1000000	exercice:2019 statut:prevision
-p174-t172	0	2	28000000	1000000	exercice:2020 statut:prevision
-p174-t351	*	*			depense-fiscale:050102 grandeur:cout unite:euro
-p174-t351	0	0	16000000	1000000	exercice:2018 statut:realisation
-p174-t351	0	1	18000000	1000000	exercice:2019 statut:prevision
-p174-t351	0	2	18000000	1000000	exercice:2020 statut:prevision
-p174-t538	*	*			depense-fiscale:050106 grandeur:cout unite:euro
-p174-t538	0	0	67000000	1000000	exercice:2018 statut:realisation
-p174-t538	0	1	68000000	1000000	exercice:2019 statut:prevision
-p174-t538	0	2	68000000	1000000	exercice:2020 statut:prevision
-p175-c03	4	0	3700		depense-fiscale:050109 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p175-c04	4	0	9600		depense-fiscale:050110 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
-p175-t405	*	*			depense-fiscale:050109 grandeur:cout unite:euro
-p175-t405	0	0	10000000	1000000	exercice:2018 statut:realisation
-p175-t405	0	1	10000000	1000000	exercice:2019 statut:prevision
-p175-t405	0	2	10000000	1000000	exercice:2020 statut:prevision
-p175-t593	*	*			depense-fiscale:050110 grandeur:cout unite:euro
-p175-t593	0	0	3000000	1000000	exercice:2018 statut:realisation
-p175-t593	0	1	4000000	1000000	exercice:2019 statut:prevision
-p175-t593	0	2	4000000	1000000	exercice:2020 statut:prevision
-p176-c03	4	0	379021		depense-fiscale:050201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p176-c04	4	0	8685		depense-fiscale:050202 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p176-t529	*	*			depense-fiscale:050201 grandeur:cout unite:euro
-p176-t529	0	0	38000000	1000000	exercice:2018 statut:realisation
-p176-t529	0	1	39000000	1000000	exercice:2019 statut:prevision
-p176-t529	0	2	40000000	1000000	exercice:2020 statut:prevision
-p176-t707	0	0	90000000	1000000	depense-fiscale:050202 exercice:2018 grandeur:cout statut:realisation unite:euro
-p177-c03	4	0	8369		depense-fiscale:050204 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p177-t381	0	0	92000000	1000000	depense-fiscale:050204 exercice:2018 grandeur:cout statut:realisation unite:euro
-p177-t645	*	*			depense-fiscale:060102 grandeur:cout unite:euro
-p177-t645	0	0	108000000	1000000	exercice:2018 statut:realisation
-p177-t645	0	1	107000000	1000000	exercice:2019 statut:prevision
-p177-t645	0	2	107000000	1000000	exercice:2020 statut:prevision
-p178-t149	*	*			depense-fiscale:060103 grandeur:cout unite:euro
-p178-t149	0	0	1000000	1000000	exercice:2018 statut:realisation
-p178-t149	0	1	1000000	1000000	exercice:2019 statut:prevision
-p178-t149	0	2	1000000	1000000	exercice:2020 statut:prevision
-p178-t336	*	*			depense-fiscale:060104 grandeur:cout unite:euro
-p178-t336	0	0	2000000	1000000	exercice:2018 statut:realisation
-p178-t336	0	1	2000000	1000000	exercice:2019 statut:prevision
-p178-t336	0	2	2000000	1000000	exercice:2020 statut:prevision
-p178-t701	*	*			depense-fiscale:060106 grandeur:cout unite:euro
-p178-t701	0	0	1000000	1000000	exercice:2018 statut:realisation
-p178-t701	0	1	1000000	1000000	exercice:2019 statut:prevision
-p178-t701	0	2	1000000	1000000	exercice:2020 statut:prevision
-p179-c04	4	0	1000000		depense-fiscale:060201 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p179-t381	*	*			depense-fiscale:060108 grandeur:cout unite:euro
-p179-t381	0	0	8000000	1000000	exercice:2018 statut:realisation
-p179-t381	0	1	9000000	1000000	exercice:2019 statut:prevision
-p179-t381	0	2	9000000	1000000	exercice:2020 statut:prevision
-p179-t580	0	0	95000000	1000000	depense-fiscale:060201 exercice:2018 grandeur:cout statut:realisation unite:euro
-p180-c02	4	0	53000		depense-fiscale:060203 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p180-c03	4	0	4213000		depense-fiscale:070101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p180-t320	*	*			depense-fiscale:060203 grandeur:cout unite:euro
-p180-t320	0	0	7000000	1000000	exercice:2018 statut:realisation
-p180-t320	0	1	7000000	1000000	exercice:2019 statut:prevision
-p180-t320	0	2	7000000	1000000	exercice:2020 statut:prevision
-p180-t592	*	*			depense-fiscale:070101 grandeur:cout unite:euro
-p180-t592	0	0	1729000000	1000000	exercice:2018 statut:realisation
-p180-t592	0	1	1838000000	1000000	exercice:2019 statut:prevision
-p180-t592	0	2	1799000000	1000000	exercice:2020 statut:prevision
-p181-c01	4	0	39000		depense-fiscale:070201 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p181-c02	4	0	121000		depense-fiscale:070203 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p181-c03	4	0	10		depense-fiscale:070204 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
-p181-t156	*	*			depense-fiscale:070201 grandeur:cout unite:euro
-p181-t156	0	0	71000000	1000000	exercice:2018 statut:realisation
-p181-t156	0	1	75000000	1000000	exercice:2019 statut:prevision
-p181-t156	0	2	78000000	1000000	exercice:2020 statut:prevision
-p181-t344	*	*			depense-fiscale:070203 grandeur:cout unite:euro
-p181-t344	0	0	38000000	1000000	exercice:2018 statut:realisation
-p181-t344	0	1	40000000	1000000	exercice:2019 statut:prevision
-p181-t344	0	2	41000000	1000000	exercice:2020 statut:prevision
-p182-c01	4	0	12422		depense-fiscale:090108 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p182-c02	4	0	16403		depense-fiscale:090109 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p182-c04	4	0	24386		depense-fiscale:090101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p182-t172	*	*			depense-fiscale:090108 grandeur:cout unite:euro
-p182-t172	0	0	15000000	1000000	exercice:2018 statut:realisation
-p182-t172	0	1	17000000	1000000	exercice:2019 statut:prevision
-p182-t172	0	2	17000000	1000000	exercice:2020 statut:prevision
-p182-t360	*	*			depense-fiscale:090109 grandeur:cout unite:euro
-p182-t360	0	0	4000000	1000000	exercice:2018 statut:realisation
-p182-t360	0	1	4000000	1000000	exercice:2019 statut:prevision
-p182-t360	0	2	4000000	1000000	exercice:2020 statut:prevision
-p182-t548	0	2	1000000	1000000	depense-fiscale:090113 exercice:2020 grandeur:cout statut:prevision unite:euro
-p183-c02	4	0	34415		depense-fiscale:090104 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p183-c03	4	0	592		depense-fiscale:090105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p183-c04	4	0	537		depense-fiscale:090106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p183-t232	*	*			depense-fiscale:090104 grandeur:cout unite:euro
-p183-t232	0	0	7000000	1000000	exercice:2018 statut:realisation
-p183-t232	0	1	7000000	1000000	exercice:2019 statut:prevision
-p183-t232	0	2	7000000	1000000	exercice:2020 statut:prevision
-p184-c01	4	0	21758		depense-fiscale:090107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p184-c02	4	0	4322		depense-fiscale:090110 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
-p184-t348	*	*			depense-fiscale:090110 grandeur:cout unite:euro
-p184-t348	0	0	4000000	1000000	exercice:2018 statut:realisation
-p184-t348	0	1	5000000	1000000	exercice:2019 statut:prevision
-p184-t348	0	2	5000000	1000000	exercice:2020 statut:prevision
-p184-t715	0	1	152000000	1000000	depense-fiscale:090112 exercice:2019 grandeur:cout statut:prevision unite:euro
+lieu	position	valeur	facteur	tags
+*	*			edition:2020 publication:plf
+p040-c01	4	181042		depense-fiscale:100101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p040-c03	4	3988		depense-fiscale:100105 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p040-t274	*			depense-fiscale:100101 grandeur:cout unite:euro
+p040-t274	0:0	44000000	1000000	exercice:2018 statut:realisation
+p040-t274	0:1	44000000	1000000	exercice:2019 statut:prevision
+p040-t274	0:2	44000000	1000000	exercice:2020 statut:prevision
+p040-t470	*			depense-fiscale:100102 grandeur:cout unite:euro
+p040-t470	0:0	40000000	1000000	exercice:2018 statut:realisation
+p040-t470	0:1	40000000	1000000	exercice:2019 statut:prevision
+p040-t470	0:2	40000000	1000000	exercice:2020 statut:prevision
+p040-t657	*			depense-fiscale:100105 grandeur:cout unite:euro
+p040-t657	0:0	2000000	1000000	exercice:2018 statut:realisation
+p040-t657	0:1	2000000	1000000	exercice:2019 statut:prevision
+p040-t657	0:2	2000000	1000000	exercice:2020 statut:prevision
+p041-c01	4	18987		depense-fiscale:100114 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p041-c02	4	6300909		depense-fiscale:100201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p041-c03	4	3386		depense-fiscale:100202 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p041-t158	*			depense-fiscale:100114 grandeur:cout unite:euro
+p041-t158	0:0	13000000	1000000	exercice:2018 statut:realisation
+p041-t158	0:1	3000000	1000000	exercice:2019 statut:prevision
+p041-t357	*			depense-fiscale:100201 grandeur:cout unite:euro
+p041-t357	0:0	369000000	1000000	exercice:2018 statut:realisation
+p041-t357	0:1	385000000	1000000	exercice:2019 statut:prevision
+p041-t357	0:2	393000000	1000000	exercice:2020 statut:prevision
+p041-t545	*			depense-fiscale:100202 grandeur:cout unite:euro
+p041-t545	0:0	5000000	1000000	exercice:2018 statut:realisation
+p041-t545	0:1	4000000	1000000	exercice:2019 statut:prevision
+p041-t545	0:2	4000000	1000000	exercice:2020 statut:prevision
+p042-c01	4	1130080		depense-fiscale:110102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p042-c02	4	900714		depense-fiscale:110103 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p042-c03	4	1381268		depense-fiscale:110104 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p042-t181	*			depense-fiscale:110102 grandeur:cout unite:euro
+p042-t181	0:0	600000000	1000000	exercice:2018 statut:realisation
+p042-t181	0:1	610000000	1000000	exercice:2019 statut:prevision
+p042-t181	0:2	615000000	1000000	exercice:2020 statut:prevision
+p042-t369	*			depense-fiscale:110103 grandeur:cout unite:euro
+p042-t369	0:0	560000000	1000000	exercice:2018 statut:realisation
+p042-t369	0:1	540000000	1000000	exercice:2019 statut:prevision
+p042-t369	0:2	540000000	1000000	exercice:2020 statut:prevision
+p042-t556	*			depense-fiscale:110104 grandeur:cout unite:euro
+p042-t556	0:0	433000000	1000000	exercice:2018 statut:realisation
+p042-t556	0:1	450000000	1000000	exercice:2019 statut:prevision
+p042-t556	0:2	450000000	1000000	exercice:2020 statut:prevision
+p043-c01	4	148265		depense-fiscale:110107 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p043-c02	4	289660		depense-fiscale:110109 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p043-c03	4	1759656		depense-fiscale:110110 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p043-c04	4	5466211		depense-fiscale:110201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p043-t133	*			depense-fiscale:110107 grandeur:cout unite:euro
+p043-t133	0:0	115000000	1000000	exercice:2018 statut:realisation
+p043-t133	0:1	110000000	1000000	exercice:2019 statut:prevision
+p043-t133	0:2	110000000	1000000	exercice:2020 statut:prevision
+p043-t330	*			depense-fiscale:110109 grandeur:cout unite:euro
+p043-t330	0:0	146000000	1000000	exercice:2018 statut:realisation
+p043-t330	0:1	150000000	1000000	exercice:2019 statut:prevision
+p043-t330	0:2	150000000	1000000	exercice:2020 statut:prevision
+p043-t518	*			depense-fiscale:110110 grandeur:cout unite:euro
+p043-t518	0:0	670000000	1000000	exercice:2018 statut:realisation
+p043-t518	0:1	650000000	1000000	exercice:2019 statut:prevision
+p043-t518	0:2	650000000	1000000	exercice:2020 statut:prevision
+p043-t717	*			depense-fiscale:110201 grandeur:cout unite:euro
+p043-t717	0:0	1518000000	1000000	exercice:2018 statut:realisation
+p043-t717	0:1	1500000000	1000000	exercice:2019 statut:prevision
+p043-t717	0:2	1500000000	1000000	exercice:2020 statut:prevision
+p044-c02	4	1540151		depense-fiscale:110202 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p044-c03	4	1753832		depense-fiscale:110203 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p044-c04	4	45567		depense-fiscale:110205 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p044-t217	*			depense-fiscale:110202 grandeur:cout unite:euro
+p044-t217	0:0	152000000	1000000	exercice:2018 statut:realisation
+p044-t217	0:1	152000000	1000000	exercice:2019 statut:prevision
+p044-t217	0:2	152000000	1000000	exercice:2020 statut:prevision
+p044-t396	*			depense-fiscale:110203 grandeur:cout unite:euro
+p044-t396	0:0	1184000000	1000000	exercice:2018 statut:realisation
+p044-t396	0:1	1200000000	1000000	exercice:2019 statut:prevision
+p044-t396	0:2	1200000000	1000000	exercice:2020 statut:prevision
+p044-t574	*			depense-fiscale:110205 grandeur:cout unite:euro
+p044-t574	0:0	8000000	1000000	exercice:2018 statut:realisation
+p044-t574	0:1	8000000	1000000	exercice:2019 statut:prevision
+p044-t574	0:2	8000000	1000000	exercice:2020 statut:prevision
+p045-c01	4	23591		depense-fiscale:110210 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p045-c02	4	169715		depense-fiscale:110211 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p045-c03	4	465644		depense-fiscale:110213 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p045-c04	4	2299528		depense-fiscale:110215 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p045-t160	*			depense-fiscale:110210 grandeur:cout unite:euro
+p045-t160	0:0	94000000	1000000	exercice:2018 statut:realisation
+p045-t160	0:1	70000000	1000000	exercice:2019 statut:prevision
+p045-t160	0:2	72000000	1000000	exercice:2020 statut:prevision
+p045-t339	*			depense-fiscale:110211 grandeur:cout unite:euro
+p045-t339	0:0	80000000	1000000	exercice:2018 statut:realisation
+p045-t339	0:1	89000000	1000000	exercice:2019 statut:prevision
+p045-t339	0:2	90000000	1000000	exercice:2020 statut:prevision
+p045-t535	*			depense-fiscale:110213 grandeur:cout unite:euro
+p045-t535	0:0	325000000	1000000	exercice:2018 statut:realisation
+p045-t535	0:1	302000000	1000000	exercice:2019 statut:prevision
+p045-t535	0:2	315000000	1000000	exercice:2020 statut:prevision
+p045-t714	*			depense-fiscale:110215 grandeur:cout unite:euro
+p045-t714	0:0	173000000	1000000	exercice:2018 statut:realisation
+p045-t714	0:1	173000000	1000000	exercice:2019 statut:prevision
+p045-t714	0:2	175000000	1000000	exercice:2020 statut:prevision
+p046-c02	4	43790		depense-fiscale:110216 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p046-c03	4	32743		depense-fiscale:110218 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p046-c04	4	762		depense-fiscale:110221 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p046-t217	*			depense-fiscale:110216 grandeur:cout unite:euro
+p046-t217	0:0	58000000	1000000	exercice:2018 statut:realisation
+p046-t217	0:1	50000000	1000000	exercice:2019 statut:prevision
+p046-t217	0:2	51000000	1000000	exercice:2020 statut:prevision
+p046-t396	*			depense-fiscale:110218 grandeur:cout unite:euro
+p046-t396	0:0	43000000	1000000	exercice:2018 statut:realisation
+p046-t396	0:1	31000000	1000000	exercice:2019 statut:prevision
+p046-t396	0:2	32000000	1000000	exercice:2020 statut:prevision
+p046-t582	*			depense-fiscale:110221 grandeur:cout unite:euro
+p046-t582	0:0	1000000	1000000	exercice:2018 statut:realisation
+p046-t582	0:1	1000000	1000000	exercice:2019 statut:prevision
+p047-c01	4	1419100		depense-fiscale:110222 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p047-c02	4	20451		depense-fiscale:110223 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p047-c03	4	22145		depense-fiscale:110224 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p047-c04	4	8901		depense-fiscale:110226 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p047-t133	*			depense-fiscale:110222 grandeur:cout unite:euro
+p047-t133	0:0	1948000000	1000000	exercice:2018 statut:realisation
+p047-t133	0:1	1135000000	1000000	exercice:2019 statut:prevision
+p047-t133	0:2	1100000000	1000000	exercice:2020 statut:prevision
+p047-t321	*			depense-fiscale:110223 grandeur:cout unite:euro
+p047-t321	0:0	54000000	1000000	exercice:2018 statut:realisation
+p047-t321	0:1	48000000	1000000	exercice:2019 statut:prevision
+p047-t321	0:2	49000000	1000000	exercice:2020 statut:prevision
+p047-t509	*			depense-fiscale:110224 grandeur:cout unite:euro
+p047-t509	0:0	352000000	1000000	exercice:2018 statut:realisation
+p047-t509	0:1	313000000	1000000	exercice:2019 statut:prevision
+p047-t509	0:2	313000000	1000000	exercice:2020 statut:prevision
+p047-t697	*			depense-fiscale:110226 grandeur:cout unite:euro
+p047-t697	0:0	5000000	1000000	exercice:2018 statut:realisation
+p047-t697	0:1	5000000	1000000	exercice:2019 statut:prevision
+p047-t697	0:2	5000000	1000000	exercice:2020 statut:prevision
+p048-c02	4	21230		depense-fiscale:110228 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p048-c03	4	1009		depense-fiscale:110229 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p048-c04	4	80017		depense-fiscale:110236 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p048-t201	*			depense-fiscale:110228 grandeur:cout unite:euro
+p048-t201	0:0	24000000	1000000	exercice:2018 statut:realisation
+p048-t201	0:1	15000000	1000000	exercice:2019 statut:prevision
+p048-t201	0:2	15000000	1000000	exercice:2020 statut:prevision
+p048-t568	*			depense-fiscale:110236 grandeur:cout unite:euro
+p048-t568	0:0	64000000	1000000	exercice:2018 statut:realisation
+p048-t568	0:1	50000000	1000000	exercice:2019 statut:prevision
+p048-t568	0:2	52000000	1000000	exercice:2020 statut:prevision
+p049-c01	4	3511		depense-fiscale:110238 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p049-c02	4	10		depense-fiscale:110239 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p049-c03	4	33195		depense-fiscale:110240 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p049-c04	4	5945		depense-fiscale:110241 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p049-t517	*			depense-fiscale:110240 grandeur:cout unite:euro
+p049-t517	0:0	18000000	1000000	exercice:2018 statut:realisation
+p049-t517	0:1	18000000	1000000	exercice:2019 statut:prevision
+p049-t517	0:2	18000000	1000000	exercice:2020 statut:prevision
+p050-c02	4	1134403		depense-fiscale:110242 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p050-c03	4	7466		depense-fiscale:110244 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p050-c04	4	13480		depense-fiscale:110245 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p050-t216	*			depense-fiscale:110242 grandeur:cout unite:euro
+p050-t216	0:0	165000000	1000000	exercice:2018 statut:realisation
+p050-t216	0:1	160000000	1000000	exercice:2019 statut:prevision
+p050-t216	0:2	160000000	1000000	exercice:2020 statut:prevision
+p050-t413	*			depense-fiscale:110244 grandeur:cout unite:euro
+p050-t413	0:0	29000000	1000000	exercice:2018 statut:realisation
+p050-t413	0:1	29000000	1000000	exercice:2019 statut:prevision
+p050-t413	0:2	29000000	1000000	exercice:2020 statut:prevision
+p050-t601	*			depense-fiscale:110245 grandeur:cout unite:euro
+p050-t601	0:0	35000000	1000000	exercice:2018 statut:realisation
+p050-t601	0:1	21000000	1000000	exercice:2019 statut:prevision
+p050-t601	0:2	22000000	1000000	exercice:2020 statut:prevision
+p051-c01	4	4094075		depense-fiscale:110246 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p051-c02	4	68443		depense-fiscale:110247 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p051-c03	4	804		depense-fiscale:110248 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p051-c04	4	4764		depense-fiscale:110249 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p051-t142	*			depense-fiscale:110246 grandeur:cout unite:euro
+p051-t142	0:0	4725000000	1000000	exercice:2018 statut:realisation
+p051-t142	0:1	4945000000	1000000	exercice:2019 statut:prevision
+p051-t142	0:2	5175000000	1000000	exercice:2020 statut:prevision
+p051-t330	*			depense-fiscale:110247 grandeur:cout unite:euro
+p051-t330	0:0	48000000	1000000	exercice:2018 statut:realisation
+p051-t330	0:1	5000000	1000000	exercice:2019 statut:prevision
+p051-t518	*			depense-fiscale:110248 grandeur:cout unite:euro
+p051-t518	0:0	1000000	1000000	exercice:2018 statut:realisation
+p051-t518	0:1	1000000	1000000	exercice:2019 statut:prevision
+p051-t518	0:2	1000000	1000000	exercice:2020 statut:prevision
+p051-t715	*			depense-fiscale:110249 grandeur:cout unite:euro
+p051-t715	0:0	31000000	1000000	exercice:2018 statut:realisation
+p051-t715	0:1	26000000	1000000	exercice:2019 statut:prevision
+p051-t715	0:2	26000000	1000000	exercice:2020 statut:prevision
+p052-c02	4	61369		depense-fiscale:110250 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p052-c03	4	180922		depense-fiscale:110251 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p052-c04	4	82379		depense-fiscale:110252 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p052-t217	*			depense-fiscale:110250 grandeur:cout unite:euro
+p052-t217	0:0	178000000	1000000	exercice:2018 statut:realisation
+p052-t217	0:1	156000000	1000000	exercice:2019 statut:prevision
+p052-t217	0:2	157000000	1000000	exercice:2020 statut:prevision
+p052-t414	*			depense-fiscale:110251 grandeur:cout unite:euro
+p052-t414	0:0	748000000	1000000	exercice:2018 statut:realisation
+p052-t414	0:1	700000000	1000000	exercice:2019 statut:prevision
+p052-t414	0:2	700000000	1000000	exercice:2020 statut:prevision
+p052-t630	*			depense-fiscale:110252 grandeur:cout unite:euro
+p052-t630	0:0	374000000	1000000	exercice:2018 statut:realisation
+p052-t630	0:1	350000000	1000000	exercice:2019 statut:prevision
+p052-t630	0:2	350000000	1000000	exercice:2020 statut:prevision
+p053-c01	4	6610		depense-fiscale:110256 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p053-c02	4	74		depense-fiscale:110257 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p053-c03	4	11441		depense-fiscale:110258 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p053-c04	4	2212		depense-fiscale:110259 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p053-t142	*			depense-fiscale:110256 grandeur:cout unite:euro
+p053-t142	0:0	148000000	1000000	exercice:2018 statut:realisation
+p053-t142	0:1	68000000	1000000	exercice:2019 statut:prevision
+p053-t142	0:2	70000000	1000000	exercice:2020 statut:prevision
+p053-t518	*			depense-fiscale:110258 grandeur:cout unite:euro
+p053-t518	0:0	35000000	1000000	exercice:2018 statut:realisation
+p053-t518	0:1	35000000	1000000	exercice:2019 statut:prevision
+p053-t518	0:2	35000000	1000000	exercice:2020 statut:prevision
+p053-t715	*			depense-fiscale:110259 grandeur:cout unite:euro
+p053-t715	0:0	17000000	1000000	exercice:2018 statut:realisation
+p053-t715	0:1	17000000	1000000	exercice:2019 statut:prevision
+p053-t715	0:2	17000000	1000000	exercice:2020 statut:prevision
+p054-c02	4	3196		depense-fiscale:110260 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p054-c03	4	156724		depense-fiscale:110261 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p054-c04	4	8550		depense-fiscale:110262 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p054-t217	*			depense-fiscale:110260 grandeur:cout unite:euro
+p054-t217	0:0	8000000	1000000	exercice:2018 statut:realisation
+p054-t217	0:1	6000000	1000000	exercice:2019 statut:prevision
+p054-t217	0:2	6000000	1000000	exercice:2020 statut:prevision
+p054-t396	*			depense-fiscale:110261 grandeur:cout unite:euro
+p054-t396	0:0	555000000	1000000	exercice:2018 statut:realisation
+p054-t396	0:1	784000000	1000000	exercice:2019 statut:prevision
+p054-t396	0:2	1009000000	1000000	exercice:2020 statut:prevision
+p054-t584	*			depense-fiscale:110262 grandeur:cout unite:euro
+p054-t584	0:0	6000000	1000000	exercice:2018 statut:realisation
+p054-t584	0:1	4000000	1000000	exercice:2019 statut:prevision
+p054-t584	0:2	4000000	1000000	exercice:2020 statut:prevision
+p055-c01	4	332		depense-fiscale:110263 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p055-c02	4	946		depense-fiscale:110264 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p055-t321	*			depense-fiscale:110264 grandeur:cout unite:euro
+p055-t321	0:0	1000000	1000000	exercice:2018 statut:realisation
+p055-t321	0:1	1000000	1000000	exercice:2019 statut:prevision
+p055-t321	0:2	1000000	1000000	exercice:2020 statut:prevision
+p055-t500	0:2	2000000	1000000	depense-fiscale:110265 exercice:2020 grandeur:cout statut:prevision unite:euro
+p056-c01	4	499344		depense-fiscale:110302 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p056-c03	4	7		depense-fiscale:110308 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p056-t174	*			depense-fiscale:110302 grandeur:cout unite:euro
+p056-t174	0:0	428000000	1000000	exercice:2018 statut:realisation
+p056-t174	0:1	362000000	1000000	exercice:2019 statut:prevision
+p056-t174	0:2	362000000	1000000	exercice:2020 statut:prevision
+p057-t181	*			depense-fiscale:120101 grandeur:cout unite:euro
+p057-t181	0:0	1000000	1000000	exercice:2018 statut:realisation
+p057-t181	0:1	1000000	1000000	exercice:2019 statut:prevision
+p057-t181	0:2	1000000	1000000	exercice:2020 statut:prevision
+p057-t556	*			depense-fiscale:120108 grandeur:cout unite:euro
+p057-t556	0:0	1740000000	1000000	exercice:2018 statut:realisation
+p057-t556	0:1	1785000000	1000000	exercice:2019 statut:prevision
+p057-t556	0:2	1785000000	1000000	exercice:2020 statut:prevision
+p057-t744	*			depense-fiscale:120109 grandeur:cout unite:euro
+p057-t744	0:0	465000000	1000000	exercice:2018 statut:realisation
+p057-t744	0:1	470000000	1000000	exercice:2019 statut:prevision
+p057-t744	0:2	470000000	1000000	exercice:2020 statut:prevision
+p058-c02	4	4200000		depense-fiscale:120111 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p058-c03	4	4408938		depense-fiscale:120112 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p058-t237	*			depense-fiscale:120111 grandeur:cout unite:euro
+p058-t237	0:0	390000000	1000000	exercice:2018 statut:realisation
+p058-t237	0:1	400000000	1000000	exercice:2019 statut:prevision
+p058-t237	0:2	400000000	1000000	exercice:2020 statut:prevision
+p058-t425	*			depense-fiscale:120112 grandeur:cout unite:euro
+p058-t425	0:0	70000000	1000000	exercice:2018 statut:realisation
+p058-t425	0:1	70000000	1000000	exercice:2019 statut:prevision
+p058-t425	0:2	70000000	1000000	exercice:2020 statut:prevision
+p058-t613	*			depense-fiscale:120113 grandeur:cout unite:euro
+p058-t613	0:0	145000000	1000000	exercice:2018 statut:realisation
+p058-t613	0:1	145000000	1000000	exercice:2019 statut:prevision
+p058-t613	0:2	145000000	1000000	exercice:2020 statut:prevision
+p059-c04	4	194975		depense-fiscale:120123 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p059-t133	*			depense-fiscale:120116 grandeur:cout unite:euro
+p059-t133	0:0	10000000	1000000	exercice:2018 statut:realisation
+p059-t133	0:1	10000000	1000000	exercice:2019 statut:prevision
+p059-t133	0:2	10000000	1000000	exercice:2020 statut:prevision
+p059-t321	*			depense-fiscale:120117 grandeur:cout unite:euro
+p059-t321	0:0	415000000	1000000	exercice:2018 statut:realisation
+p059-t321	0:1	430000000	1000000	exercice:2019 statut:prevision
+p059-t321	0:2	450000000	1000000	exercice:2020 statut:prevision
+p059-t687	*			depense-fiscale:120123 grandeur:cout unite:euro
+p059-t687	0:0	56000000	1000000	exercice:2018 statut:realisation
+p059-t687	0:1	56000000	1000000	exercice:2019 statut:prevision
+p059-t687	0:2	56000000	1000000	exercice:2020 statut:prevision
+p060-c03	4	1595772		depense-fiscale:120126 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p060-t178	*			depense-fiscale:120124 grandeur:cout unite:euro
+p060-t178	0:0	139000000	1000000	exercice:2018 statut:realisation
+p060-t178	0:1	139000000	1000000	exercice:2019 statut:prevision
+p060-t178	0:2	139000000	1000000	exercice:2020 statut:prevision
+p060-t394	*			depense-fiscale:120126 grandeur:cout unite:euro
+p060-t394	0:0	170000000	1000000	exercice:2018 statut:realisation
+p060-t394	0:1	165000000	1000000	exercice:2019 statut:prevision
+p060-t394	0:2	160000000	1000000	exercice:2020 statut:prevision
+p060-t590	*			depense-fiscale:120127 grandeur:cout unite:euro
+p060-t590	0:0	74000000	1000000	exercice:2018 statut:realisation
+p060-t590	0:1	77000000	1000000	exercice:2019 statut:prevision
+p060-t590	0:2	81000000	1000000	exercice:2020 statut:prevision
+p061-c02	4	5475		depense-fiscale:120129 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p061-c03	4	12864		depense-fiscale:120131 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p061-t542	*			depense-fiscale:120131 grandeur:cout unite:euro
+p061-t542	0:0	173000000	1000000	exercice:2018 statut:realisation
+p061-t542	0:1	177000000	1000000	exercice:2019 statut:prevision
+p061-t542	0:2	178000000	1000000	exercice:2020 statut:prevision
+p061-t730	*			depense-fiscale:120132 grandeur:cout unite:euro
+p061-t730	0:0	332000000	1000000	exercice:2018 statut:realisation
+p061-t730	0:1	335000000	1000000	exercice:2019 statut:prevision
+p061-t730	0:2	335000000	1000000	exercice:2020 statut:prevision
+p062-c02	4	18504		depense-fiscale:120133 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p062-t222	*			depense-fiscale:120133 grandeur:cout unite:euro
+p062-t222	0:0	7000000	1000000	exercice:2018 statut:realisation
+p062-t222	0:1	7000000	1000000	exercice:2019 statut:prevision
+p062-t222	0:2	7000000	1000000	exercice:2020 statut:prevision
+p062-t410	*			depense-fiscale:120134 grandeur:cout unite:euro
+p062-t410	0:0	28000000	1000000	exercice:2018 statut:realisation
+p062-t410	0:1	28000000	1000000	exercice:2019 statut:prevision
+p062-t410	0:2	28000000	1000000	exercice:2020 statut:prevision
+p062-t608	0:0	5000000	1000000	depense-fiscale:120137 exercice:2018 grandeur:cout statut:realisation unite:euro
+p063-c01	4	421522		depense-fiscale:120138 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p063-c02	4	8112		depense-fiscale:120139 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p063-c04	4	141		depense-fiscale:120141 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p063-t142	*			depense-fiscale:120138 grandeur:cout unite:euro
+p063-t142	0:0	300000000	1000000	exercice:2018 statut:realisation
+p063-t142	0:1	315000000	1000000	exercice:2019 statut:prevision
+p063-t142	0:2	320000000	1000000	exercice:2020 statut:prevision
+p063-t330	*			depense-fiscale:120139 grandeur:cout unite:euro
+p063-t330	0:0	4000000	1000000	exercice:2018 statut:realisation
+p063-t330	0:1	4000000	1000000	exercice:2019 statut:prevision
+p063-t330	0:2	4000000	1000000	exercice:2020 statut:prevision
+p063-t509	*			depense-fiscale:120140 grandeur:cout unite:euro
+p063-t509	0:0	6000000	1000000	exercice:2018 statut:realisation
+p063-t509	0:1	4000000	1000000	exercice:2019 statut:prevision
+p063-t509	0:2	3000000	1000000	exercice:2020 statut:prevision
+p063-t697	*			depense-fiscale:120141 grandeur:cout unite:euro
+p063-t697	0:0	1000000	1000000	exercice:2018 statut:realisation
+p063-t697	0:1	1000000	1000000	exercice:2019 statut:prevision
+p063-t697	0:2	1000000	1000000	exercice:2020 statut:prevision
+p064-c03	4	37		depense-fiscale:120143 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p064-t212	*			depense-fiscale:120142 grandeur:cout unite:euro
+p064-t212	0:0	20000000	1000000	exercice:2018 statut:realisation
+p064-t212	0:1	20000000	1000000	exercice:2019 statut:prevision
+p064-t212	0:2	20000000	1000000	exercice:2020 statut:prevision
+p064-t390	*			depense-fiscale:120143 grandeur:cout unite:euro
+p064-t390	0:0	1000000	1000000	exercice:2018 statut:realisation
+p064-t390	0:1	1000000	1000000	exercice:2019 statut:prevision
+p064-t390	0:2	1000000	1000000	exercice:2020 statut:prevision
+p064-t595	*			depense-fiscale:120144 grandeur:cout unite:euro
+p064-t595	0:0	27000000	1000000	exercice:2018 statut:realisation
+p064-t595	0:1	31000000	1000000	exercice:2019 statut:prevision
+p064-t595	0:2	28000000	1000000	exercice:2020 statut:prevision
+p065-c01	4	23455		depense-fiscale:120145 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p065-c03	4	5263000		depense-fiscale:120201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p065-t142	*			depense-fiscale:120145 grandeur:cout unite:euro
+p065-t142	0:0	10000000	1000000	exercice:2018 statut:realisation
+p065-t142	0:1	11000000	1000000	exercice:2019 statut:prevision
+p065-t142	0:2	12000000	1000000	exercice:2020 statut:prevision
+p065-t330	*			depense-fiscale:120146 grandeur:cout statut:prevision unite:euro
+p065-t330	0:1	1030000000	1000000	exercice:2019
+p065-t330	0:2	1880000000	1000000	exercice:2020
+p065-t529	*			depense-fiscale:120201 grandeur:cout unite:euro
+p065-t529	0:0	63000000	1000000	exercice:2018 statut:realisation
+p065-t529	0:1	60000000	1000000	exercice:2019 statut:prevision
+p065-t529	0:2	60000000	1000000	exercice:2020 statut:prevision
+p065-t726	*			depense-fiscale:120202 grandeur:cout unite:euro
+p065-t726	0:0	1902000000	1000000	exercice:2018 statut:realisation
+p065-t726	0:1	1916000000	1000000	exercice:2019 statut:prevision
+p065-t726	0:2	1916000000	1000000	exercice:2020 statut:prevision
+p066-c04	4	1309916		depense-fiscale:120205 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p066-t222	*			depense-fiscale:120203 grandeur:cout unite:euro
+p066-t222	0:0	15000000	1000000	exercice:2018 statut:realisation
+p066-t222	0:1	15000000	1000000	exercice:2019 statut:prevision
+p066-t222	0:2	15000000	1000000	exercice:2020 statut:prevision
+p066-t401	*			depense-fiscale:120204 grandeur:cout unite:euro
+p066-t401	0:0	420000000	1000000	exercice:2018 statut:realisation
+p066-t401	0:1	430000000	1000000	exercice:2019 statut:prevision
+p066-t401	0:2	440000000	1000000	exercice:2020 statut:prevision
+p066-t580	*			depense-fiscale:120205 grandeur:cout unite:euro
+p066-t580	0:0	118000000	1000000	exercice:2018 statut:realisation
+p066-t580	0:1	118000000	1000000	exercice:2019 statut:prevision
+p066-t580	0:2	118000000	1000000	exercice:2020 statut:prevision
+p067-c01	4	169000		depense-fiscale:120206 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p067-c02	4	39017		depense-fiscale:120207 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p067-c04	4	571582		depense-fiscale:120306 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p067-t142	*			depense-fiscale:120206 grandeur:cout unite:euro
+p067-t142	0:0	77000000	1000000	exercice:2018 statut:realisation
+p067-t142	0:1	80000000	1000000	exercice:2019 statut:prevision
+p067-t142	0:2	80000000	1000000	exercice:2020 statut:prevision
+p067-t321	0:0	1000000	1000000	depense-fiscale:120207 exercice:2018 grandeur:cout statut:realisation unite:euro
+p067-t717	0:0	2000000	1000000	depense-fiscale:120306 exercice:2018 grandeur:cout statut:realisation unite:euro
+p068-c02	4	14497779		depense-fiscale:120401 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p068-c03	4	128		depense-fiscale:120402 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p068-t228	*			depense-fiscale:120401 grandeur:cout unite:euro
+p068-t228	0:0	4376000000	1000000	exercice:2018 statut:realisation
+p068-t228	0:1	4383000000	1000000	exercice:2019 statut:prevision
+p068-t228	0:2	4515000000	1000000	exercice:2020 statut:prevision
+p068-t425	*			depense-fiscale:120402 grandeur:cout unite:euro
+p068-t425	0:0	1000000	1000000	exercice:2018 statut:realisation
+p068-t425	0:1	7000000	1000000	exercice:2019 statut:prevision
+p068-t633	*			depense-fiscale:120501 grandeur:cout unite:euro
+p068-t633	0:0	300000000	1000000	exercice:2018 statut:realisation
+p068-t633	0:1	300000000	1000000	exercice:2019 statut:prevision
+p068-t633	0:2	300000000	1000000	exercice:2020 statut:prevision
+p069-c01	4	5247		depense-fiscale:120503 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p069-c02	4	614		depense-fiscale:120504 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p069-c03	4	4681		depense-fiscale:120506 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p069-t142	0:0	63000000	1000000	depense-fiscale:120503 exercice:2018 grandeur:cout statut:realisation unite:euro
+p069-t356	0:0	32000000	1000000	depense-fiscale:120504 exercice:2018 grandeur:cout statut:realisation unite:euro
+p069-t552	0:0	31000000	1000000	depense-fiscale:120506 exercice:2018 grandeur:cout statut:realisation unite:euro
+p070-c02	4	35043		depense-fiscale:120508 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p070-t356	*			depense-fiscale:120508 grandeur:cout unite:euro
+p070-t356	0:0	148000000	1000000	exercice:2018 statut:realisation
+p070-t356	0:1	129000000	1000000	exercice:2019 statut:prevision
+p070-t356	0:2	132000000	1000000	exercice:2020 statut:prevision
+p071-c02	4	1797000		depense-fiscale:130201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p071-c03	4	51000		depense-fiscale:130203 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p071-t380	0:0	1840000000	1000000	depense-fiscale:130201 exercice:2018 grandeur:cout statut:realisation unite:euro
+p071-t576	0:0	41000000	1000000	depense-fiscale:130203 exercice:2018 grandeur:cout statut:realisation unite:euro
+p072-c01	4	65600		depense-fiscale:130204 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p072-c02	4	4500		depense-fiscale:130207 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p072-c03	4	168500		depense-fiscale:130208 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p072-t142	*			depense-fiscale:130204 grandeur:cout unite:euro
+p072-t142	0:0	44000000	1000000	exercice:2018 statut:realisation
+p072-t142	0:1	44000000	1000000	exercice:2019 statut:prevision
+p072-t142	0:2	44000000	1000000	exercice:2020 statut:prevision
+p072-t338	0:0	4000000	1000000	depense-fiscale:130207 exercice:2018 grandeur:cout statut:realisation unite:euro
+p072-t534	0:0	192000000	1000000	depense-fiscale:130208 exercice:2018 grandeur:cout statut:realisation unite:euro
+p072-t739	*			depense-fiscale:130209 grandeur:cout unite:euro
+p072-t739	0:0	10000000	1000000	exercice:2018 statut:realisation
+p072-t739	0:1	5000000	1000000	exercice:2019 statut:prevision
+p073-c01	0	14000		depense-fiscale:130209 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p073-c02	4	12000		depense-fiscale:130211 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p073-c03	4	235		depense-fiscale:130213 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p073-c04	4	28000		depense-fiscale:130214 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p073-t254	*			depense-fiscale:130211 grandeur:cout unite:euro
+p073-t254	0:0	15000000	1000000	exercice:2018 statut:realisation
+p073-t254	0:1	15000000	1000000	exercice:2019 statut:prevision
+p073-t254	0:2	15000000	1000000	exercice:2020 statut:prevision
+p073-t637	*			depense-fiscale:130214 grandeur:cout unite:euro
+p073-t637	0:0	51000000	1000000	exercice:2018 statut:realisation
+p073-t637	0:1	51000000	1000000	exercice:2019 statut:prevision
+p073-t637	0:2	51000000	1000000	exercice:2020 statut:prevision
+p074-c01	4	52000		depense-fiscale:130215 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p074-c02	4	1500		depense-fiscale:130217 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p074-c03	4	3400		depense-fiscale:130218 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p074-t142	*			depense-fiscale:130215 grandeur:cout unite:euro
+p074-t142	0:0	62000000	1000000	exercice:2018 statut:realisation
+p074-t142	0:1	62000000	1000000	exercice:2019 statut:prevision
+p074-t142	0:2	62000000	1000000	exercice:2020 statut:prevision
+p074-t338	*			depense-fiscale:130217 grandeur:cout unite:euro
+p074-t338	0:0	3000000	1000000	exercice:2018 statut:realisation
+p074-t338	0:1	3000000	1000000	exercice:2019 statut:prevision
+p074-t338	0:2	3000000	1000000	exercice:2020 statut:prevision
+p074-t534	*			depense-fiscale:130218 grandeur:cout unite:euro
+p074-t534	0:0	5000000	1000000	exercice:2018 statut:realisation
+p074-t534	0:1	25000000	1000000	exercice:2019 statut:prevision
+p074-t534	0:2	38000000	1000000	exercice:2020 statut:prevision
+p075-c02	4	24000000		depense-fiscale:140101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p075-c03	4	60500000		depense-fiscale:140102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p075-t165	*			depense-fiscale:130302 grandeur:cout unite:euro
+p075-t165	0:0	62000000	1000000	exercice:2018 statut:realisation
+p075-t165	0:1	62000000	1000000	exercice:2019 statut:prevision
+p075-t165	0:2	62000000	1000000	exercice:2020 statut:prevision
+p075-t452	*			depense-fiscale:140101 grandeur:cout unite:euro
+p075-t452	0:0	854000000	1000000	exercice:2018 statut:realisation
+p075-t452	0:1	437000000	1000000	exercice:2019 statut:prevision
+p075-t452	0:2	441000000	1000000	exercice:2020 statut:prevision
+p075-t631	*			depense-fiscale:140102 grandeur:cout unite:euro
+p075-t631	0:0	277000000	1000000	exercice:2018 statut:realisation
+p075-t631	0:1	153000000	1000000	exercice:2019 statut:prevision
+p075-t631	0:2	163000000	1000000	exercice:2020 statut:prevision
+p076-c02	4	24100000		depense-fiscale:140104 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p076-c03	4	8500000		depense-fiscale:140105 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p076-t133	*			depense-fiscale:140103 grandeur:cout unite:euro
+p076-t133	0:0	30000000	1000000	exercice:2018 statut:realisation
+p076-t133	0:1	16000000	1000000	exercice:2019 statut:prevision
+p076-t133	0:2	16000000	1000000	exercice:2020 statut:prevision
+p076-t312	*			depense-fiscale:140104 grandeur:cout unite:euro
+p076-t312	0:0	127000000	1000000	exercice:2018 statut:realisation
+p076-t312	0:1	69000000	1000000	exercice:2019 statut:prevision
+p076-t312	0:2	72000000	1000000	exercice:2020 statut:prevision
+p076-t490	*			depense-fiscale:140105 grandeur:cout unite:euro
+p076-t490	0:0	30000000	1000000	exercice:2018 statut:realisation
+p076-t490	0:1	16000000	1000000	exercice:2019 statut:prevision
+p076-t490	0:2	15000000	1000000	exercice:2020 statut:prevision
+p076-t669	*			depense-fiscale:140106 grandeur:cout unite:euro
+p076-t669	0:0	11000000	1000000	exercice:2018 statut:realisation
+p076-t669	0:1	5000000	1000000	exercice:2019 statut:prevision
+p076-t669	0:2	5000000	1000000	exercice:2020 statut:prevision
+p077-c03	4	10600000		depense-fiscale:140109 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p077-t352	*			depense-fiscale:140109 grandeur:cout unite:euro
+p077-t352	0:0	300000000	1000000	exercice:2018 statut:realisation
+p077-t352	0:1	290000000	1000000	exercice:2019 statut:prevision
+p077-t352	0:2	290000000	1000000	exercice:2020 statut:prevision
+p077-t709	0:0	165000000	1000000	depense-fiscale:140117 exercice:2018 grandeur:cout statut:realisation unite:euro
+p078-t217	*			depense-fiscale:140119 grandeur:cout unite:euro
+p078-t217	0:0	1596000000	1000000	exercice:2018 statut:realisation
+p078-t217	0:1	1464000000	1000000	exercice:2019 statut:prevision
+p078-t217	0:2	1466000000	1000000	exercice:2020 statut:prevision
+p078-t405	*			depense-fiscale:140120 grandeur:cout unite:euro
+p078-t405	0:0	10000000	1000000	exercice:2018 statut:realisation
+p078-t405	0:1	10000000	1000000	exercice:2019 statut:prevision
+p078-t405	0:2	10000000	1000000	exercice:2020 statut:prevision
+p079-t142	*			depense-fiscale:140122 grandeur:cout unite:euro
+p079-t142	0:0	17000000	1000000	exercice:2018 statut:realisation
+p079-t142	0:1	7000000	1000000	exercice:2019 statut:prevision
+p079-t142	0:2	7000000	1000000	exercice:2020 statut:prevision
+p079-t321	*			depense-fiscale:140123 grandeur:cout unite:euro
+p079-t321	0:0	252000000	1000000	exercice:2018 statut:realisation
+p079-t321	0:1	91000000	1000000	exercice:2019 statut:prevision
+p079-t321	0:2	89000000	1000000	exercice:2020 statut:prevision
+p079-t695	0:0	1000000	1000000	depense-fiscale:140125 exercice:2018 grandeur:cout statut:realisation unite:euro
+p080-c02	4	13260		depense-fiscale:140126 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p080-t202	*			depense-fiscale:140126 grandeur:cout unite:euro
+p080-t202	0:0	3000000	1000000	exercice:2018 statut:realisation
+p080-t202	0:1	3000000	1000000	exercice:2019 statut:prevision
+p080-t202	0:2	3000000	1000000	exercice:2020 statut:prevision
+p081-t142	*			depense-fiscale:140309 grandeur:cout unite:euro
+p081-t142	0:0	1000000	1000000	exercice:2018 statut:realisation
+p081-t142	0:1	1000000	1000000	exercice:2019 statut:prevision
+p081-t142	0:2	2000000	1000000	exercice:2020 statut:prevision
+p081-t424	*			depense-fiscale:150114 grandeur:cout unite:euro
+p081-t424	0:0	10000000	1000000	exercice:2018 statut:realisation
+p081-t424	0:1	10000000	1000000	exercice:2019 statut:prevision
+p081-t424	0:2	10000000	1000000	exercice:2020 statut:prevision
+p081-t612	*			depense-fiscale:150117 grandeur:cout unite:euro
+p081-t612	0:0	10000000	1000000	exercice:2018 statut:realisation
+p081-t612	0:1	10000000	1000000	exercice:2019 statut:prevision
+p081-t612	0:2	10000000	1000000	exercice:2020 statut:prevision
+p082-t151	*			depense-fiscale:150118 grandeur:cout unite:euro
+p082-t151	0:0	10000000	1000000	exercice:2018 statut:realisation
+p082-t151	0:1	10000000	1000000	exercice:2019 statut:prevision
+p082-t151	0:2	10000000	1000000	exercice:2020 statut:prevision
+p082-t546	*			depense-fiscale:150120 grandeur:cout unite:euro
+p082-t546	0:0	45000000	1000000	exercice:2018 statut:realisation
+p082-t546	0:1	45000000	1000000	exercice:2019 statut:prevision
+p082-t546	0:2	45000000	1000000	exercice:2020 statut:prevision
+p083-t261	0:0	20000000	1000000	depense-fiscale:150201 exercice:2018 grandeur:cout statut:realisation unite:euro
+p083-t457	0:0	30000000	1000000	depense-fiscale:150203 exercice:2018 grandeur:cout statut:realisation unite:euro
+p084-t188	*			depense-fiscale:150403 grandeur:cout unite:euro
+p084-t188	0:0	5000000	1000000	exercice:2018 statut:realisation
+p084-t188	0:1	5000000	1000000	exercice:2019 statut:prevision
+p084-t188	0:2	5000000	1000000	exercice:2020 statut:prevision
+p084-t376	*			depense-fiscale:150405 grandeur:cout unite:euro
+p084-t376	0:0	5000000	1000000	exercice:2018 statut:realisation
+p084-t376	0:1	5000000	1000000	exercice:2019 statut:prevision
+p084-t376	0:2	5000000	1000000	exercice:2020 statut:prevision
+p085-c01	4	4303		depense-fiscale:150515 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p085-c02	4	9548		depense-fiscale:150518 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p085-t159	*			depense-fiscale:150515 grandeur:cout unite:euro
+p085-t159	0:0	387000000	1000000	exercice:2018 statut:realisation
+p085-t159	0:1	130000000	1000000	exercice:2019 statut:prevision
+p085-t347	*			depense-fiscale:150518 grandeur:cout unite:euro
+p085-t347	0:0	239000000	1000000	exercice:2018 statut:realisation
+p085-t347	0:1	134000000	1000000	exercice:2019 statut:prevision
+p085-t347	0:2	120000000	1000000	exercice:2020 statut:prevision
+p085-t564	*			depense-fiscale:150701 grandeur:cout unite:euro
+p085-t564	0:0	125000000	1000000	exercice:2018 statut:realisation
+p085-t564	0:1	125000000	1000000	exercice:2019 statut:prevision
+p087-c03	4	507		depense-fiscale:150712 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p087-t142	0:0	75000000	1000000	depense-fiscale:150708 exercice:2018 grandeur:cout statut:realisation unite:euro
+p087-t518	*			depense-fiscale:150712 grandeur:cout unite:euro
+p087-t518	0:0	4000000	1000000	exercice:2018 statut:realisation
+p087-t518	0:1	3000000	1000000	exercice:2019 statut:prevision
+p087-t518	0:2	3000000	1000000	exercice:2020 statut:prevision
+p087-t706	0:0	1000000	1000000	depense-fiscale:150713 exercice:2018 grandeur:cout statut:realisation unite:euro
+p088-c04	4	7800		depense-fiscale:160204 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p088-t682	*			depense-fiscale:160204 grandeur:cout unite:euro
+p088-t682	0:0	26000000	1000000	exercice:2018 statut:realisation
+p088-t682	0:1	26000000	1000000	exercice:2019 statut:prevision
+p088-t682	0:2	26000000	1000000	exercice:2020 statut:prevision
+p089-c03	4	229		depense-fiscale:160206 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p089-t188	*			depense-fiscale:160205 grandeur:cout unite:euro
+p089-t188	0:0	22000000	1000000	exercice:2018 statut:realisation
+p089-t188	0:1	22000000	1000000	exercice:2019 statut:prevision
+p089-t188	0:2	22000000	1000000	exercice:2020 statut:prevision
+p089-t584	*			depense-fiscale:160301 grandeur:cout unite:euro
+p089-t584	0:0	7000000	1000000	exercice:2018 statut:realisation
+p089-t584	0:1	7000000	1000000	exercice:2019 statut:prevision
+p089-t584	0:2	7000000	1000000	exercice:2020 statut:prevision
+p090-c03	4	463		depense-fiscale:160406 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p090-t133	*			depense-fiscale:160302 grandeur:cout unite:euro
+p090-t133	0:0	13000000	1000000	exercice:2018 statut:realisation
+p090-t133	0:1	13000000	1000000	exercice:2019 statut:prevision
+p090-t133	0:2	13000000	1000000	exercice:2020 statut:prevision
+p090-t520	*			depense-fiscale:160406 grandeur:cout unite:euro
+p090-t520	0:0	1000000	1000000	exercice:2018 statut:realisation
+p090-t520	0:1	1000000	1000000	exercice:2019 statut:prevision
+p090-t520	0:2	1000000	1000000	exercice:2020 statut:prevision
+p091-c01	4	38200		depense-fiscale:170103 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p091-c02	4	4700		depense-fiscale:170105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p091-t172	0:0	87000000	1000000	depense-fiscale:170103 exercice:2018 grandeur:cout statut:realisation unite:euro
+p091-t359	0:0	12000000	1000000	depense-fiscale:170105 exercice:2018 grandeur:cout statut:realisation unite:euro
+p091-t545	*			depense-fiscale:170106 grandeur:cout statut:prevision unite:euro
+p091-t545	0:1	90000000	1000000	exercice:2019
+p091-t545	0:2	120000000	1000000	exercice:2020
+p091-t752	*			depense-fiscale:170201 grandeur:cout unite:euro
+p091-t752	0:0	38000000	1000000	exercice:2018 statut:realisation
+p091-t752	0:1	42000000	1000000	exercice:2019 statut:prevision
+p091-t752	0:2	32000000	1000000	exercice:2020 statut:prevision
+p092-c01	0	14053		depense-fiscale:170201 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p092-t274	0:0	30000000	1000000	depense-fiscale:170306 exercice:2018 grandeur:cout statut:realisation unite:euro
+p093-c02	4	15		depense-fiscale:180101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p093-t640	*			depense-fiscale:180105 grandeur:cout unite:euro
+p093-t640	0:0	1000000	1000000	exercice:2018 statut:realisation
+p093-t640	0:1	1000000	1000000	exercice:2019 statut:prevision
+p093-t640	0:2	1000000	1000000	exercice:2020 statut:prevision
+p094-c02	4	2708		depense-fiscale:190208 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p094-t156	0:0	5000000	1000000	depense-fiscale:180309 exercice:2018 grandeur:cout statut:realisation unite:euro
+p094-t460	*			depense-fiscale:190208 grandeur:cout unite:euro
+p094-t460	0:0	106000000	1000000	exercice:2018 statut:realisation
+p094-t460	0:1	77000000	1000000	exercice:2019 statut:prevision
+p095-t142	0:0	18000000	1000000	depense-fiscale:190212 exercice:2018 grandeur:cout statut:realisation unite:euro
+p096-t296	0:0	3000000	1000000	depense-fiscale:200214 exercice:2018 grandeur:cout statut:realisation unite:euro
+p096-t483	*			depense-fiscale:200215 grandeur:cout unite:euro
+p096-t483	0:0	1000000	1000000	exercice:2018 statut:realisation
+p096-t483	0:1	1000000	1000000	exercice:2019 statut:prevision
+p096-t679	0:0	1000000	1000000	depense-fiscale:200216 exercice:2018 grandeur:cout statut:realisation unite:euro
+p097-c03	4	21087		depense-fiscale:200302 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p097-t196	*			depense-fiscale:200217 grandeur:cout unite:euro
+p097-t196	0:0	6000000	1000000	exercice:2018 statut:realisation
+p097-t196	0:1	8000000	1000000	exercice:2019 statut:prevision
+p097-t196	0:2	8000000	1000000	exercice:2020 statut:prevision
+p097-t411	*			depense-fiscale:200302 grandeur:cout unite:euro
+p097-t411	0:0	6200000000	1000000	exercice:2018 statut:realisation
+p097-t411	0:1	6500000000	1000000	exercice:2019 statut:prevision
+p097-t411	0:2	6500000000	1000000	exercice:2020 statut:prevision
+p098-t133	*			depense-fiscale:200310 grandeur:cout unite:euro
+p098-t133	0:0	190000000	1000000	exercice:2018 statut:realisation
+p098-t133	0:1	195000000	1000000	exercice:2019 statut:prevision
+p098-t133	0:2	200000000	1000000	exercice:2020 statut:prevision
+p099-c01	4	202000		depense-fiscale:200401 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p099-t142	*			depense-fiscale:200401 grandeur:cout unite:euro
+p099-t142	0:0	750000000	1000000	exercice:2018 statut:realisation
+p099-t142	0:1	740000000	1000000	exercice:2019 statut:prevision
+p099-t142	0:2	715000000	1000000	exercice:2020 statut:prevision
+p099-t347	*			depense-fiscale:200402 grandeur:cout unite:euro
+p099-t347	0:0	8000000	1000000	exercice:2018 statut:realisation
+p099-t347	0:1	13000000	1000000	exercice:2019 statut:prevision
+p099-t347	0:2	26000000	1000000	exercice:2020 statut:prevision
+p100-c01	4	1295		depense-fiscale:210102 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p100-t185	0:0	12000000	1000000	depense-fiscale:210102 exercice:2018 grandeur:cout statut:realisation unite:euro
+p100-t384	*			depense-fiscale:210203 grandeur:cout unite:euro
+p100-t384	0:0	5000000	1000000	exercice:2018 statut:realisation
+p100-t384	0:1	5000000	1000000	exercice:2019 statut:prevision
+p100-t384	0:2	5000000	1000000	exercice:2020 statut:prevision
+p101-c01	4	5504		depense-fiscale:210305 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p101-c04	4	10874		depense-fiscale:210308 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p101-t133	*			depense-fiscale:210305 grandeur:cout unite:euro
+p101-t133	0:0	82000000	1000000	exercice:2018 statut:realisation
+p101-t133	0:1	100000000	1000000	exercice:2019 statut:prevision
+p101-t678	*			depense-fiscale:210308 grandeur:cout unite:euro
+p101-t678	0:0	110000000	1000000	exercice:2018 statut:realisation
+p101-t678	0:1	115000000	1000000	exercice:2019 statut:prevision
+p102-c02	4	77086		depense-fiscale:210309 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p102-c03	4	128070		depense-fiscale:210311 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p102-c04	4	1623		depense-fiscale:210312 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p102-t164	0:0	817000000	1000000	depense-fiscale:210309 exercice:2018 grandeur:cout statut:realisation unite:euro
+p102-t343	*			depense-fiscale:210311 grandeur:cout unite:euro
+p102-t343	0:0	198000000	1000000	exercice:2018 statut:realisation
+p102-t343	0:1	180000000	1000000	exercice:2019 statut:prevision
+p102-t521	0:0	26000000	1000000	depense-fiscale:210312 exercice:2018 grandeur:cout statut:realisation unite:euro
+p102-t700	*			depense-fiscale:210313 grandeur:cout unite:euro
+p102-t700	0:0	899000000	1000000	exercice:2018 statut:realisation
+p102-t700	0:1	1062000000	1000000	exercice:2019 statut:prevision
+p102-t700	0:2	1284000000	1000000	exercice:2020 statut:prevision
+p103-c02	4	215050		depense-fiscale:210315 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p103-c03	4	15255		depense-fiscale:210316 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p103-c04	4	1773		depense-fiscale:210318 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p103-t201	*			depense-fiscale:210315 grandeur:cout unite:euro
+p103-t201	0:0	52000000	1000000	exercice:2018 statut:realisation
+p103-t201	0:1	52000000	1000000	exercice:2019 statut:prevision
+p103-t201	0:2	52000000	1000000	exercice:2020 statut:prevision
+p103-t380	*			depense-fiscale:210316 grandeur:cout unite:euro
+p103-t380	0:0	37000000	1000000	exercice:2018 statut:realisation
+p103-t380	0:1	54000000	1000000	exercice:2019 statut:prevision
+p103-t380	0:2	54000000	1000000	exercice:2020 statut:prevision
+p103-t567	*			depense-fiscale:210318 grandeur:cout unite:euro
+p103-t567	0:0	25000000	1000000	exercice:2018 statut:realisation
+p103-t567	0:1	25000000	1000000	exercice:2019 statut:prevision
+p103-t567	0:2	25000000	1000000	exercice:2020 statut:prevision
+p103-t745	0:0	5000000	1000000	depense-fiscale:210320 exercice:2018 grandeur:cout statut:realisation unite:euro
+p104-c01	0	1419		depense-fiscale:210320 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p104-c03	4	6300		depense-fiscale:210322 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p104-t237	*			depense-fiscale:210321 grandeur:cout unite:euro
+p104-t237	0:0	46000000	1000000	exercice:2018 statut:realisation
+p104-t237	0:1	39000000	1000000	exercice:2019 statut:prevision
+p104-t237	0:2	35000000	1000000	exercice:2020 statut:prevision
+p104-t425	*			depense-fiscale:210322 grandeur:cout unite:euro
+p104-t425	0:0	64000000	1000000	exercice:2018 statut:realisation
+p104-t425	0:1	64000000	1000000	exercice:2019 statut:prevision
+p104-t425	0:2	68000000	1000000	exercice:2020 statut:prevision
+p105-c01	4	1244916		depense-fiscale:210324 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p105-c02	4	1284		depense-fiscale:210325 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p105-c03	4	3300		depense-fiscale:220101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p105-t133	*			depense-fiscale:210324 grandeur:cout unite:euro
+p105-t133	0:0	19414000000	1000000	exercice:2018 statut:realisation
+p105-t133	0:1	19178000000	1000000	exercice:2019 statut:prevision
+p105-t133	0:2	9019000000	1000000	exercice:2020 statut:prevision
+p105-t321	*			depense-fiscale:210325 grandeur:cout unite:euro
+p105-t321	0:0	110000000	1000000	exercice:2018 statut:realisation
+p105-t321	0:1	110000000	1000000	exercice:2019 statut:prevision
+p105-t607	*			depense-fiscale:220101 grandeur:cout unite:euro
+p105-t607	0:0	28000000	1000000	exercice:2018 statut:realisation
+p105-t607	0:1	25000000	1000000	exercice:2019 statut:prevision
+p105-t607	0:2	15000000	1000000	exercice:2020 statut:prevision
+p106-c01	4	17800		depense-fiscale:220102 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p106-c02	4	23800		depense-fiscale:220104 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p106-c03	4	500		depense-fiscale:220105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p106-t151	*			depense-fiscale:220102 grandeur:cout unite:euro
+p106-t151	0:0	175000000	1000000	exercice:2018 statut:realisation
+p106-t151	0:1	176000000	1000000	exercice:2019 statut:prevision
+p106-t151	0:2	183000000	1000000	exercice:2020 statut:prevision
+p106-t339	*			depense-fiscale:220104 grandeur:cout unite:euro
+p106-t339	0:0	144000000	1000000	exercice:2018 statut:realisation
+p106-t339	0:1	146000000	1000000	exercice:2019 statut:prevision
+p106-t339	0:2	151000000	1000000	exercice:2020 statut:prevision
+p106-t527	*			depense-fiscale:220105 grandeur:cout unite:euro
+p106-t527	0:0	2000000	1000000	exercice:2018 statut:realisation
+p106-t527	0:1	1000000	1000000	exercice:2019 statut:prevision
+p107-t185	*			depense-fiscale:230102 grandeur:cout statut:prevision unite:euro
+p107-t185	0:1	3000000	1000000	exercice:2019
+p107-t185	0:2	16000000	1000000	exercice:2020
+p107-t372	0:2	2000000	1000000	depense-fiscale:230103 exercice:2020 grandeur:cout statut:prevision unite:euro
+p108-c01	4	632		depense-fiscale:230202 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p108-c02	4	1495		depense-fiscale:230203 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p108-c03	4	140		depense-fiscale:230303 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p108-c04	4	68		depense-fiscale:230403 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p108-t326	*			depense-fiscale:230203 grandeur:cout unite:euro
+p108-t326	0:0	5000000	1000000	exercice:2018 statut:realisation
+p108-t326	0:1	4000000	1000000	exercice:2019 statut:prevision
+p108-t326	0:2	3000000	1000000	exercice:2020 statut:prevision
+p108-t534	*			depense-fiscale:230303 grandeur:cout unite:euro
+p108-t534	0:0	2000000	1000000	exercice:2018 statut:realisation
+p108-t534	0:1	2000000	1000000	exercice:2019 statut:prevision
+p108-t534	0:2	2000000	1000000	exercice:2020 statut:prevision
+p108-t732	*			depense-fiscale:230403 grandeur:cout unite:euro
+p108-t732	0:0	1000000	1000000	exercice:2018 statut:realisation
+p108-t732	0:1	1000000	1000000	exercice:2019 statut:prevision
+p108-t732	0:2	1000000	1000000	exercice:2020 statut:prevision
+p109-c03	4	200		depense-fiscale:230409 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p109-t420	0:0	7000000	1000000	depense-fiscale:230409 exercice:2018 grandeur:cout statut:realisation unite:euro
+p109-t608	*			depense-fiscale:230410 grandeur:cout unite:euro
+p109-t608	0:0	5000000	1000000	exercice:2018 statut:realisation
+p109-t608	0:1	5000000	1000000	exercice:2019 statut:prevision
+p109-t608	0:2	5000000	1000000	exercice:2020 statut:prevision
+p110-c01	4	1		depense-fiscale:230411 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p110-t133	0:0	1000000	1000000	depense-fiscale:230411 exercice:2018 grandeur:cout statut:realisation unite:euro
+p111-c04	4	19500		depense-fiscale:230602 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p111-t142	0:0	3000000	1000000	depense-fiscale:230509 exercice:2018 grandeur:cout statut:realisation unite:euro
+p111-t734	*			depense-fiscale:230602 grandeur:cout unite:euro
+p111-t734	0:0	89000000	1000000	exercice:2018 statut:realisation
+p111-t734	0:1	90000000	1000000	exercice:2019 statut:prevision
+p111-t734	0:2	94000000	1000000	exercice:2020 statut:prevision
+p112-c02	4	420		depense-fiscale:230604 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p112-c03	4	550		depense-fiscale:230605 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p112-c04	4	800		depense-fiscale:230606 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p112-t232	*			depense-fiscale:230604 grandeur:cout unite:euro
+p112-t232	0:0	13000000	1000000	exercice:2018 statut:realisation
+p112-t232	0:1	13000000	1000000	exercice:2019 statut:prevision
+p112-t232	0:2	14000000	1000000	exercice:2020 statut:prevision
+p112-t418	*			depense-fiscale:230605 grandeur:cout unite:euro
+p112-t418	0:0	4000000	1000000	exercice:2018 statut:realisation
+p112-t418	0:1	4000000	1000000	exercice:2019 statut:prevision
+p112-t418	0:2	4000000	1000000	exercice:2020 statut:prevision
+p112-t606	*			depense-fiscale:230606 grandeur:cout unite:euro
+p112-t606	0:0	6000000	1000000	exercice:2018 statut:realisation
+p112-t606	0:1	6000000	1000000	exercice:2019 statut:prevision
+p112-t606	0:2	7000000	1000000	exercice:2020 statut:prevision
+p113-t339	*			depense-fiscale:230608 grandeur:cout statut:prevision unite:euro
+p113-t339	0:1	1000000	1000000	exercice:2019
+p113-t339	0:2	1000000	1000000	exercice:2020
+p113-t527	0:2	1000000	1000000	depense-fiscale:230609 exercice:2020 grandeur:cout statut:prevision unite:euro
+p114-c01	4	1077		depense-fiscale:300101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p114-t302	*			depense-fiscale:300101 grandeur:cout unite:euro
+p114-t302	0:0	125000000	1000000	exercice:2018 statut:realisation
+p114-t302	0:1	140000000	1000000	exercice:2019 statut:prevision
+p114-t302	0:2	140000000	1000000	exercice:2020 statut:prevision
+p114-t489	*			depense-fiscale:300102 grandeur:cout unite:euro
+p114-t489	0:0	1250000000	1000000	exercice:2018 statut:realisation
+p114-t489	0:1	1240000000	1000000	exercice:2019 statut:prevision
+p114-t489	0:2	1160000000	1000000	exercice:2020 statut:prevision
+p115-c04	4	193		depense-fiscale:300111 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p115-t352	*			depense-fiscale:300110 grandeur:cout unite:euro
+p115-t352	0:0	8000000	1000000	exercice:2018 statut:realisation
+p115-t352	0:1	8000000	1000000	exercice:2019 statut:prevision
+p115-t352	0:2	8000000	1000000	exercice:2020 statut:prevision
+p115-t554	*			depense-fiscale:300111 grandeur:cout unite:euro
+p115-t554	0:0	10000000	1000000	exercice:2018 statut:realisation
+p115-t554	0:1	10000000	1000000	exercice:2019 statut:prevision
+p115-t554	0:2	10000000	1000000	exercice:2020 statut:prevision
+p116-c02	4	50		depense-fiscale:300203 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p116-t335	*			depense-fiscale:300203 grandeur:cout unite:euro
+p116-t335	0:0	150000000	1000000	exercice:2018 statut:realisation
+p116-t335	0:1	180000000	1000000	exercice:2019 statut:prevision
+p117-t259	0:0	520000000	1000000	depense-fiscale:300206 exercice:2018 grandeur:cout statut:realisation unite:euro
+p117-t652	*			depense-fiscale:300208 grandeur:cout unite:euro
+p117-t652	0:0	5000000	1000000	exercice:2018 statut:realisation
+p117-t652	0:1	5000000	1000000	exercice:2019 statut:prevision
+p117-t652	0:2	5000000	1000000	exercice:2020 statut:prevision
+p118-c03	4	3787		depense-fiscale:300211 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p118-t149	*			depense-fiscale:300209 grandeur:cout unite:euro
+p118-t149	0:0	6000000	1000000	exercice:2018 statut:realisation
+p118-t149	0:1	6000000	1000000	exercice:2019 statut:prevision
+p118-t149	0:2	6000000	1000000	exercice:2020 statut:prevision
+p118-t328	0:0	650000000	1000000	depense-fiscale:300210 exercice:2018 grandeur:cout statut:realisation unite:euro
+p118-t516	*			depense-fiscale:300211 grandeur:cout unite:euro
+p118-t516	0:0	97000000	1000000	exercice:2018 statut:realisation
+p118-t516	0:1	97000000	1000000	exercice:2019 statut:prevision
+p118-t516	0:2	97000000	1000000	exercice:2020 statut:prevision
+p119-t566	*			depense-fiscale:320105 grandeur:cout unite:euro
+p119-t566	0:0	15000000	1000000	exercice:2018 statut:realisation
+p119-t566	0:1	15000000	1000000	exercice:2019 statut:prevision
+p119-t566	0:2	15000000	1000000	exercice:2020 statut:prevision
+p120-c02	4	1550		depense-fiscale:320113 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p120-t330	*			depense-fiscale:320113 grandeur:cout unite:euro
+p120-t330	0:0	67000000	1000000	exercice:2018 statut:realisation
+p120-t330	0:1	65000000	1000000	exercice:2019 statut:prevision
+p120-t536	*			depense-fiscale:320115 grandeur:cout unite:euro
+p120-t536	0:0	20000000	1000000	exercice:2018 statut:realisation
+p120-t536	0:1	20000000	1000000	exercice:2019 statut:prevision
+p120-t536	0:2	20000000	1000000	exercice:2020 statut:prevision
+p121-c02	4	8		depense-fiscale:320118 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p121-c03	4	60		depense-fiscale:320119 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p121-c04	4	319		depense-fiscale:320121 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p121-t232	*			depense-fiscale:320118 grandeur:cout unite:euro
+p121-t232	0:0	7000000	1000000	exercice:2018 statut:realisation
+p121-t232	0:1	7000000	1000000	exercice:2019 statut:prevision
+p121-t410	0:0	32000000	1000000	depense-fiscale:320119 exercice:2018 grandeur:cout statut:realisation unite:euro
+p121-t597	0:0	169000000	1000000	depense-fiscale:320121 exercice:2018 grandeur:cout statut:realisation unite:euro
+p122-c02	4	203		depense-fiscale:320128 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p122-c03	4	184		depense-fiscale:320129 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p122-c04	4	52		depense-fiscale:320134 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p122-t142	*			depense-fiscale:320122 grandeur:cout unite:euro
+p122-t142	0:0	10000000	1000000	exercice:2018 statut:realisation
+p122-t142	0:1	10000000	1000000	exercice:2019 statut:prevision
+p122-t142	0:2	10000000	1000000	exercice:2020 statut:prevision
+p122-t329	0:0	11000000	1000000	depense-fiscale:320128 exercice:2018 grandeur:cout statut:realisation unite:euro
+p122-t508	0:0	90000000	1000000	depense-fiscale:320129 exercice:2018 grandeur:cout statut:realisation unite:euro
+p122-t686	*			depense-fiscale:320134 grandeur:cout unite:euro
+p122-t686	0:0	1000000	1000000	exercice:2018 statut:realisation
+p122-t686	0:1	1000000	1000000	exercice:2019 statut:prevision
+p122-t686	0:2	1000000	1000000	exercice:2020 statut:prevision
+p123-c02	4	28		depense-fiscale:320135 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p123-c03	4	17		depense-fiscale:320136 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p123-c04	4	20		depense-fiscale:320138 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p123-t178	0:0	19000000	1000000	depense-fiscale:320135 exercice:2018 grandeur:cout statut:realisation unite:euro
+p123-t366	0:0	70000000	1000000	depense-fiscale:320136 exercice:2018 grandeur:cout statut:realisation unite:euro
+p123-t554	*			depense-fiscale:320138 grandeur:cout unite:euro
+p123-t554	0:0	7000000	1000000	exercice:2018 statut:realisation
+p123-t554	0:1	4000000	1000000	exercice:2019 statut:prevision
+p123-t554	0:2	4000000	1000000	exercice:2020 statut:prevision
+p123-t742	*			depense-fiscale:320139 grandeur:cout unite:euro
+p123-t742	0:0	387000000	1000000	exercice:2018 statut:realisation
+p123-t742	0:1	566000000	1000000	exercice:2019 statut:prevision
+p124-c02	4	40		depense-fiscale:320140 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p124-c04	4	211		depense-fiscale:320142 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p124-t254	0:0	53000000	1000000	depense-fiscale:320140 exercice:2018 grandeur:cout statut:realisation unite:euro
+p124-t452	*			depense-fiscale:320141 grandeur:cout unite:euro
+p124-t452	0:0	3000000	1000000	exercice:2018 statut:realisation
+p124-t452	0:1	3000000	1000000	exercice:2019 statut:prevision
+p124-t452	0:2	3000000	1000000	exercice:2020 statut:prevision
+p124-t630	0:0	15000000	1000000	depense-fiscale:320142 exercice:2018 grandeur:cout statut:realisation unite:euro
+p125-c01	4	211		depense-fiscale:320143 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p127-c01	4	20925		depense-fiscale:440102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p127-t142	*			depense-fiscale:440102 grandeur:cout unite:euro
+p127-t142	0:0	33000000	1000000	exercice:2018 statut:realisation
+p127-t142	0:1	39000000	1000000	exercice:2019 statut:prevision
+p127-t347	*			depense-fiscale:440103 grandeur:cout unite:euro
+p127-t347	0:0	8000000	1000000	exercice:2018 statut:realisation
+p127-t347	0:1	8000000	1000000	exercice:2019 statut:prevision
+p127-t347	0:2	8000000	1000000	exercice:2020 statut:prevision
+p128-c01	4	19991		depense-fiscale:440201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p128-t147	*			depense-fiscale:440201 grandeur:cout unite:euro
+p128-t147	0:0	77000000	1000000	exercice:2018 statut:realisation
+p128-t147	0:1	99000000	1000000	exercice:2019 statut:prevision
+p129-t273	*			depense-fiscale:500101 grandeur:cout unite:euro
+p129-t273	0:0	1000000	1000000	exercice:2018 statut:realisation
+p129-t273	0:1	1000000	1000000	exercice:2019 statut:prevision
+p129-t273	0:2	1000000	1000000	exercice:2020 statut:prevision
+p129-t460	*			depense-fiscale:500102 grandeur:cout unite:euro
+p129-t460	0:0	4000000	1000000	exercice:2018 statut:realisation
+p129-t460	0:1	4000000	1000000	exercice:2019 statut:prevision
+p129-t460	0:2	4000000	1000000	exercice:2020 statut:prevision
+p131-t417	*			depense-fiscale:520109 grandeur:cout unite:euro
+p131-t417	0:0	50000000	1000000	exercice:2018 statut:realisation
+p131-t417	0:1	50000000	1000000	exercice:2019 statut:prevision
+p131-t417	0:2	50000000	1000000	exercice:2020 statut:prevision
+p131-t613	*			depense-fiscale:520110 grandeur:cout unite:euro
+p131-t613	0:0	500000000	1000000	exercice:2018 statut:realisation
+p131-t613	0:1	500000000	1000000	exercice:2019 statut:prevision
+p131-t613	0:2	500000000	1000000	exercice:2020 statut:prevision
+p132-t142	*			depense-fiscale:520111 grandeur:cout unite:euro
+p132-t142	0:0	1000000	1000000	exercice:2018 statut:realisation
+p132-t142	0:1	1000000	1000000	exercice:2019 statut:prevision
+p132-t142	0:2	1000000	1000000	exercice:2020 statut:prevision
+p132-t338	*			depense-fiscale:520112 grandeur:cout unite:euro
+p132-t338	0:0	20000000	1000000	exercice:2018 statut:realisation
+p132-t338	0:1	20000000	1000000	exercice:2019 statut:prevision
+p132-t338	0:2	20000000	1000000	exercice:2020 statut:prevision
+p133-t235	*			depense-fiscale:520118 grandeur:cout unite:euro
+p133-t235	0:0	9000000	1000000	exercice:2018 statut:realisation
+p133-t235	0:1	9000000	1000000	exercice:2019 statut:prevision
+p133-t235	0:2	9000000	1000000	exercice:2020 statut:prevision
+p133-t423	*			depense-fiscale:520121 grandeur:cout unite:euro
+p133-t423	0:0	70000000	1000000	exercice:2018 statut:realisation
+p133-t423	0:1	90000000	1000000	exercice:2019 statut:prevision
+p133-t423	0:2	90000000	1000000	exercice:2020 statut:prevision
+p135-c03	4	11000		depense-fiscale:520201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p135-c04	4	1182		depense-fiscale:520209 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p135-t547	*			depense-fiscale:520201 grandeur:cout unite:euro
+p135-t547	0:0	100000000	1000000	exercice:2018 statut:realisation
+p135-t547	0:1	100000000	1000000	exercice:2019 statut:prevision
+p135-t547	0:2	100000000	1000000	exercice:2020 statut:prevision
+p135-t735	*			depense-fiscale:520209 grandeur:cout unite:euro
+p135-t735	0:0	20000000	1000000	exercice:2018 statut:realisation
+p135-t735	0:1	20000000	1000000	exercice:2019 statut:prevision
+p135-t735	0:2	20000000	1000000	exercice:2020 statut:prevision
+p138-c04	4	3800		depense-fiscale:530206 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p138-t372	*			depense-fiscale:530203 grandeur:cout unite:euro
+p138-t372	0:0	25000000	1000000	exercice:2018 statut:realisation
+p138-t372	0:1	25000000	1000000	exercice:2019 statut:prevision
+p138-t372	0:2	25000000	1000000	exercice:2020 statut:prevision
+p138-t560	*			depense-fiscale:530206 grandeur:cout unite:euro
+p138-t560	0:0	6000000	1000000	exercice:2018 statut:realisation
+p138-t560	0:1	6000000	1000000	exercice:2019 statut:prevision
+p138-t560	0:2	6000000	1000000	exercice:2020 statut:prevision
+p139-t151	*			depense-fiscale:530207 grandeur:cout unite:euro
+p139-t151	0:0	5000000	1000000	exercice:2018 statut:realisation
+p139-t151	0:1	5000000	1000000	exercice:2019 statut:prevision
+p139-t151	0:2	5000000	1000000	exercice:2020 statut:prevision
+p139-t330	*			depense-fiscale:530208 grandeur:cout unite:euro
+p139-t330	0:0	1000000	1000000	exercice:2018 statut:realisation
+p139-t330	0:1	1000000	1000000	exercice:2019 statut:prevision
+p139-t330	0:2	1000000	1000000	exercice:2020 statut:prevision
+p139-t723	*			depense-fiscale:530212 grandeur:cout unite:euro
+p139-t723	0:0	2000000	1000000	exercice:2018 statut:realisation
+p139-t723	0:1	2000000	1000000	exercice:2019 statut:prevision
+p139-t723	0:2	2000000	1000000	exercice:2020 statut:prevision
+p140-t714	*			depense-fiscale:550103 grandeur:cout unite:euro
+p140-t714	0:0	32000000	1000000	exercice:2018 statut:realisation
+p140-t714	0:1	32000000	1000000	exercice:2019 statut:prevision
+p142-c02	4	450		depense-fiscale:570102 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p142-t188	*			depense-fiscale:570102 grandeur:cout unite:euro
+p142-t188	0:0	16000000	1000000	exercice:2018 statut:realisation
+p142-t188	0:1	16000000	1000000	exercice:2019 statut:prevision
+p142-t188	0:2	16000000	1000000	exercice:2020 statut:prevision
+p142-t410	*			depense-fiscale:570202 grandeur:cout unite:euro
+p142-t410	0:0	11000000	1000000	exercice:2018 statut:realisation
+p142-t410	0:1	11000000	1000000	exercice:2019 statut:prevision
+p142-t410	0:2	11000000	1000000	exercice:2020 statut:prevision
+p143-t161	*			depense-fiscale:580102 grandeur:cout unite:euro
+p143-t161	0:0	50000000	1000000	exercice:2018 statut:realisation
+p143-t161	0:1	50000000	1000000	exercice:2019 statut:prevision
+p143-t161	0:2	50000000	1000000	exercice:2020 statut:prevision
+p144-c02	4	70		depense-fiscale:710101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p144-t273	*			depense-fiscale:700102 grandeur:cout unite:euro
+p144-t273	0:0	2000000	1000000	exercice:2018 statut:realisation
+p144-t273	0:1	2000000	1000000	exercice:2019 statut:prevision
+p144-t273	0:2	2000000	1000000	exercice:2020 statut:prevision
+p144-t526	*			depense-fiscale:710101 grandeur:cout unite:euro
+p144-t526	0:0	1000000	1000000	exercice:2018 statut:realisation
+p144-t526	0:1	1000000	1000000	exercice:2019 statut:prevision
+p144-t526	0:2	1000000	1000000	exercice:2020 statut:prevision
+p144-t722	*			depense-fiscale:710102 grandeur:cout unite:euro
+p144-t722	0:0	180000000	1000000	exercice:2018 statut:realisation
+p144-t722	0:1	180000000	1000000	exercice:2019 statut:prevision
+p144-t722	0:2	180000000	1000000	exercice:2020 statut:prevision
+p145-c02	4	49000		depense-fiscale:710103 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p145-t217	*			depense-fiscale:710103 grandeur:cout unite:euro
+p145-t217	0:0	2070000000	1000000	exercice:2018 statut:realisation
+p145-t217	0:1	2130000000	1000000	exercice:2019 statut:prevision
+p145-t217	0:2	2185000000	1000000	exercice:2020 statut:prevision
+p145-t420	0:0	100000000	1000000	depense-fiscale:710104 exercice:2018 grandeur:cout statut:realisation unite:euro
+p145-t598	*			depense-fiscale:710105 grandeur:cout unite:euro
+p145-t598	0:0	200000000	1000000	exercice:2018 statut:realisation
+p145-t598	0:1	200000000	1000000	exercice:2019 statut:prevision
+p145-t598	0:2	200000000	1000000	exercice:2020 statut:prevision
+p146-c02	4	860000		depense-fiscale:710107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p146-c03	4	676		depense-fiscale:720106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p146-t312	*			depense-fiscale:710107 grandeur:cout unite:euro
+p146-t312	0:0	1000000	1000000	exercice:2018 statut:realisation
+p146-t312	0:1	1000000	1000000	exercice:2019 statut:prevision
+p146-t312	0:2	1000000	1000000	exercice:2020 statut:prevision
+p146-t585	*			depense-fiscale:720106 grandeur:cout unite:euro
+p146-t585	0:0	90000000	1000000	exercice:2018 statut:realisation
+p146-t585	0:1	90000000	1000000	exercice:2019 statut:prevision
+p146-t585	0:2	90000000	1000000	exercice:2020 statut:prevision
+p147-c01	4	4580		depense-fiscale:720107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p147-t142	*			depense-fiscale:720107 grandeur:cout unite:euro
+p147-t142	0:0	550000000	1000000	exercice:2018 statut:realisation
+p147-t142	0:1	490000000	1000000	exercice:2019 statut:prevision
+p147-t142	0:2	480000000	1000000	exercice:2020 statut:prevision
+p147-t339	*			depense-fiscale:720108 grandeur:cout unite:euro
+p147-t339	0:0	70000000	1000000	exercice:2018 statut:realisation
+p147-t339	0:1	70000000	1000000	exercice:2019 statut:prevision
+p147-t339	0:2	70000000	1000000	exercice:2020 statut:prevision
+p147-t547	*			depense-fiscale:720201 grandeur:cout unite:euro
+p147-t547	0:0	5000000	1000000	exercice:2018 statut:realisation
+p147-t547	0:1	5000000	1000000	exercice:2019 statut:prevision
+p147-t547	0:2	6000000	1000000	exercice:2020 statut:prevision
+p148-t237	*			depense-fiscale:720203 grandeur:cout unite:euro
+p148-t237	0:0	1000000	1000000	exercice:2018 statut:realisation
+p148-t237	0:1	1000000	1000000	exercice:2019 statut:prevision
+p148-t237	0:2	1000000	1000000	exercice:2020 statut:prevision
+p148-t416	*			depense-fiscale:720206 grandeur:cout unite:euro
+p148-t416	0:0	5000000	1000000	exercice:2018 statut:realisation
+p148-t416	0:1	5000000	1000000	exercice:2019 statut:prevision
+p148-t416	0:2	5000000	1000000	exercice:2020 statut:prevision
+p148-t698	*			depense-fiscale:730212 grandeur:cout unite:euro
+p148-t698	0:0	24000000	1000000	exercice:2018 statut:realisation
+p148-t698	0:1	24000000	1000000	exercice:2019 statut:prevision
+p148-t698	0:2	24000000	1000000	exercice:2020 statut:prevision
+p149-c02	4	370000		depense-fiscale:730213 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p149-t220	*			depense-fiscale:730213 grandeur:cout unite:euro
+p149-t220	0:0	3300000000	1000000	exercice:2018 statut:realisation
+p149-t220	0:1	3400000000	1000000	exercice:2019 statut:prevision
+p149-t220	0:2	3500000000	1000000	exercice:2020 statut:prevision
+p149-t487	*			depense-fiscale:730214 grandeur:cout unite:euro
+p149-t487	0:0	246000000	1000000	exercice:2018 statut:realisation
+p149-t487	0:1	249000000	1000000	exercice:2019 statut:prevision
+p149-t487	0:2	250000000	1000000	exercice:2020 statut:prevision
+p149-t702	0:0	1460000000	1000000	depense-fiscale:730216 exercice:2018 grandeur:cout statut:realisation unite:euro
+p150-t208	*			depense-fiscale:730218 grandeur:cout unite:euro
+p150-t208	0:0	67000000	1000000	exercice:2018 statut:realisation
+p150-t208	0:1	67000000	1000000	exercice:2019 statut:prevision
+p150-t208	0:2	67000000	1000000	exercice:2020 statut:prevision
+p151-c01	4	5290		depense-fiscale:730230 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p151-c03	4	39000		depense-fiscale:730205 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p151-c04	4	8000		depense-fiscale:730206 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p151-t142	*			depense-fiscale:730230 grandeur:cout unite:euro
+p151-t142	0:0	220000000	1000000	exercice:2018 statut:realisation
+p151-t142	0:1	220000000	1000000	exercice:2019 statut:prevision
+p151-t142	0:2	225000000	1000000	exercice:2020 statut:prevision
+p151-t321	*			depense-fiscale:730233 grandeur:cout unite:euro
+p151-t321	0:0	340000000	1000000	exercice:2018 statut:realisation
+p151-t321	0:1	350000000	1000000	exercice:2019 statut:prevision
+p151-t321	0:2	360000000	1000000	exercice:2020 statut:prevision
+p151-t500	*			depense-fiscale:730205 grandeur:cout unite:euro
+p151-t500	0:0	820000000	1000000	exercice:2018 statut:realisation
+p151-t500	0:1	850000000	1000000	exercice:2019 statut:prevision
+p151-t500	0:2	870000000	1000000	exercice:2020 statut:prevision
+p151-t693	*			depense-fiscale:730206 grandeur:cout unite:euro
+p151-t693	0:0	207000000	1000000	exercice:2018 statut:realisation
+p151-t693	0:1	213000000	1000000	exercice:2019 statut:prevision
+p151-t693	0:2	219000000	1000000	exercice:2020 statut:prevision
+p152-t206	*			depense-fiscale:730207 grandeur:cout unite:euro
+p152-t206	0:0	909000000	1000000	exercice:2018 statut:realisation
+p152-t206	0:1	937000000	1000000	exercice:2019 statut:prevision
+p152-t206	0:2	963000000	1000000	exercice:2020 statut:prevision
+p152-t385	*			depense-fiscale:730208 grandeur:cout unite:euro
+p152-t385	0:0	31000000	1000000	exercice:2018 statut:realisation
+p152-t385	0:1	32000000	1000000	exercice:2019 statut:prevision
+p152-t385	0:2	33000000	1000000	exercice:2020 statut:prevision
+p152-t564	0:0	950000000	1000000	depense-fiscale:730210 exercice:2018 grandeur:cout statut:realisation unite:euro
+p153-c03	4	315000		depense-fiscale:730223 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p153-c04	4	1700		depense-fiscale:730224 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p153-t133	*			depense-fiscale:730221 grandeur:cout unite:euro
+p153-t133	0:0	2892000000	1000000	exercice:2018 statut:realisation
+p153-t133	0:1	2982000000	1000000	exercice:2019 statut:prevision
+p153-t133	0:2	3062000000	1000000	exercice:2020 statut:prevision
+p153-t348	*			depense-fiscale:730222 grandeur:cout unite:euro
+p153-t348	0:0	45000000	1000000	exercice:2018 statut:realisation
+p153-t348	0:1	70000000	1000000	exercice:2019 statut:prevision
+p153-t348	0:2	70000000	1000000	exercice:2020 statut:prevision
+p153-t536	*			depense-fiscale:730223 grandeur:cout unite:euro
+p153-t536	0:0	1150000000	1000000	exercice:2018 statut:realisation
+p153-t536	0:1	1200000000	1000000	exercice:2019 statut:prevision
+p153-t536	0:2	1250000000	1000000	exercice:2020 statut:prevision
+p153-t730	*			depense-fiscale:730224 grandeur:cout unite:euro
+p153-t730	0:0	90000000	1000000	exercice:2018 statut:realisation
+p153-t730	0:1	92000000	1000000	exercice:2019 statut:prevision
+p153-t730	0:2	94000000	1000000	exercice:2020 statut:prevision
+p154-c02	4	10		depense-fiscale:730225 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p154-c03	4	600		depense-fiscale:730229 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p154-c04	4	9580		depense-fiscale:730231 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p154-t232	*			depense-fiscale:730225 grandeur:cout unite:euro
+p154-t232	0:0	65000000	1000000	exercice:2018 statut:realisation
+p154-t232	0:1	65000000	1000000	exercice:2019 statut:prevision
+p154-t232	0:2	65000000	1000000	exercice:2020 statut:prevision
+p154-t420	*			depense-fiscale:730229 grandeur:cout unite:euro
+p154-t420	0:0	46000000	1000000	exercice:2018 statut:realisation
+p154-t420	0:1	47000000	1000000	exercice:2019 statut:prevision
+p154-t420	0:2	48000000	1000000	exercice:2020 statut:prevision
+p154-t608	*			depense-fiscale:730231 grandeur:cout unite:euro
+p154-t608	0:0	475000000	1000000	exercice:2018 statut:realisation
+p154-t608	0:1	486000000	1000000	exercice:2019 statut:prevision
+p154-t608	0:2	501000000	1000000	exercice:2020 statut:prevision
+p155-c03	4	2500		depense-fiscale:730301 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p155-t133	*			depense-fiscale:730232 grandeur:cout unite:euro
+p155-t133	0:0	134000000	1000000	exercice:2018 statut:realisation
+p155-t133	0:1	138000000	1000000	exercice:2019 statut:prevision
+p155-t133	0:2	142000000	1000000	exercice:2020 statut:prevision
+p155-t546	*			depense-fiscale:730301 grandeur:cout unite:euro
+p155-t546	0:0	78000000	1000000	exercice:2018 statut:realisation
+p155-t546	0:1	80000000	1000000	exercice:2019 statut:prevision
+p155-t546	0:2	82000000	1000000	exercice:2020 statut:prevision
+p155-t748	*			depense-fiscale:730302 grandeur:cout unite:euro
+p155-t748	0:0	10000000	1000000	exercice:2018 statut:realisation
+p155-t748	0:1	11000000	1000000	exercice:2019 statut:prevision
+p155-t748	0:2	11000000	1000000	exercice:2020 statut:prevision
+p156-c01	0	1700		depense-fiscale:730302 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p156-c02	4	1600		depense-fiscale:730305 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p156-c03	4	10000		depense-fiscale:730306 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p156-t268	*			depense-fiscale:730305 grandeur:cout unite:euro
+p156-t268	0:0	190000000	1000000	exercice:2018 statut:realisation
+p156-t268	0:1	170000000	1000000	exercice:2019 statut:prevision
+p156-t268	0:2	170000000	1000000	exercice:2020 statut:prevision
+p156-t447	*			depense-fiscale:730306 grandeur:cout unite:euro
+p156-t447	0:0	200000000	1000000	exercice:2018 statut:realisation
+p156-t447	0:1	210000000	1000000	exercice:2019 statut:prevision
+p156-t447	0:2	215000000	1000000	exercice:2020 statut:prevision
+p156-t658	*			depense-fiscale:730307 grandeur:cout unite:euro
+p156-t658	0:0	30000000	1000000	exercice:2018 statut:realisation
+p156-t658	0:1	30000000	1000000	exercice:2019 statut:prevision
+p157-t213	*			depense-fiscale:740102 grandeur:cout unite:euro
+p157-t213	0:0	14000000	1000000	exercice:2018 statut:realisation
+p157-t213	0:1	15000000	1000000	exercice:2019 statut:prevision
+p157-t213	0:2	15000000	1000000	exercice:2020 statut:prevision
+p157-t416	*			depense-fiscale:740103 grandeur:cout unite:euro
+p157-t416	0:0	7000000	1000000	exercice:2018 statut:realisation
+p157-t416	0:1	7000000	1000000	exercice:2019 statut:prevision
+p157-t416	0:2	7000000	1000000	exercice:2020 statut:prevision
+p157-t628	*			depense-fiscale:740105 grandeur:cout unite:euro
+p157-t628	0:0	175000000	1000000	exercice:2018 statut:realisation
+p157-t628	0:1	175000000	1000000	exercice:2019 statut:prevision
+p157-t628	0:2	175000000	1000000	exercice:2020 statut:prevision
+p158-c01	4	26320		depense-fiscale:800103 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p158-t298	*			depense-fiscale:800103 grandeur:cout unite:euro
+p158-t298	0:0	45000000	1000000	exercice:2018 statut:realisation
+p158-t298	0:1	58000000	1000000	exercice:2019 statut:prevision
+p158-t298	0:2	58000000	1000000	exercice:2020 statut:prevision
+p159-c02	4	57		depense-fiscale:800114 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p159-t212	*			depense-fiscale:800114 grandeur:cout unite:euro
+p159-t212	0:0	32000000	1000000	exercice:2018 statut:realisation
+p159-t212	0:1	32000000	1000000	exercice:2019 statut:prevision
+p159-t212	0:2	32000000	1000000	exercice:2020 statut:prevision
+p159-t400	*			depense-fiscale:800117 grandeur:cout unite:euro
+p159-t400	0:0	45000000	1000000	exercice:2018 statut:realisation
+p159-t400	0:1	45000000	1000000	exercice:2019 statut:prevision
+p159-t400	0:2	48000000	1000000	exercice:2020 statut:prevision
+p160-t151	*			depense-fiscale:800119 grandeur:cout unite:euro
+p160-t151	0:0	27000000	1000000	exercice:2018 statut:realisation
+p160-t151	0:1	27000000	1000000	exercice:2019 statut:prevision
+p160-t151	0:2	27000000	1000000	exercice:2020 statut:prevision
+p160-t359	*			depense-fiscale:800201 grandeur:cout unite:euro
+p160-t359	0:0	1250000000	1000000	exercice:2018 statut:realisation
+p160-t359	0:1	1250000000	1000000	exercice:2019 statut:prevision
+p160-t359	0:2	1000000000	1000000	exercice:2020 statut:prevision
+p160-t563	*			depense-fiscale:800203 grandeur:cout unite:euro
+p160-t563	0:0	75000000	1000000	exercice:2018 statut:realisation
+p160-t563	0:1	75000000	1000000	exercice:2019 statut:prevision
+p160-t563	0:2	75000000	1000000	exercice:2020 statut:prevision
+p161-c01	4	3		depense-fiscale:800209 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p161-t356	*			depense-fiscale:800210 grandeur:cout unite:euro
+p161-t356	0:0	903000000	1000000	exercice:2018 statut:realisation
+p161-t356	0:1	903000000	1000000	exercice:2019 statut:prevision
+p161-t356	0:2	903000000	1000000	exercice:2020 statut:prevision
+p161-t554	*			depense-fiscale:800211 grandeur:cout unite:euro
+p161-t554	0:0	49000000	1000000	exercice:2018 statut:realisation
+p161-t554	0:1	49000000	1000000	exercice:2019 statut:prevision
+p161-t554	0:2	49000000	1000000	exercice:2020 statut:prevision
+p161-t741	*			depense-fiscale:800212 grandeur:cout unite:euro
+p161-t741	0:0	90000000	1000000	exercice:2018 statut:realisation
+p161-t741	0:1	90000000	1000000	exercice:2019 statut:prevision
+p161-t741	0:2	90000000	1000000	exercice:2020 statut:prevision
+p163-t142	*			depense-fiscale:800216 grandeur:cout unite:euro
+p163-t142	0:0	100000000	1000000	exercice:2018 statut:realisation
+p163-t142	0:1	100000000	1000000	exercice:2019 statut:prevision
+p163-t142	0:2	100000000	1000000	exercice:2020 statut:prevision
+p163-t529	*			depense-fiscale:800302 grandeur:cout unite:euro
+p163-t529	0:0	1000000	1000000	exercice:2018 statut:realisation
+p163-t529	0:1	1000000	1000000	exercice:2019 statut:prevision
+p163-t529	0:2	1000000	1000000	exercice:2020 statut:prevision
+p163-t737	*			depense-fiscale:800401 grandeur:cout unite:euro
+p163-t737	0:0	1534000000	1000000	exercice:2018 statut:realisation
+p163-t737	0:1	1534000000	1000000	exercice:2019 statut:prevision
+p163-t737	0:2	1534000000	1000000	exercice:2020 statut:prevision
+p164-c02	4	27885		depense-fiscale:800403 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p164-c03	4	1672		depense-fiscale:800404 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p164-c04	4	156137		depense-fiscale:800405 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p164-t240	*			depense-fiscale:800403 grandeur:cout unite:euro
+p164-t240	0:0	1143000000	1000000	exercice:2018 statut:realisation
+p164-t240	0:1	1553000000	1000000	exercice:2019 statut:prevision
+p164-t428	*			depense-fiscale:800404 grandeur:cout unite:euro
+p164-t428	0:0	168000000	1000000	exercice:2018 statut:realisation
+p164-t428	0:1	219000000	1000000	exercice:2019 statut:prevision
+p164-t428	0:2	219000000	1000000	exercice:2020 statut:prevision
+p164-t616	*			depense-fiscale:800405 grandeur:cout unite:euro
+p164-t616	0:0	984000000	1000000	exercice:2018 statut:realisation
+p164-t616	0:1	1057000000	1000000	exercice:2019 statut:prevision
+p164-t616	0:2	1057000000	1000000	exercice:2020 statut:prevision
+p165-t181	*			depense-fiscale:820201 grandeur:cout unite:euro
+p165-t181	0:0	210000000	1000000	exercice:2018 statut:realisation
+p165-t181	0:1	210000000	1000000	exercice:2019 statut:prevision
+p165-t181	0:2	210000000	1000000	exercice:2020 statut:prevision
+p165-t378	*			depense-fiscale:820205 grandeur:cout statut:prevision unite:euro
+p165-t378	0:1	5000000	1000000	exercice:2019
+p165-t378	0:2	5000000	1000000	exercice:2020
+p165-t566	*			depense-fiscale:820204 grandeur:cout unite:euro
+p165-t566	0:0	198000000	1000000	exercice:2018 statut:realisation
+p165-t566	0:1	198000000	1000000	exercice:2019 statut:prevision
+p165-t566	0:2	198000000	1000000	exercice:2020 statut:prevision
+p166-t330	*			depense-fiscale:820202 grandeur:cout unite:euro
+p166-t330	0:0	75000000	1000000	exercice:2018 statut:realisation
+p166-t330	0:1	75000000	1000000	exercice:2019 statut:prevision
+p166-t330	0:2	75000000	1000000	exercice:2020 statut:prevision
+p166-t527	*			depense-fiscale:820203 grandeur:cout unite:euro
+p166-t527	0:0	1035000000	1000000	exercice:2018 statut:realisation
+p166-t527	0:1	1035000000	1000000	exercice:2019 statut:prevision
+p166-t527	0:2	1035000000	1000000	exercice:2020 statut:prevision
+p168-c02	4	4426000		depense-fiscale:950101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p168-c03	4	105000		depense-fiscale:950102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p168-c04	4	10		depense-fiscale:950103 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p168-t311	*			depense-fiscale:950101 grandeur:cout unite:euro
+p168-t311	0:0	604000000	1000000	exercice:2018 statut:realisation
+p168-t311	0:1	545000000	1000000	exercice:2019 statut:prevision
+p168-t311	0:2	549000000	1000000	exercice:2020 statut:prevision
+p168-t489	*			depense-fiscale:950102 grandeur:cout unite:euro
+p168-t489	0:0	15000000	1000000	exercice:2018 statut:realisation
+p168-t489	0:1	12000000	1000000	exercice:2019 statut:prevision
+p168-t489	0:2	10000000	1000000	exercice:2020 statut:prevision
+p171-c01	4	1610		depense-fiscale:040101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p171-c02	4	120		depense-fiscale:040105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p171-c03	4	150		depense-fiscale:040106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p172-c02	4	5210		depense-fiscale:040107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p172-c03	4	3300		depense-fiscale:040108 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p172-c04	4	4080		depense-fiscale:040109 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p172-t192	*			depense-fiscale:040107 grandeur:cout unite:euro
+p172-t192	0:0	1000000	1000000	exercice:2018 statut:realisation
+p172-t192	0:1	1000000	1000000	exercice:2019 statut:prevision
+p172-t192	0:2	1000000	1000000	exercice:2020 statut:prevision
+p172-t389	*			depense-fiscale:040108 grandeur:cout unite:euro
+p172-t389	0:0	22000000	1000000	exercice:2018 statut:realisation
+p172-t389	0:1	23000000	1000000	exercice:2019 statut:prevision
+p172-t389	0:2	23000000	1000000	exercice:2020 statut:prevision
+p172-t595	*			depense-fiscale:040109 grandeur:cout unite:euro
+p172-t595	0:0	3000000	1000000	exercice:2018 statut:realisation
+p172-t595	0:1	3000000	1000000	exercice:2019 statut:prevision
+p172-t595	0:2	3000000	1000000	exercice:2020 statut:prevision
+p173-c01	4	1370		depense-fiscale:040110 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p173-t151	0:1	4000000	1000000	depense-fiscale:040110 exercice:2019 grandeur:cout statut:prevision unite:euro
+p173-t339	0:2	1000000	1000000	depense-fiscale:040111 exercice:2020 grandeur:cout statut:prevision unite:euro
+p174-c01	4	1300000		depense-fiscale:050101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p174-c02	4	1900000		depense-fiscale:050102 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p174-c03	4	1600000		depense-fiscale:050106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p174-t172	*			depense-fiscale:050101 grandeur:cout unite:euro
+p174-t172	0:0	26000000	1000000	exercice:2018 statut:realisation
+p174-t172	0:1	28000000	1000000	exercice:2019 statut:prevision
+p174-t172	0:2	28000000	1000000	exercice:2020 statut:prevision
+p174-t351	*			depense-fiscale:050102 grandeur:cout unite:euro
+p174-t351	0:0	16000000	1000000	exercice:2018 statut:realisation
+p174-t351	0:1	18000000	1000000	exercice:2019 statut:prevision
+p174-t351	0:2	18000000	1000000	exercice:2020 statut:prevision
+p174-t538	*			depense-fiscale:050106 grandeur:cout unite:euro
+p174-t538	0:0	67000000	1000000	exercice:2018 statut:realisation
+p174-t538	0:1	68000000	1000000	exercice:2019 statut:prevision
+p174-t538	0:2	68000000	1000000	exercice:2020 statut:prevision
+p175-c03	4	3700		depense-fiscale:050109 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p175-c04	4	9600		depense-fiscale:050110 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p175-t405	*			depense-fiscale:050109 grandeur:cout unite:euro
+p175-t405	0:0	10000000	1000000	exercice:2018 statut:realisation
+p175-t405	0:1	10000000	1000000	exercice:2019 statut:prevision
+p175-t405	0:2	10000000	1000000	exercice:2020 statut:prevision
+p175-t593	*			depense-fiscale:050110 grandeur:cout unite:euro
+p175-t593	0:0	3000000	1000000	exercice:2018 statut:realisation
+p175-t593	0:1	4000000	1000000	exercice:2019 statut:prevision
+p175-t593	0:2	4000000	1000000	exercice:2020 statut:prevision
+p176-c03	4	379021		depense-fiscale:050201 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p176-c04	4	8685		depense-fiscale:050202 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p176-t529	*			depense-fiscale:050201 grandeur:cout unite:euro
+p176-t529	0:0	38000000	1000000	exercice:2018 statut:realisation
+p176-t529	0:1	39000000	1000000	exercice:2019 statut:prevision
+p176-t529	0:2	40000000	1000000	exercice:2020 statut:prevision
+p176-t707	0:0	90000000	1000000	depense-fiscale:050202 exercice:2018 grandeur:cout statut:realisation unite:euro
+p177-c03	4	8369		depense-fiscale:050204 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p177-t381	0:0	92000000	1000000	depense-fiscale:050204 exercice:2018 grandeur:cout statut:realisation unite:euro
+p177-t645	*			depense-fiscale:060102 grandeur:cout unite:euro
+p177-t645	0:0	108000000	1000000	exercice:2018 statut:realisation
+p177-t645	0:1	107000000	1000000	exercice:2019 statut:prevision
+p177-t645	0:2	107000000	1000000	exercice:2020 statut:prevision
+p178-t149	*			depense-fiscale:060103 grandeur:cout unite:euro
+p178-t149	0:0	1000000	1000000	exercice:2018 statut:realisation
+p178-t149	0:1	1000000	1000000	exercice:2019 statut:prevision
+p178-t149	0:2	1000000	1000000	exercice:2020 statut:prevision
+p178-t336	*			depense-fiscale:060104 grandeur:cout unite:euro
+p178-t336	0:0	2000000	1000000	exercice:2018 statut:realisation
+p178-t336	0:1	2000000	1000000	exercice:2019 statut:prevision
+p178-t336	0:2	2000000	1000000	exercice:2020 statut:prevision
+p178-t701	*			depense-fiscale:060106 grandeur:cout unite:euro
+p178-t701	0:0	1000000	1000000	exercice:2018 statut:realisation
+p178-t701	0:1	1000000	1000000	exercice:2019 statut:prevision
+p178-t701	0:2	1000000	1000000	exercice:2020 statut:prevision
+p179-c04	4	1000000		depense-fiscale:060201 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p179-t381	*			depense-fiscale:060108 grandeur:cout unite:euro
+p179-t381	0:0	8000000	1000000	exercice:2018 statut:realisation
+p179-t381	0:1	9000000	1000000	exercice:2019 statut:prevision
+p179-t381	0:2	9000000	1000000	exercice:2020 statut:prevision
+p179-t580	0:0	95000000	1000000	depense-fiscale:060201 exercice:2018 grandeur:cout statut:realisation unite:euro
+p180-c02	4	53000		depense-fiscale:060203 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p180-c03	4	4213000		depense-fiscale:070101 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p180-t320	*			depense-fiscale:060203 grandeur:cout unite:euro
+p180-t320	0:0	7000000	1000000	exercice:2018 statut:realisation
+p180-t320	0:1	7000000	1000000	exercice:2019 statut:prevision
+p180-t320	0:2	7000000	1000000	exercice:2020 statut:prevision
+p180-t592	*			depense-fiscale:070101 grandeur:cout unite:euro
+p180-t592	0:0	1729000000	1000000	exercice:2018 statut:realisation
+p180-t592	0:1	1838000000	1000000	exercice:2019 statut:prevision
+p180-t592	0:2	1799000000	1000000	exercice:2020 statut:prevision
+p181-c01	4	39000		depense-fiscale:070201 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p181-c02	4	121000		depense-fiscale:070203 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p181-c03	4	10		depense-fiscale:070204 exercice:2018 grandeur:beneficiaires statut:realisation unite:menage
+p181-t156	*			depense-fiscale:070201 grandeur:cout unite:euro
+p181-t156	0:0	71000000	1000000	exercice:2018 statut:realisation
+p181-t156	0:1	75000000	1000000	exercice:2019 statut:prevision
+p181-t156	0:2	78000000	1000000	exercice:2020 statut:prevision
+p181-t344	*			depense-fiscale:070203 grandeur:cout unite:euro
+p181-t344	0:0	38000000	1000000	exercice:2018 statut:realisation
+p181-t344	0:1	40000000	1000000	exercice:2019 statut:prevision
+p181-t344	0:2	41000000	1000000	exercice:2020 statut:prevision
+p182-c01	4	12422		depense-fiscale:090108 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p182-c02	4	16403		depense-fiscale:090109 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p182-c04	4	24386		depense-fiscale:090101 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p182-t172	*			depense-fiscale:090108 grandeur:cout unite:euro
+p182-t172	0:0	15000000	1000000	exercice:2018 statut:realisation
+p182-t172	0:1	17000000	1000000	exercice:2019 statut:prevision
+p182-t172	0:2	17000000	1000000	exercice:2020 statut:prevision
+p182-t360	*			depense-fiscale:090109 grandeur:cout unite:euro
+p182-t360	0:0	4000000	1000000	exercice:2018 statut:realisation
+p182-t360	0:1	4000000	1000000	exercice:2019 statut:prevision
+p182-t360	0:2	4000000	1000000	exercice:2020 statut:prevision
+p182-t548	0:2	1000000	1000000	depense-fiscale:090113 exercice:2020 grandeur:cout statut:prevision unite:euro
+p183-c02	4	34415		depense-fiscale:090104 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p183-c03	4	592		depense-fiscale:090105 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p183-c04	4	537		depense-fiscale:090106 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p183-t232	*			depense-fiscale:090104 grandeur:cout unite:euro
+p183-t232	0:0	7000000	1000000	exercice:2018 statut:realisation
+p183-t232	0:1	7000000	1000000	exercice:2019 statut:prevision
+p183-t232	0:2	7000000	1000000	exercice:2020 statut:prevision
+p184-c01	4	21758		depense-fiscale:090107 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p184-c02	4	4322		depense-fiscale:090110 exercice:2018 grandeur:beneficiaires statut:realisation unite:entreprise
+p184-t348	*			depense-fiscale:090110 grandeur:cout unite:euro
+p184-t348	0:0	4000000	1000000	exercice:2018 statut:realisation
+p184-t348	0:1	5000000	1000000	exercice:2019 statut:prevision
+p184-t348	0:2	5000000	1000000	exercice:2020 statut:prevision
+p184-t715	0:1	152000000	1000000	depense-fiscale:090112 exercice:2019 grandeur:cout statut:prevision unite:euro

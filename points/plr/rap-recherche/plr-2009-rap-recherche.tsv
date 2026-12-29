@@ -1,6 +1,6 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p261-t597	*	*			edition:2009 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
-p261-t597	0	2	1.01		exercice:2007 publication:plr statut:realisation
-p261-t597	0	4	1		exercice:2009 publication:plf statut:prevision
-p261-t597	0	5	1		exercice:2009 publication:plr statut:prevision
-p261-t597	0	7	1		comparateur:superieur exercice:2010 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p261-t597	*			edition:2009 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
+p261-t597	0:2	1.01		exercice:2007 publication:plr statut:realisation
+p261-t597	0:4	1		exercice:2009 publication:plf statut:prevision
+p261-t597	0:5	1		exercice:2009 publication:plr statut:prevision
+p261-t597	0:7	1		comparateur:superieur exercice:2010 publication:plf statut:objectif

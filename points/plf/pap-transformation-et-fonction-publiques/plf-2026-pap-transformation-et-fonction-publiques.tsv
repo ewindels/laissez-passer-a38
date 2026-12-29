@@ -1,541 +1,541 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
-p011-t239	*	2			grandeur:ae
-p011-t239	*	5			grandeur:cp
-p011-t239	0	*			etape:lfi exercice:2025 maquette:2026 programme:p348
-p011-t239	1	*			etape:plf exercice:2026 programme:p348
-p011-t239	2	*			action:p348-11 etape:lfi exercice:2025 maquette:2026
-p011-t239	3	*			action:p348-11 etape:plf exercice:2026
-p011-t239	4	*			action:p348-12 etape:lfi exercice:2025 maquette:2026
-p011-t239	5	*			action:p348-12 etape:plf exercice:2026
-p011-t239	6	*			action:p348-14 etape:lfi exercice:2025 maquette:2026
-p011-t239	8	*			etape:lfi exercice:2025 maquette:2026 programme:p349
-p011-t239	9	*			etape:plf exercice:2026 programme:p349
-p011-t239	10	*			action:p349-01 etape:lfi exercice:2025 maquette:2026
-p011-t239	11	*			action:p349-01 etape:plf exercice:2026
-p011-t239	12	*			action:p349-02 etape:lfi exercice:2025 maquette:2026
-p011-t239	13	*			action:p349-02 etape:plf exercice:2026
-p011-t239	14	*			action:p349-04 etape:lfi exercice:2025 maquette:2026
-p011-t239	15	*			action:p349-04 etape:plf exercice:2026
-p011-t239	16	*			etape:lfi exercice:2025 maquette:2026 programme:p148
-p011-t239	17	*			etape:plf exercice:2026 programme:p148
-p011-t239	18	*			action:p148-01 etape:lfi exercice:2025 maquette:2026
-p011-t239	19	*			action:p148-01 etape:plf exercice:2026
-p011-t239	20	*			action:p148-02 etape:lfi exercice:2025 maquette:2026
-p011-t239	21	*			action:p148-02 etape:plf exercice:2026
-p011-t239	22	*			action:p148-03 etape:lfi exercice:2025 maquette:2026
-p011-t239	23	*			action:p148-03 etape:plf exercice:2026
-p011-t239	24	*			etape:lfi exercice:2025 maquette:2026 programme:p368
-p011-t239	25	*			etape:plf exercice:2026 programme:p368
-p011-t239	26	*			action:p368-01 etape:lfi exercice:2025 maquette:2026
-p011-t239	27	*			action:p368-01 etape:plf exercice:2026
-p011-t239	28	*			action:p368-02 etape:lfi exercice:2025 maquette:2026
-p011-t239	29	*			action:p368-02 etape:plf exercice:2026
-p011-t239	30	*			etape:lfi exercice:2025 maquette:2026
-p011-t239	31	*			etape:plf exercice:2026
-p011-t239	0	2	614706545		
-p011-t239	0	5	300050026		
-p011-t239	1	2	220292748		
-p011-t239	1	5	203671667		
-p011-t239	2	2	7000000		
-p011-t239	2	5	24452184		
-p011-t239	3	2	6000000		
-p011-t239	3	5	17605854		
-p011-t239	4	2	586206545		
-p011-t239	4	5	220850539		
-p011-t239	5	2	214292748		
-p011-t239	5	5	145705814		
-p011-t239	6	2	21500000		
-p011-t239	6	5	54747303		
-p011-t239	7	5	40359999		action:p348-14 etape:plf exercice:2026
-p011-t239	8	2	71016370		
-p011-t239	8	5	103107640		
-p011-t239	9	2	43950000		
-p011-t239	9	5	39950000		
-p011-t239	10	2	47066370		
-p011-t239	10	5	79157640		
-p011-t239	11	2	24000000		
-p011-t239	11	5	20000000		
-p011-t239	12	2	22450000		
-p011-t239	12	5	22450000		
-p011-t239	13	2	19450000		
-p011-t239	13	5	19450000		
-p011-t239	14	2	1500000		
-p011-t239	14	5	1500000		
-p011-t239	15	2	500000		
-p011-t239	15	5	500000		
-p011-t239	16	2	263498101		
-p011-t239	16	5	265196267		
-p011-t239	17	2	226511084		
-p011-t239	17	5	228212084		
-p011-t239	18	2	93133650		
-p011-t239	18	5	93132248		
-p011-t239	19	2	77074586		
-p011-t239	19	5	77073184		
-p011-t239	20	2	140261216		
-p011-t239	20	5	141928913		
-p011-t239	21	2	118295663		
-p011-t239	21	5	119965653		
-p011-t239	22	2	30103235		
-p011-t239	22	5	30135106		
-p011-t239	23	2	31140835		
-p011-t239	23	5	31173247		
-p011-t239	24	2	53763690		
-p011-t239	24	5	53763690		
-p011-t239	25	2	52857183		
-p011-t239	25	5	52857183		
-p011-t239	26	2	36696828		
-p011-t239	26	5	36696828		
-p011-t239	27	2	35778938		
-p011-t239	27	5	35778938		
-p011-t239	28	2	17066862		
-p011-t239	28	5	17066862		
-p011-t239	29	2	17078245		
-p011-t239	29	5	17078245		
-p011-t239	30	2	1002984706		
-p011-t239	30	5	722117623		
-p011-t239	31	2	543611015		
-p011-t239	31	5	524690934		
-p021-t267	*	*			grandeur:ae
-p021-t267	*	2			titre:t3
-p021-t267	*	3			titre:t5
-p021-t267	0	*			action:p348-11 etape:lfi exercice:2025 maquette:2026
-p021-t267	1	*			action:p348-11 etape:plf exercice:2026
-p021-t267	2	*			action:p348-12 etape:lfi exercice:2025 maquette:2026
-p021-t267	3	*			action:p348-12 etape:plf exercice:2026
-p021-t267	4	*			action:p348-14 etape:lfi exercice:2025 maquette:2026
-p021-t267	5	*			action:p348-14 etape:plf exercice:2026
-p021-t267	6	*			etape:lfi exercice:2025 maquette:2026 programme:p348
-p021-t267	7	*			etape:plf exercice:2026 programme:p348
-p021-t267	0	2	7000000		
-p021-t267	0	3	0		
-p021-t267	0	4	7000000		
-p021-t267	1	2	6000000		
-p021-t267	1	3	0		
-p021-t267	1	4	6000000		
-p021-t267	2	2	0		
-p021-t267	2	3	586206545		
-p021-t267	2	4	586206545		
-p021-t267	3	2	0		
-p021-t267	3	3	214292748		
-p021-t267	3	4	214292748		
-p021-t267	4	2	14000000		
-p021-t267	4	3	7500000		
-p021-t267	4	4	21500000		
-p021-t267	5	2	0		
-p021-t267	5	3	0		
-p021-t267	5	4	0		
-p021-t267	6	2	21000000		
-p021-t267	6	3	593706545		
-p021-t267	6	4	614706545		
-p021-t267	7	2	6000000		
-p021-t267	7	3	214292748		
-p021-t267	7	4	220292748		
-p021-t441	*	*			grandeur:cp
-p021-t441	*	2			titre:t3
-p021-t441	*	3			titre:t5
-p021-t441	0	*			action:p348-11 etape:lfi exercice:2025 maquette:2026
-p021-t441	1	*			action:p348-11 etape:plf exercice:2026
-p021-t441	2	*			action:p348-12 etape:lfi exercice:2025 maquette:2026
-p021-t441	3	*			action:p348-12 etape:plf exercice:2026
-p021-t441	4	*			action:p348-14 etape:lfi exercice:2025 maquette:2026
-p021-t441	5	*			action:p348-14 etape:plf exercice:2026
-p021-t441	6	*			etape:lfi exercice:2025 maquette:2026 programme:p348
-p021-t441	7	*			etape:plf exercice:2026 programme:p348
-p021-t441	0	2	10900000		
-p021-t441	0	3	13552184		
-p021-t441	0	4	24452184		
-p021-t441	1	2	8831521		
-p021-t441	1	3	8774333		
-p021-t441	1	4	17605854		
-p021-t441	2	2	0		
-p021-t441	2	3	220850539		
-p021-t441	2	4	220850539		
-p021-t441	3	2	0		
-p021-t441	3	3	145705814		
-p021-t441	3	4	145705814		
-p021-t441	4	2	10600000		
-p021-t441	4	3	44147303		
-p021-t441	4	4	54747303		
-p021-t441	5	2	0		
-p021-t441	5	3	40359999		
-p021-t441	5	4	40359999		
-p021-t441	6	2	21500000		
-p021-t441	6	3	278550026		
-p021-t441	6	4	300050026		
-p021-t441	7	2	8831521		
-p021-t441	7	3	194840146		
-p021-t441	7	4	203671667		
-p023-t241	*	*			etape:plf exercice:2026
-p023-t241	*	1			grandeur:ae titre:t2
-p023-t241	*	2			grandeur:ae titre:hors-t2
-p023-t241	*	3			grandeur:ae
-p023-t241	*	4			grandeur:cp titre:t2
-p023-t241	*	5			grandeur:cp titre:hors-t2
-p023-t241	*	6			grandeur:cp
-p023-t241	0	*			action:p348-11
-p023-t241	1	*			action:p348-12
-p023-t241	2	*			action:p348-13
-p023-t241	3	*			action:p348-14
-p023-t241	4	*			programme:p348
-p023-t241	0	1	0		
-p023-t241	0	2	6000000		
-p023-t241	0	3	6000000		
-p023-t241	0	4	0		
-p023-t241	0	5	17605854		
-p023-t241	0	6	17605854		
-p023-t241	1	1	0		
-p023-t241	1	2	214292748		
-p023-t241	1	3	214292748		
-p023-t241	1	4	0		
-p023-t241	1	5	145705814		
-p023-t241	1	6	145705814		
-p023-t241	2	1	0		
-p023-t241	2	2	0		
-p023-t241	2	3	0		
-p023-t241	2	4	0		
-p023-t241	2	5	0		
-p023-t241	2	6	0		
-p023-t241	3	1	0		
-p023-t241	3	2	0		
-p023-t241	3	3	0		
-p023-t241	3	4	0		
-p023-t241	3	5	40359999		
-p023-t241	3	6	40359999		
-p023-t241	4	1	0		
-p023-t241	4	2	220292748		
-p023-t241	4	3	220292748		
-p023-t241	4	4	0		
-p023-t241	4	5	203671667		
-p023-t241	4	6	203671667		
-p037-t267	*	*			grandeur:ae
-p037-t267	*	2			titre:t2
-p037-t267	*	3			titre:t3
-p037-t267	*	4			titre:t5
-p037-t267	*	5			titre:t6
-p037-t267	0	*			action:p349-01 etape:lfi exercice:2025 maquette:2026
-p037-t267	1	*			action:p349-01 etape:plf exercice:2026
-p037-t267	2	*			action:p349-02 etape:lfi exercice:2025 maquette:2026
-p037-t267	3	*			action:p349-02 etape:plf exercice:2026
-p037-t267	4	*			action:p349-04 etape:lfi exercice:2025 maquette:2026
-p037-t267	5	*			action:p349-04 etape:plf exercice:2026
-p037-t267	6	*			etape:lfi exercice:2025 maquette:2026 programme:p349
-p037-t267	7	*			etape:plf exercice:2026 programme:p349
-p037-t267	0	2	0		
-p037-t267	0	3	28142318		
-p037-t267	0	4	1674052		
-p037-t267	0	5	17250000		
-p037-t267	0	6	47066370		
-p037-t267	1	2	0		
-p037-t267	1	3	21000000		
-p037-t267	1	4	3000000		
-p037-t267	1	5	0		
-p037-t267	1	6	24000000		
-p037-t267	2	2	1500000		
-p037-t267	2	3	16150000		
-p037-t267	2	4	4600000		
-p037-t267	2	5	200000		
-p037-t267	2	6	22450000		
-p037-t267	3	2	1500000		
-p037-t267	3	3	15000000		
-p037-t267	3	4	2500000		
-p037-t267	3	5	450000		
-p037-t267	3	6	19450000		
-p037-t267	4	2	0		
-p037-t267	4	3	1300000		
-p037-t267	4	4	0		
-p037-t267	4	5	200000		
-p037-t267	4	6	1500000		
-p037-t267	5	2	0		
-p037-t267	5	3	260000		
-p037-t267	5	4	0		
-p037-t267	5	5	240000		
-p037-t267	5	6	500000		
-p037-t267	6	2	1500000		
-p037-t267	6	3	45592318		
-p037-t267	6	4	6274052		
-p037-t267	6	5	17650000		
-p037-t267	6	6	71016370		
-p037-t267	7	2	1500000		
-p037-t267	7	3	36260000		
-p037-t267	7	4	5500000		
-p037-t267	7	5	690000		
-p037-t267	7	6	43950000		
-p037-t441	*	*			grandeur:cp
-p037-t441	*	2			titre:t2
-p037-t441	*	3			titre:t3
-p037-t441	*	4			titre:t5
-p037-t441	*	5			titre:t6
-p037-t441	0	*			action:p349-01 etape:lfi exercice:2025 maquette:2026
-p037-t441	1	*			action:p349-01 etape:plf exercice:2026
-p037-t441	2	*			action:p349-02 etape:lfi exercice:2025 maquette:2026
-p037-t441	3	*			action:p349-02 etape:plf exercice:2026
-p037-t441	4	*			action:p349-04 etape:lfi exercice:2025 maquette:2026
-p037-t441	5	*			action:p349-04 etape:plf exercice:2026
-p037-t441	6	*			etape:lfi exercice:2025 maquette:2026 programme:p349
-p037-t441	7	*			etape:plf exercice:2026 programme:p349
-p037-t441	0	2	0		
-p037-t441	0	3	32334424		
-p037-t441	0	4	16573216		
-p037-t441	0	5	30250000		
-p037-t441	0	6	79157640		
-p037-t441	1	2	0		
-p037-t441	1	3	14000000		
-p037-t441	1	4	6000000		
-p037-t441	1	5	0		
-p037-t441	1	6	20000000		
-p037-t441	2	2	1500000		
-p037-t441	2	3	16150000		
-p037-t441	2	4	4600000		
-p037-t441	2	5	200000		
-p037-t441	2	6	22450000		
-p037-t441	3	2	1500000		
-p037-t441	3	3	15000000		
-p037-t441	3	4	2500000		
-p037-t441	3	5	450000		
-p037-t441	3	6	19450000		
-p037-t441	4	2	0		
-p037-t441	4	3	1300000		
-p037-t441	4	4	0		
-p037-t441	4	5	200000		
-p037-t441	4	6	1500000		
-p037-t441	5	2	0		
-p037-t441	5	3	260000		
-p037-t441	5	4	0		
-p037-t441	5	5	240000		
-p037-t441	5	6	500000		
-p037-t441	6	2	1500000		
-p037-t441	6	3	49784424		
-p037-t441	6	4	21173216		
-p037-t441	6	5	30650000		
-p037-t441	6	6	103107640		
-p037-t441	7	2	1500000		
-p037-t441	7	3	29260000		
-p037-t441	7	4	8500000		
-p037-t441	7	5	690000		
-p037-t441	7	6	39950000		
-p039-t254	*	*			etape:plf exercice:2026
-p039-t254	*	1			grandeur:ae titre:t2
-p039-t254	*	2			grandeur:ae titre:hors-t2
-p039-t254	*	3			grandeur:ae
-p039-t254	*	4			grandeur:cp titre:t2
-p039-t254	*	5			grandeur:cp titre:hors-t2
-p039-t254	*	6			grandeur:cp
-p039-t254	0	*			action:p349-01
-p039-t254	1	*			action:p349-02
-p039-t254	2	*			action:p349-04
-p039-t254	3	*			programme:p349
-p039-t254	0	1	0		
-p039-t254	0	2	24000000		
-p039-t254	0	3	24000000		
-p039-t254	0	4	0		
-p039-t254	0	5	20000000		
-p039-t254	0	6	20000000		
-p039-t254	1	1	1500000		
-p039-t254	1	2	17950000		
-p039-t254	1	3	19450000		
-p039-t254	1	4	1500000		
-p039-t254	1	5	17950000		
-p039-t254	1	6	19450000		
-p039-t254	2	1	0		
-p039-t254	2	2	500000		
-p039-t254	2	3	500000		
-p039-t254	2	4	0		
-p039-t254	2	5	500000		
-p039-t254	2	6	500000		
-p039-t254	3	1	1500000		
-p039-t254	3	2	42450000		
-p039-t254	3	3	43950000		
-p039-t254	3	4	1500000		
-p039-t254	3	5	38450000		
-p039-t254	3	6	39950000		
-p056-t267	*	*			grandeur:ae
-p056-t267	*	2			titre:t2
-p056-t267	*	3			titre:t3
-p056-t267	*	4			titre:t5
-p056-t267	*	5			titre:t6
-p056-t267	0	*			action:p148-01 etape:lfi exercice:2025 maquette:2026
-p056-t267	1	*			action:p148-01 etape:plf exercice:2026
-p056-t267	2	*			action:p148-02 etape:lfi exercice:2025 maquette:2026
-p056-t267	3	*			action:p148-02 etape:plf exercice:2026
-p056-t267	4	*			action:p148-03 etape:lfi exercice:2025 maquette:2026
-p056-t267	5	*			action:p148-03 etape:plf exercice:2026
-p056-t267	6	*			etape:lfi exercice:2025 maquette:2026 programme:p148
-p056-t267	7	*			etape:plf exercice:2026 programme:p148
-p056-t267	0	2	290000		
-p056-t267	0	3	55098275		
-p056-t267	0	4	0		
-p056-t267	0	5	37745375		
-p056-t267	0	6	93133650		
-p056-t267	1	2	290000		
-p056-t267	1	3	54039211		
-p056-t267	1	4	0		
-p056-t267	1	5	22745375		
-p056-t267	1	6	77074586		
-p056-t267	2	2	0		
-p056-t267	2	3	122747326		
-p056-t267	2	4	7953660		
-p056-t267	2	5	9560230		
-p056-t267	2	6	140261216		
-p056-t267	3	2	0		
-p056-t267	3	3	81781772		
-p056-t267	3	4	7953660		
-p056-t267	3	5	28560231		
-p056-t267	3	6	118295663		
-p056-t267	4	2	0		
-p056-t267	4	3	27833945		
-p056-t267	4	4	2269290		
-p056-t267	4	5	0		
-p056-t267	4	6	30103235		
-p056-t267	5	2	0		
-p056-t267	5	3	28871545		
-p056-t267	5	4	2269290		
-p056-t267	5	5	0		
-p056-t267	5	6	31140835		
-p056-t267	6	2	290000		
-p056-t267	6	3	205679546		
-p056-t267	6	4	10222950		
-p056-t267	6	5	47305605		
-p056-t267	6	6	263498101		
-p056-t267	7	2	290000		
-p056-t267	7	3	164692528		
-p056-t267	7	4	10222950		
-p056-t267	7	5	51305606		
-p056-t267	7	6	226511084		
-p056-t441	*	*			grandeur:cp
-p056-t441	*	2			titre:t2
-p056-t441	*	3			titre:t3
-p056-t441	*	4			titre:t5
-p056-t441	*	5			titre:t6
-p056-t441	0	*			action:p148-01 etape:lfi exercice:2025 maquette:2026
-p056-t441	1	*			action:p148-01 etape:plf exercice:2026
-p056-t441	2	*			action:p148-02 etape:lfi exercice:2025 maquette:2026
-p056-t441	3	*			action:p148-02 etape:plf exercice:2026
-p056-t441	4	*			action:p148-03 etape:lfi exercice:2025 maquette:2026
-p056-t441	5	*			action:p148-03 etape:plf exercice:2026
-p056-t441	6	*			etape:lfi exercice:2025 maquette:2026 programme:p148
-p056-t441	7	*			etape:plf exercice:2026 programme:p148
-p056-t441	0	2	290000		
-p056-t441	0	3	55096918		
-p056-t441	0	4	0		
-p056-t441	0	5	37745330		
-p056-t441	0	6	93132248		
-p056-t441	1	2	290000		
-p056-t441	1	3	54037854		
-p056-t441	1	4	0		
-p056-t441	1	5	22745330		
-p056-t441	1	6	77073184		
-p056-t441	2	2	0		
-p056-t441	2	3	122913262		
-p056-t441	2	4	9455420		
-p056-t441	2	5	9560231		
-p056-t441	2	6	141928913		
-p056-t441	3	2	0		
-p056-t441	3	3	81950002		
-p056-t441	3	4	9455420		
-p056-t441	3	5	28560231		
-p056-t441	3	6	119965653		
-p056-t441	4	2	0		
-p056-t441	4	3	27856203		
-p056-t441	4	4	2278903		
-p056-t441	4	5	0		
-p056-t441	4	6	30135106		
-p056-t441	5	2	0		
-p056-t441	5	3	28894344		
-p056-t441	5	4	2278903		
-p056-t441	5	5	0		
-p056-t441	5	6	31173247		
-p056-t441	6	2	290000		
-p056-t441	6	3	205866383		
-p056-t441	6	4	11734323		
-p056-t441	6	5	47305561		
-p056-t441	6	6	265196267		
-p056-t441	7	2	290000		
-p056-t441	7	3	164882200		
-p056-t441	7	4	11734323		
-p056-t441	7	5	51305561		
-p056-t441	7	6	228212084		
-p058-t456	*	*			etape:plf exercice:2026
-p058-t456	*	1			grandeur:ae titre:t2
-p058-t456	*	2			grandeur:ae titre:hors-t2
-p058-t456	*	3			grandeur:ae
-p058-t456	*	4			grandeur:cp titre:t2
-p058-t456	*	5			grandeur:cp titre:hors-t2
-p058-t456	*	6			grandeur:cp
-p058-t456	0	*			action:p148-01
-p058-t456	1	*			action:p148-02
-p058-t456	2	*			action:p148-03
-p058-t456	3	*			programme:p148
-p058-t456	0	1	290000		
-p058-t456	0	2	76784586		
-p058-t456	0	3	77074586		
-p058-t456	0	4	290000		
-p058-t456	0	5	76783184		
-p058-t456	0	6	77073184		
-p058-t456	1	1	0		
-p058-t456	1	2	118295663		
-p058-t456	1	3	118295663		
-p058-t456	1	4	0		
-p058-t456	1	5	119965653		
-p058-t456	1	6	119965653		
-p058-t456	2	1	0		
-p058-t456	2	2	31140835		
-p058-t456	2	3	31140835		
-p058-t456	2	4	0		
-p058-t456	2	5	31173247		
-p058-t456	2	6	31173247		
-p058-t456	3	1	290000		
-p058-t456	3	2	226221084		
-p058-t456	3	3	226511084		
-p058-t456	3	4	290000		
-p058-t456	3	5	227922084		
-p058-t456	3	6	228212084		
-p081-t267	*	*			grandeur:ae titre:t2
-p081-t267	0	2	36696828		action:p368-01 etape:lfi exercice:2025 maquette:2026
-p081-t267	1	2	35778938		action:p368-01 etape:plf exercice:2026
-p081-t267	2	2	17066862		action:p368-02 etape:lfi exercice:2025 maquette:2026
-p081-t267	3	2	17078245		action:p368-02 etape:plf exercice:2026
-p081-t267	4	2	53763690		etape:lfi exercice:2025 maquette:2026 programme:p368
-p081-t267	5	2	52857183		etape:plf exercice:2026 programme:p368
-p081-t420	*	*			grandeur:cp titre:t2
-p081-t420	0	2	36696828		action:p368-01 etape:lfi exercice:2025 maquette:2026
-p081-t420	1	2	35778938		action:p368-01 etape:plf exercice:2026
-p081-t420	2	2	17066862		action:p368-02 etape:lfi exercice:2025 maquette:2026
-p081-t420	3	2	17078245		action:p368-02 etape:plf exercice:2026
-p081-t420	4	2	53763690		etape:lfi exercice:2025 maquette:2026 programme:p368
-p081-t420	5	2	52857183		etape:plf exercice:2026 programme:p368
-p083-t254	*	*			etape:plf exercice:2026
-p083-t254	*	1			grandeur:ae titre:t2
-p083-t254	*	2			grandeur:ae titre:hors-t2
-p083-t254	*	3			grandeur:ae
-p083-t254	*	4			grandeur:cp titre:t2
-p083-t254	*	5			grandeur:cp titre:hors-t2
-p083-t254	*	6			grandeur:cp
-p083-t254	0	*			action:p368-01
-p083-t254	1	*			action:p368-02
-p083-t254	2	*			action:p368-03
-p083-t254	3	*			programme:p368
-p083-t254	0	1	35778938		
-p083-t254	0	2	0		
-p083-t254	0	3	35778938		
-p083-t254	0	4	35778938		
-p083-t254	0	5	0		
-p083-t254	0	6	35778938		
-p083-t254	1	1	17078245		
-p083-t254	1	2	0		
-p083-t254	1	3	17078245		
-p083-t254	1	4	17078245		
-p083-t254	1	5	0		
-p083-t254	1	6	17078245		
-p083-t254	2	1	0		
-p083-t254	2	2	0		
-p083-t254	2	3	0		
-p083-t254	2	4	0		
-p083-t254	2	5	0		
-p083-t254	2	6	0		
-p083-t254	3	1	52857183		
-p083-t254	3	2	0		
-p083-t254	3	3	52857183		
-p083-t254	3	4	52857183		
-p083-t254	3	5	0		
-p083-t254	3	6	52857183		
+lieu	position	valeur	facteur	tags
+*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+p011-t239	*:2			grandeur:ae
+p011-t239	*:5			grandeur:cp
+p011-t239	0:*			etape:lfi exercice:2025 maquette:2026 programme:p348
+p011-t239	1:*			etape:plf exercice:2026 programme:p348
+p011-t239	2:*			action:p348-11 etape:lfi exercice:2025 maquette:2026
+p011-t239	3:*			action:p348-11 etape:plf exercice:2026
+p011-t239	4:*			action:p348-12 etape:lfi exercice:2025 maquette:2026
+p011-t239	5:*			action:p348-12 etape:plf exercice:2026
+p011-t239	6:*			action:p348-14 etape:lfi exercice:2025 maquette:2026
+p011-t239	8:*			etape:lfi exercice:2025 maquette:2026 programme:p349
+p011-t239	9:*			etape:plf exercice:2026 programme:p349
+p011-t239	10:*			action:p349-01 etape:lfi exercice:2025 maquette:2026
+p011-t239	11:*			action:p349-01 etape:plf exercice:2026
+p011-t239	12:*			action:p349-02 etape:lfi exercice:2025 maquette:2026
+p011-t239	13:*			action:p349-02 etape:plf exercice:2026
+p011-t239	14:*			action:p349-04 etape:lfi exercice:2025 maquette:2026
+p011-t239	15:*			action:p349-04 etape:plf exercice:2026
+p011-t239	16:*			etape:lfi exercice:2025 maquette:2026 programme:p148
+p011-t239	17:*			etape:plf exercice:2026 programme:p148
+p011-t239	18:*			action:p148-01 etape:lfi exercice:2025 maquette:2026
+p011-t239	19:*			action:p148-01 etape:plf exercice:2026
+p011-t239	20:*			action:p148-02 etape:lfi exercice:2025 maquette:2026
+p011-t239	21:*			action:p148-02 etape:plf exercice:2026
+p011-t239	22:*			action:p148-03 etape:lfi exercice:2025 maquette:2026
+p011-t239	23:*			action:p148-03 etape:plf exercice:2026
+p011-t239	24:*			etape:lfi exercice:2025 maquette:2026 programme:p368
+p011-t239	25:*			etape:plf exercice:2026 programme:p368
+p011-t239	26:*			action:p368-01 etape:lfi exercice:2025 maquette:2026
+p011-t239	27:*			action:p368-01 etape:plf exercice:2026
+p011-t239	28:*			action:p368-02 etape:lfi exercice:2025 maquette:2026
+p011-t239	29:*			action:p368-02 etape:plf exercice:2026
+p011-t239	30:*			etape:lfi exercice:2025 maquette:2026
+p011-t239	31:*			etape:plf exercice:2026
+p011-t239	0:2	614706545		
+p011-t239	0:5	300050026		
+p011-t239	1:2	220292748		
+p011-t239	1:5	203671667		
+p011-t239	2:2	7000000		
+p011-t239	2:5	24452184		
+p011-t239	3:2	6000000		
+p011-t239	3:5	17605854		
+p011-t239	4:2	586206545		
+p011-t239	4:5	220850539		
+p011-t239	5:2	214292748		
+p011-t239	5:5	145705814		
+p011-t239	6:2	21500000		
+p011-t239	6:5	54747303		
+p011-t239	7:5	40359999		action:p348-14 etape:plf exercice:2026
+p011-t239	8:2	71016370		
+p011-t239	8:5	103107640		
+p011-t239	9:2	43950000		
+p011-t239	9:5	39950000		
+p011-t239	10:2	47066370		
+p011-t239	10:5	79157640		
+p011-t239	11:2	24000000		
+p011-t239	11:5	20000000		
+p011-t239	12:2	22450000		
+p011-t239	12:5	22450000		
+p011-t239	13:2	19450000		
+p011-t239	13:5	19450000		
+p011-t239	14:2	1500000		
+p011-t239	14:5	1500000		
+p011-t239	15:2	500000		
+p011-t239	15:5	500000		
+p011-t239	16:2	263498101		
+p011-t239	16:5	265196267		
+p011-t239	17:2	226511084		
+p011-t239	17:5	228212084		
+p011-t239	18:2	93133650		
+p011-t239	18:5	93132248		
+p011-t239	19:2	77074586		
+p011-t239	19:5	77073184		
+p011-t239	20:2	140261216		
+p011-t239	20:5	141928913		
+p011-t239	21:2	118295663		
+p011-t239	21:5	119965653		
+p011-t239	22:2	30103235		
+p011-t239	22:5	30135106		
+p011-t239	23:2	31140835		
+p011-t239	23:5	31173247		
+p011-t239	24:2	53763690		
+p011-t239	24:5	53763690		
+p011-t239	25:2	52857183		
+p011-t239	25:5	52857183		
+p011-t239	26:2	36696828		
+p011-t239	26:5	36696828		
+p011-t239	27:2	35778938		
+p011-t239	27:5	35778938		
+p011-t239	28:2	17066862		
+p011-t239	28:5	17066862		
+p011-t239	29:2	17078245		
+p011-t239	29:5	17078245		
+p011-t239	30:2	1002984706		
+p011-t239	30:5	722117623		
+p011-t239	31:2	543611015		
+p011-t239	31:5	524690934		
+p021-t267	*			grandeur:ae
+p021-t267	*:2			titre:t3
+p021-t267	*:3			titre:t5
+p021-t267	0:*			action:p348-11 etape:lfi exercice:2025 maquette:2026
+p021-t267	1:*			action:p348-11 etape:plf exercice:2026
+p021-t267	2:*			action:p348-12 etape:lfi exercice:2025 maquette:2026
+p021-t267	3:*			action:p348-12 etape:plf exercice:2026
+p021-t267	4:*			action:p348-14 etape:lfi exercice:2025 maquette:2026
+p021-t267	5:*			action:p348-14 etape:plf exercice:2026
+p021-t267	6:*			etape:lfi exercice:2025 maquette:2026 programme:p348
+p021-t267	7:*			etape:plf exercice:2026 programme:p348
+p021-t267	0:2	7000000		
+p021-t267	0:3	0		
+p021-t267	0:4	7000000		
+p021-t267	1:2	6000000		
+p021-t267	1:3	0		
+p021-t267	1:4	6000000		
+p021-t267	2:2	0		
+p021-t267	2:3	586206545		
+p021-t267	2:4	586206545		
+p021-t267	3:2	0		
+p021-t267	3:3	214292748		
+p021-t267	3:4	214292748		
+p021-t267	4:2	14000000		
+p021-t267	4:3	7500000		
+p021-t267	4:4	21500000		
+p021-t267	5:2	0		
+p021-t267	5:3	0		
+p021-t267	5:4	0		
+p021-t267	6:2	21000000		
+p021-t267	6:3	593706545		
+p021-t267	6:4	614706545		
+p021-t267	7:2	6000000		
+p021-t267	7:3	214292748		
+p021-t267	7:4	220292748		
+p021-t441	*			grandeur:cp
+p021-t441	*:2			titre:t3
+p021-t441	*:3			titre:t5
+p021-t441	0:*			action:p348-11 etape:lfi exercice:2025 maquette:2026
+p021-t441	1:*			action:p348-11 etape:plf exercice:2026
+p021-t441	2:*			action:p348-12 etape:lfi exercice:2025 maquette:2026
+p021-t441	3:*			action:p348-12 etape:plf exercice:2026
+p021-t441	4:*			action:p348-14 etape:lfi exercice:2025 maquette:2026
+p021-t441	5:*			action:p348-14 etape:plf exercice:2026
+p021-t441	6:*			etape:lfi exercice:2025 maquette:2026 programme:p348
+p021-t441	7:*			etape:plf exercice:2026 programme:p348
+p021-t441	0:2	10900000		
+p021-t441	0:3	13552184		
+p021-t441	0:4	24452184		
+p021-t441	1:2	8831521		
+p021-t441	1:3	8774333		
+p021-t441	1:4	17605854		
+p021-t441	2:2	0		
+p021-t441	2:3	220850539		
+p021-t441	2:4	220850539		
+p021-t441	3:2	0		
+p021-t441	3:3	145705814		
+p021-t441	3:4	145705814		
+p021-t441	4:2	10600000		
+p021-t441	4:3	44147303		
+p021-t441	4:4	54747303		
+p021-t441	5:2	0		
+p021-t441	5:3	40359999		
+p021-t441	5:4	40359999		
+p021-t441	6:2	21500000		
+p021-t441	6:3	278550026		
+p021-t441	6:4	300050026		
+p021-t441	7:2	8831521		
+p021-t441	7:3	194840146		
+p021-t441	7:4	203671667		
+p023-t241	*			etape:plf exercice:2026
+p023-t241	*:1			grandeur:ae titre:t2
+p023-t241	*:2			grandeur:ae titre:hors-t2
+p023-t241	*:3			grandeur:ae
+p023-t241	*:4			grandeur:cp titre:t2
+p023-t241	*:5			grandeur:cp titre:hors-t2
+p023-t241	*:6			grandeur:cp
+p023-t241	0:*			action:p348-11
+p023-t241	1:*			action:p348-12
+p023-t241	2:*			action:p348-13
+p023-t241	3:*			action:p348-14
+p023-t241	4:*			programme:p348
+p023-t241	0:1	0		
+p023-t241	0:2	6000000		
+p023-t241	0:3	6000000		
+p023-t241	0:4	0		
+p023-t241	0:5	17605854		
+p023-t241	0:6	17605854		
+p023-t241	1:1	0		
+p023-t241	1:2	214292748		
+p023-t241	1:3	214292748		
+p023-t241	1:4	0		
+p023-t241	1:5	145705814		
+p023-t241	1:6	145705814		
+p023-t241	2:1	0		
+p023-t241	2:2	0		
+p023-t241	2:3	0		
+p023-t241	2:4	0		
+p023-t241	2:5	0		
+p023-t241	2:6	0		
+p023-t241	3:1	0		
+p023-t241	3:2	0		
+p023-t241	3:3	0		
+p023-t241	3:4	0		
+p023-t241	3:5	40359999		
+p023-t241	3:6	40359999		
+p023-t241	4:1	0		
+p023-t241	4:2	220292748		
+p023-t241	4:3	220292748		
+p023-t241	4:4	0		
+p023-t241	4:5	203671667		
+p023-t241	4:6	203671667		
+p037-t267	*			grandeur:ae
+p037-t267	*:2			titre:t2
+p037-t267	*:3			titre:t3
+p037-t267	*:4			titre:t5
+p037-t267	*:5			titre:t6
+p037-t267	0:*			action:p349-01 etape:lfi exercice:2025 maquette:2026
+p037-t267	1:*			action:p349-01 etape:plf exercice:2026
+p037-t267	2:*			action:p349-02 etape:lfi exercice:2025 maquette:2026
+p037-t267	3:*			action:p349-02 etape:plf exercice:2026
+p037-t267	4:*			action:p349-04 etape:lfi exercice:2025 maquette:2026
+p037-t267	5:*			action:p349-04 etape:plf exercice:2026
+p037-t267	6:*			etape:lfi exercice:2025 maquette:2026 programme:p349
+p037-t267	7:*			etape:plf exercice:2026 programme:p349
+p037-t267	0:2	0		
+p037-t267	0:3	28142318		
+p037-t267	0:4	1674052		
+p037-t267	0:5	17250000		
+p037-t267	0:6	47066370		
+p037-t267	1:2	0		
+p037-t267	1:3	21000000		
+p037-t267	1:4	3000000		
+p037-t267	1:5	0		
+p037-t267	1:6	24000000		
+p037-t267	2:2	1500000		
+p037-t267	2:3	16150000		
+p037-t267	2:4	4600000		
+p037-t267	2:5	200000		
+p037-t267	2:6	22450000		
+p037-t267	3:2	1500000		
+p037-t267	3:3	15000000		
+p037-t267	3:4	2500000		
+p037-t267	3:5	450000		
+p037-t267	3:6	19450000		
+p037-t267	4:2	0		
+p037-t267	4:3	1300000		
+p037-t267	4:4	0		
+p037-t267	4:5	200000		
+p037-t267	4:6	1500000		
+p037-t267	5:2	0		
+p037-t267	5:3	260000		
+p037-t267	5:4	0		
+p037-t267	5:5	240000		
+p037-t267	5:6	500000		
+p037-t267	6:2	1500000		
+p037-t267	6:3	45592318		
+p037-t267	6:4	6274052		
+p037-t267	6:5	17650000		
+p037-t267	6:6	71016370		
+p037-t267	7:2	1500000		
+p037-t267	7:3	36260000		
+p037-t267	7:4	5500000		
+p037-t267	7:5	690000		
+p037-t267	7:6	43950000		
+p037-t441	*			grandeur:cp
+p037-t441	*:2			titre:t2
+p037-t441	*:3			titre:t3
+p037-t441	*:4			titre:t5
+p037-t441	*:5			titre:t6
+p037-t441	0:*			action:p349-01 etape:lfi exercice:2025 maquette:2026
+p037-t441	1:*			action:p349-01 etape:plf exercice:2026
+p037-t441	2:*			action:p349-02 etape:lfi exercice:2025 maquette:2026
+p037-t441	3:*			action:p349-02 etape:plf exercice:2026
+p037-t441	4:*			action:p349-04 etape:lfi exercice:2025 maquette:2026
+p037-t441	5:*			action:p349-04 etape:plf exercice:2026
+p037-t441	6:*			etape:lfi exercice:2025 maquette:2026 programme:p349
+p037-t441	7:*			etape:plf exercice:2026 programme:p349
+p037-t441	0:2	0		
+p037-t441	0:3	32334424		
+p037-t441	0:4	16573216		
+p037-t441	0:5	30250000		
+p037-t441	0:6	79157640		
+p037-t441	1:2	0		
+p037-t441	1:3	14000000		
+p037-t441	1:4	6000000		
+p037-t441	1:5	0		
+p037-t441	1:6	20000000		
+p037-t441	2:2	1500000		
+p037-t441	2:3	16150000		
+p037-t441	2:4	4600000		
+p037-t441	2:5	200000		
+p037-t441	2:6	22450000		
+p037-t441	3:2	1500000		
+p037-t441	3:3	15000000		
+p037-t441	3:4	2500000		
+p037-t441	3:5	450000		
+p037-t441	3:6	19450000		
+p037-t441	4:2	0		
+p037-t441	4:3	1300000		
+p037-t441	4:4	0		
+p037-t441	4:5	200000		
+p037-t441	4:6	1500000		
+p037-t441	5:2	0		
+p037-t441	5:3	260000		
+p037-t441	5:4	0		
+p037-t441	5:5	240000		
+p037-t441	5:6	500000		
+p037-t441	6:2	1500000		
+p037-t441	6:3	49784424		
+p037-t441	6:4	21173216		
+p037-t441	6:5	30650000		
+p037-t441	6:6	103107640		
+p037-t441	7:2	1500000		
+p037-t441	7:3	29260000		
+p037-t441	7:4	8500000		
+p037-t441	7:5	690000		
+p037-t441	7:6	39950000		
+p039-t254	*			etape:plf exercice:2026
+p039-t254	*:1			grandeur:ae titre:t2
+p039-t254	*:2			grandeur:ae titre:hors-t2
+p039-t254	*:3			grandeur:ae
+p039-t254	*:4			grandeur:cp titre:t2
+p039-t254	*:5			grandeur:cp titre:hors-t2
+p039-t254	*:6			grandeur:cp
+p039-t254	0:*			action:p349-01
+p039-t254	1:*			action:p349-02
+p039-t254	2:*			action:p349-04
+p039-t254	3:*			programme:p349
+p039-t254	0:1	0		
+p039-t254	0:2	24000000		
+p039-t254	0:3	24000000		
+p039-t254	0:4	0		
+p039-t254	0:5	20000000		
+p039-t254	0:6	20000000		
+p039-t254	1:1	1500000		
+p039-t254	1:2	17950000		
+p039-t254	1:3	19450000		
+p039-t254	1:4	1500000		
+p039-t254	1:5	17950000		
+p039-t254	1:6	19450000		
+p039-t254	2:1	0		
+p039-t254	2:2	500000		
+p039-t254	2:3	500000		
+p039-t254	2:4	0		
+p039-t254	2:5	500000		
+p039-t254	2:6	500000		
+p039-t254	3:1	1500000		
+p039-t254	3:2	42450000		
+p039-t254	3:3	43950000		
+p039-t254	3:4	1500000		
+p039-t254	3:5	38450000		
+p039-t254	3:6	39950000		
+p056-t267	*			grandeur:ae
+p056-t267	*:2			titre:t2
+p056-t267	*:3			titre:t3
+p056-t267	*:4			titre:t5
+p056-t267	*:5			titre:t6
+p056-t267	0:*			action:p148-01 etape:lfi exercice:2025 maquette:2026
+p056-t267	1:*			action:p148-01 etape:plf exercice:2026
+p056-t267	2:*			action:p148-02 etape:lfi exercice:2025 maquette:2026
+p056-t267	3:*			action:p148-02 etape:plf exercice:2026
+p056-t267	4:*			action:p148-03 etape:lfi exercice:2025 maquette:2026
+p056-t267	5:*			action:p148-03 etape:plf exercice:2026
+p056-t267	6:*			etape:lfi exercice:2025 maquette:2026 programme:p148
+p056-t267	7:*			etape:plf exercice:2026 programme:p148
+p056-t267	0:2	290000		
+p056-t267	0:3	55098275		
+p056-t267	0:4	0		
+p056-t267	0:5	37745375		
+p056-t267	0:6	93133650		
+p056-t267	1:2	290000		
+p056-t267	1:3	54039211		
+p056-t267	1:4	0		
+p056-t267	1:5	22745375		
+p056-t267	1:6	77074586		
+p056-t267	2:2	0		
+p056-t267	2:3	122747326		
+p056-t267	2:4	7953660		
+p056-t267	2:5	9560230		
+p056-t267	2:6	140261216		
+p056-t267	3:2	0		
+p056-t267	3:3	81781772		
+p056-t267	3:4	7953660		
+p056-t267	3:5	28560231		
+p056-t267	3:6	118295663		
+p056-t267	4:2	0		
+p056-t267	4:3	27833945		
+p056-t267	4:4	2269290		
+p056-t267	4:5	0		
+p056-t267	4:6	30103235		
+p056-t267	5:2	0		
+p056-t267	5:3	28871545		
+p056-t267	5:4	2269290		
+p056-t267	5:5	0		
+p056-t267	5:6	31140835		
+p056-t267	6:2	290000		
+p056-t267	6:3	205679546		
+p056-t267	6:4	10222950		
+p056-t267	6:5	47305605		
+p056-t267	6:6	263498101		
+p056-t267	7:2	290000		
+p056-t267	7:3	164692528		
+p056-t267	7:4	10222950		
+p056-t267	7:5	51305606		
+p056-t267	7:6	226511084		
+p056-t441	*			grandeur:cp
+p056-t441	*:2			titre:t2
+p056-t441	*:3			titre:t3
+p056-t441	*:4			titre:t5
+p056-t441	*:5			titre:t6
+p056-t441	0:*			action:p148-01 etape:lfi exercice:2025 maquette:2026
+p056-t441	1:*			action:p148-01 etape:plf exercice:2026
+p056-t441	2:*			action:p148-02 etape:lfi exercice:2025 maquette:2026
+p056-t441	3:*			action:p148-02 etape:plf exercice:2026
+p056-t441	4:*			action:p148-03 etape:lfi exercice:2025 maquette:2026
+p056-t441	5:*			action:p148-03 etape:plf exercice:2026
+p056-t441	6:*			etape:lfi exercice:2025 maquette:2026 programme:p148
+p056-t441	7:*			etape:plf exercice:2026 programme:p148
+p056-t441	0:2	290000		
+p056-t441	0:3	55096918		
+p056-t441	0:4	0		
+p056-t441	0:5	37745330		
+p056-t441	0:6	93132248		
+p056-t441	1:2	290000		
+p056-t441	1:3	54037854		
+p056-t441	1:4	0		
+p056-t441	1:5	22745330		
+p056-t441	1:6	77073184		
+p056-t441	2:2	0		
+p056-t441	2:3	122913262		
+p056-t441	2:4	9455420		
+p056-t441	2:5	9560231		
+p056-t441	2:6	141928913		
+p056-t441	3:2	0		
+p056-t441	3:3	81950002		
+p056-t441	3:4	9455420		
+p056-t441	3:5	28560231		
+p056-t441	3:6	119965653		
+p056-t441	4:2	0		
+p056-t441	4:3	27856203		
+p056-t441	4:4	2278903		
+p056-t441	4:5	0		
+p056-t441	4:6	30135106		
+p056-t441	5:2	0		
+p056-t441	5:3	28894344		
+p056-t441	5:4	2278903		
+p056-t441	5:5	0		
+p056-t441	5:6	31173247		
+p056-t441	6:2	290000		
+p056-t441	6:3	205866383		
+p056-t441	6:4	11734323		
+p056-t441	6:5	47305561		
+p056-t441	6:6	265196267		
+p056-t441	7:2	290000		
+p056-t441	7:3	164882200		
+p056-t441	7:4	11734323		
+p056-t441	7:5	51305561		
+p056-t441	7:6	228212084		
+p058-t456	*			etape:plf exercice:2026
+p058-t456	*:1			grandeur:ae titre:t2
+p058-t456	*:2			grandeur:ae titre:hors-t2
+p058-t456	*:3			grandeur:ae
+p058-t456	*:4			grandeur:cp titre:t2
+p058-t456	*:5			grandeur:cp titre:hors-t2
+p058-t456	*:6			grandeur:cp
+p058-t456	0:*			action:p148-01
+p058-t456	1:*			action:p148-02
+p058-t456	2:*			action:p148-03
+p058-t456	3:*			programme:p148
+p058-t456	0:1	290000		
+p058-t456	0:2	76784586		
+p058-t456	0:3	77074586		
+p058-t456	0:4	290000		
+p058-t456	0:5	76783184		
+p058-t456	0:6	77073184		
+p058-t456	1:1	0		
+p058-t456	1:2	118295663		
+p058-t456	1:3	118295663		
+p058-t456	1:4	0		
+p058-t456	1:5	119965653		
+p058-t456	1:6	119965653		
+p058-t456	2:1	0		
+p058-t456	2:2	31140835		
+p058-t456	2:3	31140835		
+p058-t456	2:4	0		
+p058-t456	2:5	31173247		
+p058-t456	2:6	31173247		
+p058-t456	3:1	290000		
+p058-t456	3:2	226221084		
+p058-t456	3:3	226511084		
+p058-t456	3:4	290000		
+p058-t456	3:5	227922084		
+p058-t456	3:6	228212084		
+p081-t267	*			grandeur:ae titre:t2
+p081-t267	0:2	36696828		action:p368-01 etape:lfi exercice:2025 maquette:2026
+p081-t267	1:2	35778938		action:p368-01 etape:plf exercice:2026
+p081-t267	2:2	17066862		action:p368-02 etape:lfi exercice:2025 maquette:2026
+p081-t267	3:2	17078245		action:p368-02 etape:plf exercice:2026
+p081-t267	4:2	53763690		etape:lfi exercice:2025 maquette:2026 programme:p368
+p081-t267	5:2	52857183		etape:plf exercice:2026 programme:p368
+p081-t420	*			grandeur:cp titre:t2
+p081-t420	0:2	36696828		action:p368-01 etape:lfi exercice:2025 maquette:2026
+p081-t420	1:2	35778938		action:p368-01 etape:plf exercice:2026
+p081-t420	2:2	17066862		action:p368-02 etape:lfi exercice:2025 maquette:2026
+p081-t420	3:2	17078245		action:p368-02 etape:plf exercice:2026
+p081-t420	4:2	53763690		etape:lfi exercice:2025 maquette:2026 programme:p368
+p081-t420	5:2	52857183		etape:plf exercice:2026 programme:p368
+p083-t254	*			etape:plf exercice:2026
+p083-t254	*:1			grandeur:ae titre:t2
+p083-t254	*:2			grandeur:ae titre:hors-t2
+p083-t254	*:3			grandeur:ae
+p083-t254	*:4			grandeur:cp titre:t2
+p083-t254	*:5			grandeur:cp titre:hors-t2
+p083-t254	*:6			grandeur:cp
+p083-t254	0:*			action:p368-01
+p083-t254	1:*			action:p368-02
+p083-t254	2:*			action:p368-03
+p083-t254	3:*			programme:p368
+p083-t254	0:1	35778938		
+p083-t254	0:2	0		
+p083-t254	0:3	35778938		
+p083-t254	0:4	35778938		
+p083-t254	0:5	0		
+p083-t254	0:6	35778938		
+p083-t254	1:1	17078245		
+p083-t254	1:2	0		
+p083-t254	1:3	17078245		
+p083-t254	1:4	17078245		
+p083-t254	1:5	0		
+p083-t254	1:6	17078245		
+p083-t254	2:1	0		
+p083-t254	2:2	0		
+p083-t254	2:3	0		
+p083-t254	2:4	0		
+p083-t254	2:5	0		
+p083-t254	2:6	0		
+p083-t254	3:1	52857183		
+p083-t254	3:2	0		
+p083-t254	3:3	52857183		
+p083-t254	3:4	52857183		
+p083-t254	3:5	0		
+p083-t254	3:6	52857183		

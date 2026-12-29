@@ -1,316 +1,316 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p054-t491	*	*			exercice:2023
-p054-t491	*	1			calcul:moyenne-mensuelle grandeur:montant unite:euro
-p054-t491	*	2			grandeur:beneficiaires unite:retraite
-p054-t491	*	3			grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
-p054-t491	0	*			prestation:minimum-contributif regime:regime-general
-p054-t491	1	*			prestation:minimum-contributif regime:msa
-p054-t491	2	*			prestation:minimum-garanti regime:sre
-p054-t491	3	*			prestation:minimum-garanti regime:cnracl
-p054-t491	4	*			prestation:pension-majoree-de-reference regime:msa
-p054-t491	5	*			prestation:complement-differentiel-rco regime:msa
-p054-t491	0	1	114		
-p054-t491	0	2	4686419		
-p054-t491	0	3	32		
-p054-t491	1	1	47		
-p054-t491	1	2	960396		
-p054-t491	1	3	56		
-p054-t491	2	1	170		
-p054-t491	2	2	157720		
-p054-t491	2	3	10		
-p054-t491	3	1	236		
-p054-t491	3	2	504041		
-p054-t491	3	3	36		
-p054-t491	4	1	108		
-p054-t491	4	2	181500		
-p054-t491	4	3	17		
-p054-t491	5	1	141		
-p054-t491	5	2	235602		
-p054-t491	5	3	23		
-p055-t290	*	*			grandeur:nouveaux-beneficiaires unite:retraite
-p055-t290	*	3			exercice:2007 prestation:minimum-contributif
-p055-t290	*	4			exercice:2009
-p055-t290	*	5			exercice:2011
-p055-t290	*	6			exercice:2012
-p055-t290	*	7			exercice:2013
-p055-t290	*	8			exercice:2015
-p055-t290	*	9			exercice:2017
-p055-t290	*	10			exercice:2019
-p055-t290	*	11			exercice:2020
-p055-t290	*	12			exercice:2021
-p055-t290	*	13			exercice:2022
-p055-t290	*	14			exercice:2023
-p055-t290	0	*			edition:2024 publication:placss regime:regime-general
-p055-t290	1	*			regime:msa
-p055-t290	2	*			prestation:minimum-garanti regime:sre
-p055-t290	3	*			prestation:minimum-garanti regime:cnracl
-p055-t290	4	*			prestation:pension-majoree-de-reference regime:msa
-p055-t290	5	*			prestation:complement-differentiel-rco regime:msa
-p055-t290	0	3	312400		
-p055-t290	0	4	308700		prestation:minimum-contributif
-p055-t290	0	5	280600		prestation:minimum-contributif
-p055-t290	0	6	170700		prestation:minimum-contributif
-p055-t290	0	7	189000		prestation:minimum-contributif
-p055-t290	0	8	159200		prestation:minimum-contributif
-p055-t290	0	9	139500		prestation:minimum-contributif
-p055-t290	0	10	132000		prestation:minimum-contributif
-p055-t290	0	11	110600		prestation:minimum-contributif
-p055-t290	0	12	118100		prestation:minimum-contributif
-p055-t290	0	13	116100		prestation:minimum-contributif
-p055-t290	0	14	95900		prestation:minimum-contributif
-p055-t290	1	1	54500		exercice:2003 prestation:minimum-contributif
-p055-t290	1	2	67200		exercice:2005 prestation:minimum-contributif
-p055-t290	1	3	78100		
-p055-t290	1	4	57300		prestation:minimum-contributif
-p055-t290	1	5	49900		prestation:minimum-contributif
-p055-t290	1	6	16600		prestation:minimum-contributif
-p055-t290	1	7	17200		prestation:minimum-contributif
-p055-t290	1	8	20200		prestation:minimum-contributif
-p055-t290	1	9	16300		prestation:minimum-contributif
-p055-t290	1	10	9700		prestation:minimum-contributif
-p055-t290	1	11	10400		prestation:minimum-contributif
-p055-t290	1	12	10400		prestation:minimum-contributif
-p055-t290	1	13	12400		prestation:minimum-contributif
-p055-t290	1	14	12600		prestation:minimum-contributif
-p055-t290	2	8	3000		
-p055-t290	2	9	2700		
-p055-t290	2	10	2600		
-p055-t290	2	11	2300		
-p055-t290	2	12	2600		
-p055-t290	2	13	2500		
-p055-t290	2	14	2400		
-p055-t290	3	4	17100		
-p055-t290	3	5	20500		
-p055-t290	3	6	11900		
-p055-t290	3	7	14800		
-p055-t290	3	8	14000		
-p055-t290	3	9	14500		
-p055-t290	3	10	16400		
-p055-t290	3	11	16400		
-p055-t290	3	12	17100		
-p055-t290	3	13	18300		
-p055-t290	3	14	17800		
-p055-t290	4	4	5600		
-p055-t290	4	5	3800		
-p055-t290	4	6	2800		
-p055-t290	4	7	3500		
-p055-t290	4	8	4600		
-p055-t290	4	9	4800		
-p055-t290	4	10	2500		
-p055-t290	4	11	3400		
-p055-t290	4	12	4700		
-p055-t290	4	13	6100		
-p055-t290	4	14	5900		
-p055-t290	5	8	4000		
-p055-t290	5	9	5700		
-p055-t290	5	10	4400		
-p055-t290	5	11	5100		
-p055-t290	5	12	5900		
-p055-t290	5	13	5700		
-p055-t290	5	14	5100		
-p055-t389	*	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
-p055-t389	*	3			exercice:2007 prestation:minimum-contributif
-p055-t389	*	4			exercice:2011
-p055-t389	*	5			exercice:2012
-p055-t389	*	6			exercice:2013
-p055-t389	*	7			exercice:2015
-p055-t389	*	8			exercice:2017
-p055-t389	*	9			exercice:2019
-p055-t389	*	10			exercice:2020
-p055-t389	*	11			exercice:2021
-p055-t389	*	12			exercice:2022
-p055-t389	*	13			exercice:2023
-p055-t389	0	*			edition:2024 publication:placss regime:regime-general
-p055-t389	1	*			regime:msa
-p055-t389	2	*			prestation:minimum-garanti regime:sre
-p055-t389	3	*			prestation:minimum-garanti regime:cnracl
-p055-t389	4	*			prestation:pension-majoree-de-reference regime:msa
-p055-t389	5	*			prestation:complement-differentiel-rco regime:msa
-p055-t389	0	3	41		
-p055-t389	0	4	46		prestation:minimum-contributif
-p055-t389	0	5	30		prestation:minimum-contributif
-p055-t389	0	6	27		prestation:minimum-contributif
-p055-t389	0	7	27		prestation:minimum-contributif
-p055-t389	0	8	22		prestation:minimum-contributif
-p055-t389	0	9	22		prestation:minimum-contributif
-p055-t389	0	10	17		prestation:minimum-contributif
-p055-t389	0	11	18		prestation:minimum-contributif
-p055-t389	0	12	16		prestation:minimum-contributif
-p055-t389	0	13	15		prestation:minimum-contributif
-p055-t389	1	1	64		exercice:2003 prestation:minimum-contributif
-p055-t389	1	2	63		exercice:2005 prestation:minimum-contributif
-p055-t389	1	3	63		
-p055-t389	1	4	56		prestation:minimum-contributif
-p055-t389	1	5	23		prestation:minimum-contributif
-p055-t389	1	6	16		prestation:minimum-contributif
-p055-t389	1	7	22		prestation:minimum-contributif
-p055-t389	1	8	21		prestation:minimum-contributif
-p055-t389	1	9	20		prestation:minimum-contributif
-p055-t389	1	10	23		prestation:minimum-contributif
-p055-t389	1	11	24		prestation:minimum-contributif
-p055-t389	1	12	27		prestation:minimum-contributif
-p055-t389	1	13	28		prestation:minimum-contributif
-p055-t389	2	7	6		
-p055-t389	2	8	5		
-p055-t389	2	9	5		
-p055-t389	2	10	4		
-p055-t389	2	11	5		
-p055-t389	2	12	4		
-p055-t389	2	13	4		
-p055-t389	3	4	31		
-p055-t389	3	5	26		
-p055-t389	3	6	27		
-p055-t389	3	7	26		
-p055-t389	3	8	22		
-p055-t389	3	9	24		
-p055-t389	3	10	25		
-p055-t389	3	11	25		
-p055-t389	3	12	24		
-p055-t389	3	13	24		
-p055-t389	4	4	14		
-p055-t389	4	5	12		
-p055-t389	4	6	12		
-p055-t389	4	7	17		
-p055-t389	4	8	15		
-p055-t389	4	9	8		
-p055-t389	4	10	11		
-p055-t389	4	11	16		
-p055-t389	4	12	20		
-p055-t389	4	13	19		
-p055-t389	5	7	14		
-p055-t389	5	8	18		
-p055-t389	5	9	14		
-p055-t389	5	10	17		
-p055-t389	5	11	21		
-p055-t389	5	12	19		
-p055-t389	5	13	17		
-p055-t603	*	*			grandeur:beneficiaires unite:retraite
-p055-t603	*	1			exercice:2003 prestation:minimum-contributif
-p055-t603	*	2			exercice:2005 prestation:minimum-contributif
-p055-t603	*	3			exercice:2007 prestation:minimum-contributif
-p055-t603	*	4			exercice:2009
-p055-t603	*	5			exercice:2011
-p055-t603	*	6			exercice:2012
-p055-t603	*	7			exercice:2013
-p055-t603	*	8			exercice:2015
-p055-t603	*	9			exercice:2017
-p055-t603	*	10			exercice:2019
-p055-t603	*	11			exercice:2020
-p055-t603	*	12			exercice:2021
-p055-t603	*	13			exercice:2022
-p055-t603	*	14			exercice:2023
-p055-t603	0	*			regime:regime-general
-p055-t603	1	*			regime:msa
-p055-t603	2	*			prestation:minimum-garanti regime:sre
-p055-t603	3	*			prestation:minimum-garanti regime:cnracl
-p055-t603	4	*			prestation:pension-majoree-de-reference regime:msa
-p055-t603	5	*			prestation:complement-differentiel-rco regime:msa
-p055-t603	0	1	3409400		
-p055-t603	0	2	3740900		
-p055-t603	0	3	4151700		
-p055-t603	0	4	4565300		prestation:minimum-contributif
-p055-t603	0	5	4898000		prestation:minimum-contributif
-p055-t603	0	6	4877600		prestation:minimum-contributif
-p055-t603	0	7	4898600		prestation:minimum-contributif
-p055-t603	0	8	4899500		prestation:minimum-contributif
-p055-t603	0	9	4824700		prestation:minimum-contributif
-p055-t603	0	10	4761900		prestation:minimum-contributif
-p055-t603	0	11	4900400		prestation:minimum-contributif
-p055-t603	0	12	4839100		prestation:minimum-contributif
-p055-t603	0	13	4744400		prestation:minimum-contributif
-p055-t603	0	14	4686400		prestation:minimum-contributif
-p055-t603	1	1	1113100		
-p055-t603	1	2	1182100		
-p055-t603	1	3	1266200		
-p055-t603	1	4	1324500		prestation:minimum-contributif
-p055-t603	1	5	1346300		prestation:minimum-contributif
-p055-t603	1	6	1317400		prestation:minimum-contributif
-p055-t603	1	7	1285800		prestation:minimum-contributif
-p055-t603	1	8	1240500		prestation:minimum-contributif
-p055-t603	1	9	1190600		prestation:minimum-contributif
-p055-t603	1	10	1117000		prestation:minimum-contributif
-p055-t603	1	11	1070900		prestation:minimum-contributif
-p055-t603	1	12	1030800		prestation:minimum-contributif
-p055-t603	1	13	989300		prestation:minimum-contributif
-p055-t603	1	14	960400		prestation:minimum-contributif
-p055-t603	2	8	185900		
-p055-t603	2	9	179900		
-p055-t603	2	10	173500		
-p055-t603	2	11	169200		
-p055-t603	2	12	165400		
-p055-t603	2	13	161500		
-p055-t603	2	14	157700		
-p055-t603	3	11	488000		
-p055-t603	3	12	492700		
-p055-t603	3	13	498900		
-p055-t603	3	14	504000		
-p055-t603	4	4	190200		
-p055-t603	4	5	238500		
-p055-t603	4	6	219400		
-p055-t603	4	7	207900		
-p055-t603	4	8	187600		
-p055-t603	4	9	169200		
-p055-t603	4	10	155000		
-p055-t603	4	11	148200		
-p055-t603	4	12	144100		
-p055-t603	4	13	182700		
-p055-t603	4	14	181500		
-p055-t603	5	9	237000		
-p055-t603	5	10	216800		
-p055-t603	5	11	207700		
-p055-t603	5	12	246300		
-p055-t603	5	13	241000		
-p055-t603	5	14	235600		
-p056-t269	*	*			edition:2024 prestation:minimum-contributif publication:placss regime:regime-general
-p056-t269	*	1			exercice:2012
-p056-t269	*	2			exercice:2013
-p056-t269	*	3			exercice:2014
-p056-t269	*	4			exercice:2015
-p056-t269	*	5			exercice:2016
-p056-t269	*	6			exercice:2017
-p056-t269	*	7			exercice:2018
-p056-t269	*	8			exercice:2019
-p056-t269	*	9			exercice:2020
-p056-t269	*	10			exercice:2021
-p056-t269	*	11			exercice:2022
-p056-t269	*	12			exercice:2023
-p056-t269	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
-p056-t269	1	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
-p056-t269	2	*			grandeur:nouveaux-beneficiaires unite:retraite
-p056-t269	0	1	255000		
-p056-t269	0	2	290200		
-p056-t269	0	3	275200		
-p056-t269	0	4	237500		
-p056-t269	0	5	233900		
-p056-t269	0	6	232500		
-p056-t269	0	7	239200		
-p056-t269	0	8	226100		
-p056-t269	0	9	213700		
-p056-t269	0	10	216300		
-p056-t269	0	11	227800		
-p056-t269	0	12	217500		
-p056-t269	1	1	67		
-p056-t269	1	2	65		
-p056-t269	1	3	65		
-p056-t269	1	4	67		
-p056-t269	1	5	62		
-p056-t269	1	6	60		
-p056-t269	1	7	61		
-p056-t269	1	8	58		
-p056-t269	1	9	52		
-p056-t269	1	10	55		
-p056-t269	1	11	51		
-p056-t269	1	12	44		
-p056-t269	2	1	170700		
-p056-t269	2	2	189000		
-p056-t269	2	3	178100		
-p056-t269	2	4	159200		
-p056-t269	2	5	145700		
-p056-t269	2	6	139500		
-p056-t269	2	7	146600		
-p056-t269	2	8	132000		
-p056-t269	2	9	110600		
-p056-t269	2	10	118100		
-p056-t269	2	11	116100		
-p056-t269	2	12	95900		
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p054-t491	*			exercice:2023
+p054-t491	*:1			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p054-t491	*:2			grandeur:beneficiaires unite:retraite
+p054-t491	*:3			grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
+p054-t491	0:*			prestation:minimum-contributif regime:regime-general
+p054-t491	1:*			prestation:minimum-contributif regime:msa
+p054-t491	2:*			prestation:minimum-garanti regime:sre
+p054-t491	3:*			prestation:minimum-garanti regime:cnracl
+p054-t491	4:*			prestation:pension-majoree-de-reference regime:msa
+p054-t491	5:*			prestation:complement-differentiel-rco regime:msa
+p054-t491	0:1	114		
+p054-t491	0:2	4686419		
+p054-t491	0:3	32		
+p054-t491	1:1	47		
+p054-t491	1:2	960396		
+p054-t491	1:3	56		
+p054-t491	2:1	170		
+p054-t491	2:2	157720		
+p054-t491	2:3	10		
+p054-t491	3:1	236		
+p054-t491	3:2	504041		
+p054-t491	3:3	36		
+p054-t491	4:1	108		
+p054-t491	4:2	181500		
+p054-t491	4:3	17		
+p054-t491	5:1	141		
+p054-t491	5:2	235602		
+p054-t491	5:3	23		
+p055-t290	*			grandeur:nouveaux-beneficiaires unite:retraite
+p055-t290	*:3			exercice:2007 prestation:minimum-contributif
+p055-t290	*:4			exercice:2009
+p055-t290	*:5			exercice:2011
+p055-t290	*:6			exercice:2012
+p055-t290	*:7			exercice:2013
+p055-t290	*:8			exercice:2015
+p055-t290	*:9			exercice:2017
+p055-t290	*:10			exercice:2019
+p055-t290	*:11			exercice:2020
+p055-t290	*:12			exercice:2021
+p055-t290	*:13			exercice:2022
+p055-t290	*:14			exercice:2023
+p055-t290	0:*			edition:2024 publication:placss regime:regime-general
+p055-t290	1:*			regime:msa
+p055-t290	2:*			prestation:minimum-garanti regime:sre
+p055-t290	3:*			prestation:minimum-garanti regime:cnracl
+p055-t290	4:*			prestation:pension-majoree-de-reference regime:msa
+p055-t290	5:*			prestation:complement-differentiel-rco regime:msa
+p055-t290	0:3	312400		
+p055-t290	0:4	308700		prestation:minimum-contributif
+p055-t290	0:5	280600		prestation:minimum-contributif
+p055-t290	0:6	170700		prestation:minimum-contributif
+p055-t290	0:7	189000		prestation:minimum-contributif
+p055-t290	0:8	159200		prestation:minimum-contributif
+p055-t290	0:9	139500		prestation:minimum-contributif
+p055-t290	0:10	132000		prestation:minimum-contributif
+p055-t290	0:11	110600		prestation:minimum-contributif
+p055-t290	0:12	118100		prestation:minimum-contributif
+p055-t290	0:13	116100		prestation:minimum-contributif
+p055-t290	0:14	95900		prestation:minimum-contributif
+p055-t290	1:1	54500		exercice:2003 prestation:minimum-contributif
+p055-t290	1:2	67200		exercice:2005 prestation:minimum-contributif
+p055-t290	1:3	78100		
+p055-t290	1:4	57300		prestation:minimum-contributif
+p055-t290	1:5	49900		prestation:minimum-contributif
+p055-t290	1:6	16600		prestation:minimum-contributif
+p055-t290	1:7	17200		prestation:minimum-contributif
+p055-t290	1:8	20200		prestation:minimum-contributif
+p055-t290	1:9	16300		prestation:minimum-contributif
+p055-t290	1:10	9700		prestation:minimum-contributif
+p055-t290	1:11	10400		prestation:minimum-contributif
+p055-t290	1:12	10400		prestation:minimum-contributif
+p055-t290	1:13	12400		prestation:minimum-contributif
+p055-t290	1:14	12600		prestation:minimum-contributif
+p055-t290	2:8	3000		
+p055-t290	2:9	2700		
+p055-t290	2:10	2600		
+p055-t290	2:11	2300		
+p055-t290	2:12	2600		
+p055-t290	2:13	2500		
+p055-t290	2:14	2400		
+p055-t290	3:4	17100		
+p055-t290	3:5	20500		
+p055-t290	3:6	11900		
+p055-t290	3:7	14800		
+p055-t290	3:8	14000		
+p055-t290	3:9	14500		
+p055-t290	3:10	16400		
+p055-t290	3:11	16400		
+p055-t290	3:12	17100		
+p055-t290	3:13	18300		
+p055-t290	3:14	17800		
+p055-t290	4:4	5600		
+p055-t290	4:5	3800		
+p055-t290	4:6	2800		
+p055-t290	4:7	3500		
+p055-t290	4:8	4600		
+p055-t290	4:9	4800		
+p055-t290	4:10	2500		
+p055-t290	4:11	3400		
+p055-t290	4:12	4700		
+p055-t290	4:13	6100		
+p055-t290	4:14	5900		
+p055-t290	5:8	4000		
+p055-t290	5:9	5700		
+p055-t290	5:10	4400		
+p055-t290	5:11	5100		
+p055-t290	5:12	5900		
+p055-t290	5:13	5700		
+p055-t290	5:14	5100		
+p055-t389	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
+p055-t389	*:3			exercice:2007 prestation:minimum-contributif
+p055-t389	*:4			exercice:2011
+p055-t389	*:5			exercice:2012
+p055-t389	*:6			exercice:2013
+p055-t389	*:7			exercice:2015
+p055-t389	*:8			exercice:2017
+p055-t389	*:9			exercice:2019
+p055-t389	*:10			exercice:2020
+p055-t389	*:11			exercice:2021
+p055-t389	*:12			exercice:2022
+p055-t389	*:13			exercice:2023
+p055-t389	0:*			edition:2024 publication:placss regime:regime-general
+p055-t389	1:*			regime:msa
+p055-t389	2:*			prestation:minimum-garanti regime:sre
+p055-t389	3:*			prestation:minimum-garanti regime:cnracl
+p055-t389	4:*			prestation:pension-majoree-de-reference regime:msa
+p055-t389	5:*			prestation:complement-differentiel-rco regime:msa
+p055-t389	0:3	41		
+p055-t389	0:4	46		prestation:minimum-contributif
+p055-t389	0:5	30		prestation:minimum-contributif
+p055-t389	0:6	27		prestation:minimum-contributif
+p055-t389	0:7	27		prestation:minimum-contributif
+p055-t389	0:8	22		prestation:minimum-contributif
+p055-t389	0:9	22		prestation:minimum-contributif
+p055-t389	0:10	17		prestation:minimum-contributif
+p055-t389	0:11	18		prestation:minimum-contributif
+p055-t389	0:12	16		prestation:minimum-contributif
+p055-t389	0:13	15		prestation:minimum-contributif
+p055-t389	1:1	64		exercice:2003 prestation:minimum-contributif
+p055-t389	1:2	63		exercice:2005 prestation:minimum-contributif
+p055-t389	1:3	63		
+p055-t389	1:4	56		prestation:minimum-contributif
+p055-t389	1:5	23		prestation:minimum-contributif
+p055-t389	1:6	16		prestation:minimum-contributif
+p055-t389	1:7	22		prestation:minimum-contributif
+p055-t389	1:8	21		prestation:minimum-contributif
+p055-t389	1:9	20		prestation:minimum-contributif
+p055-t389	1:10	23		prestation:minimum-contributif
+p055-t389	1:11	24		prestation:minimum-contributif
+p055-t389	1:12	27		prestation:minimum-contributif
+p055-t389	1:13	28		prestation:minimum-contributif
+p055-t389	2:7	6		
+p055-t389	2:8	5		
+p055-t389	2:9	5		
+p055-t389	2:10	4		
+p055-t389	2:11	5		
+p055-t389	2:12	4		
+p055-t389	2:13	4		
+p055-t389	3:4	31		
+p055-t389	3:5	26		
+p055-t389	3:6	27		
+p055-t389	3:7	26		
+p055-t389	3:8	22		
+p055-t389	3:9	24		
+p055-t389	3:10	25		
+p055-t389	3:11	25		
+p055-t389	3:12	24		
+p055-t389	3:13	24		
+p055-t389	4:4	14		
+p055-t389	4:5	12		
+p055-t389	4:6	12		
+p055-t389	4:7	17		
+p055-t389	4:8	15		
+p055-t389	4:9	8		
+p055-t389	4:10	11		
+p055-t389	4:11	16		
+p055-t389	4:12	20		
+p055-t389	4:13	19		
+p055-t389	5:7	14		
+p055-t389	5:8	18		
+p055-t389	5:9	14		
+p055-t389	5:10	17		
+p055-t389	5:11	21		
+p055-t389	5:12	19		
+p055-t389	5:13	17		
+p055-t603	*			grandeur:beneficiaires unite:retraite
+p055-t603	*:1			exercice:2003 prestation:minimum-contributif
+p055-t603	*:2			exercice:2005 prestation:minimum-contributif
+p055-t603	*:3			exercice:2007 prestation:minimum-contributif
+p055-t603	*:4			exercice:2009
+p055-t603	*:5			exercice:2011
+p055-t603	*:6			exercice:2012
+p055-t603	*:7			exercice:2013
+p055-t603	*:8			exercice:2015
+p055-t603	*:9			exercice:2017
+p055-t603	*:10			exercice:2019
+p055-t603	*:11			exercice:2020
+p055-t603	*:12			exercice:2021
+p055-t603	*:13			exercice:2022
+p055-t603	*:14			exercice:2023
+p055-t603	0:*			regime:regime-general
+p055-t603	1:*			regime:msa
+p055-t603	2:*			prestation:minimum-garanti regime:sre
+p055-t603	3:*			prestation:minimum-garanti regime:cnracl
+p055-t603	4:*			prestation:pension-majoree-de-reference regime:msa
+p055-t603	5:*			prestation:complement-differentiel-rco regime:msa
+p055-t603	0:1	3409400		
+p055-t603	0:2	3740900		
+p055-t603	0:3	4151700		
+p055-t603	0:4	4565300		prestation:minimum-contributif
+p055-t603	0:5	4898000		prestation:minimum-contributif
+p055-t603	0:6	4877600		prestation:minimum-contributif
+p055-t603	0:7	4898600		prestation:minimum-contributif
+p055-t603	0:8	4899500		prestation:minimum-contributif
+p055-t603	0:9	4824700		prestation:minimum-contributif
+p055-t603	0:10	4761900		prestation:minimum-contributif
+p055-t603	0:11	4900400		prestation:minimum-contributif
+p055-t603	0:12	4839100		prestation:minimum-contributif
+p055-t603	0:13	4744400		prestation:minimum-contributif
+p055-t603	0:14	4686400		prestation:minimum-contributif
+p055-t603	1:1	1113100		
+p055-t603	1:2	1182100		
+p055-t603	1:3	1266200		
+p055-t603	1:4	1324500		prestation:minimum-contributif
+p055-t603	1:5	1346300		prestation:minimum-contributif
+p055-t603	1:6	1317400		prestation:minimum-contributif
+p055-t603	1:7	1285800		prestation:minimum-contributif
+p055-t603	1:8	1240500		prestation:minimum-contributif
+p055-t603	1:9	1190600		prestation:minimum-contributif
+p055-t603	1:10	1117000		prestation:minimum-contributif
+p055-t603	1:11	1070900		prestation:minimum-contributif
+p055-t603	1:12	1030800		prestation:minimum-contributif
+p055-t603	1:13	989300		prestation:minimum-contributif
+p055-t603	1:14	960400		prestation:minimum-contributif
+p055-t603	2:8	185900		
+p055-t603	2:9	179900		
+p055-t603	2:10	173500		
+p055-t603	2:11	169200		
+p055-t603	2:12	165400		
+p055-t603	2:13	161500		
+p055-t603	2:14	157700		
+p055-t603	3:11	488000		
+p055-t603	3:12	492700		
+p055-t603	3:13	498900		
+p055-t603	3:14	504000		
+p055-t603	4:4	190200		
+p055-t603	4:5	238500		
+p055-t603	4:6	219400		
+p055-t603	4:7	207900		
+p055-t603	4:8	187600		
+p055-t603	4:9	169200		
+p055-t603	4:10	155000		
+p055-t603	4:11	148200		
+p055-t603	4:12	144100		
+p055-t603	4:13	182700		
+p055-t603	4:14	181500		
+p055-t603	5:9	237000		
+p055-t603	5:10	216800		
+p055-t603	5:11	207700		
+p055-t603	5:12	246300		
+p055-t603	5:13	241000		
+p055-t603	5:14	235600		
+p056-t269	*			edition:2024 prestation:minimum-contributif publication:placss regime:regime-general
+p056-t269	*:1			exercice:2012
+p056-t269	*:2			exercice:2013
+p056-t269	*:3			exercice:2014
+p056-t269	*:4			exercice:2015
+p056-t269	*:5			exercice:2016
+p056-t269	*:6			exercice:2017
+p056-t269	*:7			exercice:2018
+p056-t269	*:8			exercice:2019
+p056-t269	*:9			exercice:2020
+p056-t269	*:10			exercice:2021
+p056-t269	*:11			exercice:2022
+p056-t269	*:12			exercice:2023
+p056-t269	0:*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
+p056-t269	1:*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
+p056-t269	2:*			grandeur:nouveaux-beneficiaires unite:retraite
+p056-t269	0:1	255000		
+p056-t269	0:2	290200		
+p056-t269	0:3	275200		
+p056-t269	0:4	237500		
+p056-t269	0:5	233900		
+p056-t269	0:6	232500		
+p056-t269	0:7	239200		
+p056-t269	0:8	226100		
+p056-t269	0:9	213700		
+p056-t269	0:10	216300		
+p056-t269	0:11	227800		
+p056-t269	0:12	217500		
+p056-t269	1:1	67		
+p056-t269	1:2	65		
+p056-t269	1:3	65		
+p056-t269	1:4	67		
+p056-t269	1:5	62		
+p056-t269	1:6	60		
+p056-t269	1:7	61		
+p056-t269	1:8	58		
+p056-t269	1:9	52		
+p056-t269	1:10	55		
+p056-t269	1:11	51		
+p056-t269	1:12	44		
+p056-t269	2:1	170700		
+p056-t269	2:2	189000		
+p056-t269	2:3	178100		
+p056-t269	2:4	159200		
+p056-t269	2:5	145700		
+p056-t269	2:6	139500		
+p056-t269	2:7	146600		
+p056-t269	2:8	132000		
+p056-t269	2:9	110600		
+p056-t269	2:10	118100		
+p056-t269	2:11	116100		
+p056-t269	2:12	95900		

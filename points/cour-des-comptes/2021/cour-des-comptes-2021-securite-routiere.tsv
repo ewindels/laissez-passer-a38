@@ -1,252 +1,252 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p038-t319	*	*			grandeur:radars unite:nombre
-p038-t319	*	1			exercice:2008
-p038-t319	*	2			exercice:2013
-p038-t319	*	3			exercice:2016
-p038-t319	*	4			exercice:2018
-p038-t319	*	5			exercice:2019
-p038-t319	0	*			dispositif:radars-fixes
-p038-t319	1	*			dispositif:radars-discriminants
-p038-t319	2	*			dispositif:radars-mobiles
-p038-t319	3	*			dispositif:radars-de-vitesse-moyenne
-p038-t319	4	*			dispositif:radars-de-feu-rouge
-p038-t319	5	*			dispositif:radars-de-passage-a-niveau
-p038-t319	6	*			dispositif:radars-autonomes
-p038-t319	7	*			dispositif:radars-tourelles
-p038-t319	8	*			dispositif:controle-automatise
-p038-t319	0	1	1473		
-p038-t319	0	2	2203		
-p038-t319	0	3	2051		
-p038-t319	0	4	1989		
-p038-t319	0	5	1291		
-p038-t319	1	1	0		
-p038-t319	1	2	203		
-p038-t319	1	3	372		
-p038-t319	1	4	409		
-p038-t319	1	5	378		
-p038-t319	2	1	827		
-p038-t319	2	2	867		
-p038-t319	2	3	884		
-p038-t319	2	4	904		
-p038-t319	2	5	950		
-p038-t319	3	1	0		
-p038-t319	3	2	67		
-p038-t319	3	3	101		
-p038-t319	3	4	101		
-p038-t319	3	5	99		
-p038-t319	4	1	0		
-p038-t319	4	2	712		
-p038-t319	4	3	706		
-p038-t319	4	4	685		
-p038-t319	4	5	674		
-p038-t319	5	1	0		
-p038-t319	5	2	45		
-p038-t319	5	3	80		
-p038-t319	5	4	78		
-p038-t319	5	5	78		
-p038-t319	6	1	0		
-p038-t319	6	2	0		
-p038-t319	6	3	203		
-p038-t319	6	4	262		
-p038-t319	6	5	249		
-p038-t319	7	1	0		
-p038-t319	7	2	0		
-p038-t319	7	3	0		
-p038-t319	7	4	0		
-p038-t319	7	5	375		
-p038-t319	8	1	2300		
-p038-t319	8	2	4097		
-p038-t319	8	3	4398		
-p038-t319	8	4	4428		
-p038-t319	8	5	4094		
-p039-t283	*	*			grandeur:infractions infraction:exces-de-vitesse unite:nombre
-p039-t283	*	1			exercice:2001
-p039-t283	*	2			exercice:2005
-p039-t283	*	3			exercice:2008
-p039-t283	*	4			exercice:2017
-p039-t283	*	5			exercice:2018
-p039-t283	0	*			dispositif:controle-automatise
-p039-t283	1	*			dispositif:controle-par-les-forces-de-l-ordre
-p039-t283	2	*			dispositif:controle-par-les-polices-municipales
-p039-t283	0	1	0	1000000	
-p039-t283	0	2	4260000	1000000	
-p039-t283	0	3	7810000	1000000	
-p039-t283	0	4	16600000	1000000	
-p039-t283	0	5	13700000	1000000	
-p039-t283	1	1	1230000	1000000	
-p039-t283	1	2	4700000	1000000	
-p039-t283	1	3	1280000	1000000	
-p039-t283	1	4	800000	1000000	
-p039-t283	1	5	700000	1000000	
-p039-t283	2	1	0	1000000	
-p039-t283	2	2	0	1000000	
-p039-t283	2	3	0	1000000	
-p039-t283	2	4	400000	1000000	
-p039-t283	2	5	400000	1000000	
-p039-t283	3	1	1230000	1000000	
-p039-t283	3	2	8960000	1000000	
-p039-t283	3	3	9090000	1000000	
-p039-t283	3	4	17800000	1000000	
-p039-t283	3	5	14800000	1000000	
-p039-t414	*	*			grandeur:infractions infraction:exces-de-vitesse unite:nombre
-p039-t414	*	1			exercice:2001
-p039-t414	*	2			exercice:2005
-p039-t414	*	3			exercice:2008
-p039-t414	*	4			exercice:2017
-p039-t414	*	5			exercice:2018
-p039-t414	0	*			dispositif:controle-automatise
-p039-t414	1	*			dispositif:controle-par-les-forces-de-l-ordre
-p039-t414	2	*			dispositif:controle-par-les-polices-municipales
-p039-t414	0	1	0	1000000	
-p039-t414	0	2	4260000	1000000	
-p039-t414	0	3	7810000	1000000	
-p039-t414	0	4	16600000	1000000	
-p039-t414	0	5	13700000	1000000	
-p039-t414	1	1	1230000	1000000	
-p039-t414	1	2	4700000	1000000	
-p039-t414	1	3	1280000	1000000	
-p039-t414	1	4	800000	1000000	
-p039-t414	1	5	700000	1000000	
-p039-t414	2	1	0	1000000	
-p039-t414	2	2	0	1000000	
-p039-t414	2	3	0	1000000	
-p039-t414	2	4	400000	1000000	
-p039-t414	2	5	400000	1000000	
-p039-t414	3	1	1230000	1000000	
-p039-t414	3	2	8960000	1000000	
-p039-t414	3	3	9090000	1000000	
-p039-t414	3	4	17800000	1000000	
-p039-t414	3	5	14800000	1000000	
-p047-t367	*	*			dispositif:controle-automatise
-p047-t367	*	1			exercice:2008
-p047-t367	*	2			exercice:2013
-p047-t367	*	3			exercice:2015
-p047-t367	*	4			exercice:2016
-p047-t367	*	5			exercice:2017
-p047-t367	*	6			exercice:2018
-p047-t367	0	*			grandeur:infractions unite:nombre
-p047-t367	1	*			grandeur:cp programme:p751 unite:euro
-p047-t367	2	*			calcul:moyenne grandeur:cout unite:euro
-p047-t367	0	1	7810000	1000000	
-p047-t367	0	2	12130000	1000000	
-p047-t367	0	3	14210000	1000000	
-p047-t367	0	4	16100000	1000000	
-p047-t367	0	5	17100000	1000000	
-p047-t367	0	6	14100000	1000000	
-p047-t367	1	1	147100000	1000000	
-p047-t367	1	2	218700000	1000000	
-p047-t367	1	3	182400000	1000000	
-p047-t367	1	4	216100000	1000000	
-p047-t367	1	5	227700000	1000000	
-p047-t367	1	6	263700000	1000000	
-p047-t367	2	1	18.8		
-p047-t367	2	2	18.02		
-p047-t367	2	3	12.83		
-p047-t367	2	4	13.42		
-p047-t367	2	5	13.31		
-p047-t367	2	6	18.7		
-p077-t381	*	*			territoire:france-metropolitaine
-p077-t381	*	2			exercice:2008 unite:personne
-p077-t381	*	3			exercice:2013 unite:personne
-p077-t381	*	4			exercice:2017 unite:personne
-p077-t381	*	5			exercice:2018 grandeur:tues unite:personne
-p077-t381	*	6			exercice:2019 grandeur:tues unite:personne
-p077-t381	*	7			calcul:evolution periode:2008-2019
-p077-t381	*	8			calcul:evolution periode:2008-2013
-p077-t381	*	9			calcul:evolution periode:2013-2019
-p077-t381	0	*			grandeur:blesses-hospitalises mode-de-deplacement:velo
-p077-t381	1	*			mode-de-deplacement:velo
-p077-t381	2	*			grandeur:blesses-hospitalises mode-de-deplacement:deux-roues-motorise
-p077-t381	3	*			mode-de-deplacement:deux-roues-motorise
-p077-t381	4	*			grandeur:blesses-hospitalises mode-de-deplacement:pieton
-p077-t381	5	*			mode-de-deplacement:pieton
-p077-t381	0	2	1559		
-p077-t381	0	3	1344		
-p077-t381	0	4	1652		
-p077-t381	0	7	6		
-p077-t381	0	8	-13.7		
-p077-t381	0	9	22.9		
-p077-t381	1	2	148		grandeur:tues
-p077-t381	1	3	147		grandeur:tues
-p077-t381	1	4	173		grandeur:tues
-p077-t381	1	5	175		
-p077-t381	1	6	197		
-p077-t381	1	7	33.1		grandeur:tues
-p077-t381	1	8	-0.7		grandeur:tues
-p077-t381	1	9	33.1		grandeur:tues
-p077-t381	2	2	12264		
-p077-t381	2	3	8067		
-p077-t381	2	4	8506		
-p077-t381	2	7	-15.5		
-p077-t381	2	8	-34.3		
-p077-t381	2	9	5.4		
-p077-t381	3	2	886		grandeur:tues
-p077-t381	3	3	790		grandeur:tues
-p077-t381	3	4	786		grandeur:tues
-p077-t381	3	5	760		
-p077-t381	3	6	749		
-p077-t381	3	7	-30		grandeur:tues
-p077-t381	3	8	-27.3		grandeur:tues
-p077-t381	3	9	-3.8		grandeur:tues
-p077-t381	4	2	5039		
-p077-t381	4	3	4199		
-p077-t381	4	4	4439		
-p077-t381	4	7	-12		
-p077-t381	4	8	-6.7		
-p077-t381	4	9	-11.9		
-p077-t381	5	2	548		grandeur:tues
-p077-t381	5	3	465		grandeur:tues
-p077-t381	5	4	484		grandeur:tues
-p077-t381	5	5	470		
-p077-t381	5	6	483		
-p077-t381	5	7	-11.9		grandeur:tues
-p077-t381	5	8	-5.1		grandeur:tues
-p077-t381	5	9	3.9		grandeur:tues
-p078-t364	*	*			grandeur:blesses-hospitalises
-p078-t364	0	1	36179		exercice:2008 unite:personne
-p078-t364	0	2	30390		exercice:2010 unite:personne
-p078-t364	0	3	25732		exercice:2013 unite:personne
-p078-t364	0	4	29413		exercice:2017 unite:personne
-p078-t364	0	5	-18.7		calcul:evolution periode:2008-2017
-p078-t364	0	6	-28.8		calcul:evolution periode:2008-2013
-p078-t364	0	7	14.8		calcul:evolution periode:2013-2017
-p092-t495	*	*			dispositif:controle-automatise grandeur:taux-de-transformation-en-avis-de-contravention infraction:exces-de-vitesse unite:pourcentage
-p092-t495	0	1	68.5		exercice:2011
-p092-t495	0	2	76.5		exercice:2013
-p092-t495	0	3	75.8		exercice:2017
-p092-t495	0	4	66.5		exercice:2018
-p092-t495	0	5	65.1		exercice:2019
-p161-t222	*	*			dispositif:limitation-a-80-km-h exercice:2018 methode:estimation-contrefactuelle unite:euro
-p161-t222	*	1			scenario:circulation-basse
-p161-t222	*	2			scenario:circulation-haute
-p161-t222	0	*			grandeur:gain-en-vies-sauvees
-p161-t222	1	*			grandeur:gain-en-blesses-hospitalises-evites
-p161-t222	2	*			grandeur:gain-en-blesses-legers-evites
-p161-t222	4	*			grandeur:gain-de-temps
-p161-t222	5	*			grandeur:gain-de-carburant
-p161-t222	6	*			grandeur:gain-d-emissions-de-co2
-p161-t222	7	*			grandeur:gain-de-cout-des-panneaux
-p161-t222	8	*			grandeur:gain-de-cout-de-communication
-p161-t222	9	*			grandeur:gain-de-cout-de-mise-en-oeuvre
-p161-t222	10	*			grandeur:bilan-socio-economique
-p161-t222	0	1	708500000	1000000	
-p161-t222	0	2	708500000	1000000	
-p161-t222	1	1	477700000	1000000	
-p161-t222	1	2	477700000	1000000	
-p161-t222	2	1	15100000	1000000	
-p161-t222	2	2	15100000	1000000	
-p161-t222	4	1	-720900000	1000000	
-p161-t222	4	2	-917500000	1000000	
-p161-t222	5	1	251800000	1000000	
-p161-t222	5	2	320500000	1000000	
-p161-t222	6	1	54400000	1000000	
-p161-t222	6	2	69200000	1000000	
-p161-t222	7	1	-200000	1000000	
-p161-t222	7	2	-200000	1000000	
-p161-t222	8	1	-6000000	1000000	
-p161-t222	8	2	-6000000	1000000	
-p161-t222	9	1	-6200000	1000000	
-p161-t222	9	2	-6200000	1000000	
-p161-t222	10	1	780300000	1000000	
-p161-t222	10	2	667200000	1000000	
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p038-t319	*			grandeur:radars unite:nombre
+p038-t319	*:1			exercice:2008
+p038-t319	*:2			exercice:2013
+p038-t319	*:3			exercice:2016
+p038-t319	*:4			exercice:2018
+p038-t319	*:5			exercice:2019
+p038-t319	0:*			dispositif:radars-fixes
+p038-t319	1:*			dispositif:radars-discriminants
+p038-t319	2:*			dispositif:radars-mobiles
+p038-t319	3:*			dispositif:radars-de-vitesse-moyenne
+p038-t319	4:*			dispositif:radars-de-feu-rouge
+p038-t319	5:*			dispositif:radars-de-passage-a-niveau
+p038-t319	6:*			dispositif:radars-autonomes
+p038-t319	7:*			dispositif:radars-tourelles
+p038-t319	8:*			dispositif:controle-automatise
+p038-t319	0:1	1473		
+p038-t319	0:2	2203		
+p038-t319	0:3	2051		
+p038-t319	0:4	1989		
+p038-t319	0:5	1291		
+p038-t319	1:1	0		
+p038-t319	1:2	203		
+p038-t319	1:3	372		
+p038-t319	1:4	409		
+p038-t319	1:5	378		
+p038-t319	2:1	827		
+p038-t319	2:2	867		
+p038-t319	2:3	884		
+p038-t319	2:4	904		
+p038-t319	2:5	950		
+p038-t319	3:1	0		
+p038-t319	3:2	67		
+p038-t319	3:3	101		
+p038-t319	3:4	101		
+p038-t319	3:5	99		
+p038-t319	4:1	0		
+p038-t319	4:2	712		
+p038-t319	4:3	706		
+p038-t319	4:4	685		
+p038-t319	4:5	674		
+p038-t319	5:1	0		
+p038-t319	5:2	45		
+p038-t319	5:3	80		
+p038-t319	5:4	78		
+p038-t319	5:5	78		
+p038-t319	6:1	0		
+p038-t319	6:2	0		
+p038-t319	6:3	203		
+p038-t319	6:4	262		
+p038-t319	6:5	249		
+p038-t319	7:1	0		
+p038-t319	7:2	0		
+p038-t319	7:3	0		
+p038-t319	7:4	0		
+p038-t319	7:5	375		
+p038-t319	8:1	2300		
+p038-t319	8:2	4097		
+p038-t319	8:3	4398		
+p038-t319	8:4	4428		
+p038-t319	8:5	4094		
+p039-t283	*			grandeur:infractions infraction:exces-de-vitesse unite:nombre
+p039-t283	*:1			exercice:2001
+p039-t283	*:2			exercice:2005
+p039-t283	*:3			exercice:2008
+p039-t283	*:4			exercice:2017
+p039-t283	*:5			exercice:2018
+p039-t283	0:*			dispositif:controle-automatise
+p039-t283	1:*			dispositif:controle-par-les-forces-de-l-ordre
+p039-t283	2:*			dispositif:controle-par-les-polices-municipales
+p039-t283	0:1	0	1000000	
+p039-t283	0:2	4260000	1000000	
+p039-t283	0:3	7810000	1000000	
+p039-t283	0:4	16600000	1000000	
+p039-t283	0:5	13700000	1000000	
+p039-t283	1:1	1230000	1000000	
+p039-t283	1:2	4700000	1000000	
+p039-t283	1:3	1280000	1000000	
+p039-t283	1:4	800000	1000000	
+p039-t283	1:5	700000	1000000	
+p039-t283	2:1	0	1000000	
+p039-t283	2:2	0	1000000	
+p039-t283	2:3	0	1000000	
+p039-t283	2:4	400000	1000000	
+p039-t283	2:5	400000	1000000	
+p039-t283	3:1	1230000	1000000	
+p039-t283	3:2	8960000	1000000	
+p039-t283	3:3	9090000	1000000	
+p039-t283	3:4	17800000	1000000	
+p039-t283	3:5	14800000	1000000	
+p039-t414	*			grandeur:infractions infraction:exces-de-vitesse unite:nombre
+p039-t414	*:1			exercice:2001
+p039-t414	*:2			exercice:2005
+p039-t414	*:3			exercice:2008
+p039-t414	*:4			exercice:2017
+p039-t414	*:5			exercice:2018
+p039-t414	0:*			dispositif:controle-automatise
+p039-t414	1:*			dispositif:controle-par-les-forces-de-l-ordre
+p039-t414	2:*			dispositif:controle-par-les-polices-municipales
+p039-t414	0:1	0	1000000	
+p039-t414	0:2	4260000	1000000	
+p039-t414	0:3	7810000	1000000	
+p039-t414	0:4	16600000	1000000	
+p039-t414	0:5	13700000	1000000	
+p039-t414	1:1	1230000	1000000	
+p039-t414	1:2	4700000	1000000	
+p039-t414	1:3	1280000	1000000	
+p039-t414	1:4	800000	1000000	
+p039-t414	1:5	700000	1000000	
+p039-t414	2:1	0	1000000	
+p039-t414	2:2	0	1000000	
+p039-t414	2:3	0	1000000	
+p039-t414	2:4	400000	1000000	
+p039-t414	2:5	400000	1000000	
+p039-t414	3:1	1230000	1000000	
+p039-t414	3:2	8960000	1000000	
+p039-t414	3:3	9090000	1000000	
+p039-t414	3:4	17800000	1000000	
+p039-t414	3:5	14800000	1000000	
+p047-t367	*			dispositif:controle-automatise
+p047-t367	*:1			exercice:2008
+p047-t367	*:2			exercice:2013
+p047-t367	*:3			exercice:2015
+p047-t367	*:4			exercice:2016
+p047-t367	*:5			exercice:2017
+p047-t367	*:6			exercice:2018
+p047-t367	0:*			grandeur:infractions unite:nombre
+p047-t367	1:*			grandeur:cp programme:p751 unite:euro
+p047-t367	2:*			calcul:moyenne grandeur:cout unite:euro
+p047-t367	0:1	7810000	1000000	
+p047-t367	0:2	12130000	1000000	
+p047-t367	0:3	14210000	1000000	
+p047-t367	0:4	16100000	1000000	
+p047-t367	0:5	17100000	1000000	
+p047-t367	0:6	14100000	1000000	
+p047-t367	1:1	147100000	1000000	
+p047-t367	1:2	218700000	1000000	
+p047-t367	1:3	182400000	1000000	
+p047-t367	1:4	216100000	1000000	
+p047-t367	1:5	227700000	1000000	
+p047-t367	1:6	263700000	1000000	
+p047-t367	2:1	18.8		
+p047-t367	2:2	18.02		
+p047-t367	2:3	12.83		
+p047-t367	2:4	13.42		
+p047-t367	2:5	13.31		
+p047-t367	2:6	18.7		
+p077-t381	*			territoire:france-metropolitaine
+p077-t381	*:2			exercice:2008 unite:personne
+p077-t381	*:3			exercice:2013 unite:personne
+p077-t381	*:4			exercice:2017 unite:personne
+p077-t381	*:5			exercice:2018 grandeur:tues unite:personne
+p077-t381	*:6			exercice:2019 grandeur:tues unite:personne
+p077-t381	*:7			calcul:evolution periode:2008-2019
+p077-t381	*:8			calcul:evolution periode:2008-2013
+p077-t381	*:9			calcul:evolution periode:2013-2019
+p077-t381	0:*			grandeur:blesses-hospitalises mode-de-deplacement:velo
+p077-t381	1:*			mode-de-deplacement:velo
+p077-t381	2:*			grandeur:blesses-hospitalises mode-de-deplacement:deux-roues-motorise
+p077-t381	3:*			mode-de-deplacement:deux-roues-motorise
+p077-t381	4:*			grandeur:blesses-hospitalises mode-de-deplacement:pieton
+p077-t381	5:*			mode-de-deplacement:pieton
+p077-t381	0:2	1559		
+p077-t381	0:3	1344		
+p077-t381	0:4	1652		
+p077-t381	0:7	6		
+p077-t381	0:8	-13.7		
+p077-t381	0:9	22.9		
+p077-t381	1:2	148		grandeur:tues
+p077-t381	1:3	147		grandeur:tues
+p077-t381	1:4	173		grandeur:tues
+p077-t381	1:5	175		
+p077-t381	1:6	197		
+p077-t381	1:7	33.1		grandeur:tues
+p077-t381	1:8	-0.7		grandeur:tues
+p077-t381	1:9	33.1		grandeur:tues
+p077-t381	2:2	12264		
+p077-t381	2:3	8067		
+p077-t381	2:4	8506		
+p077-t381	2:7	-15.5		
+p077-t381	2:8	-34.3		
+p077-t381	2:9	5.4		
+p077-t381	3:2	886		grandeur:tues
+p077-t381	3:3	790		grandeur:tues
+p077-t381	3:4	786		grandeur:tues
+p077-t381	3:5	760		
+p077-t381	3:6	749		
+p077-t381	3:7	-30		grandeur:tues
+p077-t381	3:8	-27.3		grandeur:tues
+p077-t381	3:9	-3.8		grandeur:tues
+p077-t381	4:2	5039		
+p077-t381	4:3	4199		
+p077-t381	4:4	4439		
+p077-t381	4:7	-12		
+p077-t381	4:8	-6.7		
+p077-t381	4:9	-11.9		
+p077-t381	5:2	548		grandeur:tues
+p077-t381	5:3	465		grandeur:tues
+p077-t381	5:4	484		grandeur:tues
+p077-t381	5:5	470		
+p077-t381	5:6	483		
+p077-t381	5:7	-11.9		grandeur:tues
+p077-t381	5:8	-5.1		grandeur:tues
+p077-t381	5:9	3.9		grandeur:tues
+p078-t364	*			grandeur:blesses-hospitalises
+p078-t364	0:1	36179		exercice:2008 unite:personne
+p078-t364	0:2	30390		exercice:2010 unite:personne
+p078-t364	0:3	25732		exercice:2013 unite:personne
+p078-t364	0:4	29413		exercice:2017 unite:personne
+p078-t364	0:5	-18.7		calcul:evolution periode:2008-2017
+p078-t364	0:6	-28.8		calcul:evolution periode:2008-2013
+p078-t364	0:7	14.8		calcul:evolution periode:2013-2017
+p092-t495	*			dispositif:controle-automatise grandeur:taux-de-transformation-en-avis-de-contravention infraction:exces-de-vitesse unite:pourcentage
+p092-t495	0:1	68.5		exercice:2011
+p092-t495	0:2	76.5		exercice:2013
+p092-t495	0:3	75.8		exercice:2017
+p092-t495	0:4	66.5		exercice:2018
+p092-t495	0:5	65.1		exercice:2019
+p161-t222	*			dispositif:limitation-a-80-km-h exercice:2018 methode:estimation-contrefactuelle unite:euro
+p161-t222	*:1			scenario:circulation-basse
+p161-t222	*:2			scenario:circulation-haute
+p161-t222	0:*			grandeur:gain-en-vies-sauvees
+p161-t222	1:*			grandeur:gain-en-blesses-hospitalises-evites
+p161-t222	2:*			grandeur:gain-en-blesses-legers-evites
+p161-t222	4:*			grandeur:gain-de-temps
+p161-t222	5:*			grandeur:gain-de-carburant
+p161-t222	6:*			grandeur:gain-d-emissions-de-co2
+p161-t222	7:*			grandeur:gain-de-cout-des-panneaux
+p161-t222	8:*			grandeur:gain-de-cout-de-communication
+p161-t222	9:*			grandeur:gain-de-cout-de-mise-en-oeuvre
+p161-t222	10:*			grandeur:bilan-socio-economique
+p161-t222	0:1	708500000	1000000	
+p161-t222	0:2	708500000	1000000	
+p161-t222	1:1	477700000	1000000	
+p161-t222	1:2	477700000	1000000	
+p161-t222	2:1	15100000	1000000	
+p161-t222	2:2	15100000	1000000	
+p161-t222	4:1	-720900000	1000000	
+p161-t222	4:2	-917500000	1000000	
+p161-t222	5:1	251800000	1000000	
+p161-t222	5:2	320500000	1000000	
+p161-t222	6:1	54400000	1000000	
+p161-t222	6:2	69200000	1000000	
+p161-t222	7:1	-200000	1000000	
+p161-t222	7:2	-200000	1000000	
+p161-t222	8:1	-6000000	1000000	
+p161-t222	8:2	-6000000	1000000	
+p161-t222	9:1	-6200000	1000000	
+p161-t222	9:2	-6200000	1000000	
+p161-t222	10:1	780300000	1000000	
+p161-t222	10:2	667200000	1000000	

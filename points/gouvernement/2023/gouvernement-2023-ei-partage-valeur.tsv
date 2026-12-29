@@ -1,31 +1,31 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p069-t071	*	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realisation
-p069-t071	*	1			grandeur:montant-verse unite:euro
-p069-t071	*	2			grandeur:beneficiaires unite:etablissement
-p069-t071	*	3			grandeur:beneficiaires unite:salarie
-p069-t071	*	4			calcul:moyenne grandeur:montant unite:euro
-p069-t071	0	*			exercice:2019
-p069-t071	1	*			exercice:2020
-p069-t071	2	*			exercice:2021
-p069-t071	3	*			exercice:2022
-p069-t071	4	*			periode:2018-2022
-p069-t071	0	1	2260000000	1000000000	
-p069-t071	0	2	470158		
-p069-t071	0	3	4907813		
-p069-t071	0	4	402		
-p069-t071	1	1	3210000000	1000000000	
-p069-t071	1	2	585806		
-p069-t071	1	3	5214619		
-p069-t071	1	4	593		
-p069-t071	2	1	1940000000	1000000000	
-p069-t071	2	2	431785		
-p069-t071	2	3	3384058		
-p069-t071	2	4	545		
-p069-t071	3	1	890000000	1000000000	
-p069-t071	3	2	145742		
-p069-t071	3	3	1800694		
-p069-t071	3	4	494		
-p069-t071	4	1	8300000000.000001	1000000000	
-p069-t071	4	2	1633491		
-p069-t071	4	3	15307184		
-p069-t071	4	4	542		
+lieu	position	valeur	facteur	tags
+p069-t071	*			dispositif:prime-exceptionnelle-de-pouvoir-d-achat statut:realisation
+p069-t071	*:1			grandeur:montant-verse unite:euro
+p069-t071	*:2			grandeur:beneficiaires unite:etablissement
+p069-t071	*:3			grandeur:beneficiaires unite:salarie
+p069-t071	*:4			calcul:moyenne grandeur:montant unite:euro
+p069-t071	0:*			exercice:2019
+p069-t071	1:*			exercice:2020
+p069-t071	2:*			exercice:2021
+p069-t071	3:*			exercice:2022
+p069-t071	4:*			periode:2018-2022
+p069-t071	0:1	2260000000	1000000000	
+p069-t071	0:2	470158		
+p069-t071	0:3	4907813		
+p069-t071	0:4	402		
+p069-t071	1:1	3210000000	1000000000	
+p069-t071	1:2	585806		
+p069-t071	1:3	5214619		
+p069-t071	1:4	593		
+p069-t071	2:1	1940000000	1000000000	
+p069-t071	2:2	431785		
+p069-t071	2:3	3384058		
+p069-t071	2:4	545		
+p069-t071	3:1	890000000	1000000000	
+p069-t071	3:2	145742		
+p069-t071	3:3	1800694		
+p069-t071	3:4	494		
+p069-t071	4:1	8300000000.000001	1000000000	
+p069-t071	4:2	1633491		
+p069-t071	4:3	15307184		
+p069-t071	4:4	542		

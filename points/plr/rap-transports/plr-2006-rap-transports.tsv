@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p065-t262	*	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine mission:transports programme:p207 unite:nombre
-p065-t262	0	1	5530		edition:2006 exercice:2004 publication:plr statut:realisation
-p065-t262	0	2	5318		edition:2006 exercice:2005 publication:plr statut:realisation
-p065-t262	0	3	5225		edition:2006 exercice:2006 publication:plf statut:prevision
-p065-t262	0	4	5060		comparateur:inferieur edition:2007 exercice:2006 publication:plf statut:prevision
-p065-t262	0	5	4703		edition:2006 exercice:2006 publication:plr statut:realisation
-p065-t262	0	6	4255		edition:2006 exercice:2010 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p065-t262	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine mission:transports programme:p207 unite:nombre
+p065-t262	0:1	5530		edition:2006 exercice:2004 publication:plr statut:realisation
+p065-t262	0:2	5318		edition:2006 exercice:2005 publication:plr statut:realisation
+p065-t262	0:3	5225		edition:2006 exercice:2006 publication:plf statut:prevision
+p065-t262	0:4	5060		comparateur:inferieur edition:2007 exercice:2006 publication:plf statut:prevision
+p065-t262	0:5	4703		edition:2006 exercice:2006 publication:plr statut:realisation
+p065-t262	0:6	4255		edition:2006 exercice:2010 publication:plf statut:objectif

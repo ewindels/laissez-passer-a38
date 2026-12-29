@@ -1,104 +1,104 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p010-t242	*	*			budget:comptes-speciaux mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p010-t242	*	1			etape:lfi exercice:2009 grandeur:ae maquette:2010
-p010-t242	*	2			etape:plf exercice:2010 grandeur:ae
-p010-t242	*	4			etape:lfi exercice:2009 grandeur:cp maquette:2010
-p010-t242	*	5			etape:plf exercice:2010 grandeur:cp
-p010-t242	0	*			programme:p871
-p010-t242	1	*			action:p871-01
-p010-t242	2	*			programme:p872
-p010-t242	3	*			action:p872-01
-p010-t242	0	1	473000000		
-p010-t242	0	2	339600000		
-p010-t242	0	4	473000000		
-p010-t242	0	5	339600000		
-p010-t242	1	1	473000000		
-p010-t242	1	2	339600000		
-p010-t242	1	4	473000000		
-p010-t242	1	5	339600000		
-p010-t242	2	1	5000000		
-p010-t242	2	2	0		
-p010-t242	2	4	5000000		
-p010-t242	2	5	0		
-p010-t242	3	1	5000000		
-p010-t242	3	2	0		
-p010-t242	3	4	5000000		
-p010-t242	3	5	0		
-p015-t254	*	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p015-t254	0	2	339600000		action:p871-01
-p015-t254	1	2	339600000		programme:p871
-p015-t395	*	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p015-t395	0	2	339600000		action:p871-01
-p015-t395	1	2	339600000		programme:p871
-p016-t255	*	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p016-t255	0	2	473000000		action:p871-01
-p016-t255	1	2	473000000		programme:p871
-p016-t395	*	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p016-t395	0	2	473000000		action:p871-01
-p016-t395	1	2	473000000		programme:p871
-p018-t236	*	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p018-t236	*	2			grandeur:ae
-p018-t236	*	3			grandeur:cp
-p018-t236	0	*			action:p871-01
-p018-t236	1	*			programme:p871
-p018-t236	0	2	339600000		
-p018-t236	0	3	339600000		
-p018-t236	1	2	339600000		
-p018-t236	1	3	339600000		
-p021-t408	*	*			indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plf unite:pourcentage
-p021-t408	0	2	24		edition:2010 exercice:2007 statut:realisation
-p021-t408	0	3	14.1		edition:2010 exercice:2008 statut:realisation
-p021-t408	0	4	17		edition:2009 exercice:2009 statut:prevision
-p021-t408	0	5	11.1		edition:2010 exercice:2009 statut:prevision
-p021-t408	0	6	15.2		edition:2010 exercice:2010 statut:prevision
-p022-t221	*	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p022-t221	*	3			grandeur:ae titre:hors-t2
-p022-t221	*	4			grandeur:ae
-p022-t221	*	6			grandeur:cp titre:hors-t2
-p022-t221	*	7			grandeur:cp
-p022-t221	0	*			action:p871-01
-p022-t221	1	*			programme:p871
-p022-t221	0	3	339600000		
-p022-t221	0	4	339600000		
-p022-t221	0	6	339600000		
-p022-t221	0	7	339600000		
-p022-t221	1	3	339600000		
-p022-t221	1	4	339600000		
-p022-t221	1	6	339600000		
-p022-t221	1	7	339600000		
-p029-t254	*	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p029-t254	0	2	0		action:p872-01
-p029-t254	1	2	0		programme:p872
-p029-t411	*	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p029-t411	0	2	0		action:p872-01
-p029-t411	1	2	0		programme:p872
-p030-t255	*	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p030-t255	0	2	5000000		action:p872-01
-p030-t255	1	2	5000000		programme:p872
-p030-t411	*	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
-p030-t411	0	2	5000000		action:p872-01
-p030-t411	1	2	5000000		programme:p872
-p032-t236	*	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p032-t236	*	2			grandeur:ae
-p032-t236	*	3			grandeur:cp
-p032-t236	0	*			action:p872-01
-p032-t236	1	*			programme:p872
-p032-t236	0	2	0		
-p032-t236	0	3	0		
-p032-t236	1	2	0		
-p032-t236	1	3	0		
-p036-t221	*	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p036-t221	*	3			grandeur:ae titre:hors-t2
-p036-t221	*	4			grandeur:ae
-p036-t221	*	6			grandeur:cp titre:hors-t2
-p036-t221	*	7			grandeur:cp
-p036-t221	0	*			action:p872-01
-p036-t221	1	*			programme:p872
-p036-t221	0	3	0		
-p036-t221	0	4	0		
-p036-t221	0	6	0		
-p036-t221	0	7	0		
-p036-t221	1	3	0		
-p036-t221	1	4	0		
-p036-t221	1	6	0		
-p036-t221	1	7	0		
+lieu	position	valeur	facteur	tags
+p010-t242	*			budget:comptes-speciaux mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p010-t242	*:1			etape:lfi exercice:2009 grandeur:ae maquette:2010
+p010-t242	*:2			etape:plf exercice:2010 grandeur:ae
+p010-t242	*:4			etape:lfi exercice:2009 grandeur:cp maquette:2010
+p010-t242	*:5			etape:plf exercice:2010 grandeur:cp
+p010-t242	0:*			programme:p871
+p010-t242	1:*			action:p871-01
+p010-t242	2:*			programme:p872
+p010-t242	3:*			action:p872-01
+p010-t242	0:1	473000000		
+p010-t242	0:2	339600000		
+p010-t242	0:4	473000000		
+p010-t242	0:5	339600000		
+p010-t242	1:1	473000000		
+p010-t242	1:2	339600000		
+p010-t242	1:4	473000000		
+p010-t242	1:5	339600000		
+p010-t242	2:1	5000000		
+p010-t242	2:2	0		
+p010-t242	2:4	5000000		
+p010-t242	2:5	0		
+p010-t242	3:1	5000000		
+p010-t242	3:2	0		
+p010-t242	3:4	5000000		
+p010-t242	3:5	0		
+p015-t254	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p015-t254	0:2	339600000		action:p871-01
+p015-t254	1:2	339600000		programme:p871
+p015-t395	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p015-t395	0:2	339600000		action:p871-01
+p015-t395	1:2	339600000		programme:p871
+p016-t255	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p016-t255	0:2	473000000		action:p871-01
+p016-t255	1:2	473000000		programme:p871
+p016-t395	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p016-t395	0:2	473000000		action:p871-01
+p016-t395	1:2	473000000		programme:p871
+p018-t236	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p018-t236	*:2			grandeur:ae
+p018-t236	*:3			grandeur:cp
+p018-t236	0:*			action:p871-01
+p018-t236	1:*			programme:p871
+p018-t236	0:2	339600000		
+p018-t236	0:3	339600000		
+p018-t236	1:2	339600000		
+p018-t236	1:3	339600000		
+p021-t408	*			indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plf unite:pourcentage
+p021-t408	0:2	24		edition:2010 exercice:2007 statut:realisation
+p021-t408	0:3	14.1		edition:2010 exercice:2008 statut:realisation
+p021-t408	0:4	17		edition:2009 exercice:2009 statut:prevision
+p021-t408	0:5	11.1		edition:2010 exercice:2009 statut:prevision
+p021-t408	0:6	15.2		edition:2010 exercice:2010 statut:prevision
+p022-t221	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p022-t221	*:3			grandeur:ae titre:hors-t2
+p022-t221	*:4			grandeur:ae
+p022-t221	*:6			grandeur:cp titre:hors-t2
+p022-t221	*:7			grandeur:cp
+p022-t221	0:*			action:p871-01
+p022-t221	1:*			programme:p871
+p022-t221	0:3	339600000		
+p022-t221	0:4	339600000		
+p022-t221	0:6	339600000		
+p022-t221	0:7	339600000		
+p022-t221	1:3	339600000		
+p022-t221	1:4	339600000		
+p022-t221	1:6	339600000		
+p022-t221	1:7	339600000		
+p029-t254	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p029-t254	0:2	0		action:p872-01
+p029-t254	1:2	0		programme:p872
+p029-t411	*			budget:comptes-speciaux etape:plf exercice:2010 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p029-t411	0:2	0		action:p872-01
+p029-t411	1:2	0		programme:p872
+p030-t255	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p030-t255	0:2	5000000		action:p872-01
+p030-t255	1:2	5000000		programme:p872
+p030-t411	*			budget:comptes-speciaux etape:lfi exercice:2009 grandeur:cp maquette:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres titre:t7 unite:euro
+p030-t411	0:2	5000000		action:p872-01
+p030-t411	1:2	5000000		programme:p872
+p032-t236	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p032-t236	*:2			grandeur:ae
+p032-t236	*:3			grandeur:cp
+p032-t236	0:*			action:p872-01
+p032-t236	1:*			programme:p872
+p032-t236	0:2	0		
+p032-t236	0:3	0		
+p032-t236	1:2	0		
+p032-t236	1:3	0		
+p036-t221	*			budget:comptes-speciaux etape:plf exercice:2010 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p036-t221	*:3			grandeur:ae titre:hors-t2
+p036-t221	*:4			grandeur:ae
+p036-t221	*:6			grandeur:cp titre:hors-t2
+p036-t221	*:7			grandeur:cp
+p036-t221	0:*			action:p872-01
+p036-t221	1:*			programme:p872
+p036-t221	0:3	0		
+p036-t221	0:4	0		
+p036-t221	0:6	0		
+p036-t221	0:7	0		
+p036-t221	1:3	0		
+p036-t221	1:4	0		
+p036-t221	1:6	0		
+p036-t221	1:7	0		

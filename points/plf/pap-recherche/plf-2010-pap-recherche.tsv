@@ -1,7 +1,7 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p240-t281	*	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
-p240-t281	0	2	1.01		edition:2010 exercice:2007 statut:realisation
-p240-t281	0	4	1		edition:2009 exercice:2009 statut:prevision
-p240-t281	0	5	1		edition:2010 exercice:2009 statut:prevision
-p240-t281	0	6	1		edition:2010 exercice:2010 statut:prevision
-p240-t281	0	7	1		comparateur:superieur edition:2010 exercice:2010 statut:objectif
+lieu	position	valeur	facteur	tags
+p240-t281	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
+p240-t281	0:2	1.01		edition:2010 exercice:2007 statut:realisation
+p240-t281	0:4	1		edition:2009 exercice:2009 statut:prevision
+p240-t281	0:5	1		edition:2010 exercice:2009 statut:prevision
+p240-t281	0:6	1		edition:2010 exercice:2010 statut:prevision
+p240-t281	0:7	1		comparateur:superieur edition:2010 exercice:2010 statut:objectif

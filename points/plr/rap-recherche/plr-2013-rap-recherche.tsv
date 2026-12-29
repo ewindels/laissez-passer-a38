@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p243-t264	*	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
-p243-t264	0	2	1.06		edition:2013 exercice:2011 publication:plr statut:realisation
-p243-t264	0	3	1.31		edition:2013 exercice:2012 publication:plr statut:realisation
-p243-t264	0	4	1.31		edition:2013 exercice:2013 publication:plf statut:prevision
-p243-t264	0	5	1.31		edition:2014 exercice:2013 publication:plf statut:prevision
-p243-t264	0	6	1.31		edition:2013 exercice:2013 publication:plr statut:realisation
-p243-t264	0	7	1		comparateur:superieur-ou-egal edition:2013 exercice:2015 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p243-t264	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 unite:ratio
+p243-t264	0:2	1.06		edition:2013 exercice:2011 publication:plr statut:realisation
+p243-t264	0:3	1.31		edition:2013 exercice:2012 publication:plr statut:realisation
+p243-t264	0:4	1.31		edition:2013 exercice:2013 publication:plf statut:prevision
+p243-t264	0:5	1.31		edition:2014 exercice:2013 publication:plf statut:prevision
+p243-t264	0:6	1.31		edition:2013 exercice:2013 publication:plr statut:realisation
+p243-t264	0:7	1		comparateur:superieur-ou-egal edition:2013 exercice:2015 publication:plf statut:objectif

@@ -1,5 +1,5 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p002-t520	*	*			dispositif:prime-de-partage-de-la-valeur exercice:2022 statut:realisation
-p002-t520	15	1	4961100		grandeur:beneficiaires unite:salarie
-p002-t520	15	2	30		calcul:part grandeur:beneficiaires population:salaries
-p002-t520	15	3	806		calcul:moyenne grandeur:montant unite:euro
+lieu	position	valeur	facteur	tags
+p002-t520	*			dispositif:prime-de-partage-de-la-valeur exercice:2022 statut:realisation
+p002-t520	15:1	4961100		grandeur:beneficiaires unite:salarie
+p002-t520	15:2	30		calcul:part grandeur:beneficiaires population:salaries
+p002-t520	15:3	806		calcul:moyenne grandeur:montant unite:euro

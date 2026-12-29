@@ -1,65 +1,65 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			dispositif:compte-personnel-de-formation
-p097-t511	*	*			grandeur:depense unite:euro
-p097-t511	0	0	1130000000	1000000000	exercice:2020 statut:realisation
-p097-t511	0	1	2580000000	1000000000	exercice:2021 statut:realisation
-p097-t511	0	2	2400000000	1000000000	exercice:2022 statut:realisation
-p097-t511	0	3	1930000000	1000000000	exercice:2023 statut:realisation
-p097-t511	0	4	2040000000	1000000000	exercice:2024 statut:realisation
-p097-t511	0	5	1850000000	1000000000	edition:2026 exercice:2025 publication:plf scenario:estimation-basse statut:prevision
-p097-t511	0	6	1900000000	1000000000	edition:2026 exercice:2025 publication:plf scenario:estimation-haute statut:prevision
-p153-t428	*	*			exercice:2024 grandeur:entrees-en-formation statut:realisation unite:nombre
-p153-t428	0	1	472000		situation:inscrits-a-france-travail
-p153-t428	1	1	914900		situation:non-inscrits-a-france-travail
-p153-t428	2	1	1386900		
-p154-t112	*	*			exercice:2024 statut:realisation
-p154-t112	*	2			situation:inscrits-a-france-travail
-p154-t112	*	3			situation:non-inscrits-a-france-travail
-p154-t112	0	*			grandeur:entrees-en-formation unite:nombre
-p154-t112	2	*			calcul:part grandeur:beneficiaires sexe:femmes
-p154-t112	3	*			calcul:part grandeur:beneficiaires sexe:hommes
-p154-t112	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires
-p154-t112	6	*			age:25-39 calcul:part grandeur:beneficiaires
-p154-t112	7	*			age:40-49 calcul:part grandeur:beneficiaires
-p154-t112	8	*			age:50-et-plus calcul:part grandeur:beneficiaires
-p154-t112	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires
-p154-t112	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires
-p154-t112	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires
-p154-t112	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
-p154-t112	14	*			calcul:part diplome:non-renseigne grandeur:beneficiaires
-p154-t112	0	1	1386900		
-p154-t112	0	2	472000		
-p154-t112	0	3	914900		
-p154-t112	2	1	45.9		
-p154-t112	2	2	46.4		
-p154-t112	2	3	45.6		
-p154-t112	3	1	54.1		
-p154-t112	3	2	53.6		
-p154-t112	3	3	54.4		
-p154-t112	5	1	12.4		
-p154-t112	5	2	12.6		
-p154-t112	5	3	12.2		
-p154-t112	6	1	47.5		
-p154-t112	6	2	49.2		
-p154-t112	6	3	46.6		
-p154-t112	7	1	22.1		
-p154-t112	7	2	21.1		
-p154-t112	7	3	22.5		
-p154-t112	8	1	18.1		
-p154-t112	8	2	17.1		
-p154-t112	8	3	18.7		
-p154-t112	10	1	14.2		
-p154-t112	10	2	17		
-p154-t112	10	3	12.8		
-p154-t112	11	1	21.2		
-p154-t112	11	2	24.8		
-p154-t112	11	3	19.4		
-p154-t112	12	1	22.7		
-p154-t112	12	2	23.5		
-p154-t112	12	3	22.2		
-p154-t112	13	1	40.4		
-p154-t112	13	2	33		
-p154-t112	13	3	44.2		
-p154-t112	14	1	1.4		
-p154-t112	14	2	1.7		
-p154-t112	14	3	1.3		
+lieu	position	valeur	facteur	tags
+*	*			dispositif:compte-personnel-de-formation
+p097-t511	*			grandeur:depense unite:euro
+p097-t511	0:0	1130000000	1000000000	exercice:2020 statut:realisation
+p097-t511	0:1	2580000000	1000000000	exercice:2021 statut:realisation
+p097-t511	0:2	2400000000	1000000000	exercice:2022 statut:realisation
+p097-t511	0:3	1930000000	1000000000	exercice:2023 statut:realisation
+p097-t511	0:4	2040000000	1000000000	exercice:2024 statut:realisation
+p097-t511	0:5	1850000000	1000000000	edition:2026 exercice:2025 publication:plf scenario:estimation-basse statut:prevision
+p097-t511	0:6	1900000000	1000000000	edition:2026 exercice:2025 publication:plf scenario:estimation-haute statut:prevision
+p153-t428	*			exercice:2024 grandeur:entrees-en-formation statut:realisation unite:nombre
+p153-t428	0:1	472000		situation:inscrits-a-france-travail
+p153-t428	1:1	914900		situation:non-inscrits-a-france-travail
+p153-t428	2:1	1386900		
+p154-t112	*			exercice:2024 statut:realisation
+p154-t112	*:2			situation:inscrits-a-france-travail
+p154-t112	*:3			situation:non-inscrits-a-france-travail
+p154-t112	0:*			grandeur:entrees-en-formation unite:nombre
+p154-t112	2:*			calcul:part grandeur:beneficiaires sexe:femmes
+p154-t112	3:*			calcul:part grandeur:beneficiaires sexe:hommes
+p154-t112	5:*			age:moins-de-25 calcul:part grandeur:beneficiaires
+p154-t112	6:*			age:25-39 calcul:part grandeur:beneficiaires
+p154-t112	7:*			age:40-49 calcul:part grandeur:beneficiaires
+p154-t112	8:*			age:50-et-plus calcul:part grandeur:beneficiaires
+p154-t112	10:*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires
+p154-t112	11:*			calcul:part diplome:niveau-3 grandeur:beneficiaires
+p154-t112	12:*			calcul:part diplome:niveau-4 grandeur:beneficiaires
+p154-t112	13:*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
+p154-t112	14:*			calcul:part diplome:non-renseigne grandeur:beneficiaires
+p154-t112	0:1	1386900		
+p154-t112	0:2	472000		
+p154-t112	0:3	914900		
+p154-t112	2:1	45.9		
+p154-t112	2:2	46.4		
+p154-t112	2:3	45.6		
+p154-t112	3:1	54.1		
+p154-t112	3:2	53.6		
+p154-t112	3:3	54.4		
+p154-t112	5:1	12.4		
+p154-t112	5:2	12.6		
+p154-t112	5:3	12.2		
+p154-t112	6:1	47.5		
+p154-t112	6:2	49.2		
+p154-t112	6:3	46.6		
+p154-t112	7:1	22.1		
+p154-t112	7:2	21.1		
+p154-t112	7:3	22.5		
+p154-t112	8:1	18.1		
+p154-t112	8:2	17.1		
+p154-t112	8:3	18.7		
+p154-t112	10:1	14.2		
+p154-t112	10:2	17		
+p154-t112	10:3	12.8		
+p154-t112	11:1	21.2		
+p154-t112	11:2	24.8		
+p154-t112	11:3	19.4		
+p154-t112	12:1	22.7		
+p154-t112	12:2	23.5		
+p154-t112	12:3	22.2		
+p154-t112	13:1	40.4		
+p154-t112	13:2	33		
+p154-t112	13:3	44.2		
+p154-t112	14:1	1.4		
+p154-t112	14:2	1.7		
+p154-t112	14:3	1.3		

@@ -1,7 +1,7 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p085-t244	*	*			edition:2014 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
-p085-t244	0	2	38.5		exercice:2012 publication:plr statut:realisation
-p085-t244	0	3	38.9		exercice:2013 publication:plr statut:realisation
-p085-t244	0	4	40		exercice:2014 publication:plf statut:prevision
-p085-t244	0	6	36.9		exercice:2014 publication:plr statut:realisation
-p085-t244	0	7	40		exercice:2015 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p085-t244	*			edition:2014 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
+p085-t244	0:2	38.5		exercice:2012 publication:plr statut:realisation
+p085-t244	0:3	38.9		exercice:2013 publication:plr statut:realisation
+p085-t244	0:4	40		exercice:2014 publication:plf statut:prevision
+p085-t244	0:6	36.9		exercice:2014 publication:plr statut:realisation
+p085-t244	0:7	40		exercice:2015 publication:plf statut:objectif

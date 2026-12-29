@@ -44,12 +44,12 @@ class TestEtat(unittest.TestCase):
         vocs = op.charger_vocabulaires()
         tsv_a = (
             op.ENTETE
-            + "\nt1\t0\t1\t1000\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
-            + "t1\t1\t1\t1000\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
+            + "\nt1\t0:1\t1000\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
+            + "t1\t1:1\t1000\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
         )
         tsv_b = (
             op.ENTETE
-            + "\nt2\t0\t1\t1200\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
+            + "\nt2\t0:1\t1200\t\texercice:2024 grandeur:depense statut:realisation unite:euro\n"
         )
         pts_a, errs_a = etat.compiler_tsv("doc-a", tsv_a, vocs)
         pts_b, errs_b = etat.compiler_tsv("doc-b", tsv_b, vocs)
@@ -64,7 +64,7 @@ class TestEtat(unittest.TestCase):
         """Une anomalie vient de la source si tous ses écarts sont reconnus, cellule par cellule."""
         def point(doc, tableau, rangee, valeur, ecart=False, **sens):
             return {"id": str(sorted(sens.items())), "sens": sens, "valeur": valeur, "tolerance": 0.5, "doc": doc,
-                    "tableau": tableau, "rangee": rangee, "colonne": 1, **({"ecart": True} if ecart else {})}
+                    "lieu": tableau, "position": f"{rangee}:1", **({"ecart": True} if ecart else {})}
 
         def somme(ecart, second=None):
             pts = [point("d", "t", 0, 10, programme="p1", action="1"), point("d", "t", 1, 20, programme="p1", action="2"),

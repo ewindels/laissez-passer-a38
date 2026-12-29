@@ -1,276 +1,276 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p037-t187	*	*			dispositif:reduction-generale exercice:2009 grandeur:beneficiaires statut:realisation
-p037-t187	3	0	10480000		unite:salarie
-p037-t187	4	0	1635000		unite:etablissement
-p040-t087	*	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2009 grandeur:beneficiaires statut:realisation
-p040-t087	3	0	5160000		unite:salarie
-p040-t087	4	0	866000		unite:etablissement
-p214-t170	*	*			administration:robss grandeur:cout unite:euro
-p214-t170	*	2			etape:execution exercice:2009
-p214-t170	*	3			edition:2011 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
-p214-t170	*	5			edition:2011 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
-p214-t170	0	*			dispositif:reduction-generale
-p214-t170	1	*			dispositif:exoneration-heures-supplementaires-tepa
-p214-t170	2	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
-p214-t170	3	*			categorie-exoneration:exonerations-a-vocation-generale
-p214-t170	5	*			dispositif:apprentissage
-p214-t170	6	*			dispositif:contrat-de-professionnalisation
-p214-t170	7	*			dispositif:pacte-fonction-publique
-p214-t170	8	*			dispositif:service-civique
-p214-t170	9	*			dispositif:structures-de-reinsertion
-p214-t170	10	*			dispositif:auto-entrepreneur
-p214-t170	11	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
-p214-t170	12	*			dispositif:contrat-de-retour-a-l-emploi-metropole
-p214-t170	13	*			dispositif:indemnites-de-rupture-accord-gpec
-p214-t170	14	*			dispositif:volontariat-pour-l-insertion
-p214-t170	15	*			dispositif:volontariat-associatif
-p214-t170	16	*			dispositif:contrat-initiative-emploi
-p214-t170	18	*			dispositif:aide-a-domicile-association-ou-entreprise-non-fragile
-p214-t170	19	*			dispositif:abattement-particuliers-employeurs-assiette-reelle
-p214-t170	20	*			dispositif:contrat-vendanges
-p214-t170	21	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p214-t170	22	*			dispositif:travailleurs-occasionnels-extension-groupements-d-employeurs
-p214-t170	23	*			dispositif:travailleurs-occasionnels-extension-119-jours
-p214-t170	24	*			dispositif:jeunes-travailleurs-occasionnels
-p214-t170	25	*			dispositif:hotels-cafes-restaurants-repas
-p214-t170	26	*			dispositif:jeunes-entreprises-innovantes
-p214-t170	27	*			dispositif:jeunes-entreprises-universitaires
-p214-t170	28	*			dispositif:porteurs-de-presse
-p214-t170	29	*			dispositif:marins-salaries
-p214-t170	30	*			dispositif:entreprises-maritimes
-p214-t170	31	*			dispositif:correspondants-locaux-de-presse
-p214-t170	32	*			dispositif:embauche-cdi-groupements-d-employeurs-agricoles
-p214-t170	33	*			dispositif:transformation-cdd-en-cdi-agricole
-p214-t170	34	*			dispositif:jeunes-chefs-d-exploitation-agricole-prolongation-2009
-p214-t170	35	*			dispositif:image-collective-du-sportif
-p214-t170	37	*			dispositif:zfrr-zrr-employeurs
-p214-t170	38	*			dispositif:zones-de-redynamisation-urbaine
-p214-t170	39	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p214-t170	40	*			dispositif:zones-franches-urbaines
-p214-t170	41	*			dispositif:bassins-d-emploi-a-redynamiser
-p214-t170	42	*			dispositif:caedom
-p214-t170	43	*			dispositif:entreprises-et-travailleurs-independants-outre-mer
-p214-t170	44	*			dispositif:zones-de-restructuration-de-la-defense
-p214-t170	45	*			dispositif:contrat-de-retour-a-l-emploi-dom
-p214-t170	47	*			categorie-exoneration:exonerations-ciblees-compensees
-p214-t170	48	*			categorie-exoneration:mesures-compensees
-p214-t170	0	2	22229000000	1000000	
-p214-t170	0	3	21845000000	1000000	
-p214-t170	0	5	21180000000	1000000	
-p214-t170	1	2	3065000000	1000000	
-p214-t170	1	3	3127000000	1000000	
-p214-t170	1	5	3228000000	1000000	
-p214-t170	2	2	25000000	1000000	
-p214-t170	2	3	26000000	1000000	
-p214-t170	2	5	27000000	1000000	
-p214-t170	3	2	25319000000	1000000	
-p214-t170	3	3	24998000000	1000000	
-p214-t170	3	5	24435000000	1000000	
-p214-t170	5	2	966000000	1000000	
-p214-t170	5	3	993000000	1000000	
-p214-t170	5	5	951000000	1000000	
-p214-t170	6	2	177000000	1000000	
-p214-t170	6	3	43000000	1000000	
-p214-t170	6	5	18000000	1000000	
-p214-t170	7	2	2000000	1000000	
-p214-t170	7	3	2000000	1000000	
-p214-t170	7	5	1000000	1000000	
-p214-t170	8	2	0	1000000	
-p214-t170	8	3	4000000	1000000	
-p214-t170	8	5	22000000	1000000	
-p214-t170	9	2	11000000	1000000	
-p214-t170	9	3	11000000	1000000	
-p214-t170	9	5	10000000	1000000	
-p214-t170	10	2	161000000	1000000	
-p214-t170	10	3	68000000	1000000	
-p214-t170	10	5	246000000	1000000	
-p214-t170	11	2	11000000	1000000	
-p214-t170	11	3	9000000	1000000	
-p214-t170	11	5	9000000	1000000	
-p214-t170	12	2	1000000	1000000	
-p214-t170	12	3	1000000	1000000	
-p214-t170	12	5	0	1000000	
-p214-t170	13	2	2000000	1000000	
-p214-t170	13	3	2000000	1000000	
-p214-t170	13	5	1000000	1000000	
-p214-t170	14	2	1000000	1000000	
-p214-t170	14	3	200000	1000000	
-p214-t170	14	5	0	1000000	
-p214-t170	15	2	3000000	1000000	
-p214-t170	15	3	6000000	1000000	
-p214-t170	15	5	0	1000000	
-p214-t170	16	2	22000000	1000000	
-p214-t170	16	3	15000000	1000000	
-p214-t170	16	5	2900000	1000000	
-p214-t170	18	2	235000000	1000000	
-p214-t170	18	3	263000000	1000000	
-p214-t170	18	5	69000000	1000000	
-p214-t170	19	2	288000000	1000000	
-p214-t170	19	3	317000000	1000000	
-p214-t170	19	5	84000000	1000000	
-p214-t170	20	2	15000000	1000000	
-p214-t170	20	3	15000000	1000000	
-p214-t170	20	5	14000000	1000000	
-p214-t170	21	2	0	1000000	
-p214-t170	21	3	416000000	1000000	
-p214-t170	21	5	412800000	1000000	
-p214-t170	22	2	13000000	1000000	
-p214-t170	22	3	3000000	1000000	
-p214-t170	22	5	0	1000000	
-p214-t170	23	2	10000000	1000000	
-p214-t170	23	3	4000000	1000000	
-p214-t170	23	5	0	1000000	
-p214-t170	24	2	3000000	1000000	
-p214-t170	24	3	3000000	1000000	
-p214-t170	24	5	0	1000000	
-p214-t170	25	2	162000000	1000000	
-p214-t170	25	3	164000000	1000000	
-p214-t170	25	5	40000000	1000000	
-p214-t170	26	2	129000000	1000000	
-p214-t170	26	3	139000000	1000000	
-p214-t170	26	5	80000000	1000000	
-p214-t170	27	2	20000	1000000	
-p214-t170	27	3	180000	1000000	
-p214-t170	27	5	5000000	1000000	
-p214-t170	28	2	4000000	1000000	
-p214-t170	28	3	17000000	1000000	
-p214-t170	28	5	14000000	1000000	
-p214-t170	29	2	44000000	1000000	
-p214-t170	29	3	44000000	1000000	
-p214-t170	29	5	45000000	1000000	
-p214-t170	30	2	9000000	1000000	
-p214-t170	30	3	9000000	1000000	
-p214-t170	30	5	9000000	1000000	
-p214-t170	31	2	50000	1000000	
-p214-t170	31	3	50000	1000000	
-p214-t170	31	5	90000	1000000	
-p214-t170	32	2	1000000	1000000	
-p214-t170	32	3	400000	1000000	
-p214-t170	32	5	20000	1000000	
-p214-t170	33	2	6000000	1000000	
-p214-t170	33	3	2000000	1000000	
-p214-t170	33	5	100000	1000000	
-p214-t170	34	2	4000000	1000000	
-p214-t170	34	3	0	1000000	
-p214-t170	35	2	39000000	1000000	
-p214-t170	35	3	20000000	1000000	
-p214-t170	35	5	0	1000000	
-p214-t170	37	2	35000000	1000000	
-p214-t170	37	3	22000000	1000000	
-p214-t170	37	5	18000000	1000000	
-p214-t170	38	2	6000000	1000000	
-p214-t170	38	3	4000000	1000000	
-p214-t170	38	5	5000000	1000000	
-p214-t170	39	2	221000000	1000000	
-p214-t170	39	3	176000000	1000000	
-p214-t170	39	5	61000000	1000000	
-p214-t170	40	2	276000000	1000000	
-p214-t170	40	3	189000000	1000000	
-p214-t170	40	5	193000000	1000000	
-p214-t170	41	2	6000000	1000000	
-p214-t170	41	3	7000000	1000000	
-p214-t170	41	5	6000000	1000000	
-p214-t170	42	2	16000000	1000000	
-p214-t170	42	3	16000000	1000000	
-p214-t170	42	5	13000000	1000000	
-p214-t170	43	2	1171000000	1000000	
-p214-t170	43	3	1043000000	1000000	
-p214-t170	43	5	1074000000	1000000	
-p214-t170	44	2	0	1000000	
-p214-t170	44	3	3000000	1000000	
-p214-t170	44	5	42000000	1000000	
-p214-t170	45	2	0	1000000	
-p214-t170	45	3	0	1000000	
-p214-t170	45	5	2000	1000000	
-p214-t170	47	2	4051000000	1000000	
-p214-t170	47	3	4032000000	1000000	
-p214-t170	47	5	3448000000	1000000	
-p214-t170	48	2	29370000000	1000000	
-p214-t170	48	3	29030000000	1000000	
-p214-t170	48	5	27882000000	1000000	
-p215-t128	*	*			administration:robss grandeur:cout unite:euro
-p215-t128	*	2			etape:execution exercice:2009
-p215-t128	*	3			edition:2011 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
-p215-t128	*	5			edition:2011 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
-p215-t128	0	*			dispositif:stagiaires-en-milieu-professionnel
-p215-t128	2	*			dispositif:cui-cae-secteur-public
-p215-t128	4	*			dispositif:associations-intermediaires
-p215-t128	5	*			dispositif:aide-a-domicile-particulier
-p215-t128	6	*			dispositif:aide-a-domicile-association-ou-entreprise
-p215-t128	7	*			dispositif:travailleurs-occasionnels-taux-reduits
-p215-t128	8	*			dispositif:jeunes-chefs-d-exploitation-agricole
-p215-t128	9	*			dispositif:contrat-d-insertion-par-l-activite-dom
-p215-t128	10	*			dispositif:arbitres-sportifs
-p215-t128	11	*			dispositif:accre-y-compris-part-non-compensee-du-cumul-auto-entrepreneur
-p215-t128	12	*			dispositif:contrat-d-avenir
-p215-t128	13	*			dispositif:contrat-emploi-consolide
-p215-t128	14	*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
-p215-t128	15	*			dispositif:contrat-de-retour-a-l-emploi-dom-part-non-compensee
-p215-t128	16	*			dispositif:convention-de-reclassement-personnalise
-p215-t128	17	*			dispositif:contrat-de-transition-professionnelle
-p215-t128	18	*			dispositif:bonus-exceptionnel-outre-mer
-p215-t128	19	*			dispositif:prime-exceptionnelle-interessement-2009
-p215-t128	20	*			dispositif:auto-entrepreneur-part-non-compensee
-p215-t128	21	*			categorie-exoneration:exonerations-non-compensees
-p215-t128	22	*			categorie-exoneration:exonerations
-p215-t128	0	2	82000000	1000000	
-p215-t128	0	3	82000000	1000000	
-p215-t128	0	5	84000000	1000000	
-p215-t128	2	2	437000000	1000000	
-p215-t128	2	3	847000000	1000000	
-p215-t128	2	5	784000000	1000000	
-p215-t128	4	2	79000000	1000000	
-p215-t128	4	3	79000000	1000000	
-p215-t128	4	5	80000000	1000000	
-p215-t128	5	2	867000000	1000000	
-p215-t128	5	3	844000000	1000000	
-p215-t128	5	5	862000000	1000000	
-p215-t128	6	2	658000000	1000000	
-p215-t128	6	3	719000000	1000000	
-p215-t128	6	5	761000000	1000000	
-p215-t128	7	2	102000000	1000000	
-p215-t128	7	3	0	1000000	
-p215-t128	8	2	52000000	1000000	
-p215-t128	8	3	50000000	1000000	
-p215-t128	8	5	47000000	1000000	
-p215-t128	9	2	4000000	1000000	
-p215-t128	9	3	3000000	1000000	
-p215-t128	9	5	2000000	1000000	
-p215-t128	10	2	32000000	1000000	
-p215-t128	10	3	33000000	1000000	
-p215-t128	10	5	34000000	1000000	
-p215-t128	11	2	252000000	1000000	
-p215-t128	11	3	281000000	1000000	
-p215-t128	11	5	327000000	1000000	
-p215-t128	12	2	251000000	1000000	
-p215-t128	12	3	28000000	1000000	
-p215-t128	12	5	2000000	1000000	
-p215-t128	13	2	2000000	1000000	
-p215-t128	13	3	400000	1000000	
-p215-t128	13	5	100000	1000000	
-p215-t128	14	2	200000	1000000	
-p215-t128	14	3	100000	1000000	
-p215-t128	14	5	100000	1000000	
-p215-t128	15	2	0	1000000	
-p215-t128	15	3	0	1000000	
-p215-t128	15	5	0	1000000	
-p215-t128	16	2	56000000	1000000	
-p215-t128	16	3	78000000	1000000	
-p215-t128	16	5	60000000	1000000	
-p215-t128	17	2	5000000	1000000	
-p215-t128	17	3	15000000	1000000	
-p215-t128	17	5	21000000	1000000	
-p215-t128	18	2	14000000	1000000	
-p215-t128	18	3	19000000	1000000	
-p215-t128	18	5	19000000	1000000	
-p215-t128	19	2	76000000	1000000	
-p215-t128	19	3	0	1000000	
-p215-t128	20	2	0	1000000	
-p215-t128	20	3	40000000	1000000	
-p215-t128	20	5	67000000	1000000	
-p215-t128	21	2	2969000000	1000000	
-p215-t128	21	3	3118000000	1000000	
-p215-t128	21	5	3151000000	1000000	
-p215-t128	22	2	32339000000	1000000	
-p215-t128	22	3	32148000000	1000000	
-p215-t128	22	5	31033000000	1000000	
+lieu	position	valeur	facteur	tags
+p037-t187	*			dispositif:reduction-generale exercice:2009 grandeur:beneficiaires statut:realisation
+p037-t187	3	10480000		unite:salarie
+p037-t187	4	1635000		unite:etablissement
+p040-t087	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2009 grandeur:beneficiaires statut:realisation
+p040-t087	3	5160000		unite:salarie
+p040-t087	4	866000		unite:etablissement
+p214-t170	*			administration:robss grandeur:cout unite:euro
+p214-t170	*:2			etape:execution exercice:2009
+p214-t170	*:3			edition:2011 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
+p214-t170	*:5			edition:2011 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
+p214-t170	0:*			dispositif:reduction-generale
+p214-t170	1:*			dispositif:exoneration-heures-supplementaires-tepa
+p214-t170	2:*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p214-t170	3:*			categorie-exoneration:exonerations-a-vocation-generale
+p214-t170	5:*			dispositif:apprentissage
+p214-t170	6:*			dispositif:contrat-de-professionnalisation
+p214-t170	7:*			dispositif:pacte-fonction-publique
+p214-t170	8:*			dispositif:service-civique
+p214-t170	9:*			dispositif:structures-de-reinsertion
+p214-t170	10:*			dispositif:auto-entrepreneur
+p214-t170	11:*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
+p214-t170	12:*			dispositif:contrat-de-retour-a-l-emploi-metropole
+p214-t170	13:*			dispositif:indemnites-de-rupture-accord-gpec
+p214-t170	14:*			dispositif:volontariat-pour-l-insertion
+p214-t170	15:*			dispositif:volontariat-associatif
+p214-t170	16:*			dispositif:contrat-initiative-emploi
+p214-t170	18:*			dispositif:aide-a-domicile-association-ou-entreprise-non-fragile
+p214-t170	19:*			dispositif:abattement-particuliers-employeurs-assiette-reelle
+p214-t170	20:*			dispositif:contrat-vendanges
+p214-t170	21:*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p214-t170	22:*			dispositif:travailleurs-occasionnels-extension-groupements-d-employeurs
+p214-t170	23:*			dispositif:travailleurs-occasionnels-extension-119-jours
+p214-t170	24:*			dispositif:jeunes-travailleurs-occasionnels
+p214-t170	25:*			dispositif:hotels-cafes-restaurants-repas
+p214-t170	26:*			dispositif:jeunes-entreprises-innovantes
+p214-t170	27:*			dispositif:jeunes-entreprises-universitaires
+p214-t170	28:*			dispositif:porteurs-de-presse
+p214-t170	29:*			dispositif:marins-salaries
+p214-t170	30:*			dispositif:entreprises-maritimes
+p214-t170	31:*			dispositif:correspondants-locaux-de-presse
+p214-t170	32:*			dispositif:embauche-cdi-groupements-d-employeurs-agricoles
+p214-t170	33:*			dispositif:transformation-cdd-en-cdi-agricole
+p214-t170	34:*			dispositif:jeunes-chefs-d-exploitation-agricole-prolongation-2009
+p214-t170	35:*			dispositif:image-collective-du-sportif
+p214-t170	37:*			dispositif:zfrr-zrr-employeurs
+p214-t170	38:*			dispositif:zones-de-redynamisation-urbaine
+p214-t170	39:*			dispositif:zfrr-zrr-organismes-d-interet-general
+p214-t170	40:*			dispositif:zones-franches-urbaines
+p214-t170	41:*			dispositif:bassins-d-emploi-a-redynamiser
+p214-t170	42:*			dispositif:caedom
+p214-t170	43:*			dispositif:entreprises-et-travailleurs-independants-outre-mer
+p214-t170	44:*			dispositif:zones-de-restructuration-de-la-defense
+p214-t170	45:*			dispositif:contrat-de-retour-a-l-emploi-dom
+p214-t170	47:*			categorie-exoneration:exonerations-ciblees-compensees
+p214-t170	48:*			categorie-exoneration:mesures-compensees
+p214-t170	0:2	22229000000	1000000	
+p214-t170	0:3	21845000000	1000000	
+p214-t170	0:5	21180000000	1000000	
+p214-t170	1:2	3065000000	1000000	
+p214-t170	1:3	3127000000	1000000	
+p214-t170	1:5	3228000000	1000000	
+p214-t170	2:2	25000000	1000000	
+p214-t170	2:3	26000000	1000000	
+p214-t170	2:5	27000000	1000000	
+p214-t170	3:2	25319000000	1000000	
+p214-t170	3:3	24998000000	1000000	
+p214-t170	3:5	24435000000	1000000	
+p214-t170	5:2	966000000	1000000	
+p214-t170	5:3	993000000	1000000	
+p214-t170	5:5	951000000	1000000	
+p214-t170	6:2	177000000	1000000	
+p214-t170	6:3	43000000	1000000	
+p214-t170	6:5	18000000	1000000	
+p214-t170	7:2	2000000	1000000	
+p214-t170	7:3	2000000	1000000	
+p214-t170	7:5	1000000	1000000	
+p214-t170	8:2	0	1000000	
+p214-t170	8:3	4000000	1000000	
+p214-t170	8:5	22000000	1000000	
+p214-t170	9:2	11000000	1000000	
+p214-t170	9:3	11000000	1000000	
+p214-t170	9:5	10000000	1000000	
+p214-t170	10:2	161000000	1000000	
+p214-t170	10:3	68000000	1000000	
+p214-t170	10:5	246000000	1000000	
+p214-t170	11:2	11000000	1000000	
+p214-t170	11:3	9000000	1000000	
+p214-t170	11:5	9000000	1000000	
+p214-t170	12:2	1000000	1000000	
+p214-t170	12:3	1000000	1000000	
+p214-t170	12:5	0	1000000	
+p214-t170	13:2	2000000	1000000	
+p214-t170	13:3	2000000	1000000	
+p214-t170	13:5	1000000	1000000	
+p214-t170	14:2	1000000	1000000	
+p214-t170	14:3	200000	1000000	
+p214-t170	14:5	0	1000000	
+p214-t170	15:2	3000000	1000000	
+p214-t170	15:3	6000000	1000000	
+p214-t170	15:5	0	1000000	
+p214-t170	16:2	22000000	1000000	
+p214-t170	16:3	15000000	1000000	
+p214-t170	16:5	2900000	1000000	
+p214-t170	18:2	235000000	1000000	
+p214-t170	18:3	263000000	1000000	
+p214-t170	18:5	69000000	1000000	
+p214-t170	19:2	288000000	1000000	
+p214-t170	19:3	317000000	1000000	
+p214-t170	19:5	84000000	1000000	
+p214-t170	20:2	15000000	1000000	
+p214-t170	20:3	15000000	1000000	
+p214-t170	20:5	14000000	1000000	
+p214-t170	21:2	0	1000000	
+p214-t170	21:3	416000000	1000000	
+p214-t170	21:5	412800000	1000000	
+p214-t170	22:2	13000000	1000000	
+p214-t170	22:3	3000000	1000000	
+p214-t170	22:5	0	1000000	
+p214-t170	23:2	10000000	1000000	
+p214-t170	23:3	4000000	1000000	
+p214-t170	23:5	0	1000000	
+p214-t170	24:2	3000000	1000000	
+p214-t170	24:3	3000000	1000000	
+p214-t170	24:5	0	1000000	
+p214-t170	25:2	162000000	1000000	
+p214-t170	25:3	164000000	1000000	
+p214-t170	25:5	40000000	1000000	
+p214-t170	26:2	129000000	1000000	
+p214-t170	26:3	139000000	1000000	
+p214-t170	26:5	80000000	1000000	
+p214-t170	27:2	20000	1000000	
+p214-t170	27:3	180000	1000000	
+p214-t170	27:5	5000000	1000000	
+p214-t170	28:2	4000000	1000000	
+p214-t170	28:3	17000000	1000000	
+p214-t170	28:5	14000000	1000000	
+p214-t170	29:2	44000000	1000000	
+p214-t170	29:3	44000000	1000000	
+p214-t170	29:5	45000000	1000000	
+p214-t170	30:2	9000000	1000000	
+p214-t170	30:3	9000000	1000000	
+p214-t170	30:5	9000000	1000000	
+p214-t170	31:2	50000	1000000	
+p214-t170	31:3	50000	1000000	
+p214-t170	31:5	90000	1000000	
+p214-t170	32:2	1000000	1000000	
+p214-t170	32:3	400000	1000000	
+p214-t170	32:5	20000	1000000	
+p214-t170	33:2	6000000	1000000	
+p214-t170	33:3	2000000	1000000	
+p214-t170	33:5	100000	1000000	
+p214-t170	34:2	4000000	1000000	
+p214-t170	34:3	0	1000000	
+p214-t170	35:2	39000000	1000000	
+p214-t170	35:3	20000000	1000000	
+p214-t170	35:5	0	1000000	
+p214-t170	37:2	35000000	1000000	
+p214-t170	37:3	22000000	1000000	
+p214-t170	37:5	18000000	1000000	
+p214-t170	38:2	6000000	1000000	
+p214-t170	38:3	4000000	1000000	
+p214-t170	38:5	5000000	1000000	
+p214-t170	39:2	221000000	1000000	
+p214-t170	39:3	176000000	1000000	
+p214-t170	39:5	61000000	1000000	
+p214-t170	40:2	276000000	1000000	
+p214-t170	40:3	189000000	1000000	
+p214-t170	40:5	193000000	1000000	
+p214-t170	41:2	6000000	1000000	
+p214-t170	41:3	7000000	1000000	
+p214-t170	41:5	6000000	1000000	
+p214-t170	42:2	16000000	1000000	
+p214-t170	42:3	16000000	1000000	
+p214-t170	42:5	13000000	1000000	
+p214-t170	43:2	1171000000	1000000	
+p214-t170	43:3	1043000000	1000000	
+p214-t170	43:5	1074000000	1000000	
+p214-t170	44:2	0	1000000	
+p214-t170	44:3	3000000	1000000	
+p214-t170	44:5	42000000	1000000	
+p214-t170	45:2	0	1000000	
+p214-t170	45:3	0	1000000	
+p214-t170	45:5	2000	1000000	
+p214-t170	47:2	4051000000	1000000	
+p214-t170	47:3	4032000000	1000000	
+p214-t170	47:5	3448000000	1000000	
+p214-t170	48:2	29370000000	1000000	
+p214-t170	48:3	29030000000	1000000	
+p214-t170	48:5	27882000000	1000000	
+p215-t128	*			administration:robss grandeur:cout unite:euro
+p215-t128	*:2			etape:execution exercice:2009
+p215-t128	*:3			edition:2011 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
+p215-t128	*:5			edition:2011 exercice:2011 publication:plfss scenario:tendanciel statut:prevision
+p215-t128	0:*			dispositif:stagiaires-en-milieu-professionnel
+p215-t128	2:*			dispositif:cui-cae-secteur-public
+p215-t128	4:*			dispositif:associations-intermediaires
+p215-t128	5:*			dispositif:aide-a-domicile-particulier
+p215-t128	6:*			dispositif:aide-a-domicile-association-ou-entreprise
+p215-t128	7:*			dispositif:travailleurs-occasionnels-taux-reduits
+p215-t128	8:*			dispositif:jeunes-chefs-d-exploitation-agricole
+p215-t128	9:*			dispositif:contrat-d-insertion-par-l-activite-dom
+p215-t128	10:*			dispositif:arbitres-sportifs
+p215-t128	11:*			dispositif:accre-y-compris-part-non-compensee-du-cumul-auto-entrepreneur
+p215-t128	12:*			dispositif:contrat-d-avenir
+p215-t128	13:*			dispositif:contrat-emploi-consolide
+p215-t128	14:*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
+p215-t128	15:*			dispositif:contrat-de-retour-a-l-emploi-dom-part-non-compensee
+p215-t128	16:*			dispositif:convention-de-reclassement-personnalise
+p215-t128	17:*			dispositif:contrat-de-transition-professionnelle
+p215-t128	18:*			dispositif:bonus-exceptionnel-outre-mer
+p215-t128	19:*			dispositif:prime-exceptionnelle-interessement-2009
+p215-t128	20:*			dispositif:auto-entrepreneur-part-non-compensee
+p215-t128	21:*			categorie-exoneration:exonerations-non-compensees
+p215-t128	22:*			categorie-exoneration:exonerations
+p215-t128	0:2	82000000	1000000	
+p215-t128	0:3	82000000	1000000	
+p215-t128	0:5	84000000	1000000	
+p215-t128	2:2	437000000	1000000	
+p215-t128	2:3	847000000	1000000	
+p215-t128	2:5	784000000	1000000	
+p215-t128	4:2	79000000	1000000	
+p215-t128	4:3	79000000	1000000	
+p215-t128	4:5	80000000	1000000	
+p215-t128	5:2	867000000	1000000	
+p215-t128	5:3	844000000	1000000	
+p215-t128	5:5	862000000	1000000	
+p215-t128	6:2	658000000	1000000	
+p215-t128	6:3	719000000	1000000	
+p215-t128	6:5	761000000	1000000	
+p215-t128	7:2	102000000	1000000	
+p215-t128	7:3	0	1000000	
+p215-t128	8:2	52000000	1000000	
+p215-t128	8:3	50000000	1000000	
+p215-t128	8:5	47000000	1000000	
+p215-t128	9:2	4000000	1000000	
+p215-t128	9:3	3000000	1000000	
+p215-t128	9:5	2000000	1000000	
+p215-t128	10:2	32000000	1000000	
+p215-t128	10:3	33000000	1000000	
+p215-t128	10:5	34000000	1000000	
+p215-t128	11:2	252000000	1000000	
+p215-t128	11:3	281000000	1000000	
+p215-t128	11:5	327000000	1000000	
+p215-t128	12:2	251000000	1000000	
+p215-t128	12:3	28000000	1000000	
+p215-t128	12:5	2000000	1000000	
+p215-t128	13:2	2000000	1000000	
+p215-t128	13:3	400000	1000000	
+p215-t128	13:5	100000	1000000	
+p215-t128	14:2	200000	1000000	
+p215-t128	14:3	100000	1000000	
+p215-t128	14:5	100000	1000000	
+p215-t128	15:2	0	1000000	
+p215-t128	15:3	0	1000000	
+p215-t128	15:5	0	1000000	
+p215-t128	16:2	56000000	1000000	
+p215-t128	16:3	78000000	1000000	
+p215-t128	16:5	60000000	1000000	
+p215-t128	17:2	5000000	1000000	
+p215-t128	17:3	15000000	1000000	
+p215-t128	17:5	21000000	1000000	
+p215-t128	18:2	14000000	1000000	
+p215-t128	18:3	19000000	1000000	
+p215-t128	18:5	19000000	1000000	
+p215-t128	19:2	76000000	1000000	
+p215-t128	19:3	0	1000000	
+p215-t128	20:2	0	1000000	
+p215-t128	20:3	40000000	1000000	
+p215-t128	20:5	67000000	1000000	
+p215-t128	21:2	2969000000	1000000	
+p215-t128	21:3	3118000000	1000000	
+p215-t128	21:5	3151000000	1000000	
+p215-t128	22:2	32339000000	1000000	
+p215-t128	22:3	32148000000	1000000	
+p215-t128	22:5	31033000000	1000000	

@@ -1,140 +1,140 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			edition:2024 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
-p004-t348	*	*			exercice:2024 usage-du-logement:residence-principale
-p004-t348	*	1			unite:logement
-p004-t348	*	2			calcul:part
-p004-t348	*	3			scenario:dpe-apres-la-reforme-des-petites-surfaces unite:logement
-p004-t348	*	4			calcul:part scenario:dpe-apres-la-reforme-des-petites-surfaces
-p004-t348	6	*			type-de-logement:appartement
-p004-t348	7	*			type-de-logement:maison
-p004-t348	9	*			statut-d-occupation:locataire-du-parc-prive
-p004-t348	10	*			statut-d-occupation:locataire-du-parc-social
-p004-t348	11	*			statut-d-occupation:proprietaire-occupant
-p004-t348	0	1	4242000	1000	
-p004-t348	0	2	13.9		
-p004-t348	0	3	4118000	1000	
-p004-t348	0	4	13.5		
-p004-t348	6	1	1601000	1000	
-p004-t348	6	2	11.7		
-p004-t348	6	3	1481000	1000	
-p004-t348	6	4	10.8		
-p004-t348	7	1	2642000	1000	
-p004-t348	7	2	15.6		
-p004-t348	7	3	2637000	1000	
-p004-t348	7	4	15.6		
-p004-t348	9	1	1303000	1000	
-p004-t348	9	2	15.9		
-p004-t348	9	3	1215000	1000	
-p004-t348	9	4	14.8		
-p004-t348	10	1	351000	1000	
-p004-t348	10	2	7.4		
-p004-t348	10	3	336000	1000	
-p004-t348	10	4	7.1		
-p004-t348	11	1	2588000	1000	
-p004-t348	11	2	14.6		
-p004-t348	11	3	2567000	1000	
-p004-t348	11	4	14.5		
-p008-t126	*	1			exercice:2022 unite:logement
-p008-t126	*	2			calcul:part exercice:2022
-p008-t126	*	3			exercice:2023 unite:logement
-p008-t126	*	4			calcul:part exercice:2023
-p008-t126	*	5			exercice:2024 unite:logement
-p008-t126	*	6			calcul:part exercice:2024
-p008-t126	0	*			usage-du-logement:residence-principale
-p008-t126	1	*			type-de-logement:appartement usage-du-logement:residence-principale
-p008-t126	2	*			type-de-logement:maison usage-du-logement:residence-principale
-p008-t126	3	*			statut-d-occupation:locataire-du-parc-prive usage-du-logement:residence-principale
-p008-t126	4	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement usage-du-logement:residence-principale
-p008-t126	5	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison usage-du-logement:residence-principale
-p008-t126	6	*			statut-d-occupation:locataire-du-parc-social usage-du-logement:residence-principale
-p008-t126	7	*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement usage-du-logement:residence-principale
-p008-t126	8	*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison usage-du-logement:residence-principale
-p008-t126	9	*			statut-d-occupation:proprietaire-occupant usage-du-logement:residence-principale
-p008-t126	10	*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement usage-du-logement:residence-principale
-p008-t126	11	*			statut-d-occupation:proprietaire-occupant type-de-logement:maison usage-du-logement:residence-principale
-p008-t126	12	*			usage-du-logement:residence-secondaire
-p008-t126	13	*			usage-du-logement:logement-vacant
-p008-t126	0	1	5129000	1000	
-p008-t126	0	2	17.1		
-p008-t126	0	3	4751000	1000	
-p008-t126	0	4	15.7		
-p008-t126	0	5	4242000	1000	
-p008-t126	0	6	13.9		
-p008-t126	1	1	2005000	1000	
-p008-t126	1	2	14.9		
-p008-t126	1	3	1800000	1000	
-p008-t126	1	4	13.4		
-p008-t126	1	5	1601000	1000	
-p008-t126	1	6	11.7		
-p008-t126	2	1	3123000	1000	
-p008-t126	2	2	18.9		
-p008-t126	2	3	2951000	1000	
-p008-t126	2	4	17.5		
-p008-t126	2	5	2642000	1000	
-p008-t126	2	6	15.6		
-p008-t126	3	1	1618000	1000	
-p008-t126	3	2	20.1		
-p008-t126	3	3	1494000	1000	
-p008-t126	3	4	18.5		
-p008-t126	3	5	1303000	1000	
-p008-t126	3	6	15.9		
-p008-t126	4	1	1054000	1000	
-p008-t126	4	2	18.8		
-p008-t126	4	3	957000	1000	
-p008-t126	4	4	16.6		
-p008-t126	4	5	835000	1000	
-p008-t126	4	6	14.6		
-p008-t126	5	1	564000	1000	
-p008-t126	5	2	23.1		
-p008-t126	5	3	536000	1000	
-p008-t126	5	4	21.4		
-p008-t126	5	5	468000	1000	
-p008-t126	5	6	18.9		
-p008-t126	6	1	454000	1000	
-p008-t126	6	2	9.6		
-p008-t126	6	3	380000	1000	
-p008-t126	6	4	8.1		
-p008-t126	6	5	351000	1000	
-p008-t126	6	6	7.4		
-p008-t126	7	1	386000	1000	
-p008-t126	7	2	9.8		
-p008-t126	7	3	323000	1000	
-p008-t126	7	4	8.2		
-p008-t126	7	5	307000	1000	
-p008-t126	7	6	7.7		
-p008-t126	8	1	68000	1000	
-p008-t126	8	2	8.9		
-p008-t126	8	3	57000	1000	
-p008-t126	8	4	7.3		
-p008-t126	8	5	44000	1000	
-p008-t126	8	6	5.8		
-p008-t126	9	1	3057000	1000	
-p008-t126	9	2	17.7		
-p008-t126	9	3	2876000	1000	
-p008-t126	9	4	16.5		
-p008-t126	9	5	2588000	1000	
-p008-t126	9	6	14.6		
-p008-t126	10	1	565000	1000	
-p008-t126	10	2	14.5		
-p008-t126	10	3	518000	1000	
-p008-t126	10	4	13.3		
-p008-t126	10	5	459000	1000	
-p008-t126	10	6	11.5		
-p008-t126	11	1	2492000	1000	
-p008-t126	11	2	18.7		
-p008-t126	11	3	2358000	1000	
-p008-t126	11	4	17.4		
-p008-t126	11	5	2130000	1000	
-p008-t126	11	6	15.6		
-p008-t126	12	1	1174000	1000	
-p008-t126	12	2	32		
-p008-t126	12	3	1087000	1000	
-p008-t126	12	4	29.5		
-p008-t126	12	5	975000	1000	
-p008-t126	12	6	26.6		
-p008-t126	13	1	798000	1000	
-p008-t126	13	2	26.5		
-p008-t126	13	3	731000	1000	
-p008-t126	13	4	24.1		
-p008-t126	13	5	601000	1000	
-p008-t126	13	6	20.4		
+lieu	position	valeur	facteur	tags
+*	*			edition:2024 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
+p004-t348	*			exercice:2024 usage-du-logement:residence-principale
+p004-t348	*:1			unite:logement
+p004-t348	*:2			calcul:part
+p004-t348	*:3			scenario:dpe-apres-la-reforme-des-petites-surfaces unite:logement
+p004-t348	*:4			calcul:part scenario:dpe-apres-la-reforme-des-petites-surfaces
+p004-t348	6:*			type-de-logement:appartement
+p004-t348	7:*			type-de-logement:maison
+p004-t348	9:*			statut-d-occupation:locataire-du-parc-prive
+p004-t348	10:*			statut-d-occupation:locataire-du-parc-social
+p004-t348	11:*			statut-d-occupation:proprietaire-occupant
+p004-t348	0:1	4242000	1000	
+p004-t348	0:2	13.9		
+p004-t348	0:3	4118000	1000	
+p004-t348	0:4	13.5		
+p004-t348	6:1	1601000	1000	
+p004-t348	6:2	11.7		
+p004-t348	6:3	1481000	1000	
+p004-t348	6:4	10.8		
+p004-t348	7:1	2642000	1000	
+p004-t348	7:2	15.6		
+p004-t348	7:3	2637000	1000	
+p004-t348	7:4	15.6		
+p004-t348	9:1	1303000	1000	
+p004-t348	9:2	15.9		
+p004-t348	9:3	1215000	1000	
+p004-t348	9:4	14.8		
+p004-t348	10:1	351000	1000	
+p004-t348	10:2	7.4		
+p004-t348	10:3	336000	1000	
+p004-t348	10:4	7.1		
+p004-t348	11:1	2588000	1000	
+p004-t348	11:2	14.6		
+p004-t348	11:3	2567000	1000	
+p004-t348	11:4	14.5		
+p008-t126	*:1			exercice:2022 unite:logement
+p008-t126	*:2			calcul:part exercice:2022
+p008-t126	*:3			exercice:2023 unite:logement
+p008-t126	*:4			calcul:part exercice:2023
+p008-t126	*:5			exercice:2024 unite:logement
+p008-t126	*:6			calcul:part exercice:2024
+p008-t126	0:*			usage-du-logement:residence-principale
+p008-t126	1:*			type-de-logement:appartement usage-du-logement:residence-principale
+p008-t126	2:*			type-de-logement:maison usage-du-logement:residence-principale
+p008-t126	3:*			statut-d-occupation:locataire-du-parc-prive usage-du-logement:residence-principale
+p008-t126	4:*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement usage-du-logement:residence-principale
+p008-t126	5:*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison usage-du-logement:residence-principale
+p008-t126	6:*			statut-d-occupation:locataire-du-parc-social usage-du-logement:residence-principale
+p008-t126	7:*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement usage-du-logement:residence-principale
+p008-t126	8:*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison usage-du-logement:residence-principale
+p008-t126	9:*			statut-d-occupation:proprietaire-occupant usage-du-logement:residence-principale
+p008-t126	10:*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement usage-du-logement:residence-principale
+p008-t126	11:*			statut-d-occupation:proprietaire-occupant type-de-logement:maison usage-du-logement:residence-principale
+p008-t126	12:*			usage-du-logement:residence-secondaire
+p008-t126	13:*			usage-du-logement:logement-vacant
+p008-t126	0:1	5129000	1000	
+p008-t126	0:2	17.1		
+p008-t126	0:3	4751000	1000	
+p008-t126	0:4	15.7		
+p008-t126	0:5	4242000	1000	
+p008-t126	0:6	13.9		
+p008-t126	1:1	2005000	1000	
+p008-t126	1:2	14.9		
+p008-t126	1:3	1800000	1000	
+p008-t126	1:4	13.4		
+p008-t126	1:5	1601000	1000	
+p008-t126	1:6	11.7		
+p008-t126	2:1	3123000	1000	
+p008-t126	2:2	18.9		
+p008-t126	2:3	2951000	1000	
+p008-t126	2:4	17.5		
+p008-t126	2:5	2642000	1000	
+p008-t126	2:6	15.6		
+p008-t126	3:1	1618000	1000	
+p008-t126	3:2	20.1		
+p008-t126	3:3	1494000	1000	
+p008-t126	3:4	18.5		
+p008-t126	3:5	1303000	1000	
+p008-t126	3:6	15.9		
+p008-t126	4:1	1054000	1000	
+p008-t126	4:2	18.8		
+p008-t126	4:3	957000	1000	
+p008-t126	4:4	16.6		
+p008-t126	4:5	835000	1000	
+p008-t126	4:6	14.6		
+p008-t126	5:1	564000	1000	
+p008-t126	5:2	23.1		
+p008-t126	5:3	536000	1000	
+p008-t126	5:4	21.4		
+p008-t126	5:5	468000	1000	
+p008-t126	5:6	18.9		
+p008-t126	6:1	454000	1000	
+p008-t126	6:2	9.6		
+p008-t126	6:3	380000	1000	
+p008-t126	6:4	8.1		
+p008-t126	6:5	351000	1000	
+p008-t126	6:6	7.4		
+p008-t126	7:1	386000	1000	
+p008-t126	7:2	9.8		
+p008-t126	7:3	323000	1000	
+p008-t126	7:4	8.2		
+p008-t126	7:5	307000	1000	
+p008-t126	7:6	7.7		
+p008-t126	8:1	68000	1000	
+p008-t126	8:2	8.9		
+p008-t126	8:3	57000	1000	
+p008-t126	8:4	7.3		
+p008-t126	8:5	44000	1000	
+p008-t126	8:6	5.8		
+p008-t126	9:1	3057000	1000	
+p008-t126	9:2	17.7		
+p008-t126	9:3	2876000	1000	
+p008-t126	9:4	16.5		
+p008-t126	9:5	2588000	1000	
+p008-t126	9:6	14.6		
+p008-t126	10:1	565000	1000	
+p008-t126	10:2	14.5		
+p008-t126	10:3	518000	1000	
+p008-t126	10:4	13.3		
+p008-t126	10:5	459000	1000	
+p008-t126	10:6	11.5		
+p008-t126	11:1	2492000	1000	
+p008-t126	11:2	18.7		
+p008-t126	11:3	2358000	1000	
+p008-t126	11:4	17.4		
+p008-t126	11:5	2130000	1000	
+p008-t126	11:6	15.6		
+p008-t126	12:1	1174000	1000	
+p008-t126	12:2	32		
+p008-t126	12:3	1087000	1000	
+p008-t126	12:4	29.5		
+p008-t126	12:5	975000	1000	
+p008-t126	12:6	26.6		
+p008-t126	13:1	798000	1000	
+p008-t126	13:2	26.5		
+p008-t126	13:3	731000	1000	
+p008-t126	13:4	24.1		
+p008-t126	13:5	601000	1000	
+p008-t126	13:6	20.4		

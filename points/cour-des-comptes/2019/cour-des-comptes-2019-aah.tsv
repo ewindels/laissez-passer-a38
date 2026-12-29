@@ -1,22 +1,22 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p072-t380	*	*			exercice:2016 statut:realisation unite:pourcentage
-p072-t380	*	1			prestation:rsa
-p072-t380	*	2			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-80-pour-cent-ou-plus
-p072-t380	*	3			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-50-a-79-pour-cent
-p072-t380	*	4			prestation:allocation-adultes-handicapes
-p072-t380	*	5			prestation:allocation-de-solidarite-specifique
-p072-t380	*	6			prestation:minima-sociaux-d-insertion
-p072-t380	0	*			grandeur:taux-d-entree-dans-le-dispositif
-p072-t380	1	*			grandeur:taux-de-sortie-du-dispositif
-p072-t380	0	1	24		
-p072-t380	0	2	6		
-p072-t380	0	3	17		
-p072-t380	0	4	11		
-p072-t380	0	5	31		
-p072-t380	0	6	20		
-p072-t380	1	1	27		
-p072-t380	1	2	5		
-p072-t380	1	3	8		
-p072-t380	1	4	6		
-p072-t380	1	5	30		
-p072-t380	1	6	21		
+lieu	position	valeur	facteur	tags
+p072-t380	*			exercice:2016 statut:realisation unite:pourcentage
+p072-t380	*:1			prestation:rsa
+p072-t380	*:2			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-80-pour-cent-ou-plus
+p072-t380	*:3			prestation:allocation-adultes-handicapes situation:taux-d-incapacite-de-50-a-79-pour-cent
+p072-t380	*:4			prestation:allocation-adultes-handicapes
+p072-t380	*:5			prestation:allocation-de-solidarite-specifique
+p072-t380	*:6			prestation:minima-sociaux-d-insertion
+p072-t380	0:*			grandeur:taux-d-entree-dans-le-dispositif
+p072-t380	1:*			grandeur:taux-de-sortie-du-dispositif
+p072-t380	0:1	24		
+p072-t380	0:2	6		
+p072-t380	0:3	17		
+p072-t380	0:4	11		
+p072-t380	0:5	31		
+p072-t380	0:6	20		
+p072-t380	1:1	27		
+p072-t380	1:2	5		
+p072-t380	1:3	8		
+p072-t380	1:4	6		
+p072-t380	1:5	30		
+p072-t380	1:6	21		

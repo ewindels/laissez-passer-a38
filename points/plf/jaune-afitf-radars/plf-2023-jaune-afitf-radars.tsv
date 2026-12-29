@@ -1,45 +1,45 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			exercice:2021 grandeur:recette statut:realisation
-p008-t151	*	1			unite:euro
-p008-t151	*	2			calcul:part
-p008-t151	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
-p008-t151	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
-p008-t151	2	*			dispositif:controle-automatise
-p008-t151	3	*			dispositif:amendes-hors-controle-automatise
-p008-t151	4	*			dispositif:amendes-de-la-police-de-circulation
-p008-t151	0	1	655000000	1000000	
-p008-t151	0	2	38		
-p008-t151	1	1	204000000	1000000	
-p008-t151	1	2	12		
-p008-t151	2	1	859000000	1000000	
-p008-t151	2	2	50		
-p008-t151	3	1	850000000	1000000	
-p008-t151	3	2	50		
-p008-t151	4	1	1709000000	1000000	
-p008-t151	4	2	100		
-p012-t120	*	*			dispositif:amendes-de-la-police-de-circulation
-p012-t120	*	1			unite:euro
-p012-t120	*	2			calcul:part
-p012-t120	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
-p012-t120	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
-p012-t120	2	*			administration:afitf affectation:infrastructures-de-transport
-p012-t120	3	*			affectation:modernisation-des-etablissements-de-sante
-p012-t120	4	*			affectation:desendettement-de-l-etat
-p012-t120	5	*			affectation:dotation-au-budget-general
-p012-t120	6	*			affectation:proces-verbal-electronique
-p012-t120	0	1	316000000	1000000	
-p012-t120	0	2	18.5		
-p012-t120	1	1	557000000	1000000	
-p012-t120	1	2	32.6		
-p012-t120	2	1	273000000	1000000	
-p012-t120	2	2	16		
-p012-t120	3	1	26000000	1000000	
-p012-t120	3	2	1.5		
-p012-t120	4	1	465000000	1000000	
-p012-t120	4	2	27.2		
-p012-t120	5	1	45000000	1000000	
-p012-t120	5	2	2.6		
-p012-t120	6	1	26000000	1000000	
-p012-t120	6	2	1.5		
-p012-t120	7	1	1709000000	1000000	
-p012-t120	7	2	100		
+lieu	position	valeur	facteur	tags
+*	*			exercice:2021 grandeur:recette statut:realisation
+p008-t151	*:1			unite:euro
+p008-t151	*:2			calcul:part
+p008-t151	0:*			dispositif:controle-automatise poste:amendes-forfaitaires
+p008-t151	1:*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
+p008-t151	2:*			dispositif:controle-automatise
+p008-t151	3:*			dispositif:amendes-hors-controle-automatise
+p008-t151	4:*			dispositif:amendes-de-la-police-de-circulation
+p008-t151	0:1	655000000	1000000	
+p008-t151	0:2	38		
+p008-t151	1:1	204000000	1000000	
+p008-t151	1:2	12		
+p008-t151	2:1	859000000	1000000	
+p008-t151	2:2	50		
+p008-t151	3:1	850000000	1000000	
+p008-t151	3:2	50		
+p008-t151	4:1	1709000000	1000000	
+p008-t151	4:2	100		
+p012-t120	*			dispositif:amendes-de-la-police-de-circulation
+p012-t120	*:1			unite:euro
+p012-t120	*:2			calcul:part
+p012-t120	0:*			affectation:radars-et-fichier-national-du-permis-de-conduire
+p012-t120	1:*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
+p012-t120	2:*			administration:afitf affectation:infrastructures-de-transport
+p012-t120	3:*			affectation:modernisation-des-etablissements-de-sante
+p012-t120	4:*			affectation:desendettement-de-l-etat
+p012-t120	5:*			affectation:dotation-au-budget-general
+p012-t120	6:*			affectation:proces-verbal-electronique
+p012-t120	0:1	316000000	1000000	
+p012-t120	0:2	18.5		
+p012-t120	1:1	557000000	1000000	
+p012-t120	1:2	32.6		
+p012-t120	2:1	273000000	1000000	
+p012-t120	2:2	16		
+p012-t120	3:1	26000000	1000000	
+p012-t120	3:2	1.5		
+p012-t120	4:1	465000000	1000000	
+p012-t120	4:2	27.2		
+p012-t120	5:1	45000000	1000000	
+p012-t120	5:2	2.6		
+p012-t120	6:1	26000000	1000000	
+p012-t120	6:2	1.5		
+p012-t120	7:1	1709000000	1000000	
+p012-t120	7:2	100		

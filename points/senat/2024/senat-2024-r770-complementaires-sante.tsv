@@ -1,16 +1,16 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p160-t224	*	*			financeur:organismes-complementaires grandeur:depense statut:realisation unite:euro
-p160-t224	*	1			soin:audioprotheses
-p160-t224	*	2			soin:optique-medicale
-p160-t224	*	3			soin:protheses-dentaires
-p160-t224	*	4			soin:postes-du-100-pour-cent-sante
-p160-t224	0	*			exercice:2021
-p160-t224	1	*			exercice:2022
-p160-t224	0	1	750000000	1000000	
-p160-t224	0	2	5095000000	1000000	
-p160-t224	0	3	4268000000	1000000	
-p160-t224	0	4	10113000000	1000000	
-p160-t224	1	1	829000000	1000000	
-p160-t224	1	2	4807000000	1000000	
-p160-t224	1	3	3997000000	1000000	
-p160-t224	1	4	9633000000	1000000	
+lieu	position	valeur	facteur	tags
+p160-t224	*			financeur:organismes-complementaires grandeur:depense statut:realisation unite:euro
+p160-t224	*:1			soin:audioprotheses
+p160-t224	*:2			soin:optique-medicale
+p160-t224	*:3			soin:protheses-dentaires
+p160-t224	*:4			soin:postes-du-100-pour-cent-sante
+p160-t224	0:*			exercice:2021
+p160-t224	1:*			exercice:2022
+p160-t224	0:1	750000000	1000000	
+p160-t224	0:2	5095000000	1000000	
+p160-t224	0:3	4268000000	1000000	
+p160-t224	0:4	10113000000	1000000	
+p160-t224	1:1	829000000	1000000	
+p160-t224	1:2	4807000000	1000000	
+p160-t224	1:3	3997000000	1000000	
+p160-t224	1:4	9633000000	1000000	

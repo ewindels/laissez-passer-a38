@@ -1,19 +1,19 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
-p161-t077	*	*			regime:regime-general
-p161-t077	75	1	3400000000	1000000	exercice:2012 statut:realisation unite:euro
-p161-t077	75	2	13.3		calcul:evolution exercice:2012 statut:realisation
-p161-t077	75	3	3400000000	1000000	exercice:2013 statut:realisation unite:euro
-p161-t077	75	4	0		calcul:evolution exercice:2013 statut:realisation
-p161-t077	75	5	3400000000	1000000	edition:2014 exercice:2014 publication:ccss statut:prevision unite:euro
-p161-t077	75	6	0		calcul:evolution edition:2014 exercice:2014 publication:ccss statut:prevision
-p161-t077	75	7	3400000000	1000000	edition:2014 exercice:2015 publication:ccss statut:prevision unite:euro
-p161-t077	75	8	0		calcul:evolution edition:2014 exercice:2015 publication:ccss statut:prevision
-p171-t077	11	1	3900000000	1000000	exercice:2012 statut:realisation unite:euro
-p171-t077	11	2	11.4		calcul:evolution exercice:2012 statut:realisation
-p171-t077	11	3	3900000000	1000000	exercice:2013 statut:realisation unite:euro
-p171-t077	11	4	0		calcul:evolution exercice:2013 statut:realisation
-p171-t077	11	5	3900000000	1000000	edition:2014 exercice:2014 publication:ccss statut:prevision unite:euro
-p171-t077	11	6	0		calcul:evolution edition:2014 exercice:2014 publication:ccss statut:prevision
-p171-t077	11	7	3900000000	1000000	edition:2014 exercice:2015 publication:ccss statut:prevision unite:euro
-p171-t077	11	8	0		calcul:evolution edition:2014 exercice:2015 publication:ccss statut:prevision
+lieu	position	valeur	facteur	tags
+*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
+p161-t077	*			regime:regime-general
+p161-t077	75:1	3400000000	1000000	exercice:2012 statut:realisation unite:euro
+p161-t077	75:2	13.3		calcul:evolution exercice:2012 statut:realisation
+p161-t077	75:3	3400000000	1000000	exercice:2013 statut:realisation unite:euro
+p161-t077	75:4	0		calcul:evolution exercice:2013 statut:realisation
+p161-t077	75:5	3400000000	1000000	edition:2014 exercice:2014 publication:ccss statut:prevision unite:euro
+p161-t077	75:6	0		calcul:evolution edition:2014 exercice:2014 publication:ccss statut:prevision
+p161-t077	75:7	3400000000	1000000	edition:2014 exercice:2015 publication:ccss statut:prevision unite:euro
+p161-t077	75:8	0		calcul:evolution edition:2014 exercice:2015 publication:ccss statut:prevision
+p171-t077	11:1	3900000000	1000000	exercice:2012 statut:realisation unite:euro
+p171-t077	11:2	11.4		calcul:evolution exercice:2012 statut:realisation
+p171-t077	11:3	3900000000	1000000	exercice:2013 statut:realisation unite:euro
+p171-t077	11:4	0		calcul:evolution exercice:2013 statut:realisation
+p171-t077	11:5	3900000000	1000000	edition:2014 exercice:2014 publication:ccss statut:prevision unite:euro
+p171-t077	11:6	0		calcul:evolution edition:2014 exercice:2014 publication:ccss statut:prevision
+p171-t077	11:7	3900000000	1000000	edition:2014 exercice:2015 publication:ccss statut:prevision unite:euro
+p171-t077	11:8	0		calcul:evolution edition:2014 exercice:2015 publication:ccss statut:prevision

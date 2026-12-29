@@ -1,54 +1,54 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			dispositif:composante-carbone grandeur:tarif unite:euro-par-tonne-de-co2
-p258-t274	*	*			scenario:trajectoire-de-la-loi-de-transition-energetique
-p258-t274	*	1			exercice:2014
-p258-t274	*	2			exercice:2015
-p258-t274	*	3			exercice:2016
-p258-t274	*	4			exercice:2017
-p258-t274	*	5			exercice:2018
-p258-t274	*	6			exercice:2019
-p258-t274	*	7			exercice:2020
-p258-t274	1	*			calcul:variation
-p258-t274	0	1	7		
-p258-t274	0	2	14.5		
-p258-t274	0	3	22		
-p258-t274	0	4	30.5		
-p258-t274	0	5	39		
-p258-t274	0	6	47.5		
-p258-t274	0	7	56		
-p258-t274	1	1	7		
-p258-t274	1	2	7.5		
-p258-t274	1	3	7.5		
-p258-t274	1	4	8.5		
-p258-t274	1	5	8.5		
-p258-t274	1	6	8.5		
-p258-t274	1	7	8.5		
-p270-t098	*	*			scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p270-t098	*	1			exercice:2014
-p270-t098	*	2			exercice:2015
-p270-t098	*	3			exercice:2016
-p270-t098	*	4			exercice:2017
-p270-t098	*	5			exercice:2018
-p270-t098	*	6			exercice:2019
-p270-t098	*	7			exercice:2020
-p270-t098	*	8			exercice:2021
-p270-t098	*	9			exercice:2022
-p270-t098	1	*			calcul:variation
-p270-t098	0	1	7		
-p270-t098	0	2	14.5		
-p270-t098	0	3	22		
-p270-t098	0	4	30.5		
-p270-t098	0	5	44.6		
-p270-t098	0	6	55		
-p270-t098	0	7	65.4		
-p270-t098	0	8	75.8		
-p270-t098	0	9	86.2		
-p270-t098	1	1	7		
-p270-t098	1	2	7.5		
-p270-t098	1	3	7.5		
-p270-t098	1	4	8.5		
-p270-t098	1	5	14.1		
-p270-t098	1	6	10.4		
-p270-t098	1	7	10.4		
-p270-t098	1	8	10.4		
-p270-t098	1	9	10.4		
+lieu	position	valeur	facteur	tags
+*	*			dispositif:composante-carbone grandeur:tarif unite:euro-par-tonne-de-co2
+p258-t274	*			scenario:trajectoire-de-la-loi-de-transition-energetique
+p258-t274	*:1			exercice:2014
+p258-t274	*:2			exercice:2015
+p258-t274	*:3			exercice:2016
+p258-t274	*:4			exercice:2017
+p258-t274	*:5			exercice:2018
+p258-t274	*:6			exercice:2019
+p258-t274	*:7			exercice:2020
+p258-t274	1:*			calcul:variation
+p258-t274	0:1	7		
+p258-t274	0:2	14.5		
+p258-t274	0:3	22		
+p258-t274	0:4	30.5		
+p258-t274	0:5	39		
+p258-t274	0:6	47.5		
+p258-t274	0:7	56		
+p258-t274	1:1	7		
+p258-t274	1:2	7.5		
+p258-t274	1:3	7.5		
+p258-t274	1:4	8.5		
+p258-t274	1:5	8.5		
+p258-t274	1:6	8.5		
+p258-t274	1:7	8.5		
+p270-t098	*			scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p270-t098	*:1			exercice:2014
+p270-t098	*:2			exercice:2015
+p270-t098	*:3			exercice:2016
+p270-t098	*:4			exercice:2017
+p270-t098	*:5			exercice:2018
+p270-t098	*:6			exercice:2019
+p270-t098	*:7			exercice:2020
+p270-t098	*:8			exercice:2021
+p270-t098	*:9			exercice:2022
+p270-t098	1:*			calcul:variation
+p270-t098	0:1	7		
+p270-t098	0:2	14.5		
+p270-t098	0:3	22		
+p270-t098	0:4	30.5		
+p270-t098	0:5	44.6		
+p270-t098	0:6	55		
+p270-t098	0:7	65.4		
+p270-t098	0:8	75.8		
+p270-t098	0:9	86.2		
+p270-t098	1:1	7		
+p270-t098	1:2	7.5		
+p270-t098	1:3	7.5		
+p270-t098	1:4	8.5		
+p270-t098	1:5	14.1		
+p270-t098	1:6	10.4		
+p270-t098	1:7	10.4		
+p270-t098	1:8	10.4		
+p270-t098	1:9	10.4		

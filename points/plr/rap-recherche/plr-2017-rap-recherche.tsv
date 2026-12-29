@@ -1,22 +1,22 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p208-t718	*	*			mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172
-p208-t718	*	2			comparateur:superieur-ou-egal edition:2017 exercice:2015 publication:plr statut:realisation
-p208-t718	*	3			comparateur:superieur-ou-egal edition:2017 exercice:2016 publication:plr statut:realisation
-p208-t718	*	4			comparateur:superieur-ou-egal edition:2017 exercice:2017 publication:plf statut:prevision
-p208-t718	*	5			comparateur:superieur-ou-egal edition:2018 exercice:2017 publication:plf statut:prevision
-p208-t718	*	6			edition:2017 exercice:2017 publication:plr statut:realisation
-p208-t718	*	7			comparateur:superieur-ou-egal edition:2017 exercice:2017 publication:plf statut:objectif
-p208-t718	0	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
-p208-t718	1	*			indicateur:taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands unite:pourcentage
-p208-t718	0	2	1		
-p208-t718	0	3	1		
-p208-t718	0	4	1		
-p208-t718	0	5	1		
-p208-t718	0	6	1		comparateur:superieur-ou-egal
-p208-t718	0	7	1		
-p208-t718	1	2	0		
-p208-t718	1	3	0		
-p208-t718	1	4	0		
-p208-t718	1	5	0		
-p208-t718	1	6	0		comparateur:inferieur-ou-egal
-p208-t718	1	7	0		
+lieu	position	valeur	facteur	tags
+p208-t718	*			mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172
+p208-t718	*:2			comparateur:superieur-ou-egal edition:2017 exercice:2015 publication:plr statut:realisation
+p208-t718	*:3			comparateur:superieur-ou-egal edition:2017 exercice:2016 publication:plr statut:realisation
+p208-t718	*:4			comparateur:superieur-ou-egal edition:2017 exercice:2017 publication:plf statut:prevision
+p208-t718	*:5			comparateur:superieur-ou-egal edition:2018 exercice:2017 publication:plf statut:prevision
+p208-t718	*:6			edition:2017 exercice:2017 publication:plr statut:realisation
+p208-t718	*:7			comparateur:superieur-ou-egal edition:2017 exercice:2017 publication:plf statut:objectif
+p208-t718	0:*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
+p208-t718	1:*			indicateur:taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands unite:pourcentage
+p208-t718	0:2	1		
+p208-t718	0:3	1		
+p208-t718	0:4	1		
+p208-t718	0:5	1		
+p208-t718	0:6	1		comparateur:superieur-ou-egal
+p208-t718	0:7	1		
+p208-t718	1:2	0		
+p208-t718	1:3	0		
+p208-t718	1:4	0		
+p208-t718	1:5	0		
+p208-t718	1:6	0		comparateur:inferieur-ou-egal
+p208-t718	1:7	0		

@@ -1,35 +1,35 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p036-t274	*	*			exercice:2018 methode:microsimulation prestation:rsa statut:realisation territoire:france-metropolitaine
-p036-t274	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
-p036-t274	*	4			calcul:moyenne-mensuelle grandeur:montant-par-unite-de-consommation unite:euro
-p036-t274	0	*			population:foyers-eligibles
-p036-t274	1	*			population:foyers-eligibles-non-recourants
-p036-t274	2	*			population:foyers-recourants
-p036-t274	3	*			population:foyers-recourants-non-eligibles
-p036-t274	4	*			population:foyers-non-recourants
-p036-t274	5	*			unite:pourcentage
-p036-t274	6	*			unite:pourcentage
-p036-t274	0	1	1760000	1000	grandeur:foyers unite:foyer
-p036-t274	0	2	2310000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p036-t274	0	3	440		
-p036-t274	0	4	330		
-p036-t274	1	1	760000	1000	grandeur:foyers unite:foyer
-p036-t274	1	2	880000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p036-t274	1	3	390		
-p036-t274	1	4	300		
-p036-t274	2	1	1160000	1000	grandeur:foyers unite:foyer
-p036-t274	2	2	1560000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p036-t274	2	3	450		
-p036-t274	2	4	340		
-p036-t274	3	1	160000	1000	grandeur:foyers unite:foyer
-p036-t274	3	2	130000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p036-t274	3	3	270		
-p036-t274	3	4	210		
-p036-t274	4	1	600000	1000	grandeur:foyers unite:foyer
-p036-t274	4	2	750000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p036-t274	4	3	420		
-p036-t274	4	4	330		
-p036-t274	5	1	34		grandeur:taux-de-non-recours
-p036-t274	5	2	32		grandeur:taux-de-non-recours-en-montant
-p036-t274	6	1	14		grandeur:part-de-recourants-non-eligibles
-p036-t274	6	2	8		grandeur:part-de-recourants-non-eligibles-en-montant
+lieu	position	valeur	facteur	tags
+p036-t274	*			exercice:2018 methode:microsimulation prestation:rsa statut:realisation territoire:france-metropolitaine
+p036-t274	*:3			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p036-t274	*:4			calcul:moyenne-mensuelle grandeur:montant-par-unite-de-consommation unite:euro
+p036-t274	0:*			population:foyers-eligibles
+p036-t274	1:*			population:foyers-eligibles-non-recourants
+p036-t274	2:*			population:foyers-recourants
+p036-t274	3:*			population:foyers-recourants-non-eligibles
+p036-t274	4:*			population:foyers-non-recourants
+p036-t274	5:*			unite:pourcentage
+p036-t274	6:*			unite:pourcentage
+p036-t274	0:1	1760000	1000	grandeur:foyers unite:foyer
+p036-t274	0:2	2310000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p036-t274	0:3	440		
+p036-t274	0:4	330		
+p036-t274	1:1	760000	1000	grandeur:foyers unite:foyer
+p036-t274	1:2	880000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p036-t274	1:3	390		
+p036-t274	1:4	300		
+p036-t274	2:1	1160000	1000	grandeur:foyers unite:foyer
+p036-t274	2:2	1560000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p036-t274	2:3	450		
+p036-t274	2:4	340		
+p036-t274	3:1	160000	1000	grandeur:foyers unite:foyer
+p036-t274	3:2	130000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p036-t274	3:3	270		
+p036-t274	3:4	210		
+p036-t274	4:1	600000	1000	grandeur:foyers unite:foyer
+p036-t274	4:2	750000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p036-t274	4:3	420		
+p036-t274	4:4	330		
+p036-t274	5:1	34		grandeur:taux-de-non-recours
+p036-t274	5:2	32		grandeur:taux-de-non-recours-en-montant
+p036-t274	6:1	14		grandeur:part-de-recourants-non-eligibles
+p036-t274	6:2	8		grandeur:part-de-recourants-non-eligibles-en-montant

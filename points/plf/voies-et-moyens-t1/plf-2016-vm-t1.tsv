@@ -1,1465 +1,1465 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			unite:euro
-p016-t199	*	1			etape:execution exercice:2014
-p016-t199	*	2			etape:lfi exercice:2015
-p016-t199	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p016-t199	*	8			etape:plf exercice:2016
-p016-t199	0	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-brute
-p016-t199	1	*			ligne-recette:1101
-p016-t199	2	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
-p016-t199	3	*			ligne-recette:1301
-p016-t199	4	*			budget:budget-general grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
-p016-t199	5	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
-p016-t199	6	*			ligne-recette:1501
-p016-t199	7	*			ligne-recette:1601
-p016-t199	8	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
-p016-t199	9	*			budget:budget-general grandeur:remboursements-et-degrevements
-p016-t199	10	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu
-p016-t199	11	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
-p016-t199	12	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
-p016-t199	13	*			budget:budget-general categorie-recette:autres-remboursements-d-impots-d-etat grandeur:remboursements-et-degrevements
-p016-t199	14	*			budget:budget-general categorie-recette:remboursements-d-impots-locaux grandeur:remboursements-et-degrevements
-p016-t199	15	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
-p016-t199	16	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
-p016-t199	17	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
-p016-t199	18	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
-p016-t199	19	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
-p016-t199	20	*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
-p016-t199	21	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
-p016-t199	22	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
-p016-t199	23	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
-p016-t199	24	*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
-p016-t199	25	*			budget:budget-general grandeur:recette-nette
-p016-t199	26	*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
-p016-t199	27	*			budget:budget-general grandeur:recette-nette
-p016-t199	0	1	370437000000	1000000	
-p016-t199	0	2	378566000000	1000000	
-p016-t199	0	3	380994000000	1000000	
-p016-t199	0	8	386130000000	1000000	
-p016-t199	1	1	75389000000	1000000	
-p016-t199	1	2	75305000000	1000000	
-p016-t199	1	3	76047000000	1000000	
-p016-t199	1	8	76687000000	1000000	
-p016-t199	2	1	2780000000	1000000	
-p016-t199	2	2	2952000000	1000000	
-p016-t199	2	3	2936000000	1000000	
-p016-t199	2	8	3034000000	1000000	
-p016-t199	3	1	57304000000	1000000	
-p016-t199	3	2	56913000000	1000000	
-p016-t199	3	3	59286000000	1000000	
-p016-t199	3	8	57549000000	1000000	
-p016-t199	4	1	1133000000	1000000	
-p016-t199	4	2	1196000000	1000000	
-p016-t199	4	3	1119000000	1000000	
-p016-t199	4	8	1192000000	1000000	
-p016-t199	5	1	13569000000	1000000	
-p016-t199	5	2	14087000000	1000000	
-p016-t199	5	3	14534000000	1000000	
-p016-t199	5	8	14642000000	1000000	
-p016-t199	6	1	13225000000	1000000	
-p016-t199	6	2	14010000000	1000000	
-p016-t199	6	3	13905000000	1000000	
-p016-t199	6	8	15595000000	1000000	
-p016-t199	7	1	187931000000	1000000	
-p016-t199	7	2	193280000000	1000000	
-p016-t199	7	3	192644000000	1000000	
-p016-t199	7	8	195891000000	1000000	
-p016-t199	8	1	19107000000	1000000	
-p016-t199	8	2	20823000000	1000000	
-p016-t199	8	3	20523000000	1000000	
-p016-t199	8	8	21540000000	1000000	
-p016-t199	9	1	96131000000	1000000	
-p016-t199	9	2	99475000000	1000000	
-p016-t199	9	3	102783000000	1000000	
-p016-t199	9	8	100164000000	1000000	
-p016-t199	10	1	6165000000	1000000	
-p016-t199	10	2	6356000000	1000000	
-p016-t199	10	3	6436000000	1000000	
-p016-t199	10	8	4385000000	1000000	
-p016-t199	11	1	21976000000	1000000	
-p016-t199	11	2	23184000000	1000000	
-p016-t199	11	3	25831000000	1000000	
-p016-t199	11	8	24667000000	1000000	
-p016-t199	12	1	49579000000	1000000	
-p016-t199	12	2	50659000000	1000000	
-p016-t199	12	3	51114000000	1000000	
-p016-t199	12	8	51190000000	1000000	
-p016-t199	13	1	6909000000	1000000	
-p016-t199	13	2	7631000000	1000000	
-p016-t199	13	3	7721000000	1000000	
-p016-t199	13	8	7952000000	1000000	
-p016-t199	14	1	11502000000	1000000	
-p016-t199	14	2	11645000000	1000000	
-p016-t199	14	3	11681000000	1000000	
-p016-t199	14	8	11970000000	1000000	
-p016-t199	15	1	274307000000	1000000	
-p016-t199	15	2	279091000000	1000000	
-p016-t199	15	3	278211000000	1000000	
-p016-t199	15	8	285966000000	1000000	
-p016-t199	16	1	69224000000	1000000	
-p016-t199	16	2	68949000000	1000000	
-p016-t199	16	3	69611000000	1000000	
-p016-t199	16	8	72302000000	1000000	
-p016-t199	17	1	35328000000	1000000	
-p016-t199	17	2	33729000000	1000000	
-p016-t199	17	3	33455000000	1000000	
-p016-t199	17	8	32882000000	1000000	
-p016-t199	18	1	13225000000	1000000	
-p016-t199	18	2	14010000000	1000000	
-p016-t199	18	3	13905000000	1000000	
-p016-t199	18	8	15595000000	1000000	
-p016-t199	19	1	138352000000	1000000	
-p016-t199	19	2	142621000000	1000000	
-p016-t199	19	3	141530000000	1000000	
-p016-t199	19	8	144701000000	1000000	
-p016-t199	20	1	18177000000	1000000	
-p016-t199	20	2	19782000000	1000000	
-p016-t199	20	3	19710000000	1000000	
-p016-t199	20	8	20486000000	1000000	
-p016-t199	21	1	13949000000	1000000	
-p016-t199	21	2	14234000000	1000000	
-p016-t199	21	3	14069000000	1000000	
-p016-t199	21	8	15711000000	1000000	
-p016-t199	22	1	74774000000	1000000	
-p016-t199	22	2	71471000000	1000000	
-p016-t199	22	3	70771000000	1000000	
-p016-t199	22	8	68620000000	1000000	
-p016-t199	23	1	54426000000	1000000	
-p016-t199	23	2	50729000000	1000000	
-p016-t199	23	3	50729000000	1000000	
-p016-t199	23	8	47111000000	1000000	
-p016-t199	24	1	20347000000	1000000	
-p016-t199	24	2	20742000000	1000000	
-p016-t199	24	3	20042000000	1000000	
-p016-t199	24	8	21509000000	1000000	
-p016-t199	25	1	213482000000	1000000	
-p016-t199	25	2	221854000000	1000000	
-p016-t199	25	3	221509000000	1000000	
-p016-t199	25	8	233057000000	1000000	
-p016-t199	26	2	3925000000	1000000	
-p016-t199	26	8	3571000000	1000000	
-p016-t199	27	2	225779000000	1000000	
-p016-t199	27	8	236628000000	1000000	
-p019-t186	*	1			etape:execution exercice:2014
-p019-t186	*	2			etape:lfi exercice:2015
-p019-t186	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p019-t186	*	8			etape:plf exercice:2016
-p019-t186	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
-p019-t186	1	*			ligne-recette:1101
-p019-t186	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
-p019-t186	3	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:autres
-p019-t186	0	1	69224027000	1000	
-p019-t186	0	2	68949000000	1000	
-p019-t186	0	3	69611000000	1000	
-p019-t186	0	8	72301770000	1000	
-p019-t186	1	1	75389007000	1000	
-p019-t186	1	2	75305000000	1000	
-p019-t186	1	3	76047000000	1000	
-p019-t186	1	8	76686770000	1000	
-p019-t186	2	1	1950657000	1000	
-p019-t186	2	2	1838000000	1000	
-p019-t186	2	3	1934000000	1000	
-p019-t186	2	8	55000000	1000	
-p019-t186	3	1	4214323000	1000	
-p019-t186	3	2	4518000000	1000	
-p019-t186	3	3	4502000000	1000	
-p019-t186	3	8	4330000000	1000	
-p030-t186	*	1			etape:execution exercice:2014
-p030-t186	*	2			etape:lfi exercice:2015
-p030-t186	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p030-t186	*	8			etape:plf exercice:2016
-p030-t186	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
-p030-t186	1	*			ligne-recette:1301
-p030-t186	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
-p030-t186	0	1	35327814000	1000	
-p030-t186	0	2	33729000000	1000	
-p030-t186	0	3	33454815000	1000	
-p030-t186	0	8	32881923000	1000	
-p030-t186	1	1	57303794000	1000	
-p030-t186	1	2	56913000000	1000	
-p030-t186	1	3	59285890000	1000	
-p030-t186	1	8	57548886000	1000	
-p030-t186	2	1	21975980000	1000	
-p030-t186	2	2	23184000000	1000	
-p030-t186	2	3	25831075000	1000	
-p030-t186	2	8	24666963000	1000	
-p040-t186	*	1			etape:execution exercice:2014
-p040-t186	*	2			etape:lfi exercice:2015
-p040-t186	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p040-t186	*	8			etape:plf exercice:2016
-p040-t186	0	*			budget:budget-general grandeur:recette-nette impot:contribution-sociale-sur-les-benefices
-p040-t186	1	*			ligne-recette:1302
-p040-t186	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:contribution-sociale-sur-les-benefices
-p040-t186	0	1	886705000	1000	
-p040-t186	0	2	961000000	1000	
-p040-t186	0	3	936000000	1000	
-p040-t186	0	8	1027650000	1000	
-p040-t186	1	1	1132520000	1000	
-p040-t186	1	2	1196000000	1000	
-p040-t186	1	3	1119000000	1000	
-p040-t186	1	8	1192074000	1000	
-p040-t186	2	1	245815000	1000	
-p040-t186	2	2	235000000	1000	
-p040-t186	2	3	183000000	1000	
-p040-t186	2	8	164424000	1000	
-p042-t200	*	*			ligne-recette:1501
-p042-t200	*	1			etape:execution exercice:2014
-p042-t200	*	2			etape:lfi exercice:2015
-p042-t200	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p042-t200	*	8			etape:plf exercice:2016
-p042-t200	0	1	13225356000	1000	
-p042-t200	0	2	14009834000	1000	
-p042-t200	0	3	13905000000	1000	
-p042-t200	0	8	15595246000	1000	
-p042-t200	1	1	13225356000	1000	
-p042-t200	1	2	14009834000	1000	
-p042-t200	1	3	13905000000	1000	
-p042-t200	1	8	15595246000	1000	
-p045-t186	*	1			etape:execution exercice:2014
-p045-t186	*	2			etape:lfi exercice:2015
-p045-t186	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p045-t186	*	8			etape:plf exercice:2016
-p045-t186	0	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
-p045-t186	1	*			ligne-recette:1601
-p045-t186	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
-p045-t186	0	1	138352075000	1000	
-p045-t186	0	2	142621170000	1000	
-p045-t186	0	3	141530000000	1000	
-p045-t186	0	8	144701000000	1000	
-p045-t186	1	1	187931363000	1000	
-p045-t186	1	2	193280170000	1000	
-p045-t186	1	3	192644000000	1000	
-p045-t186	1	8	195891000000	1000	
-p045-t186	2	1	49579288000	1000	
-p045-t186	2	2	50659000000	1000	
-p045-t186	2	3	51114000000	1000	
-p045-t186	2	8	51190000000	1000	
-p049-t186	*	1			etape:execution exercice:2014
-p049-t186	*	2			etape:lfi exercice:2015
-p049-t186	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p049-t186	*	8			etape:plf exercice:2016
-p049-t186	0	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
-p049-t186	1	*			ligne-recette:1201
-p049-t186	0	1	2779753000	1000	
-p049-t186	0	2	2951800000	1000	
-p049-t186	0	3	2936000000	1000	
-p049-t186	0	8	3034000000	1000	
-p049-t186	1	1	2779753000	1000	
-p049-t186	1	2	2951800000	1000	
-p049-t186	1	3	2936000000	1000	
-p049-t186	1	8	3034000000	1000	
-p050-t186	*	1			etape:execution exercice:2014
-p050-t186	*	2			etape:lfi exercice:2015
-p050-t186	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p050-t186	*	8			etape:plf exercice:2016
-p050-t186	0	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
-p050-t186	1	*			ligne-recette:1401
-p050-t186	2	*			ligne-recette:1402
-p050-t186	4	*			ligne-recette:1404
-p050-t186	5	*			ligne-recette:1405
-p050-t186	6	*			ligne-recette:1406
-p050-t186	7	*			ligne-recette:1407
-p050-t186	8	*			ligne-recette:1408
-p050-t186	10	*			ligne-recette:1410
-p050-t186	11	*			ligne-recette:1411
-p050-t186	12	*			ligne-recette:1412
-p050-t186	13	*			ligne-recette:1413
-p050-t186	14	*			ligne-recette:1415
-p050-t186	15	*			ligne-recette:1416
-p050-t186	16	*			ligne-recette:1421
-p050-t186	17	*			ligne-recette:1497
-p050-t186	18	*			ligne-recette:1498
-p050-t186	19	*			ligne-recette:1499
-p050-t186	0	1	13569051000	1000	
-p050-t186	0	2	14087233000	1000	
-p050-t186	0	3	14534369000	1000	
-p050-t186	0	8	14641891000	1000	
-p050-t186	1	1	660131000	1000	
-p050-t186	1	2	649000000	1000	
-p050-t186	1	3	638000000	1000	
-p050-t186	1	8	644000000	1000	
-p050-t186	2	1	3484954000	1000	
-p050-t186	2	2	3583000000	1000	
-p050-t186	2	3	3704000000	1000	
-p050-t186	2	8	3866912000	1000	
-p050-t186	3	2	0	1000	ligne-recette:1403
-p050-t186	4	1	91095000	1000	
-p050-t186	4	2	0	1000	
-p050-t186	4	3	48000000	1000	
-p050-t186	4	8	780000000	1000	
-p050-t186	5	1	2900000	1000	
-p050-t186	5	2	0	1000	
-p050-t186	5	3	7000000	1000	
-p050-t186	5	8	7000000	1000	
-p050-t186	6	1	5197987000	1000	
-p050-t186	6	2	5588000000	1000	
-p050-t186	6	3	5588000000	1000	
-p050-t186	6	8	5552000000	1000	
-p050-t186	7	1	33956000	1000	
-p050-t186	7	2	33000000	1000	
-p050-t186	7	3	34000000	1000	
-p050-t186	7	8	34000000	1000	
-p050-t186	8	1	74321000	1000	
-p050-t186	8	2	96000000	1000	
-p050-t186	8	3	131000000	1000	
-p050-t186	8	8	124000000	1000	
-p050-t186	9	2	0	1000	ligne-recette:1409
-p050-t186	10	1	120634000	1000	
-p050-t186	10	2	0	1000	
-p050-t186	10	3	20000000	1000	
-p050-t186	10	8	0	1000	
-p050-t186	11	1	18779000	1000	
-p050-t186	11	2	23000000	1000	
-p050-t186	11	3	19200000	1000	
-p050-t186	11	8	19680000	1000	
-p050-t186	12	1	34885000	1000	
-p050-t186	12	2	29550000	1000	
-p050-t186	12	3	35664000	1000	
-p050-t186	12	8	36556000	1000	
-p050-t186	13	1	76789000	1000	
-p050-t186	13	2	94000000	1000	
-p050-t186	13	3	82505000	1000	
-p050-t186	13	8	84568000	1000	
-p050-t186	14	1	155000	1000	
-p050-t186	14	2	0	1000	
-p050-t186	15	1	6994000	1000	
-p050-t186	15	2	200000000	1000	
-p050-t186	15	3	207000000	1000	
-p050-t186	15	8	212175000	1000	
-p050-t186	16	1	7136000	1000	
-p050-t186	16	2	0	1000	
-p050-t186	16	3	6000000	1000	
-p050-t186	16	8	0	1000	
-p050-t186	17	1	920000	1000	
-p050-t186	17	2	0	1000	
-p050-t186	17	3	0	1000	
-p050-t186	17	8	0	1000	
-p050-t186	18	1	81268000	1000	
-p050-t186	18	2	0	1000	
-p050-t186	18	3	50000000	1000	
-p050-t186	18	8	0	1000	
-p050-t186	19	1	3676147000	1000	
-p050-t186	19	2	3791683000	1000	
-p050-t186	19	3	3964000000	1000	
-p050-t186	19	8	3281000000	1000	
-p057-t200	*	1			etape:execution exercice:2014
-p057-t200	*	2			etape:lfi exercice:2015
-p057-t200	*	3			edition:2016 exercice:2015 publication:plf statut:prevision
-p057-t200	*	8			etape:plf exercice:2016
-p057-t200	0	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
-p057-t200	1	*			ligne-recette:1701
-p057-t200	2	*			ligne-recette:1702
-p057-t200	3	*			ligne-recette:1703
-p057-t200	4	*			ligne-recette:1704
-p057-t200	5	*			ligne-recette:1705
-p057-t200	6	*			ligne-recette:1706
-p057-t200	7	*			ligne-recette:1707
-p057-t200	8	*			ligne-recette:1711
-p057-t200	10	*			ligne-recette:1713
-p057-t200	11	*			ligne-recette:1714
-p057-t200	13	*			ligne-recette:1716
-p057-t200	14	*			ligne-recette:1721
-p057-t200	15	*			ligne-recette:1722
-p057-t200	16	*			ligne-recette:1723
-p057-t200	19	*			ligne-recette:1753
-p057-t200	20	*			ligne-recette:1754
-p057-t200	21	*			ligne-recette:1755
-p057-t200	22	*			ligne-recette:1756
-p057-t200	24	*			ligne-recette:1758
-p057-t200	27	*			ligne-recette:1768
-p057-t200	28	*			ligne-recette:1769
-p057-t200	30	*			ligne-recette:1774
-p057-t200	31	*			ligne-recette:1776
-p057-t200	32	*			ligne-recette:1777
-p057-t200	33	*			ligne-recette:1780
-p057-t200	34	*			ligne-recette:1781
-p057-t200	35	*			ligne-recette:1782
-p057-t200	36	*			ligne-recette:1785
-p057-t200	37	*			ligne-recette:1786
-p057-t200	38	*			ligne-recette:1787
-p057-t200	39	*			ligne-recette:1788
-p057-t200	40	*			ligne-recette:1789
-p057-t200	41	*			ligne-recette:1790
-p057-t200	42	*			ligne-recette:1797
-p057-t200	43	*			ligne-recette:1798
-p057-t200	44	*			ligne-recette:1799
-p057-t200	0	1	19106645000	1000	
-p057-t200	0	2	20822736000	1000	
-p057-t200	0	3	20523066000	1000	
-p057-t200	0	8	21539902000	1000	
-p057-t200	1	1	418449000	1000	
-p057-t200	1	2	437000000	1000	
-p057-t200	1	3	427000000	1000	
-p057-t200	1	8	437675000	1000	
-p057-t200	2	1	147336000	1000	
-p057-t200	2	2	168000000	1000	
-p057-t200	2	3	150000000	1000	
-p057-t200	2	8	153750000	1000	
-p057-t200	3	1	450000	1000	
-p057-t200	3	2	0	1000	
-p057-t200	3	3	0	1000	
-p057-t200	3	8	0	1000	
-p057-t200	4	1	8796000	1000	
-p057-t200	4	2	13250000	1000	
-p057-t200	4	3	9000000	1000	
-p057-t200	4	8	9000000	1000	
-p057-t200	5	1	1462105000	1000	
-p057-t200	5	2	1386000000	1000	
-p057-t200	5	3	1509000000	1000	
-p057-t200	5	8	1515000000	1000	
-p057-t200	6	1	8869841000	1000	
-p057-t200	6	2	9807000000	1000	
-p057-t200	6	3	9707000000	1000	
-p057-t200	6	8	10117000000	1000	
-p057-t200	7	1	549373000	1000	
-p057-t200	7	2	557150000	1000	
-p057-t200	7	3	566000000	1000	
-p057-t200	7	8	580150000	1000	
-p057-t200	8	1	498948000	1000	
-p057-t200	8	2	513000000	1000	
-p057-t200	8	3	510000000	1000	
-p057-t200	8	8	522750000	1000	
-p057-t200	9	2	0	1000	ligne-recette:1712
-p057-t200	10	1	358561000	1000	
-p057-t200	10	2	357318000	1000	
-p057-t200	10	3	369000000	1000	
-p057-t200	10	8	378225000	1000	
-p057-t200	11	1	118967000	1000	
-p057-t200	11	2	132196000	1000	
-p057-t200	11	3	130000000	1000	
-p057-t200	11	8	133250000	1000	
-p057-t200	12	2	0	1000	ligne-recette:1715
-p057-t200	13	1	175176000	1000	
-p057-t200	13	2	158000000	1000	
-p057-t200	13	3	179000000	1000	
-p057-t200	13	8	183475000	1000	
-p057-t200	14	1	218678000	1000	
-p057-t200	14	2	247050000	1000	
-p057-t200	14	3	213000000	1000	
-p057-t200	14	8	267825000	1000	
-p057-t200	15	1	150000000	1000	
-p057-t200	15	2	152850000	1000	
-p057-t200	15	3	150000000	1000	
-p057-t200	15	8	150000000	1000	
-p057-t200	16	1	73000	1000	
-p057-t200	16	2	0	1000	
-p057-t200	16	3	0	1000	
-p057-t200	16	8	0	1000	
-p057-t200	17	2	0	1000	ligne-recette:1725
-p057-t200	18	2	0	1000	ligne-recette:1751
-p057-t200	19	1	322638000	1000	
-p057-t200	19	2	1028070000	1000	
-p057-t200	19	3	657100000	1000	
-p057-t200	19	8	949500000	1000	
-p057-t200	20	1	4861000	1000	
-p057-t200	20	2	10400000	1000	
-p057-t200	20	3	6000000	1000	
-p057-t200	20	8	6000000	1000	
-p057-t200	21	1	48497000	1000	
-p057-t200	21	2	40000000	1000	
-p057-t200	21	3	50000000	1000	
-p057-t200	21	8	51250000	1000	
-p057-t200	22	1	344353000	1000	
-p057-t200	22	2	412480000	1000	
-p057-t200	22	3	273000000	1000	
-p057-t200	22	8	248836000	1000	
-p057-t200	23	2	0	1000	ligne-recette:1757
-p057-t200	24	1	29032000	1000	
-p057-t200	24	2	28000000	1000	
-p057-t200	24	3	30000000	1000	
-p057-t200	24	8	2080000	1000	
-p057-t200	25	2	0	1000	ligne-recette:1761
-p057-t200	26	2	0	1000	ligne-recette:1766
-p057-t200	27	1	169811000	1000	
-p057-t200	27	2	167000000	1000	
-p057-t200	27	3	170000000	1000	
-p057-t200	27	8	170000000	1000	
-p057-t200	28	1	5685000	1000	
-p057-t200	28	2	4220000	1000	
-p057-t200	28	3	6000000	1000	
-p057-t200	28	8	6000000	1000	
-p057-t200	29	2	0	1000	ligne-recette:1773
-p057-t200	30	1	49315000	1000	
-p057-t200	30	2	51970000	1000	
-p057-t200	30	3	50000000	1000	
-p057-t200	30	8	51250000	1000	
-p057-t200	31	1	50812000	1000	
-p057-t200	31	2	53160000	1000	
-p057-t200	31	3	52000000	1000	
-p057-t200	31	8	53300000	1000	
-p057-t200	32	1	26795000	1000	
-p057-t200	32	2	29000000	1000	
-p057-t200	32	3	27000000	1000	
-p057-t200	32	8	27675000	1000	
-p057-t200	33	1	76380000	1000	
-p057-t200	33	2	73800000	1000	
-p057-t200	33	3	54000000	1000	
-p057-t200	33	8	26600000	1000	
-p057-t200	34	1	576664000	1000	
-p057-t200	34	2	587600000	1000	
-p057-t200	34	3	577000000	1000	
-p057-t200	34	8	591425000	1000	
-p057-t200	35	1	29802000	1000	
-p057-t200	35	2	29550000	1000	
-p057-t200	35	3	30000000	1000	
-p057-t200	35	8	25750000	1000	
-p057-t200	36	1	2077092000	1000	
-p057-t200	36	2	2033000000	1000	
-p057-t200	36	3	2151265000	1000	
-p057-t200	36	8	2207275000	1000	
-p057-t200	37	1	688910000	1000	
-p057-t200	37	2	673000000	1000	
-p057-t200	37	3	671930000	1000	
-p057-t200	37	8	671930000	1000	
-p057-t200	38	1	452375000	1000	
-p057-t200	38	2	486000000	1000	
-p057-t200	38	3	443635000	1000	
-p057-t200	38	8	431935000	1000	
-p057-t200	39	1	185728000	1000	
-p057-t200	39	2	199000000	1000	
-p057-t200	39	3	219572000	1000	
-p057-t200	39	8	283334000	1000	
-p057-t200	40	1	61328000	1000	
-p057-t200	40	2	67000000	1000	
-p057-t200	40	3	57564000	1000	
-p057-t200	40	8	54505000	1000	
-p057-t200	41	1	7445000	1000	
-p057-t200	41	2	0	1000	
-p057-t200	41	3	0	1000	
-p057-t200	41	8	0	1000	
-p057-t200	42	1	770648000	1000	
-p057-t200	42	2	741600000	1000	
-p057-t200	42	3	910000000	1000	
-p057-t200	42	8	932750000	1000	
-p057-t200	43	1	8221000	1000	
-p057-t200	43	2	0	1000	
-p057-t200	43	3	2000000	1000	
-p057-t200	43	8	0	1000	
-p057-t200	44	1	143500000	1000	
-p057-t200	44	2	179072000	1000	
-p057-t200	44	3	166000000	1000	
-p057-t200	44	8	300407000	1000	
-p140-t224	*	*			grandeur:plafond-d-affectation
-p140-t224	*	1			etape:lfi exercice:2015
-p140-t224	*	2			calcul:variation-par-mesures-de-perimetre etape:plf exercice:2016
-p140-t224	*	3			calcul:variation-par-mesures-de-transfert etape:plf exercice:2016
-p140-t224	*	4			calcul:variation-par-baisse-de-plafond etape:plf exercice:2016
-p140-t224	*	5			calcul:variation-par-hausse-de-plafond etape:plf exercice:2016
-p140-t224	*	6			etape:plf exercice:2016
-p140-t224	0	*			categorie-recette:taxes-affectees-plafonnees
-p140-t224	1	*			categorie-recette:taxes-affectees-plafonnees-deja-plafonnees-en-2015
-p140-t224	2	*			categorie-recette:taxes-affectees-plafonnees-nouvellement-plafonnees
-p140-t224	3	*			administration:afitf impot:accise-sur-les-produits-energetiques
-p140-t224	4	*			categorie-recette:contributions-exceptionnelles-des-affectataires
-p140-t224	5	*			administration:agences-de-l-eau categorie-recette:contributions-exceptionnelles-des-affectataires
-p140-t224	6	*			administration:caisse-de-garantie-du-logement-locatif-social categorie-recette:contributions-exceptionnelles-des-affectataires
-p140-t224	7	*			administration:agence-de-l-environnement-et-de-la-maitrise-de-l-energie categorie-recette:contributions-exceptionnelles-des-affectataires
-p140-t224	8	*			administration:centre-national-du-cinema-et-de-l-image-animee categorie-recette:contributions-exceptionnelles-des-affectataires
-p140-t224	9	*			categorie-recette:taxes-affectees-plafonnees-incluses-dans-la-norme-de-depense
-p140-t224	0	1	5914000000	1000000	
-p140-t224	0	2	3629000000	1000000	
-p140-t224	0	3	-116000000	1000000	
-p140-t224	0	4	-802000000	1000000	
-p140-t224	0	5	62000000	1000000	
-p140-t224	0	6	8687000000	1000000	
-p140-t224	1	1	5914000000	1000000	
-p140-t224	1	2	-3000000	1000000	
-p140-t224	1	3	-116000000	1000000	
-p140-t224	1	4	-310000000	1000000	
-p140-t224	1	5	62000000	1000000	
-p140-t224	1	6	5546000000	1000000	
-p140-t224	2	2	2493000000	1000000	
-p140-t224	2	4	-68000000	1000000	
-p140-t224	2	6	2426000000	1000000	
-p140-t224	3	2	1139000000	1000000	
-p140-t224	3	4	-424000000	1000000	
-p140-t224	3	6	715000000	1000000	
-p140-t224	4	4	-425000000	1000000	
-p140-t224	4	6	-425000000	1000000	
-p140-t224	5	4	-175000000	1000000	
-p140-t224	5	6	-175000000	1000000	
-p140-t224	6	4	-100000000	1000000	
-p140-t224	6	6	-100000000	1000000	
-p140-t224	7	4	-90000000	1000000	
-p140-t224	7	6	-90000000	1000000	
-p140-t224	8	4	-60000000	1000000	
-p140-t224	8	6	-60000000	1000000	
-p140-t224	9	1	5914000000	1000000	
-p140-t224	9	2	3629000000	1000000	
-p140-t224	9	3	-116000000	1000000	
-p140-t224	9	4	-1227000000	1000000	
-p140-t224	9	5	62000000	1000000	
-p140-t224	9	6	8262000000	1000000	
-p141-t368	*	2			etape:execution exercice:2014 grandeur:plafond-d-affectation
-p141-t368	*	3			etape:execution exercice:2014 grandeur:recette
-p141-t368	*	4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
-p141-t368	*	5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
-p141-t368	*	6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
-p141-t368	*	7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
-p141-t368	*	8			etape:plf exercice:2016 grandeur:plafond-d-affectation
-p141-t368	*	9			etape:plf exercice:2016 grandeur:recette
-p141-t368	*	10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
-p141-t368	0	*			administration:agence-de-l-environnement-et-de-la-maitrise-de-l-energie impot:taxe-generale-sur-les-activites-polluantes
-p141-t368	1	*			administration:afitf impot:taxe-due-par-les-concessionnaires-d-autoroutes
-p141-t368	2	*			administration:agence-de-gestion-et-de-recouvrement-des-avoirs-saisis-et-confisques impot:produits-de-la-vente-de-biens-confisques
-p141-t368	3	*			administration:agence-nationale-de-l-habitat impot:taxe-annuelle-sur-les-logements-vacants
-p141-t368	4	*			administration:agence-nationale-pour-la-gestion-des-dechets-radioactifs impot:taxe-additionnelle-a-la-taxe-sur-les-installations-nucleaires-de-base-recherche
-p141-t368	5	*			administration:agence-nationale-des-titres-securises impot:droits-de-timbre-sur-les-cartes-nationales-d-identite
-p141-t368	6	*			administration:agence-nationale-des-titres-securises impot:droits-de-timbre-sur-les-passeports-securises
-p141-t368	7	*			administration:agence-nationale-des-titres-securises impot:taxe-sur-les-titres-de-sejour-et-de-voyage-electroniques
-p141-t368	8	*			administration:agence-nationale-des-titres-securises impot:taxe-pour-la-gestion-des-certificats-d-immatriculation-des-vehicules
-p141-t368	9	*			administration:autorite-de-regulation-des-activites-ferroviaires-et-routieres impot:droit-du-par-les-entreprises-ferroviaires-pour-l-autorite-de-regulation-des-activites-ferroviaires
-p141-t368	10	*			administration:association-pour-le-soutien-du-theatre-prive impot:taxe-sur-les-spectacles
-p141-t368	11	*			administration:conservatoire-du-littoral impot:droit-de-francisation-et-de-navigation
-p141-t368	12	*			administration:centres-techniques-industriels-des-materiaux-de-construction impot:taxe-pour-le-developpement-des-industries-des-materiaux-de-construction
-p141-t368	13	*			administration:centre-national-pour-le-developpement-du-sport impot:prelevement-sur-les-paris-sportifs-en-ligne
-p141-t368	14	*			administration:centre-national-pour-le-developpement-du-sport impot:prelevement-sur-les-jeux-exploites-par-la-francaise-des-jeux-hors-paris-sportifs
-p141-t368	15	*			administration:centre-national-pour-le-developpement-du-sport impot:contribution-sur-la-cession-des-droits-de-diffusion-televisee-de-manifestations-sportives
-p141-t368	16	*			administration:centre-national-du-livre impot:taxe-sur-l-edition-des-ouvrages-de-librairie
-p141-t368	0	2	448700000	1000	
-p141-t368	0	3	498600000	1000	
-p141-t368	0	4	49900000	1000	
-p141-t368	0	5	448700000	1000	
-p141-t368	0	6	498600000	1000	
-p141-t368	0	7	49900000	1000	
-p141-t368	0	8	448700000	1000	
-p141-t368	0	9	498600000	1000	
-p141-t368	0	10	49900000	1000	
-p141-t368	1	2	610000000	1000	
-p141-t368	1	3	570502000	1000	
-p141-t368	1	4	0	1000	
-p141-t368	1	5	561000000	1000	
-p141-t368	1	6	561000000	1000	
-p141-t368	1	7	0	1000	
-p141-t368	1	8	566000000	1000	
-p141-t368	1	9	566000000	1000	
-p141-t368	1	10	0	1000	
-p141-t368	2	2	1806000	1000	
-p141-t368	2	3	1806000	1000	
-p141-t368	2	4	0	1000	
-p141-t368	2	5	1806000	1000	
-p141-t368	2	6	1806000	1000	
-p141-t368	2	7	0	1000	
-p141-t368	2	8	1806000	1000	
-p141-t368	2	9	1806000	1000	
-p141-t368	2	10	0	1000	
-p141-t368	3	2	21000000	1000	
-p141-t368	3	3	55000000	1000	
-p141-t368	3	4	34000000	1000	
-p141-t368	3	5	61000000	1000	
-p141-t368	3	6	61000000	1000	
-p141-t368	3	7	0	1000	
-p141-t368	3	8	21000000	1000	
-p141-t368	3	9	61000000	1000	
-p141-t368	3	10	40000000	1000	
-p141-t368	4	2	120000000	1000	
-p141-t368	4	3	115328000	1000	
-p141-t368	4	4	0	1000	
-p141-t368	4	5	100000000	1000	
-p141-t368	4	6	98319000	1000	
-p141-t368	4	7	0	1000	
-p141-t368	4	8	85000000	1000	
-p141-t368	4	9	83965000	1000	
-p141-t368	4	10	0	1000	
-p141-t368	5	2	11250000	1000	
-p141-t368	5	3	20329000	1000	
-p141-t368	5	4	9079000	1000	
-p141-t368	5	5	11250000	1000	
-p141-t368	5	6	20329000	1000	
-p141-t368	5	7	9079000	1000	
-p141-t368	5	8	11250000	1000	
-p141-t368	5	9	20329000	1000	
-p141-t368	5	10	9079000	1000	
-p141-t368	6	2	96750000	1000	
-p141-t368	6	3	107500000	1000	
-p141-t368	6	4	10750000	1000	
-p141-t368	6	5	118750000	1000	
-p141-t368	6	6	118750000	1000	
-p141-t368	6	7	0	1000	
-p141-t368	6	8	118750000	1000	
-p141-t368	6	9	118750000	1000	
-p141-t368	6	10	0	1000	
-p141-t368	7	2	14490000	1000	
-p141-t368	7	3	18204000	1000	
-p141-t368	7	4	3714000	1000	
-p141-t368	7	5	14490000	1000	
-p141-t368	7	6	18204000	1000	
-p141-t368	7	7	3714000	1000	
-p141-t368	7	8	14490000	1000	
-p141-t368	7	9	18204000	1000	
-p141-t368	7	10	3714000	1000	
-p141-t368	8	2	38700000	1000	
-p141-t368	8	3	39963000	1000	
-p141-t368	8	4	1263000	1000	
-p141-t368	8	5	38700000	1000	
-p141-t368	8	6	40000000	1000	
-p141-t368	8	7	1300000	1000	
-p141-t368	8	8	36200000	1000	
-p141-t368	8	9	40000000	1000	
-p141-t368	8	10	3800000	1000	
-p141-t368	9	2	0	1000	
-p141-t368	9	3	0	1000	
-p141-t368	9	4	0	1000	
-p141-t368	9	5	11000000	1000	
-p141-t368	9	6	10100000	1000	
-p141-t368	9	7	0	1000	
-p141-t368	9	8	10457000	1000	
-p141-t368	9	9	10100000	1000	
-p141-t368	9	10	0	1000	
-p141-t368	10	2	8000000	1000	
-p141-t368	10	3	5688000	1000	
-p141-t368	10	4	0	1000	
-p141-t368	10	5	8000000	1000	
-p141-t368	10	6	6600000	1000	
-p141-t368	10	7	0	1000	
-p141-t368	10	8	8000000	1000	
-p141-t368	10	9	8000000	1000	
-p141-t368	10	10	0	1000	
-p141-t368	11	2	37000000	1000	
-p141-t368	11	3	42600000	1000	
-p141-t368	11	4	5600000	1000	
-p141-t368	11	5	37000000	1000	
-p141-t368	11	6	42600000	1000	
-p141-t368	11	7	5600000	1000	
-p141-t368	11	8	37000000	1000	
-p141-t368	11	9	42600000	1000	
-p141-t368	11	10	5600000	1000	
-p141-t368	12	2	15000000	1000	
-p141-t368	12	3	13597000	1000	
-p141-t368	12	4	0	1000	
-p141-t368	12	5	14500000	1000	
-p141-t368	12	6	13125000	1000	
-p141-t368	12	7	0	1000	
-p141-t368	12	8	14000000	1000	
-p141-t368	12	9	13125000	1000	
-p141-t368	12	10	0	1000	
-p141-t368	13	2	31000000	1000	
-p141-t368	13	3	52712000	1000	
-p141-t368	13	4	21712000	1000	
-p141-t368	13	5	34600000	1000	
-p141-t368	13	6	61001000	1000	
-p141-t368	13	7	26401000	1000	
-p141-t368	13	8	32300000	1000	
-p141-t368	13	9	75752000	1000	
-p141-t368	13	10	43452000	1000	
-p141-t368	14	2	176300000	1000	
-p141-t368	14	3	196996000	1000	
-p141-t368	14	4	20696000	1000	
-p141-t368	14	5	170500000	1000	
-p141-t368	14	6	206964000	1000	
-p141-t368	14	7	36464000	1000	
-p141-t368	14	8	163450000	1000	
-p141-t368	14	9	212794000	1000	
-p141-t368	14	10	49344000	1000	
-p141-t368	15	2	40900000	1000	
-p141-t368	15	3	42522000	1000	
-p141-t368	15	4	1622000	1000	
-p141-t368	15	5	40900000	1000	
-p141-t368	15	6	41300000	1000	
-p141-t368	15	7	400000	1000	
-p141-t368	15	8	40900000	1000	
-p141-t368	15	9	49300000	1000	
-p141-t368	15	10	8400000	1000	
-p141-t368	16	2	5300000	1000	
-p141-t368	16	3	4672000	1000	
-p141-t368	16	4	0	1000	
-p141-t368	16	5	5300000	1000	
-p141-t368	16	6	4900000	1000	
-p141-t368	16	7	0	1000	
-p141-t368	16	8	5300000	1000	
-p141-t368	16	9	4900000	1000	
-p141-t368	16	10	0	1000	
-p142-t143	*	2			etape:execution exercice:2014 grandeur:plafond-d-affectation
-p142-t143	*	3			etape:execution exercice:2014 grandeur:recette
-p142-t143	*	4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
-p142-t143	*	5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
-p142-t143	*	6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
-p142-t143	*	7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
-p142-t143	*	8			etape:plf exercice:2016 grandeur:plafond-d-affectation
-p142-t143	*	9			etape:plf exercice:2016 grandeur:recette
-p142-t143	*	10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
-p142-t143	0	*			administration:centre-national-du-livre impot:taxe-sur-l-edition-des-ouvrages-de-librairie
-p142-t143	1	*			administration:centre-national-du-livre impot:taxe-sur-les-appareils-de-reproduction-ou-d-impression
-p142-t143	2	*			administration:centre-national-de-la-chanson-des-varietes-et-du-jazz impot:taxe-sur-les-spectacles-de-varietes
-p142-t143	3	*			administration:comite-de-developpement-et-de-promotion-de-l-habillement impot:taxe-pour-le-developpement-des-industries-de-l-habillement
-p142-t143	4	*			administration:comite-professionnel-de-developpement-des-industries-francaises-de-l-ameublement-et-du-bois-codifab-et-institut-technologique-fcba impot:taxe-pour-le-developpement-des-industries-de-l-ameublement-et-du-bois
-p142-t143	5	*			administration:comite-professionnel-de-developpement-cuir-chaussure-maroquinerie impot:taxe-pour-le-developpement-des-industries-du-cuir-et-de-la-chaussure
-p142-t143	6	*			administration:centre-technique-de-la-conservation-des-produits-agricoles impot:taxe-pour-le-developpement-de-l-industrie-de-la-conservation-des-produits-agricoles
-p142-t143	7	*			administration:centres-techniques-industriels-de-la-mecanique-et-de-la-construction-metallique impot:taxe-pour-le-developpement-des-industries-de-la-mecanique-et-de-la-construction-metallique
-p142-t143	8	*			administration:etablissement-public-de-securite-ferroviaire impot:droit-de-securite-ferroviaire
-p142-t143	9	*			administration:fonds-national-de-promotion-du-commerce-et-de-l-artisanat impot:majoration-du-droit-fixe-de-la-taxe-pour-frais-de-chambres-de-metiers
-p142-t143	10	*			administration:franceagrimer impot:taxe-sur-les-produits-de-la-mer
-p142-t143	11	*			administration:franceagrimer impot:taxe-sur-les-cereales
-p142-t143	12	*			administration:franceclat impot:taxe-pour-le-developpement-des-industries-de-l-horlogerie-bijouterie-joaillerie-orfevrerie-et-arts-de-la-table
-p142-t143	13	*			administration:institut-national-de-l-origine-et-de-la-qualite impot:droit-sur-les-produits-beneficiant-d-une-appellation-d-origine-ou-d-une-indication-geographique-protegee
-p142-t143	14	*			administration:institut-national-de-prevention-et-d-education-pour-la-sante impot:prelevements-sociaux-sur-les-jeux
-p142-t143	15	*			administration:mediateur-national-de-l-energie impot:contribution-au-service-public-de-l-electricite
-p142-t143	16	*			administration:office-francais-de-l-immigration-et-de-l-integration impot:taxe-sur-les-titres-de-sejour-et-droit-de-visa-de-regularisation
-p142-t143	17	*			administration:office-francais-de-l-immigration-et-de-l-integration impot:taxe-due-par-les-employeurs-de-main-d-oeuvre-etrangere
-p142-t143	18	*			administration:office-francais-de-l-immigration-et-de-l-integration impot:taxe-sur-les-demandes-de-validation-d-une-attestation-d-accueil
-p142-t143	19	*			administration:office-francais-de-l-immigration-et-de-l-integration impot:contribution-speciale-des-employeurs-des-etrangers-sans-autorisation-de-travail
-p142-t143	20	*			administration:office-francais-de-l-immigration-et-de-l-integration impot:contribution-forfaitaire-representative-des-frais-de-reacheminement
-p142-t143	21	*			administration:office-francais-de-l-immigration-et-de-l-integration impot:droit-de-timbre-sur-les-demandes-de-naturalisation
-p142-t143	22	*			administration:societe-du-grand-paris impot:taxe-annuelle-sur-les-bureaux-en-ile-de-france
-p142-t143	23	*			administration:societe-du-grand-paris impot:taxe-speciale-d-equipement
-p142-t143	24	*			administration:societe-du-grand-paris impot:imposition-forfaitaire-sur-le-materiel-roulant-de-la-ratp
-p142-t143	25	*			administration:voies-navigables-de-france impot:taxe-hydraulique
-p142-t143	26	*			categorie-recette:taxes-affectees-plafonnees-lfi-2012
-p142-t143	0	2	5300000	1000	
-p142-t143	0	3	4672000	1000	
-p142-t143	0	4	0	1000	
-p142-t143	0	5	5300000	1000	
-p142-t143	0	6	4900000	1000	
-p142-t143	0	7	0	1000	
-p142-t143	0	8	5300000	1000	
-p142-t143	0	9	4900000	1000	
-p142-t143	0	10	0	1000	
-p142-t143	1	2	29400000	1000	
-p142-t143	1	3	26300000	1000	
-p142-t143	1	4	0	1000	
-p142-t143	1	5	29400000	1000	
-p142-t143	1	6	26300000	1000	
-p142-t143	1	7	0	1000	
-p142-t143	1	8	29400000	1000	
-p142-t143	1	9	26300000	1000	
-p142-t143	1	10	0	1000	
-p142-t143	2	2	29000000	1000	
-p142-t143	2	3	28730000	1000	
-p142-t143	2	4	0	1000	
-p142-t143	2	5	30000000	1000	
-p142-t143	2	6	30000000	1000	
-p142-t143	2	7	0	1000	
-p142-t143	2	8	30000000	1000	
-p142-t143	2	9	30000000	1000	
-p142-t143	2	10	0	1000	
-p142-t143	3	2	9500000	1000	
-p142-t143	3	3	9968000	1000	
-p142-t143	3	4	468000	1000	
-p142-t143	3	5	9500000	1000	
-p142-t143	3	6	9800000	1000	
-p142-t143	3	7	300000	1000	
-p142-t143	3	8	9310000	1000	
-p142-t143	3	9	9634000	1000	
-p142-t143	3	10	324000	1000	
-p142-t143	4	2	14000000	1000	
-p142-t143	4	3	12986000	1000	
-p142-t143	4	4	0	1000	
-p142-t143	4	5	14000000	1000	
-p142-t143	4	6	12800000	1000	
-p142-t143	4	7	0	1000	
-p142-t143	4	8	13300000	1000	
-p142-t143	4	9	12640000	1000	
-p142-t143	4	10	0	1000	
-p142-t143	5	2	12500000	1000	
-p142-t143	5	3	13352000	1000	
-p142-t143	5	4	852000	1000	
-p142-t143	5	5	12500000	1000	
-p142-t143	5	6	13352000	1000	
-p142-t143	5	7	852000	1000	
-p142-t143	5	8	12250000	1000	
-p142-t143	5	9	13352000	1000	
-p142-t143	5	10	1102000	1000	
-p142-t143	6	2	2900000	1000	
-p142-t143	6	3	2723000	1000	
-p142-t143	6	4	0	1000	
-p142-t143	6	5	2900000	1000	
-p142-t143	6	6	2723000	1000	
-p142-t143	6	7	0	1000	
-p142-t143	6	8	2900000	1000	
-p142-t143	6	9	2723000	1000	
-p142-t143	6	10	0	1000	
-p142-t143	7	2	70000000	1000	
-p142-t143	7	3	71468000	1000	
-p142-t143	7	4	1468000	1000	
-p142-t143	7	5	70500000	1000	
-p142-t143	7	6	71800000	1000	
-p142-t143	7	7	1300000	1000	
-p142-t143	7	8	70256000	1000	
-p142-t143	7	9	72130000	1000	
-p142-t143	7	10	1874000	1000	
-p142-t143	8	2	15800000	1000	
-p142-t143	8	3	16550000	1000	
-p142-t143	8	4	750000	1000	
-p142-t143	8	5	10500000	1000	
-p142-t143	8	6	18990000	1000	
-p142-t143	8	7	8490000	1000	
-p142-t143	8	8	10200000	1000	
-p142-t143	8	9	18990000	1000	
-p142-t143	8	10	8790000	1000	
-p142-t143	9	2	9910000	1000	
-p142-t143	9	3	11284000	1000	
-p142-t143	9	4	1374000	1000	
-p142-t143	9	5	9910000	1000	
-p142-t143	9	6	11284000	1000	
-p142-t143	9	7	1374000	1000	
-p142-t143	9	8	9910000	1000	
-p142-t143	9	9	11284000	1000	
-p142-t143	9	10	1374000	1000	
-p142-t143	10	2	4100000	1000	
-p142-t143	10	3	5631000	1000	
-p142-t143	10	4	1531000	1000	
-p142-t143	10	5	4100000	1000	
-p142-t143	10	6	5600000	1000	
-p142-t143	10	7	1500000	1000	
-p142-t143	10	8	3977000	1000	
-p142-t143	10	9	5600000	1000	
-p142-t143	10	10	1623000	1000	
-p142-t143	11	2	22000000	1000	
-p142-t143	11	3	22638000	1000	
-p142-t143	11	4	638000	1000	
-p142-t143	11	5	22000000	1000	
-p142-t143	11	6	21400000	1000	
-p142-t143	11	7	0	1000	
-p142-t143	11	8	18000000	1000	
-p142-t143	11	9	18100000	1000	
-p142-t143	11	10	100000	1000	
-p142-t143	12	2	13000000	1000	
-p142-t143	12	3	12779000	1000	
-p142-t143	12	4	0	1000	
-p142-t143	12	5	13000000	1000	
-p142-t143	12	6	13000000	1000	
-p142-t143	12	7	0	1000	
-p142-t143	12	8	12740000	1000	
-p142-t143	12	9	13000000	1000	
-p142-t143	12	10	260000	1000	
-p142-t143	13	2	7000000	1000	
-p142-t143	13	3	5373000	1000	
-p142-t143	13	4	0	1000	
-p142-t143	13	5	7000000	1000	
-p142-t143	13	6	5936000	1000	
-p142-t143	13	7	0	1000	
-p142-t143	13	8	7000000	1000	
-p142-t143	13	9	6500000	1000	
-p142-t143	13	10	0	1000	
-p142-t143	14	2	5000000	1000	
-p142-t143	14	3	5000000	1000	
-p142-t143	14	4	0	1000	
-p142-t143	14	5	5000000	1000	
-p142-t143	14	6	5000000	1000	
-p142-t143	14	7	0	1000	
-p142-t143	14	8	5000000	1000	
-p142-t143	14	9	5000000	1000	
-p142-t143	14	10	0	1000	
-p142-t143	15	2	7000000	1000	
-p142-t143	15	3	3755000	1000	
-p142-t143	15	4	0	1000	
-p142-t143	15	5	6860000	1000	
-p142-t143	15	6	3755000	1000	
-p142-t143	15	7	0	1000	
-p142-t143	15	8	6723000	1000	
-p142-t143	15	9	3755000	1000	
-p142-t143	15	10	0	1000	
-p142-t143	16	2	105000000	1000	
-p142-t143	16	3	134424000	1000	
-p142-t143	16	4	29424000	1000	
-p142-t143	16	5	105000000	1000	
-p142-t143	16	6	147000000	1000	
-p142-t143	16	7	42000000	1000	
-p142-t143	16	8	105000000	1000	
-p142-t143	16	9	147000000	1000	
-p142-t143	16	10	42000000	1000	
-p142-t143	17	2	23000000	1000	
-p142-t143	17	3	26305000	1000	
-p142-t143	17	4	3305000	1000	
-p142-t143	17	5	23000000	1000	
-p142-t143	17	6	22000000	1000	
-p142-t143	17	7	0	1000	
-p142-t143	17	8	23000000	1000	
-p142-t143	17	9	22000000	1000	
-p142-t143	17	10	0	1000	
-p142-t143	18	2	7000000	1000	
-p142-t143	18	3	8643000	1000	
-p142-t143	18	4	1643000	1000	
-p142-t143	18	5	7000000	1000	
-p142-t143	18	6	8000000	1000	
-p142-t143	18	7	1000000	1000	
-p142-t143	18	8	7000000	1000	
-p142-t143	18	9	8000000	1000	
-p142-t143	18	10	1000000	1000	
-p142-t143	19	2	1500000	1000	
-p142-t143	19	3	1500000	1000	
-p142-t143	19	4	0	1000	
-p142-t143	19	5	1500000	1000	
-p142-t143	19	6	1500000	1000	
-p142-t143	19	7	0	1000	
-p142-t143	19	8	1500000	1000	
-p142-t143	19	9	1500000	1000	
-p142-t143	19	10	0	1000	
-p142-t143	20	2	500000	1000	
-p142-t143	20	3	500000	1000	
-p142-t143	20	4	0	1000	
-p142-t143	20	5	500000	1000	
-p142-t143	20	6	500000	1000	
-p142-t143	20	7	0	1000	
-p142-t143	20	8	500000	1000	
-p142-t143	20	9	500000	1000	
-p142-t143	20	10	0	1000	
-p142-t143	21	2	3000000	1000	
-p142-t143	21	3	4871000	1000	
-p142-t143	21	4	1871000	1000	
-p142-t143	21	5	3000000	1000	
-p142-t143	21	6	4000000	1000	
-p142-t143	21	7	1000000	1000	
-p142-t143	21	8	3000000	1000	
-p142-t143	21	9	4000000	1000	
-p142-t143	21	10	1000000	1000	
-p142-t143	22	2	350000000	1000	
-p142-t143	22	3	311579000	1000	
-p142-t143	22	4	0	1000	
-p142-t143	22	5	375000000	1000	
-p142-t143	22	6	330000000	1000	
-p142-t143	22	7	0	1000	
-p142-t143	22	8	350000000	1000	
-p142-t143	22	9	350000000	1000	
-p142-t143	22	10	0	1000	
-p142-t143	23	2	117000000	1000	
-p142-t143	23	3	117000000	1000	
-p142-t143	23	4	0	1000	
-p142-t143	23	5	117000000	1000	
-p142-t143	23	6	117000000	1000	
-p142-t143	23	7	0	1000	
-p142-t143	23	8	117000000	1000	
-p142-t143	23	9	117000000	1000	
-p142-t143	23	10	0	1000	
-p142-t143	24	2	60000000	1000	
-p142-t143	24	3	65911000	1000	
-p142-t143	24	4	5911000	1000	
-p142-t143	24	5	60000000	1000	
-p142-t143	24	6	65000000	1000	
-p142-t143	24	7	5000000	1000	
-p142-t143	24	8	65000000	1000	
-p142-t143	24	9	65000000	1000	
-p142-t143	24	10	0	1000	
-p142-t143	25	2	142600000	1000	
-p142-t143	25	3	151444000	1000	
-p142-t143	25	4	8844000	1000	
-p142-t143	25	5	139748000	1000	
-p142-t143	25	6	151000000	1000	
-p142-t143	25	7	11252000	1000	
-p142-t143	25	8	132844000	1000	
-p142-t143	25	9	151000000	1000	
-p142-t143	25	10	18156000	1000	
-p142-t143	26	2	2736906000	1000	
-p142-t143	26	3	2856733000	1000	
-p142-t143	26	4	216415000	1000	
-p142-t143	26	5	2756414000	1000	
-p142-t143	26	6	2902338000	1000	
-p142-t143	26	7	206926000	1000	
-p142-t143	26	8	2660413000	1000	
-p142-t143	26	9	2940234000	1000	
-p142-t143	26	10	290893000	1000	
-p143-t157	*	2			etape:execution exercice:2014 grandeur:plafond-d-affectation
-p143-t157	*	3			etape:execution exercice:2014 grandeur:recette
-p143-t157	*	4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
-p143-t157	*	5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
-p143-t157	*	6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
-p143-t157	*	7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
-p143-t157	*	8			etape:plf exercice:2016 grandeur:plafond-d-affectation
-p143-t157	*	9			etape:plf exercice:2016 grandeur:recette
-p143-t157	*	10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
-p143-t157	0	*			administration:agence-nationale-des-frequences impot:taxe-additionnelle-a-l-imposition-forfaitaire-sur-les-stations-radio
-p143-t157	1	*			administration:agence-nationale-de-securite-sanitaire-de-l-alimentation-de-l-environnement-et-du-travail impot:taxe-additionnelle-a-l-imposition-forfaitaire-sur-les-stations-radio
-p143-t157	2	*			administration:agence-de-services-et-de-paiement impot:taxe-sur-la-cession-de-terrains-nus-rendus-constructibles
-p143-t157	3	*			administration:chambres-departementales-d-agriculture impot:taxe-additionnelle-a-la-taxe-fonciere-sur-les-proprietes-non-baties
-p143-t157	4	*			administration:chambres-de-commerce-et-d-industrie-de-region impot:taxe-additionnelle-a-la-cotisation-sur-la-valeur-ajoutee-des-entreprises
-p143-t157	5	*			administration:chambres-de-commerce-et-d-industrie-de-region impot:taxe-additionnelle-a-la-cotisation-fonciere-des-entreprises
-p143-t157	6	*			administration:chambres-regionales-de-metiers-et-de-l-artisanat impot:taxe-additionnelle-a-la-cotisation-fonciere-des-entreprises
-p143-t157	7	*			administration:centre-technique-interprofessionnel-des-fruits-et-legumes impot:taxe-sur-les-fruits-et-legumes
-p143-t157	8	*			administration:fonds-de-solidarite-pour-le-developpement impot:taxe-sur-les-transactions-financieres
-p143-t157	9	*			administration:institut-national-de-recherches-archeologiques-preventives-inrap-fonds-national-pour-l-archeologie-preventive-et-communes impot:redevance-d-archeologie-preventive
-p143-t157	10	*			administration:office-national-de-la-chasse-et-de-la-faune-sauvage impot:redevances-cynegetiques
-p143-t157	11	*			administration:caisse-de-garantie-du-logement-locatif-social impot:taxe-sur-les-plus-values-immobilieres-autres-que-terrains-a-batir
-p143-t157	12	*			categorie-recette:taxes-affectees-plafonnees-lfi-2013-et-lfr-iii-2012
-p143-t157	0	2	6000000	1000	
-p143-t157	0	3	2484000	1000	
-p143-t157	0	4	0	1000	
-p143-t157	0	5	6000000	1000	
-p143-t157	0	6	2484000	1000	
-p143-t157	0	7	0	1000	
-p143-t157	0	8	3000000	1000	
-p143-t157	0	9	2484000	1000	
-p143-t157	0	10	0	1000	
-p143-t157	1	2	2000000	1000	
-p143-t157	1	3	2000000	1000	
-p143-t157	1	4	0	1000	
-p143-t157	1	5	2000000	1000	
-p143-t157	1	6	2000000	1000	
-p143-t157	1	7	0	1000	
-p143-t157	1	8	2000000	1000	
-p143-t157	1	9	2000000	1000	
-p143-t157	1	10	0	1000	
-p143-t157	2	2	12000000	1000	
-p143-t157	2	3	10827000	1000	
-p143-t157	2	4	0	1000	
-p143-t157	2	5	12000000	1000	
-p143-t157	2	6	10827000	1000	
-p143-t157	2	7	0	1000	
-p143-t157	2	8	12000000	1000	
-p143-t157	2	9	10827000	1000	
-p143-t157	2	10	0	1000	
-p143-t157	3	2	297000000	1000	
-p143-t157	3	3	296915000	1000	
-p143-t157	3	4	0	1000	
-p143-t157	3	5	292000000	1000	
-p143-t157	3	6	292000000	1000	
-p143-t157	3	7	0	1000	
-p143-t157	3	8	292000000	1000	
-p143-t157	3	9	292000000	1000	
-p143-t157	3	10	0	1000	
-p143-t157	4	2	719000000	1000	
-p143-t157	4	3	733226000	1000	
-p143-t157	4	4	14226000	1000	
-p143-t157	4	5	506117000	1000	
-p143-t157	4	6	506117000	1000	
-p143-t157	4	7	0	1000	
-p143-t157	4	8	356117000	1000	
-p143-t157	4	9	356117000	1000	
-p143-t157	4	10	0	1000	
-p143-t157	5	2	549000000	1000	
-p143-t157	5	3	570780000	1000	
-p143-t157	5	4	21780000	1000	
-p143-t157	5	5	549000000	1000	
-p143-t157	5	6	549000000	1000	
-p143-t157	5	7	0	1000	
-p143-t157	5	8	549000000	1000	
-p143-t157	5	9	549000000	1000	
-p143-t157	5	10	0	1000	
-p143-t157	6	2	245000000	1000	
-p143-t157	6	3	247327000	1000	
-p143-t157	6	4	2327000	1000	
-p143-t157	6	5	244009000	1000	
-p143-t157	6	6	248000000	1000	
-p143-t157	6	7	3991000	1000	
-p143-t157	6	8	243018000	1000	
-p143-t157	6	9	248000000	1000	
-p143-t157	6	10	4982000	1000	
-p143-t157	7	2	17000000	1000	
-p143-t157	7	3	17371000	1000	
-p143-t157	7	4	371000	1000	
-p143-t157	7	5	4500000	1000	
-p143-t157	7	6	8000000	1000	
-p143-t157	7	7	3500000	1000	
-p143-t157	8	2	100000000	1000	
-p143-t157	8	3	131000000	1000	
-p143-t157	8	4	31000000	1000	
-p143-t157	8	5	140000000	1000	
-p143-t157	8	6	263000000	1000	
-p143-t157	8	7	123000000	1000	
-p143-t157	8	8	160000000	1000	
-p143-t157	8	9	268000000	1000	
-p143-t157	8	10	108000000	1000	
-p143-t157	9	2	118000000	1000	
-p143-t157	9	3	87000000	1000	
-p143-t157	9	4	0	1000	
-p143-t157	9	5	118000000	1000	
-p143-t157	9	6	98000000	1000	
-p143-t157	9	7	0	1000	
-p143-t157	10	2	69000000	1000	
-p143-t157	10	3	68113000	1000	
-p143-t157	10	4	0	1000	
-p143-t157	10	5	67620000	1000	
-p143-t157	10	6	67595000	1000	
-p143-t157	10	7	0	1000	
-p143-t157	10	8	66200000	1000	
-p143-t157	10	9	67200000	1000	
-p143-t157	10	10	1000000	1000	
-p143-t157	11	2	120000000	1000	
-p143-t157	11	3	50613000	1000	
-p143-t157	11	4	0	1000	
-p143-t157	11	5	45000000	1000	
-p143-t157	11	6	53000000	1000	
-p143-t157	11	7	8000000	1000	
-p143-t157	11	8	45000000	1000	
-p143-t157	11	9	53000000	1000	
-p143-t157	11	10	8000000	1000	
-p143-t157	12	2	2254000000	1000	
-p143-t157	12	3	2217657000	1000	
-p143-t157	12	4	69704000	1000	
-p143-t157	12	5	1986246000	1000	
-p143-t157	12	6	2100023000	1000	
-p143-t157	12	7	138491000	1000	
-p143-t157	12	8	1728335000	1000	
-p143-t157	12	9	1848628000	1000	
-p143-t157	12	10	121982000	1000	
-p143-t455	*	2			etape:execution exercice:2014 grandeur:plafond-d-affectation
-p143-t455	*	3			etape:execution exercice:2014 grandeur:recette
-p143-t455	*	4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
-p143-t455	*	5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
-p143-t455	*	6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
-p143-t455	*	7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
-p143-t455	*	8			etape:plf exercice:2016 grandeur:plafond-d-affectation
-p143-t455	*	9			etape:plf exercice:2016 grandeur:recette
-p143-t455	*	10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
-p143-t455	0	*			administration:centre-national-pour-le-developpement-du-sport impot:prelevement-complementaire-sur-les-jeux-de-la-francaise-des-jeux-pour-l-uefa-euro-2016
-p143-t455	1	*			administration:fonds-de-solidarite-pour-le-developpement impot:taxe-de-solidarite-sur-les-billets-d-avion
-p143-t455	2	*			administration:exploitants-des-aerodromes impot:taxe-sur-les-nuisances-sonores-aeriennes
-p143-t455	3	*			administration:autorite-des-marches-financiers impot:droits-et-contributions-pour-frais-de-controle-de-l-amf
-p143-t455	4	*			administration:autorite-de-controle-prudentiel-et-de-resolution impot:contributions-pour-frais-de-controle-de-l-acpr
-p143-t455	5	*			categorie-recette:taxes-affectees-plafonnees-lfi-2014
-p143-t455	0	2	24000000	1000	
-p143-t455	0	3	33577000	1000	
-p143-t455	0	4	9577000	1000	
-p143-t455	0	5	24000000	1000	
-p143-t455	0	6	34100000	1000	
-p143-t455	0	7	10100000	1000	
-p143-t455	0	8	27600000	1000	
-p143-t455	0	9	35230000	1000	
-p143-t455	0	10	7630000	1000	
-p143-t455	1	2	210000000	1000	
-p143-t455	1	3	204295000	1000	
-p143-t455	1	4	0	1000	
-p143-t455	1	5	210000000	1000	
-p143-t455	1	6	222000000	1000	
-p143-t455	1	7	12000000	1000	
-p143-t455	1	8	210000000	1000	
-p143-t455	1	9	230000000	1000	
-p143-t455	1	10	20000000	1000	
-p143-t455	2	2	49000000	1000	
-p143-t455	2	3	43456000	1000	
-p143-t455	2	4	0	1000	
-p143-t455	2	5	48000000	1000	
-p143-t455	2	6	47000000	1000	
-p143-t455	2	7	0	1000	
-p143-t455	2	8	47000000	1000	
-p143-t455	2	9	47000000	1000	
-p143-t455	2	10	0	1000	
-p143-t455	3	2	95000000	1000	
-p143-t455	3	3	87319000	1000	
-p143-t455	3	4	0	1000	
-p143-t455	3	5	74000000	1000	
-p143-t455	3	6	96675000	1000	
-p143-t455	3	7	22675000	1000	
-p143-t455	3	8	94000000	1000	
-p143-t455	3	9	98860000	1000	
-p143-t455	3	10	4860000	1000	
-p143-t455	4	2	205000000	1000	
-p143-t455	4	3	183652000	1000	
-p143-t455	4	4	0	1000	
-p143-t455	4	5	195000000	1000	
-p143-t455	4	6	194400000	1000	
-p143-t455	4	7	0	1000	
-p143-t455	4	8	190000000	1000	
-p143-t455	4	9	196200000	1000	
-p143-t455	4	10	6200000	1000	
-p143-t455	5	2	583000000	1000	
-p143-t455	5	3	552299000	1000	
-p143-t455	5	4	9577000	1000	
-p143-t455	5	5	551000000	1000	
-p143-t455	5	6	594175000	1000	
-p143-t455	5	7	44775000	1000	
-p143-t455	5	8	568600000	1000	
-p143-t455	5	9	607290000	1000	
-p143-t455	5	10	38690000	1000	
-p144-t162	*	2			etape:execution exercice:2014 grandeur:plafond-d-affectation
-p144-t162	*	3			etape:execution exercice:2014 grandeur:recette
-p144-t162	*	4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
-p144-t162	*	5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
-p144-t162	*	6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
-p144-t162	*	7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
-p144-t162	*	8			etape:plf exercice:2016 grandeur:plafond-d-affectation
-p144-t162	*	9			etape:plf exercice:2016 grandeur:recette
-p144-t162	*	10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
-p144-t162	0	*			administration:agence-nationale-des-titres-securises impot:droit-de-timbre-pour-la-delivrance-du-permis-de-conduire-en-cas-de-perte-ou-de-vol
-p144-t162	1	*			administration:fonds-d-assurance-formation-des-chefs-d-entreprise-inscrits-au-repertoire-des-metiers impot:contribution-a-la-formation-des-chefs-d-entreprise-inscrits-au-repertoire-des-metiers
-p144-t162	2	*			administration:agence-nationale-de-controle-du-logement-social impot:contribution-des-bailleurs-sociaux
-p144-t162	3	*			administration:agence-nationale-de-controle-du-logement-social impot:prelevement-sur-la-participation-des-employeurs-a-l-effort-de-construction
-p144-t162	4	*			administration:etablissement-public-foncier-de-lorraine impot:taxe-speciale-d-equipement
-p144-t162	5	*			administration:etablissement-public-foncier-de-normandie impot:taxe-speciale-d-equipement
-p144-t162	6	*			administration:etablissement-public-foncier-de-l-ouest-rhone-alpes impot:taxe-speciale-d-equipement
-p144-t162	7	*			administration:etablissement-public-foncier-de-provence-alpes-cote-d-azur impot:taxe-speciale-d-equipement
-p144-t162	8	*			administration:etablissement-public-foncier-d-ile-de-france impot:taxe-speciale-d-equipement
-p144-t162	9	*			administration:etablissement-public-foncier-des-hauts-de-seine impot:taxe-speciale-d-equipement
-p144-t162	10	*			administration:etablissement-public-foncier-des-yvelines impot:taxe-speciale-d-equipement
-p144-t162	11	*			administration:etablissement-public-foncier-nord-pas-de-calais impot:taxe-speciale-d-equipement
-p144-t162	12	*			administration:etablissement-public-foncier-du-val-d-oise impot:taxe-speciale-d-equipement
-p144-t162	13	*			administration:etablissement-public-foncier-de-poitou-charentes impot:taxe-speciale-d-equipement
-p144-t162	14	*			administration:etablissement-public-foncier-de-languedoc-roussillon impot:taxe-speciale-d-equipement
-p144-t162	15	*			administration:etablissement-public-foncier-de-bretagne impot:taxe-speciale-d-equipement
-p144-t162	16	*			administration:etablissement-public-foncier-de-vendee impot:taxe-speciale-d-equipement
-p144-t162	17	*			administration:franceagrimer impot:certificats-sanitaires-et-phytosanitaires
-p144-t162	18	*			administration:franceagrimer impot:taxe-pour-l-utilisation-d-expadon
-p144-t162	19	*			administration:agence-de-services-et-de-paiement impot:indemnite-de-defrichement
-p144-t162	20	*			administration:agence-nationale-de-securite-sanitaire-de-l-alimentation-de-l-environnement-et-du-travail impot:taxe-sur-la-vente-des-produits-phytopharmaceutiques
-p144-t162	21	*			administration:afitf impot:accise-sur-les-produits-energetiques
-p144-t162	22	*			categorie-recette:taxes-affectees-plafonnees-lfr-i-et-ii-2014-et-lfi-2015
-p144-t162	23	*			administration:agence-des-cinquante-pas-geometriques-de-guadeloupe impot:taxe-speciale-d-equipement
-p144-t162	24	*			administration:agence-des-cinquante-pas-geometriques-de-martinique impot:taxe-speciale-d-equipement
-p144-t162	25	*			administration:fonds-national-de-gestion-des-risques-en-agriculture impot:contributions-additionnelles-aux-primes-d-assurance
-p144-t162	26	*			administration:institut-de-radioprotection-et-de-surete-nucleaire impot:contribution-annuelle-au-profit-de-l-irsn
-p144-t162	27	*			administration:institut-des-corps-gras impot:taxe-pour-l-institut-des-corps-gras
-p144-t162	28	*			administration:centre-technique-des-industries-de-la-fonderie impot:taxe-pour-le-centre-technique-des-industries-de-la-fonderie
-p144-t162	29	*			administration:centre-technique-industriel-de-la-plasturgie-et-des-composites impot:taxe-pour-le-centre-technique-industriel-de-la-plasturgie-et-des-composites
-p144-t162	30	*			administration:agences-de-l-eau impot:redevances-des-agences-de-l-eau
-p144-t162	31	*			categorie-recette:taxes-affectees-plafonnees-plf-2016
-p144-t162	32	*			categorie-recette:taxes-affectees-plafonnees
-p144-t162	0	2	4000000	1000	
-p144-t162	0	3	2899000	1000	
-p144-t162	0	4	0	1000	
-p144-t162	0	5	10000000	1000	
-p144-t162	0	6	7800000	1000	
-p144-t162	0	7	0	1000	
-p144-t162	0	8	7000000	1000	
-p144-t162	0	9	7000000	1000	
-p144-t162	0	10	0	1000	
-p144-t162	1	5	54000000	1000	
-p144-t162	1	6	54000000	1000	
-p144-t162	1	7	0	1000	
-p144-t162	1	8	54000000	1000	
-p144-t162	1	9	54000000	1000	
-p144-t162	1	10	0	1000	
-p144-t162	2	5	12300000	1000	
-p144-t162	2	6	12800000	1000	
-p144-t162	2	7	500000	1000	
-p144-t162	2	8	11931000	1000	
-p144-t162	2	9	11931000	1000	
-p144-t162	2	10	0	1000	
-p144-t162	3	5	7000000	1000	
-p144-t162	3	6	7000000	1000	
-p144-t162	3	7	0	1000	
-p144-t162	3	8	6790000	1000	
-p144-t162	3	9	6790000	1000	
-p144-t162	3	10	0	1000	
-p144-t162	4	5	25300000	1000	
-p144-t162	4	6	23056000	1000	
-p144-t162	4	7	0	1000	
-p144-t162	4	8	25275000	1000	
-p144-t162	4	9	25275000	1000	
-p144-t162	4	10	0	1000	
-p144-t162	5	5	22100000	1000	
-p144-t162	5	6	13002000	1000	
-p144-t162	5	7	0	1000	
-p144-t162	5	8	14286000	1000	
-p144-t162	5	9	14286000	1000	
-p144-t162	5	10	0	1000	
-p144-t162	6	5	30600000	1000	
-p144-t162	6	6	28026000	1000	
-p144-t162	6	7	0	1000	
-p144-t162	6	8	30600000	1000	
-p144-t162	6	9	30600000	1000	
-p144-t162	6	10	0	1000	
-p144-t162	7	5	83700000	1000	
-p144-t162	7	6	49960000	1000	
-p144-t162	7	7	0	1000	
-p144-t162	7	8	83700000	1000	
-p144-t162	7	9	83700000	1000	
-p144-t162	7	10	0	1000	
-p144-t162	8	5	125200000	1000	
-p144-t162	8	6	108571000	1000	
-p144-t162	8	7	0	1000	
-p144-t162	8	8	192747000	1000	
-p144-t162	8	9	192747000	1000	
-p144-t162	8	10	0	1000	
-p144-t162	9	5	27100000	1000	
-p144-t162	9	6	16121000	1000	
-p144-t162	9	7	0	1000	
-p144-t162	10	5	23700000	1000	
-p144-t162	10	6	20994000	1000	
-p144-t162	10	7	0	1000	
-p144-t162	11	5	80200000	1000	
-p144-t162	11	6	80200000	1000	
-p144-t162	11	7	0	1000	
-p144-t162	11	8	80200000	1000	
-p144-t162	11	9	80200000	1000	
-p144-t162	11	10	0	1000	
-p144-t162	12	5	19600000	1000	
-p144-t162	12	6	11945000	1000	
-p144-t162	12	7	0	1000	
-p144-t162	13	5	12100000	1000	
-p144-t162	13	6	8993000	1000	
-p144-t162	13	7	0	1000	
-p144-t162	13	8	9890000	1000	
-p144-t162	13	9	9890000	1000	
-p144-t162	13	10	0	1000	
-p144-t162	14	5	31800000	1000	
-p144-t162	14	6	15792000	1000	
-p144-t162	14	7	0	1000	
-p144-t162	14	8	19754000	1000	
-p144-t162	14	9	19754000	1000	
-p144-t162	14	10	0	1000	
-p144-t162	15	5	21700000	1000	
-p144-t162	15	6	19725000	1000	
-p144-t162	15	7	0	1000	
-p144-t162	15	8	21648000	1000	
-p144-t162	15	9	21648000	1000	
-p144-t162	15	10	0	1000	
-p144-t162	16	5	7700000	1000	
-p144-t162	16	6	7700000	1000	
-p144-t162	16	7	0	1000	
-p144-t162	16	8	7700000	1000	
-p144-t162	16	9	7700000	1000	
-p144-t162	16	10	0	1000	
-p144-t162	17	5	2000000	1000	
-p144-t162	17	6	2000000	1000	
-p144-t162	17	7	0	1000	
-p144-t162	17	8	2000000	1000	
-p144-t162	17	9	2000000	1000	
-p144-t162	17	10	0	1000	
-p144-t162	18	5	2000000	1000	
-p144-t162	18	6	0	1000	
-p144-t162	18	7	0	1000	
-p144-t162	18	8	2000000	1000	
-p144-t162	18	9	2000000	1000	
-p144-t162	18	10	0	1000	
-p144-t162	19	5	18000000	1000	
-p144-t162	19	6	18000000	1000	
-p144-t162	19	7	0	1000	
-p144-t162	19	8	10000000	1000	
-p144-t162	19	9	10000000	1000	
-p144-t162	19	10	0	1000	
-p144-t162	20	5	4200000	1000	
-p144-t162	20	6	4000000	1000	
-p144-t162	20	7	0	1000	
-p144-t162	20	8	4200000	1000	
-p144-t162	20	9	4200000	1000	
-p144-t162	20	10	0	1000	
-p144-t162	21	5	1139000000	1000	
-p144-t162	21	6	1139000000	1000	
-p144-t162	21	7	0	1000	
-p144-t162	21	8	715000000	1000	
-p144-t162	21	9	715000000	1000	
-p144-t162	21	10	0	1000	
-p144-t162	22	2	4000000	1000	
-p144-t162	22	3	2899000	1000	
-p144-t162	22	4	0	1000	
-p144-t162	22	5	1759300000	1000	
-p144-t162	22	6	1648685000	1000	
-p144-t162	22	7	500000	1000	
-p144-t162	22	8	1298721000	1000	
-p144-t162	22	9	1298721000	1000	
-p144-t162	22	10	0	1000	
-p144-t162	23	8	1700000	1000	
-p144-t162	23	9	1700000	1000	
-p144-t162	23	10	0	1000	
-p144-t162	24	8	1700000	1000	
-p144-t162	24	9	1700000	1000	
-p144-t162	24	10	0	1000	
-p144-t162	25	8	60000000	1000	
-p144-t162	25	9	60000000	1000	
-p144-t162	25	10	0	1000	
-p144-t162	26	8	62500000	1000	
-p144-t162	26	9	62500000	1000	
-p144-t162	26	10	0	1000	
-p144-t162	27	8	404000	1000	
-p144-t162	27	9	404000	1000	
-p144-t162	27	10	0	1000	
-p144-t162	28	8	1159000	1000	
-p144-t162	28	9	1159000	1000	
-p144-t162	28	10	0	1000	
-p144-t162	29	8	3000000	1000	
-p144-t162	29	9	3000000	1000	
-p144-t162	29	10	0	1000	
-p144-t162	30	8	2300000000	1000	
-p144-t162	30	9	2227119000	1000	
-p144-t162	30	10	0	1000	
-p144-t162	31	8	2430463000	1000	
-p144-t162	31	9	2357582000	1000	
-p144-t162	31	10	0	1000	
-p144-t162	32	2	5577906000	1000	
-p144-t162	32	3	5629587000	1000	
-p144-t162	32	4	295696000	1000	
-p144-t162	32	5	7052960000	1000	
-p144-t162	32	6	7245221000	1000	
-p144-t162	32	7	390692000	1000	
-p144-t162	32	8	8686532000	1000	
-p144-t162	32	9	9052454000	1000	
-p144-t162	32	10	451565000	1000	
+lieu	position	valeur	facteur	tags
+*	*			unite:euro
+p016-t199	*:1			etape:execution exercice:2014
+p016-t199	*:2			etape:lfi exercice:2015
+p016-t199	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p016-t199	*:8			etape:plf exercice:2016
+p016-t199	0:*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-brute
+p016-t199	1:*			ligne-recette:1101
+p016-t199	2:*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
+p016-t199	3:*			ligne-recette:1301
+p016-t199	4:*			budget:budget-general grandeur:recette-brute impot:contribution-sociale-sur-les-benefices
+p016-t199	5:*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p016-t199	6:*			ligne-recette:1501
+p016-t199	7:*			ligne-recette:1601
+p016-t199	8:*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p016-t199	9:*			budget:budget-general grandeur:remboursements-et-degrevements
+p016-t199	10:*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu
+p016-t199	11:*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
+p016-t199	12:*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
+p016-t199	13:*			budget:budget-general categorie-recette:autres-remboursements-d-impots-d-etat grandeur:remboursements-et-degrevements
+p016-t199	14:*			budget:budget-general categorie-recette:remboursements-d-impots-locaux grandeur:remboursements-et-degrevements
+p016-t199	15:*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
+p016-t199	16:*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
+p016-t199	17:*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
+p016-t199	18:*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
+p016-t199	19:*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p016-t199	20:*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
+p016-t199	21:*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
+p016-t199	22:*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
+p016-t199	23:*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
+p016-t199	24:*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
+p016-t199	25:*			budget:budget-general grandeur:recette-nette
+p016-t199	26:*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
+p016-t199	27:*			budget:budget-general grandeur:recette-nette
+p016-t199	0:1	370437000000	1000000	
+p016-t199	0:2	378566000000	1000000	
+p016-t199	0:3	380994000000	1000000	
+p016-t199	0:8	386130000000	1000000	
+p016-t199	1:1	75389000000	1000000	
+p016-t199	1:2	75305000000	1000000	
+p016-t199	1:3	76047000000	1000000	
+p016-t199	1:8	76687000000	1000000	
+p016-t199	2:1	2780000000	1000000	
+p016-t199	2:2	2952000000	1000000	
+p016-t199	2:3	2936000000	1000000	
+p016-t199	2:8	3034000000	1000000	
+p016-t199	3:1	57304000000	1000000	
+p016-t199	3:2	56913000000	1000000	
+p016-t199	3:3	59286000000	1000000	
+p016-t199	3:8	57549000000	1000000	
+p016-t199	4:1	1133000000	1000000	
+p016-t199	4:2	1196000000	1000000	
+p016-t199	4:3	1119000000	1000000	
+p016-t199	4:8	1192000000	1000000	
+p016-t199	5:1	13569000000	1000000	
+p016-t199	5:2	14087000000	1000000	
+p016-t199	5:3	14534000000	1000000	
+p016-t199	5:8	14642000000	1000000	
+p016-t199	6:1	13225000000	1000000	
+p016-t199	6:2	14010000000	1000000	
+p016-t199	6:3	13905000000	1000000	
+p016-t199	6:8	15595000000	1000000	
+p016-t199	7:1	187931000000	1000000	
+p016-t199	7:2	193280000000	1000000	
+p016-t199	7:3	192644000000	1000000	
+p016-t199	7:8	195891000000	1000000	
+p016-t199	8:1	19107000000	1000000	
+p016-t199	8:2	20823000000	1000000	
+p016-t199	8:3	20523000000	1000000	
+p016-t199	8:8	21540000000	1000000	
+p016-t199	9:1	96131000000	1000000	
+p016-t199	9:2	99475000000	1000000	
+p016-t199	9:3	102783000000	1000000	
+p016-t199	9:8	100164000000	1000000	
+p016-t199	10:1	6165000000	1000000	
+p016-t199	10:2	6356000000	1000000	
+p016-t199	10:3	6436000000	1000000	
+p016-t199	10:8	4385000000	1000000	
+p016-t199	11:1	21976000000	1000000	
+p016-t199	11:2	23184000000	1000000	
+p016-t199	11:3	25831000000	1000000	
+p016-t199	11:8	24667000000	1000000	
+p016-t199	12:1	49579000000	1000000	
+p016-t199	12:2	50659000000	1000000	
+p016-t199	12:3	51114000000	1000000	
+p016-t199	12:8	51190000000	1000000	
+p016-t199	13:1	6909000000	1000000	
+p016-t199	13:2	7631000000	1000000	
+p016-t199	13:3	7721000000	1000000	
+p016-t199	13:8	7952000000	1000000	
+p016-t199	14:1	11502000000	1000000	
+p016-t199	14:2	11645000000	1000000	
+p016-t199	14:3	11681000000	1000000	
+p016-t199	14:8	11970000000	1000000	
+p016-t199	15:1	274307000000	1000000	
+p016-t199	15:2	279091000000	1000000	
+p016-t199	15:3	278211000000	1000000	
+p016-t199	15:8	285966000000	1000000	
+p016-t199	16:1	69224000000	1000000	
+p016-t199	16:2	68949000000	1000000	
+p016-t199	16:3	69611000000	1000000	
+p016-t199	16:8	72302000000	1000000	
+p016-t199	17:1	35328000000	1000000	
+p016-t199	17:2	33729000000	1000000	
+p016-t199	17:3	33455000000	1000000	
+p016-t199	17:8	32882000000	1000000	
+p016-t199	18:1	13225000000	1000000	
+p016-t199	18:2	14010000000	1000000	
+p016-t199	18:3	13905000000	1000000	
+p016-t199	18:8	15595000000	1000000	
+p016-t199	19:1	138352000000	1000000	
+p016-t199	19:2	142621000000	1000000	
+p016-t199	19:3	141530000000	1000000	
+p016-t199	19:8	144701000000	1000000	
+p016-t199	20:1	18177000000	1000000	
+p016-t199	20:2	19782000000	1000000	
+p016-t199	20:3	19710000000	1000000	
+p016-t199	20:8	20486000000	1000000	
+p016-t199	21:1	13949000000	1000000	
+p016-t199	21:2	14234000000	1000000	
+p016-t199	21:3	14069000000	1000000	
+p016-t199	21:8	15711000000	1000000	
+p016-t199	22:1	74774000000	1000000	
+p016-t199	22:2	71471000000	1000000	
+p016-t199	22:3	70771000000	1000000	
+p016-t199	22:8	68620000000	1000000	
+p016-t199	23:1	54426000000	1000000	
+p016-t199	23:2	50729000000	1000000	
+p016-t199	23:3	50729000000	1000000	
+p016-t199	23:8	47111000000	1000000	
+p016-t199	24:1	20347000000	1000000	
+p016-t199	24:2	20742000000	1000000	
+p016-t199	24:3	20042000000	1000000	
+p016-t199	24:8	21509000000	1000000	
+p016-t199	25:1	213482000000	1000000	
+p016-t199	25:2	221854000000	1000000	
+p016-t199	25:3	221509000000	1000000	
+p016-t199	25:8	233057000000	1000000	
+p016-t199	26:2	3925000000	1000000	
+p016-t199	26:8	3571000000	1000000	
+p016-t199	27:2	225779000000	1000000	
+p016-t199	27:8	236628000000	1000000	
+p019-t186	*:1			etape:execution exercice:2014
+p019-t186	*:2			etape:lfi exercice:2015
+p019-t186	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p019-t186	*:8			etape:plf exercice:2016
+p019-t186	0:*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
+p019-t186	1:*			ligne-recette:1101
+p019-t186	2:*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
+p019-t186	3:*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:autres
+p019-t186	0:1	69224027000	1000	
+p019-t186	0:2	68949000000	1000	
+p019-t186	0:3	69611000000	1000	
+p019-t186	0:8	72301770000	1000	
+p019-t186	1:1	75389007000	1000	
+p019-t186	1:2	75305000000	1000	
+p019-t186	1:3	76047000000	1000	
+p019-t186	1:8	76686770000	1000	
+p019-t186	2:1	1950657000	1000	
+p019-t186	2:2	1838000000	1000	
+p019-t186	2:3	1934000000	1000	
+p019-t186	2:8	55000000	1000	
+p019-t186	3:1	4214323000	1000	
+p019-t186	3:2	4518000000	1000	
+p019-t186	3:3	4502000000	1000	
+p019-t186	3:8	4330000000	1000	
+p030-t186	*:1			etape:execution exercice:2014
+p030-t186	*:2			etape:lfi exercice:2015
+p030-t186	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p030-t186	*:8			etape:plf exercice:2016
+p030-t186	0:*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
+p030-t186	1:*			ligne-recette:1301
+p030-t186	2:*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
+p030-t186	0:1	35327814000	1000	
+p030-t186	0:2	33729000000	1000	
+p030-t186	0:3	33454815000	1000	
+p030-t186	0:8	32881923000	1000	
+p030-t186	1:1	57303794000	1000	
+p030-t186	1:2	56913000000	1000	
+p030-t186	1:3	59285890000	1000	
+p030-t186	1:8	57548886000	1000	
+p030-t186	2:1	21975980000	1000	
+p030-t186	2:2	23184000000	1000	
+p030-t186	2:3	25831075000	1000	
+p030-t186	2:8	24666963000	1000	
+p040-t186	*:1			etape:execution exercice:2014
+p040-t186	*:2			etape:lfi exercice:2015
+p040-t186	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p040-t186	*:8			etape:plf exercice:2016
+p040-t186	0:*			budget:budget-general grandeur:recette-nette impot:contribution-sociale-sur-les-benefices
+p040-t186	1:*			ligne-recette:1302
+p040-t186	2:*			budget:budget-general grandeur:remboursements-et-degrevements impot:contribution-sociale-sur-les-benefices
+p040-t186	0:1	886705000	1000	
+p040-t186	0:2	961000000	1000	
+p040-t186	0:3	936000000	1000	
+p040-t186	0:8	1027650000	1000	
+p040-t186	1:1	1132520000	1000	
+p040-t186	1:2	1196000000	1000	
+p040-t186	1:3	1119000000	1000	
+p040-t186	1:8	1192074000	1000	
+p040-t186	2:1	245815000	1000	
+p040-t186	2:2	235000000	1000	
+p040-t186	2:3	183000000	1000	
+p040-t186	2:8	164424000	1000	
+p042-t200	*			ligne-recette:1501
+p042-t200	*:1			etape:execution exercice:2014
+p042-t200	*:2			etape:lfi exercice:2015
+p042-t200	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p042-t200	*:8			etape:plf exercice:2016
+p042-t200	0:1	13225356000	1000	
+p042-t200	0:2	14009834000	1000	
+p042-t200	0:3	13905000000	1000	
+p042-t200	0:8	15595246000	1000	
+p042-t200	1:1	13225356000	1000	
+p042-t200	1:2	14009834000	1000	
+p042-t200	1:3	13905000000	1000	
+p042-t200	1:8	15595246000	1000	
+p045-t186	*:1			etape:execution exercice:2014
+p045-t186	*:2			etape:lfi exercice:2015
+p045-t186	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p045-t186	*:8			etape:plf exercice:2016
+p045-t186	0:*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
+p045-t186	1:*			ligne-recette:1601
+p045-t186	2:*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
+p045-t186	0:1	138352075000	1000	
+p045-t186	0:2	142621170000	1000	
+p045-t186	0:3	141530000000	1000	
+p045-t186	0:8	144701000000	1000	
+p045-t186	1:1	187931363000	1000	
+p045-t186	1:2	193280170000	1000	
+p045-t186	1:3	192644000000	1000	
+p045-t186	1:8	195891000000	1000	
+p045-t186	2:1	49579288000	1000	
+p045-t186	2:2	50659000000	1000	
+p045-t186	2:3	51114000000	1000	
+p045-t186	2:8	51190000000	1000	
+p049-t186	*:1			etape:execution exercice:2014
+p049-t186	*:2			etape:lfi exercice:2015
+p049-t186	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p049-t186	*:8			etape:plf exercice:2016
+p049-t186	0:*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
+p049-t186	1:*			ligne-recette:1201
+p049-t186	0:1	2779753000	1000	
+p049-t186	0:2	2951800000	1000	
+p049-t186	0:3	2936000000	1000	
+p049-t186	0:8	3034000000	1000	
+p049-t186	1:1	2779753000	1000	
+p049-t186	1:2	2951800000	1000	
+p049-t186	1:3	2936000000	1000	
+p049-t186	1:8	3034000000	1000	
+p050-t186	*:1			etape:execution exercice:2014
+p050-t186	*:2			etape:lfi exercice:2015
+p050-t186	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p050-t186	*:8			etape:plf exercice:2016
+p050-t186	0:*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
+p050-t186	1:*			ligne-recette:1401
+p050-t186	2:*			ligne-recette:1402
+p050-t186	4:*			ligne-recette:1404
+p050-t186	5:*			ligne-recette:1405
+p050-t186	6:*			ligne-recette:1406
+p050-t186	7:*			ligne-recette:1407
+p050-t186	8:*			ligne-recette:1408
+p050-t186	10:*			ligne-recette:1410
+p050-t186	11:*			ligne-recette:1411
+p050-t186	12:*			ligne-recette:1412
+p050-t186	13:*			ligne-recette:1413
+p050-t186	14:*			ligne-recette:1415
+p050-t186	15:*			ligne-recette:1416
+p050-t186	16:*			ligne-recette:1421
+p050-t186	17:*			ligne-recette:1497
+p050-t186	18:*			ligne-recette:1498
+p050-t186	19:*			ligne-recette:1499
+p050-t186	0:1	13569051000	1000	
+p050-t186	0:2	14087233000	1000	
+p050-t186	0:3	14534369000	1000	
+p050-t186	0:8	14641891000	1000	
+p050-t186	1:1	660131000	1000	
+p050-t186	1:2	649000000	1000	
+p050-t186	1:3	638000000	1000	
+p050-t186	1:8	644000000	1000	
+p050-t186	2:1	3484954000	1000	
+p050-t186	2:2	3583000000	1000	
+p050-t186	2:3	3704000000	1000	
+p050-t186	2:8	3866912000	1000	
+p050-t186	3:2	0	1000	ligne-recette:1403
+p050-t186	4:1	91095000	1000	
+p050-t186	4:2	0	1000	
+p050-t186	4:3	48000000	1000	
+p050-t186	4:8	780000000	1000	
+p050-t186	5:1	2900000	1000	
+p050-t186	5:2	0	1000	
+p050-t186	5:3	7000000	1000	
+p050-t186	5:8	7000000	1000	
+p050-t186	6:1	5197987000	1000	
+p050-t186	6:2	5588000000	1000	
+p050-t186	6:3	5588000000	1000	
+p050-t186	6:8	5552000000	1000	
+p050-t186	7:1	33956000	1000	
+p050-t186	7:2	33000000	1000	
+p050-t186	7:3	34000000	1000	
+p050-t186	7:8	34000000	1000	
+p050-t186	8:1	74321000	1000	
+p050-t186	8:2	96000000	1000	
+p050-t186	8:3	131000000	1000	
+p050-t186	8:8	124000000	1000	
+p050-t186	9:2	0	1000	ligne-recette:1409
+p050-t186	10:1	120634000	1000	
+p050-t186	10:2	0	1000	
+p050-t186	10:3	20000000	1000	
+p050-t186	10:8	0	1000	
+p050-t186	11:1	18779000	1000	
+p050-t186	11:2	23000000	1000	
+p050-t186	11:3	19200000	1000	
+p050-t186	11:8	19680000	1000	
+p050-t186	12:1	34885000	1000	
+p050-t186	12:2	29550000	1000	
+p050-t186	12:3	35664000	1000	
+p050-t186	12:8	36556000	1000	
+p050-t186	13:1	76789000	1000	
+p050-t186	13:2	94000000	1000	
+p050-t186	13:3	82505000	1000	
+p050-t186	13:8	84568000	1000	
+p050-t186	14:1	155000	1000	
+p050-t186	14:2	0	1000	
+p050-t186	15:1	6994000	1000	
+p050-t186	15:2	200000000	1000	
+p050-t186	15:3	207000000	1000	
+p050-t186	15:8	212175000	1000	
+p050-t186	16:1	7136000	1000	
+p050-t186	16:2	0	1000	
+p050-t186	16:3	6000000	1000	
+p050-t186	16:8	0	1000	
+p050-t186	17:1	920000	1000	
+p050-t186	17:2	0	1000	
+p050-t186	17:3	0	1000	
+p050-t186	17:8	0	1000	
+p050-t186	18:1	81268000	1000	
+p050-t186	18:2	0	1000	
+p050-t186	18:3	50000000	1000	
+p050-t186	18:8	0	1000	
+p050-t186	19:1	3676147000	1000	
+p050-t186	19:2	3791683000	1000	
+p050-t186	19:3	3964000000	1000	
+p050-t186	19:8	3281000000	1000	
+p057-t200	*:1			etape:execution exercice:2014
+p057-t200	*:2			etape:lfi exercice:2015
+p057-t200	*:3			edition:2016 exercice:2015 publication:plf statut:prevision
+p057-t200	*:8			etape:plf exercice:2016
+p057-t200	0:*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
+p057-t200	1:*			ligne-recette:1701
+p057-t200	2:*			ligne-recette:1702
+p057-t200	3:*			ligne-recette:1703
+p057-t200	4:*			ligne-recette:1704
+p057-t200	5:*			ligne-recette:1705
+p057-t200	6:*			ligne-recette:1706
+p057-t200	7:*			ligne-recette:1707
+p057-t200	8:*			ligne-recette:1711
+p057-t200	10:*			ligne-recette:1713
+p057-t200	11:*			ligne-recette:1714
+p057-t200	13:*			ligne-recette:1716
+p057-t200	14:*			ligne-recette:1721
+p057-t200	15:*			ligne-recette:1722
+p057-t200	16:*			ligne-recette:1723
+p057-t200	19:*			ligne-recette:1753
+p057-t200	20:*			ligne-recette:1754
+p057-t200	21:*			ligne-recette:1755
+p057-t200	22:*			ligne-recette:1756
+p057-t200	24:*			ligne-recette:1758
+p057-t200	27:*			ligne-recette:1768
+p057-t200	28:*			ligne-recette:1769
+p057-t200	30:*			ligne-recette:1774
+p057-t200	31:*			ligne-recette:1776
+p057-t200	32:*			ligne-recette:1777
+p057-t200	33:*			ligne-recette:1780
+p057-t200	34:*			ligne-recette:1781
+p057-t200	35:*			ligne-recette:1782
+p057-t200	36:*			ligne-recette:1785
+p057-t200	37:*			ligne-recette:1786
+p057-t200	38:*			ligne-recette:1787
+p057-t200	39:*			ligne-recette:1788
+p057-t200	40:*			ligne-recette:1789
+p057-t200	41:*			ligne-recette:1790
+p057-t200	42:*			ligne-recette:1797
+p057-t200	43:*			ligne-recette:1798
+p057-t200	44:*			ligne-recette:1799
+p057-t200	0:1	19106645000	1000	
+p057-t200	0:2	20822736000	1000	
+p057-t200	0:3	20523066000	1000	
+p057-t200	0:8	21539902000	1000	
+p057-t200	1:1	418449000	1000	
+p057-t200	1:2	437000000	1000	
+p057-t200	1:3	427000000	1000	
+p057-t200	1:8	437675000	1000	
+p057-t200	2:1	147336000	1000	
+p057-t200	2:2	168000000	1000	
+p057-t200	2:3	150000000	1000	
+p057-t200	2:8	153750000	1000	
+p057-t200	3:1	450000	1000	
+p057-t200	3:2	0	1000	
+p057-t200	3:3	0	1000	
+p057-t200	3:8	0	1000	
+p057-t200	4:1	8796000	1000	
+p057-t200	4:2	13250000	1000	
+p057-t200	4:3	9000000	1000	
+p057-t200	4:8	9000000	1000	
+p057-t200	5:1	1462105000	1000	
+p057-t200	5:2	1386000000	1000	
+p057-t200	5:3	1509000000	1000	
+p057-t200	5:8	1515000000	1000	
+p057-t200	6:1	8869841000	1000	
+p057-t200	6:2	9807000000	1000	
+p057-t200	6:3	9707000000	1000	
+p057-t200	6:8	10117000000	1000	
+p057-t200	7:1	549373000	1000	
+p057-t200	7:2	557150000	1000	
+p057-t200	7:3	566000000	1000	
+p057-t200	7:8	580150000	1000	
+p057-t200	8:1	498948000	1000	
+p057-t200	8:2	513000000	1000	
+p057-t200	8:3	510000000	1000	
+p057-t200	8:8	522750000	1000	
+p057-t200	9:2	0	1000	ligne-recette:1712
+p057-t200	10:1	358561000	1000	
+p057-t200	10:2	357318000	1000	
+p057-t200	10:3	369000000	1000	
+p057-t200	10:8	378225000	1000	
+p057-t200	11:1	118967000	1000	
+p057-t200	11:2	132196000	1000	
+p057-t200	11:3	130000000	1000	
+p057-t200	11:8	133250000	1000	
+p057-t200	12:2	0	1000	ligne-recette:1715
+p057-t200	13:1	175176000	1000	
+p057-t200	13:2	158000000	1000	
+p057-t200	13:3	179000000	1000	
+p057-t200	13:8	183475000	1000	
+p057-t200	14:1	218678000	1000	
+p057-t200	14:2	247050000	1000	
+p057-t200	14:3	213000000	1000	
+p057-t200	14:8	267825000	1000	
+p057-t200	15:1	150000000	1000	
+p057-t200	15:2	152850000	1000	
+p057-t200	15:3	150000000	1000	
+p057-t200	15:8	150000000	1000	
+p057-t200	16:1	73000	1000	
+p057-t200	16:2	0	1000	
+p057-t200	16:3	0	1000	
+p057-t200	16:8	0	1000	
+p057-t200	17:2	0	1000	ligne-recette:1725
+p057-t200	18:2	0	1000	ligne-recette:1751
+p057-t200	19:1	322638000	1000	
+p057-t200	19:2	1028070000	1000	
+p057-t200	19:3	657100000	1000	
+p057-t200	19:8	949500000	1000	
+p057-t200	20:1	4861000	1000	
+p057-t200	20:2	10400000	1000	
+p057-t200	20:3	6000000	1000	
+p057-t200	20:8	6000000	1000	
+p057-t200	21:1	48497000	1000	
+p057-t200	21:2	40000000	1000	
+p057-t200	21:3	50000000	1000	
+p057-t200	21:8	51250000	1000	
+p057-t200	22:1	344353000	1000	
+p057-t200	22:2	412480000	1000	
+p057-t200	22:3	273000000	1000	
+p057-t200	22:8	248836000	1000	
+p057-t200	23:2	0	1000	ligne-recette:1757
+p057-t200	24:1	29032000	1000	
+p057-t200	24:2	28000000	1000	
+p057-t200	24:3	30000000	1000	
+p057-t200	24:8	2080000	1000	
+p057-t200	25:2	0	1000	ligne-recette:1761
+p057-t200	26:2	0	1000	ligne-recette:1766
+p057-t200	27:1	169811000	1000	
+p057-t200	27:2	167000000	1000	
+p057-t200	27:3	170000000	1000	
+p057-t200	27:8	170000000	1000	
+p057-t200	28:1	5685000	1000	
+p057-t200	28:2	4220000	1000	
+p057-t200	28:3	6000000	1000	
+p057-t200	28:8	6000000	1000	
+p057-t200	29:2	0	1000	ligne-recette:1773
+p057-t200	30:1	49315000	1000	
+p057-t200	30:2	51970000	1000	
+p057-t200	30:3	50000000	1000	
+p057-t200	30:8	51250000	1000	
+p057-t200	31:1	50812000	1000	
+p057-t200	31:2	53160000	1000	
+p057-t200	31:3	52000000	1000	
+p057-t200	31:8	53300000	1000	
+p057-t200	32:1	26795000	1000	
+p057-t200	32:2	29000000	1000	
+p057-t200	32:3	27000000	1000	
+p057-t200	32:8	27675000	1000	
+p057-t200	33:1	76380000	1000	
+p057-t200	33:2	73800000	1000	
+p057-t200	33:3	54000000	1000	
+p057-t200	33:8	26600000	1000	
+p057-t200	34:1	576664000	1000	
+p057-t200	34:2	587600000	1000	
+p057-t200	34:3	577000000	1000	
+p057-t200	34:8	591425000	1000	
+p057-t200	35:1	29802000	1000	
+p057-t200	35:2	29550000	1000	
+p057-t200	35:3	30000000	1000	
+p057-t200	35:8	25750000	1000	
+p057-t200	36:1	2077092000	1000	
+p057-t200	36:2	2033000000	1000	
+p057-t200	36:3	2151265000	1000	
+p057-t200	36:8	2207275000	1000	
+p057-t200	37:1	688910000	1000	
+p057-t200	37:2	673000000	1000	
+p057-t200	37:3	671930000	1000	
+p057-t200	37:8	671930000	1000	
+p057-t200	38:1	452375000	1000	
+p057-t200	38:2	486000000	1000	
+p057-t200	38:3	443635000	1000	
+p057-t200	38:8	431935000	1000	
+p057-t200	39:1	185728000	1000	
+p057-t200	39:2	199000000	1000	
+p057-t200	39:3	219572000	1000	
+p057-t200	39:8	283334000	1000	
+p057-t200	40:1	61328000	1000	
+p057-t200	40:2	67000000	1000	
+p057-t200	40:3	57564000	1000	
+p057-t200	40:8	54505000	1000	
+p057-t200	41:1	7445000	1000	
+p057-t200	41:2	0	1000	
+p057-t200	41:3	0	1000	
+p057-t200	41:8	0	1000	
+p057-t200	42:1	770648000	1000	
+p057-t200	42:2	741600000	1000	
+p057-t200	42:3	910000000	1000	
+p057-t200	42:8	932750000	1000	
+p057-t200	43:1	8221000	1000	
+p057-t200	43:2	0	1000	
+p057-t200	43:3	2000000	1000	
+p057-t200	43:8	0	1000	
+p057-t200	44:1	143500000	1000	
+p057-t200	44:2	179072000	1000	
+p057-t200	44:3	166000000	1000	
+p057-t200	44:8	300407000	1000	
+p140-t224	*			grandeur:plafond-d-affectation
+p140-t224	*:1			etape:lfi exercice:2015
+p140-t224	*:2			calcul:variation-par-mesures-de-perimetre etape:plf exercice:2016
+p140-t224	*:3			calcul:variation-par-mesures-de-transfert etape:plf exercice:2016
+p140-t224	*:4			calcul:variation-par-baisse-de-plafond etape:plf exercice:2016
+p140-t224	*:5			calcul:variation-par-hausse-de-plafond etape:plf exercice:2016
+p140-t224	*:6			etape:plf exercice:2016
+p140-t224	0:*			categorie-recette:taxes-affectees-plafonnees
+p140-t224	1:*			categorie-recette:taxes-affectees-plafonnees-deja-plafonnees-en-2015
+p140-t224	2:*			categorie-recette:taxes-affectees-plafonnees-nouvellement-plafonnees
+p140-t224	3:*			administration:afitf impot:accise-sur-les-produits-energetiques
+p140-t224	4:*			categorie-recette:contributions-exceptionnelles-des-affectataires
+p140-t224	5:*			administration:agences-de-l-eau categorie-recette:contributions-exceptionnelles-des-affectataires
+p140-t224	6:*			administration:caisse-de-garantie-du-logement-locatif-social categorie-recette:contributions-exceptionnelles-des-affectataires
+p140-t224	7:*			administration:agence-de-l-environnement-et-de-la-maitrise-de-l-energie categorie-recette:contributions-exceptionnelles-des-affectataires
+p140-t224	8:*			administration:centre-national-du-cinema-et-de-l-image-animee categorie-recette:contributions-exceptionnelles-des-affectataires
+p140-t224	9:*			categorie-recette:taxes-affectees-plafonnees-incluses-dans-la-norme-de-depense
+p140-t224	0:1	5914000000	1000000	
+p140-t224	0:2	3629000000	1000000	
+p140-t224	0:3	-116000000	1000000	
+p140-t224	0:4	-802000000	1000000	
+p140-t224	0:5	62000000	1000000	
+p140-t224	0:6	8687000000	1000000	
+p140-t224	1:1	5914000000	1000000	
+p140-t224	1:2	-3000000	1000000	
+p140-t224	1:3	-116000000	1000000	
+p140-t224	1:4	-310000000	1000000	
+p140-t224	1:5	62000000	1000000	
+p140-t224	1:6	5546000000	1000000	
+p140-t224	2:2	2493000000	1000000	
+p140-t224	2:4	-68000000	1000000	
+p140-t224	2:6	2426000000	1000000	
+p140-t224	3:2	1139000000	1000000	
+p140-t224	3:4	-424000000	1000000	
+p140-t224	3:6	715000000	1000000	
+p140-t224	4:4	-425000000	1000000	
+p140-t224	4:6	-425000000	1000000	
+p140-t224	5:4	-175000000	1000000	
+p140-t224	5:6	-175000000	1000000	
+p140-t224	6:4	-100000000	1000000	
+p140-t224	6:6	-100000000	1000000	
+p140-t224	7:4	-90000000	1000000	
+p140-t224	7:6	-90000000	1000000	
+p140-t224	8:4	-60000000	1000000	
+p140-t224	8:6	-60000000	1000000	
+p140-t224	9:1	5914000000	1000000	
+p140-t224	9:2	3629000000	1000000	
+p140-t224	9:3	-116000000	1000000	
+p140-t224	9:4	-1227000000	1000000	
+p140-t224	9:5	62000000	1000000	
+p140-t224	9:6	8262000000	1000000	
+p141-t368	*:2			etape:execution exercice:2014 grandeur:plafond-d-affectation
+p141-t368	*:3			etape:execution exercice:2014 grandeur:recette
+p141-t368	*:4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
+p141-t368	*:5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
+p141-t368	*:6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
+p141-t368	*:7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
+p141-t368	*:8			etape:plf exercice:2016 grandeur:plafond-d-affectation
+p141-t368	*:9			etape:plf exercice:2016 grandeur:recette
+p141-t368	*:10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
+p141-t368	0:*			administration:agence-de-l-environnement-et-de-la-maitrise-de-l-energie impot:taxe-generale-sur-les-activites-polluantes
+p141-t368	1:*			administration:afitf impot:taxe-due-par-les-concessionnaires-d-autoroutes
+p141-t368	2:*			administration:agence-de-gestion-et-de-recouvrement-des-avoirs-saisis-et-confisques impot:produits-de-la-vente-de-biens-confisques
+p141-t368	3:*			administration:agence-nationale-de-l-habitat impot:taxe-annuelle-sur-les-logements-vacants
+p141-t368	4:*			administration:agence-nationale-pour-la-gestion-des-dechets-radioactifs impot:taxe-additionnelle-a-la-taxe-sur-les-installations-nucleaires-de-base-recherche
+p141-t368	5:*			administration:agence-nationale-des-titres-securises impot:droits-de-timbre-sur-les-cartes-nationales-d-identite
+p141-t368	6:*			administration:agence-nationale-des-titres-securises impot:droits-de-timbre-sur-les-passeports-securises
+p141-t368	7:*			administration:agence-nationale-des-titres-securises impot:taxe-sur-les-titres-de-sejour-et-de-voyage-electroniques
+p141-t368	8:*			administration:agence-nationale-des-titres-securises impot:taxe-pour-la-gestion-des-certificats-d-immatriculation-des-vehicules
+p141-t368	9:*			administration:autorite-de-regulation-des-activites-ferroviaires-et-routieres impot:droit-du-par-les-entreprises-ferroviaires-pour-l-autorite-de-regulation-des-activites-ferroviaires
+p141-t368	10:*			administration:association-pour-le-soutien-du-theatre-prive impot:taxe-sur-les-spectacles
+p141-t368	11:*			administration:conservatoire-du-littoral impot:droit-de-francisation-et-de-navigation
+p141-t368	12:*			administration:centres-techniques-industriels-des-materiaux-de-construction impot:taxe-pour-le-developpement-des-industries-des-materiaux-de-construction
+p141-t368	13:*			administration:centre-national-pour-le-developpement-du-sport impot:prelevement-sur-les-paris-sportifs-en-ligne
+p141-t368	14:*			administration:centre-national-pour-le-developpement-du-sport impot:prelevement-sur-les-jeux-exploites-par-la-francaise-des-jeux-hors-paris-sportifs
+p141-t368	15:*			administration:centre-national-pour-le-developpement-du-sport impot:contribution-sur-la-cession-des-droits-de-diffusion-televisee-de-manifestations-sportives
+p141-t368	16:*			administration:centre-national-du-livre impot:taxe-sur-l-edition-des-ouvrages-de-librairie
+p141-t368	0:2	448700000	1000	
+p141-t368	0:3	498600000	1000	
+p141-t368	0:4	49900000	1000	
+p141-t368	0:5	448700000	1000	
+p141-t368	0:6	498600000	1000	
+p141-t368	0:7	49900000	1000	
+p141-t368	0:8	448700000	1000	
+p141-t368	0:9	498600000	1000	
+p141-t368	0:10	49900000	1000	
+p141-t368	1:2	610000000	1000	
+p141-t368	1:3	570502000	1000	
+p141-t368	1:4	0	1000	
+p141-t368	1:5	561000000	1000	
+p141-t368	1:6	561000000	1000	
+p141-t368	1:7	0	1000	
+p141-t368	1:8	566000000	1000	
+p141-t368	1:9	566000000	1000	
+p141-t368	1:10	0	1000	
+p141-t368	2:2	1806000	1000	
+p141-t368	2:3	1806000	1000	
+p141-t368	2:4	0	1000	
+p141-t368	2:5	1806000	1000	
+p141-t368	2:6	1806000	1000	
+p141-t368	2:7	0	1000	
+p141-t368	2:8	1806000	1000	
+p141-t368	2:9	1806000	1000	
+p141-t368	2:10	0	1000	
+p141-t368	3:2	21000000	1000	
+p141-t368	3:3	55000000	1000	
+p141-t368	3:4	34000000	1000	
+p141-t368	3:5	61000000	1000	
+p141-t368	3:6	61000000	1000	
+p141-t368	3:7	0	1000	
+p141-t368	3:8	21000000	1000	
+p141-t368	3:9	61000000	1000	
+p141-t368	3:10	40000000	1000	
+p141-t368	4:2	120000000	1000	
+p141-t368	4:3	115328000	1000	
+p141-t368	4:4	0	1000	
+p141-t368	4:5	100000000	1000	
+p141-t368	4:6	98319000	1000	
+p141-t368	4:7	0	1000	
+p141-t368	4:8	85000000	1000	
+p141-t368	4:9	83965000	1000	
+p141-t368	4:10	0	1000	
+p141-t368	5:2	11250000	1000	
+p141-t368	5:3	20329000	1000	
+p141-t368	5:4	9079000	1000	
+p141-t368	5:5	11250000	1000	
+p141-t368	5:6	20329000	1000	
+p141-t368	5:7	9079000	1000	
+p141-t368	5:8	11250000	1000	
+p141-t368	5:9	20329000	1000	
+p141-t368	5:10	9079000	1000	
+p141-t368	6:2	96750000	1000	
+p141-t368	6:3	107500000	1000	
+p141-t368	6:4	10750000	1000	
+p141-t368	6:5	118750000	1000	
+p141-t368	6:6	118750000	1000	
+p141-t368	6:7	0	1000	
+p141-t368	6:8	118750000	1000	
+p141-t368	6:9	118750000	1000	
+p141-t368	6:10	0	1000	
+p141-t368	7:2	14490000	1000	
+p141-t368	7:3	18204000	1000	
+p141-t368	7:4	3714000	1000	
+p141-t368	7:5	14490000	1000	
+p141-t368	7:6	18204000	1000	
+p141-t368	7:7	3714000	1000	
+p141-t368	7:8	14490000	1000	
+p141-t368	7:9	18204000	1000	
+p141-t368	7:10	3714000	1000	
+p141-t368	8:2	38700000	1000	
+p141-t368	8:3	39963000	1000	
+p141-t368	8:4	1263000	1000	
+p141-t368	8:5	38700000	1000	
+p141-t368	8:6	40000000	1000	
+p141-t368	8:7	1300000	1000	
+p141-t368	8:8	36200000	1000	
+p141-t368	8:9	40000000	1000	
+p141-t368	8:10	3800000	1000	
+p141-t368	9:2	0	1000	
+p141-t368	9:3	0	1000	
+p141-t368	9:4	0	1000	
+p141-t368	9:5	11000000	1000	
+p141-t368	9:6	10100000	1000	
+p141-t368	9:7	0	1000	
+p141-t368	9:8	10457000	1000	
+p141-t368	9:9	10100000	1000	
+p141-t368	9:10	0	1000	
+p141-t368	10:2	8000000	1000	
+p141-t368	10:3	5688000	1000	
+p141-t368	10:4	0	1000	
+p141-t368	10:5	8000000	1000	
+p141-t368	10:6	6600000	1000	
+p141-t368	10:7	0	1000	
+p141-t368	10:8	8000000	1000	
+p141-t368	10:9	8000000	1000	
+p141-t368	10:10	0	1000	
+p141-t368	11:2	37000000	1000	
+p141-t368	11:3	42600000	1000	
+p141-t368	11:4	5600000	1000	
+p141-t368	11:5	37000000	1000	
+p141-t368	11:6	42600000	1000	
+p141-t368	11:7	5600000	1000	
+p141-t368	11:8	37000000	1000	
+p141-t368	11:9	42600000	1000	
+p141-t368	11:10	5600000	1000	
+p141-t368	12:2	15000000	1000	
+p141-t368	12:3	13597000	1000	
+p141-t368	12:4	0	1000	
+p141-t368	12:5	14500000	1000	
+p141-t368	12:6	13125000	1000	
+p141-t368	12:7	0	1000	
+p141-t368	12:8	14000000	1000	
+p141-t368	12:9	13125000	1000	
+p141-t368	12:10	0	1000	
+p141-t368	13:2	31000000	1000	
+p141-t368	13:3	52712000	1000	
+p141-t368	13:4	21712000	1000	
+p141-t368	13:5	34600000	1000	
+p141-t368	13:6	61001000	1000	
+p141-t368	13:7	26401000	1000	
+p141-t368	13:8	32300000	1000	
+p141-t368	13:9	75752000	1000	
+p141-t368	13:10	43452000	1000	
+p141-t368	14:2	176300000	1000	
+p141-t368	14:3	196996000	1000	
+p141-t368	14:4	20696000	1000	
+p141-t368	14:5	170500000	1000	
+p141-t368	14:6	206964000	1000	
+p141-t368	14:7	36464000	1000	
+p141-t368	14:8	163450000	1000	
+p141-t368	14:9	212794000	1000	
+p141-t368	14:10	49344000	1000	
+p141-t368	15:2	40900000	1000	
+p141-t368	15:3	42522000	1000	
+p141-t368	15:4	1622000	1000	
+p141-t368	15:5	40900000	1000	
+p141-t368	15:6	41300000	1000	
+p141-t368	15:7	400000	1000	
+p141-t368	15:8	40900000	1000	
+p141-t368	15:9	49300000	1000	
+p141-t368	15:10	8400000	1000	
+p141-t368	16:2	5300000	1000	
+p141-t368	16:3	4672000	1000	
+p141-t368	16:4	0	1000	
+p141-t368	16:5	5300000	1000	
+p141-t368	16:6	4900000	1000	
+p141-t368	16:7	0	1000	
+p141-t368	16:8	5300000	1000	
+p141-t368	16:9	4900000	1000	
+p141-t368	16:10	0	1000	
+p142-t143	*:2			etape:execution exercice:2014 grandeur:plafond-d-affectation
+p142-t143	*:3			etape:execution exercice:2014 grandeur:recette
+p142-t143	*:4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
+p142-t143	*:5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
+p142-t143	*:6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
+p142-t143	*:7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
+p142-t143	*:8			etape:plf exercice:2016 grandeur:plafond-d-affectation
+p142-t143	*:9			etape:plf exercice:2016 grandeur:recette
+p142-t143	*:10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
+p142-t143	0:*			administration:centre-national-du-livre impot:taxe-sur-l-edition-des-ouvrages-de-librairie
+p142-t143	1:*			administration:centre-national-du-livre impot:taxe-sur-les-appareils-de-reproduction-ou-d-impression
+p142-t143	2:*			administration:centre-national-de-la-chanson-des-varietes-et-du-jazz impot:taxe-sur-les-spectacles-de-varietes
+p142-t143	3:*			administration:comite-de-developpement-et-de-promotion-de-l-habillement impot:taxe-pour-le-developpement-des-industries-de-l-habillement
+p142-t143	4:*			administration:comite-professionnel-de-developpement-des-industries-francaises-de-l-ameublement-et-du-bois-codifab-et-institut-technologique-fcba impot:taxe-pour-le-developpement-des-industries-de-l-ameublement-et-du-bois
+p142-t143	5:*			administration:comite-professionnel-de-developpement-cuir-chaussure-maroquinerie impot:taxe-pour-le-developpement-des-industries-du-cuir-et-de-la-chaussure
+p142-t143	6:*			administration:centre-technique-de-la-conservation-des-produits-agricoles impot:taxe-pour-le-developpement-de-l-industrie-de-la-conservation-des-produits-agricoles
+p142-t143	7:*			administration:centres-techniques-industriels-de-la-mecanique-et-de-la-construction-metallique impot:taxe-pour-le-developpement-des-industries-de-la-mecanique-et-de-la-construction-metallique
+p142-t143	8:*			administration:etablissement-public-de-securite-ferroviaire impot:droit-de-securite-ferroviaire
+p142-t143	9:*			administration:fonds-national-de-promotion-du-commerce-et-de-l-artisanat impot:majoration-du-droit-fixe-de-la-taxe-pour-frais-de-chambres-de-metiers
+p142-t143	10:*			administration:franceagrimer impot:taxe-sur-les-produits-de-la-mer
+p142-t143	11:*			administration:franceagrimer impot:taxe-sur-les-cereales
+p142-t143	12:*			administration:franceclat impot:taxe-pour-le-developpement-des-industries-de-l-horlogerie-bijouterie-joaillerie-orfevrerie-et-arts-de-la-table
+p142-t143	13:*			administration:institut-national-de-l-origine-et-de-la-qualite impot:droit-sur-les-produits-beneficiant-d-une-appellation-d-origine-ou-d-une-indication-geographique-protegee
+p142-t143	14:*			administration:institut-national-de-prevention-et-d-education-pour-la-sante impot:prelevements-sociaux-sur-les-jeux
+p142-t143	15:*			administration:mediateur-national-de-l-energie impot:contribution-au-service-public-de-l-electricite
+p142-t143	16:*			administration:office-francais-de-l-immigration-et-de-l-integration impot:taxe-sur-les-titres-de-sejour-et-droit-de-visa-de-regularisation
+p142-t143	17:*			administration:office-francais-de-l-immigration-et-de-l-integration impot:taxe-due-par-les-employeurs-de-main-d-oeuvre-etrangere
+p142-t143	18:*			administration:office-francais-de-l-immigration-et-de-l-integration impot:taxe-sur-les-demandes-de-validation-d-une-attestation-d-accueil
+p142-t143	19:*			administration:office-francais-de-l-immigration-et-de-l-integration impot:contribution-speciale-des-employeurs-des-etrangers-sans-autorisation-de-travail
+p142-t143	20:*			administration:office-francais-de-l-immigration-et-de-l-integration impot:contribution-forfaitaire-representative-des-frais-de-reacheminement
+p142-t143	21:*			administration:office-francais-de-l-immigration-et-de-l-integration impot:droit-de-timbre-sur-les-demandes-de-naturalisation
+p142-t143	22:*			administration:societe-du-grand-paris impot:taxe-annuelle-sur-les-bureaux-en-ile-de-france
+p142-t143	23:*			administration:societe-du-grand-paris impot:taxe-speciale-d-equipement
+p142-t143	24:*			administration:societe-du-grand-paris impot:imposition-forfaitaire-sur-le-materiel-roulant-de-la-ratp
+p142-t143	25:*			administration:voies-navigables-de-france impot:taxe-hydraulique
+p142-t143	26:*			categorie-recette:taxes-affectees-plafonnees-lfi-2012
+p142-t143	0:2	5300000	1000	
+p142-t143	0:3	4672000	1000	
+p142-t143	0:4	0	1000	
+p142-t143	0:5	5300000	1000	
+p142-t143	0:6	4900000	1000	
+p142-t143	0:7	0	1000	
+p142-t143	0:8	5300000	1000	
+p142-t143	0:9	4900000	1000	
+p142-t143	0:10	0	1000	
+p142-t143	1:2	29400000	1000	
+p142-t143	1:3	26300000	1000	
+p142-t143	1:4	0	1000	
+p142-t143	1:5	29400000	1000	
+p142-t143	1:6	26300000	1000	
+p142-t143	1:7	0	1000	
+p142-t143	1:8	29400000	1000	
+p142-t143	1:9	26300000	1000	
+p142-t143	1:10	0	1000	
+p142-t143	2:2	29000000	1000	
+p142-t143	2:3	28730000	1000	
+p142-t143	2:4	0	1000	
+p142-t143	2:5	30000000	1000	
+p142-t143	2:6	30000000	1000	
+p142-t143	2:7	0	1000	
+p142-t143	2:8	30000000	1000	
+p142-t143	2:9	30000000	1000	
+p142-t143	2:10	0	1000	
+p142-t143	3:2	9500000	1000	
+p142-t143	3:3	9968000	1000	
+p142-t143	3:4	468000	1000	
+p142-t143	3:5	9500000	1000	
+p142-t143	3:6	9800000	1000	
+p142-t143	3:7	300000	1000	
+p142-t143	3:8	9310000	1000	
+p142-t143	3:9	9634000	1000	
+p142-t143	3:10	324000	1000	
+p142-t143	4:2	14000000	1000	
+p142-t143	4:3	12986000	1000	
+p142-t143	4:4	0	1000	
+p142-t143	4:5	14000000	1000	
+p142-t143	4:6	12800000	1000	
+p142-t143	4:7	0	1000	
+p142-t143	4:8	13300000	1000	
+p142-t143	4:9	12640000	1000	
+p142-t143	4:10	0	1000	
+p142-t143	5:2	12500000	1000	
+p142-t143	5:3	13352000	1000	
+p142-t143	5:4	852000	1000	
+p142-t143	5:5	12500000	1000	
+p142-t143	5:6	13352000	1000	
+p142-t143	5:7	852000	1000	
+p142-t143	5:8	12250000	1000	
+p142-t143	5:9	13352000	1000	
+p142-t143	5:10	1102000	1000	
+p142-t143	6:2	2900000	1000	
+p142-t143	6:3	2723000	1000	
+p142-t143	6:4	0	1000	
+p142-t143	6:5	2900000	1000	
+p142-t143	6:6	2723000	1000	
+p142-t143	6:7	0	1000	
+p142-t143	6:8	2900000	1000	
+p142-t143	6:9	2723000	1000	
+p142-t143	6:10	0	1000	
+p142-t143	7:2	70000000	1000	
+p142-t143	7:3	71468000	1000	
+p142-t143	7:4	1468000	1000	
+p142-t143	7:5	70500000	1000	
+p142-t143	7:6	71800000	1000	
+p142-t143	7:7	1300000	1000	
+p142-t143	7:8	70256000	1000	
+p142-t143	7:9	72130000	1000	
+p142-t143	7:10	1874000	1000	
+p142-t143	8:2	15800000	1000	
+p142-t143	8:3	16550000	1000	
+p142-t143	8:4	750000	1000	
+p142-t143	8:5	10500000	1000	
+p142-t143	8:6	18990000	1000	
+p142-t143	8:7	8490000	1000	
+p142-t143	8:8	10200000	1000	
+p142-t143	8:9	18990000	1000	
+p142-t143	8:10	8790000	1000	
+p142-t143	9:2	9910000	1000	
+p142-t143	9:3	11284000	1000	
+p142-t143	9:4	1374000	1000	
+p142-t143	9:5	9910000	1000	
+p142-t143	9:6	11284000	1000	
+p142-t143	9:7	1374000	1000	
+p142-t143	9:8	9910000	1000	
+p142-t143	9:9	11284000	1000	
+p142-t143	9:10	1374000	1000	
+p142-t143	10:2	4100000	1000	
+p142-t143	10:3	5631000	1000	
+p142-t143	10:4	1531000	1000	
+p142-t143	10:5	4100000	1000	
+p142-t143	10:6	5600000	1000	
+p142-t143	10:7	1500000	1000	
+p142-t143	10:8	3977000	1000	
+p142-t143	10:9	5600000	1000	
+p142-t143	10:10	1623000	1000	
+p142-t143	11:2	22000000	1000	
+p142-t143	11:3	22638000	1000	
+p142-t143	11:4	638000	1000	
+p142-t143	11:5	22000000	1000	
+p142-t143	11:6	21400000	1000	
+p142-t143	11:7	0	1000	
+p142-t143	11:8	18000000	1000	
+p142-t143	11:9	18100000	1000	
+p142-t143	11:10	100000	1000	
+p142-t143	12:2	13000000	1000	
+p142-t143	12:3	12779000	1000	
+p142-t143	12:4	0	1000	
+p142-t143	12:5	13000000	1000	
+p142-t143	12:6	13000000	1000	
+p142-t143	12:7	0	1000	
+p142-t143	12:8	12740000	1000	
+p142-t143	12:9	13000000	1000	
+p142-t143	12:10	260000	1000	
+p142-t143	13:2	7000000	1000	
+p142-t143	13:3	5373000	1000	
+p142-t143	13:4	0	1000	
+p142-t143	13:5	7000000	1000	
+p142-t143	13:6	5936000	1000	
+p142-t143	13:7	0	1000	
+p142-t143	13:8	7000000	1000	
+p142-t143	13:9	6500000	1000	
+p142-t143	13:10	0	1000	
+p142-t143	14:2	5000000	1000	
+p142-t143	14:3	5000000	1000	
+p142-t143	14:4	0	1000	
+p142-t143	14:5	5000000	1000	
+p142-t143	14:6	5000000	1000	
+p142-t143	14:7	0	1000	
+p142-t143	14:8	5000000	1000	
+p142-t143	14:9	5000000	1000	
+p142-t143	14:10	0	1000	
+p142-t143	15:2	7000000	1000	
+p142-t143	15:3	3755000	1000	
+p142-t143	15:4	0	1000	
+p142-t143	15:5	6860000	1000	
+p142-t143	15:6	3755000	1000	
+p142-t143	15:7	0	1000	
+p142-t143	15:8	6723000	1000	
+p142-t143	15:9	3755000	1000	
+p142-t143	15:10	0	1000	
+p142-t143	16:2	105000000	1000	
+p142-t143	16:3	134424000	1000	
+p142-t143	16:4	29424000	1000	
+p142-t143	16:5	105000000	1000	
+p142-t143	16:6	147000000	1000	
+p142-t143	16:7	42000000	1000	
+p142-t143	16:8	105000000	1000	
+p142-t143	16:9	147000000	1000	
+p142-t143	16:10	42000000	1000	
+p142-t143	17:2	23000000	1000	
+p142-t143	17:3	26305000	1000	
+p142-t143	17:4	3305000	1000	
+p142-t143	17:5	23000000	1000	
+p142-t143	17:6	22000000	1000	
+p142-t143	17:7	0	1000	
+p142-t143	17:8	23000000	1000	
+p142-t143	17:9	22000000	1000	
+p142-t143	17:10	0	1000	
+p142-t143	18:2	7000000	1000	
+p142-t143	18:3	8643000	1000	
+p142-t143	18:4	1643000	1000	
+p142-t143	18:5	7000000	1000	
+p142-t143	18:6	8000000	1000	
+p142-t143	18:7	1000000	1000	
+p142-t143	18:8	7000000	1000	
+p142-t143	18:9	8000000	1000	
+p142-t143	18:10	1000000	1000	
+p142-t143	19:2	1500000	1000	
+p142-t143	19:3	1500000	1000	
+p142-t143	19:4	0	1000	
+p142-t143	19:5	1500000	1000	
+p142-t143	19:6	1500000	1000	
+p142-t143	19:7	0	1000	
+p142-t143	19:8	1500000	1000	
+p142-t143	19:9	1500000	1000	
+p142-t143	19:10	0	1000	
+p142-t143	20:2	500000	1000	
+p142-t143	20:3	500000	1000	
+p142-t143	20:4	0	1000	
+p142-t143	20:5	500000	1000	
+p142-t143	20:6	500000	1000	
+p142-t143	20:7	0	1000	
+p142-t143	20:8	500000	1000	
+p142-t143	20:9	500000	1000	
+p142-t143	20:10	0	1000	
+p142-t143	21:2	3000000	1000	
+p142-t143	21:3	4871000	1000	
+p142-t143	21:4	1871000	1000	
+p142-t143	21:5	3000000	1000	
+p142-t143	21:6	4000000	1000	
+p142-t143	21:7	1000000	1000	
+p142-t143	21:8	3000000	1000	
+p142-t143	21:9	4000000	1000	
+p142-t143	21:10	1000000	1000	
+p142-t143	22:2	350000000	1000	
+p142-t143	22:3	311579000	1000	
+p142-t143	22:4	0	1000	
+p142-t143	22:5	375000000	1000	
+p142-t143	22:6	330000000	1000	
+p142-t143	22:7	0	1000	
+p142-t143	22:8	350000000	1000	
+p142-t143	22:9	350000000	1000	
+p142-t143	22:10	0	1000	
+p142-t143	23:2	117000000	1000	
+p142-t143	23:3	117000000	1000	
+p142-t143	23:4	0	1000	
+p142-t143	23:5	117000000	1000	
+p142-t143	23:6	117000000	1000	
+p142-t143	23:7	0	1000	
+p142-t143	23:8	117000000	1000	
+p142-t143	23:9	117000000	1000	
+p142-t143	23:10	0	1000	
+p142-t143	24:2	60000000	1000	
+p142-t143	24:3	65911000	1000	
+p142-t143	24:4	5911000	1000	
+p142-t143	24:5	60000000	1000	
+p142-t143	24:6	65000000	1000	
+p142-t143	24:7	5000000	1000	
+p142-t143	24:8	65000000	1000	
+p142-t143	24:9	65000000	1000	
+p142-t143	24:10	0	1000	
+p142-t143	25:2	142600000	1000	
+p142-t143	25:3	151444000	1000	
+p142-t143	25:4	8844000	1000	
+p142-t143	25:5	139748000	1000	
+p142-t143	25:6	151000000	1000	
+p142-t143	25:7	11252000	1000	
+p142-t143	25:8	132844000	1000	
+p142-t143	25:9	151000000	1000	
+p142-t143	25:10	18156000	1000	
+p142-t143	26:2	2736906000	1000	
+p142-t143	26:3	2856733000	1000	
+p142-t143	26:4	216415000	1000	
+p142-t143	26:5	2756414000	1000	
+p142-t143	26:6	2902338000	1000	
+p142-t143	26:7	206926000	1000	
+p142-t143	26:8	2660413000	1000	
+p142-t143	26:9	2940234000	1000	
+p142-t143	26:10	290893000	1000	
+p143-t157	*:2			etape:execution exercice:2014 grandeur:plafond-d-affectation
+p143-t157	*:3			etape:execution exercice:2014 grandeur:recette
+p143-t157	*:4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
+p143-t157	*:5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
+p143-t157	*:6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
+p143-t157	*:7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
+p143-t157	*:8			etape:plf exercice:2016 grandeur:plafond-d-affectation
+p143-t157	*:9			etape:plf exercice:2016 grandeur:recette
+p143-t157	*:10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
+p143-t157	0:*			administration:agence-nationale-des-frequences impot:taxe-additionnelle-a-l-imposition-forfaitaire-sur-les-stations-radio
+p143-t157	1:*			administration:agence-nationale-de-securite-sanitaire-de-l-alimentation-de-l-environnement-et-du-travail impot:taxe-additionnelle-a-l-imposition-forfaitaire-sur-les-stations-radio
+p143-t157	2:*			administration:agence-de-services-et-de-paiement impot:taxe-sur-la-cession-de-terrains-nus-rendus-constructibles
+p143-t157	3:*			administration:chambres-departementales-d-agriculture impot:taxe-additionnelle-a-la-taxe-fonciere-sur-les-proprietes-non-baties
+p143-t157	4:*			administration:chambres-de-commerce-et-d-industrie-de-region impot:taxe-additionnelle-a-la-cotisation-sur-la-valeur-ajoutee-des-entreprises
+p143-t157	5:*			administration:chambres-de-commerce-et-d-industrie-de-region impot:taxe-additionnelle-a-la-cotisation-fonciere-des-entreprises
+p143-t157	6:*			administration:chambres-regionales-de-metiers-et-de-l-artisanat impot:taxe-additionnelle-a-la-cotisation-fonciere-des-entreprises
+p143-t157	7:*			administration:centre-technique-interprofessionnel-des-fruits-et-legumes impot:taxe-sur-les-fruits-et-legumes
+p143-t157	8:*			administration:fonds-de-solidarite-pour-le-developpement impot:taxe-sur-les-transactions-financieres
+p143-t157	9:*			administration:institut-national-de-recherches-archeologiques-preventives-inrap-fonds-national-pour-l-archeologie-preventive-et-communes impot:redevance-d-archeologie-preventive
+p143-t157	10:*			administration:office-national-de-la-chasse-et-de-la-faune-sauvage impot:redevances-cynegetiques
+p143-t157	11:*			administration:caisse-de-garantie-du-logement-locatif-social impot:taxe-sur-les-plus-values-immobilieres-autres-que-terrains-a-batir
+p143-t157	12:*			categorie-recette:taxes-affectees-plafonnees-lfi-2013-et-lfr-iii-2012
+p143-t157	0:2	6000000	1000	
+p143-t157	0:3	2484000	1000	
+p143-t157	0:4	0	1000	
+p143-t157	0:5	6000000	1000	
+p143-t157	0:6	2484000	1000	
+p143-t157	0:7	0	1000	
+p143-t157	0:8	3000000	1000	
+p143-t157	0:9	2484000	1000	
+p143-t157	0:10	0	1000	
+p143-t157	1:2	2000000	1000	
+p143-t157	1:3	2000000	1000	
+p143-t157	1:4	0	1000	
+p143-t157	1:5	2000000	1000	
+p143-t157	1:6	2000000	1000	
+p143-t157	1:7	0	1000	
+p143-t157	1:8	2000000	1000	
+p143-t157	1:9	2000000	1000	
+p143-t157	1:10	0	1000	
+p143-t157	2:2	12000000	1000	
+p143-t157	2:3	10827000	1000	
+p143-t157	2:4	0	1000	
+p143-t157	2:5	12000000	1000	
+p143-t157	2:6	10827000	1000	
+p143-t157	2:7	0	1000	
+p143-t157	2:8	12000000	1000	
+p143-t157	2:9	10827000	1000	
+p143-t157	2:10	0	1000	
+p143-t157	3:2	297000000	1000	
+p143-t157	3:3	296915000	1000	
+p143-t157	3:4	0	1000	
+p143-t157	3:5	292000000	1000	
+p143-t157	3:6	292000000	1000	
+p143-t157	3:7	0	1000	
+p143-t157	3:8	292000000	1000	
+p143-t157	3:9	292000000	1000	
+p143-t157	3:10	0	1000	
+p143-t157	4:2	719000000	1000	
+p143-t157	4:3	733226000	1000	
+p143-t157	4:4	14226000	1000	
+p143-t157	4:5	506117000	1000	
+p143-t157	4:6	506117000	1000	
+p143-t157	4:7	0	1000	
+p143-t157	4:8	356117000	1000	
+p143-t157	4:9	356117000	1000	
+p143-t157	4:10	0	1000	
+p143-t157	5:2	549000000	1000	
+p143-t157	5:3	570780000	1000	
+p143-t157	5:4	21780000	1000	
+p143-t157	5:5	549000000	1000	
+p143-t157	5:6	549000000	1000	
+p143-t157	5:7	0	1000	
+p143-t157	5:8	549000000	1000	
+p143-t157	5:9	549000000	1000	
+p143-t157	5:10	0	1000	
+p143-t157	6:2	245000000	1000	
+p143-t157	6:3	247327000	1000	
+p143-t157	6:4	2327000	1000	
+p143-t157	6:5	244009000	1000	
+p143-t157	6:6	248000000	1000	
+p143-t157	6:7	3991000	1000	
+p143-t157	6:8	243018000	1000	
+p143-t157	6:9	248000000	1000	
+p143-t157	6:10	4982000	1000	
+p143-t157	7:2	17000000	1000	
+p143-t157	7:3	17371000	1000	
+p143-t157	7:4	371000	1000	
+p143-t157	7:5	4500000	1000	
+p143-t157	7:6	8000000	1000	
+p143-t157	7:7	3500000	1000	
+p143-t157	8:2	100000000	1000	
+p143-t157	8:3	131000000	1000	
+p143-t157	8:4	31000000	1000	
+p143-t157	8:5	140000000	1000	
+p143-t157	8:6	263000000	1000	
+p143-t157	8:7	123000000	1000	
+p143-t157	8:8	160000000	1000	
+p143-t157	8:9	268000000	1000	
+p143-t157	8:10	108000000	1000	
+p143-t157	9:2	118000000	1000	
+p143-t157	9:3	87000000	1000	
+p143-t157	9:4	0	1000	
+p143-t157	9:5	118000000	1000	
+p143-t157	9:6	98000000	1000	
+p143-t157	9:7	0	1000	
+p143-t157	10:2	69000000	1000	
+p143-t157	10:3	68113000	1000	
+p143-t157	10:4	0	1000	
+p143-t157	10:5	67620000	1000	
+p143-t157	10:6	67595000	1000	
+p143-t157	10:7	0	1000	
+p143-t157	10:8	66200000	1000	
+p143-t157	10:9	67200000	1000	
+p143-t157	10:10	1000000	1000	
+p143-t157	11:2	120000000	1000	
+p143-t157	11:3	50613000	1000	
+p143-t157	11:4	0	1000	
+p143-t157	11:5	45000000	1000	
+p143-t157	11:6	53000000	1000	
+p143-t157	11:7	8000000	1000	
+p143-t157	11:8	45000000	1000	
+p143-t157	11:9	53000000	1000	
+p143-t157	11:10	8000000	1000	
+p143-t157	12:2	2254000000	1000	
+p143-t157	12:3	2217657000	1000	
+p143-t157	12:4	69704000	1000	
+p143-t157	12:5	1986246000	1000	
+p143-t157	12:6	2100023000	1000	
+p143-t157	12:7	138491000	1000	
+p143-t157	12:8	1728335000	1000	
+p143-t157	12:9	1848628000	1000	
+p143-t157	12:10	121982000	1000	
+p143-t455	*:2			etape:execution exercice:2014 grandeur:plafond-d-affectation
+p143-t455	*:3			etape:execution exercice:2014 grandeur:recette
+p143-t455	*:4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
+p143-t455	*:5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
+p143-t455	*:6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
+p143-t455	*:7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
+p143-t455	*:8			etape:plf exercice:2016 grandeur:plafond-d-affectation
+p143-t455	*:9			etape:plf exercice:2016 grandeur:recette
+p143-t455	*:10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
+p143-t455	0:*			administration:centre-national-pour-le-developpement-du-sport impot:prelevement-complementaire-sur-les-jeux-de-la-francaise-des-jeux-pour-l-uefa-euro-2016
+p143-t455	1:*			administration:fonds-de-solidarite-pour-le-developpement impot:taxe-de-solidarite-sur-les-billets-d-avion
+p143-t455	2:*			administration:exploitants-des-aerodromes impot:taxe-sur-les-nuisances-sonores-aeriennes
+p143-t455	3:*			administration:autorite-des-marches-financiers impot:droits-et-contributions-pour-frais-de-controle-de-l-amf
+p143-t455	4:*			administration:autorite-de-controle-prudentiel-et-de-resolution impot:contributions-pour-frais-de-controle-de-l-acpr
+p143-t455	5:*			categorie-recette:taxes-affectees-plafonnees-lfi-2014
+p143-t455	0:2	24000000	1000	
+p143-t455	0:3	33577000	1000	
+p143-t455	0:4	9577000	1000	
+p143-t455	0:5	24000000	1000	
+p143-t455	0:6	34100000	1000	
+p143-t455	0:7	10100000	1000	
+p143-t455	0:8	27600000	1000	
+p143-t455	0:9	35230000	1000	
+p143-t455	0:10	7630000	1000	
+p143-t455	1:2	210000000	1000	
+p143-t455	1:3	204295000	1000	
+p143-t455	1:4	0	1000	
+p143-t455	1:5	210000000	1000	
+p143-t455	1:6	222000000	1000	
+p143-t455	1:7	12000000	1000	
+p143-t455	1:8	210000000	1000	
+p143-t455	1:9	230000000	1000	
+p143-t455	1:10	20000000	1000	
+p143-t455	2:2	49000000	1000	
+p143-t455	2:3	43456000	1000	
+p143-t455	2:4	0	1000	
+p143-t455	2:5	48000000	1000	
+p143-t455	2:6	47000000	1000	
+p143-t455	2:7	0	1000	
+p143-t455	2:8	47000000	1000	
+p143-t455	2:9	47000000	1000	
+p143-t455	2:10	0	1000	
+p143-t455	3:2	95000000	1000	
+p143-t455	3:3	87319000	1000	
+p143-t455	3:4	0	1000	
+p143-t455	3:5	74000000	1000	
+p143-t455	3:6	96675000	1000	
+p143-t455	3:7	22675000	1000	
+p143-t455	3:8	94000000	1000	
+p143-t455	3:9	98860000	1000	
+p143-t455	3:10	4860000	1000	
+p143-t455	4:2	205000000	1000	
+p143-t455	4:3	183652000	1000	
+p143-t455	4:4	0	1000	
+p143-t455	4:5	195000000	1000	
+p143-t455	4:6	194400000	1000	
+p143-t455	4:7	0	1000	
+p143-t455	4:8	190000000	1000	
+p143-t455	4:9	196200000	1000	
+p143-t455	4:10	6200000	1000	
+p143-t455	5:2	583000000	1000	
+p143-t455	5:3	552299000	1000	
+p143-t455	5:4	9577000	1000	
+p143-t455	5:5	551000000	1000	
+p143-t455	5:6	594175000	1000	
+p143-t455	5:7	44775000	1000	
+p143-t455	5:8	568600000	1000	
+p143-t455	5:9	607290000	1000	
+p143-t455	5:10	38690000	1000	
+p144-t162	*:2			etape:execution exercice:2014 grandeur:plafond-d-affectation
+p144-t162	*:3			etape:execution exercice:2014 grandeur:recette
+p144-t162	*:4			etape:execution exercice:2014 grandeur:reversement-au-budget-general
+p144-t162	*:5			edition:2016 exercice:2015 grandeur:plafond-d-affectation publication:plf statut:prevision
+p144-t162	*:6			edition:2016 exercice:2015 grandeur:recette publication:plf statut:prevision
+p144-t162	*:7			edition:2016 exercice:2015 grandeur:reversement-au-budget-general publication:plf statut:prevision
+p144-t162	*:8			etape:plf exercice:2016 grandeur:plafond-d-affectation
+p144-t162	*:9			etape:plf exercice:2016 grandeur:recette
+p144-t162	*:10			etape:plf exercice:2016 grandeur:reversement-au-budget-general
+p144-t162	0:*			administration:agence-nationale-des-titres-securises impot:droit-de-timbre-pour-la-delivrance-du-permis-de-conduire-en-cas-de-perte-ou-de-vol
+p144-t162	1:*			administration:fonds-d-assurance-formation-des-chefs-d-entreprise-inscrits-au-repertoire-des-metiers impot:contribution-a-la-formation-des-chefs-d-entreprise-inscrits-au-repertoire-des-metiers
+p144-t162	2:*			administration:agence-nationale-de-controle-du-logement-social impot:contribution-des-bailleurs-sociaux
+p144-t162	3:*			administration:agence-nationale-de-controle-du-logement-social impot:prelevement-sur-la-participation-des-employeurs-a-l-effort-de-construction
+p144-t162	4:*			administration:etablissement-public-foncier-de-lorraine impot:taxe-speciale-d-equipement
+p144-t162	5:*			administration:etablissement-public-foncier-de-normandie impot:taxe-speciale-d-equipement
+p144-t162	6:*			administration:etablissement-public-foncier-de-l-ouest-rhone-alpes impot:taxe-speciale-d-equipement
+p144-t162	7:*			administration:etablissement-public-foncier-de-provence-alpes-cote-d-azur impot:taxe-speciale-d-equipement
+p144-t162	8:*			administration:etablissement-public-foncier-d-ile-de-france impot:taxe-speciale-d-equipement
+p144-t162	9:*			administration:etablissement-public-foncier-des-hauts-de-seine impot:taxe-speciale-d-equipement
+p144-t162	10:*			administration:etablissement-public-foncier-des-yvelines impot:taxe-speciale-d-equipement
+p144-t162	11:*			administration:etablissement-public-foncier-nord-pas-de-calais impot:taxe-speciale-d-equipement
+p144-t162	12:*			administration:etablissement-public-foncier-du-val-d-oise impot:taxe-speciale-d-equipement
+p144-t162	13:*			administration:etablissement-public-foncier-de-poitou-charentes impot:taxe-speciale-d-equipement
+p144-t162	14:*			administration:etablissement-public-foncier-de-languedoc-roussillon impot:taxe-speciale-d-equipement
+p144-t162	15:*			administration:etablissement-public-foncier-de-bretagne impot:taxe-speciale-d-equipement
+p144-t162	16:*			administration:etablissement-public-foncier-de-vendee impot:taxe-speciale-d-equipement
+p144-t162	17:*			administration:franceagrimer impot:certificats-sanitaires-et-phytosanitaires
+p144-t162	18:*			administration:franceagrimer impot:taxe-pour-l-utilisation-d-expadon
+p144-t162	19:*			administration:agence-de-services-et-de-paiement impot:indemnite-de-defrichement
+p144-t162	20:*			administration:agence-nationale-de-securite-sanitaire-de-l-alimentation-de-l-environnement-et-du-travail impot:taxe-sur-la-vente-des-produits-phytopharmaceutiques
+p144-t162	21:*			administration:afitf impot:accise-sur-les-produits-energetiques
+p144-t162	22:*			categorie-recette:taxes-affectees-plafonnees-lfr-i-et-ii-2014-et-lfi-2015
+p144-t162	23:*			administration:agence-des-cinquante-pas-geometriques-de-guadeloupe impot:taxe-speciale-d-equipement
+p144-t162	24:*			administration:agence-des-cinquante-pas-geometriques-de-martinique impot:taxe-speciale-d-equipement
+p144-t162	25:*			administration:fonds-national-de-gestion-des-risques-en-agriculture impot:contributions-additionnelles-aux-primes-d-assurance
+p144-t162	26:*			administration:institut-de-radioprotection-et-de-surete-nucleaire impot:contribution-annuelle-au-profit-de-l-irsn
+p144-t162	27:*			administration:institut-des-corps-gras impot:taxe-pour-l-institut-des-corps-gras
+p144-t162	28:*			administration:centre-technique-des-industries-de-la-fonderie impot:taxe-pour-le-centre-technique-des-industries-de-la-fonderie
+p144-t162	29:*			administration:centre-technique-industriel-de-la-plasturgie-et-des-composites impot:taxe-pour-le-centre-technique-industriel-de-la-plasturgie-et-des-composites
+p144-t162	30:*			administration:agences-de-l-eau impot:redevances-des-agences-de-l-eau
+p144-t162	31:*			categorie-recette:taxes-affectees-plafonnees-plf-2016
+p144-t162	32:*			categorie-recette:taxes-affectees-plafonnees
+p144-t162	0:2	4000000	1000	
+p144-t162	0:3	2899000	1000	
+p144-t162	0:4	0	1000	
+p144-t162	0:5	10000000	1000	
+p144-t162	0:6	7800000	1000	
+p144-t162	0:7	0	1000	
+p144-t162	0:8	7000000	1000	
+p144-t162	0:9	7000000	1000	
+p144-t162	0:10	0	1000	
+p144-t162	1:5	54000000	1000	
+p144-t162	1:6	54000000	1000	
+p144-t162	1:7	0	1000	
+p144-t162	1:8	54000000	1000	
+p144-t162	1:9	54000000	1000	
+p144-t162	1:10	0	1000	
+p144-t162	2:5	12300000	1000	
+p144-t162	2:6	12800000	1000	
+p144-t162	2:7	500000	1000	
+p144-t162	2:8	11931000	1000	
+p144-t162	2:9	11931000	1000	
+p144-t162	2:10	0	1000	
+p144-t162	3:5	7000000	1000	
+p144-t162	3:6	7000000	1000	
+p144-t162	3:7	0	1000	
+p144-t162	3:8	6790000	1000	
+p144-t162	3:9	6790000	1000	
+p144-t162	3:10	0	1000	
+p144-t162	4:5	25300000	1000	
+p144-t162	4:6	23056000	1000	
+p144-t162	4:7	0	1000	
+p144-t162	4:8	25275000	1000	
+p144-t162	4:9	25275000	1000	
+p144-t162	4:10	0	1000	
+p144-t162	5:5	22100000	1000	
+p144-t162	5:6	13002000	1000	
+p144-t162	5:7	0	1000	
+p144-t162	5:8	14286000	1000	
+p144-t162	5:9	14286000	1000	
+p144-t162	5:10	0	1000	
+p144-t162	6:5	30600000	1000	
+p144-t162	6:6	28026000	1000	
+p144-t162	6:7	0	1000	
+p144-t162	6:8	30600000	1000	
+p144-t162	6:9	30600000	1000	
+p144-t162	6:10	0	1000	
+p144-t162	7:5	83700000	1000	
+p144-t162	7:6	49960000	1000	
+p144-t162	7:7	0	1000	
+p144-t162	7:8	83700000	1000	
+p144-t162	7:9	83700000	1000	
+p144-t162	7:10	0	1000	
+p144-t162	8:5	125200000	1000	
+p144-t162	8:6	108571000	1000	
+p144-t162	8:7	0	1000	
+p144-t162	8:8	192747000	1000	
+p144-t162	8:9	192747000	1000	
+p144-t162	8:10	0	1000	
+p144-t162	9:5	27100000	1000	
+p144-t162	9:6	16121000	1000	
+p144-t162	9:7	0	1000	
+p144-t162	10:5	23700000	1000	
+p144-t162	10:6	20994000	1000	
+p144-t162	10:7	0	1000	
+p144-t162	11:5	80200000	1000	
+p144-t162	11:6	80200000	1000	
+p144-t162	11:7	0	1000	
+p144-t162	11:8	80200000	1000	
+p144-t162	11:9	80200000	1000	
+p144-t162	11:10	0	1000	
+p144-t162	12:5	19600000	1000	
+p144-t162	12:6	11945000	1000	
+p144-t162	12:7	0	1000	
+p144-t162	13:5	12100000	1000	
+p144-t162	13:6	8993000	1000	
+p144-t162	13:7	0	1000	
+p144-t162	13:8	9890000	1000	
+p144-t162	13:9	9890000	1000	
+p144-t162	13:10	0	1000	
+p144-t162	14:5	31800000	1000	
+p144-t162	14:6	15792000	1000	
+p144-t162	14:7	0	1000	
+p144-t162	14:8	19754000	1000	
+p144-t162	14:9	19754000	1000	
+p144-t162	14:10	0	1000	
+p144-t162	15:5	21700000	1000	
+p144-t162	15:6	19725000	1000	
+p144-t162	15:7	0	1000	
+p144-t162	15:8	21648000	1000	
+p144-t162	15:9	21648000	1000	
+p144-t162	15:10	0	1000	
+p144-t162	16:5	7700000	1000	
+p144-t162	16:6	7700000	1000	
+p144-t162	16:7	0	1000	
+p144-t162	16:8	7700000	1000	
+p144-t162	16:9	7700000	1000	
+p144-t162	16:10	0	1000	
+p144-t162	17:5	2000000	1000	
+p144-t162	17:6	2000000	1000	
+p144-t162	17:7	0	1000	
+p144-t162	17:8	2000000	1000	
+p144-t162	17:9	2000000	1000	
+p144-t162	17:10	0	1000	
+p144-t162	18:5	2000000	1000	
+p144-t162	18:6	0	1000	
+p144-t162	18:7	0	1000	
+p144-t162	18:8	2000000	1000	
+p144-t162	18:9	2000000	1000	
+p144-t162	18:10	0	1000	
+p144-t162	19:5	18000000	1000	
+p144-t162	19:6	18000000	1000	
+p144-t162	19:7	0	1000	
+p144-t162	19:8	10000000	1000	
+p144-t162	19:9	10000000	1000	
+p144-t162	19:10	0	1000	
+p144-t162	20:5	4200000	1000	
+p144-t162	20:6	4000000	1000	
+p144-t162	20:7	0	1000	
+p144-t162	20:8	4200000	1000	
+p144-t162	20:9	4200000	1000	
+p144-t162	20:10	0	1000	
+p144-t162	21:5	1139000000	1000	
+p144-t162	21:6	1139000000	1000	
+p144-t162	21:7	0	1000	
+p144-t162	21:8	715000000	1000	
+p144-t162	21:9	715000000	1000	
+p144-t162	21:10	0	1000	
+p144-t162	22:2	4000000	1000	
+p144-t162	22:3	2899000	1000	
+p144-t162	22:4	0	1000	
+p144-t162	22:5	1759300000	1000	
+p144-t162	22:6	1648685000	1000	
+p144-t162	22:7	500000	1000	
+p144-t162	22:8	1298721000	1000	
+p144-t162	22:9	1298721000	1000	
+p144-t162	22:10	0	1000	
+p144-t162	23:8	1700000	1000	
+p144-t162	23:9	1700000	1000	
+p144-t162	23:10	0	1000	
+p144-t162	24:8	1700000	1000	
+p144-t162	24:9	1700000	1000	
+p144-t162	24:10	0	1000	
+p144-t162	25:8	60000000	1000	
+p144-t162	25:9	60000000	1000	
+p144-t162	25:10	0	1000	
+p144-t162	26:8	62500000	1000	
+p144-t162	26:9	62500000	1000	
+p144-t162	26:10	0	1000	
+p144-t162	27:8	404000	1000	
+p144-t162	27:9	404000	1000	
+p144-t162	27:10	0	1000	
+p144-t162	28:8	1159000	1000	
+p144-t162	28:9	1159000	1000	
+p144-t162	28:10	0	1000	
+p144-t162	29:8	3000000	1000	
+p144-t162	29:9	3000000	1000	
+p144-t162	29:10	0	1000	
+p144-t162	30:8	2300000000	1000	
+p144-t162	30:9	2227119000	1000	
+p144-t162	30:10	0	1000	
+p144-t162	31:8	2430463000	1000	
+p144-t162	31:9	2357582000	1000	
+p144-t162	31:10	0	1000	
+p144-t162	32:2	5577906000	1000	
+p144-t162	32:3	5629587000	1000	
+p144-t162	32:4	295696000	1000	
+p144-t162	32:5	7052960000	1000	
+p144-t162	32:6	7245221000	1000	
+p144-t162	32:7	390692000	1000	
+p144-t162	32:8	8686532000	1000	
+p144-t162	32:9	9052454000	1000	
+p144-t162	32:10	451565000	1000	

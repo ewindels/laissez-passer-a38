@@ -1,45 +1,45 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			exercice:2020 grandeur:recette statut:realisation
-p007-t580	*	1			unite:euro
-p007-t580	*	2			calcul:part
-p007-t580	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
-p007-t580	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
-p007-t580	2	*			dispositif:controle-automatise
-p007-t580	3	*			dispositif:amendes-hors-controle-automatise
-p007-t580	4	*			dispositif:amendes-de-la-police-de-circulation
-p007-t580	0	1	553000000	1000000	
-p007-t580	0	2	39.9		
-p007-t580	1	1	151000000	1000000	
-p007-t580	1	2	10.9		
-p007-t580	2	1	704000000	1000000	
-p007-t580	2	2	50.8		
-p007-t580	3	1	683000000	1000000	
-p007-t580	3	2	49.2		
-p007-t580	4	1	1386000000	1000000	
-p007-t580	4	2	100		
-p011-t569	*	*			dispositif:amendes-de-la-police-de-circulation
-p011-t569	*	1			unite:euro
-p011-t569	*	2			calcul:part
-p011-t569	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
-p011-t569	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
-p011-t569	2	*			administration:afitf affectation:infrastructures-de-transport
-p011-t569	3	*			affectation:modernisation-des-etablissements-de-sante
-p011-t569	4	*			affectation:desendettement-de-l-etat
-p011-t569	5	*			affectation:dotation-au-budget-general
-p011-t569	6	*			affectation:proces-verbal-electronique
-p011-t569	0	1	316000000	1000000	
-p011-t569	0	2	22.8		
-p011-t569	1	1	404000000	1000000	
-p011-t569	1	2	29.1		
-p011-t569	2	1	172000000	1000000	
-p011-t569	2	2	12.4		
-p011-t569	3	1	26000000	1000000	
-p011-t569	3	2	1.9		
-p011-t569	4	1	397000000	1000000	
-p011-t569	4	2	28.6		
-p011-t569	5	1	45000000	1000000	
-p011-t569	5	2	3.2		
-p011-t569	6	1	26000000	1000000	
-p011-t569	6	2	1.9		
-p011-t569	7	1	1386000000	1000000	
-p011-t569	7	2	100		
+lieu	position	valeur	facteur	tags
+*	*			exercice:2020 grandeur:recette statut:realisation
+p007-t580	*:1			unite:euro
+p007-t580	*:2			calcul:part
+p007-t580	0:*			dispositif:controle-automatise poste:amendes-forfaitaires
+p007-t580	1:*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
+p007-t580	2:*			dispositif:controle-automatise
+p007-t580	3:*			dispositif:amendes-hors-controle-automatise
+p007-t580	4:*			dispositif:amendes-de-la-police-de-circulation
+p007-t580	0:1	553000000	1000000	
+p007-t580	0:2	39.9		
+p007-t580	1:1	151000000	1000000	
+p007-t580	1:2	10.9		
+p007-t580	2:1	704000000	1000000	
+p007-t580	2:2	50.8		
+p007-t580	3:1	683000000	1000000	
+p007-t580	3:2	49.2		
+p007-t580	4:1	1386000000	1000000	
+p007-t580	4:2	100		
+p011-t569	*			dispositif:amendes-de-la-police-de-circulation
+p011-t569	*:1			unite:euro
+p011-t569	*:2			calcul:part
+p011-t569	0:*			affectation:radars-et-fichier-national-du-permis-de-conduire
+p011-t569	1:*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
+p011-t569	2:*			administration:afitf affectation:infrastructures-de-transport
+p011-t569	3:*			affectation:modernisation-des-etablissements-de-sante
+p011-t569	4:*			affectation:desendettement-de-l-etat
+p011-t569	5:*			affectation:dotation-au-budget-general
+p011-t569	6:*			affectation:proces-verbal-electronique
+p011-t569	0:1	316000000	1000000	
+p011-t569	0:2	22.8		
+p011-t569	1:1	404000000	1000000	
+p011-t569	1:2	29.1		
+p011-t569	2:1	172000000	1000000	
+p011-t569	2:2	12.4		
+p011-t569	3:1	26000000	1000000	
+p011-t569	3:2	1.9		
+p011-t569	4:1	397000000	1000000	
+p011-t569	4:2	28.6		
+p011-t569	5:1	45000000	1000000	
+p011-t569	5:2	3.2		
+p011-t569	6:1	26000000	1000000	
+p011-t569	6:2	1.9		
+p011-t569	7:1	1386000000	1000000	
+p011-t569	7:2	100		

@@ -1,55 +1,55 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			dispositif:prelevement-sru statut:realisation unite:euro
-p045-t432	*	*			grandeur:recette-nette
-p045-t432	0	0	29900000	1000000	exercice:2011
-p045-t432	0	1	24300000	1000000	exercice:2012
-p045-t432	0	2	30800000	1000000	exercice:2013
-p045-t432	0	3	51500000	1000000	exercice:2014
-p045-t432	0	4	51100000	1000000	exercice:2015
-p045-t432	0	5	51100000	1000000	exercice:2016
-p045-t432	0	6	76700000	1000000	exercice:2017
-p045-t432	0	7	90000000	1000000	exercice:2018
-p045-t432	0	8	88700000	1000000	exercice:2019
-p054-t458	*	*			exercice:2019
-p054-t458	*	1			grandeur:recette-brute poste:hors-majoration
-p054-t458	*	2			grandeur:recette-brute poste:majoration
-p054-t458	*	3			grandeur:recette-brute
-p054-t458	*	4			grandeur:recette-brute-apres-plafonnement
-p054-t458	*	5			grandeur:recette-nette poste:hors-majoration
-p054-t458	*	6			grandeur:recette-nette poste:majoration
-p054-t458	*	7			administration:etablissements-publics-de-cooperation-intercommunale-delegataires-des-aides-a-la-pierre grandeur:recette-nette poste:hors-majoration
-p054-t458	*	8			administration:etablissements-publics-fonciers-locaux grandeur:recette-nette poste:hors-majoration
-p054-t458	*	9			administration:etablissements-publics-fonciers-de-l-etat grandeur:recette-nette poste:hors-majoration
-p054-t458	*	10			grandeur:recette-nette poste:hors-majoration
-p054-t458	0	*			territoire:france-metropolitaine
-p054-t458	1	*			territoire:departements-et-regions-d-outre-mer
-p054-t458	0	1	152714779		
-p054-t458	0	2	45702137		
-p054-t458	0	3	198416917		
-p054-t458	0	4	190701914		
-p054-t458	0	5	58474665		
-p054-t458	0	6	27672605		
-p054-t458	0	7	25189944		
-p054-t458	0	8	3841759		
-p054-t458	0	9	29114989		
-p054-t458	0	10	327974		administration:fonds-national-des-aides-a-la-pierre
-p054-t458	1	1	4327189		
-p054-t458	1	2	34963		
-p054-t458	1	3	4362153		
-p054-t458	1	4	4362153		
-p054-t458	1	5	2478550		
-p054-t458	1	6	34963		
-p054-t458	1	7	0		
-p054-t458	1	8	2174998		
-p054-t458	1	9	0		
-p054-t458	1	10	303552		administration:fonds-regional-d-amenagement-foncier-et-urbain
-p054-t458	2	1	157041968		
-p054-t458	2	2	45737101		
-p054-t458	2	3	202779070		
-p054-t458	2	4	195064067		
-p054-t458	2	5	60953215		
-p054-t458	2	6	27707568		
-p054-t458	2	7	25189944		
-p054-t458	2	8	6016757		
-p054-t458	2	9	29114989		
-p054-t458	2	10	631526		administration:fonds-national-des-aides-a-la-pierre-et-fonds-regional-d-amenagement-foncier-et-urbain
+lieu	position	valeur	facteur	tags
+*	*			dispositif:prelevement-sru statut:realisation unite:euro
+p045-t432	*			grandeur:recette-nette
+p045-t432	0:0	29900000	1000000	exercice:2011
+p045-t432	0:1	24300000	1000000	exercice:2012
+p045-t432	0:2	30800000	1000000	exercice:2013
+p045-t432	0:3	51500000	1000000	exercice:2014
+p045-t432	0:4	51100000	1000000	exercice:2015
+p045-t432	0:5	51100000	1000000	exercice:2016
+p045-t432	0:6	76700000	1000000	exercice:2017
+p045-t432	0:7	90000000	1000000	exercice:2018
+p045-t432	0:8	88700000	1000000	exercice:2019
+p054-t458	*			exercice:2019
+p054-t458	*:1			grandeur:recette-brute poste:hors-majoration
+p054-t458	*:2			grandeur:recette-brute poste:majoration
+p054-t458	*:3			grandeur:recette-brute
+p054-t458	*:4			grandeur:recette-brute-apres-plafonnement
+p054-t458	*:5			grandeur:recette-nette poste:hors-majoration
+p054-t458	*:6			grandeur:recette-nette poste:majoration
+p054-t458	*:7			administration:etablissements-publics-de-cooperation-intercommunale-delegataires-des-aides-a-la-pierre grandeur:recette-nette poste:hors-majoration
+p054-t458	*:8			administration:etablissements-publics-fonciers-locaux grandeur:recette-nette poste:hors-majoration
+p054-t458	*:9			administration:etablissements-publics-fonciers-de-l-etat grandeur:recette-nette poste:hors-majoration
+p054-t458	*:10			grandeur:recette-nette poste:hors-majoration
+p054-t458	0:*			territoire:france-metropolitaine
+p054-t458	1:*			territoire:departements-et-regions-d-outre-mer
+p054-t458	0:1	152714779		
+p054-t458	0:2	45702137		
+p054-t458	0:3	198416917		
+p054-t458	0:4	190701914		
+p054-t458	0:5	58474665		
+p054-t458	0:6	27672605		
+p054-t458	0:7	25189944		
+p054-t458	0:8	3841759		
+p054-t458	0:9	29114989		
+p054-t458	0:10	327974		administration:fonds-national-des-aides-a-la-pierre
+p054-t458	1:1	4327189		
+p054-t458	1:2	34963		
+p054-t458	1:3	4362153		
+p054-t458	1:4	4362153		
+p054-t458	1:5	2478550		
+p054-t458	1:6	34963		
+p054-t458	1:7	0		
+p054-t458	1:8	2174998		
+p054-t458	1:9	0		
+p054-t458	1:10	303552		administration:fonds-regional-d-amenagement-foncier-et-urbain
+p054-t458	2:1	157041968		
+p054-t458	2:2	45737101		
+p054-t458	2:3	202779070		
+p054-t458	2:4	195064067		
+p054-t458	2:5	60953215		
+p054-t458	2:6	27707568		
+p054-t458	2:7	25189944		
+p054-t458	2:8	6016757		
+p054-t458	2:9	29114989		
+p054-t458	2:10	631526		administration:fonds-national-des-aides-a-la-pierre-et-fonds-regional-d-amenagement-foncier-et-urbain

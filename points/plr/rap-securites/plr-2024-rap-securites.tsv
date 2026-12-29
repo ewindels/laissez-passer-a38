@@ -1,13 +1,13 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p175-t366	*	*			edition:2024 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
-p175-t366	*	2			exercice:2022
-p175-t366	*	3			exercice:2023
-p175-t366	*	5			exercice:2024
-p175-t366	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
-p175-t366	3	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
-p175-t366	0	2	3257		
-p175-t366	0	3	3167		
-p175-t366	0	5	3190		
-p175-t366	3	2	172		
-p175-t366	3	3	135		
-p175-t366	3	5	163		
+lieu	position	valeur	facteur	tags
+p175-t366	*			edition:2024 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
+p175-t366	*:2			exercice:2022
+p175-t366	*:3			exercice:2023
+p175-t366	*:5			exercice:2024
+p175-t366	0:*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p175-t366	3:*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p175-t366	0:2	3257		
+p175-t366	0:3	3167		
+p175-t366	0:5	3190		
+p175-t366	3:2	172		
+p175-t366	3:3	135		
+p175-t366	3:5	163		

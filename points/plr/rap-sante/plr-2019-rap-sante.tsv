@@ -1,7 +1,7 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p020-t320	*	*			edition:2019 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
-p020-t320	0	3	25.4		exercice:2018 publication:plr statut:realisation
-p020-t320	0	4	25.9		exercice:2019 publication:plf statut:prevision
-p020-t320	0	5	25		exercice:2019 publication:plr statut:prevision
-p020-t320	0	6	24		exercice:2019 publication:plr statut:realisation
-p020-t320	0	7	25		exercice:2020 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p020-t320	*			edition:2019 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
+p020-t320	0:3	25.4		exercice:2018 publication:plr statut:realisation
+p020-t320	0:4	25.9		exercice:2019 publication:plf statut:prevision
+p020-t320	0:5	25		exercice:2019 publication:plr statut:prevision
+p020-t320	0:6	24		exercice:2019 publication:plr statut:realisation
+p020-t320	0:7	25		exercice:2020 publication:plf statut:objectif

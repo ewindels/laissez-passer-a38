@@ -1,291 +1,291 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p052-t105	*	*			exercice:2021 statut:realisation
-p052-t105	*	1			dispositif:education-prioritaire-rep-plus grandeur:ecoles unite:nombre
-p052-t105	*	2			dispositif:education-prioritaire-rep-plus grandeur:eleves unite:personne
-p052-t105	*	3			calcul:part dispositif:education-prioritaire-rep-plus grandeur:eleves
-p052-t105	*	4			dispositif:education-prioritaire-rep grandeur:ecoles unite:nombre
-p052-t105	*	5			dispositif:education-prioritaire-rep grandeur:eleves unite:personne
-p052-t105	*	6			calcul:part dispositif:education-prioritaire-rep grandeur:eleves
-p052-t105	0	*			territoire:academie-de-clermont-ferrand
-p052-t105	1	*			territoire:academie-de-grenoble
-p052-t105	2	*			territoire:academie-de-lyon
-p052-t105	3	*			territoire:auvergne-rhone-alpes
-p052-t105	4	*			territoire:academie-de-besancon
-p052-t105	5	*			territoire:academie-de-dijon
-p052-t105	6	*			territoire:bourgogne-franche-comte
-p052-t105	7	*			territoire:bretagne
-p052-t105	8	*			territoire:centre-val-de-loire
-p052-t105	9	*			territoire:corse
-p052-t105	10	*			territoire:academie-de-nancy-metz
-p052-t105	11	*			territoire:academie-de-reims
-p052-t105	12	*			territoire:academie-de-strasbourg
-p052-t105	13	*			territoire:grand-est
-p052-t105	14	*			territoire:academie-de-amiens
-p052-t105	15	*			territoire:academie-de-lille
-p052-t105	16	*			territoire:hauts-de-france
-p052-t105	17	*			territoire:academie-de-creteil
-p052-t105	18	*			territoire:paris
-p052-t105	19	*			territoire:academie-de-versailles
-p052-t105	20	*			territoire:ile-de-france
-p052-t105	21	*			territoire:normandie
-p052-t105	22	*			territoire:academie-de-bordeaux
-p052-t105	23	*			territoire:academie-de-limoges
-p052-t105	24	*			territoire:academie-de-poitiers
-p052-t105	25	*			territoire:nouvelle-aquitaine
-p052-t105	26	*			territoire:academie-de-montpellier
-p052-t105	27	*			territoire:academie-de-toulouse
-p052-t105	28	*			territoire:occitanie
-p052-t105	29	*			territoire:pays-de-la-loire
-p052-t105	30	*			territoire:academie-de-aix-marseille
-p052-t105	31	*			territoire:academie-de-nice
-p052-t105	32	*			territoire:provence-alpes-cote-d-azur
-p052-t105	33	*			territoire:france-metropolitaine
-p052-t105	34	*			territoire:guadeloupe
-p052-t105	35	*			territoire:guyane
-p052-t105	36	*			territoire:martinique
-p052-t105	37	*			territoire:mayotte
-p052-t105	38	*			territoire:la-reunion
-p052-t105	39	*			territoire:departements-et-regions-d-outre-mer
-p052-t105	0	1	34		
-p052-t105	0	2	4395		
-p052-t105	0	3	4.6		
-p052-t105	0	4	35		
-p052-t105	0	5	3659		
-p052-t105	0	6	3.8		
-p052-t105	1	1	29		
-p052-t105	1	2	3985		
-p052-t105	1	3	1.4		
-p052-t105	1	4	135		
-p052-t105	1	5	23541		
-p052-t105	1	6	8.1		
-p052-t105	2	1	152		
-p052-t105	2	2	31383		
-p052-t105	2	3	11		
-p052-t105	2	4	153		
-p052-t105	2	5	30523		
-p052-t105	2	6	10.7		
-p052-t105	3	1	215		
-p052-t105	3	2	39763		
-p052-t105	3	3	5.9		
-p052-t105	3	4	323		
-p052-t105	3	5	57723		
-p052-t105	3	6	8.6		
-p052-t105	4	1	26		
-p052-t105	4	2	3995		
-p052-t105	4	3	4.1		
-p052-t105	4	4	39		
-p052-t105	4	5	4784		
-p052-t105	4	6	4.9		
-p052-t105	5	1	8		
-p052-t105	5	2	1036		
-p052-t105	5	3	0.8		
-p052-t105	5	4	101		
-p052-t105	5	5	10659		
-p052-t105	5	6	8.5		
-p052-t105	6	1	34		
-p052-t105	6	2	5031		
-p052-t105	6	3	2.3		
-p052-t105	6	4	140		
-p052-t105	6	5	15443		
-p052-t105	6	6	6.9		
-p052-t105	7	1	5		
-p052-t105	7	2	738		
-p052-t105	7	3	0.4		
-p052-t105	7	4	76		
-p052-t105	7	5	12367		
-p052-t105	7	6	6.5		
-p052-t105	8	1	65		
-p052-t105	8	2	9894		
-p052-t105	8	3	4.6		
-p052-t105	8	4	90		
-p052-t105	8	5	15253		
-p052-t105	8	6	7.1		
-p052-t105	9	1	4		
-p052-t105	9	2	663		
-p052-t105	9	3	2.8		
-p052-t105	9	4	69		
-p052-t105	9	5	8369		
-p052-t105	9	6	35.2		
-p052-t105	10	1	46		
-p052-t105	10	2	6927		
-p052-t105	10	3	3.6		
-p052-t105	10	4	132		
-p052-t105	10	5	17524		
-p052-t105	10	6	9.2		
-p052-t105	11	1	57		
-p052-t105	11	2	8262		
-p052-t105	11	3	7.7		
-p052-t105	11	4	81		
-p052-t105	11	5	11978		
-p052-t105	11	6	11.2		
-p052-t105	12	1	86		
-p052-t105	12	2	17579		
-p052-t105	12	3	10.7		
-p052-t105	12	4	37		
-p052-t105	12	5	9492		
-p052-t105	12	6	5.8		
-p052-t105	13	1	189		
-p052-t105	13	2	32768		
-p052-t105	13	3	7.1		
-p052-t105	13	4	250		
-p052-t105	13	5	38994		
-p052-t105	13	6	8.4		
-p052-t105	14	1	108		
-p052-t105	14	2	15451		
-p052-t105	14	3	8.9		
-p052-t105	14	4	194		
-p052-t105	14	5	22740		
-p052-t105	14	6	13.2		
-p052-t105	15	1	285		
-p052-t105	15	2	45829		
-p052-t105	15	3	13.3		
-p052-t105	15	4	451		
-p052-t105	15	5	63888		
-p052-t105	15	6	18.6		
-p052-t105	16	1	393		
-p052-t105	16	2	61280		
-p052-t105	16	3	11.9		
-p052-t105	16	4	645		
-p052-t105	16	5	86628		
-p052-t105	16	6	16.8		
-p052-t105	17	1	255		
-p052-t105	17	2	50577		
-p052-t105	17	3	10.6		
-p052-t105	17	4	553		
-p052-t105	17	5	114592		
-p052-t105	17	6	24		
-p052-t105	18	1	26		
-p052-t105	18	2	3749		
-p052-t105	18	3	3.3		
-p052-t105	18	4	185		
-p052-t105	18	5	30215		
-p052-t105	18	6	26.9		
-p052-t105	19	1	175		
-p052-t105	19	2	31370		
-p052-t105	19	3	5.4		
-p052-t105	19	4	475		
-p052-t105	19	5	99077		
-p052-t105	19	6	17.1		
-p052-t105	20	1	456		
-p052-t105	20	2	85696		
-p052-t105	20	3	7.3		
-p052-t105	20	4	1213		
-p052-t105	20	5	243884		
-p052-t105	20	6	20.9		
-p052-t105	21	1	81		
-p052-t105	21	2	12921		
-p052-t105	21	3	4.8		
-p052-t105	21	4	183		
-p052-t105	21	5	27297		
-p052-t105	21	6	10.1		
-p052-t105	22	1	21		
-p052-t105	22	2	3674		
-p052-t105	22	3	1.4		
-p052-t105	22	4	260		
-p052-t105	22	5	29351		
-p052-t105	22	6	11.1		
-p052-t105	23	1	14		
-p052-t105	23	2	1693		
-p052-t105	23	3	3.3		
-p052-t105	23	4	28		
-p052-t105	23	5	2803		
-p052-t105	23	6	5.4		
-p052-t105	24	1	29		
-p052-t105	24	2	3879		
-p052-t105	24	3	2.9		
-p052-t105	24	4	36		
-p052-t105	24	5	5522		
-p052-t105	24	6	4.2		
-p052-t105	25	1	64		
-p052-t105	25	2	9246		
-p052-t105	25	3	2.1		
-p052-t105	25	4	324		
-p052-t105	25	5	37676		
-p052-t105	25	6	8.4		
-p052-t105	26	1	116		
-p052-t105	26	2	19829		
-p052-t105	26	3	8.6		
-p052-t105	26	4	83		
-p052-t105	26	5	13683		
-p052-t105	26	6	5.9		
-p052-t105	27	1	40		
-p052-t105	27	2	6399		
-p052-t105	27	3	2.7		
-p052-t105	27	4	86		
-p052-t105	27	5	10126		
-p052-t105	27	6	4.3		
-p052-t105	28	1	156		
-p052-t105	28	2	26228		
-p052-t105	28	3	5.6		
-p052-t105	28	4	169		
-p052-t105	28	5	23809		
-p052-t105	28	6	5.1		
-p052-t105	29	1	69		
-p052-t105	29	2	11749		
-p052-t105	29	3	4.8		
-p052-t105	29	4	90		
-p052-t105	29	5	12771		
-p052-t105	29	6	5.3		
-p052-t105	30	1	222		
-p052-t105	30	2	39735		
-p052-t105	30	3	15.3		
-p052-t105	30	4	172		
-p052-t105	30	5	25215		
-p052-t105	30	6	9.7		
-p052-t105	31	1	52		
-p052-t105	31	2	10574		
-p052-t105	31	3	5.9		
-p052-t105	31	4	45		
-p052-t105	31	5	7723		
-p052-t105	31	6	4.3		
-p052-t105	32	1	274		
-p052-t105	32	2	50309		
-p052-t105	32	3	11.5		
-p052-t105	32	4	217		
-p052-t105	32	5	32938		
-p052-t105	32	6	7.5		
-p052-t105	33	1	2005		
-p052-t105	33	2	346286		
-p052-t105	33	3	6.5		
-p052-t105	33	4	3789		
-p052-t105	33	5	613152		
-p052-t105	33	6	11.5		
-p052-t105	34	1	17		
-p052-t105	34	2	2009		
-p052-t105	34	3	5.5		
-p052-t105	34	4	70		
-p052-t105	34	5	8480		
-p052-t105	34	6	23.2		
-p052-t105	35	1	168		
-p052-t105	35	2	42500		
-p052-t105	35	3	96.3		
-p052-t105	36	1	48		
-p052-t105	36	2	5073		
-p052-t105	36	3	17.9		
-p052-t105	36	4	65		
-p052-t105	36	5	9235		
-p052-t105	36	6	32.6		
-p052-t105	37	1	73		
-p052-t105	37	2	25624		
-p052-t105	37	3	44.1		
-p052-t105	37	4	115		
-p052-t105	37	5	32515		
-p052-t105	37	6	55.9		
-p052-t105	38	1	147		
-p052-t105	38	2	31307		
-p052-t105	38	3	30.1		
-p052-t105	38	4	136		
-p052-t105	38	5	27830		
-p052-t105	38	6	26.7		
-p052-t105	39	1	453		
-p052-t105	39	2	106513		
-p052-t105	39	3	39.3		
-p052-t105	39	4	386		
-p052-t105	39	5	78060		
-p052-t105	39	6	28.8		
-p052-t105	40	1	2458		
-p052-t105	40	2	452799		
-p052-t105	40	3	8.1		
-p052-t105	40	4	4175		
-p052-t105	40	5	691212		
-p052-t105	40	6	12.3		
+lieu	position	valeur	facteur	tags
+p052-t105	*			exercice:2021 statut:realisation
+p052-t105	*:1			dispositif:education-prioritaire-rep-plus grandeur:ecoles unite:nombre
+p052-t105	*:2			dispositif:education-prioritaire-rep-plus grandeur:eleves unite:personne
+p052-t105	*:3			calcul:part dispositif:education-prioritaire-rep-plus grandeur:eleves
+p052-t105	*:4			dispositif:education-prioritaire-rep grandeur:ecoles unite:nombre
+p052-t105	*:5			dispositif:education-prioritaire-rep grandeur:eleves unite:personne
+p052-t105	*:6			calcul:part dispositif:education-prioritaire-rep grandeur:eleves
+p052-t105	0:*			territoire:academie-de-clermont-ferrand
+p052-t105	1:*			territoire:academie-de-grenoble
+p052-t105	2:*			territoire:academie-de-lyon
+p052-t105	3:*			territoire:auvergne-rhone-alpes
+p052-t105	4:*			territoire:academie-de-besancon
+p052-t105	5:*			territoire:academie-de-dijon
+p052-t105	6:*			territoire:bourgogne-franche-comte
+p052-t105	7:*			territoire:bretagne
+p052-t105	8:*			territoire:centre-val-de-loire
+p052-t105	9:*			territoire:corse
+p052-t105	10:*			territoire:academie-de-nancy-metz
+p052-t105	11:*			territoire:academie-de-reims
+p052-t105	12:*			territoire:academie-de-strasbourg
+p052-t105	13:*			territoire:grand-est
+p052-t105	14:*			territoire:academie-de-amiens
+p052-t105	15:*			territoire:academie-de-lille
+p052-t105	16:*			territoire:hauts-de-france
+p052-t105	17:*			territoire:academie-de-creteil
+p052-t105	18:*			territoire:paris
+p052-t105	19:*			territoire:academie-de-versailles
+p052-t105	20:*			territoire:ile-de-france
+p052-t105	21:*			territoire:normandie
+p052-t105	22:*			territoire:academie-de-bordeaux
+p052-t105	23:*			territoire:academie-de-limoges
+p052-t105	24:*			territoire:academie-de-poitiers
+p052-t105	25:*			territoire:nouvelle-aquitaine
+p052-t105	26:*			territoire:academie-de-montpellier
+p052-t105	27:*			territoire:academie-de-toulouse
+p052-t105	28:*			territoire:occitanie
+p052-t105	29:*			territoire:pays-de-la-loire
+p052-t105	30:*			territoire:academie-de-aix-marseille
+p052-t105	31:*			territoire:academie-de-nice
+p052-t105	32:*			territoire:provence-alpes-cote-d-azur
+p052-t105	33:*			territoire:france-metropolitaine
+p052-t105	34:*			territoire:guadeloupe
+p052-t105	35:*			territoire:guyane
+p052-t105	36:*			territoire:martinique
+p052-t105	37:*			territoire:mayotte
+p052-t105	38:*			territoire:la-reunion
+p052-t105	39:*			territoire:departements-et-regions-d-outre-mer
+p052-t105	0:1	34		
+p052-t105	0:2	4395		
+p052-t105	0:3	4.6		
+p052-t105	0:4	35		
+p052-t105	0:5	3659		
+p052-t105	0:6	3.8		
+p052-t105	1:1	29		
+p052-t105	1:2	3985		
+p052-t105	1:3	1.4		
+p052-t105	1:4	135		
+p052-t105	1:5	23541		
+p052-t105	1:6	8.1		
+p052-t105	2:1	152		
+p052-t105	2:2	31383		
+p052-t105	2:3	11		
+p052-t105	2:4	153		
+p052-t105	2:5	30523		
+p052-t105	2:6	10.7		
+p052-t105	3:1	215		
+p052-t105	3:2	39763		
+p052-t105	3:3	5.9		
+p052-t105	3:4	323		
+p052-t105	3:5	57723		
+p052-t105	3:6	8.6		
+p052-t105	4:1	26		
+p052-t105	4:2	3995		
+p052-t105	4:3	4.1		
+p052-t105	4:4	39		
+p052-t105	4:5	4784		
+p052-t105	4:6	4.9		
+p052-t105	5:1	8		
+p052-t105	5:2	1036		
+p052-t105	5:3	0.8		
+p052-t105	5:4	101		
+p052-t105	5:5	10659		
+p052-t105	5:6	8.5		
+p052-t105	6:1	34		
+p052-t105	6:2	5031		
+p052-t105	6:3	2.3		
+p052-t105	6:4	140		
+p052-t105	6:5	15443		
+p052-t105	6:6	6.9		
+p052-t105	7:1	5		
+p052-t105	7:2	738		
+p052-t105	7:3	0.4		
+p052-t105	7:4	76		
+p052-t105	7:5	12367		
+p052-t105	7:6	6.5		
+p052-t105	8:1	65		
+p052-t105	8:2	9894		
+p052-t105	8:3	4.6		
+p052-t105	8:4	90		
+p052-t105	8:5	15253		
+p052-t105	8:6	7.1		
+p052-t105	9:1	4		
+p052-t105	9:2	663		
+p052-t105	9:3	2.8		
+p052-t105	9:4	69		
+p052-t105	9:5	8369		
+p052-t105	9:6	35.2		
+p052-t105	10:1	46		
+p052-t105	10:2	6927		
+p052-t105	10:3	3.6		
+p052-t105	10:4	132		
+p052-t105	10:5	17524		
+p052-t105	10:6	9.2		
+p052-t105	11:1	57		
+p052-t105	11:2	8262		
+p052-t105	11:3	7.7		
+p052-t105	11:4	81		
+p052-t105	11:5	11978		
+p052-t105	11:6	11.2		
+p052-t105	12:1	86		
+p052-t105	12:2	17579		
+p052-t105	12:3	10.7		
+p052-t105	12:4	37		
+p052-t105	12:5	9492		
+p052-t105	12:6	5.8		
+p052-t105	13:1	189		
+p052-t105	13:2	32768		
+p052-t105	13:3	7.1		
+p052-t105	13:4	250		
+p052-t105	13:5	38994		
+p052-t105	13:6	8.4		
+p052-t105	14:1	108		
+p052-t105	14:2	15451		
+p052-t105	14:3	8.9		
+p052-t105	14:4	194		
+p052-t105	14:5	22740		
+p052-t105	14:6	13.2		
+p052-t105	15:1	285		
+p052-t105	15:2	45829		
+p052-t105	15:3	13.3		
+p052-t105	15:4	451		
+p052-t105	15:5	63888		
+p052-t105	15:6	18.6		
+p052-t105	16:1	393		
+p052-t105	16:2	61280		
+p052-t105	16:3	11.9		
+p052-t105	16:4	645		
+p052-t105	16:5	86628		
+p052-t105	16:6	16.8		
+p052-t105	17:1	255		
+p052-t105	17:2	50577		
+p052-t105	17:3	10.6		
+p052-t105	17:4	553		
+p052-t105	17:5	114592		
+p052-t105	17:6	24		
+p052-t105	18:1	26		
+p052-t105	18:2	3749		
+p052-t105	18:3	3.3		
+p052-t105	18:4	185		
+p052-t105	18:5	30215		
+p052-t105	18:6	26.9		
+p052-t105	19:1	175		
+p052-t105	19:2	31370		
+p052-t105	19:3	5.4		
+p052-t105	19:4	475		
+p052-t105	19:5	99077		
+p052-t105	19:6	17.1		
+p052-t105	20:1	456		
+p052-t105	20:2	85696		
+p052-t105	20:3	7.3		
+p052-t105	20:4	1213		
+p052-t105	20:5	243884		
+p052-t105	20:6	20.9		
+p052-t105	21:1	81		
+p052-t105	21:2	12921		
+p052-t105	21:3	4.8		
+p052-t105	21:4	183		
+p052-t105	21:5	27297		
+p052-t105	21:6	10.1		
+p052-t105	22:1	21		
+p052-t105	22:2	3674		
+p052-t105	22:3	1.4		
+p052-t105	22:4	260		
+p052-t105	22:5	29351		
+p052-t105	22:6	11.1		
+p052-t105	23:1	14		
+p052-t105	23:2	1693		
+p052-t105	23:3	3.3		
+p052-t105	23:4	28		
+p052-t105	23:5	2803		
+p052-t105	23:6	5.4		
+p052-t105	24:1	29		
+p052-t105	24:2	3879		
+p052-t105	24:3	2.9		
+p052-t105	24:4	36		
+p052-t105	24:5	5522		
+p052-t105	24:6	4.2		
+p052-t105	25:1	64		
+p052-t105	25:2	9246		
+p052-t105	25:3	2.1		
+p052-t105	25:4	324		
+p052-t105	25:5	37676		
+p052-t105	25:6	8.4		
+p052-t105	26:1	116		
+p052-t105	26:2	19829		
+p052-t105	26:3	8.6		
+p052-t105	26:4	83		
+p052-t105	26:5	13683		
+p052-t105	26:6	5.9		
+p052-t105	27:1	40		
+p052-t105	27:2	6399		
+p052-t105	27:3	2.7		
+p052-t105	27:4	86		
+p052-t105	27:5	10126		
+p052-t105	27:6	4.3		
+p052-t105	28:1	156		
+p052-t105	28:2	26228		
+p052-t105	28:3	5.6		
+p052-t105	28:4	169		
+p052-t105	28:5	23809		
+p052-t105	28:6	5.1		
+p052-t105	29:1	69		
+p052-t105	29:2	11749		
+p052-t105	29:3	4.8		
+p052-t105	29:4	90		
+p052-t105	29:5	12771		
+p052-t105	29:6	5.3		
+p052-t105	30:1	222		
+p052-t105	30:2	39735		
+p052-t105	30:3	15.3		
+p052-t105	30:4	172		
+p052-t105	30:5	25215		
+p052-t105	30:6	9.7		
+p052-t105	31:1	52		
+p052-t105	31:2	10574		
+p052-t105	31:3	5.9		
+p052-t105	31:4	45		
+p052-t105	31:5	7723		
+p052-t105	31:6	4.3		
+p052-t105	32:1	274		
+p052-t105	32:2	50309		
+p052-t105	32:3	11.5		
+p052-t105	32:4	217		
+p052-t105	32:5	32938		
+p052-t105	32:6	7.5		
+p052-t105	33:1	2005		
+p052-t105	33:2	346286		
+p052-t105	33:3	6.5		
+p052-t105	33:4	3789		
+p052-t105	33:5	613152		
+p052-t105	33:6	11.5		
+p052-t105	34:1	17		
+p052-t105	34:2	2009		
+p052-t105	34:3	5.5		
+p052-t105	34:4	70		
+p052-t105	34:5	8480		
+p052-t105	34:6	23.2		
+p052-t105	35:1	168		
+p052-t105	35:2	42500		
+p052-t105	35:3	96.3		
+p052-t105	36:1	48		
+p052-t105	36:2	5073		
+p052-t105	36:3	17.9		
+p052-t105	36:4	65		
+p052-t105	36:5	9235		
+p052-t105	36:6	32.6		
+p052-t105	37:1	73		
+p052-t105	37:2	25624		
+p052-t105	37:3	44.1		
+p052-t105	37:4	115		
+p052-t105	37:5	32515		
+p052-t105	37:6	55.9		
+p052-t105	38:1	147		
+p052-t105	38:2	31307		
+p052-t105	38:3	30.1		
+p052-t105	38:4	136		
+p052-t105	38:5	27830		
+p052-t105	38:6	26.7		
+p052-t105	39:1	453		
+p052-t105	39:2	106513		
+p052-t105	39:3	39.3		
+p052-t105	39:4	386		
+p052-t105	39:5	78060		
+p052-t105	39:6	28.8		
+p052-t105	40:1	2458		
+p052-t105	40:2	452799		
+p052-t105	40:3	8.1		
+p052-t105	40:4	4175		
+p052-t105	40:5	691212		
+p052-t105	40:6	12.3		

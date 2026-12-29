@@ -1,13 +1,13 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p173-t289	*	*			edition:2019 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
-p173-t289	*	2			exercice:2017
-p173-t289	*	3			exercice:2018
-p173-t289	*	6			exercice:2019
-p173-t289	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
-p173-t289	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
-p173-t289	0	2	3448		
-p173-t289	0	3	3248		
-p173-t289	0	6	3239		
-p173-t289	1	2	152		
-p173-t289	1	3	244		
-p173-t289	1	6	162		
+lieu	position	valeur	facteur	tags
+p173-t289	*			edition:2019 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
+p173-t289	*:2			exercice:2017
+p173-t289	*:3			exercice:2018
+p173-t289	*:6			exercice:2019
+p173-t289	0:*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p173-t289	1:*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p173-t289	0:2	3448		
+p173-t289	0:3	3248		
+p173-t289	0:6	3239		
+p173-t289	1:2	152		
+p173-t289	1:3	244		
+p173-t289	1:6	162		

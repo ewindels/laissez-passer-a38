@@ -1,843 +1,842 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p017-t225	*	*			budget:budget-general mission:culture unite:euro
-p017-t225	*	2			grandeur:ae
-p017-t225	*	5			grandeur:cp
-p017-t225	0	*			etape:lfi exercice:2025 maquette:2026 programme:p175
-p017-t225	1	*			etape:plf exercice:2026 programme:p175
-p017-t225	2	*			action:p175-01 etape:lfi exercice:2025 maquette:2026
-p017-t225	3	*			action:p175-01 etape:plf exercice:2026
-p017-t225	4	*			action:p175-02 etape:lfi exercice:2025 maquette:2026
-p017-t225	5	*			action:p175-02 etape:plf exercice:2026
-p017-t225	6	*			action:p175-03 etape:lfi exercice:2025 maquette:2026
-p017-t225	7	*			action:p175-03 etape:plf exercice:2026
-p017-t225	8	*			action:p175-04 etape:lfi exercice:2025 maquette:2026
-p017-t225	9	*			action:p175-04 etape:plf exercice:2026
-p017-t225	10	*			action:p175-08 etape:lfi exercice:2025 maquette:2026
-p017-t225	11	*			action:p175-08 etape:plf exercice:2026
-p017-t225	12	*			action:p175-09 etape:lfi exercice:2025 maquette:2026
-p017-t225	13	*			action:p175-09 etape:plf exercice:2026
-p017-t225	14	*			etape:lfi exercice:2025 maquette:2026 programme:p131
-p017-t225	15	*			etape:plf exercice:2026 programme:p131
-p017-t225	16	*			action:p131-01 etape:lfi exercice:2025 maquette:2026
-p017-t225	17	*			action:p131-01 etape:plf exercice:2026
-p017-t225	18	*			action:p131-02 etape:lfi exercice:2025 maquette:2026
-p017-t225	19	*			action:p131-02 etape:plf exercice:2026
-p017-t225	20	*			action:p131-06 etape:lfi exercice:2025 maquette:2026
-p017-t225	21	*			action:p131-06 etape:plf exercice:2026
-p017-t225	22	*			etape:lfi exercice:2025 maquette:2026 programme:p361
-p017-t225	23	*			etape:plf exercice:2026 programme:p361
-p017-t225	24	*			action:p361-01 etape:lfi exercice:2025 maquette:2026
-p017-t225	25	*			action:p361-01 etape:plf exercice:2026
-p017-t225	26	*			action:p361-02 etape:lfi exercice:2025 maquette:2026
-p017-t225	27	*			action:p361-02 etape:plf exercice:2026
-p017-t225	28	*			action:p361-03 etape:lfi exercice:2025 maquette:2026
-p017-t225	29	*			action:p361-03 etape:plf exercice:2026
-p017-t225	30	*			action:p361-04 etape:lfi exercice:2025 maquette:2026
-p017-t225	31	*			action:p361-04 etape:plf exercice:2026
-p017-t225	32	*			etape:lfi exercice:2025 maquette:2026 programme:p224
-p017-t225	33	*			etape:plf exercice:2026 programme:p224
-p017-t225	34	*			action:p224-06 etape:lfi exercice:2025 maquette:2026
-p017-t225	35	*			action:p224-06 etape:plf exercice:2026
-p017-t225	36	*			action:p224-07 etape:lfi exercice:2025 maquette:2026
-p017-t225	37	*			action:p224-07 etape:plf exercice:2026
-p017-t225	38	*			etape:lfi exercice:2025 maquette:2026
-p017-t225	39	*			etape:plf exercice:2026
-p017-t225	0	2	1279529512		
-p017-t225	0	5	1251197231		
-p017-t225	1	2	1047381960		
-p017-t225	1	5	1145372429		
-p017-t225	2	2	610267542		
-p017-t225	2	5	551794768		
-p017-t225	3	2	400231478		
-p017-t225	3	5	437068491		
-p017-t225	4	2	38441470		
-p017-t225	4	5	38355685		
-p017-t225	5	2	38639229		
-p017-t225	5	5	38630595		
-p017-t225	6	2	428346518		
-p017-t225	6	5	439521463		
-p017-t225	7	2	403315985		
-p017-t225	7	5	440949321		
-p017-t225	8	2	28008791		
-p017-t225	8	5	49018923		
-p017-t225	9	2	30508192		
-p017-t225	9	5	55789225		
-p017-t225	10	2	9356117		
-p017-t225	10	5	9335238		
-p017-t225	11	2	9358130		
-p017-t225	11	5	9341245		
-p017-t225	12	2	165109074		
-p017-t225	12	5	163171154		
-p017-t225	13	2	165328946		
-p017-t225	13	5	163593552		
-p017-t225	14	2	1072642546		
-p017-t225	14	5	1043774435		
-p017-t225	15	2	1080312811		
-p017-t225	15	5	1009899700		
-p017-t225	16	2	848945427		
-p017-t225	16	5	819438642		
-p017-t225	17	2	820779370		
-p017-t225	17	5	789366589		
-p017-t225	18	2	151977959		
-p017-t225	18	5	152616633		
-p017-t225	19	2	192814281		
-p017-t225	19	5	153813951		
-p017-t225	20	2	71719160		
-p017-t225	20	5	71719160		
-p017-t225	21	2	66719160		
-p017-t225	21	5	66719160		
-p017-t225	22	2	810781961		
-p017-t225	22	5	759910851		
-p017-t225	23	2	737642989		
-p017-t225	23	5	722574664		
-p017-t225	24	2	360662950		
-p017-t225	24	5	319286983		
-p017-t225	25	2	331666684		
-p017-t225	25	5	322563981		
-p017-t225	26	2	323156205		
-p017-t225	26	5	314223040		
-p017-t225	27	2	278892185		
-p017-t225	27	5	273426182		
-p017-t225	28	2	4224338		
-p017-t225	28	5	4224338		
-p017-t225	29	2	4224338		
-p017-t225	29	5	4224338		
-p017-t225	30	2	122738468		
-p017-t225	30	5	122176490		
-p017-t225	31	2	122859782		
-p017-t225	31	5	122360163		
-p017-t225	32	2	865785626		
-p017-t225	32	5	863145802		
-p017-t225	33	2	871150209		
-p017-t225	33	5	870010384		
-p017-t225	34	2	10940068		
-p017-t225	34	5	10933981		
-p017-t225	35	2	10540068		
-p017-t225	35	5	10533981		
-p017-t225	36	2	854845558		
-p017-t225	36	5	852211821		
-p017-t225	37	2	860610141		
-p017-t225	37	5	859476403		
-p017-t225	38	2	4028739645		
-p017-t225	38	5	3918028319		
-p017-t225	39	2	3736487969		
-p017-t225	39	5	3747857177		
-p033-t251	*	*			budget:budget-general grandeur:ae mission:culture unite:euro
-p033-t251	*	2			titre:t3
-p033-t251	*	3			titre:t5
-p033-t251	*	4			titre:t6
-p033-t251	*	5			titre:t7
-p033-t251	0	*			action:p175-01 etape:lfi exercice:2025 maquette:2026
-p033-t251	1	*			action:p175-01 etape:plf exercice:2026
-p033-t251	2	*			action:p175-02 etape:lfi exercice:2025 maquette:2026
-p033-t251	3	*			action:p175-02 etape:plf exercice:2026
-p033-t251	4	*			action:p175-03 etape:lfi exercice:2025 maquette:2026
-p033-t251	5	*			action:p175-03 etape:plf exercice:2026
-p033-t251	6	*			action:p175-04 etape:lfi exercice:2025 maquette:2026
-p033-t251	7	*			action:p175-04 etape:plf exercice:2026
-p033-t251	8	*			action:p175-08 etape:lfi exercice:2025 maquette:2026
-p033-t251	9	*			action:p175-08 etape:plf exercice:2026
-p033-t251	10	*			action:p175-09 etape:lfi exercice:2025 maquette:2026
-p033-t251	11	*			action:p175-09 etape:plf exercice:2026
-p033-t251	12	*			etape:lfi exercice:2025 maquette:2026 programme:p175
-p033-t251	13	*			etape:plf exercice:2026 programme:p175
-p033-t251	0	2	109959694		
-p033-t251	0	3	333738909		
-p033-t251	0	4	163914499		
-p033-t251	0	5	2654440		
-p033-t251	0	6	610267542		
-p033-t251	1	2	113092852		
-p033-t251	1	3	177049469		
-p033-t251	1	4	108434717		
-p033-t251	1	5	1654440		
-p033-t251	1	6	400231478		
-p033-t251	2	2	18737838		
-p033-t251	2	3	720283		
-p033-t251	2	4	18983349		
-p033-t251	2	5	0		
-p033-t251	2	6	38441470		
-p033-t251	3	2	18735597		
-p033-t251	3	3	920283		
-p033-t251	3	4	18983349		
-p033-t251	3	5	0		
-p033-t251	3	6	38639229		
-p033-t251	4	2	329810277		
-p033-t251	4	3	45157052		
-p033-t251	4	4	53379189		
-p033-t251	4	5	0		
-p033-t251	4	6	428346518		
-p033-t251	5	2	327931364		
-p033-t251	5	3	34315672		
-p033-t251	5	4	41068949		
-p033-t251	5	5	0		
-p033-t251	5	6	403315985		
-p033-t251	6	2	14410361		
-p033-t251	6	3	5427698		
-p033-t251	6	4	8170732		
-p033-t251	6	5	0		
-p033-t251	6	6	28008791		
-p033-t251	7	2	14409762		
-p033-t251	7	3	7927698		
-p033-t251	7	4	8170732		
-p033-t251	7	5	0		
-p033-t251	7	6	30508192		
-p033-t251	8	2	48176		
-p033-t251	8	3	5525996		
-p033-t251	8	4	3781945		
-p033-t251	8	5	0		
-p033-t251	8	6	9356117		
-p033-t251	9	2	48000		
-p033-t251	9	3	5528185		
-p033-t251	9	4	3781945		
-p033-t251	9	5	0		
-p033-t251	9	6	9358130		
-p033-t251	10	2	97343056		
-p033-t251	10	3	5032382		
-p033-t251	10	4	62733636		
-p033-t251	10	5	0		
-p033-t251	10	6	165109074		
-p033-t251	11	2	97562928		
-p033-t251	11	3	1660048		
-p033-t251	11	4	66105970		
-p033-t251	11	5	0		
-p033-t251	11	6	165328946		
-p033-t251	12	2	570309402		
-p033-t251	12	3	395602320		
-p033-t251	12	4	310963350		
-p033-t251	12	5	2654440		
-p033-t251	12	6	1279529512		
-p033-t251	13	2	571780503		
-p033-t251	13	3	227401355		
-p033-t251	13	4	246545662		
-p033-t251	13	5	1654440		
-p033-t251	13	6	1047381960		
-p033-t478	*	*			budget:budget-general grandeur:cp mission:culture unite:euro
-p033-t478	*	2			titre:t3
-p033-t478	*	3			titre:t5
-p033-t478	*	4			titre:t6
-p033-t478	*	5			titre:t7
-p033-t478	0	*			action:p175-01 etape:lfi exercice:2025 maquette:2026
-p033-t478	1	*			action:p175-01 etape:plf exercice:2026
-p033-t478	2	*			action:p175-02 etape:lfi exercice:2025 maquette:2026
-p033-t478	3	*			action:p175-02 etape:plf exercice:2026
-p033-t478	4	*			action:p175-03 etape:lfi exercice:2025 maquette:2026
-p033-t478	5	*			action:p175-03 etape:plf exercice:2026
-p033-t478	6	*			action:p175-04 etape:lfi exercice:2025 maquette:2026
-p033-t478	7	*			action:p175-04 etape:plf exercice:2026
-p033-t478	8	*			action:p175-08 etape:lfi exercice:2025 maquette:2026
-p033-t478	9	*			action:p175-08 etape:plf exercice:2026
-p033-t478	10	*			action:p175-09 etape:lfi exercice:2025 maquette:2026
-p033-t478	11	*			action:p175-09 etape:plf exercice:2026
-p033-t478	12	*			etape:lfi exercice:2025 maquette:2026 programme:p175
-p033-t478	13	*			etape:plf exercice:2026 programme:p175
-p033-t478	0	2	109667931		
-p033-t478	0	3	271290811		
-p033-t478	0	4	168187510		
-p033-t478	0	5	2648516		
-p033-t478	0	6	551794768		
-p033-t478	1	2	113086503		
-p033-t478	1	3	197388055		
-p033-t478	1	4	124945417		
-p033-t478	1	5	1648516		
-p033-t478	1	6	437068491		
-p033-t478	2	2	18696023		
-p033-t478	2	3	718676		
-p033-t478	2	4	18940986		
-p033-t478	2	5	0		
-p033-t478	2	6	38355685		
-p033-t478	3	2	18734810		
-p033-t478	3	3	918676		
-p033-t478	3	4	18977109		
-p033-t478	3	5	0		
-p033-t478	3	6	38630595		
-p033-t478	4	2	331862252		
-p033-t478	4	3	69608077		
-p033-t478	4	4	38051134		
-p033-t478	4	5	0		
-p033-t478	4	6	439521463		
-p033-t478	5	2	327903033		
-p033-t478	5	3	67464052		
-p033-t478	5	4	45582236		
-p033-t478	5	5	0		
-p033-t478	5	6	440949321		
-p033-t478	6	2	14378203		
-p033-t478	6	3	26488223		
-p033-t478	6	4	8152497		
-p033-t478	6	5	0		
-p033-t478	6	6	49018923		
-p033-t478	7	2	14377969		
-p033-t478	7	3	33241618		
-p033-t478	7	4	8169638		
-p033-t478	7	5	0		
-p033-t478	7	6	55789225		
-p033-t478	8	2	48069		
-p033-t478	8	3	5513664		
-p033-t478	8	4	3773505		
-p033-t478	8	5	0		
-p033-t478	8	6	9335238		
-p033-t478	9	2	48000		
-p033-t478	9	3	5515981		
-p033-t478	9	4	3777264		
-p033-t478	9	5	0		
-p033-t478	9	6	9341245		
-p033-t478	10	2	96998423		
-p033-t478	10	3	3579090		
-p033-t478	10	4	62593641		
-p033-t478	10	5	0		
-p033-t478	10	6	163171154		
-p033-t478	11	2	97562575		
-p033-t478	11	3	1458426		
-p033-t478	11	4	64572551		
-p033-t478	11	5	0		
-p033-t478	11	6	163593552		
-p033-t478	12	2	571650901		
-p033-t478	12	3	377198541		
-p033-t478	12	4	299699273		
-p033-t478	12	5	2648516		
-p033-t478	12	6	1251197231		
-p033-t478	13	2	571712890		
-p033-t478	13	3	305986808		
-p033-t478	13	4	266024215		
-p033-t478	13	5	1648516		
-p033-t478	13	6	1145372429		
-p039-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
-p039-t238	*	1			grandeur:ae titre:t2
-p039-t238	*	2			grandeur:ae titre:hors-t2
-p039-t238	*	3			grandeur:ae
-p039-t238	*	4			grandeur:cp titre:t2
-p039-t238	*	5			grandeur:cp titre:hors-t2
-p039-t238	*	6			grandeur:cp
-p039-t238	0	*			action:p175-01
-p039-t238	1	*			action:p175-02
-p039-t238	2	*			action:p175-03
-p039-t238	3	*			action:p175-04
-p039-t238	4	*			action:p175-08
-p039-t238	5	*			action:p175-09
-p039-t238	6	*			programme:p175
-p039-t238	0	1	0		
-p039-t238	0	2	400231478		
-p039-t238	0	3	400231478		
-p039-t238	0	4	0		
-p039-t238	0	5	437068491		
-p039-t238	0	6	437068491		
-p039-t238	1	1	0		
-p039-t238	1	2	38639229		
-p039-t238	1	3	38639229		
-p039-t238	1	4	0		
-p039-t238	1	5	38630595		
-p039-t238	1	6	38630595		
-p039-t238	2	1	0		
-p039-t238	2	2	403315985		
-p039-t238	2	3	403315985		
-p039-t238	2	4	0		
-p039-t238	2	5	440949321		
-p039-t238	2	6	440949321		
-p039-t238	3	1	0		
-p039-t238	3	2	30508192		
-p039-t238	3	3	30508192		
-p039-t238	3	4	0		
-p039-t238	3	5	55789225		
-p039-t238	3	6	55789225		
-p039-t238	4	1	0		
-p039-t238	4	2	9358130		
-p039-t238	4	3	9358130		
-p039-t238	4	4	0		
-p039-t238	4	5	9341245		
-p039-t238	4	6	9341245		
-p039-t238	5	1	0		
-p039-t238	5	2	165328946		
-p039-t238	5	3	165328946		
-p039-t238	5	4	0		
-p039-t238	5	5	163593552		
-p039-t238	5	6	163593552		
-p039-t238	6	1	0		
-p039-t238	6	2	1047381960		
-p039-t238	6	3	1047381960		
-p039-t238	6	4	0		
-p039-t238	6	5	1145372429		
-p039-t238	6	6	1145372429		
-p119-t251	*	*			budget:budget-general grandeur:ae mission:culture unite:euro
-p119-t251	*	2			titre:t3
-p119-t251	*	3			titre:t5
-p119-t251	*	4			titre:t6
-p119-t251	0	*			action:p131-01 etape:lfi exercice:2025 maquette:2026
-p119-t251	1	*			action:p131-01 etape:plf exercice:2026
-p119-t251	2	*			action:p131-02 etape:lfi exercice:2025 maquette:2026
-p119-t251	3	*			action:p131-02 etape:plf exercice:2026
-p119-t251	4	*			action:p131-06 etape:lfi exercice:2025 maquette:2026
-p119-t251	5	*			action:p131-06 etape:plf exercice:2026
-p119-t251	6	*			etape:lfi exercice:2025 maquette:2026 programme:p131
-p119-t251	7	*			etape:plf exercice:2026 programme:p131
-p119-t251	0	2	278127942		
-p119-t251	0	3	71162781		
-p119-t251	0	4	499654704		
-p119-t251	0	5	848945427		
-p119-t251	1	2	276047942		
-p119-t251	1	3	71403799		
-p119-t251	1	4	473327629		
-p119-t251	1	5	820779370		
-p119-t251	2	2	53115258		
-p119-t251	2	3	31903891		
-p119-t251	2	4	66958810		
-p119-t251	2	5	151977959		
-p119-t251	3	2	66285502		
-p119-t251	3	3	64203891		
-p119-t251	3	4	62324888		
-p119-t251	3	5	192814281		
-p119-t251	4	2	0		
-p119-t251	4	3	0		
-p119-t251	4	4	71719160		
-p119-t251	4	5	71719160		
-p119-t251	5	2	0		
-p119-t251	5	3	0		
-p119-t251	5	4	66719160		
-p119-t251	5	5	66719160		
-p119-t251	6	2	331243200		
-p119-t251	6	3	103066672		
-p119-t251	6	4	638332674		
-p119-t251	6	5	1072642546		
-p119-t251	7	2	342333444		
-p119-t251	7	3	135607690		
-p119-t251	7	4	602371677		
-p119-t251	7	5	1080312811		
-p119-t415	*	*			budget:budget-general grandeur:cp mission:culture unite:euro
-p119-t415	*	2			titre:t3
-p119-t415	*	3			titre:t5
-p119-t415	*	4			titre:t6
-p119-t415	0	*			action:p131-01 etape:lfi exercice:2025 maquette:2026
-p119-t415	1	*			action:p131-01 etape:plf exercice:2026
-p119-t415	2	*			action:p131-02 etape:lfi exercice:2025 maquette:2026
-p119-t415	3	*			action:p131-02 etape:plf exercice:2026
-p119-t415	4	*			action:p131-06 etape:lfi exercice:2025 maquette:2026
-p119-t415	5	*			action:p131-06 etape:plf exercice:2026
-p119-t415	6	*			etape:lfi exercice:2025 maquette:2026 programme:p131
-p119-t415	7	*			etape:plf exercice:2026 programme:p131
-p119-t415	0	2	278127942		
-p119-t415	0	3	46656000		
-p119-t415	0	4	494654700		
-p119-t415	0	5	819438642		
-p119-t415	1	2	276047942		
-p119-t415	1	3	41991021		
-p119-t415	1	4	471327626		
-p119-t415	1	5	789366589		
-p119-t415	2	2	53115258		
-p119-t415	2	3	35183562		
-p119-t415	2	4	64317813		
-p119-t415	2	5	152616633		
-p119-t415	3	2	66285502		
-p119-t415	3	3	27103562		
-p119-t415	3	4	60424887		
-p119-t415	3	5	153813951		
-p119-t415	4	2	0		
-p119-t415	4	3	0		
-p119-t415	4	4	71719160		
-p119-t415	4	5	71719160		
-p119-t415	5	2	0		
-p119-t415	5	3	0		
-p119-t415	5	4	66719160		
-p119-t415	5	5	66719160		
-p119-t415	6	2	331243200		
-p119-t415	6	3	81839562		
-p119-t415	6	4	630691673		
-p119-t415	6	5	1043774435		
-p119-t415	7	2	342333444		
-p119-t415	7	3	69094583		
-p119-t415	7	4	598471673		
-p119-t415	7	5	1009899700		
-p126-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
-p126-t238	*	1			grandeur:ae titre:t2
-p126-t238	*	2			grandeur:ae titre:hors-t2
-p126-t238	*	3			grandeur:ae
-p126-t238	*	4			grandeur:cp titre:t2
-p126-t238	*	5			grandeur:cp titre:hors-t2
-p126-t238	*	6			grandeur:cp
-p126-t238	0	*			action:p131-01
-p126-t238	1	*			action:p131-02
-p126-t238	2	*			action:p131-06
-p126-t238	3	*			programme:p131
-p126-t238	0	1	0		
-p126-t238	0	2	820779370		
-p126-t238	0	3	820779370		
-p126-t238	0	4	0		
-p126-t238	0	5	789366589		
-p126-t238	0	6	789366589		
-p126-t238	1	1	0		
-p126-t238	1	2	192814281		
-p126-t238	1	3	192814281		
-p126-t238	1	4	0		
-p126-t238	1	5	153813951		
-p126-t238	1	6	153813951		
-p126-t238	2	1	0		
-p126-t238	2	2	66719160		
-p126-t238	2	3	66719160		
-p126-t238	2	4	0		
-p126-t238	2	5	66719160		
-p126-t238	2	6	66719160		
-p126-t238	3	1	0		
-p126-t238	3	2	1080312811		
-p126-t238	3	3	1080312811		
-p126-t238	3	4	0		
-p126-t238	3	5	1009899700		
-p126-t238	3	6	1009899700		
-p182-t204	*	*			indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plf unite:pourcentage
-p182-t204	0	2	79		edition:2026 exercice:2023 statut:realisation
-p182-t204	0	3	84		edition:2026 exercice:2024 statut:realisation
-p182-t204	0	4	78		edition:2025 exercice:2025 statut:objectif
-p182-t204	0	5	85		edition:2026 exercice:2026 statut:objectif
-p182-t204	0	6	87		edition:2026 exercice:2027 statut:objectif
-p182-t204	0	7	89		edition:2026 exercice:2028 statut:objectif
-p186-t251	*	*			budget:budget-general grandeur:ae mission:culture unite:euro
-p186-t251	*	2			titre:t3
-p186-t251	*	3			titre:t5
-p186-t251	*	4			titre:t6
-p186-t251	0	*			action:p361-01 etape:lfi exercice:2025 maquette:2026
-p186-t251	1	*			action:p361-01 etape:plf exercice:2026
-p186-t251	2	*			action:p361-02 etape:lfi exercice:2025 maquette:2026
-p186-t251	3	*			action:p361-02 etape:plf exercice:2026
-p186-t251	4	*			action:p361-03 etape:lfi exercice:2025 maquette:2026
-p186-t251	5	*			action:p361-03 etape:plf exercice:2026
-p186-t251	6	*			action:p361-04 etape:lfi exercice:2025 maquette:2026
-p186-t251	7	*			action:p361-04 etape:plf exercice:2026
-p186-t251	8	*			etape:lfi exercice:2025 maquette:2026 programme:p361
-p186-t251	9	*			etape:plf exercice:2026 programme:p361
-p186-t251	0	2	155366303		
-p186-t251	0	3	88276711		
-p186-t251	0	4	117019936		
-p186-t251	0	5	360662950		
-p186-t251	1	2	155243108		
-p186-t251	1	3	58753713		
-p186-t251	1	4	117669863		
-p186-t251	1	5	331666684		
-p186-t251	2	2	4843000		
-p186-t251	2	3	0		
-p186-t251	2	4	318313205		
-p186-t251	2	5	323156205		
-p186-t251	3	2	4843000		
-p186-t251	3	3	0		
-p186-t251	3	4	274049185		
-p186-t251	3	5	278892185		
-p186-t251	4	2	0		
-p186-t251	4	3	0		
-p186-t251	4	4	4224338		
-p186-t251	4	5	4224338		
-p186-t251	5	2	0		
-p186-t251	5	3	0		
-p186-t251	5	4	4224338		
-p186-t251	5	5	4224338		
-p186-t251	6	2	108221712		
-p186-t251	6	3	9799330		
-p186-t251	6	4	4717426		
-p186-t251	6	5	122738468		
-p186-t251	7	2	108343026		
-p186-t251	7	3	9799330		
-p186-t251	7	4	4717426		
-p186-t251	7	5	122859782		
-p186-t251	8	2	268431015		
-p186-t251	8	3	98076041		
-p186-t251	8	4	444274905		
-p186-t251	8	5	810781961		
-p186-t251	9	2	268429134		
-p186-t251	9	3	68553043		
-p186-t251	9	4	400660812		
-p186-t251	9	5	737642989		
-p186-t436	*	*			budget:budget-general grandeur:cp mission:culture unite:euro
-p186-t436	*	2			titre:t3
-p186-t436	*	3			titre:t5
-p186-t436	*	4			titre:t6
-p186-t436	0	*			action:p361-01 etape:lfi exercice:2025 maquette:2026
-p186-t436	1	*			action:p361-01 etape:plf exercice:2026
-p186-t436	2	*			action:p361-02 etape:lfi exercice:2025 maquette:2026
-p186-t436	3	*			action:p361-02 etape:plf exercice:2026
-p186-t436	4	*			action:p361-03 etape:lfi exercice:2025 maquette:2026
-p186-t436	5	*			action:p361-03 etape:plf exercice:2026
-p186-t436	6	*			action:p361-04 etape:lfi exercice:2025 maquette:2026
-p186-t436	7	*			action:p361-04 etape:plf exercice:2026
-p186-t436	8	*			etape:lfi exercice:2025 maquette:2026 programme:p361
-p186-t436	9	*			etape:plf exercice:2026 programme:p361
-p186-t436	0	2	155366303		
-p186-t436	0	3	52738204		
-p186-t436	0	4	111182476		
-p186-t436	0	5	319286983		
-p186-t436	1	2	155243108		
-p186-t436	1	3	48445005		
-p186-t436	1	4	118875868		
-p186-t436	1	5	322563981		
-p186-t436	2	2	4843000		
-p186-t436	2	3	0		
-p186-t436	2	4	309380040		
-p186-t436	2	5	314223040		
-p186-t436	3	2	4843000		
-p186-t436	3	3	0		
-p186-t436	3	4	268583182		
-p186-t436	3	5	273426182		
-p186-t436	4	2	0		
-p186-t436	4	3	0		
-p186-t436	4	4	4224338		
-p186-t436	4	5	4224338		
-p186-t436	5	2	0		
-p186-t436	5	3	0		
-p186-t436	5	4	4224338		
-p186-t436	5	5	4224338		
-p186-t436	6	2	107659734		
-p186-t436	6	3	9799330		
-p186-t436	6	4	4717426		
-p186-t436	6	5	122176490		
-p186-t436	7	2	107781048		
-p186-t436	7	3	9861689		
-p186-t436	7	4	4717426		
-p186-t436	7	5	122360163		
-p186-t436	8	2	267869037		
-p186-t436	8	3	62537534		
-p186-t436	8	4	429504280		
-p186-t436	8	5	759910851		
-p186-t436	9	2	267867156		
-p186-t436	9	3	58306694		
-p186-t436	9	4	396400814		
-p186-t436	9	5	722574664		
-p189-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
-p189-t238	*	1			grandeur:ae titre:t2
-p189-t238	*	2			grandeur:ae titre:hors-t2
-p189-t238	*	3			grandeur:ae
-p189-t238	*	4			grandeur:cp titre:t2
-p189-t238	*	5			grandeur:cp titre:hors-t2
-p189-t238	*	6			grandeur:cp
-p189-t238	0	*			action:p361-01
-p189-t238	1	*			action:p361-02
-p189-t238	2	*			action:p361-03
-p189-t238	3	*			action:p361-04
-p189-t238	4	*			programme:p361
-p189-t238	0	1	0		
-p189-t238	0	2	331666684		
-p189-t238	0	3	331666684		
-p189-t238	0	4	0		
-p189-t238	0	5	322563981		
-p189-t238	0	6	322563981		
-p189-t238	1	1	0		
-p189-t238	1	2	278892185		
-p189-t238	1	3	278892185		
-p189-t238	1	4	0		
-p189-t238	1	5	273426182		
-p189-t238	1	6	273426182		
-p189-t238	2	1	0		
-p189-t238	2	2	4224338		
-p189-t238	2	3	4224338		
-p189-t238	2	4	0		
-p189-t238	2	5	4224338		
-p189-t238	2	6	4224338		
-p189-t238	3	1	0		
-p189-t238	3	2	122859782		
-p189-t238	3	3	122859782		
-p189-t238	3	4	0		
-p189-t238	3	5	122360163		
-p189-t238	3	6	122360163		
-p189-t238	4	1	0		
-p189-t238	4	2	737642989		
-p189-t238	4	3	737642989		
-p189-t238	4	4	0		
-p189-t238	4	5	722574664		
-p189-t238	4	6	722574664		
-p220-t188	*	*			budget:budget-general dispositif:pass-culture mission:culture programme:p361 unite:euro
-p220-t188	*	1			etape:lfi exercice:2025 grandeur:ae maquette:2026
-p220-t188	*	2			etape:lfi exercice:2025 grandeur:cp maquette:2026
-p220-t188	*	3			etape:plf exercice:2026 grandeur:ae
-p220-t188	*	4			etape:plf exercice:2026 grandeur:cp
-p220-t188	45	*			titre:t6
-p220-t188	44	1	0		
-p220-t188	44	2	0		
-p220-t188	44	3	127500000		
-p220-t188	44	4	127500000		
-p220-t188	45	1	0		
-p220-t188	45	2	0		
-p220-t188	45	3	127500000		
-p220-t188	45	4	127500000		
-p221-t384	*	*			mission:culture
-p221-t384	12	9	176		budget:budget-general dispositif:pass-culture etape:plf exercice:2026 grandeur:effectifs programme:p361 unite:etpt
-p244-t470	*	*			budget:budget-general dispositif:pass-culture unite:euro
-p244-t470	*	1			etape:lfi exercice:2025 grandeur:ae maquette:2026
-p244-t470	*	2			etape:lfi exercice:2025 grandeur:cp maquette:2026
-p244-t470	*	3			etape:plf exercice:2026 grandeur:ae
-p244-t470	*	4			etape:plf exercice:2026 grandeur:cp
-p244-t470	0	*			mission:culture programme:p361
-p244-t470	1	*			categorie-depense:subventions-pour-charges-de-service-public mission:culture programme:p361
-p244-t470	2	*			mission:culture programme:p361 titre:t6
-p244-t470	3	*			categorie-depense:dotations-en-fonds-propres mission:culture programme:p361
-p244-t470	4	*			categorie-depense:subventions-pour-charges-d-investissement mission:culture programme:p361
-p244-t470	5	*			mission:enseignement-scolaire programme:p230
-p244-t470	6	*			categorie-depense:subventions-pour-charges-de-service-public mission:enseignement-scolaire programme:p230
-p244-t470	7	*			mission:enseignement-scolaire programme:p230 titre:t6
-p244-t470	8	*			categorie-depense:dotations-en-fonds-propres mission:enseignement-scolaire programme:p230
-p244-t470	9	*			categorie-depense:subventions-pour-charges-d-investissement mission:enseignement-scolaire programme:p230
-p244-t470	11	*			categorie-depense:subventions-pour-charges-de-service-public
-p244-t470	12	*			titre:t6
-p244-t470	13	*			categorie-depense:dotations-en-fonds-propres
-p244-t470	14	*			categorie-depense:subventions-pour-charges-d-investissement
-p244-t470	0	1	0	1000	
-p244-t470	0	2	0	1000	
-p244-t470	0	3	127500000	1000	
-p244-t470	0	4	127500000	1000	
-p244-t470	1	1	0	1000	
-p244-t470	1	2	0	1000	
-p244-t470	1	3	0	1000	
-p244-t470	1	4	0	1000	
-p244-t470	2	1	0	1000	
-p244-t470	2	2	0	1000	
-p244-t470	2	3	127500000	1000	
-p244-t470	2	4	127500000	1000	
-p244-t470	3	1	0	1000	
-p244-t470	3	2	0	1000	
-p244-t470	3	3	0	1000	
-p244-t470	3	4	0	1000	
-p244-t470	4	1	0	1000	
-p244-t470	4	2	0	1000	
-p244-t470	4	3	0	1000	
-p244-t470	4	4	0	1000	
-p244-t470	5	1	0	1000	
-p244-t470	5	2	0	1000	
-p244-t470	5	3	61797000	1000	
-p244-t470	5	4	61797000	1000	
-p244-t470	6	1	0	1000	
-p244-t470	6	2	0	1000	
-p244-t470	6	3	0	1000	
-p244-t470	6	4	0	1000	
-p244-t470	7	1	0	1000	
-p244-t470	7	2	0	1000	
-p244-t470	7	3	61797000	1000	
-p244-t470	7	4	61797000	1000	
-p244-t470	8	1	0	1000	
-p244-t470	8	2	0	1000	
-p244-t470	8	3	0	1000	
-p244-t470	8	4	0	1000	
-p244-t470	9	1	0	1000	
-p244-t470	9	2	0	1000	
-p244-t470	9	3	0	1000	
-p244-t470	9	4	0	1000	
-p244-t470	10	1	0	1000	
-p244-t470	10	2	0	1000	
-p244-t470	10	3	189297000	1000	
-p244-t470	10	4	189297000	1000	
-p244-t470	11	1	0	1000	
-p244-t470	11	2	0	1000	
-p244-t470	11	3	0	1000	
-p244-t470	11	4	0	1000	
-p244-t470	12	1	0	1000	
-p244-t470	12	2	0	1000	
-p244-t470	12	3	189297000	1000	
-p244-t470	12	4	189297000	1000	
-p244-t470	13	1	0	1000	
-p244-t470	13	2	0	1000	
-p244-t470	13	3	0	1000	
-p244-t470	13	4	0	1000	
-p244-t470	14	1	0	1000	
-p244-t470	14	2	0	1000	
-p244-t470	14	3	0	1000	
-p244-t470	14	4	0	1000	
-p257-t251	*	*			budget:budget-general grandeur:ae mission:culture unite:euro
-p257-t251	*	2			titre:t2
-p257-t251	*	3			titre:t3
-p257-t251	*	4			titre:t5
-p257-t251	*	5			titre:t6
-p257-t251	0	*			action:p224-06 etape:lfi exercice:2025 maquette:2026
-p257-t251	1	*			action:p224-06 etape:plf exercice:2026
-p257-t251	2	*			action:p224-07 etape:lfi exercice:2025 maquette:2026
-p257-t251	3	*			action:p224-07 etape:plf exercice:2026
-p257-t251	4	*			etape:lfi exercice:2025 maquette:2026 programme:p224
-p257-t251	5	*			etape:plf exercice:2026 programme:p224
-p257-t251	0	2	0		
-p257-t251	0	3	0		
-p257-t251	0	4	0		
-p257-t251	0	5	10940068		
-p257-t251	0	6	10940068		
-p257-t251	1	2	0		
-p257-t251	1	3	0		
-p257-t251	1	4	0		
-p257-t251	1	5	10540068		
-p257-t251	1	6	10540068		
-p257-t251	2	2	754110769		
-p257-t251	2	3	85876345		
-p257-t251	2	4	14858444		
-p257-t251	2	5	0		
-p257-t251	2	6	854845558		
-p257-t251	3	2	763632585		
-p257-t251	3	3	83869111		
-p257-t251	3	4	13108445		
-p257-t251	3	5	0		
-p257-t251	3	6	860610141		
-p257-t251	4	2	754110769		
-p257-t251	4	3	85876345		
-p257-t251	4	4	14858444		
-p257-t251	4	5	10940068		
-p257-t251	4	6	865785626		
-p257-t251	5	2	763632585		
-p257-t251	5	3	83869111		
-p257-t251	5	4	13108445		
-p257-t251	5	5	10540068		
-p257-t251	5	6	871150209		
-p257-t395	*	*			budget:budget-general grandeur:cp mission:culture unite:euro
-p257-t395	*	2			titre:t2
-p257-t395	*	3			titre:t3
-p257-t395	*	4			titre:t5
-p257-t395	*	5			titre:t6
-p257-t395	0	*			action:p224-06 etape:lfi exercice:2025 maquette:2026
-p257-t395	1	*			action:p224-06 etape:plf exercice:2026
-p257-t395	2	*			action:p224-07 etape:lfi exercice:2025 maquette:2026
-p257-t395	3	*			action:p224-07 etape:plf exercice:2026
-p257-t395	4	*			etape:lfi exercice:2025 maquette:2026 programme:p224
-p257-t395	5	*			etape:plf exercice:2026 programme:p224
-p257-t395	0	2	0		
-p257-t395	0	3	0		
-p257-t395	0	4	0		
-p257-t395	0	5	10933981		
-p257-t395	0	6	10933981		
-p257-t395	1	2	0		
-p257-t395	1	3	0		
-p257-t395	1	4	0		
-p257-t395	1	5	10533981		
-p257-t395	1	6	10533981		
-p257-t395	2	2	754110769		
-p257-t395	2	3	83999900		
-p257-t395	2	4	14101152		
-p257-t395	2	5	0		
-p257-t395	2	6	852211821		
-p257-t395	3	2	763632585		
-p257-t395	3	3	81992666		
-p257-t395	3	4	13851152		
-p257-t395	3	5	0		
-p257-t395	3	6	859476403		
-p257-t395	4	2	754110769		
-p257-t395	4	3	83999900		
-p257-t395	4	4	14101152		
-p257-t395	4	5	10933981		
-p257-t395	4	6	863145802		
-p257-t395	5	2	763632585		
-p257-t395	5	3	81992666		
-p257-t395	5	4	13851152		
-p257-t395	5	5	10533981		
-p257-t395	5	6	870010384		
-p260-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
-p260-t238	*	1			grandeur:ae titre:t2
-p260-t238	*	2			grandeur:ae titre:hors-t2
-p260-t238	*	3			grandeur:ae
-p260-t238	*	4			grandeur:cp titre:t2
-p260-t238	*	5			grandeur:cp titre:hors-t2
-p260-t238	*	6			grandeur:cp
-p260-t238	0	*			action:p224-06
-p260-t238	1	*			action:p224-07
-p260-t238	2	*			programme:p224
-p260-t238	0	1	0		
-p260-t238	0	2	10540068		
-p260-t238	0	3	10540068		
-p260-t238	0	4	0		
-p260-t238	0	5	10533981		
-p260-t238	0	6	10533981		
-p260-t238	1	1	763632585		
-p260-t238	1	2	96977556		
-p260-t238	1	3	860610141		
-p260-t238	1	4	763632585		
-p260-t238	1	5	95843818		
-p260-t238	1	6	859476403		
-p260-t238	2	1	763632585		
-p260-t238	2	2	107517624		
-p260-t238	2	3	871150209		
-p260-t238	2	4	763632585		
-p260-t238	2	5	106377799		
-p260-t238	2	6	870010384		
+lieu	position	valeur	facteur	tags
+p017-t225	*			budget:budget-general mission:culture unite:euro
+p017-t225	*:2			grandeur:ae
+p017-t225	*:5			grandeur:cp
+p017-t225	0:*			etape:lfi exercice:2025 maquette:2026 programme:p175
+p017-t225	1:*			etape:plf exercice:2026 programme:p175
+p017-t225	2:*			action:p175-01 etape:lfi exercice:2025 maquette:2026
+p017-t225	3:*			action:p175-01 etape:plf exercice:2026
+p017-t225	4:*			action:p175-02 etape:lfi exercice:2025 maquette:2026
+p017-t225	5:*			action:p175-02 etape:plf exercice:2026
+p017-t225	6:*			action:p175-03 etape:lfi exercice:2025 maquette:2026
+p017-t225	7:*			action:p175-03 etape:plf exercice:2026
+p017-t225	8:*			action:p175-04 etape:lfi exercice:2025 maquette:2026
+p017-t225	9:*			action:p175-04 etape:plf exercice:2026
+p017-t225	10:*			action:p175-08 etape:lfi exercice:2025 maquette:2026
+p017-t225	11:*			action:p175-08 etape:plf exercice:2026
+p017-t225	12:*			action:p175-09 etape:lfi exercice:2025 maquette:2026
+p017-t225	13:*			action:p175-09 etape:plf exercice:2026
+p017-t225	14:*			etape:lfi exercice:2025 maquette:2026 programme:p131
+p017-t225	15:*			etape:plf exercice:2026 programme:p131
+p017-t225	16:*			action:p131-01 etape:lfi exercice:2025 maquette:2026
+p017-t225	17:*			action:p131-01 etape:plf exercice:2026
+p017-t225	18:*			action:p131-02 etape:lfi exercice:2025 maquette:2026
+p017-t225	19:*			action:p131-02 etape:plf exercice:2026
+p017-t225	20:*			action:p131-06 etape:lfi exercice:2025 maquette:2026
+p017-t225	21:*			action:p131-06 etape:plf exercice:2026
+p017-t225	22:*			etape:lfi exercice:2025 maquette:2026 programme:p361
+p017-t225	23:*			etape:plf exercice:2026 programme:p361
+p017-t225	24:*			action:p361-01 etape:lfi exercice:2025 maquette:2026
+p017-t225	25:*			action:p361-01 etape:plf exercice:2026
+p017-t225	26:*			action:p361-02 etape:lfi exercice:2025 maquette:2026
+p017-t225	27:*			action:p361-02 etape:plf exercice:2026
+p017-t225	28:*			action:p361-03 etape:lfi exercice:2025 maquette:2026
+p017-t225	29:*			action:p361-03 etape:plf exercice:2026
+p017-t225	30:*			action:p361-04 etape:lfi exercice:2025 maquette:2026
+p017-t225	31:*			action:p361-04 etape:plf exercice:2026
+p017-t225	32:*			etape:lfi exercice:2025 maquette:2026 programme:p224
+p017-t225	33:*			etape:plf exercice:2026 programme:p224
+p017-t225	34:*			action:p224-06 etape:lfi exercice:2025 maquette:2026
+p017-t225	35:*			action:p224-06 etape:plf exercice:2026
+p017-t225	36:*			action:p224-07 etape:lfi exercice:2025 maquette:2026
+p017-t225	37:*			action:p224-07 etape:plf exercice:2026
+p017-t225	38:*			etape:lfi exercice:2025 maquette:2026
+p017-t225	39:*			etape:plf exercice:2026
+p017-t225	0:2	1279529512		
+p017-t225	0:5	1251197231		
+p017-t225	1:2	1047381960		
+p017-t225	1:5	1145372429		
+p017-t225	2:2	610267542		
+p017-t225	2:5	551794768		
+p017-t225	3:2	400231478		
+p017-t225	3:5	437068491		
+p017-t225	4:2	38441470		
+p017-t225	4:5	38355685		
+p017-t225	5:2	38639229		
+p017-t225	5:5	38630595		
+p017-t225	6:2	428346518		
+p017-t225	6:5	439521463		
+p017-t225	7:2	403315985		
+p017-t225	7:5	440949321		
+p017-t225	8:2	28008791		
+p017-t225	8:5	49018923		
+p017-t225	9:2	30508192		
+p017-t225	9:5	55789225		
+p017-t225	10:2	9356117		
+p017-t225	10:5	9335238		
+p017-t225	11:2	9358130		
+p017-t225	11:5	9341245		
+p017-t225	12:2	165109074		
+p017-t225	12:5	163171154		
+p017-t225	13:2	165328946		
+p017-t225	13:5	163593552		
+p017-t225	14:2	1072642546		
+p017-t225	14:5	1043774435		
+p017-t225	15:2	1080312811		
+p017-t225	15:5	1009899700		
+p017-t225	16:2	848945427		
+p017-t225	16:5	819438642		
+p017-t225	17:2	820779370		
+p017-t225	17:5	789366589		
+p017-t225	18:2	151977959		
+p017-t225	18:5	152616633		
+p017-t225	19:2	192814281		
+p017-t225	19:5	153813951		
+p017-t225	20:2	71719160		
+p017-t225	20:5	71719160		
+p017-t225	21:2	66719160		
+p017-t225	21:5	66719160		
+p017-t225	22:2	810781961		
+p017-t225	22:5	759910851		
+p017-t225	23:2	737642989		
+p017-t225	23:5	722574664		
+p017-t225	24:2	360662950		
+p017-t225	24:5	319286983		
+p017-t225	25:2	331666684		
+p017-t225	25:5	322563981		
+p017-t225	26:2	323156205		
+p017-t225	26:5	314223040		
+p017-t225	27:2	278892185		
+p017-t225	27:5	273426182		
+p017-t225	28:2	4224338		
+p017-t225	28:5	4224338		
+p017-t225	29:2	4224338		
+p017-t225	29:5	4224338		
+p017-t225	30:2	122738468		
+p017-t225	30:5	122176490		
+p017-t225	31:2	122859782		
+p017-t225	31:5	122360163		
+p017-t225	32:2	865785626		
+p017-t225	32:5	863145802		
+p017-t225	33:2	871150209		
+p017-t225	33:5	870010384		
+p017-t225	34:2	10940068		
+p017-t225	34:5	10933981		
+p017-t225	35:2	10540068		
+p017-t225	35:5	10533981		
+p017-t225	36:2	854845558		
+p017-t225	36:5	852211821		
+p017-t225	37:2	860610141		
+p017-t225	37:5	859476403		
+p017-t225	38:2	4028739645		
+p017-t225	38:5	3918028319		
+p017-t225	39:2	3736487969		
+p017-t225	39:5	3747857177		
+p033-t251	*			budget:budget-general grandeur:ae mission:culture unite:euro
+p033-t251	*:2			titre:t3
+p033-t251	*:3			titre:t5
+p033-t251	*:4			titre:t6
+p033-t251	*:5			titre:t7
+p033-t251	0:*			action:p175-01 etape:lfi exercice:2025 maquette:2026
+p033-t251	1:*			action:p175-01 etape:plf exercice:2026
+p033-t251	2:*			action:p175-02 etape:lfi exercice:2025 maquette:2026
+p033-t251	3:*			action:p175-02 etape:plf exercice:2026
+p033-t251	4:*			action:p175-03 etape:lfi exercice:2025 maquette:2026
+p033-t251	5:*			action:p175-03 etape:plf exercice:2026
+p033-t251	6:*			action:p175-04 etape:lfi exercice:2025 maquette:2026
+p033-t251	7:*			action:p175-04 etape:plf exercice:2026
+p033-t251	8:*			action:p175-08 etape:lfi exercice:2025 maquette:2026
+p033-t251	9:*			action:p175-08 etape:plf exercice:2026
+p033-t251	10:*			action:p175-09 etape:lfi exercice:2025 maquette:2026
+p033-t251	11:*			action:p175-09 etape:plf exercice:2026
+p033-t251	12:*			etape:lfi exercice:2025 maquette:2026 programme:p175
+p033-t251	13:*			etape:plf exercice:2026 programme:p175
+p033-t251	0:2	109959694		
+p033-t251	0:3	333738909		
+p033-t251	0:4	163914499		
+p033-t251	0:5	2654440		
+p033-t251	0:6	610267542		
+p033-t251	1:2	113092852		
+p033-t251	1:3	177049469		
+p033-t251	1:4	108434717		
+p033-t251	1:5	1654440		
+p033-t251	1:6	400231478		
+p033-t251	2:2	18737838		
+p033-t251	2:3	720283		
+p033-t251	2:4	18983349		
+p033-t251	2:5	0		
+p033-t251	2:6	38441470		
+p033-t251	3:2	18735597		
+p033-t251	3:3	920283		
+p033-t251	3:4	18983349		
+p033-t251	3:5	0		
+p033-t251	3:6	38639229		
+p033-t251	4:2	329810277		
+p033-t251	4:3	45157052		
+p033-t251	4:4	53379189		
+p033-t251	4:5	0		
+p033-t251	4:6	428346518		
+p033-t251	5:2	327931364		
+p033-t251	5:3	34315672		
+p033-t251	5:4	41068949		
+p033-t251	5:5	0		
+p033-t251	5:6	403315985		
+p033-t251	6:2	14410361		
+p033-t251	6:3	5427698		
+p033-t251	6:4	8170732		
+p033-t251	6:5	0		
+p033-t251	6:6	28008791		
+p033-t251	7:2	14409762		
+p033-t251	7:3	7927698		
+p033-t251	7:4	8170732		
+p033-t251	7:5	0		
+p033-t251	7:6	30508192		
+p033-t251	8:2	48176		
+p033-t251	8:3	5525996		
+p033-t251	8:4	3781945		
+p033-t251	8:5	0		
+p033-t251	8:6	9356117		
+p033-t251	9:2	48000		
+p033-t251	9:3	5528185		
+p033-t251	9:4	3781945		
+p033-t251	9:5	0		
+p033-t251	9:6	9358130		
+p033-t251	10:2	97343056		
+p033-t251	10:3	5032382		
+p033-t251	10:4	62733636		
+p033-t251	10:5	0		
+p033-t251	10:6	165109074		
+p033-t251	11:2	97562928		
+p033-t251	11:3	1660048		
+p033-t251	11:4	66105970		
+p033-t251	11:5	0		
+p033-t251	11:6	165328946		
+p033-t251	12:2	570309402		
+p033-t251	12:3	395602320		
+p033-t251	12:4	310963350		
+p033-t251	12:5	2654440		
+p033-t251	12:6	1279529512		
+p033-t251	13:2	571780503		
+p033-t251	13:3	227401355		
+p033-t251	13:4	246545662		
+p033-t251	13:5	1654440		
+p033-t251	13:6	1047381960		
+p033-t478	*			budget:budget-general grandeur:cp mission:culture unite:euro
+p033-t478	*:2			titre:t3
+p033-t478	*:3			titre:t5
+p033-t478	*:4			titre:t6
+p033-t478	*:5			titre:t7
+p033-t478	0:*			action:p175-01 etape:lfi exercice:2025 maquette:2026
+p033-t478	1:*			action:p175-01 etape:plf exercice:2026
+p033-t478	2:*			action:p175-02 etape:lfi exercice:2025 maquette:2026
+p033-t478	3:*			action:p175-02 etape:plf exercice:2026
+p033-t478	4:*			action:p175-03 etape:lfi exercice:2025 maquette:2026
+p033-t478	5:*			action:p175-03 etape:plf exercice:2026
+p033-t478	6:*			action:p175-04 etape:lfi exercice:2025 maquette:2026
+p033-t478	7:*			action:p175-04 etape:plf exercice:2026
+p033-t478	8:*			action:p175-08 etape:lfi exercice:2025 maquette:2026
+p033-t478	9:*			action:p175-08 etape:plf exercice:2026
+p033-t478	10:*			action:p175-09 etape:lfi exercice:2025 maquette:2026
+p033-t478	11:*			action:p175-09 etape:plf exercice:2026
+p033-t478	12:*			etape:lfi exercice:2025 maquette:2026 programme:p175
+p033-t478	13:*			etape:plf exercice:2026 programme:p175
+p033-t478	0:2	109667931		
+p033-t478	0:3	271290811		
+p033-t478	0:4	168187510		
+p033-t478	0:5	2648516		
+p033-t478	0:6	551794768		
+p033-t478	1:2	113086503		
+p033-t478	1:3	197388055		
+p033-t478	1:4	124945417		
+p033-t478	1:5	1648516		
+p033-t478	1:6	437068491		
+p033-t478	2:2	18696023		
+p033-t478	2:3	718676		
+p033-t478	2:4	18940986		
+p033-t478	2:5	0		
+p033-t478	2:6	38355685		
+p033-t478	3:2	18734810		
+p033-t478	3:3	918676		
+p033-t478	3:4	18977109		
+p033-t478	3:5	0		
+p033-t478	3:6	38630595		
+p033-t478	4:2	331862252		
+p033-t478	4:3	69608077		
+p033-t478	4:4	38051134		
+p033-t478	4:5	0		
+p033-t478	4:6	439521463		
+p033-t478	5:2	327903033		
+p033-t478	5:3	67464052		
+p033-t478	5:4	45582236		
+p033-t478	5:5	0		
+p033-t478	5:6	440949321		
+p033-t478	6:2	14378203		
+p033-t478	6:3	26488223		
+p033-t478	6:4	8152497		
+p033-t478	6:5	0		
+p033-t478	6:6	49018923		
+p033-t478	7:2	14377969		
+p033-t478	7:3	33241618		
+p033-t478	7:4	8169638		
+p033-t478	7:5	0		
+p033-t478	7:6	55789225		
+p033-t478	8:2	48069		
+p033-t478	8:3	5513664		
+p033-t478	8:4	3773505		
+p033-t478	8:5	0		
+p033-t478	8:6	9335238		
+p033-t478	9:2	48000		
+p033-t478	9:3	5515981		
+p033-t478	9:4	3777264		
+p033-t478	9:5	0		
+p033-t478	9:6	9341245		
+p033-t478	10:2	96998423		
+p033-t478	10:3	3579090		
+p033-t478	10:4	62593641		
+p033-t478	10:5	0		
+p033-t478	10:6	163171154		
+p033-t478	11:2	97562575		
+p033-t478	11:3	1458426		
+p033-t478	11:4	64572551		
+p033-t478	11:5	0		
+p033-t478	11:6	163593552		
+p033-t478	12:2	571650901		
+p033-t478	12:3	377198541		
+p033-t478	12:4	299699273		
+p033-t478	12:5	2648516		
+p033-t478	12:6	1251197231		
+p033-t478	13:2	571712890		
+p033-t478	13:3	305986808		
+p033-t478	13:4	266024215		
+p033-t478	13:5	1648516		
+p033-t478	13:6	1145372429		
+p039-t238	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
+p039-t238	*:1			grandeur:ae titre:t2
+p039-t238	*:2			grandeur:ae titre:hors-t2
+p039-t238	*:3			grandeur:ae
+p039-t238	*:4			grandeur:cp titre:t2
+p039-t238	*:5			grandeur:cp titre:hors-t2
+p039-t238	*:6			grandeur:cp
+p039-t238	0:*			action:p175-01
+p039-t238	1:*			action:p175-02
+p039-t238	2:*			action:p175-03
+p039-t238	3:*			action:p175-04
+p039-t238	4:*			action:p175-08
+p039-t238	5:*			action:p175-09
+p039-t238	6:*			programme:p175
+p039-t238	0:1	0		
+p039-t238	0:2	400231478		
+p039-t238	0:3	400231478		
+p039-t238	0:4	0		
+p039-t238	0:5	437068491		
+p039-t238	0:6	437068491		
+p039-t238	1:1	0		
+p039-t238	1:2	38639229		
+p039-t238	1:3	38639229		
+p039-t238	1:4	0		
+p039-t238	1:5	38630595		
+p039-t238	1:6	38630595		
+p039-t238	2:1	0		
+p039-t238	2:2	403315985		
+p039-t238	2:3	403315985		
+p039-t238	2:4	0		
+p039-t238	2:5	440949321		
+p039-t238	2:6	440949321		
+p039-t238	3:1	0		
+p039-t238	3:2	30508192		
+p039-t238	3:3	30508192		
+p039-t238	3:4	0		
+p039-t238	3:5	55789225		
+p039-t238	3:6	55789225		
+p039-t238	4:1	0		
+p039-t238	4:2	9358130		
+p039-t238	4:3	9358130		
+p039-t238	4:4	0		
+p039-t238	4:5	9341245		
+p039-t238	4:6	9341245		
+p039-t238	5:1	0		
+p039-t238	5:2	165328946		
+p039-t238	5:3	165328946		
+p039-t238	5:4	0		
+p039-t238	5:5	163593552		
+p039-t238	5:6	163593552		
+p039-t238	6:1	0		
+p039-t238	6:2	1047381960		
+p039-t238	6:3	1047381960		
+p039-t238	6:4	0		
+p039-t238	6:5	1145372429		
+p039-t238	6:6	1145372429		
+p119-t251	*			budget:budget-general grandeur:ae mission:culture unite:euro
+p119-t251	*:2			titre:t3
+p119-t251	*:3			titre:t5
+p119-t251	*:4			titre:t6
+p119-t251	0:*			action:p131-01 etape:lfi exercice:2025 maquette:2026
+p119-t251	1:*			action:p131-01 etape:plf exercice:2026
+p119-t251	2:*			action:p131-02 etape:lfi exercice:2025 maquette:2026
+p119-t251	3:*			action:p131-02 etape:plf exercice:2026
+p119-t251	4:*			action:p131-06 etape:lfi exercice:2025 maquette:2026
+p119-t251	5:*			action:p131-06 etape:plf exercice:2026
+p119-t251	6:*			etape:lfi exercice:2025 maquette:2026 programme:p131
+p119-t251	7:*			etape:plf exercice:2026 programme:p131
+p119-t251	0:2	278127942		
+p119-t251	0:3	71162781		
+p119-t251	0:4	499654704		
+p119-t251	0:5	848945427		
+p119-t251	1:2	276047942		
+p119-t251	1:3	71403799		
+p119-t251	1:4	473327629		
+p119-t251	1:5	820779370		
+p119-t251	2:2	53115258		
+p119-t251	2:3	31903891		
+p119-t251	2:4	66958810		
+p119-t251	2:5	151977959		
+p119-t251	3:2	66285502		
+p119-t251	3:3	64203891		
+p119-t251	3:4	62324888		
+p119-t251	3:5	192814281		
+p119-t251	4:2	0		
+p119-t251	4:3	0		
+p119-t251	4:4	71719160		
+p119-t251	4:5	71719160		
+p119-t251	5:2	0		
+p119-t251	5:3	0		
+p119-t251	5:4	66719160		
+p119-t251	5:5	66719160		
+p119-t251	6:2	331243200		
+p119-t251	6:3	103066672		
+p119-t251	6:4	638332674		
+p119-t251	6:5	1072642546		
+p119-t251	7:2	342333444		
+p119-t251	7:3	135607690		
+p119-t251	7:4	602371677		
+p119-t251	7:5	1080312811		
+p119-t415	*			budget:budget-general grandeur:cp mission:culture unite:euro
+p119-t415	*:2			titre:t3
+p119-t415	*:3			titre:t5
+p119-t415	*:4			titre:t6
+p119-t415	0:*			action:p131-01 etape:lfi exercice:2025 maquette:2026
+p119-t415	1:*			action:p131-01 etape:plf exercice:2026
+p119-t415	2:*			action:p131-02 etape:lfi exercice:2025 maquette:2026
+p119-t415	3:*			action:p131-02 etape:plf exercice:2026
+p119-t415	4:*			action:p131-06 etape:lfi exercice:2025 maquette:2026
+p119-t415	5:*			action:p131-06 etape:plf exercice:2026
+p119-t415	6:*			etape:lfi exercice:2025 maquette:2026 programme:p131
+p119-t415	7:*			etape:plf exercice:2026 programme:p131
+p119-t415	0:2	278127942		
+p119-t415	0:3	46656000		
+p119-t415	0:4	494654700		
+p119-t415	0:5	819438642		
+p119-t415	1:2	276047942		
+p119-t415	1:3	41991021		
+p119-t415	1:4	471327626		
+p119-t415	1:5	789366589		
+p119-t415	2:2	53115258		
+p119-t415	2:3	35183562		
+p119-t415	2:4	64317813		
+p119-t415	2:5	152616633		
+p119-t415	3:2	66285502		
+p119-t415	3:3	27103562		
+p119-t415	3:4	60424887		
+p119-t415	3:5	153813951		
+p119-t415	4:2	0		
+p119-t415	4:3	0		
+p119-t415	4:4	71719160		
+p119-t415	4:5	71719160		
+p119-t415	5:2	0		
+p119-t415	5:3	0		
+p119-t415	5:4	66719160		
+p119-t415	5:5	66719160		
+p119-t415	6:2	331243200		
+p119-t415	6:3	81839562		
+p119-t415	6:4	630691673		
+p119-t415	6:5	1043774435		
+p119-t415	7:2	342333444		
+p119-t415	7:3	69094583		
+p119-t415	7:4	598471673		
+p119-t415	7:5	1009899700		
+p126-t238	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
+p126-t238	*:1			grandeur:ae titre:t2
+p126-t238	*:2			grandeur:ae titre:hors-t2
+p126-t238	*:3			grandeur:ae
+p126-t238	*:4			grandeur:cp titre:t2
+p126-t238	*:5			grandeur:cp titre:hors-t2
+p126-t238	*:6			grandeur:cp
+p126-t238	0:*			action:p131-01
+p126-t238	1:*			action:p131-02
+p126-t238	2:*			action:p131-06
+p126-t238	3:*			programme:p131
+p126-t238	0:1	0		
+p126-t238	0:2	820779370		
+p126-t238	0:3	820779370		
+p126-t238	0:4	0		
+p126-t238	0:5	789366589		
+p126-t238	0:6	789366589		
+p126-t238	1:1	0		
+p126-t238	1:2	192814281		
+p126-t238	1:3	192814281		
+p126-t238	1:4	0		
+p126-t238	1:5	153813951		
+p126-t238	1:6	153813951		
+p126-t238	2:1	0		
+p126-t238	2:2	66719160		
+p126-t238	2:3	66719160		
+p126-t238	2:4	0		
+p126-t238	2:5	66719160		
+p126-t238	2:6	66719160		
+p126-t238	3:1	0		
+p126-t238	3:2	1080312811		
+p126-t238	3:3	1080312811		
+p126-t238	3:4	0		
+p126-t238	3:5	1009899700		
+p126-t238	3:6	1009899700		
+p182-t204	*			indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plf unite:pourcentage
+p182-t204	0:2	79		edition:2026 exercice:2023 statut:realisation
+p182-t204	0:3	84		edition:2026 exercice:2024 statut:realisation
+p182-t204	0:4	78		edition:2025 exercice:2025 statut:objectif
+p182-t204	0:5	85		edition:2026 exercice:2026 statut:objectif
+p182-t204	0:6	87		edition:2026 exercice:2027 statut:objectif
+p182-t204	0:7	89		edition:2026 exercice:2028 statut:objectif
+p186-t251	*			budget:budget-general grandeur:ae mission:culture unite:euro
+p186-t251	*:2			titre:t3
+p186-t251	*:3			titre:t5
+p186-t251	*:4			titre:t6
+p186-t251	0:*			action:p361-01 etape:lfi exercice:2025 maquette:2026
+p186-t251	1:*			action:p361-01 etape:plf exercice:2026
+p186-t251	2:*			action:p361-02 etape:lfi exercice:2025 maquette:2026
+p186-t251	3:*			action:p361-02 etape:plf exercice:2026
+p186-t251	4:*			action:p361-03 etape:lfi exercice:2025 maquette:2026
+p186-t251	5:*			action:p361-03 etape:plf exercice:2026
+p186-t251	6:*			action:p361-04 etape:lfi exercice:2025 maquette:2026
+p186-t251	7:*			action:p361-04 etape:plf exercice:2026
+p186-t251	8:*			etape:lfi exercice:2025 maquette:2026 programme:p361
+p186-t251	9:*			etape:plf exercice:2026 programme:p361
+p186-t251	0:2	155366303		
+p186-t251	0:3	88276711		
+p186-t251	0:4	117019936		
+p186-t251	0:5	360662950		
+p186-t251	1:2	155243108		
+p186-t251	1:3	58753713		
+p186-t251	1:4	117669863		
+p186-t251	1:5	331666684		
+p186-t251	2:2	4843000		
+p186-t251	2:3	0		
+p186-t251	2:4	318313205		
+p186-t251	2:5	323156205		
+p186-t251	3:2	4843000		
+p186-t251	3:3	0		
+p186-t251	3:4	274049185		
+p186-t251	3:5	278892185		
+p186-t251	4:2	0		
+p186-t251	4:3	0		
+p186-t251	4:4	4224338		
+p186-t251	4:5	4224338		
+p186-t251	5:2	0		
+p186-t251	5:3	0		
+p186-t251	5:4	4224338		
+p186-t251	5:5	4224338		
+p186-t251	6:2	108221712		
+p186-t251	6:3	9799330		
+p186-t251	6:4	4717426		
+p186-t251	6:5	122738468		
+p186-t251	7:2	108343026		
+p186-t251	7:3	9799330		
+p186-t251	7:4	4717426		
+p186-t251	7:5	122859782		
+p186-t251	8:2	268431015		
+p186-t251	8:3	98076041		
+p186-t251	8:4	444274905		
+p186-t251	8:5	810781961		
+p186-t251	9:2	268429134		
+p186-t251	9:3	68553043		
+p186-t251	9:4	400660812		
+p186-t251	9:5	737642989		
+p186-t436	*			budget:budget-general grandeur:cp mission:culture unite:euro
+p186-t436	*:2			titre:t3
+p186-t436	*:3			titre:t5
+p186-t436	*:4			titre:t6
+p186-t436	0:*			action:p361-01 etape:lfi exercice:2025 maquette:2026
+p186-t436	1:*			action:p361-01 etape:plf exercice:2026
+p186-t436	2:*			action:p361-02 etape:lfi exercice:2025 maquette:2026
+p186-t436	3:*			action:p361-02 etape:plf exercice:2026
+p186-t436	4:*			action:p361-03 etape:lfi exercice:2025 maquette:2026
+p186-t436	5:*			action:p361-03 etape:plf exercice:2026
+p186-t436	6:*			action:p361-04 etape:lfi exercice:2025 maquette:2026
+p186-t436	7:*			action:p361-04 etape:plf exercice:2026
+p186-t436	8:*			etape:lfi exercice:2025 maquette:2026 programme:p361
+p186-t436	9:*			etape:plf exercice:2026 programme:p361
+p186-t436	0:2	155366303		
+p186-t436	0:3	52738204		
+p186-t436	0:4	111182476		
+p186-t436	0:5	319286983		
+p186-t436	1:2	155243108		
+p186-t436	1:3	48445005		
+p186-t436	1:4	118875868		
+p186-t436	1:5	322563981		
+p186-t436	2:2	4843000		
+p186-t436	2:3	0		
+p186-t436	2:4	309380040		
+p186-t436	2:5	314223040		
+p186-t436	3:2	4843000		
+p186-t436	3:3	0		
+p186-t436	3:4	268583182		
+p186-t436	3:5	273426182		
+p186-t436	4:2	0		
+p186-t436	4:3	0		
+p186-t436	4:4	4224338		
+p186-t436	4:5	4224338		
+p186-t436	5:2	0		
+p186-t436	5:3	0		
+p186-t436	5:4	4224338		
+p186-t436	5:5	4224338		
+p186-t436	6:2	107659734		
+p186-t436	6:3	9799330		
+p186-t436	6:4	4717426		
+p186-t436	6:5	122176490		
+p186-t436	7:2	107781048		
+p186-t436	7:3	9861689		
+p186-t436	7:4	4717426		
+p186-t436	7:5	122360163		
+p186-t436	8:2	267869037		
+p186-t436	8:3	62537534		
+p186-t436	8:4	429504280		
+p186-t436	8:5	759910851		
+p186-t436	9:2	267867156		
+p186-t436	9:3	58306694		
+p186-t436	9:4	396400814		
+p186-t436	9:5	722574664		
+p189-t238	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
+p189-t238	*:1			grandeur:ae titre:t2
+p189-t238	*:2			grandeur:ae titre:hors-t2
+p189-t238	*:3			grandeur:ae
+p189-t238	*:4			grandeur:cp titre:t2
+p189-t238	*:5			grandeur:cp titre:hors-t2
+p189-t238	*:6			grandeur:cp
+p189-t238	0:*			action:p361-01
+p189-t238	1:*			action:p361-02
+p189-t238	2:*			action:p361-03
+p189-t238	3:*			action:p361-04
+p189-t238	4:*			programme:p361
+p189-t238	0:1	0		
+p189-t238	0:2	331666684		
+p189-t238	0:3	331666684		
+p189-t238	0:4	0		
+p189-t238	0:5	322563981		
+p189-t238	0:6	322563981		
+p189-t238	1:1	0		
+p189-t238	1:2	278892185		
+p189-t238	1:3	278892185		
+p189-t238	1:4	0		
+p189-t238	1:5	273426182		
+p189-t238	1:6	273426182		
+p189-t238	2:1	0		
+p189-t238	2:2	4224338		
+p189-t238	2:3	4224338		
+p189-t238	2:4	0		
+p189-t238	2:5	4224338		
+p189-t238	2:6	4224338		
+p189-t238	3:1	0		
+p189-t238	3:2	122859782		
+p189-t238	3:3	122859782		
+p189-t238	3:4	0		
+p189-t238	3:5	122360163		
+p189-t238	3:6	122360163		
+p189-t238	4:1	0		
+p189-t238	4:2	737642989		
+p189-t238	4:3	737642989		
+p189-t238	4:4	0		
+p189-t238	4:5	722574664		
+p189-t238	4:6	722574664		
+p220-t188	*			budget:budget-general dispositif:pass-culture mission:culture programme:p361 unite:euro
+p220-t188	*:1			etape:lfi exercice:2025 grandeur:ae maquette:2026
+p220-t188	*:2			etape:lfi exercice:2025 grandeur:cp maquette:2026
+p220-t188	*:3			etape:plf exercice:2026 grandeur:ae
+p220-t188	*:4			etape:plf exercice:2026 grandeur:cp
+p220-t188	45:*			titre:t6
+p220-t188	44:1	0		
+p220-t188	44:2	0		
+p220-t188	44:3	127500000		
+p220-t188	44:4	127500000		
+p220-t188	45:1	0		
+p220-t188	45:2	0		
+p220-t188	45:3	127500000		
+p220-t188	45:4	127500000		
+p221-t384	12:9	176		budget:budget-general dispositif:pass-culture etape:plf exercice:2026 grandeur:effectifs mission:culture programme:p361 unite:etpt
+p244-t470	*			budget:budget-general dispositif:pass-culture unite:euro
+p244-t470	*:1			etape:lfi exercice:2025 grandeur:ae maquette:2026
+p244-t470	*:2			etape:lfi exercice:2025 grandeur:cp maquette:2026
+p244-t470	*:3			etape:plf exercice:2026 grandeur:ae
+p244-t470	*:4			etape:plf exercice:2026 grandeur:cp
+p244-t470	0:*			mission:culture programme:p361
+p244-t470	1:*			categorie-depense:subventions-pour-charges-de-service-public mission:culture programme:p361
+p244-t470	2:*			mission:culture programme:p361 titre:t6
+p244-t470	3:*			categorie-depense:dotations-en-fonds-propres mission:culture programme:p361
+p244-t470	4:*			categorie-depense:subventions-pour-charges-d-investissement mission:culture programme:p361
+p244-t470	5:*			mission:enseignement-scolaire programme:p230
+p244-t470	6:*			categorie-depense:subventions-pour-charges-de-service-public mission:enseignement-scolaire programme:p230
+p244-t470	7:*			mission:enseignement-scolaire programme:p230 titre:t6
+p244-t470	8:*			categorie-depense:dotations-en-fonds-propres mission:enseignement-scolaire programme:p230
+p244-t470	9:*			categorie-depense:subventions-pour-charges-d-investissement mission:enseignement-scolaire programme:p230
+p244-t470	11:*			categorie-depense:subventions-pour-charges-de-service-public
+p244-t470	12:*			titre:t6
+p244-t470	13:*			categorie-depense:dotations-en-fonds-propres
+p244-t470	14:*			categorie-depense:subventions-pour-charges-d-investissement
+p244-t470	0:1	0	1000	
+p244-t470	0:2	0	1000	
+p244-t470	0:3	127500000	1000	
+p244-t470	0:4	127500000	1000	
+p244-t470	1:1	0	1000	
+p244-t470	1:2	0	1000	
+p244-t470	1:3	0	1000	
+p244-t470	1:4	0	1000	
+p244-t470	2:1	0	1000	
+p244-t470	2:2	0	1000	
+p244-t470	2:3	127500000	1000	
+p244-t470	2:4	127500000	1000	
+p244-t470	3:1	0	1000	
+p244-t470	3:2	0	1000	
+p244-t470	3:3	0	1000	
+p244-t470	3:4	0	1000	
+p244-t470	4:1	0	1000	
+p244-t470	4:2	0	1000	
+p244-t470	4:3	0	1000	
+p244-t470	4:4	0	1000	
+p244-t470	5:1	0	1000	
+p244-t470	5:2	0	1000	
+p244-t470	5:3	61797000	1000	
+p244-t470	5:4	61797000	1000	
+p244-t470	6:1	0	1000	
+p244-t470	6:2	0	1000	
+p244-t470	6:3	0	1000	
+p244-t470	6:4	0	1000	
+p244-t470	7:1	0	1000	
+p244-t470	7:2	0	1000	
+p244-t470	7:3	61797000	1000	
+p244-t470	7:4	61797000	1000	
+p244-t470	8:1	0	1000	
+p244-t470	8:2	0	1000	
+p244-t470	8:3	0	1000	
+p244-t470	8:4	0	1000	
+p244-t470	9:1	0	1000	
+p244-t470	9:2	0	1000	
+p244-t470	9:3	0	1000	
+p244-t470	9:4	0	1000	
+p244-t470	10:1	0	1000	
+p244-t470	10:2	0	1000	
+p244-t470	10:3	189297000	1000	
+p244-t470	10:4	189297000	1000	
+p244-t470	11:1	0	1000	
+p244-t470	11:2	0	1000	
+p244-t470	11:3	0	1000	
+p244-t470	11:4	0	1000	
+p244-t470	12:1	0	1000	
+p244-t470	12:2	0	1000	
+p244-t470	12:3	189297000	1000	
+p244-t470	12:4	189297000	1000	
+p244-t470	13:1	0	1000	
+p244-t470	13:2	0	1000	
+p244-t470	13:3	0	1000	
+p244-t470	13:4	0	1000	
+p244-t470	14:1	0	1000	
+p244-t470	14:2	0	1000	
+p244-t470	14:3	0	1000	
+p244-t470	14:4	0	1000	
+p257-t251	*			budget:budget-general grandeur:ae mission:culture unite:euro
+p257-t251	*:2			titre:t2
+p257-t251	*:3			titre:t3
+p257-t251	*:4			titre:t5
+p257-t251	*:5			titre:t6
+p257-t251	0:*			action:p224-06 etape:lfi exercice:2025 maquette:2026
+p257-t251	1:*			action:p224-06 etape:plf exercice:2026
+p257-t251	2:*			action:p224-07 etape:lfi exercice:2025 maquette:2026
+p257-t251	3:*			action:p224-07 etape:plf exercice:2026
+p257-t251	4:*			etape:lfi exercice:2025 maquette:2026 programme:p224
+p257-t251	5:*			etape:plf exercice:2026 programme:p224
+p257-t251	0:2	0		
+p257-t251	0:3	0		
+p257-t251	0:4	0		
+p257-t251	0:5	10940068		
+p257-t251	0:6	10940068		
+p257-t251	1:2	0		
+p257-t251	1:3	0		
+p257-t251	1:4	0		
+p257-t251	1:5	10540068		
+p257-t251	1:6	10540068		
+p257-t251	2:2	754110769		
+p257-t251	2:3	85876345		
+p257-t251	2:4	14858444		
+p257-t251	2:5	0		
+p257-t251	2:6	854845558		
+p257-t251	3:2	763632585		
+p257-t251	3:3	83869111		
+p257-t251	3:4	13108445		
+p257-t251	3:5	0		
+p257-t251	3:6	860610141		
+p257-t251	4:2	754110769		
+p257-t251	4:3	85876345		
+p257-t251	4:4	14858444		
+p257-t251	4:5	10940068		
+p257-t251	4:6	865785626		
+p257-t251	5:2	763632585		
+p257-t251	5:3	83869111		
+p257-t251	5:4	13108445		
+p257-t251	5:5	10540068		
+p257-t251	5:6	871150209		
+p257-t395	*			budget:budget-general grandeur:cp mission:culture unite:euro
+p257-t395	*:2			titre:t2
+p257-t395	*:3			titre:t3
+p257-t395	*:4			titre:t5
+p257-t395	*:5			titre:t6
+p257-t395	0:*			action:p224-06 etape:lfi exercice:2025 maquette:2026
+p257-t395	1:*			action:p224-06 etape:plf exercice:2026
+p257-t395	2:*			action:p224-07 etape:lfi exercice:2025 maquette:2026
+p257-t395	3:*			action:p224-07 etape:plf exercice:2026
+p257-t395	4:*			etape:lfi exercice:2025 maquette:2026 programme:p224
+p257-t395	5:*			etape:plf exercice:2026 programme:p224
+p257-t395	0:2	0		
+p257-t395	0:3	0		
+p257-t395	0:4	0		
+p257-t395	0:5	10933981		
+p257-t395	0:6	10933981		
+p257-t395	1:2	0		
+p257-t395	1:3	0		
+p257-t395	1:4	0		
+p257-t395	1:5	10533981		
+p257-t395	1:6	10533981		
+p257-t395	2:2	754110769		
+p257-t395	2:3	83999900		
+p257-t395	2:4	14101152		
+p257-t395	2:5	0		
+p257-t395	2:6	852211821		
+p257-t395	3:2	763632585		
+p257-t395	3:3	81992666		
+p257-t395	3:4	13851152		
+p257-t395	3:5	0		
+p257-t395	3:6	859476403		
+p257-t395	4:2	754110769		
+p257-t395	4:3	83999900		
+p257-t395	4:4	14101152		
+p257-t395	4:5	10933981		
+p257-t395	4:6	863145802		
+p257-t395	5:2	763632585		
+p257-t395	5:3	81992666		
+p257-t395	5:4	13851152		
+p257-t395	5:5	10533981		
+p257-t395	5:6	870010384		
+p260-t238	*			budget:budget-general etape:plf exercice:2026 mission:culture unite:euro
+p260-t238	*:1			grandeur:ae titre:t2
+p260-t238	*:2			grandeur:ae titre:hors-t2
+p260-t238	*:3			grandeur:ae
+p260-t238	*:4			grandeur:cp titre:t2
+p260-t238	*:5			grandeur:cp titre:hors-t2
+p260-t238	*:6			grandeur:cp
+p260-t238	0:*			action:p224-06
+p260-t238	1:*			action:p224-07
+p260-t238	2:*			programme:p224
+p260-t238	0:1	0		
+p260-t238	0:2	10540068		
+p260-t238	0:3	10540068		
+p260-t238	0:4	0		
+p260-t238	0:5	10533981		
+p260-t238	0:6	10533981		
+p260-t238	1:1	763632585		
+p260-t238	1:2	96977556		
+p260-t238	1:3	860610141		
+p260-t238	1:4	763632585		
+p260-t238	1:5	95843818		
+p260-t238	1:6	859476403		
+p260-t238	2:1	763632585		
+p260-t238	2:2	107517624		
+p260-t238	2:3	871150209		
+p260-t238	2:4	763632585		
+p260-t238	2:5	106377799		
+p260-t238	2:6	870010384		

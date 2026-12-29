@@ -110,9 +110,8 @@ def compiler_tsv(doc_id, tsv_texte, vocs):
             "valeur": round(p["valeur"], 6),
             "tolerance": _tolerance_tsv(p["valeur"], p["facteur"]),
             "doc": doc_id,
-            "tableau": p["tableau"],
-            "rangee": p["rangee"],
-            "colonne": p["colonne"],
+            "lieu": p["lieu"],
+            "position": p["position"],
         })
     return out, []
 
@@ -149,7 +148,7 @@ def marquer_ecarts(par_doc, chemins):
             continue
         cellules = op.ecarts_sans_correction(*op.fmt.lire(texte))
         for p in pts:
-            if (p["tableau"], p["rangee"], p["colonne"]) in cellules:
+            if (p["lieu"], p["position"]) in cellules:
                 p["ecart"] = True
 
 
@@ -172,12 +171,12 @@ def hors_vocabulaire(pts, vocs):
                 else v in (c.get("valeurs") or {})
             )
             if not ok:
-                vus.add((p["doc"], p["tableau"], f"{k}:{v}"))
+                vus.add((p["doc"], p["lieu"], f"{k}:{v}"))
     return [_anomalie("hors-vocabulaire", [d], tableau=t, tag=g) for d, t, g in vus]
 
 
 def indiscernables(pts):
-    par = collections.Counter((p["doc"], p["tableau"], p["id"]) for p in pts)
+    par = collections.Counter((p["doc"], p["lieu"], p["id"]) for p in pts)
     return [
         _anomalie("cellules-indiscernables", [d], tableau=t)
         for d, t in {(d, t) for (d, t, _), n in par.items() if n > 1}
@@ -194,7 +193,7 @@ def _de_fond(controle, vus):
 
 
 def _se_contredisent(ps):
-    if len({(p["doc"], p["tableau"]) for p in ps}) < 2:
+    if len({(p["doc"], p["lieu"]) for p in ps}) < 2:
         return False
     hi, lo = max(ps, key=lambda p: p["valeur"]), min(ps, key=lambda p: p["valeur"])
     return hi["valeur"] - lo["valeur"] > hi["tolerance"] + lo["tolerance"] + 1e-9
@@ -209,7 +208,7 @@ def contradictions(pts):
     vus = {}
     for ps in par.values():
         if _se_contredisent(ps):
-            lieu = (frozenset(p["doc"] for p in ps), tuple(sorted({f"{p['doc']}#{p['tableau']}" for p in ps})))
+            lieu = (frozenset(p["doc"] for p in ps), tuple(sorted({f"{p['doc']}#{p['lieu']}" for p in ps})))
             expliquee = not _se_contredisent([p for p in ps if not p.get("ecart")])
             vus[lieu] = vus.get(lieu, True) and expliquee
     return _de_fond("contradiction", vus)
@@ -219,7 +218,7 @@ def somme_des_actions(pts):
     """Dans un tableau, le total d'un programme (point sans action) contre la somme de ses actions (mêmes tags,
     plus `action`), quand le tableau en donne au moins deux. Une sous-action n'entre pas dans la somme.
     L'anomalie vient de la source si chaque total faux du tableau est un écart reconnu."""
-    cle_f = lambda p, sans: (p["doc"], p["tableau"], tuple(sorted((k, v) for k, v in p["sens"].items() if k not in sans)))
+    cle_f = lambda p, sans: (p["doc"], p["lieu"], tuple(sorted((k, v) for k, v in p["sens"].items() if k not in sans)))
     totaux, actions = collections.defaultdict(list), collections.defaultdict(dict)
     for p in pts:
         s = p["sens"]
@@ -238,7 +237,7 @@ def somme_des_actions(pts):
         tol = sum(p["tolerance"] for p in termes.values())
         for t in ts:
             if abs(t["valeur"] - somme) > tol + t["tolerance"] + 1e-6:
-                lieu = (frozenset([t["doc"]]), t["tableau"])
+                lieu = (frozenset([t["doc"]]), t["lieu"])
                 vus[lieu] = vus.get(lieu, True) and bool(t.get("ecart"))
     return _de_fond("somme-des-actions", vus)
 

@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p216-t556	*	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
-p216-t556	0	2	0.59		edition:2013 exercice:2010 statut:realisation
-p216-t556	0	3	1.06		edition:2013 exercice:2011 statut:realisation
-p216-t556	0	4	1.31		edition:2012 exercice:2012 statut:prevision
-p216-t556	0	5	1.31		edition:2013 exercice:2012 statut:prevision
-p216-t556	0	6	1.31		edition:2013 exercice:2013 statut:prevision
-p216-t556	0	7	1		comparateur:superieur-ou-egal edition:2013 exercice:2015 statut:objectif
+lieu	position	valeur	facteur	tags
+p216-t556	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
+p216-t556	0:2	0.59		edition:2013 exercice:2010 statut:realisation
+p216-t556	0:3	1.06		edition:2013 exercice:2011 statut:realisation
+p216-t556	0:4	1.31		edition:2012 exercice:2012 statut:prevision
+p216-t556	0:5	1.31		edition:2013 exercice:2012 statut:prevision
+p216-t556	0:6	1.31		edition:2013 exercice:2013 statut:prevision
+p216-t556	0:7	1		comparateur:superieur-ou-egal edition:2013 exercice:2015 statut:objectif

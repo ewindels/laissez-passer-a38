@@ -1,44 +1,44 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p062-t541	*	*			edition:2025 indicateur:evolution-des-vitesses-moyennes point-de-vue:citoyen publication:plf statut:realisation unite:kilometre-par-heure
-p062-t541	0	2	77		exercice:2022
-p062-t541	0	3	76.1		exercice:2023
-p063-t177	*	*			edition:2025 indicateur:taux-de-disponibilite-des-radars point-de-vue:citoyen publication:plf unite:pourcentage
-p063-t177	0	2	87.27		exercice:2022 statut:realisation
-p063-t177	0	3	90.59		exercice:2023 statut:realisation
-p063-t177	0	4	93		exercice:2024 statut:objectif
-p063-t177	0	5	93		exercice:2025 statut:objectif
-p063-t177	0	6	93		exercice:2026 statut:objectif
-p063-t177	0	7	93		exercice:2027 statut:objectif
-p063-t520	*	*			edition:2025 point-de-vue:citoyen publication:plf unite:pourcentage
-p063-t520	*	2			exercice:2022 statut:realisation
-p063-t520	*	3			exercice:2023 statut:realisation
-p063-t520	*	4			exercice:2024 statut:objectif
-p063-t520	*	5			exercice:2025 statut:objectif
-p063-t520	*	6			exercice:2026 statut:objectif
-p063-t520	*	7			exercice:2027 statut:objectif
-p063-t520	0	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
-p063-t520	1	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
-p063-t520	0	2	72.6		
-p063-t520	0	3	75.3		
-p063-t520	0	4	75		
-p063-t520	0	5	75		
-p063-t520	0	6	75		
-p063-t520	0	7	75		
-p063-t520	1	2	69.5		
-p063-t520	1	3	67.5		
-p063-t520	1	4	75		
-p063-t520	1	5	70		
-p063-t520	1	6	70		
-p063-t520	1	7	70		
-p102-t166	*	*			dispositif:amende-forfaitaire-delictuelle exercice:2022 statut:realisation unite:nombre
-p102-t166	*	1			grandeur:amendes
-p102-t166	*	2			grandeur:amendes-recues
-p102-t166	0	*			infraction:conduite-sans-assurance
-p102-t166	1	*			infraction:conduite-sans-permis
-p102-t166	2	*			infraction:conduite-avec-un-permis-d-une-autre-categorie
-p102-t166	0	1	128291		
-p102-t166	0	2	107556		
-p102-t166	1	1	22128		
-p102-t166	1	2	17471		
-p102-t166	2	1	2698		
-p102-t166	2	2	2648		
+lieu	position	valeur	facteur	tags
+p062-t541	*			edition:2025 indicateur:evolution-des-vitesses-moyennes point-de-vue:citoyen publication:plf statut:realisation unite:kilometre-par-heure
+p062-t541	0:2	77		exercice:2022
+p062-t541	0:3	76.1		exercice:2023
+p063-t177	*			edition:2025 indicateur:taux-de-disponibilite-des-radars point-de-vue:citoyen publication:plf unite:pourcentage
+p063-t177	0:2	87.27		exercice:2022 statut:realisation
+p063-t177	0:3	90.59		exercice:2023 statut:realisation
+p063-t177	0:4	93		exercice:2024 statut:objectif
+p063-t177	0:5	93		exercice:2025 statut:objectif
+p063-t177	0:6	93		exercice:2026 statut:objectif
+p063-t177	0:7	93		exercice:2027 statut:objectif
+p063-t520	*			edition:2025 point-de-vue:citoyen publication:plf unite:pourcentage
+p063-t520	*:2			exercice:2022 statut:realisation
+p063-t520	*:3			exercice:2023 statut:realisation
+p063-t520	*:4			exercice:2024 statut:objectif
+p063-t520	*:5			exercice:2025 statut:objectif
+p063-t520	*:6			exercice:2026 statut:objectif
+p063-t520	*:7			exercice:2027 statut:objectif
+p063-t520	0:*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
+p063-t520	1:*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
+p063-t520	0:2	72.6		
+p063-t520	0:3	75.3		
+p063-t520	0:4	75		
+p063-t520	0:5	75		
+p063-t520	0:6	75		
+p063-t520	0:7	75		
+p063-t520	1:2	69.5		
+p063-t520	1:3	67.5		
+p063-t520	1:4	75		
+p063-t520	1:5	70		
+p063-t520	1:6	70		
+p063-t520	1:7	70		
+p102-t166	*			dispositif:amende-forfaitaire-delictuelle exercice:2022 statut:realisation unite:nombre
+p102-t166	*:1			grandeur:amendes
+p102-t166	*:2			grandeur:amendes-recues
+p102-t166	0:*			infraction:conduite-sans-assurance
+p102-t166	1:*			infraction:conduite-sans-permis
+p102-t166	2:*			infraction:conduite-avec-un-permis-d-une-autre-categorie
+p102-t166	0:1	128291		
+p102-t166	0:2	107556		
+p102-t166	1:1	22128		
+p102-t166	1:2	17471		
+p102-t166	2:1	2698		
+p102-t166	2:2	2648		

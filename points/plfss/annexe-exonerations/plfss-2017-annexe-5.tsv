@@ -1,183 +1,183 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p010-t229	*	*			administration:robss grandeur:cout unite:euro
-p010-t229	*	2			etape:execution exercice:2015
-p010-t229	*	3			edition:2017 exercice:2016 publication:plfss scenario:tendanciel statut:prevision
-p010-t229	*	5			edition:2017 exercice:2017 publication:plfss scenario:tendanciel statut:prevision
-p010-t229	0	*			categorie-exoneration:allegements-generaux
-p010-t229	1	*			dispositif:reduction-generale
-p010-t229	2	*			dispositif:baisse-taux-allocations-familiales-moins-de-1-6-smic
-p010-t229	3	*			dispositif:baisse-taux-allocations-familiales-de-1-6-a-3-5-smic
-p010-t229	4	*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
-p010-t229	5	*			categorie-exoneration:exonerations-ciblees-compensees
-p010-t229	6	*			dispositif:deductions-heures-supplementaires
-p010-t229	7	*			dispositif:deductions-heures-supplementaires
-p010-t229	8	*			categorie-exoneration:exonerations-ciblees-compensees-publics
-p010-t229	9	*			dispositif:apprentissage
-p010-t229	10	*			dispositif:contrat-de-professionnalisation
-p010-t229	11	*			dispositif:structures-de-reinsertion
-p010-t229	12	*			dispositif:volontariat-pour-l-insertion
-p010-t229	13	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
-p010-t229	14	*			dispositif:lodeom
-p010-t229	15	*			dispositif:travailleurs-independants-outre-mer
-p010-t229	16	*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
-p010-t229	17	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p010-t229	18	*			dispositif:zones-franches-urbaines
-p010-t229	19	*			dispositif:zfrr-zrr-employeurs
-p010-t229	20	*			dispositif:bassins-d-emploi-a-redynamiser
-p010-t229	21	*			dispositif:caedom
-p010-t229	22	*			dispositif:zones-de-restructuration-de-la-defense
-p010-t229	23	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
-p010-t229	25	*			dispositif:deduction-forfaitaire-service-a-la-personne
-p010-t229	26	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p010-t229	27	*			dispositif:jeunes-entreprises-innovantes
-p010-t229	28	*			dispositif:jeunes-entreprises-universitaires
-p010-t229	29	*			dispositif:marins-salaries
-p010-t229	30	*			dispositif:porteurs-de-presse
-p010-t229	31	*			dispositif:entreprises-maritimes
-p010-t229	32	*			dispositif:correspondants-locaux-de-presse
-p010-t229	33	*			dispositif:sportifs-de-haut-niveau
-p010-t229	35	*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017
-p010-t229	36	*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017-publics
-p010-t229	37	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p010-t229	39	*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017-secteurs-economiques
-p010-t229	40	*			dispositif:aide-a-domicile-association-ou-entreprise
-p010-t229	41	*			dispositif:aide-a-domicile-particulier
-p010-t229	42	*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
-p010-t229	43	*			dispositif:associations-intermediaires
-p010-t229	44	*			dispositif:arbitres-sportifs
-p010-t229	0	2	25755000000	1000000	
-p010-t229	0	3	28781000000	1000000	
-p010-t229	0	5	29650000000	1000000	
-p010-t229	1	2	21173000000	1000000	
-p010-t229	1	3	21192000000	1000000	
-p010-t229	1	5	20904000000	1000000	
-p010-t229	2	2	3589000000	1000000	
-p010-t229	2	3	3679000000	1000000	
-p010-t229	2	5	3775000000	1000000	
-p010-t229	3	3	2915000000	1000000	
-p010-t229	3	5	3990000000	1000000	
-p010-t229	4	2	992000000	1000000	
-p010-t229	4	3	994000000	1000000	
-p010-t229	4	5	981000000	1000000	
-p010-t229	5	2	3479000000	1000000	
-p010-t229	5	3	3648000000	1000000	
-p010-t229	5	5	4053000000	1000000	
-p010-t229	6	2	479000000	1000000	
-p010-t229	6	3	492000000	1000000	
-p010-t229	6	5	481000000	1000000	
-p010-t229	7	2	479000000	1000000	
-p010-t229	7	3	492000000	1000000	
-p010-t229	7	5	481000000	1000000	
-p010-t229	8	2	922000000	1000000	
-p010-t229	8	3	964000000	1000000	
-p010-t229	8	5	953000000	1000000	
-p010-t229	9	2	898000000	1000000	
-p010-t229	9	3	940000000	1000000	
-p010-t229	9	5	925000000	1000000	
-p010-t229	10	2	11000000	1000000	
-p010-t229	10	3	11000000	1000000	
-p010-t229	10	5	15000000	1000000	
-p010-t229	11	2	11000000	1000000	
-p010-t229	11	3	12000000	1000000	
-p010-t229	11	5	13000000	1000000	
-p010-t229	12	2	1000000	1000000	
-p010-t229	12	3	300000	1000000	
-p010-t229	12	5	500000	1000000	
-p010-t229	13	2	1285000000	1000000	
-p010-t229	13	3	1200000000	1000000	
-p010-t229	13	5	1180000000	1000000	
-p010-t229	14	2	921000000	1000000	
-p010-t229	14	3	869000000	1000000	
-p010-t229	14	5	890000000	1000000	
-p010-t229	15	2	117000000	1000000	
-p010-t229	15	3	109000000	1000000	
-p010-t229	15	5	109000000	1000000	
-p010-t229	16	2	21000000	1000000	
-p010-t229	16	3	20000000	1000000	
-p010-t229	16	5	20000000	1000000	
-p010-t229	17	2	99000000	1000000	
-p010-t229	17	3	95000000	1000000	
-p010-t229	17	5	88000000	1000000	
-p010-t229	18	2	69000000	1000000	
-p010-t229	18	3	49000000	1000000	
-p010-t229	18	5	20000000	1000000	
-p010-t229	19	2	14000000	1000000	
-p010-t229	19	3	16000000	1000000	
-p010-t229	19	5	16000000	1000000	
-p010-t229	20	2	20000000	1000000	
-p010-t229	20	3	19000000	1000000	
-p010-t229	20	5	22000000	1000000	
-p010-t229	21	2	22000000	1000000	
-p010-t229	21	3	18000000	1000000	
-p010-t229	21	5	12000000	1000000	
-p010-t229	22	2	4000000	1000000	
-p010-t229	22	3	4000000	1000000	
-p010-t229	22	5	3000000	1000000	
-p010-t229	23	2	793000000	1000000	
-p010-t229	23	3	992000000	1000000	
-p010-t229	23	5	1440000000	1000000	
-p010-t229	24	5	480000000	1000000	dispositif:baisse-cotisation-maladie-exploitants-agricoles
-p010-t229	25	2	180000000	1000000	
-p010-t229	25	3	388000000	1000000	
-p010-t229	25	5	391000000	1000000	
-p010-t229	26	2	380000000	1000000	
-p010-t229	26	3	383000000	1000000	
-p010-t229	26	5	335000000	1000000	
-p010-t229	27	2	168000000	1000000	
-p010-t229	27	3	160000000	1000000	
-p010-t229	27	5	163000000	1000000	
-p010-t229	28	2	100000	1000000	
-p010-t229	28	3	1000000	1000000	
-p010-t229	28	5	5000000	1000000	
-p010-t229	29	2	41000000	1000000	
-p010-t229	29	3	41000000	1000000	
-p010-t229	29	5	41000000	1000000	
-p010-t229	30	2	16000000	1000000	
-p010-t229	30	3	14000000	1000000	
-p010-t229	30	5	15000000	1000000	
-p010-t229	31	2	7000000	1000000	
-p010-t229	31	3	6000000	1000000	
-p010-t229	31	5	7000000	1000000	
-p010-t229	32	2	0	1000000	
-p010-t229	32	3	0	1000000	
-p010-t229	32	5	0	1000000	
-p010-t229	33	2	0	1000000	
-p010-t229	33	3	0	1000000	
-p010-t229	33	5	3000000	1000000	
-p010-t229	34	2	2000000	1000000	dispositif:contrat-vendanges
-p010-t229	35	2	2307000000	1000000	
-p010-t229	35	3	2306000000	1000000	
-p010-t229	35	5	2323000000	1000000	
-p010-t229	36	2	272000000	1000000	
-p010-t229	36	3	258000000	1000000	
-p010-t229	36	5	250000000	1000000	
-p010-t229	37	2	263000000	1000000	
-p010-t229	37	3	258000000	1000000	
-p010-t229	37	5	250000000	1000000	
-p010-t229	38	2	9000000	1000000	dispositif:baisse-taux-maladie-travailleurs-independants
-p010-t229	39	2	2034000000	1000000	
-p010-t229	39	3	2048000000	1000000	
-p010-t229	39	5	2073000000	1000000	
-p010-t229	40	2	894000000	1000000	
-p010-t229	40	3	902000000	1000000	
-p010-t229	40	5	917000000	1000000	
-p010-t229	41	2	867000000	1000000	
-p010-t229	41	3	870000000	1000000	
-p010-t229	41	5	877000000	1000000	
-p010-t229	42	2	155000000	1000000	
-p010-t229	42	3	155000000	1000000	
-p010-t229	42	5	156000000	1000000	
-p010-t229	43	2	82000000	1000000	
-p010-t229	43	3	84000000	1000000	
-p010-t229	43	5	85000000	1000000	
-p010-t229	44	2	36000000	1000000	
-p010-t229	44	3	38000000	1000000	
-p010-t229	44	5	38000000	1000000	
-p056-t054	*	*			dispositif:reduction-generale exercice:2015
-p056-t054	2	0	10920000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
-p056-t054	3	0	1800000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
-p056-t054	4	0	21184000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
-p062-t303	*	*			dispositif:deductions-heures-supplementaires exercice:2015
-p062-t303	2	0	1994734		grandeur:beneficiaires statut:realisation unite:salarie
-p062-t303	3	0	641683		grandeur:beneficiaires statut:realisation unite:etablissement
-p062-t303	4	0	479000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+lieu	position	valeur	facteur	tags
+p010-t229	*			administration:robss grandeur:cout unite:euro
+p010-t229	*:2			etape:execution exercice:2015
+p010-t229	*:3			edition:2017 exercice:2016 publication:plfss scenario:tendanciel statut:prevision
+p010-t229	*:5			edition:2017 exercice:2017 publication:plfss scenario:tendanciel statut:prevision
+p010-t229	0:*			categorie-exoneration:allegements-generaux
+p010-t229	1:*			dispositif:reduction-generale
+p010-t229	2:*			dispositif:baisse-taux-allocations-familiales-moins-de-1-6-smic
+p010-t229	3:*			dispositif:baisse-taux-allocations-familiales-de-1-6-a-3-5-smic
+p010-t229	4:*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
+p010-t229	5:*			categorie-exoneration:exonerations-ciblees-compensees
+p010-t229	6:*			dispositif:deductions-heures-supplementaires
+p010-t229	7:*			dispositif:deductions-heures-supplementaires
+p010-t229	8:*			categorie-exoneration:exonerations-ciblees-compensees-publics
+p010-t229	9:*			dispositif:apprentissage
+p010-t229	10:*			dispositif:contrat-de-professionnalisation
+p010-t229	11:*			dispositif:structures-de-reinsertion
+p010-t229	12:*			dispositif:volontariat-pour-l-insertion
+p010-t229	13:*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
+p010-t229	14:*			dispositif:lodeom
+p010-t229	15:*			dispositif:travailleurs-independants-outre-mer
+p010-t229	16:*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
+p010-t229	17:*			dispositif:zfrr-zrr-organismes-d-interet-general
+p010-t229	18:*			dispositif:zones-franches-urbaines
+p010-t229	19:*			dispositif:zfrr-zrr-employeurs
+p010-t229	20:*			dispositif:bassins-d-emploi-a-redynamiser
+p010-t229	21:*			dispositif:caedom
+p010-t229	22:*			dispositif:zones-de-restructuration-de-la-defense
+p010-t229	23:*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
+p010-t229	25:*			dispositif:deduction-forfaitaire-service-a-la-personne
+p010-t229	26:*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p010-t229	27:*			dispositif:jeunes-entreprises-innovantes
+p010-t229	28:*			dispositif:jeunes-entreprises-universitaires
+p010-t229	29:*			dispositif:marins-salaries
+p010-t229	30:*			dispositif:porteurs-de-presse
+p010-t229	31:*			dispositif:entreprises-maritimes
+p010-t229	32:*			dispositif:correspondants-locaux-de-presse
+p010-t229	33:*			dispositif:sportifs-de-haut-niveau
+p010-t229	35:*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017
+p010-t229	36:*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017-publics
+p010-t229	37:*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p010-t229	39:*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017-secteurs-economiques
+p010-t229	40:*			dispositif:aide-a-domicile-association-ou-entreprise
+p010-t229	41:*			dispositif:aide-a-domicile-particulier
+p010-t229	42:*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
+p010-t229	43:*			dispositif:associations-intermediaires
+p010-t229	44:*			dispositif:arbitres-sportifs
+p010-t229	0:2	25755000000	1000000	
+p010-t229	0:3	28781000000	1000000	
+p010-t229	0:5	29650000000	1000000	
+p010-t229	1:2	21173000000	1000000	
+p010-t229	1:3	21192000000	1000000	
+p010-t229	1:5	20904000000	1000000	
+p010-t229	2:2	3589000000	1000000	
+p010-t229	2:3	3679000000	1000000	
+p010-t229	2:5	3775000000	1000000	
+p010-t229	3:3	2915000000	1000000	
+p010-t229	3:5	3990000000	1000000	
+p010-t229	4:2	992000000	1000000	
+p010-t229	4:3	994000000	1000000	
+p010-t229	4:5	981000000	1000000	
+p010-t229	5:2	3479000000	1000000	
+p010-t229	5:3	3648000000	1000000	
+p010-t229	5:5	4053000000	1000000	
+p010-t229	6:2	479000000	1000000	
+p010-t229	6:3	492000000	1000000	
+p010-t229	6:5	481000000	1000000	
+p010-t229	7:2	479000000	1000000	
+p010-t229	7:3	492000000	1000000	
+p010-t229	7:5	481000000	1000000	
+p010-t229	8:2	922000000	1000000	
+p010-t229	8:3	964000000	1000000	
+p010-t229	8:5	953000000	1000000	
+p010-t229	9:2	898000000	1000000	
+p010-t229	9:3	940000000	1000000	
+p010-t229	9:5	925000000	1000000	
+p010-t229	10:2	11000000	1000000	
+p010-t229	10:3	11000000	1000000	
+p010-t229	10:5	15000000	1000000	
+p010-t229	11:2	11000000	1000000	
+p010-t229	11:3	12000000	1000000	
+p010-t229	11:5	13000000	1000000	
+p010-t229	12:2	1000000	1000000	
+p010-t229	12:3	300000	1000000	
+p010-t229	12:5	500000	1000000	
+p010-t229	13:2	1285000000	1000000	
+p010-t229	13:3	1200000000	1000000	
+p010-t229	13:5	1180000000	1000000	
+p010-t229	14:2	921000000	1000000	
+p010-t229	14:3	869000000	1000000	
+p010-t229	14:5	890000000	1000000	
+p010-t229	15:2	117000000	1000000	
+p010-t229	15:3	109000000	1000000	
+p010-t229	15:5	109000000	1000000	
+p010-t229	16:2	21000000	1000000	
+p010-t229	16:3	20000000	1000000	
+p010-t229	16:5	20000000	1000000	
+p010-t229	17:2	99000000	1000000	
+p010-t229	17:3	95000000	1000000	
+p010-t229	17:5	88000000	1000000	
+p010-t229	18:2	69000000	1000000	
+p010-t229	18:3	49000000	1000000	
+p010-t229	18:5	20000000	1000000	
+p010-t229	19:2	14000000	1000000	
+p010-t229	19:3	16000000	1000000	
+p010-t229	19:5	16000000	1000000	
+p010-t229	20:2	20000000	1000000	
+p010-t229	20:3	19000000	1000000	
+p010-t229	20:5	22000000	1000000	
+p010-t229	21:2	22000000	1000000	
+p010-t229	21:3	18000000	1000000	
+p010-t229	21:5	12000000	1000000	
+p010-t229	22:2	4000000	1000000	
+p010-t229	22:3	4000000	1000000	
+p010-t229	22:5	3000000	1000000	
+p010-t229	23:2	793000000	1000000	
+p010-t229	23:3	992000000	1000000	
+p010-t229	23:5	1440000000	1000000	
+p010-t229	24:5	480000000	1000000	dispositif:baisse-cotisation-maladie-exploitants-agricoles
+p010-t229	25:2	180000000	1000000	
+p010-t229	25:3	388000000	1000000	
+p010-t229	25:5	391000000	1000000	
+p010-t229	26:2	380000000	1000000	
+p010-t229	26:3	383000000	1000000	
+p010-t229	26:5	335000000	1000000	
+p010-t229	27:2	168000000	1000000	
+p010-t229	27:3	160000000	1000000	
+p010-t229	27:5	163000000	1000000	
+p010-t229	28:2	100000	1000000	
+p010-t229	28:3	1000000	1000000	
+p010-t229	28:5	5000000	1000000	
+p010-t229	29:2	41000000	1000000	
+p010-t229	29:3	41000000	1000000	
+p010-t229	29:5	41000000	1000000	
+p010-t229	30:2	16000000	1000000	
+p010-t229	30:3	14000000	1000000	
+p010-t229	30:5	15000000	1000000	
+p010-t229	31:2	7000000	1000000	
+p010-t229	31:3	6000000	1000000	
+p010-t229	31:5	7000000	1000000	
+p010-t229	32:2	0	1000000	
+p010-t229	32:3	0	1000000	
+p010-t229	32:5	0	1000000	
+p010-t229	33:2	0	1000000	
+p010-t229	33:3	0	1000000	
+p010-t229	33:5	3000000	1000000	
+p010-t229	34:2	2000000	1000000	dispositif:contrat-vendanges
+p010-t229	35:2	2307000000	1000000	
+p010-t229	35:3	2306000000	1000000	
+p010-t229	35:5	2323000000	1000000	
+p010-t229	36:2	272000000	1000000	
+p010-t229	36:3	258000000	1000000	
+p010-t229	36:5	250000000	1000000	
+p010-t229	37:2	263000000	1000000	
+p010-t229	37:3	258000000	1000000	
+p010-t229	37:5	250000000	1000000	
+p010-t229	38:2	9000000	1000000	dispositif:baisse-taux-maladie-travailleurs-independants
+p010-t229	39:2	2034000000	1000000	
+p010-t229	39:3	2048000000	1000000	
+p010-t229	39:5	2073000000	1000000	
+p010-t229	40:2	894000000	1000000	
+p010-t229	40:3	902000000	1000000	
+p010-t229	40:5	917000000	1000000	
+p010-t229	41:2	867000000	1000000	
+p010-t229	41:3	870000000	1000000	
+p010-t229	41:5	877000000	1000000	
+p010-t229	42:2	155000000	1000000	
+p010-t229	42:3	155000000	1000000	
+p010-t229	42:5	156000000	1000000	
+p010-t229	43:2	82000000	1000000	
+p010-t229	43:3	84000000	1000000	
+p010-t229	43:5	85000000	1000000	
+p010-t229	44:2	36000000	1000000	
+p010-t229	44:3	38000000	1000000	
+p010-t229	44:5	38000000	1000000	
+p056-t054	*			dispositif:reduction-generale exercice:2015
+p056-t054	2	10920000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p056-t054	3	1800000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p056-t054	4	21184000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p062-t303	*			dispositif:deductions-heures-supplementaires exercice:2015
+p062-t303	2	1994734		grandeur:beneficiaires statut:realisation unite:salarie
+p062-t303	3	641683		grandeur:beneficiaires statut:realisation unite:etablissement
+p062-t303	4	479000000	1000000	administration:robss etape:execution grandeur:cout unite:euro

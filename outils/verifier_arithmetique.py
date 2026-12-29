@@ -72,8 +72,8 @@ def verifier_points(pts, vocs):
     compiles = []
     for p in pts:
         tags = _tags_effectifs(p, vocs)
-        item = {"tableau": p["tableau"], "valeur": p["valeur"], "tol": _tol(p), "tags": tags}
-        par_tab[p["tableau"]].append(item)
+        item = {"tableau": p["lieu"], "valeur": p["valeur"], "tol": _tol(p), "tags": tags}
+        par_tab[p["lieu"]].append(item)
         compiles.append(item)
 
     for tab, tpts in sorted(par_tab.items()):

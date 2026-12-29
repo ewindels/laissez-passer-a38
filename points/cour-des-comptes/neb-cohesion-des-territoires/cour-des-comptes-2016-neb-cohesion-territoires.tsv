@@ -1,6 +1,6 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p049-f01	*	*			administration:fonds-national-des-aides-a-la-pierre edition:2016 exercice:2016 grandeur:recette publication:rapport statut:realisation unite:euro
-p049-f01	0	0	4500000	1000000	dispositif:prelevement-sru poste:majoration
-p049-f01	0	1	26990000	1000000	poste:solde-des-anciens-fonds
-p049-f01	0	2	100000000	1000000	poste:subvention-de-l-etat
-p049-f01	0	3	270000000	1000000	poste:versement-de-la-cglls
+lieu	position	valeur	facteur	tags
+p049-f01	*			administration:fonds-national-des-aides-a-la-pierre edition:2016 exercice:2016 grandeur:recette publication:rapport statut:realisation unite:euro
+p049-f01	0:0	4500000	1000000	dispositif:prelevement-sru poste:majoration
+p049-f01	0:1	26990000	1000000	poste:solde-des-anciens-fonds
+p049-f01	0:2	100000000	1000000	poste:subvention-de-l-etat
+p049-f01	0:3	270000000	1000000	poste:versement-de-la-cglls

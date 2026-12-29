@@ -1,22 +1,22 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p240-t315	*	*			edition:2020 mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172
-p240-t315	*	2			exercice:2018 publication:plr statut:realisation
-p240-t315	*	3			exercice:2019 publication:plr statut:realisation
-p240-t315	*	4			exercice:2020 publication:plf statut:prevision
-p240-t315	*	5			exercice:2020 publication:plr statut:prevision
-p240-t315	*	6			exercice:2020 publication:plr statut:realisation
-p240-t315	*	7			exercice:2020 publication:plf statut:objectif
-p240-t315	0	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
-p240-t315	1	*			indicateur:indice-de-rotation-des-entreprises-beneficiant-du-cir unite:pourcentage
-p240-t315	0	2	1		comparateur:superieur-ou-egal
-p240-t315	0	3	1		comparateur:superieur-ou-egal
-p240-t315	0	4	1		
-p240-t315	0	5	1		
-p240-t315	0	6	1		
-p240-t315	0	7	1		comparateur:superieur-ou-egal
-p240-t315	1	2	18		
-p240-t315	1	3	20		
-p240-t315	1	4	18		
-p240-t315	1	5	20		
-p240-t315	1	6	21.2		
-p240-t315	1	7	18		
+lieu	position	valeur	facteur	tags
+p240-t315	*			edition:2020 mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172
+p240-t315	*:2			exercice:2018 publication:plr statut:realisation
+p240-t315	*:3			exercice:2019 publication:plr statut:realisation
+p240-t315	*:4			exercice:2020 publication:plf statut:prevision
+p240-t315	*:5			exercice:2020 publication:plr statut:prevision
+p240-t315	*:6			exercice:2020 publication:plr statut:realisation
+p240-t315	*:7			exercice:2020 publication:plf statut:objectif
+p240-t315	0:*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
+p240-t315	1:*			indicateur:indice-de-rotation-des-entreprises-beneficiant-du-cir unite:pourcentage
+p240-t315	0:2	1		comparateur:superieur-ou-egal
+p240-t315	0:3	1		comparateur:superieur-ou-egal
+p240-t315	0:4	1		
+p240-t315	0:5	1		
+p240-t315	0:6	1		
+p240-t315	0:7	1		comparateur:superieur-ou-egal
+p240-t315	1:2	18		
+p240-t315	1:3	20		
+p240-t315	1:4	18		
+p240-t315	1:5	20		
+p240-t315	1:6	21.2		
+p240-t315	1:7	18		

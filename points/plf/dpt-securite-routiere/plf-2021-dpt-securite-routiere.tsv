@@ -1,40 +1,40 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			point-de-vue:citoyen publication:plf
-p082-t681	*	*			unite:pourcentage
-p082-t681	*	2			edition:2021 exercice:2018 statut:realisation
-p082-t681	*	3			edition:2021 exercice:2019 statut:realisation
-p082-t681	*	4			edition:2020 exercice:2020 statut:prevision
-p082-t681	*	5			edition:2021 exercice:2020 statut:prevision
-p082-t681	*	6			edition:2021 exercice:2021 statut:prevision
-p082-t681	*	7			edition:2021 exercice:2023 statut:objectif
-p082-t681	0	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
-p082-t681	1	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
-p082-t681	0	2	66.5		
-p082-t681	0	3	65.1		
-p082-t681	0	4	75		
-p082-t681	0	5	60		
-p082-t681	0	6	75		
-p082-t681	0	7	75		
-p082-t681	1	2	67.2		
-p082-t681	1	3	67.5		
-p082-t681	1	4	75		
-p082-t681	1	5	60		
-p082-t681	1	6	75		
-p082-t681	1	7	75		
-p083-t482	*	*			edition:2021 indicateur:evolution-des-vitesses-moyennes statut:realisation unite:kilometre-par-heure
-p083-t482	0	2	79.6		exercice:2018
-p083-t482	0	3	78.3		exercice:2019
-p084-t630	*	*			indicateur:taux-de-disponibilite-des-radars unite:pourcentage
-p084-t630	0	2	88.87		edition:2021 exercice:2018 statut:realisation
-p084-t630	0	3	74.2		edition:2021 exercice:2019 statut:realisation
-p084-t630	0	4	93		edition:2020 exercice:2020 statut:prevision
-p084-t630	0	5	90		edition:2021 exercice:2020 statut:prevision
-p084-t630	0	6	93		edition:2021 exercice:2021 statut:prevision
-p084-t630	0	7	93		edition:2021 exercice:2023 statut:objectif
-p086-t450	*	*			indicateur:taux-de-transformation-des-infractions-relevees-par-verbalisation-electronique-en-avis-de-contravention unite:pourcentage
-p086-t450	0	2	98.1		edition:2021 exercice:2018 statut:realisation
-p086-t450	0	3	94.4		edition:2021 exercice:2019 statut:realisation
-p086-t450	0	4	96		edition:2020 exercice:2020 statut:prevision
-p086-t450	0	5	90		edition:2021 exercice:2020 statut:prevision
-p086-t450	0	6	96		edition:2021 exercice:2021 statut:prevision
-p086-t450	0	7	96		edition:2021 exercice:2023 statut:objectif
+lieu	position	valeur	facteur	tags
+*	*			point-de-vue:citoyen publication:plf
+p082-t681	*			unite:pourcentage
+p082-t681	*:2			edition:2021 exercice:2018 statut:realisation
+p082-t681	*:3			edition:2021 exercice:2019 statut:realisation
+p082-t681	*:4			edition:2020 exercice:2020 statut:prevision
+p082-t681	*:5			edition:2021 exercice:2020 statut:prevision
+p082-t681	*:6			edition:2021 exercice:2021 statut:prevision
+p082-t681	*:7			edition:2021 exercice:2023 statut:objectif
+p082-t681	0:*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
+p082-t681	1:*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
+p082-t681	0:2	66.5		
+p082-t681	0:3	65.1		
+p082-t681	0:4	75		
+p082-t681	0:5	60		
+p082-t681	0:6	75		
+p082-t681	0:7	75		
+p082-t681	1:2	67.2		
+p082-t681	1:3	67.5		
+p082-t681	1:4	75		
+p082-t681	1:5	60		
+p082-t681	1:6	75		
+p082-t681	1:7	75		
+p083-t482	*			edition:2021 indicateur:evolution-des-vitesses-moyennes statut:realisation unite:kilometre-par-heure
+p083-t482	0:2	79.6		exercice:2018
+p083-t482	0:3	78.3		exercice:2019
+p084-t630	*			indicateur:taux-de-disponibilite-des-radars unite:pourcentage
+p084-t630	0:2	88.87		edition:2021 exercice:2018 statut:realisation
+p084-t630	0:3	74.2		edition:2021 exercice:2019 statut:realisation
+p084-t630	0:4	93		edition:2020 exercice:2020 statut:prevision
+p084-t630	0:5	90		edition:2021 exercice:2020 statut:prevision
+p084-t630	0:6	93		edition:2021 exercice:2021 statut:prevision
+p084-t630	0:7	93		edition:2021 exercice:2023 statut:objectif
+p086-t450	*			indicateur:taux-de-transformation-des-infractions-relevees-par-verbalisation-electronique-en-avis-de-contravention unite:pourcentage
+p086-t450	0:2	98.1		edition:2021 exercice:2018 statut:realisation
+p086-t450	0:3	94.4		edition:2021 exercice:2019 statut:realisation
+p086-t450	0:4	96		edition:2020 exercice:2020 statut:prevision
+p086-t450	0:5	90		edition:2021 exercice:2020 statut:prevision
+p086-t450	0:6	96		edition:2021 exercice:2021 statut:prevision
+p086-t450	0:7	96		edition:2021 exercice:2023 statut:objectif

@@ -1,2 +1,2 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p004-t139	13	6	1980000000	1000000000	exercice:2024 grandeur:recette impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:euro
+lieu	position	valeur	facteur	tags
+p004-t139	13:6	1980000000	1000000000	exercice:2024 grandeur:recette impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:euro

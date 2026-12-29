@@ -1,22 +1,22 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p145-t320	*	*			mission:securites point-de-vue:citoyen programme:p207 unite:nombre
-p145-t320	*	2			edition:2016 exercice:2014 publication:plr statut:realisation
-p145-t320	*	3			edition:2016 exercice:2015 publication:plr statut:realisation
-p145-t320	*	4			edition:2016 exercice:2016 publication:plf statut:prevision
-p145-t320	*	5			edition:2017 exercice:2016 publication:plf statut:prevision
-p145-t320	*	6			edition:2016 exercice:2016 publication:plr statut:realisation
-p145-t320	*	7			edition:2016 exercice:2017 publication:plf statut:objectif
-p145-t320	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
-p145-t320	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
-p145-t320	0	2	3384		
-p145-t320	0	3	3461		
-p145-t320	0	4	2800		
-p145-t320	0	5	3450		
-p145-t320	0	6	3469		
-p145-t320	0	7	2400		
-p145-t320	1	2	173		
-p145-t320	1	3	155		
-p145-t320	1	4	125		
-p145-t320	1	5	155		
-p145-t320	1	6	181		
-p145-t320	1	7	116		
+lieu	position	valeur	facteur	tags
+p145-t320	*			mission:securites point-de-vue:citoyen programme:p207 unite:nombre
+p145-t320	*:2			edition:2016 exercice:2014 publication:plr statut:realisation
+p145-t320	*:3			edition:2016 exercice:2015 publication:plr statut:realisation
+p145-t320	*:4			edition:2016 exercice:2016 publication:plf statut:prevision
+p145-t320	*:5			edition:2017 exercice:2016 publication:plf statut:prevision
+p145-t320	*:6			edition:2016 exercice:2016 publication:plr statut:realisation
+p145-t320	*:7			edition:2016 exercice:2017 publication:plf statut:objectif
+p145-t320	0:*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p145-t320	1:*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p145-t320	0:2	3384		
+p145-t320	0:3	3461		
+p145-t320	0:4	2800		
+p145-t320	0:5	3450		
+p145-t320	0:6	3469		
+p145-t320	0:7	2400		
+p145-t320	1:2	173		
+p145-t320	1:3	155		
+p145-t320	1:4	125		
+p145-t320	1:5	155		
+p145-t320	1:6	181		
+p145-t320	1:7	116		

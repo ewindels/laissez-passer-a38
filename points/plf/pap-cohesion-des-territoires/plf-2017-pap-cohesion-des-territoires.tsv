@@ -1,489 +1,489 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			mission:egalite-des-territoires-et-logement
-p012-t243	*	*			budget:budget-general unite:euro
-p012-t243	*	1			etape:lfi exercice:2016 grandeur:ae maquette:2017
-p012-t243	*	2			etape:plf exercice:2017 grandeur:ae
-p012-t243	*	4			etape:lfi exercice:2016 grandeur:cp maquette:2017
-p012-t243	*	5			etape:plf exercice:2017 grandeur:cp
-p012-t243	0	*			programme:p177
-p012-t243	1	*			action:p177-11
-p012-t243	2	*			action:p177-12
-p012-t243	3	*			action:p177-14
-p012-t243	4	*			programme:p109
-p012-t243	5	*			action:p109-01
-p012-t243	6	*			action:p109-02
-p012-t243	7	*			action:p109-03
-p012-t243	8	*			programme:p135
-p012-t243	9	*			action:p135-01
-p012-t243	10	*			action:p135-02
-p012-t243	11	*			action:p135-03
-p012-t243	12	*			action:p135-04
-p012-t243	13	*			action:p135-05
-p012-t243	14	*			action:p135-07
-p012-t243	16	*			programme:p337
-p012-t243	17	*			action:p337-01
-p012-t243	18	*			action:p337-02
-p012-t243	0	1	1513009071		
-p012-t243	0	2	1739487000		
-p012-t243	0	4	1513009071		
-p012-t243	0	5	1739487000		
-p012-t243	1	1	63045224		
-p012-t243	1	2	60045224		
-p012-t243	1	4	63045224		
-p012-t243	1	5	60045224		
-p012-t243	2	1	1439605700		
-p012-t243	2	2	1669283119		
-p012-t243	2	4	1439605700		
-p012-t243	2	5	1669283119		
-p012-t243	3	1	10358147		
-p012-t243	3	2	10158657		
-p012-t243	3	4	10358147		
-p012-t243	3	5	10158657		
-p012-t243	4	1	15438286265		
-p012-t243	4	2	15439300000		
-p012-t243	4	4	15438286265		
-p012-t243	4	5	15439300000		
-p012-t243	5	1	15421967265		
-p012-t243	5	2	15422000000		
-p012-t243	5	4	15421967265		
-p012-t243	5	5	15422000000		
-p012-t243	6	1	8119000		
-p012-t243	6	2	8000000		
-p012-t243	6	4	8119000		
-p012-t243	6	5	8000000		
-p012-t243	7	1	8200000		
-p012-t243	7	2	9300000		
-p012-t243	7	4	8200000		
-p012-t243	7	5	9300000		
-p012-t243	8	1	646160473		
-p012-t243	8	2	408740771		
-p012-t243	8	4	436160473		
-p012-t243	8	5	377140771		
-p012-t243	9	1	505000000		
-p012-t243	9	2	204800000		
-p012-t243	9	4	255000000		
-p012-t243	9	5	204800000		
-p012-t243	10	1	3705000		
-p012-t243	10	2	3700000		
-p012-t243	10	4	3705000		
-p012-t243	10	5	3700000		
-p012-t243	11	1	4700000		
-p012-t243	11	2	4700000		
-p012-t243	11	4	4700000		
-p012-t243	11	5	4700000		
-p012-t243	12	1	53698665		
-p012-t243	12	2	53375000		
-p012-t243	12	4	53698665		
-p012-t243	12	5	53375000		
-p012-t243	13	1	14135178		
-p012-t243	13	2	14665771		
-p012-t243	13	4	14135178		
-p012-t243	13	5	14665771		
-p012-t243	14	1	64921630		
-p012-t243	14	2	127500000		
-p012-t243	14	4	104921630		
-p012-t243	14	5	95900000		
-p012-t243	16	1	765547578		
-p012-t243	16	2	781397590		
-p012-t243	16	4	765547578		
-p012-t243	16	5	781397590		
-p012-t243	17	1	650080483		
-p012-t243	17	2	656816804		
-p012-t243	17	4	650080483		
-p012-t243	17	5	656816804		
-p012-t243	18	1	115467095		
-p012-t243	18	2	124580786		
-p012-t243	18	4	115467095		
-p012-t243	18	5	124580786		
-p013-t243	*	*			budget:budget-general unite:euro
-p013-t243	11	1	18363003387		etape:lfi exercice:2016 grandeur:ae maquette:2017
-p013-t243	11	2	18368925361		etape:plf exercice:2017 grandeur:ae
-p013-t243	11	4	18153003387		etape:lfi exercice:2016 grandeur:cp maquette:2017
-p013-t243	11	5	18337325361		etape:plf exercice:2017 grandeur:cp
-p029-t255	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
-p029-t255	*	1			titre:t3
-p029-t255	*	2			titre:t6
-p029-t255	0	*			action:p177-11
-p029-t255	1	*			action:p177-12
-p029-t255	2	*			action:p177-14
-p029-t255	3	*			programme:p177
-p029-t255	0	2	60045224		
-p029-t255	0	3	60045224		
-p029-t255	1	2	1669283119		
-p029-t255	1	3	1669283119		
-p029-t255	2	1	188657		
-p029-t255	2	2	9970000		
-p029-t255	2	3	10158657		
-p029-t255	3	1	188657		
-p029-t255	3	2	1739298343		
-p029-t255	3	3	1739487000		
-p029-t408	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
-p029-t408	*	1			titre:t3
-p029-t408	*	2			titre:t6
-p029-t408	0	*			action:p177-11
-p029-t408	1	*			action:p177-12
-p029-t408	2	*			action:p177-14
-p029-t408	3	*			programme:p177
-p029-t408	0	2	60045224		
-p029-t408	0	3	60045224		
-p029-t408	1	2	1669283119		
-p029-t408	1	3	1669283119		
-p029-t408	2	1	188657		
-p029-t408	2	2	9970000		
-p029-t408	2	3	10158657		
-p029-t408	3	1	188657		
-p029-t408	3	2	1739298343		
-p029-t408	3	3	1739487000		
-p030-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
-p030-t255	*	1			titre:t3
-p030-t255	*	2			titre:t6
-p030-t255	0	*			action:p177-11
-p030-t255	1	*			action:p177-12
-p030-t255	2	*			action:p177-14
-p030-t255	3	*			programme:p177
-p030-t255	0	2	63045224		
-p030-t255	0	3	63045224		
-p030-t255	1	2	1439605700		
-p030-t255	1	3	1439605700		
-p030-t255	2	1	188647		
-p030-t255	2	2	10169500		
-p030-t255	2	3	10358147		
-p030-t255	3	1	188647		
-p030-t255	3	2	1512820424		
-p030-t255	3	3	1513009071		
-p030-t408	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
-p030-t408	*	1			titre:t3
-p030-t408	*	2			titre:t6
-p030-t408	0	*			action:p177-11
-p030-t408	1	*			action:p177-12
-p030-t408	2	*			action:p177-14
-p030-t408	3	*			programme:p177
-p030-t408	0	2	63045224		
-p030-t408	0	3	63045224		
-p030-t408	1	2	1439605700		
-p030-t408	1	3	1439605700		
-p030-t408	2	1	188647		
-p030-t408	2	2	10169500		
-p030-t408	2	3	10358147		
-p030-t408	3	1	188647		
-p030-t408	3	2	1512820424		
-p030-t408	3	3	1513009071		
-p034-t224	*	*			budget:budget-general etape:plf exercice:2017 unite:euro
-p034-t224	*	2			grandeur:ae titre:hors-t2
-p034-t224	*	3			grandeur:ae
-p034-t224	*	5			grandeur:cp titre:hors-t2
-p034-t224	*	6			grandeur:cp
-p034-t224	0	*			action:p177-11
-p034-t224	1	*			action:p177-12
-p034-t224	2	*			action:p177-14
-p034-t224	3	*			programme:p177
-p034-t224	0	2	60045224		
-p034-t224	0	3	60045224		
-p034-t224	0	5	60045224		
-p034-t224	0	6	60045224		
-p034-t224	1	2	1669283119		
-p034-t224	1	3	1669283119		
-p034-t224	1	5	1669283119		
-p034-t224	1	6	1669283119		
-p034-t224	2	2	10158657		
-p034-t224	2	3	10158657		
-p034-t224	2	5	10158657		
-p034-t224	2	6	10158657		
-p034-t224	3	2	1739487000		
-p034-t224	3	3	1739487000		
-p034-t224	3	5	1739487000		
-p034-t224	3	6	1739487000		
-p052-t375	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen programme:p109 publication:plf unite:pourcentage
-p052-t375	0	2	18.8		edition:2017 exercice:2014 statut:realisation
-p052-t375	0	3	18.9		edition:2017 exercice:2015 statut:realisation
-p052-t375	0	4	19		edition:2016 exercice:2016 statut:prevision
-p052-t375	0	5	19		edition:2017 exercice:2016 statut:prevision
-p052-t375	0	6	19		edition:2017 exercice:2017 statut:prevision
-p052-t375	0	7	18.7		edition:2017 exercice:2017 statut:objectif
-p054-t260	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae titre:t6 unite:euro
-p054-t260	0	1	15422000000		action:p109-01
-p054-t260	1	1	8000000		action:p109-02
-p054-t260	2	1	9300000		action:p109-03
-p054-t260	3	1	15439300000		programme:p109
-p054-t413	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp titre:t6 unite:euro
-p054-t413	0	1	15422000000		action:p109-01
-p054-t413	1	1	8000000		action:p109-02
-p054-t413	2	1	9300000		action:p109-03
-p054-t413	3	1	15439300000		programme:p109
-p055-t259	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 titre:t6 unite:euro
-p055-t259	0	1	15421967265		action:p109-01
-p055-t259	1	1	8119000		action:p109-02
-p055-t259	2	1	8200000		action:p109-03
-p055-t259	3	1	15438286265		programme:p109
-p055-t412	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 titre:t6 unite:euro
-p055-t412	0	1	15421967265		action:p109-01
-p055-t412	1	1	8119000		action:p109-02
-p055-t412	2	1	8200000		action:p109-03
-p055-t412	3	1	15438286265		programme:p109
-p058-t224	*	*			budget:budget-general etape:plf exercice:2017 unite:euro
-p058-t224	*	2			grandeur:ae titre:hors-t2
-p058-t224	*	3			grandeur:ae
-p058-t224	*	5			grandeur:cp titre:hors-t2
-p058-t224	*	6			grandeur:cp
-p058-t224	0	*			action:p109-01
-p058-t224	1	*			action:p109-02
-p058-t224	2	*			action:p109-03
-p058-t224	3	*			programme:p109
-p058-t224	0	2	15422000000		
-p058-t224	0	3	15422000000		
-p058-t224	0	5	15422000000		
-p058-t224	0	6	15422000000		
-p058-t224	1	2	8000000		
-p058-t224	1	3	8000000		
-p058-t224	1	5	8000000		
-p058-t224	1	6	8000000		
-p058-t224	2	2	9300000		
-p058-t224	2	3	9300000		
-p058-t224	2	5	9300000		
-p058-t224	2	6	9300000		
-p058-t224	3	2	15439300000		
-p058-t224	3	3	15439300000		
-p058-t224	3	5	15439300000		
-p058-t224	3	6	15439300000		
-p078-t182	*	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
-p078-t182	*	2			edition:2017 exercice:2014 statut:realisation
-p078-t182	*	3			edition:2017 exercice:2015 statut:realisation
-p078-t182	*	4			edition:2016 exercice:2016 statut:prevision
-p078-t182	*	5			edition:2017 exercice:2016 statut:prevision
-p078-t182	*	6			edition:2017 exercice:2017 statut:prevision
-p078-t182	*	7			edition:2017 exercice:2017 statut:objectif
-p078-t182	1	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
-p078-t182	3	*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
-p078-t182	1	2	13.2		
-p078-t182	1	3	13.2		
-p078-t182	1	4	14.4		
-p078-t182	1	5	13.8		
-p078-t182	1	6	14.56		
-p078-t182	1	7	15.1		
-p078-t182	3	2	16.3		
-p078-t182	3	3	16.35		
-p078-t182	3	4	17.9		
-p078-t182	3	5	17.2		
-p078-t182	3	6	18		
-p078-t182	3	7	18.7		
-p081-t171	*	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
-p081-t171	0	2	45		edition:2017 exercice:2014 statut:realisation
-p081-t171	0	3	37		edition:2017 exercice:2015 statut:realisation
-p081-t171	0	4	38		edition:2016 exercice:2016 statut:prevision
-p081-t171	0	5	45		edition:2017 exercice:2016 statut:prevision
-p081-t171	0	6	45		edition:2017 exercice:2017 statut:prevision
-p081-t171	0	7	38		edition:2017 exercice:2017 statut:objectif
-p087-t255	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
-p087-t255	*	1			titre:t3
-p087-t255	*	2			titre:t5
-p087-t255	*	3			titre:t6
-p087-t255	0	*			action:p135-01
-p087-t255	1	*			action:p135-02
-p087-t255	2	*			action:p135-03
-p087-t255	3	*			action:p135-04
-p087-t255	4	*			action:p135-05
-p087-t255	5	*			action:p135-07
-p087-t255	7	*			programme:p135
-p087-t255	0	3	204800000		
-p087-t255	0	4	204800000		
-p087-t255	1	1	3700000		
-p087-t255	1	4	3700000		
-p087-t255	2	1	780000		
-p087-t255	2	3	3920000		
-p087-t255	2	4	4700000		
-p087-t255	3	1	48875000		
-p087-t255	3	3	4500000		
-p087-t255	3	4	53375000		
-p087-t255	4	1	10602956		
-p087-t255	4	2	4062815		
-p087-t255	4	4	14665771		
-p087-t255	5	1	8570827		
-p087-t255	5	3	118929173		
-p087-t255	5	4	127500000		
-p087-t255	7	1	72528783		
-p087-t255	7	2	4062815		
-p087-t255	7	3	332149173		
-p087-t255	7	4	408740771		
-p087-t468	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
-p087-t468	*	1			titre:t3
-p087-t468	*	2			titre:t5
-p087-t468	*	3			titre:t6
-p087-t468	0	*			action:p135-01
-p087-t468	1	*			action:p135-02
-p087-t468	2	*			action:p135-03
-p087-t468	3	*			action:p135-04
-p087-t468	4	*			action:p135-05
-p087-t468	5	*			action:p135-07
-p087-t468	7	*			programme:p135
-p087-t468	0	3	204800000		
-p087-t468	0	4	204800000		
-p087-t468	1	1	3700000		
-p087-t468	1	4	3700000		
-p087-t468	2	1	780000		
-p087-t468	2	3	3920000		
-p087-t468	2	4	4700000		
-p087-t468	3	1	48875000		
-p087-t468	3	3	4500000		
-p087-t468	3	4	53375000		
-p087-t468	4	1	10602956		
-p087-t468	4	2	4062815		
-p087-t468	4	4	14665771		
-p087-t468	5	1	8570827		
-p087-t468	5	3	87329173		
-p087-t468	5	4	95900000		
-p087-t468	7	1	72528783		
-p087-t468	7	2	4062815		
-p087-t468	7	3	300549173		
-p087-t468	7	4	377140771		
-p088-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
-p088-t255	*	1			titre:t3
-p088-t255	*	2			titre:t5
-p088-t255	*	3			titre:t6
-p088-t255	0	*			action:p135-01
-p088-t255	1	*			action:p135-02
-p088-t255	2	*			action:p135-03
-p088-t255	3	*			action:p135-04
-p088-t255	4	*			action:p135-05
-p088-t255	5	*			action:p135-07
-p088-t255	7	*			programme:p135
-p088-t255	0	1	5000000		
-p088-t255	0	3	500000000		
-p088-t255	0	4	505000000		
-p088-t255	1	1	3690000		
-p088-t255	1	3	15000		
-p088-t255	1	4	3705000		
-p088-t255	2	1	780000		
-p088-t255	2	3	3920000		
-p088-t255	2	4	4700000		
-p088-t255	3	1	49093943		
-p088-t255	3	3	4604722		
-p088-t255	3	4	53698665		
-p088-t255	4	1	9633692		
-p088-t255	4	2	4462486		
-p088-t255	4	3	39000		
-p088-t255	4	4	14135178		
-p088-t255	5	1	9240611		
-p088-t255	5	3	55681019		
-p088-t255	5	4	64921630		
-p088-t255	7	1	77438246		
-p088-t255	7	2	4462486		
-p088-t255	7	3	564259741		
-p088-t255	7	4	646160473		
-p088-t468	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
-p088-t468	*	1			titre:t3
-p088-t468	*	2			titre:t5
-p088-t468	*	3			titre:t6
-p088-t468	0	*			action:p135-01
-p088-t468	1	*			action:p135-02
-p088-t468	2	*			action:p135-03
-p088-t468	3	*			action:p135-04
-p088-t468	4	*			action:p135-05
-p088-t468	5	*			action:p135-07
-p088-t468	7	*			programme:p135
-p088-t468	0	1	5000000		
-p088-t468	0	3	250000000		
-p088-t468	0	4	255000000		
-p088-t468	1	1	3690000		
-p088-t468	1	3	15000		
-p088-t468	1	4	3705000		
-p088-t468	2	1	780000		
-p088-t468	2	3	3920000		
-p088-t468	2	4	4700000		
-p088-t468	3	1	49093943		
-p088-t468	3	3	4604722		
-p088-t468	3	4	53698665		
-p088-t468	4	1	9633692		
-p088-t468	4	2	4462486		
-p088-t468	4	3	39000		
-p088-t468	4	4	14135178		
-p088-t468	5	1	9240611		
-p088-t468	5	3	95681019		
-p088-t468	5	4	104921630		
-p088-t468	7	1	77438246		
-p088-t468	7	2	4462486		
-p088-t468	7	3	354259741		
-p088-t468	7	4	436160473		
-p099-t224	*	*			budget:budget-general etape:plf exercice:2017 unite:euro
-p099-t224	*	2			grandeur:ae titre:hors-t2
-p099-t224	*	3			grandeur:ae
-p099-t224	*	5			grandeur:cp titre:hors-t2
-p099-t224	*	6			grandeur:cp
-p099-t224	0	*			action:p135-01
-p099-t224	1	*			action:p135-02
-p099-t224	2	*			action:p135-03
-p099-t224	3	*			action:p135-04
-p099-t224	4	*			action:p135-05
-p099-t224	5	*			action:p135-07
-p099-t224	7	*			programme:p135
-p099-t224	0	2	204800000		
-p099-t224	0	3	204800000		
-p099-t224	0	5	204800000		
-p099-t224	0	6	204800000		
-p099-t224	1	2	3700000		
-p099-t224	1	3	3700000		
-p099-t224	1	5	3700000		
-p099-t224	1	6	3700000		
-p099-t224	2	2	4700000		
-p099-t224	2	3	4700000		
-p099-t224	2	5	4700000		
-p099-t224	2	6	4700000		
-p099-t224	3	2	53375000		
-p099-t224	3	3	53375000		
-p099-t224	3	5	53375000		
-p099-t224	3	6	53375000		
-p099-t224	4	2	14665771		
-p099-t224	4	3	14665771		
-p099-t224	4	5	14665771		
-p099-t224	4	6	14665771		
-p099-t224	5	2	127500000		
-p099-t224	5	3	127500000		
-p099-t224	5	5	95900000		
-p099-t224	5	6	95900000		
-p099-t224	7	2	408740771		
-p099-t224	7	3	408740771		
-p099-t224	7	5	377140771		
-p099-t224	7	6	377140771		
-p145-t260	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae titre:t2 unite:euro
-p145-t260	0	1	656816804		action:p337-01
-p145-t260	1	1	124580786		action:p337-02
-p145-t260	2	1	781397590		programme:p337
-p145-t432	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp titre:t2 unite:euro
-p145-t432	0	1	656816804		action:p337-01
-p145-t432	1	1	124580786		action:p337-02
-p145-t432	2	1	781397590		programme:p337
-p146-t259	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 titre:t2 unite:euro
-p146-t259	0	1	650080483		action:p337-01
-p146-t259	1	1	115467095		action:p337-02
-p146-t259	2	1	765547578		programme:p337
-p146-t432	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 titre:t2 unite:euro
-p146-t432	0	1	650080483		action:p337-01
-p146-t432	1	1	115467095		action:p337-02
-p146-t432	2	1	765547578		programme:p337
-p148-t224	*	*			budget:budget-general etape:plf exercice:2017 unite:euro
-p148-t224	*	1			grandeur:ae titre:t2
-p148-t224	*	2			grandeur:ae titre:hors-t2
-p148-t224	*	3			grandeur:ae
-p148-t224	*	4			grandeur:cp titre:t2
-p148-t224	*	5			grandeur:cp titre:hors-t2
-p148-t224	*	6			grandeur:cp
-p148-t224	0	*			action:p337-01
-p148-t224	1	*			action:p337-02
-p148-t224	2	*			programme:p337
-p148-t224	0	1	656816804		
-p148-t224	0	2	0		
-p148-t224	0	3	656816804		
-p148-t224	0	4	656816804		
-p148-t224	0	5	0		
-p148-t224	0	6	656816804		
-p148-t224	1	1	124580786		
-p148-t224	1	2	0		
-p148-t224	1	3	124580786		
-p148-t224	1	4	124580786		
-p148-t224	1	5	0		
-p148-t224	1	6	124580786		
-p148-t224	2	1	781397590		
-p148-t224	2	2	0		
-p148-t224	2	3	781397590		
-p148-t224	2	4	781397590		
-p148-t224	2	5	0		
-p148-t224	2	6	781397590		
+lieu	position	valeur	facteur	tags
+*	*			mission:egalite-des-territoires-et-logement
+p012-t243	*			budget:budget-general unite:euro
+p012-t243	*:1			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p012-t243	*:2			etape:plf exercice:2017 grandeur:ae
+p012-t243	*:4			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p012-t243	*:5			etape:plf exercice:2017 grandeur:cp
+p012-t243	0:*			programme:p177
+p012-t243	1:*			action:p177-11
+p012-t243	2:*			action:p177-12
+p012-t243	3:*			action:p177-14
+p012-t243	4:*			programme:p109
+p012-t243	5:*			action:p109-01
+p012-t243	6:*			action:p109-02
+p012-t243	7:*			action:p109-03
+p012-t243	8:*			programme:p135
+p012-t243	9:*			action:p135-01
+p012-t243	10:*			action:p135-02
+p012-t243	11:*			action:p135-03
+p012-t243	12:*			action:p135-04
+p012-t243	13:*			action:p135-05
+p012-t243	14:*			action:p135-07
+p012-t243	16:*			programme:p337
+p012-t243	17:*			action:p337-01
+p012-t243	18:*			action:p337-02
+p012-t243	0:1	1513009071		
+p012-t243	0:2	1739487000		
+p012-t243	0:4	1513009071		
+p012-t243	0:5	1739487000		
+p012-t243	1:1	63045224		
+p012-t243	1:2	60045224		
+p012-t243	1:4	63045224		
+p012-t243	1:5	60045224		
+p012-t243	2:1	1439605700		
+p012-t243	2:2	1669283119		
+p012-t243	2:4	1439605700		
+p012-t243	2:5	1669283119		
+p012-t243	3:1	10358147		
+p012-t243	3:2	10158657		
+p012-t243	3:4	10358147		
+p012-t243	3:5	10158657		
+p012-t243	4:1	15438286265		
+p012-t243	4:2	15439300000		
+p012-t243	4:4	15438286265		
+p012-t243	4:5	15439300000		
+p012-t243	5:1	15421967265		
+p012-t243	5:2	15422000000		
+p012-t243	5:4	15421967265		
+p012-t243	5:5	15422000000		
+p012-t243	6:1	8119000		
+p012-t243	6:2	8000000		
+p012-t243	6:4	8119000		
+p012-t243	6:5	8000000		
+p012-t243	7:1	8200000		
+p012-t243	7:2	9300000		
+p012-t243	7:4	8200000		
+p012-t243	7:5	9300000		
+p012-t243	8:1	646160473		
+p012-t243	8:2	408740771		
+p012-t243	8:4	436160473		
+p012-t243	8:5	377140771		
+p012-t243	9:1	505000000		
+p012-t243	9:2	204800000		
+p012-t243	9:4	255000000		
+p012-t243	9:5	204800000		
+p012-t243	10:1	3705000		
+p012-t243	10:2	3700000		
+p012-t243	10:4	3705000		
+p012-t243	10:5	3700000		
+p012-t243	11:1	4700000		
+p012-t243	11:2	4700000		
+p012-t243	11:4	4700000		
+p012-t243	11:5	4700000		
+p012-t243	12:1	53698665		
+p012-t243	12:2	53375000		
+p012-t243	12:4	53698665		
+p012-t243	12:5	53375000		
+p012-t243	13:1	14135178		
+p012-t243	13:2	14665771		
+p012-t243	13:4	14135178		
+p012-t243	13:5	14665771		
+p012-t243	14:1	64921630		
+p012-t243	14:2	127500000		
+p012-t243	14:4	104921630		
+p012-t243	14:5	95900000		
+p012-t243	16:1	765547578		
+p012-t243	16:2	781397590		
+p012-t243	16:4	765547578		
+p012-t243	16:5	781397590		
+p012-t243	17:1	650080483		
+p012-t243	17:2	656816804		
+p012-t243	17:4	650080483		
+p012-t243	17:5	656816804		
+p012-t243	18:1	115467095		
+p012-t243	18:2	124580786		
+p012-t243	18:4	115467095		
+p012-t243	18:5	124580786		
+p013-t243	*			budget:budget-general unite:euro
+p013-t243	11:1	18363003387		etape:lfi exercice:2016 grandeur:ae maquette:2017
+p013-t243	11:2	18368925361		etape:plf exercice:2017 grandeur:ae
+p013-t243	11:4	18153003387		etape:lfi exercice:2016 grandeur:cp maquette:2017
+p013-t243	11:5	18337325361		etape:plf exercice:2017 grandeur:cp
+p029-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
+p029-t255	*:1			titre:t3
+p029-t255	*:2			titre:t6
+p029-t255	0:*			action:p177-11
+p029-t255	1:*			action:p177-12
+p029-t255	2:*			action:p177-14
+p029-t255	3:*			programme:p177
+p029-t255	0:2	60045224		
+p029-t255	0:3	60045224		
+p029-t255	1:2	1669283119		
+p029-t255	1:3	1669283119		
+p029-t255	2:1	188657		
+p029-t255	2:2	9970000		
+p029-t255	2:3	10158657		
+p029-t255	3:1	188657		
+p029-t255	3:2	1739298343		
+p029-t255	3:3	1739487000		
+p029-t408	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
+p029-t408	*:1			titre:t3
+p029-t408	*:2			titre:t6
+p029-t408	0:*			action:p177-11
+p029-t408	1:*			action:p177-12
+p029-t408	2:*			action:p177-14
+p029-t408	3:*			programme:p177
+p029-t408	0:2	60045224		
+p029-t408	0:3	60045224		
+p029-t408	1:2	1669283119		
+p029-t408	1:3	1669283119		
+p029-t408	2:1	188657		
+p029-t408	2:2	9970000		
+p029-t408	2:3	10158657		
+p029-t408	3:1	188657		
+p029-t408	3:2	1739298343		
+p029-t408	3:3	1739487000		
+p030-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
+p030-t255	*:1			titre:t3
+p030-t255	*:2			titre:t6
+p030-t255	0:*			action:p177-11
+p030-t255	1:*			action:p177-12
+p030-t255	2:*			action:p177-14
+p030-t255	3:*			programme:p177
+p030-t255	0:2	63045224		
+p030-t255	0:3	63045224		
+p030-t255	1:2	1439605700		
+p030-t255	1:3	1439605700		
+p030-t255	2:1	188647		
+p030-t255	2:2	10169500		
+p030-t255	2:3	10358147		
+p030-t255	3:1	188647		
+p030-t255	3:2	1512820424		
+p030-t255	3:3	1513009071		
+p030-t408	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
+p030-t408	*:1			titre:t3
+p030-t408	*:2			titre:t6
+p030-t408	0:*			action:p177-11
+p030-t408	1:*			action:p177-12
+p030-t408	2:*			action:p177-14
+p030-t408	3:*			programme:p177
+p030-t408	0:2	63045224		
+p030-t408	0:3	63045224		
+p030-t408	1:2	1439605700		
+p030-t408	1:3	1439605700		
+p030-t408	2:1	188647		
+p030-t408	2:2	10169500		
+p030-t408	2:3	10358147		
+p030-t408	3:1	188647		
+p030-t408	3:2	1512820424		
+p030-t408	3:3	1513009071		
+p034-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
+p034-t224	*:2			grandeur:ae titre:hors-t2
+p034-t224	*:3			grandeur:ae
+p034-t224	*:5			grandeur:cp titre:hors-t2
+p034-t224	*:6			grandeur:cp
+p034-t224	0:*			action:p177-11
+p034-t224	1:*			action:p177-12
+p034-t224	2:*			action:p177-14
+p034-t224	3:*			programme:p177
+p034-t224	0:2	60045224		
+p034-t224	0:3	60045224		
+p034-t224	0:5	60045224		
+p034-t224	0:6	60045224		
+p034-t224	1:2	1669283119		
+p034-t224	1:3	1669283119		
+p034-t224	1:5	1669283119		
+p034-t224	1:6	1669283119		
+p034-t224	2:2	10158657		
+p034-t224	2:3	10158657		
+p034-t224	2:5	10158657		
+p034-t224	2:6	10158657		
+p034-t224	3:2	1739487000		
+p034-t224	3:3	1739487000		
+p034-t224	3:5	1739487000		
+p034-t224	3:6	1739487000		
+p052-t375	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen programme:p109 publication:plf unite:pourcentage
+p052-t375	0:2	18.8		edition:2017 exercice:2014 statut:realisation
+p052-t375	0:3	18.9		edition:2017 exercice:2015 statut:realisation
+p052-t375	0:4	19		edition:2016 exercice:2016 statut:prevision
+p052-t375	0:5	19		edition:2017 exercice:2016 statut:prevision
+p052-t375	0:6	19		edition:2017 exercice:2017 statut:prevision
+p052-t375	0:7	18.7		edition:2017 exercice:2017 statut:objectif
+p054-t260	*			budget:budget-general etape:plf exercice:2017 grandeur:ae titre:t6 unite:euro
+p054-t260	0:1	15422000000		action:p109-01
+p054-t260	1:1	8000000		action:p109-02
+p054-t260	2:1	9300000		action:p109-03
+p054-t260	3:1	15439300000		programme:p109
+p054-t413	*			budget:budget-general etape:plf exercice:2017 grandeur:cp titre:t6 unite:euro
+p054-t413	0:1	15422000000		action:p109-01
+p054-t413	1:1	8000000		action:p109-02
+p054-t413	2:1	9300000		action:p109-03
+p054-t413	3:1	15439300000		programme:p109
+p055-t259	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 titre:t6 unite:euro
+p055-t259	0:1	15421967265		action:p109-01
+p055-t259	1:1	8119000		action:p109-02
+p055-t259	2:1	8200000		action:p109-03
+p055-t259	3:1	15438286265		programme:p109
+p055-t412	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 titre:t6 unite:euro
+p055-t412	0:1	15421967265		action:p109-01
+p055-t412	1:1	8119000		action:p109-02
+p055-t412	2:1	8200000		action:p109-03
+p055-t412	3:1	15438286265		programme:p109
+p058-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
+p058-t224	*:2			grandeur:ae titre:hors-t2
+p058-t224	*:3			grandeur:ae
+p058-t224	*:5			grandeur:cp titre:hors-t2
+p058-t224	*:6			grandeur:cp
+p058-t224	0:*			action:p109-01
+p058-t224	1:*			action:p109-02
+p058-t224	2:*			action:p109-03
+p058-t224	3:*			programme:p109
+p058-t224	0:2	15422000000		
+p058-t224	0:3	15422000000		
+p058-t224	0:5	15422000000		
+p058-t224	0:6	15422000000		
+p058-t224	1:2	8000000		
+p058-t224	1:3	8000000		
+p058-t224	1:5	8000000		
+p058-t224	1:6	8000000		
+p058-t224	2:2	9300000		
+p058-t224	2:3	9300000		
+p058-t224	2:5	9300000		
+p058-t224	2:6	9300000		
+p058-t224	3:2	15439300000		
+p058-t224	3:3	15439300000		
+p058-t224	3:5	15439300000		
+p058-t224	3:6	15439300000		
+p078-t182	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p078-t182	*:2			edition:2017 exercice:2014 statut:realisation
+p078-t182	*:3			edition:2017 exercice:2015 statut:realisation
+p078-t182	*:4			edition:2016 exercice:2016 statut:prevision
+p078-t182	*:5			edition:2017 exercice:2016 statut:prevision
+p078-t182	*:6			edition:2017 exercice:2017 statut:prevision
+p078-t182	*:7			edition:2017 exercice:2017 statut:objectif
+p078-t182	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
+p078-t182	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p078-t182	1:2	13.2		
+p078-t182	1:3	13.2		
+p078-t182	1:4	14.4		
+p078-t182	1:5	13.8		
+p078-t182	1:6	14.56		
+p078-t182	1:7	15.1		
+p078-t182	3:2	16.3		
+p078-t182	3:3	16.35		
+p078-t182	3:4	17.9		
+p078-t182	3:5	17.2		
+p078-t182	3:6	18		
+p078-t182	3:7	18.7		
+p081-t171	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p081-t171	0:2	45		edition:2017 exercice:2014 statut:realisation
+p081-t171	0:3	37		edition:2017 exercice:2015 statut:realisation
+p081-t171	0:4	38		edition:2016 exercice:2016 statut:prevision
+p081-t171	0:5	45		edition:2017 exercice:2016 statut:prevision
+p081-t171	0:6	45		edition:2017 exercice:2017 statut:prevision
+p081-t171	0:7	38		edition:2017 exercice:2017 statut:objectif
+p087-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
+p087-t255	*:1			titre:t3
+p087-t255	*:2			titre:t5
+p087-t255	*:3			titre:t6
+p087-t255	0:*			action:p135-01
+p087-t255	1:*			action:p135-02
+p087-t255	2:*			action:p135-03
+p087-t255	3:*			action:p135-04
+p087-t255	4:*			action:p135-05
+p087-t255	5:*			action:p135-07
+p087-t255	7:*			programme:p135
+p087-t255	0:3	204800000		
+p087-t255	0:4	204800000		
+p087-t255	1:1	3700000		
+p087-t255	1:4	3700000		
+p087-t255	2:1	780000		
+p087-t255	2:3	3920000		
+p087-t255	2:4	4700000		
+p087-t255	3:1	48875000		
+p087-t255	3:3	4500000		
+p087-t255	3:4	53375000		
+p087-t255	4:1	10602956		
+p087-t255	4:2	4062815		
+p087-t255	4:4	14665771		
+p087-t255	5:1	8570827		
+p087-t255	5:3	118929173		
+p087-t255	5:4	127500000		
+p087-t255	7:1	72528783		
+p087-t255	7:2	4062815		
+p087-t255	7:3	332149173		
+p087-t255	7:4	408740771		
+p087-t468	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
+p087-t468	*:1			titre:t3
+p087-t468	*:2			titre:t5
+p087-t468	*:3			titre:t6
+p087-t468	0:*			action:p135-01
+p087-t468	1:*			action:p135-02
+p087-t468	2:*			action:p135-03
+p087-t468	3:*			action:p135-04
+p087-t468	4:*			action:p135-05
+p087-t468	5:*			action:p135-07
+p087-t468	7:*			programme:p135
+p087-t468	0:3	204800000		
+p087-t468	0:4	204800000		
+p087-t468	1:1	3700000		
+p087-t468	1:4	3700000		
+p087-t468	2:1	780000		
+p087-t468	2:3	3920000		
+p087-t468	2:4	4700000		
+p087-t468	3:1	48875000		
+p087-t468	3:3	4500000		
+p087-t468	3:4	53375000		
+p087-t468	4:1	10602956		
+p087-t468	4:2	4062815		
+p087-t468	4:4	14665771		
+p087-t468	5:1	8570827		
+p087-t468	5:3	87329173		
+p087-t468	5:4	95900000		
+p087-t468	7:1	72528783		
+p087-t468	7:2	4062815		
+p087-t468	7:3	300549173		
+p087-t468	7:4	377140771		
+p088-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
+p088-t255	*:1			titre:t3
+p088-t255	*:2			titre:t5
+p088-t255	*:3			titre:t6
+p088-t255	0:*			action:p135-01
+p088-t255	1:*			action:p135-02
+p088-t255	2:*			action:p135-03
+p088-t255	3:*			action:p135-04
+p088-t255	4:*			action:p135-05
+p088-t255	5:*			action:p135-07
+p088-t255	7:*			programme:p135
+p088-t255	0:1	5000000		
+p088-t255	0:3	500000000		
+p088-t255	0:4	505000000		
+p088-t255	1:1	3690000		
+p088-t255	1:3	15000		
+p088-t255	1:4	3705000		
+p088-t255	2:1	780000		
+p088-t255	2:3	3920000		
+p088-t255	2:4	4700000		
+p088-t255	3:1	49093943		
+p088-t255	3:3	4604722		
+p088-t255	3:4	53698665		
+p088-t255	4:1	9633692		
+p088-t255	4:2	4462486		
+p088-t255	4:3	39000		
+p088-t255	4:4	14135178		
+p088-t255	5:1	9240611		
+p088-t255	5:3	55681019		
+p088-t255	5:4	64921630		
+p088-t255	7:1	77438246		
+p088-t255	7:2	4462486		
+p088-t255	7:3	564259741		
+p088-t255	7:4	646160473		
+p088-t468	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
+p088-t468	*:1			titre:t3
+p088-t468	*:2			titre:t5
+p088-t468	*:3			titre:t6
+p088-t468	0:*			action:p135-01
+p088-t468	1:*			action:p135-02
+p088-t468	2:*			action:p135-03
+p088-t468	3:*			action:p135-04
+p088-t468	4:*			action:p135-05
+p088-t468	5:*			action:p135-07
+p088-t468	7:*			programme:p135
+p088-t468	0:1	5000000		
+p088-t468	0:3	250000000		
+p088-t468	0:4	255000000		
+p088-t468	1:1	3690000		
+p088-t468	1:3	15000		
+p088-t468	1:4	3705000		
+p088-t468	2:1	780000		
+p088-t468	2:3	3920000		
+p088-t468	2:4	4700000		
+p088-t468	3:1	49093943		
+p088-t468	3:3	4604722		
+p088-t468	3:4	53698665		
+p088-t468	4:1	9633692		
+p088-t468	4:2	4462486		
+p088-t468	4:3	39000		
+p088-t468	4:4	14135178		
+p088-t468	5:1	9240611		
+p088-t468	5:3	95681019		
+p088-t468	5:4	104921630		
+p088-t468	7:1	77438246		
+p088-t468	7:2	4462486		
+p088-t468	7:3	354259741		
+p088-t468	7:4	436160473		
+p099-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
+p099-t224	*:2			grandeur:ae titre:hors-t2
+p099-t224	*:3			grandeur:ae
+p099-t224	*:5			grandeur:cp titre:hors-t2
+p099-t224	*:6			grandeur:cp
+p099-t224	0:*			action:p135-01
+p099-t224	1:*			action:p135-02
+p099-t224	2:*			action:p135-03
+p099-t224	3:*			action:p135-04
+p099-t224	4:*			action:p135-05
+p099-t224	5:*			action:p135-07
+p099-t224	7:*			programme:p135
+p099-t224	0:2	204800000		
+p099-t224	0:3	204800000		
+p099-t224	0:5	204800000		
+p099-t224	0:6	204800000		
+p099-t224	1:2	3700000		
+p099-t224	1:3	3700000		
+p099-t224	1:5	3700000		
+p099-t224	1:6	3700000		
+p099-t224	2:2	4700000		
+p099-t224	2:3	4700000		
+p099-t224	2:5	4700000		
+p099-t224	2:6	4700000		
+p099-t224	3:2	53375000		
+p099-t224	3:3	53375000		
+p099-t224	3:5	53375000		
+p099-t224	3:6	53375000		
+p099-t224	4:2	14665771		
+p099-t224	4:3	14665771		
+p099-t224	4:5	14665771		
+p099-t224	4:6	14665771		
+p099-t224	5:2	127500000		
+p099-t224	5:3	127500000		
+p099-t224	5:5	95900000		
+p099-t224	5:6	95900000		
+p099-t224	7:2	408740771		
+p099-t224	7:3	408740771		
+p099-t224	7:5	377140771		
+p099-t224	7:6	377140771		
+p145-t260	*			budget:budget-general etape:plf exercice:2017 grandeur:ae titre:t2 unite:euro
+p145-t260	0:1	656816804		action:p337-01
+p145-t260	1:1	124580786		action:p337-02
+p145-t260	2:1	781397590		programme:p337
+p145-t432	*			budget:budget-general etape:plf exercice:2017 grandeur:cp titre:t2 unite:euro
+p145-t432	0:1	656816804		action:p337-01
+p145-t432	1:1	124580786		action:p337-02
+p145-t432	2:1	781397590		programme:p337
+p146-t259	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 titre:t2 unite:euro
+p146-t259	0:1	650080483		action:p337-01
+p146-t259	1:1	115467095		action:p337-02
+p146-t259	2:1	765547578		programme:p337
+p146-t432	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 titre:t2 unite:euro
+p146-t432	0:1	650080483		action:p337-01
+p146-t432	1:1	115467095		action:p337-02
+p146-t432	2:1	765547578		programme:p337
+p148-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
+p148-t224	*:1			grandeur:ae titre:t2
+p148-t224	*:2			grandeur:ae titre:hors-t2
+p148-t224	*:3			grandeur:ae
+p148-t224	*:4			grandeur:cp titre:t2
+p148-t224	*:5			grandeur:cp titre:hors-t2
+p148-t224	*:6			grandeur:cp
+p148-t224	0:*			action:p337-01
+p148-t224	1:*			action:p337-02
+p148-t224	2:*			programme:p337
+p148-t224	0:1	656816804		
+p148-t224	0:2	0		
+p148-t224	0:3	656816804		
+p148-t224	0:4	656816804		
+p148-t224	0:5	0		
+p148-t224	0:6	656816804		
+p148-t224	1:1	124580786		
+p148-t224	1:2	0		
+p148-t224	1:3	124580786		
+p148-t224	1:4	124580786		
+p148-t224	1:5	0		
+p148-t224	1:6	124580786		
+p148-t224	2:1	781397590		
+p148-t224	2:2	0		
+p148-t224	2:3	781397590		
+p148-t224	2:4	781397590		
+p148-t224	2:5	0		
+p148-t224	2:6	781397590		

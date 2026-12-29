@@ -1,13 +1,13 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p113-t210	*	*			administration:france-competences dispositif:compte-personnel-de-formation grandeur:depense unite:euro
-p113-t210	*	1			exercice:2020
-p113-t210	*	2			exercice:2021
-p113-t210	*	3			exercice:2022
-p113-t210	0	*			edition:2023 publication:rapport statut:prevision
-p113-t210	1	*			statut:realisation
-p113-t210	0	1	973000000	1000000	
-p113-t210	0	2	1417000000	1000000	
-p113-t210	0	3	2600000000	1000000	
-p113-t210	1	1	1186000000	1000000	
-p113-t210	1	2	2635000000	1000000	
-p113-t210	1	3	2511000000	1000000	
+lieu	position	valeur	facteur	tags
+p113-t210	*			administration:france-competences dispositif:compte-personnel-de-formation grandeur:depense unite:euro
+p113-t210	*:1			exercice:2020
+p113-t210	*:2			exercice:2021
+p113-t210	*:3			exercice:2022
+p113-t210	0:*			edition:2023 publication:rapport statut:prevision
+p113-t210	1:*			statut:realisation
+p113-t210	0:1	973000000	1000000	
+p113-t210	0:2	1417000000	1000000	
+p113-t210	0:3	2600000000	1000000	
+p113-t210	1:1	1186000000	1000000	
+p113-t210	1:2	2635000000	1000000	
+p113-t210	1:3	2511000000	1000000	

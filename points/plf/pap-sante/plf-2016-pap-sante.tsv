@@ -1,6 +1,6 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p023-t387	*	*			edition:2016 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
-p023-t387	0	3	29		exercice:2014 statut:realisation
-p023-t387	0	5	28.5		exercice:2015 statut:prevision
-p023-t387	0	6	28		exercice:2016 statut:prevision
-p023-t387	0	7	27.4		exercice:2017 statut:objectif
+lieu	position	valeur	facteur	tags
+p023-t387	*			edition:2016 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
+p023-t387	0:3	29		exercice:2014 statut:realisation
+p023-t387	0:5	28.5		exercice:2015 statut:prevision
+p023-t387	0:6	28		exercice:2016 statut:prevision
+p023-t387	0:7	27.4		exercice:2017 statut:objectif

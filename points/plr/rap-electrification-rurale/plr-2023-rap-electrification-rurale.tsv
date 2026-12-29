@@ -1,83 +1,83 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p041-t254	*	*			budget:comptes-speciaux exercice:2023 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
-p041-t254	*	2			grandeur:ae programme:p794 titre:t2
-p041-t254	*	3			grandeur:ae titre:hors-t2
-p041-t254	*	4			grandeur:ae
-p041-t254	*	5			grandeur:cp programme:p794 titre:t2
-p041-t254	*	6			grandeur:cp titre:hors-t2
-p041-t254	*	7			grandeur:cp
-p041-t254	0	*			action:p794-02 etape:lfi
-p041-t254	1	*			action:p794-02 etape:execution
-p041-t254	2	*			action:p794-03 etape:lfi
-p041-t254	3	*			action:p794-03 etape:execution
-p041-t254	4	*			action:p794-04 etape:lfi
-p041-t254	5	*			action:p794-04 etape:execution
-p041-t254	6	*			action:p794-05 etape:lfi fonds-de-concours:inclus
-p041-t254	7	*			action:p794-05 etape:execution
-p041-t254	8	*			action:p794-06 etape:lfi fonds-de-concours:inclus
-p041-t254	9	*			action:p794-06 etape:execution
-p041-t254	10	*			action:p794-07 etape:lfi
-p041-t254	11	*			action:p794-07 etape:execution
-p041-t254	12	*			action:p794-08 etape:lfi
-p041-t254	13	*			action:p794-08 etape:execution
-p041-t254	14	*			etape:lfi
-p041-t254	17	*			etape:execution
-p041-t254	0	3	1000000		
-p041-t254	0	4	1000000		fonds-de-concours:inclus
-p041-t254	0	6	1000000		
-p041-t254	0	7	1000000		fonds-de-concours:inclus
-p041-t254	1	3	55643		
-p041-t254	1	4	55643		
-p041-t254	1	6	237360		
-p041-t254	1	7	237360		
-p041-t254	2	3	3000000		
-p041-t254	2	4	3000000		fonds-de-concours:inclus
-p041-t254	2	6	3000000		
-p041-t254	2	7	3000000		fonds-de-concours:inclus
-p041-t254	3	3	-490553		
-p041-t254	3	4	-490553		
-p041-t254	3	6	1993510		
-p041-t254	3	7	1993510		
-p041-t254	4	3	500000		
-p041-t254	4	4	500000		fonds-de-concours:inclus
-p041-t254	4	6	500000		
-p041-t254	4	7	500000		fonds-de-concours:inclus
-p041-t254	5	3	-1269		
-p041-t254	5	4	-1269		
-p041-t254	5	6	90260		
-p041-t254	5	7	90260		
-p041-t254	6	4	0		
-p041-t254	6	7	0		
-p041-t254	7	4	0		
-p041-t254	7	7	0		
-p041-t254	8	4	0		
-p041-t254	8	7	0		
-p041-t254	9	4	0		
-p041-t254	9	7	0		
-p041-t254	10	3	2000000		
-p041-t254	10	4	2000000		fonds-de-concours:inclus
-p041-t254	10	6	2000000		
-p041-t254	10	7	2000000		fonds-de-concours:inclus
-p041-t254	11	3	7318163		
-p041-t254	11	4	7318163		
-p041-t254	11	6	2557803		
-p041-t254	11	7	2557803		
-p041-t254	12	3	2000000		
-p041-t254	12	4	2000000		fonds-de-concours:inclus
-p041-t254	12	6	2000000		
-p041-t254	12	7	2000000		fonds-de-concours:inclus
-p041-t254	13	4	0		
-p041-t254	13	6	88520		
-p041-t254	13	7	88520		
-p041-t254	14	2	0		
-p041-t254	14	3	8500000		programme:p794
-p041-t254	14	4	8500000		programme:p794
-p041-t254	14	5	0		
-p041-t254	14	6	8500000		programme:p794
-p041-t254	14	7	8500000		programme:p794
-p041-t254	17	2	0		
-p041-t254	17	3	6881984		programme:p794
-p041-t254	17	4	6881984		programme:p794
-p041-t254	17	5	0		
-p041-t254	17	6	4967453		programme:p794
-p041-t254	17	7	4967453		programme:p794
+lieu	position	valeur	facteur	tags
+p041-t254	*			budget:comptes-speciaux exercice:2023 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
+p041-t254	*:2			grandeur:ae programme:p794 titre:t2
+p041-t254	*:3			grandeur:ae titre:hors-t2
+p041-t254	*:4			grandeur:ae
+p041-t254	*:5			grandeur:cp programme:p794 titre:t2
+p041-t254	*:6			grandeur:cp titre:hors-t2
+p041-t254	*:7			grandeur:cp
+p041-t254	0:*			action:p794-02 etape:lfi
+p041-t254	1:*			action:p794-02 etape:execution
+p041-t254	2:*			action:p794-03 etape:lfi
+p041-t254	3:*			action:p794-03 etape:execution
+p041-t254	4:*			action:p794-04 etape:lfi
+p041-t254	5:*			action:p794-04 etape:execution
+p041-t254	6:*			action:p794-05 etape:lfi fonds-de-concours:inclus
+p041-t254	7:*			action:p794-05 etape:execution
+p041-t254	8:*			action:p794-06 etape:lfi fonds-de-concours:inclus
+p041-t254	9:*			action:p794-06 etape:execution
+p041-t254	10:*			action:p794-07 etape:lfi
+p041-t254	11:*			action:p794-07 etape:execution
+p041-t254	12:*			action:p794-08 etape:lfi
+p041-t254	13:*			action:p794-08 etape:execution
+p041-t254	14:*			etape:lfi
+p041-t254	17:*			etape:execution
+p041-t254	0:3	1000000		
+p041-t254	0:4	1000000		fonds-de-concours:inclus
+p041-t254	0:6	1000000		
+p041-t254	0:7	1000000		fonds-de-concours:inclus
+p041-t254	1:3	55643		
+p041-t254	1:4	55643		
+p041-t254	1:6	237360		
+p041-t254	1:7	237360		
+p041-t254	2:3	3000000		
+p041-t254	2:4	3000000		fonds-de-concours:inclus
+p041-t254	2:6	3000000		
+p041-t254	2:7	3000000		fonds-de-concours:inclus
+p041-t254	3:3	-490553		
+p041-t254	3:4	-490553		
+p041-t254	3:6	1993510		
+p041-t254	3:7	1993510		
+p041-t254	4:3	500000		
+p041-t254	4:4	500000		fonds-de-concours:inclus
+p041-t254	4:6	500000		
+p041-t254	4:7	500000		fonds-de-concours:inclus
+p041-t254	5:3	-1269		
+p041-t254	5:4	-1269		
+p041-t254	5:6	90260		
+p041-t254	5:7	90260		
+p041-t254	6:4	0		
+p041-t254	6:7	0		
+p041-t254	7:4	0		
+p041-t254	7:7	0		
+p041-t254	8:4	0		
+p041-t254	8:7	0		
+p041-t254	9:4	0		
+p041-t254	9:7	0		
+p041-t254	10:3	2000000		
+p041-t254	10:4	2000000		fonds-de-concours:inclus
+p041-t254	10:6	2000000		
+p041-t254	10:7	2000000		fonds-de-concours:inclus
+p041-t254	11:3	7318163		
+p041-t254	11:4	7318163		
+p041-t254	11:6	2557803		
+p041-t254	11:7	2557803		
+p041-t254	12:3	2000000		
+p041-t254	12:4	2000000		fonds-de-concours:inclus
+p041-t254	12:6	2000000		
+p041-t254	12:7	2000000		fonds-de-concours:inclus
+p041-t254	13:4	0		
+p041-t254	13:6	88520		
+p041-t254	13:7	88520		
+p041-t254	14:2	0		
+p041-t254	14:3	8500000		programme:p794
+p041-t254	14:4	8500000		programme:p794
+p041-t254	14:5	0		
+p041-t254	14:6	8500000		programme:p794
+p041-t254	14:7	8500000		programme:p794
+p041-t254	17:2	0		
+p041-t254	17:3	6881984		programme:p794
+p041-t254	17:4	6881984		programme:p794
+p041-t254	17:5	0		
+p041-t254	17:6	4967453		programme:p794
+p041-t254	17:7	4967453		programme:p794

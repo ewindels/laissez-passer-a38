@@ -1,20 +1,20 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			calcul:moyenne statut:realisation unite:euro
-p011-t261	*	*			dispositif:maprimerenov-par-geste exercice:2024
-p011-t261	*	1			grandeur:montant-des-travaux
-p011-t261	*	2			avancement:engage grandeur:montant
-p011-t261	0	*			revenu:menages-tres-modestes
-p011-t261	1	*			revenu:menages-modestes
-p011-t261	2	*			revenu:menages-intermediaires
-p011-t261	0	1	12437		
-p011-t261	0	2	5127		
-p011-t261	1	1	12018		
-p011-t261	1	2	3360		
-p011-t261	2	1	12086		
-p011-t261	2	2	2023		
-p012-t314	*	*			avancement:engage dispositif:maprimerenov-parcours-accompagne exercice:2024 grandeur:montant
-p012-t314	0	2	39680		revenu:menages-modestes-et-tres-modestes
-p012-t314	1	2	23017		revenu:menages-intermediaires-et-superieurs
-p012-t436	*	*			avancement:engage exercice:2023 grandeur:montant
-p012-t436	0	2	15590		dispositif:maprimerenov-serenite
-p012-t436	1	2	7712		dispositif:maprimerenov-renovation-globale
+lieu	position	valeur	facteur	tags
+*	*			calcul:moyenne statut:realisation unite:euro
+p011-t261	*			dispositif:maprimerenov-par-geste exercice:2024
+p011-t261	*:1			grandeur:montant-des-travaux
+p011-t261	*:2			avancement:engage grandeur:montant
+p011-t261	0:*			revenu:menages-tres-modestes
+p011-t261	1:*			revenu:menages-modestes
+p011-t261	2:*			revenu:menages-intermediaires
+p011-t261	0:1	12437		
+p011-t261	0:2	5127		
+p011-t261	1:1	12018		
+p011-t261	1:2	3360		
+p011-t261	2:1	12086		
+p011-t261	2:2	2023		
+p012-t314	*			avancement:engage dispositif:maprimerenov-parcours-accompagne exercice:2024 grandeur:montant
+p012-t314	0:2	39680		revenu:menages-modestes-et-tres-modestes
+p012-t314	1:2	23017		revenu:menages-intermediaires-et-superieurs
+p012-t436	*			avancement:engage exercice:2023 grandeur:montant
+p012-t436	0:2	15590		dispositif:maprimerenov-serenite
+p012-t436	1:2	7712		dispositif:maprimerenov-renovation-globale

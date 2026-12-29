@@ -1,28 +1,28 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p066-t622	*	*			edition:2012 prestation:minimum-contributif publication:plfss regime:regime-general
-p066-t622	*	1			exercice:2004 statut:realisation
-p066-t622	*	2			exercice:2005 statut:realisation
-p066-t622	*	3			exercice:2006 statut:realisation
-p066-t622	*	4			exercice:2007 statut:realisation
-p066-t622	*	5			exercice:2008 statut:realisation
-p066-t622	*	6			exercice:2009 statut:realisation
-p066-t622	*	7			exercice:2010 statut:prevision
-p066-t622	*	8			exercice:2011 statut:prevision
-p066-t622	1	*			grandeur:nouveaux-beneficiaires unite:retraite
-p066-t622	2	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
-p066-t622	1	1	251100		
-p066-t622	1	2	255400		
-p066-t622	1	3	293200		
-p066-t622	1	4	309700		
-p066-t622	1	5	326580		
-p066-t622	1	6	307500		
-p066-t622	1	7	307500		
-p066-t622	1	8	301100		
-p066-t622	2	1	38		
-p066-t622	2	2	40		
-p066-t622	2	3	41		
-p066-t622	2	4	41		
-p066-t622	2	5	42		
-p066-t622	2	6	45		
-p066-t622	2	7	43		
-p066-t622	2	8	47		
+lieu	position	valeur	facteur	tags
+p066-t622	*			edition:2012 prestation:minimum-contributif publication:plfss regime:regime-general
+p066-t622	*:1			exercice:2004 statut:realisation
+p066-t622	*:2			exercice:2005 statut:realisation
+p066-t622	*:3			exercice:2006 statut:realisation
+p066-t622	*:4			exercice:2007 statut:realisation
+p066-t622	*:5			exercice:2008 statut:realisation
+p066-t622	*:6			exercice:2009 statut:realisation
+p066-t622	*:7			exercice:2010 statut:prevision
+p066-t622	*:8			exercice:2011 statut:prevision
+p066-t622	1:*			grandeur:nouveaux-beneficiaires unite:retraite
+p066-t622	2:*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
+p066-t622	1:1	251100		
+p066-t622	1:2	255400		
+p066-t622	1:3	293200		
+p066-t622	1:4	309700		
+p066-t622	1:5	326580		
+p066-t622	1:6	307500		
+p066-t622	1:7	307500		
+p066-t622	1:8	301100		
+p066-t622	2:1	38		
+p066-t622	2:2	40		
+p066-t622	2:3	41		
+p066-t622	2:4	41		
+p066-t622	2:5	42		
+p066-t622	2:6	45		
+p066-t622	2:7	43		
+p066-t622	2:8	47		

@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p257-t627	*	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
-p257-t627	0	2	0.56		edition:2012 exercice:2009 statut:realisation
-p257-t627	0	3	0.59		edition:2012 exercice:2010 statut:realisation
-p257-t627	0	4	1		edition:2011 exercice:2011 statut:prevision
-p257-t627	0	5	1.06		edition:2012 exercice:2011 statut:prevision
-p257-t627	0	6	1.31		edition:2012 exercice:2012 statut:prevision
-p257-t627	0	7	1		comparateur:superieur edition:2012 exercice:2013 statut:objectif
+lieu	position	valeur	facteur	tags
+p257-t627	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
+p257-t627	0:2	0.56		edition:2012 exercice:2009 statut:realisation
+p257-t627	0:3	0.59		edition:2012 exercice:2010 statut:realisation
+p257-t627	0:4	1		edition:2011 exercice:2011 statut:prevision
+p257-t627	0:5	1.06		edition:2012 exercice:2011 statut:prevision
+p257-t627	0:6	1.31		edition:2012 exercice:2012 statut:prevision
+p257-t627	0:7	1		comparateur:superieur edition:2012 exercice:2013 statut:objectif

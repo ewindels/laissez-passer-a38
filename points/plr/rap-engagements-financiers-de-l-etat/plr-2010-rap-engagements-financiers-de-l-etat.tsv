@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p101-t329	*	*			edition:2010 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
-p101-t329	0	2	40		exercice:2008 publication:plr statut:realisation
-p101-t329	0	3	40.8		exercice:2009 publication:plr statut:realisation
-p101-t329	0	4	40		exercice:2010 publication:plf statut:prevision
-p101-t329	0	5	40		exercice:2010 publication:plr statut:prevision
-p101-t329	0	6	39.3		exercice:2010 publication:plr statut:realisation
-p101-t329	0	7	40		exercice:2011 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p101-t329	*			edition:2010 indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 unite:pourcentage
+p101-t329	0:2	40		exercice:2008 publication:plr statut:realisation
+p101-t329	0:3	40.8		exercice:2009 publication:plr statut:realisation
+p101-t329	0:4	40		exercice:2010 publication:plf statut:prevision
+p101-t329	0:5	40		exercice:2010 publication:plr statut:prevision
+p101-t329	0:6	39.3		exercice:2010 publication:plr statut:realisation
+p101-t329	0:7	40		exercice:2011 publication:plf statut:objectif

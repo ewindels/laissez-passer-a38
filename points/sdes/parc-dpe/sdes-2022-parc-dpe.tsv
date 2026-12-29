@@ -1,427 +1,427 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
-p020-t203	*	*			usage-du-logement:residence-principale
-p020-t203	*	1			performance-energetique:a
-p020-t203	*	2			performance-energetique:b
-p020-t203	*	3			performance-energetique:c
-p020-t203	*	4			performance-energetique:d
-p020-t203	*	5			performance-energetique:e
-p020-t203	*	6			performance-energetique:f
-p020-t203	*	7			performance-energetique:g
-p020-t203	*	9			performance-energetique:passoire
-p020-t203	*	10			performance-energetique:tres-energivore
-p020-t203	0	*			unite:logement
-p020-t203	1	*			calcul:part
-p020-t203	3	*			type-de-logement:appartement unite:logement
-p020-t203	4	*			calcul:part type-de-logement:appartement
-p020-t203	5	*			type-de-logement:maison unite:logement
-p020-t203	6	*			calcul:part type-de-logement:maison
-p020-t203	0	1	502000	1000	
-p020-t203	0	2	961000	1000	
-p020-t203	0	3	7039000	1000	
-p020-t203	0	4	9708000	1000	
-p020-t203	0	5	6586000	1000	
-p020-t203	0	6	3154000	1000	
-p020-t203	0	7	2032000	1000	
-p020-t203	0	8	29982000	1000	
-p020-t203	0	9	5186000	1000	
-p020-t203	0	10	511000	1000	
-p020-t203	1	1	1.7		
-p020-t203	1	2	3.2		
-p020-t203	1	3	23.5		
-p020-t203	1	4	32.4		
-p020-t203	1	5	22		
-p020-t203	1	6	10.5		
-p020-t203	1	7	6.8		
-p020-t203	1	8	100		
-p020-t203	1	9	17.3		
-p020-t203	1	10	1.7		
-p020-t203	3	1	90000	1000	
-p020-t203	3	2	336000	1000	
-p020-t203	3	3	3643000	1000	
-p020-t203	3	4	4458000	1000	
-p020-t203	3	5	2969000	1000	
-p020-t203	3	6	1194000	1000	
-p020-t203	3	7	754000	1000	
-p020-t203	3	8	13445000	1000	
-p020-t203	3	9	1948000	1000	
-p020-t203	3	10	191000	1000	
-p020-t203	4	1	0.7		
-p020-t203	4	2	2.5		
-p020-t203	4	3	27.1		
-p020-t203	4	4	33.2		
-p020-t203	4	5	22.1		
-p020-t203	4	6	8.9		
-p020-t203	4	7	5.6		
-p020-t203	4	8	100		
-p020-t203	4	9	14.5		
-p020-t203	4	10	1.4		
-p020-t203	5	1	412000	1000	
-p020-t203	5	2	625000	1000	
-p020-t203	5	3	3396000	1000	
-p020-t203	5	4	5249000	1000	
-p020-t203	5	5	3617000	1000	
-p020-t203	5	6	1959000	1000	
-p020-t203	5	7	1279000	1000	
-p020-t203	5	8	16537000	1000	
-p020-t203	5	9	3238000	1000	
-p020-t203	5	10	320000	1000	
-p020-t203	6	1	2.5		
-p020-t203	6	2	3.8		
-p020-t203	6	3	20.5		
-p020-t203	6	4	31.7		
-p020-t203	6	5	21.9		
-p020-t203	6	6	11.8		
-p020-t203	6	7	7.7		
-p020-t203	6	8	100		
-p020-t203	6	9	19.6		
-p020-t203	6	10	1.9		
-p022-t122	*	*			usage-du-logement:residence-principale
-p022-t122	*	1			performance-energetique:a
-p022-t122	*	2			performance-energetique:b
-p022-t122	*	3			performance-energetique:c
-p022-t122	*	4			performance-energetique:d
-p022-t122	*	5			performance-energetique:e
-p022-t122	*	6			performance-energetique:f
-p022-t122	*	7			performance-energetique:g
-p022-t122	*	9			performance-energetique:passoire
-p022-t122	*	10			performance-energetique:tres-energivore
-p022-t122	1	*			statut-d-occupation:locataire-du-parc-prive unite:logement
-p022-t122	2	*			calcul:part statut-d-occupation:locataire-du-parc-prive
-p022-t122	3	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement unite:logement
-p022-t122	4	*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement
-p022-t122	5	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison unite:logement
-p022-t122	6	*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:maison
-p022-t122	8	*			statut-d-occupation:locataire-du-parc-social unite:logement
-p022-t122	9	*			calcul:part statut-d-occupation:locataire-du-parc-social
-p022-t122	10	*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement unite:logement
-p022-t122	11	*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:appartement
-p022-t122	12	*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison unite:logement
-p022-t122	13	*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:maison
-p022-t122	15	*			statut-d-occupation:proprietaire-occupant unite:logement
-p022-t122	16	*			calcul:part statut-d-occupation:proprietaire-occupant
-p022-t122	17	*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement unite:logement
-p022-t122	18	*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:appartement
-p022-t122	19	*			statut-d-occupation:proprietaire-occupant type-de-logement:maison unite:logement
-p022-t122	20	*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:maison
-p022-t122	1	1	83000	1000	
-p022-t122	1	2	196000	1000	
-p022-t122	1	3	1705000	1000	
-p022-t122	1	4	2544000	1000	
-p022-t122	1	5	1851000	1000	
-p022-t122	1	6	906000	1000	
-p022-t122	1	7	673000	1000	
-p022-t122	1	8	7960000	1000	
-p022-t122	1	9	1579000	1000	
-p022-t122	1	10	140000	1000	
-p022-t122	2	1	1		
-p022-t122	2	2	2.5		
-p022-t122	2	3	21.4		
-p022-t122	2	4	32		
-p022-t122	2	5	23.3		
-p022-t122	2	6	11.4		
-p022-t122	2	7	8.5		
-p022-t122	2	8	100		
-p022-t122	2	9	19.8		
-p022-t122	2	10	1.8		
-p022-t122	3	1	36000	1000	
-p022-t122	3	2	122000	1000	
-p022-t122	3	3	1272000	1000	
-p022-t122	3	4	1761000	1000	
-p022-t122	3	5	1265000	1000	
-p022-t122	3	6	575000	1000	
-p022-t122	3	7	426000	1000	
-p022-t122	3	8	5456000	1000	
-p022-t122	3	9	1001000	1000	
-p022-t122	3	10	87000	1000	
-p022-t122	4	1	0.7		
-p022-t122	4	2	2.2		
-p022-t122	4	3	23.3		
-p022-t122	4	4	32.3		
-p022-t122	4	5	23.2		
-p022-t122	4	6	10.5		
-p022-t122	4	7	7.8		
-p022-t122	4	8	100		
-p022-t122	4	9	18.3		
-p022-t122	4	10	1.6		
-p022-t122	5	1	48000	1000	
-p022-t122	5	2	74000	1000	
-p022-t122	5	3	433000	1000	
-p022-t122	5	4	784000	1000	
-p022-t122	5	5	586000	1000	
-p022-t122	5	6	331000	1000	
-p022-t122	5	7	248000	1000	
-p022-t122	5	8	2504000	1000	
-p022-t122	5	9	578000	1000	
-p022-t122	5	10	53000	1000	
-p022-t122	6	1	1.9		
-p022-t122	6	2	3		
-p022-t122	6	3	17.3		
-p022-t122	6	4	31.3		
-p022-t122	6	5	23.4		
-p022-t122	6	6	13.2		
-p022-t122	6	7	9.9		
-p022-t122	6	8	100		
-p022-t122	6	9	23.1		
-p022-t122	6	10	2.1		
-p022-t122	8	1	33000	1000	
-p022-t122	8	2	141000	1000	
-p022-t122	8	3	1628000	1000	
-p022-t122	8	4	1595000	1000	
-p022-t122	8	5	998000	1000	
-p022-t122	8	6	323000	1000	
-p022-t122	8	7	139000	1000	
-p022-t122	8	8	4856000	1000	
-p022-t122	8	9	461000	1000	
-p022-t122	8	10	51000	1000	
-p022-t122	9	1	0.7		
-p022-t122	9	2	2.9		
-p022-t122	9	3	33.5		
-p022-t122	9	4	32.9		
-p022-t122	9	5	20.5		
-p022-t122	9	6	6.6		
-p022-t122	9	7	2.9		
-p022-t122	9	8	100		
-p022-t122	9	9	9.5		
-p022-t122	9	10	1		
-p022-t122	10	1	23000	1000	
-p022-t122	10	2	116000	1000	
-p022-t122	10	3	1389000	1000	
-p022-t122	10	4	1305000	1000	
-p022-t122	10	5	808000	1000	
-p022-t122	10	6	265000	1000	
-p022-t122	10	7	123000	1000	
-p022-t122	10	8	4030000	1000	
-p022-t122	10	9	389000	1000	
-p022-t122	10	10	48000	1000	
-p022-t122	11	1	0.6		
-p022-t122	11	2	2.9		
-p022-t122	11	3	34.5		
-p022-t122	11	4	32.4		
-p022-t122	11	5	20.1		
-p022-t122	11	6	6.6		
-p022-t122	11	7	3.1		
-p022-t122	11	8	100		
-p022-t122	11	9	9.6		
-p022-t122	11	10	1.2		
-p022-t122	12	1	9000	1000	
-p022-t122	12	2	25000	1000	
-p022-t122	12	3	239000	1000	
-p022-t122	12	4	290000	1000	
-p022-t122	12	5	190000	1000	
-p022-t122	12	6	57000	1000	
-p022-t122	12	7	16000	1000	
-p022-t122	12	8	826000	1000	
-p022-t122	12	9	73000	1000	
-p022-t122	12	10	3000	1000	
-p022-t122	13	1	1.1		
-p022-t122	13	2	3		
-p022-t122	13	3	28.9		
-p022-t122	13	4	35.1		
-p022-t122	13	5	23		
-p022-t122	13	6	6.9		
-p022-t122	13	7	1.9		
-p022-t122	13	8	100		
-p022-t122	13	9	8.8		
-p022-t122	13	10	0.4		
-p022-t122	15	1	386000	1000	
-p022-t122	15	2	624000	1000	
-p022-t122	15	3	3706000	1000	
-p022-t122	15	4	5568000	1000	
-p022-t122	15	5	3737000	1000	
-p022-t122	15	6	1925000	1000	
-p022-t122	15	7	1220000	1000	
-p022-t122	15	8	17166000	1000	
-p022-t122	15	9	3145000	1000	
-p022-t122	15	10	320000	1000	
-p022-t122	16	1	2.2		
-p022-t122	16	2	3.6		
-p022-t122	16	3	21.6		
-p022-t122	16	4	32.4		
-p022-t122	16	5	21.8		
-p022-t122	16	6	11.2		
-p022-t122	16	7	7.1		
-p022-t122	16	8	100		
-p022-t122	16	9	18.3		
-p022-t122	16	10	1.9		
-p022-t122	17	1	31000	1000	
-p022-t122	17	2	98000	1000	
-p022-t122	17	3	983000	1000	
-p022-t122	17	4	1393000	1000	
-p022-t122	17	5	896000	1000	
-p022-t122	17	6	354000	1000	
-p022-t122	17	7	205000	1000	
-p022-t122	17	8	3958000	1000	
-p022-t122	17	9	558000	1000	
-p022-t122	17	10	57000	1000	
-p022-t122	18	1	0.8		
-p022-t122	18	2	2.5		
-p022-t122	18	3	24.8		
-p022-t122	18	4	35.2		
-p022-t122	18	5	22.6		
-p022-t122	18	6	8.9		
-p022-t122	18	7	5.2		
-p022-t122	18	8	100		
-p022-t122	18	9	14.1		
-p022-t122	18	10	1.4		
-p022-t122	19	1	355000	1000	
-p022-t122	19	2	526000	1000	
-p022-t122	19	3	2723000	1000	
-p022-t122	19	4	4175000	1000	
-p022-t122	19	5	2842000	1000	
-p022-t122	19	6	1571000	1000	
-p022-t122	19	7	1015000	1000	
-p022-t122	19	8	13208000	1000	
-p022-t122	19	9	2587000	1000	
-p022-t122	19	10	264000	1000	
-p022-t122	20	1	2.7		
-p022-t122	20	2	4		
-p022-t122	20	3	20.6		
-p022-t122	20	4	31.6		
-p022-t122	20	5	21.5		
-p022-t122	20	6	11.9		
-p022-t122	20	7	7.7		
-p022-t122	20	8	100		
-p022-t122	20	9	19.6		
-p022-t122	20	10	2		
-p025-t122	*	1			performance-energetique:a
-p025-t122	*	2			performance-energetique:b
-p025-t122	*	3			performance-energetique:c
-p025-t122	*	4			performance-energetique:d
-p025-t122	*	5			performance-energetique:e
-p025-t122	*	6			performance-energetique:f
-p025-t122	*	7			performance-energetique:g
-p025-t122	*	9			performance-energetique:passoire
-p025-t122	*	10			performance-energetique:tres-energivore
-p025-t122	1	*			unite:logement usage-du-logement:residence-secondaire
-p025-t122	2	*			calcul:part usage-du-logement:residence-secondaire
-p025-t122	3	*			type-de-logement:appartement unite:logement usage-du-logement:residence-secondaire
-p025-t122	4	*			calcul:part type-de-logement:appartement usage-du-logement:residence-secondaire
-p025-t122	5	*			type-de-logement:maison unite:logement usage-du-logement:residence-secondaire
-p025-t122	6	*			calcul:part type-de-logement:maison usage-du-logement:residence-secondaire
-p025-t122	8	*			unite:logement usage-du-logement:logement-vacant
-p025-t122	9	*			calcul:part usage-du-logement:logement-vacant
-p025-t122	10	*			type-de-logement:appartement unite:logement usage-du-logement:logement-vacant
-p025-t122	11	*			calcul:part type-de-logement:appartement usage-du-logement:logement-vacant
-p025-t122	12	*			type-de-logement:maison unite:logement usage-du-logement:logement-vacant
-p025-t122	13	*			calcul:part type-de-logement:maison usage-du-logement:logement-vacant
-p025-t122	1	1	22000	1000	
-p025-t122	1	2	62000	1000	
-p025-t122	1	3	506000	1000	
-p025-t122	1	4	961000	1000	
-p025-t122	1	5	948000	1000	
-p025-t122	1	6	601000	1000	
-p025-t122	1	7	573000	1000	
-p025-t122	1	8	3673000	1000	
-p025-t122	1	9	1174000	1000	
-p025-t122	1	10	120000	1000	
-p025-t122	2	1	0.6		
-p025-t122	2	2	1.7		
-p025-t122	2	3	13.8		
-p025-t122	2	4	26.2		
-p025-t122	2	5	25.8		
-p025-t122	2	6	16.4		
-p025-t122	2	7	15.6		
-p025-t122	2	8	100		
-p025-t122	2	9	32		
-p025-t122	2	10	3.3		
-p025-t122	3	1	8000	1000	
-p025-t122	3	2	21000	1000	
-p025-t122	3	3	270000	1000	
-p025-t122	3	4	478000	1000	
-p025-t122	3	5	441000	1000	
-p025-t122	3	6	207000	1000	
-p025-t122	3	7	163000	1000	
-p025-t122	3	8	1588000	1000	
-p025-t122	3	9	371000	1000	
-p025-t122	3	10	22000	1000	
-p025-t122	4	1	0.5		
-p025-t122	4	2	1.3		
-p025-t122	4	3	17		
-p025-t122	4	4	30.1		
-p025-t122	4	5	27.7		
-p025-t122	4	6	13		
-p025-t122	4	7	10.3		
-p025-t122	4	8	100		
-p025-t122	4	9	23.3		
-p025-t122	4	10	1.4		
-p025-t122	5	1	14000	1000	
-p025-t122	5	2	41000	1000	
-p025-t122	5	3	236000	1000	
-p025-t122	5	4	482000	1000	
-p025-t122	5	5	508000	1000	
-p025-t122	5	6	394000	1000	
-p025-t122	5	7	409000	1000	
-p025-t122	5	8	2085000	1000	
-p025-t122	5	9	803000	1000	
-p025-t122	5	10	97000	1000	
-p025-t122	6	1	0.7		
-p025-t122	6	2	2		
-p025-t122	6	3	11.3		
-p025-t122	6	4	23.1		
-p025-t122	6	5	24.4		
-p025-t122	6	6	18.9		
-p025-t122	6	7	19.6		
-p025-t122	6	8	100		
-p025-t122	6	9	38.5		
-p025-t122	6	10	4.7		
-p025-t122	8	1	10000	1000	
-p025-t122	8	2	52000	1000	
-p025-t122	8	3	508000	1000	
-p025-t122	8	4	896000	1000	
-p025-t122	8	5	748000	1000	
-p025-t122	8	6	414000	1000	
-p025-t122	8	7	383000	1000	
-p025-t122	8	8	3011000	1000	
-p025-t122	8	9	798000	1000	
-p025-t122	8	10	81000	1000	
-p025-t122	9	1	0.3		
-p025-t122	9	2	1.7		
-p025-t122	9	3	16.9		
-p025-t122	9	4	29.8		
-p025-t122	9	5	24.8		
-p025-t122	9	6	13.8		
-p025-t122	9	7	12.7		
-p025-t122	9	8	100		
-p025-t122	9	9	26.5		
-p025-t122	9	10	2.7		
-p025-t122	10	1	5000	1000	
-p025-t122	10	2	29000	1000	
-p025-t122	10	3	360000	1000	
-p025-t122	10	4	600000	1000	
-p025-t122	10	5	454000	1000	
-p025-t122	10	6	222000	1000	
-p025-t122	10	7	170000	1000	
-p025-t122	10	8	1841000	1000	
-p025-t122	10	9	392000	1000	
-p025-t122	10	10	29000	1000	
-p025-t122	11	1	0.3		
-p025-t122	11	2	1.6		
-p025-t122	11	3	19.6		
-p025-t122	11	4	32.6		
-p025-t122	11	5	24.7		
-p025-t122	11	6	12		
-p025-t122	11	7	9.3		
-p025-t122	11	8	100		
-p025-t122	11	9	21.3		
-p025-t122	11	10	1.6		
-p025-t122	12	1	5000	1000	
-p025-t122	12	2	22000	1000	
-p025-t122	12	3	148000	1000	
-p025-t122	12	4	296000	1000	
-p025-t122	12	5	293000	1000	
-p025-t122	12	6	193000	1000	
-p025-t122	12	7	213000	1000	
-p025-t122	12	8	1170000	1000	
-p025-t122	12	9	406000	1000	
-p025-t122	12	10	52000	1000	
-p025-t122	13	1	0.4		
-p025-t122	13	2	1.9		
-p025-t122	13	3	12.6		
-p025-t122	13	4	25.3		
-p025-t122	13	5	25.1		
-p025-t122	13	6	16.5		
-p025-t122	13	7	18.2		
-p025-t122	13	8	100		
-p025-t122	13	9	34.7		
-p025-t122	13	10	4.4		
+lieu	position	valeur	facteur	tags
+*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p020-t203	*			usage-du-logement:residence-principale
+p020-t203	*:1			performance-energetique:a
+p020-t203	*:2			performance-energetique:b
+p020-t203	*:3			performance-energetique:c
+p020-t203	*:4			performance-energetique:d
+p020-t203	*:5			performance-energetique:e
+p020-t203	*:6			performance-energetique:f
+p020-t203	*:7			performance-energetique:g
+p020-t203	*:9			performance-energetique:passoire
+p020-t203	*:10			performance-energetique:tres-energivore
+p020-t203	0:*			unite:logement
+p020-t203	1:*			calcul:part
+p020-t203	3:*			type-de-logement:appartement unite:logement
+p020-t203	4:*			calcul:part type-de-logement:appartement
+p020-t203	5:*			type-de-logement:maison unite:logement
+p020-t203	6:*			calcul:part type-de-logement:maison
+p020-t203	0:1	502000	1000	
+p020-t203	0:2	961000	1000	
+p020-t203	0:3	7039000	1000	
+p020-t203	0:4	9708000	1000	
+p020-t203	0:5	6586000	1000	
+p020-t203	0:6	3154000	1000	
+p020-t203	0:7	2032000	1000	
+p020-t203	0:8	29982000	1000	
+p020-t203	0:9	5186000	1000	
+p020-t203	0:10	511000	1000	
+p020-t203	1:1	1.7		
+p020-t203	1:2	3.2		
+p020-t203	1:3	23.5		
+p020-t203	1:4	32.4		
+p020-t203	1:5	22		
+p020-t203	1:6	10.5		
+p020-t203	1:7	6.8		
+p020-t203	1:8	100		
+p020-t203	1:9	17.3		
+p020-t203	1:10	1.7		
+p020-t203	3:1	90000	1000	
+p020-t203	3:2	336000	1000	
+p020-t203	3:3	3643000	1000	
+p020-t203	3:4	4458000	1000	
+p020-t203	3:5	2969000	1000	
+p020-t203	3:6	1194000	1000	
+p020-t203	3:7	754000	1000	
+p020-t203	3:8	13445000	1000	
+p020-t203	3:9	1948000	1000	
+p020-t203	3:10	191000	1000	
+p020-t203	4:1	0.7		
+p020-t203	4:2	2.5		
+p020-t203	4:3	27.1		
+p020-t203	4:4	33.2		
+p020-t203	4:5	22.1		
+p020-t203	4:6	8.9		
+p020-t203	4:7	5.6		
+p020-t203	4:8	100		
+p020-t203	4:9	14.5		
+p020-t203	4:10	1.4		
+p020-t203	5:1	412000	1000	
+p020-t203	5:2	625000	1000	
+p020-t203	5:3	3396000	1000	
+p020-t203	5:4	5249000	1000	
+p020-t203	5:5	3617000	1000	
+p020-t203	5:6	1959000	1000	
+p020-t203	5:7	1279000	1000	
+p020-t203	5:8	16537000	1000	
+p020-t203	5:9	3238000	1000	
+p020-t203	5:10	320000	1000	
+p020-t203	6:1	2.5		
+p020-t203	6:2	3.8		
+p020-t203	6:3	20.5		
+p020-t203	6:4	31.7		
+p020-t203	6:5	21.9		
+p020-t203	6:6	11.8		
+p020-t203	6:7	7.7		
+p020-t203	6:8	100		
+p020-t203	6:9	19.6		
+p020-t203	6:10	1.9		
+p022-t122	*			usage-du-logement:residence-principale
+p022-t122	*:1			performance-energetique:a
+p022-t122	*:2			performance-energetique:b
+p022-t122	*:3			performance-energetique:c
+p022-t122	*:4			performance-energetique:d
+p022-t122	*:5			performance-energetique:e
+p022-t122	*:6			performance-energetique:f
+p022-t122	*:7			performance-energetique:g
+p022-t122	*:9			performance-energetique:passoire
+p022-t122	*:10			performance-energetique:tres-energivore
+p022-t122	1:*			statut-d-occupation:locataire-du-parc-prive unite:logement
+p022-t122	2:*			calcul:part statut-d-occupation:locataire-du-parc-prive
+p022-t122	3:*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement unite:logement
+p022-t122	4:*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement
+p022-t122	5:*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison unite:logement
+p022-t122	6:*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:maison
+p022-t122	8:*			statut-d-occupation:locataire-du-parc-social unite:logement
+p022-t122	9:*			calcul:part statut-d-occupation:locataire-du-parc-social
+p022-t122	10:*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement unite:logement
+p022-t122	11:*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:appartement
+p022-t122	12:*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison unite:logement
+p022-t122	13:*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:maison
+p022-t122	15:*			statut-d-occupation:proprietaire-occupant unite:logement
+p022-t122	16:*			calcul:part statut-d-occupation:proprietaire-occupant
+p022-t122	17:*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement unite:logement
+p022-t122	18:*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:appartement
+p022-t122	19:*			statut-d-occupation:proprietaire-occupant type-de-logement:maison unite:logement
+p022-t122	20:*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:maison
+p022-t122	1:1	83000	1000	
+p022-t122	1:2	196000	1000	
+p022-t122	1:3	1705000	1000	
+p022-t122	1:4	2544000	1000	
+p022-t122	1:5	1851000	1000	
+p022-t122	1:6	906000	1000	
+p022-t122	1:7	673000	1000	
+p022-t122	1:8	7960000	1000	
+p022-t122	1:9	1579000	1000	
+p022-t122	1:10	140000	1000	
+p022-t122	2:1	1		
+p022-t122	2:2	2.5		
+p022-t122	2:3	21.4		
+p022-t122	2:4	32		
+p022-t122	2:5	23.3		
+p022-t122	2:6	11.4		
+p022-t122	2:7	8.5		
+p022-t122	2:8	100		
+p022-t122	2:9	19.8		
+p022-t122	2:10	1.8		
+p022-t122	3:1	36000	1000	
+p022-t122	3:2	122000	1000	
+p022-t122	3:3	1272000	1000	
+p022-t122	3:4	1761000	1000	
+p022-t122	3:5	1265000	1000	
+p022-t122	3:6	575000	1000	
+p022-t122	3:7	426000	1000	
+p022-t122	3:8	5456000	1000	
+p022-t122	3:9	1001000	1000	
+p022-t122	3:10	87000	1000	
+p022-t122	4:1	0.7		
+p022-t122	4:2	2.2		
+p022-t122	4:3	23.3		
+p022-t122	4:4	32.3		
+p022-t122	4:5	23.2		
+p022-t122	4:6	10.5		
+p022-t122	4:7	7.8		
+p022-t122	4:8	100		
+p022-t122	4:9	18.3		
+p022-t122	4:10	1.6		
+p022-t122	5:1	48000	1000	
+p022-t122	5:2	74000	1000	
+p022-t122	5:3	433000	1000	
+p022-t122	5:4	784000	1000	
+p022-t122	5:5	586000	1000	
+p022-t122	5:6	331000	1000	
+p022-t122	5:7	248000	1000	
+p022-t122	5:8	2504000	1000	
+p022-t122	5:9	578000	1000	
+p022-t122	5:10	53000	1000	
+p022-t122	6:1	1.9		
+p022-t122	6:2	3		
+p022-t122	6:3	17.3		
+p022-t122	6:4	31.3		
+p022-t122	6:5	23.4		
+p022-t122	6:6	13.2		
+p022-t122	6:7	9.9		
+p022-t122	6:8	100		
+p022-t122	6:9	23.1		
+p022-t122	6:10	2.1		
+p022-t122	8:1	33000	1000	
+p022-t122	8:2	141000	1000	
+p022-t122	8:3	1628000	1000	
+p022-t122	8:4	1595000	1000	
+p022-t122	8:5	998000	1000	
+p022-t122	8:6	323000	1000	
+p022-t122	8:7	139000	1000	
+p022-t122	8:8	4856000	1000	
+p022-t122	8:9	461000	1000	
+p022-t122	8:10	51000	1000	
+p022-t122	9:1	0.7		
+p022-t122	9:2	2.9		
+p022-t122	9:3	33.5		
+p022-t122	9:4	32.9		
+p022-t122	9:5	20.5		
+p022-t122	9:6	6.6		
+p022-t122	9:7	2.9		
+p022-t122	9:8	100		
+p022-t122	9:9	9.5		
+p022-t122	9:10	1		
+p022-t122	10:1	23000	1000	
+p022-t122	10:2	116000	1000	
+p022-t122	10:3	1389000	1000	
+p022-t122	10:4	1305000	1000	
+p022-t122	10:5	808000	1000	
+p022-t122	10:6	265000	1000	
+p022-t122	10:7	123000	1000	
+p022-t122	10:8	4030000	1000	
+p022-t122	10:9	389000	1000	
+p022-t122	10:10	48000	1000	
+p022-t122	11:1	0.6		
+p022-t122	11:2	2.9		
+p022-t122	11:3	34.5		
+p022-t122	11:4	32.4		
+p022-t122	11:5	20.1		
+p022-t122	11:6	6.6		
+p022-t122	11:7	3.1		
+p022-t122	11:8	100		
+p022-t122	11:9	9.6		
+p022-t122	11:10	1.2		
+p022-t122	12:1	9000	1000	
+p022-t122	12:2	25000	1000	
+p022-t122	12:3	239000	1000	
+p022-t122	12:4	290000	1000	
+p022-t122	12:5	190000	1000	
+p022-t122	12:6	57000	1000	
+p022-t122	12:7	16000	1000	
+p022-t122	12:8	826000	1000	
+p022-t122	12:9	73000	1000	
+p022-t122	12:10	3000	1000	
+p022-t122	13:1	1.1		
+p022-t122	13:2	3		
+p022-t122	13:3	28.9		
+p022-t122	13:4	35.1		
+p022-t122	13:5	23		
+p022-t122	13:6	6.9		
+p022-t122	13:7	1.9		
+p022-t122	13:8	100		
+p022-t122	13:9	8.8		
+p022-t122	13:10	0.4		
+p022-t122	15:1	386000	1000	
+p022-t122	15:2	624000	1000	
+p022-t122	15:3	3706000	1000	
+p022-t122	15:4	5568000	1000	
+p022-t122	15:5	3737000	1000	
+p022-t122	15:6	1925000	1000	
+p022-t122	15:7	1220000	1000	
+p022-t122	15:8	17166000	1000	
+p022-t122	15:9	3145000	1000	
+p022-t122	15:10	320000	1000	
+p022-t122	16:1	2.2		
+p022-t122	16:2	3.6		
+p022-t122	16:3	21.6		
+p022-t122	16:4	32.4		
+p022-t122	16:5	21.8		
+p022-t122	16:6	11.2		
+p022-t122	16:7	7.1		
+p022-t122	16:8	100		
+p022-t122	16:9	18.3		
+p022-t122	16:10	1.9		
+p022-t122	17:1	31000	1000	
+p022-t122	17:2	98000	1000	
+p022-t122	17:3	983000	1000	
+p022-t122	17:4	1393000	1000	
+p022-t122	17:5	896000	1000	
+p022-t122	17:6	354000	1000	
+p022-t122	17:7	205000	1000	
+p022-t122	17:8	3958000	1000	
+p022-t122	17:9	558000	1000	
+p022-t122	17:10	57000	1000	
+p022-t122	18:1	0.8		
+p022-t122	18:2	2.5		
+p022-t122	18:3	24.8		
+p022-t122	18:4	35.2		
+p022-t122	18:5	22.6		
+p022-t122	18:6	8.9		
+p022-t122	18:7	5.2		
+p022-t122	18:8	100		
+p022-t122	18:9	14.1		
+p022-t122	18:10	1.4		
+p022-t122	19:1	355000	1000	
+p022-t122	19:2	526000	1000	
+p022-t122	19:3	2723000	1000	
+p022-t122	19:4	4175000	1000	
+p022-t122	19:5	2842000	1000	
+p022-t122	19:6	1571000	1000	
+p022-t122	19:7	1015000	1000	
+p022-t122	19:8	13208000	1000	
+p022-t122	19:9	2587000	1000	
+p022-t122	19:10	264000	1000	
+p022-t122	20:1	2.7		
+p022-t122	20:2	4		
+p022-t122	20:3	20.6		
+p022-t122	20:4	31.6		
+p022-t122	20:5	21.5		
+p022-t122	20:6	11.9		
+p022-t122	20:7	7.7		
+p022-t122	20:8	100		
+p022-t122	20:9	19.6		
+p022-t122	20:10	2		
+p025-t122	*:1			performance-energetique:a
+p025-t122	*:2			performance-energetique:b
+p025-t122	*:3			performance-energetique:c
+p025-t122	*:4			performance-energetique:d
+p025-t122	*:5			performance-energetique:e
+p025-t122	*:6			performance-energetique:f
+p025-t122	*:7			performance-energetique:g
+p025-t122	*:9			performance-energetique:passoire
+p025-t122	*:10			performance-energetique:tres-energivore
+p025-t122	1:*			unite:logement usage-du-logement:residence-secondaire
+p025-t122	2:*			calcul:part usage-du-logement:residence-secondaire
+p025-t122	3:*			type-de-logement:appartement unite:logement usage-du-logement:residence-secondaire
+p025-t122	4:*			calcul:part type-de-logement:appartement usage-du-logement:residence-secondaire
+p025-t122	5:*			type-de-logement:maison unite:logement usage-du-logement:residence-secondaire
+p025-t122	6:*			calcul:part type-de-logement:maison usage-du-logement:residence-secondaire
+p025-t122	8:*			unite:logement usage-du-logement:logement-vacant
+p025-t122	9:*			calcul:part usage-du-logement:logement-vacant
+p025-t122	10:*			type-de-logement:appartement unite:logement usage-du-logement:logement-vacant
+p025-t122	11:*			calcul:part type-de-logement:appartement usage-du-logement:logement-vacant
+p025-t122	12:*			type-de-logement:maison unite:logement usage-du-logement:logement-vacant
+p025-t122	13:*			calcul:part type-de-logement:maison usage-du-logement:logement-vacant
+p025-t122	1:1	22000	1000	
+p025-t122	1:2	62000	1000	
+p025-t122	1:3	506000	1000	
+p025-t122	1:4	961000	1000	
+p025-t122	1:5	948000	1000	
+p025-t122	1:6	601000	1000	
+p025-t122	1:7	573000	1000	
+p025-t122	1:8	3673000	1000	
+p025-t122	1:9	1174000	1000	
+p025-t122	1:10	120000	1000	
+p025-t122	2:1	0.6		
+p025-t122	2:2	1.7		
+p025-t122	2:3	13.8		
+p025-t122	2:4	26.2		
+p025-t122	2:5	25.8		
+p025-t122	2:6	16.4		
+p025-t122	2:7	15.6		
+p025-t122	2:8	100		
+p025-t122	2:9	32		
+p025-t122	2:10	3.3		
+p025-t122	3:1	8000	1000	
+p025-t122	3:2	21000	1000	
+p025-t122	3:3	270000	1000	
+p025-t122	3:4	478000	1000	
+p025-t122	3:5	441000	1000	
+p025-t122	3:6	207000	1000	
+p025-t122	3:7	163000	1000	
+p025-t122	3:8	1588000	1000	
+p025-t122	3:9	371000	1000	
+p025-t122	3:10	22000	1000	
+p025-t122	4:1	0.5		
+p025-t122	4:2	1.3		
+p025-t122	4:3	17		
+p025-t122	4:4	30.1		
+p025-t122	4:5	27.7		
+p025-t122	4:6	13		
+p025-t122	4:7	10.3		
+p025-t122	4:8	100		
+p025-t122	4:9	23.3		
+p025-t122	4:10	1.4		
+p025-t122	5:1	14000	1000	
+p025-t122	5:2	41000	1000	
+p025-t122	5:3	236000	1000	
+p025-t122	5:4	482000	1000	
+p025-t122	5:5	508000	1000	
+p025-t122	5:6	394000	1000	
+p025-t122	5:7	409000	1000	
+p025-t122	5:8	2085000	1000	
+p025-t122	5:9	803000	1000	
+p025-t122	5:10	97000	1000	
+p025-t122	6:1	0.7		
+p025-t122	6:2	2		
+p025-t122	6:3	11.3		
+p025-t122	6:4	23.1		
+p025-t122	6:5	24.4		
+p025-t122	6:6	18.9		
+p025-t122	6:7	19.6		
+p025-t122	6:8	100		
+p025-t122	6:9	38.5		
+p025-t122	6:10	4.7		
+p025-t122	8:1	10000	1000	
+p025-t122	8:2	52000	1000	
+p025-t122	8:3	508000	1000	
+p025-t122	8:4	896000	1000	
+p025-t122	8:5	748000	1000	
+p025-t122	8:6	414000	1000	
+p025-t122	8:7	383000	1000	
+p025-t122	8:8	3011000	1000	
+p025-t122	8:9	798000	1000	
+p025-t122	8:10	81000	1000	
+p025-t122	9:1	0.3		
+p025-t122	9:2	1.7		
+p025-t122	9:3	16.9		
+p025-t122	9:4	29.8		
+p025-t122	9:5	24.8		
+p025-t122	9:6	13.8		
+p025-t122	9:7	12.7		
+p025-t122	9:8	100		
+p025-t122	9:9	26.5		
+p025-t122	9:10	2.7		
+p025-t122	10:1	5000	1000	
+p025-t122	10:2	29000	1000	
+p025-t122	10:3	360000	1000	
+p025-t122	10:4	600000	1000	
+p025-t122	10:5	454000	1000	
+p025-t122	10:6	222000	1000	
+p025-t122	10:7	170000	1000	
+p025-t122	10:8	1841000	1000	
+p025-t122	10:9	392000	1000	
+p025-t122	10:10	29000	1000	
+p025-t122	11:1	0.3		
+p025-t122	11:2	1.6		
+p025-t122	11:3	19.6		
+p025-t122	11:4	32.6		
+p025-t122	11:5	24.7		
+p025-t122	11:6	12		
+p025-t122	11:7	9.3		
+p025-t122	11:8	100		
+p025-t122	11:9	21.3		
+p025-t122	11:10	1.6		
+p025-t122	12:1	5000	1000	
+p025-t122	12:2	22000	1000	
+p025-t122	12:3	148000	1000	
+p025-t122	12:4	296000	1000	
+p025-t122	12:5	293000	1000	
+p025-t122	12:6	193000	1000	
+p025-t122	12:7	213000	1000	
+p025-t122	12:8	1170000	1000	
+p025-t122	12:9	406000	1000	
+p025-t122	12:10	52000	1000	
+p025-t122	13:1	0.4		
+p025-t122	13:2	1.9		
+p025-t122	13:3	12.6		
+p025-t122	13:4	25.3		
+p025-t122	13:5	25.1		
+p025-t122	13:6	16.5		
+p025-t122	13:7	18.2		
+p025-t122	13:8	100		
+p025-t122	13:9	34.7		
+p025-t122	13:10	4.4		

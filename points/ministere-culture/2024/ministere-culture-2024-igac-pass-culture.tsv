@@ -1,20 +1,20 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			dispositif:pass-culture-part-individuelle grandeur:beneficiaires periode:2021-2023 statut:realisation
-p026-t352	*	1			unite:personne
-p026-t352	*	2			calcul:part
-p026-t352	0	*			situation:parcours-18-ans
-p026-t352	1	*			situation:parcours-15-17-ans
-p026-t352	2	*			situation:parcours-15-17-puis-18-ans
-p026-t352	0	1	1226042		
-p026-t352	0	2	38		
-p026-t352	1	1	1207693		
-p026-t352	1	2	38		
-p026-t352	2	1	783723		
-p026-t352	2	2	24		
-p026-t352	3	1	3217458		
-p026-t352	3	2	100		
-p027-t309	*	*			unite:personne
-p027-t309	0	4	1226042		situation:parcours-18-ans
-p027-t309	1	4	1207693		situation:parcours-15-17-ans
-p027-t309	2	4	783723		situation:parcours-15-17-puis-18-ans
-p027-t309	3	4	3217458		
+lieu	position	valeur	facteur	tags
+*	*			dispositif:pass-culture-part-individuelle grandeur:beneficiaires periode:2021-2023 statut:realisation
+p026-t352	*:1			unite:personne
+p026-t352	*:2			calcul:part
+p026-t352	0:*			situation:parcours-18-ans
+p026-t352	1:*			situation:parcours-15-17-ans
+p026-t352	2:*			situation:parcours-15-17-puis-18-ans
+p026-t352	0:1	1226042		
+p026-t352	0:2	38		
+p026-t352	1:1	1207693		
+p026-t352	1:2	38		
+p026-t352	2:1	783723		
+p026-t352	2:2	24		
+p026-t352	3:1	3217458		
+p026-t352	3:2	100		
+p027-t309	*			unite:personne
+p027-t309	0:4	1226042		situation:parcours-18-ans
+p027-t309	1:4	1207693		situation:parcours-15-17-ans
+p027-t309	2:4	783723		situation:parcours-15-17-puis-18-ans
+p027-t309	3:4	3217458		

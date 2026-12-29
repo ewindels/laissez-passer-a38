@@ -1,5 +1,5 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p227-t452	*	*			edition:2009 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
-p227-t452	0	5	1		exercice:2008 statut:prevision
-p227-t452	0	6	1		exercice:2009 statut:prevision
-p227-t452	0	7	1		comparateur:superieur exercice:2010 statut:objectif
+lieu	position	valeur	facteur	tags
+p227-t452	*			edition:2009 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf unite:ratio
+p227-t452	0:5	1		exercice:2008 statut:prevision
+p227-t452	0:6	1		exercice:2009 statut:prevision
+p227-t452	0:7	1		comparateur:superieur exercice:2010 statut:objectif

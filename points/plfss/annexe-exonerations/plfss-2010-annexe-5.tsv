@@ -1,256 +1,256 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p035-t230	*	*			dispositif:reduction-generale exercice:2008 grandeur:beneficiaires statut:realisation
-p035-t230	3	0	10514900		unite:salarie
-p035-t230	4	0	1851496		unite:etablissement
-p038-t085	*	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2008 grandeur:beneficiaires statut:realisation
-p038-t085	3	0	6035065		unite:salarie
-p038-t085	4	0	1052965		unite:etablissement
-p198-t162	*	*			administration:robss grandeur:cout unite:euro
-p198-t162	*	2			etape:execution exercice:2008
-p198-t162	*	3			edition:2010 exercice:2009 publication:plfss scenario:tendanciel statut:prevision
-p198-t162	*	5			edition:2010 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
-p198-t162	0	*			dispositif:reduction-generale
-p198-t162	1	*			dispositif:exoneration-heures-supplementaires-tepa
-p198-t162	2	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
-p198-t162	4	*			categorie-exoneration:exonerations-a-vocation-generale
-p198-t162	6	*			dispositif:apprentissage
-p198-t162	7	*			dispositif:contrat-de-professionnalisation
-p198-t162	8	*			dispositif:pacte-fonction-publique
-p198-t162	9	*			dispositif:structures-d-aide-sociale-et-entreprises-d-insertion
-p198-t162	10	*			dispositif:auto-entrepreneur
-p198-t162	11	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
-p198-t162	12	*			dispositif:contrat-de-retour-a-l-emploi-metropole
-p198-t162	13	*			dispositif:indemnites-de-rupture-accord-gpec
-p198-t162	14	*			dispositif:volontariat-pour-l-insertion
-p198-t162	15	*			dispositif:volontariat-associatif
-p198-t162	16	*			dispositif:contrat-initiative-emploi
-p198-t162	18	*			dispositif:aide-a-domicile-association-ou-entreprise-non-fragile
-p198-t162	19	*			dispositif:abattement-particuliers-employeurs-assiette-reelle
-p198-t162	20	*			dispositif:contrat-vendanges
-p198-t162	21	*			dispositif:travailleurs-occasionnels-extension-groupements-d-employeurs
-p198-t162	22	*			dispositif:travailleurs-occasionnels-extension-119-jours
-p198-t162	23	*			dispositif:embauche-cdi-groupements-d-employeurs-agricoles
-p198-t162	24	*			dispositif:transformation-cdd-en-cdi-agricole
-p198-t162	25	*			dispositif:jeunes-travailleurs-occasionnels
-p198-t162	27	*			dispositif:hotels-cafes-restaurants-repas
-p198-t162	28	*			dispositif:jeunes-entreprises-innovantes
-p198-t162	29	*			dispositif:jeunes-entreprises-universitaires
-p198-t162	30	*			dispositif:marins-salaries
-p198-t162	31	*			dispositif:entreprises-maritimes
-p198-t162	32	*			dispositif:porteurs-de-presse
-p198-t162	33	*			dispositif:correspondants-locaux-de-presse
-p198-t162	34	*			dispositif:image-collective-du-sportif
-p198-t162	36	*			dispositif:zfrr-zrr-employeurs
-p198-t162	37	*			dispositif:zones-de-redynamisation-urbaine
-p198-t162	38	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p198-t162	39	*			dispositif:zones-franches-urbaines
-p198-t162	40	*			dispositif:bassins-d-emploi-a-redynamiser
-p198-t162	41	*			dispositif:caedom
-p198-t162	42	*			dispositif:entreprises-et-travailleurs-independants-outre-mer
-p198-t162	45	*			dispositif:contrat-de-retour-a-l-emploi-dom
-p198-t162	47	*			categorie-exoneration:exonerations-ciblees-compensees
-p198-t162	48	*			categorie-exoneration:mesures-compensees
-p198-t162	0	2	22608000000	1000000	
-p198-t162	0	3	22357000000	1000000	
-p198-t162	0	5	22099000000	1000000	
-p198-t162	1	2	2954000000	1000000	
-p198-t162	1	3	2953000000	1000000	
-p198-t162	1	5	2898000000	1000000	
-p198-t162	2	2	26000000	1000000	
-p198-t162	2	3	26000000	1000000	
-p198-t162	2	5	26000000	1000000	
-p198-t162	3	2	73000000	1000000	dispositif:rachat-de-jours-de-conges
-p198-t162	4	2	25660000000	1000000	
-p198-t162	4	3	25336000000	1000000	
-p198-t162	4	5	25023000000	1000000	
-p198-t162	6	2	927000000	1000000	
-p198-t162	6	3	980000000	1000000	
-p198-t162	6	5	693000000	1000000	
-p198-t162	7	2	464000000	1000000	
-p198-t162	7	3	159000000	1000000	
-p198-t162	7	5	72000000	1000000	
-p198-t162	8	2	2300000	1000000	
-p198-t162	8	3	2000000	1000000	
-p198-t162	8	5	3000000	1000000	
-p198-t162	9	2	11000000	1000000	
-p198-t162	9	3	12000000	1000000	
-p198-t162	9	5	10000000	1000000	
-p198-t162	10	2	35000000	1000000	
-p198-t162	10	3	161000000	1000000	
-p198-t162	10	5	158000000	1000000	
-p198-t162	11	2	8000000	1000000	
-p198-t162	11	3	11000000	1000000	
-p198-t162	11	5	12000000	1000000	
-p198-t162	12	2	2600000	1000000	
-p198-t162	12	3	2100000	1000000	
-p198-t162	12	5	2000000	1000000	
-p198-t162	13	2	2000000	1000000	
-p198-t162	13	3	2000000	1000000	
-p198-t162	13	5	10000000	1000000	
-p198-t162	14	2	0	1000000	
-p198-t162	14	3	800000	1000000	
-p198-t162	14	5	0	1000000	
-p198-t162	15	2	4000000	1000000	
-p198-t162	15	3	6500000	1000000	
-p198-t162	15	5	0	1000000	
-p198-t162	16	2	33000000	1000000	
-p198-t162	16	3	23000000	1000000	
-p198-t162	16	5	16000000	1000000	
-p198-t162	18	2	194000000	1000000	
-p198-t162	18	3	226000000	1000000	
-p198-t162	18	5	223000000	1000000	
-p198-t162	19	2	261000000	1000000	
-p198-t162	19	3	287000000	1000000	
-p198-t162	19	5	303000000	1000000	
-p198-t162	20	2	13000000	1000000	
-p198-t162	20	3	14000000	1000000	
-p198-t162	20	5	14000000	1000000	
-p198-t162	21	2	9300000	1000000	
-p198-t162	21	3	8800000	1000000	
-p198-t162	21	5	7100000	1000000	
-p198-t162	22	2	39000000	1000000	
-p198-t162	22	3	19000000	1000000	
-p198-t162	22	5	18000000	1000000	
-p198-t162	23	2	1500000	1000000	
-p198-t162	23	3	1300000	1000000	
-p198-t162	23	5	1300000	1000000	
-p198-t162	24	2	8700000	1000000	
-p198-t162	24	3	6900000	1000000	
-p198-t162	24	5	7100000	1000000	
-p198-t162	25	2	2200000	1000000	
-p198-t162	25	3	2300000	1000000	
-p198-t162	25	5	2200000	1000000	
-p198-t162	26	3	4100000	1000000	dispositif:jeunes-chefs-d-exploitation-agricole-prolongation-2009
-p198-t162	27	2	160000000	1000000	
-p198-t162	27	3	158000000	1000000	
-p198-t162	27	5	150000000	1000000	
-p198-t162	28	2	120000000	1000000	
-p198-t162	28	3	126000000	1000000	
-p198-t162	28	5	105000000	1000000	
-p198-t162	29	2	0	1000000	
-p198-t162	29	3	3000000	1000000	
-p198-t162	29	5	5000000	1000000	
-p198-t162	30	2	43000000	1000000	
-p198-t162	30	3	43000000	1000000	
-p198-t162	30	5	45000000	1000000	
-p198-t162	31	2	9200000	1000000	
-p198-t162	31	3	8700000	1000000	
-p198-t162	31	5	9000000	1000000	
-p198-t162	32	3	11000000	1000000	
-p198-t162	32	5	12000000	1000000	
-p198-t162	33	2	10000	1000000	
-p198-t162	33	3	50000	1000000	
-p198-t162	33	5	100000	1000000	
-p198-t162	34	2	32000000	1000000	
-p198-t162	34	3	36000000	1000000	
-p198-t162	34	5	26000000	1000000	
-p198-t162	36	2	82000000	1000000	
-p198-t162	36	3	36000000	1000000	
-p198-t162	36	5	45000000	1000000	
-p198-t162	37	2	8500000	1000000	
-p198-t162	37	3	6900000	1000000	
-p198-t162	37	5	9000000	1000000	
-p198-t162	38	2	327000000	1000000	
-p198-t162	38	3	219000000	1000000	
-p198-t162	38	5	191000000	1000000	
-p198-t162	39	2	325000000	1000000	
-p198-t162	39	3	276000000	1000000	
-p198-t162	39	5	238000000	1000000	
-p198-t162	40	2	3400000	1000000	
-p198-t162	40	3	5600000	1000000	
-p198-t162	40	5	3000000	1000000	
-p198-t162	41	2	19000000	1000000	
-p198-t162	41	3	17000000	1000000	
-p198-t162	41	5	17000000	1000000	
-p198-t162	42	2	1130000000	1000000	
-p198-t162	42	3	1093000000	1000000	
-p198-t162	42	5	1087000000	1000000	
-p198-t162	45	2	50000	1000000	
-p198-t162	45	3	43000	1000000	
-p198-t162	45	5	30000	1000000	
-p198-t162	47	2	4275000000	1000000	
-p198-t162	47	3	3967000000	1000000	
-p198-t162	47	5	3494000000	1000000	
-p198-t162	48	2	29936000000	1000000	
-p198-t162	48	3	29302000000	1000000	
-p198-t162	48	5	28517000000	1000000	
-p199-t118	*	*			administration:robss grandeur:cout unite:euro
-p199-t118	*	2			etape:execution exercice:2008
-p199-t118	*	3			edition:2010 exercice:2009 publication:plfss scenario:tendanciel statut:prevision
-p199-t118	*	5			edition:2010 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
-p199-t118	0	*			dispositif:stagiaires-en-milieu-professionnel
-p199-t118	1	*			dispositif:cui-cae-secteur-public
-p199-t118	2	*			dispositif:contrat-d-avenir
-p199-t118	3	*			dispositif:associations-intermediaires
-p199-t118	4	*			dispositif:aide-a-domicile-particulier
-p199-t118	5	*			dispositif:aide-a-domicile-association-ou-entreprise
-p199-t118	6	*			dispositif:travailleurs-occasionnels-taux-reduits
-p199-t118	7	*			dispositif:jeunes-chefs-d-exploitation-agricole
-p199-t118	8	*			dispositif:contrat-d-insertion-par-l-activite-dom
-p199-t118	9	*			dispositif:arbitres-sportifs
-p199-t118	10	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p199-t118	11	*			dispositif:contrat-emploi-consolide
-p199-t118	12	*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
-p199-t118	13	*			dispositif:contrat-de-retour-a-l-emploi-dom-part-non-compensee
-p199-t118	16	*			dispositif:convention-de-reclassement-personnalise
-p199-t118	17	*			dispositif:contrat-de-transition-professionnelle
-p199-t118	18	*			dispositif:bonus-exceptionnel-outre-mer
-p199-t118	22	*			categorie-exoneration:exonerations-non-compensees
-p199-t118	23	*			categorie-exoneration:exonerations
-p199-t118	0	2	81000000	1000000	
-p199-t118	0	3	81000000	1000000	
-p199-t118	0	5	79000000	1000000	
-p199-t118	1	2	442000000	1000000	
-p199-t118	1	3	384000000	1000000	
-p199-t118	1	5	498000000	1000000	
-p199-t118	2	2	300000000	1000000	
-p199-t118	2	3	268000000	1000000	
-p199-t118	2	5	183000000	1000000	
-p199-t118	3	2	81000000	1000000	
-p199-t118	3	3	78000000	1000000	
-p199-t118	3	5	78000000	1000000	
-p199-t118	4	2	845000000	1000000	
-p199-t118	4	3	847000000	1000000	
-p199-t118	4	5	874000000	1000000	
-p199-t118	5	2	638000000	1000000	
-p199-t118	5	3	682000000	1000000	
-p199-t118	5	5	737000000	1000000	
-p199-t118	6	2	118000000	1000000	
-p199-t118	6	3	87000000	1000000	
-p199-t118	6	5	78000000	1000000	
-p199-t118	7	2	50000000	1000000	
-p199-t118	7	3	51000000	1000000	
-p199-t118	7	5	51000000	1000000	
-p199-t118	8	2	4800000	1000000	
-p199-t118	8	3	4300000	1000000	
-p199-t118	8	5	3500000	1000000	
-p199-t118	9	2	32000000	1000000	
-p199-t118	9	3	32000000	1000000	
-p199-t118	9	5	33000000	1000000	
-p199-t118	10	2	148000000	1000000	
-p199-t118	10	3	150000000	1000000	
-p199-t118	10	5	157000000	1000000	
-p199-t118	11	2	10000000	1000000	
-p199-t118	11	3	2000000	1000000	
-p199-t118	11	5	1000000	1000000	
-p199-t118	12	2	300000	1000000	
-p199-t118	12	3	200000	1000000	
-p199-t118	12	5	200000	1000000	
-p199-t118	13	2	7000	1000000	
-p199-t118	13	3	5000	1000000	
-p199-t118	13	5	3000	1000000	
-p199-t118	16	2	28000000	1000000	
-p199-t118	16	3	67000000	1000000	
-p199-t118	16	5	77000000	1000000	
-p199-t118	17	2	1000000	1000000	
-p199-t118	17	3	6000000	1000000	
-p199-t118	17	5	18000000	1000000	
-p199-t118	18	3	63000000	1000000	
-p199-t118	18	5	95000000	1000000	
-p199-t118	19	2	71000000	1000000	dispositif:prime-exceptionnelle-moins-de-50-salaries
-p199-t118	22	2	2850000000	1000000	
-p199-t118	22	3	2801000000	1000000	
-p199-t118	22	5	2963000000	1000000	
-p199-t118	23	2	32785000000	1000000	
-p199-t118	23	3	32103000000	1000000	
-p199-t118	23	5	31480000000	1000000	
+lieu	position	valeur	facteur	tags
+p035-t230	*			dispositif:reduction-generale exercice:2008 grandeur:beneficiaires statut:realisation
+p035-t230	3	10514900		unite:salarie
+p035-t230	4	1851496		unite:etablissement
+p038-t085	*			dispositif:exoneration-heures-supplementaires-tepa exercice:2008 grandeur:beneficiaires statut:realisation
+p038-t085	3	6035065		unite:salarie
+p038-t085	4	1052965		unite:etablissement
+p198-t162	*			administration:robss grandeur:cout unite:euro
+p198-t162	*:2			etape:execution exercice:2008
+p198-t162	*:3			edition:2010 exercice:2009 publication:plfss scenario:tendanciel statut:prevision
+p198-t162	*:5			edition:2010 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
+p198-t162	0:*			dispositif:reduction-generale
+p198-t162	1:*			dispositif:exoneration-heures-supplementaires-tepa
+p198-t162	2:*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p198-t162	4:*			categorie-exoneration:exonerations-a-vocation-generale
+p198-t162	6:*			dispositif:apprentissage
+p198-t162	7:*			dispositif:contrat-de-professionnalisation
+p198-t162	8:*			dispositif:pacte-fonction-publique
+p198-t162	9:*			dispositif:structures-d-aide-sociale-et-entreprises-d-insertion
+p198-t162	10:*			dispositif:auto-entrepreneur
+p198-t162	11:*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
+p198-t162	12:*			dispositif:contrat-de-retour-a-l-emploi-metropole
+p198-t162	13:*			dispositif:indemnites-de-rupture-accord-gpec
+p198-t162	14:*			dispositif:volontariat-pour-l-insertion
+p198-t162	15:*			dispositif:volontariat-associatif
+p198-t162	16:*			dispositif:contrat-initiative-emploi
+p198-t162	18:*			dispositif:aide-a-domicile-association-ou-entreprise-non-fragile
+p198-t162	19:*			dispositif:abattement-particuliers-employeurs-assiette-reelle
+p198-t162	20:*			dispositif:contrat-vendanges
+p198-t162	21:*			dispositif:travailleurs-occasionnels-extension-groupements-d-employeurs
+p198-t162	22:*			dispositif:travailleurs-occasionnels-extension-119-jours
+p198-t162	23:*			dispositif:embauche-cdi-groupements-d-employeurs-agricoles
+p198-t162	24:*			dispositif:transformation-cdd-en-cdi-agricole
+p198-t162	25:*			dispositif:jeunes-travailleurs-occasionnels
+p198-t162	27:*			dispositif:hotels-cafes-restaurants-repas
+p198-t162	28:*			dispositif:jeunes-entreprises-innovantes
+p198-t162	29:*			dispositif:jeunes-entreprises-universitaires
+p198-t162	30:*			dispositif:marins-salaries
+p198-t162	31:*			dispositif:entreprises-maritimes
+p198-t162	32:*			dispositif:porteurs-de-presse
+p198-t162	33:*			dispositif:correspondants-locaux-de-presse
+p198-t162	34:*			dispositif:image-collective-du-sportif
+p198-t162	36:*			dispositif:zfrr-zrr-employeurs
+p198-t162	37:*			dispositif:zones-de-redynamisation-urbaine
+p198-t162	38:*			dispositif:zfrr-zrr-organismes-d-interet-general
+p198-t162	39:*			dispositif:zones-franches-urbaines
+p198-t162	40:*			dispositif:bassins-d-emploi-a-redynamiser
+p198-t162	41:*			dispositif:caedom
+p198-t162	42:*			dispositif:entreprises-et-travailleurs-independants-outre-mer
+p198-t162	45:*			dispositif:contrat-de-retour-a-l-emploi-dom
+p198-t162	47:*			categorie-exoneration:exonerations-ciblees-compensees
+p198-t162	48:*			categorie-exoneration:mesures-compensees
+p198-t162	0:2	22608000000	1000000	
+p198-t162	0:3	22357000000	1000000	
+p198-t162	0:5	22099000000	1000000	
+p198-t162	1:2	2954000000	1000000	
+p198-t162	1:3	2953000000	1000000	
+p198-t162	1:5	2898000000	1000000	
+p198-t162	2:2	26000000	1000000	
+p198-t162	2:3	26000000	1000000	
+p198-t162	2:5	26000000	1000000	
+p198-t162	3:2	73000000	1000000	dispositif:rachat-de-jours-de-conges
+p198-t162	4:2	25660000000	1000000	
+p198-t162	4:3	25336000000	1000000	
+p198-t162	4:5	25023000000	1000000	
+p198-t162	6:2	927000000	1000000	
+p198-t162	6:3	980000000	1000000	
+p198-t162	6:5	693000000	1000000	
+p198-t162	7:2	464000000	1000000	
+p198-t162	7:3	159000000	1000000	
+p198-t162	7:5	72000000	1000000	
+p198-t162	8:2	2300000	1000000	
+p198-t162	8:3	2000000	1000000	
+p198-t162	8:5	3000000	1000000	
+p198-t162	9:2	11000000	1000000	
+p198-t162	9:3	12000000	1000000	
+p198-t162	9:5	10000000	1000000	
+p198-t162	10:2	35000000	1000000	
+p198-t162	10:3	161000000	1000000	
+p198-t162	10:5	158000000	1000000	
+p198-t162	11:2	8000000	1000000	
+p198-t162	11:3	11000000	1000000	
+p198-t162	11:5	12000000	1000000	
+p198-t162	12:2	2600000	1000000	
+p198-t162	12:3	2100000	1000000	
+p198-t162	12:5	2000000	1000000	
+p198-t162	13:2	2000000	1000000	
+p198-t162	13:3	2000000	1000000	
+p198-t162	13:5	10000000	1000000	
+p198-t162	14:2	0	1000000	
+p198-t162	14:3	800000	1000000	
+p198-t162	14:5	0	1000000	
+p198-t162	15:2	4000000	1000000	
+p198-t162	15:3	6500000	1000000	
+p198-t162	15:5	0	1000000	
+p198-t162	16:2	33000000	1000000	
+p198-t162	16:3	23000000	1000000	
+p198-t162	16:5	16000000	1000000	
+p198-t162	18:2	194000000	1000000	
+p198-t162	18:3	226000000	1000000	
+p198-t162	18:5	223000000	1000000	
+p198-t162	19:2	261000000	1000000	
+p198-t162	19:3	287000000	1000000	
+p198-t162	19:5	303000000	1000000	
+p198-t162	20:2	13000000	1000000	
+p198-t162	20:3	14000000	1000000	
+p198-t162	20:5	14000000	1000000	
+p198-t162	21:2	9300000	1000000	
+p198-t162	21:3	8800000	1000000	
+p198-t162	21:5	7100000	1000000	
+p198-t162	22:2	39000000	1000000	
+p198-t162	22:3	19000000	1000000	
+p198-t162	22:5	18000000	1000000	
+p198-t162	23:2	1500000	1000000	
+p198-t162	23:3	1300000	1000000	
+p198-t162	23:5	1300000	1000000	
+p198-t162	24:2	8700000	1000000	
+p198-t162	24:3	6900000	1000000	
+p198-t162	24:5	7100000	1000000	
+p198-t162	25:2	2200000	1000000	
+p198-t162	25:3	2300000	1000000	
+p198-t162	25:5	2200000	1000000	
+p198-t162	26:3	4100000	1000000	dispositif:jeunes-chefs-d-exploitation-agricole-prolongation-2009
+p198-t162	27:2	160000000	1000000	
+p198-t162	27:3	158000000	1000000	
+p198-t162	27:5	150000000	1000000	
+p198-t162	28:2	120000000	1000000	
+p198-t162	28:3	126000000	1000000	
+p198-t162	28:5	105000000	1000000	
+p198-t162	29:2	0	1000000	
+p198-t162	29:3	3000000	1000000	
+p198-t162	29:5	5000000	1000000	
+p198-t162	30:2	43000000	1000000	
+p198-t162	30:3	43000000	1000000	
+p198-t162	30:5	45000000	1000000	
+p198-t162	31:2	9200000	1000000	
+p198-t162	31:3	8700000	1000000	
+p198-t162	31:5	9000000	1000000	
+p198-t162	32:3	11000000	1000000	
+p198-t162	32:5	12000000	1000000	
+p198-t162	33:2	10000	1000000	
+p198-t162	33:3	50000	1000000	
+p198-t162	33:5	100000	1000000	
+p198-t162	34:2	32000000	1000000	
+p198-t162	34:3	36000000	1000000	
+p198-t162	34:5	26000000	1000000	
+p198-t162	36:2	82000000	1000000	
+p198-t162	36:3	36000000	1000000	
+p198-t162	36:5	45000000	1000000	
+p198-t162	37:2	8500000	1000000	
+p198-t162	37:3	6900000	1000000	
+p198-t162	37:5	9000000	1000000	
+p198-t162	38:2	327000000	1000000	
+p198-t162	38:3	219000000	1000000	
+p198-t162	38:5	191000000	1000000	
+p198-t162	39:2	325000000	1000000	
+p198-t162	39:3	276000000	1000000	
+p198-t162	39:5	238000000	1000000	
+p198-t162	40:2	3400000	1000000	
+p198-t162	40:3	5600000	1000000	
+p198-t162	40:5	3000000	1000000	
+p198-t162	41:2	19000000	1000000	
+p198-t162	41:3	17000000	1000000	
+p198-t162	41:5	17000000	1000000	
+p198-t162	42:2	1130000000	1000000	
+p198-t162	42:3	1093000000	1000000	
+p198-t162	42:5	1087000000	1000000	
+p198-t162	45:2	50000	1000000	
+p198-t162	45:3	43000	1000000	
+p198-t162	45:5	30000	1000000	
+p198-t162	47:2	4275000000	1000000	
+p198-t162	47:3	3967000000	1000000	
+p198-t162	47:5	3494000000	1000000	
+p198-t162	48:2	29936000000	1000000	
+p198-t162	48:3	29302000000	1000000	
+p198-t162	48:5	28517000000	1000000	
+p199-t118	*			administration:robss grandeur:cout unite:euro
+p199-t118	*:2			etape:execution exercice:2008
+p199-t118	*:3			edition:2010 exercice:2009 publication:plfss scenario:tendanciel statut:prevision
+p199-t118	*:5			edition:2010 exercice:2010 publication:plfss scenario:tendanciel statut:prevision
+p199-t118	0:*			dispositif:stagiaires-en-milieu-professionnel
+p199-t118	1:*			dispositif:cui-cae-secteur-public
+p199-t118	2:*			dispositif:contrat-d-avenir
+p199-t118	3:*			dispositif:associations-intermediaires
+p199-t118	4:*			dispositif:aide-a-domicile-particulier
+p199-t118	5:*			dispositif:aide-a-domicile-association-ou-entreprise
+p199-t118	6:*			dispositif:travailleurs-occasionnels-taux-reduits
+p199-t118	7:*			dispositif:jeunes-chefs-d-exploitation-agricole
+p199-t118	8:*			dispositif:contrat-d-insertion-par-l-activite-dom
+p199-t118	9:*			dispositif:arbitres-sportifs
+p199-t118	10:*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p199-t118	11:*			dispositif:contrat-emploi-consolide
+p199-t118	12:*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
+p199-t118	13:*			dispositif:contrat-de-retour-a-l-emploi-dom-part-non-compensee
+p199-t118	16:*			dispositif:convention-de-reclassement-personnalise
+p199-t118	17:*			dispositif:contrat-de-transition-professionnelle
+p199-t118	18:*			dispositif:bonus-exceptionnel-outre-mer
+p199-t118	22:*			categorie-exoneration:exonerations-non-compensees
+p199-t118	23:*			categorie-exoneration:exonerations
+p199-t118	0:2	81000000	1000000	
+p199-t118	0:3	81000000	1000000	
+p199-t118	0:5	79000000	1000000	
+p199-t118	1:2	442000000	1000000	
+p199-t118	1:3	384000000	1000000	
+p199-t118	1:5	498000000	1000000	
+p199-t118	2:2	300000000	1000000	
+p199-t118	2:3	268000000	1000000	
+p199-t118	2:5	183000000	1000000	
+p199-t118	3:2	81000000	1000000	
+p199-t118	3:3	78000000	1000000	
+p199-t118	3:5	78000000	1000000	
+p199-t118	4:2	845000000	1000000	
+p199-t118	4:3	847000000	1000000	
+p199-t118	4:5	874000000	1000000	
+p199-t118	5:2	638000000	1000000	
+p199-t118	5:3	682000000	1000000	
+p199-t118	5:5	737000000	1000000	
+p199-t118	6:2	118000000	1000000	
+p199-t118	6:3	87000000	1000000	
+p199-t118	6:5	78000000	1000000	
+p199-t118	7:2	50000000	1000000	
+p199-t118	7:3	51000000	1000000	
+p199-t118	7:5	51000000	1000000	
+p199-t118	8:2	4800000	1000000	
+p199-t118	8:3	4300000	1000000	
+p199-t118	8:5	3500000	1000000	
+p199-t118	9:2	32000000	1000000	
+p199-t118	9:3	32000000	1000000	
+p199-t118	9:5	33000000	1000000	
+p199-t118	10:2	148000000	1000000	
+p199-t118	10:3	150000000	1000000	
+p199-t118	10:5	157000000	1000000	
+p199-t118	11:2	10000000	1000000	
+p199-t118	11:3	2000000	1000000	
+p199-t118	11:5	1000000	1000000	
+p199-t118	12:2	300000	1000000	
+p199-t118	12:3	200000	1000000	
+p199-t118	12:5	200000	1000000	
+p199-t118	13:2	7000	1000000	
+p199-t118	13:3	5000	1000000	
+p199-t118	13:5	3000	1000000	
+p199-t118	16:2	28000000	1000000	
+p199-t118	16:3	67000000	1000000	
+p199-t118	16:5	77000000	1000000	
+p199-t118	17:2	1000000	1000000	
+p199-t118	17:3	6000000	1000000	
+p199-t118	17:5	18000000	1000000	
+p199-t118	18:3	63000000	1000000	
+p199-t118	18:5	95000000	1000000	
+p199-t118	19:2	71000000	1000000	dispositif:prime-exceptionnelle-moins-de-50-salaries
+p199-t118	22:2	2850000000	1000000	
+p199-t118	22:3	2801000000	1000000	
+p199-t118	22:5	2963000000	1000000	
+p199-t118	23:2	32785000000	1000000	
+p199-t118	23:3	32103000000	1000000	
+p199-t118	23:5	31480000000	1000000	
