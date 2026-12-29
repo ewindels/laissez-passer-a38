@@ -145,6 +145,11 @@ errata:
   imprime: "55 249"
   correct: "55 549"
   motif: "consommation incohérente : l'écart de la ligne (+ 217) et le total (58 776) supposent 55 549"
+- page: 201
+  tableau: p201-t330
+  cellule: ["Total", "Consommation"]
+  imprime: "7 398 244"
+  motif: "détail incohérent : les deux lignes font 7 418 244, soit 20 000 de plus. Le total est juste, repris p. 221 ; une des deux lignes est fausse"
 ---
 
 <!-- p. 1 -->

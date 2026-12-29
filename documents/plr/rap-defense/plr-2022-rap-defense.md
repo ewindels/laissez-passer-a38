@@ -5549,37 +5549,37 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- entete-page: PLR 2022 Justification au premier euro Préparation et emploi des forces Programme n° 178 137 -->
 
 <!-- tableau id=p137-t141 pages=137 -->
-- **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
+- **Titre** : AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2022 (EN €)
 
-| Niveau | Description | Prévision LFI (1) |  | Prévision FDC/ADP (2) | Prévision FDC/ADP (2) | AE › Affectation (3) | AE › sur TF | Engagement hors TF (4) | Écart Consommation / Prévision LFI (5) = (3) + (4) - (1) - (2) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OS | Activités opérationnelles (AOP) | 1 360 640 859 |  | 175 095 882 |  |  | 0 | 1 844 412 073 | 308 675 332 |
-| OS | Dissuasion (DIS) | 440 062 000 |  |  | 0 |  | 951 591 | 435 243 046 | -3 867 363 |
-| OS | Équipements d’accompagnement (EAC) | 1 263 985 169 |  |  | 11 311 349 |  | 0 | 1 524 734 013 | 249 437 495 |
-| OS | Entretien programmé du matériel (EPM) | 8 585 694 505 |  |  | 62 139 591 |  | 0 | 8 849 259 924 | 201 425 828 |
-| OS | Entretien programmé du personnel (EPP) | 340 284 145 |  |  | 585 130 |  | 0 | 437 879 024 | 97 009 749 |
-|  | Fonctionnement et |  |  |  |  |  |  |  |  |
-| OS | activités spécifiques (FAS) | 1 298 923 062 |  |  | 58 604 181 |  | 0 | 1 816 708 441 | 459 181 198 |
-| OS | Infrastructures de défense (INFRA) | 626 637 407 |  |  | 5 000 000 | 102 123 579 |  | 561 797 276 | 32 283 448 |
-| OS | OPEX | 820 000 000 |  |  | 35 000 000 |  | 0 | 515 530 985 | -339 469 015 |
-| OS | Renseignement (RENS) | 46 641 814 |  |  | 0 |  | 0 | 54 214 040 | 7 572 226 |
-|  | Surcoûts liés aux |  |  |  |  |  |  |  |  |
-| OS | missions intérieures (MISSINT) | 30 000 000 |  |  | 0 |  | 0 | 22 414 195 | -7 585 805 |
-|  | Total | 14 812 868 961 |  | 347 736 133 |  | 103 075 170 |  | 16 062 193 018 | 1 004 663 094 |
-| CP |  |  |  |  |  |  |  |  |  |
-| Niveau | Description | Prévision | LFI |  | Prévision FDC/ADP |  | Écart Consommation / Consommation Prévision LFI |  |  |
-|  |  | (1) |  |  |  | (2) |  | (3) | (4) = (3) - (1) - (2) |
-| OS | Activités opérationnelles (AOP) | 1 282 | 317 | 501 |  | 175 095 882 |  | 1 733 723 574 | 276 310 191 |
-| OS | Dissuasion (DIS) | 720 | 500 | 000 |  | 0 |  | 620 638 907 | -99 861 093 |
-| OS | Équipements d’accompagnement (EAC) | 1 142 | 033 | 816 |  | 11 311 349 |  | 1 198 596 117 | 45 250 952 |
-| OS | Entretien programmé du matériel (EPM) | 4 448 | 167 | 833 |  | 62 139 591 |  | 5 767 530 751 | 1 257 223 327 |
-| OS | Entretien programmé du personnel (EPP) | 277 | 327 | 592 |  | 585 130 |  | 334 842 398 | 56 929 676 |
-| OS | Fonctionnement et activités spécifiques (FAS) | 1 371 | 693 | 161 |  | 58 604 181 |  | 1 705 984 908 | 275 687 566 |
-| OS | Infrastructures de défense (INFRA) | 660 | 842 | 493 |  | 5 000 000 |  | 676 667 343 | 10 824 850 |
-| OS | OPEX | 820 | 000 | 000 |  | 35 000 000 |  | 515 119 580 | -339 880 420 |
-| OS | Renseignement (RENS) | 45 | 713 | 860 |  | 0 |  | 53 706 504 | 7 992 644 |
-| OS | Surcoûts liés aux missions intérieures (MISSINT) | 30 | 000 | 000 |  | 0 |  | 21 890 308 | -8 109 692 |
-|  | Total | 10 798 | 596 | 256 |  | 347 736 133 |  | 12 628 700 390 | 1 482 368 001 |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FDC/ADP (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Consommation / Prévision LFI (5) = (3) + (4) - (1) - (2) |
+| --- | --- | --- | --- | --- | --- | --- |
+| OS | Activités opérationnelles (AOP) | 1 360 640 859 | 175 095 882 | 0 | 1 844 412 073 | 308 675 332 |
+| OS | Dissuasion (DIS) | 440 062 000 | 0 | 951 591 | 435 243 046 | -3 867 363 |
+| OS | Équipements d’accompagnement (EAC) | 1 263 985 169 | 11 311 349 | 0 | 1 524 734 013 | 249 437 495 |
+| OS | Entretien programmé du matériel (EPM) | 8 585 694 505 | 62 139 591 | 0 | 8 849 259 924 | 201 425 828 |
+| OS | Entretien programmé du personnel (EPP) | 340 284 145 | 585 130 | 0 | 437 879 024 | 97 009 749 |
+| OS | Fonctionnement et activités spécifiques (FAS) | 1 298 923 062 | 58 604 181 | 0 | 1 816 708 441 | 459 181 198 |
+| OS | Infrastructures de défense (INFRA) | 626 637 407 | 5 000 000 | 102 123 579 | 561 797 276 | 32 283 448 |
+| OS | OPEX | 820 000 000 | 35 000 000 | 0 | 515 530 985 | -339 469 015 |
+| OS | Renseignement (RENS) | 46 641 814 | 0 | 0 | 54 214 040 | 7 572 226 |
+| OS | Surcoûts liés aux missions intérieures (MISSINT) | 30 000 000 | 0 | 0 | 22 414 195 | -7 585 805 |
+| Total |  | 14 812 868 961 | 347 736 133 | 103 075 170 | 16 062 193 018 | 1 004 663 094 |
+<!-- /tableau -->
+
+<!-- tableau id=p137-t454 pages=137 -->
+| Niveau | Description | CP › Prévision LFI (1) | CP › Prévision FDC/ADP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
+| --- | --- | --- | --- | --- | --- |
+| OS | Activités opérationnelles (AOP) | 1 282 317 501 | 175 095 882 | 1 733 723 574 | 276 310 191 |
+| OS | Dissuasion (DIS) | 720 500 000 | 0 | 620 638 907 | -99 861 093 |
+| OS | Équipements d’accompagnement (EAC) | 1 142 033 816 | 11 311 349 | 1 198 596 117 | 45 250 952 |
+| OS | Entretien programmé du matériel (EPM) | 4 448 167 833 | 62 139 591 | 5 767 530 751 | 1 257 223 327 |
+| OS | Entretien programmé du personnel (EPP) | 277 327 592 | 585 130 | 334 842 398 | 56 929 676 |
+| OS | Fonctionnement et activités spécifiques (FAS) | 1 371 693 161 | 58 604 181 | 1 705 984 908 | 275 687 566 |
+| OS | Infrastructures de défense (INFRA) | 660 842 493 | 5 000 000 | 676 667 343 | 10 824 850 |
+| OS | OPEX | 820 000 000 | 35 000 000 | 515 119 580 | -339 880 420 |
+| OS | Renseignement (RENS) | 45 713 860 | 0 | 53 706 504 | 7 992 644 |
+| OS | Surcoûts liés aux missions intérieures (MISSINT) | 30 000 000 | 0 | 21 890 308 | -8 109 692 |
+| Total |  | 10 798 596 256 | 347 736 133 | 12 628 700 390 | 1 482 368 001 |
 <!-- /tableau -->
 
 <!-- p. 138 -->
@@ -7188,17 +7188,19 @@ Les opérations d’entretien des infrastructures concourant à la dissuasion so
 <!-- tableau id=p174-t226 pages=174 -->
 - **Titre** : 2. ASPECTS FINANCIERS
 
-| Niveau |  | Description |  | LFI (1) | Prévision FDC/ADP du PAP | Prévision FDC/ADP du PAP › (2) | Affectation sur TF (3) | AE › Engagements sur TF | Engagements sur TF | Engagements hors TF | Engagements hors TF › (4) | Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OB | EPM flotte navale |  | 227 | 300 000 |  | - | - |  | - |  | 220 706 875 | -6 593 125 |
-| OB | Entretien des infrastructures de dissuasion |  | 169 | 962 000 |  | - | 951 591 |  | 4 172 094 |  | 175 902 078 | 6 891 669 |
-|  |  | Total | 397 | 262 000 |  | - | 951 591 |  | 4 172 094 |  | 396 608 953 | 298 544 |
-|  |  |  |  |  |  |  |  | CP |  |  |  |  |
-| Niveau |  | Description |  | LFI |  | Prévision | FDC/ADP du PAP |  | Consommation |  | Écarts Consommation/ prévisions |  |
-|  |  |  |  | (1) |  |  | (2) |  | (3) |  | (4) = (3) | - (1) - (2) |
-| OB |  | EPM flotte navale |  | 465 000 000 |  |  |  | - | 383 101 | 589 |  | -81 898 411 |
-| OB |  | Entretien des infrastructures de dissuasion |  | 113 100 000 |  |  |  | - | 122 073 | 066 |  | 8 973 066 |
-|  |  | Total |  | 578 100 000 |  |  |  | - | 505 174 | 655 |  | -72 925 345 |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Affectation sur TF (3) | AE › Engagements sur TF | AE › Engagements hors TF (4) | AE › Écart Utilisation / Prévisions (5) = (3) + (4) - (1) - (2) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OB | EPM flotte navale | 227 300 000 | - | - | - | 220 706 875 | -6 593 125 |
+| OB | Entretien des infrastructures de dissuasion | 169 962 000 | - | 951 591 | 4 172 094 | 175 902 078 | 6 891 669 |
+| Total |  | 397 262 000 | - | 951 591 | 4 172 094 | 396 608 953 | 298 544 |
+<!-- /tableau -->
+
+<!-- tableau id=p174-t358 pages=174 -->
+| Niveau | Description | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écarts Consommation/ prévisions (4) = (3) - (1) - (2) |
+| --- | --- | --- | --- | --- | --- |
+| OB | EPM flotte navale | 465 000 000 | - | 383 101 589 | -81 898 411 |
+| OB | Entretien des infrastructures de dissuasion | 113 100 000 | - | 122 073 066 | 8 973 066 |
+| Total |  | 578 100 000 | - | 505 174 655 | -72 925 345 |
 <!-- /tableau -->
 
 Un écart sur l’OS « dissuasion » de -72,9 M€ en CP s’explique par des retards de facturation sur les marchés d’entretien des SNLE et des chantiers d’infrastructure.
@@ -9363,7 +9365,7 @@ Cette OB a porté en 2022 des dépenses pour un montant de 0,05 M€.
 | Total |  | 30 000 000 | - | 22 414 195 | 7 585 804 | 30 000 000 | - | 21 890 308 | 8 109 691 |
 <!-- /tableau -->
 
-<!-- tableau id=p223-t734 pages=223 -->
+<!-- tableau id=p223-t734 pages=223-224 -->
 - **Titre** : BILAN FINANCIER DE L’ENSEMBLE DES DÉPENSES LIÉES AUX OPINT EN 2022 (PÉRIMÈTRE HORS TITRE 2)
 
 | Armée / Service | Imputations des surcoûts MISSINT | Ressources (en M€) | Dépenses (en M€) |
@@ -9372,43 +9374,58 @@ Cette OB a porté en 2022 des dépenses pour un montant de 0,05 M€.
 | DIRISI | Action 1–14 – Systèmes d’information et de communication | - | 0,20 |
 | Armée de terre | Action 2 – Préparation des forces terrestres | - | 13,06 |
 | Marine | Action 3 – Préparation des forces navales | - | - |
+| Armée de l’air | Action 4 – Préparation des forces aériennes | - | 0,50 |
+| SOUTIEN | Action 5 – logistique et soutien interarmées | - | 17,99 |
+| S.S.A | Action 5-80 – Fonction santé | - | -0,30 |
+| Total |  | 30,00 | 53,34 |
 <!-- /tableau -->
 
 <!-- p. 224 -->
 <!-- entete-page: 224 Préparation et emploi des forces Programme n° 178 Justification au premier euro PLR 2022 -->
 
-<!-- tableau id=p224-t118 pages=224 -->
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| Armée de l’air Action 4 – Préparation des forces aériennes |  | - |  | 0,50 |
-| SOUTIEN Action 5 – logistique et soutien interarmées |  | - |  | 17,99 |
-| S.S.A Action 5-80 – Fonction santé |  | - |  | -0,30 |
-| Répartition des | Total | 30,00 |  | 53,34 |
-| dépenses par nature | Imputation |  | Consommation |  |
-| Soutien aux forces | Action 7 |  | 21 835 940 |  |
-| Soutien aux opérations | Action 7 |  | 54 368 |  |
-| Répartition des | Total |  | 21 890 308 |  |
-| dépenses par nature | Imputation |  | Consommation |  |
-| EAC | Action 1-10 |  | 204 000 |  |
-| EAC | Action 1-14 |  | - |  |
-| Répartition des | Total |  | 204 000 |  |
-| dépenses par nature | Imputation |  | Consommation |  |
-| EPM TERRESTRE | Action 2 |  | 701 385 |  |
-| EPM Aéronautique | Action 2 |  | - |  |
-| EAC | Action 2 |  | - |  |
-| AOP | Action 2 |  | 12 361 899 |  |
-| Répartition des | Total |  | 13 063 284 |  |
-| dépenses par nature | Imputation |  | Consommation |  |
-| EPM Aéronautique | Action 4 |  | 222 733 |  |
-| AOP | Action 4 |  | 281 400 |  |
-| FAS | Action 4 |  | - |  |
-| Répartition des | Total |  | 504 133 |  |
-| dépenses par nature | Imputation |  | Consommation |  |
-| EPP | Action 5 |  | 2 574 614 |  |
-| EAC | Action 5 |  | 4 448 207 |  |
-| FAS | Action 5 |  | 11 891 244 |  |
-| AOP | Action 5 |  | -928 697 |  |
-|  | Total |  | 17 985 367 |  |
+<!-- tableau id=p224-t208 pages=224 -->
+| Répartition des dépenses par nature | Imputation | Consommation |
+| --- | --- | --- |
+| Soutien aux forces | Action 7 | 21 835 940 |
+| Soutien aux opérations | Action 7 | 54 368 |
+| Total |  | 21 890 308 |
+<!-- /tableau -->
+
+<!-- tableau id=p224-t310 pages=224 -->
+| Répartition des dépenses par nature | Imputation | Consommation |
+| --- | --- | --- |
+| EAC | Action 1-10 | 204 000 |
+| EAC | Action 1-14 | - |
+| Total |  | 204 000 |
+<!-- /tableau -->
+
+<!-- tableau id=p224-t410 pages=224 -->
+| Répartition des dépenses par nature | Imputation | Consommation |
+| --- | --- | --- |
+| EPM TERRESTRE | Action 2 | 701 385 |
+| EPM Aéronautique | Action 2 | - |
+| EAC | Action 2 | - |
+| AOP | Action 2 | 12 361 899 |
+| Total |  | 13 063 284 |
+<!-- /tableau -->
+
+<!-- tableau id=p224-t552 pages=224 -->
+| Répartition des dépenses par nature | Imputation | Consommation |
+| --- | --- | --- |
+| EPM Aéronautique | Action 4 | 222 733 |
+| AOP | Action 4 | 281 400 |
+| FAS | Action 4 | - |
+| Total |  | 504 133 |
+<!-- /tableau -->
+
+<!-- tableau id=p224-t660 pages=224 -->
+| Répartition des dépenses par nature | Imputation | Consommation |
+| --- | --- | --- |
+| EPP | Action 5 | 2 574 614 |
+| EAC | Action 5 | 4 448 207 |
+| FAS | Action 5 | 11 891 244 |
+| AOP | Action 5 | -928 697 |
+| Total |  | 17 985 367 |
 <!-- /tableau -->
 
 <!-- p. 225 -->
