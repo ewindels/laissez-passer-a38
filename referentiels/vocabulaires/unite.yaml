@@ -85,3 +85,5 @@ valeurs:
     nom: "Kilomètre par heure"
   kilometre:
     nom: "Kilomètre"
+  vehicule-kilometre:
+    nom: "Véhicule-kilomètre"

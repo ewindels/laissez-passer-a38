@@ -140,3 +140,143 @@ valeurs:
     nom: Contribution supplémentaire à l'apprentissage (CSA)
   contribution-au-cpf-des-cdd:
     nom: Contribution au CPF des CDD
+  taxe-generale-sur-les-activites-polluantes:
+    nom: "Taxe générale sur les activités polluantes"
+  taxe-due-par-les-concessionnaires-d-autoroutes:
+    nom: "Taxe due par les concessionnaires d'autoroutes"
+  produits-de-la-vente-de-biens-confisques:
+    nom: "Produits de la vente de biens confisqués"
+  taxe-annuelle-sur-les-logements-vacants:
+    nom: "Taxe annuelle sur les logements vacants"
+  taxe-additionnelle-a-la-taxe-sur-les-installations-nucleaires-de-base-recherche:
+    nom: "Taxe additionnelle à la taxe sur les installations nucléaires de base, recherche"
+  droits-de-timbre-sur-les-cartes-nationales-d-identite:
+    nom: "Droits de timbre sur les cartes nationales d'identité"
+  droits-de-timbre-sur-les-passeports-securises:
+    nom: "Droits de timbre sur les passeports sécurisés"
+  taxe-sur-les-titres-de-sejour-et-de-voyage-electroniques:
+    nom: "Taxe sur les titres de séjour et de voyage électroniques"
+  taxe-pour-la-gestion-des-certificats-d-immatriculation-des-vehicules:
+    nom: "Taxe pour la gestion des certificats d'immatriculation des véhicules"
+  droit-du-par-les-entreprises-ferroviaires-pour-l-autorite-de-regulation-des-activites-ferroviaires:
+    nom: "Droit dû par les entreprises ferroviaires pour l'autorité de régulation des activités ferroviaires"
+  taxe-sur-les-spectacles:
+    nom: "Taxe sur les spectacles"
+  droit-de-francisation-et-de-navigation:
+    nom: "Droit de francisation et de navigation"
+  taxe-pour-le-developpement-des-industries-des-materiaux-de-construction:
+    nom: "Taxe pour le développement des industries des matériaux de construction"
+  prelevement-sur-les-paris-sportifs-en-ligne:
+    nom: "Prélèvement sur les paris sportifs en ligne"
+  prelevement-sur-les-jeux-exploites-par-la-francaise-des-jeux-hors-paris-sportifs:
+    nom: "Prélèvement sur les jeux exploités par la Française des jeux hors paris sportifs"
+  contribution-sur-la-cession-des-droits-de-diffusion-televisee-de-manifestations-sportives:
+    nom: "Contribution sur la cession des droits de diffusion télévisée de manifestations sportives"
+  taxe-sur-l-edition-des-ouvrages-de-librairie:
+    nom: "Taxe sur l'édition des ouvrages de librairie"
+  taxe-sur-les-appareils-de-reproduction-ou-d-impression:
+    nom: "Taxe sur les appareils de reproduction ou d'impression"
+  taxe-sur-les-spectacles-de-varietes:
+    nom: "Taxe sur les spectacles de variétés"
+  taxe-pour-le-developpement-des-industries-de-l-habillement:
+    nom: "Taxe pour le développement des industries de l'habillement"
+  taxe-pour-le-developpement-des-industries-de-l-ameublement-et-du-bois:
+    nom: "Taxe pour le développement des industries de l'ameublement et du bois"
+  taxe-pour-le-developpement-des-industries-du-cuir-et-de-la-chaussure:
+    nom: "Taxe pour le développement des industries du cuir et de la chaussure"
+  taxe-pour-le-developpement-de-l-industrie-de-la-conservation-des-produits-agricoles:
+    nom: "Taxe pour le développement de l'industrie de la conservation des produits agricoles"
+  taxe-pour-le-developpement-des-industries-de-la-mecanique-et-de-la-construction-metallique:
+    nom: "Taxe pour le développement des industries de la mécanique et de la construction métallique"
+  droit-de-securite-ferroviaire:
+    nom: "Droit de sécurité ferroviaire"
+  majoration-du-droit-fixe-de-la-taxe-pour-frais-de-chambres-de-metiers:
+    nom: "Majoration du droit fixe de la taxe pour frais de chambres de métiers"
+  taxe-sur-les-produits-de-la-mer:
+    nom: "Taxe sur les produits de la mer"
+  taxe-sur-les-cereales:
+    nom: "Taxe sur les céréales"
+  taxe-pour-le-developpement-des-industries-de-l-horlogerie-bijouterie-joaillerie-orfevrerie-et-arts-de-la-table:
+    nom: "Taxe pour le développement des industries de l'horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table"
+  droit-sur-les-produits-beneficiant-d-une-appellation-d-origine-ou-d-une-indication-geographique-protegee:
+    nom: "Droit sur les produits bénéficiant d'une appellation d'origine ou d'une indication géographique protégée"
+  prelevements-sociaux-sur-les-jeux:
+    nom: "Prélèvements sociaux sur les jeux"
+  contribution-au-service-public-de-l-electricite:
+    nom: "Contribution au service public de l'électricité"
+  taxe-sur-les-titres-de-sejour-et-droit-de-visa-de-regularisation:
+    nom: "Taxe sur les titres de séjour et droit de visa de régularisation"
+  taxe-due-par-les-employeurs-de-main-d-oeuvre-etrangere:
+    nom: "Taxe due par les employeurs de main-d'œuvre étrangère"
+  taxe-sur-les-demandes-de-validation-d-une-attestation-d-accueil:
+    nom: "Taxe sur les demandes de validation d'une attestation d'accueil"
+  contribution-speciale-des-employeurs-des-etrangers-sans-autorisation-de-travail:
+    nom: "Contribution spéciale des employeurs des étrangers sans autorisation de travail"
+  contribution-forfaitaire-representative-des-frais-de-reacheminement:
+    nom: "Contribution forfaitaire représentative des frais de réacheminement"
+  droit-de-timbre-sur-les-demandes-de-naturalisation:
+    nom: "Droit de timbre sur les demandes de naturalisation"
+  taxe-annuelle-sur-les-bureaux-en-ile-de-france:
+    nom: "Taxe annuelle sur les bureaux en Île-de-France"
+  taxe-speciale-d-equipement:
+    nom: "Taxe spéciale d'équipement"
+  imposition-forfaitaire-sur-le-materiel-roulant-de-la-ratp:
+    nom: "Imposition forfaitaire sur le matériel roulant de la RATP"
+  taxe-hydraulique:
+    nom: "Taxe hydraulique"
+  taxe-additionnelle-a-l-imposition-forfaitaire-sur-les-stations-radio:
+    nom: "Taxe additionnelle à l'imposition forfaitaire sur les stations radio"
+  taxe-sur-la-cession-de-terrains-nus-rendus-constructibles:
+    nom: "Taxe sur la cession de terrains nus rendus constructibles"
+  taxe-additionnelle-a-la-taxe-fonciere-sur-les-proprietes-non-baties:
+    nom: "Taxe additionnelle à la taxe foncière sur les propriétés non bâties"
+  taxe-additionnelle-a-la-cotisation-sur-la-valeur-ajoutee-des-entreprises:
+    nom: "Taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises"
+  taxe-additionnelle-a-la-cotisation-fonciere-des-entreprises:
+    nom: "Taxe additionnelle à la cotisation foncière des entreprises"
+  taxe-sur-les-fruits-et-legumes:
+    nom: "Taxe sur les fruits et légumes"
+  redevance-d-archeologie-preventive:
+    nom: "Redevance d'archéologie préventive"
+  redevances-cynegetiques:
+    nom: "Redevances cynégétiques"
+  taxe-sur-les-plus-values-immobilieres-autres-que-terrains-a-batir:
+    nom: "Taxe sur les plus-values immobilières autres que terrains à bâtir"
+  prelevement-complementaire-sur-les-jeux-de-la-francaise-des-jeux-pour-l-uefa-euro-2016:
+    nom: "Prélèvement complémentaire sur les jeux de la Française des jeux pour l'UEFA Euro 2016"
+  taxe-de-solidarite-sur-les-billets-d-avion:
+    nom: "Taxe de solidarité sur les billets d'avion"
+  taxe-sur-les-nuisances-sonores-aeriennes:
+    nom: "Taxe sur les nuisances sonores aériennes"
+  droits-et-contributions-pour-frais-de-controle-de-l-amf:
+    nom: "Droits et contributions pour frais de contrôle de l'AMF"
+  contributions-pour-frais-de-controle-de-l-acpr:
+    nom: "Contributions pour frais de contrôle de l'ACPR"
+  droit-de-timbre-pour-la-delivrance-du-permis-de-conduire-en-cas-de-perte-ou-de-vol:
+    nom: "Droit de timbre pour la délivrance du permis de conduire en cas de perte ou de vol"
+  contribution-a-la-formation-des-chefs-d-entreprise-inscrits-au-repertoire-des-metiers:
+    nom: "Contribution à la formation des chefs d'entreprise inscrits au répertoire des métiers"
+  contribution-des-bailleurs-sociaux:
+    nom: "Contribution des bailleurs sociaux"
+  prelevement-sur-la-participation-des-employeurs-a-l-effort-de-construction:
+    nom: "Prélèvement sur la participation des employeurs à l'effort de construction"
+  certificats-sanitaires-et-phytosanitaires:
+    nom: "Certificats sanitaires et phytosanitaires"
+  taxe-pour-l-utilisation-d-expadon:
+    nom: "Taxe pour l'utilisation d'Expadon"
+  indemnite-de-defrichement:
+    nom: "Indemnité de défrichement"
+  taxe-sur-la-vente-des-produits-phytopharmaceutiques:
+    nom: "Taxe sur la vente des produits phytopharmaceutiques"
+  contributions-additionnelles-aux-primes-d-assurance:
+    nom: "Contributions additionnelles aux primes d'assurance"
+  contribution-annuelle-au-profit-de-l-irsn:
+    nom: "Contribution annuelle au profit de l'IRSN"
+  taxe-pour-l-institut-des-corps-gras:
+    nom: "Taxe pour l'Institut des corps gras"
+  taxe-pour-le-centre-technique-des-industries-de-la-fonderie:
+    nom: "Taxe pour le Centre technique des industries de la fonderie"
+  taxe-pour-le-centre-technique-industriel-de-la-plasturgie-et-des-composites:
+    nom: "Taxe pour le Centre technique industriel de la plasturgie et des composites"
+  redevances-des-agences-de-l-eau:
+    nom: "Redevances des agences de l'eau"

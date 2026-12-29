@@ -1,5 +1,5 @@
 cle: administration
-sens: l'administration publique qui reçoit la recette ou porte la dépense
+sens: l'administration publique, ou l'organisme affectataire d'une taxe, qui reçoit la recette ou porte la dépense
 absent: toutes administrations (le produit total d'un impôt partagé)
 # Remplace part : la « part de l'État » d'un impôt est la recette de l'État.
 valeurs:
@@ -48,3 +48,133 @@ valeurs:
     nom: "Autorité de régulation de la communication audiovisuelle et numérique (Arcom)"
   societe-pass-culture:
     nom: "Société pass Culture"
+  agence-de-l-environnement-et-de-la-maitrise-de-l-energie:
+    nom: "Agence de l'environnement et de la maîtrise de l'énergie (Ademe)"
+  agence-de-gestion-et-de-recouvrement-des-avoirs-saisis-et-confisques:
+    nom: "Agence de gestion et de recouvrement des avoirs saisis et confisqués (Agrasc)"
+  agence-nationale-de-l-habitat:
+    nom: "Agence nationale de l'habitat (Anah)"
+  agence-nationale-pour-la-gestion-des-dechets-radioactifs:
+    nom: "Agence nationale pour la gestion des déchets radioactifs (Andra)"
+  agence-nationale-des-titres-securises:
+    nom: "Agence nationale des titres sécurisés (ANTS)"
+  autorite-de-regulation-des-activites-ferroviaires-et-routieres:
+    nom: "Autorité de régulation des activités ferroviaires et routières (Arafer)"
+  association-pour-le-soutien-du-theatre-prive:
+    nom: "Association pour le soutien du théâtre privé"
+  conservatoire-du-littoral:
+    nom: "Conservatoire du littoral"
+  centres-techniques-industriels-des-materiaux-de-construction:
+    nom: "Centres techniques industriels des matériaux de construction"
+  centre-national-pour-le-developpement-du-sport:
+    nom: "Centre national pour le développement du sport (CNDS)"
+  centre-national-du-livre:
+    nom: "Centre national du livre (CNL)"
+  centre-national-de-la-chanson-des-varietes-et-du-jazz:
+    nom: "Centre national de la chanson, des variétés et du jazz (CNV)"
+  comite-de-developpement-et-de-promotion-de-l-habillement:
+    nom: "Comité de développement et de promotion de l'habillement (Defi)"
+  comite-professionnel-de-developpement-des-industries-francaises-de-l-ameublement-et-du-bois-codifab-et-institut-technologique-fcba:
+    nom: "Comité professionnel de développement des industries françaises de l'ameublement et du bois (Codifab) et Institut technologique FCBA"
+  comite-professionnel-de-developpement-cuir-chaussure-maroquinerie:
+    nom: "Comité professionnel de développement cuir, chaussure, maroquinerie (CTC)"
+  centre-technique-de-la-conservation-des-produits-agricoles:
+    nom: "Centre technique de la conservation des produits agricoles (CTCPA)"
+  centres-techniques-industriels-de-la-mecanique-et-de-la-construction-metallique:
+    nom: "Centres techniques industriels de la mécanique et de la construction métallique"
+  etablissement-public-de-securite-ferroviaire:
+    nom: "Établissement public de sécurité ferroviaire (EPSF)"
+  fonds-national-de-promotion-du-commerce-et-de-l-artisanat:
+    nom: "Fonds national de promotion du commerce et de l'artisanat (FNPCA)"
+  franceagrimer:
+    nom: "FranceAgriMer"
+  franceclat:
+    nom: "Francéclat"
+  institut-national-de-l-origine-et-de-la-qualite:
+    nom: "Institut national de l'origine et de la qualité (INAO)"
+  institut-national-de-prevention-et-d-education-pour-la-sante:
+    nom: "Institut national de prévention et d'éducation pour la santé (Inpes)"
+  mediateur-national-de-l-energie:
+    nom: "Médiateur national de l'énergie"
+  office-francais-de-l-immigration-et-de-l-integration:
+    nom: "Office français de l'immigration et de l'intégration (OFII)"
+  societe-du-grand-paris:
+    nom: "Société du Grand Paris (SGP)"
+  voies-navigables-de-france:
+    nom: "Voies navigables de France (VNF)"
+  agence-nationale-des-frequences:
+    nom: "Agence nationale des fréquences (ANFR)"
+  agence-nationale-de-securite-sanitaire-de-l-alimentation-de-l-environnement-et-du-travail:
+    nom: "Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (Anses)"
+  agence-de-services-et-de-paiement:
+    nom: "Agence de services et de paiement (ASP)"
+  chambres-departementales-d-agriculture:
+    nom: "Chambres départementales d'agriculture"
+  chambres-de-commerce-et-d-industrie-de-region:
+    nom: "Chambres de commerce et d'industrie de région"
+  chambres-regionales-de-metiers-et-de-l-artisanat:
+    nom: "Chambres régionales de métiers et de l'artisanat"
+  centre-technique-interprofessionnel-des-fruits-et-legumes:
+    nom: "Centre technique interprofessionnel des fruits et légumes (CTIFL)"
+  fonds-de-solidarite-pour-le-developpement:
+    nom: "Fonds de solidarité pour le développement (FSD)"
+  institut-national-de-recherches-archeologiques-preventives-inrap-fonds-national-pour-l-archeologie-preventive-et-communes:
+    nom: "Institut national de recherches archéologiques préventives (Inrap), Fonds national pour l'archéologie préventive et communes"
+  office-national-de-la-chasse-et-de-la-faune-sauvage:
+    nom: "Office national de la chasse et de la faune sauvage (ONCFS)"
+  caisse-de-garantie-du-logement-locatif-social:
+    nom: "Caisse de garantie du logement locatif social (CGLLS)"
+  exploitants-des-aerodromes:
+    nom: "Exploitants des aérodromes"
+  autorite-des-marches-financiers:
+    nom: "Autorité des marchés financiers (AMF)"
+  autorite-de-controle-prudentiel-et-de-resolution:
+    nom: "Autorité de contrôle prudentiel et de résolution (ACPR)"
+  fonds-d-assurance-formation-des-chefs-d-entreprise-inscrits-au-repertoire-des-metiers:
+    nom: "Fonds d'assurance formation des chefs d'entreprise inscrits au répertoire des métiers"
+  agence-nationale-de-controle-du-logement-social:
+    nom: "Agence nationale de contrôle du logement social (ANCOLS)"
+  etablissement-public-foncier-de-lorraine:
+    nom: "Établissement public foncier de Lorraine"
+  etablissement-public-foncier-de-normandie:
+    nom: "Établissement public foncier de Normandie"
+  etablissement-public-foncier-de-l-ouest-rhone-alpes:
+    nom: "Établissement public foncier de l'Ouest Rhône-Alpes"
+  etablissement-public-foncier-de-provence-alpes-cote-d-azur:
+    nom: "Établissement public foncier de Provence-Alpes-Côte d'Azur"
+  etablissement-public-foncier-d-ile-de-france:
+    nom: "Établissement public foncier d'Île-de-France"
+  etablissement-public-foncier-des-hauts-de-seine:
+    nom: "Établissement public foncier des Hauts-de-Seine"
+  etablissement-public-foncier-des-yvelines:
+    nom: "Établissement public foncier des Yvelines"
+  etablissement-public-foncier-nord-pas-de-calais:
+    nom: "Établissement public foncier Nord-Pas-de-Calais"
+  etablissement-public-foncier-du-val-d-oise:
+    nom: "Établissement public foncier du Val-d'Oise"
+  etablissement-public-foncier-de-poitou-charentes:
+    nom: "Établissement public foncier de Poitou-Charentes"
+  etablissement-public-foncier-de-languedoc-roussillon:
+    nom: "Établissement public foncier de Languedoc-Roussillon"
+  etablissement-public-foncier-de-bretagne:
+    nom: "Établissement public foncier de Bretagne"
+  etablissement-public-foncier-de-vendee:
+    nom: "Établissement public foncier de Vendée"
+  agence-des-cinquante-pas-geometriques-de-guadeloupe:
+    nom: "Agence des cinquante pas géométriques de Guadeloupe"
+  agence-des-cinquante-pas-geometriques-de-martinique:
+    nom: "Agence des cinquante pas géométriques de Martinique"
+  fonds-national-de-gestion-des-risques-en-agriculture:
+    nom: "Fonds national de gestion des risques en agriculture (FNGRA)"
+  institut-de-radioprotection-et-de-surete-nucleaire:
+    nom: "Institut de radioprotection et de sûreté nucléaire (IRSN)"
+  institut-des-corps-gras:
+    nom: "Institut des corps gras (Iterg)"
+  centre-technique-des-industries-de-la-fonderie:
+    nom: "Centre technique des industries de la fonderie (CTIF)"
+  centre-technique-industriel-de-la-plasturgie-et-des-composites:
+    nom: "Centre technique industriel de la plasturgie et des composites"
+  agences-de-l-eau:
+    nom: "Agences de l'eau"
+  centre-national-du-cinema-et-de-l-image-animee:
+    nom: "Centre national du cinéma et de l'image animée (CNC)"

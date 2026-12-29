@@ -1,0 +1,156 @@
+cle: accident
+sens: "l'accident de la route, ou la circonstance de l'accident, auquel se limite la valeur"
+absent: "tous les accidents"
+# « Collision avec » dit l'adversaire de l'usager compté ; « impliquant » dit qu'un usager du genre est dans l'accident,
+# l'usager compté compris.
+valeurs:
+  avec-alcool:
+    nom: "Avec alcool"
+  avec-alcool-ou-stupefiants:
+    nom: "Avec alcool ou stupéfiants"
+  avec-stupefiants:
+    nom: "Avec stupéfiants"
+  sans-stupefiants:
+    nom: "Sans stupéfiants"
+  information-stupefiants-connue:
+    nom: "Information stupéfiants connue"
+  avec-tiers:
+    nom: "Avec tiers"
+  sans-tiers:
+    nom: "Sans tiers"
+  avec-pieton:
+    nom: "Avec piéton"
+  vehicule-seul-sans-pieton:
+    nom: "Véhicule seul sans piéton"
+  deux-vehicules-sans-pieton:
+    nom: "Deux véhicules sans piéton"
+  trois-vehicules-ou-plus-sans-pieton:
+    nom: "Trois véhicules ou plus sans piéton"
+  collision-avec-un-pieton:
+    nom: "Collision avec un piéton"
+  collision-avec-un-velo:
+    nom: "Collision avec un vélo"
+  collision-avec-un-edpm:
+    nom: "Collision avec un EDPm"
+  collision-avec-un-cyclomoteur:
+    nom: "Collision avec un cyclomoteur"
+  collision-avec-une-motocyclette:
+    nom: "Collision avec une motocyclette"
+  collision-avec-un-vehicule-de-tourisme:
+    nom: "Collision avec un véhicule de tourisme"
+  collision-avec-un-vehicule-utilitaire:
+    nom: "Collision avec un véhicule utilitaire"
+  collision-avec-un-poids-lourd:
+    nom: "Collision avec un poids lourd"
+  collision-avec-un-transport-en-commun:
+    nom: "Collision avec un transport en commun"
+  collision-avec-un-autre-vehicule:
+    nom: "Collision avec un autre véhicule"
+  impliquant-un-vehicule-de-tourisme:
+    nom: "Impliquant un véhicule de tourisme"
+  impliquant-un-vehicule-utilitaire:
+    nom: "Impliquant un véhicule utilitaire"
+  impliquant-un-poids-lourd:
+    nom: "Impliquant un poids lourd"
+  impliquant-un-vehicule-utilitaire-ou-un-poids-lourd:
+    nom: "Impliquant un véhicule utilitaire ou un poids lourd"
+  impliquant-un-autobus:
+    nom: "Impliquant un autobus"
+  impliquant-un-autocar:
+    nom: "Impliquant un autocar"
+  impliquant-un-tramway:
+    nom: "Impliquant un tramway"
+  impliquant-un-taxi:
+    nom: "Impliquant un taxi"
+  impliquant-une-voiturette:
+    nom: "Impliquant une voiturette"
+  impliquant-un-tracteur-agricole:
+    nom: "Impliquant un tracteur agricole"
+  impliquant-un-vehicule-sans-assurance:
+    nom: "Impliquant un véhicule sans assurance"
+  impliquant-un-conducteur-novice:
+    nom: "Impliquant un conducteur novice"
+  sans-conducteur-novice:
+    nom: "Sans conducteur novice"
+  impliquant-un-conducteur-de-14-a-17-ans:
+    nom: "Impliquant un conducteur de 14 à 17 ans"
+  impliquant-un-conducteur-de-18-a-24-ans:
+    nom: "Impliquant un conducteur de 18 à 24 ans"
+  impliquant-un-conducteur-de-75-ans-ou-plus:
+    nom: "Impliquant un conducteur de 75 ans ou plus"
+  impliquant-un-conducteur-en-fuite:
+    nom: "Impliquant un conducteur en fuite"
+  impliquant-un-conducteur-sans-permis-valide:
+    nom: "Impliquant un conducteur sans permis valide"
+  impliquant-un-conducteur-a-l-attention-perturbee:
+    nom: "Impliquant un conducteur à l'attention perturbée"
+  impliquant-un-conducteur-fatigue-ou-pris-d-un-malaise:
+    nom: "Impliquant un conducteur fatigué ou pris d'un malaise"
+  impliquant-un-usager-en-deplacement-lie-au-travail:
+    nom: "Impliquant un usager en déplacement lié au travail"
+  facteur-malaise:
+    nom: "Facteur malaise"
+  facteur-somnolence-ou-fatigue:
+    nom: "Facteur somnolence ou fatigue"
+  facteur-vitesse-identifie:
+    nom: "Facteur vitesse identifié"
+  facteur-vitesse-non-identifie:
+    nom: "Facteur vitesse non identifié"
+  alcoolemie-positive:
+    nom: "Alcoolémie positive"
+  alcoolemie-negative:
+    nom: "Alcoolémie négative"
+  alcoolemie-connue:
+    nom: "Alcoolémie connue"
+  stupefiants-positifs:
+    nom: "Stupéfiants positifs"
+  stupefiants-connus:
+    nom: "Stupéfiants connus"
+  information-meteorologique-connue:
+    nom: "Information météorologique connue"
+  par-temps-normal:
+    nom: "Par temps normal"
+  par-pluie-legere:
+    nom: "Par pluie légère"
+  par-pluie-forte:
+    nom: "Par pluie forte"
+  par-neige-ou-grele:
+    nom: "Par neige ou grêle"
+  par-brouillard-ou-fumee:
+    nom: "Par brouillard ou fumée"
+  par-vent-fort-ou-tempete:
+    nom: "Par vent fort ou tempête"
+  par-temps-eblouissant:
+    nom: "Par temps éblouissant"
+  par-temps-couvert:
+    nom: "Par temps couvert"
+  par-autre-condition-meteorologique:
+    nom: "Par autre condition météorologique"
+  impliquant-un-velo:
+    nom: "Impliquant un vélo"
+  impliquant-un-deux-roues-motorise-leger:
+    nom: "Impliquant un deux-roues motorisé léger"
+  impliquant-un-deux-roues-motorise-lourd:
+    nom: "Impliquant un deux-roues motorisé lourd"
+  collision-frontale:
+    nom: "Collision frontale"
+  collision-par-le-cote:
+    nom: "Collision par le côté"
+  autre-type-de-collision:
+    nom: "Autre type de collision"
+  en-intersection:
+    nom: "En intersection"
+  avec-un-virage:
+    nom: "Avec un virage"
+  chaussee-non-seche:
+    nom: "Chaussée non sèche"
+  avec-un-profil-non-plat:
+    nom: "Avec un profil non plat"
+  avec-un-obstacle-dur-heurte:
+    nom: "Avec un obstacle dur heurté"
+  edp-sans-moteur-seul:
+    nom: "EDP sans moteur seul"
+  vehicule-seul-avec-pieton:
+    nom: "Véhicule seul avec piéton"
+  deux-vehicules-ou-plus:
+    nom: "Deux véhicules ou plus"

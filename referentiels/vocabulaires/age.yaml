@@ -3,5 +3,7 @@ sens: la classe d'âge des personnes que compte ou que concerne la valeur
 absent: tous les âges
 # Clé ouverte à syntaxe canonique : bornes en années sans suffixe `-ans` (`0-9`, `25-39`, `moins-de-25`,
 # `plus-de-20`, `30-et-plus`, `20-ou-moins`), ou `adultes` / `enfants`.
+# `hors-18-24` : tous les autres âges ; `indetermine` : âge non renseigné.
+# `hors-18-24` : tous les autres âges ; `indetermine` : âge non renseigné.
 ouvert: true
-forme: (\d+-\d+|moins-de-\d+|plus-de-\d+|\d+-et-plus|\d+-ou-moins|adultes|enfants)
+forme: (\d+-\d+|moins-de-\d+|plus-de-\d+|\d+-et-plus|\d+-ou-moins|adultes|enfants|hors-\d+-\d+|indetermine)

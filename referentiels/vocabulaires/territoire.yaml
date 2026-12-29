@@ -350,3 +350,41 @@ valeurs:
     nom: "Yvelines"
   zones-rurales:
     nom: "Zones rurales"
+  collectivites-d-outre-mer-et-nouvelle-caledonie:
+    nom: "Collectivités d'outre-mer et Nouvelle-Calédonie"
+  polynesie-francaise:
+    nom: "Polynésie française"
+  union-europeenne:
+    nom: "Union européenne"
+  petite-couronne:
+    nom: "Petite couronne"
+  grande-couronne:
+    nom: "Grande couronne"
+  france-metropolitaine-hors-ile-de-france:
+    nom: "France métropolitaine hors Île-de-France"
+  grands-centres-urbains:
+    nom: "Grands centres urbains"
+  communes-de-densite-intermediaire:
+    nom: "Communes de densité intermédiaire"
+  communes-rurales:
+    nom: "Communes rurales"
+  hors-grands-centres-urbains:
+    nom: "Hors grands centres urbains"
+  hors-communes-de-densite-intermediaire:
+    nom: "Hors communes de densité intermédiaire"
+  hors-communes-rurales:
+    nom: "Hors communes rurales"
+  departements-de-montagne:
+    nom: "Départements de montagne"
+  departements-ruraux-peu-denses:
+    nom: "Départements ruraux peu denses"
+  departements-mediterraneens:
+    nom: "Départements méditerranéens"
+  departements-monopolarises:
+    nom: "Départements monopolarisés"
+  departements-multipolarises:
+    nom: "Départements multipolarisés"
+  departements-a-tres-forte-densite:
+    nom: "Départements à très forte densité"
+  paris-et-petite-couronne:
+    nom: "Paris et petite couronne"

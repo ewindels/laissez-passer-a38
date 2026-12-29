@@ -40,6 +40,11 @@ errata:
     imprime: "73%"
     correct: "27%"
     motif: "hommes et femmes inversés : le texte de la page dit que les hommes représentent 73 % des blessés avec séquelles"
+  - page: 25
+    tableau: p025-t668
+    imprime: "Total 2022"
+    correct: "Total 2023"
+    motif: "le total est celui de 2023 : 3 167 tués en France métropolitaine, chiffre de 2023 dans tout le document"
   - page: 76
     tableau: p076-t669
     cellule: [Autres, "Sans tiers"]

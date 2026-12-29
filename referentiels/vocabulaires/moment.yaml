@@ -1,0 +1,20 @@
+cle: moment
+sens: "le moment de la journée ou de la semaine sur lequel porte la valeur"
+absent: "toute la journée, tous les jours"
+valeurs:
+  de-jour:
+    nom: "De jour"
+  de-nuit:
+    nom: "De nuit"
+  jours-ouvres:
+    nom: "Jours ouvrés"
+  week-end:
+    nom: "Week-end"
+  de-jour-en-jours-ouvres:
+    nom: "De jour en jours ouvrés"
+  de-nuit-en-jours-ouvres:
+    nom: "De nuit en jours ouvrés"
+  de-jour-le-week-end:
+    nom: "De jour le week-end"
+  de-nuit-le-week-end:
+    nom: "De nuit le week-end"

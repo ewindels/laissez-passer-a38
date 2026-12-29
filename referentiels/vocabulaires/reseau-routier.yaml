@@ -16,3 +16,29 @@ valeurs:
     nom: "Routes départementales principales"
   routes-departementales-relevees-a-90-km-h:
     nom: "Routes départementales relevées à 90 km/h"
+  autoroute:
+    nom: "Autoroute"
+  agglomeration-hors-autoroute:
+    nom: "Agglomération hors autoroute"
+  arteres-en-centre-ville-d-agglomeration:
+    nom: "Artères en centre-ville d'agglomération"
+  arteres-en-centre-ville-d-agglomeration-moyenne:
+    nom: "Artères en centre-ville d'agglomération moyenne"
+  grandes-agglomerations:
+    nom: "Grandes agglomérations"
+  traversees-de-petite-agglomeration:
+    nom: "Traversées de petite agglomération"
+  entrees-et-sorties-d-agglomeration:
+    nom: "Entrées et sorties d'agglomération"
+  routes-bidirectionnelles:
+    nom: "Routes bidirectionnelles"
+  routes-a-2-x-2-voies:
+    nom: "Routes à 2 x 2 voies"
+  autoroutes-de-liaison:
+    nom: "Autoroutes de liaison"
+  routes-a-2-ou-3-voies-hors-agglomeration:
+    nom: "Routes à 2 ou 3 voies hors agglomération"
+  agglomerations-de-5000-habitants-ou-moins:
+    nom: "Agglomérations de 5000 habitants ou moins"
+  agglomerations-de-plus-de-5000-habitants:
+    nom: "Agglomérations de plus de 5000 habitants"

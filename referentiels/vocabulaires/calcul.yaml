@@ -25,3 +25,11 @@ valeurs:
   ecart-a-la-moyenne-2013-2017:
     nom: "Écart à la moyenne des années 2013 à 2017"
     # la période de référence de l'évaluation des 80 km/h
+  variation-par-mesures-de-perimetre:
+    nom: "Variation par mesures de périmètre"
+  variation-par-mesures-de-transfert:
+    nom: "Variation par mesures de transfert"
+  variation-par-baisse-de-plafond:
+    nom: "Variation par baisse de plafond"
+  variation-par-hausse-de-plafond:
+    nom: "Variation par hausse de plafond"

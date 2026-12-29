@@ -23,3 +23,94 @@ valeurs:
     nom: "Poids lourd"
   autre:
     nom: "Autre mode de déplacement"
+  cyclomoteur:
+    nom: "Cyclomoteur"
+  motocyclette:
+    nom: "Motocyclette"
+  transport-en-commun:
+    nom: "Transport en commun"
+  autobus:
+    nom: "Autobus"
+  autocar:
+    nom: "Autocar"
+  voiturette:
+    nom: "Voiturette"
+  quad:
+    nom: "Quad"
+  tracteur-agricole:
+    nom: "Tracteur agricole"
+  quad-ou-tracteur-agricole:
+    nom: "Quad ou tracteur agricole"
+  camion-ou-tracteur-routier-seul:
+    nom: "Camion ou tracteur routier seul"
+  tracteur-routier-avec-semi-remorque:
+    nom: "Tracteur routier avec semi-remorque"
+  engin-special-ou-tramway:
+    nom: "Engin spécial ou tramway"
+  velo-ou-edpm:
+    nom: "Vélo ou EDPm"
+  velo-sans-assistance-electrique:
+    nom: "Vélo sans assistance électrique"
+  velo-a-assistance-electrique:
+    nom: "Vélo à assistance électrique"
+  marche-a-pied:
+    nom: "Marche à pied"
+  edp-sans-moteur:
+    nom: "EDP sans moteur"
+  mode-indetermine:
+    nom: "Mode indéterminé"
+  poids-lourd-transport-en-commun-ou-autre:
+    nom: "Poids lourd, transport en commun ou autre"
+  autre-que-pieton:
+    nom: "Autre que piéton"
+  autre-que-velo:
+    nom: "Autre que vélo"
+  autre-que-deux-roues-motorise:
+    nom: "Autre que deux-roues motorisé"
+  autre-que-pieton-velo-edpm-deux-roues-motorise-et-vehicule-de-tourisme:
+    nom: "Autre que piéton, vélo, EDPm, deux-roues motorisé et véhicule de tourisme"
+  autre-que-velo-cyclomoteur-motocyclette-vehicule-de-tourisme-et-poids-lourd:
+    nom: "Autre que vélo, cyclomoteur, motocyclette, véhicule de tourisme et poids lourd"
+  autre-que-les-modes-detailles:
+    nom: "Autre que les modes détaillés"
+    # reste d'un tableau qui détaille aussi les voiturettes, les quads et les tracteurs
+  poids-lourd-ou-transport-en-commun:
+    nom: "Poids lourd ou transport en commun"
+  cyclomoteur-hors-scooter:
+    nom: "Cyclomoteur hors scooter"
+  scooter-de-50-cm3-ou-moins:
+    nom: "Scooter de 50 cm3 ou moins"
+  trois-roues-de-50-cm3-ou-moins:
+    nom: "Trois-roues de 50 cm3 ou moins"
+  moto-de-125-cm3-ou-moins-hors-scooter:
+    nom: "Moto de 125 cm3 ou moins hors scooter"
+  scooter-de-51-a-125-cm3:
+    nom: "Scooter de 51 à 125 cm3"
+  trois-roues-de-51-a-125-cm3:
+    nom: "Trois-roues de 51 à 125 cm3"
+  moto-de-plus-de-125-cm3-hors-scooter:
+    nom: "Moto de plus de 125 cm3 hors scooter"
+  scooter-de-plus-de-125-cm3:
+    nom: "Scooter de plus de 125 cm3"
+  trois-roues-de-plus-de-125-cm3:
+    nom: "Trois-roues de plus de 125 cm3"
+  poids-lourd-de-3-5-a-7-5-tonnes:
+    nom: "Poids lourd de 3,5 à 7,5 tonnes"
+  poids-lourd-de-plus-de-7-5-tonnes:
+    nom: "Poids lourd de plus de 7,5 tonnes"
+  poids-lourd-avec-remorque:
+    nom: "Poids lourd avec remorque"
+  tracteur-routier-seul:
+    nom: "Tracteur routier seul"
+  quad-de-50-cm3-ou-moins:
+    nom: "Quad de 50 cm3 ou moins"
+  quad-de-plus-de-50-cm3:
+    nom: "Quad de plus de 50 cm3"
+  engin-special:
+    nom: "Engin spécial"
+  train:
+    nom: "Train"
+  tramway:
+    nom: "Tramway"
+  tous-vehicules-hors-pietons:
+    nom: "Tous véhicules hors piétons"

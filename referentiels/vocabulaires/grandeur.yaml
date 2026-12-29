@@ -415,3 +415,71 @@ valeurs:
     nom: "Noms de domaine bloqués"
   dereferencements:
     nom: "Déréférencements"
+  blesses-avec-sequelles:
+    nom: "Blessés avec séquelles"
+  blesses-mais-1-2:
+    nom: "Blessés MAIS 1-2"
+  blesses-mais-3-et-plus:
+    nom: "Blessés MAIS 3 et plus"
+    # gravité 3 ou plus sur l'échelle AIS (« blessés graves »)
+  part-de-mais-3-et-plus-parmi-les-blesses:
+    nom: "Part de MAIS 3 et plus parmi les blessés"
+  blesses-mais-1-2-par-million-d-habitants:
+    nom: "Blessés MAIS 1-2 par million d'habitants"
+  blesses-mais-3-et-plus-par-million-d-habitants:
+    nom: "Blessés MAIS 3 et plus par million d'habitants"
+  blesses-mais-3-et-plus-pour-100-blesses-mais-1-2:
+    nom: "Blessés MAIS 3 et plus pour 100 blessés MAIS 1-2"
+  tues-par-million-d-habitants:
+    nom: "Tués par million d'habitants"
+  tues-pour-100-blesses:
+    nom: "Tués pour 100 blessés"
+  tues-pour-100-blesses-mais-3-et-plus:
+    nom: "Tués pour 100 blessés MAIS 3 et plus"
+  tues-sans-ceinture-parmi-les-tues-a-port-connu:
+    nom: "Tués sans ceinture parmi les tués à port connu"
+  part-des-tues-parmi-les-accidents-a-information-connue:
+    nom: "Part des tués parmi les accidents à information connue"
+  part-des-accidents-mortels-parmi-ceux-a-information-connue:
+    nom: "Part des accidents mortels parmi ceux à information connue"
+  part-des-non-ou-mal-ceintures-parmi-les-tues-soumis-a-l-obligation:
+    nom: "Part des non ou mal ceinturés parmi les tués soumis à l'obligation"
+  conducteurs-impliques-dans-un-accident-mortel:
+    nom: "Conducteurs impliqués dans un accident mortel"
+  conducteurs-impliques-dans-un-accident-corporel:
+    nom: "Conducteurs impliqués dans un accident corporel"
+  usagers-impliques-dans-un-accident-mortel:
+    nom: "Usagers impliqués dans un accident mortel"
+  circulation-routiere:
+    nom: "Circulation routière"
+  parc-de-vehicules:
+    nom: "Parc de véhicules"
+  vehicules-legers-pour-1000-habitants:
+    nom: "Véhicules légers pour 1000 habitants"
+  vitesse-maximale-autorisee:
+    nom: "Vitesse maximale autorisée"
+  taux-de-depassement-de-la-vitesse-maximale-autorisee:
+    nom: "Taux de dépassement de la vitesse maximale autorisée"
+  taux-de-port-de-la-ceinture:
+    nom: "Taux de port de la ceinture"
+  taux-de-port-du-casque:
+    nom: "Taux de port du casque"
+  taux-d-usage-du-telephone-au-volant:
+    nom: "Taux d'usage du téléphone au volant"
+  plafond-d-affectation:
+    nom: "Plafond d'affectation"
+  reversement-au-budget-general:
+    nom: "Reversement au budget général"
+    # la part du produit d'une taxe affectée au-dessus de son plafond
+  part-de-conducteurs-positifs-a-l-alcool:
+    nom: "Part de conducteurs positifs à l'alcool"
+  part-de-la-circulation-sur-des-routes-au-dessus-du-seuil-de-securite:
+    nom: "Part de la circulation sur des routes au-dessus du seuil de sécurité"
+  note-moyenne-euro-ncap-du-parc:
+    nom: "Note moyenne Euro NCAP du parc"
+  taux-d-usage-dans-l-annee:
+    nom: "Taux d'usage dans l'année"
+  part-de-vehicules-accidentes-avec-un-facteur-vehicule:
+    nom: "Part de véhicules accidentés avec un facteur véhicule"
+  pietons-et-vehicules-impliques-dans-un-accident-corporel:
+    nom: "Piétons et véhicules impliqués dans un accident corporel"
