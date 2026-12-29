@@ -6,55 +6,53 @@ exclusif-avec: [dispositif]
 valeurs:
   allegements-generaux:
     nom: Allègements généraux et mesures de modulation des taux
-    motifs:
-    - ^allegements generaux\b
-    - ^total allegements generaux\b
-    - ^total exonerations generales sur les bas salaires\b
+    alias:
+    - allegements generaux
+    - total allegements generaux
+    - total exonerations generales sur les bas salaires
   exonerations-ciblees:
     nom: Exonérations ciblées, compensées et non compensées
-    motifs:
-    - ^exonerations ciblees compensees et non compensees\b
-    - ^exonerations ciblees$
+    alias:
+    - exonerations ciblees
   exonerations-ciblees-compensees:
     nom: Exonérations ciblées compensées
-    motifs:
-    - ^exonerations ciblees compensees$
-    - ^exonerations compensees$
-    - ^mesures (ciblees )?compensees$
-    - ^total (allegements cibles|exonerations ciblees)\b
-    - ^total mesures compensees( 2)?$
+    alias:
+    - exonerations compensees
+    - mesures ciblees compensees
+    - total allegements cibles
+    - total exonerations ciblees
+    - total mesures compensees 2
   exonerations-non-compensees:
     nom: Exonérations non compensées
-    motifs:
-    - ^exonerations (ciblees )?non compensees\b
-    - ^mesures (ciblees )?non compensees$
-    - ^total (exonerations|mesures) non compensees\b
+    alias:
+    - exonerations ciblees non compensees
+    - mesures ciblees non compensees
+    - total exonerations non compensees
+    - total mesures non compensees
   exonerations-a-vocation-generale:
     nom: Exonérations à vocation générale (jusqu'en 2011, heures supplémentaires comprises à partir de 2007)
-    motifs:
-    - ^total exonerations a vocation generale\b
+    alias:
+    - total exonerations a vocation generale
   mesures-compensees:
     nom: Mesures compensées, générales et ciblées (jusqu'en 2011)
-    motifs:
-    - ^total mesures compensees( existantes au \d\d \d\d \d{4})? i$
+    alias:
+    - total mesures compensees existantes au i
   mesures-nouvelles:
     nom: Mesures nouvelles (annexes 2007 et 2008)
-    motifs:
-    - ^total mesures nouvelles\b
+    alias:
+    - total mesures nouvelles
   mesures-compensees-y-compris-mesures-nouvelles:
     nom: Mesures compensées, y compris les mesures nouvelles (annexes 2007 et 2008)
-    motifs:
-    - ^total exonerations compensees y compris mesures nouvelles\b
+    alias:
+    - total exonerations compensees y compris mesures nouvelles
   exonerations:
     nom: Total des exonérations, compensées et non compensées
-    motifs:
-    - ^total exonerations compensees et non compensees\b
+    alias:
+    - total exonerations compensees et non compensees
   exemptions-d-assiette:
     nom: Exemptions d'assiette
-    motifs:
-    - ^exemptions d assiette$
   exonerations-et-exemptions-d-assiette:
     nom: Total des exonérations et des exemptions d'assiette
-    motifs:
-    - ^total mesures d exoneration et d exemption d assiette$
-    - ^total des mesures$
+    alias:
+    - total mesures d exoneration et d exemption d assiette
+    - total des mesures

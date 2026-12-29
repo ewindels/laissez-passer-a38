@@ -13,17 +13,16 @@ valeurs:
     # quand la source ne distingue pas brut et net (recettes non fiscales, sécurité sociale)
   recette-brute:
     nom: Recette brute
-    motifs:
-    - \bbrut(e)?s?\b
+    alias:
+    - brutes
   recette-nette:
     nom: Recette nette
-    motifs:
-    - \bnet(te)?s?\b
+    alias:
+    - nettes
   remboursements-et-degrevements:
     nom: Remboursements et dégrèvements
-    motifs:
-    - \br ?& ?d\b
-    - remboursements? et degrevements?
+    alias:
+    - "r & d"
     - degrevements et restitutions
   ae:
     nom: Autorisations d'engagement

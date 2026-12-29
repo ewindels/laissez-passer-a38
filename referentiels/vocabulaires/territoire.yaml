@@ -360,8 +360,8 @@ valeurs:
     nom: "Grande couronne"
   france-metropolitaine-hors-ile-de-france:
     nom: "France métropolitaine hors Île-de-France"
-    motifs:
-    - ^autres regions metropolitaines\b
+    alias:
+    - autres regions metropolitaines
   grands-centres-urbains:
     nom: "Grands centres urbains"
   communes-de-densite-intermediaire:

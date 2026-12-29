@@ -6,90 +6,99 @@ absent: valeur ne portant pas sur un impôt particulier (ou total dans `categori
 valeurs:
   impot-sur-le-revenu:
     nom: Impôt sur le revenu
-    motifs:
-    - ^impot (brut |net )?sur le revenu\b
-    - ^ir\b
+    alias:
+    - impot brut sur le revenu
+    - impot net sur le revenu
+    - ir
   impot-sur-les-societes:
     nom: Impôt sur les sociétés
-    motifs:
-    - ^impot (brut |net )?sur les societes\b(?! et (contribution sociale|csb)\b)
-    - ^is\b
+    alias:
+    - impot brut sur les societes
+    - impot net sur les societes
+    - is
   impot-sur-les-societes-et-csb:
     nom: Impôt sur les sociétés et contribution sociale sur les bénéfices
     # les tomes I de 2006 à 2008 les donnent ensemble, et n'ont pas d'IS net seul
-    motifs:
-    - ^impot (brut |net )?sur les societes et (contribution sociale|csb)\b
+    alias:
+    - impot brut sur les societes et contribution sociale csb
+    - impot net sur les societes et contribution sociale csb
   taxe-sur-la-valeur-ajoutee:
     nom: Taxe sur la valeur ajoutée
-    motifs:
-    - ^taxe (brute |nette )?sur la valeur ajoutee\b
-    - ^tva\b
+    alias:
+    - taxe brute sur la valeur ajoutee
+    - taxe nette sur la valeur ajoutee
+    - tva
   accise-sur-les-energies:
     nom: Accise sur les énergies
     # l'ensemble des fractions ci-dessous ; nommée ainsi par le code des impositions sur les biens
     # et services depuis 2022
-    motifs:
-    - ^accises? sur les energies\b
+    alias:
+    - accises sur les energies
   accise-sur-les-produits-energetiques:
     nom: Accise sur les produits énergétiques
-    motifs:
-    - ^ticpe\b
-    - ^taxe interieure de consommation sur les produits energetiques\b
-    - ^accise (brute |nette )?(totale )?sur les (produits energetiques|carburants)\b
+    alias:
+    - ticpe
+    - taxe interieure de consommation sur les produits energetiques
+    - accise brute totale sur les produits energetiques carburants
+    - accise nette totale sur les produits energetiques carburants
   accise-sur-l-electricite:
     nom: Accise sur l'électricité
-    motifs:
-    - ^accise (brute |nette )?sur l electricite\b
-    - ^taxe interieure sur la consommation finale d electricite\b
-    - ^fraction percue sur l electricite\b
-    - ^electricite\b
+    alias:
+    - accise brute sur l electricite
+    - accise nette sur l electricite
+    - taxe interieure sur la consommation finale d electricite
+    - fraction percue sur l electricite
+    - electricite
   accise-sur-les-gaz-naturels:
     nom: Accise sur les gaz naturels
-    motifs:
-    - ^accise (brute |nette )?sur les gaz naturels\b
-    - ^taxe interieure sur la consommation de gaz naturel\b
-    - ^accise (brute |nette )?sur le gaz\b
-    - ^fraction percue sur les gaz naturels\b
-    - ^gaz\b
-    - ^taxe interieure de consommation sur le gaz naturel\b
-    - ^ticgn\b
+    alias:
+    - accise brute sur les gaz naturels
+    - accise nette sur les gaz naturels
+    - taxe interieure sur la consommation de gaz naturel
+    - accise brute sur le gaz
+    - accise nette sur le gaz
+    - fraction percue sur les gaz naturels
+    - gaz
+    - taxe interieure de consommation sur le gaz naturel
+    - ticgn
   accise-sur-les-charbons:
     nom: Accise sur les charbons
-    motifs:
-    - ^accise (brute |nette )?sur les charbons\b
-    - ^taxe interieure (de|sur la) consommation (sur le |de )charbon\b
-    - ^ticc\b
+    alias:
+    - accise brute sur les charbons
+    - accise nette sur les charbons
+    - taxe interieure de consommation sur le de charbon
+    - taxe interieure sur la consommation sur le de charbon
+    - ticc
   contribution-sociale-sur-les-benefices:
     nom: Contribution sociale sur les bénéfices des sociétés
-    motifs:
-    - ^contribution sociale (nette )?sur les benefices\b
-    - ^csb\b
+    alias:
+    - contribution sociale nette sur les benefices
+    - csb
   contribution-de-la-caisse-des-depots-et-consignations:
     nom: Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés
-    motifs:
-    - ^contribution de la caisse des depots et consignations\b
+    alias:
+    - contribution de la caisse des depots et consignations
   contribution-additionnelle-sur-les-dividendes:
     nom: Contribution additionnelle à l'impôt sur les sociétés sur les montants distribués
-    motifs:
-    - ^contribution additionnelle a l (impot sur les societes|is) sur les montants (de dividendes )?distribues\b
+    alias:
+    - contribution additionnelle a l impot sur les societes sur les montants de dividendes distribues
+    - contribution additionnelle a l is sur les montants de dividendes distribues
   contribution-sur-les-revenus-locatifs:
     nom: Contribution sur les revenus locatifs
-    motifs:
-    - ^contribution sur les revenus locatifs\b
   taxe-sur-les-transactions-financieres:
     nom: Taxe sur les transactions financières
-    motifs:
-    - ^taxe sur les transactions financieres\b
-    - ^ttf\b
+    alias:
+    - ttf
   taxe-de-risque-systemique:
     nom: Taxe de risque systémique sur les banques
-    motifs:
-    - ^taxe (de|sur les) risques? systemiques?\b
+    alias:
+    - taxe de risques systemiques
+    - taxe sur les risques systemiques
   taxe-sur-les-operateurs-de-communications-electroniques:
     nom: Taxe sur les services fournis par les opérateurs de communications électroniques
-    motifs:
-    - ^taxe due par les operateurs de communications electroniques\b
-    - ^toce\b
+    alias:
+    - taxe due par les operateurs de communications electroniques
+    - toce
   impot-sur-la-fortune-immobiliere:
     nom: Impôt sur la fortune immobilière
   impot-de-solidarite-sur-la-fortune:
@@ -99,9 +108,8 @@ valeurs:
     nom: Droits de mutation à titre gratuit par décès
   contribution-exceptionnelle-sur-les-hauts-revenus:
     nom: Contribution exceptionnelle sur les hauts revenus
-    motifs:
-    - ^contribution exceptionnelle sur les hauts revenus\b
-    - ^cehr\b
+    alias:
+    - cehr
   taxes-sur-les-tabacs:
     nom: Taxes sur les tabacs (droit de consommation et droit de licence)
   droit-de-consommation-sur-les-tabacs:

@@ -6,68 +6,46 @@ absent: tout le produit, ou tout le budget
 valeurs:
   prelevement-a-la-source:
     nom: Prélèvement à la source
-    motifs:
-    - ^prelevement a la source\b
   retenue-a-la-source:
     nom: Retenue à la source
-    motifs:
-    - ^retenues? a la source\b
+    alias:
+    - retenues a la source
   acomptes-contemporains:
     nom: Acomptes contemporains
-    motifs:
-    - ^acomptes contemporains\b
   decalage-comptable:
     nom: Décalage comptable
-    motifs:
-    - ^decalage comptable\b
   hors-prelevement-a-la-source:
     nom: Hors prélèvement à la source
-    motifs:
-    - ^hors prelevement a la source\b
   exercice-courant:
     nom: Exercice courant
-    motifs:
-    - ^exercice courant\b
   exercice-precedent:
     nom: Exercice précédent
-    motifs:
-    - ^exercice precedent\b
   exercice-anterieur:
     nom: Exercice antérieur
-    motifs:
-    - ^exercices? anterieurs?\b
+    alias:
+    - exercices anterieurs
   plus-values-immobilieres:
     nom: Plus-values immobilières
-    motifs:
-    - ^plus values immobilieres\b
   pfo-pfu:
     nom: Prélèvement forfaitaire obligatoire et prélèvement forfaitaire unique (PFO/PFU)
-    motifs:
-    - ^pfo pfu\b
+    alias:
+    - pfo pfu
   acomptes:
     nom: Acomptes
-    motifs:
-    - ^acomptes\b(?! contemporains)
   solde:
     nom: Solde
-    motifs:
-    - ^solde\b
   recouvrements-sur-titre:
     nom: Recouvrements sur titre
-    motifs:
-    - ^recouvrements sur titres?\b
+    alias:
+    - recouvrements sur titres
   stdr:
     nom: Service de traitement des déclarations rectificatives (STDR)
-    motifs:
-    - ^stdr\b
+    alias:
+    - stdr
   retard-de-comptabilisation:
     nom: Retard de comptabilisation
-    motifs:
-    - ^retard de comptabilisation\b
   operations-exceptionnelles:
     nom: Opérations exceptionnelles
-    motifs:
-    - ^operations exceptionnelles\b
   amendes-forfaitaires:
     nom: "Amendes forfaitaires"
   amendes-forfaitaires-majorees:
