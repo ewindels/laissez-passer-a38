@@ -12362,7 +12362,7 @@ Le montant réel des dépenses d’intervention s’élève ainsi à 194,45 M�
 <!-- tableau id=p309-t406 pages=309 -->
 - **Titre** : La répartition de ces crédits d’intervention est présentée dans le tableau ci-dessous :
 
-| Dépenses d'intervention de l'action 2 ( M€) | LFI 2020 › AE | CP | Exécution 2020 › AE | Exécution 2020 › CP |
+| Dépenses d'intervention de l'action 2 ( M€) | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP |
 | --- | --- | --- | --- | --- |
 | Développer les pratiques artistiques et culturelles à l'École et hors l'École | 34 797 660 | 34 797 660 | 60 924 267 | 60 735 110 |
 | Développer le goût de la lecture | 14 180 000 | 14 180 000 | 19 816 150 | 17 680 048 |

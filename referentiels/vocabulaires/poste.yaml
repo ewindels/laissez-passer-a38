@@ -66,3 +66,13 @@ valeurs:
   autres-ressources:
     nom: "Autres ressources"
     # hors subvention de l'État
+  hors-investissement:
+    nom: "Hors investissement"
+    # toutes les charges du compte de résultat (personnel, fonctionnement, intervention), amortissements compris
+  autres-subventions:
+    nom: "Autres subventions"
+    # hors subvention de l'État
+  autres-produits:
+    nom: "Autres produits"
+  reprises-sur-amortissements-et-provisions:
+    nom: "Reprises sur amortissements et provisions"

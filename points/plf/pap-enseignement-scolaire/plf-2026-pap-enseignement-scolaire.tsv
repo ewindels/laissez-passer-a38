@@ -1326,6 +1326,20 @@ p156-t254	7	3	8074529556
 p156-t254	7	4	5631528394		
 p156-t254	7	5	2447231562		
 p156-t254	7	6	8078759956		
+p183-t199	*	*			budget:budget-general dispositif:pass-culture programme:p230 unite:euro
+p183-t199	*	1			etape:lfi exercice:2025 grandeur:ae maquette:2026
+p183-t199	*	2			etape:lfi exercice:2025 grandeur:cp maquette:2026
+p183-t199	*	3			etape:plf exercice:2026 grandeur:ae
+p183-t199	*	4			etape:plf exercice:2026 grandeur:cp
+p183-t199	1	*			titre:t6
+p183-t199	0	1	0		
+p183-t199	0	2	0		
+p183-t199	0	3	61797025		
+p183-t199	0	4	61797025		
+p183-t199	1	1	0		
+p183-t199	1	2	0		
+p183-t199	1	3	61797025		
+p183-t199	1	4	61797025		
 p191-t191	*	*			point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
 p191-t191	*	2			edition:2026 exercice:2023 statut:realisation
 p191-t191	*	3			edition:2026 exercice:2024 statut:realisation

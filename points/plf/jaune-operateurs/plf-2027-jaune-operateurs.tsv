@@ -1,0 +1,34 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p062-t124	*	*			budget:budget-general dispositif:pass-culture unite:euro
+p062-t124	*	1			etape:lfi exercice:2026 grandeur:ae maquette:2027
+p062-t124	*	2			etape:lfi exercice:2026 grandeur:cp maquette:2027
+p062-t124	*	3			etape:plf exercice:2027 grandeur:ae
+p062-t124	*	4			etape:plf exercice:2027 grandeur:cp
+p062-t124	103	*			categorie-depense:subventions-pour-charges-de-service-public
+p062-t124	104	*			titre:t6
+p062-t124	103	1	0	1000	
+p062-t124	103	2	0	1000	
+p062-t124	103	3	26379000	1000	
+p062-t124	103	4	26379000	1000	
+p062-t124	104	1	219297000	1000	
+p062-t124	104	2	219297000	1000	
+p062-t124	104	3	166388000	1000	
+p062-t124	104	4	166388000	1000	
+p616-t559	*	*			administration:societe-pass-culture edition:2027 exercice:2026 publication:plf statut:prevision unite:euro
+p616-t559	0	1	15551000	1000	grandeur:depense poste:personnel
+p616-t559	0	3	169873000	1000	grandeur:recette poste:subvention-de-l-etat
+p616-t559	2	3	169873000	1000	grandeur:recette poste:subvention-de-l-etat titre:t6
+p616-t559	3	1	11051000	1000	grandeur:depense poste:fonctionnement
+p616-t559	4	1	195770000	1000	grandeur:depense poste:intervention
+p616-t559	4	3	94000	1000	grandeur:recette poste:autres-subventions
+p616-t559	5	3	4080000	1000	grandeur:recette poste:autres-produits
+p616-t559	6	3	4080000	1000	grandeur:recette poste:reprises-sur-amortissements-et-provisions
+p616-t559	9	1	222372000	1000	grandeur:depense poste:hors-investissement
+p616-t559	9	3	174048000	1000	grandeur:recette
+p616-t559	10	3	48325000	1000	grandeur:perte
+p616-t559	11	1	222372000	1000	grandeur:total-equilibre-du-compte-de-resultat
+p616-t559	11	3	222372000	1000	grandeur:total-equilibre-du-compte-de-resultat
+p617-t183	*	*			administration:societe-pass-culture edition:2027 exercice:2026 publication:plf statut:prevision unite:euro
+p617-t183	0	1	52405000	1000	grandeur:insuffisance-d-autofinancement
+p617-t183	5	1	52405000	1000	grandeur:emplois-du-tableau-de-financement
+p617-t183	6	3	52405000	1000	grandeur:prelevement-sur-le-fonds-de-roulement
