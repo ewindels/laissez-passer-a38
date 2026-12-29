@@ -162,7 +162,8 @@ errata:
 
 - `page` (ou `feuille` pour un tableur), `imprime` et `motif` sont obligatoires.
 - `correct` est la valeur juste, quand elle est **sûre** : un second indice la confirme (l'autre total, un autre
-  passage). Sinon la clé ne s'écrit pas : la source se contredit, sans qu'on sache où est la faute. La valeur
+  passage). Sinon la clé ne s'écrit pas : la source se contredit, sans qu'on sache où
+  est la faute, ou la faute n'est pas une valeur (un détail qui omet une ligne ; le motif le dit). La valeur
   imprimée reste alors dans les points, et l'anomalie qu'elle provoque est marquée « venant de la source » dans
   `etat/` (`etat/README.md`).
 - `motif` donne la preuve, qu'on puisse la refaire : le calcul, ou l'autre passage. Une valeur seulement étonnante

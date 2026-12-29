@@ -18,7 +18,22 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 107
+    tableau: p107-t615
+    cellule: ["Titre 6 : Dépenses d’intervention", "Crédits de paiement"]
+    imprime: "5 788 836"
+    motif: "détail incomplet : les deux lignes font 3 757 836 ; il manque les transferts aux collectivités territoriales (2 031 000), que donne le tableau au-dessus. Le sous-total est juste"
+  - page: 114
+    tableau: p114-t620
+    cellule: ["Titre 6 : Dépenses d’intervention", "Aurorisations d’engagement"]
+    imprime: "49 919 917"
+    motif: "sous-total incohérent : les trois lignes font 49 969 918, soit 50 001 de plus ; le total (1 567 503 610) suppose 49 919 917"
+  - page: 114
+    tableau: p114-t620
+    cellule: ["Titre 6 : Dépenses d’intervention", "Crédits de paiement"]
+    imprime: "49 889 917"
+    motif: "sous-total incohérent : les trois lignes font 49 939 918, soit 50 001 de plus ; le total (1 564 679 975) suppose 49 889 917"
 ---
 
 <!-- p. 1 -->

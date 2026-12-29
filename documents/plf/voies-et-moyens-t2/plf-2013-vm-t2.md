@@ -18,7 +18,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 73
+    tableau: p073-c03
+    imprime: "1 861 830"
+    motif: "nombre de bénéficiaires impossible : 8 M€ en 2011 feraient 4 € chacun ; les éditions voisines donnent 6 080 (2010, PLF 2012) et 8 310 (2012, PLF 2014)"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 65
+    tableau: p065-t151
+    cellule: ["Action 6 : Soutien", "Total"]
+    imprime: "8 072"
+    correct: "7 640"
+    motif: "total incohérent : 3 159 + 3 581 + 900 = 7 640, et le total de la colonne (47 348) le suppose"
 ---
 
 <!-- p. 1 -->

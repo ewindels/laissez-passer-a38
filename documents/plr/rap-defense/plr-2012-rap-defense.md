@@ -61,6 +61,11 @@ errata:
     imprime: "6 386 981"
     correct: "5 172 748"
     motif: "écart incohérent : 23 654 748 - 18 482 000 = 5 172 748, et le total 65 118 188 le suppose"
+  - page: 46
+    tableau: p046-t391
+    cellule: ["Total", ""]
+    imprime: "13.314.375"
+    motif: "total incohérent : les quatre lignes font 12 879 670 ; le tableau au-dessus donne aussi 13,3 M€ pour « Autres »"
 ---
 
 <!-- p. 1 -->
