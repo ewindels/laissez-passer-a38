@@ -6222,7 +6222,7 @@ Ce repli a été atténué par la hausse des prises en charge de cotisations par
 | Transferts entre régimes de base Transferts d'équilibrage MSA- Salariés Mayotte Prises en charge de cotisations Cotisations au titre de l'AVPF Autres prises en charge de cotisations Prises en charge de prestations Au titre de l'incapacité permanente et de l'amiante Au titre des majorations pour enfants Transferts de cotisations avec les régimes spéciaux Au titre des affiliations rétroactives des militaires (FPE) CNRACL Transferts d'adossement entre la CNAV et la CNIEG Transferts des régimes de base avec les fonds Prises en charge de cotisations par le FSV Au titre du chômage Au titre de la maladie | 11 782 735 695 40 5 155 5 068 87 4 131 136 3 995 265 186 78 1 496 18 280 12 854 11 045 1 555 | 11 544 -2,0 385 -47,7 325 --60 ++ 5 170 0,3 5 092 0,5 78 -9,9 4 228 2,4 192 41,3 4 036 1,0 243 -8,4 189 1,4 54 -31,5 1 518 1,5 17 697 -3,2 13 190 2,6 11 327 2,6 1 632 5,0 |  | 11 737 385 325 60 5 170 5 092 78 4 421 192 4 229 243 189 54 1 518 17 875 13 245 11 327 1 685 | 11 768 0,3 428 11,2 368 13,3 60 0,0 5 051 -2,3 4 979 -2,2 72 -8,6 4 511 2,0 197 2,6 4 314 2,0 237 -2,3 197 4,0 41 -24,3 1 542 1,6 17 295 -3 13 253 0,1 11 226 -0,9 1 749 3,8 |  | 11 937 1,4 434 1,3 373 1,6 60 0,0 5 072 0,4 5 005 0,5 67 -6,8 4 645 3,0 217 10,3 4 428 2,6 237 0,0 197 0,0 41 0,0 1 550 0,5 16 893 -2,3 13 365 0,8 11 257 0,3 1 825 4,3 |  | tes de la branche vieilless |
 | › Au titre du service national | 26 | 28 | 5,9 | 30 | 30 | 1,1 | 31 | 1,8 | p |
 | › Autres (stagiaires formation professionnelle, apprentis) Prises en charge de prestations par le FSV Au titre du minimum vieillesse | 228 5 416 2 295 | 203 -11,0 4 503 -16,9 2 275 -0,9 |  | 203 4 626 2 325 | 248 21,9 4 035 -13 2 445 5,1 |  | 252 1,8 3 528 -12,6 2 643 8,1 |  | com |
-| › Au titre du minimum contributif | 3 093 | 2 228 | -28,0 | 2 301 | 1 590 | -30,9 | 885 | -44,3 | s |
+| › Au titre du minimum contributif | 3 093 | 2 228 | -28,0 | 2 301 | 1 590 | -30,9 | 885 | -44,3 |  |
 | › Au titre des majorations de pensions Autres transferts Autres transferts | 28 10 9 | 0 --4 --8 -13,5 |  | 0 4 8 | 0 - 8 ++ 8 0,0 |  | 0 - 10 31,0 8 0,0 |  | - 4<br>- Le |
 | › AUTRES PRODUITS NETS | 276 | 284 2,8 |  | 338 | 318 -6,0 |  | 304 -4,3 |  |  |
 | › RÉSULTAT NET | 883 | 1 797 |  | 1 797 | 1 070 |  | -290 |  |  |
@@ -6484,25 +6484,49 @@ Encadré 1 ● Evolution du périmètre des dépenses du fonds et de la structur
 <!-- tableau id=p153-t405 pages=153 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2016 | 2017 % | 2018 (p) % | 2019 (p) % |
-| CHARGES NETTES | 20 317 | 19 564 -3,7 | 18 908 -3,4 | 18 473 -2,3 |
-| TRANSFERTS NETS | 20 185 | 19 438 -3,7 | 18 781 -3,4 | 18 347 -2,3 |
-| Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du chômage | 19 832 13 173 11 224 | 19 085 -3,8 13 492 2,4 11 504 2,5 | 18 441 -3,4 13 500 0,1 11 393 -1,0 | 18 002 -2,4 13 615 0,9 11 425 0,3 |
-| › Au titre de la maladie | 1 669 | 1 751 4,9 | 1 816 3,8 | 1 895 4,3 |
-| › Au titre de la formation professionnelle Au titre des périodes d'apprentissage Au titre du service national Prises en charge de prestations Au titre du minimum vieillesse Majoration pour conjoint à charge Au titre du minimum contributif | 231 20 29 6 659 3 118 36 3 494 | 206 -10,8 0 --31 7,7 5 593 -16,0 3 079 -1,3 0 --2 514 -28,0 | 209 1,2 50 ++ 32 1,2 4 941 -11,6 3 204 4,1 0 --1 737 -30,9 | 213 1,8 51 1,8 32 1,8 4 387 -11,2 3 420 6,7 0 - 967 -44,3 |
-| › Autres prises en charge de prestations | 11 | 0 -- | 0 -- | 0 0,0 |
-| › Transferts avec les régimes complémentaires (au titre du chômage) | 353 | 352 -0,2 | 339 -3,6 | 345 1,6 |
-| › AUTRES CHARGES NETTES | 132 | 126 -4,0 | 127 0,6 | 126 -0,6 |
-| › Frais d’assiette et de recouvrement (FAR) Autres | 89 43 | 84 -4,6 42 -2,7 | 85 0,8 42 0,0 | 84 -0,9 42 0,0 |
-| › PRODUITS NETS | 16 676 | 16 626 -0,3 | 16 769 0,9 | 16 650 -0,7 |
-| ›› CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 16 675 | 16 626 -0,3 | 16 769 0,9 | 16 650 -0,7 |
-| CSG brute sur revenus d'activité sur revenus de remplacement | 9 489 -172 -12 | 10 059 6,0 -31 --2 -- | 12 721 26,5 0 --0 -- | 12 608 -0,9 0 - 0 - |
-| › sur revenus du capital | 9 663 | 10 084 4,4 | 12 721 26,2 | 12 608 -0,9 |
-| › sur les revenus du patrimoine sur les revenus des placements sur autres revenus, majorations et pénalités Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social et de solidarité sur les revenus du capital Prélèvement sur les revenus du patrimoine Prélèvement sur les revenus des placements Autres cotisations et contributions sociales diverses Impôts et taxes bruts C.S.S.S. Taxe sur les salaires Autres impôts et taxes Charges liées au non-recouvrement | 4 620 5 042 11 6 965 3 233 6 712 3 159 3 553 17 357 -22 338 41 -135 | 4 675 1,2 5 408 7,3 4 --6 788 -2,5 2 -32,9 -10 --6 757 0,7 3 112 -1,5 3 645 2,6 38 ++ 14 ---13 -41,0 0 --27 -34,8 -235 | 5 792 23,9 6 929 28,1 0 --4 318 -36,4 0 --0 --4 318 -36,1 1 943 -37,6 2 375 -34,8 0 --0 --0 --0 - 0 ---271 | 5 855 1,1 6 752 -2,5 0 - 4 270 -1,1 0 - 0 - 4 270 -1,1 1 964 1,1 2 306 -2,9 0 - 0 - 0 - 0 - 0 - -228 |
-| › AUTRES PRODUITS NETS | 1 | 0 -- | 0 -18,4 | 0 0,0 |
-| › RÉSULTAT NET | -3 641 | -2 938 | -2 139 | -1 823 |
+|  | 2016 | 2017 | 2017 % | 2018 (p) | 2018 (p) % | 2019 (p) | 2019 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 20 317 | 19 564 | -3,7 | 18 908 | -3,4 | 18 473 | -2,3 |
+| TRANSFERTS NETS | 20 185 | 19 438 | -3,7 | 18 781 | -3,4 | 18 347 | -2,3 |
+| › Transferts des régimes de base avec les fonds | 19 832 | 19 085 | -3,8 | 18 441 | -3,4 | 18 002 | -2,4 |
+| ›› Prises en charge de cotisations | 13 173 | 13 492 | 2,4 | 13 500 | 0,1 | 13 615 | 0,9 |
+| ››› Au titre du chômage | 11 224 | 11 504 | 2,5 | 11 393 | -1,0 | 11 425 | 0,3 |
+| ››› Au titre de la maladie | 1 669 | 1 751 | 4,9 | 1 816 | 3,8 | 1 895 | 4,3 |
+| ››› Au titre de la formation professionnelle | 231 | 206 | -10,8 | 209 | 1,2 | 213 | 1,8 |
+| ››› Au titre des périodes d'apprentissage | 20 | 0 | -- | 50 | \++ | 51 | 1,8 |
+| ››› Au titre du service national | 29 | 31 | 7,7 | 32 | 1,2 | 32 | 1,8 |
+| ›› Prises en charge de prestations | 6 659 | 5 593 | -16,0 | 4 941 | -11,6 | 4 387 | -11,2 |
+| ››› Au titre du minimum vieillesse | 3 118 | 3 079 | -1,3 | 3 204 | 4,1 | 3 420 | 6,7 |
+| ››› Majoration pour conjoint à charge | 36 | 0 | -- | 0 | -- | 0 | - |
+| ››› Au titre du minimum contributif | 3 494 | 2 514 | -28,0 | 1 737 | -30,9 | 967 | -44,3 |
+| ››› Autres prises en charge de prestations | 11 | 0 | -- | 0 | -- | 0 | 0,0 |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 353 | 352 | -0,2 | 339 | -3,6 | 345 | 1,6 |
+| › AUTRES CHARGES NETTES | 132 | 126 | -4,0 | 127 | 0,6 | 126 | -0,6 |
+| ›› Frais d’assiette et de recouvrement (FAR) | 89 | 84 | -4,6 | 85 | 0,8 | 84 | -0,9 |
+| ›› Autres | 43 | 42 | -2,7 | 42 | 0,0 | 42 | 0,0 |
+| PRODUITS NETS | 16 676 | 16 626 | -0,3 | 16 769 | 0,9 | 16 650 | -0,7 |
+| › CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 16 675 | 16 626 | -0,3 | 16 769 | 0,9 | 16 650 | -0,7 |
+| ›› CSG brute | 9 489 | 10 059 | 6,0 | 12 721 | 26,5 | 12 608 | -0,9 |
+| ››› sur revenus d'activité | -172 | -31 | -- | 0 | -- | 0 | - |
+| ››› sur revenus de remplacement | -12 | 2 | -- | 0 | -- | 0 | - |
+| ››› sur revenus du capital | 9 663 | 10 084 | 4,4 | 12 721 | 26,2 | 12 608 | -0,9 |
+| ›››› sur les revenus du patrimoine | 4 620 | 4 675 | 1,2 | 5 792 | 23,9 | 5 855 | 1,1 |
+| ›››› sur les revenus des placements | 5 042 | 5 408 | 7,3 | 6 929 | 28,1 | 6 752 | -2,5 |
+| ››› sur autres revenus, majorations et pénalités | 11 | 4 | -- | 0 | -- | 0 | - |
+| ›› Contributions sociales diverses | 6 965 | 6 788 | -2,5 | 4 318 | -36,4 | 4 270 | -1,1 |
+| ››› Forfait social | 3 | 2 | -32,9 | 0 | -- | 0 | - |
+| ››› Contributions sur avantages de retraite et de préretraite | 233 | -10 | -- | 0 | -- | 0 | - |
+| ››› Prélèvement social et de solidarité sur les revenus du capital | 6 712 | 6 757 | 0,7 | 4 318 | -36,1 | 4 270 | -1,1 |
+| ›››› Prélèvement sur les revenus du patrimoine | 3 159 | 3 112 | -1,5 | 1 943 | -37,6 | 1 964 | 1,1 |
+| ›››› Prélèvement sur les revenus des placements | 3 553 | 3 645 | 2,6 | 2 375 | -34,8 | 2 306 | -2,9 |
+| ››› Autres cotisations et contributions sociales diverses | 17 | 38 | \++ | 0 | -- | 0 | - |
+| ›› Impôts et taxes bruts | 357 | 14 | -- | 0 | -- | 0 | - |
+| ››› C.S.S.S. | -22 | -13 | -41,0 | 0 | -- | 0 | - |
+| ››› Taxe sur les salaires | 338 | 0 | -- | 0 | - | 0 | - |
+| ››› Autres impôts et taxes | 41 | 27 | -34,8 | 0 | -- | 0 | - |
+| ›› Charges liées au non-recouvrement | -135 | -235 |  | -271 |  | -228 |  |
+| › AUTRES PRODUITS NETS | 1 | 0 | -- | 0 | -18,4 | 0 | 0,0 |
+| RÉSULTAT NET | -3 641 | -2 938 |  | -2 139 |  | -1 823 |  |
 <!-- /tableau -->
 
 ##### 4.6 • Les comptes du FSV

@@ -88,6 +88,16 @@ valeurs:
     nom: Bénéficiaires
   nouveaux-beneficiaires:
     nom: Nouveaux bénéficiaires
+  nouveaux-beneficiaires-potentiels:
+    nom: Nouveaux bénéficiaires potentiels
+    # les nouveaux retraités qui remplissent les conditions du minimum contributif, avant l'écrêtement selon le
+    # total de leurs pensions
+  part-de-nouveaux-beneficiaires-potentiels-servis:
+    nom: Part des nouveaux bénéficiaires potentiels qui perçoivent la prestation
+  part-de-beneficiaires-parmi-les-nouveaux-retraites:
+    nom: Part de bénéficiaires parmi les nouveaux retraités
+  part-de-beneficiaires-parmi-les-retraites:
+    nom: Part de bénéficiaires parmi les retraités
   redevables:
     nom: Redevables
     # ceux qui paient l'impôt : l'unité dit s'ils se comptent en foyers fiscaux, en successions…

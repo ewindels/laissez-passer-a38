@@ -1828,9 +1828,9 @@ La réforme du 21 août 2003 a introduit deux dispositions concernant le minimum
 
 | Année | 2003 | 2004 | 2005 | 2006 | 2007(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
-| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | Effectivité |
-| Effectifs portés au minimum contributif, en flux | 226 000 | 247 000 | 253 900 | 291 300 | 323 800 | du filet de |
-| Part des flux portés au minimum contributif | 44% | 38 % | 40 % | 41 % | 44 % | sécurité |
+| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | Effectivité du filet de sécurité |
+| Effectifs portés au minimum contributif, en flux | 226 000 | 247 000 | 253 900 | 291 300 | 323 800 | Effectivité du filet de sécurité |
+| Part des flux portés au minimum contributif | 44% | 38 % | 40 % | 41 % | 44 % | Effectivité du filet de sécurité |
 
 - **Note** : *Montants du minimum et du minimum majoré, pour une carrière complète (hors pensions servies par les régimes complémentaires). Les montants sont exprimés en euros courants.
 - **Source** : CNAV.

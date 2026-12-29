@@ -1396,11 +1396,11 @@ l’indexation du montant du Mico sur le Smic, plus dynamique que celle sur l’
 |  | 2012 | 2013 | 2015 | 2017 | 2019 | 2020* | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mico (RG) | 29% | 26% | 27% | 22% | 22% | 18% | 18% | 18% | 18% | 14% |
-| › Mico (MSA) | 23% | 16% | 22% | 21% | 20% | 23% | 24% | 27% | 28% | 30% |
-| ›› Miga (SRE) |  |  | 6% | 5% | 5% | 4% | 5% | 4% | 4% | 5% |
-| ›› Miga (CNRACL) | 26% | 27% | 26% | 22% | 24% | 25% | 25% | 24% | 24% | 29% |
-| › PMR (MSA) | 12% | 12% | 17% | 15% | 8% | 11% | 16% | 20% | 19% | 19% |
-| › CD-RCO (MSA) |  |  | 14% | 18% | 14% | 17% | 21% | 19% | 17% | 14% |
+| Mico (MSA) | 23% | 16% | 22% | 21% | 20% | 23% | 24% | 27% | 28% | 30% |
+| Miga (SRE) |  |  | 6% | 5% | 5% | 4% | 5% | 4% | 4% | 5% |
+| Miga (CNRACL) | 26% | 27% | 26% | 22% | 24% | 25% | 25% | 24% | 24% | 29% |
+| PMR (MSA) | 12% | 12% | 17% | 15% | 8% | 11% | 16% | 20% | 19% | 19% |
+| CD-RCO (MSA) |  |  | 14% | 18% | 14% | 17% | 21% | 19% | 17% | 14% |
 
 - **Champ** : Au régime général, à partir de 2020*, sont comptabilisés les retraités anciens travailleurs salariés et indépendants. Pensions civiles au SRE. Source : Cnav constaté, situation fin 2024 (échantillon 1/20e), MSA, SRE, CNRACL. L’effectif total des bénéficiaires des minima de pension est beaucoup moins fluctuant que celui des nouveaux bénéficiaires. En effet, il est nettement moins sensible aux évolutions conjoncturelles, du fait du poids des flux passés. Ainsi, même la mesure d’écrêtement introduite en 2012 n’a que peu modifié le nombre total de bénéficiaires. Au RG, l’effectif de bénéficiaires du Mico, qui était plutôt en baisse depuis 2014 est reparti à la hausse en 2020 en
 <!-- /tableau -->

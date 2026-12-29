@@ -7623,24 +7623,88 @@ Les transferts reçus ont augmenté de 4%. Les cotisations prises en charge par 
 <!-- tableau id=p155-t077 pages=155 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2013 % | 2014 % | 2015 (p) % | 2016 (p) % |
-| CHARGES NETTES | 114 554 3,9 | 116 789 2,0 | 120 484 3,2 | 123 310 2,3 |
-| PRESTATIONS SOCIALES NETTES | 105 901 3,9 | 108 486 2,4 | 110 993 2,3 | 113 750 2,5 |
-| › Prestations légales nettes Prestations légales « vieillesse » Droits propres Droits dérivés Divers Prestations légales « veuvage » Dotations nettes aux provisions et pertes sur créances Prestations extralégales nettes | 105 598 4,0 105 461 3,9 95 078 4,0 10 368 2,8 15 -13,0 56 19,9 82 303 -19,0 | 108 223 2,5 108 062 2,5 97 531 2,6 10 546 1,7 -15 --59 6,4 102 263 -13,3 | 110 713 2,3 110 633 2,4 99 962 2,5 10 670 1,2 1 --57 -3,6 22 280 6,7 | 113 466 2,5 113 369 2,5 102 511 2,6 10 858 1,8 0 --73 28,7 23 285 1,6 |
-| TRANSFERTS NETS | 7 151 4,6 | 6 881 -3,8 | 8 036 16,8 | 8 121 1,0 |
-| › Transferts entre organismes Compensations Transferts d'équilibrage CAVIMAC RSI Autres transferts d'équilibrage Transferts divers entre régimes de base Adossement : versement de prestations Transferts de cotisations entre la CNAVTS et les régimes spéciaux Dotations nettes aux provisions pour transferts Transferts des régimes de base avec les fonds | 7 108 4,7 5 078 8,5 150 -33,8 150 -3,9 0 - 0 --1 880 -0,3 1 607 1,5 293 -12,9 -20 44 1,8 | 6 837 -3,8 4 832 -4,8 141 -5,8 141 -5,8 0 - 0 - 1 864 -0,9 1 615 0,5 244 -16,8 5 44 1,3 | 7 992 16,9 4 977 3,0 1 172 ++ 133 -5,4 1 009 - 30 - 1 843 -1,1 1 624 0,5 220 -9,7 0 44 0,5 | 8 076 1,1 5 056 1,6 1 183 0,9 128 -3,8 1 025 1,6 30 0,0 1 837 -0,3 1 642 1,1 195 -11,2 0 44 0,1 |
-| AUTRES CHARGES NETTES | 1 502 3,5 | 1 423 -5,3 | 1 455 2,3 | 1 439 -1,1 |
-| › Frais d’assiette et de recouvrement (FAR) et dégrèvements Charges financières Charges de gestion courante Autres | 108 49,1 11 -19,5 1 380 1,2 4 20,2 | 62 -42,1 9 -18,5 1 348 -2,3 4 7,0 | 65 4,7 1 --1 386 2,8 2 -38,1 | 66 1,3 9 ++ 1 362 -1,8 2 0,0 |
-| PRODUITS NETS | 111 415 5,7 | 115 633 3,8 | 119 911 3,7 | 123 353 2,9 |
-| COTISATIONS, CONTRIBUTIONS ET IMPÔTS NETS | 82 708 5,9 | 85 819 3,8 | 90 106 5,0 | 93 221 3,5 |
-| › Cotisations sociales nettes Cotisations sociales des actifs Autres cotisations sociales Majorations et pénalités Charges nettes liées au recouvrement + reprises sur provisions sur cotisations - dotations aux provisions sur cotisations - pertes sur créances irrécouvrables sur cotisations Cotisations prises en charge par l’État nettes Contributions, impôts et taxes nets Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social sur les revenus du patrimoine Prélèvement social sur les revenus des placements Impôts et taxes nets Impôts et taxes affectés en compensation des exonérations Taxe sur les salaires C.S.S.S. Autres impôts et taxes nets | 69 523 5,4 69 485 5,3 449 -1,6 202 13,1 -613 43 -108 -548 934 5,4 12 251 9,4 4 619 ++ 1 042 ++ 243 -7,4 1 492 ++ 1 842 ++ 7 631 -14,0 168 --7 457 4,3 0 7 12,1 | 72 279 4,0 72 283 4,0 490 9,0 182 -10,0 -676 7 -130 -553 925 -1,0 12 615 3,0 5 492 18,9 3 919 ++ 210 -13,5 597 --765 --7 123 -6,7 110 -34,2 7 014 -5,9 0 -1 -- | 74 567 3,2 74 454 3,0 525 7,2 187 3,0 -599 0 -46 -553 1 044 12,8 14 495 14,9 5 541 0,9 3 962 1,1 255 21,6 629 5,3 695 -9,1 8 954 25,7 7 --7 132 1,7 1 816 -1 16,1 | 77 562 4,0 77 336 3,9 537 2,3 193 3,0 -504 48 0 -553 1 046 0,1 14 614 0,8 5 568 0,5 3 968 0,2 262 2,4 639 1,6 699 0,6 9 046 1,0 7 -1,3 7 224 1,3 1 816 0,0 -1 -12,5 |
-| TRANSFERTS NETS | 28 487 5,1 | 29 621 4,0 | 29 588 -0,1 | 29 914 1,1 |
-| › Transferts entre régimes de base Transferts d'équilibrage MSA- Salariés Mayotte Prises en charge de cotisations Cotisations au titre de l'AVPF Autres prises en charge de cotisations Prises en charge de prestations Au titre de la préretraite "pénibilité" Au titre de la préretraite "amiante" Transferts divers entre régimes de base Adossement : cotisations Adossement : soulte Transferts de cotisations entre la CNAVTS et les régimes spéciaux Transferts des régimes de base avec les fonds Prises en charge de cotisations par le FSV Au titre du chômage Au titre de la maladie Autres Prises en charge de prestations par le FSV Au titre du minimum vieillesse Au titre des majorations de pensions Au titre du minimum contributif Autres transferts | 6 918 7,9 227 ++ 179 - 49 ++ 4 986 7,3 4 866 7,7 120 -7,4 55 --0 --55 ++ 1 650 3,2 1 040 5,7 329 2,1 281 -4,0 21 561 4,1 12 055 6,5 10 698 6,8 1 335 4,3 23 7,6 9 506 1,3 2 240 0,7 3 866 2,8 3 400 0,0 9 ++ | 7 294 5,4 432 ++ 371 ++ 61 24,9 5 020 0,7 4 911 0,9 109 -8,7 81 47,3 0 - 81 47,3 1 761 6,7 1 115 7,2 330 0,3 316 12,4 22 316 3,5 12 723 5,5 11 286 5,5 1 412 5,8 25 10,0 9 593 0,9 2 269 1,3 3 924 1,5 3 400 0,0 10 21,2 | 7 347 0,7 550 27,2 530 42,8 20 --5 023 0,1 4 926 0,3 97 -11,4 97 19,2 0 - 97 19,2 1 678 -4,7 1 153 3,4 330 0,1 195 -38,4 22 229 -0,4 12 532 -1,5 10 796 -4,3 1 465 3,7 272 ++ 9 697 1,1 2 316 2,1 3 981 1,4 3 400 0,0 11 9,1 | 7 662 4,3 661 20,3 661 24,7 0 --5 063 0,8 4 974 1,0 89 -8,5 145 50,0 34 - 111 14,9 1 793 6,9 1 194 3,5 331 0,1 269 38,1 22 232 0,0 12 775 1,9 10 962 1,5 1 535 4,8 277 2,0 9 457 -2,5 2 341 1,1 4 046 1,6 3 070 -9,7 20 ++ |
-| AUTRES PRODUITS NETS | 219 -19,6 | 193 -11,9 | 217 12,3 | 218 0,5 |
-| › Récupérations sur successions Produits de gestion courante Produits exceptionnels Autres | 77 -5,3 65 -1,3 39 --38 -11,1 | 72 -6,6 68 4,2 48 23,0 6 -- | 73 2,1 68 0,2 45 -6,3 31 ++ | 74 1,1 68 -0,1 45 0,0 31 1,0 |
-| › RÉSULTAT NET | -3 139 | -1 156 | -573 | 43 |
+|  | 2013 | 2013 % | 2014 | 2014 % | 2015 (p) | 2015 (p) % | 2016 (p) | 2016 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 114 554 | 3,9 | 116 789 | 2,0 | 120 484 | 3,2 | 123 310 | 2,3 |
+| › PRESTATIONS SOCIALES NETTES | 105 901 | 3,9 | 108 486 | 2,4 | 110 993 | 2,3 | 113 750 | 2,5 |
+| ›› Prestations légales nettes | 105 598 | 4,0 | 108 223 | 2,5 | 110 713 | 2,3 | 113 466 | 2,5 |
+| ››› Prestations légales « vieillesse » | 105 461 | 3,9 | 108 062 | 2,5 | 110 633 | 2,4 | 113 369 | 2,5 |
+| ›››› Droits propres | 95 078 | 4,0 | 97 531 | 2,6 | 99 962 | 2,5 | 102 511 | 2,6 |
+| ›››› Droits dérivés | 10 368 | 2,8 | 10 546 | 1,7 | 10 670 | 1,2 | 10 858 | 1,8 |
+| ›››› Divers | 15 | -13,0 | -15 | -- | 1 | -- | 0 | -- |
+| ››› Prestations légales « veuvage » | 56 | 19,9 | 59 | 6,4 | 57 | -3,6 | 73 | 28,7 |
+| ››› Dotations nettes aux provisions et pertes sur créances | 82 |  | 102 |  | 22 |  | 23 |  |
+| ›› Prestations extralégales nettes | 303 | -19,0 | 263 | -13,3 | 280 | 6,7 | 285 | 1,6 |
+| › TRANSFERTS NETS | 7 151 | 4,6 | 6 881 | -3,8 | 8 036 | 16,8 | 8 121 | 1,0 |
+| ›› Transferts entre organismes | 7 108 | 4,7 | 6 837 | -3,8 | 7 992 | 16,9 | 8 076 | 1,1 |
+| ››› Compensations | 5 078 | 8,5 | 4 832 | -4,8 | 4 977 | 3,0 | 5 056 | 1,6 |
+| ››› Transferts d'équilibrage | 150 | -33,8 | 141 | -5,8 | 1 172 | \++ | 1 183 | 0,9 |
+| ›››› CAVIMAC | 150 | -3,9 | 141 | -5,8 | 133 | -5,4 | 128 | -3,8 |
+| ›››› RSI | 0 | - | 0 | - | 1 009 | - | 1 025 | 1,6 |
+| ›››› Autres transferts d'équilibrage | 0 | -- | 0 | - | 30 | - | 30 | 0,0 |
+| ››› Transferts divers entre régimes de base | 1 880 | -0,3 | 1 864 | -0,9 | 1 843 | -1,1 | 1 837 | -0,3 |
+| ›››› Adossement : versement de prestations | 1 607 | 1,5 | 1 615 | 0,5 | 1 624 | 0,5 | 1 642 | 1,1 |
+| ›››› Transferts de cotisations entre la CNAVTS et les régimes spéciaux | 293 | -12,9 | 244 | -16,8 | 220 | -9,7 | 195 | -11,2 |
+| ›››› Dotations nettes aux provisions pour transferts | -20 |  | 5 |  | 0 |  | 0 |  |
+| ›› Transferts des régimes de base avec les fonds | 44 | 1,8 | 44 | 1,3 | 44 | 0,5 | 44 | 0,1 |
+| › AUTRES CHARGES NETTES | 1 502 | 3,5 | 1 423 | -5,3 | 1 455 | 2,3 | 1 439 | -1,1 |
+| ›› Frais d’assiette et de recouvrement (FAR) et dégrèvements | 108 | 49,1 | 62 | -42,1 | 65 | 4,7 | 66 | 1,3 |
+| ›› Charges financières | 11 | -19,5 | 9 | -18,5 | 1 | -- | 9 | \++ |
+| ›› Charges de gestion courante | 1 380 | 1,2 | 1 348 | -2,3 | 1 386 | 2,8 | 1 362 | -1,8 |
+| ›› Autres | 4 | 20,2 | 4 | 7,0 | 2 | -38,1 | 2 | 0,0 |
+| PRODUITS NETS | 111 415 | 5,7 | 115 633 | 3,8 | 119 911 | 3,7 | 123 353 | 2,9 |
+| › COTISATIONS, CONTRIBUTIONS ET IMPÔTS NETS | 82 708 | 5,9 | 85 819 | 3,8 | 90 106 | 5,0 | 93 221 | 3,5 |
+| ›› Cotisations sociales nettes | 69 523 | 5,4 | 72 279 | 4,0 | 74 567 | 3,2 | 77 562 | 4,0 |
+| ››› Cotisations sociales des actifs | 69 485 | 5,3 | 72 283 | 4,0 | 74 454 | 3,0 | 77 336 | 3,9 |
+| ››› Autres cotisations sociales | 449 | -1,6 | 490 | 9,0 | 525 | 7,2 | 537 | 2,3 |
+| ››› Majorations et pénalités | 202 | 13,1 | 182 | -10,0 | 187 | 3,0 | 193 | 3,0 |
+| ››› Charges nettes liées au recouvrement | -613 |  | -676 |  | -599 |  | -504 |  |
+| ›››› \+ reprises sur provisions sur cotisations | 43 |  | 7 |  | 0 |  | 48 |  |
+| ›››› - dotations aux provisions sur cotisations | -108 |  | -130 |  | -46 |  | 0 |  |
+| ›››› - pertes sur créances irrécouvrables sur cotisations | -548 |  | -553 |  | -553 |  | -553 |  |
+| ›› Cotisations prises en charge par l’État nettes | 934 | 5,4 | 925 | -1,0 | 1 044 | 12,8 | 1 046 | 0,1 |
+| ›› Contributions, impôts et taxes nets | 12 251 | 9,4 | 12 615 | 3,0 | 14 495 | 14,9 | 14 614 | 0,8 |
+| ››› Contributions sociales diverses | 4 619 | \++ | 5 492 | 18,9 | 5 541 | 0,9 | 5 568 | 0,5 |
+| ›››› Forfait social | 1 042 | \++ | 3 919 | \++ | 3 962 | 1,1 | 3 968 | 0,2 |
+| ›››› Contributions sur avantages de retraite et de préretraite | 243 | -7,4 | 210 | -13,5 | 255 | 21,6 | 262 | 2,4 |
+| ›››› Prélèvement social sur les revenus du patrimoine | 1 492 | \++ | 597 | -- | 629 | 5,3 | 639 | 1,6 |
+| ›››› Prélèvement social sur les revenus des placements | 1 842 | \++ | 765 | -- | 695 | -9,1 | 699 | 0,6 |
+| ››› Impôts et taxes nets | 7 631 | -14,0 | 7 123 | -6,7 | 8 954 | 25,7 | 9 046 | 1,0 |
+| ›››› Impôts et taxes affectés en compensation des exonérations | 168 | -- | 110 | -34,2 | 7 | -- | 7 | -1,3 |
+| ›››› Taxe sur les salaires | 7 457 | 4,3 | 7 014 | -5,9 | 7 132 | 1,7 | 7 224 | 1,3 |
+| ›››› C.S.S.S. | 0 |  | 0 |  | 1 816 |  | 1 816 | 0,0 |
+| ›››› Autres impôts et taxes nets | 7 | 12,1 | -1 | -- | -1 | 16,1 | -1 | -12,5 |
+| › TRANSFERTS NETS | 28 487 | 5,1 | 29 621 | 4,0 | 29 588 | -0,1 | 29 914 | 1,1 |
+| ›› Transferts entre régimes de base | 6 918 | 7,9 | 7 294 | 5,4 | 7 347 | 0,7 | 7 662 | 4,3 |
+| ››› Transferts d'équilibrage | 227 | \++ | 432 | \++ | 550 | 27,2 | 661 | 20,3 |
+| ›››› MSA- Salariés | 179 | - | 371 | \++ | 530 | 42,8 | 661 | 24,7 |
+| ›››› Mayotte | 49 | \++ | 61 | 24,9 | 20 | -- | 0 | -- |
+| ››› Prises en charge de cotisations | 4 986 | 7,3 | 5 020 | 0,7 | 5 023 | 0,1 | 5 063 | 0,8 |
+| ›››› Cotisations au titre de l'AVPF | 4 866 | 7,7 | 4 911 | 0,9 | 4 926 | 0,3 | 4 974 | 1,0 |
+| ›››› Autres prises en charge de cotisations | 120 | -7,4 | 109 | -8,7 | 97 | -11,4 | 89 | -8,5 |
+| ››› Prises en charge de prestations | 55 | -- | 81 | 47,3 | 97 | 19,2 | 145 | 50,0 |
+| ›››› Au titre de la préretraite "pénibilité" | 0 | -- | 0 | - | 0 | - | 34 | - |
+| ›››› Au titre de la préretraite "amiante" | 55 | \++ | 81 | 47,3 | 97 | 19,2 | 111 | 14,9 |
+| ››› Transferts divers entre régimes de base | 1 650 | 3,2 | 1 761 | 6,7 | 1 678 | -4,7 | 1 793 | 6,9 |
+| ›››› Adossement : cotisations | 1 040 | 5,7 | 1 115 | 7,2 | 1 153 | 3,4 | 1 194 | 3,5 |
+| ›››› Adossement : soulte | 329 | 2,1 | 330 | 0,3 | 330 | 0,1 | 331 | 0,1 |
+| ›››› Transferts de cotisations entre la CNAVTS et les régimes spéciaux | 281 | -4,0 | 316 | 12,4 | 195 | -38,4 | 269 | 38,1 |
+| ›› Transferts des régimes de base avec les fonds | 21 561 | 4,1 | 22 316 | 3,5 | 22 229 | -0,4 | 22 232 | 0,0 |
+| ››› Prises en charge de cotisations par le FSV | 12 055 | 6,5 | 12 723 | 5,5 | 12 532 | -1,5 | 12 775 | 1,9 |
+| ›››› Au titre du chômage | 10 698 | 6,8 | 11 286 | 5,5 | 10 796 | -4,3 | 10 962 | 1,5 |
+| ›››› Au titre de la maladie | 1 335 | 4,3 | 1 412 | 5,8 | 1 465 | 3,7 | 1 535 | 4,8 |
+| ›››› Autres | 23 | 7,6 | 25 | 10,0 | 272 | \++ | 277 | 2,0 |
+| ››› Prises en charge de prestations par le FSV | 9 506 | 1,3 | 9 593 | 0,9 | 9 697 | 1,1 | 9 457 | -2,5 |
+| ›››› Au titre du minimum vieillesse | 2 240 | 0,7 | 2 269 | 1,3 | 2 316 | 2,1 | 2 341 | 1,1 |
+| ›››› Au titre des majorations de pensions | 3 866 | 2,8 | 3 924 | 1,5 | 3 981 | 1,4 | 4 046 | 1,6 |
+| ›››› Au titre du minimum contributif | 3 400 | 0,0 | 3 400 | 0,0 | 3 400 | 0,0 | 3 070 | -9,7 |
+| ›› Autres transferts | 9 | \++ | 10 | 21,2 | 11 | 9,1 | 20 | \++ |
+| › AUTRES PRODUITS NETS | 219 | -19,6 | 193 | -11,9 | 217 | 12,3 | 218 | 0,5 |
+| ›› Récupérations sur successions | 77 | -5,3 | 72 | -6,6 | 73 | 2,1 | 74 | 1,1 |
+| ›› Produits de gestion courante | 65 | -1,3 | 68 | 4,2 | 68 | 0,2 | 68 | -0,1 |
+| ›› Produits exceptionnels | 39 | -- | 48 | 23,0 | 45 | -6,3 | 45 | 0,0 |
+| ›› Autres | 38 | -11,1 | 6 | -- | 31 | \++ | 31 | 1,0 |
+| RÉSULTAT NET | -3 139 |  | -1 156 |  | -573 |  | 43 |  |
 <!-- /tableau -->
 
 #### 4.3 • Les comptes de la branche vieillesse
@@ -7955,19 +8019,48 @@ Encadré 1 ● Le fonds de solidarité vieillesse (FSV) Le fonds de solidarité 
 <!-- tableau id=p163-t373 pages=163 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2013 % | 2 014 % | 2015 (p) % | 2016 (p) % |
-| CHARGES NETTES | 19 690 4,5 | 20 635 4,8 | 20 283 -1,7 | 20 156 -0,6 |
-| TRANSFERTS NETS | 19 540 4,5 | 20 487 4,8 | 20 127 -1,8 | 20 000 -0,6 |
-| › Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du service national Au titre du chômage Au titre de la maladie Au titre de la formation professionnelle et des apprentis Prises en charge de prestations Au titre du minimum vieillesse Majoration pour conjoint à charge Au titre du minimum contributif Prime exceptionnelle Transferts avec les régimes complémentaires (au titre du chômage) | 19 262 4,4 12 207 7,1 26 6,7 10 749 7,4 1 433 4,3 0 - 7 054 0,0 3 106 0,3 49 -10,0 3 900 0,0 0 - 278 16,2 | 20 195 4,8 12 908 5,7 28 10,3 11 364 5,7 1 516 5,8 0 - 7 287 3,3 3 111 0,2 44 -9,6 3 900 0,0 232 - 292 5,1 | 19 802 -1,9 12 707 -1,6 29 2,0 10 861 -4,4 1 571 3,6 246 - 7 095 -2,6 3 154 1,4 41 -7,1 3 900 0,0 0 --325 11,3 | 19 661 -0,7 12 956 2,0 29 2,0 11 031 1,6 1 645 4,7 251 2,0 6 705 -5,5 3 176 0,7 39 -4,9 3 490 -10,5 0 - 339 4,2 |
-| AUTRES CHARGES NETTES | 150 6,4 | 148 -1,5 | 156 5,2 | 157 0,6 |
-| › Frais d’assiette et de recouvrement (FAR) et dégrèvements Autres | 94 12,0 56 -1,9 | 91 -2,8 57 0,8 | 98 7,7 58 1,4 | 99 0,5 58 0,7 |
-| PRODUITS NETS | 16 835 14,5 | 17 158 1,9 | 16 466 -4,0 | 16 458 0,0 |
-| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 16 831 14,6 | 17 154 1,9 | 16 461 -4,0 | 16 453 0,0 |
-| › CSG et autres contributions CSG nette CSG Charges nettes liées au recouvrement sur la CSG + reprises sur provisions sur CSG - dotations aux provisions sur CSG - pertes sur créances irrécouvrables sur CSG Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social sur les revenus du capital Autres cotisations et contributions sociales diverses Impôts et taxes C.S.S.S. nette C.S.S.S. Contribution additionnelle à la CSSS Charges nettes liées au recouvrement sur la CSSS Redevance au titre de l'utilisation des fréquences (licence UMTS) Taxe sur les salaires | 12 687 11,6 10 598 5,3 10 662 5,0 -63 20 -8 -76 2 088 ++ 1 737 ++ 271 20,9 68 -48,3 13 4 144 24,7 1 980 49,8 977 ++ 1 059 1,7 -55 50 --2 114 4,7 | 12 173 -4,0 10 967 3,5 11 048 3,6 -81 0 -27 -55 1 207 -42,2 1 000 -42,4 194 -28,2 0 --12 4 981 20,2 2 453 23,9 1 498 ++ 1 020 -3,7 -65 37 -26,3 2 491 17,8 | 11 818 -2,9 10 622 -3,1 10 681 -3,3 -60 0 -5 -55 1 196 -0,9 990 -1,0 194 -0,2 0 --12 4 644 -6,8 808 --860 -42,6 0 ---52 37 -0,1 3 799 ++ | 12 001 1,5 10 811 1,8 10 870 1,8 -60 0 -5 -55 1 190 -0,5 992 0,2 186 -4,0 0 - 12 4 452 -4,1 568 -29,7 610 -29,1 0 - -42 37 0,0 3 848 1,3 |
-| › AUTRES PRODUITS NETS | 4 -- | 4 -3,2 | 5 17,0 | 5 0,0 |
-| › RÉSULTAT NET | -2 855 | -3 477 | -3 817 | -3 699 |
+|  | 2013 | 2013 % | 2014 | 2014 % | 2015 (p) | 2015 (p) % | 2016 (p) | 2016 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 19 690 | 4,5 | 20 635 | 4,8 | 20 283 | -1,7 | 20 156 | -0,6 |
+| TRANSFERTS NETS | 19 540 | 4,5 | 20 487 | 4,8 | 20 127 | -1,8 | 20 000 | -0,6 |
+| › Transferts des régimes de base avec les fonds | 19 262 | 4,4 | 20 195 | 4,8 | 19 802 | -1,9 | 19 661 | -0,7 |
+| ›› Prises en charge de cotisations | 12 207 | 7,1 | 12 908 | 5,7 | 12 707 | -1,6 | 12 956 | 2,0 |
+| ››› Au titre du service national | 26 | 6,7 | 28 | 10,3 | 29 | 2,0 | 29 | 2,0 |
+| ››› Au titre du chômage | 10 749 | 7,4 | 11 364 | 5,7 | 10 861 | -4,4 | 11 031 | 1,6 |
+| ››› Au titre de la maladie | 1 433 | 4,3 | 1 516 | 5,8 | 1 571 | 3,6 | 1 645 | 4,7 |
+| ››› Au titre de la formation professionnelle et des apprentis | 0 | - | 0 | - | 246 | - | 251 | 2,0 |
+| ›› Prises en charge de prestations | 7 054 | 0,0 | 7 287 | 3,3 | 7 095 | -2,6 | 6 705 | -5,5 |
+| ››› Au titre du minimum vieillesse | 3 106 | 0,3 | 3 111 | 0,2 | 3 154 | 1,4 | 3 176 | 0,7 |
+| ››› Majoration pour conjoint à charge | 49 | -10,0 | 44 | -9,6 | 41 | -7,1 | 39 | -4,9 |
+| ››› Au titre du minimum contributif | 3 900 | 0,0 | 3 900 | 0,0 | 3 900 | 0,0 | 3 490 | -10,5 |
+| ››› Prime exceptionnelle | 0 | - | 232 | - | 0 | -- | 0 | - |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 278 | 16,2 | 292 | 5,1 | 325 | 11,3 | 339 | 4,2 |
+| › AUTRES CHARGES NETTES | 150 | 6,4 | 148 | -1,5 | 156 | 5,2 | 157 | 0,6 |
+| ›› Frais d’assiette et de recouvrement (FAR) et dégrèvements | 94 | 12,0 | 91 | -2,8 | 98 | 7,7 | 99 | 0,5 |
+| ›› Autres | 56 | -1,9 | 57 | 0,8 | 58 | 1,4 | 58 | 0,7 |
+| PRODUITS NETS | 16 835 | 14,5 | 17 158 | 1,9 | 16 466 | -4,0 | 16 458 | 0,0 |
+| › CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 16 831 | 14,6 | 17 154 | 1,9 | 16 461 | -4,0 | 16 453 | 0,0 |
+| ›› CSG et autres contributions | 12 687 | 11,6 | 12 173 | -4,0 | 11 818 | -2,9 | 12 001 | 1,5 |
+| ››› CSG nette | 10 598 | 5,3 | 10 967 | 3,5 | 10 622 | -3,1 | 10 811 | 1,8 |
+| ›››› CSG | 10 662 | 5,0 | 11 048 | 3,6 | 10 681 | -3,3 | 10 870 | 1,8 |
+| ›››› Charges nettes liées au recouvrement sur la CSG | -63 |  | -81 |  | -60 |  | -60 |  |
+| ›››› \+ reprises sur provisions sur CSG | 20 |  | 0 |  | 0 |  | 0 |  |
+| ›››› - dotations aux provisions sur CSG | -8 |  | -27 |  | -5 |  | -5 |  |
+| ›››› - pertes sur créances irrécouvrables sur CSG | -76 |  | -55 |  | -55 |  | -55 |  |
+| ››› Contributions sociales diverses | 2 088 | \++ | 1 207 | -42,2 | 1 196 | -0,9 | 1 190 | -0,5 |
+| ›››› Forfait social | 1 737 | \++ | 1 000 | -42,4 | 990 | -1,0 | 992 | 0,2 |
+| ›››› Contributions sur avantages de retraite et de préretraite | 271 | 20,9 | 194 | -28,2 | 194 | -0,2 | 186 | -4,0 |
+| ›››› Prélèvement social sur les revenus du capital | 68 | -48,3 | 0 | -- | 0 | -- | 0 | - |
+| ›››› Autres cotisations et contributions sociales diverses | 13 |  | 12 |  | 12 |  | 12 |  |
+| ›› Impôts et taxes | 4 144 | 24,7 | 4 981 | 20,2 | 4 644 | -6,8 | 4 452 | -4,1 |
+| ››› C.S.S.S. nette | 1 980 | 49,8 | 2 453 | 23,9 | 808 | -- | 568 | -29,7 |
+| ›››› C.S.S.S. | 977 | \++ | 1 498 | \++ | 860 | -42,6 | 610 | -29,1 |
+| ›››› Contribution additionnelle à la CSSS | 1 059 | 1,7 | 1 020 | -3,7 | 0 | -- | 0 | - |
+| ›››› Charges nettes liées au recouvrement sur la CSSS | -55 |  | -65 |  | -52 |  | -42 |  |
+| ››› Redevance au titre de l'utilisation des fréquences (licence UMTS) | 50 | -- | 37 | -26,3 | 37 | -0,1 | 37 | 0,0 |
+| ››› Taxe sur les salaires | 2 114 | 4,7 | 2 491 | 17,8 | 3 799 | \++ | 3 848 | 1,3 |
+| › AUTRES PRODUITS NETS | 4 | -- | 4 | -3,2 | 5 | 17,0 | 5 | 0,0 |
+| RÉSULTAT NET | -2 855 |  | -3 477 |  | -3 817 |  | -3 699 |  |
 <!-- /tableau -->
 
 #### 4.5 • Les comptes du FSV
@@ -9064,26 +9157,58 @@ Encadré 2 ● La réforme du financement de la gestion de la MSA L'article 37 d
 <!-- tableau id=p191-t333 pages=191 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 2013 % | 2014 % | 2015 (p) % | 2016 (p) % | des salariés agricoles |
-| CHARGES NETTES | 6102 2,8 | 6298 3,2 | 6454 2,5 | 6567 1,8 |  |
-| PRESTATIONS SOCIALES NETTES | 5780 0,7 | 5776 -0,1 | 5771 -0,1 | 5756 -0,3 |  |
-| › Prestations légales nettes Prestations légales « vieillesse » Droits propres Retraite anticipée Âge légal et plus Pension inaptitude Pension invalidité Minimum vieillesse Majorations Droits dérivés Divers (dont versement forfaitaire unique) Prestations légales « veuvage » Dotations nettes aux provisions pour prestations légales et pertes Prestations extralégales | 5771 0,7 5768 0,8 4630 1,3 72 21,7 3695 1,8 383 -4,4 209 1,4 79 -3,1 192 -0,1 1122 -0,8 16 -26,1 3 5,4 0 10 -8,3 | 5766 -0,1 5761 -0,1 4657 0,6 105 46,8 3569 -3,4 486 26,9 229 9,4 77 -1,9 191 -0,7 1101 -1,8 2 --3 2,1 3 10 1,1 | 5762 -0,1 5758 0,0 4678 0,4 129 22,8 3712 4,0 356 -26,8 213 -6,7 77 0,2 191 -0,3 1079 -2,0 2 -2,9 2 -4,5 1 10 0,0 | 5746 -0,3 5743 -0,3 4684 0,1 139 7,8 3717 0,1 345 -2,9 215 0,8 76 -1,1 190 -0,2 1058 -1,9 2 -0,1 2 -1,4 1 10 0,0 |  |
-| › TRANSFERTS NETS | 183 ++ | 376 ++ | 535 42,3 | 666 24,5 |  |
-| › dont transferts d'équilibrage | 179 - | 371 ++ | 530 42,8 | 661 24,7 |  |
-| AUTRES CHARGES NETTES | 138 -27,7 | 146 5,5 | 148 1,4 | 146 -1,6 |  |
-| › Charges de gestion courante Autres | 134 -28,4 5 -1,9 | 144 7,9 2 -- | 146 1,4 2 -0,1 | 144 -1,6 2 0,0 |  |
-| PRODUITS NETS | 6144 3,8 | 6298 2,5 | 6454 2,5 | 6567 1,8 |  |
-| COTISATIONS NETTES, IMPÔTS ET PRODUITS AFFECTES | 3020 4,9 | 3159 4,6 | 3261 3,2 | 3364 3,2 |  |
-| › Cotisations sociales nettes Cotisations sociales des actifs Autres cotisations sociales Majorations et pénalités Charges nettes liées au recouvrement + reprises sur provisions sur cotisations -dotations aux provisions sur cotisations -pertes sur créances irrécouvrables sur cotisations Cotisations prises en charge par l’État Exonérations travailleurs occasionnels Autres exonérations Contributions, impôts et taxes Impôts et taxes affectés en compensation des exonérations dont droit de consommation des tabacs (Art. 575 A du CGI) Autres contributions, impôts et taxes | 2469 9,9 2478 10,0 0 --7 17,8 -17 96 -100 -13 187 5,7 151 4,9 36 9,4 365 -19,9 10 --354 -6,1 1 ++ | 2567 4,0 2578 4,0 1 ++ 7 1,7 -19 100 -106 -14 206 10,6 170 12,9 36 1,1 386 5,9 9 -6,1 377 6,5 0 -- | 2661 3,7 2672 3,6 1 0,8 8 5,3 -19 105 -109 -14 192 -6,9 146 -14,2 46 26,9 408 5,7 0 --408 8,3 0 -- | 2755 3,5 2766 3,5 1 0,8 8 3,6 -19 108 -113 -15 197 2,7 151 3,3 47 0,8 412 1,0 0 - 412 1,0 0 - |  |
-| TRANSFERTS NETS | 3100 2,9 | 3114 0,5 | 3168 1,7 | 3179 0,3 |  |
-| › Transferts entre régimes de base dont transferts de compensation démographique Transferts des régimes de base avec des fonds Prises en charge de cotisations Prises en charge de prestations dont au titre du minimum contributif | 2264 1,3 2262 3,1 836 7,7 107 ++ 729 -0,4 400 0,0 | 2256 -0,3 2254 -0,4 858 2,7 135 26,0 723 -0,8 400 0,0 | 2322 2,9 2320 2,9 846 -1,4 125 -7,9 721 -0,2 400 0,0 | 2410 3,8 2407 3,8 769 -9,1 130 4,1 639 -11,4 320 -20,0 |  |
-| › AUTRES PRODUITS NETS | 24 -11,0 | 24 0,9 | 25 0,5 | 24 -0,4 |  |
-| › RÉSULTAT NET | 43 | 0 | 0 | 0 |  |
-| › |  |  |  |  | e |
-| › Charges nettes avant transferts d'équilibrage Produits nets avant transferts d'équilibrage | 5 923 -0,2 6 144 4,6 | 5 926 0,1 6 298 2,5 | 5 924 0,0 6 454 2,5 | 5 906 -0,3 6 567 1,8 | gim |
-| › Résultat net avant transferts d'équilibrage | 222 | 371 | 530 | 661 |  |
+|  | 2013 | 2013 % | 2014 | 2014 % | 2015 (p) | 2015 (p) % | 2016 (p) | 2016 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 6102 | 2,8 | 6298 | 3,2 | 6454 | 2,5 | 6567 | 1,8 |
+| › PRESTATIONS SOCIALES NETTES | 5780 | 0,7 | 5776 | -0,1 | 5771 | -0,1 | 5756 | -0,3 |
+| ›› Prestations légales nettes | 5771 | 0,7 | 5766 | -0,1 | 5762 | -0,1 | 5746 | -0,3 |
+| ››› Prestations légales « vieillesse » | 5768 | 0,8 | 5761 | -0,1 | 5758 | 0,0 | 5743 | -0,3 |
+| ›››› Droits propres | 4630 | 1,3 | 4657 | 0,6 | 4678 | 0,4 | 4684 | 0,1 |
+| ››››› Retraite anticipée | 72 | 21,7 | 105 | 46,8 | 129 | 22,8 | 139 | 7,8 |
+| ››››› Âge légal et plus | 3695 | 1,8 | 3569 | -3,4 | 3712 | 4,0 | 3717 | 0,1 |
+| ››››› Pension inaptitude | 383 | -4,4 | 486 | 26,9 | 356 | -26,8 | 345 | -2,9 |
+| ››››› Pension invalidité | 209 | 1,4 | 229 | 9,4 | 213 | -6,7 | 215 | 0,8 |
+| ››››› Minimum vieillesse | 79 | -3,1 | 77 | -1,9 | 77 | 0,2 | 76 | -1,1 |
+| ››››› Majorations | 192 | -0,1 | 191 | -0,7 | 191 | -0,3 | 190 | -0,2 |
+| ›››› Droits dérivés | 1122 | -0,8 | 1101 | -1,8 | 1079 | -2,0 | 1058 | -1,9 |
+| ›››› Divers (dont versement forfaitaire unique) | 16 | -26,1 | 2 | -- | 2 | -2,9 | 2 | -0,1 |
+| ››› Prestations légales « veuvage » | 3 | 5,4 | 3 | 2,1 | 2 | -4,5 | 2 | -1,4 |
+| ››› Dotations nettes aux provisions pour prestations légales et pertes | 0 |  | 3 |  | 1 |  | 1 |  |
+| ›› Prestations extralégales | 10 | -8,3 | 10 | 1,1 | 10 | 0,0 | 10 | 0,0 |
+| › TRANSFERTS NETS | 183 | \++ | 376 | \++ | 535 | 42,3 | 666 | 24,5 |
+| ›› dont transferts d'équilibrage | 179 | - | 371 | \++ | 530 | 42,8 | 661 | 24,7 |
+| › AUTRES CHARGES NETTES | 138 | -27,7 | 146 | 5,5 | 148 | 1,4 | 146 | -1,6 |
+| ›› Charges de gestion courante | 134 | -28,4 | 144 | 7,9 | 146 | 1,4 | 144 | -1,6 |
+| ›› Autres | 5 | -1,9 | 2 | -- | 2 | -0,1 | 2 | 0,0 |
+| PRODUITS NETS | 6144 | 3,8 | 6298 | 2,5 | 6454 | 2,5 | 6567 | 1,8 |
+| › COTISATIONS NETTES, IMPÔTS ET PRODUITS AFFECTES | 3020 | 4,9 | 3159 | 4,6 | 3261 | 3,2 | 3364 | 3,2 |
+| ›› Cotisations sociales nettes | 2469 | 9,9 | 2567 | 4,0 | 2661 | 3,7 | 2755 | 3,5 |
+| ››› Cotisations sociales des actifs | 2478 | 10,0 | 2578 | 4,0 | 2672 | 3,6 | 2766 | 3,5 |
+| ››› Autres cotisations sociales | 0 | -- | 1 | \++ | 1 | 0,8 | 1 | 0,8 |
+| ››› Majorations et pénalités | 7 | 17,8 | 7 | 1,7 | 8 | 5,3 | 8 | 3,6 |
+| ››› Charges nettes liées au recouvrement | -17 |  | -19 |  | -19 |  | -19 |  |
+| ›››› \+ reprises sur provisions sur cotisations | 96 |  | 100 |  | 105 |  | 108 |  |
+| ›››› -dotations aux provisions sur cotisations | -100 |  | -106 |  | -109 |  | -113 |  |
+| ›››› -pertes sur créances irrécouvrables sur cotisations | -13 |  | -14 |  | -14 |  | -15 |  |
+| ›› Cotisations prises en charge par l’État | 187 | 5,7 | 206 | 10,6 | 192 | -6,9 | 197 | 2,7 |
+| ››› Exonérations travailleurs occasionnels | 151 | 4,9 | 170 | 12,9 | 146 | -14,2 | 151 | 3,3 |
+| ››› Autres exonérations | 36 | 9,4 | 36 | 1,1 | 46 | 26,9 | 47 | 0,8 |
+| ›› Contributions, impôts et taxes | 365 | -19,9 | 386 | 5,9 | 408 | 5,7 | 412 | 1,0 |
+| ››› Impôts et taxes affectés en compensation des exonérations | 10 | -- | 9 | -6,1 | 0 | -- | 0 | - |
+| ››› dont droit de consommation des tabacs (Art. 575 A du CGI) | 354 | -6,1 | 377 | 6,5 | 408 | 8,3 | 412 | 1,0 |
+| ››› Autres contributions, impôts et taxes | 1 | \++ | 0 | -- | 0 | -- | 0 | - |
+| › TRANSFERTS NETS | 3100 | 2,9 | 3114 | 0,5 | 3168 | 1,7 | 3179 | 0,3 |
+| ›› Transferts entre régimes de base | 2264 | 1,3 | 2256 | -0,3 | 2322 | 2,9 | 2410 | 3,8 |
+| ››› dont transferts de compensation démographique | 2262 | 3,1 | 2254 | -0,4 | 2320 | 2,9 | 2407 | 3,8 |
+| ›› Transferts des régimes de base avec des fonds | 836 | 7,7 | 858 | 2,7 | 846 | -1,4 | 769 | -9,1 |
+| ››› Prises en charge de cotisations | 107 | \++ | 135 | 26,0 | 125 | -7,9 | 130 | 4,1 |
+| ››› Prises en charge de prestations | 729 | -0,4 | 723 | -0,8 | 721 | -0,2 | 639 | -11,4 |
+| ›››› dont au titre du minimum contributif | 400 | 0,0 | 400 | 0,0 | 400 | 0,0 | 320 | -20,0 |
+| › AUTRES PRODUITS NETS | 24 | -11,0 | 24 | 0,9 | 25 | 0,5 | 24 | -0,4 |
+| RÉSULTAT NET | 43 |  | 0 |  | 0 |  | 0 |  |
+| Charges nettes avant transferts d'équilibrage | 5 923 | -0,2 | 5 926 | 0,1 | 5 924 | 0,0 | 5 906 | -0,3 |
+| Produits nets avant transferts d'équilibrage | 6 144 | 4,6 | 6 298 | 2,5 | 6 454 | 2,5 | 6 567 | 1,8 |
+| Résultat net avant transferts d'équilibrage | 222 |  | 371 |  | 530 |  | 661 |  |
 
 - **Source** : DSS/SDEPF/6A – MSA
 <!-- /tableau -->

@@ -1275,9 +1275,9 @@ Indicateur n°9 : Part des nouvelles pensions du régime général portées au m
 <!-- tableau id=p048-t346 pages=48 -->
 - **Titre** : Montants et flux de bénéficiaires du minimum contributif
 
-| Montant mensuel en | 2004 › 542,58 / | 2005 › 553,44 / | 2006 › 563,40 / | 2007 › 573,54 / | 2008 › 579,85 / | 2009 › 590,33 / | 2010 › 595,64 / | 2011 › 608,15/ |
+|  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| euros* | 558,86 | 570,04 | 597,71 | 608,47 | 633,61 | 645,07 | 650,87 | 664,54 |
+| Montant mensuel en euros* | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | 590,33 / 645,07 | 595,64 / 650,87 | 608,15/ 664,54 |
 | Effectifs portés au minimum contributif, en flux | 251 100 | 255 400 | 293 200 | 309 700 | 326 580 | 307 500 | 311 500 | 277 300 |
 | Part des flux portés au minimum contributif | 38% | 40% | 41% | 41% | 42% | 45% | 43% | 46% |
 

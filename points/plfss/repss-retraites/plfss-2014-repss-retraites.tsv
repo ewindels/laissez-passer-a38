@@ -1,0 +1,28 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p048-t346	*	*			edition:2014 prestation:minimum-contributif publication:plfss regime:regime-general statut:realisation
+p048-t346	*	1			exercice:2004
+p048-t346	*	2			exercice:2005
+p048-t346	*	3			exercice:2006
+p048-t346	*	4			exercice:2007
+p048-t346	*	5			exercice:2008
+p048-t346	*	6			exercice:2009
+p048-t346	*	7			exercice:2010
+p048-t346	*	8			exercice:2011
+p048-t346	1	*			grandeur:nouveaux-beneficiaires unite:retraite
+p048-t346	2	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
+p048-t346	1	1	251100		
+p048-t346	1	2	255400		
+p048-t346	1	3	293200		
+p048-t346	1	4	309700		
+p048-t346	1	5	326580		
+p048-t346	1	6	307500		
+p048-t346	1	7	311500		
+p048-t346	1	8	277300		
+p048-t346	2	1	38		
+p048-t346	2	2	40		
+p048-t346	2	3	41		
+p048-t346	2	4	41		
+p048-t346	2	5	42		
+p048-t346	2	6	45		
+p048-t346	2	7	43		
+p048-t346	2	8	46		

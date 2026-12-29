@@ -26,3 +26,9 @@ valeurs:
     nom: "Ensemble des régimes de non-salariés"
   regime-minier:
     nom: Régime minier
+  independants:
+    nom: Régime des indépendants (RSI, puis sécurité sociale des indépendants)
+    # intégré au régime général en 2018 : ensuite, `regime-general` le comprend
+  regime-general-et-independants:
+    nom: Régime général et indépendants
+    # seulement quand la source donne la même année avec et sans les indépendants (« 2017 pro forma »)

@@ -1,0 +1,73 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p156-t097	*	*			statut:realisation
+p156-t097	*	1			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p156-t097	*	2			exercice:2020 grandeur:beneficiaires unite:retraite
+p156-t097	0	*			prestation:minimum-contributif regime:regime-general
+p156-t097	1	*			prestation:minimum-contributif regime:msa
+p156-t097	2	*			prestation:minimum-garanti regime:cnracl
+p156-t097	3	*			prestation:minimum-garanti regime:sre
+p156-t097	4	*			prestation:pension-majoree-de-reference regime:msa
+p156-t097	5	*			prestation:complement-differentiel-rco regime:msa
+p156-t097	0	1	110		exercice:2020
+p156-t097	0	2	4900000		
+p156-t097	1	1	40		exercice:2019
+p156-t097	1	2	1120000		
+p156-t097	2	1	230		exercice:2020
+p156-t097	2	2	490000		
+p156-t097	3	1	130		exercice:2020
+p156-t097	3	2	170000		
+p156-t097	4	1	70		exercice:2020
+p156-t097	4	2	150000		
+p156-t097	5	1	50		exercice:2020
+p156-t097	5	2	220000		
+p156-t328	*	*			exercice:2020 grandeur:depense statut:realisation unite:euro
+p156-t328	0	1	6390000000	1000000000	prestation:minimum-contributif regime:regime-general
+p156-t328	1	1	560000000	1000000000	prestation:minimum-contributif regime:msa
+p156-t328	2	1	1340000000	1000000000	prestation:minimum-garanti regime:cnracl
+p156-t328	3	1	340000000	1000000000	prestation:minimum-garanti regime:sre
+p156-t328	4	1	120000000	1000000000	prestation:pension-majoree-de-reference regime:msa
+p156-t328	5	1	120000000	1000000000	prestation:complement-differentiel-rco regime:msa
+p156-t328	6	1	8900000000	1000000000	prestation:minima-de-pension
+p156-t339	*	*			edition:2021 grandeur:nouveaux-beneficiaires publication:ccss statut:realisation unite:retraite
+p156-t339	0	1	121100		exercice:2019 prestation:minimum-contributif regime:regime-general
+p156-t339	1	1	7100		exercice:2020 prestation:minimum-contributif regime:msa
+p156-t339	2	1	16400		exercice:2019 prestation:minimum-garanti regime:cnracl
+p156-t339	3	1	2600		exercice:2019 prestation:minimum-garanti regime:sre
+p156-t339	4	1	3300		exercice:2020 prestation:pension-majoree-de-reference regime:msa
+p156-t339	5	1	4500		exercice:2020 prestation:complement-differentiel-rco regime:msa
+p158-t460	*	*			statut:realisation unite:pourcentage
+p158-t460	*	2			sexe:hommes
+p158-t460	*	3			sexe:femmes
+p158-t460	0	*			exercice:2020 grandeur:part-de-beneficiaires-parmi-les-retraites prestation:minimum-contributif regime:regime-general
+p158-t460	1	*			exercice:2020 grandeur:part-de-beneficiaires-parmi-les-retraites prestation:minimum-garanti regime:sre
+p158-t460	2	*			exercice:2020 grandeur:part-de-beneficiaires-parmi-les-retraites prestation:minimum-garanti regime:cnracl
+p158-t460	3	*			edition:2021 exercice:2019 grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites prestation:minimum-contributif publication:ccss regime:regime-general
+p158-t460	4	*			exercice:2019 grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites prestation:minimum-garanti regime:sre
+p158-t460	5	*			exercice:2019 grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites prestation:minimum-garanti regime:cnracl
+p158-t460	0	2	21		
+p158-t460	0	3	47		
+p158-t460	0	4	35		
+p158-t460	1	2	7		
+p158-t460	1	3	14		
+p158-t460	1	4	10		
+p158-t460	2	2	32		
+p158-t460	2	3	41		
+p158-t460	2	4	38		
+p158-t460	3	2	11		
+p158-t460	3	3	28		
+p158-t460	3	4	20		
+p158-t460	4	2	4		
+p158-t460	4	3	5		
+p158-t460	4	4	5		
+p158-t460	5	2	24		
+p158-t460	5	3	24		
+p158-t460	5	4	24		
+p175-t095	*	*			exercice:2019 financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif regime:regime-general statut:realisation
+p175-t095	79	1	889000000	1000000	unite:euro
+p175-t095	79	2	-44.3		calcul:evolution-annuelle unite:pourcentage
+p187-t471	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
+p187-t471	11	1	967000000	1000000	exercice:2019 statut:realisation unite:euro
+p187-t471	11	2	-44.3		calcul:evolution-annuelle exercice:2019 statut:realisation unite:pourcentage
+p187-t471	11	3	0	1000000	exercice:2020 statut:realisation unite:euro
+p187-t471	11	5	0	1000000	edition:2021 exercice:2021 publication:ccss statut:prevision unite:euro
+p187-t471	11	7	0	1000000	edition:2021 exercice:2022 publication:ccss statut:prevision unite:euro

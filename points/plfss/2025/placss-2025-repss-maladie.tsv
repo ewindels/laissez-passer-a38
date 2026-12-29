@@ -73,11 +73,11 @@ p221-t199	*	8			exercice:2017
 p221-t199	*	9			exercice:2018
 p221-t199	*	10			exercice:2019
 p221-t199	*	11			exercice:2020
-p221-t199	*	12			edition:2025 exercice:2021 publication:plfss
-p221-t199	*	13			edition:2025 exercice:2022 publication:plfss
-p221-t199	*	14			edition:2025 exercice:2023 publication:plfss
-p221-t199	*	15			edition:2025 exercice:2024 publication:plfss
-p221-t199	*	16			edition:2025 exercice:2025 publication:plfss
+p221-t199	*	12			edition:2025 exercice:2021 publication:placss
+p221-t199	*	13			edition:2025 exercice:2022 publication:placss
+p221-t199	*	14			edition:2025 exercice:2023 publication:placss
+p221-t199	*	15			edition:2025 exercice:2024 publication:placss
+p221-t199	*	16			edition:2025 exercice:2025 publication:placss
 p221-t199	0	*			dispositif:participations-forfaitaires
 p221-t199	1	*			dispositif:franchises-medicales
 p221-t199	2	*			dispositif:franchises-et-participations-forfaitaires
@@ -141,11 +141,11 @@ p221-t285	*	8			exercice:2017
 p221-t285	*	9			exercice:2018
 p221-t285	*	10			exercice:2019
 p221-t285	*	11			exercice:2020
-p221-t285	*	12			edition:2025 exercice:2021 publication:plfss
-p221-t285	*	13			edition:2025 exercice:2022 publication:plfss
-p221-t285	*	14			edition:2025 exercice:2023 publication:plfss
-p221-t285	*	15			edition:2025 exercice:2024 publication:plfss
-p221-t285	*	16			edition:2025 exercice:2025 publication:plfss
+p221-t285	*	12			edition:2025 exercice:2021 publication:placss
+p221-t285	*	13			edition:2025 exercice:2022 publication:placss
+p221-t285	*	14			edition:2025 exercice:2023 publication:placss
+p221-t285	*	15			edition:2025 exercice:2024 publication:placss
+p221-t285	*	16			edition:2025 exercice:2025 publication:placss
 p221-t285	1	*			dispositif:participations-forfaitaires grandeur:montant-constate
 p221-t285	2	*			dispositif:participations-forfaitaires grandeur:montant-recouvre
 p221-t285	4	*			dispositif:franchises-medicales grandeur:montant-constate

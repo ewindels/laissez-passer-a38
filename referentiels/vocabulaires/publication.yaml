@@ -10,6 +10,8 @@ valeurs:
     nom: Projet de loi de règlement
   plfss:
     nom: Projet de loi de financement de la sécurité sociale
+  placss:
+    nom: Projet de loi d'approbation des comptes de la sécurité sociale
   ccss:
     nom: Commission des comptes de la sécurité sociale
   rapport:

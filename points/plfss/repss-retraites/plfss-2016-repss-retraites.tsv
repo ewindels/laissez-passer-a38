@@ -1,0 +1,51 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p046-t519	*	*			edition:2016 prestation:minimum-contributif publication:plfss regime:regime-general statut:realisation
+p046-t519	*	1			exercice:2006
+p046-t519	*	2			exercice:2007
+p046-t519	*	3			exercice:2008
+p046-t519	*	4			exercice:2009
+p046-t519	*	5			exercice:2010
+p046-t519	*	6			exercice:2011
+p046-t519	*	7			exercice:2012
+p046-t519	*	8			exercice:2013
+p046-t519	*	9			exercice:2014
+p046-t519	1	*			grandeur:nouveaux-beneficiaires unite:retraite
+p046-t519	2	*			grandeur:nouveaux-beneficiaires sexe:hommes unite:retraite
+p046-t519	3	*			grandeur:nouveaux-beneficiaires sexe:femmes unite:retraite
+p046-t519	4	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
+p046-t519	1	1	293200		
+p046-t519	1	2	309700		
+p046-t519	1	3	326580		
+p046-t519	1	4	307500		
+p046-t519	1	5	313252		
+p046-t519	1	6	280582		
+p046-t519	1	7	154521		
+p046-t519	1	8	162960		
+p046-t519	1	9	111802		
+p046-t519	2	1	105711		
+p046-t519	2	2	106952		
+p046-t519	2	3	113238		
+p046-t519	2	4	99270		
+p046-t519	2	5	103596		
+p046-t519	2	6	91820		
+p046-t519	2	7	34086		
+p046-t519	2	8	35521		
+p046-t519	2	9	21689		
+p046-t519	3	1	189713		
+p046-t519	3	2	205407		
+p046-t519	3	3	217105		
+p046-t519	3	4	209462		
+p046-t519	3	5	209656		
+p046-t519	3	6	188762		
+p046-t519	3	7	120435		
+p046-t519	3	8	127439		
+p046-t519	3	9	90113		
+p046-t519	4	1	41		
+p046-t519	4	2	41		
+p046-t519	4	3	42		
+p046-t519	4	4	45		
+p046-t519	4	5	43		
+p046-t519	4	6	46		
+p046-t519	4	7	27		
+p046-t519	4	8	24		
+p046-t519	4	9	19		

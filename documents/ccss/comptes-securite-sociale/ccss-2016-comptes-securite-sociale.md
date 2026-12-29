@@ -7495,19 +7495,49 @@ Encadré 2 ● Le fonds de solidarité vieillesse (FSV) Le fonds de solidarité 
 <!-- tableau id=p161-t362 pages=161 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2014 % | 2 015 % | 2016 (p) % | 2017 (p) % |
-| CHARGES NETTES | 20 618 4,8 | 20 521 -0,5 | 20 316 -1,0 | 20 595 1,4 |
-| TRANSFERTS NETS | 20 487 4,8 | 20 385 -0,5 | 20 182 -1,0 | 20 461 1,4 |
-| › Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du chômage Au titre de la maladie Au titre de la formation professionnelle Au titre des périodes d'apprentissage Au titre du service national Prises en charge de prestations Au titre du minimum vieillesse Majoration pour conjoint à charge Au titre du minimum contributif Prime exceptionnelle Transferts avec les régimes complémentaires (au titre du chômage) | 20 195 4,8 12 908 5,7 11 364 5,7 1 516 5,8 0 - 0 - 28 10,3 7 287 3,3 3 111 0,2 44 -9,6 3 900 0,0 232 - 292 5,1 | 20 060 -0,7 12 977 0,5 11 038 -2,9 1 586 4,6 233 - 93 - 27 -3,8 7 083 -2,8 3 143 1,0 40 -10,0 3 900 0,0 0 --325 11,3 | 19 829 -1,1 13 217 1,8 11 193 1,4 1 665 5,0 237 1,8 94 1,8 28 1,8 6 613 -6,6 3 099 -1,4 37 -5,6 3 477 -10,9 0 - 353 8,6 | 20 086 1,3 13 460 1,8 11 368 1,6 1 729 3,9 240 1,1 95 1,1 28 1,1 6 626 0,2 3 111 0,4 35 -6,0 3 479 0,1 0 - 375 6,3 |
-| AUTRES CHARGES NETTES | 131 -0,2 | 136 4,3 | 134 -1,9 | 134 0,4 |
-| › Frais d’assiette et de recouvrement (FAR) Autres | 74 -0,9 57 0,8 | 79 7,4 57 0,3 | 77 -3,2 57 0,0 | 77 0,7 57 0,0 |
-| PRODUITS NETS | 17 141 1,9 | 16 615 -3,1 | 16 541 -0,4 | 16 641 0,6 |
-| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 17 137 1,9 | 16 612 -3,1 | 16 538 -0,4 | 16 638 0,6 |
-| › CSG brute sur revenus d'activité sur revenus de remplacement sur revenus du capital sur autres revenus, majorations et pénalités Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social sur les revenus du capital Autres cotisations et contributions sociales diverses Impôts et taxes bruts C.S.S.S. Taxe sur les salaires Autres impôts et taxes Charges liées au non-recouvrement - sur la CSG - sur la CSSS - sur les revenus du capital - sur les autres contributions, impôts et taxes | 11 048 3,6 7 701 4,1 2 259 6,5 1 016 -5,3 72 0,7 1 207 -42,2 1 000 -42,4 194 -28,2 0 --12 -4,9 5 046 20,2 2 518 23,7 2 491 17,8 37 -26,3 -163 -64 -59 -35 -5 | 10 835 -1,9 7 527 -2,3 2 257 -0,1 982 -3,3 69 -4,3 1 242 2,9 1 003 0,3 224 15,2 0 --15 24,5 4 598 -8,9 809 --3 752 ++ 37 0,6 -62 -58 15 -16 -3 | 9 513 -12,2 0 --0 --9 513 ++ 0 --6 936 ++ 0 --225 0,4 6 696 ++ 15 -0,3 378 --0 --342 --37 -0,7 -289 -51 43 -278 -3 | 9 565 0,6 0 - 0 - 9 565 0,6 0 - 6 978 0,6 0 - 230 2,4 6 733 0,6 15 0,0 385 1,9 0 - 349 2,1 37 0,0 -291 -13 0 -276 -3 |
-| › AUTRES PRODUITS NETS | 4 -4,3 | 3 -22,8 | 3 -0,3 | 3 0,0 |
-| › RÉSULTAT NET | -3 477 | -3 906 | -3 775 | -3 954 |
+|  | 2014 | 2014 % | 2015 | 2015 % | 2016 (p) | 2016 (p) % | 2017 (p) | 2017 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 20 618 | 4,8 | 20 521 | -0,5 | 20 316 | -1,0 | 20 595 | 1,4 |
+| TRANSFERTS NETS | 20 487 | 4,8 | 20 385 | -0,5 | 20 182 | -1,0 | 20 461 | 1,4 |
+| › Transferts des régimes de base avec les fonds | 20 195 | 4,8 | 20 060 | -0,7 | 19 829 | -1,1 | 20 086 | 1,3 |
+| ›› Prises en charge de cotisations | 12 908 | 5,7 | 12 977 | 0,5 | 13 217 | 1,8 | 13 460 | 1,8 |
+| ››› Au titre du chômage | 11 364 | 5,7 | 11 038 | -2,9 | 11 193 | 1,4 | 11 368 | 1,6 |
+| ››› Au titre de la maladie | 1 516 | 5,8 | 1 586 | 4,6 | 1 665 | 5,0 | 1 729 | 3,9 |
+| ››› Au titre de la formation professionnelle | 0 | - | 233 | - | 237 | 1,8 | 240 | 1,1 |
+| ››› Au titre des périodes d'apprentissage | 0 | - | 93 | - | 94 | 1,8 | 95 | 1,1 |
+| ››› Au titre du service national | 28 | 10,3 | 27 | -3,8 | 28 | 1,8 | 28 | 1,1 |
+| ›› Prises en charge de prestations | 7 287 | 3,3 | 7 083 | -2,8 | 6 613 | -6,6 | 6 626 | 0,2 |
+| ››› Au titre du minimum vieillesse | 3 111 | 0,2 | 3 143 | 1,0 | 3 099 | -1,4 | 3 111 | 0,4 |
+| ››› Majoration pour conjoint à charge | 44 | -9,6 | 40 | -10,0 | 37 | -5,6 | 35 | -6,0 |
+| ››› Au titre du minimum contributif | 3 900 | 0,0 | 3 900 | 0,0 | 3 477 | -10,9 | 3 479 | 0,1 |
+| ››› Prime exceptionnelle | 232 | - | 0 | -- | 0 | - | 0 | - |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 292 | 5,1 | 325 | 11,3 | 353 | 8,6 | 375 | 6,3 |
+| › AUTRES CHARGES NETTES | 131 | -0,2 | 136 | 4,3 | 134 | -1,9 | 134 | 0,4 |
+| ›› Frais d’assiette et de recouvrement (FAR) | 74 | -0,9 | 79 | 7,4 | 77 | -3,2 | 77 | 0,7 |
+| ›› Autres | 57 | 0,8 | 57 | 0,3 | 57 | 0,0 | 57 | 0,0 |
+| PRODUITS NETS | 17 141 | 1,9 | 16 615 | -3,1 | 16 541 | -0,4 | 16 641 | 0,6 |
+| › CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 17 137 | 1,9 | 16 612 | -3,1 | 16 538 | -0,4 | 16 638 | 0,6 |
+| ›› CSG brute | 11 048 | 3,6 | 10 835 | -1,9 | 9 513 | -12,2 | 9 565 | 0,6 |
+| ››› sur revenus d'activité | 7 701 | 4,1 | 7 527 | -2,3 | 0 | -- | 0 | - |
+| ››› sur revenus de remplacement | 2 259 | 6,5 | 2 257 | -0,1 | 0 | -- | 0 | - |
+| ››› sur revenus du capital | 1 016 | -5,3 | 982 | -3,3 | 9 513 | \++ | 9 565 | 0,6 |
+| ››› sur autres revenus, majorations et pénalités | 72 | 0,7 | 69 | -4,3 | 0 | -- | 0 | - |
+| ›› Contributions sociales diverses | 1 207 | -42,2 | 1 242 | 2,9 | 6 936 | \++ | 6 978 | 0,6 |
+| ››› Forfait social | 1 000 | -42,4 | 1 003 | 0,3 | 0 | -- | 0 | - |
+| ››› Contributions sur avantages de retraite et de préretraite | 194 | -28,2 | 224 | 15,2 | 225 | 0,4 | 230 | 2,4 |
+| ››› Prélèvement social sur les revenus du capital | 0 | -- | 0 | -- | 6 696 | \++ | 6 733 | 0,6 |
+| ››› Autres cotisations et contributions sociales diverses | 12 | -4,9 | 15 | 24,5 | 15 | -0,3 | 15 | 0,0 |
+| ›› Impôts et taxes bruts | 5 046 | 20,2 | 4 598 | -8,9 | 378 | -- | 385 | 1,9 |
+| ››› C.S.S.S. | 2 518 | 23,7 | 809 | -- | 0 | -- | 0 | - |
+| ››› Taxe sur les salaires | 2 491 | 17,8 | 3 752 | \++ | 342 | -- | 349 | 2,1 |
+| ››› Autres impôts et taxes | 37 | -26,3 | 37 | 0,6 | 37 | -0,7 | 37 | 0,0 |
+| ›› Charges liées au non-recouvrement | -163 |  | -62 |  | -289 |  | -291 |  |
+| ››› - sur la CSG | -64 |  | -58 |  | -51 |  | -13 |  |
+| ››› - sur la CSSS | -59 |  | 15 |  | 43 |  | 0 |  |
+| ››› - sur les revenus du capital | -35 |  | -16 |  | -278 |  | -276 |  |
+| ››› - sur les autres contributions, impôts et taxes | -5 |  | -3 |  | -3 |  | -3 |  |
+| › AUTRES PRODUITS NETS | 4 | -4,3 | 3 | -22,8 | 3 | -0,3 | 3 | 0,0 |
+| RÉSULTAT NET | -3 477 |  | -3 906 |  | -3 775 |  | -3 954 |  |
 <!-- /tableau -->
 
 ##### 4.6 • Les comptes du FSV

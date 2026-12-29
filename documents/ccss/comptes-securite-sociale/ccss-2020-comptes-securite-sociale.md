@@ -6469,21 +6469,45 @@ Encadré 1 ● Evolution du périmètre des dépenses du fonds et de la structur
 <!-- tableau id=p161-t461 pages=161 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 2018 % | 2019 % | 2020 (p) % |  | 2021 % |  |  |
-| CHARGES NETTES | 18 968 -3,0 | 18 767 -1,1 | 19 667 4,8 |  | 19 156 -2,6 |  | d |
-| TRANSFERTS NETS | 18 812 -3,2 | 18 615 -1,0 | 19 531 4,9 |  | 19 020 -2,6 |  |  |
-| Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du chômage Au titre de la maladie Au titre de la formation professionnelle Au titre des périodes d'apprentissage Au titre du service national Au titre des périodes d'activité partielle Prises en charge de prestations Au titre du minimum vieillesse Au titre du minimum contributif | 18 473 -3,2 13 501 0,1 11 464 -0,4 1 820 4,0 184 -10,6 0 --33 5,7 0 - 4 971 -11,1 3 234 5,0 1 737 -30,9 | 18 293 -1,0 13 728 1,7 11 618 1,3 1 886 3,6 189 2,3 0 --34 3,6 0 - 4 566 -8,2 3 599 11,3 967 -44,3 | 19 177 4,8 15 229 10,9 12 664 9,0 2 094 11,0 191 1,2 0 1,2 35 1,2 245 - 3 948 -13,5 3 948 9,7 0 -- |  | 18 675 -2,6 14 657 -3,8 12 371 -2,3 2 059 -1,7 192 0,7 0 0,7 35 0,7 0 --4 019 1,8 4 019 1,8 0 - |  |  |
-| › Autres prises en charge de prestations | 0 ++ | 0 -- | 0 | - | 0 | - |  |
-| › Transferts avec les régimes complémentaires (au titre du chômage) | 339 -3,6 | 322 -5,2 | 354 10,1 |  | 345 -2,7 |  |  |
-| AUTRES CHARGES NETTES | 155 22,9 | 152 -2,5 | 135 -10,7 |  | 136 0,4 |  |  |
-| › Frais d’assiette et de recouvrement (FAR) Autres | 87 3,3 68 ++ | 62 -28,5 89 30,8 | 57 -8,2 78 -12,5 |  | 58 0,8 78 0,0 |  |  |
-| PRODUITS NETS | 17 216 3,6 | 17 214 0,0 | 16 470 -4,3 |  | 16 726 1,6 |  |  |
-| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 17 176 3,3 | 17 211 0,2 | 16 467 -4,3 |  | 16 723 1,6 |  |  |
-| › CSG brute sur revenus d'activité sur revenus de remplacement sur revenus du capital sur les revenus du patrimoine sur les revenus des placements sur autres revenus, majorations et pénalités Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social et de solidarité sur les revenus du capital Autres cotisations et contributions sociales diverses Impôts et taxes bruts C.S.S.S. Charges liées au non-recouvrement | 13 048 29,7 -10 --0 --13 055 29,5 5 991 28,1 7 065 30,6 3 -37,0 4 388 -35,4 -1 ---12 22,0 4 399 -34,9 1 ---8 ---8 -35,8 -251 | 17 402 33,4 -4 --4 929 --12 476 -4,4 5 715 -4,6 6 761 -4,3 2 -36,8 9 ---1 46,0 -2 --12 --0 ---2 ---2 ---197,6 | 16 666 -4,2 0 --5 205 5,6 11 461 -8,1 5 800 1,5 5 660 -16,3 0 --0 --0 --0 --0 --0 --0 --0 ---199 |  | 16 918 1,5 0 - 5 362 3,0 11 556 0,8 5 710 -1,6 5 845 3,3 0 - 0 - 0 - 0 - 0 - 0 - 0 - 0 - -195 |  |  |
-| › AUTRES PRODUITS NETS | 40 ++ | 2 -- | 2 0,0 |  | 3 34,3 |  |  |
-| › RÉSULTAT NET | -1 751 | -1 553 | -3 197 |  | -2 430 |  |  |
+|  | 2018 | 2018 % | 2019 | 2019 % | 2020 (p) | 2020 (p) % | 2021 | 2021 % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 18 968 | -3,0 | 18 767 | -1,1 | 19 667 | 4,8 | 19 156 | -2,6 |
+| TRANSFERTS NETS | 18 812 | -3,2 | 18 615 | -1,0 | 19 531 | 4,9 | 19 020 | -2,6 |
+| › Transferts des régimes de base avec les fonds | 18 473 | -3,2 | 18 293 | -1,0 | 19 177 | 4,8 | 18 675 | -2,6 |
+| ›› Prises en charge de cotisations | 13 501 | 0,1 | 13 728 | 1,7 | 15 229 | 10,9 | 14 657 | -3,8 |
+| ››› Au titre du chômage | 11 464 | -0,4 | 11 618 | 1,3 | 12 664 | 9,0 | 12 371 | -2,3 |
+| ››› Au titre de la maladie | 1 820 | 4,0 | 1 886 | 3,6 | 2 094 | 11,0 | 2 059 | -1,7 |
+| ››› Au titre de la formation professionnelle | 184 | -10,6 | 189 | 2,3 | 191 | 1,2 | 192 | 0,7 |
+| ››› Au titre des périodes d'apprentissage | 0 | -- | 0 | -- | 0 | 1,2 | 0 | 0,7 |
+| ››› Au titre du service national | 33 | 5,7 | 34 | 3,6 | 35 | 1,2 | 35 | 0,7 |
+| ››› Au titre des périodes d'activité partielle | 0 | - | 0 | - | 245 | - | 0 | -- |
+| ›› Prises en charge de prestations | 4 971 | -11,1 | 4 566 | -8,2 | 3 948 | -13,5 | 4 019 | 1,8 |
+| ››› Au titre du minimum vieillesse | 3 234 | 5,0 | 3 599 | 11,3 | 3 948 | 9,7 | 4 019 | 1,8 |
+| ››› Au titre du minimum contributif | 1 737 | -30,9 | 967 | -44,3 | 0 | -- | 0 | - |
+| ››› Autres prises en charge de prestations | 0 | \++ | 0 | -- | 0 | - | 0 | - |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 339 | -3,6 | 322 | -5,2 | 354 | 10,1 | 345 | -2,7 |
+| › AUTRES CHARGES NETTES | 155 | 22,9 | 152 | -2,5 | 135 | -10,7 | 136 | 0,4 |
+| ›› Frais d’assiette et de recouvrement (FAR) | 87 | 3,3 | 62 | -28,5 | 57 | -8,2 | 58 | 0,8 |
+| ›› Autres | 68 | \++ | 89 | 30,8 | 78 | -12,5 | 78 | 0,0 |
+| PRODUITS NETS | 17 216 | 3,6 | 17 214 | 0,0 | 16 470 | -4,3 | 16 726 | 1,6 |
+| › CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 17 176 | 3,3 | 17 211 | 0,2 | 16 467 | -4,3 | 16 723 | 1,6 |
+| ›› CSG brute | 13 048 | 29,7 | 17 402 | 33,4 | 16 666 | -4,2 | 16 918 | 1,5 |
+| ››› sur revenus d'activité | -10 | -- | -4 | -- | 0 | -- | 0 | - |
+| ››› sur revenus de remplacement | 0 | -- | 4 929 | -- | 5 205 | 5,6 | 5 362 | 3,0 |
+| ››› sur revenus du capital | 13 055 | 29,5 | 12 476 | -4,4 | 11 461 | -8,1 | 11 556 | 0,8 |
+| ›››› sur les revenus du patrimoine | 5 991 | 28,1 | 5 715 | -4,6 | 5 800 | 1,5 | 5 710 | -1,6 |
+| ›››› sur les revenus des placements | 7 065 | 30,6 | 6 761 | -4,3 | 5 660 | -16,3 | 5 845 | 3,3 |
+| ››› sur autres revenus, majorations et pénalités | 3 | -37,0 | 2 | -36,8 | 0 | -- | 0 | - |
+| ›› Contributions sociales diverses | 4 388 | -35,4 | 9 | -- | 0 | -- | 0 | - |
+| ››› Forfait social | -1 | -- | -1 | 46,0 | 0 | -- | 0 | - |
+| ››› Contributions sur avantages de retraite et de préretraite | -12 | 22,0 | -2 | -- | 0 | -- | 0 | - |
+| ››› Prélèvement social et de solidarité sur les revenus du capital | 4 399 | -34,9 | 12 | -- | 0 | -- | 0 | - |
+| ››› Autres cotisations et contributions sociales diverses | 1 | -- | 0 | -- | 0 | -- | 0 | - |
+| ›› Impôts et taxes bruts | -8 | -- | -2 | -- | 0 | -- | 0 | - |
+| ››› C.S.S.S. | -8 | -35,8 | -2 | -- | 0 | -- | 0 | - |
+| ›› Charges liées au non-recouvrement | -251 |  | -197,6 |  | -199 |  | -195 |  |
+| › AUTRES PRODUITS NETS | 40 | \++ | 2 | -- | 2 | 0,0 | 3 | 34,3 |
+| RÉSULTAT NET | -1 751 |  | -1 553 |  | -3 197 |  | -2 430 |  |
 <!-- /tableau -->
 
 #### 4.6 • Les comptes du FSV

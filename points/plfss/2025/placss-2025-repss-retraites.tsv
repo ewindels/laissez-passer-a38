@@ -17,7 +17,7 @@ p060-t296	*	7			exercice:2021
 p060-t296	*	8			exercice:2022
 p060-t296	*	9			exercice:2023
 p060-t296	*	10			exercice:2024
-p060-t296	0	*			prestation:minimum-contributif regime:regime-general
+p060-t296	0	*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general
 p060-t296	1	*			prestation:minimum-contributif regime:msa
 p060-t296	2	*			prestation:minimum-garanti regime:sre
 p060-t296	3	*			prestation:minimum-garanti regime:cnracl
@@ -79,17 +79,91 @@ p060-t296	5	7	5900
 p060-t296	5	8	5700		
 p060-t296	5	9	5100		
 p060-t296	5	10	4000		
-p060-t669	*	*			grandeur:beneficiaires statut:realisation unite:retraite
-p060-t669	*	1			exercice:2012
-p060-t669	*	2			exercice:2013
-p060-t669	*	3			exercice:2015
-p060-t669	*	4			exercice:2017
-p060-t669	*	5			exercice:2019
-p060-t669	*	6			exercice:2020
-p060-t669	*	7			exercice:2021
-p060-t669	*	8			exercice:2022
-p060-t669	*	9			exercice:2023
-p060-t669	*	10			exercice:2024
+p060-t435	*	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites statut:realisation unite:pourcentage
+p060-t435	*	1			exercice:2012
+p060-t435	*	2			exercice:2013
+p060-t435	*	3			exercice:2015
+p060-t435	*	4			exercice:2017
+p060-t435	*	5			exercice:2019
+p060-t435	*	6			exercice:2020
+p060-t435	*	7			exercice:2021
+p060-t435	*	8			exercice:2022
+p060-t435	*	9			exercice:2023
+p060-t435	*	10			exercice:2024
+p060-t435	0	*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general
+p060-t435	1	*			prestation:minimum-contributif regime:msa
+p060-t435	2	*			prestation:minimum-garanti regime:sre
+p060-t435	3	*			prestation:minimum-garanti regime:cnracl
+p060-t435	4	*			prestation:pension-majoree-de-reference regime:msa
+p060-t435	5	*			prestation:complement-differentiel-rco regime:msa
+p060-t435	0	1	29		
+p060-t435	0	2	26		
+p060-t435	0	3	27		
+p060-t435	0	4	22		
+p060-t435	0	5	22		
+p060-t435	0	6	18		
+p060-t435	0	7	18		
+p060-t435	0	8	18		
+p060-t435	0	9	18		
+p060-t435	0	10	14		
+p060-t435	1	1	23		
+p060-t435	1	2	16		
+p060-t435	1	3	22		
+p060-t435	1	4	21		
+p060-t435	1	5	20		
+p060-t435	1	6	23		
+p060-t435	1	7	24		
+p060-t435	1	8	27		
+p060-t435	1	9	28		
+p060-t435	1	10	30		
+p060-t435	2	3	6		
+p060-t435	2	4	5		
+p060-t435	2	5	5		
+p060-t435	2	6	4		
+p060-t435	2	7	5		
+p060-t435	2	8	4		
+p060-t435	2	9	4		
+p060-t435	2	10	5		
+p060-t435	3	1	26		
+p060-t435	3	2	27		
+p060-t435	3	3	26		
+p060-t435	3	4	22		
+p060-t435	3	5	24		
+p060-t435	3	6	25		
+p060-t435	3	7	25		
+p060-t435	3	8	24		
+p060-t435	3	9	24		
+p060-t435	3	10	29		
+p060-t435	4	1	12		
+p060-t435	4	2	12		
+p060-t435	4	3	17		
+p060-t435	4	4	15		
+p060-t435	4	5	8		
+p060-t435	4	6	11		
+p060-t435	4	7	16		
+p060-t435	4	8	20		
+p060-t435	4	9	19		
+p060-t435	4	10	19		
+p060-t435	5	3	14		
+p060-t435	5	4	18		
+p060-t435	5	5	14		
+p060-t435	5	6	17		
+p060-t435	5	7	21		
+p060-t435	5	8	19		
+p060-t435	5	9	17		
+p060-t435	5	10	14		
+p060-t669	*	*			statut:realisation
+p060-t669	*	1			exercice:2012 grandeur:beneficiaires unite:retraite
+p060-t669	*	2			exercice:2013 grandeur:beneficiaires unite:retraite
+p060-t669	*	3			exercice:2015 grandeur:beneficiaires unite:retraite
+p060-t669	*	4			exercice:2017 grandeur:beneficiaires unite:retraite
+p060-t669	*	5			exercice:2019 grandeur:beneficiaires unite:retraite
+p060-t669	*	6			exercice:2020 grandeur:beneficiaires unite:retraite
+p060-t669	*	7			exercice:2021 grandeur:beneficiaires unite:retraite
+p060-t669	*	8			exercice:2022 grandeur:beneficiaires unite:retraite
+p060-t669	*	9			exercice:2023 grandeur:beneficiaires unite:retraite
+p060-t669	*	10			exercice:2024 grandeur:beneficiaires unite:retraite
+p060-t669	*	11			exercice:2024 grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
 p060-t669	0	*			prestation:minimum-contributif regime:regime-general
 p060-t669	1	*			prestation:minimum-contributif regime:msa
 p060-t669	2	*			prestation:minimum-garanti regime:sre
@@ -106,6 +180,7 @@ p060-t669	0	7	4839100
 p060-t669	0	8	4744400		
 p060-t669	0	9	4686400		
 p060-t669	0	10	4605300		
+p060-t669	0	11	31		
 p060-t669	1	1	1317400		
 p060-t669	1	2	1285800		
 p060-t669	1	3	1240500		
@@ -116,6 +191,7 @@ p060-t669	1	7	1030800
 p060-t669	1	8	989300		
 p060-t669	1	9	960400		
 p060-t669	1	10	986100		
+p060-t669	1	11	59		
 p060-t669	2	3	185900		
 p060-t669	2	4	179900		
 p060-t669	2	5	173500		
@@ -124,11 +200,13 @@ p060-t669	2	7	165400
 p060-t669	2	8	161500		
 p060-t669	2	9	157700		
 p060-t669	2	10	154000		
+p060-t669	2	11	9		
 p060-t669	3	6	488000		
 p060-t669	3	7	492700		
 p060-t669	3	8	498900		
 p060-t669	3	9	504000		
 p060-t669	3	10	495600		
+p060-t669	3	11	35		
 p060-t669	4	1	219400		
 p060-t669	4	2	207900		
 p060-t669	4	3	187600		
@@ -139,6 +217,7 @@ p060-t669	4	7	144100
 p060-t669	4	8	182700		
 p060-t669	4	9	181500		
 p060-t669	4	10	175400		
+p060-t669	4	11	17		
 p060-t669	5	4	237000		
 p060-t669	5	5	216800		
 p060-t669	5	6	207700		
@@ -146,20 +225,63 @@ p060-t669	5	7	246300
 p060-t669	5	8	241000		
 p060-t669	5	9	235600		
 p060-t669	5	10	226300		
-p061-t372	*	*			grandeur:nouveaux-beneficiaires prestation:minimum-contributif regime:regime-general statut:realisation unite:retraite
-p061-t372	2	1	166200		exercice:2012
-p061-t372	2	2	182000		exercice:2013
-p061-t372	2	3	172800		exercice:2014
-p061-t372	2	4	155000		exercice:2015
-p061-t372	2	5	141700		exercice:2016
-p061-t372	2	6	136000		exercice:2017
-p061-t372	2	7	145100		exercice:2018
-p061-t372	2	8	131600		exercice:2019
-p061-t372	2	9	117200		exercice:2020
-p061-t372	2	10	122800		exercice:2021
-p061-t372	2	11	126800		exercice:2022
-p061-t372	2	12	125400		exercice:2023
-p061-t372	2	13	87500		exercice:2024
+p060-t669	5	11	22		
+p061-t372	*	*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general statut:realisation
+p061-t372	*	1			exercice:2012
+p061-t372	*	2			exercice:2013
+p061-t372	*	3			exercice:2014
+p061-t372	*	4			exercice:2015
+p061-t372	*	5			exercice:2016
+p061-t372	*	6			exercice:2017
+p061-t372	*	7			exercice:2018
+p061-t372	*	8			exercice:2019
+p061-t372	*	9			exercice:2020
+p061-t372	*	10			exercice:2021
+p061-t372	*	11			exercice:2022
+p061-t372	*	12			exercice:2023
+p061-t372	*	13			exercice:2024
+p061-t372	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
+p061-t372	1	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
+p061-t372	2	*			grandeur:nouveaux-beneficiaires unite:retraite
+p061-t372	0	1	255000		
+p061-t372	0	2	290100		
+p061-t372	0	3	275200		
+p061-t372	0	4	237400		
+p061-t372	0	5	233900		
+p061-t372	0	6	232400		
+p061-t372	0	7	239300		
+p061-t372	0	8	226500		
+p061-t372	0	9	215000		
+p061-t372	0	10	219800		
+p061-t372	0	11	232200		
+p061-t372	0	12	238100		
+p061-t372	0	13	223000		
+p061-t372	1	1	65		
+p061-t372	1	2	63		
+p061-t372	1	3	63		
+p061-t372	1	4	65		
+p061-t372	1	5	61		
+p061-t372	1	6	59		
+p061-t372	1	7	61		
+p061-t372	1	8	58		
+p061-t372	1	9	54		
+p061-t372	1	10	56		
+p061-t372	1	11	55		
+p061-t372	1	12	53		
+p061-t372	1	13	39		
+p061-t372	2	1	166200		
+p061-t372	2	2	182000		
+p061-t372	2	3	172800		
+p061-t372	2	4	155000		
+p061-t372	2	5	141700		
+p061-t372	2	6	136000		
+p061-t372	2	7	145100		
+p061-t372	2	8	131600		
+p061-t372	2	9	117200		
+p061-t372	2	10	122800		
+p061-t372	2	11	126800		
+p061-t372	2	12	125400		
+p061-t372	2	13	87500		
 p063-t317	*	*			exercice:2025 prestation:majoration-exceptionnelle-de-pension regime:regime-general statut:realisation
 p063-t317	2	1	1279428		grandeur:beneficiaires unite:retraite
 p063-t317	2	4	53.02		calcul:moyenne-mensuelle grandeur:montant unite:euro

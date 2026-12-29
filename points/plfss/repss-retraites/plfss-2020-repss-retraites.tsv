@@ -1,0 +1,41 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p050-t280	*	*			edition:2020 prestation:minimum-contributif publication:plfss regime:regime-general statut:realisation
+p050-t280	*	1			exercice:2012
+p050-t280	*	2			exercice:2013
+p050-t280	*	3			exercice:2014
+p050-t280	*	4			exercice:2015
+p050-t280	*	5			exercice:2016
+p050-t280	*	6			exercice:2017
+p050-t280	*	7			exercice:2018
+p050-t280	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
+p050-t280	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p050-t280	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
+p050-t280	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p050-t280	0	1	254800		
+p050-t280	0	2	290224		
+p050-t280	0	3	274956		
+p050-t280	0	4	237553		
+p050-t280	0	5	233033		
+p050-t280	0	6	228222		
+p050-t280	0	7	216737		
+p050-t280	1	1	67		
+p050-t280	1	2	66		
+p050-t280	1	3	65		
+p050-t280	1	4	66		
+p050-t280	1	5	64		
+p050-t280	1	6	65		
+p050-t280	1	7	68		
+p050-t280	2	1	64		
+p050-t280	2	2	61		
+p050-t280	2	3	61		
+p050-t280	2	4	63		
+p050-t280	2	5	57		
+p050-t280	2	6	53		
+p050-t280	2	7	47		
+p050-t280	3	1	77		
+p050-t280	3	2	76		
+p050-t280	3	3	76		
+p050-t280	3	4	77		
+p050-t280	3	5	75		
+p050-t280	3	6	76		
+p050-t280	3	7	80		
