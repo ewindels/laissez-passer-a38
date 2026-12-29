@@ -32,6 +32,16 @@ valeurs:
     nom: Baccalauréat et plus
   bac-2-ou-superieur:
     nom: Bac + 2 ou supérieur
+  bacheliers-generaux-s:
+    nom: Bacheliers généraux S
+  bacheliers-generaux-es:
+    nom: Bacheliers généraux ES
+  bacheliers-generaux-l:
+    nom: Bacheliers généraux L
+  bacheliers-technologiques:
+    nom: Bacheliers technologiques
+  bacheliers-professionnels:
+    nom: Bacheliers professionnels
   non-renseigne:
     nom: Diplôme non renseigné
     motifs:

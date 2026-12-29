@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129756 anomalies dans 3614 documents : 129756 à examiner, 0 venant de la source (`errata` sans `correct`).
+129753 anomalies dans 3614 documents : 129753 à examiner, 0 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@
 | `donnee-en-tete` | 208 | 0 | 35 |
 | `en-tete-repete` | 25913 | 0 | 2372 |
 | `folio-en-entete` | 2995 | 0 | 2995 |
-| `hors-vocabulaire` | 144 | 0 | 32 |
+| `hors-vocabulaire` | 141 | 0 | 30 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1160 | 0 | 548 |
@@ -43,4 +43,4 @@
 | `titre-numero` | 638 | 0 | 10 |
 | `total-hors-tableau` | 1499 | 0 | 600 |
 
-Clés des tags hors vocabulaire : `composante` (144)
+Clés des tags hors vocabulaire : `composante` (141)

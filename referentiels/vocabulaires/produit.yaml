@@ -20,6 +20,10 @@ valeurs:
     nom: Autres tabacs
   voitures-particulieres:
     nom: Voitures particulières
+  voitures-particulieres-neuves:
+    nom: Voitures particulières neuves
+  voitures-particulieres-d-occasion:
+    nom: Voitures particulières d'occasion
   livres:
     nom: "Livres"
   cinema:

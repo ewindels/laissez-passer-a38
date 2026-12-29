@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p062-t480	*	*			edition:2025 exercice:2025 publication:rapport situation:hors-locaux-d-hebergement-collectif statut:realisation
+p062-t480	*	*			edition:2025 exercice:2025 publication:rapport statut:realisation type-de-logement:hors-locaux-d-hebergement-collectif
 p062-t480	*	1			grandeur:beneficiaires unite:allocataire
 p062-t480	*	2			calcul:evolution-annuelle grandeur:beneficiaires unite:pourcentage
 p062-t480	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro

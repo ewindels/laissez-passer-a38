@@ -6,3 +6,6 @@ valeurs:
     nom: "Appartement"
   maison:
     nom: "Maison"
+  hors-locaux-d-hebergement-collectif:
+    nom: "Hors locaux d'hébergement collectif"
+    # logements ordinaires, sans les foyers ni les résidences collectives

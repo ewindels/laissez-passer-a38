@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p004-t566	*	*			dispositif:bonus-ecologique edition:2024 grandeur:beneficiaires produit:voitures-particulieres publication:rapport statut:realisation unite:vehicule
+p004-t566	*	*			dispositif:bonus-ecologique edition:2024 grandeur:beneficiaires publication:rapport statut:realisation unite:vehicule
 p004-t566	*	1			exercice:2018
 p004-t566	*	2			exercice:2019
 p004-t566	*	3			exercice:2020
@@ -7,11 +7,11 @@ p004-t566	*	4			exercice:2021
 p004-t566	*	5			exercice:2022
 p004-t566	*	6			exercice:2023
 p004-t566	*	7			exercice:2024 mois:janvier-a-mars
-p004-t566	1	*			population:personnes-physiques
-p004-t566	2	*			population:personnes-physiques situation:vehicule-neuf
-p004-t566	3	*			population:personnes-physiques situation:bonus-de-7000-euros
-p004-t566	4	*			population:personnes-physiques situation:vehicule-d-occasion
-p004-t566	6	*			population:personnes-morales
+p004-t566	1	*			population:personnes-physiques produit:voitures-particulieres
+p004-t566	2	*			population:personnes-physiques produit:voitures-particulieres-neuves
+p004-t566	3	*			population:personnes-physiques produit:voitures-particulieres situation:bonus-de-7000-euros
+p004-t566	4	*			population:personnes-physiques produit:voitures-particulieres-d-occasion
+p004-t566	6	*			population:personnes-morales produit:voitures-particulieres
 p004-t566	1	1	16868		
 p004-t566	1	2	20166		
 p004-t566	1	3	69175		
