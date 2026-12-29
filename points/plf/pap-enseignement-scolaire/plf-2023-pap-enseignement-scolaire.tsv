@@ -402,6 +402,36 @@ p048-t680	6	2	52.4
 p048-t680	6	5	85		
 p048-t680	7	2	73.1		
 p048-t680	7	5	90		
+p054-t690	*	*			point-de-vue:citoyen programme:p140 publication:plf unite:eleve-par-classe
+p054-t690	*	2			edition:2023 exercice:2020 statut:realisation
+p054-t690	*	3			edition:2023 exercice:2021 statut:realisation
+p054-t690	*	4			edition:2022 exercice:2022 statut:objectif
+p054-t690	*	5			edition:2023 exercice:2023 statut:objectif
+p054-t690	*	6			edition:2023 exercice:2024 statut:objectif
+p054-t690	*	7			edition:2023 exercice:2025 statut:objectif
+p054-t690	0	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-plus-et-hors-rep-et-rep
+p054-t690	1	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-et-hors-rep-et-rep
+p054-t690	2	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-en-rep-plus
+p054-t690	3	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-en-rep
+p054-t690	4	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-hors-rep-et-rep
+p054-t690	0	2	-4.98		
+p054-t690	0	3	-5.4		
+p054-t690	0	4	-5.6		
+p054-t690	0	5	-6		
+p054-t690	0	6	-6		
+p054-t690	0	7	-6		
+p054-t690	1	2	-4.78		
+p054-t690	1	3	-4.9		
+p054-t690	1	4	-5.4		
+p054-t690	1	5	-5.9		
+p054-t690	1	6	-5.9		
+p054-t690	1	7	-5.9		
+p054-t690	2	2	18.23		
+p054-t690	2	3	17.5		
+p054-t690	3	2	18.43		
+p054-t690	3	3	18		
+p054-t690	4	2	23.21		
+p054-t690	4	3	22.9		
 p057-t263	*	*			budget:budget-general grandeur:ae unite:euro
 p057-t263	*	2			titre:t2
 p057-t263	*	3			titre:t3
@@ -1026,6 +1056,10 @@ p133-t258	13	3	36455921370
 p133-t258	13	4	36331554794		
 p133-t258	13	5	124366576		
 p133-t258	13	6	36455921370		
+p145-t273	*	*			budget:budget-general grandeur:restes-a-payer programme:p141 unite:euro
+p145-t273	0	0	1454527		edition:2021 exercice:2021 publication:plr statut:realisation
+p145-t273	0	2	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p145-t273	0	5	597247		edition:2023 exercice:2022 publication:plf statut:prevision
 p206-t263	*	*			budget:budget-general grandeur:ae unite:euro
 p206-t263	*	2			titre:t2
 p206-t263	*	3			titre:t3
@@ -1257,6 +1291,10 @@ p209-t258	7	3	7373775420
 p209-t258	7	4	3623893121		
 p209-t258	7	5	3749882299		
 p209-t258	7	6	7373775420		
+p218-t273	*	*			budget:budget-general grandeur:restes-a-payer programme:p230 unite:euro
+p218-t273	0	0	3292056		edition:2021 exercice:2021 publication:plr statut:realisation
+p218-t273	0	2	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p218-t273	0	5	2759081		edition:2023 exercice:2022 publication:plf statut:prevision
 p271-t263	*	*			budget:budget-general grandeur:ae unite:euro
 p271-t263	*	2			titre:t2
 p271-t263	*	3			titre:t3
@@ -1623,6 +1661,10 @@ p274-t258	12	3	8468113687
 p274-t258	12	4	7636573060		
 p274-t258	12	5	831540627		
 p274-t258	12	6	8468113687		
+p282-t285	*	*			budget:budget-general grandeur:restes-a-payer programme:p139 unite:euro
+p282-t285	0	0	178493		edition:2021 exercice:2021 publication:plr statut:realisation
+p282-t285	0	2	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p282-t285	0	5	0		edition:2023 exercice:2022 publication:plf statut:prevision
 p338-t263	*	*			budget:budget-general grandeur:ae unite:euro
 p338-t263	*	2			titre:t2
 p338-t263	*	3			titre:t3
@@ -2012,6 +2054,10 @@ p342-t258	11	3	2910862155
 p342-t258	11	4	1909207463		
 p342-t258	11	5	847960106		
 p342-t258	11	6	2757167569		
+p356-t214	*	*			budget:budget-general grandeur:restes-a-payer programme:p214 unite:euro
+p356-t214	0	0	560929267		edition:2021 exercice:2021 publication:plr statut:realisation
+p356-t214	0	2	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p356-t214	0	5	760813421		edition:2023 exercice:2022 publication:plf statut:prevision
 p412-t263	*	*			budget:budget-general grandeur:ae unite:euro
 p412-t263	*	2			titre:t2
 p412-t263	*	3			titre:t3

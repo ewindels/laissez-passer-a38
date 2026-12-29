@@ -432,6 +432,27 @@ p036-t178	6	7	65
 p036-t178	9	3	36.7		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep-plus
 p036-t178	10	3	43.8		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-en-rep
 p036-t178	11	3	61.1		indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-hors-rep-et-rep
+p041-t459	*	*			point-de-vue:citoyen programme:p140 publication:plf unite:eleve-par-classe
+p041-t459	*	2			edition:2025 exercice:2022 statut:realisation
+p041-t459	*	3			edition:2025 exercice:2023 statut:realisation
+p041-t459	*	4			edition:2024 exercice:2024 statut:objectif
+p041-t459	*	5			edition:2025 exercice:2025 statut:objectif
+p041-t459	*	6			edition:2025 exercice:2026 statut:objectif
+p041-t459	*	7			edition:2025 exercice:2027 statut:objectif
+p041-t459	0	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-plus-et-hors-rep-et-rep
+p041-t459	1	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-et-hors-rep-et-rep
+p041-t459	0	2	-5.3		
+p041-t459	0	3	-5.1		
+p041-t459	0	4	-6		
+p041-t459	0	5	-6		
+p041-t459	0	6	-6		
+p041-t459	0	7	-6		
+p041-t459	1	2	-4.9		
+p041-t459	1	3	-5		
+p041-t459	1	4	-5.9		
+p041-t459	1	5	-6		
+p041-t459	1	6	-6		
+p041-t459	1	7	-6		
 p043-t266	*	*			budget:budget-general grandeur:ae unite:euro
 p043-t266	*	2			titre:t2
 p043-t266	*	3			titre:t3
@@ -663,6 +684,10 @@ p045-t254	7	3	27490907364
 p045-t254	7	4	27428576946		
 p045-t254	7	5	62330418		
 p045-t254	7	6	27490907364		
+p054-t296	*	*			budget:budget-general grandeur:restes-a-payer programme:p140 unite:euro
+p054-t296	0	0	16739268		edition:2023 exercice:2023 publication:plr statut:realisation
+p054-t296	0	1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p054-t296	0	4	0		edition:2025 exercice:2024 publication:plf statut:prevision
 p096-t266	*	*			budget:budget-general grandeur:ae unite:euro
 p096-t266	*	2			titre:t2
 p096-t266	*	3			titre:t3
@@ -1056,6 +1081,10 @@ p100-t254	13	3	39523106898
 p100-t254	13	4	39045257381		
 p100-t254	13	5	477849517		
 p100-t254	13	6	39523106898		
+p111-t296	*	*			budget:budget-general grandeur:restes-a-payer programme:p141 unite:euro
+p111-t296	0	0	4489911		edition:2023 exercice:2023 publication:plr statut:realisation
+p111-t296	0	1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p111-t296	0	4	211237		edition:2025 exercice:2024 publication:plf statut:prevision
 p169-t266	*	*			budget:budget-general grandeur:ae unite:euro
 p169-t266	*	2			titre:t2
 p169-t266	*	3			titre:t3
@@ -1287,6 +1316,10 @@ p173-t254	7	3	8143063307
 p173-t254	7	4	5482672727		
 p173-t254	7	5	2670390580		
 p173-t254	7	6	8153063307		
+p182-t296	*	*			budget:budget-general grandeur:restes-a-payer programme:p230 unite:euro
+p182-t296	0	0	7285369		edition:2023 exercice:2023 publication:plr statut:realisation
+p182-t296	0	1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p182-t296	0	4	37249828		edition:2025 exercice:2024 publication:plf statut:prevision
 p211-t510	*	*			edition:2025 point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
 p211-t510	*	2			exercice:2022 statut:realisation
 p211-t510	*	5			exercice:2025 statut:objectif
@@ -1684,6 +1717,10 @@ p230-t254	12	3	8938183839
 p230-t254	12	4	8015747441		
 p230-t254	12	5	922436398		
 p230-t254	12	6	8938183839		
+p237-t296	*	*			budget:budget-general grandeur:restes-a-payer programme:p139 unite:euro
+p237-t296	0	0	936098		edition:2023 exercice:2023 publication:plr statut:realisation
+p237-t296	0	1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p237-t296	0	4	0		edition:2025 exercice:2024 publication:plf statut:prevision
 p285-t266	*	*			budget:budget-general grandeur:ae unite:euro
 p285-t266	*	2			titre:t2
 p285-t266	*	3			titre:t3
@@ -2073,6 +2110,10 @@ p288-t254	11	3	2999997231
 p288-t254	11	4	2147483298		
 p288-t254	11	5	833335830		
 p288-t254	11	6	2980819128		
+p301-t198	*	*			budget:budget-general grandeur:restes-a-payer programme:p214 unite:euro
+p301-t198	0	0	609573197		edition:2023 exercice:2023 publication:plr statut:realisation
+p301-t198	0	1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p301-t198	0	4	963699572		edition:2025 exercice:2024 publication:plf statut:prevision
 p355-t266	*	*			budget:budget-general grandeur:ae unite:euro
 p355-t266	*	2			titre:t2
 p355-t266	*	3			titre:t3

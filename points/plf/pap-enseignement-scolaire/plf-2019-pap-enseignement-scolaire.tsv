@@ -301,10 +301,144 @@ p023-t243	58	2	5521995
 p023-t243	58	4	5521995		
 p023-t243	58	5	5521995		
 p025-t205	*	*			budget:budget-general unite:euro
-p025-t205	32	1	71628765914		etape:lfi exercice:2018 grandeur:ae maquette:2019
-p025-t205	32	2	72793092764		etape:plf exercice:2019 grandeur:ae
-p025-t205	32	4	71558288634		etape:lfi exercice:2018 grandeur:cp maquette:2019
-p025-t205	32	5	72762473772		etape:plf exercice:2019 grandeur:cp
+p025-t205	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p025-t205	*	2			etape:plf exercice:2019 grandeur:ae
+p025-t205	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p025-t205	*	5			etape:plf exercice:2019 grandeur:cp
+p025-t205	0	*			programme:p140
+p025-t205	1	*			programme:p140 titre:t2
+p025-t205	3	*			programme:p140 titre:t3
+p025-t205	4	*			programme:p140 titre:t6
+p025-t205	5	*			programme:p141
+p025-t205	6	*			programme:p141 titre:t2
+p025-t205	8	*			programme:p141 titre:t3
+p025-t205	9	*			programme:p141 titre:t6
+p025-t205	10	*			programme:p230
+p025-t205	11	*			programme:p230 titre:t2
+p025-t205	13	*			programme:p230 titre:t3
+p025-t205	14	*			programme:p230 titre:t6
+p025-t205	15	*			programme:p139
+p025-t205	16	*			programme:p139 titre:t2
+p025-t205	18	*			programme:p139 titre:t3
+p025-t205	19	*			programme:p139 titre:t6
+p025-t205	20	*			programme:p214
+p025-t205	21	*			programme:p214 titre:t2
+p025-t205	23	*			programme:p214 titre:t3
+p025-t205	24	*			programme:p214 titre:t5
+p025-t205	25	*			programme:p214 titre:t6
+p025-t205	26	*			programme:p143
+p025-t205	27	*			programme:p143 titre:t2
+p025-t205	29	*			programme:p143 titre:t3
+p025-t205	30	*			programme:p143 titre:t6
+p025-t205	31	*			programme:p143 titre:t7
+p025-t205	0	1	22036358753		
+p025-t205	0	2	22541439844		
+p025-t205	0	4	22036358753		
+p025-t205	0	5	22541439844		
+p025-t205	1	1	21995818496		
+p025-t205	1	2	22501332725		
+p025-t205	1	4	21995818496		
+p025-t205	1	5	22501332725		
+p025-t205	3	1	33140626		
+p025-t205	3	2	32673959		
+p025-t205	3	4	33140626		
+p025-t205	3	5	32673959		
+p025-t205	4	1	7399631		
+p025-t205	4	2	7433160		
+p025-t205	4	4	7399631		
+p025-t205	4	5	7433160		
+p025-t205	5	1	32751662425		
+p025-t205	5	2	33192860375		
+p025-t205	5	4	32751662425		
+p025-t205	5	5	33192860375		
+p025-t205	6	1	32618377979		
+p025-t205	6	2	33060031272		
+p025-t205	6	4	32618377979		
+p025-t205	6	5	33060031272		
+p025-t205	8	1	57562573		
+p025-t205	8	2	53401397		
+p025-t205	8	4	57562573		
+p025-t205	8	5	53401397		
+p025-t205	9	1	75721873		
+p025-t205	9	2	79427706		
+p025-t205	9	4	75721873		
+p025-t205	9	5	79427706		
+p025-t205	10	1	5412264960		
+p025-t205	10	2	5682882318		
+p025-t205	10	4	5412264960		
+p025-t205	10	5	5682882318		
+p025-t205	11	1	2502827132		
+p025-t205	11	2	2694239983		
+p025-t205	11	4	2502827132		
+p025-t205	11	5	2694239983		
+p025-t205	13	1	54841006		
+p025-t205	13	2	51199408		
+p025-t205	13	4	54841006		
+p025-t205	13	5	51199408		
+p025-t205	14	1	2854596822		
+p025-t205	14	2	2937442927		
+p025-t205	14	4	2854596822		
+p025-t205	14	5	2937442927		
+p025-t205	15	1	7552820491		
+p025-t205	15	2	7601326156		
+p025-t205	15	4	7552820491		
+p025-t205	15	5	7601326156		
+p025-t205	16	1	6758861074		
+p025-t205	16	2	6806107381		
+p025-t205	16	4	6758861074		
+p025-t205	16	5	6806107381		
+p025-t205	18	1	5081961		
+p025-t205	18	2	4281961		
+p025-t205	18	4	5081961		
+p025-t205	18	5	4281961		
+p025-t205	19	1	788877456		
+p025-t205	19	2	790936814		
+p025-t205	19	4	788877456		
+p025-t205	19	5	790936814		
+p025-t205	20	1	2427311718		
+p025-t205	20	2	2306341830		
+p025-t205	20	4	2356834438		
+p025-t205	20	5	2275722838		
+p025-t205	21	1	1617559893		
+p025-t205	21	2	1615491741		
+p025-t205	21	4	1617559893		
+p025-t205	21	5	1615491741		
+p025-t205	23	1	672119390		
+p025-t205	23	2	563933701		
+p025-t205	23	4	632952082		
+p025-t205	23	5	571541344		
+p025-t205	24	1	129606047		
+p025-t205	24	2	111390000		
+p025-t205	24	4	98296075		
+p025-t205	24	5	80663365		
+p025-t205	25	1	8026388		
+p025-t205	25	2	15526388		
+p025-t205	25	4	8026388		
+p025-t205	25	5	8026388		
+p025-t205	26	1	1448347567		
+p025-t205	26	2	1468242241		
+p025-t205	26	4	1448347567		
+p025-t205	26	5	1468242241		
+p025-t205	27	1	951494076		
+p025-t205	27	2	972133579		
+p025-t205	27	4	951494076		
+p025-t205	27	5	972133579		
+p025-t205	29	1	9456495		
+p025-t205	29	2	9392041		
+p025-t205	29	4	9456495		
+p025-t205	29	5	9392041		
+p025-t205	30	1	487226996		
+p025-t205	30	2	486546621		
+p025-t205	30	4	487226996		
+p025-t205	30	5	486546621		
+p025-t205	31	1	170000		
+p025-t205	31	2	170000		
+p025-t205	31	4	170000		
+p025-t205	31	5	170000		
+p025-t205	32	1	71628765914		
+p025-t205	32	2	72793092764		
+p025-t205	32	4	71558288634		
+p025-t205	32	5	72762473772		
 p037-t331	*	*			edition:2019 point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
 p037-t331	*	3			exercice:2017 statut:realisation
 p037-t331	*	7			exercice:2020 statut:objectif
@@ -332,6 +466,36 @@ p037-t331	6	3	65.9
 p037-t331	6	7	85		
 p037-t331	7	3	80.4		
 p037-t331	7	7	90		
+p042-t568	*	*			point-de-vue:citoyen programme:p140 publication:plf unite:eleve-par-classe
+p042-t568	*	2			edition:2019 exercice:2016 statut:realisation
+p042-t568	*	3			edition:2019 exercice:2017 statut:realisation
+p042-t568	*	4			edition:2018 exercice:2018 statut:prevision
+p042-t568	*	5			edition:2019 exercice:2018 statut:prevision
+p042-t568	*	6			edition:2019 exercice:2019 statut:prevision
+p042-t568	*	7			edition:2019 exercice:2020 statut:objectif
+p042-t568	0	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-plus-et-hors-rep-et-rep
+p042-t568	1	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-et-hors-rep-et-rep
+p042-t568	2	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-en-rep-plus
+p042-t568	3	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-en-rep
+p042-t568	4	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-hors-rep-et-rep
+p042-t568	0	2	-1.56		
+p042-t568	0	3	-3.07		
+p042-t568	0	4	-3.7		
+p042-t568	0	5	-5		
+p042-t568	0	6	-5.3		
+p042-t568	0	7	-5.5		
+p042-t568	1	2	-1.32		
+p042-t568	1	3	-1.31		
+p042-t568	1	4	-3.6		
+p042-t568	1	5	-3.6		
+p042-t568	1	6	-5.2		
+p042-t568	1	7	-5.4		
+p042-t568	2	2	22.49		
+p042-t568	2	3	20.84		
+p042-t568	3	2	22.73		
+p042-t568	3	3	22.6		
+p042-t568	4	2	24.06		
+p042-t568	4	3	23.91		
 p044-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p044-t255	*	1			titre:t2
 p044-t255	*	2			titre:t3
@@ -476,6 +640,51 @@ p045-t452	7	1	21995818496
 p045-t452	7	2	33140626		
 p045-t452	7	3	7399631		
 p045-t452	7	4	22036358753		
+p046-t237	*	*			budget:budget-general programme:p140 unite:euro
+p046-t237	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p046-t237	*	2			etape:plf exercice:2019 grandeur:ae
+p046-t237	*	3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p046-t237	*	4			etape:plf exercice:2019 grandeur:cp
+p046-t237	0	*			titre:t2
+p046-t237	1	*			categorie-depense:remunerations-d-activite
+p046-t237	2	*			categorie-depense:cotisations-et-contributions-sociales
+p046-t237	3	*			categorie-depense:prestations-sociales-et-allocations-diverses
+p046-t237	4	*			titre:t3
+p046-t237	5	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p046-t237	6	*			titre:t6
+p046-t237	7	*			categorie-depense:transferts-aux-autres-collectivites
+p046-t237	0	1	21995818496		
+p046-t237	0	2	22501332725		
+p046-t237	0	3	21995818496		
+p046-t237	0	4	22501332725		
+p046-t237	1	1	12138448326		
+p046-t237	1	2	12406491359		
+p046-t237	1	3	12138448326		
+p046-t237	1	4	12406491359		
+p046-t237	2	1	9833418670		
+p046-t237	2	2	10065969396		
+p046-t237	2	3	9833418670		
+p046-t237	2	4	10065969396		
+p046-t237	3	1	23951500		
+p046-t237	3	2	28871970		
+p046-t237	3	3	23951500		
+p046-t237	3	4	28871970		
+p046-t237	4	1	33140626		
+p046-t237	4	2	32673959		
+p046-t237	4	3	33140626		
+p046-t237	4	4	32673959		
+p046-t237	5	1	33140626		
+p046-t237	5	2	32673959		
+p046-t237	5	3	33140626		
+p046-t237	5	4	32673959		
+p046-t237	6	1	7399631		
+p046-t237	6	2	7433160		
+p046-t237	6	3	7399631		
+p046-t237	6	4	7433160		
+p046-t237	7	1	7399631		
+p046-t237	7	2	7433160		
+p046-t237	7	3	7399631		
+p046-t237	7	4	7433160		
 p047-t224	*	*			budget:budget-general etape:plf exercice:2019 unite:euro
 p047-t224	*	1			grandeur:ae titre:t2
 p047-t224	*	2			grandeur:ae titre:hors-t2
@@ -539,6 +748,143 @@ p047-t224	7	3	22541439844
 p047-t224	7	4	22501332725		
 p047-t224	7	5	40107119		
 p047-t224	7	6	22541439844		
+p056-t191	*	*			budget:budget-general grandeur:restes-a-payer programme:p140 titre:hors-t2 unite:euro
+p056-t191	0	0	1371688		edition:2017 exercice:2017 publication:plr statut:realisation
+p056-t191	0	4	877284		edition:2019 exercice:2018 publication:plf statut:prevision
+p057-t222	*	*			action:p140-01 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p057-t222	*	1			titre:t2
+p057-t222	*	2			titre:hors-t2
+p057-t222	0	*			grandeur:ae
+p057-t222	1	*			grandeur:cp
+p057-t222	0	1	5385324164		
+p057-t222	0	2	699075		
+p057-t222	0	3	5386023239		
+p057-t222	1	1	5385324164		
+p057-t222	1	2	699075		
+p057-t222	1	3	5386023239		
+p058-t497	*	*			action:p140-01 budget:budget-general etape:plf exercice:2019 programme:p140 titre:hors-t2 unite:euro
+p058-t497	1	1	699075		grandeur:ae
+p058-t497	1	2	699075		grandeur:cp
+p059-t164	*	*			action:p140-02 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p059-t164	*	1			titre:t2
+p059-t164	*	2			titre:hors-t2
+p059-t164	0	*			grandeur:ae
+p059-t164	1	*			grandeur:cp
+p059-t164	0	1	11067504485		
+p059-t164	0	2	11330700		
+p059-t164	0	3	11078835185		
+p059-t164	1	1	11067504485		
+p059-t164	1	2	11330700		
+p059-t164	1	3	11078835185		
+p061-t329	*	*			action:p140-02 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p061-t329	*	1			grandeur:ae
+p061-t329	*	2			grandeur:cp
+p061-t329	0	*			titre:t3
+p061-t329	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p061-t329	2	*			titre:t6
+p061-t329	3	*			categorie-depense:transferts-aux-autres-collectivites
+p061-t329	4	*			titre:hors-t2
+p061-t329	0	1	3897540		
+p061-t329	0	2	3897540		
+p061-t329	1	1	3897540		
+p061-t329	1	2	3897540		
+p061-t329	2	1	7433160		
+p061-t329	2	2	7433160		
+p061-t329	3	1	7433160		
+p061-t329	3	2	7433160		
+p061-t329	4	1	11330700		
+p061-t329	4	2	11330700		
+p062-t519	*	*			action:p140-03 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p062-t519	*	1			titre:t2
+p062-t519	*	2			titre:hors-t2
+p062-t519	0	*			grandeur:ae
+p062-t519	1	*			grandeur:cp
+p062-t519	0	1	1893427038		
+p062-t519	0	2	3665712		
+p062-t519	0	3	1897092750		
+p062-t519	1	1	1893427038		
+p062-t519	1	2	3665712		
+p062-t519	1	3	1897092750		
+p066-t156	*	*			action:p140-03 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p066-t156	*	1			grandeur:ae
+p066-t156	*	2			grandeur:cp
+p066-t156	0	*			titre:t3
+p066-t156	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p066-t156	2	*			titre:hors-t2
+p066-t156	0	1	3665712		
+p066-t156	0	2	3665712		
+p066-t156	1	1	3665712		
+p066-t156	1	2	3665712		
+p066-t156	2	1	3665712		
+p066-t156	2	2	3665712		
+p066-t405	*	*			action:p140-04 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p066-t405	*	1			titre:t2
+p066-t405	*	2			titre:hors-t2
+p066-t405	0	*			grandeur:ae
+p066-t405	1	*			grandeur:cp
+p066-t405	0	1	847967451		
+p066-t405	0	2	17861632		
+p066-t405	0	3	865829083		
+p066-t405	1	1	847967451		
+p066-t405	1	2	17861632		
+p066-t405	1	3	865829083		
+p069-t156	*	*			action:p140-04 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p069-t156	*	1			grandeur:ae
+p069-t156	*	2			grandeur:cp
+p069-t156	0	*			titre:t3
+p069-t156	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p069-t156	2	*			titre:hors-t2
+p069-t156	0	1	17861632		
+p069-t156	0	2	17861632		
+p069-t156	1	1	17861632		
+p069-t156	1	2	17861632		
+p069-t156	2	1	17861632		
+p069-t156	2	2	17861632		
+p069-t726	*	*			action:p140-05 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p069-t726	*	1			titre:t2
+p069-t726	*	2			titre:hors-t2
+p069-t726	0	*			grandeur:ae
+p069-t726	1	*			grandeur:cp
+p069-t726	0	1	1898186061		
+p069-t726	0	2	0		
+p069-t726	0	3	1898186061		
+p069-t726	1	1	1898186061		
+p069-t726	1	2	0		
+p069-t726	1	3	1898186061		
+p071-t164	*	*			action:p140-06 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p071-t164	*	1			titre:t2
+p071-t164	*	2			titre:hors-t2
+p071-t164	0	*			grandeur:ae
+p071-t164	1	*			grandeur:cp
+p071-t164	0	1	1310799215		
+p071-t164	0	2	6550000		
+p071-t164	0	3	1317349215		
+p071-t164	1	1	1310799215		
+p071-t164	1	2	6550000		
+p071-t164	1	3	1317349215		
+p072-t502	*	*			action:p140-06 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p072-t502	*	1			grandeur:ae
+p072-t502	*	2			grandeur:cp
+p072-t502	0	*			titre:t3
+p072-t502	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p072-t502	2	*			titre:hors-t2
+p072-t502	0	1	6550000		
+p072-t502	0	2	6550000		
+p072-t502	1	1	6550000		
+p072-t502	1	2	6550000		
+p072-t502	2	1	6550000		
+p072-t502	2	2	6550000		
+p072-t736	*	*			action:p140-07 budget:budget-general etape:plf exercice:2019 programme:p140 unite:euro
+p072-t736	*	1			titre:t2
+p072-t736	*	2			titre:hors-t2
+p072-t736	0	*			grandeur:ae
+p072-t736	1	*			grandeur:cp
+p072-t736	0	1	98124311		
+p072-t736	0	2	0		
+p072-t736	0	3	98124311		
+p072-t736	1	1	98124311		
+p072-t736	1	2	0		
+p072-t736	1	3	98124311		
 p108-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p108-t255	*	1			titre:t2
 p108-t255	*	2			titre:t3
@@ -787,6 +1133,56 @@ p110-t576	13	1	32618377979
 p110-t576	13	2	57562573		
 p110-t576	13	3	75721873		
 p110-t576	13	4	32751662425		
+p112-t237	*	*			budget:budget-general programme:p141 unite:euro
+p112-t237	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p112-t237	*	2			etape:plf exercice:2019 grandeur:ae
+p112-t237	*	3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p112-t237	*	4			etape:plf exercice:2019 grandeur:cp
+p112-t237	0	*			titre:t2
+p112-t237	1	*			categorie-depense:remunerations-d-activite
+p112-t237	2	*			categorie-depense:cotisations-et-contributions-sociales
+p112-t237	3	*			categorie-depense:prestations-sociales-et-allocations-diverses
+p112-t237	4	*			titre:t3
+p112-t237	5	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p112-t237	6	*			titre:t6
+p112-t237	7	*			categorie-depense:transferts-aux-collectivites-territoriales
+p112-t237	8	*			categorie-depense:transferts-aux-autres-collectivites
+p112-t237	0	1	32618377979		
+p112-t237	0	2	33060031272		
+p112-t237	0	3	32618377979		
+p112-t237	0	4	33060031272		
+p112-t237	1	1	18756461523		
+p112-t237	1	2	18984942089		
+p112-t237	1	3	18756461523		
+p112-t237	1	4	18984942089		
+p112-t237	2	1	13754419841		
+p112-t237	2	2	13959594060		
+p112-t237	2	3	13754419841		
+p112-t237	2	4	13959594060		
+p112-t237	3	1	107496615		
+p112-t237	3	2	115495123		
+p112-t237	3	3	107496615		
+p112-t237	3	4	115495123		
+p112-t237	4	1	57562573		
+p112-t237	4	2	53401397		
+p112-t237	4	3	57562573		
+p112-t237	4	4	53401397		
+p112-t237	5	1	57562573		
+p112-t237	5	2	53401397		
+p112-t237	5	3	57562573		
+p112-t237	5	4	53401397		
+p112-t237	6	1	75721873		
+p112-t237	6	2	79427706		
+p112-t237	6	3	75721873		
+p112-t237	6	4	79427706		
+p112-t237	7	1	65458615		
+p112-t237	7	2	69467702		
+p112-t237	7	3	65458615		
+p112-t237	7	4	69467702		
+p112-t237	8	1	10263258		
+p112-t237	8	2	9960004		
+p112-t237	8	3	10263258		
+p112-t237	8	4	9960004		
 p114-t224	*	*			budget:budget-general etape:plf exercice:2019 unite:euro
 p114-t224	*	1			grandeur:ae titre:t2
 p114-t224	*	2			grandeur:ae titre:hors-t2
@@ -892,6 +1288,326 @@ p114-t224	13	3	33192860375
 p114-t224	13	4	33060031272		
 p114-t224	13	5	132829103		
 p114-t224	13	6	33192860375		
+p124-t191	*	*			budget:budget-general grandeur:restes-a-payer programme:p141 titre:hors-t2 unite:euro
+p124-t191	0	0	2578009		edition:2017 exercice:2017 publication:plr statut:realisation
+p124-t191	0	4	1011836		edition:2019 exercice:2018 publication:plf statut:prevision
+p125-t222	*	*			action:p141-01 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p125-t222	*	1			titre:t2
+p125-t222	*	2			titre:hors-t2
+p125-t222	0	*			grandeur:ae
+p125-t222	1	*			grandeur:cp
+p125-t222	0	1	11689497670		
+p125-t222	0	2	38986743		
+p125-t222	0	3	11728484413		
+p125-t222	1	1	11689497670		
+p125-t222	1	2	38986743		
+p125-t222	1	3	11728484413		
+p127-t664	*	*			action:p141-01 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p127-t664	*	1			grandeur:ae
+p127-t664	*	2			grandeur:cp
+p127-t664	0	*			titre:t3
+p127-t664	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p127-t664	2	*			titre:t6
+p127-t664	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p127-t664	4	*			categorie-depense:transferts-aux-autres-collectivites
+p127-t664	5	*			titre:hors-t2
+p127-t664	0	1	7756000		
+p127-t664	0	2	7756000		
+p127-t664	1	1	7756000		
+p127-t664	1	2	7756000		
+p127-t664	2	1	31230743		
+p127-t664	2	2	31230743		
+p127-t664	3	1	30882129		
+p127-t664	3	2	30882129		
+p127-t664	4	1	348614		
+p127-t664	4	2	348614		
+p127-t664	5	1	38986743		
+p127-t664	5	2	38986743		
+p128-t557	*	*			action:p141-02 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p128-t557	*	1			titre:t2
+p128-t557	*	2			titre:hors-t2
+p128-t557	0	*			grandeur:ae
+p128-t557	1	*			grandeur:cp
+p128-t557	0	1	7333271275		
+p128-t557	0	2	25355853		
+p128-t557	0	3	7358627128		
+p128-t557	1	1	7333271275		
+p128-t557	1	2	25355853		
+p128-t557	1	3	7358627128		
+p130-t431	*	*			action:p141-02 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p130-t431	*	1			grandeur:ae
+p130-t431	*	2			grandeur:cp
+p130-t431	0	*			titre:t3
+p130-t431	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p130-t431	2	*			titre:t6
+p130-t431	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p130-t431	4	*			categorie-depense:transferts-aux-autres-collectivites
+p130-t431	5	*			titre:hors-t2
+p130-t431	0	1	3983397		
+p130-t431	0	2	3983397		
+p130-t431	1	1	3983397		
+p130-t431	1	2	3983397		
+p130-t431	2	1	21372456		
+p130-t431	2	2	21372456		
+p130-t431	3	1	21202603		
+p130-t431	3	2	21202603		
+p130-t431	4	1	169853		
+p130-t431	4	2	169853		
+p130-t431	5	1	25355853		
+p130-t431	5	2	25355853		
+p131-t437	*	*			action:p141-03 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p131-t437	*	1			titre:t2
+p131-t437	*	2			titre:hors-t2
+p131-t437	0	*			grandeur:ae
+p131-t437	1	*			grandeur:cp
+p131-t437	0	1	4433615207		
+p131-t437	0	2	11932372		
+p131-t437	0	3	4445547579		
+p131-t437	1	1	4433615207		
+p131-t437	1	2	11932372		
+p131-t437	1	3	4445547579		
+p134-t156	*	*			action:p141-03 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p134-t156	*	1			grandeur:ae
+p134-t156	*	2			grandeur:cp
+p134-t156	0	*			titre:t3
+p134-t156	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p134-t156	2	*			titre:t6
+p134-t156	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p134-t156	4	*			categorie-depense:transferts-aux-autres-collectivites
+p134-t156	5	*			titre:hors-t2
+p134-t156	0	1	1608000		
+p134-t156	0	2	1608000		
+p134-t156	1	1	1608000		
+p134-t156	1	2	1608000		
+p134-t156	2	1	10324372		
+p134-t156	2	2	10324372		
+p134-t156	3	1	10256228		
+p134-t156	3	2	10256228		
+p134-t156	4	1	68144		
+p134-t156	4	2	68144		
+p134-t156	5	1	11932372		
+p134-t156	5	2	11932372		
+p134-t619	*	*			action:p141-04 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p134-t619	*	1			titre:t2
+p134-t619	*	2			titre:hors-t2
+p134-t619	0	*			grandeur:ae
+p134-t619	1	*			grandeur:cp
+p134-t619	0	1	6466028		
+p134-t619	0	2	879713		
+p134-t619	0	3	7345741		
+p134-t619	1	1	6466028		
+p134-t619	1	2	879713		
+p134-t619	1	3	7345741		
+p136-t536	*	*			action:p141-04 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p136-t536	*	1			grandeur:ae
+p136-t536	*	2			grandeur:cp
+p136-t536	0	*			titre:t6
+p136-t536	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p136-t536	2	*			categorie-depense:transferts-aux-autres-collectivites
+p136-t536	3	*			titre:hors-t2
+p136-t536	0	1	879713		
+p136-t536	0	2	879713		
+p136-t536	1	1	770443		
+p136-t536	1	2	770443		
+p136-t536	2	1	109270		
+p136-t536	2	2	109270		
+p136-t536	3	1	879713		
+p136-t536	3	2	879713		
+p137-t164	*	*			action:p141-05 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p137-t164	*	1			titre:t2
+p137-t164	*	2			titre:hors-t2
+p137-t164	0	*			grandeur:ae
+p137-t164	1	*			grandeur:cp
+p137-t164	0	1	2137997302		
+p137-t164	0	2	1501562		
+p137-t164	0	3	2139498864		
+p137-t164	1	1	2137997302		
+p137-t164	1	2	1501562		
+p137-t164	1	3	2139498864		
+p138-t365	*	*			action:p141-05 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p138-t365	*	1			grandeur:ae
+p138-t365	*	2			grandeur:cp
+p138-t365	0	*			titre:t6
+p138-t365	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p138-t365	2	*			categorie-depense:transferts-aux-autres-collectivites
+p138-t365	3	*			titre:hors-t2
+p138-t365	0	1	1501562		
+p138-t365	0	2	1501562		
+p138-t365	1	1	1469103		
+p138-t365	1	2	1469103		
+p138-t365	2	1	32459		
+p138-t365	2	2	32459		
+p138-t365	3	1	1501562		
+p138-t365	3	2	1501562		
+p138-t701	*	*			action:p141-06 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p138-t701	*	1			titre:t2
+p138-t701	*	2			titre:hors-t2
+p138-t701	0	*			grandeur:ae
+p138-t701	1	*			grandeur:cp
+p138-t701	0	1	1295171830		
+p138-t701	0	2	5710419		
+p138-t701	0	3	1300882249		
+p138-t701	1	1	1295171830		
+p138-t701	1	2	5710419		
+p138-t701	1	3	1300882249		
+p143-t271	*	*			action:p141-06 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p143-t271	*	1			grandeur:ae
+p143-t271	*	2			grandeur:cp
+p143-t271	0	*			titre:t6
+p143-t271	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p143-t271	2	*			categorie-depense:transferts-aux-autres-collectivites
+p143-t271	3	*			titre:hors-t2
+p143-t271	0	1	5710419		
+p143-t271	0	2	5710419		
+p143-t271	1	1	2913192		
+p143-t271	1	2	2913192		
+p143-t271	2	1	2797227		
+p143-t271	2	2	2797227		
+p143-t271	3	1	5710419		
+p143-t271	3	2	5710419		
+p143-t564	*	*			action:p141-07 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p143-t564	*	1			titre:t2
+p143-t564	*	2			titre:hors-t2
+p143-t564	0	*			grandeur:ae
+p143-t564	1	*			grandeur:cp
+p143-t564	0	1	51559388		
+p143-t564	0	2	5908441		
+p143-t564	0	3	57467829		
+p143-t564	1	1	51559388		
+p143-t564	1	2	5908441		
+p143-t564	1	3	57467829		
+p145-t617	*	*			action:p141-07 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p145-t617	*	1			grandeur:ae
+p145-t617	*	2			grandeur:cp
+p145-t617	0	*			titre:t6
+p145-t617	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p145-t617	2	*			categorie-depense:transferts-aux-autres-collectivites
+p145-t617	3	*			titre:hors-t2
+p145-t617	0	1	5908441		
+p145-t617	0	2	5908441		
+p145-t617	1	1	1024004		
+p145-t617	1	2	1024004		
+p145-t617	2	1	4884437		
+p145-t617	2	2	4884437		
+p145-t617	3	1	5908441		
+p145-t617	3	2	5908441		
+p146-t494	*	*			action:p141-08 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p146-t494	*	1			titre:t2
+p146-t494	*	2			titre:hors-t2
+p146-t494	0	*			grandeur:ae
+p146-t494	1	*			grandeur:cp
+p146-t494	0	1	326207586		
+p146-t494	0	2	1488000		
+p146-t494	0	3	327695586		
+p146-t494	1	1	326207586		
+p146-t494	1	2	1488000		
+p146-t494	1	3	327695586		
+p148-t537	*	*			action:p141-08 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p148-t537	*	1			grandeur:ae
+p148-t537	*	2			grandeur:cp
+p148-t537	0	*			titre:t3
+p148-t537	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p148-t537	2	*			titre:hors-t2
+p148-t537	0	1	1488000		
+p148-t537	0	2	1488000		
+p148-t537	1	1	1488000		
+p148-t537	1	2	1488000		
+p148-t537	2	1	1488000		
+p148-t537	2	2	1488000		
+p149-t164	*	*			action:p141-09 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p149-t164	*	1			titre:t2
+p149-t164	*	2			titre:hors-t2
+p149-t164	0	*			grandeur:ae
+p149-t164	1	*			grandeur:cp
+p149-t164	0	1	122564536		
+p149-t164	0	2	2500000		
+p149-t164	0	3	125064536		
+p149-t164	1	1	122564536		
+p149-t164	1	2	2500000		
+p149-t164	1	3	125064536		
+p150-t169	*	*			action:p141-09 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p150-t169	*	1			grandeur:ae
+p150-t169	*	2			grandeur:cp
+p150-t169	0	*			titre:t6
+p150-t169	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p150-t169	2	*			categorie-depense:transferts-aux-autres-collectivites
+p150-t169	3	*			titre:hors-t2
+p150-t169	0	1	2500000		
+p150-t169	0	2	2500000		
+p150-t169	1	1	950000		
+p150-t169	1	2	950000		
+p150-t169	2	1	1550000		
+p150-t169	2	2	1550000		
+p150-t169	3	1	2500000		
+p150-t169	3	2	2500000		
+p150-t539	*	*			action:p141-10 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p150-t539	*	1			titre:t2
+p150-t539	*	2			titre:hors-t2
+p150-t539	0	*			grandeur:ae
+p150-t539	1	*			grandeur:cp
+p150-t539	0	1	646208846		
+p150-t539	0	2	31500000		
+p150-t539	0	3	677708846		
+p150-t539	1	1	646208846		
+p150-t539	1	2	31500000		
+p150-t539	1	3	677708846		
+p153-t156	*	*			action:p141-10 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p153-t156	*	1			grandeur:ae
+p153-t156	*	2			grandeur:cp
+p153-t156	0	*			titre:t3
+p153-t156	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p153-t156	2	*			titre:hors-t2
+p153-t156	0	1	31500000		
+p153-t156	0	2	31500000		
+p153-t156	1	1	31500000		
+p153-t156	1	2	31500000		
+p153-t156	2	1	31500000		
+p153-t156	2	2	31500000		
+p153-t705	*	*			action:p141-11 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p153-t705	*	1			titre:t2
+p153-t705	*	2			titre:hors-t2
+p153-t705	0	*			grandeur:ae
+p153-t705	1	*			grandeur:cp
+p153-t705	0	1	1483916683		
+p153-t705	0	2	0		
+p153-t705	0	3	1483916683		
+p153-t705	1	1	1483916683		
+p153-t705	1	2	0		
+p153-t705	1	3	1483916683		
+p154-t594	*	*			action:p141-12 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p154-t594	*	1			titre:t2
+p154-t594	*	2			titre:hors-t2
+p154-t594	0	*			grandeur:ae
+p154-t594	1	*			grandeur:cp
+p154-t594	0	1	3438416098		
+p154-t594	0	2	7066000		
+p154-t594	0	3	3445482098		
+p154-t594	1	1	3438416098		
+p154-t594	1	2	7066000		
+p154-t594	1	3	3445482098		
+p156-t334	*	*			action:p141-12 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p156-t334	*	1			grandeur:ae
+p156-t334	*	2			grandeur:cp
+p156-t334	0	*			titre:t3
+p156-t334	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p156-t334	2	*			titre:hors-t2
+p156-t334	0	1	7066000		
+p156-t334	0	2	7066000		
+p156-t334	1	1	7066000		
+p156-t334	1	2	7066000		
+p156-t334	2	1	7066000		
+p156-t334	2	2	7066000		
+p156-t640	*	*			action:p141-13 budget:budget-general etape:plf exercice:2019 programme:p141 unite:euro
+p156-t640	*	1			titre:t2
+p156-t640	*	2			titre:hors-t2
+p156-t640	0	*			grandeur:ae
+p156-t640	1	*			grandeur:cp
+p156-t640	0	1	95138823		
+p156-t640	0	2	0		
+p156-t640	0	3	95138823		
+p156-t640	1	1	95138823		
+p156-t640	1	2	0		
+p156-t640	1	3	95138823		
 p175-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p175-t255	*	1			titre:t2
 p175-t255	*	2			titre:t3
@@ -1038,6 +1754,61 @@ p176-t472	6	1	2502827132
 p176-t472	6	2	54841006		
 p176-t472	6	3	2854596822		
 p176-t472	6	4	5412264960		
+p177-t237	*	*			budget:budget-general programme:p230 unite:euro
+p177-t237	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p177-t237	*	2			etape:plf exercice:2019 grandeur:ae
+p177-t237	*	3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p177-t237	*	4			etape:plf exercice:2019 grandeur:cp
+p177-t237	0	*			titre:t2
+p177-t237	1	*			categorie-depense:remunerations-d-activite
+p177-t237	2	*			categorie-depense:cotisations-et-contributions-sociales
+p177-t237	3	*			categorie-depense:prestations-sociales-et-allocations-diverses
+p177-t237	4	*			titre:t3
+p177-t237	5	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p177-t237	6	*			titre:t6
+p177-t237	7	*			categorie-depense:transferts-aux-menages
+p177-t237	8	*			categorie-depense:transferts-aux-collectivites-territoriales
+p177-t237	9	*			categorie-depense:transferts-aux-autres-collectivites
+p177-t237	0	1	2502827132		
+p177-t237	0	2	2694239983		
+p177-t237	0	3	2502827132		
+p177-t237	0	4	2694239983		
+p177-t237	1	1	1588563101		
+p177-t237	1	2	1726117041		
+p177-t237	1	3	1588563101		
+p177-t237	1	4	1726117041		
+p177-t237	2	1	895638401		
+p177-t237	2	2	949197311		
+p177-t237	2	3	895638401		
+p177-t237	2	4	949197311		
+p177-t237	3	1	18625630		
+p177-t237	3	2	18925631		
+p177-t237	3	3	18625630		
+p177-t237	3	4	18925631		
+p177-t237	4	1	54841006		
+p177-t237	4	2	51199408		
+p177-t237	4	3	54841006		
+p177-t237	4	4	51199408		
+p177-t237	5	1	54841006		
+p177-t237	5	2	51199408		
+p177-t237	5	3	54841006		
+p177-t237	5	4	51199408		
+p177-t237	6	1	2854596822		
+p177-t237	6	2	2937442927		
+p177-t237	6	3	2854596822		
+p177-t237	6	4	2937442927		
+p177-t237	7	1	699155783		
+p177-t237	7	2	730502990		
+p177-t237	7	3	699155783		
+p177-t237	7	4	730502990		
+p177-t237	8	1	2086463347		
+p177-t237	8	2	2135560598		
+p177-t237	8	3	2086463347		
+p177-t237	8	4	2135560598		
+p177-t237	9	1	68977692		
+p177-t237	9	2	71379339		
+p177-t237	9	3	68977692		
+p177-t237	9	4	71379339		
 p179-t224	*	*			budget:budget-general etape:plf exercice:2019 unite:euro
 p179-t224	*	1			grandeur:ae titre:t2
 p179-t224	*	2			grandeur:ae titre:hors-t2
@@ -1092,6 +1863,173 @@ p179-t224	6	3	5682882318
 p179-t224	6	4	2694239983		
 p179-t224	6	5	2988642335		
 p179-t224	6	6	5682882318		
+p187-t191	*	*			budget:budget-general grandeur:restes-a-payer programme:p230 titre:hors-t2 unite:euro
+p187-t191	0	0	3166699		edition:2017 exercice:2017 publication:plr statut:realisation
+p187-t191	0	4	1528191		edition:2019 exercice:2018 publication:plf statut:prevision
+p188-t222	*	*			action:p230-01 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p188-t222	*	1			titre:t2
+p188-t222	*	2			titre:hors-t2
+p188-t222	0	*			grandeur:ae
+p188-t222	1	*			grandeur:cp
+p188-t222	0	1	1083040789		
+p188-t222	0	2	1391915839		
+p188-t222	0	3	2474956628		
+p188-t222	1	1	1083040789		
+p188-t222	1	2	1391915839		
+p188-t222	1	3	2474956628		
+p189-t638	*	*			action:p230-01 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p189-t638	*	1			grandeur:ae
+p189-t638	*	2			grandeur:cp
+p189-t638	0	*			titre:t3
+p189-t638	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p189-t638	2	*			titre:t6
+p189-t638	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p189-t638	4	*			categorie-depense:transferts-aux-autres-collectivites
+p189-t638	5	*			titre:hors-t2
+p189-t638	0	1	20530000		
+p189-t638	0	2	20530000		
+p189-t638	1	1	20530000		
+p189-t638	1	2	20530000		
+p189-t638	2	1	1371385839		
+p189-t638	2	2	1371385839		
+p189-t638	3	1	1371385839		
+p189-t638	3	2	1371385839		
+p189-t638	4	1	0		
+p189-t638	4	2	0		
+p189-t638	5	1	1391915839		
+p189-t638	5	2	1391915839		
+p192-t164	*	*			action:p230-02 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p192-t164	*	1			titre:t2
+p192-t164	*	2			titre:hors-t2
+p192-t164	0	*			grandeur:ae
+p192-t164	1	*			grandeur:cp
+p192-t164	0	1	506486800		
+p192-t164	0	2	5190296		
+p192-t164	0	3	511677096		
+p192-t164	1	1	506486800		
+p192-t164	1	2	5190296		
+p192-t164	1	3	511677096		
+p193-t271	*	*			action:p230-02 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p193-t271	*	1			grandeur:ae
+p193-t271	*	2			grandeur:cp
+p193-t271	0	*			titre:t3
+p193-t271	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p193-t271	2	*			titre:t6
+p193-t271	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p193-t271	4	*			titre:hors-t2
+p193-t271	0	1	2400000		
+p193-t271	0	2	2400000		
+p193-t271	1	1	2400000		
+p193-t271	1	2	2400000		
+p193-t271	2	1	2790296		
+p193-t271	2	2	2790296		
+p193-t271	3	1	2790296		
+p193-t271	3	2	2790296		
+p193-t271	4	1	5190296		
+p193-t271	4	2	5190296		
+p193-t717	*	*			action:p230-03 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p193-t717	*	1			titre:t2
+p193-t717	*	2			titre:hors-t2
+p193-t717	0	*			grandeur:ae
+p193-t717	1	*			grandeur:cp
+p193-t717	0	1	864628706		
+p193-t717	0	2	687496106		
+p193-t717	0	3	1552124812		
+p193-t717	1	1	864628706		
+p193-t717	1	2	687496106		
+p193-t717	1	3	1552124812		
+p196-t243	*	*			action:p230-03 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p196-t243	*	1			grandeur:ae
+p196-t243	*	2			grandeur:cp
+p196-t243	0	*			titre:t3
+p196-t243	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p196-t243	2	*			titre:t6
+p196-t243	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p196-t243	4	*			titre:hors-t2
+p196-t243	0	1	26869408		
+p196-t243	0	2	26869408		
+p196-t243	1	1	26869408		
+p196-t243	1	2	26869408		
+p196-t243	2	1	660626698		
+p196-t243	2	2	660626698		
+p196-t243	3	1	660626698		
+p196-t243	3	2	660626698		
+p196-t243	4	1	687496106		
+p196-t243	4	2	687496106		
+p198-t177	*	*			action:p230-04 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p198-t177	*	1			titre:t2
+p198-t177	*	2			titre:hors-t2
+p198-t177	0	*			grandeur:ae
+p198-t177	1	*			grandeur:cp
+p198-t177	0	1	180865370		
+p198-t177	0	2	731902990		
+p198-t177	0	3	912768360		
+p198-t177	1	1	180865370		
+p198-t177	1	2	731902990		
+p198-t177	1	3	912768360		
+p199-t304	*	*			action:p230-04 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p199-t304	*	1			grandeur:ae
+p199-t304	*	2			grandeur:cp
+p199-t304	0	*			titre:t3
+p199-t304	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p199-t304	2	*			titre:t6
+p199-t304	3	*			categorie-depense:transferts-aux-menages
+p199-t304	4	*			titre:hors-t2
+p199-t304	0	1	1400000		
+p199-t304	0	2	1400000		
+p199-t304	1	1	1400000		
+p199-t304	1	2	1400000		
+p199-t304	2	1	730502990		
+p199-t304	2	2	730502990		
+p199-t304	3	1	730502990		
+p199-t304	3	2	730502990		
+p199-t304	4	1	731902990		
+p199-t304	4	2	731902990		
+p200-t520	*	*			action:p230-05 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p200-t520	*	1			titre:t2
+p200-t520	*	2			titre:hors-t2
+p200-t520	0	*			grandeur:ae
+p200-t520	1	*			grandeur:cp
+p200-t520	0	1	59218318		
+p200-t520	0	2	18422708		
+p200-t520	0	3	77641026		
+p200-t520	1	1	59218318		
+p200-t520	1	2	18422708		
+p200-t520	1	3	77641026		
+p201-t245	*	*			action:p230-05 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p201-t245	*	1			grandeur:ae
+p201-t245	*	2			grandeur:cp
+p201-t245	0	*			titre:t6
+p201-t245	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p201-t245	2	*			titre:hors-t2
+p201-t245	0	1	18422708		
+p201-t245	0	2	18422708		
+p201-t245	1	1	18422708		
+p201-t245	1	2	18422708		
+p201-t245	2	1	18422708		
+p201-t245	2	2	18422708		
+p202-t164	*	*			action:p230-06 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p202-t164	*	2			titre:hors-t2
+p202-t164	0	*			grandeur:ae
+p202-t164	1	*			grandeur:cp
+p202-t164	0	2	153714396		
+p202-t164	0	3	153714396		
+p202-t164	1	2	153714396		
+p202-t164	1	3	153714396		
+p203-t560	*	*			action:p230-06 budget:budget-general etape:plf exercice:2019 programme:p230 unite:euro
+p203-t560	*	1			grandeur:ae
+p203-t560	*	2			grandeur:cp
+p203-t560	0	*			titre:t6
+p203-t560	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p203-t560	2	*			categorie-depense:transferts-aux-autres-collectivites
+p203-t560	0	1	153714396		
+p203-t560	0	2	153714396		
+p203-t560	1	1	82335057		
+p203-t560	1	2	82335057		
+p203-t560	2	1	71379339		
+p203-t560	2	2	71379339		
+p203-t560	3	1	153714396		
+p203-t560	3	2	153714396		
 p230-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p230-t255	*	1			titre:t2
 p230-t255	*	2			titre:t3
@@ -1280,6 +2218,65 @@ p232-t547	12	1	6758861074
 p232-t547	12	2	5081961		
 p232-t547	12	3	788877456		
 p232-t547	12	4	7552820491		
+p233-t237	*	*			budget:budget-general programme:p139 unite:euro
+p233-t237	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p233-t237	*	2			etape:plf exercice:2019 grandeur:ae
+p233-t237	*	3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p233-t237	*	4			etape:plf exercice:2019 grandeur:cp
+p233-t237	0	*			titre:t2
+p233-t237	1	*			categorie-depense:remunerations-d-activite
+p233-t237	2	*			categorie-depense:cotisations-et-contributions-sociales
+p233-t237	3	*			categorie-depense:prestations-sociales-et-allocations-diverses
+p233-t237	4	*			titre:t3
+p233-t237	5	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p233-t237	6	*			titre:t6
+p233-t237	7	*			categorie-depense:transferts-aux-menages
+p233-t237	8	*			categorie-depense:transferts-aux-collectivites-territoriales
+p233-t237	9	*			categorie-depense:transferts-aux-autres-collectivites
+p233-t237	0	1	6758861074		
+p233-t237	0	2	6806107381		
+p233-t237	0	3	6758861074		
+p233-t237	0	4	6806107381		
+p233-t237	1	1	4795067665		
+p233-t237	1	2	4822860513		
+p233-t237	1	3	4795067665		
+p233-t237	1	4	4822860513		
+p233-t237	2	1	1928645099		
+p233-t237	2	2	1945902752		
+p233-t237	2	3	1928645099		
+p233-t237	2	4	1945902752		
+p233-t237	3	1	35148310		
+p233-t237	3	2	37344116		
+p233-t237	3	3	35148310		
+p233-t237	3	4	37344116		
+p233-t237	4	1	5081961		
+p233-t237	4	2	4281961		
+p233-t237	4	3	5081961		
+p233-t237	4	4	4281961		
+p233-t237	5	1	5081961		
+p233-t237	5	2	4281961		
+p233-t237	5	3	5081961		
+p233-t237	5	4	4281961		
+p233-t237	6	1	788877456		
+p233-t237	6	2	790936814		
+p233-t237	6	3	788877456		
+p233-t237	6	4	790936814		
+p233-t237	7	1	73850911		
+p233-t237	7	2	73927290		
+p233-t237	7	3	73850911		
+p233-t237	7	4	73927290		
+p233-t237	8	1	1000000		
+p233-t237	8	2	1000000		
+p233-t237	8	3	1000000		
+p233-t237	8	4	1000000		
+p233-t237	9	1	714026545		
+p233-t237	9	2	716009524		
+p233-t237	9	3	714026545		
+p233-t237	9	4	716009524		
+p233-t237	10	1	7552820491		
+p233-t237	10	2	7601326156		
+p233-t237	10	3	7552820491		
+p233-t237	10	4	7601326156		
 p234-t224	*	*			budget:budget-general etape:plf exercice:2019 unite:euro
 p234-t224	*	1			grandeur:ae titre:t2
 p234-t224	*	2			grandeur:ae titre:hors-t2
@@ -1374,6 +2371,184 @@ p234-t224	12	3	7601326156
 p234-t224	12	4	6806107381		
 p234-t224	12	5	795218775		
 p234-t224	12	6	7601326156		
+p241-t191	*	*			budget:budget-general grandeur:restes-a-payer programme:p139 titre:hors-t2 unite:euro
+p241-t191	0	0	270819		edition:2017 exercice:2017 publication:plr statut:realisation
+p241-t191	0	4	9921		edition:2019 exercice:2018 publication:plf statut:prevision
+p242-t222	*	*			action:p139-01 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p242-t222	*	1			titre:t2
+p242-t222	*	2			titre:hors-t2
+p242-t222	0	*			grandeur:ae
+p242-t222	1	*			grandeur:cp
+p242-t222	0	1	485109659		
+p242-t222	0	2	0		
+p242-t222	0	3	485109659		
+p242-t222	1	1	485109659		
+p242-t222	1	2	0		
+p242-t222	1	3	485109659		
+p242-t695	*	*			action:p139-02 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p242-t695	*	1			titre:t2
+p242-t695	*	2			titre:hors-t2
+p242-t695	0	*			grandeur:ae
+p242-t695	1	*			grandeur:cp
+p242-t695	0	1	1290033771		
+p242-t695	0	2	0		
+p242-t695	0	3	1290033771		
+p242-t695	1	1	1290033771		
+p242-t695	1	2	0		
+p242-t695	1	3	1290033771		
+p244-t164	*	*			action:p139-03 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p244-t164	*	1			titre:t2
+p244-t164	*	2			titre:hors-t2
+p244-t164	0	*			grandeur:ae
+p244-t164	1	*			grandeur:cp
+p244-t164	0	1	1982872334		
+p244-t164	0	2	0		
+p244-t164	0	3	1982872334		
+p244-t164	1	1	1982872334		
+p244-t164	1	2	0		
+p244-t164	1	3	1982872334		
+p246-t596	*	*			action:p139-04 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p246-t596	*	1			titre:t2
+p246-t596	*	2			titre:hors-t2
+p246-t596	0	*			grandeur:ae
+p246-t596	1	*			grandeur:cp
+p246-t596	0	1	1319254558		
+p246-t596	0	2	0		
+p246-t596	0	3	1319254558		
+p246-t596	1	1	1319254558		
+p246-t596	1	2	0		
+p246-t596	1	3	1319254558		
+p248-t408	*	*			action:p139-05 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p248-t408	*	1			titre:t2
+p248-t408	*	2			titre:hors-t2
+p248-t408	0	*			grandeur:ae
+p248-t408	1	*			grandeur:cp
+p248-t408	0	1	786856095		
+p248-t408	0	2	0		
+p248-t408	0	3	786856095		
+p248-t408	1	1	786856095		
+p248-t408	1	2	0		
+p248-t408	1	3	786856095		
+p250-t679	*	*			action:p139-06 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p250-t679	*	1			titre:t2
+p250-t679	*	2			titre:hors-t2
+p250-t679	0	*			grandeur:ae
+p250-t679	1	*			grandeur:cp
+p250-t679	0	1	266130099		
+p250-t679	0	2	0		
+p250-t679	0	3	266130099		
+p250-t679	1	1	266130099		
+p250-t679	1	2	0		
+p250-t679	1	3	266130099		
+p251-t752	*	*			action:p139-07 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p251-t752	*	1			titre:t2
+p251-t752	*	2			titre:hors-t2
+p251-t752	0	*			grandeur:ae
+p251-t752	1	*			grandeur:cp
+p251-t752	0	1	163729429		
+p251-t752	0	2	0		
+p251-t752	0	3	163729429		
+p251-t752	1	1	163729429		
+p251-t752	1	2	0		
+p251-t752	1	3	163729429		
+p254-t664	*	*			action:p139-08 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p254-t664	*	2			titre:hors-t2
+p254-t664	0	*			grandeur:ae
+p254-t664	1	*			grandeur:cp
+p254-t664	0	2	73927290		
+p254-t664	0	3	73927290		
+p254-t664	1	2	73927290		
+p254-t664	1	3	73927290		
+p255-t480	*	*			action:p139-08 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p255-t480	*	1			grandeur:ae
+p255-t480	*	2			grandeur:cp
+p255-t480	0	*			titre:t6
+p255-t480	1	*			categorie-depense:transferts-aux-menages
+p255-t480	0	1	73927290		
+p255-t480	0	2	73927290		
+p255-t480	1	1	73927290		
+p255-t480	1	2	73927290		
+p255-t480	2	1	73927290		
+p255-t480	2	2	73927290		
+p256-t275	*	*			action:p139-09 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p256-t275	*	2			titre:hors-t2
+p256-t275	0	*			grandeur:ae
+p256-t275	1	*			grandeur:cp
+p256-t275	0	2	680753978		
+p256-t275	0	3	680753978		
+p256-t275	1	2	680753978		
+p256-t275	1	3	680753978		
+p256-t499	*	*			action:p139-09 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p256-t499	*	1			grandeur:ae
+p256-t499	*	2			grandeur:cp
+p256-t499	0	*			titre:t6
+p256-t499	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p256-t499	2	*			categorie-depense:transferts-aux-autres-collectivites
+p256-t499	0	1	680753978		
+p256-t499	0	2	680753978		
+p256-t499	1	1	1000000		
+p256-t499	1	2	1000000		
+p256-t499	2	1	679753978		
+p256-t499	2	2	679753978		
+p256-t499	3	1	680753978		
+p256-t499	3	2	680753978		
+p259-t245	*	*			action:p139-10 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p259-t245	*	1			titre:t2
+p259-t245	*	2			titre:hors-t2
+p259-t245	0	*			grandeur:ae
+p259-t245	1	*			grandeur:cp
+p259-t245	0	1	109878153		
+p259-t245	0	2	36255546		
+p259-t245	0	3	146133699		
+p259-t245	1	1	109878153		
+p259-t245	1	2	36255546		
+p259-t245	1	3	146133699		
+p260-t307	*	*			action:p139-10 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p260-t307	*	1			grandeur:ae
+p260-t307	*	2			grandeur:cp
+p260-t307	0	*			titre:t6
+p260-t307	1	*			categorie-depense:transferts-aux-autres-collectivites
+p260-t307	2	*			titre:hors-t2
+p260-t307	0	1	36255546		
+p260-t307	0	2	36255546		
+p260-t307	1	1	36255546		
+p260-t307	1	2	36255546		
+p260-t307	2	1	36255546		
+p260-t307	2	2	36255546		
+p261-t164	*	*			action:p139-11 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p261-t164	*	1			titre:t2
+p261-t164	*	2			titre:hors-t2
+p261-t164	0	*			grandeur:ae
+p261-t164	1	*			grandeur:cp
+p261-t164	0	1	184693186		
+p261-t164	0	2	0		
+p261-t164	0	3	184693186		
+p261-t164	1	1	184693186		
+p261-t164	1	2	0		
+p261-t164	1	3	184693186		
+p261-t469	*	*			action:p139-12 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p261-t469	*	1			titre:t2
+p261-t469	*	2			titre:hors-t2
+p261-t469	0	*			grandeur:ae
+p261-t469	1	*			grandeur:cp
+p261-t469	0	1	217550097		
+p261-t469	0	2	4281961		
+p261-t469	0	3	221832058		
+p261-t469	1	1	217550097		
+p261-t469	1	2	4281961		
+p261-t469	1	3	221832058		
+p262-t462	*	*			action:p139-12 budget:budget-general etape:plf exercice:2019 programme:p139 unite:euro
+p262-t462	*	1			grandeur:ae
+p262-t462	*	2			grandeur:cp
+p262-t462	0	*			titre:t3
+p262-t462	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p262-t462	2	*			titre:hors-t2
+p262-t462	0	1	4281961		
+p262-t462	0	2	4281961		
+p262-t462	1	1	4281961		
+p262-t462	1	2	4281961		
+p262-t462	2	1	4281961		
+p262-t462	2	2	4281961		
 p289-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p289-t255	*	1			titre:t2
 p289-t255	*	2			titre:t3
@@ -1580,6 +2755,71 @@ p290-t512	10	2	632952082
 p290-t512	10	3	98296075		
 p290-t512	10	4	8026388		
 p290-t512	10	5	2356834438		
+p291-t237	*	*			budget:budget-general programme:p214 unite:euro
+p291-t237	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p291-t237	*	2			etape:plf exercice:2019 grandeur:ae
+p291-t237	*	3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p291-t237	*	4			etape:plf exercice:2019 grandeur:cp
+p291-t237	0	*			titre:t2
+p291-t237	1	*			categorie-depense:remunerations-d-activite
+p291-t237	2	*			categorie-depense:cotisations-et-contributions-sociales
+p291-t237	3	*			categorie-depense:prestations-sociales-et-allocations-diverses
+p291-t237	4	*			titre:t3
+p291-t237	5	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p291-t237	6	*			categorie-depense:subventions-pour-charges-de-service-public
+p291-t237	7	*			titre:t5
+p291-t237	8	*			categorie-depense:depenses-pour-immobilisations-corporelles-de-l-etat
+p291-t237	9	*			titre:t6
+p291-t237	10	*			categorie-depense:transferts-aux-collectivites-territoriales
+p291-t237	11	*			categorie-depense:transferts-aux-autres-collectivites
+p291-t237	0	1	1617559893		
+p291-t237	0	2	1615491741		
+p291-t237	0	3	1617559893		
+p291-t237	0	4	1615491741		
+p291-t237	1	1	986833080		
+p291-t237	1	2	984518834		
+p291-t237	1	3	986833080		
+p291-t237	1	4	984518834		
+p291-t237	2	1	599306813		
+p291-t237	2	2	599452907		
+p291-t237	2	3	599306813		
+p291-t237	2	4	599452907		
+p291-t237	3	1	31420000		
+p291-t237	3	2	31520000		
+p291-t237	3	3	31420000		
+p291-t237	3	4	31520000		
+p291-t237	4	1	672119390		
+p291-t237	4	2	563933701		
+p291-t237	4	3	632952082		
+p291-t237	4	4	571541344		
+p291-t237	5	1	509642254		
+p291-t237	5	2	399918820		
+p291-t237	5	3	470474946		
+p291-t237	5	4	407526463		
+p291-t237	6	1	162477136		
+p291-t237	6	2	164014881		
+p291-t237	6	3	162477136		
+p291-t237	6	4	164014881		
+p291-t237	7	1	129606047		
+p291-t237	7	2	111390000		
+p291-t237	7	3	98296075		
+p291-t237	7	4	80663365		
+p291-t237	8	1	129606047		
+p291-t237	8	2	111390000		
+p291-t237	8	3	98296075		
+p291-t237	8	4	80663365		
+p291-t237	9	1	8026388		
+p291-t237	9	2	15526388		
+p291-t237	9	3	8026388		
+p291-t237	9	4	8026388		
+p291-t237	10	1	5822845		
+p291-t237	10	2	13322845		
+p291-t237	10	3	5822845		
+p291-t237	10	4	5822845		
+p291-t237	11	1	2203543		
+p291-t237	11	2	2203543		
+p291-t237	11	3	2203543		
+p291-t237	11	4	2203543		
 p292-t224	*	*			budget:budget-general etape:plf exercice:2019 unite:euro
 p292-t224	*	1			grandeur:ae titre:t2
 p292-t224	*	2			grandeur:ae titre:hors-t2
@@ -1660,6 +2900,252 @@ p292-t224	10	3	2306341830
 p292-t224	10	4	1615491741		
 p292-t224	10	5	660231097		
 p292-t224	10	6	2275722838		
+p306-t191	*	*			budget:budget-general grandeur:restes-a-payer programme:p214 titre:hors-t2 unite:euro
+p306-t191	0	0	369707622		edition:2017 exercice:2017 publication:plr statut:realisation
+p306-t191	0	4	490608063		edition:2019 exercice:2018 publication:plf statut:prevision
+p307-t222	*	*			action:p214-01 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p307-t222	*	1			titre:t2
+p307-t222	*	2			titre:hors-t2
+p307-t222	0	*			grandeur:ae
+p307-t222	1	*			grandeur:cp
+p307-t222	0	1	431857140		
+p307-t222	0	2	0		
+p307-t222	0	3	431857140		
+p307-t222	1	1	431857140		
+p307-t222	1	2	0		
+p307-t222	1	3	431857140		
+p308-t156	*	*			action:p214-01 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p308-t156	*	1			grandeur:ae
+p308-t156	*	2			grandeur:cp
+p308-t156	0	*			titre:t3
+p308-t156	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p308-t156	2	*			titre:hors-t2
+p308-t156	0	1	0		
+p308-t156	0	2	0		
+p308-t156	1	1	0		
+p308-t156	1	2	0		
+p308-t156	2	1	0		
+p308-t156	2	2	0		
+p308-t301	*	*			action:p214-02 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p308-t301	*	1			titre:t2
+p308-t301	*	2			titre:hors-t2
+p308-t301	0	*			grandeur:ae
+p308-t301	1	*			grandeur:cp
+p308-t301	0	1	77600534		
+p308-t301	0	2	5762528		
+p308-t301	0	3	83363062		
+p308-t301	1	1	77600534		
+p308-t301	1	2	5762528		
+p308-t301	1	3	83363062		
+p309-t156	*	*			action:p214-02 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p309-t156	*	1			grandeur:ae
+p309-t156	*	2			grandeur:cp
+p309-t156	0	*			titre:t3
+p309-t156	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p309-t156	2	*			titre:hors-t2
+p309-t156	0	1	5762528		
+p309-t156	0	2	5762528		
+p309-t156	1	1	5762528		
+p309-t156	1	2	5762528		
+p309-t156	2	1	5762528		
+p309-t156	2	2	5762528		
+p311-t177	*	*			action:p214-03 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p311-t177	*	1			titre:t2
+p311-t177	*	2			titre:hors-t2
+p311-t177	0	*			grandeur:ae
+p311-t177	1	*			grandeur:cp
+p311-t177	0	1	9706526		
+p311-t177	0	2	4414171		
+p311-t177	0	3	14120697		
+p311-t177	1	1	9706526		
+p311-t177	1	2	4414171		
+p311-t177	1	3	14120697		
+p311-t421	*	*			action:p214-03 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p311-t421	*	1			grandeur:ae
+p311-t421	*	2			grandeur:cp
+p311-t421	0	*			titre:t3
+p311-t421	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p311-t421	2	*			titre:hors-t2
+p311-t421	0	1	4414171		
+p311-t421	0	2	4414171		
+p311-t421	1	1	4414171		
+p311-t421	1	2	4414171		
+p311-t421	2	1	4414171		
+p311-t421	2	2	4414171		
+p311-t725	*	*			action:p214-04 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p311-t725	*	1			titre:t2
+p311-t725	*	2			titre:hors-t2
+p311-t725	0	*			grandeur:ae
+p311-t725	1	*			grandeur:cp
+p311-t725	0	1	11151278		
+p311-t725	0	2	5979908		
+p311-t725	0	3	17131186		
+p311-t725	1	1	11151278		
+p311-t725	1	2	5979908		
+p311-t725	1	3	17131186		
+p312-t436	*	*			action:p214-04 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p312-t436	*	1			grandeur:ae
+p312-t436	*	2			grandeur:cp
+p312-t436	0	*			titre:t3
+p312-t436	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p312-t436	2	*			titre:hors-t2
+p312-t436	0	1	5979908		
+p312-t436	0	2	5979908		
+p312-t436	1	1	5979908		
+p312-t436	1	2	5979908		
+p312-t436	2	1	5979908		
+p312-t436	2	2	5979908		
+p313-t164	*	*			action:p214-05 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p313-t164	*	1			titre:t2
+p313-t164	*	2			titre:hors-t2
+p313-t164	0	*			grandeur:ae
+p313-t164	1	*			grandeur:cp
+p313-t164	0	1	5134957		
+p313-t164	0	2	8385265		
+p313-t164	0	3	13520222		
+p313-t164	1	1	5134957		
+p313-t164	1	2	8385265		
+p313-t164	1	3	13520222		
+p313-t639	*	*			action:p214-05 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p313-t639	*	1			grandeur:ae
+p313-t639	*	2			grandeur:cp
+p313-t639	0	*			titre:t3
+p313-t639	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p313-t639	2	*			categorie-depense:subventions-pour-charges-de-service-public
+p313-t639	3	*			titre:t6
+p313-t639	4	*			categorie-depense:transferts-aux-autres-collectivites
+p313-t639	5	*			titre:hors-t2
+p313-t639	0	1	6181722		
+p313-t639	0	2	6181722		
+p313-t639	1	1	245298		
+p313-t639	1	2	245298		
+p313-t639	2	1	5936424		
+p313-t639	2	2	5936424		
+p313-t639	3	1	2203543		
+p313-t639	3	2	2203543		
+p313-t639	4	1	2203543		
+p313-t639	4	2	2203543		
+p313-t639	5	1	8385265		
+p313-t639	5	2	8385265		
+p315-t504	*	*			action:p214-06 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p315-t504	*	1			titre:t2
+p315-t504	*	2			titre:hors-t2
+p315-t504	0	*			grandeur:ae
+p315-t504	1	*			grandeur:cp
+p315-t504	0	1	630009541		
+p315-t504	0	2	96738800		
+p315-t504	0	3	726748341		
+p315-t504	1	1	630009541		
+p315-t504	1	2	96738800		
+p315-t504	1	3	726748341		
+p316-t334	*	*			action:p214-06 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p316-t334	*	1			grandeur:ae
+p316-t334	*	2			grandeur:cp
+p316-t334	0	*			titre:t3
+p316-t334	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p316-t334	2	*			titre:hors-t2
+p316-t334	0	1	96738800		
+p316-t334	0	2	96738800		
+p316-t334	1	1	96738800		
+p316-t334	1	2	96738800		
+p316-t334	2	1	96738800		
+p316-t334	2	2	96738800		
+p321-t600	*	*			action:p214-07 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p321-t600	*	2			titre:hors-t2
+p321-t600	0	*			grandeur:ae
+p321-t600	1	*			grandeur:cp
+p321-t600	0	2	158078457		
+p321-t600	0	3	158078457		
+p321-t600	1	2	158078457		
+p321-t600	1	3	158078457		
+p322-t454	*	*			action:p214-07 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p322-t454	*	1			grandeur:ae
+p322-t454	*	2			grandeur:cp
+p322-t454	0	*			titre:t3
+p322-t454	1	*			categorie-depense:subventions-pour-charges-de-service-public
+p322-t454	0	1	158078457		
+p322-t454	0	2	158078457		
+p322-t454	1	1	158078457		
+p322-t454	1	2	158078457		
+p322-t454	2	1	158078457		
+p322-t454	2	2	158078457		
+p323-t164	*	*			action:p214-08 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p323-t164	*	1			titre:t2
+p323-t164	*	2			titre:hors-t2
+p323-t164	0	*			grandeur:ae
+p323-t164	1	*			grandeur:cp
+p323-t164	0	1	275685903		
+p323-t164	0	2	377768115		
+p323-t164	0	3	653454018		
+p323-t164	1	1	275685903		
+p323-t164	1	2	347149123		
+p323-t164	1	3	622835026		
+p323-t527	*	*			action:p214-08 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p323-t527	*	1			grandeur:ae
+p323-t527	*	2			grandeur:cp
+p323-t527	0	*			titre:t3
+p323-t527	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p323-t527	2	*			titre:t5
+p323-t527	3	*			categorie-depense:depenses-pour-immobilisations-corporelles-de-l-etat
+p323-t527	4	*			titre:t6
+p323-t527	5	*			categorie-depense:transferts-aux-collectivites-territoriales
+p323-t527	6	*			titre:hors-t2
+p323-t527	0	1	256378115		
+p323-t527	0	2	263985758		
+p323-t527	1	1	256378115		
+p323-t527	1	2	263985758		
+p323-t527	2	1	111390000		
+p323-t527	2	2	80663365		
+p323-t527	3	1	111390000		
+p323-t527	3	2	80663365		
+p323-t527	4	1	10000000		
+p323-t527	4	2	2500000		
+p323-t527	5	1	10000000		
+p323-t527	5	2	2500000		
+p323-t527	6	1	377768115		
+p323-t527	6	2	347149123		
+p334-t676	*	*			action:p214-09 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p334-t676	*	1			titre:t2
+p334-t676	*	2			titre:hors-t2
+p334-t676	0	*			grandeur:ae
+p334-t676	1	*			grandeur:cp
+p334-t676	0	1	174345862		
+p334-t676	0	2	30400000		
+p334-t676	0	3	204745862		
+p334-t676	1	1	174345862		
+p334-t676	1	2	30400000		
+p334-t676	1	3	204745862		
+p335-t231	*	*			action:p214-09 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p335-t231	*	1			grandeur:ae
+p335-t231	*	2			grandeur:cp
+p335-t231	0	*			titre:t3
+p335-t231	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p335-t231	2	*			titre:hors-t2
+p335-t231	0	1	30400000		
+p335-t231	0	2	30400000		
+p335-t231	1	1	30400000		
+p335-t231	1	2	30400000		
+p335-t231	2	1	30400000		
+p335-t231	2	2	30400000		
+p335-t678	*	*			action:p214-10 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p335-t678	*	2			titre:hors-t2
+p335-t678	0	*			grandeur:ae
+p335-t678	1	*			grandeur:cp
+p335-t678	0	2	3322845		
+p335-t678	0	3	3322845		
+p335-t678	1	2	3322845		
+p335-t678	1	3	3322845		
+p336-t169	*	*			action:p214-10 budget:budget-general etape:plf exercice:2019 programme:p214 unite:euro
+p336-t169	*	1			grandeur:ae
+p336-t169	*	2			grandeur:cp
+p336-t169	0	*			titre:t6
+p336-t169	1	*			categorie-depense:transferts-aux-collectivites-territoriales
+p336-t169	0	1	3322845		
+p336-t169	0	2	3322845		
+p336-t169	1	1	3322845		
+p336-t169	1	2	3322845		
+p336-t169	2	1	3322845		
+p336-t169	2	2	3322845		
 p356-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae unite:euro
 p356-t255	*	1			titre:t2
 p356-t255	*	2			titre:t3
@@ -1780,6 +3266,80 @@ p357-t472	5	2	9456495
 p357-t472	5	3	487226996		
 p357-t472	5	4	170000		
 p357-t472	5	5	1448347567		
+p358-t237	*	*			budget:budget-general programme:p143 unite:euro
+p358-t237	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
+p358-t237	*	2			etape:plf exercice:2019 grandeur:ae
+p358-t237	*	3			etape:lfi exercice:2018 grandeur:cp maquette:2019
+p358-t237	*	4			etape:plf exercice:2019 grandeur:cp
+p358-t237	0	*			titre:t2
+p358-t237	1	*			categorie-depense:remunerations-d-activite
+p358-t237	2	*			categorie-depense:cotisations-et-contributions-sociales
+p358-t237	3	*			categorie-depense:prestations-sociales-et-allocations-diverses
+p358-t237	4	*			titre:t3
+p358-t237	5	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p358-t237	6	*			categorie-depense:subventions-pour-charges-de-service-public
+p358-t237	7	*			titre:t6
+p358-t237	8	*			categorie-depense:transferts-aux-menages
+p358-t237	9	*			categorie-depense:transferts-aux-collectivites-territoriales
+p358-t237	10	*			categorie-depense:transferts-aux-autres-collectivites
+p358-t237	11	*			titre:t7
+p358-t237	12	*			categorie-depense:dotations-en-fonds-propres
+p358-t237	0	1	951494076		
+p358-t237	0	2	972133579		
+p358-t237	0	3	951494076		
+p358-t237	0	4	972133579		
+p358-t237	1	1	595358692		
+p358-t237	1	2	606599681		
+p358-t237	1	3	595358692		
+p358-t237	1	4	606599681		
+p358-t237	2	1	351590384		
+p358-t237	2	2	361188298		
+p358-t237	2	3	351590384		
+p358-t237	2	4	361188298		
+p358-t237	3	1	4545000		
+p358-t237	3	2	4345600		
+p358-t237	3	3	4545000		
+p358-t237	3	4	4345600		
+p358-t237	4	1	9456495		
+p358-t237	4	2	9392041		
+p358-t237	4	3	9456495		
+p358-t237	4	4	9392041		
+p358-t237	5	1	5521995		
+p358-t237	5	2	5521995		
+p358-t237	5	3	5521995		
+p358-t237	5	4	5521995		
+p358-t237	6	1	3934500		
+p358-t237	6	2	3870046		
+p358-t237	6	3	3934500		
+p358-t237	6	4	3870046		
+p358-t237	7	1	487226996		
+p358-t237	7	2	486546621		
+p358-t237	7	3	487226996		
+p358-t237	7	4	486546621		
+p358-t237	8	1	88680378		
+p358-t237	8	2	76559431		
+p358-t237	8	3	88680378		
+p358-t237	8	4	76559431		
+p358-t237	9	1	46375731		
+p358-t237	9	2	49405644		
+p358-t237	9	3	46375731		
+p358-t237	9	4	49405644		
+p358-t237	10	1	352170887		
+p358-t237	10	2	360581546		
+p358-t237	10	3	352170887		
+p358-t237	10	4	360581546		
+p358-t237	11	1	170000		
+p358-t237	11	2	170000		
+p358-t237	11	3	170000		
+p358-t237	11	4	170000		
+p358-t237	12	1	170000		
+p358-t237	12	2	170000		
+p358-t237	12	3	170000		
+p358-t237	12	4	170000		
+p358-t237	13	1	1448347567		
+p358-t237	13	2	1468242241		
+p358-t237	13	3	1448347567		
+p358-t237	13	4	1468242241		
 p360-t224	*	*			budget:budget-general etape:plf exercice:2019 unite:euro
 p360-t224	*	1			grandeur:ae titre:t2
 p360-t224	*	2			grandeur:ae titre:hors-t2
@@ -1823,3 +3383,133 @@ p360-t224	5	3	1468242241
 p360-t224	5	4	972133579		
 p360-t224	5	5	496108662		
 p360-t224	5	6	1468242241		
+p366-t191	*	*			budget:budget-general grandeur:restes-a-payer programme:p143 titre:hors-t2 unite:euro
+p366-t191	0	0	97199		edition:2017 exercice:2017 publication:plr statut:realisation
+p366-t191	0	4	72834		edition:2019 exercice:2018 publication:plf statut:prevision
+p367-t222	*	*			action:p143-01 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p367-t222	*	1			titre:t2
+p367-t222	*	2			titre:hors-t2
+p367-t222	0	*			grandeur:ae
+p367-t222	1	*			grandeur:cp
+p367-t222	0	1	725476139		
+p367-t222	0	2	45066220		
+p367-t222	0	3	770542359		
+p367-t222	1	1	725476139		
+p367-t222	1	2	45066220		
+p367-t222	1	3	770542359		
+p367-t678	*	*			action:p143-01 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p367-t678	*	1			grandeur:ae
+p367-t678	*	2			grandeur:cp
+p367-t678	0	*			titre:t3
+p367-t678	1	*			categorie-depense:subventions-pour-charges-de-service-public
+p367-t678	2	*			titre:t6
+p367-t678	3	*			categorie-depense:transferts-aux-collectivites-territoriales
+p367-t678	4	*			categorie-depense:transferts-aux-autres-collectivites
+p367-t678	5	*			titre:t7
+p367-t678	6	*			categorie-depense:dotations-en-fonds-propres
+p367-t678	7	*			titre:hors-t2
+p367-t678	0	1	3870046		
+p367-t678	0	2	3870046		
+p367-t678	1	1	3870046		
+p367-t678	1	2	3870046		
+p367-t678	2	1	41026174		
+p367-t678	2	2	41026174		
+p367-t678	3	1	36728065		
+p367-t678	3	2	36728065		
+p367-t678	4	1	4298109		
+p367-t678	4	2	4298109		
+p367-t678	5	1	170000		
+p367-t678	5	2	170000		
+p367-t678	6	1	170000		
+p367-t678	6	2	170000		
+p367-t678	7	1	45066220		
+p367-t678	7	2	45066220		
+p370-t391	*	*			action:p143-02 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p370-t391	*	1			titre:t2
+p370-t391	*	2			titre:hors-t2
+p370-t391	0	*			grandeur:ae
+p370-t391	1	*			grandeur:cp
+p370-t391	0	1	246657440		
+p370-t391	0	2	354800901		
+p370-t391	0	3	601458341		
+p370-t391	1	1	246657440		
+p370-t391	1	2	354800901		
+p370-t391	1	3	601458341		
+p371-t156	*	*			action:p143-02 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p371-t156	*	1			grandeur:ae
+p371-t156	*	2			grandeur:cp
+p371-t156	0	*			titre:t6
+p371-t156	1	*			categorie-depense:transferts-aux-autres-collectivites
+p371-t156	2	*			titre:hors-t2
+p371-t156	0	1	354800901		
+p371-t156	0	2	354800901		
+p371-t156	1	1	354800901		
+p371-t156	1	2	354800901		
+p371-t156	2	1	354800901		
+p371-t156	2	2	354800901		
+p372-t450	*	*			action:p143-03 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p372-t450	*	2			titre:hors-t2
+p372-t450	0	*			grandeur:ae
+p372-t450	1	*			grandeur:cp
+p372-t450	0	2	87335328		
+p372-t450	0	3	87335328		
+p372-t450	1	2	87335328		
+p372-t450	1	3	87335328		
+p373-t156	*	*			action:p143-03 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p373-t156	*	1			grandeur:ae
+p373-t156	*	2			grandeur:cp
+p373-t156	0	*			titre:t6
+p373-t156	1	*			categorie-depense:transferts-aux-menages
+p373-t156	2	*			categorie-depense:transferts-aux-collectivites-territoriales
+p373-t156	0	1	87335328		
+p373-t156	0	2	87335328		
+p373-t156	1	1	75897197		
+p373-t156	1	2	75897197		
+p373-t156	2	1	11438131		
+p373-t156	2	2	11438131		
+p373-t156	3	1	87335328		
+p373-t156	3	2	87335328		
+p375-t293	*	*			action:p143-04 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p375-t293	*	2			titre:hors-t2
+p375-t293	0	*			grandeur:ae
+p375-t293	1	*			grandeur:cp
+p375-t293	0	2	3384218		
+p375-t293	0	3	3384218		
+p375-t293	1	2	3384218		
+p375-t293	1	3	3384218		
+p375-t681	*	*			action:p143-04 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p375-t681	*	1			grandeur:ae
+p375-t681	*	2			grandeur:cp
+p375-t681	0	*			titre:t6
+p375-t681	1	*			categorie-depense:transferts-aux-menages
+p375-t681	2	*			categorie-depense:transferts-aux-collectivites-territoriales
+p375-t681	3	*			categorie-depense:transferts-aux-autres-collectivites
+p375-t681	0	1	3384218		
+p375-t681	0	2	3384218		
+p375-t681	1	1	662234		
+p375-t681	1	2	662234		
+p375-t681	2	1	1239448		
+p375-t681	2	2	1239448		
+p375-t681	3	1	1482536		
+p375-t681	3	2	1482536		
+p375-t681	4	1	3384218		
+p375-t681	4	2	3384218		
+p377-t674	*	*			action:p143-05 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p377-t674	*	2			titre:hors-t2
+p377-t674	0	*			grandeur:ae
+p377-t674	1	*			grandeur:cp
+p377-t674	0	2	5521995		
+p377-t674	0	3	5521995		
+p377-t674	1	2	5521995		
+p377-t674	1	3	5521995		
+p378-t461	*	*			action:p143-05 budget:budget-general etape:plf exercice:2019 programme:p143 unite:euro
+p378-t461	*	1			grandeur:ae
+p378-t461	*	2			grandeur:cp
+p378-t461	0	*			titre:t3
+p378-t461	1	*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p378-t461	0	1	5521995		
+p378-t461	0	2	5521995		
+p378-t461	1	1	5521995		
+p378-t461	1	2	5521995		
+p378-t461	2	1	5521995		
+p378-t461	2	2	5521995		

@@ -1793,8 +1793,7 @@ En 2021, le « nombre d’académies bénéficiant d’une dotation globale éq
 | écart entre REP et hors REP+/REP | élèves par classe | -4,78 | -4,9 | -5,4 | -5,9 | -5,9 | -5,9 |
 | Pour information : taux d'encadrement en REP+ | E/C | 18,23 | 17,5 | Sans objet | Sans objet | Sans objet | Sans objet |
 | Pour information : taux d'encadrement en REP | E/C | 18,43 | 18 | Sans objet | Sans objet | Sans objet | Sans objet |
-| Pour information : taux d’encadrement hors | E/C | 23,21 | 22,9 | Sans objet | Sans objet | Sans objet | Sans objet |
-| REP+/REP |  |  |  |  |  |  |  |
+| Pour information : taux d’encadrement hors REP+/REP | E/C | 23,21 | 22,9 | Sans objet | Sans objet | Sans objet | Sans objet |
 | Proportion d'enseignants avec 5 ans et plus d'ancienneté dans une école en éducation prioritaire | % | 42,8 | 44,1 | 45 | 46 | 48 | 50 |
 | Pour information : proportion d'enseignants avec 5 ans et plus d'ancienneté dans une école hors éducation prioritaire | % | 53,3 | 53,5 | Sans objet | Sans objet | Sans objet | Sans objet |
 <!-- /tableau -->

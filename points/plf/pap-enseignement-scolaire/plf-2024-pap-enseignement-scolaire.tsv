@@ -402,6 +402,36 @@ p034-t715	6	4	85
 p034-t715	6	7	87		
 p034-t715	7	4	90		
 p034-t715	7	7	92		
+p040-t535	*	*			point-de-vue:citoyen programme:p140 publication:plf unite:eleve-par-classe
+p040-t535	*	2			edition:2024 exercice:2021 statut:realisation
+p040-t535	*	3			edition:2024 exercice:2022 statut:realisation
+p040-t535	*	4			edition:2023 exercice:2023 statut:objectif
+p040-t535	*	5			edition:2024 exercice:2024 statut:objectif
+p040-t535	*	6			edition:2024 exercice:2025 statut:objectif
+p040-t535	*	7			edition:2024 exercice:2026 statut:objectif
+p040-t535	0	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-plus-et-hors-rep-et-rep
+p040-t535	1	*			indicateur:ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-et-hors-rep-et-rep
+p040-t535	2	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-en-rep-plus
+p040-t535	3	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-en-rep
+p040-t535	4	*			indicateur:taux-d-encadrement-a-l-ecole-primaire-hors-rep-et-rep
+p040-t535	0	2	-5.4		
+p040-t535	0	3	-5.3		
+p040-t535	0	4	-6		
+p040-t535	0	5	-6		
+p040-t535	0	6	-6		
+p040-t535	0	7	-6		
+p040-t535	1	2	-4.9		
+p040-t535	1	3	-4.9		
+p040-t535	1	4	-5.9		
+p040-t535	1	5	-5.9		
+p040-t535	1	6	-5.9		
+p040-t535	1	7	-5.9		
+p040-t535	2	2	17.5		
+p040-t535	2	3	17.4		
+p040-t535	3	2	18		
+p040-t535	3	3	17.8		
+p040-t535	4	2	22.9		
+p040-t535	4	3	22.7		
 p043-t265	*	*			budget:budget-general grandeur:ae unite:euro
 p043-t265	*	2			titre:t2
 p043-t265	*	3			titre:t3
@@ -633,6 +663,10 @@ p045-t261	7	3	26842958249
 p045-t261	7	4	26774187832		
 p045-t261	7	5	68770417		
 p045-t261	7	6	26842958249		
+p055-t275	*	*			budget:budget-general grandeur:restes-a-payer programme:p140 unite:euro
+p055-t275	0	0	2480808		edition:2022 exercice:2022 publication:plr statut:realisation
+p055-t275	0	1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p055-t275	0	4	917482		edition:2024 exercice:2023 publication:plf statut:prevision
 p103-t265	*	*			budget:budget-general grandeur:ae unite:euro
 p103-t265	*	2			titre:t2
 p103-t265	*	3			titre:t3
@@ -1026,6 +1060,10 @@ p107-t261	13	3	38424611769
 p107-t261	13	4	37957464193		
 p107-t261	13	5	467147576		
 p107-t261	13	6	38424611769		
+p120-t275	*	*			budget:budget-general grandeur:restes-a-payer programme:p141 unite:euro
+p120-t275	0	0	2895350		edition:2022 exercice:2022 publication:plr statut:realisation
+p120-t275	0	1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p120-t275	0	4	361143		edition:2024 exercice:2023 publication:plf statut:prevision
 p179-t265	*	*			budget:budget-general grandeur:ae unite:euro
 p179-t265	*	2			titre:t2
 p179-t265	*	3			titre:t3
@@ -1257,6 +1295,10 @@ p183-t261	7	3	7971021922
 p183-t261	7	4	4655647980		
 p183-t261	7	5	3285373942		
 p183-t261	7	6	7941021922		
+p192-t275	*	*			budget:budget-general grandeur:restes-a-payer programme:p230 unite:euro
+p192-t275	0	0	30024886		edition:2022 exercice:2022 publication:plr statut:realisation
+p192-t275	0	1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p192-t275	0	4	0		edition:2024 exercice:2023 publication:plf statut:prevision
 p241-t265	*	*			budget:budget-general grandeur:ae unite:euro
 p241-t265	*	2			titre:t2
 p241-t265	*	3			titre:t3
@@ -1623,6 +1665,10 @@ p244-t261	12	3	9035305069
 p244-t261	12	4	8133539453		
 p244-t261	12	5	901765616		
 p244-t261	12	6	9035305069		
+p252-t275	*	*			budget:budget-general grandeur:restes-a-payer programme:p139 unite:euro
+p252-t275	0	0	206663		edition:2022 exercice:2022 publication:plr statut:realisation
+p252-t275	0	1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p252-t275	0	4	0		edition:2024 exercice:2023 publication:plf statut:prevision
 p313-t265	*	*			budget:budget-general grandeur:ae unite:euro
 p313-t265	*	2			titre:t2
 p313-t265	*	3			titre:t3
@@ -2215,3 +2261,7 @@ p390-t261	5	3	1697384894
 p390-t261	5	4	1114764225		
 p390-t261	5	5	580904201		
 p390-t261	5	6	1695668426		
+p396-t300	*	*			budget:budget-general grandeur:restes-a-payer programme:p143 unite:euro
+p396-t300	0	0	2674249		edition:2022 exercice:2022 publication:plr statut:realisation
+p396-t300	0	1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p396-t300	0	4	2000000		edition:2024 exercice:2023 publication:plf statut:prevision
