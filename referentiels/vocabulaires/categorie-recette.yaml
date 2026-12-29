@@ -21,16 +21,10 @@ valeurs:
     nom: Prélèvements sur les recettes de l'État
   prelevements-sur-recettes-collectivites:
     nom: Prélèvements sur les recettes de l'État au profit des collectivités territoriales
-    alias:
-    - prelevements sur les recettes de l etat au profit des collectivites
   prelevement-sur-recettes-union-europeenne:
     nom: Prélèvement sur les recettes de l'État au profit de l'Union européenne
-    alias:
-    - prelevements sur les recettes de l etat au profit de l union europeenne
   fonds-de-concours:
     nom: Fonds de concours et attributions de produits
-    alias:
-    - fonds de concours
   remboursements-d-impots-locaux:
     nom: Remboursements et dégrèvements d'impôts locaux
     # programme 201

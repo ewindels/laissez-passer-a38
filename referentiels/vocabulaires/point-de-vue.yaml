@@ -6,13 +6,7 @@ rattachement-avec:
 valeurs:
   citoyen:
     nom: Citoyen (efficacité socio-économique)
-    alias:
-    - citoyen
   contribuable:
     nom: Contribuable (efficience de la gestion)
-    alias:
-    - contribuable
   usager:
     nom: Usager (qualité de service)
-    alias:
-    - usager

@@ -37,8 +37,6 @@ valeurs:
     nom: Avances à l'audiovisuel public
   avances-aux-collectivites-territoriales:
     nom: Avances aux collectivités territoriales
-    alias:
-    - avances aux collectivites territoriales et aux collectivites regies par les articles 73 74 et 76 de la constitution
   cohesion-des-territoires:
     nom: Cohésion des territoires
   conseil-et-controle-de-l-etat:

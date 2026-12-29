@@ -68,7 +68,14 @@ valeurs:
 - **Une `regle`** déduit des tags d'un code : `motif`, `implique`, `pourquoi`. Si elle est `reciproque`, elle vaut
   aussi dans l'autre sens : un point qui porte tous les tags que le code implique reçoit le code.
   Avec `remplace-par`, elle remplace un code renuméroté par son dernier code : le `.tsv` garde le code imprimé.
-- **Les alias** listent en texte clair les synonymes, anciens noms ou sigles rencontrés dans les documents.
+- **Les alias** listent en texte clair uniquement les vrais synonymes utiles à la recherche (pour éviter de créer
+  un doublon) :
+  1. un **ancien nom officiel** ou renommage historique (`TICPE`, `TIPP`, `STIF`, `ZRR`, `ACCRE`) ;
+  2. un **sigle ou acronyme usuel absent du `nom`** (`IR`, `IS`, `TVA`, `R&D`, `QF`) ;
+  3. un **libellé imprimé réellement différent du `nom`** (`Autres régions métropolitaines`, `CAP ou BEP`,
+     `Dégrèvements et restitutions`).
+  **Ne jamais ajouter d'alias** pour une variante de pluriel/genre/casse/accents, un préfixe générique
+  (`Total …`, `Niveau de …`), ou une reformulation quasi identique au `nom` ou à l'`id`.
 - **`exclusif-avec`** et **`avec`** déclarent les invariants inter-clés directement sur la clé (vérifiés par `outils/points.py` et `outils/audit_vocabulaire.py`).
 
 ## Les ids

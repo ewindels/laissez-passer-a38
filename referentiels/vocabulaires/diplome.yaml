@@ -15,13 +15,11 @@ valeurs:
   niveau-3:
     nom: Diplôme de niveau 3 (CAP, BEP)
     alias:
-    - cap ou bep
-    - niveau 3
+    - CAP ou BEP
   niveau-4:
     nom: Diplôme de niveau 4 (baccalauréat, BP, BT)
     alias:
-    - baccalaureat ou brevet professionnel
-    - niveau 4
+    - Baccalauréat ou brevet professionnel
   niveau-5:
     nom: Diplôme de niveau 5 (BTS, DUT, DEUG)
   niveau-6:
@@ -44,5 +42,3 @@ valeurs:
     nom: Bacheliers professionnels
   non-renseigne:
     nom: Diplôme non renseigné
-    alias:
-    - niveau de diplome non renseigne
