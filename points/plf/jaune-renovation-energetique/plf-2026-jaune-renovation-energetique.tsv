@@ -1,0 +1,66 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p014-t188	*	*			grandeur:beneficiaires
+p014-t188	*	1			exercice:2019 statut:realisation
+p014-t188	*	2			exercice:2020 statut:realisation
+p014-t188	*	3			exercice:2021 statut:realisation
+p014-t188	*	4			exercice:2022 statut:realisation
+p014-t188	*	5			exercice:2023 statut:realisation
+p014-t188	*	6			exercice:2024 statut:realisation
+p014-t188	*	7			edition:2026 exercice:2025 publication:plf statut:prevision
+p014-t188	0	*			depense-fiscale:110222 unite:menage
+p014-t188	1	*			dispositif:certificats-d-economies-d-energie unite:menage
+p014-t188	2	*			avancement:engage dispositif:maprimerenov unite:logement
+p014-t188	3	*			depense-fiscale:210321 unite:logement
+p014-t188	0	1	875623		
+p014-t188	0	2	386740		
+p014-t188	0	3	125565		
+p014-t188	1	1	1798000	1000	edition:2026 publication:plf
+p014-t188	1	2	1776000	1000	edition:2026 publication:plf
+p014-t188	1	3	2081000	1000	edition:2026 publication:plf
+p014-t188	1	4	1207000	1000	edition:2026 publication:plf
+p014-t188	1	5	1572000	1000	edition:2026 publication:plf
+p014-t188	1	6	1203000	1000	edition:2026 publication:plf
+p014-t188	1	7	1315000	1000	
+p014-t188	2	1	48531		
+p014-t188	2	2	193111		
+p014-t188	2	3	701190		
+p014-t188	2	4	669890		
+p014-t188	2	5	569243		
+p014-t188	2	6	340801		
+p014-t188	2	7	306385		
+p014-t188	3	1	37789		
+p014-t188	3	2	43994		
+p014-t188	3	3	63146		
+p014-t188	3	4	83707		
+p014-t188	3	5	110187		
+p014-t188	3	6	120678		
+p014-t188	3	7	133500		
+p017-t071	*	*			dispositif:maprimerenov edition:2026 grandeur:cp publication:plf unite:euro
+p017-t071	*	2			exercice:2020 statut:realisation
+p017-t071	*	3			exercice:2021 statut:realisation
+p017-t071	*	4			exercice:2022 statut:realisation
+p017-t071	*	5			exercice:2023 statut:realisation
+p017-t071	*	6			exercice:2024 statut:realisation
+p017-t071	*	7			exercice:2025 statut:prevision
+p017-t071	*	8			exercice:2026 statut:prevision
+p017-t071	0	*			programme:p174
+p017-t071	1	*			programme:p362
+p017-t071	2	*			programme:p135
+p017-t071	0	2	455000000	1000000	
+p017-t071	0	3	709000000	1000000	
+p017-t071	0	4	1283000000	1000000	
+p017-t071	0	5	1216000000	1000000	
+p017-t071	0	6	692000000	1000000	
+p017-t071	0	7	0	1000000	
+p017-t071	0	8	0	1000000	
+p017-t071	1	3	563000000	1000000	
+p017-t071	1	4	833000000	1000000	
+p017-t071	1	5	391000000	1000000	
+p017-t071	2	1	88000000	1000000	exercice:2019 statut:realisation
+p017-t071	2	2	67000000	1000000	
+p017-t071	2	3	203000000	1000000	
+p017-t071	2	4	122000000	1000000	
+p017-t071	2	5	288000000	1000000	
+p017-t071	2	6	285000000	1000000	
+p017-t071	2	7	1684000000	1000000	
+p017-t071	2	8	1303000000	1000000	

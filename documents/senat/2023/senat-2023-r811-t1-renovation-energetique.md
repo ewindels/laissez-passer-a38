@@ -14,7 +14,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 77
+    tableau: p077-t330
+    cellule: [Total, "2020"]
+    imprime: "1 598"
+    correct: "1 539"
+    motif: "totaux 2020 et 2021 intervertis : 455 + 1 084 = 1 539, imprimé sous 2021"
+  - page: 77
+    tableau: p077-t330
+    cellule: [Total, "2021"]
+    imprime: "1 539"
+    correct: "1 598"
+    motif: "totaux 2020 et 2021 intervertis : 1 298 + 300 = 1 598, imprimé sous 2020"
 ---
 
 <!-- p. 1 -->

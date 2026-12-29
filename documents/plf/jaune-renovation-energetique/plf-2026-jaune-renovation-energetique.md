@@ -396,31 +396,15 @@ Du point de vue de l’instruction, les aides à la rénovation énergétiques v
 
 En 2024, MaPrimeRénov’ a majoritairement bénéficié aux propriétaires occupants (95 % des bénéficiaires, contre 5 % de propriétaires bailleurs) et aux catégories de ressources modestes et très modestes qui représentent 73 % des bénéficiaires (contre respectivement 25 % et 2 % de ménages aux ressources intermédiaires et supérieures). La transformation du CITE en MPR à partir de 2020 a donc permis de réorienter les financements vers les ménages les plus modestes. Concernant le parcours de rénovation « par geste », les principaux travaux financés en 2024 portent sur le système de chauffage et/ou d’eau chaude (84 %), notamment l’installation de pompe à chaleur air-eau et de poêle à granulés. 16 % des gestes concernent des travaux d’isolation, le premier geste concernant l’isolation thermique des murs par l’extérieur. 249 427 logements ont bénéficié de ce parcours pour un montant total de subventions de 904 M€. Bien que la majorité des dossiers reste des dossiers « mono-gestes », la refonte des aides MaPrimeRénov’ au 1er janvier 2024 a encouragé les ménages à se tourner vers des rénovations performantes. En 2024, 53 403 logements ont réalisé une rénovation d’ampleur en logement individuel via MaPrimeRénov’ Parcours accompagné, ou les dispositifs Ma Prime Logement Décent et Loc’ Avantages avec travaux. Plus de la moitié d’entre eux ont réalisé un saut de 4 classes énergétiques ou plus, témoignant de la forte ambition des travaux. En 2025, le budget rectificatif de l’Anah devrait permettre d’atteindre un niveau de rénovations d’ampleur supérieur de 17 % à celui de 2024, soit 62 000 rénovations environ. La rénovation des copropriétés a également connu une forte montée en charge. Le dispositif MPR Copropriété n’a cessé de monter en puissance depuis son extension à l’ensemble des copropriétés en 2021, avec plus d’un triplement du nombre de bénéficiaires entre 2021 et 2024 : - En 2021, 11 891 logements, appartenant à 204 copropriétés, ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 83 M€ ; - En 2022, 25 938 logements, appartenant à 523 copropriétés, ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 190 M€ ; - En 2023, 30 167 logements appartenant à 582 copropriétés ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 236,5 M€ ; - En 2024, 37 971 logements appartenant à 785 copropriétés ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 448,7 M€.
 
-<!-- tableau id=p016-t522 pages=16 -->
+<!-- figure id=p016-t522 pages=16 -->
 - **Titre** : Evolution des crédits de l’Etat consacrés aux aides à la rénovation énergétique versés par l’Anah (en M€)
-
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (prev) | 2026 (PLF) |
-<!-- /tableau -->
-
-500
-
-0
-
-P174 P362 P135
-
-[^2]: 2 500
-
-[^2]: 2 000
-
-[^1]: 1 500
-
-[^1]: 1 000
+<!-- /figure -->
 
 <!-- p. 17 -->
 
 <!-- tableau id=p017-t071 pages=17 -->
+- **Titre** : Crédits de paiement versés par les programmes dans le cadre du financement des aides à la rénovation de l’Anah
+
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P174 | / | 455 | 709 | 1 283 | 1 216 | 692 | 0 | 0 |
@@ -428,9 +412,7 @@ P174 P362 P135
 | P135 | 88 | 67 | 203 | 122 | 288 | 285 | 1 684 | 1 303 |
 <!-- /tableau -->
 
-###### Crédits de paiement versés par les programmes dans le cadre du financement des aides à la rénovation
-
-de l’Anah NB : Depuis le 1er janvier 2025, les financements de la rénovation énergétique issus du programme 174 ont été transférés vers le programme 135. L’ensemble de l’aide MaPrimeRénov’ est donc entièrement financée via le programme 135.
+NB : Depuis le 1er janvier 2025, les financements de la rénovation énergétique issus du programme 174 ont été transférés vers le programme 135. L’ensemble de l’aide MaPrimeRénov’ est donc entièrement financée via le programme 135.
 
 Le tableau ci-dessus ne retrace par l’ensemble des crédits budgétaires versés à l’Anah. Les montant affichés correspondent à une estimation des crédits dédiés au financement des seules aides à la rénovation énergétique. Etant donnée la structure des dépenses de l’Anah en 2025, environ 85 % des CP versés à l’agence sont supposés financer des travaux de rénovation énergétique.
 
