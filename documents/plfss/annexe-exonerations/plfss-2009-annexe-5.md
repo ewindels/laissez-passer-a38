@@ -5211,10 +5211,11 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p179-t118 pages=179 -->
 - **Titre** : Tableau 1 : Coût des exonérations - Synthèse par dispositifs
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS | + | 2007 Coût * | 2008 Evolution Coût * | 2008 Evolution Coût * › 2008/2007 | 2009 Evolution Coût * | 2009 Evolution Coût * › 2009/2008 | 2010 Evolution Coût * | 2010 Evolution Coût * › 2010/2009 | 2011 Evolution Coût * | 2011 Evolution Coût * › 2011/2010 |
+|  | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MESURES NON COMPENSEES |  |  |  |  |  |  |  |  |  |  |
+|  | MESURES NON COMPENSEES |  |  |  |  |  |  |  |  |  |
 | 7 | Stagiaires en entreprises (mesure nouvelle en 2007) | 0 | 0 |  | 0 |  | 0 |  |  |  |
 | 8 | Contrat d'accompagnement dans l'emploi / Contrat unique d'insertion à compter du 1er janvier 2009 | 637 | 439 | -31% | 358 | -19% | 367 | 2% | 380 | 4% |
 | 9 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier 2009 | 308 | 279 | -9% | 212 | -24% | 217 | 3% | 228 | 5% |
@@ -5234,9 +5235,8 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 | 45 | Contrat emploi consolidé (CEC) | 66 | 11 | -83% | 4,9 | -56% | 1,5 | -70% | 0,314 | -79% |
 |  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le pouvoir d'achat) |  | 158 |  |  |  |  |  |  |  |
 |  | TOTAL EXONERATIONS NON COMPENSEES [II] | 3 051 | 2 929 | -4,0% | 2 664 | -9% | 2 791 | 5% | 2 941 | 5% |
+|  | TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] | 28 912 | 33 291 | 15% | 32 583 | -2,1% | 33 163 | 1,8% | 33 790 | 1,9% |
 <!-- /tableau -->
-
-TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] 28 912 33 291 15% 32 583 -2,1% 33 163 1,8% 33 790 1,9%
 
 (1) Montant tenant compte des modalités spécifiques de compensation de la mesure TO-DE
 
@@ -5313,32 +5313,32 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p181-t135 pages=181 -->
 - **Titre** : Tableau 2.1 : Coût des exonérations – Branche maladie
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS | En millions d'euros DISPOSITIFS › MESURES NON COMPENSEES | 2007 Coût * | 2008 Evolution Coût * | 2008 Evolution Coût * › 2008/2007 | 2009 Evolution Coût * | 2009 Evolution Coût * › 2009/2008 | 2010 Evolution Coût * | 2010 Evolution Coût * › 2010/2009 | 2011 Evolution Coût * | 2011 Evolution Coût * › 2011/2010 |
+|  | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | MESURES NON COMPENSEES |  |  |  |  |  |  |  |  |  |
 | 7 | Stagiaires en entreprises (mesure nouvelle en 2007) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
 | 8 | Contrat d'accompagnement dans l'emploi / Contrat unique d'insertion à compter du 1er janvier 2009 | 268 | 198 | -26% | 162 | -18% | 166 | 2% | 171 | 4% |
-| 9 2009 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier | 130 | 126 | -3% | 96 | -24% | 98 | 2% | 103 | 5% |
+| 9 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier 2009 | 130 | 126 | -3% | 96 | -24% | 98 | 2% | 103 | 5% |
 | 10 | Convention de reclassement personnalisé | 25 | 24 | -2% | 25 | 4% | 26 | 4% | 27 | 4% |
 | 11 | Contrat de transition professionnelle | 1,7 | 1,9 | 14% | 0,6 | -66% | 0,0 | -100% |  |  |
-| 13 Associations intermédiaires |  | 37 | 38 | 3% | 40 | 7% | 42 | 3% | 43 | 4% |
+| 13 | Associations intermédiaires | 37 | 38 | 3% | 40 | 7% | 42 | 3% | 43 | 4% |
 | 14 | Aide à domicile employée par un particulier fragile | 403 | 412 | 2% | 425 | 3% | 442 | 4% | 461 | 4% |
-| 15 d'une personne fragile | Aide à domicile employé par une association ou une entreprise auprès Taux de cotisations réduits pour l'emploi de travailleurs occasionnels | 250 | 275 | 10% | 300 | 9% | 330 | 10% | 363 | 10% |
-| 20/24 familiales) (1) | demandeurs d'emploi agricoles (assurances sociales et allocations | 67 | 69 | 3% | 52 | -24% | 54 | 3% | 56 | 3% |
-| 25 agricoles | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises | 17 | 18 | 3% | 18 | 3% | 19 | 3% | 20 | 3% |
-| 36 relatives aux arbitres) | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions | 8,6 | 13 | 52% | 13 | 2% | 14 | 2% | 14 | 2% |
-| 40 modifiée en 2007 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) | 37 | 38 | 3% | 39 | 3% | 40 | 2% | 41 | 2% |
+| 15 | Aide à domicile employé par une association ou une entreprise auprès d'une personne fragile | 250 | 275 | 10% | 300 | 9% | 330 | 10% | 363 | 10% |
+| 20/24 | Taux de cotisations réduits pour l'emploi de travailleurs occasionnels demandeurs d'emploi agricoles (assurances sociales et allocations familiales) (1) | 67 | 69 | 3% | 52 | -24% | 54 | 3% | 56 | 3% |
+| 25 | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles | 17 | 18 | 3% | 18 | 3% | 19 | 3% | 20 | 3% |
+| 36 | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions relatives aux arbitres) | 8,6 | 13 | 52% | 13 | 2% | 14 | 2% | 14 | 2% |
+| 40 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) modifiée en 2007 | 37 | 38 | 3% | 39 | 3% | 40 | 2% | 41 | 2% |
 | 46 | Contrat d'insertion par l'activité dans les DOM | 1,5 | 2,6 | 78% | 2,2 | -15% | 1,8 | -20% | 1,3 | -25% |
 | 45 | Contrats de retour à l'emploi (métropole-part de 10% non compensée) | 0,2 | 0,2 | -33% | 0,1 | -12% | 0,1 | -31% | 0,1 | -31% |
 | 45 | Contrats de retour à l'emploi (DOM-part de 10% non compensée) | 0,005 | 0,004 | -21% | 0,003 | -25% | 0,002 | -25% | 0,0018 | -25% |
 | 46 | Contrat emploi solidarité (CES) | 0,4 | 0,0 | -100% |  |  |  |  |  |  |
 | 45 | Contrat emploi consolidé (CEC) | 28 | 4,7 | -83% | 2,1 | -56% | 0,6 | -70% | 0,1 | -79% |
-|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le |  | 56 |  |  |  |  |  |  |  |
-| pouvoir d'achat) |  |  |  |  |  |  |  |  |  |  |
-| TOTAL TOTAL | EXONERATIONS NON COMPENSEES [II] EXONERATIONS COMPENSEES ET NON COMPENSEES | 1 273 | 1 276 | 0,2% | 1 177 | -8% | 1 232 | 5% | 1 300 | 5% |
+|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le pouvoir d'achat) |  | 56 |  |  |  |  |  |  |  |
+|  | TOTAL EXONERATIONS NON COMPENSEES [II] | 1 273 | 1 276 | 0,2% | 1 177 | -8% | 1 232 | 5% | 1 300 | 5% |
+|  | TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] | 12 046 | 13 492 | 12% | 13 143 | -2,6% | 13 378 | 1,8% | 13 620 | 1,8% |
 <!-- /tableau -->
-
-[I]+[II] 12 046 13 492 12% 13 143 -2,6% 13 378 1,8% 13 620 1,8%
 
 (1) Montant tenant compte des modalités spécifiques de compensation de la mesure TO-DE
 
@@ -5409,14 +5409,29 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p183-t135 pages=183 -->
 - **Titre** : Tableau 2.2 : Coût des exonérations – Branche AT-MP
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS | + | 2007 Coût * | 2008 Evolution Coût * | 2008 Evolution Coût * | 2009 Evolution Coût * | 2009 Evolution Coût * | 2010 Evolution Coût * | 2010 Evolution Coût * | 2011 Evolution Coût * | 2011 Evolution Coût * |
+|  | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2008/2007 2009/2008 2010/2009 2011/2010 MESURES NON COMPENSEES 7 Stagiaires en entreprises (mesure nouvelle en 2007) 0 0 0 0 0 8 Contrat d'accompagnement dans l'emploi / Contrat unique d'insertion 48 5,2 -89% 0,008 --0,009 13% 0,009 0% à compter du 1er janvier 2009 Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier 9 23 2,8 -88% 0 2009 13 Associations intermédiaires 0 0 , 0 0 1 0 , 0 0 1 0 % 0 , 0 0 1 0 % 0 , 0 0 1 0 % 14 Aide à domicile employée par un particulier fragile 72 11 -84% 0 15 Aide à domicile employé par une association ou une entreprise auprès 44 4,5 --0 d'une personne fragile Taux de cotisations réduits pour l'emploi de travailleurs occasionnels 20/24 demandeurs d'emploi agricoles (assurances sociales et allocations 13 13 3% 0 familiales) (1) Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions 1,6 2,5 52% 2,5 2% 2,6 2% 2,6 2% 36 relatives aux arbitres) Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) 0,4 0 40 modifiée en 2007 46 Contrat d'insertion par l'activité dans les DOM 0,301 0,048 -84% 0 45 Contrats de retour à l'emploi (métropole-part de 10% non compensée) 0,050 0,034 -32% 0,030 -12% 0,021 -31% 0,014 -31% 45 Contrats de retour à l'emploi (DOM-part de 10% non compensée) 0,001 0,001 -21% 0,001 -25% 0,001 -25% 0,0004 -25% 46 Contrat emploi solidarité (CES) 0,1 0,0 45 Contrat emploi consolidé (CEC) 4,9 0,8 -83% 0,4 -56% 0,1 -70% 0,0 -79% Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le 10 pouvoir d'achat) |  |  |  |  |  |  |  |  |  |  |
-| TOTAL TOTAL | EXONERATIONS NON COMPENSEES [II] EXONERATIONS COMPENSEES ET NON COMPENSEES | 207 | 50 | -76% | 2,9 | -94% | 2,7 | -7,4% | 2,7 | -1,5% |
+|  | MESURES NON COMPENSEES |  |  |  |  |  |  |  |  |  |
+| 7 | Stagiaires en entreprises (mesure nouvelle en 2007) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
+| 8 | Contrat d'accompagnement dans l'emploi / Contrat unique d'insertion à compter du 1er janvier 2009 | 48 | 5,2 | -89% | 0,008 | -- | 0,009 | 13% | 0,009 | 0% |
+| 9 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier 2009 | 23 | 2,8 | -88% | 0 |  |  |  |  |  |
+| 13 | Associations intermédiaires | 0 | 0,001 |  | 0,001 | 0% | 0,001 | 0% | 0,001 | 0% |
+| 14 | Aide à domicile employée par un particulier fragile | 72 | 11 | -84% | 0 |  |  |  |  |  |
+| 15 | Aide à domicile employé par une association ou une entreprise auprès d'une personne fragile | 44 | 4,5 | -- | 0 |  |  |  |  |  |
+| 20/24 | Taux de cotisations réduits pour l'emploi de travailleurs occasionnels demandeurs d'emploi agricoles (assurances sociales et allocations familiales) (1) | 13 | 13 | 3% | 0 |  |  |  |  |  |
+| 36 | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions relatives aux arbitres) | 1,6 | 2,5 | 52% | 2,5 | 2% | 2,6 | 2% | 2,6 | 2% |
+| 40 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) modifiée en 2007 | 0,4 | 0 |  |  |  |  |  |  |  |
+| 46 | Contrat d'insertion par l'activité dans les DOM | 0,301 | 0,048 | -84% | 0 |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (métropole-part de 10% non compensée) | 0,050 | 0,034 | -32% | 0,030 | -12% | 0,021 | -31% | 0,014 | -31% |
+| 45 | Contrats de retour à l'emploi (DOM-part de 10% non compensée) | 0,001 | 0,001 | -21% | 0,001 | -25% | 0,001 | -25% | 0,0004 | -25% |
+| 46 | Contrat emploi solidarité (CES) | 0,1 | 0,0 |  |  |  |  |  |  |  |
+| 45 | Contrat emploi consolidé (CEC) | 4,9 | 0,8 | -83% | 0,4 | -56% | 0,1 | -70% | 0,0 | -79% |
+|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le pouvoir d'achat) |  | 10 |  |  |  |  |  |  |  |
+|  | TOTAL EXONERATIONS NON COMPENSEES [II] | 207 | 50 | -76% | 2,9 | -94% | 2,7 | -7,4% | 2,7 | -1,5% |
+|  | TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] | 2 401 | 2 201 | -8% | 2 124 | -3,5% | 2 153 | 1,4% | 2 181 | 1,3% |
 <!-- /tableau -->
-
-[I]+[II] 2 401 2 201 -8% 2 124 -3,5% 2 153 1,4% 2 181 1,3%
 
 (1) Montant tenant compte des modalités spécifiques de compensation de la mesure TO-DE
 
@@ -5491,30 +5506,30 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p185-t135 pages=185 -->
 - **Titre** : Tableau 2.3 : Coût des exonérations – Branche Vieillesse
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS | En millions d'euros DISPOSITIFS › MESURES NON COMPENSEES | 2007 Coût * | 2008 Evolution Coût * | 2008 Evolution Coût * › 2008/2007 | 2009 Evolution Coût * | 2009 Evolution Coût * › 2009/2008 | 2010 Evolution Coût * | 2010 Evolution Coût * › 2010/2009 | 2011 Evolution Coût * | 2011 Evolution Coût * › 2011/2010 |
+|  | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 7 | Stagiaires en entreprises (mesure nouvelle en 2007) | 0 | 0 |  | 0 |  | 0 |  |  | 0 |
+|  | MESURES NON COMPENSEES |  |  |  |  |  |  |  |  |  |
+| 7 | Stagiaires en entreprises (mesure nouvelle en 2007) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
 | 8 | Contrat d'accompagnement dans l'emploi / Contrat unique d'insertion à compter du 1er janvier 2009 | 207 | 153 | -26% | 128 | -16% | 131 | 3% | 136 | 4% |
-| 9 2009 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier | 100 | 97 | -3% | 76 | -22% | 78 | 3% | 82 | 5% |
-| 13 Associations intermédiaires |  | 28 | 29 | 3% | 32 | 9% | 33 | 4% | 34 | 4% |
+| 9 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier 2009 | 100 | 97 | -3% | 76 | -22% | 78 | 3% | 82 | 5% |
+| 13 | Associations intermédiaires | 28 | 29 | 3% | 32 | 9% | 33 | 4% | 34 | 4% |
 | 14 | Aide à domicile employée par un particulier fragile | 311 | 318 | 2% | 335 | 5% | 350 | 4% | 365 | 4% |
-| 15 d'une personne fragile | Aide à domicile employé par une association ou une entreprise auprès Taux de cotisations réduits pour l'emploi de travailleurs occasionnels | 218 | 239 | 10% | 265 | 11% | 289 | 9% | 316 | 9% |
-| 20/24 familiales) (1) | demandeurs d'emploi agricoles (assurances sociales et allocations | 50 | 51 | 3% | 38 | -25% | 39 | 3% | 40 | 3% |
-| 25 agricoles | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises | 23 | 24 | 3% | 24 | 3% | 25 | 3% | 26 | 3% |
-| 36 relatives aux arbitres) | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions | 8 | 12 | 52% | 12 | 3% | 12 | 2% | 12 | 2% |
-| 40 modifiée en 2007 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) | 93 | 95 | 3% | 98 | 3% | 100 | 2% | 102 | 2% |
+| 15 | Aide à domicile employé par une association ou une entreprise auprès d'une personne fragile | 218 | 239 | 10% | 265 | 11% | 289 | 9% | 316 | 9% |
+| 20/24 | Taux de cotisations réduits pour l'emploi de travailleurs occasionnels demandeurs d'emploi agricoles (assurances sociales et allocations familiales) (1) | 50 | 51 | 3% | 38 | -25% | 39 | 3% | 40 | 3% |
+| 25 | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles | 23 | 24 | 3% | 24 | 3% | 25 | 3% | 26 | 3% |
+| 36 | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions relatives aux arbitres) | 8 | 12 | 52% | 12 | 3% | 12 | 2% | 12 | 2% |
+| 40 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) modifiée en 2007 | 93 | 95 | 3% | 98 | 3% | 100 | 2% | 102 | 2% |
 | 46 | Contrat d'insertion par l'activité dans les DOM | 1,1 | 1,9 | 78% | 1,6 | -15% | 1,3 | -20% | 1,0 | -25% |
 | 45 | Contrats de retour à l'emploi (métropole-part de 10% non compensée) | 0,2 | 0,1 | -32% | 0,1 | -12% | 0,1 | -31% | 0,1 | -31% |
 | 45 | Contrats de retour à l'emploi (DOM-part de 10% non compensée) | 0,004 | 0,003 | -21% | 0,002 | -25% | 0,002 | -25% | 0,0013 | -25% |
 | 46 | Contrat emploi solidarité (CES) | 0,3 | 0 |  |  |  |  |  |  |  |
 | 45 | Contrat emploi consolidé (CEC) | 21 | 3,6 | -83% | 1,6 | -55% | 0,5 | -70% | 0,1 | -79% |
-|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le |  | 69 |  |  |  |  |  |  |  |
-| pouvoir d'achat) |  |  |  |  |  |  |  |  |  |  |
-| TOTAL TOTAL | EXONERATIONS NON COMPENSEES [II] EXONERATIONS COMPENSEES ET NON COMPENSEES | 1 061 | 1 093 | 3% | 1 011 | -8% | 1 060 | 5% | 1 114 | 5% |
+|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le pouvoir d'achat) |  | 69 |  |  |  |  |  |  |  |
+|  | TOTAL EXONERATIONS NON COMPENSEES [II] | 1 061 | 1 093 | 3% | 1 011 | -8% | 1 060 | 5% | 1 114 | 5% |
+|  | TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] | 9 363 | 12 074 | 29% | 11 937 | -1,1% | 12 161 | 1,9% | 12 422 | 2,1% |
 <!-- /tableau -->
-
-[I]+[II] 9 363 12 074 29% 11 937 -1,1% 12 161 1,9% 12 422 2,1%
 
 (1) Montant tenant compte des modalités spécifiques de compensation de la mesure TO-DE
 
@@ -5592,32 +5607,32 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p187-t135 pages=187 -->
 - **Titre** : Tableau 2.4 : Coût des exonérations – Branche Famille
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS | En millions d'euros DISPOSITIFS › MESURES NON COMPENSEES | 2007 Coût * | 2008 Evolution Coût * | 2008 Evolution Coût * › 2008/2007 | 2009 Evolution Coût * | 2009 Evolution Coût * › 2009/2008 | 2010 Evolution Coût * | 2010 Evolution Coût * › 2010/2009 | 2011 Evolution Coût * | 2011 Evolution Coût * › 2011/2010 |
+|  | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | MESURES NON COMPENSEES |  |  |  |  |  |  |  |  |  |
 | 7 | Stagiaires en entreprises (mesure nouvelle en 2007) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
 | 8 | Contrat d'accompagnement dans l'emploi / Contrat unique d'insertion à compter du 1er janvier 2009 | 113 | 83 | -26% | 68 | -18% | 70 | 2% | 72 | 4% |
-| 9 2009 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier | 55 | 53 | -3% | 40 | -24% | 41 | 2% | 43 | 5% |
+| 9 | Contrat d'avenir / Contrat unique d'insertion à compter du 1er janvier 2009 | 55 | 53 | -3% | 40 | -24% | 41 | 2% | 43 | 5% |
 | 10 | Convention de reclassement personnalisé | 5,0 | 4,9 | -2% | 5,1 | 4% | 5,3 | 4% | 5,5 | 4% |
 | 11 | Contrat de transition professionnelle | 0,3 | 0,4 | 14% | 0,1 | -66% | 0 |  |  |  |
-| 13 Associations intermédiaires |  | 16 | 16 | 3% | 17 | 7% | 18 | 3% | 18 | 4% |
+| 13 | Associations intermédiaires | 16 | 16 | 3% | 17 | 7% | 18 | 3% | 18 | 4% |
 | 14 | Aide à domicile employée par un particulier fragile | 170 | 174 | 2% | 179 | 3% | 186 | 4% | 194 | 4% |
-| 15 d'une personne fragile | Aide à domicile employé par une association ou une entreprise auprès Taux de cotisations réduits pour l'emploi de travailleurs occasionnels | 105 | 115 | 10% | 126 | 9% | 138 | 10% | 152 | 10% |
-| 20/24 familiales) (1) | demandeurs d'emploi agricoles (assurances sociales et allocations | 7,0 | 7,2 | 3% | 6,1 | -15% | 6,2 | 3% | 6,4 | 3% |
-| 25 agricoles | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises | 7,0 | 7,2 | 3% | 7,4 | 3% | 7,7 | 3% | 7,9 | 3% |
-| 36 relatives aux arbitres) | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions | 3,0 | 4,5 | 52% | 4,6 | 2% | 4,7 | 2% | 4,7 | 2% |
-| 40 modifiée en 2007 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) | 17 | 17 | 0% | 17 | -2% | 18 | 3% | 18 | 3% |
+| 15 | Aide à domicile employé par une association ou une entreprise auprès d'une personne fragile | 105 | 115 | 10% | 126 | 9% | 138 | 10% | 152 | 10% |
+| 20/24 | Taux de cotisations réduits pour l'emploi de travailleurs occasionnels demandeurs d'emploi agricoles (assurances sociales et allocations familiales) (1) | 7,0 | 7,2 | 3% | 6,1 | -15% | 6,2 | 3% | 6,4 | 3% |
+| 25 | Exonération en faveur de jeunes chefs d'exploitation ou d'entreprises agricoles | 7,0 | 7,2 | 3% | 7,4 | 3% | 7,7 | 3% | 7,9 | 3% |
+| 36 | Arbitres sportifs (loi du 23 octobre 2006 portant diverses dispositions relatives aux arbitres) | 3,0 | 4,5 | 52% | 4,6 | 2% | 4,7 | 2% | 4,7 | 2% |
+| 40 | Aide aux chômeurs créateurs ou repreneurs d'entreprise (ACCRE) modifiée en 2007 | 17 | 17 | 0% | 17 | -2% | 18 | 3% | 18 | 3% |
 | 46 | Contrat d'insertion par l'activité dans les DOM | 0,6 | 1,1 | 78% | 0,9 | -15% | 0,7 | -20% | 0,6 | -25% |
 | 45 | Contrats de retour à l'emploi (métropole-part de 10% non compensée) | 0,1 | 0,1 | -32% | 0,1 | -12% | 0,043 | -31% | 0,030 | -31% |
 | 45 | Contrats de retour à l'emploi (DOM-part de 10% non compensée) | 0,0023 | 0,0018 | -21% | 0,0014 | -25% | 0,0010 | -25% | 0,0008 | -25% |
 | 46 | Contrat emploi solidarité (CES) | 0,2 | 0 |  |  |  |  |  |  |  |
 | 45 | Contrat emploi consolidé (CEC) | 12 | 2,0 | -83% | 0,9 | -56% | 0,3 | -70% | 0,1 | -77% |
-|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le |  | 23 |  |  |  |  |  |  |  |
-| pouvoir d'achat) |  |  |  |  |  |  |  |  |  |  |
-| TOTAL TOTAL | EXONERATIONS NON COMPENSEES [II] EXONERATIONS COMPENSEES ET NON COMPENSEES | 510 | 509 | -0,3% | 473 | -7% | 496 | 5% | 524 | 6% |
+|  | Prime exceptionnelle de 1000 euros (loi du 8 février 2008 pour le pouvoir d'achat) |  | 23 |  |  |  |  |  |  |  |
+|  | TOTAL EXONERATIONS NON COMPENSEES [II] | 510 | 509 | -0,3% | 473 | -7% | 496 | 5% | 524 | 6% |
+|  | TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] | 5 103 | 5 525 | 8% | 5 380 | -2,6% | 5 471 | 1,7% | 5 567 | 1,8% |
 <!-- /tableau -->
-
-[I]+[II] 5 103 5 525 8% 5 380 -2,6% 5 471 1,7% 5 567 1,8%
 
 (1) Montant tenant compte des modalités spécifiques de compensation de la mesure TO-DE
 
@@ -5625,20 +5640,82 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p188-t133 pages=188 -->
 - **Titre** : Tableau 3 : Coût des exonérations – Ventilation par régime
+- **Unité** : En encaissements-décaissements, en millions d'euros
 
-| (y compris mesures nouvelles 2008-2009) MESURES COMPENSEES | 2011 2010 2009 2008 2007 | 2008/2007 Evolution Coût * 2008/2007 Evolution Coût * 2008/2007 Evolution Coût * 2008/2007 Evolution Coût Coût | % 4 , 1 6 8 4 1 1 % 3 , 1 0 3 3 1 1 % 8 , 1 - 0 8 1 1 1 % 8 , 1 1 8 8 3 1 1 4 8 1 0 1 | % 3 , 1 3 7 0 2 % 3 , 1 7 4 0 2 % 5 , 0 - 1 2 0 2 % 4 , 2 - 1 3 0 2 1 8 0 2 | 1,4% 13 559 1,3% 13 377 -1,6% 13 211 9,4% 8 1 4 3 1 5 6 2 2 1 | % 3 , 1 7 8 7 4 % 5 , 1 4 2 7 4 % 4 , 2 - 2 5 6 4 % 0 , 0 1 5 6 7 4 0 3 3 4 | % 8 , 1 1 1 6 0 1 % 6 , 1 5 2 4 0 1 % 4 , 0 - 3 6 2 0 1 % 2 , 2 3 2 0 3 0 1 0 9 7 7 | 1,5% 28 957 1,5% 28 526 -1,3% 28 115 16,8% 28 485 24 385 |  | % 0 , 3 5 9 4 1 % 9 , 2 3 5 4 1 % 3 , 2 2 1 4 1 % 6 , 2 1 0 8 3 1 6 2 2 1 | 2,2% 2,9% % 7 , 0 1 528 32 0 4 1 % 2,4% 2,9% 0 , 0 1 1 484 9 32 3 1 -13,5% 1,9% % 3 , 1 4 - 1 443 31 6 2 1 2,1% 12,3% + + 1 416 36 5 1 2 1 261 5 4 3 3 | % 2 , 0 4 6 % 8 , 6 1 - 4 6 % 6 , 3 - 7 7 % 0 , 6 5 9 7 1 5 | 0,5% 204 -0,1% 203 -31,1% 203 ++ 5 9 2 5 8 | 26,6% 3,0 27,4% 2,4 2,4% 1,9 26,4% 1,8 1,4 | 0,8% 207 0,1% 205 -30,9% 205 ++ 297 86 |  | % 6 , 0 7 6 % 7 , 3 7 6 % 8 , 0 4 6 % 4 , 0 4 6 4 6 | % 0 , 0 7 , 1 % 5 , 3 1 - 0 , 2 % 4 , 7 1 - 3 , 2 % 5 , 4 8 , 2 7 , 2 | % 5 , 2 9 3 % 5 , 2 - 8 3 % 0 , 8 - 9 3 % 6 , 7 3 3 4 1 3 | % 0 , 0 0 1 % 0 , 0 0 1 % 0 , 0 2 - 0 1 3 1 |  | 1,4% 11 1,5% 10 ,5% 4 1 - 0 1 2 1 | 0,0% 25 0,0% 25 -5,1% 25 1,0% 26 26 | % 0,8% 9 , 1 154,1 0,6 % 0,8% 9 , 1 152,8 0,5 % -5,6% 0 , 0 151,5 0,5 % 29,7% 0 , 6 1 - 160,5 0,5 124 0,6 | % 4 , 1 - 9 0 , 4 % 1 , 0 5 1 , 4 % 8 , 5 1 - 4 1 , 4 % 0 , 0 2 9 , 4 2 9 , 4 | -1,4% 4,1 0,1% 4,1 -15,8% 4,1 0,0% 4,9 4,9 | 1,6% 30 849 1,5% 30 372 -1,5% 29 919 17,4% 30 363 25 861 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | En encaissements-décaissements En millions d'euros | REGIMES Régime général (ACOSS) | e i d ala m e h c n a r b : S T M A N C | P M - T A e h c n a r b : S T M A N C | S T M A N C la t o t - s u o S | F A N C | V A N C | Total régime général | Régimes agricoles (CCMSA) | s e l o cir g a s é ir ala S | Régimes de travailleurs non salariés non agricoles Total régimes agricoles s e t i d n ala a ti o M l p I S x E R | e s s e lli e i V I S R | I S R la t o t - s u o S | CNAVPL | Total régimes de travailleurs non salariés non agricoles | Régimes spéciaux | ) s n ir a m ( M I N E | ) s e n i m ( M S S N A C | ) s e ria t o n ( N E C P R C | ) s e r è iz a g t e s e u q ir t c e l é s e ir t s u d n i( G E I | CNMSS (militaires) | CNRACL (fonction publique territoriale et hospitalière) | SNCF | Total régimes spéciaux Autres P T A R | n o l e u q i M - t e - e rr e i P - t n ia S S P C | Total autres | TOTAL TOUS REGIMES CONFONDUS |
+| REGIMES | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2007 › Coût | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2008 › Coût | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2008 › Evolution 2008/2007 | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2009 › Coût * | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2009 › Evolution 2008/2007 | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2010 › Coût * | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2010 › Evolution 2008/2007 | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2011 › Coût * | MESURES COMPENSEES (y compris mesures nouvelles 2008-2009) › 2011 › Evolution 2008/2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Régime général (ACOSS) |  |  |  |  |  |  |  |  |  |
+| CNAMTS : branche maladie | 10 184 | 11 388 | 11,8% | 11 180 | -1,8% | 11 330 | 1,3% | 11 486 | 1,4% |
+| CNAMTS : branche AT-MP | 2 081 | 2 031 | -2,4% | 2 021 | -0,5% | 2 047 | 1,3% | 2 073 | 1,3% |
+| Sous-total CNAMTS | 12 265 | 13 418 | 9,4% | 13 211 | -1,6% | 13 377 | 1,3% | 13 559 | 1,4% |
+| CNAF | 4 330 | 4 765 | 10,0% | 4 652 | -2,4% | 4 724 | 1,5% | 4 787 | 1,3% |
+| CNAV | 7 790 | 10 302 | 32,2% | 10 263 | -0,4% | 10 425 | 1,6% | 10 611 | 1,8% |
+| Total régime général | 24 385 | 28 485 | 16,8% | 28 115 | -1,3% | 28 526 | 1,5% | 28 957 | 1,5% |
+| Régimes agricoles (CCMSA) |  |  |  |  |  |  |  |  |  |
+| Salariés agricoles | 1 226 | 1 380 | 12,6% | 1 412 | 2,3% | 1 453 | 2,9% | 1 495 | 3,0% |
+| Exploitants | 35 | 36 | 2,1% | 31 | -13,5% | 32 | 2,4% | 32 | 2,2% |
+| Total régimes agricoles | 1 261 | 1 416 | 12,3% | 1 443 | 1,9% | 1 484 | 2,9% | 1 528 | 2,9% |
+| Régimes de travailleurs non salariés non agricoles |  |  |  |  |  |  |  |  |  |
+| RSI Maladie | 34 | 215 | \++ | 126 | -41,3% | 139 | 10,0% | 140 | 0,7% |
+| RSI Vieillesse | 51 | 79 | 56,0% | 77 | -3,6% | 64 | -16,8% | 64 | 0,2% |
+| Sous-total RSI | 85 | 295 | \++ | 203 | -31,1% | 203 | -0,1% | 204 | 0,5% |
+| CNAVPL | 1,4 | 1,8 | 26,4% | 1,9 | 2,4% | 2,4 | 27,4% | 3,0 | 26,6% |
+| Total régimes de travailleurs non salariés non agricoles | 86 | 297 | \++ | 205 | -30,9% | 205 | 0,1% | 207 | 0,8% |
+| Régimes spéciaux |  |  |  |  |  |  |  |  |  |
+| ENIM (marins) | 64 | 64 | 0,4% | 64 | 0,8% | 67 | 3,7% | 67 | 0,6% |
+| CANSSM (mines) | 2,7 | 2,8 | 4,5% | 2,3 | -17,4% | 2,0 | -13,5% | 1,7 | 0,0% |
+| CRPCEN (notaires) | 31 | 43 | 37,6% | 39 | -8,0% | 38 | -2,5% | 39 | 2,5% |
+| IEG (industries électriques et gazières) |  | 13 |  | 10 | -20,0% | 10 | 0,0% | 10 | 0,0% |
+| CNMSS (militaires) |  |  |  |  |  |  |  |  |  |
+| CNRACL (fonction publique territoriale et hospitalière) |  | 12 |  | 10 | -14,5% | 10 | 1,5% | 11 | 1,4% |
+| SNCF | 26 | 26 | 1,0% | 25 | -5,1% | 25 | 0,0% | 25 | 0,0% |
+| RATP | 0,6 | 0,5 | -16,0% | 0,5 | 0,0% | 0,5 | 1,9% | 0,6 | 1,9% |
+| Total régimes spéciaux | 124 | 160,5 | 29,7% | 151,5 | -5,6% | 152,8 | 0,8% | 154,1 | 0,8% |
+| Autres |  |  |  |  |  |  |  |  |  |
+| CPS Saint-Pierre-et-Miquelon | 4,92 | 4,92 | 0,0% | 4,14 | -15,8% | 4,15 | 0,1% | 4,09 | -1,4% |
+| Total autres | 4,9 | 4,9 | 0,0% | 4,1 | -15,8% | 4,1 | 0,1% | 4,1 | -1,4% |
+| TOTAL TOUS REGIMES CONFONDUS | 25 861 | 30 363 | 17,4% | 29 919 | -1,5% | 30 372 | 1,5% | 30 849 | 1,6% |
 <!-- /tableau -->
 
 <!-- p. 189 -->
 
 <!-- tableau id=p189-t133 pages=189 -->
 - **Titre** : Tableau 3 : Coût des exonérations – Ventilation par régime
+- **Unité** : En encaissements-décaissements, en millions d'euros
 
-| (y compris mesures nouvelles 2008-2009) MESURES NON COMPENSEES | 2011 2010 2009 2008 2007 | 2008/2007 Evolution Coût 2008/2007 Evolution Coût 2008/2007 Evolution Coût 2008/2007 Evolution Coût Coût | % 8 , 5 4 6 1 1 % 0 , 5 0 0 1 1 % 5 , 7 - 8 4 0 1 % 1 , 0 - 4 3 1 1 5 3 1 1 | % 5 , 1 - 7 , 2 % 5 , 7 - 7 , 2 % 1 , 2 9 - 9 , 2 % 7 , 0 8 - 7 3 1 9 1 | 5,8% 1 167 4,9% 1 103 -10,2% 1 051 -11,7% 1 7 1 1 6 2 3 1 | % 7 , 5 2 0 5 % 9 , 4 5 7 4 % 2 , 7 - 2 5 4 % 4 , 0 - 7 8 4 9 8 4 | % 9 , 5 3 0 9 % 4 , 5 3 5 8 % 4 , 8 - 0 1 8 % 0 , 3 4 8 8 8 5 8 | 5,8% 2 572 5,1% 2 431 -9,0% 2 313 -5,0% 2 541 2 674 |  | % 2 , 3 4 4 1 % 2 , 3 0 4 1 % 9 , 3 2 - 5 3 1 % 1 , 2 8 7 1 4 7 1 | 3,0% 3,1% % 0 , 2 201 0 57 4 3,0% 3,1% % 0 , 2 195 55 9 3 3,0% -17,8% % 5 , 2 189 54 8 3 2,7% 2,2% % 0 , 3 230 52 7 3 225 1 6 5 3 | % 0 , 2 0 0 1 % 0 , 2 8 9 % 5 , 2 6 9 % 0 , 3 4 9 1 9 | 2,0% 140 2,0% 137 2,5% 134 3,0% 1 3 1 7 2 1 |  | 2,0% 140 2,0% 137 2,5% 134 3,0% 131 127 |  |  |  |  |  | 0 % 7 , 8 4 - 8 0 0 , 0 6 1 0 , 0 | 0,0% 28 3,1% 28 4,0% 27 4,6% 26 25 | 0,0% 0,021 0,0% 0,021 -8,7% 0,021 -28,1% 0,023 0,032 | 0,0% 28 3,1% 28 3,9% 27 4,5% 26 25 | % 3 , 2 6 3 1 , 0 % 1 , 8 3 3 1 , 0 % 5 , 2 3 2 1 , 0 % 2 , 6 0 2 1 , 0 3 1 1 , 0 | 2,3% 0,136 8,1% 0,133 2,5% 0,123 6,2% 0,120 0,113 | 5,4% 2 941 4,8% 2 791 -9,0% 2 664 -4,0% 2 929 3 051 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | En encaissements-décaissements En millions d'euros | REGIMES Régime général (ACOSS) | e i d ala m e h c n a r b : S T M A N C | P M - T A e h c n a r b : S T M A N C | S T M A N C la t o t - s u o S | F A N C | V A N C | Total régime général | Régimes agricoles (CCMSA) | s e l o cir g a s é ir ala S | Régimes de travailleurs non salariés non agricoles Total régimes agricoles s e t i d n ala a ti o M l p I S x E R | e s s e lli e i V I S R | I S R la t o t - s u o S | CNAVPL | Total régimes de travailleurs non salariés non agricoles | Régimes spéciaux | ENIM (marins) | CANSSM (mines) | CRPCEN (notaires) | IEG (industries électriques et gazières) | ) s e ria tili m ( S S M N C | CNRACL (fonction publique territoriale et hospitalière) | SNCF | Total régimes spéciaux Autres RATP | n o l e u q i M - t e - e rr e i P - t n ia S S P C | Total autres | TOTAL TOUS REGIMES CONFONDUS |
+| REGIMES | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2007 › Coût | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2008 › Coût | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2008 › Evolution 2008/2007 | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2009 › Coût | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2009 › Evolution 2008/2007 | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2010 › Coût | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2010 › Evolution 2008/2007 | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2011 › Coût | MESURES NON COMPENSEES (y compris mesures nouvelles 2008-2009) › 2011 › Evolution 2008/2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Régime général (ACOSS) |  |  |  |  |  |  |  |  |  |
+| CNAMTS : branche maladie | 1 135 | 1 134 | -0,1% | 1 048 | -7,5% | 1 100 | 5,0% | 1 164 | 5,8% |
+| CNAMTS : branche AT-MP | 191 | 37 | -80,7% | 2,9 | -92,1% | 2,7 | -7,5% | 2,7 | -1,5% |
+| Sous-total CNAMTS | 1 326 | 1 171 | -11,7% | 1 051 | -10,2% | 1 103 | 4,9% | 1 167 | 5,8% |
+| CNAF | 489 | 487 | -0,4% | 452 | -7,2% | 475 | 4,9% | 502 | 5,7% |
+| CNAV | 858 | 884 | 3,0% | 810 | -8,4% | 853 | 5,4% | 903 | 5,9% |
+| Total régime général | 2 674 | 2 541 | -5,0% | 2 313 | -9,0% | 2 431 | 5,1% | 2 572 | 5,8% |
+| Régimes agricoles (CCMSA) |  |  |  |  |  |  |  |  |  |
+| Salariés agricoles | 174 | 178 | 2,1% | 135 | -23,9% | 140 | 3,2% | 144 | 3,2% |
+| Exploitants | 51 | 52 | 2,7% | 54 | 3,0% | 55 | 3,0% | 57 | 3,0% |
+| Total régimes agricoles | 225 | 230 | 2,2% | 189 | -17,8% | 195 | 3,1% | 201 | 3,1% |
+| Régimes de travailleurs non salariés non agricoles |  |  |  |  |  |  |  |  |  |
+| RSI Maladie | 36 | 37 | 3,0% | 38 | 2,5% | 39 | 2,0% | 40 | 2,0% |
+| RSI Vieillesse | 91 | 94 | 3,0% | 96 | 2,5% | 98 | 2,0% | 100 | 2,0% |
+| Sous-total RSI | 127 | 131 | 3,0% | 134 | 2,5% | 137 | 2,0% | 140 | 2,0% |
+| CNAVPL |  |  |  |  |  |  |  |  |  |
+| Total régimes de travailleurs non salariés non agricoles | 127 | 131 | 3,0% | 134 | 2,5% | 137 | 2,0% | 140 | 2,0% |
+| Régimes spéciaux |  |  |  |  |  |  |  |  |  |
+| ENIM (marins) |  |  |  |  |  |  |  |  |  |
+| CANSSM (mines) |  |  |  |  |  |  |  |  |  |
+| CRPCEN (notaires) |  |  |  |  |  |  |  |  |  |
+| IEG (industries électriques et gazières) |  |  |  |  |  |  |  |  |  |
+| CNMSS (militaires) | 0,016 | 0,008 | -48,7% | 0 |  |  |  |  |  |
+| CNRACL (fonction publique territoriale et hospitalière) | 25 | 26 | 4,6% | 27 | 4,0% | 28 | 3,1% | 28 | 0,0% |
+| SNCF | 0,032 | 0,023 | -28,1% | 0,021 | -8,7% | 0,021 | 0,0% | 0,021 | 0,0% |
+| RATP |  |  |  |  |  |  |  |  |  |
+| Total régimes spéciaux | 25 | 26 | 4,5% | 27 | 3,9% | 28 | 3,1% | 28 | 0,0% |
+| Autres |  |  |  |  |  |  |  |  |  |
+| CPS Saint-Pierre-et-Miquelon | 0,113 | 0,120 | 6,2% | 0,123 | 2,5% | 0,133 | 8,1% | 0,136 | 2,3% |
+| Total autres | 0,113 | 0,120 | 6,2% | 0,123 | 2,5% | 0,133 | 8,1% | 0,136 | 2,3% |
+| TOTAL TOUS REGIMES CONFONDUS | 3 051 | 2 929 | -4,0% | 2 664 | -9,0% | 2 791 | 4,8% | 2 941 | 5,4% |
 
 - **Source** : données statistiques des régimes calculées en encaissements-décaissement
 <!-- /tableau -->
@@ -5647,19 +5724,53 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p190-t133 pages=190 -->
 - **Titre** : Tableau 3 : Coût des exonérations – Ventilation par régime
+- **Unité** : En encaissements-décaissements, en millions d'euros
 
-| TOTAL MESURES COMPENSEES ET NON COMPENSEES | 2011 2010 2009 2008 2007 | 2008/2007 Evolution Coût 2008/2007 Evolution Coût 2008/2007 Evolution Coût 2007/2006 Evolution Coût Coût | % 8 , 1 1 5 6 2 1 % 6 , 1 0 3 4 2 1 % 3 , 2 - 8 2 2 2 1 % 6 , 0 1 1 2 5 2 1 9 1 3 1 1 | % 2 , 1 5 7 0 2 % 3 , 1 0 5 0 2 % 1 , 2 - 4 2 0 2 % 0 , 9 - 8 6 0 2 2 7 2 2 | 1,7% 14 726 1,6% 14 480 -2,3% 14 252 7,3% 14 589 13 591 | % 7 , 1 9 8 2 5 % 8 , 1 8 9 1 5 % 8 , 2 - 4 0 1 5 % 0 , 9 2 5 2 5 9 1 8 4 | % 1 , 2 4 1 5 1 1 % 9 , 1 8 7 2 1 1 % 0 , 1 - 2 7 0 1 1 % 3 , 9 2 5 8 1 1 1 8 4 6 8 | 1,8% 31 529 1,7% 30 957 -1,9% 30 429 14,7% 31 026 27 059 |  | % 0 , 3 0 4 6 1 % 9 , 2 2 9 5 1 % 7 , 0 - 7 4 5 1 % 3 , 1 1 8 5 5 1 0 0 4 1 | % 3,0% % 7 0 , , 2 1 1 729 9 0 8 8 1 % 2,9% % 8 1 , , 2 8 1 679 7 8 7 8 1 % -0,9% % 7 9 , , 3 4 - 3 - 1 632 5 4 8 6 1 10,8% % + + 4 , 2 1 646 2 8 8 5 2 1 486 6 0 8 7 | % 3,0% % 7 0 , , 2 1 1 729 9 0 8 8 1 % 2,9% % 8 1 , , 2 8 1 679 7 8 7 8 1 % -0,9% % 7 9 , , 3 4 - 3 - 1 632 5 4 8 6 1 10,8% % + + 4 , 2 1 646 2 8 8 5 2 1 486 6 0 8 7 | % 3 , 1 4 6 1 % 3 , 6 - 2 6 1 % 3 , 0 - 3 7 1 % 0 , 2 2 3 7 1 2 4 1 | 1,1% 344 0,7% 340 -20,8% 337 ++ 426 212 | % 6 , 6 2 0 , 3 % 4 , 7 2 4 , 2 % 4 , 2 9 , 1 % 4 , 6 2 8 , 1 4 , 1 | 1,3% 346 0,9% 342 -20,7% 339 100,1% 428 214 |  | % 6 , 0 7 6 % 7 , 3 7 6 % 8 , 0 4 6 % 4 , 0 4 6 4 6 | % 8 , 3 1 - 7 , 1 % 5 , 3 1 - 0 , 2 % 4 , 7 1 - 3 , 2 % 5 , 4 8 , 2 7 , 2 | % 5 , 2 9 3 % 5 , 2 - 8 3 % 0 , 8 - 9 3 % 6 , 7 3 3 4 1 3 | % 0 , 0 0 1 % 0 , 0 0 1 % 0 , 0 2 - 0 1 3 1 0 | 0 % 7 , 8 4 - 8 0 0 , 0 6 1 0 , 0 | 0,4% 38 2,7% 38 -1,9% 37 52,9% 38 25 | % 0 , 0 5 2 % 0 , 0 5 2 % 1 , 5 - 5 2 % 9 , 0 6 2 6 2 | % 0,7% 9 , 1 182 0,6 % 1,2% 9 , 1 0,5 181 % -4,2% 0 , 0 0,5 179 % 25,5% 0 , 6 1 - 0,5 186 149 0,6 | % 3 , 1 - 2 , 4 % 3 , 0 3 , 4 % 4 , 5 1 - 3 , 4 % 1 , 0 0 , 5 0 , 5 | -1,3% 4,2 0,3% 4,3 -15,4% 4,3 0,1% 5,0 5,0 | 1,9% 33 790 1,8% 33 163 -2,1% 32 583 15,1% 33 291 28 912 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | En encaissements-décaissements En millions d'euros | REGIMES Régime général (ACOSS) | e i d ala m e h c n a r b : S T M A N C | P M - T A e h c n a r b : S T M A N C | Sous-total CNAMTS | F A N C | V A N C | Total régime général | Régimes agricoles (CCMSA) | s e l o cir g a s é ir ala S | Total régime salariés agricoles s t n a ti o l p x E | Régimes de travailleurs non salariés non agricoles e i d ala M I S R | e s s e lli e i V I S R | Sous-total RSI | L P V A N C | Total régimes de travailleurs non salariés non agricoles | Régimes spéciaux | ) s n ir a m ( M I N E | ) s e n i m ( M S S N A C | ) s e ria t o n ( N E C P R C | ) s e r è iz a g t e s e u q ir t c e l é s e ir t s u d n i( G E I | ) s e ria tili m ( S S M N C | CNRACL (fonction publique territoriale et hospitalière) | F C N S | Total régimes spéciaux Autres P T A R | n o l e u q i M - t e - e rr e i P - t n ia S S P C | Total autres | TOTAL TOUS REGIMES CONFONDUS |
+| REGIMES | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2007 › Coût | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2008 › Coût | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2008 › Evolution 2007/2006 | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2009 › Coût | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2009 › Evolution 2008/2007 | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2010 › Coût | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2010 › Evolution 2008/2007 | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2011 › Coût | TOTAL MESURES COMPENSEES ET NON COMPENSEES › 2011 › Evolution 2008/2007 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Régime général (ACOSS) |  |  |  |  |  |  |  |  |  |
+| CNAMTS : branche maladie | 11 319 | 12 521 | 10,6% | 12 228 | -2,3% | 12 430 | 1,6% | 12 651 | 1,8% |
+| CNAMTS : branche AT-MP | 2 272 | 2 068 | -9,0% | 2 024 | -2,1% | 2 050 | 1,3% | 2 075 | 1,2% |
+| Sous-total CNAMTS | 13 591 | 14 589 | 7,3% | 14 252 | -2,3% | 14 480 | 1,6% | 14 726 | 1,7% |
+| CNAF | 4 819 | 5 252 | 9,0% | 5 104 | -2,8% | 5 198 | 1,8% | 5 289 | 1,7% |
+| CNAV | 8 648 | 11 185 | 29,3% | 11 072 | -1,0% | 11 278 | 1,9% | 11 514 | 2,1% |
+| Total régime général | 27 059 | 31 026 | 14,7% | 30 429 | -1,9% | 30 957 | 1,7% | 31 529 | 1,8% |
+| Régimes agricoles (CCMSA) |  |  |  |  |  |  |  |  |  |
+| Salariés agricoles | 1 400 | 1 558 | 11,3% | 1 547 | -0,7% | 1 592 | 2,9% | 1 640 | 3,0% |
+| Exploitants | 86 | 88 | 2,4% | 85 | -3,7% | 87 | 2,8% | 89 | 2,7% |
+| Total régime salariés agricoles | 1 486 | 1 646 | 10,8% | 1 632 | -0,9% | 1 679 | 2,9% | 1 729 | 3,0% |
+| Régimes de travailleurs non salariés non agricoles |  |  |  |  |  |  |  |  |  |
+| RSI Maladie | 70 | 252 | \++ | 164 | -34,9% | 178 | 8,1% | 180 | 1,0% |
+| RSI Vieillesse | 142 | 173 | 22,0% | 173 | -0,3% | 162 | -6,3% | 164 | 1,3% |
+| Sous-total RSI | 212 | 426 | \++ | 337 | -20,8% | 340 | 0,7% | 344 | 1,1% |
+| CNAVPL | 1,4 | 1,8 | 26,4% | 1,9 | 2,4% | 2,4 | 27,4% | 3,0 | 26,6% |
+| Total régimes de travailleurs non salariés non agricoles | 214 | 428 | 100,1% | 339 | -20,7% | 342 | 0,9% | 346 | 1,3% |
+| Régimes spéciaux |  |  |  |  |  |  |  |  |  |
+| ENIM (marins) | 64 | 64 | 0,4% | 64 | 0,8% | 67 | 3,7% | 67 | 0,6% |
+| CANSSM (mines) | 2,7 | 2,8 | 4,5% | 2,3 | -17,4% | 2,0 | -13,5% | 1,7 | -13,8% |
+| CRPCEN (notaires) | 31 | 43 | 37,6% | 39 | -8,0% | 38 | -2,5% | 39 | 2,5% |
+| IEG (industries électriques et gazières) | 0 | 13 |  | 10 | -20,0% | 10 | 0,0% | 10 | 0,0% |
+| CNMSS (militaires) | 0,016 | 0,008 | -48,7% | 0 |  |  |  |  |  |
+| CNRACL (fonction publique territoriale et hospitalière) | 25 | 38 | 52,9% | 37 | -1,9% | 38 | 2,7% | 38 | 0,4% |
+| SNCF | 26 | 26 | 0,9% | 25 | -5,1% | 25 | 0,0% | 25 | 0,0% |
+| RATP | 0,6 | 0,5 | -16,0% | 0,5 | 0,0% | 0,5 | 1,9% | 0,6 | 1,9% |
+| Total régimes spéciaux | 149 | 186 | 25,5% | 179 | -4,2% | 181 | 1,2% | 182 | 0,7% |
+| Autres |  |  |  |  |  |  |  |  |  |
+| CPS Saint-Pierre-et-Miquelon | 5,0 | 5,0 | 0,1% | 4,3 | -15,4% | 4,3 | 0,3% | 4,2 | -1,3% |
+| Total autres | 5,0 | 5,0 | 0,1% | 4,3 | -15,4% | 4,3 | 0,3% | 4,2 | -1,3% |
+| TOTAL TOUS REGIMES CONFONDUS | 28 912 | 33 291 | 15,1% | 32 583 | -2,1% | 33 163 | 1,8% | 33 790 | 1,9% |
 <!-- /tableau -->
 
 <!-- p. 191 -->
 
 <!-- tableau id=p191-t133 pages=191 -->
 - **Titre** : Tableau 4.1 : Compensation budgétaire 2007
+- **Unité** : En millions d'euros
 
-| En millions d'euros n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE (*) › Mission "Travail" › Programme "Développement de l'emploi" (n°133) | 2007 › EXECUTION |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE (*) | 2007 › EXECUTION |
 | --- | --- | --- |
+|  | Mission "Travail" |  |
+|  | Programme "Développement de l'emploi" (n°133) |  |
 | 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 4,5 |
 | 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 154,2 |
 | 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0,0 |
@@ -5682,54 +5793,84 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 | 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 0,9 |
 | 46 | Contrats de qualification (solde) | 0,0 |
 |  | Sous-total programme "Accompagnement des mutations économiques, sociales et démographiques" | 1 022,1 |
+|  | TOTAL EXONERATIONS "TRAVAIL" | 1 465,1 |
+
+- **Source** : Excécution budgétaire
 <!-- /tableau -->
-
-TOTAL EXONERATIONS "TRAVAIL" 1 465,1
-
-Sources :  Excécution budgétaire
 
 (*) Selon la nomenclature budgétaire applicable sur l'année concernée
 
-(**) A compter de 2008,  la compensation de la mesure d'exonération  relative à la création d'emploi en zones de redynamisation urbaine (ZRU) et dissociée de celle relative à la création d'emploi en zones de revitalisation rurale et relève du programme 147 "Equité et soutien territorial"
+(**) A compter de 2008, la compensation de la mesure d'exonération relative à la création d'emploi en zones de redynamisation urbaine (ZRU) et dissociée de celle relative à la création d'emploi en zones de revitalisation rurale et relève du programme 147 "Equité et soutien territorial"
 
-(***) Les montants de crédits budgétaires mentionnés dans le présent tableau au  titre de ce dispositif ont été diminué de la part des crédits dreversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
+(***) Les montants de crédits budgétaires mentionnés dans le présent tableau au titre de ce dispositif ont été diminué de la part des crédits dreversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
 
 <!-- p. 192 -->
 
-##### Tableau 4.1 : Compensation budgétaire 2007
-
-En millions d'euros
-
-2007 EXECUTION
-
 <!-- tableau id=p192-t162 pages=192 -->
-- **Titre** : n° de fiche MESURES ET LEUR IMPUTATION BUDGETAIRE*
+- **Titre** : Tableau 4.1 : Compensation budgétaire 2007
+- **Unité** : En millions d'euros
 
-| Mission "Recherche et enseignement supérieur" (interministérielle) Programme "Recherche industrielle" (n°192) |
-| --- |
-| 34 99,8 Jeunes entreprises innovantes 99,8 TOTAL EXONERATIONS "INDUSTRIE" |
-| › Mission "Outre-mer" Programme "Emploi outre-mer" (n°138) |
-| 32/43 763,4 Entreprises et travailleurs indépendants implantés dans les DOM 31/45 18,4 Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) 781,9 TOTAL EXONERATIONS "OUTRE-MER" |
-| › Mission "Agriculture, pêche, forêt et affaires rurales" Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |
-| 19 12,7 Contrats vendanges 27 16,5 Organismes d'intérêt général et associations en ZRR 20 0,7 Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) Taux de cotisations réduits pour l'emploi de travailleurs occasionnels demandeurs d'emploi agricoles (assurances sociales et 20 1,4 allocations familiales) 23 6,2 Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) 37,5 TOTAL EXONERATIONS "AGRICULTURE" |
-| › Mission "Transports" Programme "Sécurité et affaires maritimes" (n°205) |
-| 38 9,0 Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime Exonération en faveur des marins (pas nouveau mais auparavant remboursée directement aux armateurs, à c. de 2006 à 38 38,0 l'ENIM)** Sous-total programme "Sécurité et affaires maritimes" 47,0 Programme "Transports terrestres et maritimes " (n°226) 59 9,0 Chèque transport Sous-total programme "Transports terrestres et maritimes" 9,0 56,0 TOTAL EXONERATIONS "TRANSPORTS" |
-| › Mission "Ville et logement" Programme "Equité sociale et territoriale et soutien" (n°147) |
-| 28/29/42 299,1 Zones franches urbaines (ZFU) 299,1 TOTAL EXONERATIONS "VILLE" |
-| › Mission "Sport, jeunesse et vie associative" Programme "Conduite et pilotage des politiques du sport, de la jeunesse et de la vie associative" (n°210) |
-| › 35 26,0 Exploitation de l'image collective du sportif Sous-total programme ""Conduite et pilotage des politiques du sport, 26,0 de la jeunesse et de la vie associative" Programme "Jeunesse et vie associative " (n°163) |
-| D 1,5 Volontariat associatif Sous-total programme ""Jeunesse et vie associative" 1,5 27,5 TOTAL EXONERATIONS "SPORT" |
-| › 2 766,8 TOTAL EXONERATIONS COMPENSEES |
-| Sources :  Excécution budgétaire (*) Selon la  nomenclature budgétaire applicable sur l'année concernée (**) A compter de 2008,  la compensation de la mesure d'exonération  relative à la création d'emploi en ZRU et dissociée de celle relative à la création d'emploi en ZRR et relève du programme 147 "Equité et soutien territorial" (***) Les montants de crédits budgétaires mentionnés dans le présent tableau au  titre de ce dispositif ont été diminués de la part des crédits reversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC) |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* | 2007 › EXECUTION |
+| --- | --- | --- |
+|  | Mission "Recherche et enseignement supérieur" (interministérielle) |  |
+|  | Programme "Recherche industrielle" (n°192) |  |
+| 34 | Jeunes entreprises innovantes | 99,8 |
+|  | TOTAL EXONERATIONS "INDUSTRIE" | 99,8 |
+|  | Mission "Outre-mer" |  |
+|  | Programme "Emploi outre-mer" (n°138) |  |
+| 32/43 | Entreprises et travailleurs indépendants implantés dans les DOM | 763,4 |
+| 31/45 | Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) | 18,4 |
+|  | TOTAL EXONERATIONS "OUTRE-MER" | 781,9 |
+|  | Mission "Agriculture, pêche, forêt et affaires rurales" |  |
+|  | Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |  |
+| 19 | Contrats vendanges | 12,7 |
+| 27 | Organismes d'intérêt général et associations en ZRR | 16,5 |
+| 20 | Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) | 0,7 |
+| 20 | Taux de cotisations réduits pour l'emploi de travailleurs occasionnels demandeurs d'emploi agricoles (assurances sociales et allocations familiales) | 1,4 |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) | 6,2 |
+|  | TOTAL EXONERATIONS "AGRICULTURE" | 37,5 |
+|  | Mission "Transports" |  |
+|  | Programme "Sécurité et affaires maritimes" (n°205) |  |
+| 38 | Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime | 9,0 |
+| 38 | Exonération en faveur des marins (pas nouveau mais auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM)** | 38,0 |
+|  | Sous-total programme "Sécurité et affaires maritimes" | 47,0 |
+|  | Programme "Transports terrestres et maritimes " (n°226) |  |
+| 59 | Chèque transport | 9,0 |
+|  | Sous-total programme "Transports terrestres et maritimes" | 9,0 |
+|  | TOTAL EXONERATIONS "TRANSPORTS" | 56,0 |
+|  | Mission "Ville et logement" |  |
+|  | Programme "Equité sociale et territoriale et soutien" (n°147) |  |
+| 28/29/42 | Zones franches urbaines (ZFU) | 299,1 |
+|  | TOTAL EXONERATIONS "VILLE" | 299,1 |
+|  | Mission "Sport, jeunesse et vie associative" |  |
+|  | Programme "Conduite et pilotage des politiques du sport, de la jeunesse et de la vie associative" (n°210) |  |
+| 35 | Exploitation de l'image collective du sportif | 26,0 |
+|  | Sous-total programme ""Conduite et pilotage des politiques du sport, de la jeunesse et de la vie associative" | 26,0 |
+|  | Programme "Jeunesse et vie associative " (n°163) |  |
+| D | Volontariat associatif | 1,5 |
+|  | Sous-total programme ""Jeunesse et vie associative" | 1,5 |
+|  | TOTAL EXONERATIONS "SPORT" | 27,5 |
+|  | TOTAL EXONERATIONS COMPENSEES | 2 766,8 |
+
+- **Source** : Excécution budgétaire
 <!-- /tableau -->
+
+(*) Selon la nomenclature budgétaire applicable sur l'année concernée
+
+(**) A compter de 2008, la compensation de la mesure d'exonération relative à la création d'emploi en ZRU et dissociée de celle relative à la création d'emploi en ZRR et relève du programme 147 "Equité et soutien territorial"
+
+(***) Les montants de crédits budgétaires mentionnés dans le présent tableau au titre de ce dispositif ont été diminués de la part des crédits reversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
 
 <!-- p. 193 -->
 
 <!-- tableau id=p193-t133 pages=193 -->
 - **Titre** : Tableau 4.2 : Compensation budgétaire 2008
+- **Unité** : En millions d'euros
 
-| En millions d'euros n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE (*) › Mission "Travail" › Programme "Accompagnement des mutations économiques sociales et démographiques (n°103) | 2008 › LFI › Mission "Travail" › Programme "Accompagnement des mutations économiques sociales et démographiques (n°103) |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE (*) | 2008 › LFI |
 | --- | --- | --- |
+|  | Mission "Travail" |  |
+|  | Programme "Accompagnement des mutations économiques sociales et démographiques (n°103) |  |
 | 4 | Contrats d'apprentissage (**) | 719,6 |
 | 5 | Contrats de professionnalisation | 285,9 |
 | 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 1,5 |
@@ -5753,56 +5894,87 @@ En millions d'euros
 | 46 | Contrat d'insertion - revenu minimum d'activité antérieur à la loi du 18 janvier 2005 | 0,0 |
 |  | Contrats initiative emploi (CIE) | 31,4 |
 |  | Sous-total programme "accès et retour à l'emploi" | 35,4 |
+|  | TOTAL EXONERATIONS TRAVAIL" | 1 742,4 |
+
+- **Source** : Loi de finances pour 2008 du 24 décembre 2007
 <!-- /tableau -->
 
-TOTAL EXONERATIONS TRAVAIL" 1 742,4
+(*) Selon la nomenclature budgétaire applicable sur l'année concernée
 
-Sources : Loi de finances  pour 2008 du 24 décembre 2007
-
-(*) Selon la  nomenclature budgétaire applicable sur l'année concernée
-
-(**) Les montants de crédits budgétaires mentionnés dans le présent tableau au  titre de ce dispositif ont été diminués de la part des crédits reversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
+(**) Les montants de crédits budgétaires mentionnés dans le présent tableau au titre de ce dispositif ont été diminués de la part des crédits reversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
 
 <!-- p. 194 -->
 
-##### Tableau 4.2 : Compensation budgétaire 2008
-
-En millions d'euros
-
-2008 LFI
-
 <!-- tableau id=p194-t162 pages=194 -->
-- **Titre** : n° de fiche MESURES ET LEUR IMPUTATION BUDGETAIRE*
+- **Titre** : Tableau 4.2 : Compensation budgétaire 2008
+- **Unité** : En millions d'euros
 
-| Mission "Recherche et enseignement supérieur" (interministérielle) Programme "Recherche industrielle" (n°192) |
-| --- |
-| 34 115,0 Jeunes entreprises innovantes TOTAL EXONERATIONS "INDUSTRIE" 115,0 Programme "formations supérieures et recherche universitaire" (n°150) |
-| 34 5,0 Jeunes entreprises universitaires TOTAL EXONERATIONS "Enseignement supérieur et recherche" 5,0 120,0 TOTAL EXONERATIONS "Recherche et enseignement supérieur" |
-| › Mission "Outre-mer" Programme "Emploi outre-mer" (n°138) |
-| 32/43 832,8 Entreprises implantées dans les DOM 31/50 24,0 Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) 856,8 TOTAL EXONERATIONS "OUTRE-MER" |
-| › Mission "Agriculture, pêche, forêt et affaires rurales" Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |
-| 19 14,5 Contrats vendanges 21 4,0 Embauches de salariés sous CDI par les groupements d'employeurs agricoles 22 3,6 Transformation de CDD en CDI par les employeurs de main d'œuvre agricole 5 0,1 Exonération formation agricole 20 1,0 Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 20 1,1 119 jours) 23 6,2 Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) 30,5 TOTAL EXONERATIONS "AGRICULTURE" |
-| › Mission "Transports" Programme "Sécurité et affaires maritimes" (n°205) |
-| › 38 8,2 Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime 38 41,2 Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM)** Sous-total programme "Sécurité et affaires maritimes" 49,4 Programme "Transports terrestres et maritimes " (n°226) |
-| 59 15,2 Chèque transport Sous-total programme "Transports terrestres et maritimes" 15,2 64,6 TOTAL EXONERATIONS "TRANSPORTS" |
-| › Mission "Ville et logement" Programme "Equité sociale et territoriale, et soutien" (n°147) |
-| 28/29/42 335,6 Zones franches urbaines (ZFU) 26 5,3 Création d'emploi en zone de redynamisation urbaine (ZRU) (***) 340,9 TOTAL EXONERATIONS "VILLE" |
-| › Mission "Sport, jeunesse et vie associative" Programme "Sport" (n°219) |
-| › 35 32,0 Exploitation de l'image collective du sportif Sous-total programme ""Sports" 32,0 Programme "Jeunesse et vie associative " (n°163) |
-| D 3,8 Volontariat associatif Sous-total programme ""Jeunesse et vie associative" 3,8 35,8 TOTAL EXONERATIONS "SPORT" |
-| › 3 191,0 TOTAL EXONERATIONS COMPENSEES |
-| Sources : Loi de finances  pour 2008 du 24 décembre 2007 (*) Selon la  nomenclature budgétaire applicable sur l'année concernée (***) Antérieurement à 2008,  la compensation de la mesure d'exonération  relative à la création d'emploi en ZRU était effectuée conjoitement à celle relative à la création d'emploi en ZRR et relevait du programme 133 "Développement de l'emploi" |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* | 2008 › LFI |
+| --- | --- | --- |
+|  | Mission "Recherche et enseignement supérieur" (interministérielle) |  |
+|  | Programme "Recherche industrielle" (n°192) |  |
+| 34 | Jeunes entreprises innovantes | 115,0 |
+|  | TOTAL EXONERATIONS "INDUSTRIE" | 115,0 |
+|  | Programme "formations supérieures et recherche universitaire" (n°150) |  |
+| 34 | Jeunes entreprises universitaires | 5,0 |
+|  | TOTAL EXONERATIONS "Enseignement supérieur et recherche" | 5,0 |
+|  | TOTAL EXONERATIONS "Recherche et enseignement supérieur" | 120,0 |
+|  | Mission "Outre-mer" |  |
+|  | Programme "Emploi outre-mer" (n°138) |  |
+| 32/43 | Entreprises implantées dans les DOM | 832,8 |
+| 31/50 | Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) | 24,0 |
+|  | TOTAL EXONERATIONS "OUTRE-MER" | 856,8 |
+|  | Mission "Agriculture, pêche, forêt et affaires rurales" |  |
+|  | Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |  |
+| 19 | Contrats vendanges | 14,5 |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 4,0 |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 3,6 |
+| 5 | Exonération formation agricole | 0,1 |
+| 20 | Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) | 1,0 |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 1,1 |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) | 6,2 |
+|  | TOTAL EXONERATIONS "AGRICULTURE" | 30,5 |
+|  | Mission "Transports" |  |
+|  | Programme "Sécurité et affaires maritimes" (n°205) |  |
+| 38 | Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime | 8,2 |
+| 38 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM)** | 41,2 |
+|  | Sous-total programme "Sécurité et affaires maritimes" | 49,4 |
+|  | Programme "Transports terrestres et maritimes " (n°226) |  |
+| 59 | Chèque transport | 15,2 |
+|  | Sous-total programme "Transports terrestres et maritimes" | 15,2 |
+|  | TOTAL EXONERATIONS "TRANSPORTS" | 64,6 |
+|  | Mission "Ville et logement" |  |
+|  | Programme "Equité sociale et territoriale, et soutien" (n°147) |  |
+| 28/29/42 | Zones franches urbaines (ZFU) | 335,6 |
+| 26 | Création d'emploi en zone de redynamisation urbaine (ZRU) (***) | 5,3 |
+|  | TOTAL EXONERATIONS "VILLE" | 340,9 |
+|  | Mission "Sport, jeunesse et vie associative" |  |
+|  | Programme "Sport" (n°219) |  |
+| 35 | Exploitation de l'image collective du sportif | 32,0 |
+|  | Sous-total programme ""Sports" | 32,0 |
+|  | Programme "Jeunesse et vie associative " (n°163) |  |
+| D | Volontariat associatif | 3,8 |
+|  | Sous-total programme ""Jeunesse et vie associative" | 3,8 |
+|  | TOTAL EXONERATIONS "SPORT" | 35,8 |
+|  | TOTAL EXONERATIONS COMPENSEES | 3 191,0 |
+
+- **Source** : Loi de finances pour 2008 du 24 décembre 2007
 <!-- /tableau -->
+
+(*) Selon la nomenclature budgétaire applicable sur l'année concernée
+
+(***) Antérieurement à 2008, la compensation de la mesure d'exonération relative à la création d'emploi en ZRU était effectuée conjoitement à celle relative à la création d'emploi en ZRR et relevait du programme 133 "Développement de l'emploi"
 
 <!-- p. 195 -->
 
-##### Tableau 4.3 : Compensation budgétaire 2009
-
 <!-- tableau id=p195-t142 pages=195 -->
+- **Titre** : Tableau 4.3 : Compensation budgétaire 2009
 - **Unité** : En millions d'euros
 
-| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* › Mission "Travail" › Programme "Accès et retour à l'emploi" (n°102) | 2009 PLF › Mission "Travail" › Programme "Accès et retour à l'emploi" (n°102) |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* | 2009 › PLF |
 | --- | --- | --- |
+|  | Mission "Travail" |  |
+|  | Programme "Accès et retour à l'emploi" (n°102) |  |
 | 45 | Volontariat pour l’insertion | 0,0 |
 | 12/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 11,6 |
 | 45 | Contrats de retour à l'emploi (métropole) | 3,1 |
@@ -5831,38 +6003,68 @@ En millions d'euros
 - **Source** : Projet de loi de finances (PLF) pour 2009
 <!-- /tableau -->
 
-(*) Selon la  nomenclature budgétaire applicable sur l'année concernée (**) Les montants de crédits budgétaires mentionnés dans le présent tableau au  titre de ce dispositif ont été diminués de la part des crédits reversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
+(*) Selon la nomenclature budgétaire applicable sur l'année concernée
+
+(**) Les montants de crédits budgétaires mentionnés dans le présent tableau au titre de ce dispositif ont été diminués de la part des crédits reversés aux régimes complémentaires obligatoires d'assurance vieillesse (AGIRC-ARRCO) ainsi qu'au régime d'assurance chômage (UNEDIC)
 
 <!-- p. 196 -->
 
-##### Tableau 4.3 : Compensation budgétaire 2009
-
-En millions d'euros
-
-2009 PLF
-
 <!-- tableau id=p196-t159 pages=196 -->
-- **Titre** : n° de fiche MESURES ET LEUR IMPUTATION BUDGETAIRE*
+- **Titre** : Tableau 4.3 : Compensation budgétaire 2009
+- **Unité** : En millions d'euros
 
-| Mission "Recherche et enseignement supérieur" (interministérielle) Programme "Recherche industrielle" (n°192) |
-| --- |
-| 34 105,0 Jeunes entreprises innovantes TOTAL EXONERATIONS "INDUSTRIE" 105,0 Programme "formations supérieures et recherche universitaire" (n°150) |
-| 34 5,0 Jeunes entreprises universitaires TOTAL EXONERATIONS "Enseignement supérieur et recherche" 5,0 110,0 TOTAL EXONERATIONS "Recherche et enseignement supérieur" |
-| › Mission "Outre-mer" Programme "Emploi outre-mer" (n°138) |
-| 32/43 993,0 Entreprises implantées dans les DOM 31/45 18,2 Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) 1 011,2 TOTAL EXONERATIONS "OUTRE-MER" |
-| › Mission "Agriculture, pêche, forêt et affaires rurales" Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |
-| 19 14,3 Contrats vendanges 21 1,3 Embauches de salariés sous CDI par les groupements d'employeurs agricoles 22 7,1 Transformation de CDD en CDI par les employeurs de main d'œuvre agricole 5 Exonération formation agricole 20 7,1 Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 18,0 20 119 jours) 2,2 23 Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) 50,0 TOTAL EXONERATIONS "AGRICULTURE" |
-| › Mission "Transports" Programme "Sécurité et affaires maritimes" (n°205) |
-| 38 8,5 Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime 38 43,0 Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM)** Sous-total programme "Sécurité et affaires maritimes" 51,5 |
-| › 51,5 TOTAL EXONERATIONS "TRANSPORTS" |
-| Mission "Ville et logement" Programme "Equité sociale et territoriale, et soutien" (n°147) |
-| › 239,0 Zones franches urbaines (ZFU) 28/29/42 26 11,0 Création d'emploi en zone de redynamisation urbaine (ZRU) (***) 250,0 TOTAL EXONERATIONS "VILLE" |
-| Mission "Sport, jeunesse et vie associative" Programme "Sport" (n°219) |
-| 26,0 Exploitation de l'image collective du sportif 35 Sous-total programme ""Sports" 26,0 Programme "Jeunesse et vie associative " (n°163) |
-| › 3,8 Volontariat associatif D Sous-total programme ""Jeunesse et vie associative" 3,8 29,8 TOTAL EXONERATIONS "SPORT" |
-| › 3 373,3 TOTAL EXONERATIONS COMPENSEES |
-| Sources : Projet de loi de finances  (PLF) pour 2009 (*) Selon la  nomenclature budgétaire applicable sur l'année concernée (***) Antérieurement à 2008,  la compensation de la mesure d'exonération  relative à la création d'emploi en ZRU était effectuée conjointement à celle relative à la création d'emploi en ZRR et relevait du programme 133 "Développement de l'emploi" |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* | 2009 › PLF |
+| --- | --- | --- |
+|  | Mission "Recherche et enseignement supérieur" (interministérielle) |  |
+|  | Programme "Recherche industrielle" (n°192) |  |
+| 34 | Jeunes entreprises innovantes | 105,0 |
+|  | TOTAL EXONERATIONS "INDUSTRIE" | 105,0 |
+|  | Programme "formations supérieures et recherche universitaire" (n°150) |  |
+| 34 | Jeunes entreprises universitaires | 5,0 |
+|  | TOTAL EXONERATIONS "Enseignement supérieur et recherche" | 5,0 |
+|  | TOTAL EXONERATIONS "Recherche et enseignement supérieur" | 110,0 |
+|  | Mission "Outre-mer" |  |
+|  | Programme "Emploi outre-mer" (n°138) |  |
+| 32/43 | Entreprises implantées dans les DOM | 993,0 |
+| 31/45 | Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) | 18,2 |
+|  | TOTAL EXONERATIONS "OUTRE-MER" | 1 011,2 |
+|  | Mission "Agriculture, pêche, forêt et affaires rurales" |  |
+|  | Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |  |
+| 19 | Contrats vendanges | 14,3 |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 1,3 |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 7,1 |
+| 5 | Exonération formation agricole |  |
+| 20 | Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) | 7,1 |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 18,0 |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) | 2,2 |
+|  | TOTAL EXONERATIONS "AGRICULTURE" | 50,0 |
+|  | Mission "Transports" |  |
+|  | Programme "Sécurité et affaires maritimes" (n°205) |  |
+| 38 | Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime | 8,5 |
+| 38 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM)** | 43,0 |
+|  | Sous-total programme "Sécurité et affaires maritimes" | 51,5 |
+|  | TOTAL EXONERATIONS "TRANSPORTS" | 51,5 |
+|  | Mission "Ville et logement" |  |
+|  | Programme "Equité sociale et territoriale, et soutien" (n°147) |  |
+| 28/29/42 | Zones franches urbaines (ZFU) | 239,0 |
+| 26 | Création d'emploi en zone de redynamisation urbaine (ZRU) (***) | 11,0 |
+|  | TOTAL EXONERATIONS "VILLE" | 250,0 |
+|  | Mission "Sport, jeunesse et vie associative" |  |
+|  | Programme "Sport" (n°219) |  |
+| 35 | Exploitation de l'image collective du sportif | 26,0 |
+|  | Sous-total programme ""Sports" | 26,0 |
+|  | Programme "Jeunesse et vie associative " (n°163) |  |
+| D | Volontariat associatif | 3,8 |
+|  | Sous-total programme ""Jeunesse et vie associative" | 3,8 |
+|  | TOTAL EXONERATIONS "SPORT" | 29,8 |
+|  | TOTAL EXONERATIONS COMPENSEES | 3 373,3 |
+
+- **Source** : Projet de loi de finances (PLF) pour 2009
 <!-- /tableau -->
+
+(*) Selon la nomenclature budgétaire applicable sur l'année concernée
+
+(***) Antérieurement à 2008, la compensation de la mesure d'exonération relative à la création d'emploi en ZRU était effectuée conjointement à celle relative à la création d'emploi en ZRR et relevait du programme 133 "Développement de l'emploi"
 
 <!-- p. 197 -->
 
@@ -5907,96 +6109,131 @@ En millions d'euros
 
 <!-- p. 198 -->
 
-##### Tableau 4.4 : Compensation budgétaire 2010-2011
-
-En millions d'euros
-
-2010 2011 Projections pluriannuelles
-
-n° de fi‹che MESURES ET LEUR IMPUTATION BUDGETAIRE*
-
-Projections pluriannuelles
-
 <!-- tableau id=p198-t167 pages=198 -->
-| Mission "Recherche et enseignement supérieur" (interministérielle) Programme "Recherche industrielle" (n°192) |  |
-| --- | --- |
-| 34 105,0 Jeunes entreprises innovantes TOTAL EXONERATIONS "INDUSTRIE" 105,0 Programme "formations supérieures et recherche universitaire" (n°150) 34 5 , 0 Jeunes entreprises universitaires TOTAL EXONERATIONS "Enseignement supérieur et recherche" 5,0 110,0 TOTAL EXONERATIONS "Recherche et enseignement supérieur" | 105,0 105,0 5 , 0 5,0 110,0 |
-| › Mission "Outre-mer" Programme "Emploi outre-mer" (n°138) |  |
-| › 32/43 Entreprises implantées dans les DOM 1 043,0 | 1 082,0 |
-| › 31/46 Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) 17,3 | 16,3 |
-| TOTAL EXONERATIONS "OUTRE-MER" 1 060,3 | 1 098,3 |
-| Mission "Agriculture, pêche, forêt et affaires rurales" Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |  |
-| 19 14,3 Contrats vendanges 21 0 , 4 Embauches de salariés sous CDI par les groupements d'employeurs agricoles 22 2 , 4 Transformation de CDD en CDI par les employeurs de main d'œuvre agricole 5 Exonération formation agricole Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements 7 , 1 20 d'employeurs agricoles (ETARF) Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la 23,6 20 durée de la mesure de 100 à 119 jours) 2 , 2 23 Embauche de jeunes travailleurs occasionnels de moins de 26 ans  (mesure nouvelle) | 14,3 0 , 0 0 , 0 7 , 1 26,4 2 , 2 |
-| › 50,0 TOTAL EXONERATIONS "AGRICULTURE" | 50,0 |
-| › Mission "Transports" Programme "Sécurité et affaires maritimes" (n°205) |  |
-| 37 8, 7 Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. 37 45,1 de 2006 à l'ENIM)** Sous-total programme "Sécurité et affaires maritimes" 53,8 53,8 TOTAL EXONERATIONS "TRANSPORTS" | 9 ,0 45,2 54,2 54,2 |
-| Mission "Ville et logement" Programme "Equité sociale et territoriale, et soutien" (n°147) |  |
-| › 28/29/42 Zones franches urbaines (ZFU) 236,0 | 213,0 |
-| › 26 Création d'emploi en zone de redynamisation urbaine (ZRU) 11,0 | 11,0 |
-| TOTAL EXONERATIONS "VILLE" 247,0 | 224,0 |
-| Mission "Sport, jeunesse et vie associative" Programme "Sport" (n°219) |  |
-| › 35 Exploitation de l'image collective du sportif 26,0 | 26,0 |
-| Sous-total programme ""Sports" 26,0 | 26,0 |
-| Programme "Jeunesse et vie associative " (n°163) |  |
-| › 3 , 8 Volontariat associatif D Sous-total programme "Jeunesse et vie associative" 3,8 29,8 TOTAL EXONERATIONS "SPORT" | 3 , 8 3,8 29,8 |
-| › 3 431,3 TOTAL EXONERATIONS COMPENSEES | 3 500,1 |
+- **Titre** : Tableau 4.4 : Compensation budgétaire 2010-2011
+- **Unité** : En millions d'euros
 
-- **Source** : Données établies dans le cadre de la LPFP (*) Selon la nomenclature budgétaire applicable sur l'année concernée
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* | 2010 › Projections pluriannuelles | 2011 › Projections pluriannuelles |
+| --- | --- | --- | --- |
+|  | Mission "Recherche et enseignement supérieur" (interministérielle) |  |  |
+|  | Programme "Recherche industrielle" (n°192) |  |  |
+| 34 | Jeunes entreprises innovantes | 105,0 | 105,0 |
+|  | TOTAL EXONERATIONS "INDUSTRIE" | 105,0 | 105,0 |
+|  | Programme "formations supérieures et recherche universitaire" (n°150) |  |  |
+| 34 | Jeunes entreprises universitaires | 5,0 | 5,0 |
+|  | TOTAL EXONERATIONS "Enseignement supérieur et recherche" | 5,0 | 5,0 |
+|  | TOTAL EXONERATIONS "Recherche et enseignement supérieur" | 110,0 | 110,0 |
+|  | Mission "Outre-mer" |  |  |
+|  | Programme "Emploi outre-mer" (n°138) |  |  |
+| 32/43 | Entreprises implantées dans les DOM | 1 043,0 | 1 082,0 |
+| 31/46 | Contrats d'accès à l'emploi et Contrats de retour à l'emploi (DOM) | 17,3 | 16,3 |
+|  | TOTAL EXONERATIONS "OUTRE-MER" | 1 060,3 | 1 098,3 |
+|  | Mission "Agriculture, pêche, forêt et affaires rurales" |  |  |
+|  | Programme "Gestion durable de l'agriculture, de la pêche et développement rural" (n°154) |  |  |
+| 19 | Contrats vendanges | 14,3 | 14,3 |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0,4 | 0,0 |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 2,4 | 0,0 |
+| 5 | Exonération formation agricole |  |  |
+| 20 | Extension de l'exonération salariés occasionnels demandeurs d'emploi aux groupements d'employeurs agricoles (ETARF) | 7,1 | 7,1 |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 23,6 | 26,4 |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans (mesure nouvelle) | 2,2 | 2,2 |
+|  | TOTAL EXONERATIONS "AGRICULTURE" | 50,0 | 50,0 |
+|  | Mission "Transports" |  |  |
+|  | Programme "Sécurité et affaires maritimes" (n°205) |  |  |
+| 37 | Exonération des cotisations d'allocations familiales pour les entreprises d'armement maritime | 8,7 | 9,0 |
+| 37 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM)** | 45,1 | 45,2 |
+|  | Sous-total programme "Sécurité et affaires maritimes" | 53,8 | 54,2 |
+|  | TOTAL EXONERATIONS "TRANSPORTS" | 53,8 | 54,2 |
+|  | Mission "Ville et logement" |  |  |
+|  | Programme "Equité sociale et territoriale, et soutien" (n°147) |  |  |
+| 28/29/42 | Zones franches urbaines (ZFU) | 236,0 | 213,0 |
+| 26 | Création d'emploi en zone de redynamisation urbaine (ZRU) | 11,0 | 11,0 |
+|  | TOTAL EXONERATIONS "VILLE" | 247,0 | 224,0 |
+|  | Mission "Sport, jeunesse et vie associative" |  |  |
+|  | Programme "Sport" (n°219) |  |  |
+| 35 | Exploitation de l'image collective du sportif | 26,0 | 26,0 |
+|  | Sous-total programme ""Sports" | 26,0 | 26,0 |
+|  | Programme "Jeunesse et vie associative " (n°163) |  |  |
+| D | Volontariat associatif | 3,8 | 3,8 |
+|  | Sous-total programme "Jeunesse et vie associative" | 3,8 | 3,8 |
+|  | TOTAL EXONERATIONS "SPORT" | 29,8 | 29,8 |
+|  | TOTAL EXONERATIONS COMPENSEES | 3 431,3 | 3 500,1 |
+
+- **Source** : Données établies dans le cadre de la LPFP
 <!-- /tableau -->
+
+(*) Selon la nomenclature budgétaire applicable sur l'année concernée
 
 <!-- p. 199 -->
 
-<!-- tableau id=p199-t134 pages=199 -->
+<!-- tableau id=p199-t136 pages=199 -->
 - **Titre** : Tableau 4.5 : Compensations des allègements généraux en 2007 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-| (encaissements-décaissements, en millions d'euros) n° de fiche Dispositifs | Besoin des régimes 2007 | Besoin des régimes 2007 |
+| n° de fiche | Dispositifs | Besoin des régimes 2007 |
 | --- | --- | --- |
-| 1 Réduction Fillon |  | 21 394 |
-| 37 Exonération des cotisations d'allocations familiales ("exo AF") |  | 26 |
-| 51 ARTT Robien |  | 1 |
-| 51 RTT Aubry I |  | 3 |
-| TOTAL coût des allègements généraux |  | 21 424 |
-| (encaissements-décaissements, en millions d'euros) |  |  |
-| Affectation de recettes fiscales | Rendement 2007 |  |
-| Taxe sur les salaires (95% du produit) |  | 10 494 |
-| Droit de consommation sur les alcools |  | 1 990 |
-| Droit sur les bières et les boissons non alcoolisées |  | 382 |
-| Droit de circulation sur les vins, cidres, poirés et hydromels |  | 117 |
-| Droit de consommation sur les produits intermédiaires |  | 113 |
-| Taxe sur les contributions patronales au financement de la prévoyance complémentaire |  | 638 |
-| Taxe sur les primes d'assurance automobile |  | 966 |
-| TVA brute collectée par les commerçants en gros de produits pharmaceutiques TVA brute collectée par les fournisseurs de tabacs Droits de consommation sur les tabacs |  | 3 068 3 050 799 |
-| TOTAL rendement des recettes affectées |  | 21 617 |
+| 1 | Réduction Fillon | 21 394 |
+| 37 | Exonération des cotisations d'allocations familiales ("exo AF") | 26 |
+| 51 | ARTT Robien | 1 |
+| 51 | RTT Aubry I | 3 |
+|  | TOTAL coût des allègements généraux | 21 424 |
 <!-- /tableau -->
 
-##### Tableau 4.6 : Compensations des exonérations relatives aux heures supplémentaires en 2007 par affectation de recettes fiscales
+<!-- tableau id=p199-t227 pages=199 -->
+- **Titre** : Tableau 4.5 : Compensations des allègements généraux en 2007 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-<!-- tableau id=p199-t511 pages=199 -->
-- **Titre** : (encaissements-décaissements, en millions d'euros)
-
-|  |  |
+| Affectation de recettes fiscales | Rendement 2007 |
 | --- | --- |
-| n° de fiche Dispositifs 2 Heures supplémentaires et complémentaires TOTAL coût des exonérations heures supplémentaires et complémentaires | Besoin des régimes 2007 263 263 |
-| › (encaissements-décaissements, en millions d'euros) |  |
-| › Affectation de recettes fiscales Taxe sur les véhicules de société (22,38 %) TOTAL rendement des recettes affectées | Rendement 2007 260 260 |
+| Taxe sur les salaires (95% du produit) | 10 494 |
+| Droit de consommation sur les alcools | 1 990 |
+| Droit sur les bières et les boissons non alcoolisées | 382 |
+| Droit de circulation sur les vins, cidres, poirés et hydromels | 117 |
+| Droit de consommation sur les produits intermédiaires | 113 |
+| Taxe sur les contributions patronales au financement de la prévoyance complémentaire | 638 |
+| Taxe sur les primes d'assurance automobile | 966 |
+| TVA brute collectée par les commerçants en gros de produits pharmaceutiques | 3 068 |
+| TVA brute collectée par les fournisseurs de tabacs | 3 050 |
+| Droits de consommation sur les tabacs | 799 |
+| TOTAL rendement des recettes affectées | 21 617 |
+<!-- /tableau -->
+
+<!-- tableau id=p199-t507 pages=199 -->
+- **Titre** : Tableau 4.6 : Compensations des exonérations relatives aux heures supplémentaires en 2007 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
+
+| n° de fiche | Dispositifs | Besoin des régimes 2007 |
+| --- | --- | --- |
+| 2 | Heures supplémentaires et complémentaires | 263 |
+|  | TOTAL coût des exonérations heures supplémentaires et complémentaires | 263 |
+<!-- /tableau -->
+
+<!-- tableau id=p199-t573 pages=199 -->
+- **Titre** : Tableau 4.6 : Compensations des exonérations relatives aux heures supplémentaires en 2007 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
+
+| Affectation de recettes fiscales | Rendement 2007 |
+| --- | --- |
+| Taxe sur les véhicules de société (22,38 %) | 260 |
+| TOTAL rendement des recettes affectées | 260 |
 <!-- /tableau -->
 
 <!-- p. 200 -->
 
-##### Tableau 4.7 : Compensations des allègements généraux en 2008 par affectation de recettes fiscales
+<!-- tableau id=p200-t136 pages=200 -->
+- **Titre** : Tableau 4.7 : Compensations des allègements généraux en 2008 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-(encaissements-décaissements, en millions d'euros)
+| n° de fiche | Dispositifs | Besoin des régimes 2008 |
+| --- | --- | --- |
+| 1 | Réduction Fillon | 22 820 |
+| 37 | Exonération des cotisations d'allocations familiales ("exo AF") | 26 |
+|  | TOTAL coût des allègements généraux | 22 846 |
+<!-- /tableau -->
 
-n° de fiche Dispositifs Besoin des régimes 2008
-
-1 Réduction Fillon 22 820
-
-37 Exonération des cotisations d'allocations familiales ("exo AF") 26
-
-TOTAL coût des allègements généraux 22 846
-
-<!-- tableau id=p200-t214 pages=200 -->
-- **Titre** : (encaissements-décaissements, en millions d'euros)
+<!-- tableau id=p200-t206 pages=200 -->
+- **Titre** : Tableau 4.7 : Compensations des allègements généraux en 2008 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
 | Affectation de recettes fiscales | Rendement 2008 |
 | --- | --- |
@@ -6014,36 +6251,48 @@ TOTAL coût des allègements généraux 22 846
 | TOTAL rendement des recettes affectées | 23 039 |
 <!-- /tableau -->
 
-<!-- tableau id=p200-t505 pages=200 -->
+<!-- tableau id=p200-t507 pages=200 -->
 - **Titre** : Tableau 4.8 : Compensations des exonérations relatives aux heures supplémentaires en 2008 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-(encaissements-décaissements, en millions d'euros)
+| n° de fiche | Dispositifs | Besoin des régimes 2008 |
+| --- | --- | --- |
+| 2/3 | Heures supplémentaires et complémentaires | 2 925 |
+|  | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (art. 1er de la loi du 8 février 2008) | 146 |
+|  | TOTAL coût des exonérations heures supplémentaires et complémentaires | 3 072 |
+<!-- /tableau -->
 
-| n° de fiche | Dispositifs |  | Besoin | des | régimes 2008 |
-| --- | --- | --- | --- | --- | --- |
-| 2/3 Heures supplémentaires et complémentaires |  |  |  |  | 2 925 |
-| février 2008) | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (art. 1er de la loi du 8 |  |  |  | 146 |
-| TOTAL coût des exonérations heures supplémentaires et complémentaires |  |  |  |  | 3 072 |
-| (encaissements-décaissements, en millions d'euros) |  |  |  |  |  |
-| Affectation de recettes |  | fiscales | Rendement |  | 2008 |
-| Taxe sur les véhicules de société (50,57 %) |  |  |  |  | 599 |
-| Contribution sociale sur l'impôt sur les sociétés |  |  |  |  | 345 |
-| TVA brute collectée par les producteurs de boissons alcoolisées |  |  |  |  | 2 128 |
-| TOTAL rendement des recettes affectées |  |  |  |  | 3 072 |
+<!-- tableau id=p200-t591 pages=200 -->
+- **Titre** : Tableau 4.8 : Compensations des exonérations relatives aux heures supplémentaires en 2008 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
+
+| Affectation de recettes fiscales | Rendement 2008 |
+| --- | --- |
+| Taxe sur les véhicules de société (50,57 %) | 599 |
+| Contribution sociale sur l'impôt sur les sociétés | 345 |
+| TVA brute collectée par les producteurs de boissons alcoolisées | 2 128 |
+| TOTAL rendement des recettes affectées | 3 072 |
 <!-- /tableau -->
 
 <!-- p. 201 -->
 
-##### Tableau 4.9 : Compensations des allègements généraux en 2009 par affectation de recettes fiscales
+<!-- tableau id=p201-t136 pages=201 -->
+- **Titre** : Tableau 4.9 : Compensations des allègements généraux en 2009 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-<!-- tableau id=p201-t139 pages=201 -->
-- **Titre** : (encaissements-décaissements, en millions d'euros)
+| n° de fiche | Dispositifs | Besoin des régimes 2009 |
+| --- | --- | --- |
+| 1 | Réduction Fillon | 23 378 |
+| 37 | Exonération des cotisations d'allocations familiales ("exo AF") | 25 |
+|  | TOTAL coût des allègements généraux | 23 403 |
+<!-- /tableau -->
 
-| n° de fiche Dispositifs › 1 Réduction Fillon 37 Exonération des cotisations d'allocations familiales ("exo AF") | Besoin des régimes 2009 › 23 378 25 |
-| --- | --- |
-| TOTAL coût des allègements généraux | 23 403 |
-| (encaissements-décaissements, en millions d'euros) |  |
+<!-- tableau id=p201-t205 pages=201 -->
+- **Titre** : Tableau 4.9 : Compensations des allègements généraux en 2009 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
+
 | Affectation de recettes fiscales | Rendement 2009 |
+| --- | --- |
 | Taxe sur les salaires | 11 436 |
 | Droit de consommation sur les alcools | 2 041 |
 | Droit sur les bières et les boissons non alcoolisées | 386 |
@@ -6058,46 +6307,79 @@ TOTAL coût des allègements généraux 22 846
 | TOTAL rendement des recettes affectées | 23 704 |
 <!-- /tableau -->
 
-<!-- tableau id=p201-t505 pages=201 -->
+<!-- tableau id=p201-t507 pages=201 -->
 - **Titre** : Tableau 4.10 : Compensations des exonérations relatives aux heures supplémentaires en 2009 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-| (encaissements-décaissements, en millions d'euros) n° de fiche | Dispositifs | Besoin des régimes 2009 | Besoin des régimes 2009 |
-| --- | --- | --- | --- |
-| 2/3 Heures supplémentaires et complémentaires |  |  | 3 143 |
-| TOTAL coût des exonérations heures supplémentaires et complémentaires |  |  | 3 143 |
-| (encaissements-décaissements, en millions d'euros) |  |  |  |
-| Affectation de recettes fiscales |  | Rendement 2009 |  |
-| Contribution sociale sur l'impôt sur les sociétés |  |  | 993 |
-| TVA brute collectée par les producteurs de boissons alcoolisées |  |  | 2 150 |
-| TOTAL rendement des recettes affectées |  |  | 3 143 |
+| n° de fiche | Dispositifs | Besoin des régimes 2009 |
+| --- | --- | --- |
+| 2/3 | Heures supplémentaires et complémentaires | 3 143 |
+|  | TOTAL coût des exonérations heures supplémentaires et complémentaires | 3 143 |
+<!-- /tableau -->
+
+<!-- tableau id=p201-t572 pages=201 -->
+- **Titre** : Tableau 4.10 : Compensations des exonérations relatives aux heures supplémentaires en 2009 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
+
+| Affectation de recettes fiscales | Rendement 2009 |
+| --- | --- |
+| Contribution sociale sur l'impôt sur les sociétés | 993 |
+| TVA brute collectée par les producteurs de boissons alcoolisées | 2 150 |
+| TOTAL rendement des recettes affectées | 3 143 |
 <!-- /tableau -->
 
 <!-- p. 202 -->
 
-##### Tableau 4.11 : Compensations des allègements généraux en 2010 et 2011 par affectation de recettes fiscales
+<!-- tableau id=p202-t136 pages=202 -->
+- **Titre** : Tableau 4.11 : Compensations des allègements généraux en 2010 et 2011 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
 
-<!-- tableau id=p202-t139 pages=202 -->
-- **Titre** : (encaissements-décaissements, en millions d'euros)
+| n° de fiche | Dispositifs | Besoin des régimes 2010 | Besoin des régimes 2011 |
+| --- | --- | --- | --- |
+| 1 | Réduction Fillon | 23 678 | 23 980 |
+| 37 | Exonération des cotiations d'allocations familiales ("exo AF") | 25 | 25 |
+|  | TOTAL coût des allègements généraux | 23 702 | 24 005 |
+<!-- /tableau -->
 
-| n° de fiche Dispositifs › 1 Réduction Fillon 37 Exonération des cotiations d'allocations familiales ("exo AF") | Besoin des régimes 2010 › 2 3 6 7 8 2 5 | Besoin des régimes 2011 › 2 3 9 8 0 2 5 |
-| --- | --- | --- |
-| TOTAL coût des allègements généraux | 23 702 | 24 005 |
-| (encaissements-décaissements, en millions d'euros) |  |  |
+<!-- tableau id=p202-t198 pages=202 -->
+- **Titre** : Tableau 4.11 : Compensations des allègements généraux en 2010 et 2011 par affectation de recettes fiscales
+- **Unité** : (encaissements-décaissements, en millions d'euros)
+
 | Affectation de recettes fiscales | Rendement 2010 | Rendement 2011 |
-| Taxe sur les salaires Droit de consommation sur les alcools Droit sur les bières et les boissons non alcoolisées Droit de circulation sur les vins, cidres, poirés et hydromels Droit de consommation sur les produits intermédiaires Taxe sur les contributions patronales au financement de la prévoyance complémentaire Taxe sur les primes d'assurance automobile TVA brute collectée par les commerçants en gros de produits pharmaceutiques TVA brute collectée par les fournisseurs de tabacs Droits de consommation sur les tabacs Droits de licence sur les rémunérations des débitants de tabacs | 1 1 7 4 5 2 0 6 4 3 8 7 1 0 8 9 9 7 3 1 1 0 2 3 3 6 3 0 3 2 9 3 9 9 7 3 3 0 | 1 2 0 6 3 2 0 8 8 3 8 8 1 0 8 9 5 7 6 0 1 0 4 4 3 8 3 0 3 3 9 1 1 0 0 8 3 6 2 |
+| --- | --- | --- |
+| Taxe sur les salaires | 11 745 | 12 063 |
+| Droit de consommation sur les alcools | 2 064 | 2 088 |
+| Droit sur les bières et les boissons non alcoolisées | 387 | 388 |
+| Droit de circulation sur les vins, cidres, poirés et hydromels | 108 | 108 |
+| Droit de consommation sur les produits intermédiaires | 99 | 95 |
+| Taxe sur les contributions patronales au financement de la prévoyance complémentaire | 731 | 760 |
+| Taxe sur les primes d'assurance automobile | 1 023 | 1 044 |
+| TVA brute collectée par les commerçants en gros de produits pharmaceutiques | 3 630 | 3 830 |
+| TVA brute collectée par les fournisseurs de tabacs | 3 293 | 3 391 |
+| Droits de consommation sur les tabacs | 997 | 1 008 |
+| Droits de licence sur les rémunérations des débitants de tabacs | 330 | 362 |
 | TOTAL rendement des recettes affectées | 24 407 | 25 137 |
 <!-- /tableau -->
 
-##### Tableau 4.12 : Compensations des exonérations relatives aux heures supplémentaires en 2010 et 2011 par affectation de recettes fiscales
-
-<!-- tableau id=p202-t510 pages=202 -->
+<!-- tableau id=p202-t507 pages=202 -->
+- **Titre** : Tableau 4.12 : Compensations des exonérations relatives aux heures supplémentaires en 2010 et 2011 par affectation de recettes fiscales
 - **Unité** : (en millions d'euros) (encaissements-décaissements, en millions d'euros)
 
-|  |  |  |
+| n° de fiche | Dispositifs | Besoin des régimes 2010 | Besoin des régimes 2011 |
+| --- | --- | --- | --- |
+| 2/3 | Heures supplémentaires et complémentaires | 3 239 | 3 344 |
+|  | TOTAL coût des exonérations heures supplémentaires et complémentaires | 3 239 | 3 344 |
+<!-- /tableau -->
+
+<!-- tableau id=p202-t568 pages=202 -->
+- **Titre** : Tableau 4.12 : Compensations des exonérations relatives aux heures supplémentaires en 2010 et 2011 par affectation de recettes fiscales
+- **Unité** : (en millions d'euros) (encaissements-décaissements, en millions d'euros)
+
+| Affectation de recettes fiscales | Rendement 2010 | Rendement 2011 |
 | --- | --- | --- |
-| n° de fiche Dispositifs 2 / 3 H e u r e s s u p p l é m e n t ria e s e t c o m p l é m e n t ria e s TOTAL coût des exonérations heures supplémentaires et complémentaires | Besoin des régimes 2010 3 2 3 9 3 239 | Besoin des régimes 2011 3 3 4 4 3 344 |
-| › (en millions d'euros) (encaissements-décaissements, en millions d'euros) |  |  |
-| ›› Affectation de recettes fiscales Contribution sociale sur l'impôt sur les sociétés TVA brute collectée par les producteurs de boissons alcoolisées TOTAL rendement des recettes affectées | Rendement 2010 1 0 6 6 2 1 7 3 3 239 | Rendement 2011 1 1 4 9 2 1 9 5 3 344 |
+| Contribution sociale sur l'impôt sur les sociétés | 1 066 | 1 149 |
+| TVA brute collectée par les producteurs de boissons alcoolisées | 2 173 | 2 195 |
+| TOTAL rendement des recettes affectées | 3 239 | 3 344 |
 <!-- /tableau -->
 
 <!-- p. 203 -->
