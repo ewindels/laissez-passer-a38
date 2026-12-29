@@ -225,6 +225,19 @@ class TestPoints(unittest.TestCase):
             points.ENTETE + "\n" + base + "calcul:part exercice:2025 grandeur:taux-de-recours unite:pourcentage\n"
         ))
 
+    def test_hierarchie_budgetaire(self):
+        vocs = points.charger_vocabulaires()
+        res = points.resoudre_tags({"sous-action": "p105-01-02"}, vocs)
+        self.assertEqual(res["action"], "p105-01")
+        self.assertEqual(res["programme"], "p105")
+        base = "p001-t001\t0\t1\t1000\t\t"
+        self.assertIn("incohérente", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "action:p105-01 exercice:2025 grandeur:ae programme:p106 unite:euro\n"
+        ))
+        self.assertIn("incohérente", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "action:p105-02 exercice:2025 grandeur:ae sous-action:p105-01-01 unite:euro\n"
+        ))
+
 
 if __name__ == "__main__":
     unittest.main()
