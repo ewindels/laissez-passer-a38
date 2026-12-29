@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129375 anomalies dans 3602 documents.
+129331 anomalies dans 3602 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -17,11 +17,11 @@
 | `caractere-prive` | 160 | 68 |
 | `cascade-de-niveaux` | 473 | 260 |
 | `cellules-indiscernables` | 46 | 24 |
-| `chevron-seul` | 15852 | 2142 |
+| `chevron-seul` | 15829 | 2141 |
 | `contradiction` | 99 | 83 |
 | `couverture-en-titres` | 2671 | 2671 |
 | `donnee-en-tete` | 208 | 35 |
-| `en-tete-repete` | 25990 | 2364 |
+| `en-tete-repete` | 25971 | 2364 |
 | `folio-en-entete` | 2995 | 2995 |
 | `hors-vocabulaire` | 141 | 31 |
 | `legende-dans-en-tete` | 412 | 276 |
@@ -32,12 +32,12 @@
 | `note-en-double-page` | 425 | 281 |
 | `pied-de-tableau-hors-bloc` | 749 | 559 |
 | `plusieurs-montants` | 4926 | 1189 |
-| `rangee-coupee` | 983 | 508 |
+| `rangee-coupee` | 982 | 507 |
 | `saut-niveau-titre` | 49205 | 3307 |
 | `somme-des-actions` | 4 | 3 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-en-grille` | 11 | 10 |
-| `tableau-texte-non-type` | 8117 | 1265 |
+| `tableau-texte-non-type` | 8116 | 1264 |
 | `tableau-une-colonne` | 105 | 72 |
 | `titre-courant-en-texte` | 220 | 220 |
 | `titre-numero` | 638 | 10 |
