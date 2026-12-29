@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129798 anomalies dans 3613 documents.
+129796 anomalies dans 3613 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -23,7 +23,7 @@
 | `donnee-en-tete` | 208 | 35 |
 | `en-tete-repete` | 25929 | 2371 |
 | `folio-en-entete` | 2995 | 2995 |
-| `hors-vocabulaire` | 146 | 32 |
+| `hors-vocabulaire` | 144 | 32 |
 | `legende-dans-en-tete` | 412 | 276 |
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1163 | 548 |
@@ -43,4 +43,4 @@
 | `titre-numero` | 638 | 10 |
 | `total-hors-tableau` | 1499 | 600 |
 
-Clés des tags hors vocabulaire : `composante` (146)
+Clés des tags hors vocabulaire : `composante` (144)

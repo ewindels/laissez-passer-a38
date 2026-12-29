@@ -9,7 +9,7 @@ p178-t168	2	*			dispositif:reduction-generale
 p178-t168	3	*			dispositif:exoneration-heures-supplementaires-tepa
 p178-t168	5	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
 p178-t168	6	*			dispositif:aide-rtt-aubry-i
-p178-t168	7	*			composante:reduction-des-cotisations-en-faveur-de-l-amenagement-et-de-la-reduction-du-temps-de-travail-exoneration-robien
+p178-t168	7	*			dispositif:reduction-temps-de-travail-robien
 p178-t168	8	*			categorie-exoneration:exonerations-a-vocation-generale
 p178-t168	10	*			dispositif:apprentissage
 p178-t168	11	*			dispositif:contrat-de-professionnalisation
@@ -43,7 +43,7 @@ p178-t168	39	*			dispositif:correspondants-locaux-de-presse
 p178-t168	41	*			dispositif:zfrr-zrr-employeurs
 p178-t168	42	*			dispositif:zones-de-redynamisation-urbaine
 p178-t168	43	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p178-t168	44	*			composante:creation-d-emploi-en-zones-franches-urbaines-zfu
+p178-t168	44	*			dispositif:zones-franches-urbaines
 p178-t168	45	*			dispositif:bassins-d-emploi-a-redynamiser
 p178-t168	46	*			dispositif:caedom
 p178-t168	47	*			composante:entreprises-et-travailleurs-independants-implantes-dans-les-dom
