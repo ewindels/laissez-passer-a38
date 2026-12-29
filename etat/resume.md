@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129746 anomalies dans 3614 documents : 129746 à examiner, 0 venant de la source (`errata` sans `correct`).
+129732 anomalies dans 3614 documents : 129732 à examiner, 0 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | `caractere-prive` | 160 | 0 | 68 |
 | `cascade-de-niveaux` | 487 | 0 | 263 |
 | `cellules-indiscernables` | 50 | 0 | 26 |
-| `chevron-seul` | 15886 | 0 | 2148 |
+| `chevron-seul` | 15879 | 0 | 2148 |
 | `contradiction` | 104 | 0 | 88 |
 | `couverture-en-titres` | 2675 | 0 | 2675 |
 | `donnee-en-tete` | 208 | 0 | 35 |
@@ -31,11 +31,11 @@
 | `nombres-isoles` | 9167 | 0 | 1324 |
 | `note-en-double-page` | 426 | 0 | 282 |
 | `pied-de-tableau-hors-bloc` | 749 | 0 | 559 |
-| `plusieurs-montants` | 4936 | 0 | 1194 |
+| `plusieurs-montants` | 4935 | 0 | 1194 |
 | `rangee-coupee` | 990 | 0 | 511 |
 | `saut-niveau-titre` | 49495 | 0 | 3318 |
 | `somme-des-actions` | 4 | 0 | 3 |
-| `sous-code-sans-niveau` | 191 | 0 | 61 |
+| `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |
 | `tableau-texte-non-type` | 8102 | 0 | 1265 |
 | `tableau-une-colonne` | 105 | 0 | 72 |
