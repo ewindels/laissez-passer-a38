@@ -1,237 +1,237 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p009-t206	*	*			administration:robss etape:execution grandeur:cout unite:euro
-p009-t206	*	2			exercice:2012
-p009-t206	*	3			exercice:2013
-p009-t206	0	*			categorie-exoneration:allegements-generaux
-p009-t206	1	*			dispositif:reduction-generale
-p009-t206	2	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
-p009-t206	3	*			categorie-exoneration:exonerations-ciblees-compensees
-p009-t206	4	*			dispositif:deductions-heures-supplementaires
-p009-t206	5	*			dispositif:deductions-heures-supplementaires
-p009-t206	6	*			categorie-exoneration:exonerations-ciblees-compensees-publics
-p009-t206	7	*			dispositif:apprentissage
-p009-t206	8	*			dispositif:contrat-de-professionnalisation
-p009-t206	9	*			dispositif:pacte-fonction-publique
-p009-t206	10	*			dispositif:structures-de-reinsertion
-p009-t206	11	*			dispositif:auto-entrepreneur
-p009-t206	12	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
-p009-t206	13	*			dispositif:contrat-de-retour-a-l-emploi-metropole
-p009-t206	14	*			dispositif:volontariat-pour-l-insertion
-p009-t206	15	*			dispositif:volontariat-associatif
-p009-t206	16	*			dispositif:service-civique
-p009-t206	17	*			dispositif:contrat-initiative-emploi
-p009-t206	18	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
-p009-t206	19	*			dispositif:deduction-forfaitaire-service-a-la-personne
-p009-t206	20	*			dispositif:contrat-vendanges
-p009-t206	21	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p009-t206	22	*			dispositif:jeunes-entreprises-innovantes
-p009-t206	23	*			dispositif:jeunes-entreprises-universitaires
-p009-t206	24	*			dispositif:marins-salaries
-p009-t206	25	*			dispositif:entreprises-maritimes
-p009-t206	26	*			dispositif:porteurs-de-presse
-p009-t206	27	*			dispositif:correspondants-locaux-de-presse
-p009-t206	28	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
-p009-t206	29	*			dispositif:zfrr-zrr-employeurs
-p009-t206	30	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p009-t206	31	*			dispositif:zones-de-redynamisation-urbaine
-p009-t206	32	*			dispositif:zones-franches-urbaines
-p009-t206	33	*			dispositif:bassins-d-emploi-a-redynamiser
-p009-t206	34	*			dispositif:caedom
-p009-t206	35	*			dispositif:entreprises-et-travailleurs-independants-outre-mer
-p009-t206	36	*			dispositif:zones-de-restructuration-de-la-defense
-p009-t206	37	*			dispositif:bonus-exceptionnel-outre-mer-prolongation
-p009-t206	38	*			categorie-exoneration:exonerations-non-compensees
-p009-t206	39	*			categorie-exoneration:exonerations-ciblees-non-compensees-publics
-p009-t206	40	*			dispositif:stagiaires-en-milieu-professionnel
-p009-t206	41	*			dispositif:cui-cae-secteur-public
-p009-t206	42	*			dispositif:contrat-d-avenir
-p009-t206	43	*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
-p009-t206	44	*			dispositif:convention-de-reclassement-personnalise
-p009-t206	45	*			dispositif:contrat-de-transition-professionnelle
-p009-t206	46	*			dispositif:contrat-de-securisation-professionnelle
-p009-t206	47	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p009-t206	48	*			dispositif:baisse-taux-maladie-travailleurs-independants
-p009-t206	49	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-economiques
-p009-t206	50	*			dispositif:associations-intermediaires
-p009-t206	51	*			dispositif:aide-a-domicile-particulier
-p009-t206	52	*			dispositif:aide-a-domicile-association-ou-entreprise
-p009-t206	53	*			dispositif:jeunes-chefs-d-exploitation-agricole
-p009-t206	54	*			dispositif:arbitres-sportifs
-p009-t206	55	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-geographiques
-p009-t206	56	*			dispositif:bonus-exceptionnel-outre-mer
-p009-t206	57	*			dispositif:contrat-d-insertion-par-l-activite-dom
-p009-t206	58	*			categorie-exoneration:exemptions-d-assiette
-p009-t206	59	*			dispositif:participation
-p009-t206	60	*			dispositif:interessement
-p009-t206	61	*			dispositif:plan-d-epargne-entreprise
-p009-t206	62	*			dispositif:stock-options
-p009-t206	63	*			dispositif:prevoyance-complementaire
-p009-t206	64	*			dispositif:retraite-supplementaire
-p009-t206	65	*			dispositif:plan-d-epargne-retraite-collectif
-p009-t206	66	*			dispositif:titres-restaurant
-p009-t206	67	*			dispositif:cheques-vacances
-p009-t206	68	*			dispositif:avantages-des-comites-d-entreprise
-p009-t206	69	*			dispositif:cesu-prefinance
-p009-t206	70	*			dispositif:indemnites-de-licenciement
-p009-t206	71	*			dispositif:indemnites-de-mise-a-la-retraite
-p009-t206	72	*			dispositif:indemnites-de-rupture-conventionnelle
-p009-t206	73	*			dispositif:prime-de-partage-des-profits
-p009-t206	74	*			categorie-exoneration:exonerations-et-exemptions-d-assiette
-p009-t206	0	2	20610000000	1000000	
-p009-t206	0	3	20724700000	1000000	
-p009-t206	1	2	20582000000	1000000	
-p009-t206	1	3	20698700000	1000000	
-p009-t206	2	2	28000000	1000000	
-p009-t206	2	3	25900000	1000000	
-p009-t206	3	2	6055600000	1000000	
-p009-t206	3	3	3856500000	1000000	
-p009-t206	4	2	2997600000	1000000	
-p009-t206	4	3	560600000	1000000	
-p009-t206	5	2	2997600000	1000000	
-p009-t206	5	3	560600000	1000000	
-p009-t206	6	2	944300000	1000000	
-p009-t206	6	3	1072300000	1000000	
-p009-t206	7	2	820000000	1000000	
-p009-t206	7	3	873300000	1000000	
-p009-t206	8	2	14000000	1000000	
-p009-t206	8	3	17200000	1000000	
-p009-t206	9	2	100000	1000000	
-p009-t206	9	3	-100000	1000000	
-p009-t206	10	2	11000000	1000000	
-p009-t206	10	3	10600000	1000000	
-p009-t206	11	2	70800000	1000000	
-p009-t206	11	3	143600000	1000000	
-p009-t206	12	2	2400000	1000000	
-p009-t206	12	3	600000	1000000	
-p009-t206	13	2	300000	1000000	
-p009-t206	13	3	0	1000000	
-p009-t206	14	2	800000	1000000	
-p009-t206	14	3	600000	1000000	
-p009-t206	15	2	0	1000000	
-p009-t206	15	3	-3100000	1000000	
-p009-t206	16	2	25200000	1000000	
-p009-t206	16	3	29500000	1000000	
-p009-t206	17	2	-300000	1000000	
-p009-t206	17	3	0	1000000	
-p009-t206	18	2	613100000	1000000	
-p009-t206	18	3	711500000	1000000	
-p009-t206	19	2	0	1000000	
-p009-t206	19	3	133200000	1000000	
-p009-t206	20	2	12700000	1000000	
-p009-t206	20	3	7600000	1000000	
-p009-t206	21	2	436200000	1000000	
-p009-t206	21	3	384300000	1000000	
-p009-t206	22	2	90900000	1000000	
-p009-t206	22	3	112400000	1000000	
-p009-t206	23	2	1600000	1000000	
-p009-t206	23	3	2700000	1000000	
-p009-t206	24	2	44400000	1000000	
-p009-t206	24	3	43900000	1000000	
-p009-t206	25	2	8100000	1000000	
-p009-t206	25	3	8800000	1000000	
-p009-t206	26	2	19100000	1000000	
-p009-t206	26	3	18400000	1000000	
-p009-t206	27	2	100000	1000000	
-p009-t206	27	3	100000	1000000	
-p009-t206	28	2	1500600000	1000000	
-p009-t206	28	3	1512200000	1000000	
-p009-t206	29	2	17600000	1000000	
-p009-t206	29	3	16300000	1000000	
-p009-t206	30	2	161000000	1000000	
-p009-t206	30	3	154800000	1000000	
-p009-t206	31	2	1700000	1000000	
-p009-t206	31	3	1300000	1000000	
-p009-t206	32	2	134400000	1000000	
-p009-t206	32	3	118300000	1000000	
-p009-t206	33	2	15900000	1000000	
-p009-t206	33	3	17100000	1000000	
-p009-t206	34	2	19300000	1000000	
-p009-t206	34	3	21800000	1000000	
-p009-t206	35	2	1124700000	1000000	
-p009-t206	35	3	1144300000	1000000	
-p009-t206	36	2	7300000	1000000	
-p009-t206	36	3	8600000	1000000	
-p009-t206	37	2	18700000	1000000	
-p009-t206	37	3	29800000	1000000	
-p009-t206	38	2	3822300000	1000000	
-p009-t206	38	3	3207300000	1000000	
-p009-t206	39	2	1955400000	1000000	
-p009-t206	39	3	1305000000	1000000	
-p009-t206	40	2	95300000	1000000	
-p009-t206	40	3	99200000	1000000	
-p009-t206	41	2	731600000	1000000	
-p009-t206	41	3	698000000	1000000	
-p009-t206	42	2	100000	1000000	
-p009-t206	42	3	100000	1000000	
-p009-t206	43	2	0	1000000	
-p009-t206	43	3	82000000	1000000	
-p009-t206	44	2	18200000	1000000	
-p009-t206	44	3	100000	1000000	
-p009-t206	45	2	3000000	1000000	
-p009-t206	45	3	0	1000000	
-p009-t206	46	2	58900000	1000000	
-p009-t206	46	3	89300000	1000000	
-p009-t206	47	2	251600000	1000000	
-p009-t206	47	3	252200000	1000000	
-p009-t206	48	2	50000000	1000000	
-p009-t206	48	3	84000000	1000000	
-p009-t206	49	2	1847700000	1000000	
-p009-t206	49	3	1902200000	1000000	
-p009-t206	50	2	82200000	1000000	
-p009-t206	50	3	80800000	1000000	
-p009-t206	51	2	861300000	1000000	
-p009-t206	51	3	882400000	1000000	
-p009-t206	52	2	827200000	1000000	
-p009-t206	52	3	861800000	1000000	
-p009-t206	53	2	43000000	1000000	
-p009-t206	53	3	42600000	1000000	
-p009-t206	54	2	34000000	1000000	
-p009-t206	54	3	34600000	1000000	
-p009-t206	55	2	19200000	1000000	
-p009-t206	55	3	0	1000000	
-p009-t206	56	2	19000000	1000000	
-p009-t206	56	3	0	1000000	
-p009-t206	57	2	200000	1000000	
-p009-t206	57	3	0	1000000	
-p009-t206	58	2	8340000000	1000000	
-p009-t206	58	3	6444400000	1000000	
-p009-t206	59	2	874200000	1000000	
-p009-t206	59	3	209300000	1000000	
-p009-t206	60	2	811800000	1000000	
-p009-t206	60	3	220800000	1000000	
-p009-t206	61	2	175300000	1000000	
-p009-t206	61	3	45600000	1000000	
-p009-t206	62	2	212500000	1000000	
-p009-t206	62	3	9500000	1000000	
-p009-t206	63	2	2515600000	1000000	
-p009-t206	63	3	2636300000	1000000	
-p009-t206	64	2	289700000	1000000	
-p009-t206	64	3	18200000	1000000	
-p009-t206	65	2	51900000	1000000	
-p009-t206	65	3	15200000	1000000	
-p009-t206	66	2	906800000	1000000	
-p009-t206	66	3	919300000	1000000	
-p009-t206	67	2	261100000	1000000	
-p009-t206	67	3	274600000	1000000	
-p009-t206	68	2	899900000	1000000	
-p009-t206	68	3	901300000	1000000	
-p009-t206	69	2	88300000	1000000	
-p009-t206	69	3	93700000	1000000	
-p009-t206	70	2	987700000	1000000	
-p009-t206	70	3	1045300000	1000000	
-p009-t206	71	2	-21000000	1000000	
-p009-t206	71	3	-18900000	1000000	
-p009-t206	72	2	214600000	1000000	
-p009-t206	72	3	55800000	1000000	
-p009-t206	73	2	71600000	1000000	
-p009-t206	73	3	18300000	1000000	
-p009-t206	74	2	38828000000	1000000	
-p009-t206	74	3	34233000000	1000000	
-p039-t147	*	*			dispositif:reduction-generale exercice:2013
-p039-t147	1	0	10800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
-p039-t147	2	0	1550000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
-p039-t147	3	0	20698700000	1000000	administration:robss etape:execution grandeur:cout unite:euro
-p042-t166	*	*			dispositif:deductions-heures-supplementaires exercice:2013
-p042-t166	3	0	2082600		grandeur:beneficiaires statut:realisation unite:salarie
-p042-t166	4	0	551112		grandeur:beneficiaires statut:realisation unite:etablissement
-p042-t166	5	0	560600000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+lieu	position	valeur	facteur	tags
+p009-t206	*			administration:robss etape:execution grandeur:cout unite:euro
+p009-t206	*:2			exercice:2012
+p009-t206	*:3			exercice:2013
+p009-t206	0:*			categorie-exoneration:allegements-generaux
+p009-t206	1:*			dispositif:reduction-generale
+p009-t206	2:*			dispositif:exoneration-allocations-familiales-regimes-speciaux
+p009-t206	3:*			categorie-exoneration:exonerations-ciblees-compensees
+p009-t206	4:*			dispositif:deductions-heures-supplementaires
+p009-t206	5:*			dispositif:deductions-heures-supplementaires
+p009-t206	6:*			categorie-exoneration:exonerations-ciblees-compensees-publics
+p009-t206	7:*			dispositif:apprentissage
+p009-t206	8:*			dispositif:contrat-de-professionnalisation
+p009-t206	9:*			dispositif:pacte-fonction-publique
+p009-t206	10:*			dispositif:structures-de-reinsertion
+p009-t206	11:*			dispositif:auto-entrepreneur
+p009-t206	12:*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
+p009-t206	13:*			dispositif:contrat-de-retour-a-l-emploi-metropole
+p009-t206	14:*			dispositif:volontariat-pour-l-insertion
+p009-t206	15:*			dispositif:volontariat-associatif
+p009-t206	16:*			dispositif:service-civique
+p009-t206	17:*			dispositif:contrat-initiative-emploi
+p009-t206	18:*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
+p009-t206	19:*			dispositif:deduction-forfaitaire-service-a-la-personne
+p009-t206	20:*			dispositif:contrat-vendanges
+p009-t206	21:*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p009-t206	22:*			dispositif:jeunes-entreprises-innovantes
+p009-t206	23:*			dispositif:jeunes-entreprises-universitaires
+p009-t206	24:*			dispositif:marins-salaries
+p009-t206	25:*			dispositif:entreprises-maritimes
+p009-t206	26:*			dispositif:porteurs-de-presse
+p009-t206	27:*			dispositif:correspondants-locaux-de-presse
+p009-t206	28:*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
+p009-t206	29:*			dispositif:zfrr-zrr-employeurs
+p009-t206	30:*			dispositif:zfrr-zrr-organismes-d-interet-general
+p009-t206	31:*			dispositif:zones-de-redynamisation-urbaine
+p009-t206	32:*			dispositif:zones-franches-urbaines
+p009-t206	33:*			dispositif:bassins-d-emploi-a-redynamiser
+p009-t206	34:*			dispositif:caedom
+p009-t206	35:*			dispositif:entreprises-et-travailleurs-independants-outre-mer
+p009-t206	36:*			dispositif:zones-de-restructuration-de-la-defense
+p009-t206	37:*			dispositif:bonus-exceptionnel-outre-mer-prolongation
+p009-t206	38:*			categorie-exoneration:exonerations-non-compensees
+p009-t206	39:*			categorie-exoneration:exonerations-ciblees-non-compensees-publics
+p009-t206	40:*			dispositif:stagiaires-en-milieu-professionnel
+p009-t206	41:*			dispositif:cui-cae-secteur-public
+p009-t206	42:*			dispositif:contrat-d-avenir
+p009-t206	43:*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
+p009-t206	44:*			dispositif:convention-de-reclassement-personnalise
+p009-t206	45:*			dispositif:contrat-de-transition-professionnelle
+p009-t206	46:*			dispositif:contrat-de-securisation-professionnelle
+p009-t206	47:*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p009-t206	48:*			dispositif:baisse-taux-maladie-travailleurs-independants
+p009-t206	49:*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-economiques
+p009-t206	50:*			dispositif:associations-intermediaires
+p009-t206	51:*			dispositif:aide-a-domicile-particulier
+p009-t206	52:*			dispositif:aide-a-domicile-association-ou-entreprise
+p009-t206	53:*			dispositif:jeunes-chefs-d-exploitation-agricole
+p009-t206	54:*			dispositif:arbitres-sportifs
+p009-t206	55:*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-geographiques
+p009-t206	56:*			dispositif:bonus-exceptionnel-outre-mer
+p009-t206	57:*			dispositif:contrat-d-insertion-par-l-activite-dom
+p009-t206	58:*			categorie-exoneration:exemptions-d-assiette
+p009-t206	59:*			dispositif:participation
+p009-t206	60:*			dispositif:interessement
+p009-t206	61:*			dispositif:plan-d-epargne-entreprise
+p009-t206	62:*			dispositif:stock-options
+p009-t206	63:*			dispositif:prevoyance-complementaire
+p009-t206	64:*			dispositif:retraite-supplementaire
+p009-t206	65:*			dispositif:plan-d-epargne-retraite-collectif
+p009-t206	66:*			dispositif:titres-restaurant
+p009-t206	67:*			dispositif:cheques-vacances
+p009-t206	68:*			dispositif:avantages-des-comites-d-entreprise
+p009-t206	69:*			dispositif:cesu-prefinance
+p009-t206	70:*			dispositif:indemnites-de-licenciement
+p009-t206	71:*			dispositif:indemnites-de-mise-a-la-retraite
+p009-t206	72:*			dispositif:indemnites-de-rupture-conventionnelle
+p009-t206	73:*			dispositif:prime-de-partage-des-profits
+p009-t206	74:*			categorie-exoneration:exonerations-et-exemptions-d-assiette
+p009-t206	0:2	20610000000	1000000	
+p009-t206	0:3	20724700000	1000000	
+p009-t206	1:2	20582000000	1000000	
+p009-t206	1:3	20698700000	1000000	
+p009-t206	2:2	28000000	1000000	
+p009-t206	2:3	25900000	1000000	
+p009-t206	3:2	6055600000	1000000	
+p009-t206	3:3	3856500000	1000000	
+p009-t206	4:2	2997600000	1000000	
+p009-t206	4:3	560600000	1000000	
+p009-t206	5:2	2997600000	1000000	
+p009-t206	5:3	560600000	1000000	
+p009-t206	6:2	944300000	1000000	
+p009-t206	6:3	1072300000	1000000	
+p009-t206	7:2	820000000	1000000	
+p009-t206	7:3	873300000	1000000	
+p009-t206	8:2	14000000	1000000	
+p009-t206	8:3	17200000	1000000	
+p009-t206	9:2	100000	1000000	
+p009-t206	9:3	-100000	1000000	
+p009-t206	10:2	11000000	1000000	
+p009-t206	10:3	10600000	1000000	
+p009-t206	11:2	70800000	1000000	
+p009-t206	11:3	143600000	1000000	
+p009-t206	12:2	2400000	1000000	
+p009-t206	12:3	600000	1000000	
+p009-t206	13:2	300000	1000000	
+p009-t206	13:3	0	1000000	
+p009-t206	14:2	800000	1000000	
+p009-t206	14:3	600000	1000000	
+p009-t206	15:2	0	1000000	
+p009-t206	15:3	-3100000	1000000	
+p009-t206	16:2	25200000	1000000	
+p009-t206	16:3	29500000	1000000	
+p009-t206	17:2	-300000	1000000	
+p009-t206	17:3	0	1000000	
+p009-t206	18:2	613100000	1000000	
+p009-t206	18:3	711500000	1000000	
+p009-t206	19:2	0	1000000	
+p009-t206	19:3	133200000	1000000	
+p009-t206	20:2	12700000	1000000	
+p009-t206	20:3	7600000	1000000	
+p009-t206	21:2	436200000	1000000	
+p009-t206	21:3	384300000	1000000	
+p009-t206	22:2	90900000	1000000	
+p009-t206	22:3	112400000	1000000	
+p009-t206	23:2	1600000	1000000	
+p009-t206	23:3	2700000	1000000	
+p009-t206	24:2	44400000	1000000	
+p009-t206	24:3	43900000	1000000	
+p009-t206	25:2	8100000	1000000	
+p009-t206	25:3	8800000	1000000	
+p009-t206	26:2	19100000	1000000	
+p009-t206	26:3	18400000	1000000	
+p009-t206	27:2	100000	1000000	
+p009-t206	27:3	100000	1000000	
+p009-t206	28:2	1500600000	1000000	
+p009-t206	28:3	1512200000	1000000	
+p009-t206	29:2	17600000	1000000	
+p009-t206	29:3	16300000	1000000	
+p009-t206	30:2	161000000	1000000	
+p009-t206	30:3	154800000	1000000	
+p009-t206	31:2	1700000	1000000	
+p009-t206	31:3	1300000	1000000	
+p009-t206	32:2	134400000	1000000	
+p009-t206	32:3	118300000	1000000	
+p009-t206	33:2	15900000	1000000	
+p009-t206	33:3	17100000	1000000	
+p009-t206	34:2	19300000	1000000	
+p009-t206	34:3	21800000	1000000	
+p009-t206	35:2	1124700000	1000000	
+p009-t206	35:3	1144300000	1000000	
+p009-t206	36:2	7300000	1000000	
+p009-t206	36:3	8600000	1000000	
+p009-t206	37:2	18700000	1000000	
+p009-t206	37:3	29800000	1000000	
+p009-t206	38:2	3822300000	1000000	
+p009-t206	38:3	3207300000	1000000	
+p009-t206	39:2	1955400000	1000000	
+p009-t206	39:3	1305000000	1000000	
+p009-t206	40:2	95300000	1000000	
+p009-t206	40:3	99200000	1000000	
+p009-t206	41:2	731600000	1000000	
+p009-t206	41:3	698000000	1000000	
+p009-t206	42:2	100000	1000000	
+p009-t206	42:3	100000	1000000	
+p009-t206	43:2	0	1000000	
+p009-t206	43:3	82000000	1000000	
+p009-t206	44:2	18200000	1000000	
+p009-t206	44:3	100000	1000000	
+p009-t206	45:2	3000000	1000000	
+p009-t206	45:3	0	1000000	
+p009-t206	46:2	58900000	1000000	
+p009-t206	46:3	89300000	1000000	
+p009-t206	47:2	251600000	1000000	
+p009-t206	47:3	252200000	1000000	
+p009-t206	48:2	50000000	1000000	
+p009-t206	48:3	84000000	1000000	
+p009-t206	49:2	1847700000	1000000	
+p009-t206	49:3	1902200000	1000000	
+p009-t206	50:2	82200000	1000000	
+p009-t206	50:3	80800000	1000000	
+p009-t206	51:2	861300000	1000000	
+p009-t206	51:3	882400000	1000000	
+p009-t206	52:2	827200000	1000000	
+p009-t206	52:3	861800000	1000000	
+p009-t206	53:2	43000000	1000000	
+p009-t206	53:3	42600000	1000000	
+p009-t206	54:2	34000000	1000000	
+p009-t206	54:3	34600000	1000000	
+p009-t206	55:2	19200000	1000000	
+p009-t206	55:3	0	1000000	
+p009-t206	56:2	19000000	1000000	
+p009-t206	56:3	0	1000000	
+p009-t206	57:2	200000	1000000	
+p009-t206	57:3	0	1000000	
+p009-t206	58:2	8340000000	1000000	
+p009-t206	58:3	6444400000	1000000	
+p009-t206	59:2	874200000	1000000	
+p009-t206	59:3	209300000	1000000	
+p009-t206	60:2	811800000	1000000	
+p009-t206	60:3	220800000	1000000	
+p009-t206	61:2	175300000	1000000	
+p009-t206	61:3	45600000	1000000	
+p009-t206	62:2	212500000	1000000	
+p009-t206	62:3	9500000	1000000	
+p009-t206	63:2	2515600000	1000000	
+p009-t206	63:3	2636300000	1000000	
+p009-t206	64:2	289700000	1000000	
+p009-t206	64:3	18200000	1000000	
+p009-t206	65:2	51900000	1000000	
+p009-t206	65:3	15200000	1000000	
+p009-t206	66:2	906800000	1000000	
+p009-t206	66:3	919300000	1000000	
+p009-t206	67:2	261100000	1000000	
+p009-t206	67:3	274600000	1000000	
+p009-t206	68:2	899900000	1000000	
+p009-t206	68:3	901300000	1000000	
+p009-t206	69:2	88300000	1000000	
+p009-t206	69:3	93700000	1000000	
+p009-t206	70:2	987700000	1000000	
+p009-t206	70:3	1045300000	1000000	
+p009-t206	71:2	-21000000	1000000	
+p009-t206	71:3	-18900000	1000000	
+p009-t206	72:2	214600000	1000000	
+p009-t206	72:3	55800000	1000000	
+p009-t206	73:2	71600000	1000000	
+p009-t206	73:3	18300000	1000000	
+p009-t206	74:2	38828000000	1000000	
+p009-t206	74:3	34233000000	1000000	
+p039-t147	*			dispositif:reduction-generale exercice:2013
+p039-t147	1	10800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p039-t147	2	1550000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p039-t147	3	20698700000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p042-t166	*			dispositif:deductions-heures-supplementaires exercice:2013
+p042-t166	3	2082600		grandeur:beneficiaires statut:realisation unite:salarie
+p042-t166	4	551112		grandeur:beneficiaires statut:realisation unite:etablissement
+p042-t166	5	560600000	1000000	administration:robss etape:execution grandeur:cout unite:euro

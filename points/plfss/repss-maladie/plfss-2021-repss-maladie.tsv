@@ -1,21 +1,21 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p076-t367	*	*			statut:realisation
-p076-t367	*	1			exercice:2015
-p076-t367	*	2			exercice:2016
-p076-t367	*	3			exercice:2017
-p076-t367	*	4			exercice:2018
-p076-t367	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses
-p076-t367	1	*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
-p076-t367	2	*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
-p076-t367	0	1	6.6		
-p076-t367	0	2	8.2		
-p076-t367	0	3	11.3		
-p076-t367	0	4	13.4		
-p076-t367	1	1	2.2		
-p076-t367	1	2	2.2		
-p076-t367	1	3	2.2		
-p076-t367	1	4	2.2		
-p076-t367	2	1	3.8		
-p076-t367	2	2	3.7		
-p076-t367	2	3	3.6		
-p076-t367	2	4	3.5		
+lieu	position	valeur	facteur	tags
+p076-t367	*			statut:realisation
+p076-t367	*:1			exercice:2015
+p076-t367	*:2			exercice:2016
+p076-t367	*:3			exercice:2017
+p076-t367	*:4			exercice:2018
+p076-t367	0:*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses
+p076-t367	1:*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
+p076-t367	2:*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
+p076-t367	0:1	6.6		
+p076-t367	0:2	8.2		
+p076-t367	0:3	11.3		
+p076-t367	0:4	13.4		
+p076-t367	1:1	2.2		
+p076-t367	1:2	2.2		
+p076-t367	1:3	2.2		
+p076-t367	1:4	2.2		
+p076-t367	2:1	3.8		
+p076-t367	2:2	3.7		
+p076-t367	2:3	3.6		
+p076-t367	2:4	3.5		

@@ -40,9 +40,9 @@ errata:
 """
 
 TSV_OK = (
-    "tableau\trangee\tcolonne\tvaleur\tfacteur\ttags\n"
-    "p001-t001\t0\t1\t1000\t\tbudget:budget-general etape:lfi exercice:2025 grandeur:ae programme:p101 unite:euro\n"
-    "p001-t001\t0\t2\t1200\t\tbudget:budget-general etape:plf exercice:2026 grandeur:ae programme:p101 unite:euro\n"
+    "lieu\tposition\tvaleur\tfacteur\ttags\n"
+    "p001-t001\t0:1\t1000\t\tbudget:budget-general etape:lfi exercice:2025 grandeur:ae programme:p101 unite:euro\n"
+    "p001-t001\t0:2\t1200\t\tbudget:budget-general etape:plf exercice:2026 grandeur:ae programme:p101 unite:euro\n"
 )
 
 
@@ -81,13 +81,13 @@ class TestPoints(unittest.TestCase):
         md = MD.replace('  correct: "1 200"\n', "")
         self.assertEqual(self.verifier_tmp(TSV_OK.replace("1200", "999"), md), "")
         meta, blocs = points.fmt.lire(md)
-        self.assertEqual(points.ecarts_sans_correction(meta, blocs), {("p001-t001", 0, 2)})
+        self.assertEqual(points.ecarts_sans_correction(meta, blocs), {("p001-t001", "0:2")})
         self.assertEqual(points.ecarts_sans_correction(*points.fmt.lire(MD)), set())
 
     def test_depense_fiscale_renumerotee(self):
         """Le `.tsv` garde le numéro imprimé ; le point compilé porte le dernier, et le même id que lui."""
         def compiler(numero):
-            tsv = points.ENTETE + f"\np001-t001\t0\t1\t1000\t\tdepense-fiscale:{numero} exercice:2025 grandeur:cout unite:euro\n"
+            tsv = points.ENTETE + f"\np001-t001\t0:1\t1000\t\tdepense-fiscale:{numero} exercice:2025 grandeur:cout unite:euro\n"
             pts, es = points.compiler("plf-2026-pap-test", tsv, MD, points.charger_vocabulaires())
             self.assertEqual(es, [])
             return pts[0]
@@ -112,17 +112,17 @@ class TestPoints(unittest.TestCase):
 
     def test_refus_forme(self):
         self.assertIn("en-tête", self.verifier_tmp("mauvais\n"))
-        self.assertIn("6 colonnes", self.verifier_tmp(points.ENTETE + "\np001-t001\t0\t1\n"))
+        self.assertIn("5 colonnes", self.verifier_tmp(points.ENTETE + "\np001-t001\t0:1\n"))
         self.assertIn("facteur", self.verifier_tmp(
-            points.ENTETE + "\np001-t001\t0\t1\t1000\t1\tetape:lfi\n"
+            points.ENTETE + "\np001-t001\t0:1\t1000\t1\tetape:lfi\n"
         ))
         self.assertIn("triés", self.verifier_tmp(
-            points.ENTETE + "\np001-t001\t0\t1\t1000\t\tunite:euro etape:lfi\n"
+            points.ENTETE + "\np001-t001\t0:1\t1000\t\tunite:euro etape:lfi\n"
         ))
         self.assertIn("ordre strict", self.verifier_tmp(
             points.ENTETE
-            + "\np001-t001\t0\t2\t1200\t\tetape:plf\n"
-            + "p001-t001\t0\t1\t1000\t\tetape:lfi\n"
+            + "\np001-t001\t0:2\t1200\t\tetape:plf\n"
+            + "p001-t001\t0:1\t1000\t\tetape:lfi\n"
         ))
         self.assertIn("répond à un document", self.verifier_tmp(TSV_OK, chemin="plf/pap-test/plf-2099-pap-test"))
 
@@ -134,7 +134,7 @@ class TestPoints(unittest.TestCase):
         bruts, es = points.lire(TSV_OK)
         self.assertEqual(es, [])
         factorise = points.ecrire(bruts)
-        self.assertIn("p001-t001\t*\t*\t\t\tbudget:budget-general grandeur:ae programme:p101 unite:euro\n", factorise)
+        self.assertIn("p001-t001\t*\t\t\tbudget:budget-general grandeur:ae programme:p101 unite:euro\n", factorise)
         self.assertEqual(self.verifier_tmp(factorise), "")
         # aller-retour identique sur les points compilés
         vocs = points.charger_vocabulaires()
@@ -145,22 +145,22 @@ class TestPoints(unittest.TestCase):
         # clé en double entre portée tableau et cellule
         conflit = (
             points.ENTETE
-            + "\np001-t001\t*\t*\t\t\tbudget:budget-general\n"
-            + "p001-t001\t0\t1\t1000\t\tbudget:budget-general etape:lfi\n"
+            + "\np001-t001\t*\t\t\tbudget:budget-general\n"
+            + "p001-t001\t0:1\t1000\t\tbudget:budget-general etape:lfi\n"
         )
         self.assertIn("plusieurs portées", self.verifier_tmp(conflit))
         # portée orpheline
         orpheline = (
             points.ENTETE
-            + "\np001-t001\t*\t9\t\t\tetape:lfi\n"
-            + "p001-t001\t0\t1\t1000\t\tetape:lfi\n"
+            + "\np001-t001\t*:9\t\t\tetape:lfi\n"
+            + "p001-t001\t0:1\t1000\t\tetape:lfi\n"
         )
         self.assertIn("inutilisée", self.verifier_tmp(orpheline))
         # portée placée après une cellule
         mal_placee = (
             points.ENTETE
-            + "\np001-t001\t0\t1\t1000\t\tetape:lfi\n"
-            + "p001-t001\t*\t*\t\t\tbudget:budget-general\n"
+            + "\np001-t001\t0:1\t1000\t\tetape:lfi\n"
+            + "p001-t001\t*\t\t\tbudget:budget-general\n"
         )
         self.assertIn("ordre strict", self.verifier_tmp(mal_placee))
 
@@ -173,10 +173,10 @@ class TestPoints(unittest.TestCase):
         )
         tsv_ind = (
             points.ENTETE
-            + "\np001-t001\t0\t1\t1\t\tedition:2025 exercice:2024 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:realisation unite:ratio\n"
-            + "p001-t001\t0\t2\t19.7\t\tedition:2025 exercice:2025 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:realisation unite:pourcentage\n"
-            + "p001-t001\t0\t3\t1\t\tcomparateur:superieur edition:2025 exercice:2026 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:objectif unite:ratio\n"
-            + "p001-t001\t0\t4\t4\t\tedition:2025 exercice:2027 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:objectif unite:pourcentage\n"
+            + "\np001-t001\t0:1\t1\t\tedition:2025 exercice:2024 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:realisation unite:ratio\n"
+            + "p001-t001\t0:2\t19.7\t\tedition:2025 exercice:2025 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:realisation unite:pourcentage\n"
+            + "p001-t001\t0:3\t1\t\tcomparateur:superieur edition:2025 exercice:2026 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:objectif unite:ratio\n"
+            + "p001-t001\t0:4\t4\t\tedition:2025 exercice:2027 indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir point-de-vue:contribuable programme:p172 publication:plr statut:objectif unite:pourcentage\n"
         )
         self.assertEqual(self.verifier_tmp(tsv_ind, md=md_ind), "")
         vocs = points.charger_vocabulaires()
@@ -196,12 +196,12 @@ class TestPoints(unittest.TestCase):
         # etape avec publication refusée
         avec_etape = (
             points.ENTETE
-            + "\np001-t001\t0\t1\t1\t\tetape:lfi exercice:2024 grandeur:cout publication:plf unite:ratio\n"
+            + "\np001-t001\t0:1\t1\t\tetape:lfi exercice:2024 grandeur:cout publication:plf unite:ratio\n"
         )
         self.assertIn("etape et publication sont exclusifs", self.verifier_tmp(avec_etape, md=md_ind))
 
     def test_invariants_structurels(self):
-        base = "p001-t001\t0\t1\t1000\t\t"
+        base = "p001-t001\t0:1\t1000\t\t"
         self.assertIn("unite", self.verifier_tmp(points.ENTETE + "\n" + base + "exercice:2025 grandeur:cout\n"))
         self.assertIn("soit grandeur, soit indicateur", self.verifier_tmp(
             points.ENTETE + "\n" + base + "exercice:2025 unite:euro\n"
@@ -230,7 +230,7 @@ class TestPoints(unittest.TestCase):
         res = points.resoudre_tags({"sous-action": "p105-01-02"}, vocs)
         self.assertEqual(res["action"], "p105-01")
         self.assertEqual(res["programme"], "p105")
-        base = "p001-t001\t0\t1\t1000\t\t"
+        base = "p001-t001\t0:1\t1000\t\t"
         self.assertIn("incohérente", self.verifier_tmp(
             points.ENTETE + "\n" + base + "action:p105-01 exercice:2025 grandeur:ae programme:p106 unite:euro\n"
         ))
@@ -240,38 +240,38 @@ class TestPoints(unittest.TestCase):
 
     def test_portee_document(self):
         pts = [
-            {"tableau": "p001-t001", "rangee": 0, "colonne": 1, "valeur": 100.0, "facteur": 1.0,
+            {"lieu": "p001-t001", "position": "0:1", "valeur": 100.0, "facteur": 1.0,
              "tags": {"budget": "budget-general", "exercice": 2025, "grandeur": "ae", "unite": "euro"}},
-            {"tableau": "p002-t002", "rangee": 0, "colonne": 1, "valeur": 200.0, "facteur": 1.0,
+            {"lieu": "p002-t002", "position": "0:1", "valeur": 200.0, "facteur": 1.0,
              "tags": {"budget": "budget-general", "exercice": 2026, "grandeur": "cp", "unite": "euro"}},
         ]
         tsv = points.ecrire(pts)
-        self.assertIn("*\t*\t*\t\t\tbudget:budget-general unite:euro\n", tsv)
+        self.assertIn("*\t*\t\t\tbudget:budget-general unite:euro\n", tsv)
         relus, errs = points.lire(tsv)
         self.assertEqual(errs, [])
         self.assertEqual([p["tags"] for p in relus], [p["tags"] for p in pts])
         # conflit entre portée document et cellule
         conflit = (
             points.ENTETE
-            + "\n*\t*\t*\t\t\tunite:euro\n"
-            + "p001-t001\t0\t1\t1000\t\tetape:lfi exercice:2025 grandeur:ae unite:euro\n"
+            + "\n*\t*\t\t\tunite:euro\n"
+            + "p001-t001\t0:1\t1000\t\tetape:lfi exercice:2025 grandeur:ae unite:euro\n"
         )
         self.assertIn("plusieurs portées", self.verifier_tmp(conflit))
         # portée document placée après un tableau
         mal_placee = (
             points.ENTETE
-            + "\np001-t001\t0\t1\t1000\t\tetape:lfi exercice:2025 grandeur:ae unite:euro\n"
-            + "*\t*\t*\t\t\tbudget:budget-general\n"
+            + "\np001-t001\t0:1\t1000\t\tetape:lfi exercice:2025 grandeur:ae unite:euro\n"
+            + "*\t*\t\t\tbudget:budget-general\n"
         )
         self.assertIn("ordre strict", self.verifier_tmp(mal_placee))
 
     def test_elaguer_tags_deduits(self):
         vocs = points.charger_vocabulaires()
         pts = [
-            {"tableau": "p001-t001", "rangee": 0, "colonne": 1, "valeur": 100.0, "facteur": 1.0,
+            {"lieu": "p001-t001", "position": "0:1", "valeur": 100.0, "facteur": 1.0,
              "tags": {"action": "p105-01", "etape": "lfi", "exercice": 2025, "grandeur": "ae",
                       "programme": "p105", "sous-action": "p105-01-02", "statut": "prevision", "unite": "euro"}},
-            {"tableau": "p001-t001", "rangee": 1, "colonne": 1, "valeur": 50.0, "facteur": 1.0,
+            {"lieu": "p001-t001", "position": "1:1", "valeur": 50.0, "facteur": 1.0,
              "tags": {"calcul": "part", "exercice": 2025, "grandeur": "ae", "unite": "pourcentage"}},
         ]
         tsv = points.ecrire(pts, vocs=vocs)
@@ -283,6 +283,45 @@ class TestPoints(unittest.TestCase):
         self.assertEqual(errs, [])
         for orig, relu in zip(pts, relus):
             self.assertEqual(points.resoudre_tags(relu["tags"], vocs), points.resoudre_tags(orig["tags"], vocs))
+
+    def test_points_texte_et_champs(self):
+        md = (
+            MD
+            + "\nLa HADOPI a bénéficié en 2021 d’une subvention de 7 821\u00a0469\u00a0€.\n\n"
+            + "<!-- champs id=p001-c01 pages=1 -->\n"
+            + "- **Bénéficiaires** : 17 079 entreprises\n"
+            + "<!-- /champs -->\n\n"
+            + "<!-- figure id=p001-f01 pages=1 -->\n"
+            + "- **Titre** : Évolution\n"
+            + "- **Lecture** : En 2021, la prime moyenne est de 36 euros.\n"
+            + "<!-- /figure -->\n\n"
+            + "<!-- encadre id=p001-e01 pages=1 -->\n"
+            + "- **Titre** : Zoom\n\n"
+            + "Le coût dépasse >11,4 M€ en 2021 (et 11,4 M€ hors taxes).\n"
+            + "<!-- /encadre -->\n"
+        )
+        tsv = (
+            points.ENTETE
+            + "\np001\tsubvention de [7 821 469 €]\t7821469\t\tbudget:budget-general etape:execution exercice:2021 grandeur:cp unite:euro\n"
+            + "p001-c01\t0\t17079\t\texercice:2021 grandeur:beneficiaires statut:realisation unite:entreprise\n"
+            + "p001-e01\tdépasse [>11,4 M€]\t11400000\t1000000\tcomparateur:superieur exercice:2021 grandeur:cout statut:realisation unite:euro\n"
+            + "p001-f01\tprime moyenne est de [36 euros]\t36\t\texercice:2021 grandeur:cout statut:realisation unite:euro\n"
+        )
+        self.assertEqual(self.verifier_tmp(tsv, md=md), "")
+        vocs = points.charger_vocabulaires()
+        pts, es = points.compiler("plf-2026-pap-test", tsv, md, vocs)
+        self.assertEqual(es, [])
+        self.assertEqual([p["brut"] for p in pts], ["7 821 469 €", "17 079 entreprises", ">11,4 M€", "36 euros"])
+        self.assertEqual(pts[2]["tolerance"], 50000.0)
+        # aller-retour ecrire / lire
+        factorise = points.ecrire(points.lire(tsv)[0])
+        self.assertEqual(self.verifier_tmp(factorise, md=md), "")
+        # extrait introuvable
+        ko_abs = points.ENTETE + "\np001\tsubvention de [9 999 €]\t9999\t\texercice:2021 grandeur:cp statut:realisation unite:euro\n"
+        self.assertIn("extrait introuvable", self.verifier_tmp(ko_abs, md=md))
+        # extrait ambigu (11,4 M€ apparaît 2 fois dans l'encadré)
+        ko_amb = points.ENTETE + "\np001-e01\t[11,4 M€]\t11400000\t1000000\texercice:2021 grandeur:cout statut:realisation unite:euro\n"
+        self.assertIn("extrait ambigu", self.verifier_tmp(ko_amb, md=md))
 
 
 if __name__ == "__main__":

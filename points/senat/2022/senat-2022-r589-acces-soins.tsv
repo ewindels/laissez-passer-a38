@@ -1,39 +1,39 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p022-t168	*	*			exercice:2021 grandeur:patients-sans-medecin-traitant statut:realisation
-p022-t168	*	1			unite:personne
-p022-t168	*	2			calcul:part
-p022-t168	1	*			sexe:hommes
-p022-t168	2	*			sexe:femmes
-p022-t168	3	*			population:patients-sans-ald
-p022-t168	4	*			population:patients-en-ald
-p022-t168	5	*			age:17-29
-p022-t168	6	*			age:30-39
-p022-t168	7	*			age:40-49
-p022-t168	8	*			age:50-59
-p022-t168	9	*			age:60-69
-p022-t168	10	*			age:70-79
-p022-t168	11	*			age:80-et-plus
-p022-t168	0	1	5959000		
-p022-t168	0	2	11		
-p022-t168	1	1	3409000		
-p022-t168	1	2	13.3		
-p022-t168	2	1	2551000		
-p022-t168	2	2	9		
-p022-t168	3	1	5339000		
-p022-t168	3	2	12.9		
-p022-t168	4	1	620000		
-p022-t168	4	2	4.9		
-p022-t168	5	1	2136000		
-p022-t168	5	2	20.8		
-p022-t168	6	1	1055000		
-p022-t168	6	2	12.5		
-p022-t168	7	1	904000		
-p022-t168	7	2	10.6		
-p022-t168	8	1	754000		
-p022-t168	8	2	8.5		
-p022-t168	9	1	546000		
-p022-t168	9	2	6.9		
-p022-t168	10	1	335000		
-p022-t168	10	2	5.6		
-p022-t168	11	1	228000		
-p022-t168	11	2	5.7		
+lieu	position	valeur	facteur	tags
+p022-t168	*			exercice:2021 grandeur:patients-sans-medecin-traitant statut:realisation
+p022-t168	*:1			unite:personne
+p022-t168	*:2			calcul:part
+p022-t168	1:*			sexe:hommes
+p022-t168	2:*			sexe:femmes
+p022-t168	3:*			population:patients-sans-ald
+p022-t168	4:*			population:patients-en-ald
+p022-t168	5:*			age:17-29
+p022-t168	6:*			age:30-39
+p022-t168	7:*			age:40-49
+p022-t168	8:*			age:50-59
+p022-t168	9:*			age:60-69
+p022-t168	10:*			age:70-79
+p022-t168	11:*			age:80-et-plus
+p022-t168	0:1	5959000		
+p022-t168	0:2	11		
+p022-t168	1:1	3409000		
+p022-t168	1:2	13.3		
+p022-t168	2:1	2551000		
+p022-t168	2:2	9		
+p022-t168	3:1	5339000		
+p022-t168	3:2	12.9		
+p022-t168	4:1	620000		
+p022-t168	4:2	4.9		
+p022-t168	5:1	2136000		
+p022-t168	5:2	20.8		
+p022-t168	6:1	1055000		
+p022-t168	6:2	12.5		
+p022-t168	7:1	904000		
+p022-t168	7:2	10.6		
+p022-t168	8:1	754000		
+p022-t168	8:2	8.5		
+p022-t168	9:1	546000		
+p022-t168	9:2	6.9		
+p022-t168	10:1	335000		
+p022-t168	10:2	5.6		
+p022-t168	11:1	228000		
+p022-t168	11:2	5.7		

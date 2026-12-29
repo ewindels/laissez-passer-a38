@@ -1,44 +1,44 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p058-t711	*	*			edition:2027 indicateur:evolution-des-vitesses-moyennes point-de-vue:citoyen publication:plf statut:realisation unite:kilometre-par-heure
-p058-t711	0	2	77.2		exercice:2024
-p058-t711	0	3	76		exercice:2025
-p059-t293	*	*			edition:2027 indicateur:taux-de-disponibilite-des-radars point-de-vue:citoyen publication:plf unite:pourcentage
-p059-t293	0	2	85.52		exercice:2024 statut:realisation
-p059-t293	0	3	83.3		exercice:2025 statut:realisation
-p059-t293	0	4	93		exercice:2026 statut:objectif
-p059-t293	0	5	93		exercice:2027 statut:objectif
-p059-t293	0	6	93		exercice:2028 statut:objectif
-p059-t293	0	7	93		exercice:2029 statut:objectif
-p059-t675	*	*			edition:2027 point-de-vue:citoyen publication:plf unite:pourcentage
-p059-t675	*	2			exercice:2024 statut:realisation
-p059-t675	*	3			exercice:2025 statut:realisation
-p059-t675	*	4			exercice:2026 statut:objectif
-p059-t675	*	5			exercice:2027 statut:objectif
-p059-t675	*	6			exercice:2028 statut:objectif
-p059-t675	*	7			exercice:2029 statut:objectif
-p059-t675	0	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
-p059-t675	1	*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
-p059-t675	0	2	73.6		
-p059-t675	0	3	74.5		
-p059-t675	0	4	75		
-p059-t675	0	5	75		
-p059-t675	0	6	75		
-p059-t675	0	7	75		
-p059-t675	1	2	69.9		
-p059-t675	1	3	73.7		
-p059-t675	1	4	70		
-p059-t675	1	5	70		
-p059-t675	1	6	70		
-p059-t675	1	7	70		
-p098-t153	*	*			dispositif:amende-forfaitaire-delictuelle exercice:2024 statut:realisation unite:nombre
-p098-t153	*	1			grandeur:amendes
-p098-t153	*	2			grandeur:amendes-recues
-p098-t153	0	*			infraction:conduite-sans-assurance
-p098-t153	1	*			infraction:conduite-sans-permis
-p098-t153	2	*			infraction:conduite-avec-un-permis-d-une-autre-categorie
-p098-t153	0	1	206005		
-p098-t153	0	2	197212		
-p098-t153	1	1	38662		
-p098-t153	1	2	34630		
-p098-t153	2	1	4425		
-p098-t153	2	2	4074		
+lieu	position	valeur	facteur	tags
+p058-t711	*			edition:2027 indicateur:evolution-des-vitesses-moyennes point-de-vue:citoyen publication:plf statut:realisation unite:kilometre-par-heure
+p058-t711	0:2	77.2		exercice:2024
+p058-t711	0:3	76		exercice:2025
+p059-t293	*			edition:2027 indicateur:taux-de-disponibilite-des-radars point-de-vue:citoyen publication:plf unite:pourcentage
+p059-t293	0:2	85.52		exercice:2024 statut:realisation
+p059-t293	0:3	83.3		exercice:2025 statut:realisation
+p059-t293	0:4	93		exercice:2026 statut:objectif
+p059-t293	0:5	93		exercice:2027 statut:objectif
+p059-t293	0:6	93		exercice:2028 statut:objectif
+p059-t293	0:7	93		exercice:2029 statut:objectif
+p059-t675	*			edition:2027 point-de-vue:citoyen publication:plf unite:pourcentage
+p059-t675	*:2			exercice:2024 statut:realisation
+p059-t675	*:3			exercice:2025 statut:realisation
+p059-t675	*:4			exercice:2026 statut:objectif
+p059-t675	*:5			exercice:2027 statut:objectif
+p059-t675	*:6			exercice:2028 statut:objectif
+p059-t675	*:7			exercice:2029 statut:objectif
+p059-t675	0:*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-francaises
+p059-t675	1:*			indicateur:taux-de-transformation-des-messages-d-infraction-de-vitesse-en-avis-de-contravention-immatriculations-etrangeres
+p059-t675	0:2	73.6		
+p059-t675	0:3	74.5		
+p059-t675	0:4	75		
+p059-t675	0:5	75		
+p059-t675	0:6	75		
+p059-t675	0:7	75		
+p059-t675	1:2	69.9		
+p059-t675	1:3	73.7		
+p059-t675	1:4	70		
+p059-t675	1:5	70		
+p059-t675	1:6	70		
+p059-t675	1:7	70		
+p098-t153	*			dispositif:amende-forfaitaire-delictuelle exercice:2024 statut:realisation unite:nombre
+p098-t153	*:1			grandeur:amendes
+p098-t153	*:2			grandeur:amendes-recues
+p098-t153	0:*			infraction:conduite-sans-assurance
+p098-t153	1:*			infraction:conduite-sans-permis
+p098-t153	2:*			infraction:conduite-avec-un-permis-d-une-autre-categorie
+p098-t153	0:1	206005		
+p098-t153	0:2	197212		
+p098-t153	1:1	38662		
+p098-t153	1:2	34630		
+p098-t153	2:1	4425		
+p098-t153	2:2	4074		

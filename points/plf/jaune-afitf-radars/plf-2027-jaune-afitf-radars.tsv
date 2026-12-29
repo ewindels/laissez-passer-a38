@@ -1,48 +1,48 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			exercice:2025 grandeur:recette statut:realisation
-p007-t349	*	1			unite:euro
-p007-t349	*	2			calcul:part
-p007-t349	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
-p007-t349	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
-p007-t349	2	*			dispositif:controle-automatise
-p007-t349	3	*			dispositif:amendes-hors-controle-automatise
-p007-t349	4	*			dispositif:amendes-de-la-police-de-circulation
-p007-t349	0	1	689000000	1000000	
-p007-t349	0	2	32.4		
-p007-t349	1	1	258000000	1000000	
-p007-t349	1	2	12.1		
-p007-t349	2	1	947000000	1000000	
-p007-t349	2	2	44.5		
-p007-t349	3	1	1182000000	1000000	
-p007-t349	3	2	55.5		
-p007-t349	4	1	2129000000	1000000	
-p007-t349	4	2	100		
-p011-t456	*	*			dispositif:amendes-de-la-police-de-circulation
-p011-t456	*	1			unite:euro
-p011-t456	*	2			calcul:part
-p011-t456	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
-p011-t456	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
-p011-t456	2	*			administration:afitf affectation:infrastructures-de-transport
-p011-t456	3	*			affectation:modernisation-des-etablissements-de-sante
-p011-t456	4	*			affectation:desendettement-de-l-etat
-p011-t456	5	*			affectation:dotation-au-budget-general
-p011-t456	6	*			affectation:dotation-a-l-antai
-p011-t456	7	*			affectation:proces-verbal-electronique
-p011-t456	0	1	336000000	1000000	
-p011-t456	0	2	15.8		
-p011-t456	1	1	796000000	1000000	
-p011-t456	1	2	37.4		
-p011-t456	2	1	144000000	1000000	
-p011-t456	2	2	6.8		
-p011-t456	3	1	26000000	1000000	
-p011-t456	3	2	1.2		
-p011-t456	4	1	742000000	1000000	
-p011-t456	4	2	34.9		
-p011-t456	5	1	45000000	1000000	
-p011-t456	5	2	2.1		
-p011-t456	6	1	13000000	1000000	
-p011-t456	6	2	0.6		
-p011-t456	7	1	26000000	1000000	
-p011-t456	7	2	1.2		
-p011-t456	8	1	2129000000	1000000	
-p011-t456	8	2	100		
+lieu	position	valeur	facteur	tags
+*	*			exercice:2025 grandeur:recette statut:realisation
+p007-t349	*:1			unite:euro
+p007-t349	*:2			calcul:part
+p007-t349	0:*			dispositif:controle-automatise poste:amendes-forfaitaires
+p007-t349	1:*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
+p007-t349	2:*			dispositif:controle-automatise
+p007-t349	3:*			dispositif:amendes-hors-controle-automatise
+p007-t349	4:*			dispositif:amendes-de-la-police-de-circulation
+p007-t349	0:1	689000000	1000000	
+p007-t349	0:2	32.4		
+p007-t349	1:1	258000000	1000000	
+p007-t349	1:2	12.1		
+p007-t349	2:1	947000000	1000000	
+p007-t349	2:2	44.5		
+p007-t349	3:1	1182000000	1000000	
+p007-t349	3:2	55.5		
+p007-t349	4:1	2129000000	1000000	
+p007-t349	4:2	100		
+p011-t456	*			dispositif:amendes-de-la-police-de-circulation
+p011-t456	*:1			unite:euro
+p011-t456	*:2			calcul:part
+p011-t456	0:*			affectation:radars-et-fichier-national-du-permis-de-conduire
+p011-t456	1:*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
+p011-t456	2:*			administration:afitf affectation:infrastructures-de-transport
+p011-t456	3:*			affectation:modernisation-des-etablissements-de-sante
+p011-t456	4:*			affectation:desendettement-de-l-etat
+p011-t456	5:*			affectation:dotation-au-budget-general
+p011-t456	6:*			affectation:dotation-a-l-antai
+p011-t456	7:*			affectation:proces-verbal-electronique
+p011-t456	0:1	336000000	1000000	
+p011-t456	0:2	15.8		
+p011-t456	1:1	796000000	1000000	
+p011-t456	1:2	37.4		
+p011-t456	2:1	144000000	1000000	
+p011-t456	2:2	6.8		
+p011-t456	3:1	26000000	1000000	
+p011-t456	3:2	1.2		
+p011-t456	4:1	742000000	1000000	
+p011-t456	4:2	34.9		
+p011-t456	5:1	45000000	1000000	
+p011-t456	5:2	2.1		
+p011-t456	6:1	13000000	1000000	
+p011-t456	6:2	0.6		
+p011-t456	7:1	26000000	1000000	
+p011-t456	7:2	1.2		
+p011-t456	8:1	2129000000	1000000	
+p011-t456	8:2	100		

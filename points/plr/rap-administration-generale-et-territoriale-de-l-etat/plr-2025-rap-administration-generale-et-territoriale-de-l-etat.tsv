@@ -1,130 +1,130 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p140-t254	*	*			budget:budget-general exercice:2025 mission:administration-generale-et-territoriale-de-l-etat unite:euro
-p140-t254	*	2			grandeur:ae titre:t2
-p140-t254	*	3			grandeur:ae titre:hors-t2
-p140-t254	*	4			grandeur:ae
-p140-t254	*	5			grandeur:cp titre:t2
-p140-t254	*	6			grandeur:cp titre:hors-t2
-p140-t254	*	7			grandeur:cp
-p140-t254	0	*			action:p216-01 etape:lfi
-p140-t254	1	*			action:p216-01 etape:execution
-p140-t254	2	*			action:p216-03 etape:lfi
-p140-t254	3	*			action:p216-03 etape:execution
-p140-t254	4	*			action:p216-04 etape:lfi
-p140-t254	5	*			action:p216-04 etape:execution
-p140-t254	6	*			action:p216-05 etape:lfi
-p140-t254	7	*			action:p216-05 etape:execution
-p140-t254	8	*			action:p216-06 etape:lfi
-p140-t254	9	*			action:p216-06 etape:execution
-p140-t254	10	*			action:p216-07 etape:lfi
-p140-t254	11	*			action:p216-07 etape:execution
-p140-t254	12	*			action:p216-08 etape:lfi
-p140-t254	13	*			action:p216-08 etape:execution
-p140-t254	14	*			action:p216-09 etape:lfi
-p140-t254	15	*			action:p216-09 etape:execution
-p140-t254	16	*			action:p216-10 etape:lfi
-p140-t254	17	*			action:p216-10 etape:execution
-p140-t254	18	*			action:p216-11 etape:lfi
-p140-t254	19	*			action:p216-11 etape:execution
-p140-t254	20	*			etape:lfi programme:p216
-p140-t254	23	*			etape:execution programme:p216
-p140-t254	0	2	700216864		
-p140-t254	0	3	57412069		
-p140-t254	0	4	760246587		fonds-de-concours:inclus
-p140-t254	0	5	700216864		
-p140-t254	0	6	56451550		
-p140-t254	0	7	759286068		fonds-de-concours:inclus
-p140-t254	1	2	681641708		
-p140-t254	1	3	57036378		
-p140-t254	1	4	738678086		
-p140-t254	1	5	681641708		
-p140-t254	1	6	56695382		
-p140-t254	1	7	738337090		
-p140-t254	2	3	464873118		
-p140-t254	2	4	478934037		fonds-de-concours:inclus
-p140-t254	2	6	353438804		
-p140-t254	2	7	367499723		fonds-de-concours:inclus
-p140-t254	3	3	308537480		
-p140-t254	3	4	308537480		
-p140-t254	3	6	267071080		
-p140-t254	3	7	267071080		
-p140-t254	4	3	79531877		
-p140-t254	4	4	81722720		fonds-de-concours:inclus
-p140-t254	4	6	80308404		
-p140-t254	4	7	82499247		fonds-de-concours:inclus
-p140-t254	5	2	44131		
-p140-t254	5	3	94878179		
-p140-t254	5	4	94922310		
-p140-t254	5	5	44131		
-p140-t254	5	6	94261904		
-p140-t254	5	7	94306034		
-p140-t254	6	3	209729621		
-p140-t254	6	4	209729621		fonds-de-concours:inclus
-p140-t254	6	6	651650770		
-p140-t254	6	7	651650770		fonds-de-concours:inclus
-p140-t254	7	3	167933158		
-p140-t254	7	4	167933158		
-p140-t254	7	6	548373850		
-p140-t254	7	7	548373850		
-p140-t254	8	3	73549186		
-p140-t254	8	4	73549186		fonds-de-concours:inclus
-p140-t254	8	6	73588189		
-p140-t254	8	7	73588189		fonds-de-concours:inclus
-p140-t254	9	2	8967		
-p140-t254	9	3	125976502		
-p140-t254	9	4	125985469		
-p140-t254	9	5	8967		
-p140-t254	9	6	126324851		
-p140-t254	9	7	126333818		
-p140-t254	10	3	2109848		
-p140-t254	10	4	2109848		fonds-de-concours:inclus
-p140-t254	10	6	2109848		
-p140-t254	10	7	2109848		fonds-de-concours:inclus
-p140-t254	11	3	1916218		
-p140-t254	11	4	1916218		
-p140-t254	11	6	1937659		
-p140-t254	11	7	1937659		
-p140-t254	12	2	45104411		
-p140-t254	12	4	45104411		fonds-de-concours:inclus
-p140-t254	12	5	45104411		
-p140-t254	12	7	45104411		fonds-de-concours:inclus
-p140-t254	13	2	40866832		
-p140-t254	13	4	40866832		
-p140-t254	13	5	40866832		
-p140-t254	13	7	40866832		
-p140-t254	14	2	131987750		
-p140-t254	14	4	131987750		fonds-de-concours:inclus
-p140-t254	14	5	131987750		
-p140-t254	14	7	131987750		fonds-de-concours:inclus
-p140-t254	15	2	138029513		
-p140-t254	15	4	138029513		
-p140-t254	15	5	138029513		
-p140-t254	15	7	138029513		
-p140-t254	16	3	62412890		
-p140-t254	16	4	62412890		fonds-de-concours:inclus
-p140-t254	16	6	62412890		
-p140-t254	16	7	62412890		fonds-de-concours:inclus
-p140-t254	17	3	44191786		
-p140-t254	17	4	44191786		
-p140-t254	17	6	48500419		
-p140-t254	17	7	48500419		
-p140-t254	18	3	31956059		
-p140-t254	18	4	31956059		fonds-de-concours:inclus
-p140-t254	18	6	31956059		
-p140-t254	18	7	31956059		fonds-de-concours:inclus
-p140-t254	19	3	22525838		
-p140-t254	19	4	22525838		
-p140-t254	19	6	22573537		
-p140-t254	19	7	22573537		
-p140-t254	20	2	877309025		
-p140-t254	20	3	981574668		
-p140-t254	20	4	1858883693		
-p140-t254	20	5	877309025		
-p140-t254	20	6	1311916514		
-p140-t254	20	7	2189225539		
-p140-t254	23	2	860591150		
-p140-t254	23	3	822995539		
-p140-t254	23	4	1683586690		
-p140-t254	23	5	860591150		
-p140-t254	23	6	1165738681		
-p140-t254	23	7	2026329832		
+lieu	position	valeur	facteur	tags
+p140-t254	*			budget:budget-general exercice:2025 mission:administration-generale-et-territoriale-de-l-etat unite:euro
+p140-t254	*:2			grandeur:ae titre:t2
+p140-t254	*:3			grandeur:ae titre:hors-t2
+p140-t254	*:4			grandeur:ae
+p140-t254	*:5			grandeur:cp titre:t2
+p140-t254	*:6			grandeur:cp titre:hors-t2
+p140-t254	*:7			grandeur:cp
+p140-t254	0:*			action:p216-01 etape:lfi
+p140-t254	1:*			action:p216-01 etape:execution
+p140-t254	2:*			action:p216-03 etape:lfi
+p140-t254	3:*			action:p216-03 etape:execution
+p140-t254	4:*			action:p216-04 etape:lfi
+p140-t254	5:*			action:p216-04 etape:execution
+p140-t254	6:*			action:p216-05 etape:lfi
+p140-t254	7:*			action:p216-05 etape:execution
+p140-t254	8:*			action:p216-06 etape:lfi
+p140-t254	9:*			action:p216-06 etape:execution
+p140-t254	10:*			action:p216-07 etape:lfi
+p140-t254	11:*			action:p216-07 etape:execution
+p140-t254	12:*			action:p216-08 etape:lfi
+p140-t254	13:*			action:p216-08 etape:execution
+p140-t254	14:*			action:p216-09 etape:lfi
+p140-t254	15:*			action:p216-09 etape:execution
+p140-t254	16:*			action:p216-10 etape:lfi
+p140-t254	17:*			action:p216-10 etape:execution
+p140-t254	18:*			action:p216-11 etape:lfi
+p140-t254	19:*			action:p216-11 etape:execution
+p140-t254	20:*			etape:lfi programme:p216
+p140-t254	23:*			etape:execution programme:p216
+p140-t254	0:2	700216864		
+p140-t254	0:3	57412069		
+p140-t254	0:4	760246587		fonds-de-concours:inclus
+p140-t254	0:5	700216864		
+p140-t254	0:6	56451550		
+p140-t254	0:7	759286068		fonds-de-concours:inclus
+p140-t254	1:2	681641708		
+p140-t254	1:3	57036378		
+p140-t254	1:4	738678086		
+p140-t254	1:5	681641708		
+p140-t254	1:6	56695382		
+p140-t254	1:7	738337090		
+p140-t254	2:3	464873118		
+p140-t254	2:4	478934037		fonds-de-concours:inclus
+p140-t254	2:6	353438804		
+p140-t254	2:7	367499723		fonds-de-concours:inclus
+p140-t254	3:3	308537480		
+p140-t254	3:4	308537480		
+p140-t254	3:6	267071080		
+p140-t254	3:7	267071080		
+p140-t254	4:3	79531877		
+p140-t254	4:4	81722720		fonds-de-concours:inclus
+p140-t254	4:6	80308404		
+p140-t254	4:7	82499247		fonds-de-concours:inclus
+p140-t254	5:2	44131		
+p140-t254	5:3	94878179		
+p140-t254	5:4	94922310		
+p140-t254	5:5	44131		
+p140-t254	5:6	94261904		
+p140-t254	5:7	94306034		
+p140-t254	6:3	209729621		
+p140-t254	6:4	209729621		fonds-de-concours:inclus
+p140-t254	6:6	651650770		
+p140-t254	6:7	651650770		fonds-de-concours:inclus
+p140-t254	7:3	167933158		
+p140-t254	7:4	167933158		
+p140-t254	7:6	548373850		
+p140-t254	7:7	548373850		
+p140-t254	8:3	73549186		
+p140-t254	8:4	73549186		fonds-de-concours:inclus
+p140-t254	8:6	73588189		
+p140-t254	8:7	73588189		fonds-de-concours:inclus
+p140-t254	9:2	8967		
+p140-t254	9:3	125976502		
+p140-t254	9:4	125985469		
+p140-t254	9:5	8967		
+p140-t254	9:6	126324851		
+p140-t254	9:7	126333818		
+p140-t254	10:3	2109848		
+p140-t254	10:4	2109848		fonds-de-concours:inclus
+p140-t254	10:6	2109848		
+p140-t254	10:7	2109848		fonds-de-concours:inclus
+p140-t254	11:3	1916218		
+p140-t254	11:4	1916218		
+p140-t254	11:6	1937659		
+p140-t254	11:7	1937659		
+p140-t254	12:2	45104411		
+p140-t254	12:4	45104411		fonds-de-concours:inclus
+p140-t254	12:5	45104411		
+p140-t254	12:7	45104411		fonds-de-concours:inclus
+p140-t254	13:2	40866832		
+p140-t254	13:4	40866832		
+p140-t254	13:5	40866832		
+p140-t254	13:7	40866832		
+p140-t254	14:2	131987750		
+p140-t254	14:4	131987750		fonds-de-concours:inclus
+p140-t254	14:5	131987750		
+p140-t254	14:7	131987750		fonds-de-concours:inclus
+p140-t254	15:2	138029513		
+p140-t254	15:4	138029513		
+p140-t254	15:5	138029513		
+p140-t254	15:7	138029513		
+p140-t254	16:3	62412890		
+p140-t254	16:4	62412890		fonds-de-concours:inclus
+p140-t254	16:6	62412890		
+p140-t254	16:7	62412890		fonds-de-concours:inclus
+p140-t254	17:3	44191786		
+p140-t254	17:4	44191786		
+p140-t254	17:6	48500419		
+p140-t254	17:7	48500419		
+p140-t254	18:3	31956059		
+p140-t254	18:4	31956059		fonds-de-concours:inclus
+p140-t254	18:6	31956059		
+p140-t254	18:7	31956059		fonds-de-concours:inclus
+p140-t254	19:3	22525838		
+p140-t254	19:4	22525838		
+p140-t254	19:6	22573537		
+p140-t254	19:7	22573537		
+p140-t254	20:2	877309025		
+p140-t254	20:3	981574668		
+p140-t254	20:4	1858883693		
+p140-t254	20:5	877309025		
+p140-t254	20:6	1311916514		
+p140-t254	20:7	2189225539		
+p140-t254	23:2	860591150		
+p140-t254	23:3	822995539		
+p140-t254	23:4	1683586690		
+p140-t254	23:5	860591150		
+p140-t254	23:6	1165738681		
+p140-t254	23:7	2026329832		

@@ -1,453 +1,453 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p081-t130	*	*			grandeur:part-des-boursiers-parmi-les-admis population:boursiers-du-secondaire unite:pourcentage
-p081-t130	*	1			dispositif:admission-post-bac exercice:2017
-p081-t130	*	2			dispositif:parcoursup exercice:2018
-p081-t130	*	3			dispositif:parcoursup exercice:2019
-p081-t130	0	*			formation:bts
-p081-t130	1	*			formation:ecoles-superieures-d-art
-p081-t130	2	*			formation:du
-p081-t130	3	*			formation:licence
-p081-t130	4	*			formation:dut
-p081-t130	5	*			formation:cpge
-p081-t130	6	*			formation:formation-en-ingenierie
-p081-t130	7	*			formation:ecoles-de-commerce
-p081-t130	8	*			formation:ecoles-d-architecture
-p081-t130	9	*			formation:formations-d-ingenieurs
-p081-t130	10	*			formation:diplomes-des-metiers-d-art
-p081-t130	0	1	19		
-p081-t130	0	2	21		
-p081-t130	0	3	22		
-p081-t130	1	1	14		
-p081-t130	1	2	14		
-p081-t130	1	3	8		
-p081-t130	2	1	13		
-p081-t130	2	2	8		
-p081-t130	2	3	10		
-p081-t130	3	1	13		
-p081-t130	3	2	13		
-p081-t130	3	3	13		
-p081-t130	4	1	12		
-p081-t130	4	2	13		
-p081-t130	4	3	15		
-p081-t130	5	1	11		
-p081-t130	5	2	12		
-p081-t130	5	3	12		
-p081-t130	6	1	10		
-p081-t130	6	2	8		
-p081-t130	6	3	8		
-p081-t130	7	1	9		
-p081-t130	7	2	7		
-p081-t130	7	3	8		
-p081-t130	8	1	7		
-p081-t130	8	2	8		
-p081-t130	8	3	11		
-p081-t130	9	1	7		
-p081-t130	9	2	5		
-p081-t130	9	3	5		
-p081-t130	10	1	5		
-p081-t130	10	2	6		
-p081-t130	10	3	7		
-p096-t294	*	*			dispositif:parcoursup exercice:2018
-p096-t294	*	1			grandeur:places-financees unite:nombre
-p096-t294	*	2			grandeur:places-sans-admis unite:nombre
-p096-t294	*	3			grandeur:part-de-places-vacantes unite:pourcentage
-p096-t294	*	4			grandeur:formations-proposees unite:nombre
-p096-t294	0	*			formation:licence-hors-paces
-p096-t294	1	*			formation:paces
-p096-t294	2	*			formation:dut
-p096-t294	3	*			formation:du
-p096-t294	4	*			formation:deust
-p096-t294	5	*			formation:universites
-p096-t294	0	1	17770		
-p096-t294	0	2	6339		
-p096-t294	0	3	36		
-p096-t294	0	4	319		
-p096-t294	1	1	1809		
-p096-t294	1	2	1156		
-p096-t294	1	3	64		
-p096-t294	1	4	14		
-p096-t294	2	1	1179		
-p096-t294	2	2	340		
-p096-t294	2	3	29		
-p096-t294	2	4	54		
-p096-t294	3	1	105		
-p096-t294	3	2	105		
-p096-t294	3	3	100		
-p096-t294	3	4	3		
-p096-t294	4	1	376		
-p096-t294	4	2	167		
-p096-t294	4	3	44		
-p096-t294	4	4	11		
-p096-t294	5	1	21239		
-p096-t294	5	2	8107		
-p096-t294	5	3	38		
-p096-t294	5	4	401		
-p160-t232	*	2			dispositif:admission-post-bac exercice:2017
-p160-t232	*	3			dispositif:parcoursup exercice:2018
-p160-t232	*	4			dispositif:parcoursup exercice:2019
-p160-t232	0	*			grandeur:affectes serie:tables-pour-les-saio unite:personne
-p160-t232	1	*			formation:formations-communes-a-apb-et-parcoursup grandeur:affectes serie:tables-pour-les-saio unite:personne
-p160-t232	2	*			formation:universites grandeur:affectes serie:tables-pour-les-saio unite:personne
-p160-t232	3	*			grandeur:affectes unite:personne
-p160-t232	4	*			formation:formations-communes-a-apb-et-parcoursup grandeur:affectes unite:personne
-p160-t232	5	*			formation:universites grandeur:affectes unite:personne
-p160-t232	6	*			grandeur:candidats unite:personne
-p160-t232	7	*			formation:formations-communes-a-apb-et-parcoursup grandeur:candidats unite:personne
-p160-t232	8	*			formation:universites grandeur:candidats unite:personne
-p160-t232	9	*			grandeur:taux-d-affectation serie:tables-pour-les-saio unite:pourcentage
-p160-t232	10	*			formation:formations-communes-a-apb-et-parcoursup grandeur:taux-d-affectation serie:tables-pour-les-saio unite:pourcentage
-p160-t232	11	*			formation:universites grandeur:taux-d-affectation serie:tables-pour-les-saio unite:pourcentage
-p160-t232	12	*			grandeur:taux-d-affectation unite:pourcentage
-p160-t232	13	*			formation:formations-communes-a-apb-et-parcoursup grandeur:taux-d-affectation unite:pourcentage
-p160-t232	14	*			formation:universites grandeur:taux-d-affectation unite:pourcentage
-p160-t232	0	2	477281		
-p160-t232	0	3	583274		
-p160-t232	0	4	638896		
-p160-t232	1	2	430755		
-p160-t232	1	3	529237		
-p160-t232	1	4	542239		
-p160-t232	2	2	254248		
-p160-t232	2	3	313643		
-p160-t232	2	4	329567		
-p160-t232	3	2	555306		
-p160-t232	3	3	583274		
-p160-t232	3	4	639043		
-p160-t232	4	2	499979		
-p160-t232	4	3	529237		
-p160-t232	4	4	542358		
-p160-t232	5	2	306669		
-p160-t232	5	3	313643		
-p160-t232	5	4	329648		
-p160-t232	6	2	869637		
-p160-t232	6	3	918460		
-p160-t232	6	4	1012838		
-p160-t232	7	2	854634		
-p160-t232	7	3	898697		
-p160-t232	7	4	943156		
-p160-t232	8	2	641668		
-p160-t232	8	3	615193		
-p160-t232	8	4	663690		
-p160-t232	9	2	55		
-p160-t232	9	3	64		
-p160-t232	9	4	63		
-p160-t232	10	2	50		
-p160-t232	10	3	59		
-p160-t232	10	4	58		
-p160-t232	11	2	40		
-p160-t232	11	3	51		
-p160-t232	11	4	50		
-p160-t232	12	2	64		
-p160-t232	12	3	64		
-p160-t232	12	4	64		
-p160-t232	13	2	59		
-p160-t232	13	3	59		
-p160-t232	13	4	59		
-p160-t232	14	2	48		
-p160-t232	14	3	51		
-p160-t232	14	4	49		
-p162-t137	*	2			dispositif:admission-post-bac exercice:2017
-p162-t137	*	3			dispositif:parcoursup exercice:2018
-p162-t137	*	4			dispositif:parcoursup exercice:2019 grandeur:affectes unite:personne
-p162-t137	0	*			grandeur:inscrits unite:personne
-p162-t137	1	*			formation:formations-communes-a-apb-et-parcoursup grandeur:inscrits unite:personne
-p162-t137	2	*			formation:universites grandeur:inscrits unite:personne
-p162-t137	4	*			formation:formations-communes-a-apb-et-parcoursup
-p162-t137	5	*			formation:universites
-p162-t137	6	*			grandeur:taux-d-inscription unite:pourcentage
-p162-t137	7	*			formation:formations-communes-a-apb-et-parcoursup grandeur:taux-d-inscription unite:pourcentage
-p162-t137	8	*			formation:universites grandeur:taux-d-inscription unite:pourcentage
-p162-t137	0	2	412474		
-p162-t137	0	3	432896		
-p162-t137	1	2	406949		
-p162-t137	1	3	426689		
-p162-t137	2	2	252066		
-p162-t137	2	3	270630		
-p162-t137	3	2	555306		grandeur:affectes unite:personne
-p162-t137	3	3	583274		grandeur:affectes unite:personne
-p162-t137	3	4	639043		
-p162-t137	4	2	499979		grandeur:affectes unite:personne
-p162-t137	4	3	529237		grandeur:affectes unite:personne
-p162-t137	4	4	542358		
-p162-t137	5	2	306669		grandeur:affectes unite:personne
-p162-t137	5	3	313643		grandeur:affectes unite:personne
-p162-t137	5	4	329648		
-p162-t137	6	2	74		
-p162-t137	6	3	74		
-p162-t137	7	2	81		
-p162-t137	7	3	81		
-p162-t137	8	2	82		
-p162-t137	8	3	86		
-p164-t220	*	2			dispositif:admission-post-bac exercice:2017
-p164-t220	*	3			dispositif:parcoursup exercice:2018
-p164-t220	*	4			dispositif:parcoursup exercice:2019
-p164-t220	0	*			grandeur:affectes population:nouveaux-entrants-dans-le-superieur unite:personne
-p164-t220	1	*			grandeur:affectes population:reorientes-du-superieur unite:personne
-p164-t220	2	*			grandeur:affectes population:candidats-en-reprise-d-etudes unite:personne
-p164-t220	3	*			grandeur:affectes population:candidats-en-annee-de-transition unite:personne
-p164-t220	4	*			diplome:bacheliers-generaux-s grandeur:affectes unite:personne
-p164-t220	5	*			diplome:bacheliers-generaux-es grandeur:affectes unite:personne
-p164-t220	6	*			diplome:bacheliers-generaux-l grandeur:affectes unite:personne
-p164-t220	7	*			diplome:bacheliers-technologiques grandeur:affectes unite:personne
-p164-t220	8	*			diplome:bacheliers-professionnels grandeur:affectes unite:personne
-p164-t220	9	*			grandeur:affectes population:boursiers-du-secondaire unite:personne
-p164-t220	10	*			grandeur:affectes population:boursiers-du-superieur unite:personne
-p164-t220	11	*			grandeur:affectes territoire:grandes-villes unite:personne
-p164-t220	12	*			grandeur:affectes territoire:villes-petites-a-intermediaires unite:personne
-p164-t220	13	*			grandeur:affectes territoire:zones-rurales unite:personne
-p164-t220	14	*			grandeur:affectes territoire:outre-mer unite:personne
-p164-t220	15	*			grandeur:affectes population:personnes-handicapees unite:personne
-p164-t220	16	*			grandeur:affectes unite:personne
-p164-t220	17	*			grandeur:candidats population:nouveaux-entrants-dans-le-superieur unite:personne
-p164-t220	18	*			grandeur:candidats population:reorientes-du-superieur unite:personne
-p164-t220	19	*			grandeur:candidats population:candidats-en-reprise-d-etudes unite:personne
-p164-t220	20	*			grandeur:candidats population:candidats-en-annee-de-transition unite:personne
-p164-t220	21	*			diplome:bacheliers-generaux-s grandeur:candidats unite:personne
-p164-t220	22	*			diplome:bacheliers-generaux-es grandeur:candidats unite:personne
-p164-t220	23	*			diplome:bacheliers-generaux-l grandeur:candidats unite:personne
-p164-t220	24	*			diplome:bacheliers-technologiques grandeur:candidats unite:personne
-p164-t220	25	*			diplome:bacheliers-professionnels grandeur:candidats unite:personne
-p164-t220	26	*			grandeur:candidats population:boursiers-du-secondaire unite:personne
-p164-t220	27	*			grandeur:candidats population:boursiers-du-superieur unite:personne
-p164-t220	28	*			grandeur:candidats territoire:grandes-villes unite:personne
-p164-t220	29	*			grandeur:candidats territoire:villes-petites-a-intermediaires unite:personne
-p164-t220	30	*			grandeur:candidats territoire:zones-rurales unite:personne
-p164-t220	31	*			grandeur:candidats territoire:outre-mer unite:personne
-p164-t220	32	*			grandeur:candidats population:personnes-handicapees unite:personne
-p164-t220	33	*			grandeur:candidats unite:personne
-p164-t220	34	*			grandeur:taux-d-affectation population:nouveaux-entrants-dans-le-superieur unite:pourcentage
-p164-t220	35	*			grandeur:taux-d-affectation population:reorientes-du-superieur unite:pourcentage
-p164-t220	36	*			grandeur:taux-d-affectation population:candidats-en-reprise-d-etudes unite:pourcentage
-p164-t220	37	*			grandeur:taux-d-affectation population:candidats-en-annee-de-transition unite:pourcentage
-p164-t220	38	*			diplome:bacheliers-generaux-s grandeur:taux-d-affectation unite:pourcentage
-p164-t220	39	*			diplome:bacheliers-generaux-es grandeur:taux-d-affectation unite:pourcentage
-p164-t220	40	*			diplome:bacheliers-generaux-l grandeur:taux-d-affectation unite:pourcentage
-p164-t220	41	*			diplome:bacheliers-technologiques grandeur:taux-d-affectation unite:pourcentage
-p164-t220	42	*			diplome:bacheliers-professionnels grandeur:taux-d-affectation unite:pourcentage
-p164-t220	43	*			grandeur:taux-d-affectation population:boursiers-du-secondaire unite:pourcentage
-p164-t220	44	*			grandeur:taux-d-affectation population:boursiers-du-superieur unite:pourcentage
-p164-t220	45	*			grandeur:taux-d-affectation territoire:grandes-villes unite:pourcentage
-p164-t220	46	*			grandeur:taux-d-affectation territoire:villes-petites-a-intermediaires unite:pourcentage
-p164-t220	47	*			grandeur:taux-d-affectation territoire:zones-rurales unite:pourcentage
-p164-t220	48	*			grandeur:taux-d-affectation territoire:outre-mer unite:pourcentage
-p164-t220	49	*			grandeur:taux-d-affectation population:personnes-handicapees unite:pourcentage
-p164-t220	50	*			grandeur:taux-d-affectation unite:pourcentage
-p164-t220	0	2	435584		
-p164-t220	0	3	464322		
-p164-t220	0	4	480622		
-p164-t220	1	2	57400		
-p164-t220	1	3	58642		
-p164-t220	1	4	75736		
-p164-t220	2	2	30365		
-p164-t220	2	3	30682		
-p164-t220	2	4	40519		
-p164-t220	3	2	10740		
-p164-t220	3	3	9311		
-p164-t220	3	4	19112		
-p164-t220	4	2	189033		
-p164-t220	4	3	196789		
-p164-t220	4	4	210235		
-p164-t220	5	2	105099		
-p164-t220	5	3	112855		
-p164-t220	5	4	123656		
-p164-t220	6	2	56121		
-p164-t220	6	3	56074		
-p164-t220	6	4	59280		
-p164-t220	7	2	111717		
-p164-t220	7	3	118067		
-p164-t220	7	4	133643		
-p164-t220	8	2	65605		
-p164-t220	8	3	71801		
-p164-t220	8	4	78956		
-p164-t220	9	2	86619		
-p164-t220	9	3	98205		
-p164-t220	9	4	107473		
-p164-t220	10	2	32957		
-p164-t220	10	3	34339		
-p164-t220	10	4	43185		
-p164-t220	11	2	259113		
-p164-t220	11	3	270714		
-p164-t220	11	4	297040		
-p164-t220	12	2	159516		
-p164-t220	12	3	169271		
-p164-t220	12	4	184314		
-p164-t220	13	2	104270		
-p164-t220	13	3	111406		
-p164-t220	13	4	121614		
-p164-t220	14	2	25385		
-p164-t220	14	3	27154		
-p164-t220	14	4	30368		
-p164-t220	15	2	3822		
-p164-t220	15	3	5293		
-p164-t220	15	4	6170		
-p164-t220	16	2	555306		
-p164-t220	16	3	583274		
-p164-t220	16	4	639043		
-p164-t220	17	2	647155		
-p164-t220	17	3	687837		
-p164-t220	17	4	689828		
-p164-t220	18	2	125582		
-p164-t220	18	3	130244		
-p164-t220	18	4	172359		
-p164-t220	19	2	64836		
-p164-t220	19	3	67503		
-p164-t220	19	4	104731		
-p164-t220	20	2	19842		
-p164-t220	20	3	18630		
-p164-t220	20	4	32152		
-p164-t220	21	2	261761		
-p164-t220	21	3	278054		
-p164-t220	21	4	296907		
-p164-t220	22	2	159286		
-p164-t220	22	3	170431		
-p164-t220	22	4	184246		
-p164-t220	23	2	79331		
-p164-t220	23	3	80287		
-p164-t220	23	4	85380		
-p164-t220	24	2	186525		
-p164-t220	24	3	199351		
-p164-t220	24	4	227396		
-p164-t220	25	2	159218		
-p164-t220	25	3	162644		
-p164-t220	25	4	183766		
-p164-t220	26	2	128582		
-p164-t220	26	3	143990		
-p164-t220	26	4	153996		
-p164-t220	27	2	68482		
-p164-t220	27	3	70721		
-p164-t220	27	4	92385		
-p164-t220	28	2	423692		
-p164-t220	28	3	446643		
-p164-t220	28	4	498969		
-p164-t220	29	2	252577		
-p164-t220	29	3	266669		
-p164-t220	29	4	292337		
-p164-t220	30	2	164904		
-p164-t220	30	3	174167		
-p164-t220	30	4	189171		
-p164-t220	31	2	41861		
-p164-t220	31	3	44302		
-p164-t220	31	4	51530		
-p164-t220	32	2	7128		
-p164-t220	32	3	9465		
-p164-t220	32	4	11407		
-p164-t220	33	2	869637		
-p164-t220	33	3	918460		
-p164-t220	33	4	1012838		
-p164-t220	34	2	67	100	
-p164-t220	34	3	68	100	
-p164-t220	34	4	70	100	
-p164-t220	35	2	46	100	
-p164-t220	35	3	45	100	
-p164-t220	35	4	44	100	
-p164-t220	36	2	47	100	
-p164-t220	36	3	45	100	
-p164-t220	36	4	39	100	
-p164-t220	37	2	54	100	
-p164-t220	37	3	50	100	
-p164-t220	37	4	59	100	
-p164-t220	38	2	72	100	
-p164-t220	38	3	71	100	
-p164-t220	38	4	71	100	
-p164-t220	39	2	66	100	
-p164-t220	39	3	66	100	
-p164-t220	39	4	67	100	
-p164-t220	40	2	71	100	
-p164-t220	40	3	70	100	
-p164-t220	40	4	69	100	
-p164-t220	41	2	60	100	
-p164-t220	41	3	59	100	
-p164-t220	41	4	59	100	
-p164-t220	42	2	41	100	
-p164-t220	42	3	44	100	
-p164-t220	42	4	43	100	
-p164-t220	43	2	67	100	
-p164-t220	43	3	68	100	
-p164-t220	43	4	70	100	
-p164-t220	44	2	48	100	
-p164-t220	44	3	49	100	
-p164-t220	44	4	47	100	
-p164-t220	45	2	61	100	
-p164-t220	45	3	61	100	
-p164-t220	45	4	60	100	
-p164-t220	46	2	63	100	
-p164-t220	46	3	63	100	
-p164-t220	46	4	63	100	
-p164-t220	47	2	63	100	
-p164-t220	47	3	64	100	
-p164-t220	47	4	64	100	
-p164-t220	48	2	61	100	
-p164-t220	48	3	61	100	
-p164-t220	48	4	59	100	
-p164-t220	49	2	54	100	
-p164-t220	49	3	56	100	
-p164-t220	49	4	54	100	
-p164-t220	50	2	64	100	
-p164-t220	50	3	64	100	
-p164-t220	50	4	63	100	
-p171-t137	*	1			dispositif:admission-post-bac exercice:2017
-p171-t137	*	2			dispositif:parcoursup exercice:2018
-p171-t137	*	3			dispositif:parcoursup exercice:2019
-p171-t137	0	*			grandeur:formations-a-tri-automatise unite:nombre
-p171-t137	1	*			grandeur:formations-proposees unite:nombre
-p171-t137	2	*			calcul:part grandeur:formations-a-tri-automatise
-p171-t137	3	*			grandeur:candidatures-a-tri-automatise unite:nombre
-p171-t137	4	*			grandeur:candidatures-triees unite:nombre
-p171-t137	5	*			calcul:part grandeur:candidatures-a-tri-automatise
-p171-t137	6	*			grandeur:candidats-a-tri-automatise unite:personne
-p171-t137	7	*			grandeur:candidats-tries unite:personne
-p171-t137	8	*			calcul:part grandeur:candidats-a-tri-automatise
-p171-t137	0	1	2787		
-p171-t137	0	2	4938		
-p171-t137	0	3	4962		
-p171-t137	1	1	12904		
-p171-t137	1	2	13662		
-p171-t137	1	3	14921		
-p171-t137	2	1	22		
-p171-t137	2	2	36		
-p171-t137	2	3	33		
-p171-t137	3	1	1384713		
-p171-t137	3	2	3742107		
-p171-t137	3	3	4607315		
-p171-t137	4	1	5676148		
-p171-t137	4	2	5810987		
-p171-t137	4	3	6977738		
-p171-t137	5	1	24		
-p171-t137	5	2	64		
-p171-t137	5	3	66		
-p171-t137	6	1	474309		
-p171-t137	6	2	727622		
-p171-t137	6	3	825886		
-p171-t137	7	1	811438		
-p171-t137	7	2	813253		
-p171-t137	7	3	900125		
-p171-t137	8	1	58		
-p171-t137	8	2	89		
-p171-t137	8	3	92		
-p177-t137	*	*			population:boursiers-du-secondaire
-p177-t137	*	1			dispositif:admission-post-bac exercice:2017
-p177-t137	*	2			dispositif:parcoursup exercice:2018
-p177-t137	*	3			dispositif:parcoursup exercice:2019
-p177-t137	*	4			calcul:evolution dispositif:parcoursup periode:2018-2019
-p177-t137	0	*			grandeur:propositions-d-admission
-p177-t137	1	*			grandeur:acceptations
-p177-t137	2	*			grandeur:candidats
-p177-t137	3	*			grandeur:propositions-d-admission-par-candidat
-p177-t137	4	*			grandeur:taux-d-acceptation unite:pourcentage
-p177-t137	0	2	388635		unite:nombre
-p177-t137	0	3	474028		unite:nombre
-p177-t137	0	4	22		
-p177-t137	1	1	86619		unite:nombre
-p177-t137	1	2	98201		unite:nombre
-p177-t137	1	3	107473		unite:nombre
-p177-t137	1	4	9		
-p177-t137	2	1	128582		unite:personne
-p177-t137	2	2	143990		unite:personne
-p177-t137	2	3	153996		unite:personne
-p177-t137	2	4	7		
-p177-t137	3	2	2.7		unite:nombre
-p177-t137	3	3	3.1		unite:nombre
-p177-t137	3	4	15		
-p177-t137	4	1	67		
-p177-t137	4	2	68		
-p177-t137	4	3	70		
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p081-t130	*			grandeur:part-des-boursiers-parmi-les-admis population:boursiers-du-secondaire unite:pourcentage
+p081-t130	*:1			dispositif:admission-post-bac exercice:2017
+p081-t130	*:2			dispositif:parcoursup exercice:2018
+p081-t130	*:3			dispositif:parcoursup exercice:2019
+p081-t130	0:*			formation:bts
+p081-t130	1:*			formation:ecoles-superieures-d-art
+p081-t130	2:*			formation:du
+p081-t130	3:*			formation:licence
+p081-t130	4:*			formation:dut
+p081-t130	5:*			formation:cpge
+p081-t130	6:*			formation:formation-en-ingenierie
+p081-t130	7:*			formation:ecoles-de-commerce
+p081-t130	8:*			formation:ecoles-d-architecture
+p081-t130	9:*			formation:formations-d-ingenieurs
+p081-t130	10:*			formation:diplomes-des-metiers-d-art
+p081-t130	0:1	19		
+p081-t130	0:2	21		
+p081-t130	0:3	22		
+p081-t130	1:1	14		
+p081-t130	1:2	14		
+p081-t130	1:3	8		
+p081-t130	2:1	13		
+p081-t130	2:2	8		
+p081-t130	2:3	10		
+p081-t130	3:1	13		
+p081-t130	3:2	13		
+p081-t130	3:3	13		
+p081-t130	4:1	12		
+p081-t130	4:2	13		
+p081-t130	4:3	15		
+p081-t130	5:1	11		
+p081-t130	5:2	12		
+p081-t130	5:3	12		
+p081-t130	6:1	10		
+p081-t130	6:2	8		
+p081-t130	6:3	8		
+p081-t130	7:1	9		
+p081-t130	7:2	7		
+p081-t130	7:3	8		
+p081-t130	8:1	7		
+p081-t130	8:2	8		
+p081-t130	8:3	11		
+p081-t130	9:1	7		
+p081-t130	9:2	5		
+p081-t130	9:3	5		
+p081-t130	10:1	5		
+p081-t130	10:2	6		
+p081-t130	10:3	7		
+p096-t294	*			dispositif:parcoursup exercice:2018
+p096-t294	*:1			grandeur:places-financees unite:nombre
+p096-t294	*:2			grandeur:places-sans-admis unite:nombre
+p096-t294	*:3			grandeur:part-de-places-vacantes unite:pourcentage
+p096-t294	*:4			grandeur:formations-proposees unite:nombre
+p096-t294	0:*			formation:licence-hors-paces
+p096-t294	1:*			formation:paces
+p096-t294	2:*			formation:dut
+p096-t294	3:*			formation:du
+p096-t294	4:*			formation:deust
+p096-t294	5:*			formation:universites
+p096-t294	0:1	17770		
+p096-t294	0:2	6339		
+p096-t294	0:3	36		
+p096-t294	0:4	319		
+p096-t294	1:1	1809		
+p096-t294	1:2	1156		
+p096-t294	1:3	64		
+p096-t294	1:4	14		
+p096-t294	2:1	1179		
+p096-t294	2:2	340		
+p096-t294	2:3	29		
+p096-t294	2:4	54		
+p096-t294	3:1	105		
+p096-t294	3:2	105		
+p096-t294	3:3	100		
+p096-t294	3:4	3		
+p096-t294	4:1	376		
+p096-t294	4:2	167		
+p096-t294	4:3	44		
+p096-t294	4:4	11		
+p096-t294	5:1	21239		
+p096-t294	5:2	8107		
+p096-t294	5:3	38		
+p096-t294	5:4	401		
+p160-t232	*:2			dispositif:admission-post-bac exercice:2017
+p160-t232	*:3			dispositif:parcoursup exercice:2018
+p160-t232	*:4			dispositif:parcoursup exercice:2019
+p160-t232	0:*			grandeur:affectes serie:tables-pour-les-saio unite:personne
+p160-t232	1:*			formation:formations-communes-a-apb-et-parcoursup grandeur:affectes serie:tables-pour-les-saio unite:personne
+p160-t232	2:*			formation:universites grandeur:affectes serie:tables-pour-les-saio unite:personne
+p160-t232	3:*			grandeur:affectes unite:personne
+p160-t232	4:*			formation:formations-communes-a-apb-et-parcoursup grandeur:affectes unite:personne
+p160-t232	5:*			formation:universites grandeur:affectes unite:personne
+p160-t232	6:*			grandeur:candidats unite:personne
+p160-t232	7:*			formation:formations-communes-a-apb-et-parcoursup grandeur:candidats unite:personne
+p160-t232	8:*			formation:universites grandeur:candidats unite:personne
+p160-t232	9:*			grandeur:taux-d-affectation serie:tables-pour-les-saio unite:pourcentage
+p160-t232	10:*			formation:formations-communes-a-apb-et-parcoursup grandeur:taux-d-affectation serie:tables-pour-les-saio unite:pourcentage
+p160-t232	11:*			formation:universites grandeur:taux-d-affectation serie:tables-pour-les-saio unite:pourcentage
+p160-t232	12:*			grandeur:taux-d-affectation unite:pourcentage
+p160-t232	13:*			formation:formations-communes-a-apb-et-parcoursup grandeur:taux-d-affectation unite:pourcentage
+p160-t232	14:*			formation:universites grandeur:taux-d-affectation unite:pourcentage
+p160-t232	0:2	477281		
+p160-t232	0:3	583274		
+p160-t232	0:4	638896		
+p160-t232	1:2	430755		
+p160-t232	1:3	529237		
+p160-t232	1:4	542239		
+p160-t232	2:2	254248		
+p160-t232	2:3	313643		
+p160-t232	2:4	329567		
+p160-t232	3:2	555306		
+p160-t232	3:3	583274		
+p160-t232	3:4	639043		
+p160-t232	4:2	499979		
+p160-t232	4:3	529237		
+p160-t232	4:4	542358		
+p160-t232	5:2	306669		
+p160-t232	5:3	313643		
+p160-t232	5:4	329648		
+p160-t232	6:2	869637		
+p160-t232	6:3	918460		
+p160-t232	6:4	1012838		
+p160-t232	7:2	854634		
+p160-t232	7:3	898697		
+p160-t232	7:4	943156		
+p160-t232	8:2	641668		
+p160-t232	8:3	615193		
+p160-t232	8:4	663690		
+p160-t232	9:2	55		
+p160-t232	9:3	64		
+p160-t232	9:4	63		
+p160-t232	10:2	50		
+p160-t232	10:3	59		
+p160-t232	10:4	58		
+p160-t232	11:2	40		
+p160-t232	11:3	51		
+p160-t232	11:4	50		
+p160-t232	12:2	64		
+p160-t232	12:3	64		
+p160-t232	12:4	64		
+p160-t232	13:2	59		
+p160-t232	13:3	59		
+p160-t232	13:4	59		
+p160-t232	14:2	48		
+p160-t232	14:3	51		
+p160-t232	14:4	49		
+p162-t137	*:2			dispositif:admission-post-bac exercice:2017
+p162-t137	*:3			dispositif:parcoursup exercice:2018
+p162-t137	*:4			dispositif:parcoursup exercice:2019 grandeur:affectes unite:personne
+p162-t137	0:*			grandeur:inscrits unite:personne
+p162-t137	1:*			formation:formations-communes-a-apb-et-parcoursup grandeur:inscrits unite:personne
+p162-t137	2:*			formation:universites grandeur:inscrits unite:personne
+p162-t137	4:*			formation:formations-communes-a-apb-et-parcoursup
+p162-t137	5:*			formation:universites
+p162-t137	6:*			grandeur:taux-d-inscription unite:pourcentage
+p162-t137	7:*			formation:formations-communes-a-apb-et-parcoursup grandeur:taux-d-inscription unite:pourcentage
+p162-t137	8:*			formation:universites grandeur:taux-d-inscription unite:pourcentage
+p162-t137	0:2	412474		
+p162-t137	0:3	432896		
+p162-t137	1:2	406949		
+p162-t137	1:3	426689		
+p162-t137	2:2	252066		
+p162-t137	2:3	270630		
+p162-t137	3:2	555306		grandeur:affectes unite:personne
+p162-t137	3:3	583274		grandeur:affectes unite:personne
+p162-t137	3:4	639043		
+p162-t137	4:2	499979		grandeur:affectes unite:personne
+p162-t137	4:3	529237		grandeur:affectes unite:personne
+p162-t137	4:4	542358		
+p162-t137	5:2	306669		grandeur:affectes unite:personne
+p162-t137	5:3	313643		grandeur:affectes unite:personne
+p162-t137	5:4	329648		
+p162-t137	6:2	74		
+p162-t137	6:3	74		
+p162-t137	7:2	81		
+p162-t137	7:3	81		
+p162-t137	8:2	82		
+p162-t137	8:3	86		
+p164-t220	*:2			dispositif:admission-post-bac exercice:2017
+p164-t220	*:3			dispositif:parcoursup exercice:2018
+p164-t220	*:4			dispositif:parcoursup exercice:2019
+p164-t220	0:*			grandeur:affectes population:nouveaux-entrants-dans-le-superieur unite:personne
+p164-t220	1:*			grandeur:affectes population:reorientes-du-superieur unite:personne
+p164-t220	2:*			grandeur:affectes population:candidats-en-reprise-d-etudes unite:personne
+p164-t220	3:*			grandeur:affectes population:candidats-en-annee-de-transition unite:personne
+p164-t220	4:*			diplome:bacheliers-generaux-s grandeur:affectes unite:personne
+p164-t220	5:*			diplome:bacheliers-generaux-es grandeur:affectes unite:personne
+p164-t220	6:*			diplome:bacheliers-generaux-l grandeur:affectes unite:personne
+p164-t220	7:*			diplome:bacheliers-technologiques grandeur:affectes unite:personne
+p164-t220	8:*			diplome:bacheliers-professionnels grandeur:affectes unite:personne
+p164-t220	9:*			grandeur:affectes population:boursiers-du-secondaire unite:personne
+p164-t220	10:*			grandeur:affectes population:boursiers-du-superieur unite:personne
+p164-t220	11:*			grandeur:affectes territoire:grandes-villes unite:personne
+p164-t220	12:*			grandeur:affectes territoire:villes-petites-a-intermediaires unite:personne
+p164-t220	13:*			grandeur:affectes territoire:zones-rurales unite:personne
+p164-t220	14:*			grandeur:affectes territoire:outre-mer unite:personne
+p164-t220	15:*			grandeur:affectes population:personnes-handicapees unite:personne
+p164-t220	16:*			grandeur:affectes unite:personne
+p164-t220	17:*			grandeur:candidats population:nouveaux-entrants-dans-le-superieur unite:personne
+p164-t220	18:*			grandeur:candidats population:reorientes-du-superieur unite:personne
+p164-t220	19:*			grandeur:candidats population:candidats-en-reprise-d-etudes unite:personne
+p164-t220	20:*			grandeur:candidats population:candidats-en-annee-de-transition unite:personne
+p164-t220	21:*			diplome:bacheliers-generaux-s grandeur:candidats unite:personne
+p164-t220	22:*			diplome:bacheliers-generaux-es grandeur:candidats unite:personne
+p164-t220	23:*			diplome:bacheliers-generaux-l grandeur:candidats unite:personne
+p164-t220	24:*			diplome:bacheliers-technologiques grandeur:candidats unite:personne
+p164-t220	25:*			diplome:bacheliers-professionnels grandeur:candidats unite:personne
+p164-t220	26:*			grandeur:candidats population:boursiers-du-secondaire unite:personne
+p164-t220	27:*			grandeur:candidats population:boursiers-du-superieur unite:personne
+p164-t220	28:*			grandeur:candidats territoire:grandes-villes unite:personne
+p164-t220	29:*			grandeur:candidats territoire:villes-petites-a-intermediaires unite:personne
+p164-t220	30:*			grandeur:candidats territoire:zones-rurales unite:personne
+p164-t220	31:*			grandeur:candidats territoire:outre-mer unite:personne
+p164-t220	32:*			grandeur:candidats population:personnes-handicapees unite:personne
+p164-t220	33:*			grandeur:candidats unite:personne
+p164-t220	34:*			grandeur:taux-d-affectation population:nouveaux-entrants-dans-le-superieur unite:pourcentage
+p164-t220	35:*			grandeur:taux-d-affectation population:reorientes-du-superieur unite:pourcentage
+p164-t220	36:*			grandeur:taux-d-affectation population:candidats-en-reprise-d-etudes unite:pourcentage
+p164-t220	37:*			grandeur:taux-d-affectation population:candidats-en-annee-de-transition unite:pourcentage
+p164-t220	38:*			diplome:bacheliers-generaux-s grandeur:taux-d-affectation unite:pourcentage
+p164-t220	39:*			diplome:bacheliers-generaux-es grandeur:taux-d-affectation unite:pourcentage
+p164-t220	40:*			diplome:bacheliers-generaux-l grandeur:taux-d-affectation unite:pourcentage
+p164-t220	41:*			diplome:bacheliers-technologiques grandeur:taux-d-affectation unite:pourcentage
+p164-t220	42:*			diplome:bacheliers-professionnels grandeur:taux-d-affectation unite:pourcentage
+p164-t220	43:*			grandeur:taux-d-affectation population:boursiers-du-secondaire unite:pourcentage
+p164-t220	44:*			grandeur:taux-d-affectation population:boursiers-du-superieur unite:pourcentage
+p164-t220	45:*			grandeur:taux-d-affectation territoire:grandes-villes unite:pourcentage
+p164-t220	46:*			grandeur:taux-d-affectation territoire:villes-petites-a-intermediaires unite:pourcentage
+p164-t220	47:*			grandeur:taux-d-affectation territoire:zones-rurales unite:pourcentage
+p164-t220	48:*			grandeur:taux-d-affectation territoire:outre-mer unite:pourcentage
+p164-t220	49:*			grandeur:taux-d-affectation population:personnes-handicapees unite:pourcentage
+p164-t220	50:*			grandeur:taux-d-affectation unite:pourcentage
+p164-t220	0:2	435584		
+p164-t220	0:3	464322		
+p164-t220	0:4	480622		
+p164-t220	1:2	57400		
+p164-t220	1:3	58642		
+p164-t220	1:4	75736		
+p164-t220	2:2	30365		
+p164-t220	2:3	30682		
+p164-t220	2:4	40519		
+p164-t220	3:2	10740		
+p164-t220	3:3	9311		
+p164-t220	3:4	19112		
+p164-t220	4:2	189033		
+p164-t220	4:3	196789		
+p164-t220	4:4	210235		
+p164-t220	5:2	105099		
+p164-t220	5:3	112855		
+p164-t220	5:4	123656		
+p164-t220	6:2	56121		
+p164-t220	6:3	56074		
+p164-t220	6:4	59280		
+p164-t220	7:2	111717		
+p164-t220	7:3	118067		
+p164-t220	7:4	133643		
+p164-t220	8:2	65605		
+p164-t220	8:3	71801		
+p164-t220	8:4	78956		
+p164-t220	9:2	86619		
+p164-t220	9:3	98205		
+p164-t220	9:4	107473		
+p164-t220	10:2	32957		
+p164-t220	10:3	34339		
+p164-t220	10:4	43185		
+p164-t220	11:2	259113		
+p164-t220	11:3	270714		
+p164-t220	11:4	297040		
+p164-t220	12:2	159516		
+p164-t220	12:3	169271		
+p164-t220	12:4	184314		
+p164-t220	13:2	104270		
+p164-t220	13:3	111406		
+p164-t220	13:4	121614		
+p164-t220	14:2	25385		
+p164-t220	14:3	27154		
+p164-t220	14:4	30368		
+p164-t220	15:2	3822		
+p164-t220	15:3	5293		
+p164-t220	15:4	6170		
+p164-t220	16:2	555306		
+p164-t220	16:3	583274		
+p164-t220	16:4	639043		
+p164-t220	17:2	647155		
+p164-t220	17:3	687837		
+p164-t220	17:4	689828		
+p164-t220	18:2	125582		
+p164-t220	18:3	130244		
+p164-t220	18:4	172359		
+p164-t220	19:2	64836		
+p164-t220	19:3	67503		
+p164-t220	19:4	104731		
+p164-t220	20:2	19842		
+p164-t220	20:3	18630		
+p164-t220	20:4	32152		
+p164-t220	21:2	261761		
+p164-t220	21:3	278054		
+p164-t220	21:4	296907		
+p164-t220	22:2	159286		
+p164-t220	22:3	170431		
+p164-t220	22:4	184246		
+p164-t220	23:2	79331		
+p164-t220	23:3	80287		
+p164-t220	23:4	85380		
+p164-t220	24:2	186525		
+p164-t220	24:3	199351		
+p164-t220	24:4	227396		
+p164-t220	25:2	159218		
+p164-t220	25:3	162644		
+p164-t220	25:4	183766		
+p164-t220	26:2	128582		
+p164-t220	26:3	143990		
+p164-t220	26:4	153996		
+p164-t220	27:2	68482		
+p164-t220	27:3	70721		
+p164-t220	27:4	92385		
+p164-t220	28:2	423692		
+p164-t220	28:3	446643		
+p164-t220	28:4	498969		
+p164-t220	29:2	252577		
+p164-t220	29:3	266669		
+p164-t220	29:4	292337		
+p164-t220	30:2	164904		
+p164-t220	30:3	174167		
+p164-t220	30:4	189171		
+p164-t220	31:2	41861		
+p164-t220	31:3	44302		
+p164-t220	31:4	51530		
+p164-t220	32:2	7128		
+p164-t220	32:3	9465		
+p164-t220	32:4	11407		
+p164-t220	33:2	869637		
+p164-t220	33:3	918460		
+p164-t220	33:4	1012838		
+p164-t220	34:2	67	100	
+p164-t220	34:3	68	100	
+p164-t220	34:4	70	100	
+p164-t220	35:2	46	100	
+p164-t220	35:3	45	100	
+p164-t220	35:4	44	100	
+p164-t220	36:2	47	100	
+p164-t220	36:3	45	100	
+p164-t220	36:4	39	100	
+p164-t220	37:2	54	100	
+p164-t220	37:3	50	100	
+p164-t220	37:4	59	100	
+p164-t220	38:2	72	100	
+p164-t220	38:3	71	100	
+p164-t220	38:4	71	100	
+p164-t220	39:2	66	100	
+p164-t220	39:3	66	100	
+p164-t220	39:4	67	100	
+p164-t220	40:2	71	100	
+p164-t220	40:3	70	100	
+p164-t220	40:4	69	100	
+p164-t220	41:2	60	100	
+p164-t220	41:3	59	100	
+p164-t220	41:4	59	100	
+p164-t220	42:2	41	100	
+p164-t220	42:3	44	100	
+p164-t220	42:4	43	100	
+p164-t220	43:2	67	100	
+p164-t220	43:3	68	100	
+p164-t220	43:4	70	100	
+p164-t220	44:2	48	100	
+p164-t220	44:3	49	100	
+p164-t220	44:4	47	100	
+p164-t220	45:2	61	100	
+p164-t220	45:3	61	100	
+p164-t220	45:4	60	100	
+p164-t220	46:2	63	100	
+p164-t220	46:3	63	100	
+p164-t220	46:4	63	100	
+p164-t220	47:2	63	100	
+p164-t220	47:3	64	100	
+p164-t220	47:4	64	100	
+p164-t220	48:2	61	100	
+p164-t220	48:3	61	100	
+p164-t220	48:4	59	100	
+p164-t220	49:2	54	100	
+p164-t220	49:3	56	100	
+p164-t220	49:4	54	100	
+p164-t220	50:2	64	100	
+p164-t220	50:3	64	100	
+p164-t220	50:4	63	100	
+p171-t137	*:1			dispositif:admission-post-bac exercice:2017
+p171-t137	*:2			dispositif:parcoursup exercice:2018
+p171-t137	*:3			dispositif:parcoursup exercice:2019
+p171-t137	0:*			grandeur:formations-a-tri-automatise unite:nombre
+p171-t137	1:*			grandeur:formations-proposees unite:nombre
+p171-t137	2:*			calcul:part grandeur:formations-a-tri-automatise
+p171-t137	3:*			grandeur:candidatures-a-tri-automatise unite:nombre
+p171-t137	4:*			grandeur:candidatures-triees unite:nombre
+p171-t137	5:*			calcul:part grandeur:candidatures-a-tri-automatise
+p171-t137	6:*			grandeur:candidats-a-tri-automatise unite:personne
+p171-t137	7:*			grandeur:candidats-tries unite:personne
+p171-t137	8:*			calcul:part grandeur:candidats-a-tri-automatise
+p171-t137	0:1	2787		
+p171-t137	0:2	4938		
+p171-t137	0:3	4962		
+p171-t137	1:1	12904		
+p171-t137	1:2	13662		
+p171-t137	1:3	14921		
+p171-t137	2:1	22		
+p171-t137	2:2	36		
+p171-t137	2:3	33		
+p171-t137	3:1	1384713		
+p171-t137	3:2	3742107		
+p171-t137	3:3	4607315		
+p171-t137	4:1	5676148		
+p171-t137	4:2	5810987		
+p171-t137	4:3	6977738		
+p171-t137	5:1	24		
+p171-t137	5:2	64		
+p171-t137	5:3	66		
+p171-t137	6:1	474309		
+p171-t137	6:2	727622		
+p171-t137	6:3	825886		
+p171-t137	7:1	811438		
+p171-t137	7:2	813253		
+p171-t137	7:3	900125		
+p171-t137	8:1	58		
+p171-t137	8:2	89		
+p171-t137	8:3	92		
+p177-t137	*			population:boursiers-du-secondaire
+p177-t137	*:1			dispositif:admission-post-bac exercice:2017
+p177-t137	*:2			dispositif:parcoursup exercice:2018
+p177-t137	*:3			dispositif:parcoursup exercice:2019
+p177-t137	*:4			calcul:evolution dispositif:parcoursup periode:2018-2019
+p177-t137	0:*			grandeur:propositions-d-admission
+p177-t137	1:*			grandeur:acceptations
+p177-t137	2:*			grandeur:candidats
+p177-t137	3:*			grandeur:propositions-d-admission-par-candidat
+p177-t137	4:*			grandeur:taux-d-acceptation unite:pourcentage
+p177-t137	0:2	388635		unite:nombre
+p177-t137	0:3	474028		unite:nombre
+p177-t137	0:4	22		
+p177-t137	1:1	86619		unite:nombre
+p177-t137	1:2	98201		unite:nombre
+p177-t137	1:3	107473		unite:nombre
+p177-t137	1:4	9		
+p177-t137	2:1	128582		unite:personne
+p177-t137	2:2	143990		unite:personne
+p177-t137	2:3	153996		unite:personne
+p177-t137	2:4	7		
+p177-t137	3:2	2.7		unite:nombre
+p177-t137	3:3	3.1		unite:nombre
+p177-t137	3:4	15		
+p177-t137	4:1	67		
+p177-t137	4:2	68		
+p177-t137	4:3	70		

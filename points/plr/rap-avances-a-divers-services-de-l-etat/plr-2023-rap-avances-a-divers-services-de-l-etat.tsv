@@ -1,80 +1,80 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			budget:comptes-speciaux exercice:2023 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
-p062-t254	*	2			grandeur:ae programme:p826 titre:t2
-p062-t254	*	3			grandeur:ae programme:p826 titre:hors-t2
-p062-t254	*	4			grandeur:ae
-p062-t254	*	5			grandeur:cp programme:p826 titre:t2
-p062-t254	*	6			grandeur:cp programme:p826 titre:hors-t2
-p062-t254	*	7			grandeur:cp
-p062-t254	0	*			action:p826-01 etape:lfi fonds-de-concours:inclus
-p062-t254	1	*			action:p826-01 etape:execution
-p062-t254	2	*			etape:lfi
-p062-t254	5	*			etape:execution
-p062-t254	0	4	0		
-p062-t254	0	7	0		
-p062-t254	1	4	0		
-p062-t254	1	7	0		
-p062-t254	2	2	0		
-p062-t254	2	3	0		
-p062-t254	2	4	0		programme:p826
-p062-t254	2	5	0		
-p062-t254	2	6	0		
-p062-t254	2	7	0		programme:p826
-p062-t254	5	2	0		
-p062-t254	5	3	0		
-p062-t254	5	4	0		programme:p826
-p062-t254	5	5	0		
-p062-t254	5	6	0		
-p062-t254	5	7	0		programme:p826
-p070-t254	*	2			grandeur:ae programme:p827 titre:t2
-p070-t254	*	3			grandeur:ae programme:p827 titre:hors-t2
-p070-t254	*	4			grandeur:ae
-p070-t254	*	5			grandeur:cp programme:p827 titre:t2
-p070-t254	*	6			grandeur:cp programme:p827 titre:hors-t2
-p070-t254	*	7			grandeur:cp
-p070-t254	0	*			action:p827-01 etape:lfi fonds-de-concours:inclus
-p070-t254	1	*			action:p827-01 etape:execution
-p070-t254	2	*			etape:lfi
-p070-t254	5	*			etape:execution
-p070-t254	0	4	0		
-p070-t254	0	7	0		
-p070-t254	1	4	0		
-p070-t254	1	7	0		
-p070-t254	2	2	0		
-p070-t254	2	3	0		
-p070-t254	2	4	0		programme:p827
-p070-t254	2	5	0		
-p070-t254	2	6	0		
-p070-t254	2	7	0		programme:p827
-p070-t254	5	2	0		
-p070-t254	5	3	0		
-p070-t254	5	4	0		programme:p827
-p070-t254	5	5	0		
-p070-t254	5	6	0		
-p070-t254	5	7	0		programme:p827
-p079-t254	*	2			grandeur:ae programme:p828 titre:t2
-p079-t254	*	3			grandeur:ae programme:p828 titre:hors-t2
-p079-t254	*	4			grandeur:ae
-p079-t254	*	5			grandeur:cp programme:p828 titre:t2
-p079-t254	*	6			grandeur:cp programme:p828 titre:hors-t2
-p079-t254	*	7			grandeur:cp
-p079-t254	0	*			action:p828-01 etape:lfi fonds-de-concours:inclus
-p079-t254	1	*			action:p828-01 etape:execution
-p079-t254	2	*			etape:lfi
-p079-t254	5	*			etape:execution
-p079-t254	0	4	0		
-p079-t254	0	7	0		
-p079-t254	1	4	0		
-p079-t254	1	7	0		
-p079-t254	2	2	0		
-p079-t254	2	3	0		
-p079-t254	2	4	0		programme:p828
-p079-t254	2	5	0		
-p079-t254	2	6	0		
-p079-t254	2	7	0		programme:p828
-p079-t254	5	2	0		
-p079-t254	5	3	0		
-p079-t254	5	4	0		programme:p828
-p079-t254	5	5	0		
-p079-t254	5	6	0		
-p079-t254	5	7	0		programme:p828
+lieu	position	valeur	facteur	tags
+*	*			budget:comptes-speciaux exercice:2023 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
+p062-t254	*:2			grandeur:ae programme:p826 titre:t2
+p062-t254	*:3			grandeur:ae programme:p826 titre:hors-t2
+p062-t254	*:4			grandeur:ae
+p062-t254	*:5			grandeur:cp programme:p826 titre:t2
+p062-t254	*:6			grandeur:cp programme:p826 titre:hors-t2
+p062-t254	*:7			grandeur:cp
+p062-t254	0:*			action:p826-01 etape:lfi fonds-de-concours:inclus
+p062-t254	1:*			action:p826-01 etape:execution
+p062-t254	2:*			etape:lfi
+p062-t254	5:*			etape:execution
+p062-t254	0:4	0		
+p062-t254	0:7	0		
+p062-t254	1:4	0		
+p062-t254	1:7	0		
+p062-t254	2:2	0		
+p062-t254	2:3	0		
+p062-t254	2:4	0		programme:p826
+p062-t254	2:5	0		
+p062-t254	2:6	0		
+p062-t254	2:7	0		programme:p826
+p062-t254	5:2	0		
+p062-t254	5:3	0		
+p062-t254	5:4	0		programme:p826
+p062-t254	5:5	0		
+p062-t254	5:6	0		
+p062-t254	5:7	0		programme:p826
+p070-t254	*:2			grandeur:ae programme:p827 titre:t2
+p070-t254	*:3			grandeur:ae programme:p827 titre:hors-t2
+p070-t254	*:4			grandeur:ae
+p070-t254	*:5			grandeur:cp programme:p827 titre:t2
+p070-t254	*:6			grandeur:cp programme:p827 titre:hors-t2
+p070-t254	*:7			grandeur:cp
+p070-t254	0:*			action:p827-01 etape:lfi fonds-de-concours:inclus
+p070-t254	1:*			action:p827-01 etape:execution
+p070-t254	2:*			etape:lfi
+p070-t254	5:*			etape:execution
+p070-t254	0:4	0		
+p070-t254	0:7	0		
+p070-t254	1:4	0		
+p070-t254	1:7	0		
+p070-t254	2:2	0		
+p070-t254	2:3	0		
+p070-t254	2:4	0		programme:p827
+p070-t254	2:5	0		
+p070-t254	2:6	0		
+p070-t254	2:7	0		programme:p827
+p070-t254	5:2	0		
+p070-t254	5:3	0		
+p070-t254	5:4	0		programme:p827
+p070-t254	5:5	0		
+p070-t254	5:6	0		
+p070-t254	5:7	0		programme:p827
+p079-t254	*:2			grandeur:ae programme:p828 titre:t2
+p079-t254	*:3			grandeur:ae programme:p828 titre:hors-t2
+p079-t254	*:4			grandeur:ae
+p079-t254	*:5			grandeur:cp programme:p828 titre:t2
+p079-t254	*:6			grandeur:cp programme:p828 titre:hors-t2
+p079-t254	*:7			grandeur:cp
+p079-t254	0:*			action:p828-01 etape:lfi fonds-de-concours:inclus
+p079-t254	1:*			action:p828-01 etape:execution
+p079-t254	2:*			etape:lfi
+p079-t254	5:*			etape:execution
+p079-t254	0:4	0		
+p079-t254	0:7	0		
+p079-t254	1:4	0		
+p079-t254	1:7	0		
+p079-t254	2:2	0		
+p079-t254	2:3	0		
+p079-t254	2:4	0		programme:p828
+p079-t254	2:5	0		
+p079-t254	2:6	0		
+p079-t254	2:7	0		programme:p828
+p079-t254	5:2	0		
+p079-t254	5:3	0		
+p079-t254	5:4	0		programme:p828
+p079-t254	5:5	0		
+p079-t254	5:6	0		
+p079-t254	5:7	0		programme:p828

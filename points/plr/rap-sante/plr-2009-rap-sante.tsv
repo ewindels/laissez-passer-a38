@@ -1,7 +1,7 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p039-t531	*	*			edition:2009 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
-p039-t531	0	2	24		exercice:2007 publication:plr statut:realisation
-p039-t531	0	3	23.6		exercice:2008 publication:plr statut:realisation
-p039-t531	0	4	24		exercice:2009 publication:plf statut:prevision
-p039-t531	0	5	24		exercice:2009 publication:plr statut:prevision
-p039-t531	0	7	24		exercice:2010 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p039-t531	*			edition:2009 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-15-a-75-ans mission:sante point-de-vue:citoyen programme:p204 unite:pourcentage
+p039-t531	0:2	24		exercice:2007 publication:plr statut:realisation
+p039-t531	0:3	23.6		exercice:2008 publication:plr statut:realisation
+p039-t531	0:4	24		exercice:2009 publication:plf statut:prevision
+p039-t531	0:5	24		exercice:2009 publication:plr statut:prevision
+p039-t531	0:7	24		exercice:2010 publication:plf statut:objectif

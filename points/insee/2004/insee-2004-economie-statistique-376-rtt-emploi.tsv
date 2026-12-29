@@ -1,41 +1,41 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p025-t654	*	*			statut:realisation
-p025-t654	*	1			calcul:part dispositif:passage-aux-35-heures grandeur:beneficiaires
-p025-t654	*	2			dispositif:passage-aux-35-heures-avec-aide grandeur:beneficiaires unite:salarie
-p025-t654	*	3			dispositif:passage-aux-35-heures-avec-aide grandeur:emplois-crees unite:nombre
-p025-t654	*	4			dispositif:passage-aux-35-heures-sans-aide grandeur:beneficiaires unite:salarie
-p025-t654	*	5			dispositif:passage-aux-35-heures-sans-aide grandeur:emplois-crees unite:nombre
-p025-t654	*	6			dispositif:passage-aux-35-heures grandeur:beneficiaires unite:salarie
-p025-t654	*	7			dispositif:passage-aux-35-heures grandeur:emplois-crees unite:nombre
-p025-t654	0	*			exercice:1999
-p025-t654	1	*			exercice:2000
-p025-t654	2	*			exercice:2001
-p025-t654	3	*			exercice:2002
-p025-t654	0	1	19		
-p025-t654	0	2	1476000	1000	
-p025-t654	0	3	68000	1000	
-p025-t654	0	4	635000	1000	
-p025-t654	0	5	14000	1000	
-p025-t654	0	6	2111000	1000	
-p025-t654	0	7	82000	1000	
-p025-t654	1	1	46		
-p025-t654	1	2	2129000	1000	
-p025-t654	1	3	139000	1000	
-p025-t654	1	4	2963000	1000	
-p025-t654	1	5	96000	1000	
-p025-t654	1	6	5092000	1000	
-p025-t654	1	7	235000	1000	
-p025-t654	2	1	58		
-p025-t654	2	2	2309000	1000	
-p025-t654	2	3	150000	1000	
-p025-t654	2	4	4285000	1000	
-p025-t654	2	5	150000	1000	
-p025-t654	2	6	6594000	1000	
-p025-t654	2	7	300000	1000	
-p025-t654	3	1	68		
-p025-t654	3	2	2325000	1000	
-p025-t654	3	3	154000	1000	
-p025-t654	3	4	5707000	1000	
-p025-t654	3	5	202000	1000	
-p025-t654	3	6	8032000	1000	
-p025-t654	3	7	356000	1000	
+lieu	position	valeur	facteur	tags
+p025-t654	*			statut:realisation
+p025-t654	*:1			calcul:part dispositif:passage-aux-35-heures grandeur:beneficiaires
+p025-t654	*:2			dispositif:passage-aux-35-heures-avec-aide grandeur:beneficiaires unite:salarie
+p025-t654	*:3			dispositif:passage-aux-35-heures-avec-aide grandeur:emplois-crees unite:nombre
+p025-t654	*:4			dispositif:passage-aux-35-heures-sans-aide grandeur:beneficiaires unite:salarie
+p025-t654	*:5			dispositif:passage-aux-35-heures-sans-aide grandeur:emplois-crees unite:nombre
+p025-t654	*:6			dispositif:passage-aux-35-heures grandeur:beneficiaires unite:salarie
+p025-t654	*:7			dispositif:passage-aux-35-heures grandeur:emplois-crees unite:nombre
+p025-t654	0:*			exercice:1999
+p025-t654	1:*			exercice:2000
+p025-t654	2:*			exercice:2001
+p025-t654	3:*			exercice:2002
+p025-t654	0:1	19		
+p025-t654	0:2	1476000	1000	
+p025-t654	0:3	68000	1000	
+p025-t654	0:4	635000	1000	
+p025-t654	0:5	14000	1000	
+p025-t654	0:6	2111000	1000	
+p025-t654	0:7	82000	1000	
+p025-t654	1:1	46		
+p025-t654	1:2	2129000	1000	
+p025-t654	1:3	139000	1000	
+p025-t654	1:4	2963000	1000	
+p025-t654	1:5	96000	1000	
+p025-t654	1:6	5092000	1000	
+p025-t654	1:7	235000	1000	
+p025-t654	2:1	58		
+p025-t654	2:2	2309000	1000	
+p025-t654	2:3	150000	1000	
+p025-t654	2:4	4285000	1000	
+p025-t654	2:5	150000	1000	
+p025-t654	2:6	6594000	1000	
+p025-t654	2:7	300000	1000	
+p025-t654	3:1	68		
+p025-t654	3:2	2325000	1000	
+p025-t654	3:3	154000	1000	
+p025-t654	3:4	5707000	1000	
+p025-t654	3:5	202000	1000	
+p025-t654	3:6	8032000	1000	
+p025-t654	3:7	356000	1000	

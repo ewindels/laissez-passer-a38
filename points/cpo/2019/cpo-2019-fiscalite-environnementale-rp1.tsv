@@ -1,41 +1,41 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p050-t089	*	*			dispositif:composante-carbone unite:euro-par-tonne-de-co2
-p050-t089	*	1			exercice:2014
-p050-t089	*	2			exercice:2015
-p050-t089	*	3			exercice:2016
-p050-t089	*	4			exercice:2017
-p050-t089	*	5			exercice:2018
-p050-t089	*	6			exercice:2019
-p050-t089	*	7			exercice:2020
-p050-t089	*	8			exercice:2021 scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	*	9			exercice:2022 scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	0	*			grandeur:tarif scenario:trajectoire-de-la-loi-de-transition-energetique
-p050-t089	1	*			grandeur:tarif
-p050-t089	2	*			grandeur:tarif-tva-comprise
-p050-t089	3	*			calcul:variation grandeur:tarif
-p050-t089	0	1	7		
-p050-t089	0	2	14.5		
-p050-t089	0	3	22		
-p050-t089	0	4	30.5		
-p050-t089	0	5	39		
-p050-t089	0	6	47.5		
-p050-t089	0	7	56		
-p050-t089	1	5	44.6		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	1	6	55		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	1	7	65.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	1	8	75.8		
-p050-t089	1	9	86.2		
-p050-t089	2	1	8.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	2	17.3		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	3	26.3		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	4	36.6		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	5	53.5		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	6	66		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	7	78.5		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	2	8	91		
-p050-t089	2	9	103.4		
-p050-t089	3	5	14.1		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	3	6	10.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	3	7	10.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
-p050-t089	3	8	10.4		
-p050-t089	3	9	10.4		
+lieu	position	valeur	facteur	tags
+p050-t089	*			dispositif:composante-carbone unite:euro-par-tonne-de-co2
+p050-t089	*:1			exercice:2014
+p050-t089	*:2			exercice:2015
+p050-t089	*:3			exercice:2016
+p050-t089	*:4			exercice:2017
+p050-t089	*:5			exercice:2018
+p050-t089	*:6			exercice:2019
+p050-t089	*:7			exercice:2020
+p050-t089	*:8			exercice:2021 scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	*:9			exercice:2022 scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	0:*			grandeur:tarif scenario:trajectoire-de-la-loi-de-transition-energetique
+p050-t089	1:*			grandeur:tarif
+p050-t089	2:*			grandeur:tarif-tva-comprise
+p050-t089	3:*			calcul:variation grandeur:tarif
+p050-t089	0:1	7		
+p050-t089	0:2	14.5		
+p050-t089	0:3	22		
+p050-t089	0:4	30.5		
+p050-t089	0:5	39		
+p050-t089	0:6	47.5		
+p050-t089	0:7	56		
+p050-t089	1:5	44.6		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	1:6	55		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	1:7	65.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	1:8	75.8		
+p050-t089	1:9	86.2		
+p050-t089	2:1	8.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:2	17.3		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:3	26.3		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:4	36.6		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:5	53.5		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:6	66		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:7	78.5		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	2:8	91		
+p050-t089	2:9	103.4		
+p050-t089	3:5	14.1		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	3:6	10.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	3:7	10.4		scenario:trajectoire-de-la-loi-de-finances-pour-2018
+p050-t089	3:8	10.4		
+p050-t089	3:9	10.4		

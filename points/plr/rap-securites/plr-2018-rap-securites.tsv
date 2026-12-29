@@ -1,13 +1,13 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p149-t320	*	*			edition:2018 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
-p149-t320	*	2			exercice:2016
-p149-t320	*	3			exercice:2017
-p149-t320	*	6			exercice:2018
-p149-t320	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
-p149-t320	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
-p149-t320	0	2	3477		
-p149-t320	0	3	3448		
-p149-t320	0	6	3259		
-p149-t320	1	2	178		
-p149-t320	1	3	152		
-p149-t320	1	6	148		
+lieu	position	valeur	facteur	tags
+p149-t320	*			edition:2018 mission:securites point-de-vue:citoyen programme:p207 publication:plr statut:realisation unite:nombre
+p149-t320	*:2			exercice:2016
+p149-t320	*:3			exercice:2017
+p149-t320	*:6			exercice:2018
+p149-t320	0:*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p149-t320	1:*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p149-t320	0:2	3477		
+p149-t320	0:3	3448		
+p149-t320	0:6	3259		
+p149-t320	1:2	178		
+p149-t320	1:3	152		
+p149-t320	1:6	148		

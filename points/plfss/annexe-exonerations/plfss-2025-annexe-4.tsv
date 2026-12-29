@@ -1,374 +1,374 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			grandeur:cout unite:euro
-p049-t121	*	*			administration:robss
-p049-t121	*	1			etape:execution exercice:2023
-p049-t121	*	2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
-p049-t121	*	4			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
-p049-t121	0	*			categorie-exoneration:allegements-generaux
-p049-t121	1	*			dispositif:reduction-generale
-p049-t121	2	*			dispositif:baisse-taux-allocations-familiales
-p049-t121	3	*			dispositif:baisse-taux-allocations-familiales-regimes-speciaux
-p049-t121	4	*			dispositif:baisse-taux-maladie-travailleurs-independants
-p049-t121	5	*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
-p049-t121	6	*			dispositif:baisse-taux-maladie-6-points-regimes-speciaux
-p049-t121	7	*			dispositif:baisse-taux-maladie-6-points
-p049-t121	8	*			categorie-exoneration:exonerations-ciblees
-p049-t121	9	*			categorie-exoneration:exonerations-ciblees-compensees
-p049-t121	11	*			dispositif:apprentissage
-p049-t121	14	*			dispositif:deductions-heures-supplementaires
-p049-t121	15	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p049-t121	16	*			dispositif:deduction-forfaitaire-service-a-la-personne
-p049-t121	17	*			dispositif:correspondants-locaux-de-presse
-p049-t121	18	*			dispositif:aide-a-domicile-particulier
-p049-t121	19	*			dispositif:aide-a-domicile-association-ou-entreprise
-p049-t121	20	*			dispositif:zfrr-zrr-employeurs
-p049-t121	21	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p049-t121	22	*			dispositif:zones-france-ruralites-revitalisation
-p049-t121	23	*			dispositif:bassins-d-emploi-a-redynamiser
-p049-t121	24	*			dispositif:zones-de-restructuration-de-la-defense
-p049-t121	25	*			dispositif:structures-de-reinsertion
-p049-t121	26	*			dispositif:ateliers-et-chantiers-d-insertion
-p049-t121	28	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p049-t121	30	*			dispositif:lodeom
-p049-t121	31	*			dispositif:travailleurs-independants-outre-mer
-p049-t121	32	*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
-p049-t121	34	*			dispositif:contribution-diffuseur-oeuvres-d-art
-p049-t121	35	*			dispositif:cotisations-vieillesse-artistes-auteurs
-p049-t121	37	*			dispositif:entreprises-maritimes
-p049-t121	39	*			dispositif:porteurs-de-presse
-p049-t121	41	*			dispositif:jeunes-entreprises-innovantes
-p049-t121	43	*			dispositif:jeunes-entreprises-universitaires
-p049-t121	45	*			dispositif:zones-franches-urbaines
-p049-t121	47	*			dispositif:arbitres-sportifs
-p049-t121	49	*			dispositif:medecins-cumul-emploi-retraite-zone-de-montagne
-p049-t121	0	1	65391000000	1000000	
-p049-t121	0	2	65876000000	1000000	
-p049-t121	0	4	66853000000	1000000	
-p049-t121	1	1	26842000000	1000000	
-p049-t121	1	2	26906000000	1000000	
-p049-t121	1	4	27464000000	1000000	
-p049-t121	2	1	9463000000	1000000	
-p049-t121	2	2	9747000000	1000000	
-p049-t121	2	4	9907000000	1000000	
-p049-t121	3	1	0	1000000	
-p049-t121	3	2	0	1000000	
-p049-t121	3	4	0	1000000	
-p049-t121	4	1	1244000000	1000000	
-p049-t121	4	2	1111000000	1000000	
-p049-t121	4	4	1138000000	1000000	
-p049-t121	5	1	844000000	1000000	
-p049-t121	5	2	825000000	1000000	
-p049-t121	5	4	838000000	1000000	
-p049-t121	6	1	286000000	1000000	
-p049-t121	6	2	283000000	1000000	
-p049-t121	6	4	281000000	1000000	
-p049-t121	7	1	26712000000	1000000	
-p049-t121	7	2	27004000000	1000000	
-p049-t121	7	4	27225000000	1000000	
-p049-t121	8	1	9150000000	1000000	
-p049-t121	8	2	9298000000	1000000	
-p049-t121	8	4	9597000000	1000000	
-p049-t121	9	1	6544000000	1000000	
-p049-t121	9	2	6701000000	1000000	
-p049-t121	9	4	6925000000	1000000	
-p049-t121	11	1	974000000	1000000	
-p049-t121	11	2	1091000000	1000000	
-p049-t121	11	4	1191000000	1000000	
-p049-t121	14	1	845000000	1000000	
-p049-t121	14	2	850000000	1000000	
-p049-t121	14	4	860000000	1000000	
-p049-t121	15	1	386000000	1000000	
-p049-t121	15	2	391000000	1000000	
-p049-t121	15	4	403000000	1000000	
-p049-t121	16	1	378000000	1000000	
-p049-t121	16	2	383000000	1000000	
-p049-t121	16	4	391000000	1000000	
-p049-t121	17	1	0	1000000	
-p049-t121	17	2	0	1000000	
-p049-t121	17	4	0	1000000	
-p049-t121	18	1	996000000	1000000	
-p049-t121	18	2	1019000000	1000000	
-p049-t121	18	4	1037000000	1000000	
-p049-t121	19	1	768000000	1000000	
-p049-t121	19	2	760000000	1000000	
-p049-t121	19	4	770000000	1000000	
-p049-t121	20	1	19000000	1000000	
-p049-t121	20	2	15000000	1000000	
-p049-t121	20	4	3000000	1000000	
-p049-t121	21	1	71000000	1000000	
-p049-t121	21	2	67000000	1000000	
-p049-t121	21	4	64000000	1000000	
-p049-t121	22	2	2000000	1000000	
-p049-t121	22	4	16000000	1000000	
-p049-t121	23	1	6000000	1000000	
-p049-t121	23	2	5000000	1000000	
-p049-t121	23	4	4000000	1000000	
-p049-t121	24	1	1000000	1000000	
-p049-t121	24	2	0	1000000	
-p049-t121	24	4	0	1000000	
-p049-t121	25	1	10000000	1000000	
-p049-t121	25	2	10000000	1000000	
-p049-t121	25	4	10000000	1000000	
-p049-t121	26	1	14000000	1000000	
-p049-t121	26	2	15000000	1000000	
-p049-t121	26	4	15000000	1000000	
-p049-t121	28	1	387000000	1000000	
-p049-t121	28	2	398000000	1000000	
-p049-t121	28	4	414000000	1000000	
-p049-t121	30	1	1012000000	1000000	
-p049-t121	30	2	1030000000	1000000	
-p049-t121	30	4	1061000000	1000000	
-p049-t121	31	1	205000000	1000000	
-p049-t121	31	2	217000000	1000000	
-p049-t121	31	4	224000000	1000000	
-p049-t121	32	1	44000000	1000000	
-p049-t121	32	2	44000000	1000000	
-p049-t121	32	4	46000000	1000000	
-p049-t121	34	1	6000000	1000000	
-p049-t121	34	2	8000000	1000000	
-p049-t121	34	4	8000000	1000000	
-p049-t121	35	1	24000000	1000000	
-p049-t121	35	2	31000000	1000000	
-p049-t121	35	4	33000000	1000000	
-p049-t121	37	1	89000000	1000000	
-p049-t121	37	2	78000000	1000000	
-p049-t121	37	4	80000000	1000000	
-p049-t121	39	1	10000000	1000000	
-p049-t121	39	2	11000000	1000000	
-p049-t121	39	4	12000000	1000000	
-p049-t121	41	1	267000000	1000000	
-p049-t121	41	2	270000000	1000000	
-p049-t121	41	4	278000000	1000000	
-p049-t121	43	1	3000000	1000000	
-p049-t121	43	2	3000000	1000000	
-p049-t121	43	4	3000000	1000000	
-p049-t121	45	1	4000000	1000000	
-p049-t121	45	2	3000000	1000000	
-p049-t121	45	4	2000000	1000000	
-p049-t121	47	1	1000000	1000000	
-p049-t121	47	2	1000000	1000000	
-p049-t121	47	4	1000000	1000000	
-p049-t121	49	1	0	1000000	
-p049-t121	49	2	0	1000000	
-p049-t121	49	4	0	1000000	
-p049-t121	50	1	25702700	1000000	dispositif:medecins-cumul-emploi-retraite-cotisation-vieillesse
-p050-t108	*	*			administration:robss
-p050-t108	*	1			etape:execution exercice:2023
-p050-t108	*	2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
-p050-t108	*	4			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
-p050-t108	0	*			categorie-exoneration:exonerations-non-compensees
-p050-t108	1	*			dispositif:heures-supplementaires-part-salariale
-p050-t108	2	*			dispositif:stagiaires-en-milieu-professionnel
-p050-t108	3	*			dispositif:cui-cae-secteur-public
-p050-t108	4	*			dispositif:contrat-de-securisation-professionnelle
-p050-t108	5	*			dispositif:jeunes-chefs-d-exploitation-agricole
-p050-t108	0	1	2606000000	1000000	
-p050-t108	0	2	2597000000	1000000	
-p050-t108	0	4	2673000000	1000000	
-p050-t108	1	1	2277000000	1000000	
-p050-t108	1	2	2378000000	1000000	
-p050-t108	1	4	2473000000	1000000	
-p050-t108	2	1	122000000	1000000	
-p050-t108	2	2	124000000	1000000	
-p050-t108	2	4	128000000	1000000	
-p050-t108	3	1	108000000	1000000	
-p050-t108	3	2	91000000	1000000	
-p050-t108	3	4	73000000	1000000	
-p050-t108	4	1	56000000	1000000	
-p050-t108	4	2	73000000	1000000	
-p050-t108	4	4	75000000	1000000	
-p050-t108	5	1	44000000	1000000	
-p050-t108	5	2	45000000	1000000	
-p050-t108	5	4	44000000	1000000	
-p056-t165	*	*			administration:asso-hors-robss
-p056-t165	*	1			etape:execution exercice:2023
-p056-t165	*	2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
-p056-t165	*	3			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
-p056-t165	0	*			categorie-exoneration:allegements-generaux
-p056-t165	1	*			dispositif:reduction-generale
-p056-t165	2	*			categorie-exoneration:exonerations-ciblees
-p056-t165	3	*			categorie-exoneration:exonerations-ciblees-compensees
-p056-t165	5	*			dispositif:apprentissage
-p056-t165	8	*			dispositif:aide-a-domicile-association-ou-entreprise
-p056-t165	10	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p056-t165	12	*			dispositif:lodeom
-p056-t165	13	*			dispositif:travailleurs-independants-outre-mer
-p056-t165	15	*			dispositif:entreprises-maritimes
-p056-t165	0	1	12706000000	1000000	
-p056-t165	0	2	12816000000	1000000	
-p056-t165	0	3	13152000000	1000000	
-p056-t165	1	1	12706000000	1000000	
-p056-t165	1	2	12816000000	1000000	
-p056-t165	1	3	13152000000	1000000	
-p056-t165	2	1	1395000000	1000000	
-p056-t165	2	2	1477000000	1000000	
-p056-t165	2	3	1520000000	1000000	
-p056-t165	3	1	1395000000	1000000	
-p056-t165	3	2	1477000000	1000000	
-p056-t165	3	3	1520000000	1000000	
-p056-t165	5	1	459000000	1000000	
-p056-t165	5	2	473000000	1000000	
-p056-t165	5	3	486000000	1000000	
-p056-t165	8	1	298000000	1000000	
-p056-t165	8	2	329000000	1000000	
-p056-t165	8	3	337000000	1000000	
-p056-t165	10	1	177000000	1000000	
-p056-t165	10	2	182000000	1000000	
-p056-t165	10	3	189000000	1000000	
-p056-t165	12	1	444000000	1000000	
-p056-t165	12	2	474000000	1000000	
-p056-t165	12	3	488000000	1000000	
-p056-t165	13	1	3000000	1000000	
-p056-t165	13	2	4000000	1000000	
-p056-t165	13	3	4000000	1000000	
-p056-t165	15	1	14000000	1000000	
-p056-t165	15	2	16000000	1000000	
-p056-t165	15	3	16000000	1000000	
-p057-t124	*	*			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
-p057-t124	*	1			administration:securite-sociale
-p057-t124	*	2			administration:robss
-p057-t124	*	8			administration:asso-hors-robss
-p057-t124	0	*			categorie-exoneration:allegements-generaux
-p057-t124	1	*			dispositif:reduction-generale
-p057-t124	2	*			dispositif:baisse-taux-allocations-familiales
-p057-t124	3	*			dispositif:baisse-taux-allocations-familiales-regimes-speciaux
-p057-t124	4	*			dispositif:baisse-taux-maladie-travailleurs-independants
-p057-t124	5	*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
-p057-t124	6	*			dispositif:baisse-taux-maladie-6-points-regimes-speciaux
-p057-t124	7	*			dispositif:baisse-taux-maladie-6-points
-p057-t124	8	*			categorie-exoneration:exonerations-ciblees
-p057-t124	9	*			categorie-exoneration:exonerations-ciblees-compensees
-p057-t124	11	*			dispositif:apprentissage
-p057-t124	14	*			dispositif:deductions-heures-supplementaires
-p057-t124	15	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p057-t124	16	*			dispositif:deduction-forfaitaire-service-a-la-personne
-p057-t124	17	*			dispositif:correspondants-locaux-de-presse
-p057-t124	18	*			dispositif:aide-a-domicile-particulier
-p057-t124	19	*			dispositif:aide-a-domicile-association-ou-entreprise
-p057-t124	20	*			dispositif:zfrr-zrr-employeurs
-p057-t124	21	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p057-t124	22	*			dispositif:zones-france-ruralites-revitalisation
-p057-t124	23	*			dispositif:bassins-d-emploi-a-redynamiser
-p057-t124	24	*			dispositif:zones-de-restructuration-de-la-defense
-p057-t124	25	*			dispositif:structures-de-reinsertion
-p057-t124	26	*			dispositif:ateliers-et-chantiers-d-insertion
-p057-t124	28	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p057-t124	30	*			dispositif:lodeom
-p057-t124	31	*			dispositif:travailleurs-independants-outre-mer
-p057-t124	32	*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
-p057-t124	34	*			dispositif:contribution-diffuseur-oeuvres-d-art
-p057-t124	35	*			dispositif:cotisations-vieillesse-artistes-auteurs
-p057-t124	37	*			dispositif:entreprises-maritimes
-p057-t124	39	*			dispositif:porteurs-de-presse
-p057-t124	41	*			dispositif:jeunes-entreprises-innovantes
-p057-t124	43	*			dispositif:jeunes-entreprises-universitaires
-p057-t124	45	*			dispositif:zones-franches-urbaines
-p057-t124	49	*			dispositif:arbitres-sportifs
-p057-t124	51	*			dispositif:medecins-cumul-emploi-retraite-zone-de-montagne
-p057-t124	53	*			categorie-exoneration:exonerations-non-compensees
-p057-t124	54	*			dispositif:heures-supplementaires-part-salariale
-p057-t124	55	*			dispositif:stagiaires-en-milieu-professionnel
-p057-t124	56	*			dispositif:cui-cae-secteur-public
-p057-t124	57	*			dispositif:contrat-de-securisation-professionnelle
-p057-t124	58	*			dispositif:jeunes-chefs-d-exploitation-agricole
-p057-t124	0	1	80005000000	1000000	
-p057-t124	0	2	66853000000	1000000	
-p057-t124	0	8	13152000000	1000000	
-p057-t124	1	1	40616000000	1000000	
-p057-t124	1	2	27464000000	1000000	
-p057-t124	1	8	13152000000	1000000	
-p057-t124	2	1	9907000000	1000000	
-p057-t124	2	2	9907000000	1000000	
-p057-t124	3	1	0	1000000	
-p057-t124	3	2	0	1000000	
-p057-t124	4	1	1138000000	1000000	
-p057-t124	4	2	1138000000	1000000	
-p057-t124	5	1	838000000	1000000	
-p057-t124	5	2	838000000	1000000	
-p057-t124	6	1	281000000	1000000	
-p057-t124	6	2	281000000	1000000	
-p057-t124	7	1	27225000000	1000000	
-p057-t124	7	2	27225000000	1000000	
-p057-t124	8	1	11237000000	1000000	
-p057-t124	8	2	9716000000	1000000	
-p057-t124	8	8	1520000000	1000000	
-p057-t124	9	1	8445000000	1000000	
-p057-t124	9	2	6925000000	1000000	
-p057-t124	9	8	1520000000	1000000	
-p057-t124	11	1	1677000000	1000000	
-p057-t124	11	2	1191000000	1000000	
-p057-t124	11	8	486000000	1000000	
-p057-t124	14	1	860000000	1000000	
-p057-t124	14	2	860000000	1000000	
-p057-t124	15	1	403000000	1000000	
-p057-t124	15	2	403000000	1000000	
-p057-t124	16	1	391000000	1000000	
-p057-t124	16	2	391000000	1000000	
-p057-t124	17	1	0	1000000	
-p057-t124	17	2	0	1000000	
-p057-t124	18	1	1037000000	1000000	
-p057-t124	18	2	1037000000	1000000	
-p057-t124	19	1	1107000000	1000000	
-p057-t124	19	2	770000000	1000000	
-p057-t124	19	8	337000000	1000000	
-p057-t124	20	1	3000000	1000000	
-p057-t124	20	2	3000000	1000000	
-p057-t124	21	1	64000000	1000000	
-p057-t124	21	2	64000000	1000000	
-p057-t124	22	1	16000000	1000000	
-p057-t124	22	2	16000000	1000000	
-p057-t124	23	1	4000000	1000000	
-p057-t124	23	2	4000000	1000000	
-p057-t124	23	8	0	1000000	
-p057-t124	24	1	0	1000000	
-p057-t124	24	2	0	1000000	
-p057-t124	25	1	10000000	1000000	
-p057-t124	25	2	10000000	1000000	
-p057-t124	26	1	15000000	1000000	
-p057-t124	26	2	15000000	1000000	
-p057-t124	28	1	603000000	1000000	
-p057-t124	28	2	414000000	1000000	
-p057-t124	28	8	189000000	1000000	
-p057-t124	30	1	1549000000	1000000	
-p057-t124	30	2	1061000000	1000000	
-p057-t124	30	8	488000000	1000000	
-p057-t124	31	1	228000000	1000000	
-p057-t124	31	2	224000000	1000000	
-p057-t124	31	8	4000000	1000000	
-p057-t124	32	1	46000000	1000000	
-p057-t124	32	2	46000000	1000000	
-p057-t124	34	1	8000000	1000000	
-p057-t124	34	2	8000000	1000000	
-p057-t124	35	1	33000000	1000000	
-p057-t124	35	2	33000000	1000000	
-p057-t124	37	1	97000000	1000000	
-p057-t124	37	2	80000000	1000000	
-p057-t124	37	8	16000000	1000000	
-p057-t124	39	1	12000000	1000000	
-p057-t124	39	2	12000000	1000000	
-p057-t124	41	1	278000000	1000000	
-p057-t124	41	2	278000000	1000000	
-p057-t124	43	1	3000000	1000000	
-p057-t124	43	2	3000000	1000000	
-p057-t124	45	1	2000000	1000000	
-p057-t124	45	2	2000000	1000000	
-p057-t124	45	8	0	1000000	
-p057-t124	49	1	1000000	1000000	
-p057-t124	49	2	1000000	1000000	
-p057-t124	49	8	0	1000000	
-p057-t124	51	1	0	1000000	
-p057-t124	51	2	0	1000000	
-p057-t124	53	1	2792000000	1000000	
-p057-t124	53	2	2792000000	1000000	
-p057-t124	53	8	0	1000000	
-p057-t124	54	1	2473000000	1000000	
-p057-t124	54	2	2473000000	1000000	
-p057-t124	55	1	128000000	1000000	
-p057-t124	55	2	128000000	1000000	
-p057-t124	55	8	0	1000000	
-p057-t124	56	1	73000000	1000000	
-p057-t124	56	2	73000000	1000000	
-p057-t124	57	1	75000000	1000000	
-p057-t124	57	2	75000000	1000000	
-p057-t124	58	1	44000000	1000000	
-p057-t124	58	2	44000000	1000000	
+lieu	position	valeur	facteur	tags
+*	*			grandeur:cout unite:euro
+p049-t121	*			administration:robss
+p049-t121	*:1			etape:execution exercice:2023
+p049-t121	*:2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
+p049-t121	*:4			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
+p049-t121	0:*			categorie-exoneration:allegements-generaux
+p049-t121	1:*			dispositif:reduction-generale
+p049-t121	2:*			dispositif:baisse-taux-allocations-familiales
+p049-t121	3:*			dispositif:baisse-taux-allocations-familiales-regimes-speciaux
+p049-t121	4:*			dispositif:baisse-taux-maladie-travailleurs-independants
+p049-t121	5:*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
+p049-t121	6:*			dispositif:baisse-taux-maladie-6-points-regimes-speciaux
+p049-t121	7:*			dispositif:baisse-taux-maladie-6-points
+p049-t121	8:*			categorie-exoneration:exonerations-ciblees
+p049-t121	9:*			categorie-exoneration:exonerations-ciblees-compensees
+p049-t121	11:*			dispositif:apprentissage
+p049-t121	14:*			dispositif:deductions-heures-supplementaires
+p049-t121	15:*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p049-t121	16:*			dispositif:deduction-forfaitaire-service-a-la-personne
+p049-t121	17:*			dispositif:correspondants-locaux-de-presse
+p049-t121	18:*			dispositif:aide-a-domicile-particulier
+p049-t121	19:*			dispositif:aide-a-domicile-association-ou-entreprise
+p049-t121	20:*			dispositif:zfrr-zrr-employeurs
+p049-t121	21:*			dispositif:zfrr-zrr-organismes-d-interet-general
+p049-t121	22:*			dispositif:zones-france-ruralites-revitalisation
+p049-t121	23:*			dispositif:bassins-d-emploi-a-redynamiser
+p049-t121	24:*			dispositif:zones-de-restructuration-de-la-defense
+p049-t121	25:*			dispositif:structures-de-reinsertion
+p049-t121	26:*			dispositif:ateliers-et-chantiers-d-insertion
+p049-t121	28:*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p049-t121	30:*			dispositif:lodeom
+p049-t121	31:*			dispositif:travailleurs-independants-outre-mer
+p049-t121	32:*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
+p049-t121	34:*			dispositif:contribution-diffuseur-oeuvres-d-art
+p049-t121	35:*			dispositif:cotisations-vieillesse-artistes-auteurs
+p049-t121	37:*			dispositif:entreprises-maritimes
+p049-t121	39:*			dispositif:porteurs-de-presse
+p049-t121	41:*			dispositif:jeunes-entreprises-innovantes
+p049-t121	43:*			dispositif:jeunes-entreprises-universitaires
+p049-t121	45:*			dispositif:zones-franches-urbaines
+p049-t121	47:*			dispositif:arbitres-sportifs
+p049-t121	49:*			dispositif:medecins-cumul-emploi-retraite-zone-de-montagne
+p049-t121	0:1	65391000000	1000000	
+p049-t121	0:2	65876000000	1000000	
+p049-t121	0:4	66853000000	1000000	
+p049-t121	1:1	26842000000	1000000	
+p049-t121	1:2	26906000000	1000000	
+p049-t121	1:4	27464000000	1000000	
+p049-t121	2:1	9463000000	1000000	
+p049-t121	2:2	9747000000	1000000	
+p049-t121	2:4	9907000000	1000000	
+p049-t121	3:1	0	1000000	
+p049-t121	3:2	0	1000000	
+p049-t121	3:4	0	1000000	
+p049-t121	4:1	1244000000	1000000	
+p049-t121	4:2	1111000000	1000000	
+p049-t121	4:4	1138000000	1000000	
+p049-t121	5:1	844000000	1000000	
+p049-t121	5:2	825000000	1000000	
+p049-t121	5:4	838000000	1000000	
+p049-t121	6:1	286000000	1000000	
+p049-t121	6:2	283000000	1000000	
+p049-t121	6:4	281000000	1000000	
+p049-t121	7:1	26712000000	1000000	
+p049-t121	7:2	27004000000	1000000	
+p049-t121	7:4	27225000000	1000000	
+p049-t121	8:1	9150000000	1000000	
+p049-t121	8:2	9298000000	1000000	
+p049-t121	8:4	9597000000	1000000	
+p049-t121	9:1	6544000000	1000000	
+p049-t121	9:2	6701000000	1000000	
+p049-t121	9:4	6925000000	1000000	
+p049-t121	11:1	974000000	1000000	
+p049-t121	11:2	1091000000	1000000	
+p049-t121	11:4	1191000000	1000000	
+p049-t121	14:1	845000000	1000000	
+p049-t121	14:2	850000000	1000000	
+p049-t121	14:4	860000000	1000000	
+p049-t121	15:1	386000000	1000000	
+p049-t121	15:2	391000000	1000000	
+p049-t121	15:4	403000000	1000000	
+p049-t121	16:1	378000000	1000000	
+p049-t121	16:2	383000000	1000000	
+p049-t121	16:4	391000000	1000000	
+p049-t121	17:1	0	1000000	
+p049-t121	17:2	0	1000000	
+p049-t121	17:4	0	1000000	
+p049-t121	18:1	996000000	1000000	
+p049-t121	18:2	1019000000	1000000	
+p049-t121	18:4	1037000000	1000000	
+p049-t121	19:1	768000000	1000000	
+p049-t121	19:2	760000000	1000000	
+p049-t121	19:4	770000000	1000000	
+p049-t121	20:1	19000000	1000000	
+p049-t121	20:2	15000000	1000000	
+p049-t121	20:4	3000000	1000000	
+p049-t121	21:1	71000000	1000000	
+p049-t121	21:2	67000000	1000000	
+p049-t121	21:4	64000000	1000000	
+p049-t121	22:2	2000000	1000000	
+p049-t121	22:4	16000000	1000000	
+p049-t121	23:1	6000000	1000000	
+p049-t121	23:2	5000000	1000000	
+p049-t121	23:4	4000000	1000000	
+p049-t121	24:1	1000000	1000000	
+p049-t121	24:2	0	1000000	
+p049-t121	24:4	0	1000000	
+p049-t121	25:1	10000000	1000000	
+p049-t121	25:2	10000000	1000000	
+p049-t121	25:4	10000000	1000000	
+p049-t121	26:1	14000000	1000000	
+p049-t121	26:2	15000000	1000000	
+p049-t121	26:4	15000000	1000000	
+p049-t121	28:1	387000000	1000000	
+p049-t121	28:2	398000000	1000000	
+p049-t121	28:4	414000000	1000000	
+p049-t121	30:1	1012000000	1000000	
+p049-t121	30:2	1030000000	1000000	
+p049-t121	30:4	1061000000	1000000	
+p049-t121	31:1	205000000	1000000	
+p049-t121	31:2	217000000	1000000	
+p049-t121	31:4	224000000	1000000	
+p049-t121	32:1	44000000	1000000	
+p049-t121	32:2	44000000	1000000	
+p049-t121	32:4	46000000	1000000	
+p049-t121	34:1	6000000	1000000	
+p049-t121	34:2	8000000	1000000	
+p049-t121	34:4	8000000	1000000	
+p049-t121	35:1	24000000	1000000	
+p049-t121	35:2	31000000	1000000	
+p049-t121	35:4	33000000	1000000	
+p049-t121	37:1	89000000	1000000	
+p049-t121	37:2	78000000	1000000	
+p049-t121	37:4	80000000	1000000	
+p049-t121	39:1	10000000	1000000	
+p049-t121	39:2	11000000	1000000	
+p049-t121	39:4	12000000	1000000	
+p049-t121	41:1	267000000	1000000	
+p049-t121	41:2	270000000	1000000	
+p049-t121	41:4	278000000	1000000	
+p049-t121	43:1	3000000	1000000	
+p049-t121	43:2	3000000	1000000	
+p049-t121	43:4	3000000	1000000	
+p049-t121	45:1	4000000	1000000	
+p049-t121	45:2	3000000	1000000	
+p049-t121	45:4	2000000	1000000	
+p049-t121	47:1	1000000	1000000	
+p049-t121	47:2	1000000	1000000	
+p049-t121	47:4	1000000	1000000	
+p049-t121	49:1	0	1000000	
+p049-t121	49:2	0	1000000	
+p049-t121	49:4	0	1000000	
+p049-t121	50:1	25702700	1000000	dispositif:medecins-cumul-emploi-retraite-cotisation-vieillesse
+p050-t108	*			administration:robss
+p050-t108	*:1			etape:execution exercice:2023
+p050-t108	*:2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
+p050-t108	*:4			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
+p050-t108	0:*			categorie-exoneration:exonerations-non-compensees
+p050-t108	1:*			dispositif:heures-supplementaires-part-salariale
+p050-t108	2:*			dispositif:stagiaires-en-milieu-professionnel
+p050-t108	3:*			dispositif:cui-cae-secteur-public
+p050-t108	4:*			dispositif:contrat-de-securisation-professionnelle
+p050-t108	5:*			dispositif:jeunes-chefs-d-exploitation-agricole
+p050-t108	0:1	2606000000	1000000	
+p050-t108	0:2	2597000000	1000000	
+p050-t108	0:4	2673000000	1000000	
+p050-t108	1:1	2277000000	1000000	
+p050-t108	1:2	2378000000	1000000	
+p050-t108	1:4	2473000000	1000000	
+p050-t108	2:1	122000000	1000000	
+p050-t108	2:2	124000000	1000000	
+p050-t108	2:4	128000000	1000000	
+p050-t108	3:1	108000000	1000000	
+p050-t108	3:2	91000000	1000000	
+p050-t108	3:4	73000000	1000000	
+p050-t108	4:1	56000000	1000000	
+p050-t108	4:2	73000000	1000000	
+p050-t108	4:4	75000000	1000000	
+p050-t108	5:1	44000000	1000000	
+p050-t108	5:2	45000000	1000000	
+p050-t108	5:4	44000000	1000000	
+p056-t165	*			administration:asso-hors-robss
+p056-t165	*:1			etape:execution exercice:2023
+p056-t165	*:2			edition:2025 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
+p056-t165	*:3			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
+p056-t165	0:*			categorie-exoneration:allegements-generaux
+p056-t165	1:*			dispositif:reduction-generale
+p056-t165	2:*			categorie-exoneration:exonerations-ciblees
+p056-t165	3:*			categorie-exoneration:exonerations-ciblees-compensees
+p056-t165	5:*			dispositif:apprentissage
+p056-t165	8:*			dispositif:aide-a-domicile-association-ou-entreprise
+p056-t165	10:*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p056-t165	12:*			dispositif:lodeom
+p056-t165	13:*			dispositif:travailleurs-independants-outre-mer
+p056-t165	15:*			dispositif:entreprises-maritimes
+p056-t165	0:1	12706000000	1000000	
+p056-t165	0:2	12816000000	1000000	
+p056-t165	0:3	13152000000	1000000	
+p056-t165	1:1	12706000000	1000000	
+p056-t165	1:2	12816000000	1000000	
+p056-t165	1:3	13152000000	1000000	
+p056-t165	2:1	1395000000	1000000	
+p056-t165	2:2	1477000000	1000000	
+p056-t165	2:3	1520000000	1000000	
+p056-t165	3:1	1395000000	1000000	
+p056-t165	3:2	1477000000	1000000	
+p056-t165	3:3	1520000000	1000000	
+p056-t165	5:1	459000000	1000000	
+p056-t165	5:2	473000000	1000000	
+p056-t165	5:3	486000000	1000000	
+p056-t165	8:1	298000000	1000000	
+p056-t165	8:2	329000000	1000000	
+p056-t165	8:3	337000000	1000000	
+p056-t165	10:1	177000000	1000000	
+p056-t165	10:2	182000000	1000000	
+p056-t165	10:3	189000000	1000000	
+p056-t165	12:1	444000000	1000000	
+p056-t165	12:2	474000000	1000000	
+p056-t165	12:3	488000000	1000000	
+p056-t165	13:1	3000000	1000000	
+p056-t165	13:2	4000000	1000000	
+p056-t165	13:3	4000000	1000000	
+p056-t165	15:1	14000000	1000000	
+p056-t165	15:2	16000000	1000000	
+p056-t165	15:3	16000000	1000000	
+p057-t124	*			edition:2025 exercice:2025 publication:plfss scenario:tendanciel statut:prevision
+p057-t124	*:1			administration:securite-sociale
+p057-t124	*:2			administration:robss
+p057-t124	*:8			administration:asso-hors-robss
+p057-t124	0:*			categorie-exoneration:allegements-generaux
+p057-t124	1:*			dispositif:reduction-generale
+p057-t124	2:*			dispositif:baisse-taux-allocations-familiales
+p057-t124	3:*			dispositif:baisse-taux-allocations-familiales-regimes-speciaux
+p057-t124	4:*			dispositif:baisse-taux-maladie-travailleurs-independants
+p057-t124	5:*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
+p057-t124	6:*			dispositif:baisse-taux-maladie-6-points-regimes-speciaux
+p057-t124	7:*			dispositif:baisse-taux-maladie-6-points
+p057-t124	8:*			categorie-exoneration:exonerations-ciblees
+p057-t124	9:*			categorie-exoneration:exonerations-ciblees-compensees
+p057-t124	11:*			dispositif:apprentissage
+p057-t124	14:*			dispositif:deductions-heures-supplementaires
+p057-t124	15:*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p057-t124	16:*			dispositif:deduction-forfaitaire-service-a-la-personne
+p057-t124	17:*			dispositif:correspondants-locaux-de-presse
+p057-t124	18:*			dispositif:aide-a-domicile-particulier
+p057-t124	19:*			dispositif:aide-a-domicile-association-ou-entreprise
+p057-t124	20:*			dispositif:zfrr-zrr-employeurs
+p057-t124	21:*			dispositif:zfrr-zrr-organismes-d-interet-general
+p057-t124	22:*			dispositif:zones-france-ruralites-revitalisation
+p057-t124	23:*			dispositif:bassins-d-emploi-a-redynamiser
+p057-t124	24:*			dispositif:zones-de-restructuration-de-la-defense
+p057-t124	25:*			dispositif:structures-de-reinsertion
+p057-t124	26:*			dispositif:ateliers-et-chantiers-d-insertion
+p057-t124	28:*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p057-t124	30:*			dispositif:lodeom
+p057-t124	31:*			dispositif:travailleurs-independants-outre-mer
+p057-t124	32:*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
+p057-t124	34:*			dispositif:contribution-diffuseur-oeuvres-d-art
+p057-t124	35:*			dispositif:cotisations-vieillesse-artistes-auteurs
+p057-t124	37:*			dispositif:entreprises-maritimes
+p057-t124	39:*			dispositif:porteurs-de-presse
+p057-t124	41:*			dispositif:jeunes-entreprises-innovantes
+p057-t124	43:*			dispositif:jeunes-entreprises-universitaires
+p057-t124	45:*			dispositif:zones-franches-urbaines
+p057-t124	49:*			dispositif:arbitres-sportifs
+p057-t124	51:*			dispositif:medecins-cumul-emploi-retraite-zone-de-montagne
+p057-t124	53:*			categorie-exoneration:exonerations-non-compensees
+p057-t124	54:*			dispositif:heures-supplementaires-part-salariale
+p057-t124	55:*			dispositif:stagiaires-en-milieu-professionnel
+p057-t124	56:*			dispositif:cui-cae-secteur-public
+p057-t124	57:*			dispositif:contrat-de-securisation-professionnelle
+p057-t124	58:*			dispositif:jeunes-chefs-d-exploitation-agricole
+p057-t124	0:1	80005000000	1000000	
+p057-t124	0:2	66853000000	1000000	
+p057-t124	0:8	13152000000	1000000	
+p057-t124	1:1	40616000000	1000000	
+p057-t124	1:2	27464000000	1000000	
+p057-t124	1:8	13152000000	1000000	
+p057-t124	2:1	9907000000	1000000	
+p057-t124	2:2	9907000000	1000000	
+p057-t124	3:1	0	1000000	
+p057-t124	3:2	0	1000000	
+p057-t124	4:1	1138000000	1000000	
+p057-t124	4:2	1138000000	1000000	
+p057-t124	5:1	838000000	1000000	
+p057-t124	5:2	838000000	1000000	
+p057-t124	6:1	281000000	1000000	
+p057-t124	6:2	281000000	1000000	
+p057-t124	7:1	27225000000	1000000	
+p057-t124	7:2	27225000000	1000000	
+p057-t124	8:1	11237000000	1000000	
+p057-t124	8:2	9716000000	1000000	
+p057-t124	8:8	1520000000	1000000	
+p057-t124	9:1	8445000000	1000000	
+p057-t124	9:2	6925000000	1000000	
+p057-t124	9:8	1520000000	1000000	
+p057-t124	11:1	1677000000	1000000	
+p057-t124	11:2	1191000000	1000000	
+p057-t124	11:8	486000000	1000000	
+p057-t124	14:1	860000000	1000000	
+p057-t124	14:2	860000000	1000000	
+p057-t124	15:1	403000000	1000000	
+p057-t124	15:2	403000000	1000000	
+p057-t124	16:1	391000000	1000000	
+p057-t124	16:2	391000000	1000000	
+p057-t124	17:1	0	1000000	
+p057-t124	17:2	0	1000000	
+p057-t124	18:1	1037000000	1000000	
+p057-t124	18:2	1037000000	1000000	
+p057-t124	19:1	1107000000	1000000	
+p057-t124	19:2	770000000	1000000	
+p057-t124	19:8	337000000	1000000	
+p057-t124	20:1	3000000	1000000	
+p057-t124	20:2	3000000	1000000	
+p057-t124	21:1	64000000	1000000	
+p057-t124	21:2	64000000	1000000	
+p057-t124	22:1	16000000	1000000	
+p057-t124	22:2	16000000	1000000	
+p057-t124	23:1	4000000	1000000	
+p057-t124	23:2	4000000	1000000	
+p057-t124	23:8	0	1000000	
+p057-t124	24:1	0	1000000	
+p057-t124	24:2	0	1000000	
+p057-t124	25:1	10000000	1000000	
+p057-t124	25:2	10000000	1000000	
+p057-t124	26:1	15000000	1000000	
+p057-t124	26:2	15000000	1000000	
+p057-t124	28:1	603000000	1000000	
+p057-t124	28:2	414000000	1000000	
+p057-t124	28:8	189000000	1000000	
+p057-t124	30:1	1549000000	1000000	
+p057-t124	30:2	1061000000	1000000	
+p057-t124	30:8	488000000	1000000	
+p057-t124	31:1	228000000	1000000	
+p057-t124	31:2	224000000	1000000	
+p057-t124	31:8	4000000	1000000	
+p057-t124	32:1	46000000	1000000	
+p057-t124	32:2	46000000	1000000	
+p057-t124	34:1	8000000	1000000	
+p057-t124	34:2	8000000	1000000	
+p057-t124	35:1	33000000	1000000	
+p057-t124	35:2	33000000	1000000	
+p057-t124	37:1	97000000	1000000	
+p057-t124	37:2	80000000	1000000	
+p057-t124	37:8	16000000	1000000	
+p057-t124	39:1	12000000	1000000	
+p057-t124	39:2	12000000	1000000	
+p057-t124	41:1	278000000	1000000	
+p057-t124	41:2	278000000	1000000	
+p057-t124	43:1	3000000	1000000	
+p057-t124	43:2	3000000	1000000	
+p057-t124	45:1	2000000	1000000	
+p057-t124	45:2	2000000	1000000	
+p057-t124	45:8	0	1000000	
+p057-t124	49:1	1000000	1000000	
+p057-t124	49:2	1000000	1000000	
+p057-t124	49:8	0	1000000	
+p057-t124	51:1	0	1000000	
+p057-t124	51:2	0	1000000	
+p057-t124	53:1	2792000000	1000000	
+p057-t124	53:2	2792000000	1000000	
+p057-t124	53:8	0	1000000	
+p057-t124	54:1	2473000000	1000000	
+p057-t124	54:2	2473000000	1000000	
+p057-t124	55:1	128000000	1000000	
+p057-t124	55:2	128000000	1000000	
+p057-t124	55:8	0	1000000	
+p057-t124	56:1	73000000	1000000	
+p057-t124	56:2	73000000	1000000	
+p057-t124	57:1	75000000	1000000	
+p057-t124	57:2	75000000	1000000	
+p057-t124	58:1	44000000	1000000	
+p057-t124	58:2	44000000	1000000	

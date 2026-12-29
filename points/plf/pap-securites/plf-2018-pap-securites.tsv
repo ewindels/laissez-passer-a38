@@ -1,13 +1,13 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p131-t378	*	*			mission:securites point-de-vue:citoyen programme:p207 publication:plf unite:nombre
-p131-t378	*	2			edition:2018 exercice:2015 statut:realisation
-p131-t378	*	3			edition:2018 exercice:2016 statut:realisation
-p131-t378	*	4			edition:2017 exercice:2017 statut:prevision
-p131-t378	0	*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
-p131-t378	1	*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
-p131-t378	0	2	3461		
-p131-t378	0	3	3477		
-p131-t378	0	4	3350		
-p131-t378	1	2	155		
-p131-t378	1	3	178		
-p131-t378	1	4	140		
+lieu	position	valeur	facteur	tags
+p131-t378	*			mission:securites point-de-vue:citoyen programme:p207 publication:plf unite:nombre
+p131-t378	*:2			edition:2018 exercice:2015 statut:realisation
+p131-t378	*:3			edition:2018 exercice:2016 statut:realisation
+p131-t378	*:4			edition:2017 exercice:2017 statut:prevision
+p131-t378	0:*			indicateur:nombre-annuel-des-tues-sur-les-routes-france-metropolitaine
+p131-t378	1:*			indicateur:nombre-annuel-des-tues-sur-les-routes-departements-d-outre-mer
+p131-t378	0:2	3461		
+p131-t378	0:3	3477		
+p131-t378	0:4	3350		
+p131-t378	1:2	155		
+p131-t378	1:3	178		
+p131-t378	1:4	140		

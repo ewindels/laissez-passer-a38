@@ -1,25 +1,25 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p016-t306	*	*			edition:2023 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
-p016-t306	*	1			performance-energetique:a
-p016-t306	*	2			performance-energetique:b
-p016-t306	*	3			performance-energetique:c
-p016-t306	*	4			performance-energetique:d
-p016-t306	*	5			performance-energetique:e
-p016-t306	*	6			performance-energetique:f
-p016-t306	*	7			performance-energetique:g
-p016-t306	0	*			unite:logement
-p016-t306	1	*			calcul:part
-p016-t306	0	1	534000	1000	
-p016-t306	0	2	1075000	1000	
-p016-t306	0	3	8052000	1000	
-p016-t306	0	4	11564000	1000	
-p016-t306	0	5	8283000	1000	
-p016-t306	0	6	4169000	1000	
-p016-t306	0	7	2989000	1000	
-p016-t306	1	1	1.5		
-p016-t306	1	2	2.9		
-p016-t306	1	3	22		
-p016-t306	1	4	31.5		
-p016-t306	1	5	22.6		
-p016-t306	1	6	11.4		
-p016-t306	1	7	8.2		
+lieu	position	valeur	facteur	tags
+p016-t306	*			edition:2023 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p016-t306	*:1			performance-energetique:a
+p016-t306	*:2			performance-energetique:b
+p016-t306	*:3			performance-energetique:c
+p016-t306	*:4			performance-energetique:d
+p016-t306	*:5			performance-energetique:e
+p016-t306	*:6			performance-energetique:f
+p016-t306	*:7			performance-energetique:g
+p016-t306	0:*			unite:logement
+p016-t306	1:*			calcul:part
+p016-t306	0:1	534000	1000	
+p016-t306	0:2	1075000	1000	
+p016-t306	0:3	8052000	1000	
+p016-t306	0:4	11564000	1000	
+p016-t306	0:5	8283000	1000	
+p016-t306	0:6	4169000	1000	
+p016-t306	0:7	2989000	1000	
+p016-t306	1:1	1.5		
+p016-t306	1:2	2.9		
+p016-t306	1:3	22		
+p016-t306	1:4	31.5		
+p016-t306	1:5	22.6		
+p016-t306	1:6	11.4		
+p016-t306	1:7	8.2		

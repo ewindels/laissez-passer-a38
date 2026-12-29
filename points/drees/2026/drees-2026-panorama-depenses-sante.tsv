@@ -1,525 +1,525 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p108-t345	*	1			exercice:2015
-p108-t345	*	2			exercice:2021
-p108-t345	*	3			exercice:2022
-p108-t345	*	4			exercice:2023
-p108-t345	*	5			exercice:2024
-p108-t345	*	6			exercice:2025
-p108-t345	*	7			calcul:evolution exercice:2025 grandeur:depense
-p108-t345	*	8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024
-p108-t345	*	9			calcul:part exercice:2025 grandeur:consommation
-p108-t345	0	*			soin:soins-et-protheses-dentaires
-p108-t345	1	*			soin:honoraires-dentaires
-p108-t345	2	*			soin:honoraires-des-chirurgiens-dentistes
-p108-t345	3	*			soin:honoraires-des-orthodontistes
-p108-t345	4	*			soin:honoraires-des-medecins-specialistes-des-soins-dentaires
-p108-t345	5	*			soin:contrats-des-soins-dentaires
-p108-t345	6	*			soin:prise-en-charge-des-cotisations-des-soins-dentaires
-p108-t345	7	*			calcul:evolution grandeur:depense soin:soins-et-protheses-dentaires
-p108-t345	8	*			calcul:evolution grandeur:volume soin:soins-et-protheses-dentaires
-p108-t345	9	*			calcul:evolution grandeur:prix soin:soins-et-protheses-dentaires
-p108-t345	10	*			soin:prevention-dentaire
-p108-t345	0	1	12081000000	1000000	grandeur:depense unite:euro
-p108-t345	0	2	14386000000	1000000	grandeur:depense unite:euro
-p108-t345	0	3	14811000000	1000000	grandeur:depense unite:euro
-p108-t345	0	4	15464000000	1000000	grandeur:depense unite:euro
-p108-t345	0	5	15961000000	1000000	grandeur:depense unite:euro
-p108-t345	0	6	16365000000	1000000	grandeur:depense unite:euro
-p108-t345	0	7	2.5		
-p108-t345	0	8	3.1		
-p108-t345	0	9	100		
-p108-t345	1	1	11712000000	1000000	grandeur:depense unite:euro
-p108-t345	1	2	13959000000	1000000	grandeur:depense unite:euro
-p108-t345	1	3	14300000000	1000000	grandeur:depense unite:euro
-p108-t345	1	4	14948000000	1000000	grandeur:depense unite:euro
-p108-t345	1	5	15374000000	1000000	grandeur:depense unite:euro
-p108-t345	1	6	15819000000	1000000	grandeur:depense unite:euro
-p108-t345	1	7	2.9		
-p108-t345	1	8	3.1		
-p108-t345	1	9	96.7		
-p108-t345	2	2	12086000000	1000000	grandeur:depense unite:euro
-p108-t345	2	3	12377000000	1000000	grandeur:depense unite:euro
-p108-t345	2	4	12957000000	1000000	grandeur:depense unite:euro
-p108-t345	2	5	13334000000	1000000	grandeur:depense unite:euro
-p108-t345	2	6	13776000000	1000000	grandeur:depense unite:euro
-p108-t345	2	7	3.3		
-p108-t345	2	9	84.2		
-p108-t345	3	2	1689000000	1000000	grandeur:depense unite:euro
-p108-t345	3	3	1743000000	1000000	grandeur:depense unite:euro
-p108-t345	3	4	1804000000	1000000	grandeur:depense unite:euro
-p108-t345	3	5	1854000000	1000000	grandeur:depense unite:euro
-p108-t345	3	6	1852000000	1000000	grandeur:depense unite:euro
-p108-t345	3	7	-0.1		
-p108-t345	3	9	11.3		
-p108-t345	4	1	155000000	1000000	grandeur:depense unite:euro
-p108-t345	4	2	185000000	1000000	grandeur:depense unite:euro
-p108-t345	4	3	181000000	1000000	grandeur:depense unite:euro
-p108-t345	4	4	187000000	1000000	grandeur:depense unite:euro
-p108-t345	4	5	187000000	1000000	grandeur:depense unite:euro
-p108-t345	4	6	190000000	1000000	grandeur:depense unite:euro
-p108-t345	4	7	1.7		
-p108-t345	4	8	2.1		
-p108-t345	4	9	1.2		
-p108-t345	5	1	41000000	1000000	grandeur:depense unite:euro
-p108-t345	5	2	91000000	1000000	grandeur:depense unite:euro
-p108-t345	5	3	128000000	1000000	grandeur:depense unite:euro
-p108-t345	5	4	157000000	1000000	grandeur:depense unite:euro
-p108-t345	5	5	195000000	1000000	grandeur:depense unite:euro
-p108-t345	5	6	141000000	1000000	grandeur:depense unite:euro
-p108-t345	5	7	-27.8		
-p108-t345	5	8	18.9		
-p108-t345	5	9	0.9		
-p108-t345	6	1	327000000	1000000	grandeur:depense unite:euro
-p108-t345	6	2	336000000	1000000	grandeur:depense unite:euro
-p108-t345	6	3	382000000	1000000	grandeur:depense unite:euro
-p108-t345	6	4	359000000	1000000	grandeur:depense unite:euro
-p108-t345	6	5	391000000	1000000	grandeur:depense unite:euro
-p108-t345	6	6	405000000	1000000	grandeur:depense unite:euro
-p108-t345	6	7	3.4		
-p108-t345	6	8	2		
-p108-t345	6	9	2.5		
-p108-t345	7	1	1.5		
-p108-t345	7	2	16.9		
-p108-t345	7	3	3		
-p108-t345	7	4	4.4		
-p108-t345	7	5	3.2		
-p108-t345	7	6	2.5		
-p108-t345	8	1	0.4		
-p108-t345	8	2	16.4		
-p108-t345	8	3	1.7		
-p108-t345	8	4	3.6		
-p108-t345	8	5	1.9		
-p108-t345	8	6	-0.2		
-p108-t345	9	1	1.1		
-p108-t345	9	2	0.4		
-p108-t345	9	3	1.2		
-p108-t345	9	4	0.8		
-p108-t345	9	5	1.3		
-p108-t345	9	6	2.7		
-p108-t345	10	1	92000000	1000000	grandeur:depense unite:euro
-p108-t345	10	2	145000000	1000000	grandeur:depense unite:euro
-p108-t345	10	3	136000000	1000000	grandeur:depense unite:euro
-p108-t345	10	4	146000000	1000000	grandeur:depense unite:euro
-p108-t345	10	5	165000000	1000000	grandeur:depense unite:euro
-p108-t345	10	6	147000000	1000000	grandeur:depense unite:euro
-p108-t345	10	7	-10.9		
-p108-t345	10	8	6.7		
-p110-t091	*	1			exercice:2021 grandeur:depense unite:euro
-p110-t091	*	2			exercice:2022 grandeur:depense unite:euro
-p110-t091	*	3			exercice:2023 grandeur:depense unite:euro
-p110-t091	*	4			exercice:2024 grandeur:depense unite:euro
-p110-t091	*	5			exercice:2025 grandeur:depense unite:euro
-p110-t091	*	6			calcul:evolution exercice:2025 grandeur:depense
-p110-t091	*	7			calcul:part exercice:2025 grandeur:honoraires
-p110-t091	0	*			soin:honoraires-dentaires
-p110-t091	1	*			soin:soins-conservateurs-radiologie-et-non-remboursables
-p110-t091	2	*			soin:protheses-dentaires
-p110-t091	3	*			panier:100-pour-cent-sante soin:protheses-dentaires
-p110-t091	4	*			panier:tarifs-maitrises soin:protheses-dentaires
-p110-t091	5	*			panier:tarifs-libres soin:protheses-dentaires
-p110-t091	6	*			soin:orthodontie-remboursable
-p110-t091	0	1	13959000000	1000000	
-p110-t091	0	2	14300000000	1000000	
-p110-t091	0	3	14948000000	1000000	
-p110-t091	0	4	15374000000	1000000	
-p110-t091	0	5	15819000000	1000000	
-p110-t091	0	6	2.9		
-p110-t091	0	7	100		
-p110-t091	1	1	4579000000	1000000	
-p110-t091	1	2	4758000000	1000000	
-p110-t091	1	3	5058000000	1000000	
-p110-t091	1	4	5289000000	1000000	
-p110-t091	1	5	5592000000	1000000	
-p110-t091	1	6	5.7		
-p110-t091	1	7	35.4		
-p110-t091	2	1	7493000000	1000000	
-p110-t091	2	2	7542000000	1000000	
-p110-t091	2	3	7762000000	1000000	
-p110-t091	2	4	7841000000	1000000	
-p110-t091	2	5	7939000000	1000000	
-p110-t091	2	6	1.3		
-p110-t091	2	7	50.2		
-p110-t091	3	1	3535000000	1000000	
-p110-t091	3	2	3553000000	1000000	
-p110-t091	3	3	3655000000	1000000	
-p110-t091	3	4	3726000000	1000000	
-p110-t091	3	5	3803000000	1000000	
-p110-t091	3	6	2.1		
-p110-t091	3	7	24		
-p110-t091	4	1	1972000000	1000000	
-p110-t091	4	2	1983000000	1000000	
-p110-t091	4	3	2030000000	1000000	
-p110-t091	4	4	2048000000	1000000	
-p110-t091	4	5	2064000000	1000000	
-p110-t091	4	6	0.7		
-p110-t091	4	7	13		
-p110-t091	5	1	1987000000	1000000	
-p110-t091	5	2	2006000000	1000000	
-p110-t091	5	3	2076000000	1000000	
-p110-t091	5	4	2067000000	1000000	
-p110-t091	5	5	2072000000	1000000	
-p110-t091	5	6	0.3		
-p110-t091	5	7	13.1		
-p110-t091	6	1	1887000000	1000000	
-p110-t091	6	2	2001000000	1000000	
-p110-t091	6	3	2128000000	1000000	
-p110-t091	6	4	2245000000	1000000	
-p110-t091	6	5	2287000000	1000000	
-p110-t091	6	6	1.9		
-p110-t091	6	7	14.5		
-p113-t512	*	*			exercice:2025 grandeur:depense
-p113-t512	*	1			soin:soins-et-protheses-dentaires unite:euro
-p113-t512	*	2			calcul:part soin:soins-et-protheses-dentaires
-p113-t512	*	3			soin:soins-dentaires-hors-protheses unite:euro
-p113-t512	*	4			calcul:part soin:soins-dentaires-hors-protheses
-p113-t512	*	5			soin:protheses-dentaires unite:euro
-p113-t512	*	6			calcul:part soin:protheses-dentaires
-p113-t512	0	*			financeur:securite-sociale
-p113-t512	1	*			financeur:administrations-publiques
-p113-t512	2	*			financeur:organismes-complementaires
-p113-t512	3	*			financeur:menages
-p113-t512	0	1	6456000000	1000000	
-p113-t512	0	2	39.5		
-p113-t512	0	3	4403000000	1000000	
-p113-t512	0	4	52.3		
-p113-t512	0	5	2053000000	1000000	
-p113-t512	0	6	25.9		
-p113-t512	1	1	37000000	1000000	
-p113-t512	1	2	0.2		
-p113-t512	1	3	34000000	1000000	
-p113-t512	1	4	0.4		
-p113-t512	1	5	3000000	1000000	
-p113-t512	1	6	0		
-p113-t512	2	1	7483000000	1000000	
-p113-t512	2	2	45.7		
-p113-t512	2	3	2603000000	1000000	
-p113-t512	2	4	30.9		
-p113-t512	2	5	4880000000	1000000	
-p113-t512	2	6	61.5		
-p113-t512	3	1	2389000000	1000000	
-p113-t512	3	2	14.6		
-p113-t512	3	3	1386000000	1000000	
-p113-t512	3	4	16.4		
-p113-t512	3	5	1003000000	1000000	
-p113-t512	3	6	12.6		
-p113-t512	4	1	16365000000	1000000	
-p113-t512	4	2	100		
-p113-t512	4	3	8426000000	1000000	
-p113-t512	4	4	100		
-p113-t512	4	5	7939000000	1000000	
-p113-t512	4	6	100		
-p114-t104	*	*			exercice:2025 grandeur:depense soin:protheses-dentaires
-p114-t104	*	1			panier:100-pour-cent-sante unite:euro
-p114-t104	*	2			calcul:part panier:100-pour-cent-sante
-p114-t104	*	3			panier:tarifs-maitrises unite:euro
-p114-t104	*	4			calcul:part panier:tarifs-maitrises
-p114-t104	*	5			panier:tarifs-libres unite:euro
-p114-t104	*	6			calcul:part panier:tarifs-libres
-p114-t104	0	*			financeur:securite-sociale
-p114-t104	1	*			financeur:complementaire-sante-solidaire
-p114-t104	2	*			financeur:administrations-publiques
-p114-t104	3	*			financeur:organismes-complementaires
-p114-t104	4	*			financeur:menages
-p114-t104	0	1	1392000000	1000000	
-p114-t104	0	2	36.6		
-p114-t104	0	3	419000000	1000000	
-p114-t104	0	4	20.3		
-p114-t104	0	5	242000000	1000000	
-p114-t104	0	6	11.7		
-p114-t104	1	1	759000000	1000000	
-p114-t104	1	2	20		
-p114-t104	2	1	2000000	1000000	
-p114-t104	2	2	0.1		
-p114-t104	2	3	1000000	1000000	
-p114-t104	2	4	0		
-p114-t104	2	5	0	1000000	
-p114-t104	2	6	0		
-p114-t104	3	1	2409000000	1000000	
-p114-t104	3	2	63.3		
-p114-t104	3	3	959000000	1000000	
-p114-t104	3	4	46.5		
-p114-t104	3	5	1511000000	1000000	
-p114-t104	3	6	72.9		
-p114-t104	4	1	0	1000000	
-p114-t104	4	2	0		
-p114-t104	4	3	684000000	1000000	
-p114-t104	4	4	33.1		
-p114-t104	4	5	319000000	1000000	
-p114-t104	4	6	15.4		
-p114-t104	5	1	3803000000	1000000	
-p114-t104	5	2	100		
-p114-t104	5	3	2064000000	1000000	
-p114-t104	5	4	100		
-p114-t104	5	5	2072000000	1000000	
-p114-t104	5	6	100		
-p154-t096	*	1			exercice:2015
-p154-t096	*	2			exercice:2021
-p154-t096	*	3			exercice:2022
-p154-t096	*	4			exercice:2023
-p154-t096	*	5			exercice:2024
-p154-t096	*	6			exercice:2025
-p154-t096	*	7			calcul:evolution exercice:2025 grandeur:depense
-p154-t096	*	8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024
-p154-t096	*	9			calcul:part exercice:2025 grandeur:consommation
-p154-t096	0	*			soin:optique-medicale
-p154-t096	1	*			panier:100-pour-cent-sante soin:optique-medicale
-p154-t096	2	*			soin:verres
-p154-t096	3	*			panier:100-pour-cent-sante soin:verres
-p154-t096	4	*			panier:tarifs-libres soin:verres
-p154-t096	5	*			soin:montures
-p154-t096	6	*			panier:100-pour-cent-sante soin:montures
-p154-t096	7	*			panier:tarifs-libres soin:montures
-p154-t096	8	*			soin:lentilles-correctrices
-p154-t096	9	*			calcul:evolution grandeur:depense soin:optique-medicale
-p154-t096	10	*			calcul:evolution grandeur:volume soin:optique-medicale
-p154-t096	11	*			calcul:evolution grandeur:prix soin:optique-medicale
-p154-t096	0	1	6598000000	1000000	grandeur:depense unite:euro
-p154-t096	0	2	7568000000	1000000	grandeur:depense unite:euro
-p154-t096	0	3	7590000000	1000000	grandeur:depense unite:euro
-p154-t096	0	4	8021000000	1000000	grandeur:depense unite:euro
-p154-t096	0	5	8255000000	1000000	grandeur:depense unite:euro
-p154-t096	0	6	8331000000	1000000	grandeur:depense unite:euro
-p154-t096	0	7	0.9		
-p154-t096	0	8	2.5		
-p154-t096	0	9	100		
-p154-t096	1	2	356000000	1000000	grandeur:depense unite:euro
-p154-t096	1	3	383000000	1000000	grandeur:depense unite:euro
-p154-t096	1	4	427000000	1000000	grandeur:depense unite:euro
-p154-t096	1	5	458000000	1000000	grandeur:depense unite:euro
-p154-t096	1	6	482000000	1000000	grandeur:depense unite:euro
-p154-t096	1	7	5.3		
-p154-t096	1	9	5.8		
-p154-t096	2	1	4097000000	1000000	grandeur:depense unite:euro
-p154-t096	2	2	4871000000	1000000	grandeur:depense unite:euro
-p154-t096	2	3	4892000000	1000000	grandeur:depense unite:euro
-p154-t096	2	4	5155000000	1000000	grandeur:depense unite:euro
-p154-t096	2	5	5303000000	1000000	grandeur:depense unite:euro
-p154-t096	2	6	5363000000	1000000	grandeur:depense unite:euro
-p154-t096	2	7	1.1		
-p154-t096	2	8	2.9		
-p154-t096	2	9	64.4		
-p154-t096	3	2	291000000	1000000	grandeur:depense unite:euro
-p154-t096	3	3	313000000	1000000	grandeur:depense unite:euro
-p154-t096	3	4	350000000	1000000	grandeur:depense unite:euro
-p154-t096	3	5	376000000	1000000	grandeur:depense unite:euro
-p154-t096	3	6	396000000	1000000	grandeur:depense unite:euro
-p154-t096	3	7	5.2		
-p154-t096	3	9	4.7		
-p154-t096	4	1	4097000000	1000000	grandeur:depense unite:euro
-p154-t096	4	2	4580000000	1000000	grandeur:depense unite:euro
-p154-t096	4	3	4579000000	1000000	grandeur:depense unite:euro
-p154-t096	4	4	4805000000	1000000	grandeur:depense unite:euro
-p154-t096	4	5	4927000000	1000000	grandeur:depense unite:euro
-p154-t096	4	6	4967000000	1000000	grandeur:depense unite:euro
-p154-t096	4	7	0.8		
-p154-t096	4	8	2.1		
-p154-t096	4	9	59.6		
-p154-t096	5	1	1813000000	1000000	grandeur:depense unite:euro
-p154-t096	5	2	1916000000	1000000	grandeur:depense unite:euro
-p154-t096	5	3	1890000000	1000000	grandeur:depense unite:euro
-p154-t096	5	4	2011000000	1000000	grandeur:depense unite:euro
-p154-t096	5	5	2074000000	1000000	grandeur:depense unite:euro
-p154-t096	5	6	2084000000	1000000	grandeur:depense unite:euro
-p154-t096	5	7	0.4		
-p154-t096	5	8	1.5		
-p154-t096	5	9	25		
-p154-t096	6	2	65000000	1000000	grandeur:depense unite:euro
-p154-t096	6	3	70000000	1000000	grandeur:depense unite:euro
-p154-t096	6	4	77000000	1000000	grandeur:depense unite:euro
-p154-t096	6	5	82000000	1000000	grandeur:depense unite:euro
-p154-t096	6	6	87000000	1000000	grandeur:depense unite:euro
-p154-t096	6	7	5.3		
-p154-t096	6	9	1		
-p154-t096	7	1	1813000000	1000000	grandeur:depense unite:euro
-p154-t096	7	2	1851000000	1000000	grandeur:depense unite:euro
-p154-t096	7	3	1820000000	1000000	grandeur:depense unite:euro
-p154-t096	7	4	1934000000	1000000	grandeur:depense unite:euro
-p154-t096	7	5	1992000000	1000000	grandeur:depense unite:euro
-p154-t096	7	6	1997000000	1000000	grandeur:depense unite:euro
-p154-t096	7	7	0.2		
-p154-t096	7	8	1.1		
-p154-t096	7	9	24		
-p154-t096	8	1	688000000	1000000	grandeur:depense unite:euro
-p154-t096	8	2	781000000	1000000	grandeur:depense unite:euro
-p154-t096	8	3	808000000	1000000	grandeur:depense unite:euro
-p154-t096	8	4	855000000	1000000	grandeur:depense unite:euro
-p154-t096	8	5	878000000	1000000	grandeur:depense unite:euro
-p154-t096	8	6	885000000	1000000	grandeur:depense unite:euro
-p154-t096	8	7	0.8		
-p154-t096	8	8	2.7		
-p154-t096	8	9	10.6		
-p154-t096	9	1	3		
-p154-t096	9	2	17.1		
-p154-t096	9	3	0.3		
-p154-t096	9	4	5.7		
-p154-t096	9	5	2.9		
-p154-t096	9	6	0.9		
-p154-t096	10	1	3.4		
-p154-t096	10	2	16.6		
-p154-t096	10	3	-0.5		
-p154-t096	10	4	3.2		
-p154-t096	10	5	1.5		
-p154-t096	10	6	0.9		
-p154-t096	11	1	-0.4		
-p154-t096	11	2	0.4		
-p154-t096	11	3	0.8		
-p154-t096	11	4	2.4		
-p154-t096	11	5	1.4		
-p154-t096	11	6	0		
-p155-t211	*	*			exercice:2025 grandeur:depense
-p155-t211	*	1			soin:optique-medicale unite:euro
-p155-t211	*	2			calcul:part soin:optique-medicale
-p155-t211	*	3			panier:100-pour-cent-sante soin:optique-medicale unite:euro
-p155-t211	*	4			calcul:part panier:100-pour-cent-sante soin:optique-medicale
-p155-t211	*	5			panier:tarifs-libres soin:optique-medicale unite:euro
-p155-t211	*	6			calcul:part panier:tarifs-libres soin:optique-medicale
-p155-t211	*	7			soin:lentilles-correctrices unite:euro
-p155-t211	*	8			calcul:part soin:lentilles-correctrices
-p155-t211	0	*			financeur:securite-sociale
-p155-t211	1	*			financeur:complementaire-sante-solidaire
-p155-t211	2	*			financeur:administrations-publiques
-p155-t211	3	*			financeur:organismes-complementaires
-p155-t211	4	*			financeur:menages
-p155-t211	0	1	367000000	1000000	
-p155-t211	0	2	4.4		
-p155-t211	0	3	310000000	1000000	
-p155-t211	0	4	64.3		
-p155-t211	0	5	52000000	1000000	
-p155-t211	0	6	0.7		
-p155-t211	0	7	5000000	1000000	
-p155-t211	0	8	0.6		
-p155-t211	1	3	216000000	1000000	
-p155-t211	1	4	44.8		
-p155-t211	2	1	2000000	1000000	
-p155-t211	2	2	0		
-p155-t211	2	3	1000000	1000000	
-p155-t211	2	4	0.2		
-p155-t211	2	5	1000000	1000000	
-p155-t211	2	6	0		
-p155-t211	2	7	0	1000000	
-p155-t211	2	8	0		
-p155-t211	3	1	5778000000	1000000	
-p155-t211	3	2	69.4		
-p155-t211	3	3	171000000	1000000	
-p155-t211	3	4	35.5		
-p155-t211	3	5	4958000000	1000000	
-p155-t211	3	6	71.2		
-p155-t211	3	7	650000000	1000000	
-p155-t211	3	8	73.4		
-p155-t211	4	1	2184000000	1000000	
-p155-t211	4	2	26.2		
-p155-t211	4	5	1954000000	1000000	
-p155-t211	4	6	28.1		
-p155-t211	4	7	230000000	1000000	
-p155-t211	4	8	26		
-p155-t211	5	1	8331000000	1000000	
-p155-t211	5	2	100		
-p155-t211	5	3	482000000	1000000	
-p155-t211	5	4	100		
-p155-t211	5	5	6964000000	1000000	
-p155-t211	5	6	100		
-p155-t211	5	7	885000000	1000000	
-p155-t211	5	8	100		
-p158-t084	*	*			soin:audioprotheses
-p158-t084	*	1			exercice:2015
-p158-t084	*	2			exercice:2021
-p158-t084	*	3			exercice:2022
-p158-t084	*	4			exercice:2023
-p158-t084	*	5			exercice:2024
-p158-t084	*	6			exercice:2025
-p158-t084	*	7			calcul:evolution exercice:2025 grandeur:depense
-p158-t084	*	8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024
-p158-t084	*	9			calcul:part exercice:2025 grandeur:consommation
-p158-t084	1	*			panier:100-pour-cent-sante
-p158-t084	2	*			panier:tarifs-libres
-p158-t084	3	*			calcul:evolution grandeur:depense
-p158-t084	4	*			calcul:evolution grandeur:volume
-p158-t084	5	*			calcul:evolution grandeur:prix
-p158-t084	0	1	951000000	1000000	grandeur:depense unite:euro
-p158-t084	0	2	2021000000	1000000	grandeur:depense unite:euro
-p158-t084	0	3	1975000000	1000000	grandeur:depense unite:euro
-p158-t084	0	4	1953000000	1000000	grandeur:depense unite:euro
-p158-t084	0	5	1950000000	1000000	grandeur:depense unite:euro
-p158-t084	0	6	2103000000	1000000	grandeur:depense unite:euro
-p158-t084	0	7	7.9		
-p158-t084	0	8	8.3		
-p158-t084	0	9	100		
-p158-t084	1	2	529000000	1000000	grandeur:depense unite:euro
-p158-t084	1	3	511000000	1000000	grandeur:depense unite:euro
-p158-t084	1	4	478000000	1000000	grandeur:depense unite:euro
-p158-t084	1	5	427000000	1000000	grandeur:depense unite:euro
-p158-t084	1	6	496000000	1000000	grandeur:depense unite:euro
-p158-t084	1	7	16.2		
-p158-t084	1	9	23.6		
-p158-t084	2	1	951000000	1000000	grandeur:depense unite:euro
-p158-t084	2	2	1493000000	1000000	grandeur:depense unite:euro
-p158-t084	2	3	1465000000	1000000	grandeur:depense unite:euro
-p158-t084	2	4	1475000000	1000000	grandeur:depense unite:euro
-p158-t084	2	5	1522000000	1000000	grandeur:depense unite:euro
-p158-t084	2	6	1607000000	1000000	grandeur:depense unite:euro
-p158-t084	2	7	5.6		
-p158-t084	2	8	5.4		
-p158-t084	2	9	76.4		
-p158-t084	3	1	9.5		
-p158-t084	3	2	68.7		
-p158-t084	3	3	-2.3		
-p158-t084	3	4	-1.1		
-p158-t084	3	5	-0.2		
-p158-t084	3	6	7.9		
-p158-t084	4	1	9.7		
-p158-t084	4	2	73.7		
-p158-t084	4	3	-2.2		
-p158-t084	4	4	-2.4		
-p158-t084	4	5	-0.3		
-p158-t084	4	6	7.8		
-p158-t084	5	1	-0.2		
-p158-t084	5	2	-2.9		
-p158-t084	5	3	-0.1		
-p158-t084	5	4	1.3		
-p158-t084	5	5	0.2		
-p158-t084	5	6	0.1		
-p159-t363	*	*			exercice:2025 grandeur:depense soin:audioprotheses
-p159-t363	*	1			unite:euro
-p159-t363	*	2			calcul:part
-p159-t363	*	3			panier:100-pour-cent-sante unite:euro
-p159-t363	*	4			calcul:part panier:100-pour-cent-sante
-p159-t363	*	5			panier:tarifs-libres unite:euro
-p159-t363	*	6			calcul:part panier:tarifs-libres
-p159-t363	0	*			financeur:securite-sociale
-p159-t363	1	*			financeur:complementaire-sante-solidaire
-p159-t363	2	*			financeur:administrations-publiques
-p159-t363	3	*			financeur:organismes-complementaires
-p159-t363	4	*			financeur:menages
-p159-t363	0	1	497000000	1000000	
-p159-t363	0	2	23.6		
-p159-t363	0	3	166000000	1000000	
-p159-t363	0	4	33.4		
-p159-t363	0	5	332000000	1000000	
-p159-t363	0	6	20.6		
-p159-t363	1	3	38000000	1000000	
-p159-t363	1	4	7.6		
-p159-t363	2	1	3000000	1000000	
-p159-t363	2	2	0.1		
-p159-t363	2	3	1000000	1000000	
-p159-t363	2	4	0.1		
-p159-t363	2	5	2000000	1000000	
-p159-t363	2	6	0.2		
-p159-t363	3	1	1024000000	1000000	
-p159-t363	3	2	48.7		
-p159-t363	3	3	330000000	1000000	
-p159-t363	3	4	66.5		
-p159-t363	3	5	694000000	1000000	
-p159-t363	3	6	43.2		
-p159-t363	4	1	579000000	1000000	
-p159-t363	4	2	27.5		
-p159-t363	4	3	0	1000000	
-p159-t363	4	4	0		
-p159-t363	4	5	579000000	1000000	
-p159-t363	4	6	36.1		
-p159-t363	5	1	2103000000	1000000	
-p159-t363	5	2	100		
-p159-t363	5	3	496000000	1000000	
-p159-t363	5	4	100		
-p159-t363	5	5	1607000000	1000000	
-p159-t363	5	6	100		
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p108-t345	*:1			exercice:2015
+p108-t345	*:2			exercice:2021
+p108-t345	*:3			exercice:2022
+p108-t345	*:4			exercice:2023
+p108-t345	*:5			exercice:2024
+p108-t345	*:6			exercice:2025
+p108-t345	*:7			calcul:evolution exercice:2025 grandeur:depense
+p108-t345	*:8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024
+p108-t345	*:9			calcul:part exercice:2025 grandeur:consommation
+p108-t345	0:*			soin:soins-et-protheses-dentaires
+p108-t345	1:*			soin:honoraires-dentaires
+p108-t345	2:*			soin:honoraires-des-chirurgiens-dentistes
+p108-t345	3:*			soin:honoraires-des-orthodontistes
+p108-t345	4:*			soin:honoraires-des-medecins-specialistes-des-soins-dentaires
+p108-t345	5:*			soin:contrats-des-soins-dentaires
+p108-t345	6:*			soin:prise-en-charge-des-cotisations-des-soins-dentaires
+p108-t345	7:*			calcul:evolution grandeur:depense soin:soins-et-protheses-dentaires
+p108-t345	8:*			calcul:evolution grandeur:volume soin:soins-et-protheses-dentaires
+p108-t345	9:*			calcul:evolution grandeur:prix soin:soins-et-protheses-dentaires
+p108-t345	10:*			soin:prevention-dentaire
+p108-t345	0:1	12081000000	1000000	grandeur:depense unite:euro
+p108-t345	0:2	14386000000	1000000	grandeur:depense unite:euro
+p108-t345	0:3	14811000000	1000000	grandeur:depense unite:euro
+p108-t345	0:4	15464000000	1000000	grandeur:depense unite:euro
+p108-t345	0:5	15961000000	1000000	grandeur:depense unite:euro
+p108-t345	0:6	16365000000	1000000	grandeur:depense unite:euro
+p108-t345	0:7	2.5		
+p108-t345	0:8	3.1		
+p108-t345	0:9	100		
+p108-t345	1:1	11712000000	1000000	grandeur:depense unite:euro
+p108-t345	1:2	13959000000	1000000	grandeur:depense unite:euro
+p108-t345	1:3	14300000000	1000000	grandeur:depense unite:euro
+p108-t345	1:4	14948000000	1000000	grandeur:depense unite:euro
+p108-t345	1:5	15374000000	1000000	grandeur:depense unite:euro
+p108-t345	1:6	15819000000	1000000	grandeur:depense unite:euro
+p108-t345	1:7	2.9		
+p108-t345	1:8	3.1		
+p108-t345	1:9	96.7		
+p108-t345	2:2	12086000000	1000000	grandeur:depense unite:euro
+p108-t345	2:3	12377000000	1000000	grandeur:depense unite:euro
+p108-t345	2:4	12957000000	1000000	grandeur:depense unite:euro
+p108-t345	2:5	13334000000	1000000	grandeur:depense unite:euro
+p108-t345	2:6	13776000000	1000000	grandeur:depense unite:euro
+p108-t345	2:7	3.3		
+p108-t345	2:9	84.2		
+p108-t345	3:2	1689000000	1000000	grandeur:depense unite:euro
+p108-t345	3:3	1743000000	1000000	grandeur:depense unite:euro
+p108-t345	3:4	1804000000	1000000	grandeur:depense unite:euro
+p108-t345	3:5	1854000000	1000000	grandeur:depense unite:euro
+p108-t345	3:6	1852000000	1000000	grandeur:depense unite:euro
+p108-t345	3:7	-0.1		
+p108-t345	3:9	11.3		
+p108-t345	4:1	155000000	1000000	grandeur:depense unite:euro
+p108-t345	4:2	185000000	1000000	grandeur:depense unite:euro
+p108-t345	4:3	181000000	1000000	grandeur:depense unite:euro
+p108-t345	4:4	187000000	1000000	grandeur:depense unite:euro
+p108-t345	4:5	187000000	1000000	grandeur:depense unite:euro
+p108-t345	4:6	190000000	1000000	grandeur:depense unite:euro
+p108-t345	4:7	1.7		
+p108-t345	4:8	2.1		
+p108-t345	4:9	1.2		
+p108-t345	5:1	41000000	1000000	grandeur:depense unite:euro
+p108-t345	5:2	91000000	1000000	grandeur:depense unite:euro
+p108-t345	5:3	128000000	1000000	grandeur:depense unite:euro
+p108-t345	5:4	157000000	1000000	grandeur:depense unite:euro
+p108-t345	5:5	195000000	1000000	grandeur:depense unite:euro
+p108-t345	5:6	141000000	1000000	grandeur:depense unite:euro
+p108-t345	5:7	-27.8		
+p108-t345	5:8	18.9		
+p108-t345	5:9	0.9		
+p108-t345	6:1	327000000	1000000	grandeur:depense unite:euro
+p108-t345	6:2	336000000	1000000	grandeur:depense unite:euro
+p108-t345	6:3	382000000	1000000	grandeur:depense unite:euro
+p108-t345	6:4	359000000	1000000	grandeur:depense unite:euro
+p108-t345	6:5	391000000	1000000	grandeur:depense unite:euro
+p108-t345	6:6	405000000	1000000	grandeur:depense unite:euro
+p108-t345	6:7	3.4		
+p108-t345	6:8	2		
+p108-t345	6:9	2.5		
+p108-t345	7:1	1.5		
+p108-t345	7:2	16.9		
+p108-t345	7:3	3		
+p108-t345	7:4	4.4		
+p108-t345	7:5	3.2		
+p108-t345	7:6	2.5		
+p108-t345	8:1	0.4		
+p108-t345	8:2	16.4		
+p108-t345	8:3	1.7		
+p108-t345	8:4	3.6		
+p108-t345	8:5	1.9		
+p108-t345	8:6	-0.2		
+p108-t345	9:1	1.1		
+p108-t345	9:2	0.4		
+p108-t345	9:3	1.2		
+p108-t345	9:4	0.8		
+p108-t345	9:5	1.3		
+p108-t345	9:6	2.7		
+p108-t345	10:1	92000000	1000000	grandeur:depense unite:euro
+p108-t345	10:2	145000000	1000000	grandeur:depense unite:euro
+p108-t345	10:3	136000000	1000000	grandeur:depense unite:euro
+p108-t345	10:4	146000000	1000000	grandeur:depense unite:euro
+p108-t345	10:5	165000000	1000000	grandeur:depense unite:euro
+p108-t345	10:6	147000000	1000000	grandeur:depense unite:euro
+p108-t345	10:7	-10.9		
+p108-t345	10:8	6.7		
+p110-t091	*:1			exercice:2021 grandeur:depense unite:euro
+p110-t091	*:2			exercice:2022 grandeur:depense unite:euro
+p110-t091	*:3			exercice:2023 grandeur:depense unite:euro
+p110-t091	*:4			exercice:2024 grandeur:depense unite:euro
+p110-t091	*:5			exercice:2025 grandeur:depense unite:euro
+p110-t091	*:6			calcul:evolution exercice:2025 grandeur:depense
+p110-t091	*:7			calcul:part exercice:2025 grandeur:honoraires
+p110-t091	0:*			soin:honoraires-dentaires
+p110-t091	1:*			soin:soins-conservateurs-radiologie-et-non-remboursables
+p110-t091	2:*			soin:protheses-dentaires
+p110-t091	3:*			panier:100-pour-cent-sante soin:protheses-dentaires
+p110-t091	4:*			panier:tarifs-maitrises soin:protheses-dentaires
+p110-t091	5:*			panier:tarifs-libres soin:protheses-dentaires
+p110-t091	6:*			soin:orthodontie-remboursable
+p110-t091	0:1	13959000000	1000000	
+p110-t091	0:2	14300000000	1000000	
+p110-t091	0:3	14948000000	1000000	
+p110-t091	0:4	15374000000	1000000	
+p110-t091	0:5	15819000000	1000000	
+p110-t091	0:6	2.9		
+p110-t091	0:7	100		
+p110-t091	1:1	4579000000	1000000	
+p110-t091	1:2	4758000000	1000000	
+p110-t091	1:3	5058000000	1000000	
+p110-t091	1:4	5289000000	1000000	
+p110-t091	1:5	5592000000	1000000	
+p110-t091	1:6	5.7		
+p110-t091	1:7	35.4		
+p110-t091	2:1	7493000000	1000000	
+p110-t091	2:2	7542000000	1000000	
+p110-t091	2:3	7762000000	1000000	
+p110-t091	2:4	7841000000	1000000	
+p110-t091	2:5	7939000000	1000000	
+p110-t091	2:6	1.3		
+p110-t091	2:7	50.2		
+p110-t091	3:1	3535000000	1000000	
+p110-t091	3:2	3553000000	1000000	
+p110-t091	3:3	3655000000	1000000	
+p110-t091	3:4	3726000000	1000000	
+p110-t091	3:5	3803000000	1000000	
+p110-t091	3:6	2.1		
+p110-t091	3:7	24		
+p110-t091	4:1	1972000000	1000000	
+p110-t091	4:2	1983000000	1000000	
+p110-t091	4:3	2030000000	1000000	
+p110-t091	4:4	2048000000	1000000	
+p110-t091	4:5	2064000000	1000000	
+p110-t091	4:6	0.7		
+p110-t091	4:7	13		
+p110-t091	5:1	1987000000	1000000	
+p110-t091	5:2	2006000000	1000000	
+p110-t091	5:3	2076000000	1000000	
+p110-t091	5:4	2067000000	1000000	
+p110-t091	5:5	2072000000	1000000	
+p110-t091	5:6	0.3		
+p110-t091	5:7	13.1		
+p110-t091	6:1	1887000000	1000000	
+p110-t091	6:2	2001000000	1000000	
+p110-t091	6:3	2128000000	1000000	
+p110-t091	6:4	2245000000	1000000	
+p110-t091	6:5	2287000000	1000000	
+p110-t091	6:6	1.9		
+p110-t091	6:7	14.5		
+p113-t512	*			exercice:2025 grandeur:depense
+p113-t512	*:1			soin:soins-et-protheses-dentaires unite:euro
+p113-t512	*:2			calcul:part soin:soins-et-protheses-dentaires
+p113-t512	*:3			soin:soins-dentaires-hors-protheses unite:euro
+p113-t512	*:4			calcul:part soin:soins-dentaires-hors-protheses
+p113-t512	*:5			soin:protheses-dentaires unite:euro
+p113-t512	*:6			calcul:part soin:protheses-dentaires
+p113-t512	0:*			financeur:securite-sociale
+p113-t512	1:*			financeur:administrations-publiques
+p113-t512	2:*			financeur:organismes-complementaires
+p113-t512	3:*			financeur:menages
+p113-t512	0:1	6456000000	1000000	
+p113-t512	0:2	39.5		
+p113-t512	0:3	4403000000	1000000	
+p113-t512	0:4	52.3		
+p113-t512	0:5	2053000000	1000000	
+p113-t512	0:6	25.9		
+p113-t512	1:1	37000000	1000000	
+p113-t512	1:2	0.2		
+p113-t512	1:3	34000000	1000000	
+p113-t512	1:4	0.4		
+p113-t512	1:5	3000000	1000000	
+p113-t512	1:6	0		
+p113-t512	2:1	7483000000	1000000	
+p113-t512	2:2	45.7		
+p113-t512	2:3	2603000000	1000000	
+p113-t512	2:4	30.9		
+p113-t512	2:5	4880000000	1000000	
+p113-t512	2:6	61.5		
+p113-t512	3:1	2389000000	1000000	
+p113-t512	3:2	14.6		
+p113-t512	3:3	1386000000	1000000	
+p113-t512	3:4	16.4		
+p113-t512	3:5	1003000000	1000000	
+p113-t512	3:6	12.6		
+p113-t512	4:1	16365000000	1000000	
+p113-t512	4:2	100		
+p113-t512	4:3	8426000000	1000000	
+p113-t512	4:4	100		
+p113-t512	4:5	7939000000	1000000	
+p113-t512	4:6	100		
+p114-t104	*			exercice:2025 grandeur:depense soin:protheses-dentaires
+p114-t104	*:1			panier:100-pour-cent-sante unite:euro
+p114-t104	*:2			calcul:part panier:100-pour-cent-sante
+p114-t104	*:3			panier:tarifs-maitrises unite:euro
+p114-t104	*:4			calcul:part panier:tarifs-maitrises
+p114-t104	*:5			panier:tarifs-libres unite:euro
+p114-t104	*:6			calcul:part panier:tarifs-libres
+p114-t104	0:*			financeur:securite-sociale
+p114-t104	1:*			financeur:complementaire-sante-solidaire
+p114-t104	2:*			financeur:administrations-publiques
+p114-t104	3:*			financeur:organismes-complementaires
+p114-t104	4:*			financeur:menages
+p114-t104	0:1	1392000000	1000000	
+p114-t104	0:2	36.6		
+p114-t104	0:3	419000000	1000000	
+p114-t104	0:4	20.3		
+p114-t104	0:5	242000000	1000000	
+p114-t104	0:6	11.7		
+p114-t104	1:1	759000000	1000000	
+p114-t104	1:2	20		
+p114-t104	2:1	2000000	1000000	
+p114-t104	2:2	0.1		
+p114-t104	2:3	1000000	1000000	
+p114-t104	2:4	0		
+p114-t104	2:5	0	1000000	
+p114-t104	2:6	0		
+p114-t104	3:1	2409000000	1000000	
+p114-t104	3:2	63.3		
+p114-t104	3:3	959000000	1000000	
+p114-t104	3:4	46.5		
+p114-t104	3:5	1511000000	1000000	
+p114-t104	3:6	72.9		
+p114-t104	4:1	0	1000000	
+p114-t104	4:2	0		
+p114-t104	4:3	684000000	1000000	
+p114-t104	4:4	33.1		
+p114-t104	4:5	319000000	1000000	
+p114-t104	4:6	15.4		
+p114-t104	5:1	3803000000	1000000	
+p114-t104	5:2	100		
+p114-t104	5:3	2064000000	1000000	
+p114-t104	5:4	100		
+p114-t104	5:5	2072000000	1000000	
+p114-t104	5:6	100		
+p154-t096	*:1			exercice:2015
+p154-t096	*:2			exercice:2021
+p154-t096	*:3			exercice:2022
+p154-t096	*:4			exercice:2023
+p154-t096	*:5			exercice:2024
+p154-t096	*:6			exercice:2025
+p154-t096	*:7			calcul:evolution exercice:2025 grandeur:depense
+p154-t096	*:8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024
+p154-t096	*:9			calcul:part exercice:2025 grandeur:consommation
+p154-t096	0:*			soin:optique-medicale
+p154-t096	1:*			panier:100-pour-cent-sante soin:optique-medicale
+p154-t096	2:*			soin:verres
+p154-t096	3:*			panier:100-pour-cent-sante soin:verres
+p154-t096	4:*			panier:tarifs-libres soin:verres
+p154-t096	5:*			soin:montures
+p154-t096	6:*			panier:100-pour-cent-sante soin:montures
+p154-t096	7:*			panier:tarifs-libres soin:montures
+p154-t096	8:*			soin:lentilles-correctrices
+p154-t096	9:*			calcul:evolution grandeur:depense soin:optique-medicale
+p154-t096	10:*			calcul:evolution grandeur:volume soin:optique-medicale
+p154-t096	11:*			calcul:evolution grandeur:prix soin:optique-medicale
+p154-t096	0:1	6598000000	1000000	grandeur:depense unite:euro
+p154-t096	0:2	7568000000	1000000	grandeur:depense unite:euro
+p154-t096	0:3	7590000000	1000000	grandeur:depense unite:euro
+p154-t096	0:4	8021000000	1000000	grandeur:depense unite:euro
+p154-t096	0:5	8255000000	1000000	grandeur:depense unite:euro
+p154-t096	0:6	8331000000	1000000	grandeur:depense unite:euro
+p154-t096	0:7	0.9		
+p154-t096	0:8	2.5		
+p154-t096	0:9	100		
+p154-t096	1:2	356000000	1000000	grandeur:depense unite:euro
+p154-t096	1:3	383000000	1000000	grandeur:depense unite:euro
+p154-t096	1:4	427000000	1000000	grandeur:depense unite:euro
+p154-t096	1:5	458000000	1000000	grandeur:depense unite:euro
+p154-t096	1:6	482000000	1000000	grandeur:depense unite:euro
+p154-t096	1:7	5.3		
+p154-t096	1:9	5.8		
+p154-t096	2:1	4097000000	1000000	grandeur:depense unite:euro
+p154-t096	2:2	4871000000	1000000	grandeur:depense unite:euro
+p154-t096	2:3	4892000000	1000000	grandeur:depense unite:euro
+p154-t096	2:4	5155000000	1000000	grandeur:depense unite:euro
+p154-t096	2:5	5303000000	1000000	grandeur:depense unite:euro
+p154-t096	2:6	5363000000	1000000	grandeur:depense unite:euro
+p154-t096	2:7	1.1		
+p154-t096	2:8	2.9		
+p154-t096	2:9	64.4		
+p154-t096	3:2	291000000	1000000	grandeur:depense unite:euro
+p154-t096	3:3	313000000	1000000	grandeur:depense unite:euro
+p154-t096	3:4	350000000	1000000	grandeur:depense unite:euro
+p154-t096	3:5	376000000	1000000	grandeur:depense unite:euro
+p154-t096	3:6	396000000	1000000	grandeur:depense unite:euro
+p154-t096	3:7	5.2		
+p154-t096	3:9	4.7		
+p154-t096	4:1	4097000000	1000000	grandeur:depense unite:euro
+p154-t096	4:2	4580000000	1000000	grandeur:depense unite:euro
+p154-t096	4:3	4579000000	1000000	grandeur:depense unite:euro
+p154-t096	4:4	4805000000	1000000	grandeur:depense unite:euro
+p154-t096	4:5	4927000000	1000000	grandeur:depense unite:euro
+p154-t096	4:6	4967000000	1000000	grandeur:depense unite:euro
+p154-t096	4:7	0.8		
+p154-t096	4:8	2.1		
+p154-t096	4:9	59.6		
+p154-t096	5:1	1813000000	1000000	grandeur:depense unite:euro
+p154-t096	5:2	1916000000	1000000	grandeur:depense unite:euro
+p154-t096	5:3	1890000000	1000000	grandeur:depense unite:euro
+p154-t096	5:4	2011000000	1000000	grandeur:depense unite:euro
+p154-t096	5:5	2074000000	1000000	grandeur:depense unite:euro
+p154-t096	5:6	2084000000	1000000	grandeur:depense unite:euro
+p154-t096	5:7	0.4		
+p154-t096	5:8	1.5		
+p154-t096	5:9	25		
+p154-t096	6:2	65000000	1000000	grandeur:depense unite:euro
+p154-t096	6:3	70000000	1000000	grandeur:depense unite:euro
+p154-t096	6:4	77000000	1000000	grandeur:depense unite:euro
+p154-t096	6:5	82000000	1000000	grandeur:depense unite:euro
+p154-t096	6:6	87000000	1000000	grandeur:depense unite:euro
+p154-t096	6:7	5.3		
+p154-t096	6:9	1		
+p154-t096	7:1	1813000000	1000000	grandeur:depense unite:euro
+p154-t096	7:2	1851000000	1000000	grandeur:depense unite:euro
+p154-t096	7:3	1820000000	1000000	grandeur:depense unite:euro
+p154-t096	7:4	1934000000	1000000	grandeur:depense unite:euro
+p154-t096	7:5	1992000000	1000000	grandeur:depense unite:euro
+p154-t096	7:6	1997000000	1000000	grandeur:depense unite:euro
+p154-t096	7:7	0.2		
+p154-t096	7:8	1.1		
+p154-t096	7:9	24		
+p154-t096	8:1	688000000	1000000	grandeur:depense unite:euro
+p154-t096	8:2	781000000	1000000	grandeur:depense unite:euro
+p154-t096	8:3	808000000	1000000	grandeur:depense unite:euro
+p154-t096	8:4	855000000	1000000	grandeur:depense unite:euro
+p154-t096	8:5	878000000	1000000	grandeur:depense unite:euro
+p154-t096	8:6	885000000	1000000	grandeur:depense unite:euro
+p154-t096	8:7	0.8		
+p154-t096	8:8	2.7		
+p154-t096	8:9	10.6		
+p154-t096	9:1	3		
+p154-t096	9:2	17.1		
+p154-t096	9:3	0.3		
+p154-t096	9:4	5.7		
+p154-t096	9:5	2.9		
+p154-t096	9:6	0.9		
+p154-t096	10:1	3.4		
+p154-t096	10:2	16.6		
+p154-t096	10:3	-0.5		
+p154-t096	10:4	3.2		
+p154-t096	10:5	1.5		
+p154-t096	10:6	0.9		
+p154-t096	11:1	-0.4		
+p154-t096	11:2	0.4		
+p154-t096	11:3	0.8		
+p154-t096	11:4	2.4		
+p154-t096	11:5	1.4		
+p154-t096	11:6	0		
+p155-t211	*			exercice:2025 grandeur:depense
+p155-t211	*:1			soin:optique-medicale unite:euro
+p155-t211	*:2			calcul:part soin:optique-medicale
+p155-t211	*:3			panier:100-pour-cent-sante soin:optique-medicale unite:euro
+p155-t211	*:4			calcul:part panier:100-pour-cent-sante soin:optique-medicale
+p155-t211	*:5			panier:tarifs-libres soin:optique-medicale unite:euro
+p155-t211	*:6			calcul:part panier:tarifs-libres soin:optique-medicale
+p155-t211	*:7			soin:lentilles-correctrices unite:euro
+p155-t211	*:8			calcul:part soin:lentilles-correctrices
+p155-t211	0:*			financeur:securite-sociale
+p155-t211	1:*			financeur:complementaire-sante-solidaire
+p155-t211	2:*			financeur:administrations-publiques
+p155-t211	3:*			financeur:organismes-complementaires
+p155-t211	4:*			financeur:menages
+p155-t211	0:1	367000000	1000000	
+p155-t211	0:2	4.4		
+p155-t211	0:3	310000000	1000000	
+p155-t211	0:4	64.3		
+p155-t211	0:5	52000000	1000000	
+p155-t211	0:6	0.7		
+p155-t211	0:7	5000000	1000000	
+p155-t211	0:8	0.6		
+p155-t211	1:3	216000000	1000000	
+p155-t211	1:4	44.8		
+p155-t211	2:1	2000000	1000000	
+p155-t211	2:2	0		
+p155-t211	2:3	1000000	1000000	
+p155-t211	2:4	0.2		
+p155-t211	2:5	1000000	1000000	
+p155-t211	2:6	0		
+p155-t211	2:7	0	1000000	
+p155-t211	2:8	0		
+p155-t211	3:1	5778000000	1000000	
+p155-t211	3:2	69.4		
+p155-t211	3:3	171000000	1000000	
+p155-t211	3:4	35.5		
+p155-t211	3:5	4958000000	1000000	
+p155-t211	3:6	71.2		
+p155-t211	3:7	650000000	1000000	
+p155-t211	3:8	73.4		
+p155-t211	4:1	2184000000	1000000	
+p155-t211	4:2	26.2		
+p155-t211	4:5	1954000000	1000000	
+p155-t211	4:6	28.1		
+p155-t211	4:7	230000000	1000000	
+p155-t211	4:8	26		
+p155-t211	5:1	8331000000	1000000	
+p155-t211	5:2	100		
+p155-t211	5:3	482000000	1000000	
+p155-t211	5:4	100		
+p155-t211	5:5	6964000000	1000000	
+p155-t211	5:6	100		
+p155-t211	5:7	885000000	1000000	
+p155-t211	5:8	100		
+p158-t084	*			soin:audioprotheses
+p158-t084	*:1			exercice:2015
+p158-t084	*:2			exercice:2021
+p158-t084	*:3			exercice:2022
+p158-t084	*:4			exercice:2023
+p158-t084	*:5			exercice:2024
+p158-t084	*:6			exercice:2025
+p158-t084	*:7			calcul:evolution exercice:2025 grandeur:depense
+p158-t084	*:8			calcul:evolution-annuelle-moyenne grandeur:depense periode:2015-2024
+p158-t084	*:9			calcul:part exercice:2025 grandeur:consommation
+p158-t084	1:*			panier:100-pour-cent-sante
+p158-t084	2:*			panier:tarifs-libres
+p158-t084	3:*			calcul:evolution grandeur:depense
+p158-t084	4:*			calcul:evolution grandeur:volume
+p158-t084	5:*			calcul:evolution grandeur:prix
+p158-t084	0:1	951000000	1000000	grandeur:depense unite:euro
+p158-t084	0:2	2021000000	1000000	grandeur:depense unite:euro
+p158-t084	0:3	1975000000	1000000	grandeur:depense unite:euro
+p158-t084	0:4	1953000000	1000000	grandeur:depense unite:euro
+p158-t084	0:5	1950000000	1000000	grandeur:depense unite:euro
+p158-t084	0:6	2103000000	1000000	grandeur:depense unite:euro
+p158-t084	0:7	7.9		
+p158-t084	0:8	8.3		
+p158-t084	0:9	100		
+p158-t084	1:2	529000000	1000000	grandeur:depense unite:euro
+p158-t084	1:3	511000000	1000000	grandeur:depense unite:euro
+p158-t084	1:4	478000000	1000000	grandeur:depense unite:euro
+p158-t084	1:5	427000000	1000000	grandeur:depense unite:euro
+p158-t084	1:6	496000000	1000000	grandeur:depense unite:euro
+p158-t084	1:7	16.2		
+p158-t084	1:9	23.6		
+p158-t084	2:1	951000000	1000000	grandeur:depense unite:euro
+p158-t084	2:2	1493000000	1000000	grandeur:depense unite:euro
+p158-t084	2:3	1465000000	1000000	grandeur:depense unite:euro
+p158-t084	2:4	1475000000	1000000	grandeur:depense unite:euro
+p158-t084	2:5	1522000000	1000000	grandeur:depense unite:euro
+p158-t084	2:6	1607000000	1000000	grandeur:depense unite:euro
+p158-t084	2:7	5.6		
+p158-t084	2:8	5.4		
+p158-t084	2:9	76.4		
+p158-t084	3:1	9.5		
+p158-t084	3:2	68.7		
+p158-t084	3:3	-2.3		
+p158-t084	3:4	-1.1		
+p158-t084	3:5	-0.2		
+p158-t084	3:6	7.9		
+p158-t084	4:1	9.7		
+p158-t084	4:2	73.7		
+p158-t084	4:3	-2.2		
+p158-t084	4:4	-2.4		
+p158-t084	4:5	-0.3		
+p158-t084	4:6	7.8		
+p158-t084	5:1	-0.2		
+p158-t084	5:2	-2.9		
+p158-t084	5:3	-0.1		
+p158-t084	5:4	1.3		
+p158-t084	5:5	0.2		
+p158-t084	5:6	0.1		
+p159-t363	*			exercice:2025 grandeur:depense soin:audioprotheses
+p159-t363	*:1			unite:euro
+p159-t363	*:2			calcul:part
+p159-t363	*:3			panier:100-pour-cent-sante unite:euro
+p159-t363	*:4			calcul:part panier:100-pour-cent-sante
+p159-t363	*:5			panier:tarifs-libres unite:euro
+p159-t363	*:6			calcul:part panier:tarifs-libres
+p159-t363	0:*			financeur:securite-sociale
+p159-t363	1:*			financeur:complementaire-sante-solidaire
+p159-t363	2:*			financeur:administrations-publiques
+p159-t363	3:*			financeur:organismes-complementaires
+p159-t363	4:*			financeur:menages
+p159-t363	0:1	497000000	1000000	
+p159-t363	0:2	23.6		
+p159-t363	0:3	166000000	1000000	
+p159-t363	0:4	33.4		
+p159-t363	0:5	332000000	1000000	
+p159-t363	0:6	20.6		
+p159-t363	1:3	38000000	1000000	
+p159-t363	1:4	7.6		
+p159-t363	2:1	3000000	1000000	
+p159-t363	2:2	0.1		
+p159-t363	2:3	1000000	1000000	
+p159-t363	2:4	0.1		
+p159-t363	2:5	2000000	1000000	
+p159-t363	2:6	0.2		
+p159-t363	3:1	1024000000	1000000	
+p159-t363	3:2	48.7		
+p159-t363	3:3	330000000	1000000	
+p159-t363	3:4	66.5		
+p159-t363	3:5	694000000	1000000	
+p159-t363	3:6	43.2		
+p159-t363	4:1	579000000	1000000	
+p159-t363	4:2	27.5		
+p159-t363	4:3	0	1000000	
+p159-t363	4:4	0		
+p159-t363	4:5	579000000	1000000	
+p159-t363	4:6	36.1		
+p159-t363	5:1	2103000000	1000000	
+p159-t363	5:2	100		
+p159-t363	5:3	496000000	1000000	
+p159-t363	5:4	100		
+p159-t363	5:5	1607000000	1000000	
+p159-t363	5:6	100		

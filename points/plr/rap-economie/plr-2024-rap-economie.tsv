@@ -1,28 +1,28 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p199-t254	*	*			budget:budget-general exercice:2024 mission:economie unite:euro
-p199-t254	*	2			grandeur:ae programme:p367 titre:t2
-p199-t254	*	3			grandeur:ae programme:p367 titre:hors-t2
-p199-t254	*	4			grandeur:ae
-p199-t254	*	5			grandeur:cp programme:p367 titre:t2
-p199-t254	*	6			grandeur:cp programme:p367 titre:hors-t2
-p199-t254	*	7			grandeur:cp
-p199-t254	0	*			action:p367-01 etape:lfi fonds-de-concours:inclus
-p199-t254	1	*			action:p367-01 etape:execution
-p199-t254	2	*			etape:lfi
-p199-t254	5	*			etape:execution
-p199-t254	0	4	0		
-p199-t254	0	7	0		
-p199-t254	1	4	0		
-p199-t254	1	7	0		
-p199-t254	2	2	0		
-p199-t254	2	3	0		
-p199-t254	2	4	0		programme:p367
-p199-t254	2	5	0		
-p199-t254	2	6	0		
-p199-t254	2	7	0		programme:p367
-p199-t254	5	2	0		
-p199-t254	5	3	0		
-p199-t254	5	4	0		programme:p367
-p199-t254	5	5	0		
-p199-t254	5	6	0		
-p199-t254	5	7	0		programme:p367
+lieu	position	valeur	facteur	tags
+p199-t254	*			budget:budget-general exercice:2024 mission:economie unite:euro
+p199-t254	*:2			grandeur:ae programme:p367 titre:t2
+p199-t254	*:3			grandeur:ae programme:p367 titre:hors-t2
+p199-t254	*:4			grandeur:ae
+p199-t254	*:5			grandeur:cp programme:p367 titre:t2
+p199-t254	*:6			grandeur:cp programme:p367 titre:hors-t2
+p199-t254	*:7			grandeur:cp
+p199-t254	0:*			action:p367-01 etape:lfi fonds-de-concours:inclus
+p199-t254	1:*			action:p367-01 etape:execution
+p199-t254	2:*			etape:lfi
+p199-t254	5:*			etape:execution
+p199-t254	0:4	0		
+p199-t254	0:7	0		
+p199-t254	1:4	0		
+p199-t254	1:7	0		
+p199-t254	2:2	0		
+p199-t254	2:3	0		
+p199-t254	2:4	0		programme:p367
+p199-t254	2:5	0		
+p199-t254	2:6	0		
+p199-t254	2:7	0		programme:p367
+p199-t254	5:2	0		
+p199-t254	5:3	0		
+p199-t254	5:4	0		programme:p367
+p199-t254	5:5	0		
+p199-t254	5:6	0		
+p199-t254	5:7	0		programme:p367

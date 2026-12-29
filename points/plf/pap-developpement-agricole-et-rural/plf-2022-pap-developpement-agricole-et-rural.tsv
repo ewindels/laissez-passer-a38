@@ -1,220 +1,220 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
-p015-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
-p015-t249	*	2			etape:plf exercice:2022 grandeur:ae
-p015-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
-p015-t249	*	5			etape:plf exercice:2022 grandeur:cp
-p015-t249	0	*			programme:p775
-p015-t249	1	*			action:p775-01
-p015-t249	2	*			action:p775-02
-p015-t249	3	*			programme:p776
-p015-t249	4	*			action:p776-01
-p015-t249	5	*			action:p776-02
-p015-t249	0	1	60065400		
-p015-t249	0	2	60480000		
-p015-t249	0	4	60065400		
-p015-t249	0	5	60480000		
-p015-t249	1	1	59990400		
-p015-t249	1	2	60400000		
-p015-t249	1	4	59990400		
-p015-t249	1	5	60400000		
-p015-t249	2	1	75000		
-p015-t249	2	2	80000		
-p015-t249	2	4	75000		
-p015-t249	2	5	80000		
-p015-t249	3	1	65934600		
-p015-t249	3	2	65520000		
-p015-t249	3	4	65934600		
-p015-t249	3	5	65520000		
-p015-t249	4	1	65634600		
-p015-t249	4	2	65020000		
-p015-t249	4	4	65634600		
-p015-t249	4	5	65020000		
-p015-t249	5	1	300000		
-p015-t249	5	2	500000		
-p015-t249	5	4	300000		
-p015-t249	5	5	500000		
-p015-t249	6	1	126000000		
-p015-t249	6	2	126000000		
-p015-t249	6	4	126000000		
-p015-t249	6	5	126000000		
-p016-t249	6	1	126000000		etape:lfi exercice:2021 grandeur:ae maquette:2022
-p016-t249	6	2	126000000		etape:plf exercice:2022 grandeur:ae
-p016-t249	6	4	126000000		etape:lfi exercice:2021 grandeur:cp maquette:2022
-p016-t249	6	5	126000000		etape:plf exercice:2022 grandeur:cp
-p021-t262	*	*			etape:plf exercice:2022 grandeur:ae
-p021-t262	*	1			titre:t3
-p021-t262	*	2			titre:t6
-p021-t262	0	*			action:p775-01
-p021-t262	1	*			action:p775-02
-p021-t262	2	*			programme:p775
-p021-t262	0	1	0		
-p021-t262	0	2	60400000		
-p021-t262	0	3	60400000		
-p021-t262	1	1	80000		
-p021-t262	1	2	0		
-p021-t262	1	3	80000		
-p021-t262	2	1	80000		
-p021-t262	2	2	60400000		
-p021-t262	2	3	60480000		
-p021-t389	*	*			etape:plf exercice:2022 grandeur:cp
-p021-t389	*	1			titre:t3
-p021-t389	*	2			titre:t6
-p021-t389	0	*			action:p775-01
-p021-t389	1	*			action:p775-02
-p021-t389	2	*			programme:p775
-p021-t389	0	1	0		
-p021-t389	0	2	60400000		
-p021-t389	0	3	60400000		
-p021-t389	1	1	80000		
-p021-t389	1	2	0		
-p021-t389	1	3	80000		
-p021-t389	2	1	80000		
-p021-t389	2	2	60400000		
-p021-t389	2	3	60480000		
-p022-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
-p022-t263	*	1			titre:t3
-p022-t263	*	2			titre:t6
-p022-t263	0	*			action:p775-01
-p022-t263	1	*			action:p775-02
-p022-t263	2	*			programme:p775
-p022-t263	0	1	0		
-p022-t263	0	2	59990400		
-p022-t263	0	3	59990400		
-p022-t263	1	1	75000		
-p022-t263	1	2	0		
-p022-t263	1	3	75000		
-p022-t263	2	1	75000		
-p022-t263	2	2	59990400		
-p022-t263	2	3	60065400		
-p022-t390	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
-p022-t390	*	1			titre:t3
-p022-t390	*	2			titre:t6
-p022-t390	0	*			action:p775-01
-p022-t390	1	*			action:p775-02
-p022-t390	2	*			programme:p775
-p022-t390	0	1	0		
-p022-t390	0	2	59990400		
-p022-t390	0	3	59990400		
-p022-t390	1	1	75000		
-p022-t390	1	2	0		
-p022-t390	1	3	75000		
-p022-t390	2	1	75000		
-p022-t390	2	2	59990400		
-p022-t390	2	3	60065400		
-p024-t286	*	*			etape:plf exercice:2022
-p024-t286	*	1			grandeur:ae titre:t2
-p024-t286	*	2			grandeur:ae titre:hors-t2
-p024-t286	*	3			grandeur:ae
-p024-t286	*	4			grandeur:cp titre:t2
-p024-t286	*	5			grandeur:cp titre:hors-t2
-p024-t286	*	6			grandeur:cp
-p024-t286	0	*			action:p775-01
-p024-t286	1	*			action:p775-02
-p024-t286	2	*			programme:p775
-p024-t286	0	1	0		
-p024-t286	0	2	60400000		
-p024-t286	0	3	60400000		
-p024-t286	0	4	0		
-p024-t286	0	5	60400000		
-p024-t286	0	6	60400000		
-p024-t286	1	1	0		
-p024-t286	1	2	80000		
-p024-t286	1	3	80000		
-p024-t286	1	4	0		
-p024-t286	1	5	80000		
-p024-t286	1	6	80000		
-p024-t286	2	1	0		
-p024-t286	2	2	60480000		
-p024-t286	2	3	60480000		
-p024-t286	2	4	0		
-p024-t286	2	5	60480000		
-p024-t286	2	6	60480000		
-p037-t262	*	*			etape:plf exercice:2022 grandeur:ae
-p037-t262	*	1			titre:t3
-p037-t262	*	2			titre:t6
-p037-t262	0	*			action:p776-01
-p037-t262	1	*			action:p776-02
-p037-t262	2	*			programme:p776
-p037-t262	0	1	0		
-p037-t262	0	2	65020000		
-p037-t262	0	3	65020000		
-p037-t262	1	1	500000		
-p037-t262	1	2	0		
-p037-t262	1	3	500000		
-p037-t262	2	1	500000		
-p037-t262	2	2	65020000		
-p037-t262	2	3	65520000		
-p037-t389	*	*			etape:plf exercice:2022 grandeur:cp
-p037-t389	*	1			titre:t3
-p037-t389	*	2			titre:t6
-p037-t389	0	*			action:p776-01
-p037-t389	1	*			action:p776-02
-p037-t389	2	*			programme:p776
-p037-t389	0	1	0		
-p037-t389	0	2	65020000		
-p037-t389	0	3	65020000		
-p037-t389	1	1	500000		
-p037-t389	1	2	0		
-p037-t389	1	3	500000		
-p037-t389	2	1	500000		
-p037-t389	2	2	65020000		
-p037-t389	2	3	65520000		
-p038-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
-p038-t263	*	1			titre:t3
-p038-t263	*	2			titre:t6
-p038-t263	0	*			action:p776-01
-p038-t263	1	*			action:p776-02
-p038-t263	2	*			programme:p776
-p038-t263	0	1	3050000		
-p038-t263	0	2	62584600		
-p038-t263	0	3	65634600		
-p038-t263	1	1	300000		
-p038-t263	1	2	0		
-p038-t263	1	3	300000		
-p038-t263	2	1	3350000		
-p038-t263	2	2	62584600		
-p038-t263	2	3	65934600		
-p038-t390	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
-p038-t390	*	1			titre:t3
-p038-t390	*	2			titre:t6
-p038-t390	0	*			action:p776-01
-p038-t390	1	*			action:p776-02
-p038-t390	2	*			programme:p776
-p038-t390	0	1	3050000		
-p038-t390	0	2	62584600		
-p038-t390	0	3	65634600		
-p038-t390	1	1	300000		
-p038-t390	1	2	0		
-p038-t390	1	3	300000		
-p038-t390	2	1	3350000		
-p038-t390	2	2	62584600		
-p038-t390	2	3	65934600		
-p040-t286	*	*			etape:plf exercice:2022
-p040-t286	*	1			grandeur:ae titre:t2
-p040-t286	*	2			grandeur:ae titre:hors-t2
-p040-t286	*	3			grandeur:ae
-p040-t286	*	4			grandeur:cp titre:t2
-p040-t286	*	5			grandeur:cp titre:hors-t2
-p040-t286	*	6			grandeur:cp
-p040-t286	0	*			action:p776-01
-p040-t286	1	*			action:p776-02
-p040-t286	2	*			programme:p776
-p040-t286	0	1	0		
-p040-t286	0	2	65020000		
-p040-t286	0	3	65020000		
-p040-t286	0	4	0		
-p040-t286	0	5	65020000		
-p040-t286	0	6	65020000		
-p040-t286	1	1	0		
-p040-t286	1	2	500000		
-p040-t286	1	3	500000		
-p040-t286	1	4	0		
-p040-t286	1	5	500000		
-p040-t286	1	6	500000		
-p040-t286	2	1	0		
-p040-t286	2	2	65520000		
-p040-t286	2	3	65520000		
-p040-t286	2	4	0		
-p040-t286	2	5	65520000		
-p040-t286	2	6	65520000		
+lieu	position	valeur	facteur	tags
+*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
+p015-t249	*:1			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p015-t249	*:2			etape:plf exercice:2022 grandeur:ae
+p015-t249	*:4			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p015-t249	*:5			etape:plf exercice:2022 grandeur:cp
+p015-t249	0:*			programme:p775
+p015-t249	1:*			action:p775-01
+p015-t249	2:*			action:p775-02
+p015-t249	3:*			programme:p776
+p015-t249	4:*			action:p776-01
+p015-t249	5:*			action:p776-02
+p015-t249	0:1	60065400		
+p015-t249	0:2	60480000		
+p015-t249	0:4	60065400		
+p015-t249	0:5	60480000		
+p015-t249	1:1	59990400		
+p015-t249	1:2	60400000		
+p015-t249	1:4	59990400		
+p015-t249	1:5	60400000		
+p015-t249	2:1	75000		
+p015-t249	2:2	80000		
+p015-t249	2:4	75000		
+p015-t249	2:5	80000		
+p015-t249	3:1	65934600		
+p015-t249	3:2	65520000		
+p015-t249	3:4	65934600		
+p015-t249	3:5	65520000		
+p015-t249	4:1	65634600		
+p015-t249	4:2	65020000		
+p015-t249	4:4	65634600		
+p015-t249	4:5	65020000		
+p015-t249	5:1	300000		
+p015-t249	5:2	500000		
+p015-t249	5:4	300000		
+p015-t249	5:5	500000		
+p015-t249	6:1	126000000		
+p015-t249	6:2	126000000		
+p015-t249	6:4	126000000		
+p015-t249	6:5	126000000		
+p016-t249	6:1	126000000		etape:lfi exercice:2021 grandeur:ae maquette:2022
+p016-t249	6:2	126000000		etape:plf exercice:2022 grandeur:ae
+p016-t249	6:4	126000000		etape:lfi exercice:2021 grandeur:cp maquette:2022
+p016-t249	6:5	126000000		etape:plf exercice:2022 grandeur:cp
+p021-t262	*			etape:plf exercice:2022 grandeur:ae
+p021-t262	*:1			titre:t3
+p021-t262	*:2			titre:t6
+p021-t262	0:*			action:p775-01
+p021-t262	1:*			action:p775-02
+p021-t262	2:*			programme:p775
+p021-t262	0:1	0		
+p021-t262	0:2	60400000		
+p021-t262	0:3	60400000		
+p021-t262	1:1	80000		
+p021-t262	1:2	0		
+p021-t262	1:3	80000		
+p021-t262	2:1	80000		
+p021-t262	2:2	60400000		
+p021-t262	2:3	60480000		
+p021-t389	*			etape:plf exercice:2022 grandeur:cp
+p021-t389	*:1			titre:t3
+p021-t389	*:2			titre:t6
+p021-t389	0:*			action:p775-01
+p021-t389	1:*			action:p775-02
+p021-t389	2:*			programme:p775
+p021-t389	0:1	0		
+p021-t389	0:2	60400000		
+p021-t389	0:3	60400000		
+p021-t389	1:1	80000		
+p021-t389	1:2	0		
+p021-t389	1:3	80000		
+p021-t389	2:1	80000		
+p021-t389	2:2	60400000		
+p021-t389	2:3	60480000		
+p022-t263	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p022-t263	*:1			titre:t3
+p022-t263	*:2			titre:t6
+p022-t263	0:*			action:p775-01
+p022-t263	1:*			action:p775-02
+p022-t263	2:*			programme:p775
+p022-t263	0:1	0		
+p022-t263	0:2	59990400		
+p022-t263	0:3	59990400		
+p022-t263	1:1	75000		
+p022-t263	1:2	0		
+p022-t263	1:3	75000		
+p022-t263	2:1	75000		
+p022-t263	2:2	59990400		
+p022-t263	2:3	60065400		
+p022-t390	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p022-t390	*:1			titre:t3
+p022-t390	*:2			titre:t6
+p022-t390	0:*			action:p775-01
+p022-t390	1:*			action:p775-02
+p022-t390	2:*			programme:p775
+p022-t390	0:1	0		
+p022-t390	0:2	59990400		
+p022-t390	0:3	59990400		
+p022-t390	1:1	75000		
+p022-t390	1:2	0		
+p022-t390	1:3	75000		
+p022-t390	2:1	75000		
+p022-t390	2:2	59990400		
+p022-t390	2:3	60065400		
+p024-t286	*			etape:plf exercice:2022
+p024-t286	*:1			grandeur:ae titre:t2
+p024-t286	*:2			grandeur:ae titre:hors-t2
+p024-t286	*:3			grandeur:ae
+p024-t286	*:4			grandeur:cp titre:t2
+p024-t286	*:5			grandeur:cp titre:hors-t2
+p024-t286	*:6			grandeur:cp
+p024-t286	0:*			action:p775-01
+p024-t286	1:*			action:p775-02
+p024-t286	2:*			programme:p775
+p024-t286	0:1	0		
+p024-t286	0:2	60400000		
+p024-t286	0:3	60400000		
+p024-t286	0:4	0		
+p024-t286	0:5	60400000		
+p024-t286	0:6	60400000		
+p024-t286	1:1	0		
+p024-t286	1:2	80000		
+p024-t286	1:3	80000		
+p024-t286	1:4	0		
+p024-t286	1:5	80000		
+p024-t286	1:6	80000		
+p024-t286	2:1	0		
+p024-t286	2:2	60480000		
+p024-t286	2:3	60480000		
+p024-t286	2:4	0		
+p024-t286	2:5	60480000		
+p024-t286	2:6	60480000		
+p037-t262	*			etape:plf exercice:2022 grandeur:ae
+p037-t262	*:1			titre:t3
+p037-t262	*:2			titre:t6
+p037-t262	0:*			action:p776-01
+p037-t262	1:*			action:p776-02
+p037-t262	2:*			programme:p776
+p037-t262	0:1	0		
+p037-t262	0:2	65020000		
+p037-t262	0:3	65020000		
+p037-t262	1:1	500000		
+p037-t262	1:2	0		
+p037-t262	1:3	500000		
+p037-t262	2:1	500000		
+p037-t262	2:2	65020000		
+p037-t262	2:3	65520000		
+p037-t389	*			etape:plf exercice:2022 grandeur:cp
+p037-t389	*:1			titre:t3
+p037-t389	*:2			titre:t6
+p037-t389	0:*			action:p776-01
+p037-t389	1:*			action:p776-02
+p037-t389	2:*			programme:p776
+p037-t389	0:1	0		
+p037-t389	0:2	65020000		
+p037-t389	0:3	65020000		
+p037-t389	1:1	500000		
+p037-t389	1:2	0		
+p037-t389	1:3	500000		
+p037-t389	2:1	500000		
+p037-t389	2:2	65020000		
+p037-t389	2:3	65520000		
+p038-t263	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p038-t263	*:1			titre:t3
+p038-t263	*:2			titre:t6
+p038-t263	0:*			action:p776-01
+p038-t263	1:*			action:p776-02
+p038-t263	2:*			programme:p776
+p038-t263	0:1	3050000		
+p038-t263	0:2	62584600		
+p038-t263	0:3	65634600		
+p038-t263	1:1	300000		
+p038-t263	1:2	0		
+p038-t263	1:3	300000		
+p038-t263	2:1	3350000		
+p038-t263	2:2	62584600		
+p038-t263	2:3	65934600		
+p038-t390	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p038-t390	*:1			titre:t3
+p038-t390	*:2			titre:t6
+p038-t390	0:*			action:p776-01
+p038-t390	1:*			action:p776-02
+p038-t390	2:*			programme:p776
+p038-t390	0:1	3050000		
+p038-t390	0:2	62584600		
+p038-t390	0:3	65634600		
+p038-t390	1:1	300000		
+p038-t390	1:2	0		
+p038-t390	1:3	300000		
+p038-t390	2:1	3350000		
+p038-t390	2:2	62584600		
+p038-t390	2:3	65934600		
+p040-t286	*			etape:plf exercice:2022
+p040-t286	*:1			grandeur:ae titre:t2
+p040-t286	*:2			grandeur:ae titre:hors-t2
+p040-t286	*:3			grandeur:ae
+p040-t286	*:4			grandeur:cp titre:t2
+p040-t286	*:5			grandeur:cp titre:hors-t2
+p040-t286	*:6			grandeur:cp
+p040-t286	0:*			action:p776-01
+p040-t286	1:*			action:p776-02
+p040-t286	2:*			programme:p776
+p040-t286	0:1	0		
+p040-t286	0:2	65020000		
+p040-t286	0:3	65020000		
+p040-t286	0:4	0		
+p040-t286	0:5	65020000		
+p040-t286	0:6	65020000		
+p040-t286	1:1	0		
+p040-t286	1:2	500000		
+p040-t286	1:3	500000		
+p040-t286	1:4	0		
+p040-t286	1:5	500000		
+p040-t286	1:6	500000		
+p040-t286	2:1	0		
+p040-t286	2:2	65520000		
+p040-t286	2:3	65520000		
+p040-t286	2:4	0		
+p040-t286	2:5	65520000		
+p040-t286	2:6	65520000		

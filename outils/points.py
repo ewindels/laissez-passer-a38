@@ -15,9 +15,14 @@ from outils import format as fmt
 from outils import vocabulaires
 
 RACINE = pathlib.Path(__file__).resolve().parent.parent
-ENTETE = "tableau\trangee\tcolonne\tvaleur\tfacteur\ttags"
+ENTETE = "lieu\tposition\tvaleur\tfacteur\ttags"
 CLES_ENTIERES = {"exercice", "edition", "maquette"}
 CLE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+_PAGE_LIEU = re.compile(r"^p(\d+)$")
+_POS_CELLULE = re.compile(r"^(\d+):(\d+)$")
+_POS_COL = re.compile(r"^\*:(\d+)$")
+_POS_RAN = re.compile(r"^(\d+):\*$")
+_POS_CHAMP = re.compile(r"^(\d+)$")
 # Le signe peut être suivi d'une espace (« - 0,1 »), fréquent dans l'imprimé.
 NUM_FR = re.compile(r"^[−–\-+]? ?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*(?:,\d+)?$|^[−–\-+]? ?\d+(?:,\d+)?$")
 NUM_DOT = re.compile(r"^[−–\-+]? ?\d+\.\d+$")
@@ -125,15 +130,99 @@ def _rangee_erratum(t, k, libelle):
     return libelle in textes or libelle == " ".join(x for x in textes if x)
 
 
-def _tables_et_champs(blocs):
+def _norm_ws(s):
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def _parser_position(pos_s):
+    """Analyse la colonne `position`. Rend `(sorte, r, c, extrait)` ou None si invalide.
+    `sorte` parmi : `portee_lieu`, `portee_col`, `portee_ran`, `cellule`, `champ`, `texte`."""
+    if not pos_s:
+        return None
+    if pos_s == "*":
+        return ("portee_lieu", None, None, None)
+    if m := _POS_COL.fullmatch(pos_s):
+        return ("portee_col", None, int(m.group(1)), None)
+    if m := _POS_RAN.fullmatch(pos_s):
+        return ("portee_ran", int(m.group(1)), None, None)
+    if m := _POS_CELLULE.fullmatch(pos_s):
+        return ("cellule", int(m.group(1)), int(m.group(2)), None)
+    if m := _POS_CHAMP.fullmatch(pos_s):
+        return ("champ", int(m.group(1)), None, None)
+    if pos_s == pos_s.strip() and pos_s.count("[") == 1 and pos_s.count("]") == 1:
+        i, j = pos_s.index("["), pos_s.index("]")
+        if i < j:
+            brut = pos_s[i + 1 : j]
+            if brut and brut == brut.strip():
+                return ("texte", None, None, (pos_s[:i], brut, pos_s[j + 1 :]))
+    return None
+
+
+def _cle_position(lieu, pos_s, parsed=None):
+    sorte, r, c, _ = parsed or _parser_position(pos_s)
+    if lieu == "*":
+        return ("", -1, 0, -1, -1, "")
+    if sorte == "portee_lieu":
+        return (lieu, 0, 0, -1, -1, "")
+    if sorte == "portee_col":
+        return (lieu, 1, 0, -1, c, "")
+    if sorte == "portee_ran":
+        return (lieu, 2, 0, r, -1, "")
+    if sorte == "cellule":
+        return (lieu, 3, 0, r, c, "")
+    if sorte == "champ":
+        return (lieu, 3, 1, r, -1, "")
+    return (lieu, 3, 2, -1, -1, pos_s)
+
+
+def _blocs_index(blocs):
     tables, champs_blocs = {}, {}
+    textes_blocs = collections.defaultdict(list)
+    textes_pages = collections.defaultdict(list)
     for b in fmt.iterer_blocs(blocs):
-        if b["type"] == "tableau":
-            tables[b["tableau"]["id"]] = b["tableau"]
-        elif b["type"] == "figure" and b["figure"].get("lignes"):
-            tables[b["figure"]["id"]] = b["figure"]
-        elif b["type"] == "champs":
+        ty = b["type"]
+        if ty == "tableau":
+            t = b["tableau"]
+            tables[t["id"]] = t
+            for k in ("titre", "unite", "champ", "lecture", "source"):
+                if t.get(k):
+                    textes_blocs[t["id"]].append(t[k])
+            for note in t.get("notes") or ():
+                if note:
+                    textes_blocs[t["id"]].append(note)
+        elif ty == "figure":
+            f = b["figure"]
+            if f.get("lignes"):
+                tables[f["id"]] = f
+            for k in ("titre", "unite", "champ", "lecture", "source"):
+                if f.get(k):
+                    textes_blocs[f["id"]].append(f[k])
+            for note in f.get("notes") or ():
+                if note:
+                    textes_blocs[f["id"]].append(note)
+        elif ty == "champs":
             champs_blocs[b["id"]] = b["champs"]
+        elif ty == "encadre":
+            if b.get("titre"):
+                textes_blocs[b["id"]].append(b["titre"])
+                if b.get("page") is not None:
+                    textes_pages[b["page"]].append(b["titre"])
+            for sub in b.get("blocs") or ():
+                if sub["type"] in ("titre", "liste", "note") or (
+                    sub["type"] == "paragraphe" and not sub.get("legende_de") and not sub.get("note_de")
+                ):
+                    if sub.get("texte"):
+                        textes_blocs[b["id"]].append(sub["texte"])
+        elif ty in ("titre", "liste", "note") or (
+            ty == "paragraphe" and not b.get("legende_de") and not b.get("note_de")
+        ):
+            if b.get("page") is not None and b.get("texte"):
+                textes_pages[b["page"]].append(b["texte"])
+    return tables, champs_blocs, textes_blocs, textes_pages
+
+
+def _tables_et_champs(blocs):
+    tables, champs_blocs, _, _ = _blocs_index(blocs)
     return tables, champs_blocs
 
 
@@ -151,11 +240,11 @@ def cellules_erratum(er, t):
 
 
 def ecarts_sans_correction(meta, blocs):
-    """Les cellules `(tableau, rangée, colonne)` des errata sans `correct` : la source s'y contredit, et la valeur
+    """Les emplacements `(lieu, position)` des errata sans `correct` : la source s'y contredit, et la valeur
     juste n'est pas connue."""
     tables, _ = _tables_et_champs(blocs)
     return {
-        (er["tableau"], k, j)
+        (er["tableau"], f"{k}:{j}")
         for er in meta.get("errata") or ()
         if "correct" not in er and er.get("cellule") and er.get("tableau") in tables
         for k, j in cellules_erratum(er, tables[er["tableau"]])
@@ -245,7 +334,7 @@ def lire(texte):
         return [], [f"en-tête attendu : {ENTETE!r}"]
     bruts, erreurs = [], []
     portee_doc = None
-    portee_tab, portee_col, portee_ran = {}, {}, {}
+    portee_lieu, portee_col, portee_ran = {}, {}, {}
     portees_lignes = {}
     precedent = None
 
@@ -254,64 +343,52 @@ def lire(texte):
             erreurs.append(f"ligne {n} : ligne vide interdite")
             continue
         champs = ligne.split("\t")
-        if len(champs) != 6:
-            erreurs.append(f"ligne {n} : 6 colonnes attendues, {len(champs)} trouvées")
+        if len(champs) != 5:
+            erreurs.append(f"ligne {n} : 5 colonnes attendues, {len(champs)} trouvées")
             continue
-        tab, r_s, c_s, v_s, k_s, tags_s = champs
-        if not tab or any(ch.isspace() for ch in tab):
-            erreurs.append(f"ligne {n} : identifiant de tableau invalide ({tab!r})")
-            continue
-
-        r_star, c_star = r_s == "*", c_s == "*"
-        try:
-            r = None if r_star else int(r_s)
-            c = None if c_star else int(c_s)
-            if (r is not None and r < 0) or (c is not None and c < 0):
-                raise ValueError
-        except ValueError:
-            erreurs.append(f"ligne {n} : rangee/colonne doivent être des entiers positifs ou nuls, ou `*`")
+        lieu, pos_s, v_s, k_s, tags_s = champs
+        if not lieu or any(ch.isspace() for ch in lieu):
+            erreurs.append(f"ligne {n} : identifiant de lieu invalide ({lieu!r})")
             continue
 
-        if tab == "*":
-            if not (r_star and c_star):
-                erreurs.append(f"ligne {n} : tableau `*` impose rangee=`*` et colonne=`*`")
+        parsed = _parser_position(pos_s)
+        if parsed is None:
+            erreurs.append(f"ligne {n} : position invalide ({pos_s!r})")
+            continue
+        sorte, r, c, _ = parsed
+
+        if lieu == "*":
+            if sorte != "portee_lieu":
+                erreurs.append(f"ligne {n} : lieu `*` impose position=`*`")
                 continue
-            rang, pos = -1, ("", -1, -1, -1)
-        elif r_star and c_star:
-            rang, pos = 0, (tab, 0, -1, -1)
-        elif r_star:
-            rang, pos = 1, (tab, 1, -1, c)
-        elif c_star:
-            rang, pos = 2, (tab, 2, r, -1)
-        else:
-            rang, pos = 3, (tab, 3, r, c)
 
-        if precedent is not None and pos <= precedent:
+        cle_ordre = _cle_position(lieu, pos_s, parsed)
+        if precedent is not None and cle_ordre <= precedent:
             erreurs.append(
-                f"ligne {n} : ordre strict (tableau, portée, rangee, colonne) violé ou doublon ({tab} {r_s} {c_s})"
+                f"ligne {n} : ordre strict (lieu, portée, position) violé ou doublon ({lieu} {pos_s})"
             )
             continue
-        precedent = pos
+        precedent = cle_ordre
 
-        if rang < 3:
+        if sorte in ("portee_lieu", "portee_col", "portee_ran"):
             if v_s != "" or k_s != "":
                 erreurs.append(f"ligne {n} : valeur et facteur doivent être vides sur une ligne `*`")
                 continue
             tags = _lire_tags(tags_s, n, erreurs, obligatoire=True)
             if tags is None:
                 continue
-            if rang == -1:
+            if lieu == "*":
                 portee_doc = tags
-                portees_lignes[("*", "*", "*")] = n
-            elif rang == 0:
-                portee_tab[tab] = tags
-                portees_lignes[(tab, "*", "*")] = n
-            elif rang == 1:
-                portee_col[(tab, c)] = tags
-                portees_lignes[(tab, "*", c)] = n
+                portees_lignes[("*", "*")] = n
+            elif sorte == "portee_lieu":
+                portee_lieu[lieu] = tags
+                portees_lignes[(lieu, "*")] = n
+            elif sorte == "portee_col":
+                portee_col[(lieu, c)] = tags
+                portees_lignes[(lieu, f"*:{c}")] = n
             else:
-                portee_ran[(tab, r)] = tags
-                portees_lignes[(tab, r, "*")] = n
+                portee_ran[(lieu, r)] = tags
+                portees_lignes[(lieu, f"{r}:*")] = n
             continue
 
         try:
@@ -334,27 +411,31 @@ def lire(texte):
         cell_tags = _lire_tags(tags_s, n, erreurs, obligatoire=False)
         if cell_tags is None:
             continue
-        bruts.append((n, tab, r, c, val, fac, cell_tags))
+        bruts.append((n, lieu, pos_s, parsed, val, fac, cell_tags))
 
     out = []
     utilisees = set()
-    for n, tab, r, c, val, fac, cell_tags in bruts:
+    for n, lieu, pos_s, parsed, val, fac, cell_tags in bruts:
+        sorte, r, c, _ = parsed
+        sources = [
+            (("*", "*"), portee_doc),
+            ((lieu, "*"), portee_lieu.get(lieu)),
+        ]
+        if sorte == "cellule":
+            sources.append(((lieu, f"*:{c}"), portee_col.get((lieu, c))))
+            sources.append(((lieu, f"{r}:*"), portee_ran.get((lieu, r))))
+        sources.append((None, cell_tags))
+
         tags = {}
         conflit = False
-        for clef_portee, source in (
-            (("*", "*", "*"), portee_doc),
-            ((tab, "*", "*"), portee_tab.get(tab)),
-            ((tab, "*", c), portee_col.get((tab, c))),
-            ((tab, r, "*"), portee_ran.get((tab, r))),
-            (None, cell_tags),
-        ):
+        for clef_portee, source in sources:
             if not source:
                 continue
             if clef_portee is not None:
                 utilisees.add(clef_portee)
             for k, v in source.items():
                 if k in tags:
-                    erreurs.append(f"ligne {n} : clé `{k}` définie dans plusieurs portées ({tab} r{r} c{c})")
+                    erreurs.append(f"ligne {n} : clé `{k}` définie dans plusieurs portées ({lieu} {pos_s})")
                     conflit = True
                     break
                 tags[k] = v
@@ -367,9 +448,8 @@ def lire(texte):
             continue
         out.append(
             {
-                "tableau": tab,
-                "rangee": r,
-                "colonne": c,
+                "lieu": lieu,
+                "position": pos_s,
                 "valeur": val,
                 "facteur": fac,
                 "tags": dict(sorted(tags.items())),
@@ -379,8 +459,8 @@ def lire(texte):
 
     for clef_portee, n in portees_lignes.items():
         if clef_portee not in utilisees:
-            tab, r_s, c_s = clef_portee
-            erreurs.append(f"ligne {n} : portée `{tab} {r_s} {c_s}` inutilisée")
+            lieu, pos_s = clef_portee
+            erreurs.append(f"ligne {n} : portée `{lieu} {pos_s}` inutilisée")
 
     return out, erreurs
 
@@ -420,45 +500,55 @@ def elaguer_tags_deduits(tags, vocs):
 
 
 def ecrire(points, vocs=None):
-    """Sérialise une liste de points (`tableau`, `rangee`, `colonne`, `valeur`, `facteur`, `tags`) en TSV
-    canonique factorisé par document, tableau, colonne et rangée (`docs/points.md`).
+    """Sérialise une liste de points (`lieu`, `position`, `valeur`, `facteur`, `tags`) en TSV
+    canonique factorisé par document, lieu, colonne et rangée (`docs/points.md`).
     Si `vocs` est fourni, omet les tags déjà déduits par le vocabulaire (`elaguer_tags_deduits`)."""
-    par_tab = collections.defaultdict(list)
+    par_lieu = collections.defaultdict(list)
     vus = set()
-    for p in sorted(points, key=lambda x: (x["tableau"], x["rangee"], x["colonne"])):
-        pos = (p["tableau"], p["rangee"], p["colonne"])
-        if pos in vus:
+    enrichis = []
+    for p in points:
+        parsed = _parser_position(p["position"])
+        if parsed is None:
+            raise ValueError(f"position invalide : {p['position']!r}")
+        enrichis.append((_cle_position(p["lieu"], p["position"], parsed), parsed, p))
+    for _, parsed, p in sorted(enrichis, key=lambda x: x[0]):
+        cle = (p["lieu"], p["position"])
+        if cle in vus:
             continue
-        vus.add(pos)
+        vus.add(cle)
         if vocs is not None:
             p = {**p, "tags": elaguer_tags_deduits(p["tags"], vocs)}
-        par_tab[p["tableau"]].append(p)
+        par_lieu[p["lieu"]].append((parsed, p))
 
     lignes = [ENTETE]
     doc_comm = (
-        dict(set.intersection(*(set(p["tags"].items()) for tpts in par_tab.values() for p in tpts)))
-        if len(par_tab) >= 2
+        dict(set.intersection(*(set(p["tags"].items()) for lpts in par_lieu.values() for _, p in lpts)))
+        if len(par_lieu) >= 2
         else {}
     )
     if doc_comm:
-        lignes.append(f"*\t*\t*\t\t\t{_fmt_tags(doc_comm)}")
+        lignes.append(f"*\t*\t\t\t{_fmt_tags(doc_comm)}")
 
-    for tab, tpts in sorted(par_tab.items()):
+    for lieu, lpts in sorted(par_lieu.items()):
         t_comm = (
             {
                 k: v
-                for k, v in set.intersection(*(set(p["tags"].items()) for p in tpts))
+                for k, v in set.intersection(*(set(p["tags"].items()) for _, p in lpts))
                 if k not in doc_comm
             }
-            if len(tpts) >= 2
+            if len(lpts) >= 2
             else {}
         )
         if t_comm:
-            lignes.append(f"{tab}\t*\t*\t\t\t{_fmt_tags(t_comm)}")
+            lignes.append(f"{lieu}\t*\t\t\t{_fmt_tags(t_comm)}")
 
         par_col = collections.defaultdict(list)
-        for p in tpts:
-            par_col[p["colonne"]].append(p)
+        par_ran = collections.defaultdict(list)
+        for (sorte, r, c, _), p in lpts:
+            if sorte == "cellule":
+                par_col[c].append(p)
+                par_ran[r].append((c, p))
+
         c_comm = {}
         for c, cpts in sorted(par_col.items()):
             cc = (
@@ -472,18 +562,15 @@ def ecrire(points, vocs=None):
             )
             c_comm[c] = cc
             if cc:
-                lignes.append(f"{tab}\t*\t{c}\t\t\t{_fmt_tags(cc)}")
+                lignes.append(f"{lieu}\t*:{c}\t\t\t{_fmt_tags(cc)}")
 
-        par_ran = collections.defaultdict(list)
-        for p in tpts:
-            par_ran[p["rangee"]].append(p)
         r_comm = {}
         for r, rpts in sorted(par_ran.items()):
-            cles_cols = {k for p in rpts for k in c_comm[p["colonne"]]}
+            cles_cols = {k for c, _ in rpts for k in c_comm[c]}
             rc = (
                 {
                     k: v
-                    for k, v in set.intersection(*(set(p["tags"].items()) for p in rpts))
+                    for k, v in set.intersection(*(set(p["tags"].items()) for _, p in rpts))
                     if k not in doc_comm and k not in t_comm and k not in cles_cols
                 }
                 if len(rpts) >= 2
@@ -491,20 +578,16 @@ def ecrire(points, vocs=None):
             )
             r_comm[r] = rc
             if rc:
-                lignes.append(f"{tab}\t{r}\t*\t\t\t{_fmt_tags(rc)}")
+                lignes.append(f"{lieu}\t{r}:*\t\t\t{_fmt_tags(rc)}")
 
-        for p in tpts:
-            propres = {
-                k: v
-                for k, v in p["tags"].items()
-                if k not in doc_comm
-                and k not in t_comm
-                and k not in c_comm[p["colonne"]]
-                and k not in r_comm[p["rangee"]]
-            }
+        for (sorte, r, c, _), p in lpts:
+            exclus = set(doc_comm) | set(t_comm)
+            if sorte == "cellule":
+                exclus |= set(c_comm.get(c, ())) | set(r_comm.get(r, ()))
+            propres = {k: v for k, v in p["tags"].items() if k not in exclus}
             k_str = "" if p["facteur"] == 1.0 else _fmt_nombre(p["facteur"])
             lignes.append(
-                f"{tab}\t{p['rangee']}\t{p['colonne']}\t{_fmt_nombre(p['valeur'])}\t{k_str}\t{_fmt_tags(propres)}"
+                f"{lieu}\t{p['position']}\t{_fmt_nombre(p['valeur'])}\t{k_str}\t{_fmt_tags(propres)}"
             )
     return "\n".join(lignes) + "\n"
 
@@ -605,17 +688,22 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
     except fmt.ErreurFormat as e:
         return [], [f"Markdown illisible : {e}"]
     appliquer_errata(meta, blocs)
-    tables, champs_blocs = _tables_et_champs(blocs)
+    tables, champs_blocs, textes_blocs, textes_pages = _blocs_index(blocs)
+    norm_pages = {pg: [_norm_ws(s) for s in segs] for pg, segs in textes_pages.items()}
+    norm_blocs = {bid: [_norm_ws(s) for s in segs] for bid, segs in textes_blocs.items()}
 
     out = []
     for p in bruts:
         n = p["ligne"]
-        r, c = p["rangee"], p["colonne"]
-        t = tables.get(p["tableau"])
-        ch = champs_blocs.get(p["tableau"])
-        if t is not None:
+        lieu, pos_s = p["lieu"], p["position"]
+        sorte, r, c, extra = _parser_position(pos_s)
+        if sorte == "cellule":
+            t = tables.get(lieu)
+            if t is None:
+                erreurs.append(f"ligne {n} : tableau {lieu} introuvable dans le Markdown")
+                continue
             if r >= len(t["lignes"]) or c >= len(t["lignes"][r]):
-                erreurs.append(f"ligne {n} : cellule hors limites ({p['tableau']} r{r} c{c})")
+                erreurs.append(f"ligne {n} : cellule hors limites ({lieu} {pos_s})")
                 continue
             brut = t["lignes"][r][c]
             brut_tol = brut
@@ -626,13 +714,17 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                     val_md, comp_md = alt, alt_comp
                 else:
                     erreurs.append(
-                        f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                        f"ligne {n} : désaccord avec le Markdown ({lieu} {pos_s}) : "
                         f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
                     )
                     continue
-        elif ch is not None:
-            if c != 0 or r >= len(ch):
-                erreurs.append(f"ligne {n} : champ hors limites ({p['tableau']} r{r} c{c})")
+        elif sorte == "champ":
+            ch = champs_blocs.get(lieu)
+            if ch is None:
+                erreurs.append(f"ligne {n} : bloc champs {lieu} introuvable dans le Markdown")
+                continue
+            if r >= len(ch):
+                erreurs.append(f"ligne {n} : champ hors limites ({lieu} {pos_s})")
                 continue
             brut = ch[r]["valeur"]
             val_md, comp_md, brut_tol = extraire_valeur_debut(brut)
@@ -642,13 +734,39 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                     val_md, comp_md, brut_tol = alt, alt_comp, alt_raw
                 else:
                     erreurs.append(
-                        f"ligne {n} : désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                        f"ligne {n} : désaccord avec le Markdown ({lieu} {pos_s}) : "
                         f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
                     )
                     continue
         else:
-            erreurs.append(f"ligne {n} : bloc {p['tableau']} introuvable dans le Markdown")
-            continue
+            if m_pg := _PAGE_LIEU.fullmatch(lieu):
+                segments = norm_pages.get(int(m_pg.group(1)))
+            else:
+                segments = norm_blocs.get(lieu)
+            if not segments:
+                erreurs.append(f"ligne {n} : lieu {lieu} introuvable dans le Markdown")
+                continue
+            avant, brut, apres = extra
+            needle = _norm_ws(avant + brut + apres)
+            n_occ = sum(s.count(needle) for s in segments)
+            if n_occ == 0:
+                erreurs.append(f"ligne {n} : extrait introuvable dans {lieu} ({pos_s!r})")
+                continue
+            if n_occ > 1:
+                erreurs.append(f"ligne {n} : extrait ambigu ({n_occ} occurrences) dans {lieu} ({pos_s!r})")
+                continue
+            brut_tol = brut
+            val_md, comp_md = extraire_valeur(brut)
+            if val_md is None or round(val_md * p["facteur"], 6) != round(p["valeur"], 6):
+                alt, alt_comp = extraire_valeur(brut, point_milliers=True)
+                if alt is not None and round(alt * p["facteur"], 6) == round(p["valeur"], 6):
+                    val_md, comp_md = alt, alt_comp
+                else:
+                    erreurs.append(
+                        f"ligne {n} : désaccord avec le Markdown ({lieu} {pos_s}) : "
+                        f"{brut!r} × {p['facteur']:g} != {p['valeur']:g}"
+                    )
+                    continue
 
         tags = resoudre_tags(p["tags"], vocs)
         if "sous-action" in tags and "action" in tags and str(tags["sous-action"])[:7] != str(tags["action"]):
@@ -663,7 +781,7 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             continue
         if comp_md != tags.get("comparateur"):
             erreurs.append(
-                f"ligne {n} : comparateur en désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "
+                f"ligne {n} : comparateur en désaccord avec le Markdown ({lieu} {pos_s}) : "
                 f"{brut!r} implique {comp_md or 'aucun'}, tag={tags.get('comparateur') or 'aucun'}"
             )
             continue
@@ -724,9 +842,8 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                 "valeur": round(p["valeur"], 6),
                 "tolerance": tolerance(brut_tol, p["facteur"]),
                 "doc": doc_id,
-                "tableau": p["tableau"],
-                "rangee": r,
-                "colonne": c,
+                "lieu": lieu,
+                "position": pos_s,
                 "brut": brut,
             }
         )

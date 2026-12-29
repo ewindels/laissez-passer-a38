@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p052-t095	*	*			dispositif:composante-carbone grandeur:tarif statut:realisation unite:euro-par-tonne-de-co2
-p052-t095	0	1	7		exercice:2014
-p052-t095	0	2	14		exercice:2015
-p052-t095	0	3	22		exercice:2016
-p052-t095	0	4	30.5		exercice:2017
-p052-t095	0	5	44.6		exercice:2018
-p052-t095	0	6	44.6		exercice:2019
+lieu	position	valeur	facteur	tags
+p052-t095	*			dispositif:composante-carbone grandeur:tarif statut:realisation unite:euro-par-tonne-de-co2
+p052-t095	0:1	7		exercice:2014
+p052-t095	0:2	14		exercice:2015
+p052-t095	0:3	22		exercice:2016
+p052-t095	0:4	30.5		exercice:2017
+p052-t095	0:5	44.6		exercice:2018
+p052-t095	0:6	44.6		exercice:2019

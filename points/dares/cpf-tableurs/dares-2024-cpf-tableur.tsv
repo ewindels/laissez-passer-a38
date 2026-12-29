@@ -1,2553 +1,2553 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			edition:2024 publication:rapport statut:realisation
-p002-t025	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
-p002-t025	0	1	942931		exercice:2020 unite:nombre
-p002-t025	0	2	1981006		exercice:2021 unite:nombre
-p002-t025	0	3	1846885		exercice:2022 unite:nombre
-p002-t025	0	4	1331777		exercice:2023 unite:nombre
-p002-t025	0	5	1387482		exercice:2024 unite:nombre
-p002-t025	0	6	110		calcul:evolution exercice:2021
-p002-t025	0	7	-7		calcul:evolution exercice:2022
-p002-t025	0	8	-28		calcul:evolution exercice:2023
-p002-t025	0	9	4		calcul:evolution exercice:2024
-p003-t002	*	*			dispositif:compte-personnel-de-formation
-p003-t002	*	1			exercice:2023 grandeur:dossiers unite:nombre
-p003-t002	*	2			exercice:2024 grandeur:dossiers unite:nombre
-p003-t002	*	3			exercice:2024 formation:hors-permis-moto grandeur:dossiers unite:nombre
-p003-t002	*	4			calcul:evolution exercice:2024 grandeur:dossiers
-p003-t002	*	5			calcul:evolution exercice:2024 formation:hors-permis-moto grandeur:dossiers
-p003-t002	*	6			exercice:2023 grandeur:entrees-en-formation unite:nombre
-p003-t002	*	7			exercice:2024 grandeur:entrees-en-formation unite:nombre
-p003-t002	*	8			exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation unite:nombre
-p003-t002	*	9			calcul:evolution exercice:2024 grandeur:entrees-en-formation
-p003-t002	*	10			calcul:evolution exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation
-p003-t002	0	*			mois:janvier
-p003-t002	1	*			mois:fevrier
-p003-t002	2	*			mois:mars
-p003-t002	3	*			mois:avril
-p003-t002	4	*			mois:mai
-p003-t002	5	*			mois:janvier-a-mai
-p003-t002	6	*			mois:juin
-p003-t002	7	*			mois:juillet
-p003-t002	8	*			mois:aout
-p003-t002	9	*			mois:septembre
-p003-t002	10	*			mois:octobre
-p003-t002	11	*			mois:novembre
-p003-t002	12	*			mois:decembre
-p003-t002	13	*			mois:juin-a-decembre
-p003-t002	14	*			validation-du-dossier:avant-le-2-mai
-p003-t002	15	*			validation-du-dossier:a-partir-du-2-mai
-p003-t002	0	1	115344		
-p003-t002	0	2	124379		
-p003-t002	0	3	110416		
-p003-t002	0	4	8		
-p003-t002	0	5	-4		
-p003-t002	0	6	109961		
-p003-t002	0	7	107144		
-p003-t002	0	8	104632		
-p003-t002	0	9	-3		
-p003-t002	0	10	-5		
-p003-t002	1	1	100092		
-p003-t002	1	2	143364		
-p003-t002	1	3	119623		
-p003-t002	1	4	43		
-p003-t002	1	5	20		
-p003-t002	1	6	104605		
-p003-t002	1	7	129606		
-p003-t002	1	8	108613		
-p003-t002	1	9	24		
-p003-t002	1	10	4		
-p003-t002	2	1	122519		
-p003-t002	2	2	172956		
-p003-t002	2	3	147231		
-p003-t002	2	4	41		
-p003-t002	2	5	20		
-p003-t002	2	6	113094		
-p003-t002	2	7	146042		
-p003-t002	2	8	123644		
-p003-t002	2	9	29		
-p003-t002	2	10	9		
-p003-t002	3	1	110891		
-p003-t002	3	2	211721		
-p003-t002	3	3	165089		
-p003-t002	3	4	91		
-p003-t002	3	5	49		
-p003-t002	3	6	112425		
-p003-t002	3	7	170680		
-p003-t002	3	8	144506		
-p003-t002	3	9	52		
-p003-t002	3	10	29		
-p003-t002	4	1	113721		
-p003-t002	4	2	99758		
-p003-t002	4	3	85173		
-p003-t002	4	4	-12		
-p003-t002	4	5	-25		
-p003-t002	4	6	119506		
-p003-t002	4	7	171749		
-p003-t002	4	8	132977		
-p003-t002	4	9	44		
-p003-t002	4	10	11		
-p003-t002	5	1	562567		
-p003-t002	5	2	752178		
-p003-t002	5	3	627532		
-p003-t002	5	4	34		
-p003-t002	5	5	12		
-p003-t002	5	6	559591		
-p003-t002	5	7	725221		
-p003-t002	5	8	614372		
-p003-t002	5	9	30		
-p003-t002	5	10	10		
-p003-t002	6	1	123559		
-p003-t002	6	2	84220		
-p003-t002	6	3	82298		
-p003-t002	6	4	-32		
-p003-t002	6	5	-33		
-p003-t002	6	6	116818		
-p003-t002	6	7	104135		
-p003-t002	6	8	95505		
-p003-t002	6	9	-11		
-p003-t002	6	10	-18		
-p003-t002	7	1	104629		
-p003-t002	7	2	83783		
-p003-t002	7	3	82615		
-p003-t002	7	4	-20		
-p003-t002	7	5	-21		
-p003-t002	7	6	99639		
-p003-t002	7	7	85315		
-p003-t002	7	8	81707		
-p003-t002	7	9	-14		
-p003-t002	7	10	-18		
-p003-t002	8	1	95298		
-p003-t002	8	2	69421		
-p003-t002	8	3	68537		
-p003-t002	8	4	-27		
-p003-t002	8	5	-28		
-p003-t002	8	6	83364		
-p003-t002	8	7	57558		
-p003-t002	8	8	55691		
-p003-t002	8	9	-31		
-p003-t002	8	10	-33		
-p003-t002	9	1	126596		
-p003-t002	9	2	107907		
-p003-t002	9	3	106765		
-p003-t002	9	4	-15		
-p003-t002	9	5	-16		
-p003-t002	9	6	130244		
-p003-t002	9	7	116170		
-p003-t002	9	8	113747		
-p003-t002	9	9	-11		
-p003-t002	9	10	-13		
-p003-t002	10	1	120551		
-p003-t002	10	2	113235		
-p003-t002	10	3	112024		
-p003-t002	10	4	-6		
-p003-t002	10	5	-7		
-p003-t002	10	6	134787		
-p003-t002	10	7	119551		
-p003-t002	10	8	117688		
-p003-t002	10	9	-11		
-p003-t002	10	10	-13		
-p003-t002	11	1	109292		
-p003-t002	11	2	89594		
-p003-t002	11	3	88659		
-p003-t002	11	4	-18		
-p003-t002	11	5	-19		
-p003-t002	11	6	116871		
-p003-t002	11	7	98462		
-p003-t002	11	8	96981		
-p003-t002	11	9	-16		
-p003-t002	11	10	-17		
-p003-t002	12	1	85135		
-p003-t002	12	2	79654		
-p003-t002	12	3	78837		
-p003-t002	12	4	-6		
-p003-t002	12	5	-7		
-p003-t002	12	6	90463		
-p003-t002	12	7	81070		
-p003-t002	12	8	79875		
-p003-t002	12	9	-10		
-p003-t002	12	10	-12		
-p003-t002	13	1	765060		
-p003-t002	13	2	627814		
-p003-t002	13	3	619735		
-p003-t002	13	4	-18		
-p003-t002	13	5	-19		
-p003-t002	13	6	772186		
-p003-t002	13	7	662261		
-p003-t002	13	8	641194		
-p003-t002	13	9	-14		
-p003-t002	13	10	-17		
-p003-t002	14	1	449710		
-p003-t002	14	2	659041		
-p003-t002	14	3	547463		
-p003-t002	14	4	47		
-p003-t002	14	5	22		
-p003-t002	14	6	542402		
-p003-t002	14	7	747293		
-p003-t002	14	8	635946		
-p003-t002	14	9	38		
-p003-t002	14	10	17		
-p003-t002	15	1	877917		
-p003-t002	15	2	720951		
-p003-t002	15	3	699804		
-p003-t002	15	4	-18		
-p003-t002	15	5	-20		
-p003-t002	15	6	789375		
-p003-t002	15	7	640189		
-p003-t002	15	8	619620		
-p003-t002	15	9	-19		
-p003-t002	15	10	-22		
-p003-t002	16	1	1327627		
-p003-t002	16	2	1379992		
-p003-t002	16	3	1247267		
-p003-t002	16	4	4		
-p003-t002	16	5	-6		
-p003-t002	16	6	1331777		
-p003-t002	16	7	1387482		
-p003-t002	16	8	1255566		
-p003-t002	16	9	4		
-p003-t002	16	10	-6		
-p004-t002	*	*			dispositif:compte-personnel-de-formation exercice:2024
-p004-t002	*	1			grandeur:dossiers unite:nombre
-p004-t002	*	2			formation:permis-moto grandeur:dossiers unite:nombre
-p004-t002	*	3			calcul:part formation:permis-moto grandeur:dossiers repartition:mois
-p004-t002	*	4			calcul:part formation:permis-moto grandeur:dossiers
-p004-t002	*	5			grandeur:entrees-en-formation unite:nombre
-p004-t002	*	6			formation:permis-moto grandeur:entrees-en-formation unite:nombre
-p004-t002	*	7			calcul:part formation:permis-moto grandeur:entrees-en-formation repartition:mois
-p004-t002	*	8			calcul:part formation:permis-moto grandeur:entrees-en-formation
-p004-t002	0	*			mois:janvier
-p004-t002	1	*			mois:fevrier
-p004-t002	2	*			mois:mars
-p004-t002	3	*			mois:avril
-p004-t002	4	*			mois:mai
-p004-t002	5	*			mois:janvier-a-mai
-p004-t002	6	*			mois:juin
-p004-t002	7	*			mois:juillet
-p004-t002	8	*			mois:aout
-p004-t002	9	*			mois:septembre
-p004-t002	10	*			mois:octobre
-p004-t002	11	*			mois:novembre
-p004-t002	12	*			mois:decembre
-p004-t002	0	1	124379		
-p004-t002	0	2	13963		
-p004-t002	0	3	11		
-p004-t002	0	4	11		
-p004-t002	0	5	107144		
-p004-t002	0	6	2512		
-p004-t002	0	7	2		
-p004-t002	0	8	2		
-p004-t002	1	1	143364		
-p004-t002	1	2	23741		
-p004-t002	1	3	18		
-p004-t002	1	4	17		
-p004-t002	1	5	129606		
-p004-t002	1	6	20993		
-p004-t002	1	7	16		
-p004-t002	1	8	16		
-p004-t002	2	1	172956		
-p004-t002	2	2	25725		
-p004-t002	2	3	19		
-p004-t002	2	4	15		
-p004-t002	2	5	146042		
-p004-t002	2	6	22398		
-p004-t002	2	7	17		
-p004-t002	2	8	15		
-p004-t002	3	1	211721		
-p004-t002	3	2	46632		
-p004-t002	3	3	35		
-p004-t002	3	4	22		
-p004-t002	3	5	170680		
-p004-t002	3	6	26174		
-p004-t002	3	7	20		
-p004-t002	3	8	15		
-p004-t002	4	1	99758		
-p004-t002	4	2	14585		
-p004-t002	4	3	11		
-p004-t002	4	4	15		
-p004-t002	4	5	171749		
-p004-t002	4	6	38772		
-p004-t002	4	7	29		
-p004-t002	4	8	23		
-p004-t002	5	1	752178		
-p004-t002	5	2	124646		
-p004-t002	5	3	94		
-p004-t002	5	4	17		
-p004-t002	5	5	725221		
-p004-t002	5	6	110849		
-p004-t002	5	7	84		
-p004-t002	5	8	15		
-p004-t002	6	1	84220		
-p004-t002	6	2	1922		
-p004-t002	6	3	1		
-p004-t002	6	4	2		
-p004-t002	6	5	104135		
-p004-t002	6	6	8630		
-p004-t002	6	7	7		
-p004-t002	6	8	8		
-p004-t002	7	1	83783		
-p004-t002	7	2	1168		
-p004-t002	7	3	1		
-p004-t002	7	4	1		
-p004-t002	7	5	85315		
-p004-t002	7	6	3608		
-p004-t002	7	7	3		
-p004-t002	7	8	4		
-p004-t002	8	1	69421		
-p004-t002	8	2	884		
-p004-t002	8	3	1		
-p004-t002	8	4	1		
-p004-t002	8	5	57558		
-p004-t002	8	6	1867		
-p004-t002	8	7	1		
-p004-t002	8	8	3		
-p004-t002	9	1	107907		
-p004-t002	9	2	1142		
-p004-t002	9	3	1		
-p004-t002	9	4	1		
-p004-t002	9	5	116170		
-p004-t002	9	6	2423		
-p004-t002	9	7	2		
-p004-t002	9	8	2		
-p004-t002	10	1	113235		
-p004-t002	10	2	1211		
-p004-t002	10	3	1		
-p004-t002	10	4	1		
-p004-t002	10	5	119551		
-p004-t002	10	6	1863		
-p004-t002	10	7	1		
-p004-t002	10	8	2		
-p004-t002	11	1	89594		
-p004-t002	11	2	935		
-p004-t002	11	3	1		
-p004-t002	11	4	1		
-p004-t002	11	5	98462		
-p004-t002	11	6	1481		
-p004-t002	11	7	1		
-p004-t002	11	8	2		
-p004-t002	12	1	79654		
-p004-t002	12	2	817		
-p004-t002	12	3	1		
-p004-t002	12	4	1		
-p004-t002	12	5	81070		
-p004-t002	12	6	1195		
-p004-t002	12	7	1		
-p004-t002	12	8	1		
-p004-t002	13	1	1379992		
-p004-t002	13	2	132725		
-p004-t002	13	3	100		
-p004-t002	13	4	10		
-p004-t002	13	5	1387482		
-p004-t002	13	6	131916		
-p004-t002	13	7	100		
-p004-t002	13	8	10		
-p005-t027	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:nombre
-p005-t027	*	1			exercice:2023
-p005-t027	*	2			exercice:2024
-p005-t027	*	3			exercice:2024 formation:hors-permis-moto
-p005-t027	*	4			exercice:2024 formation:permis-moto
-p005-t027	0	*			mois:janvier
-p005-t027	1	*			mois:fevrier
-p005-t027	2	*			mois:mars
-p005-t027	3	*			mois:avril
-p005-t027	4	*			mois:mai
-p005-t027	5	*			mois:juin
-p005-t027	6	*			mois:juillet
-p005-t027	7	*			mois:aout
-p005-t027	8	*			mois:septembre
-p005-t027	9	*			mois:octobre
-p005-t027	10	*			mois:novembre
-p005-t027	11	*			mois:decembre
-p005-t027	0	1	109961		
-p005-t027	0	2	107144		
-p005-t027	0	3	104632		
-p005-t027	0	4	2512		
-p005-t027	1	1	104605		
-p005-t027	1	2	129606		
-p005-t027	1	3	108613		
-p005-t027	1	4	20993		
-p005-t027	2	1	113094		
-p005-t027	2	2	146042		
-p005-t027	2	3	123644		
-p005-t027	2	4	22398		
-p005-t027	3	1	112425		
-p005-t027	3	2	170680		
-p005-t027	3	3	144506		
-p005-t027	3	4	26174		
-p005-t027	4	1	119506		
-p005-t027	4	2	171749		
-p005-t027	4	3	132977		
-p005-t027	4	4	38772		
-p005-t027	5	1	116818		
-p005-t027	5	2	104135		
-p005-t027	5	3	95505		
-p005-t027	5	4	8630		
-p005-t027	6	1	99639		
-p005-t027	6	2	85315		
-p005-t027	6	3	81707		
-p005-t027	6	4	3608		
-p005-t027	7	1	83364		
-p005-t027	7	2	57558		
-p005-t027	7	3	55691		
-p005-t027	7	4	1867		
-p005-t027	8	1	130244		
-p005-t027	8	2	116170		
-p005-t027	8	3	113747		
-p005-t027	8	4	2423		
-p005-t027	9	1	134787		
-p005-t027	9	2	119551		
-p005-t027	9	3	117688		
-p005-t027	9	4	1863		
-p005-t027	10	1	116871		
-p005-t027	10	2	98462		
-p005-t027	10	3	96981		
-p005-t027	10	4	1481		
-p005-t027	11	1	90463		
-p005-t027	11	2	81070		
-p005-t027	11	3	79875		
-p005-t027	11	4	1195		
-p005-t027	12	1	1331777		
-p005-t027	12	2	1387482		
-p005-t027	12	3	1255566		
-p005-t027	12	4	131916		
-p006-t025	*	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
-p006-t025	*	1			exercice:2023 grandeur:dossiers unite:nombre
-p006-t025	*	2			exercice:2024 grandeur:dossiers unite:nombre
-p006-t025	*	3			calcul:evolution exercice:2024 grandeur:dossiers
-p006-t025	*	4			exercice:2023 grandeur:entrees-en-formation unite:nombre
-p006-t025	*	5			exercice:2024 grandeur:entrees-en-formation unite:nombre
-p006-t025	*	6			calcul:evolution exercice:2024 grandeur:entrees-en-formation
-p006-t025	0	*			mois:janvier
-p006-t025	1	*			mois:fevrier
-p006-t025	2	*			mois:mars
-p006-t025	3	*			mois:avril
-p006-t025	4	*			mois:mai
-p006-t025	5	*			mois:juin
-p006-t025	6	*			mois:juillet
-p006-t025	7	*			mois:aout
-p006-t025	8	*			mois:septembre
-p006-t025	9	*			mois:octobre
-p006-t025	10	*			mois:novembre
-p006-t025	11	*			mois:decembre
-p006-t025	0	1	115344		
-p006-t025	0	2	110416		
-p006-t025	0	3	-4		
-p006-t025	0	4	109961		
-p006-t025	0	5	104632		
-p006-t025	0	6	-5		
-p006-t025	1	1	100092		
-p006-t025	1	2	119623		
-p006-t025	1	3	20		
-p006-t025	1	4	104605		
-p006-t025	1	5	108613		
-p006-t025	1	6	4		
-p006-t025	2	1	122519		
-p006-t025	2	2	147231		
-p006-t025	2	3	20		
-p006-t025	2	4	113094		
-p006-t025	2	5	123644		
-p006-t025	2	6	9		
-p006-t025	3	1	110891		
-p006-t025	3	2	165089		
-p006-t025	3	3	49		
-p006-t025	3	4	112425		
-p006-t025	3	5	144506		
-p006-t025	3	6	29		
-p006-t025	4	1	113721		
-p006-t025	4	2	85173		
-p006-t025	4	3	-25		
-p006-t025	4	4	119506		
-p006-t025	4	5	132977		
-p006-t025	4	6	11		
-p006-t025	5	1	123559		
-p006-t025	5	2	82298		
-p006-t025	5	3	-33		
-p006-t025	5	4	116818		
-p006-t025	5	5	95505		
-p006-t025	5	6	-18		
-p006-t025	6	1	104629		
-p006-t025	6	2	82615		
-p006-t025	6	3	-21		
-p006-t025	6	4	99639		
-p006-t025	6	5	81707		
-p006-t025	6	6	-18		
-p006-t025	7	1	95298		
-p006-t025	7	2	68537		
-p006-t025	7	3	-28		
-p006-t025	7	4	83364		
-p006-t025	7	5	55691		
-p006-t025	7	6	-33		
-p006-t025	8	1	126596		
-p006-t025	8	2	106765		
-p006-t025	8	3	-16		
-p006-t025	8	4	130244		
-p006-t025	8	5	113747		
-p006-t025	8	6	-13		
-p006-t025	9	1	120551		
-p006-t025	9	2	112024		
-p006-t025	9	3	-7		
-p006-t025	9	4	134787		
-p006-t025	9	5	117688		
-p006-t025	9	6	-13		
-p006-t025	10	1	109292		
-p006-t025	10	2	88659		
-p006-t025	10	3	-19		
-p006-t025	10	4	116871		
-p006-t025	10	5	96981		
-p006-t025	10	6	-17		
-p006-t025	11	1	85135		
-p006-t025	11	2	78837		
-p006-t025	11	3	-7		
-p006-t025	11	4	90463		
-p006-t025	11	5	79875		
-p006-t025	11	6	-12		
-p006-t025	12	1	1327627		
-p006-t025	12	2	1247267		
-p006-t025	12	3	-6		
-p006-t025	12	4	1331777		
-p006-t025	12	5	1255566		
-p006-t025	12	6	-6		
-p007-t025	*	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
-p007-t025	*	1			exercice:2023 grandeur:dossiers situation:inscrits-a-france-travail unite:nombre
-p007-t025	*	2			exercice:2023 grandeur:dossiers situation:non-inscrits-a-france-travail unite:nombre
-p007-t025	*	3			exercice:2023 grandeur:dossiers unite:nombre
-p007-t025	*	4			exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail unite:nombre
-p007-t025	*	5			exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail unite:nombre
-p007-t025	*	6			exercice:2024 grandeur:dossiers unite:nombre
-p007-t025	*	7			exercice:2023 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:nombre
-p007-t025	*	8			exercice:2023 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:nombre
-p007-t025	*	9			exercice:2023 grandeur:entrees-en-formation unite:nombre
-p007-t025	*	10			exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:nombre
-p007-t025	*	11			exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:nombre
-p007-t025	*	12			exercice:2024 grandeur:entrees-en-formation unite:nombre
-p007-t025	*	13			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail
-p007-t025	*	14			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail
-p007-t025	*	15			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers
-p007-t025	*	16			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail
-p007-t025	*	17			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail
-p007-t025	*	18			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation
-p007-t025	*	19			calcul:evolution exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail
-p007-t025	*	20			calcul:evolution exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail
-p007-t025	*	21			calcul:evolution exercice:2024 grandeur:dossiers
-p007-t025	*	22			calcul:evolution exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail
-p007-t025	*	23			calcul:evolution exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail
-p007-t025	*	24			calcul:evolution exercice:2024 grandeur:entrees-en-formation
-p007-t025	0	*			mois:janvier
-p007-t025	1	*			mois:fevrier
-p007-t025	2	*			mois:mars
-p007-t025	3	*			mois:avril
-p007-t025	4	*			mois:mai
-p007-t025	5	*			mois:juin
-p007-t025	6	*			mois:juillet
-p007-t025	7	*			mois:aout
-p007-t025	8	*			mois:septembre
-p007-t025	9	*			mois:octobre
-p007-t025	10	*			mois:novembre
-p007-t025	11	*			mois:decembre
-p007-t025	12	*			validation-du-dossier:avant-le-2-mai
-p007-t025	13	*			validation-du-dossier:a-partir-du-2-mai
-p007-t025	0	1	38006		
-p007-t025	0	2	77338		
-p007-t025	0	3	115344		
-p007-t025	0	4	40244		
-p007-t025	0	5	70172		
-p007-t025	0	6	110416		
-p007-t025	0	7	36687		
-p007-t025	0	8	73274		
-p007-t025	0	9	109961		
-p007-t025	0	10	37859		
-p007-t025	0	11	66773		
-p007-t025	0	12	104632		
-p007-t025	0	19	6		
-p007-t025	0	20	-9		
-p007-t025	0	21	-4		
-p007-t025	0	22	3		
-p007-t025	0	23	-9		
-p007-t025	0	24	-5		
-p007-t025	1	1	32896		
-p007-t025	1	2	67196		
-p007-t025	1	3	100092		
-p007-t025	1	4	42424		
-p007-t025	1	5	77199		
-p007-t025	1	6	119623		
-p007-t025	1	7	34253		
-p007-t025	1	8	70352		
-p007-t025	1	9	104605		
-p007-t025	1	10	39226		
-p007-t025	1	11	69387		
-p007-t025	1	12	108613		
-p007-t025	1	13	5		
-p007-t025	1	14	10		
-p007-t025	1	15	8		
-p007-t025	1	16	4		
-p007-t025	1	17	4		
-p007-t025	1	18	4		
-p007-t025	1	19	29		
-p007-t025	1	20	15		
-p007-t025	1	21	20		
-p007-t025	1	22	15		
-p007-t025	1	23	-1		
-p007-t025	1	24	4		
-p007-t025	2	1	39722		
-p007-t025	2	2	82797		
-p007-t025	2	3	122519		
-p007-t025	2	4	47785		
-p007-t025	2	5	99446		
-p007-t025	2	6	147231		
-p007-t025	2	7	36860		
-p007-t025	2	8	76234		
-p007-t025	2	9	113094		
-p007-t025	2	10	42498		
-p007-t025	2	11	81146		
-p007-t025	2	12	123644		
-p007-t025	2	13	13		
-p007-t025	2	14	29		
-p007-t025	2	15	23		
-p007-t025	2	16	8		
-p007-t025	2	17	17		
-p007-t025	2	18	14		
-p007-t025	2	19	20		
-p007-t025	2	20	20		
-p007-t025	2	21	20		
-p007-t025	2	22	15		
-p007-t025	2	23	6		
-p007-t025	2	24	9		
-p007-t025	3	1	34115		
-p007-t025	3	2	76776		
-p007-t025	3	3	110891		
-p007-t025	3	4	49738		
-p007-t025	3	5	115351		
-p007-t025	3	6	165089		
-p007-t025	3	7	35798		
-p007-t025	3	8	76627		
-p007-t025	3	9	112425		
-p007-t025	3	10	47440		
-p007-t025	3	11	97066		
-p007-t025	3	12	144506		
-p007-t025	3	13	4		
-p007-t025	3	14	16		
-p007-t025	3	15	12		
-p007-t025	3	16	12		
-p007-t025	3	17	20		
-p007-t025	3	18	17		
-p007-t025	3	19	46		
-p007-t025	3	20	50		
-p007-t025	3	21	49		
-p007-t025	3	22	33		
-p007-t025	3	23	27		
-p007-t025	3	24	29		
-p007-t025	4	1	35112		
-p007-t025	4	2	78609		
-p007-t025	4	3	113721		
-p007-t025	4	4	34210		
-p007-t025	4	5	50963		
-p007-t025	4	6	85173		
-p007-t025	4	7	37005		
-p007-t025	4	8	82501		
-p007-t025	4	9	119506		
-p007-t025	4	10	42452		
-p007-t025	4	11	90525		
-p007-t025	4	12	132977		
-p007-t025	4	13	-31		
-p007-t025	4	14	-56		
-p007-t025	4	15	-48		
-p007-t025	4	16	-11		
-p007-t025	4	17	-7		
-p007-t025	4	18	-8		
-p007-t025	4	19	-3		
-p007-t025	4	20	-35		
-p007-t025	4	21	-25		
-p007-t025	4	22	15		
-p007-t025	4	23	10		
-p007-t025	4	24	11		
-p007-t025	5	1	37127		
-p007-t025	5	2	86432		
-p007-t025	5	3	123559		
-p007-t025	5	4	32194		
-p007-t025	5	5	50104		
-p007-t025	5	6	82298		
-p007-t025	5	7	35120		
-p007-t025	5	8	81698		
-p007-t025	5	9	116818		
-p007-t025	5	10	36027		
-p007-t025	5	11	59478		
-p007-t025	5	12	95505		
-p007-t025	5	13	-6		
-p007-t025	5	14	-2		
-p007-t025	5	15	-3		
-p007-t025	5	16	-15		
-p007-t025	5	17	-34		
-p007-t025	5	18	-28		
-p007-t025	5	19	-13		
-p007-t025	5	20	-42		
-p007-t025	5	21	-33		
-p007-t025	5	22	3		
-p007-t025	5	23	-27		
-p007-t025	5	24	-18		
-p007-t025	6	1	32137		
-p007-t025	6	2	72492		
-p007-t025	6	3	104629		
-p007-t025	6	4	33327		
-p007-t025	6	5	49288		
-p007-t025	6	6	82615		
-p007-t025	6	7	29884		
-p007-t025	6	8	69755		
-p007-t025	6	9	99639		
-p007-t025	6	10	31507		
-p007-t025	6	11	50200		
-p007-t025	6	12	81707		
-p007-t025	6	13	4		
-p007-t025	6	14	-2		
-p007-t025	6	15	0		
-p007-t025	6	16	-13		
-p007-t025	6	17	-16		
-p007-t025	6	18	-14		
-p007-t025	6	19	4		
-p007-t025	6	20	-32		
-p007-t025	6	21	-21		
-p007-t025	6	22	5		
-p007-t025	6	23	-28		
-p007-t025	6	24	-18		
-p007-t025	7	1	30054		
-p007-t025	7	2	65244		
-p007-t025	7	3	95298		
-p007-t025	7	4	28186		
-p007-t025	7	5	40351		
-p007-t025	7	6	68537		
-p007-t025	7	7	24448		
-p007-t025	7	8	58916		
-p007-t025	7	9	83364		
-p007-t025	7	10	21444		
-p007-t025	7	11	34247		
-p007-t025	7	12	55691		
-p007-t025	7	13	-15		
-p007-t025	7	14	-18		
-p007-t025	7	15	-17		
-p007-t025	7	16	-32		
-p007-t025	7	17	-32		
-p007-t025	7	18	-32		
-p007-t025	7	19	-6		
-p007-t025	7	20	-38		
-p007-t025	7	21	-28		
-p007-t025	7	22	-12		
-p007-t025	7	23	-42		
-p007-t025	7	24	-33		
-p007-t025	8	1	42874		
-p007-t025	8	2	83722		
-p007-t025	8	3	126596		
-p007-t025	8	4	44471		
-p007-t025	8	5	62294		
-p007-t025	8	6	106765		
-p007-t025	8	7	43763		
-p007-t025	8	8	86481		
-p007-t025	8	9	130244		
-p007-t025	8	10	46945		
-p007-t025	8	11	66802		
-p007-t025	8	12	113747		
-p007-t025	8	13	58		
-p007-t025	8	14	54		
-p007-t025	8	15	56		
-p007-t025	8	16	119		
-p007-t025	8	17	95		
-p007-t025	8	18	104		
-p007-t025	8	19	4		
-p007-t025	8	20	-26		
-p007-t025	8	21	-16		
-p007-t025	8	22	7		
-p007-t025	8	23	-23		
-p007-t025	8	24	-13		
-p007-t025	9	1	43149		
-p007-t025	9	2	77402		
-p007-t025	9	3	120551		
-p007-t025	9	4	47548		
-p007-t025	9	5	64476		
-p007-t025	9	6	112024		
-p007-t025	9	7	46394		
-p007-t025	9	8	88393		
-p007-t025	9	9	134787		
-p007-t025	9	10	48068		
-p007-t025	9	11	69620		
-p007-t025	9	12	117688		
-p007-t025	9	13	7		
-p007-t025	9	14	4		
-p007-t025	9	15	5		
-p007-t025	9	16	2		
-p007-t025	9	17	4		
-p007-t025	9	18	3		
-p007-t025	9	19	10		
-p007-t025	9	20	-17		
-p007-t025	9	21	-7		
-p007-t025	9	22	4		
-p007-t025	9	23	-21		
-p007-t025	9	24	-13		
-p007-t025	10	1	38744		
-p007-t025	10	2	70548		
-p007-t025	10	3	109292		
-p007-t025	10	4	37657		
-p007-t025	10	5	51002		
-p007-t025	10	6	88659		
-p007-t025	10	7	41822		
-p007-t025	10	8	75049		
-p007-t025	10	9	116871		
-p007-t025	10	10	41282		
-p007-t025	10	11	55699		
-p007-t025	10	12	96981		
-p007-t025	10	13	-21		
-p007-t025	10	14	-21		
-p007-t025	10	15	-21		
-p007-t025	10	16	-14		
-p007-t025	10	17	-20		
-p007-t025	10	18	-18		
-p007-t025	10	19	-3		
-p007-t025	10	20	-28		
-p007-t025	10	21	-19		
-p007-t025	10	22	-1		
-p007-t025	10	23	-26		
-p007-t025	10	24	-17		
-p007-t025	11	1	30638		
-p007-t025	11	2	54497		
-p007-t025	11	3	85135		
-p007-t025	11	4	32623		
-p007-t025	11	5	46214		
-p007-t025	11	6	78837		
-p007-t025	11	7	32191		
-p007-t025	11	8	58272		
-p007-t025	11	9	90463		
-p007-t025	11	10	34078		
-p007-t025	11	11	45797		
-p007-t025	11	12	79875		
-p007-t025	11	13	-13		
-p007-t025	11	14	-9		
-p007-t025	11	15	-11		
-p007-t025	11	16	-17		
-p007-t025	11	17	-18		
-p007-t025	11	18	-18		
-p007-t025	11	19	6		
-p007-t025	11	20	-15		
-p007-t025	11	21	-7		
-p007-t025	11	22	6		
-p007-t025	11	23	-21		
-p007-t025	11	24	-12		
-p007-t025	12	1	144958		
-p007-t025	12	2	304752		
-p007-t025	12	3	449710		
-p007-t025	12	4	181351		
-p007-t025	12	5	366112		
-p007-t025	12	6	547463		
-p007-t025	12	7	176517		
-p007-t025	12	8	365885		
-p007-t025	12	9	542402		
-p007-t025	12	10	213303		
-p007-t025	12	11	422643		
-p007-t025	12	12	635946		
-p007-t025	12	19	25		
-p007-t025	12	20	20		
-p007-t025	12	21	22		
-p007-t025	12	22	21		
-p007-t025	12	23	16		
-p007-t025	12	24	17		
-p007-t025	13	1	289616		
-p007-t025	13	2	588301		
-p007-t025	13	3	877917		
-p007-t025	13	4	289056		
-p007-t025	13	5	410748		
-p007-t025	13	6	699804		
-p007-t025	13	7	257708		
-p007-t025	13	8	531667		
-p007-t025	13	9	789375		
-p007-t025	13	10	255523		
-p007-t025	13	11	364097		
-p007-t025	13	12	619620		
-p007-t025	13	19	0		
-p007-t025	13	20	-30		
-p007-t025	13	21	-20		
-p007-t025	13	22	-1		
-p007-t025	13	23	-32		
-p007-t025	13	24	-22		
-p007-t025	14	1	434574		
-p007-t025	14	2	893053		
-p007-t025	14	3	1327627		
-p007-t025	14	4	470407		
-p007-t025	14	5	776860		
-p007-t025	14	6	1247267		
-p007-t025	14	7	434225		
-p007-t025	14	8	897552		
-p007-t025	14	9	1331777		
-p007-t025	14	10	468826		
-p007-t025	14	11	786740		
-p007-t025	14	12	1255566		
-p007-t025	14	19	8		
-p007-t025	14	20	-13		
-p007-t025	14	21	-6		
-p007-t025	14	22	8		
-p007-t025	14	23	-12		
-p007-t025	14	24	-6		
-p008-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
-p008-t002	*	1			calcul:part exercice:2023
-p008-t002	*	2			calcul:part exercice:2024
-p008-t002	*	3			calcul:evolution exercice:2024 validation-du-dossier:avant-le-2-mai
-p008-t002	*	4			calcul:evolution exercice:2024 validation-du-dossier:a-partir-du-2-mai
-p008-t002	*	5			calcul:evolution exercice:2024
-p008-t002	*	6			exercice:2024 unite:nombre
-p008-t002	0	*			formation:transports-manutention-magasinage
-p008-t002	1	*			formation:permis-b
-p008-t002	2	*			formation:permis-moto
-p008-t002	3	*			formation:orientation-et-insertion
-p008-t002	4	*			formation:creation-d-entreprise
-p008-t002	5	*			formation:bilans-de-competences
-p008-t002	6	*			formation:vae
-p008-t002	7	*			formation:langues-vivantes
-p008-t002	8	*			formation:secretariat-bureautique
-p008-t002	9	*			formation:bureautique
-p008-t002	10	*			formation:coiffure-esthetique
-p008-t002	11	*			formation:enseignement-formation
-p008-t002	12	*			formation:certificat-voltaire
-p008-t002	13	*			formation:informatique
-p008-t002	14	*			formation:securite-police-surveillance
-p008-t002	15	*			formation:agent-de-securite-et-de-prevention
-p008-t002	16	*			formation:ssiap
-p008-t002	17	*			formation:commerce-vente
-p008-t002	18	*			formation:communication-et-information
-p008-t002	19	*			formation:concepteur-designer-ui
-p008-t002	20	*			formation:autres-domaines
-p008-t002	0	1	33.8		
-p008-t002	0	2	44.6		
-p008-t002	0	3	103.8		
-p008-t002	0	4	-4.1		
-p008-t002	0	5	37.7		
-p008-t002	0	6	619426		
-p008-t002	1	1	22.8		
-p008-t002	1	2	22.3		
-p008-t002	1	3	39		
-p008-t002	1	4	-19.1		
-p008-t002	1	5	1.7		
-p008-t002	1	6	309284		
-p008-t002	2	1	0		
-p008-t002	2	2	9.5		
-p008-t002	2	6	131916		
-p008-t002	3	1	14.5		
-p008-t002	3	2	12.9		
-p008-t002	3	3	8.3		
-p008-t002	3	4	-18.8		
-p008-t002	3	5	-7.5		
-p008-t002	3	6	179120		
-p008-t002	4	1	6.5		
-p008-t002	4	2	6		
-p008-t002	4	3	26.8		
-p008-t002	4	4	-23.4		
-p008-t002	4	5	-3.9		
-p008-t002	4	6	82589		
-p008-t002	5	1	6.3		
-p008-t002	5	2	5.7		
-p008-t002	5	3	0.8		
-p008-t002	5	4	-9.5		
-p008-t002	5	5	-4.9		
-p008-t002	5	6	79277		
-p008-t002	6	1	1.8		
-p008-t002	6	2	1.2		
-p008-t002	6	3	-24		
-p008-t002	6	4	-32.3		
-p008-t002	6	5	-28.7		
-p008-t002	6	6	17251		
-p008-t002	7	1	11.1		
-p008-t002	7	2	9.9		
-p008-t002	7	3	23.1		
-p008-t002	7	4	-28.2		
-p008-t002	7	5	-6.4		
-p008-t002	7	6	137935		
-p008-t002	8	1	9.8		
-p008-t002	8	2	5.7		
-p008-t002	8	3	-15.7		
-p008-t002	8	4	-54.8		
-p008-t002	8	5	-39.5		
-p008-t002	8	6	79102		
-p008-t002	9	1	7.4		
-p008-t002	9	2	4.4		
-p008-t002	9	3	-11.7		
-p008-t002	9	4	-55.4		
-p008-t002	9	5	-38.3		
-p008-t002	9	6	61092		
-p008-t002	10	1	3.1		
-p008-t002	10	2	2.8		
-p008-t002	10	3	23		
-p008-t002	10	4	-27		
-p008-t002	10	5	-6.7		
-p008-t002	10	6	38611		
-p008-t002	11	1	1.8		
-p008-t002	11	2	2.1		
-p008-t002	11	3	45.4		
-p008-t002	11	4	11.6		
-p008-t002	11	5	24.5		
-p008-t002	11	6	29137		
-p008-t002	12	1	0.5		
-p008-t002	12	2	0.9		
-p008-t002	12	3	185.7		
-p008-t002	12	4	42.7		
-p008-t002	12	5	87.4		
-p008-t002	12	6	11914		
-p008-t002	13	1	3.7		
-p008-t002	13	2	1.9		
-p008-t002	13	3	-40.7		
-p008-t002	13	4	-53		
-p008-t002	13	5	-47.8		
-p008-t002	13	6	25878		
-p008-t002	14	1	1.7		
-p008-t002	14	2	1.7		
-p008-t002	14	3	6.1		
-p008-t002	14	4	3.4		
-p008-t002	14	5	4.7		
-p008-t002	14	6	23628		
-p008-t002	15	1	0.2		
-p008-t002	15	2	0.3		
-p008-t002	15	3	72.9		
-p008-t002	15	4	50.9		
-p008-t002	15	5	59.3		
-p008-t002	15	6	4816		
-p008-t002	16	1	0.8		
-p008-t002	16	2	0.9		
-p008-t002	16	3	38.8		
-p008-t002	16	4	3.4		
-p008-t002	16	5	17.7		
-p008-t002	16	6	12156		
-p008-t002	17	1	1.5		
-p008-t002	17	2	1.4		
-p008-t002	17	3	62.2		
-p008-t002	17	4	-31.9		
-p008-t002	17	5	-4.3		
-p008-t002	17	6	19567		
-p008-t002	18	1	1.8		
-p008-t002	18	2	1.4		
-p008-t002	18	3	9.2		
-p008-t002	18	4	-39.5		
-p008-t002	18	5	-20.7		
-p008-t002	18	6	19512		
-p008-t002	19	1	1		
-p008-t002	19	2	0.2		
-p008-t002	19	3	-67.3		
-p008-t002	19	4	-90.2		
-p008-t002	19	5	-81.6		
-p008-t002	19	6	2445		
-p008-t002	20	1	17.1		
-p008-t002	20	2	15.5		
-p008-t002	20	3	6.2		
-p008-t002	20	4	-14.9		
-p008-t002	20	5	-5.6		
-p008-t002	20	6	215566		
-p008-t002	21	1	100		
-p008-t002	21	2	100		
-p008-t002	21	3	37.8		
-p008-t002	21	4	-18.9		
-p008-t002	21	5	4.2		
-p008-t002	21	6	1387482		
-p009-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
-p009-t002	*	1			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*	2			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p009-t002	*	3			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail
-p009-t002	*	4			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*	5			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p009-t002	*	6			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail
-p009-t002	*	7			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*	8			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p009-t002	*	9			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail
-p009-t002	*	10			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*	11			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p009-t002	*	12			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail
-p009-t002	*	13			calcul:evolution exercice:2024 situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*	14			calcul:evolution exercice:2024 situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p009-t002	*	15			calcul:evolution exercice:2024 situation:inscrits-a-france-travail
-p009-t002	*	16			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p009-t002	*	17			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p009-t002	*	18			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail
-p009-t002	0	*			formation:transports-manutention-magasinage
-p009-t002	1	*			formation:permis-b
-p009-t002	2	*			formation:permis-moto
-p009-t002	3	*			formation:orientation-et-insertion
-p009-t002	4	*			formation:creation-d-entreprise
-p009-t002	5	*			formation:bilans-de-competences
-p009-t002	6	*			formation:vae
-p009-t002	7	*			formation:langues-vivantes
-p009-t002	8	*			formation:secretariat-bureautique
-p009-t002	9	*			formation:bureautique
-p009-t002	10	*			formation:coiffure-esthetique
-p009-t002	11	*			formation:enseignement-formation
-p009-t002	12	*			formation:certificat-voltaire
-p009-t002	13	*			formation:informatique
-p009-t002	14	*			formation:securite-police-surveillance
-p009-t002	15	*			formation:agent-de-securite-et-de-prevention
-p009-t002	16	*			formation:ssiap
-p009-t002	17	*			formation:commerce-vente
-p009-t002	18	*			formation:communication-et-information
-p009-t002	19	*			formation:concepteur-designer-ui
-p009-t002	20	*			formation:autres-domaines
-p009-t002	0	1	40		
-p009-t002	0	2	41		
-p009-t002	0	3	41		
-p009-t002	0	4	29		
-p009-t002	0	5	32		
-p009-t002	0	6	30		
-p009-t002	0	7	49		
-p009-t002	0	8	43		
-p009-t002	0	9	46		
-p009-t002	0	10	47		
-p009-t002	0	11	40		
-p009-t002	0	12	44		
-p009-t002	0	13	63		
-p009-t002	0	14	5		
-p009-t002	0	15	28		
-p009-t002	0	16	131		
-p009-t002	0	17	-10		
-p009-t002	0	18	44		
-p009-t002	1	1	21		
-p009-t002	1	2	25		
-p009-t002	1	3	23		
-p009-t002	1	4	20		
-p009-t002	1	5	25		
-p009-t002	1	6	23		
-p009-t002	1	7	21		
-p009-t002	1	8	23		
-p009-t002	1	9	22		
-p009-t002	1	10	20		
-p009-t002	1	11	26		
-p009-t002	1	12	23		
-p009-t002	1	13	34		
-p009-t002	1	14	-8		
-p009-t002	1	15	7		
-p009-t002	1	16	41		
-p009-t002	1	17	-24		
-p009-t002	1	18	-1		
-p009-t002	2	1	0		
-p009-t002	2	2	0		
-p009-t002	2	3	0		
-p009-t002	2	4	0		
-p009-t002	2	5	0		
-p009-t002	2	6	0		
-p009-t002	2	7	9		
-p009-t002	2	8	2		
-p009-t002	2	9	5		
-p009-t002	2	10	18		
-p009-t002	2	11	4		
-p009-t002	2	12	12		
-p009-t002	3	1	13		
-p009-t002	3	2	12		
-p009-t002	3	3	12		
-p009-t002	3	4	16		
-p009-t002	3	5	15		
-p009-t002	3	6	16		
-p009-t002	3	7	11		
-p009-t002	3	8	11		
-p009-t002	3	9	11		
-p009-t002	3	10	12		
-p009-t002	3	11	16		
-p009-t002	3	12	14		
-p009-t002	3	13	9		
-p009-t002	3	14	-5		
-p009-t002	3	15	1		
-p009-t002	3	16	8		
-p009-t002	3	17	-24		
-p009-t002	3	18	-11		
-p009-t002	4	1	7		
-p009-t002	4	2	7		
-p009-t002	4	3	7		
-p009-t002	4	4	6		
-p009-t002	4	5	6		
-p009-t002	4	6	6		
-p009-t002	4	7	6		
-p009-t002	4	8	7		
-p009-t002	4	9	7		
-p009-t002	4	10	5		
-p009-t002	4	11	6		
-p009-t002	4	12	6		
-p009-t002	4	13	16		
-p009-t002	4	14	-10		
-p009-t002	4	15	1		
-p009-t002	4	16	33		
-p009-t002	4	17	-31		
-p009-t002	4	18	-7		
-p009-t002	5	1	4		
-p009-t002	5	2	4		
-p009-t002	5	3	4		
-p009-t002	5	4	8		
-p009-t002	5	5	7		
-p009-t002	5	6	7		
-p009-t002	5	7	3		
-p009-t002	5	8	4		
-p009-t002	5	9	4		
-p009-t002	5	10	6		
-p009-t002	5	11	8		
-p009-t002	5	12	7		
-p009-t002	5	13	5		
-p009-t002	5	14	10		
-p009-t002	5	15	7		
-p009-t002	5	16	0		
-p009-t002	5	17	-14		
-p009-t002	5	18	-8		
-p009-t002	6	1	1		
-p009-t002	6	2	1		
-p009-t002	6	3	1		
-p009-t002	6	4	2		
-p009-t002	6	5	2		
-p009-t002	6	6	2		
-p009-t002	6	7	1		
-p009-t002	6	8	1		
-p009-t002	6	9	1		
-p009-t002	6	10	1		
-p009-t002	6	11	2		
-p009-t002	6	12	2		
-p009-t002	6	13	-22		
-p009-t002	6	14	-19		
-p009-t002	6	15	-20		
-p009-t002	6	16	-25		
-p009-t002	6	17	-36		
-p009-t002	6	18	-31		
-p009-t002	7	1	6		
-p009-t002	7	2	6		
-p009-t002	7	3	6		
-p009-t002	7	4	14		
-p009-t002	7	5	13		
-p009-t002	7	6	13		
-p009-t002	7	7	6		
-p009-t002	7	8	6		
-p009-t002	7	9	6		
-p009-t002	7	10	12		
-p009-t002	7	11	12		
-p009-t002	7	12	12		
-p009-t002	7	13	27		
-p009-t002	7	14	-5		
-p009-t002	7	15	8		
-p009-t002	7	16	22		
-p009-t002	7	17	-34		
-p009-t002	7	18	-10		
-p009-t002	8	1	7		
-p009-t002	8	2	8		
-p009-t002	8	3	7		
-p009-t002	8	4	11		
-p009-t002	8	5	11		
-p009-t002	8	6	11		
-p009-t002	8	7	6		
-p009-t002	8	8	6		
-p009-t002	8	9	6		
-p009-t002	8	10	6		
-p009-t002	8	11	5		
-p009-t002	8	12	6		
-p009-t002	8	13	5		
-p009-t002	8	14	-15		
-p009-t002	8	15	-7		
-p009-t002	8	16	-22		
-p009-t002	8	17	-68		
-p009-t002	8	18	-50		
-p009-t002	9	1	5		
-p009-t002	9	2	5		
-p009-t002	9	3	5		
-p009-t002	9	4	8		
-p009-t002	9	5	9		
-p009-t002	9	6	9		
-p009-t002	9	7	4		
-p009-t002	9	8	4		
-p009-t002	9	9	4		
-p009-t002	9	10	5		
-p009-t002	9	11	4		
-p009-t002	9	12	5		
-p009-t002	9	13	5		
-p009-t002	9	14	-15		
-p009-t002	9	15	-7		
-p009-t002	9	16	-16		
-p009-t002	9	17	-66		
-p009-t002	9	18	-47		
-p009-t002	10	1	4		
-p009-t002	10	2	4		
-p009-t002	10	3	4		
-p009-t002	10	4	3		
-p009-t002	10	5	3		
-p009-t002	10	6	3		
-p009-t002	10	7	3		
-p009-t002	10	8	3		
-p009-t002	10	9	3		
-p009-t002	10	10	2		
-p009-t002	10	11	2		
-p009-t002	10	12	2		
-p009-t002	10	13	17		
-p009-t002	10	14	-11		
-p009-t002	10	15	0		
-p009-t002	10	16	27		
-p009-t002	10	17	-38		
-p009-t002	10	18	-12		
-p009-t002	11	1	2		
-p009-t002	11	2	2		
-p009-t002	11	3	2		
-p009-t002	11	4	2		
-p009-t002	11	5	2		
-p009-t002	11	6	2		
-p009-t002	11	7	2		
-p009-t002	11	8	2		
-p009-t002	11	9	2		
-p009-t002	11	10	2		
-p009-t002	11	11	3		
-p009-t002	11	12	2		
-p009-t002	11	13	38		
-p009-t002	11	14	21		
-p009-t002	11	15	27		
-p009-t002	11	16	49		
-p009-t002	11	17	6		
-p009-t002	11	18	23		
-p009-t002	12	1	0		
-p009-t002	12	2	1		
-p009-t002	12	3	0		
-p009-t002	12	4	0		
-p009-t002	12	5	1		
-p009-t002	12	6	0		
-p009-t002	12	7	1		
-p009-t002	12	8	1		
-p009-t002	12	9	1		
-p009-t002	12	10	1		
-p009-t002	12	11	1		
-p009-t002	12	12	1		
-p009-t002	12	13	141		
-p009-t002	12	14	45		
-p009-t002	12	15	75		
-p009-t002	12	16	206		
-p009-t002	12	17	42		
-p009-t002	12	18	93		
-p009-t002	13	1	3		
-p009-t002	13	2	3		
-p009-t002	13	3	3		
-p009-t002	13	4	4		
-p009-t002	13	5	4		
-p009-t002	13	6	4		
-p009-t002	13	7	2		
-p009-t002	13	8	2		
-p009-t002	13	9	2		
-p009-t002	13	10	1		
-p009-t002	13	11	2		
-p009-t002	13	12	2		
-p009-t002	13	13	-19		
-p009-t002	13	14	-17		
-p009-t002	13	15	-18		
-p009-t002	13	16	-49		
-p009-t002	13	17	-66		
-p009-t002	13	18	-59		
-p009-t002	14	1	3		
-p009-t002	14	2	2		
-p009-t002	14	3	2		
-p009-t002	14	4	2		
-p009-t002	14	5	1		
-p009-t002	14	6	1		
-p009-t002	14	7	2		
-p009-t002	14	8	3		
-p009-t002	14	9	2		
-p009-t002	14	10	1		
-p009-t002	14	11	1		
-p009-t002	14	12	1		
-p009-t002	14	13	5		
-p009-t002	14	14	23		
-p009-t002	14	15	15		
-p009-t002	14	16	7		
-p009-t002	14	17	-13		
-p009-t002	14	18	-4		
-p009-t002	15	1	0		
-p009-t002	15	2	0		
-p009-t002	15	3	0		
-p009-t002	15	4	0		
-p009-t002	15	5	0		
-p009-t002	15	6	0		
-p009-t002	15	7	0		
-p009-t002	15	8	1		
-p009-t002	15	9	1		
-p009-t002	15	10	0		
-p009-t002	15	11	0		
-p009-t002	15	12	0		
-p009-t002	15	13	60		
-p009-t002	15	14	74		
-p009-t002	15	15	69		
-p009-t002	15	16	89		
-p009-t002	15	17	28		
-p009-t002	15	18	49		
-p009-t002	16	1	1		
-p009-t002	16	2	1		
-p009-t002	16	3	1		
-p009-t002	16	4	1		
-p009-t002	16	5	1		
-p009-t002	16	6	1		
-p009-t002	16	7	1		
-p009-t002	16	8	1		
-p009-t002	16	9	1		
-p009-t002	16	10	1		
-p009-t002	16	11	1		
-p009-t002	16	12	1		
-p009-t002	16	13	37		
-p009-t002	16	14	26		
-p009-t002	16	15	31		
-p009-t002	16	16	40		
-p009-t002	16	17	-13		
-p009-t002	16	18	8		
-p009-t002	17	1	1		
-p009-t002	17	2	2		
-p009-t002	17	3	1		
-p009-t002	17	4	1		
-p009-t002	17	5	2		
-p009-t002	17	6	2		
-p009-t002	17	7	1		
-p009-t002	17	8	2		
-p009-t002	17	9	2		
-p009-t002	17	10	1		
-p009-t002	17	11	1		
-p009-t002	17	12	1		
-p009-t002	17	13	67		
-p009-t002	17	14	-6		
-p009-t002	17	15	15		
-p009-t002	17	16	60		
-p009-t002	17	17	-44		
-p009-t002	17	18	-14		
-p009-t002	18	1	2		
-p009-t002	18	2	2		
-p009-t002	18	3	2		
-p009-t002	18	4	2		
-p009-t002	18	5	2		
-p009-t002	18	6	2		
-p009-t002	18	7	2		
-p009-t002	18	8	2		
-p009-t002	18	9	2		
-p009-t002	18	10	1		
-p009-t002	18	11	1		
-p009-t002	18	12	1		
-p009-t002	18	13	27		
-p009-t002	18	14	-6		
-p009-t002	18	15	7		
-p009-t002	18	16	1		
-p009-t002	18	17	-53		
-p009-t002	18	18	-33		
-p009-t002	19	1	1		
-p009-t002	19	2	1		
-p009-t002	19	3	1		
-p009-t002	19	4	1		
-p009-t002	19	5	1		
-p009-t002	19	6	1		
-p009-t002	19	7	0		
-p009-t002	19	8	0		
-p009-t002	19	9	0		
-p009-t002	19	10	0		
-p009-t002	19	11	0		
-p009-t002	19	12	0		
-p009-t002	19	13	-52		
-p009-t002	19	14	-77		
-p009-t002	19	15	-67		
-p009-t002	19	16	-72		
-p009-t002	19	17	-94		
-p009-t002	19	18	-86		
-p009-t002	20	1	20		
-p009-t002	20	2	18		
-p009-t002	20	3	19		
-p009-t002	20	4	18		
-p009-t002	20	5	15		
-p009-t002	20	6	16		
-p009-t002	20	7	16		
-p009-t002	20	8	19		
-p009-t002	20	9	18		
-p009-t002	20	10	13		
-p009-t002	20	11	15		
-p009-t002	20	12	14		
-p009-t002	20	13	9		
-p009-t002	20	14	5		
-p009-t002	20	15	7		
-p009-t002	20	16	5		
-p009-t002	20	17	-27		
-p009-t002	20	18	-13		
-p009-t002	21	1	100		
-p009-t002	21	2	100		
-p009-t002	21	3	100		
-p009-t002	21	4	100		
-p009-t002	21	5	100		
-p009-t002	21	6	100		
-p009-t002	21	7	100		
-p009-t002	21	8	100		
-p009-t002	21	9	100		
-p009-t002	21	10	100		
-p009-t002	21	11	100		
-p009-t002	21	12	100		
-p009-t002	21	13	32		
-p009-t002	21	14	1		
-p009-t002	21	15	14		
-p009-t002	21	16	40		
-p009-t002	21	17	-28		
-p009-t002	21	18	0		
-p010-t002	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
-p010-t002	*	1			exercice:2021 unite:personne
-p010-t002	*	2			exercice:2022 unite:personne
-p010-t002	*	3			exercice:2023 unite:personne
-p010-t002	*	4			exercice:2024 unite:personne
-p010-t002	*	5			calcul:part exercice:2021
-p010-t002	*	6			calcul:part exercice:2022
-p010-t002	*	7			calcul:part exercice:2023
-p010-t002	*	8			calcul:part exercice:2024
-p010-t002	0	*			situation:une-formation-dans-l-annee
-p010-t002	1	*			situation:deux-formations-dans-l-annee
-p010-t002	2	*			situation:trois-formations-dans-l-annee
-p010-t002	3	*			situation:quatre-formations-ou-plus-dans-l-annee
-p010-t002	4	*			situation:deux-formations-ou-plus-dans-l-annee
-p010-t002	0	1	1476784		
-p010-t002	0	2	1430286		
-p010-t002	0	3	1016474		
-p010-t002	0	4	1102047		
-p010-t002	0	5	87		
-p010-t002	0	6	88		
-p010-t002	0	7	88		
-p010-t002	0	8	89		
-p010-t002	1	1	187506		
-p010-t002	1	2	156399		
-p010-t002	1	3	114676		
-p010-t002	1	4	110191		
-p010-t002	1	5	11		
-p010-t002	1	6	10		
-p010-t002	1	7	10		
-p010-t002	1	8	9		
-p010-t002	2	1	31072		
-p010-t002	2	2	23841		
-p010-t002	2	3	19988		
-p010-t002	2	4	15985		
-p010-t002	2	5	2		
-p010-t002	2	6	1		
-p010-t002	2	7	2		
-p010-t002	2	8	1		
-p010-t002	3	1	8221		
-p010-t002	3	2	7295		
-p010-t002	3	3	5901		
-p010-t002	3	4	3925		
-p010-t002	3	5	0		
-p010-t002	3	6	0		
-p010-t002	3	7	1		
-p010-t002	3	8	0		
-p010-t002	4	1	226799		
-p010-t002	4	2	187535		
-p010-t002	4	3	140565		
-p010-t002	4	4	130101		
-p010-t002	4	5	13		
-p010-t002	4	6	12		
-p010-t002	4	7	12		
-p010-t002	4	8	11		
-p010-t002	5	1	1703583		
-p010-t002	5	2	1617821		
-p010-t002	5	3	1157039		
-p010-t002	5	4	1232148		
-p010-t002	5	5	100		
-p010-t002	5	6	100		
-p010-t002	5	7	100		
-p010-t002	5	8	100		
-p010-t014	*	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p010-t014	*	1			unite:personne
-p010-t014	*	2			calcul:part
-p010-t014	1	*			situation:sans-formation-anterieure
-p010-t014	2	*			situation:deja-formes-en-2023
-p010-t014	3	*			situation:deja-formes-en-2022
-p010-t014	4	*			situation:deja-formes-en-2021
-p010-t014	5	*			situation:deja-formes-en-2020
-p010-t014	0	1	1232148		
-p010-t014	0	2	100		
-p010-t014	1	1	881838		
-p010-t014	1	2	72		
-p010-t014	2	1	129931		
-p010-t014	2	2	11		
-p010-t014	3	1	117184		
-p010-t014	3	2	10		
-p010-t014	4	1	124497		
-p010-t014	4	2	10		
-p010-t014	5	1	66077		
-p010-t014	5	2	5		
-p011-t023	*	*			unite:personne
-p011-t023	*	3			sexe:femmes
-p011-t023	*	4			sexe:hommes
-p011-t023	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
-p011-t023	1	*			exercice:2022 grandeur:population-active
-p011-t023	2	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p011-t023	3	*			exercice:2023 grandeur:population-active
-p011-t023	4	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p011-t023	5	*			exercice:2024 grandeur:population-active
-p011-t023	6	*			dispositif:compte-personnel-de-formation exercice:2024 formation:hors-permis-moto grandeur:beneficiaires
-p011-t023	7	*			exercice:2024 grandeur:population-active
-p011-t023	0	3	790715		
-p011-t023	0	4	827106		
-p011-t023	0	5	1617821		
-p011-t023	1	3	14950468		
-p011-t023	1	4	15682001		
-p011-t023	1	5	30632469		
-p011-t023	2	3	566858		
-p011-t023	2	4	590181		
-p011-t023	2	5	1157039		
-p011-t023	3	3	15103318		
-p011-t023	3	4	15748177		
-p011-t023	3	5	30851495		
-p011-t023	4	3	570870		
-p011-t023	4	4	661278		
-p011-t023	4	5	1232148		
-p011-t023	5	3	15248725		
-p011-t023	5	4	16024885		
-p011-t023	5	5	31273610		
-p011-t023	6	3	549562		
-p011-t023	6	4	566958		
-p011-t023	6	5	1116520		
-p011-t023	7	3	15248725		
-p011-t023	7	4	16024885		
-p011-t023	7	5	31273610		
-p011-t032	*	*			calcul:part
-p011-t032	*	3			sexe:femmes
-p011-t032	*	4			sexe:hommes
-p011-t032	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
-p011-t032	1	*			exercice:2022 grandeur:population-active
-p011-t032	2	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p011-t032	3	*			exercice:2023 grandeur:population-active
-p011-t032	4	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p011-t032	5	*			exercice:2024 grandeur:population-active
-p011-t032	6	*			dispositif:compte-personnel-de-formation exercice:2024 formation:hors-permis-moto grandeur:beneficiaires
-p011-t032	7	*			exercice:2024 grandeur:population-active
-p011-t032	0	3	49		
-p011-t032	0	4	51		
-p011-t032	0	5	100		
-p011-t032	1	3	49		
-p011-t032	1	4	51		
-p011-t032	1	5	100		
-p011-t032	2	3	49		
-p011-t032	2	4	51		
-p011-t032	2	5	100		
-p011-t032	3	3	49		
-p011-t032	3	4	51		
-p011-t032	3	5	100		
-p011-t032	4	3	46		
-p011-t032	4	4	54		
-p011-t032	4	5	100		
-p011-t032	5	3	49		
-p011-t032	5	4	51		
-p011-t032	5	5	100		
-p011-t032	6	3	49		
-p011-t032	6	4	51		
-p011-t032	6	5	100		
-p011-t032	7	3	49		
-p011-t032	7	4	51		
-p011-t032	7	5	100		
-p011-t041	*	*			calcul:evolution
-p011-t041	*	3			sexe:femmes
-p011-t041	*	4			sexe:hommes
-p011-t041	0	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p011-t041	1	*			exercice:2023 grandeur:population-active
-p011-t041	2	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p011-t041	3	*			exercice:2024 grandeur:population-active
-p011-t041	0	3	-28		
-p011-t041	0	4	-29		
-p011-t041	0	5	-28		
-p011-t041	1	3	1		
-p011-t041	1	4	0		
-p011-t041	1	5	1		
-p011-t041	2	3	1		
-p011-t041	2	4	12		
-p011-t041	2	5	6		
-p011-t041	3	3	1		
-p011-t041	3	4	2		
-p011-t041	3	5	1		
-p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation exercice:2024 grandeur:entrees-en-formation
-p012-t002	*	1			repartition:sexe sexe:femmes
-p012-t002	*	2			repartition:sexe sexe:hommes
-p012-t002	*	3			age:moins-de-30 repartition:age
-p012-t002	*	4			age:30-39 repartition:age
-p012-t002	*	5			age:40-49 repartition:age
-p012-t002	*	6			age:50-59 repartition:age
-p012-t002	*	7			age:60-et-plus repartition:age
-p012-t002	*	8			diplome:sans-niveau-specifique repartition:diplome
-p012-t002	*	9			diplome:niveau-3 repartition:diplome
-p012-t002	*	10			diplome:niveau-4 repartition:diplome
-p012-t002	*	11			diplome:niveau-5 repartition:diplome
-p012-t002	*	12			diplome:niveau-6 repartition:diplome
-p012-t002	*	13			diplome:niveaux-7-et-8 repartition:diplome
-p012-t002	*	14			diplome:non-renseigne repartition:diplome
-p012-t002	*	15			repartition:territoire territoire:ile-de-france
-p012-t002	*	16			repartition:territoire territoire:france-metropolitaine-hors-ile-de-france
-p012-t002	*	17			repartition:territoire territoire:dom-tom
-p012-t002	*	18			repartition:situation situation:inscrits-a-france-travail
-p012-t002	*	19			repartition:situation situation:non-inscrits-a-france-travail
-p012-t002	*	20			repartition:ensemble
-p012-t002	0	*			formation:transports-manutention-magasinage
-p012-t002	1	*			formation:permis-b
-p012-t002	2	*			formation:permis-moto
-p012-t002	3	*			formation:orientation-et-insertion
-p012-t002	4	*			formation:creation-d-entreprise
-p012-t002	5	*			formation:bilans-de-competences
-p012-t002	6	*			formation:vae
-p012-t002	7	*			formation:langues-vivantes
-p012-t002	8	*			formation:secretariat-bureautique
-p012-t002	9	*			formation:bureautique
-p012-t002	10	*			formation:coiffure-esthetique
-p012-t002	11	*			formation:enseignement-formation
-p012-t002	12	*			formation:informatique
-p012-t002	13	*			formation:securite-police-surveillance
-p012-t002	14	*			formation:commerce-vente
-p012-t002	15	*			formation:communication-et-information
-p012-t002	16	*			formation:autres-domaines
-p012-t002	0	1	33		
-p012-t002	0	2	67		
-p012-t002	0	3	40		
-p012-t002	0	4	29		
-p012-t002	0	5	19		
-p012-t002	0	6	10		
-p012-t002	0	7	2		
-p012-t002	0	8	20		
-p012-t002	0	9	26		
-p012-t002	0	10	23		
-p012-t002	0	11	10		
-p012-t002	0	12	8		
-p012-t002	0	13	11		
-p012-t002	0	14	2		
-p012-t002	0	15	33		
-p012-t002	0	16	65		
-p012-t002	0	17	2		
-p012-t002	0	18	36		
-p012-t002	0	19	64		
-p012-t002	0	20	100		
-p012-t002	1	1	52		
-p012-t002	1	2	48		
-p012-t002	1	3	48		
-p012-t002	1	4	28		
-p012-t002	1	5	15		
-p012-t002	1	6	7		
-p012-t002	1	7	1		
-p012-t002	1	8	23		
-p012-t002	1	9	21		
-p012-t002	1	10	21		
-p012-t002	1	11	8		
-p012-t002	1	12	10		
-p012-t002	1	13	15		
-p012-t002	1	14	2		
-p012-t002	1	15	44		
-p012-t002	1	16	55		
-p012-t002	1	17	1		
-p012-t002	1	18	35		
-p012-t002	1	19	65		
-p012-t002	1	20	100		
-p012-t002	2	1	19		
-p012-t002	2	2	81		
-p012-t002	2	3	42		
-p012-t002	2	4	30		
-p012-t002	2	5	18		
-p012-t002	2	6	9		
-p012-t002	2	7	1		
-p012-t002	2	8	12		
-p012-t002	2	9	24		
-p012-t002	2	10	28		
-p012-t002	2	11	14		
-p012-t002	2	12	10		
-p012-t002	2	13	10		
-p012-t002	2	14	1		
-p012-t002	2	15	25		
-p012-t002	2	16	72		
-p012-t002	2	17	2		
-p012-t002	2	18	19		
-p012-t002	2	19	81		
-p012-t002	2	20	100		
-p012-t002	3	1	61		
-p012-t002	3	2	39		
-p012-t002	3	3	19		
-p012-t002	3	4	37		
-p012-t002	3	5	27		
-p012-t002	3	6	15		
-p012-t002	3	7	3		
-p012-t002	3	8	8		
-p012-t002	3	9	18		
-p012-t002	3	10	23		
-p012-t002	3	11	18		
-p012-t002	3	12	15		
-p012-t002	3	13	18		
-p012-t002	3	14	1		
-p012-t002	3	15	20		
-p012-t002	3	16	78		
-p012-t002	3	17	2		
-p012-t002	3	18	30		
-p012-t002	3	19	70		
-p012-t002	3	20	100		
-p012-t002	4	1	51		
-p012-t002	4	2	49		
-p012-t002	4	3	23		
-p012-t002	4	4	35		
-p012-t002	4	5	23		
-p012-t002	4	6	14		
-p012-t002	4	7	4		
-p012-t002	4	8	10		
-p012-t002	4	9	21		
-p012-t002	4	10	25		
-p012-t002	4	11	16		
-p012-t002	4	12	12		
-p012-t002	4	13	14		
-p012-t002	4	14	1		
-p012-t002	4	15	20		
-p012-t002	4	16	78		
-p012-t002	4	17	2		
-p012-t002	4	18	39		
-p012-t002	4	19	61		
-p012-t002	4	20	100		
-p012-t002	5	1	70		
-p012-t002	5	2	30		
-p012-t002	5	3	14		
-p012-t002	5	4	39		
-p012-t002	5	5	30		
-p012-t002	5	6	15		
-p012-t002	5	7	1		
-p012-t002	5	8	4		
-p012-t002	5	9	12		
-p012-t002	5	10	19		
-p012-t002	5	11	19		
-p012-t002	5	12	18		
-p012-t002	5	13	27		
-p012-t002	5	14	0		
-p012-t002	5	15	19		
-p012-t002	5	16	80		
-p012-t002	5	17	1		
-p012-t002	5	18	23		
-p012-t002	5	19	77		
-p012-t002	5	20	100		
-p012-t002	6	1	64		
-p012-t002	6	2	36		
-p012-t002	6	3	15		
-p012-t002	6	4	37		
-p012-t002	6	5	32		
-p012-t002	6	6	15		
-p012-t002	6	7	1		
-p012-t002	6	8	10		
-p012-t002	6	9	25		
-p012-t002	6	10	34		
-p012-t002	6	11	16		
-p012-t002	6	12	10		
-p012-t002	6	13	4		
-p012-t002	6	14	0		
-p012-t002	6	15	22		
-p012-t002	6	16	74		
-p012-t002	6	17	4		
-p012-t002	6	18	22		
-p012-t002	6	19	78		
-p012-t002	6	20	100		
-p012-t002	7	1	53		
-p012-t002	7	2	47		
-p012-t002	7	3	19		
-p012-t002	7	4	26		
-p012-t002	7	5	24		
-p012-t002	7	6	18		
-p012-t002	7	7	13		
-p012-t002	7	8	9		
-p012-t002	7	9	11		
-p012-t002	7	10	17		
-p012-t002	7	11	19		
-p012-t002	7	12	17		
-p012-t002	7	13	27		
-p012-t002	7	14	1		
-p012-t002	7	15	33		
-p012-t002	7	16	66		
-p012-t002	7	17	1		
-p012-t002	7	18	22		
-p012-t002	7	19	78		
-p012-t002	7	20	100		
-p012-t002	8	1	61		
-p012-t002	8	2	39		
-p012-t002	8	3	16		
-p012-t002	8	4	27		
-p012-t002	8	5	25		
-p012-t002	8	6	23		
-p012-t002	8	7	9		
-p012-t002	8	8	15		
-p012-t002	8	9	27		
-p012-t002	8	10	26		
-p012-t002	8	11	15		
-p012-t002	8	12	9		
-p012-t002	8	13	7		
-p012-t002	8	14	1		
-p012-t002	8	15	19		
-p012-t002	8	16	79		
-p012-t002	8	17	2		
-p012-t002	8	18	37		
-p012-t002	8	19	63		
-p012-t002	8	20	100		
-p012-t002	9	1	54		
-p012-t002	9	2	46		
-p012-t002	9	3	13		
-p012-t002	9	4	25		
-p012-t002	9	5	26		
-p012-t002	9	6	25		
-p012-t002	9	7	10		
-p012-t002	9	8	15		
-p012-t002	9	9	26		
-p012-t002	9	10	24		
-p012-t002	9	11	16		
-p012-t002	9	12	10		
-p012-t002	9	13	8		
-p012-t002	9	14	1		
-p012-t002	9	15	20		
-p012-t002	9	16	78		
-p012-t002	9	17	2		
-p012-t002	9	18	32		
-p012-t002	9	19	68		
-p012-t002	9	20	100		
-p012-t002	10	1	92		
-p012-t002	10	2	8		
-p012-t002	10	3	39		
-p012-t002	10	4	33		
-p012-t002	10	5	17		
-p012-t002	10	6	8		
-p012-t002	10	7	3		
-p012-t002	10	8	13		
-p012-t002	10	9	25		
-p012-t002	10	10	32		
-p012-t002	10	11	14		
-p012-t002	10	12	10		
-p012-t002	10	13	5		
-p012-t002	10	14	1		
-p012-t002	10	15	20		
-p012-t002	10	16	77		
-p012-t002	10	17	3		
-p012-t002	10	18	43		
-p012-t002	10	19	57		
-p012-t002	10	20	100		
-p012-t002	11	1	58		
-p012-t002	11	2	42		
-p012-t002	11	3	13		
-p012-t002	11	4	31		
-p012-t002	11	5	31		
-p012-t002	11	6	19		
-p012-t002	11	7	6		
-p012-t002	11	8	20		
-p012-t002	11	9	13		
-p012-t002	11	10	16		
-p012-t002	11	11	15		
-p012-t002	11	12	17		
-p012-t002	11	13	17		
-p012-t002	11	14	1		
-p012-t002	11	15	34		
-p012-t002	11	16	61		
-p012-t002	11	17	5		
-p012-t002	11	18	36		
-p012-t002	11	19	64		
-p012-t002	11	20	100		
-p012-t002	12	1	32		
-p012-t002	12	2	68		
-p012-t002	12	3	20		
-p012-t002	12	4	34		
-p012-t002	12	5	24		
-p012-t002	12	6	15		
-p012-t002	12	7	7		
-p012-t002	12	8	8		
-p012-t002	12	9	14		
-p012-t002	12	10	21		
-p012-t002	12	11	17		
-p012-t002	12	12	14		
-p012-t002	12	13	25		
-p012-t002	12	14	1		
-p012-t002	12	15	28		
-p012-t002	12	16	71		
-p012-t002	12	17	1		
-p012-t002	12	18	43		
-p012-t002	12	19	57		
-p012-t002	12	20	100		
-p012-t002	13	1	19		
-p012-t002	13	2	81		
-p012-t002	13	3	22		
-p012-t002	13	4	29		
-p012-t002	13	5	26		
-p012-t002	13	6	17		
-p012-t002	13	7	4		
-p012-t002	13	8	20		
-p012-t002	13	9	31		
-p012-t002	13	10	24		
-p012-t002	13	11	9		
-p012-t002	13	12	8		
-p012-t002	13	13	6		
-p012-t002	13	14	2		
-p012-t002	13	15	36		
-p012-t002	13	16	62		
-p012-t002	13	17	2		
-p012-t002	13	18	50		
-p012-t002	13	19	50		
-p012-t002	13	20	100		
-p012-t002	14	1	59		
-p012-t002	14	2	41		
-p012-t002	14	3	27		
-p012-t002	14	4	33		
-p012-t002	14	5	23		
-p012-t002	14	6	13		
-p012-t002	14	7	4		
-p012-t002	14	8	10		
-p012-t002	14	9	20		
-p012-t002	14	10	25		
-p012-t002	14	11	17		
-p012-t002	14	12	13		
-p012-t002	14	13	14		
-p012-t002	14	14	1		
-p012-t002	14	15	22		
-p012-t002	14	16	75		
-p012-t002	14	17	3		
-p012-t002	14	18	38		
-p012-t002	14	19	62		
-p012-t002	14	20	100		
-p012-t002	15	1	60		
-p012-t002	15	2	40		
-p012-t002	15	3	20		
-p012-t002	15	4	33		
-p012-t002	15	5	24		
-p012-t002	15	6	16		
-p012-t002	15	7	8		
-p012-t002	15	8	6		
-p012-t002	15	9	13		
-p012-t002	15	10	22		
-p012-t002	15	11	20		
-p012-t002	15	12	17		
-p012-t002	15	13	21		
-p012-t002	15	14	1		
-p012-t002	15	15	23		
-p012-t002	15	16	76		
-p012-t002	15	17	2		
-p012-t002	15	18	40		
-p012-t002	15	19	60		
-p012-t002	15	20	100		
-p012-t002	16	1	54		
-p012-t002	16	2	46		
-p012-t002	16	3	21		
-p012-t002	16	4	33		
-p012-t002	16	5	24		
-p012-t002	16	6	15		
-p012-t002	16	7	7		
-p012-t002	16	8	8		
-p012-t002	16	9	16		
-p012-t002	16	10	22		
-p012-t002	16	11	18		
-p012-t002	16	12	16		
-p012-t002	16	13	19		
-p012-t002	16	14	1		
-p012-t002	16	15	23		
-p012-t002	16	16	74		
-p012-t002	16	17	2		
-p012-t002	16	18	41		
-p012-t002	16	19	59		
-p012-t002	16	20	100		
-p012-t002	17	1	46		
-p012-t002	17	2	54		
-p012-t002	17	3	29		
-p012-t002	17	4	31		
-p012-t002	17	5	22		
-p012-t002	17	6	14		
-p012-t002	17	7	5		
-p012-t002	17	8	14		
-p012-t002	17	9	21		
-p012-t002	17	10	23		
-p012-t002	17	11	14		
-p012-t002	17	12	12		
-p012-t002	17	13	15		
-p012-t002	17	14	1		
-p012-t002	17	15	28		
-p012-t002	17	16	70		
-p012-t002	17	17	2		
-p012-t002	17	18	36		
-p012-t002	17	19	64		
-p012-t002	17	20	100		
-p013-t005	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
-p013-t005	*	1			calcul:part exercice:2022
-p013-t005	*	2			calcul:part exercice:2023
-p013-t005	*	3			calcul:part exercice:2024
-p013-t005	*	4			calcul:part exercice:2024 formation:hors-permis-moto
-p013-t005	*	5			calcul:evolution exercice:2023
-p013-t005	*	6			calcul:evolution exercice:2024
-p013-t005	*	7			calcul:evolution exercice:2024 formation:hors-permis-moto
-p013-t005	1	*			sexe:femmes
-p013-t005	2	*			sexe:hommes
-p013-t005	4	*			age:moins-de-30
-p013-t005	5	*			age:30-et-plus
-p013-t005	6	*			age:30-39
-p013-t005	7	*			age:40-49
-p013-t005	8	*			age:50-59
-p013-t005	9	*			age:60-et-plus
-p013-t005	11	*			diplome:inferieur-au-baccalaureat
-p013-t005	12	*			diplome:sans-niveau-specifique
-p013-t005	13	*			diplome:niveau-3
-p013-t005	14	*			diplome:baccalaureat-et-plus
-p013-t005	15	*			diplome:niveau-4
-p013-t005	16	*			diplome:niveau-5
-p013-t005	17	*			diplome:niveau-6
-p013-t005	18	*			diplome:niveaux-7-et-8
-p013-t005	19	*			diplome:non-renseigne
-p013-t005	21	*			situation:inscrits-a-france-travail
-p013-t005	22	*			situation:non-inscrits-a-france-travail
-p013-t005	1	1	49		
-p013-t005	1	2	49		
-p013-t005	1	3	46		
-p013-t005	1	4	49		
-p013-t005	1	5	-28		
-p013-t005	1	6	1		
-p013-t005	1	7	-3		
-p013-t005	2	1	51		
-p013-t005	2	2	51		
-p013-t005	2	3	54		
-p013-t005	2	4	51		
-p013-t005	2	5	-29		
-p013-t005	2	6	12		
-p013-t005	2	7	-4		
-p013-t005	4	1	26		
-p013-t005	4	2	26		
-p013-t005	4	3	29		
-p013-t005	4	4	28		
-p013-t005	4	5	-28		
-p013-t005	4	6	19		
-p013-t005	4	7	3		
-p013-t005	5	1	74		
-p013-t005	5	2	74		
-p013-t005	5	3	71		
-p013-t005	5	4	72		
-p013-t005	5	5	-28		
-p013-t005	5	6	2		
-p013-t005	5	7	-8		
-p013-t005	6	1	30		
-p013-t005	6	2	31		
-p013-t005	6	3	31		
-p013-t005	6	4	31		
-p013-t005	6	5	-26		
-p013-t005	6	6	7		
-p013-t005	6	7	-3		
-p013-t005	7	1	22		
-p013-t005	7	2	23		
-p013-t005	7	3	22		
-p013-t005	7	4	23		
-p013-t005	7	5	-27		
-p013-t005	7	6	3		
-p013-t005	7	7	-5		
-p013-t005	8	1	15		
-p013-t005	8	2	15		
-p013-t005	8	3	13		
-p013-t005	8	4	14		
-p013-t005	8	5	-29		
-p013-t005	8	6	-6		
-p013-t005	8	7	-11		
-p013-t005	9	1	7		
-p013-t005	9	2	5		
-p013-t005	9	3	4		
-p013-t005	9	4	5		
-p013-t005	9	5	-43		
-p013-t005	9	6	-10		
-p013-t005	9	7	-12		
-p013-t005	11	1	42		
-p013-t005	11	2	37		
-p013-t005	11	3	35		
-p013-t005	11	4	35		
-p013-t005	11	5	-38		
-p013-t005	11	6	1		
-p013-t005	11	7	-9		
-p013-t005	12	1	19		
-p013-t005	12	2	16		
-p013-t005	12	3	14		
-p013-t005	12	4	14		
-p013-t005	12	5	-41		
-p013-t005	12	6	-8		
-p013-t005	12	7	-15		
-p013-t005	13	1	23		
-p013-t005	13	2	21		
-p013-t005	13	3	21		
-p013-t005	13	4	21		
-p013-t005	13	5	-35		
-p013-t005	13	6	8		
-p013-t005	13	7	-4		
-p013-t005	14	1	57		
-p013-t005	14	2	62		
-p013-t005	14	3	64		
-p013-t005	14	4	64		
-p013-t005	14	5	-23		
-p013-t005	14	6	10		
-p013-t005	14	7	0		
-p013-t005	15	1	22		
-p013-t005	15	2	23		
-p013-t005	15	3	23		
-p013-t005	15	4	22		
-p013-t005	15	5	-25		
-p013-t005	15	6	8		
-p013-t005	15	7	-4		
-p013-t005	16	1	13		
-p013-t005	16	2	14		
-p013-t005	16	3	14		
-p013-t005	16	4	14		
-p013-t005	16	5	-24		
-p013-t005	16	6	9		
-p013-t005	16	7	-1		
-p013-t005	17	1	11		
-p013-t005	17	2	11		
-p013-t005	17	3	12		
-p013-t005	17	4	12		
-p013-t005	17	5	-23		
-p013-t005	17	6	12		
-p013-t005	17	7	3		
-p013-t005	18	1	12		
-p013-t005	18	2	14		
-p013-t005	18	3	15		
-p013-t005	18	4	15		
-p013-t005	18	5	-20		
-p013-t005	18	6	14		
-p013-t005	18	7	7		
-p013-t005	19	1	0		
-p013-t005	19	2	2		
-p013-t005	19	3	1		
-p013-t005	19	4	1		
-p013-t005	19	5	524		
-p013-t005	19	6	-8		
-p013-t005	19	7	-16		
-p013-t005	21	1	31		
-p013-t005	21	2	33		
-p013-t005	21	3	35		
-p013-t005	21	4	37		
-p013-t005	21	5	-25		
-p013-t005	21	6	15		
-p013-t005	21	7	9		
-p013-t005	22	1	69		
-p013-t005	22	2	67		
-p013-t005	22	3	65		
-p013-t005	22	4	63		
-p013-t005	22	5	-30		
-p013-t005	22	6	2		
-p013-t005	22	7	-10		
-p013-t005	23	1	100		
-p013-t005	23	2	100		
-p013-t005	23	3	100		
-p013-t005	23	4	100		
-p013-t005	23	5	-28		
-p013-t005	23	6	6		
-p013-t005	23	7	-4		
-p014-t027	*	*			unite:personne
-p014-t027	*	3			age:moins-de-30
-p014-t027	*	4			age:30-39
-p014-t027	*	5			age:40-49
-p014-t027	*	6			age:50-59
-p014-t027	*	7			age:60-et-plus
-p014-t027	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
-p014-t027	1	*			exercice:2022 grandeur:population-active
-p014-t027	2	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p014-t027	3	*			exercice:2023 grandeur:population-active
-p014-t027	4	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p014-t027	5	*			exercice:2024 grandeur:population-active
-p014-t027	0	3	424529		
-p014-t027	0	4	482256		
-p014-t027	0	5	361235		
-p014-t027	0	6	245327		
-p014-t027	0	7	104474		
-p014-t027	0	8	1617821		
-p014-t027	1	3	6441407		
-p014-t027	1	4	7119566		
-p014-t027	1	5	7504905		
-p014-t027	1	6	7412031		
-p014-t027	1	7	2154560		
-p014-t027	1	8	30632469		
-p014-t027	2	3	303553		
-p014-t027	2	4	355589		
-p014-t027	2	5	264122		
-p014-t027	2	6	174500		
-p014-t027	2	7	59275		
-p014-t027	2	8	1157039		
-p014-t027	3	3	6520574		
-p014-t027	3	4	7107080		
-p014-t027	3	5	7453413		
-p014-t027	3	6	7438005		
-p014-t027	3	7	2332423		
-p014-t027	3	8	30851495		
-p014-t027	4	3	362010		
-p014-t027	4	4	381262		
-p014-t027	4	5	271494		
-p014-t027	4	6	164184		
-p014-t027	4	7	53198		
-p014-t027	4	8	1232148		
-p014-t027	5	3	6592286		
-p014-t027	5	4	7182884		
-p014-t027	5	5	7471456		
-p014-t027	5	6	7489253		
-p014-t027	5	7	2537731		
-p014-t027	5	8	31273610		
-p014-t034	*	*			calcul:part
-p014-t034	*	3			age:moins-de-30
-p014-t034	*	4			age:30-39
-p014-t034	*	5			age:40-49
-p014-t034	*	6			age:50-59
-p014-t034	*	7			age:60-et-plus
-p014-t034	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
-p014-t034	1	*			exercice:2022 grandeur:population-active
-p014-t034	2	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p014-t034	3	*			exercice:2023 grandeur:population-active
-p014-t034	4	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p014-t034	5	*			exercice:2024 grandeur:population-active
-p014-t034	0	3	26		
-p014-t034	0	4	30		
-p014-t034	0	5	22		
-p014-t034	0	6	15		
-p014-t034	0	7	6		
-p014-t034	0	8	100		
-p014-t034	1	3	19		
-p014-t034	1	4	23		
-p014-t034	1	5	26		
-p014-t034	1	6	25		
-p014-t034	1	7	7		
-p014-t034	1	8	100		
-p014-t034	2	3	26		
-p014-t034	2	4	31		
-p014-t034	2	5	23		
-p014-t034	2	6	15		
-p014-t034	2	7	5		
-p014-t034	2	8	100		
-p014-t034	3	3	21		
-p014-t034	3	4	23		
-p014-t034	3	5	24		
-p014-t034	3	6	24		
-p014-t034	3	7	7		
-p014-t034	3	8	100		
-p014-t034	4	3	29		
-p014-t034	4	4	31		
-p014-t034	4	5	22		
-p014-t034	4	6	13		
-p014-t034	4	7	4		
-p014-t034	4	8	100		
-p014-t034	5	3	21		
-p014-t034	5	4	23		
-p014-t034	5	5	24		
-p014-t034	5	6	24		
-p014-t034	5	7	7		
-p014-t034	5	8	100		
-p014-t041	*	*			calcul:evolution
-p014-t041	*	3			age:moins-de-30
-p014-t041	*	4			age:30-39
-p014-t041	*	5			age:40-49
-p014-t041	*	6			age:50-59
-p014-t041	*	7			age:60-et-plus
-p014-t041	0	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p014-t041	1	*			exercice:2023 grandeur:population-active
-p014-t041	2	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p014-t041	3	*			exercice:2024 grandeur:population-active
-p014-t041	0	3	-28		
-p014-t041	0	4	-26		
-p014-t041	0	5	-27		
-p014-t041	0	6	-29		
-p014-t041	0	7	-43		
-p014-t041	0	8	-28		
-p014-t041	1	3	1		
-p014-t041	1	4	0		
-p014-t041	1	5	-1		
-p014-t041	1	6	0		
-p014-t041	1	7	8		
-p014-t041	1	8	1		
-p014-t041	2	3	19		
-p014-t041	2	4	7		
-p014-t041	2	5	3		
-p014-t041	2	6	-6		
-p014-t041	2	7	-10		
-p014-t041	2	8	6		
-p014-t041	3	3	1		
-p014-t041	3	4	1		
-p014-t041	3	5	0		
-p014-t041	3	6	1		
-p014-t041	3	7	9		
-p014-t041	3	8	1		
-p015-t026	*	*			unite:personne
-p015-t026	*	3			diplome:inferieur-au-baccalaureat
-p015-t026	*	4			diplome:sans-niveau-specifique
-p015-t026	*	5			diplome:niveau-3
-p015-t026	*	6			diplome:baccalaureat-et-plus
-p015-t026	*	7			diplome:niveau-4
-p015-t026	*	8			diplome:niveau-5
-p015-t026	*	9			diplome:niveau-6
-p015-t026	*	10			diplome:niveaux-7-et-8
-p015-t026	*	11			diplome:non-renseigne
-p015-t026	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
-p015-t026	1	*			exercice:2022 grandeur:population-active
-p015-t026	2	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p015-t026	3	*			exercice:2023 grandeur:population-active
-p015-t026	4	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p015-t026	5	*			exercice:2024 grandeur:population-active
-p015-t026	0	3	686707		
-p015-t026	0	4	314249		
-p015-t026	0	5	372458		
-p015-t026	0	6	928148		
-p015-t026	0	7	347799		
-p015-t026	0	8	207115		
-p015-t026	0	9	171991		
-p015-t026	0	10	201243		
-p015-t026	0	11	2966		
-p015-t026	0	12	1617821		
-p015-t026	1	3	10304384		
-p015-t026	1	4	4046253		
-p015-t026	1	5	6258131		
-p015-t026	1	6	20199444		
-p015-t026	1	7	6592104		
-p015-t026	1	8	4662530		
-p015-t026	1	9	4002623		
-p015-t026	1	10	4942187		
-p015-t026	1	11	128641		
-p015-t026	1	12	30632469		
-p015-t026	2	3	427481		
-p015-t026	2	4	185863		
-p015-t026	2	5	241618		
-p015-t026	2	6	711036		
-p015-t026	2	7	262137		
-p015-t026	2	8	156669		
-p015-t026	2	9	132107		
-p015-t026	2	10	160123		
-p015-t026	2	11	18522		
-p015-t026	2	12	1157039		
-p015-t026	3	3	10132236		
-p015-t026	3	4	4034170		
-p015-t026	3	5	6098066		
-p015-t026	3	6	20634356		
-p015-t026	3	7	6672260		
-p015-t026	3	8	4599400		
-p015-t026	3	9	4117519		
-p015-t026	3	10	5245177		
-p015-t026	3	11	84904		
-p015-t026	3	12	30851495		
-p015-t026	4	3	430479		
-p015-t026	4	4	170693		
-p015-t026	4	5	259786		
-p015-t026	4	6	784701		
-p015-t026	4	7	282702		
-p015-t026	4	8	171379		
-p015-t026	4	9	147688		
-p015-t026	4	10	182932		
-p015-t026	4	11	16968		
-p015-t026	4	12	1232148		
-p015-t026	5	3	9853831		
-p015-t026	5	4	3999540		
-p015-t026	5	5	5854291		
-p015-t026	5	6	21274269		
-p015-t026	5	7	6856779		
-p015-t026	5	8	4712952		
-p015-t026	5	9	4183229		
-p015-t026	5	10	5521309		
-p015-t026	5	11	145510		
-p015-t026	5	12	31273610		
-p015-t033	*	*			calcul:part
-p015-t033	*	3			diplome:inferieur-au-baccalaureat
-p015-t033	*	4			diplome:sans-niveau-specifique
-p015-t033	*	5			diplome:niveau-3
-p015-t033	*	6			diplome:baccalaureat-et-plus
-p015-t033	*	7			diplome:niveau-4
-p015-t033	*	8			diplome:niveau-5
-p015-t033	*	9			diplome:niveau-6
-p015-t033	*	10			diplome:niveaux-7-et-8
-p015-t033	*	11			diplome:non-renseigne
-p015-t033	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
-p015-t033	1	*			exercice:2022 grandeur:population-active
-p015-t033	2	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p015-t033	3	*			exercice:2023 grandeur:population-active
-p015-t033	4	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p015-t033	5	*			exercice:2024 grandeur:population-active
-p015-t033	0	3	42		
-p015-t033	0	4	19		
-p015-t033	0	5	23		
-p015-t033	0	6	57		
-p015-t033	0	7	21		
-p015-t033	0	8	13		
-p015-t033	0	9	11		
-p015-t033	0	10	12		
-p015-t033	0	11	0		
-p015-t033	0	12	100		
-p015-t033	1	3	34		
-p015-t033	1	4	13		
-p015-t033	1	5	20		
-p015-t033	1	6	66		
-p015-t033	1	7	22		
-p015-t033	1	8	15		
-p015-t033	1	9	13		
-p015-t033	1	10	16		
-p015-t033	1	11	0		
-p015-t033	1	12	100		
-p015-t033	2	3	37		
-p015-t033	2	4	16		
-p015-t033	2	5	21		
-p015-t033	2	6	61		
-p015-t033	2	7	23		
-p015-t033	2	8	14		
-p015-t033	2	9	11		
-p015-t033	2	10	14		
-p015-t033	2	11	2		
-p015-t033	2	12	100		
-p015-t033	3	3	33		
-p015-t033	3	4	13		
-p015-t033	3	5	20		
-p015-t033	3	6	67		
-p015-t033	3	7	22		
-p015-t033	3	8	15		
-p015-t033	3	9	13		
-p015-t033	3	10	17		
-p015-t033	3	11	0		
-p015-t033	3	12	100		
-p015-t033	4	3	35		
-p015-t033	4	4	14		
-p015-t033	4	5	21		
-p015-t033	4	6	64		
-p015-t033	4	7	23		
-p015-t033	4	8	14		
-p015-t033	4	9	12		
-p015-t033	4	10	15		
-p015-t033	4	11	1		
-p015-t033	4	12	100		
-p015-t033	5	3	32		
-p015-t033	5	4	13		
-p015-t033	5	5	19		
-p015-t033	5	6	68		
-p015-t033	5	7	22		
-p015-t033	5	8	15		
-p015-t033	5	9	13		
-p015-t033	5	10	18		
-p015-t033	5	11	0		
-p015-t033	5	12	100		
-p015-t040	*	*			calcul:evolution
-p015-t040	*	3			diplome:inferieur-au-baccalaureat
-p015-t040	*	4			diplome:sans-niveau-specifique
-p015-t040	*	5			diplome:niveau-3
-p015-t040	*	6			diplome:baccalaureat-et-plus
-p015-t040	*	7			diplome:niveau-4
-p015-t040	*	8			diplome:niveau-5
-p015-t040	*	9			diplome:niveau-6
-p015-t040	*	10			diplome:niveaux-7-et-8
-p015-t040	*	11			diplome:non-renseigne
-p015-t040	0	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
-p015-t040	1	*			exercice:2023 grandeur:population-active
-p015-t040	2	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
-p015-t040	3	*			exercice:2024 grandeur:population-active
-p015-t040	0	3	-38		
-p015-t040	0	4	-41		
-p015-t040	0	5	-35		
-p015-t040	0	6	-23		
-p015-t040	0	7	-25		
-p015-t040	0	8	-24		
-p015-t040	0	9	-23		
-p015-t040	0	10	-20		
-p015-t040	0	11	524		
-p015-t040	0	12	-28		
-p015-t040	1	3	-2		
-p015-t040	1	4	0		
-p015-t040	1	5	-3		
-p015-t040	1	6	2		
-p015-t040	1	7	1		
-p015-t040	1	8	-1		
-p015-t040	1	9	3		
-p015-t040	1	10	6		
-p015-t040	1	11	-34		
-p015-t040	1	12	1		
-p015-t040	2	3	1		
-p015-t040	2	4	-8		
-p015-t040	2	5	8		
-p015-t040	2	6	10		
-p015-t040	2	7	8		
-p015-t040	2	8	9		
-p015-t040	2	9	12		
-p015-t040	2	10	14		
-p015-t040	2	11	-8		
-p015-t040	2	12	6		
-p015-t040	3	3	-3		
-p015-t040	3	4	-1		
-p015-t040	3	5	-4		
-p015-t040	3	6	3		
-p015-t040	3	7	3		
-p015-t040	3	8	2		
-p015-t040	3	9	2		
-p015-t040	3	10	5		
-p015-t040	3	11	71		
-p015-t040	3	12	1		
-p016-t002	*	*			dispositif:participation-forfaitaire-au-cpf exercice:2024 grandeur:part-des-entrees-avec-cofinancement unite:pourcentage
-p016-t002	0	1	0		situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p016-t002	0	2	0		situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
-p016-t002	0	3	0		validation-du-dossier:avant-le-2-mai
-p016-t002	0	4	4		situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p016-t002	0	5	97		situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
-p016-t002	0	6	59		validation-du-dossier:a-partir-du-2-mai
-p016-t002	0	7	2		situation:inscrits-a-france-travail
-p016-t002	0	8	41		situation:non-inscrits-a-france-travail
-p016-t002	0	9	27		
+lieu	position	valeur	facteur	tags
+*	*			edition:2024 publication:rapport statut:realisation
+p002-t025	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
+p002-t025	0:1	942931		exercice:2020 unite:nombre
+p002-t025	0:2	1981006		exercice:2021 unite:nombre
+p002-t025	0:3	1846885		exercice:2022 unite:nombre
+p002-t025	0:4	1331777		exercice:2023 unite:nombre
+p002-t025	0:5	1387482		exercice:2024 unite:nombre
+p002-t025	0:6	110		calcul:evolution exercice:2021
+p002-t025	0:7	-7		calcul:evolution exercice:2022
+p002-t025	0:8	-28		calcul:evolution exercice:2023
+p002-t025	0:9	4		calcul:evolution exercice:2024
+p003-t002	*			dispositif:compte-personnel-de-formation
+p003-t002	*:1			exercice:2023 grandeur:dossiers unite:nombre
+p003-t002	*:2			exercice:2024 grandeur:dossiers unite:nombre
+p003-t002	*:3			exercice:2024 formation:hors-permis-moto grandeur:dossiers unite:nombre
+p003-t002	*:4			calcul:evolution exercice:2024 grandeur:dossiers
+p003-t002	*:5			calcul:evolution exercice:2024 formation:hors-permis-moto grandeur:dossiers
+p003-t002	*:6			exercice:2023 grandeur:entrees-en-formation unite:nombre
+p003-t002	*:7			exercice:2024 grandeur:entrees-en-formation unite:nombre
+p003-t002	*:8			exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation unite:nombre
+p003-t002	*:9			calcul:evolution exercice:2024 grandeur:entrees-en-formation
+p003-t002	*:10			calcul:evolution exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation
+p003-t002	0:*			mois:janvier
+p003-t002	1:*			mois:fevrier
+p003-t002	2:*			mois:mars
+p003-t002	3:*			mois:avril
+p003-t002	4:*			mois:mai
+p003-t002	5:*			mois:janvier-a-mai
+p003-t002	6:*			mois:juin
+p003-t002	7:*			mois:juillet
+p003-t002	8:*			mois:aout
+p003-t002	9:*			mois:septembre
+p003-t002	10:*			mois:octobre
+p003-t002	11:*			mois:novembre
+p003-t002	12:*			mois:decembre
+p003-t002	13:*			mois:juin-a-decembre
+p003-t002	14:*			validation-du-dossier:avant-le-2-mai
+p003-t002	15:*			validation-du-dossier:a-partir-du-2-mai
+p003-t002	0:1	115344		
+p003-t002	0:2	124379		
+p003-t002	0:3	110416		
+p003-t002	0:4	8		
+p003-t002	0:5	-4		
+p003-t002	0:6	109961		
+p003-t002	0:7	107144		
+p003-t002	0:8	104632		
+p003-t002	0:9	-3		
+p003-t002	0:10	-5		
+p003-t002	1:1	100092		
+p003-t002	1:2	143364		
+p003-t002	1:3	119623		
+p003-t002	1:4	43		
+p003-t002	1:5	20		
+p003-t002	1:6	104605		
+p003-t002	1:7	129606		
+p003-t002	1:8	108613		
+p003-t002	1:9	24		
+p003-t002	1:10	4		
+p003-t002	2:1	122519		
+p003-t002	2:2	172956		
+p003-t002	2:3	147231		
+p003-t002	2:4	41		
+p003-t002	2:5	20		
+p003-t002	2:6	113094		
+p003-t002	2:7	146042		
+p003-t002	2:8	123644		
+p003-t002	2:9	29		
+p003-t002	2:10	9		
+p003-t002	3:1	110891		
+p003-t002	3:2	211721		
+p003-t002	3:3	165089		
+p003-t002	3:4	91		
+p003-t002	3:5	49		
+p003-t002	3:6	112425		
+p003-t002	3:7	170680		
+p003-t002	3:8	144506		
+p003-t002	3:9	52		
+p003-t002	3:10	29		
+p003-t002	4:1	113721		
+p003-t002	4:2	99758		
+p003-t002	4:3	85173		
+p003-t002	4:4	-12		
+p003-t002	4:5	-25		
+p003-t002	4:6	119506		
+p003-t002	4:7	171749		
+p003-t002	4:8	132977		
+p003-t002	4:9	44		
+p003-t002	4:10	11		
+p003-t002	5:1	562567		
+p003-t002	5:2	752178		
+p003-t002	5:3	627532		
+p003-t002	5:4	34		
+p003-t002	5:5	12		
+p003-t002	5:6	559591		
+p003-t002	5:7	725221		
+p003-t002	5:8	614372		
+p003-t002	5:9	30		
+p003-t002	5:10	10		
+p003-t002	6:1	123559		
+p003-t002	6:2	84220		
+p003-t002	6:3	82298		
+p003-t002	6:4	-32		
+p003-t002	6:5	-33		
+p003-t002	6:6	116818		
+p003-t002	6:7	104135		
+p003-t002	6:8	95505		
+p003-t002	6:9	-11		
+p003-t002	6:10	-18		
+p003-t002	7:1	104629		
+p003-t002	7:2	83783		
+p003-t002	7:3	82615		
+p003-t002	7:4	-20		
+p003-t002	7:5	-21		
+p003-t002	7:6	99639		
+p003-t002	7:7	85315		
+p003-t002	7:8	81707		
+p003-t002	7:9	-14		
+p003-t002	7:10	-18		
+p003-t002	8:1	95298		
+p003-t002	8:2	69421		
+p003-t002	8:3	68537		
+p003-t002	8:4	-27		
+p003-t002	8:5	-28		
+p003-t002	8:6	83364		
+p003-t002	8:7	57558		
+p003-t002	8:8	55691		
+p003-t002	8:9	-31		
+p003-t002	8:10	-33		
+p003-t002	9:1	126596		
+p003-t002	9:2	107907		
+p003-t002	9:3	106765		
+p003-t002	9:4	-15		
+p003-t002	9:5	-16		
+p003-t002	9:6	130244		
+p003-t002	9:7	116170		
+p003-t002	9:8	113747		
+p003-t002	9:9	-11		
+p003-t002	9:10	-13		
+p003-t002	10:1	120551		
+p003-t002	10:2	113235		
+p003-t002	10:3	112024		
+p003-t002	10:4	-6		
+p003-t002	10:5	-7		
+p003-t002	10:6	134787		
+p003-t002	10:7	119551		
+p003-t002	10:8	117688		
+p003-t002	10:9	-11		
+p003-t002	10:10	-13		
+p003-t002	11:1	109292		
+p003-t002	11:2	89594		
+p003-t002	11:3	88659		
+p003-t002	11:4	-18		
+p003-t002	11:5	-19		
+p003-t002	11:6	116871		
+p003-t002	11:7	98462		
+p003-t002	11:8	96981		
+p003-t002	11:9	-16		
+p003-t002	11:10	-17		
+p003-t002	12:1	85135		
+p003-t002	12:2	79654		
+p003-t002	12:3	78837		
+p003-t002	12:4	-6		
+p003-t002	12:5	-7		
+p003-t002	12:6	90463		
+p003-t002	12:7	81070		
+p003-t002	12:8	79875		
+p003-t002	12:9	-10		
+p003-t002	12:10	-12		
+p003-t002	13:1	765060		
+p003-t002	13:2	627814		
+p003-t002	13:3	619735		
+p003-t002	13:4	-18		
+p003-t002	13:5	-19		
+p003-t002	13:6	772186		
+p003-t002	13:7	662261		
+p003-t002	13:8	641194		
+p003-t002	13:9	-14		
+p003-t002	13:10	-17		
+p003-t002	14:1	449710		
+p003-t002	14:2	659041		
+p003-t002	14:3	547463		
+p003-t002	14:4	47		
+p003-t002	14:5	22		
+p003-t002	14:6	542402		
+p003-t002	14:7	747293		
+p003-t002	14:8	635946		
+p003-t002	14:9	38		
+p003-t002	14:10	17		
+p003-t002	15:1	877917		
+p003-t002	15:2	720951		
+p003-t002	15:3	699804		
+p003-t002	15:4	-18		
+p003-t002	15:5	-20		
+p003-t002	15:6	789375		
+p003-t002	15:7	640189		
+p003-t002	15:8	619620		
+p003-t002	15:9	-19		
+p003-t002	15:10	-22		
+p003-t002	16:1	1327627		
+p003-t002	16:2	1379992		
+p003-t002	16:3	1247267		
+p003-t002	16:4	4		
+p003-t002	16:5	-6		
+p003-t002	16:6	1331777		
+p003-t002	16:7	1387482		
+p003-t002	16:8	1255566		
+p003-t002	16:9	4		
+p003-t002	16:10	-6		
+p004-t002	*			dispositif:compte-personnel-de-formation exercice:2024
+p004-t002	*:1			grandeur:dossiers unite:nombre
+p004-t002	*:2			formation:permis-moto grandeur:dossiers unite:nombre
+p004-t002	*:3			calcul:part formation:permis-moto grandeur:dossiers repartition:mois
+p004-t002	*:4			calcul:part formation:permis-moto grandeur:dossiers
+p004-t002	*:5			grandeur:entrees-en-formation unite:nombre
+p004-t002	*:6			formation:permis-moto grandeur:entrees-en-formation unite:nombre
+p004-t002	*:7			calcul:part formation:permis-moto grandeur:entrees-en-formation repartition:mois
+p004-t002	*:8			calcul:part formation:permis-moto grandeur:entrees-en-formation
+p004-t002	0:*			mois:janvier
+p004-t002	1:*			mois:fevrier
+p004-t002	2:*			mois:mars
+p004-t002	3:*			mois:avril
+p004-t002	4:*			mois:mai
+p004-t002	5:*			mois:janvier-a-mai
+p004-t002	6:*			mois:juin
+p004-t002	7:*			mois:juillet
+p004-t002	8:*			mois:aout
+p004-t002	9:*			mois:septembre
+p004-t002	10:*			mois:octobre
+p004-t002	11:*			mois:novembre
+p004-t002	12:*			mois:decembre
+p004-t002	0:1	124379		
+p004-t002	0:2	13963		
+p004-t002	0:3	11		
+p004-t002	0:4	11		
+p004-t002	0:5	107144		
+p004-t002	0:6	2512		
+p004-t002	0:7	2		
+p004-t002	0:8	2		
+p004-t002	1:1	143364		
+p004-t002	1:2	23741		
+p004-t002	1:3	18		
+p004-t002	1:4	17		
+p004-t002	1:5	129606		
+p004-t002	1:6	20993		
+p004-t002	1:7	16		
+p004-t002	1:8	16		
+p004-t002	2:1	172956		
+p004-t002	2:2	25725		
+p004-t002	2:3	19		
+p004-t002	2:4	15		
+p004-t002	2:5	146042		
+p004-t002	2:6	22398		
+p004-t002	2:7	17		
+p004-t002	2:8	15		
+p004-t002	3:1	211721		
+p004-t002	3:2	46632		
+p004-t002	3:3	35		
+p004-t002	3:4	22		
+p004-t002	3:5	170680		
+p004-t002	3:6	26174		
+p004-t002	3:7	20		
+p004-t002	3:8	15		
+p004-t002	4:1	99758		
+p004-t002	4:2	14585		
+p004-t002	4:3	11		
+p004-t002	4:4	15		
+p004-t002	4:5	171749		
+p004-t002	4:6	38772		
+p004-t002	4:7	29		
+p004-t002	4:8	23		
+p004-t002	5:1	752178		
+p004-t002	5:2	124646		
+p004-t002	5:3	94		
+p004-t002	5:4	17		
+p004-t002	5:5	725221		
+p004-t002	5:6	110849		
+p004-t002	5:7	84		
+p004-t002	5:8	15		
+p004-t002	6:1	84220		
+p004-t002	6:2	1922		
+p004-t002	6:3	1		
+p004-t002	6:4	2		
+p004-t002	6:5	104135		
+p004-t002	6:6	8630		
+p004-t002	6:7	7		
+p004-t002	6:8	8		
+p004-t002	7:1	83783		
+p004-t002	7:2	1168		
+p004-t002	7:3	1		
+p004-t002	7:4	1		
+p004-t002	7:5	85315		
+p004-t002	7:6	3608		
+p004-t002	7:7	3		
+p004-t002	7:8	4		
+p004-t002	8:1	69421		
+p004-t002	8:2	884		
+p004-t002	8:3	1		
+p004-t002	8:4	1		
+p004-t002	8:5	57558		
+p004-t002	8:6	1867		
+p004-t002	8:7	1		
+p004-t002	8:8	3		
+p004-t002	9:1	107907		
+p004-t002	9:2	1142		
+p004-t002	9:3	1		
+p004-t002	9:4	1		
+p004-t002	9:5	116170		
+p004-t002	9:6	2423		
+p004-t002	9:7	2		
+p004-t002	9:8	2		
+p004-t002	10:1	113235		
+p004-t002	10:2	1211		
+p004-t002	10:3	1		
+p004-t002	10:4	1		
+p004-t002	10:5	119551		
+p004-t002	10:6	1863		
+p004-t002	10:7	1		
+p004-t002	10:8	2		
+p004-t002	11:1	89594		
+p004-t002	11:2	935		
+p004-t002	11:3	1		
+p004-t002	11:4	1		
+p004-t002	11:5	98462		
+p004-t002	11:6	1481		
+p004-t002	11:7	1		
+p004-t002	11:8	2		
+p004-t002	12:1	79654		
+p004-t002	12:2	817		
+p004-t002	12:3	1		
+p004-t002	12:4	1		
+p004-t002	12:5	81070		
+p004-t002	12:6	1195		
+p004-t002	12:7	1		
+p004-t002	12:8	1		
+p004-t002	13:1	1379992		
+p004-t002	13:2	132725		
+p004-t002	13:3	100		
+p004-t002	13:4	10		
+p004-t002	13:5	1387482		
+p004-t002	13:6	131916		
+p004-t002	13:7	100		
+p004-t002	13:8	10		
+p005-t027	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:nombre
+p005-t027	*:1			exercice:2023
+p005-t027	*:2			exercice:2024
+p005-t027	*:3			exercice:2024 formation:hors-permis-moto
+p005-t027	*:4			exercice:2024 formation:permis-moto
+p005-t027	0:*			mois:janvier
+p005-t027	1:*			mois:fevrier
+p005-t027	2:*			mois:mars
+p005-t027	3:*			mois:avril
+p005-t027	4:*			mois:mai
+p005-t027	5:*			mois:juin
+p005-t027	6:*			mois:juillet
+p005-t027	7:*			mois:aout
+p005-t027	8:*			mois:septembre
+p005-t027	9:*			mois:octobre
+p005-t027	10:*			mois:novembre
+p005-t027	11:*			mois:decembre
+p005-t027	0:1	109961		
+p005-t027	0:2	107144		
+p005-t027	0:3	104632		
+p005-t027	0:4	2512		
+p005-t027	1:1	104605		
+p005-t027	1:2	129606		
+p005-t027	1:3	108613		
+p005-t027	1:4	20993		
+p005-t027	2:1	113094		
+p005-t027	2:2	146042		
+p005-t027	2:3	123644		
+p005-t027	2:4	22398		
+p005-t027	3:1	112425		
+p005-t027	3:2	170680		
+p005-t027	3:3	144506		
+p005-t027	3:4	26174		
+p005-t027	4:1	119506		
+p005-t027	4:2	171749		
+p005-t027	4:3	132977		
+p005-t027	4:4	38772		
+p005-t027	5:1	116818		
+p005-t027	5:2	104135		
+p005-t027	5:3	95505		
+p005-t027	5:4	8630		
+p005-t027	6:1	99639		
+p005-t027	6:2	85315		
+p005-t027	6:3	81707		
+p005-t027	6:4	3608		
+p005-t027	7:1	83364		
+p005-t027	7:2	57558		
+p005-t027	7:3	55691		
+p005-t027	7:4	1867		
+p005-t027	8:1	130244		
+p005-t027	8:2	116170		
+p005-t027	8:3	113747		
+p005-t027	8:4	2423		
+p005-t027	9:1	134787		
+p005-t027	9:2	119551		
+p005-t027	9:3	117688		
+p005-t027	9:4	1863		
+p005-t027	10:1	116871		
+p005-t027	10:2	98462		
+p005-t027	10:3	96981		
+p005-t027	10:4	1481		
+p005-t027	11:1	90463		
+p005-t027	11:2	81070		
+p005-t027	11:3	79875		
+p005-t027	11:4	1195		
+p005-t027	12:1	1331777		
+p005-t027	12:2	1387482		
+p005-t027	12:3	1255566		
+p005-t027	12:4	131916		
+p006-t025	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
+p006-t025	*:1			exercice:2023 grandeur:dossiers unite:nombre
+p006-t025	*:2			exercice:2024 grandeur:dossiers unite:nombre
+p006-t025	*:3			calcul:evolution exercice:2024 grandeur:dossiers
+p006-t025	*:4			exercice:2023 grandeur:entrees-en-formation unite:nombre
+p006-t025	*:5			exercice:2024 grandeur:entrees-en-formation unite:nombre
+p006-t025	*:6			calcul:evolution exercice:2024 grandeur:entrees-en-formation
+p006-t025	0:*			mois:janvier
+p006-t025	1:*			mois:fevrier
+p006-t025	2:*			mois:mars
+p006-t025	3:*			mois:avril
+p006-t025	4:*			mois:mai
+p006-t025	5:*			mois:juin
+p006-t025	6:*			mois:juillet
+p006-t025	7:*			mois:aout
+p006-t025	8:*			mois:septembre
+p006-t025	9:*			mois:octobre
+p006-t025	10:*			mois:novembre
+p006-t025	11:*			mois:decembre
+p006-t025	0:1	115344		
+p006-t025	0:2	110416		
+p006-t025	0:3	-4		
+p006-t025	0:4	109961		
+p006-t025	0:5	104632		
+p006-t025	0:6	-5		
+p006-t025	1:1	100092		
+p006-t025	1:2	119623		
+p006-t025	1:3	20		
+p006-t025	1:4	104605		
+p006-t025	1:5	108613		
+p006-t025	1:6	4		
+p006-t025	2:1	122519		
+p006-t025	2:2	147231		
+p006-t025	2:3	20		
+p006-t025	2:4	113094		
+p006-t025	2:5	123644		
+p006-t025	2:6	9		
+p006-t025	3:1	110891		
+p006-t025	3:2	165089		
+p006-t025	3:3	49		
+p006-t025	3:4	112425		
+p006-t025	3:5	144506		
+p006-t025	3:6	29		
+p006-t025	4:1	113721		
+p006-t025	4:2	85173		
+p006-t025	4:3	-25		
+p006-t025	4:4	119506		
+p006-t025	4:5	132977		
+p006-t025	4:6	11		
+p006-t025	5:1	123559		
+p006-t025	5:2	82298		
+p006-t025	5:3	-33		
+p006-t025	5:4	116818		
+p006-t025	5:5	95505		
+p006-t025	5:6	-18		
+p006-t025	6:1	104629		
+p006-t025	6:2	82615		
+p006-t025	6:3	-21		
+p006-t025	6:4	99639		
+p006-t025	6:5	81707		
+p006-t025	6:6	-18		
+p006-t025	7:1	95298		
+p006-t025	7:2	68537		
+p006-t025	7:3	-28		
+p006-t025	7:4	83364		
+p006-t025	7:5	55691		
+p006-t025	7:6	-33		
+p006-t025	8:1	126596		
+p006-t025	8:2	106765		
+p006-t025	8:3	-16		
+p006-t025	8:4	130244		
+p006-t025	8:5	113747		
+p006-t025	8:6	-13		
+p006-t025	9:1	120551		
+p006-t025	9:2	112024		
+p006-t025	9:3	-7		
+p006-t025	9:4	134787		
+p006-t025	9:5	117688		
+p006-t025	9:6	-13		
+p006-t025	10:1	109292		
+p006-t025	10:2	88659		
+p006-t025	10:3	-19		
+p006-t025	10:4	116871		
+p006-t025	10:5	96981		
+p006-t025	10:6	-17		
+p006-t025	11:1	85135		
+p006-t025	11:2	78837		
+p006-t025	11:3	-7		
+p006-t025	11:4	90463		
+p006-t025	11:5	79875		
+p006-t025	11:6	-12		
+p006-t025	12:1	1327627		
+p006-t025	12:2	1247267		
+p006-t025	12:3	-6		
+p006-t025	12:4	1331777		
+p006-t025	12:5	1255566		
+p006-t025	12:6	-6		
+p007-t025	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
+p007-t025	*:1			exercice:2023 grandeur:dossiers situation:inscrits-a-france-travail unite:nombre
+p007-t025	*:2			exercice:2023 grandeur:dossiers situation:non-inscrits-a-france-travail unite:nombre
+p007-t025	*:3			exercice:2023 grandeur:dossiers unite:nombre
+p007-t025	*:4			exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail unite:nombre
+p007-t025	*:5			exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail unite:nombre
+p007-t025	*:6			exercice:2024 grandeur:dossiers unite:nombre
+p007-t025	*:7			exercice:2023 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:nombre
+p007-t025	*:8			exercice:2023 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:nombre
+p007-t025	*:9			exercice:2023 grandeur:entrees-en-formation unite:nombre
+p007-t025	*:10			exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:nombre
+p007-t025	*:11			exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:nombre
+p007-t025	*:12			exercice:2024 grandeur:entrees-en-formation unite:nombre
+p007-t025	*:13			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail
+p007-t025	*:14			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail
+p007-t025	*:15			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers
+p007-t025	*:16			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail
+p007-t025	*:17			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail
+p007-t025	*:18			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation
+p007-t025	*:19			calcul:evolution exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail
+p007-t025	*:20			calcul:evolution exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail
+p007-t025	*:21			calcul:evolution exercice:2024 grandeur:dossiers
+p007-t025	*:22			calcul:evolution exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail
+p007-t025	*:23			calcul:evolution exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail
+p007-t025	*:24			calcul:evolution exercice:2024 grandeur:entrees-en-formation
+p007-t025	0:*			mois:janvier
+p007-t025	1:*			mois:fevrier
+p007-t025	2:*			mois:mars
+p007-t025	3:*			mois:avril
+p007-t025	4:*			mois:mai
+p007-t025	5:*			mois:juin
+p007-t025	6:*			mois:juillet
+p007-t025	7:*			mois:aout
+p007-t025	8:*			mois:septembre
+p007-t025	9:*			mois:octobre
+p007-t025	10:*			mois:novembre
+p007-t025	11:*			mois:decembre
+p007-t025	12:*			validation-du-dossier:avant-le-2-mai
+p007-t025	13:*			validation-du-dossier:a-partir-du-2-mai
+p007-t025	0:1	38006		
+p007-t025	0:2	77338		
+p007-t025	0:3	115344		
+p007-t025	0:4	40244		
+p007-t025	0:5	70172		
+p007-t025	0:6	110416		
+p007-t025	0:7	36687		
+p007-t025	0:8	73274		
+p007-t025	0:9	109961		
+p007-t025	0:10	37859		
+p007-t025	0:11	66773		
+p007-t025	0:12	104632		
+p007-t025	0:19	6		
+p007-t025	0:20	-9		
+p007-t025	0:21	-4		
+p007-t025	0:22	3		
+p007-t025	0:23	-9		
+p007-t025	0:24	-5		
+p007-t025	1:1	32896		
+p007-t025	1:2	67196		
+p007-t025	1:3	100092		
+p007-t025	1:4	42424		
+p007-t025	1:5	77199		
+p007-t025	1:6	119623		
+p007-t025	1:7	34253		
+p007-t025	1:8	70352		
+p007-t025	1:9	104605		
+p007-t025	1:10	39226		
+p007-t025	1:11	69387		
+p007-t025	1:12	108613		
+p007-t025	1:13	5		
+p007-t025	1:14	10		
+p007-t025	1:15	8		
+p007-t025	1:16	4		
+p007-t025	1:17	4		
+p007-t025	1:18	4		
+p007-t025	1:19	29		
+p007-t025	1:20	15		
+p007-t025	1:21	20		
+p007-t025	1:22	15		
+p007-t025	1:23	-1		
+p007-t025	1:24	4		
+p007-t025	2:1	39722		
+p007-t025	2:2	82797		
+p007-t025	2:3	122519		
+p007-t025	2:4	47785		
+p007-t025	2:5	99446		
+p007-t025	2:6	147231		
+p007-t025	2:7	36860		
+p007-t025	2:8	76234		
+p007-t025	2:9	113094		
+p007-t025	2:10	42498		
+p007-t025	2:11	81146		
+p007-t025	2:12	123644		
+p007-t025	2:13	13		
+p007-t025	2:14	29		
+p007-t025	2:15	23		
+p007-t025	2:16	8		
+p007-t025	2:17	17		
+p007-t025	2:18	14		
+p007-t025	2:19	20		
+p007-t025	2:20	20		
+p007-t025	2:21	20		
+p007-t025	2:22	15		
+p007-t025	2:23	6		
+p007-t025	2:24	9		
+p007-t025	3:1	34115		
+p007-t025	3:2	76776		
+p007-t025	3:3	110891		
+p007-t025	3:4	49738		
+p007-t025	3:5	115351		
+p007-t025	3:6	165089		
+p007-t025	3:7	35798		
+p007-t025	3:8	76627		
+p007-t025	3:9	112425		
+p007-t025	3:10	47440		
+p007-t025	3:11	97066		
+p007-t025	3:12	144506		
+p007-t025	3:13	4		
+p007-t025	3:14	16		
+p007-t025	3:15	12		
+p007-t025	3:16	12		
+p007-t025	3:17	20		
+p007-t025	3:18	17		
+p007-t025	3:19	46		
+p007-t025	3:20	50		
+p007-t025	3:21	49		
+p007-t025	3:22	33		
+p007-t025	3:23	27		
+p007-t025	3:24	29		
+p007-t025	4:1	35112		
+p007-t025	4:2	78609		
+p007-t025	4:3	113721		
+p007-t025	4:4	34210		
+p007-t025	4:5	50963		
+p007-t025	4:6	85173		
+p007-t025	4:7	37005		
+p007-t025	4:8	82501		
+p007-t025	4:9	119506		
+p007-t025	4:10	42452		
+p007-t025	4:11	90525		
+p007-t025	4:12	132977		
+p007-t025	4:13	-31		
+p007-t025	4:14	-56		
+p007-t025	4:15	-48		
+p007-t025	4:16	-11		
+p007-t025	4:17	-7		
+p007-t025	4:18	-8		
+p007-t025	4:19	-3		
+p007-t025	4:20	-35		
+p007-t025	4:21	-25		
+p007-t025	4:22	15		
+p007-t025	4:23	10		
+p007-t025	4:24	11		
+p007-t025	5:1	37127		
+p007-t025	5:2	86432		
+p007-t025	5:3	123559		
+p007-t025	5:4	32194		
+p007-t025	5:5	50104		
+p007-t025	5:6	82298		
+p007-t025	5:7	35120		
+p007-t025	5:8	81698		
+p007-t025	5:9	116818		
+p007-t025	5:10	36027		
+p007-t025	5:11	59478		
+p007-t025	5:12	95505		
+p007-t025	5:13	-6		
+p007-t025	5:14	-2		
+p007-t025	5:15	-3		
+p007-t025	5:16	-15		
+p007-t025	5:17	-34		
+p007-t025	5:18	-28		
+p007-t025	5:19	-13		
+p007-t025	5:20	-42		
+p007-t025	5:21	-33		
+p007-t025	5:22	3		
+p007-t025	5:23	-27		
+p007-t025	5:24	-18		
+p007-t025	6:1	32137		
+p007-t025	6:2	72492		
+p007-t025	6:3	104629		
+p007-t025	6:4	33327		
+p007-t025	6:5	49288		
+p007-t025	6:6	82615		
+p007-t025	6:7	29884		
+p007-t025	6:8	69755		
+p007-t025	6:9	99639		
+p007-t025	6:10	31507		
+p007-t025	6:11	50200		
+p007-t025	6:12	81707		
+p007-t025	6:13	4		
+p007-t025	6:14	-2		
+p007-t025	6:15	0		
+p007-t025	6:16	-13		
+p007-t025	6:17	-16		
+p007-t025	6:18	-14		
+p007-t025	6:19	4		
+p007-t025	6:20	-32		
+p007-t025	6:21	-21		
+p007-t025	6:22	5		
+p007-t025	6:23	-28		
+p007-t025	6:24	-18		
+p007-t025	7:1	30054		
+p007-t025	7:2	65244		
+p007-t025	7:3	95298		
+p007-t025	7:4	28186		
+p007-t025	7:5	40351		
+p007-t025	7:6	68537		
+p007-t025	7:7	24448		
+p007-t025	7:8	58916		
+p007-t025	7:9	83364		
+p007-t025	7:10	21444		
+p007-t025	7:11	34247		
+p007-t025	7:12	55691		
+p007-t025	7:13	-15		
+p007-t025	7:14	-18		
+p007-t025	7:15	-17		
+p007-t025	7:16	-32		
+p007-t025	7:17	-32		
+p007-t025	7:18	-32		
+p007-t025	7:19	-6		
+p007-t025	7:20	-38		
+p007-t025	7:21	-28		
+p007-t025	7:22	-12		
+p007-t025	7:23	-42		
+p007-t025	7:24	-33		
+p007-t025	8:1	42874		
+p007-t025	8:2	83722		
+p007-t025	8:3	126596		
+p007-t025	8:4	44471		
+p007-t025	8:5	62294		
+p007-t025	8:6	106765		
+p007-t025	8:7	43763		
+p007-t025	8:8	86481		
+p007-t025	8:9	130244		
+p007-t025	8:10	46945		
+p007-t025	8:11	66802		
+p007-t025	8:12	113747		
+p007-t025	8:13	58		
+p007-t025	8:14	54		
+p007-t025	8:15	56		
+p007-t025	8:16	119		
+p007-t025	8:17	95		
+p007-t025	8:18	104		
+p007-t025	8:19	4		
+p007-t025	8:20	-26		
+p007-t025	8:21	-16		
+p007-t025	8:22	7		
+p007-t025	8:23	-23		
+p007-t025	8:24	-13		
+p007-t025	9:1	43149		
+p007-t025	9:2	77402		
+p007-t025	9:3	120551		
+p007-t025	9:4	47548		
+p007-t025	9:5	64476		
+p007-t025	9:6	112024		
+p007-t025	9:7	46394		
+p007-t025	9:8	88393		
+p007-t025	9:9	134787		
+p007-t025	9:10	48068		
+p007-t025	9:11	69620		
+p007-t025	9:12	117688		
+p007-t025	9:13	7		
+p007-t025	9:14	4		
+p007-t025	9:15	5		
+p007-t025	9:16	2		
+p007-t025	9:17	4		
+p007-t025	9:18	3		
+p007-t025	9:19	10		
+p007-t025	9:20	-17		
+p007-t025	9:21	-7		
+p007-t025	9:22	4		
+p007-t025	9:23	-21		
+p007-t025	9:24	-13		
+p007-t025	10:1	38744		
+p007-t025	10:2	70548		
+p007-t025	10:3	109292		
+p007-t025	10:4	37657		
+p007-t025	10:5	51002		
+p007-t025	10:6	88659		
+p007-t025	10:7	41822		
+p007-t025	10:8	75049		
+p007-t025	10:9	116871		
+p007-t025	10:10	41282		
+p007-t025	10:11	55699		
+p007-t025	10:12	96981		
+p007-t025	10:13	-21		
+p007-t025	10:14	-21		
+p007-t025	10:15	-21		
+p007-t025	10:16	-14		
+p007-t025	10:17	-20		
+p007-t025	10:18	-18		
+p007-t025	10:19	-3		
+p007-t025	10:20	-28		
+p007-t025	10:21	-19		
+p007-t025	10:22	-1		
+p007-t025	10:23	-26		
+p007-t025	10:24	-17		
+p007-t025	11:1	30638		
+p007-t025	11:2	54497		
+p007-t025	11:3	85135		
+p007-t025	11:4	32623		
+p007-t025	11:5	46214		
+p007-t025	11:6	78837		
+p007-t025	11:7	32191		
+p007-t025	11:8	58272		
+p007-t025	11:9	90463		
+p007-t025	11:10	34078		
+p007-t025	11:11	45797		
+p007-t025	11:12	79875		
+p007-t025	11:13	-13		
+p007-t025	11:14	-9		
+p007-t025	11:15	-11		
+p007-t025	11:16	-17		
+p007-t025	11:17	-18		
+p007-t025	11:18	-18		
+p007-t025	11:19	6		
+p007-t025	11:20	-15		
+p007-t025	11:21	-7		
+p007-t025	11:22	6		
+p007-t025	11:23	-21		
+p007-t025	11:24	-12		
+p007-t025	12:1	144958		
+p007-t025	12:2	304752		
+p007-t025	12:3	449710		
+p007-t025	12:4	181351		
+p007-t025	12:5	366112		
+p007-t025	12:6	547463		
+p007-t025	12:7	176517		
+p007-t025	12:8	365885		
+p007-t025	12:9	542402		
+p007-t025	12:10	213303		
+p007-t025	12:11	422643		
+p007-t025	12:12	635946		
+p007-t025	12:19	25		
+p007-t025	12:20	20		
+p007-t025	12:21	22		
+p007-t025	12:22	21		
+p007-t025	12:23	16		
+p007-t025	12:24	17		
+p007-t025	13:1	289616		
+p007-t025	13:2	588301		
+p007-t025	13:3	877917		
+p007-t025	13:4	289056		
+p007-t025	13:5	410748		
+p007-t025	13:6	699804		
+p007-t025	13:7	257708		
+p007-t025	13:8	531667		
+p007-t025	13:9	789375		
+p007-t025	13:10	255523		
+p007-t025	13:11	364097		
+p007-t025	13:12	619620		
+p007-t025	13:19	0		
+p007-t025	13:20	-30		
+p007-t025	13:21	-20		
+p007-t025	13:22	-1		
+p007-t025	13:23	-32		
+p007-t025	13:24	-22		
+p007-t025	14:1	434574		
+p007-t025	14:2	893053		
+p007-t025	14:3	1327627		
+p007-t025	14:4	470407		
+p007-t025	14:5	776860		
+p007-t025	14:6	1247267		
+p007-t025	14:7	434225		
+p007-t025	14:8	897552		
+p007-t025	14:9	1331777		
+p007-t025	14:10	468826		
+p007-t025	14:11	786740		
+p007-t025	14:12	1255566		
+p007-t025	14:19	8		
+p007-t025	14:20	-13		
+p007-t025	14:21	-6		
+p007-t025	14:22	8		
+p007-t025	14:23	-12		
+p007-t025	14:24	-6		
+p008-t002	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
+p008-t002	*:1			calcul:part exercice:2023
+p008-t002	*:2			calcul:part exercice:2024
+p008-t002	*:3			calcul:evolution exercice:2024 validation-du-dossier:avant-le-2-mai
+p008-t002	*:4			calcul:evolution exercice:2024 validation-du-dossier:a-partir-du-2-mai
+p008-t002	*:5			calcul:evolution exercice:2024
+p008-t002	*:6			exercice:2024 unite:nombre
+p008-t002	0:*			formation:transports-manutention-magasinage
+p008-t002	1:*			formation:permis-b
+p008-t002	2:*			formation:permis-moto
+p008-t002	3:*			formation:orientation-et-insertion
+p008-t002	4:*			formation:creation-d-entreprise
+p008-t002	5:*			formation:bilans-de-competences
+p008-t002	6:*			formation:vae
+p008-t002	7:*			formation:langues-vivantes
+p008-t002	8:*			formation:secretariat-bureautique
+p008-t002	9:*			formation:bureautique
+p008-t002	10:*			formation:coiffure-esthetique
+p008-t002	11:*			formation:enseignement-formation
+p008-t002	12:*			formation:certificat-voltaire
+p008-t002	13:*			formation:informatique
+p008-t002	14:*			formation:securite-police-surveillance
+p008-t002	15:*			formation:agent-de-securite-et-de-prevention
+p008-t002	16:*			formation:ssiap
+p008-t002	17:*			formation:commerce-vente
+p008-t002	18:*			formation:communication-et-information
+p008-t002	19:*			formation:concepteur-designer-ui
+p008-t002	20:*			formation:autres-domaines
+p008-t002	0:1	33.8		
+p008-t002	0:2	44.6		
+p008-t002	0:3	103.8		
+p008-t002	0:4	-4.1		
+p008-t002	0:5	37.7		
+p008-t002	0:6	619426		
+p008-t002	1:1	22.8		
+p008-t002	1:2	22.3		
+p008-t002	1:3	39		
+p008-t002	1:4	-19.1		
+p008-t002	1:5	1.7		
+p008-t002	1:6	309284		
+p008-t002	2:1	0		
+p008-t002	2:2	9.5		
+p008-t002	2:6	131916		
+p008-t002	3:1	14.5		
+p008-t002	3:2	12.9		
+p008-t002	3:3	8.3		
+p008-t002	3:4	-18.8		
+p008-t002	3:5	-7.5		
+p008-t002	3:6	179120		
+p008-t002	4:1	6.5		
+p008-t002	4:2	6		
+p008-t002	4:3	26.8		
+p008-t002	4:4	-23.4		
+p008-t002	4:5	-3.9		
+p008-t002	4:6	82589		
+p008-t002	5:1	6.3		
+p008-t002	5:2	5.7		
+p008-t002	5:3	0.8		
+p008-t002	5:4	-9.5		
+p008-t002	5:5	-4.9		
+p008-t002	5:6	79277		
+p008-t002	6:1	1.8		
+p008-t002	6:2	1.2		
+p008-t002	6:3	-24		
+p008-t002	6:4	-32.3		
+p008-t002	6:5	-28.7		
+p008-t002	6:6	17251		
+p008-t002	7:1	11.1		
+p008-t002	7:2	9.9		
+p008-t002	7:3	23.1		
+p008-t002	7:4	-28.2		
+p008-t002	7:5	-6.4		
+p008-t002	7:6	137935		
+p008-t002	8:1	9.8		
+p008-t002	8:2	5.7		
+p008-t002	8:3	-15.7		
+p008-t002	8:4	-54.8		
+p008-t002	8:5	-39.5		
+p008-t002	8:6	79102		
+p008-t002	9:1	7.4		
+p008-t002	9:2	4.4		
+p008-t002	9:3	-11.7		
+p008-t002	9:4	-55.4		
+p008-t002	9:5	-38.3		
+p008-t002	9:6	61092		
+p008-t002	10:1	3.1		
+p008-t002	10:2	2.8		
+p008-t002	10:3	23		
+p008-t002	10:4	-27		
+p008-t002	10:5	-6.7		
+p008-t002	10:6	38611		
+p008-t002	11:1	1.8		
+p008-t002	11:2	2.1		
+p008-t002	11:3	45.4		
+p008-t002	11:4	11.6		
+p008-t002	11:5	24.5		
+p008-t002	11:6	29137		
+p008-t002	12:1	0.5		
+p008-t002	12:2	0.9		
+p008-t002	12:3	185.7		
+p008-t002	12:4	42.7		
+p008-t002	12:5	87.4		
+p008-t002	12:6	11914		
+p008-t002	13:1	3.7		
+p008-t002	13:2	1.9		
+p008-t002	13:3	-40.7		
+p008-t002	13:4	-53		
+p008-t002	13:5	-47.8		
+p008-t002	13:6	25878		
+p008-t002	14:1	1.7		
+p008-t002	14:2	1.7		
+p008-t002	14:3	6.1		
+p008-t002	14:4	3.4		
+p008-t002	14:5	4.7		
+p008-t002	14:6	23628		
+p008-t002	15:1	0.2		
+p008-t002	15:2	0.3		
+p008-t002	15:3	72.9		
+p008-t002	15:4	50.9		
+p008-t002	15:5	59.3		
+p008-t002	15:6	4816		
+p008-t002	16:1	0.8		
+p008-t002	16:2	0.9		
+p008-t002	16:3	38.8		
+p008-t002	16:4	3.4		
+p008-t002	16:5	17.7		
+p008-t002	16:6	12156		
+p008-t002	17:1	1.5		
+p008-t002	17:2	1.4		
+p008-t002	17:3	62.2		
+p008-t002	17:4	-31.9		
+p008-t002	17:5	-4.3		
+p008-t002	17:6	19567		
+p008-t002	18:1	1.8		
+p008-t002	18:2	1.4		
+p008-t002	18:3	9.2		
+p008-t002	18:4	-39.5		
+p008-t002	18:5	-20.7		
+p008-t002	18:6	19512		
+p008-t002	19:1	1		
+p008-t002	19:2	0.2		
+p008-t002	19:3	-67.3		
+p008-t002	19:4	-90.2		
+p008-t002	19:5	-81.6		
+p008-t002	19:6	2445		
+p008-t002	20:1	17.1		
+p008-t002	20:2	15.5		
+p008-t002	20:3	6.2		
+p008-t002	20:4	-14.9		
+p008-t002	20:5	-5.6		
+p008-t002	20:6	215566		
+p008-t002	21:1	100		
+p008-t002	21:2	100		
+p008-t002	21:3	37.8		
+p008-t002	21:4	-18.9		
+p008-t002	21:5	4.2		
+p008-t002	21:6	1387482		
+p009-t002	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
+p009-t002	*:1			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p009-t002	*:2			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:3			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail
+p009-t002	*:4			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p009-t002	*:5			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:6			calcul:part exercice:2023 repartition:formation situation:non-inscrits-a-france-travail
+p009-t002	*:7			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p009-t002	*:8			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:9			calcul:part exercice:2024 repartition:formation situation:inscrits-a-france-travail
+p009-t002	*:10			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p009-t002	*:11			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:12			calcul:part exercice:2024 repartition:formation situation:non-inscrits-a-france-travail
+p009-t002	*:13			calcul:evolution exercice:2024 situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p009-t002	*:14			calcul:evolution exercice:2024 situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:15			calcul:evolution exercice:2024 situation:inscrits-a-france-travail
+p009-t002	*:16			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p009-t002	*:17			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p009-t002	*:18			calcul:evolution exercice:2024 situation:non-inscrits-a-france-travail
+p009-t002	0:*			formation:transports-manutention-magasinage
+p009-t002	1:*			formation:permis-b
+p009-t002	2:*			formation:permis-moto
+p009-t002	3:*			formation:orientation-et-insertion
+p009-t002	4:*			formation:creation-d-entreprise
+p009-t002	5:*			formation:bilans-de-competences
+p009-t002	6:*			formation:vae
+p009-t002	7:*			formation:langues-vivantes
+p009-t002	8:*			formation:secretariat-bureautique
+p009-t002	9:*			formation:bureautique
+p009-t002	10:*			formation:coiffure-esthetique
+p009-t002	11:*			formation:enseignement-formation
+p009-t002	12:*			formation:certificat-voltaire
+p009-t002	13:*			formation:informatique
+p009-t002	14:*			formation:securite-police-surveillance
+p009-t002	15:*			formation:agent-de-securite-et-de-prevention
+p009-t002	16:*			formation:ssiap
+p009-t002	17:*			formation:commerce-vente
+p009-t002	18:*			formation:communication-et-information
+p009-t002	19:*			formation:concepteur-designer-ui
+p009-t002	20:*			formation:autres-domaines
+p009-t002	0:1	40		
+p009-t002	0:2	41		
+p009-t002	0:3	41		
+p009-t002	0:4	29		
+p009-t002	0:5	32		
+p009-t002	0:6	30		
+p009-t002	0:7	49		
+p009-t002	0:8	43		
+p009-t002	0:9	46		
+p009-t002	0:10	47		
+p009-t002	0:11	40		
+p009-t002	0:12	44		
+p009-t002	0:13	63		
+p009-t002	0:14	5		
+p009-t002	0:15	28		
+p009-t002	0:16	131		
+p009-t002	0:17	-10		
+p009-t002	0:18	44		
+p009-t002	1:1	21		
+p009-t002	1:2	25		
+p009-t002	1:3	23		
+p009-t002	1:4	20		
+p009-t002	1:5	25		
+p009-t002	1:6	23		
+p009-t002	1:7	21		
+p009-t002	1:8	23		
+p009-t002	1:9	22		
+p009-t002	1:10	20		
+p009-t002	1:11	26		
+p009-t002	1:12	23		
+p009-t002	1:13	34		
+p009-t002	1:14	-8		
+p009-t002	1:15	7		
+p009-t002	1:16	41		
+p009-t002	1:17	-24		
+p009-t002	1:18	-1		
+p009-t002	2:1	0		
+p009-t002	2:2	0		
+p009-t002	2:3	0		
+p009-t002	2:4	0		
+p009-t002	2:5	0		
+p009-t002	2:6	0		
+p009-t002	2:7	9		
+p009-t002	2:8	2		
+p009-t002	2:9	5		
+p009-t002	2:10	18		
+p009-t002	2:11	4		
+p009-t002	2:12	12		
+p009-t002	3:1	13		
+p009-t002	3:2	12		
+p009-t002	3:3	12		
+p009-t002	3:4	16		
+p009-t002	3:5	15		
+p009-t002	3:6	16		
+p009-t002	3:7	11		
+p009-t002	3:8	11		
+p009-t002	3:9	11		
+p009-t002	3:10	12		
+p009-t002	3:11	16		
+p009-t002	3:12	14		
+p009-t002	3:13	9		
+p009-t002	3:14	-5		
+p009-t002	3:15	1		
+p009-t002	3:16	8		
+p009-t002	3:17	-24		
+p009-t002	3:18	-11		
+p009-t002	4:1	7		
+p009-t002	4:2	7		
+p009-t002	4:3	7		
+p009-t002	4:4	6		
+p009-t002	4:5	6		
+p009-t002	4:6	6		
+p009-t002	4:7	6		
+p009-t002	4:8	7		
+p009-t002	4:9	7		
+p009-t002	4:10	5		
+p009-t002	4:11	6		
+p009-t002	4:12	6		
+p009-t002	4:13	16		
+p009-t002	4:14	-10		
+p009-t002	4:15	1		
+p009-t002	4:16	33		
+p009-t002	4:17	-31		
+p009-t002	4:18	-7		
+p009-t002	5:1	4		
+p009-t002	5:2	4		
+p009-t002	5:3	4		
+p009-t002	5:4	8		
+p009-t002	5:5	7		
+p009-t002	5:6	7		
+p009-t002	5:7	3		
+p009-t002	5:8	4		
+p009-t002	5:9	4		
+p009-t002	5:10	6		
+p009-t002	5:11	8		
+p009-t002	5:12	7		
+p009-t002	5:13	5		
+p009-t002	5:14	10		
+p009-t002	5:15	7		
+p009-t002	5:16	0		
+p009-t002	5:17	-14		
+p009-t002	5:18	-8		
+p009-t002	6:1	1		
+p009-t002	6:2	1		
+p009-t002	6:3	1		
+p009-t002	6:4	2		
+p009-t002	6:5	2		
+p009-t002	6:6	2		
+p009-t002	6:7	1		
+p009-t002	6:8	1		
+p009-t002	6:9	1		
+p009-t002	6:10	1		
+p009-t002	6:11	2		
+p009-t002	6:12	2		
+p009-t002	6:13	-22		
+p009-t002	6:14	-19		
+p009-t002	6:15	-20		
+p009-t002	6:16	-25		
+p009-t002	6:17	-36		
+p009-t002	6:18	-31		
+p009-t002	7:1	6		
+p009-t002	7:2	6		
+p009-t002	7:3	6		
+p009-t002	7:4	14		
+p009-t002	7:5	13		
+p009-t002	7:6	13		
+p009-t002	7:7	6		
+p009-t002	7:8	6		
+p009-t002	7:9	6		
+p009-t002	7:10	12		
+p009-t002	7:11	12		
+p009-t002	7:12	12		
+p009-t002	7:13	27		
+p009-t002	7:14	-5		
+p009-t002	7:15	8		
+p009-t002	7:16	22		
+p009-t002	7:17	-34		
+p009-t002	7:18	-10		
+p009-t002	8:1	7		
+p009-t002	8:2	8		
+p009-t002	8:3	7		
+p009-t002	8:4	11		
+p009-t002	8:5	11		
+p009-t002	8:6	11		
+p009-t002	8:7	6		
+p009-t002	8:8	6		
+p009-t002	8:9	6		
+p009-t002	8:10	6		
+p009-t002	8:11	5		
+p009-t002	8:12	6		
+p009-t002	8:13	5		
+p009-t002	8:14	-15		
+p009-t002	8:15	-7		
+p009-t002	8:16	-22		
+p009-t002	8:17	-68		
+p009-t002	8:18	-50		
+p009-t002	9:1	5		
+p009-t002	9:2	5		
+p009-t002	9:3	5		
+p009-t002	9:4	8		
+p009-t002	9:5	9		
+p009-t002	9:6	9		
+p009-t002	9:7	4		
+p009-t002	9:8	4		
+p009-t002	9:9	4		
+p009-t002	9:10	5		
+p009-t002	9:11	4		
+p009-t002	9:12	5		
+p009-t002	9:13	5		
+p009-t002	9:14	-15		
+p009-t002	9:15	-7		
+p009-t002	9:16	-16		
+p009-t002	9:17	-66		
+p009-t002	9:18	-47		
+p009-t002	10:1	4		
+p009-t002	10:2	4		
+p009-t002	10:3	4		
+p009-t002	10:4	3		
+p009-t002	10:5	3		
+p009-t002	10:6	3		
+p009-t002	10:7	3		
+p009-t002	10:8	3		
+p009-t002	10:9	3		
+p009-t002	10:10	2		
+p009-t002	10:11	2		
+p009-t002	10:12	2		
+p009-t002	10:13	17		
+p009-t002	10:14	-11		
+p009-t002	10:15	0		
+p009-t002	10:16	27		
+p009-t002	10:17	-38		
+p009-t002	10:18	-12		
+p009-t002	11:1	2		
+p009-t002	11:2	2		
+p009-t002	11:3	2		
+p009-t002	11:4	2		
+p009-t002	11:5	2		
+p009-t002	11:6	2		
+p009-t002	11:7	2		
+p009-t002	11:8	2		
+p009-t002	11:9	2		
+p009-t002	11:10	2		
+p009-t002	11:11	3		
+p009-t002	11:12	2		
+p009-t002	11:13	38		
+p009-t002	11:14	21		
+p009-t002	11:15	27		
+p009-t002	11:16	49		
+p009-t002	11:17	6		
+p009-t002	11:18	23		
+p009-t002	12:1	0		
+p009-t002	12:2	1		
+p009-t002	12:3	0		
+p009-t002	12:4	0		
+p009-t002	12:5	1		
+p009-t002	12:6	0		
+p009-t002	12:7	1		
+p009-t002	12:8	1		
+p009-t002	12:9	1		
+p009-t002	12:10	1		
+p009-t002	12:11	1		
+p009-t002	12:12	1		
+p009-t002	12:13	141		
+p009-t002	12:14	45		
+p009-t002	12:15	75		
+p009-t002	12:16	206		
+p009-t002	12:17	42		
+p009-t002	12:18	93		
+p009-t002	13:1	3		
+p009-t002	13:2	3		
+p009-t002	13:3	3		
+p009-t002	13:4	4		
+p009-t002	13:5	4		
+p009-t002	13:6	4		
+p009-t002	13:7	2		
+p009-t002	13:8	2		
+p009-t002	13:9	2		
+p009-t002	13:10	1		
+p009-t002	13:11	2		
+p009-t002	13:12	2		
+p009-t002	13:13	-19		
+p009-t002	13:14	-17		
+p009-t002	13:15	-18		
+p009-t002	13:16	-49		
+p009-t002	13:17	-66		
+p009-t002	13:18	-59		
+p009-t002	14:1	3		
+p009-t002	14:2	2		
+p009-t002	14:3	2		
+p009-t002	14:4	2		
+p009-t002	14:5	1		
+p009-t002	14:6	1		
+p009-t002	14:7	2		
+p009-t002	14:8	3		
+p009-t002	14:9	2		
+p009-t002	14:10	1		
+p009-t002	14:11	1		
+p009-t002	14:12	1		
+p009-t002	14:13	5		
+p009-t002	14:14	23		
+p009-t002	14:15	15		
+p009-t002	14:16	7		
+p009-t002	14:17	-13		
+p009-t002	14:18	-4		
+p009-t002	15:1	0		
+p009-t002	15:2	0		
+p009-t002	15:3	0		
+p009-t002	15:4	0		
+p009-t002	15:5	0		
+p009-t002	15:6	0		
+p009-t002	15:7	0		
+p009-t002	15:8	1		
+p009-t002	15:9	1		
+p009-t002	15:10	0		
+p009-t002	15:11	0		
+p009-t002	15:12	0		
+p009-t002	15:13	60		
+p009-t002	15:14	74		
+p009-t002	15:15	69		
+p009-t002	15:16	89		
+p009-t002	15:17	28		
+p009-t002	15:18	49		
+p009-t002	16:1	1		
+p009-t002	16:2	1		
+p009-t002	16:3	1		
+p009-t002	16:4	1		
+p009-t002	16:5	1		
+p009-t002	16:6	1		
+p009-t002	16:7	1		
+p009-t002	16:8	1		
+p009-t002	16:9	1		
+p009-t002	16:10	1		
+p009-t002	16:11	1		
+p009-t002	16:12	1		
+p009-t002	16:13	37		
+p009-t002	16:14	26		
+p009-t002	16:15	31		
+p009-t002	16:16	40		
+p009-t002	16:17	-13		
+p009-t002	16:18	8		
+p009-t002	17:1	1		
+p009-t002	17:2	2		
+p009-t002	17:3	1		
+p009-t002	17:4	1		
+p009-t002	17:5	2		
+p009-t002	17:6	2		
+p009-t002	17:7	1		
+p009-t002	17:8	2		
+p009-t002	17:9	2		
+p009-t002	17:10	1		
+p009-t002	17:11	1		
+p009-t002	17:12	1		
+p009-t002	17:13	67		
+p009-t002	17:14	-6		
+p009-t002	17:15	15		
+p009-t002	17:16	60		
+p009-t002	17:17	-44		
+p009-t002	17:18	-14		
+p009-t002	18:1	2		
+p009-t002	18:2	2		
+p009-t002	18:3	2		
+p009-t002	18:4	2		
+p009-t002	18:5	2		
+p009-t002	18:6	2		
+p009-t002	18:7	2		
+p009-t002	18:8	2		
+p009-t002	18:9	2		
+p009-t002	18:10	1		
+p009-t002	18:11	1		
+p009-t002	18:12	1		
+p009-t002	18:13	27		
+p009-t002	18:14	-6		
+p009-t002	18:15	7		
+p009-t002	18:16	1		
+p009-t002	18:17	-53		
+p009-t002	18:18	-33		
+p009-t002	19:1	1		
+p009-t002	19:2	1		
+p009-t002	19:3	1		
+p009-t002	19:4	1		
+p009-t002	19:5	1		
+p009-t002	19:6	1		
+p009-t002	19:7	0		
+p009-t002	19:8	0		
+p009-t002	19:9	0		
+p009-t002	19:10	0		
+p009-t002	19:11	0		
+p009-t002	19:12	0		
+p009-t002	19:13	-52		
+p009-t002	19:14	-77		
+p009-t002	19:15	-67		
+p009-t002	19:16	-72		
+p009-t002	19:17	-94		
+p009-t002	19:18	-86		
+p009-t002	20:1	20		
+p009-t002	20:2	18		
+p009-t002	20:3	19		
+p009-t002	20:4	18		
+p009-t002	20:5	15		
+p009-t002	20:6	16		
+p009-t002	20:7	16		
+p009-t002	20:8	19		
+p009-t002	20:9	18		
+p009-t002	20:10	13		
+p009-t002	20:11	15		
+p009-t002	20:12	14		
+p009-t002	20:13	9		
+p009-t002	20:14	5		
+p009-t002	20:15	7		
+p009-t002	20:16	5		
+p009-t002	20:17	-27		
+p009-t002	20:18	-13		
+p009-t002	21:1	100		
+p009-t002	21:2	100		
+p009-t002	21:3	100		
+p009-t002	21:4	100		
+p009-t002	21:5	100		
+p009-t002	21:6	100		
+p009-t002	21:7	100		
+p009-t002	21:8	100		
+p009-t002	21:9	100		
+p009-t002	21:10	100		
+p009-t002	21:11	100		
+p009-t002	21:12	100		
+p009-t002	21:13	32		
+p009-t002	21:14	1		
+p009-t002	21:15	14		
+p009-t002	21:16	40		
+p009-t002	21:17	-28		
+p009-t002	21:18	0		
+p010-t002	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
+p010-t002	*:1			exercice:2021 unite:personne
+p010-t002	*:2			exercice:2022 unite:personne
+p010-t002	*:3			exercice:2023 unite:personne
+p010-t002	*:4			exercice:2024 unite:personne
+p010-t002	*:5			calcul:part exercice:2021
+p010-t002	*:6			calcul:part exercice:2022
+p010-t002	*:7			calcul:part exercice:2023
+p010-t002	*:8			calcul:part exercice:2024
+p010-t002	0:*			situation:une-formation-dans-l-annee
+p010-t002	1:*			situation:deux-formations-dans-l-annee
+p010-t002	2:*			situation:trois-formations-dans-l-annee
+p010-t002	3:*			situation:quatre-formations-ou-plus-dans-l-annee
+p010-t002	4:*			situation:deux-formations-ou-plus-dans-l-annee
+p010-t002	0:1	1476784		
+p010-t002	0:2	1430286		
+p010-t002	0:3	1016474		
+p010-t002	0:4	1102047		
+p010-t002	0:5	87		
+p010-t002	0:6	88		
+p010-t002	0:7	88		
+p010-t002	0:8	89		
+p010-t002	1:1	187506		
+p010-t002	1:2	156399		
+p010-t002	1:3	114676		
+p010-t002	1:4	110191		
+p010-t002	1:5	11		
+p010-t002	1:6	10		
+p010-t002	1:7	10		
+p010-t002	1:8	9		
+p010-t002	2:1	31072		
+p010-t002	2:2	23841		
+p010-t002	2:3	19988		
+p010-t002	2:4	15985		
+p010-t002	2:5	2		
+p010-t002	2:6	1		
+p010-t002	2:7	2		
+p010-t002	2:8	1		
+p010-t002	3:1	8221		
+p010-t002	3:2	7295		
+p010-t002	3:3	5901		
+p010-t002	3:4	3925		
+p010-t002	3:5	0		
+p010-t002	3:6	0		
+p010-t002	3:7	1		
+p010-t002	3:8	0		
+p010-t002	4:1	226799		
+p010-t002	4:2	187535		
+p010-t002	4:3	140565		
+p010-t002	4:4	130101		
+p010-t002	4:5	13		
+p010-t002	4:6	12		
+p010-t002	4:7	12		
+p010-t002	4:8	11		
+p010-t002	5:1	1703583		
+p010-t002	5:2	1617821		
+p010-t002	5:3	1157039		
+p010-t002	5:4	1232148		
+p010-t002	5:5	100		
+p010-t002	5:6	100		
+p010-t002	5:7	100		
+p010-t002	5:8	100		
+p010-t014	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p010-t014	*:1			unite:personne
+p010-t014	*:2			calcul:part
+p010-t014	1:*			situation:sans-formation-anterieure
+p010-t014	2:*			situation:deja-formes-en-2023
+p010-t014	3:*			situation:deja-formes-en-2022
+p010-t014	4:*			situation:deja-formes-en-2021
+p010-t014	5:*			situation:deja-formes-en-2020
+p010-t014	0:1	1232148		
+p010-t014	0:2	100		
+p010-t014	1:1	881838		
+p010-t014	1:2	72		
+p010-t014	2:1	129931		
+p010-t014	2:2	11		
+p010-t014	3:1	117184		
+p010-t014	3:2	10		
+p010-t014	4:1	124497		
+p010-t014	4:2	10		
+p010-t014	5:1	66077		
+p010-t014	5:2	5		
+p011-t023	*			unite:personne
+p011-t023	*:3			sexe:femmes
+p011-t023	*:4			sexe:hommes
+p011-t023	0:*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
+p011-t023	1:*			exercice:2022 grandeur:population-active
+p011-t023	2:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p011-t023	3:*			exercice:2023 grandeur:population-active
+p011-t023	4:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p011-t023	5:*			exercice:2024 grandeur:population-active
+p011-t023	6:*			dispositif:compte-personnel-de-formation exercice:2024 formation:hors-permis-moto grandeur:beneficiaires
+p011-t023	7:*			exercice:2024 grandeur:population-active
+p011-t023	0:3	790715		
+p011-t023	0:4	827106		
+p011-t023	0:5	1617821		
+p011-t023	1:3	14950468		
+p011-t023	1:4	15682001		
+p011-t023	1:5	30632469		
+p011-t023	2:3	566858		
+p011-t023	2:4	590181		
+p011-t023	2:5	1157039		
+p011-t023	3:3	15103318		
+p011-t023	3:4	15748177		
+p011-t023	3:5	30851495		
+p011-t023	4:3	570870		
+p011-t023	4:4	661278		
+p011-t023	4:5	1232148		
+p011-t023	5:3	15248725		
+p011-t023	5:4	16024885		
+p011-t023	5:5	31273610		
+p011-t023	6:3	549562		
+p011-t023	6:4	566958		
+p011-t023	6:5	1116520		
+p011-t023	7:3	15248725		
+p011-t023	7:4	16024885		
+p011-t023	7:5	31273610		
+p011-t032	*			calcul:part
+p011-t032	*:3			sexe:femmes
+p011-t032	*:4			sexe:hommes
+p011-t032	0:*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
+p011-t032	1:*			exercice:2022 grandeur:population-active
+p011-t032	2:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p011-t032	3:*			exercice:2023 grandeur:population-active
+p011-t032	4:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p011-t032	5:*			exercice:2024 grandeur:population-active
+p011-t032	6:*			dispositif:compte-personnel-de-formation exercice:2024 formation:hors-permis-moto grandeur:beneficiaires
+p011-t032	7:*			exercice:2024 grandeur:population-active
+p011-t032	0:3	49		
+p011-t032	0:4	51		
+p011-t032	0:5	100		
+p011-t032	1:3	49		
+p011-t032	1:4	51		
+p011-t032	1:5	100		
+p011-t032	2:3	49		
+p011-t032	2:4	51		
+p011-t032	2:5	100		
+p011-t032	3:3	49		
+p011-t032	3:4	51		
+p011-t032	3:5	100		
+p011-t032	4:3	46		
+p011-t032	4:4	54		
+p011-t032	4:5	100		
+p011-t032	5:3	49		
+p011-t032	5:4	51		
+p011-t032	5:5	100		
+p011-t032	6:3	49		
+p011-t032	6:4	51		
+p011-t032	6:5	100		
+p011-t032	7:3	49		
+p011-t032	7:4	51		
+p011-t032	7:5	100		
+p011-t041	*			calcul:evolution
+p011-t041	*:3			sexe:femmes
+p011-t041	*:4			sexe:hommes
+p011-t041	0:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p011-t041	1:*			exercice:2023 grandeur:population-active
+p011-t041	2:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p011-t041	3:*			exercice:2024 grandeur:population-active
+p011-t041	0:3	-28		
+p011-t041	0:4	-29		
+p011-t041	0:5	-28		
+p011-t041	1:3	1		
+p011-t041	1:4	0		
+p011-t041	1:5	1		
+p011-t041	2:3	1		
+p011-t041	2:4	12		
+p011-t041	2:5	6		
+p011-t041	3:3	1		
+p011-t041	3:4	2		
+p011-t041	3:5	1		
+p012-t002	*			calcul:part dispositif:compte-personnel-de-formation exercice:2024 grandeur:entrees-en-formation
+p012-t002	*:1			repartition:sexe sexe:femmes
+p012-t002	*:2			repartition:sexe sexe:hommes
+p012-t002	*:3			age:moins-de-30 repartition:age
+p012-t002	*:4			age:30-39 repartition:age
+p012-t002	*:5			age:40-49 repartition:age
+p012-t002	*:6			age:50-59 repartition:age
+p012-t002	*:7			age:60-et-plus repartition:age
+p012-t002	*:8			diplome:sans-niveau-specifique repartition:diplome
+p012-t002	*:9			diplome:niveau-3 repartition:diplome
+p012-t002	*:10			diplome:niveau-4 repartition:diplome
+p012-t002	*:11			diplome:niveau-5 repartition:diplome
+p012-t002	*:12			diplome:niveau-6 repartition:diplome
+p012-t002	*:13			diplome:niveaux-7-et-8 repartition:diplome
+p012-t002	*:14			diplome:non-renseigne repartition:diplome
+p012-t002	*:15			repartition:territoire territoire:ile-de-france
+p012-t002	*:16			repartition:territoire territoire:france-metropolitaine-hors-ile-de-france
+p012-t002	*:17			repartition:territoire territoire:dom-tom
+p012-t002	*:18			repartition:situation situation:inscrits-a-france-travail
+p012-t002	*:19			repartition:situation situation:non-inscrits-a-france-travail
+p012-t002	*:20			repartition:ensemble
+p012-t002	0:*			formation:transports-manutention-magasinage
+p012-t002	1:*			formation:permis-b
+p012-t002	2:*			formation:permis-moto
+p012-t002	3:*			formation:orientation-et-insertion
+p012-t002	4:*			formation:creation-d-entreprise
+p012-t002	5:*			formation:bilans-de-competences
+p012-t002	6:*			formation:vae
+p012-t002	7:*			formation:langues-vivantes
+p012-t002	8:*			formation:secretariat-bureautique
+p012-t002	9:*			formation:bureautique
+p012-t002	10:*			formation:coiffure-esthetique
+p012-t002	11:*			formation:enseignement-formation
+p012-t002	12:*			formation:informatique
+p012-t002	13:*			formation:securite-police-surveillance
+p012-t002	14:*			formation:commerce-vente
+p012-t002	15:*			formation:communication-et-information
+p012-t002	16:*			formation:autres-domaines
+p012-t002	0:1	33		
+p012-t002	0:2	67		
+p012-t002	0:3	40		
+p012-t002	0:4	29		
+p012-t002	0:5	19		
+p012-t002	0:6	10		
+p012-t002	0:7	2		
+p012-t002	0:8	20		
+p012-t002	0:9	26		
+p012-t002	0:10	23		
+p012-t002	0:11	10		
+p012-t002	0:12	8		
+p012-t002	0:13	11		
+p012-t002	0:14	2		
+p012-t002	0:15	33		
+p012-t002	0:16	65		
+p012-t002	0:17	2		
+p012-t002	0:18	36		
+p012-t002	0:19	64		
+p012-t002	0:20	100		
+p012-t002	1:1	52		
+p012-t002	1:2	48		
+p012-t002	1:3	48		
+p012-t002	1:4	28		
+p012-t002	1:5	15		
+p012-t002	1:6	7		
+p012-t002	1:7	1		
+p012-t002	1:8	23		
+p012-t002	1:9	21		
+p012-t002	1:10	21		
+p012-t002	1:11	8		
+p012-t002	1:12	10		
+p012-t002	1:13	15		
+p012-t002	1:14	2		
+p012-t002	1:15	44		
+p012-t002	1:16	55		
+p012-t002	1:17	1		
+p012-t002	1:18	35		
+p012-t002	1:19	65		
+p012-t002	1:20	100		
+p012-t002	2:1	19		
+p012-t002	2:2	81		
+p012-t002	2:3	42		
+p012-t002	2:4	30		
+p012-t002	2:5	18		
+p012-t002	2:6	9		
+p012-t002	2:7	1		
+p012-t002	2:8	12		
+p012-t002	2:9	24		
+p012-t002	2:10	28		
+p012-t002	2:11	14		
+p012-t002	2:12	10		
+p012-t002	2:13	10		
+p012-t002	2:14	1		
+p012-t002	2:15	25		
+p012-t002	2:16	72		
+p012-t002	2:17	2		
+p012-t002	2:18	19		
+p012-t002	2:19	81		
+p012-t002	2:20	100		
+p012-t002	3:1	61		
+p012-t002	3:2	39		
+p012-t002	3:3	19		
+p012-t002	3:4	37		
+p012-t002	3:5	27		
+p012-t002	3:6	15		
+p012-t002	3:7	3		
+p012-t002	3:8	8		
+p012-t002	3:9	18		
+p012-t002	3:10	23		
+p012-t002	3:11	18		
+p012-t002	3:12	15		
+p012-t002	3:13	18		
+p012-t002	3:14	1		
+p012-t002	3:15	20		
+p012-t002	3:16	78		
+p012-t002	3:17	2		
+p012-t002	3:18	30		
+p012-t002	3:19	70		
+p012-t002	3:20	100		
+p012-t002	4:1	51		
+p012-t002	4:2	49		
+p012-t002	4:3	23		
+p012-t002	4:4	35		
+p012-t002	4:5	23		
+p012-t002	4:6	14		
+p012-t002	4:7	4		
+p012-t002	4:8	10		
+p012-t002	4:9	21		
+p012-t002	4:10	25		
+p012-t002	4:11	16		
+p012-t002	4:12	12		
+p012-t002	4:13	14		
+p012-t002	4:14	1		
+p012-t002	4:15	20		
+p012-t002	4:16	78		
+p012-t002	4:17	2		
+p012-t002	4:18	39		
+p012-t002	4:19	61		
+p012-t002	4:20	100		
+p012-t002	5:1	70		
+p012-t002	5:2	30		
+p012-t002	5:3	14		
+p012-t002	5:4	39		
+p012-t002	5:5	30		
+p012-t002	5:6	15		
+p012-t002	5:7	1		
+p012-t002	5:8	4		
+p012-t002	5:9	12		
+p012-t002	5:10	19		
+p012-t002	5:11	19		
+p012-t002	5:12	18		
+p012-t002	5:13	27		
+p012-t002	5:14	0		
+p012-t002	5:15	19		
+p012-t002	5:16	80		
+p012-t002	5:17	1		
+p012-t002	5:18	23		
+p012-t002	5:19	77		
+p012-t002	5:20	100		
+p012-t002	6:1	64		
+p012-t002	6:2	36		
+p012-t002	6:3	15		
+p012-t002	6:4	37		
+p012-t002	6:5	32		
+p012-t002	6:6	15		
+p012-t002	6:7	1		
+p012-t002	6:8	10		
+p012-t002	6:9	25		
+p012-t002	6:10	34		
+p012-t002	6:11	16		
+p012-t002	6:12	10		
+p012-t002	6:13	4		
+p012-t002	6:14	0		
+p012-t002	6:15	22		
+p012-t002	6:16	74		
+p012-t002	6:17	4		
+p012-t002	6:18	22		
+p012-t002	6:19	78		
+p012-t002	6:20	100		
+p012-t002	7:1	53		
+p012-t002	7:2	47		
+p012-t002	7:3	19		
+p012-t002	7:4	26		
+p012-t002	7:5	24		
+p012-t002	7:6	18		
+p012-t002	7:7	13		
+p012-t002	7:8	9		
+p012-t002	7:9	11		
+p012-t002	7:10	17		
+p012-t002	7:11	19		
+p012-t002	7:12	17		
+p012-t002	7:13	27		
+p012-t002	7:14	1		
+p012-t002	7:15	33		
+p012-t002	7:16	66		
+p012-t002	7:17	1		
+p012-t002	7:18	22		
+p012-t002	7:19	78		
+p012-t002	7:20	100		
+p012-t002	8:1	61		
+p012-t002	8:2	39		
+p012-t002	8:3	16		
+p012-t002	8:4	27		
+p012-t002	8:5	25		
+p012-t002	8:6	23		
+p012-t002	8:7	9		
+p012-t002	8:8	15		
+p012-t002	8:9	27		
+p012-t002	8:10	26		
+p012-t002	8:11	15		
+p012-t002	8:12	9		
+p012-t002	8:13	7		
+p012-t002	8:14	1		
+p012-t002	8:15	19		
+p012-t002	8:16	79		
+p012-t002	8:17	2		
+p012-t002	8:18	37		
+p012-t002	8:19	63		
+p012-t002	8:20	100		
+p012-t002	9:1	54		
+p012-t002	9:2	46		
+p012-t002	9:3	13		
+p012-t002	9:4	25		
+p012-t002	9:5	26		
+p012-t002	9:6	25		
+p012-t002	9:7	10		
+p012-t002	9:8	15		
+p012-t002	9:9	26		
+p012-t002	9:10	24		
+p012-t002	9:11	16		
+p012-t002	9:12	10		
+p012-t002	9:13	8		
+p012-t002	9:14	1		
+p012-t002	9:15	20		
+p012-t002	9:16	78		
+p012-t002	9:17	2		
+p012-t002	9:18	32		
+p012-t002	9:19	68		
+p012-t002	9:20	100		
+p012-t002	10:1	92		
+p012-t002	10:2	8		
+p012-t002	10:3	39		
+p012-t002	10:4	33		
+p012-t002	10:5	17		
+p012-t002	10:6	8		
+p012-t002	10:7	3		
+p012-t002	10:8	13		
+p012-t002	10:9	25		
+p012-t002	10:10	32		
+p012-t002	10:11	14		
+p012-t002	10:12	10		
+p012-t002	10:13	5		
+p012-t002	10:14	1		
+p012-t002	10:15	20		
+p012-t002	10:16	77		
+p012-t002	10:17	3		
+p012-t002	10:18	43		
+p012-t002	10:19	57		
+p012-t002	10:20	100		
+p012-t002	11:1	58		
+p012-t002	11:2	42		
+p012-t002	11:3	13		
+p012-t002	11:4	31		
+p012-t002	11:5	31		
+p012-t002	11:6	19		
+p012-t002	11:7	6		
+p012-t002	11:8	20		
+p012-t002	11:9	13		
+p012-t002	11:10	16		
+p012-t002	11:11	15		
+p012-t002	11:12	17		
+p012-t002	11:13	17		
+p012-t002	11:14	1		
+p012-t002	11:15	34		
+p012-t002	11:16	61		
+p012-t002	11:17	5		
+p012-t002	11:18	36		
+p012-t002	11:19	64		
+p012-t002	11:20	100		
+p012-t002	12:1	32		
+p012-t002	12:2	68		
+p012-t002	12:3	20		
+p012-t002	12:4	34		
+p012-t002	12:5	24		
+p012-t002	12:6	15		
+p012-t002	12:7	7		
+p012-t002	12:8	8		
+p012-t002	12:9	14		
+p012-t002	12:10	21		
+p012-t002	12:11	17		
+p012-t002	12:12	14		
+p012-t002	12:13	25		
+p012-t002	12:14	1		
+p012-t002	12:15	28		
+p012-t002	12:16	71		
+p012-t002	12:17	1		
+p012-t002	12:18	43		
+p012-t002	12:19	57		
+p012-t002	12:20	100		
+p012-t002	13:1	19		
+p012-t002	13:2	81		
+p012-t002	13:3	22		
+p012-t002	13:4	29		
+p012-t002	13:5	26		
+p012-t002	13:6	17		
+p012-t002	13:7	4		
+p012-t002	13:8	20		
+p012-t002	13:9	31		
+p012-t002	13:10	24		
+p012-t002	13:11	9		
+p012-t002	13:12	8		
+p012-t002	13:13	6		
+p012-t002	13:14	2		
+p012-t002	13:15	36		
+p012-t002	13:16	62		
+p012-t002	13:17	2		
+p012-t002	13:18	50		
+p012-t002	13:19	50		
+p012-t002	13:20	100		
+p012-t002	14:1	59		
+p012-t002	14:2	41		
+p012-t002	14:3	27		
+p012-t002	14:4	33		
+p012-t002	14:5	23		
+p012-t002	14:6	13		
+p012-t002	14:7	4		
+p012-t002	14:8	10		
+p012-t002	14:9	20		
+p012-t002	14:10	25		
+p012-t002	14:11	17		
+p012-t002	14:12	13		
+p012-t002	14:13	14		
+p012-t002	14:14	1		
+p012-t002	14:15	22		
+p012-t002	14:16	75		
+p012-t002	14:17	3		
+p012-t002	14:18	38		
+p012-t002	14:19	62		
+p012-t002	14:20	100		
+p012-t002	15:1	60		
+p012-t002	15:2	40		
+p012-t002	15:3	20		
+p012-t002	15:4	33		
+p012-t002	15:5	24		
+p012-t002	15:6	16		
+p012-t002	15:7	8		
+p012-t002	15:8	6		
+p012-t002	15:9	13		
+p012-t002	15:10	22		
+p012-t002	15:11	20		
+p012-t002	15:12	17		
+p012-t002	15:13	21		
+p012-t002	15:14	1		
+p012-t002	15:15	23		
+p012-t002	15:16	76		
+p012-t002	15:17	2		
+p012-t002	15:18	40		
+p012-t002	15:19	60		
+p012-t002	15:20	100		
+p012-t002	16:1	54		
+p012-t002	16:2	46		
+p012-t002	16:3	21		
+p012-t002	16:4	33		
+p012-t002	16:5	24		
+p012-t002	16:6	15		
+p012-t002	16:7	7		
+p012-t002	16:8	8		
+p012-t002	16:9	16		
+p012-t002	16:10	22		
+p012-t002	16:11	18		
+p012-t002	16:12	16		
+p012-t002	16:13	19		
+p012-t002	16:14	1		
+p012-t002	16:15	23		
+p012-t002	16:16	74		
+p012-t002	16:17	2		
+p012-t002	16:18	41		
+p012-t002	16:19	59		
+p012-t002	16:20	100		
+p012-t002	17:1	46		
+p012-t002	17:2	54		
+p012-t002	17:3	29		
+p012-t002	17:4	31		
+p012-t002	17:5	22		
+p012-t002	17:6	14		
+p012-t002	17:7	5		
+p012-t002	17:8	14		
+p012-t002	17:9	21		
+p012-t002	17:10	23		
+p012-t002	17:11	14		
+p012-t002	17:12	12		
+p012-t002	17:13	15		
+p012-t002	17:14	1		
+p012-t002	17:15	28		
+p012-t002	17:16	70		
+p012-t002	17:17	2		
+p012-t002	17:18	36		
+p012-t002	17:19	64		
+p012-t002	17:20	100		
+p013-t005	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
+p013-t005	*:1			calcul:part exercice:2022
+p013-t005	*:2			calcul:part exercice:2023
+p013-t005	*:3			calcul:part exercice:2024
+p013-t005	*:4			calcul:part exercice:2024 formation:hors-permis-moto
+p013-t005	*:5			calcul:evolution exercice:2023
+p013-t005	*:6			calcul:evolution exercice:2024
+p013-t005	*:7			calcul:evolution exercice:2024 formation:hors-permis-moto
+p013-t005	1:*			sexe:femmes
+p013-t005	2:*			sexe:hommes
+p013-t005	4:*			age:moins-de-30
+p013-t005	5:*			age:30-et-plus
+p013-t005	6:*			age:30-39
+p013-t005	7:*			age:40-49
+p013-t005	8:*			age:50-59
+p013-t005	9:*			age:60-et-plus
+p013-t005	11:*			diplome:inferieur-au-baccalaureat
+p013-t005	12:*			diplome:sans-niveau-specifique
+p013-t005	13:*			diplome:niveau-3
+p013-t005	14:*			diplome:baccalaureat-et-plus
+p013-t005	15:*			diplome:niveau-4
+p013-t005	16:*			diplome:niveau-5
+p013-t005	17:*			diplome:niveau-6
+p013-t005	18:*			diplome:niveaux-7-et-8
+p013-t005	19:*			diplome:non-renseigne
+p013-t005	21:*			situation:inscrits-a-france-travail
+p013-t005	22:*			situation:non-inscrits-a-france-travail
+p013-t005	1:1	49		
+p013-t005	1:2	49		
+p013-t005	1:3	46		
+p013-t005	1:4	49		
+p013-t005	1:5	-28		
+p013-t005	1:6	1		
+p013-t005	1:7	-3		
+p013-t005	2:1	51		
+p013-t005	2:2	51		
+p013-t005	2:3	54		
+p013-t005	2:4	51		
+p013-t005	2:5	-29		
+p013-t005	2:6	12		
+p013-t005	2:7	-4		
+p013-t005	4:1	26		
+p013-t005	4:2	26		
+p013-t005	4:3	29		
+p013-t005	4:4	28		
+p013-t005	4:5	-28		
+p013-t005	4:6	19		
+p013-t005	4:7	3		
+p013-t005	5:1	74		
+p013-t005	5:2	74		
+p013-t005	5:3	71		
+p013-t005	5:4	72		
+p013-t005	5:5	-28		
+p013-t005	5:6	2		
+p013-t005	5:7	-8		
+p013-t005	6:1	30		
+p013-t005	6:2	31		
+p013-t005	6:3	31		
+p013-t005	6:4	31		
+p013-t005	6:5	-26		
+p013-t005	6:6	7		
+p013-t005	6:7	-3		
+p013-t005	7:1	22		
+p013-t005	7:2	23		
+p013-t005	7:3	22		
+p013-t005	7:4	23		
+p013-t005	7:5	-27		
+p013-t005	7:6	3		
+p013-t005	7:7	-5		
+p013-t005	8:1	15		
+p013-t005	8:2	15		
+p013-t005	8:3	13		
+p013-t005	8:4	14		
+p013-t005	8:5	-29		
+p013-t005	8:6	-6		
+p013-t005	8:7	-11		
+p013-t005	9:1	7		
+p013-t005	9:2	5		
+p013-t005	9:3	4		
+p013-t005	9:4	5		
+p013-t005	9:5	-43		
+p013-t005	9:6	-10		
+p013-t005	9:7	-12		
+p013-t005	11:1	42		
+p013-t005	11:2	37		
+p013-t005	11:3	35		
+p013-t005	11:4	35		
+p013-t005	11:5	-38		
+p013-t005	11:6	1		
+p013-t005	11:7	-9		
+p013-t005	12:1	19		
+p013-t005	12:2	16		
+p013-t005	12:3	14		
+p013-t005	12:4	14		
+p013-t005	12:5	-41		
+p013-t005	12:6	-8		
+p013-t005	12:7	-15		
+p013-t005	13:1	23		
+p013-t005	13:2	21		
+p013-t005	13:3	21		
+p013-t005	13:4	21		
+p013-t005	13:5	-35		
+p013-t005	13:6	8		
+p013-t005	13:7	-4		
+p013-t005	14:1	57		
+p013-t005	14:2	62		
+p013-t005	14:3	64		
+p013-t005	14:4	64		
+p013-t005	14:5	-23		
+p013-t005	14:6	10		
+p013-t005	14:7	0		
+p013-t005	15:1	22		
+p013-t005	15:2	23		
+p013-t005	15:3	23		
+p013-t005	15:4	22		
+p013-t005	15:5	-25		
+p013-t005	15:6	8		
+p013-t005	15:7	-4		
+p013-t005	16:1	13		
+p013-t005	16:2	14		
+p013-t005	16:3	14		
+p013-t005	16:4	14		
+p013-t005	16:5	-24		
+p013-t005	16:6	9		
+p013-t005	16:7	-1		
+p013-t005	17:1	11		
+p013-t005	17:2	11		
+p013-t005	17:3	12		
+p013-t005	17:4	12		
+p013-t005	17:5	-23		
+p013-t005	17:6	12		
+p013-t005	17:7	3		
+p013-t005	18:1	12		
+p013-t005	18:2	14		
+p013-t005	18:3	15		
+p013-t005	18:4	15		
+p013-t005	18:5	-20		
+p013-t005	18:6	14		
+p013-t005	18:7	7		
+p013-t005	19:1	0		
+p013-t005	19:2	2		
+p013-t005	19:3	1		
+p013-t005	19:4	1		
+p013-t005	19:5	524		
+p013-t005	19:6	-8		
+p013-t005	19:7	-16		
+p013-t005	21:1	31		
+p013-t005	21:2	33		
+p013-t005	21:3	35		
+p013-t005	21:4	37		
+p013-t005	21:5	-25		
+p013-t005	21:6	15		
+p013-t005	21:7	9		
+p013-t005	22:1	69		
+p013-t005	22:2	67		
+p013-t005	22:3	65		
+p013-t005	22:4	63		
+p013-t005	22:5	-30		
+p013-t005	22:6	2		
+p013-t005	22:7	-10		
+p013-t005	23:1	100		
+p013-t005	23:2	100		
+p013-t005	23:3	100		
+p013-t005	23:4	100		
+p013-t005	23:5	-28		
+p013-t005	23:6	6		
+p013-t005	23:7	-4		
+p014-t027	*			unite:personne
+p014-t027	*:3			age:moins-de-30
+p014-t027	*:4			age:30-39
+p014-t027	*:5			age:40-49
+p014-t027	*:6			age:50-59
+p014-t027	*:7			age:60-et-plus
+p014-t027	0:*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
+p014-t027	1:*			exercice:2022 grandeur:population-active
+p014-t027	2:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p014-t027	3:*			exercice:2023 grandeur:population-active
+p014-t027	4:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p014-t027	5:*			exercice:2024 grandeur:population-active
+p014-t027	0:3	424529		
+p014-t027	0:4	482256		
+p014-t027	0:5	361235		
+p014-t027	0:6	245327		
+p014-t027	0:7	104474		
+p014-t027	0:8	1617821		
+p014-t027	1:3	6441407		
+p014-t027	1:4	7119566		
+p014-t027	1:5	7504905		
+p014-t027	1:6	7412031		
+p014-t027	1:7	2154560		
+p014-t027	1:8	30632469		
+p014-t027	2:3	303553		
+p014-t027	2:4	355589		
+p014-t027	2:5	264122		
+p014-t027	2:6	174500		
+p014-t027	2:7	59275		
+p014-t027	2:8	1157039		
+p014-t027	3:3	6520574		
+p014-t027	3:4	7107080		
+p014-t027	3:5	7453413		
+p014-t027	3:6	7438005		
+p014-t027	3:7	2332423		
+p014-t027	3:8	30851495		
+p014-t027	4:3	362010		
+p014-t027	4:4	381262		
+p014-t027	4:5	271494		
+p014-t027	4:6	164184		
+p014-t027	4:7	53198		
+p014-t027	4:8	1232148		
+p014-t027	5:3	6592286		
+p014-t027	5:4	7182884		
+p014-t027	5:5	7471456		
+p014-t027	5:6	7489253		
+p014-t027	5:7	2537731		
+p014-t027	5:8	31273610		
+p014-t034	*			calcul:part
+p014-t034	*:3			age:moins-de-30
+p014-t034	*:4			age:30-39
+p014-t034	*:5			age:40-49
+p014-t034	*:6			age:50-59
+p014-t034	*:7			age:60-et-plus
+p014-t034	0:*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
+p014-t034	1:*			exercice:2022 grandeur:population-active
+p014-t034	2:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p014-t034	3:*			exercice:2023 grandeur:population-active
+p014-t034	4:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p014-t034	5:*			exercice:2024 grandeur:population-active
+p014-t034	0:3	26		
+p014-t034	0:4	30		
+p014-t034	0:5	22		
+p014-t034	0:6	15		
+p014-t034	0:7	6		
+p014-t034	0:8	100		
+p014-t034	1:3	19		
+p014-t034	1:4	23		
+p014-t034	1:5	26		
+p014-t034	1:6	25		
+p014-t034	1:7	7		
+p014-t034	1:8	100		
+p014-t034	2:3	26		
+p014-t034	2:4	31		
+p014-t034	2:5	23		
+p014-t034	2:6	15		
+p014-t034	2:7	5		
+p014-t034	2:8	100		
+p014-t034	3:3	21		
+p014-t034	3:4	23		
+p014-t034	3:5	24		
+p014-t034	3:6	24		
+p014-t034	3:7	7		
+p014-t034	3:8	100		
+p014-t034	4:3	29		
+p014-t034	4:4	31		
+p014-t034	4:5	22		
+p014-t034	4:6	13		
+p014-t034	4:7	4		
+p014-t034	4:8	100		
+p014-t034	5:3	21		
+p014-t034	5:4	23		
+p014-t034	5:5	24		
+p014-t034	5:6	24		
+p014-t034	5:7	7		
+p014-t034	5:8	100		
+p014-t041	*			calcul:evolution
+p014-t041	*:3			age:moins-de-30
+p014-t041	*:4			age:30-39
+p014-t041	*:5			age:40-49
+p014-t041	*:6			age:50-59
+p014-t041	*:7			age:60-et-plus
+p014-t041	0:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p014-t041	1:*			exercice:2023 grandeur:population-active
+p014-t041	2:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p014-t041	3:*			exercice:2024 grandeur:population-active
+p014-t041	0:3	-28		
+p014-t041	0:4	-26		
+p014-t041	0:5	-27		
+p014-t041	0:6	-29		
+p014-t041	0:7	-43		
+p014-t041	0:8	-28		
+p014-t041	1:3	1		
+p014-t041	1:4	0		
+p014-t041	1:5	-1		
+p014-t041	1:6	0		
+p014-t041	1:7	8		
+p014-t041	1:8	1		
+p014-t041	2:3	19		
+p014-t041	2:4	7		
+p014-t041	2:5	3		
+p014-t041	2:6	-6		
+p014-t041	2:7	-10		
+p014-t041	2:8	6		
+p014-t041	3:3	1		
+p014-t041	3:4	1		
+p014-t041	3:5	0		
+p014-t041	3:6	1		
+p014-t041	3:7	9		
+p014-t041	3:8	1		
+p015-t026	*			unite:personne
+p015-t026	*:3			diplome:inferieur-au-baccalaureat
+p015-t026	*:4			diplome:sans-niveau-specifique
+p015-t026	*:5			diplome:niveau-3
+p015-t026	*:6			diplome:baccalaureat-et-plus
+p015-t026	*:7			diplome:niveau-4
+p015-t026	*:8			diplome:niveau-5
+p015-t026	*:9			diplome:niveau-6
+p015-t026	*:10			diplome:niveaux-7-et-8
+p015-t026	*:11			diplome:non-renseigne
+p015-t026	0:*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
+p015-t026	1:*			exercice:2022 grandeur:population-active
+p015-t026	2:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p015-t026	3:*			exercice:2023 grandeur:population-active
+p015-t026	4:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p015-t026	5:*			exercice:2024 grandeur:population-active
+p015-t026	0:3	686707		
+p015-t026	0:4	314249		
+p015-t026	0:5	372458		
+p015-t026	0:6	928148		
+p015-t026	0:7	347799		
+p015-t026	0:8	207115		
+p015-t026	0:9	171991		
+p015-t026	0:10	201243		
+p015-t026	0:11	2966		
+p015-t026	0:12	1617821		
+p015-t026	1:3	10304384		
+p015-t026	1:4	4046253		
+p015-t026	1:5	6258131		
+p015-t026	1:6	20199444		
+p015-t026	1:7	6592104		
+p015-t026	1:8	4662530		
+p015-t026	1:9	4002623		
+p015-t026	1:10	4942187		
+p015-t026	1:11	128641		
+p015-t026	1:12	30632469		
+p015-t026	2:3	427481		
+p015-t026	2:4	185863		
+p015-t026	2:5	241618		
+p015-t026	2:6	711036		
+p015-t026	2:7	262137		
+p015-t026	2:8	156669		
+p015-t026	2:9	132107		
+p015-t026	2:10	160123		
+p015-t026	2:11	18522		
+p015-t026	2:12	1157039		
+p015-t026	3:3	10132236		
+p015-t026	3:4	4034170		
+p015-t026	3:5	6098066		
+p015-t026	3:6	20634356		
+p015-t026	3:7	6672260		
+p015-t026	3:8	4599400		
+p015-t026	3:9	4117519		
+p015-t026	3:10	5245177		
+p015-t026	3:11	84904		
+p015-t026	3:12	30851495		
+p015-t026	4:3	430479		
+p015-t026	4:4	170693		
+p015-t026	4:5	259786		
+p015-t026	4:6	784701		
+p015-t026	4:7	282702		
+p015-t026	4:8	171379		
+p015-t026	4:9	147688		
+p015-t026	4:10	182932		
+p015-t026	4:11	16968		
+p015-t026	4:12	1232148		
+p015-t026	5:3	9853831		
+p015-t026	5:4	3999540		
+p015-t026	5:5	5854291		
+p015-t026	5:6	21274269		
+p015-t026	5:7	6856779		
+p015-t026	5:8	4712952		
+p015-t026	5:9	4183229		
+p015-t026	5:10	5521309		
+p015-t026	5:11	145510		
+p015-t026	5:12	31273610		
+p015-t033	*			calcul:part
+p015-t033	*:3			diplome:inferieur-au-baccalaureat
+p015-t033	*:4			diplome:sans-niveau-specifique
+p015-t033	*:5			diplome:niveau-3
+p015-t033	*:6			diplome:baccalaureat-et-plus
+p015-t033	*:7			diplome:niveau-4
+p015-t033	*:8			diplome:niveau-5
+p015-t033	*:9			diplome:niveau-6
+p015-t033	*:10			diplome:niveaux-7-et-8
+p015-t033	*:11			diplome:non-renseigne
+p015-t033	0:*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
+p015-t033	1:*			exercice:2022 grandeur:population-active
+p015-t033	2:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p015-t033	3:*			exercice:2023 grandeur:population-active
+p015-t033	4:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p015-t033	5:*			exercice:2024 grandeur:population-active
+p015-t033	0:3	42		
+p015-t033	0:4	19		
+p015-t033	0:5	23		
+p015-t033	0:6	57		
+p015-t033	0:7	21		
+p015-t033	0:8	13		
+p015-t033	0:9	11		
+p015-t033	0:10	12		
+p015-t033	0:11	0		
+p015-t033	0:12	100		
+p015-t033	1:3	34		
+p015-t033	1:4	13		
+p015-t033	1:5	20		
+p015-t033	1:6	66		
+p015-t033	1:7	22		
+p015-t033	1:8	15		
+p015-t033	1:9	13		
+p015-t033	1:10	16		
+p015-t033	1:11	0		
+p015-t033	1:12	100		
+p015-t033	2:3	37		
+p015-t033	2:4	16		
+p015-t033	2:5	21		
+p015-t033	2:6	61		
+p015-t033	2:7	23		
+p015-t033	2:8	14		
+p015-t033	2:9	11		
+p015-t033	2:10	14		
+p015-t033	2:11	2		
+p015-t033	2:12	100		
+p015-t033	3:3	33		
+p015-t033	3:4	13		
+p015-t033	3:5	20		
+p015-t033	3:6	67		
+p015-t033	3:7	22		
+p015-t033	3:8	15		
+p015-t033	3:9	13		
+p015-t033	3:10	17		
+p015-t033	3:11	0		
+p015-t033	3:12	100		
+p015-t033	4:3	35		
+p015-t033	4:4	14		
+p015-t033	4:5	21		
+p015-t033	4:6	64		
+p015-t033	4:7	23		
+p015-t033	4:8	14		
+p015-t033	4:9	12		
+p015-t033	4:10	15		
+p015-t033	4:11	1		
+p015-t033	4:12	100		
+p015-t033	5:3	32		
+p015-t033	5:4	13		
+p015-t033	5:5	19		
+p015-t033	5:6	68		
+p015-t033	5:7	22		
+p015-t033	5:8	15		
+p015-t033	5:9	13		
+p015-t033	5:10	18		
+p015-t033	5:11	0		
+p015-t033	5:12	100		
+p015-t040	*			calcul:evolution
+p015-t040	*:3			diplome:inferieur-au-baccalaureat
+p015-t040	*:4			diplome:sans-niveau-specifique
+p015-t040	*:5			diplome:niveau-3
+p015-t040	*:6			diplome:baccalaureat-et-plus
+p015-t040	*:7			diplome:niveau-4
+p015-t040	*:8			diplome:niveau-5
+p015-t040	*:9			diplome:niveau-6
+p015-t040	*:10			diplome:niveaux-7-et-8
+p015-t040	*:11			diplome:non-renseigne
+p015-t040	0:*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
+p015-t040	1:*			exercice:2023 grandeur:population-active
+p015-t040	2:*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
+p015-t040	3:*			exercice:2024 grandeur:population-active
+p015-t040	0:3	-38		
+p015-t040	0:4	-41		
+p015-t040	0:5	-35		
+p015-t040	0:6	-23		
+p015-t040	0:7	-25		
+p015-t040	0:8	-24		
+p015-t040	0:9	-23		
+p015-t040	0:10	-20		
+p015-t040	0:11	524		
+p015-t040	0:12	-28		
+p015-t040	1:3	-2		
+p015-t040	1:4	0		
+p015-t040	1:5	-3		
+p015-t040	1:6	2		
+p015-t040	1:7	1		
+p015-t040	1:8	-1		
+p015-t040	1:9	3		
+p015-t040	1:10	6		
+p015-t040	1:11	-34		
+p015-t040	1:12	1		
+p015-t040	2:3	1		
+p015-t040	2:4	-8		
+p015-t040	2:5	8		
+p015-t040	2:6	10		
+p015-t040	2:7	8		
+p015-t040	2:8	9		
+p015-t040	2:9	12		
+p015-t040	2:10	14		
+p015-t040	2:11	-8		
+p015-t040	2:12	6		
+p015-t040	3:3	-3		
+p015-t040	3:4	-1		
+p015-t040	3:5	-4		
+p015-t040	3:6	3		
+p015-t040	3:7	3		
+p015-t040	3:8	2		
+p015-t040	3:9	2		
+p015-t040	3:10	5		
+p015-t040	3:11	71		
+p015-t040	3:12	1		
+p016-t002	*			dispositif:participation-forfaitaire-au-cpf exercice:2024 grandeur:part-des-entrees-avec-cofinancement unite:pourcentage
+p016-t002	0:1	0		situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p016-t002	0:2	0		situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
+p016-t002	0:3	0		validation-du-dossier:avant-le-2-mai
+p016-t002	0:4	4		situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p016-t002	0:5	97		situation:non-inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
+p016-t002	0:6	59		validation-du-dossier:a-partir-du-2-mai
+p016-t002	0:7	2		situation:inscrits-a-france-travail
+p016-t002	0:8	41		situation:non-inscrits-a-france-travail
+p016-t002	0:9	27		

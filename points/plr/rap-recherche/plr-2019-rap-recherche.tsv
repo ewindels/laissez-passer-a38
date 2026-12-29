@@ -1,20 +1,20 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p227-t539	*	*			edition:2019 mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172
-p227-t539	*	2			exercice:2017 publication:plr statut:realisation
-p227-t539	*	3			exercice:2018 publication:plr statut:realisation
-p227-t539	*	4			comparateur:superieur-ou-egal exercice:2019 publication:plf statut:prevision
-p227-t539	*	6			exercice:2019 publication:plr statut:realisation
-p227-t539	*	7			comparateur:superieur-ou-egal exercice:2020 publication:plf statut:objectif
-p227-t539	0	*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
-p227-t539	1	*			indicateur:taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands unite:pourcentage
-p227-t539	0	2	1		comparateur:superieur-ou-egal
-p227-t539	0	3	1		comparateur:superieur-ou-egal
-p227-t539	0	4	1		
-p227-t539	0	5	1		exercice:2019 publication:plr statut:prevision
-p227-t539	0	6	1		comparateur:superieur-ou-egal
-p227-t539	0	7	1		
-p227-t539	1	2	0		comparateur:inferieur-ou-egal
-p227-t539	1	3	0		comparateur:inferieur-ou-egal
-p227-t539	1	4	0		
-p227-t539	1	6	0		comparateur:inferieur-ou-egal
-p227-t539	1	7	0		
+lieu	position	valeur	facteur	tags
+p227-t539	*			edition:2019 mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172
+p227-t539	*:2			exercice:2017 publication:plr statut:realisation
+p227-t539	*:3			exercice:2018 publication:plr statut:realisation
+p227-t539	*:4			comparateur:superieur-ou-egal exercice:2019 publication:plf statut:prevision
+p227-t539	*:6			exercice:2019 publication:plr statut:realisation
+p227-t539	*:7			comparateur:superieur-ou-egal exercice:2020 publication:plf statut:objectif
+p227-t539	0:*			indicateur:depenses-de-rd-privee-supplementaires-par-euro-de-cir unite:ratio
+p227-t539	1:*			indicateur:taux-de-croissance-de-l-intensite-en-rd-des-secteurs-marchands unite:pourcentage
+p227-t539	0:2	1		comparateur:superieur-ou-egal
+p227-t539	0:3	1		comparateur:superieur-ou-egal
+p227-t539	0:4	1		
+p227-t539	0:5	1		exercice:2019 publication:plr statut:prevision
+p227-t539	0:6	1		comparateur:superieur-ou-egal
+p227-t539	0:7	1		
+p227-t539	1:2	0		comparateur:inferieur-ou-egal
+p227-t539	1:3	0		comparateur:inferieur-ou-egal
+p227-t539	1:4	0		
+p227-t539	1:6	0		comparateur:inferieur-ou-egal
+p227-t539	1:7	0		

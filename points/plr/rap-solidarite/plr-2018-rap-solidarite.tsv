@@ -1,15 +1,15 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			mission:solidarite-insertion-et-egalite-des-chances
-p026-t171	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
-p026-t171	0	2	3.8		edition:2018 exercice:2016 publication:plr statut:realisation
-p026-t171	0	3	7.1		edition:2018 exercice:2017 publication:plr statut:realisation
-p026-t171	0	4	4		edition:2018 exercice:2018 publication:plf statut:prevision
-p026-t171	0	5	4		edition:2019 exercice:2018 publication:plf statut:prevision
-p026-t171	0	6	7.1		edition:2018 exercice:2018 publication:plr statut:realisation
-p026-t171	0	7	4.5		edition:2018 exercice:2020 publication:plf statut:objectif
-p068-t562	*	*			edition:2018 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans point-de-vue:usager programme:p157
-p068-t562	2	2	1.7		exercice:2016 publication:plr statut:realisation
-p068-t562	2	3	1.8		exercice:2017 publication:plr statut:realisation
-p068-t562	2	4	1.5		exercice:2018 publication:plf statut:prevision
-p068-t562	2	6	1.7		exercice:2018 publication:plr statut:realisation
-p068-t562	2	7	1.5		comparateur:inferieur-ou-egal exercice:2020 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+*	*			mission:solidarite-insertion-et-egalite-des-chances
+p026-t171	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
+p026-t171	0:2	3.8		edition:2018 exercice:2016 publication:plr statut:realisation
+p026-t171	0:3	7.1		edition:2018 exercice:2017 publication:plr statut:realisation
+p026-t171	0:4	4		edition:2018 exercice:2018 publication:plf statut:prevision
+p026-t171	0:5	4		edition:2019 exercice:2018 publication:plf statut:prevision
+p026-t171	0:6	7.1		edition:2018 exercice:2018 publication:plr statut:realisation
+p026-t171	0:7	4.5		edition:2018 exercice:2020 publication:plf statut:objectif
+p068-t562	*			edition:2018 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans point-de-vue:usager programme:p157
+p068-t562	2:2	1.7		exercice:2016 publication:plr statut:realisation
+p068-t562	2:3	1.8		exercice:2017 publication:plr statut:realisation
+p068-t562	2:4	1.5		exercice:2018 publication:plf statut:prevision
+p068-t562	2:6	1.7		exercice:2018 publication:plr statut:realisation
+p068-t562	2:7	1.5		comparateur:inferieur-ou-egal exercice:2020 publication:plf statut:objectif

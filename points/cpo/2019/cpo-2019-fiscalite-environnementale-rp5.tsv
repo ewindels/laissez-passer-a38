@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p109-t194	*	*			dispositif:composante-carbone grandeur:tarif statut:realisation unite:euro-par-tonne-de-co2
-p109-t194	0	1	7		exercice:2014
-p109-t194	0	2	14		exercice:2015
-p109-t194	0	3	22		exercice:2016
-p109-t194	0	4	30.5		exercice:2017
-p109-t194	0	5	44.6		exercice:2018
-p109-t194	0	6	44.6		exercice:2019
+lieu	position	valeur	facteur	tags
+p109-t194	*			dispositif:composante-carbone grandeur:tarif statut:realisation unite:euro-par-tonne-de-co2
+p109-t194	0:1	7		exercice:2014
+p109-t194	0:2	14		exercice:2015
+p109-t194	0:3	22		exercice:2016
+p109-t194	0:4	30.5		exercice:2017
+p109-t194	0:5	44.6		exercice:2018
+p109-t194	0:6	44.6		exercice:2019

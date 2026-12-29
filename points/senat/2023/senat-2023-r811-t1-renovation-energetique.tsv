@@ -1,118 +1,118 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p075-t134	*	*			grandeur:dossiers statut:realisation unite:nombre
-p075-t134	*	1			exercice:2020
-p075-t134	*	2			exercice:2021
-p075-t134	*	3			exercice:2022
-p075-t134	1	*			avancement:depose dispositif:maprimerenov-par-geste
-p075-t134	2	*			avancement:depose dispositif:maprimerenov-serenite
-p075-t134	3	*			avancement:depose dispositif:maprimerenov-copropriete
-p075-t134	4	*			avancement:depose dispositif:maprimerenov
-p075-t134	6	*			avancement:engage dispositif:maprimerenov-par-geste
-p075-t134	7	*			avancement:engage dispositif:maprimerenov-serenite
-p075-t134	8	*			avancement:engage dispositif:maprimerenov-copropriete
-p075-t134	9	*			avancement:engage dispositif:maprimerenov
-p075-t134	11	*			avancement:solde dispositif:maprimerenov-par-geste
-p075-t134	12	*			avancement:solde dispositif:maprimerenov-serenite
-p075-t134	13	*			avancement:solde dispositif:maprimerenov-copropriete
-p075-t134	14	*			avancement:solde dispositif:maprimerenov
-p075-t134	1	1	192342		
-p075-t134	1	2	765134		
-p075-t134	1	3	747553		
-p075-t134	2	1	33796		
-p075-t134	2	2	33789		
-p075-t134	2	3	30998		
-p075-t134	3	2	162		
-p075-t134	3	3	521		
-p075-t134	4	1	226138		
-p075-t134	4	2	799085		
-p075-t134	4	3	779072		
-p075-t134	6	1	141144		
-p075-t134	6	2	658464		
-p075-t134	6	3	628594		
-p075-t134	7	1	39859		
-p075-t134	7	2	39876		
-p075-t134	7	3	32807		
-p075-t134	8	2	152		
-p075-t134	8	3	463		
-p075-t134	9	1	181003		
-p075-t134	9	2	698492		
-p075-t134	9	3	661864		
-p075-t134	11	1	52964		
-p075-t134	11	2	366369		
-p075-t134	11	3	530521		
-p075-t134	12	1	7623		
-p075-t134	12	2	27162		
-p075-t134	12	3	31394		
-p075-t134	13	2	2		
-p075-t134	13	3	72		
-p075-t134	14	1	60587		
-p075-t134	14	2	393533		
-p075-t134	14	3	561987		
-p076-t366	*	*			dispositif:maprimerenov-nationale etape:lfi-lfr unite:euro
-p076-t366	*	1			exercice:2020 grandeur:ae
-p076-t366	*	2			exercice:2020 grandeur:cp
-p076-t366	*	3			exercice:2021 grandeur:ae
-p076-t366	*	4			exercice:2021 grandeur:cp
-p076-t366	*	5			exercice:2022 grandeur:ae
-p076-t366	*	6			exercice:2022 grandeur:cp
-p076-t366	*	7			exercice:2023 grandeur:ae
-p076-t366	*	8			exercice:2023 grandeur:cp
-p076-t366	0	*			programme:p174
-p076-t366	1	*			programme:p362
-p076-t366	0	1	575000000	1000000	
-p076-t366	0	2	575000000	1000000	
-p076-t366	0	3	740000000	1000000	
-p076-t366	0	4	740000000	1000000	
-p076-t366	0	5	2100000000	1000000	
-p076-t366	0	6	1419000000	1000000	
-p076-t366	0	7	2450000000	1000000	
-p076-t366	0	8	2300000000	1000000	
-p076-t366	1	3	2000000000	1000000	
-p076-t366	1	4	1115000000	1000000	
-p076-t366	1	5	260000000	1000000	
-p076-t366	1	6	1092000000	1000000	
-p076-t366	1	7	0	1000000	
-p076-t366	1	8	0	1000000	
-p076-t366	2	1	575000000	1000000	
-p076-t366	2	2	575000000	1000000	
-p076-t366	2	3	2740000000	1000000	
-p076-t366	2	4	1855000000	1000000	
-p076-t366	2	5	2360000000	1000000	
-p076-t366	2	6	2511000000	1000000	
-p076-t366	2	7	2450000000	1000000	
-p076-t366	2	8	2300000000	1000000	
-p077-t330	*	*			unite:euro
-p077-t330	*	1			exercice:2020
-p077-t330	*	2			exercice:2021
-p077-t330	*	3			exercice:2022
-p077-t330	0	*			dispositif:maprimerenov-nationale etape:execution grandeur:cp
-p077-t330	1	*			depense-fiscale:110222 edition:2023 grandeur:cout publication:rapport statut:realisation
-p077-t330	0	1	455000000	1000000	
-p077-t330	0	2	1298000000	1000000	
-p077-t330	0	3	2102000000	1000000	
-p077-t330	1	1	1084000000	1000000	
-p077-t330	1	2	300000000	1000000	
-p077-t330	1	3	100000000	1000000	
-p078-t149	*	*			etape:lfi-lfr unite:euro
-p078-t149	*	3			exercice:2021 grandeur:ae
-p078-t149	*	4			exercice:2021 grandeur:cp
-p078-t149	*	5			exercice:2022 grandeur:ae
-p078-t149	*	6			exercice:2022 grandeur:cp
-p078-t149	*	7			exercice:2023 grandeur:ae
-p078-t149	*	8			exercice:2023 grandeur:cp
-p078-t149	0	*			dispositif:maprimerenov-serenite
-p078-t149	1	*			dispositif:maprimerenov-copropriete
-p078-t149	0	1	378900000	1000000	exercice:2020 grandeur:ae
-p078-t149	0	2	102730000	1000000	exercice:2020 grandeur:cp
-p078-t149	0	3	515400000	1000000	
-p078-t149	0	4	315000000	1000000	
-p078-t149	0	5	510200000	1000000	
-p078-t149	0	6	418000000	1000000	
-p078-t149	0	7	596000000	1000000	
-p078-t149	0	8	468000000	1000000	
-p078-t149	1	3	90700000	1000000	
-p078-t149	1	4	7000000	1000000	
-p078-t149	1	5	138700000	1000000	
-p078-t149	1	6	28000000	1000000	
-p078-t149	1	7	252100000	1000000	
-p078-t149	1	8	123000000	1000000	
+lieu	position	valeur	facteur	tags
+p075-t134	*			grandeur:dossiers statut:realisation unite:nombre
+p075-t134	*:1			exercice:2020
+p075-t134	*:2			exercice:2021
+p075-t134	*:3			exercice:2022
+p075-t134	1:*			avancement:depose dispositif:maprimerenov-par-geste
+p075-t134	2:*			avancement:depose dispositif:maprimerenov-serenite
+p075-t134	3:*			avancement:depose dispositif:maprimerenov-copropriete
+p075-t134	4:*			avancement:depose dispositif:maprimerenov
+p075-t134	6:*			avancement:engage dispositif:maprimerenov-par-geste
+p075-t134	7:*			avancement:engage dispositif:maprimerenov-serenite
+p075-t134	8:*			avancement:engage dispositif:maprimerenov-copropriete
+p075-t134	9:*			avancement:engage dispositif:maprimerenov
+p075-t134	11:*			avancement:solde dispositif:maprimerenov-par-geste
+p075-t134	12:*			avancement:solde dispositif:maprimerenov-serenite
+p075-t134	13:*			avancement:solde dispositif:maprimerenov-copropriete
+p075-t134	14:*			avancement:solde dispositif:maprimerenov
+p075-t134	1:1	192342		
+p075-t134	1:2	765134		
+p075-t134	1:3	747553		
+p075-t134	2:1	33796		
+p075-t134	2:2	33789		
+p075-t134	2:3	30998		
+p075-t134	3:2	162		
+p075-t134	3:3	521		
+p075-t134	4:1	226138		
+p075-t134	4:2	799085		
+p075-t134	4:3	779072		
+p075-t134	6:1	141144		
+p075-t134	6:2	658464		
+p075-t134	6:3	628594		
+p075-t134	7:1	39859		
+p075-t134	7:2	39876		
+p075-t134	7:3	32807		
+p075-t134	8:2	152		
+p075-t134	8:3	463		
+p075-t134	9:1	181003		
+p075-t134	9:2	698492		
+p075-t134	9:3	661864		
+p075-t134	11:1	52964		
+p075-t134	11:2	366369		
+p075-t134	11:3	530521		
+p075-t134	12:1	7623		
+p075-t134	12:2	27162		
+p075-t134	12:3	31394		
+p075-t134	13:2	2		
+p075-t134	13:3	72		
+p075-t134	14:1	60587		
+p075-t134	14:2	393533		
+p075-t134	14:3	561987		
+p076-t366	*			dispositif:maprimerenov-nationale etape:lfi-lfr unite:euro
+p076-t366	*:1			exercice:2020 grandeur:ae
+p076-t366	*:2			exercice:2020 grandeur:cp
+p076-t366	*:3			exercice:2021 grandeur:ae
+p076-t366	*:4			exercice:2021 grandeur:cp
+p076-t366	*:5			exercice:2022 grandeur:ae
+p076-t366	*:6			exercice:2022 grandeur:cp
+p076-t366	*:7			exercice:2023 grandeur:ae
+p076-t366	*:8			exercice:2023 grandeur:cp
+p076-t366	0:*			programme:p174
+p076-t366	1:*			programme:p362
+p076-t366	0:1	575000000	1000000	
+p076-t366	0:2	575000000	1000000	
+p076-t366	0:3	740000000	1000000	
+p076-t366	0:4	740000000	1000000	
+p076-t366	0:5	2100000000	1000000	
+p076-t366	0:6	1419000000	1000000	
+p076-t366	0:7	2450000000	1000000	
+p076-t366	0:8	2300000000	1000000	
+p076-t366	1:3	2000000000	1000000	
+p076-t366	1:4	1115000000	1000000	
+p076-t366	1:5	260000000	1000000	
+p076-t366	1:6	1092000000	1000000	
+p076-t366	1:7	0	1000000	
+p076-t366	1:8	0	1000000	
+p076-t366	2:1	575000000	1000000	
+p076-t366	2:2	575000000	1000000	
+p076-t366	2:3	2740000000	1000000	
+p076-t366	2:4	1855000000	1000000	
+p076-t366	2:5	2360000000	1000000	
+p076-t366	2:6	2511000000	1000000	
+p076-t366	2:7	2450000000	1000000	
+p076-t366	2:8	2300000000	1000000	
+p077-t330	*			unite:euro
+p077-t330	*:1			exercice:2020
+p077-t330	*:2			exercice:2021
+p077-t330	*:3			exercice:2022
+p077-t330	0:*			dispositif:maprimerenov-nationale etape:execution grandeur:cp
+p077-t330	1:*			depense-fiscale:110222 edition:2023 grandeur:cout publication:rapport statut:realisation
+p077-t330	0:1	455000000	1000000	
+p077-t330	0:2	1298000000	1000000	
+p077-t330	0:3	2102000000	1000000	
+p077-t330	1:1	1084000000	1000000	
+p077-t330	1:2	300000000	1000000	
+p077-t330	1:3	100000000	1000000	
+p078-t149	*			etape:lfi-lfr unite:euro
+p078-t149	*:3			exercice:2021 grandeur:ae
+p078-t149	*:4			exercice:2021 grandeur:cp
+p078-t149	*:5			exercice:2022 grandeur:ae
+p078-t149	*:6			exercice:2022 grandeur:cp
+p078-t149	*:7			exercice:2023 grandeur:ae
+p078-t149	*:8			exercice:2023 grandeur:cp
+p078-t149	0:*			dispositif:maprimerenov-serenite
+p078-t149	1:*			dispositif:maprimerenov-copropriete
+p078-t149	0:1	378900000	1000000	exercice:2020 grandeur:ae
+p078-t149	0:2	102730000	1000000	exercice:2020 grandeur:cp
+p078-t149	0:3	515400000	1000000	
+p078-t149	0:4	315000000	1000000	
+p078-t149	0:5	510200000	1000000	
+p078-t149	0:6	418000000	1000000	
+p078-t149	0:7	596000000	1000000	
+p078-t149	0:8	468000000	1000000	
+p078-t149	1:3	90700000	1000000	
+p078-t149	1:4	7000000	1000000	
+p078-t149	1:5	138700000	1000000	
+p078-t149	1:6	28000000	1000000	
+p078-t149	1:7	252100000	1000000	
+p078-t149	1:8	123000000	1000000	

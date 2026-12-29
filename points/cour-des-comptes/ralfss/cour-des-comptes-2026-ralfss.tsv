@@ -1,91 +1,91 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p180-t197	*	*			dispositif:franchises-et-participations-forfaitaires statut:realisation unite:personne
-p180-t197	1	1	627000		grandeur:personnes-exemptees population:femmes-enceintes
-p180-t197	2	1	466000		grandeur:personnes-exemptees population:beneficiaires-de-l-aide-medicale-d-etat
-p180-t197	4	1	14007000		age:enfants grandeur:personnes-exemptees
-p180-t197	5	1	7440000		couverture:beneficiaires-de-la-c2s grandeur:personnes-exemptees
-p180-t197	6	1	217000		grandeur:personnes-exemptees territoire:mayotte
-p180-t197	7	1	70000		grandeur:personnes-exemptees regime:regime-minier
-p180-t197	8	1	1400		grandeur:personnes-exemptees population:titulaires-d-une-pension-militaire-d-invalidite
-p180-t197	11	1	48000000		grandeur:redevables
-p180-t408	*	*			grandeur:depense statut:realisation unite:euro
-p180-t408	1	1	25100000000	1000000	soin:medicaments
-p180-t408	2	1	21800000000	1000000	soin:consultations-medicales
-p180-t408	3	1	16300000000	1000000	soin:actes-d-auxiliaires-medicaux
-p180-t408	4	1	6300000000	1000000	soin:transports-sanitaires
-p180-t408	5	1	3500000000	1000000	soin:analyses-biologiques
-p180-t408	6	1	73000000000	1000000	soin:soins-soumis-aux-franchises
-p180-t408	8	1	105460000000	1000000	soin:sejours-a-l-hopital
-p180-t408	9	1	31240000000	1000000	soin:medico-social
-p180-t408	10	1	8980000000	1000000	soin:dispositifs-medicaux
-p180-t408	11	1	4470000000	1000000	soin:dentistes
-p180-t408	12	1	570000000	1000000	soin:sages-femmes
-p180-t408	13	1	160000000	1000000	soin:pharmaciens-d-officine
-p180-t408	15	1	150880000000	1000000	soin:soins-exemptes-de-franchises
-p181-t380	*	*			administration:assurance-maladie-du-regime-general grandeur:economie unite:euro
-p181-t380	*	1			exercice:2019 statut:realisation
-p181-t380	*	2			exercice:2020 statut:realisation
-p181-t380	*	3			exercice:2021 statut:realisation
-p181-t380	*	4			exercice:2022 statut:realisation
-p181-t380	*	5			exercice:2023 statut:realisation
-p181-t380	*	6			exercice:2024 statut:realisation
-p181-t380	*	7			edition:2026 exercice:2025 publication:rapport statut:prevision
-p181-t380	0	*			dispositif:participations-forfaitaires
-p181-t380	1	*			dispositif:franchises-medicales
-p181-t380	2	*			dispositif:franchises-et-participations-forfaitaires
-p181-t380	0	1	589000000	1000000	
-p181-t380	0	2	599000000	1000000	
-p181-t380	0	3	691000000	1000000	
-p181-t380	0	4	664000000	1000000	
-p181-t380	0	5	637000000	1000000	
-p181-t380	0	6	927000000	1000000	
-p181-t380	0	7	1107000000	1000000	
-p181-t380	1	1	798000000	1000000	
-p181-t380	1	2	775000000	1000000	
-p181-t380	1	3	810000000	1000000	
-p181-t380	1	4	832000000	1000000	
-p181-t380	1	5	833000000	1000000	
-p181-t380	1	6	1127000000	1000000	
-p181-t380	1	7	1183000000	1000000	
-p181-t380	2	1	1387000000	1000000	
-p181-t380	2	2	1374000000	1000000	
-p181-t380	2	3	1501000000	1000000	
-p181-t380	2	4	1496000000	1000000	
-p181-t380	2	5	1470000000	1000000	
-p181-t380	2	6	2054000000	1000000	
-p181-t380	2	7	2290000000	1000000	
-p301-t208	*	*			exercice:2023 statut:realisation
-p301-t208	*	1			grandeur:beneficiaires unite:retraite
-p301-t208	*	2			calcul:moyenne-mensuelle grandeur:montant unite:euro
-p301-t208	*	3			grandeur:depense unite:euro
-p301-t208	0	*			prestation:minimum-contributif regime:regime-general
-p301-t208	1	*			prestation:minimum-contributif regime:msa
-p301-t208	2	*			prestation:minimum-garanti regime:sre
-p301-t208	3	*			prestation:minimum-garanti regime:cnracl
-p301-t208	4	*			prestation:pension-majoree-de-reference regime:msa
-p301-t208	5	*			prestation:complement-differentiel-rco regime:msa
-p301-t208	6	*			prestation:minima-de-pension
-p301-t208	0	1	4686000		
-p301-t208	0	2	114		
-p301-t208	0	3	6400000000	1000000000	
-p301-t208	1	1	960000		
-p301-t208	1	2	47		
-p301-t208	1	3	500000000	1000000000	
-p301-t208	2	1	158000		
-p301-t208	2	2	170		
-p301-t208	2	3	300000000	1000000000	
-p301-t208	3	1	504000		
-p301-t208	3	2	236		
-p301-t208	3	3	1400000000	1000000000	
-p301-t208	4	1	182000		
-p301-t208	4	2	108		
-p301-t208	4	3	200000000	1000000000	
-p301-t208	5	1	236000		
-p301-t208	5	2	141		
-p301-t208	5	3	400000000	1000000000	
-p301-t208	6	2	116		
-p301-t208	6	3	9300000000	1000000000	
-p316-t222	*	*			exercice:2024 prestation:majoration-exceptionnelle-de-pension regime:regime-general statut:realisation
-p316-t222	0	1	1288974		grandeur:beneficiaires unite:retraite
-p316-t222	0	2	51		calcul:moyenne-mensuelle grandeur:montant unite:euro
-p316-t222	0	3	800000000	1000000	grandeur:depense unite:euro
+lieu	position	valeur	facteur	tags
+p180-t197	*			dispositif:franchises-et-participations-forfaitaires statut:realisation unite:personne
+p180-t197	1:1	627000		grandeur:personnes-exemptees population:femmes-enceintes
+p180-t197	2:1	466000		grandeur:personnes-exemptees population:beneficiaires-de-l-aide-medicale-d-etat
+p180-t197	4:1	14007000		age:enfants grandeur:personnes-exemptees
+p180-t197	5:1	7440000		couverture:beneficiaires-de-la-c2s grandeur:personnes-exemptees
+p180-t197	6:1	217000		grandeur:personnes-exemptees territoire:mayotte
+p180-t197	7:1	70000		grandeur:personnes-exemptees regime:regime-minier
+p180-t197	8:1	1400		grandeur:personnes-exemptees population:titulaires-d-une-pension-militaire-d-invalidite
+p180-t197	11:1	48000000		grandeur:redevables
+p180-t408	*			grandeur:depense statut:realisation unite:euro
+p180-t408	1:1	25100000000	1000000	soin:medicaments
+p180-t408	2:1	21800000000	1000000	soin:consultations-medicales
+p180-t408	3:1	16300000000	1000000	soin:actes-d-auxiliaires-medicaux
+p180-t408	4:1	6300000000	1000000	soin:transports-sanitaires
+p180-t408	5:1	3500000000	1000000	soin:analyses-biologiques
+p180-t408	6:1	73000000000	1000000	soin:soins-soumis-aux-franchises
+p180-t408	8:1	105460000000	1000000	soin:sejours-a-l-hopital
+p180-t408	9:1	31240000000	1000000	soin:medico-social
+p180-t408	10:1	8980000000	1000000	soin:dispositifs-medicaux
+p180-t408	11:1	4470000000	1000000	soin:dentistes
+p180-t408	12:1	570000000	1000000	soin:sages-femmes
+p180-t408	13:1	160000000	1000000	soin:pharmaciens-d-officine
+p180-t408	15:1	150880000000	1000000	soin:soins-exemptes-de-franchises
+p181-t380	*			administration:assurance-maladie-du-regime-general grandeur:economie unite:euro
+p181-t380	*:1			exercice:2019 statut:realisation
+p181-t380	*:2			exercice:2020 statut:realisation
+p181-t380	*:3			exercice:2021 statut:realisation
+p181-t380	*:4			exercice:2022 statut:realisation
+p181-t380	*:5			exercice:2023 statut:realisation
+p181-t380	*:6			exercice:2024 statut:realisation
+p181-t380	*:7			edition:2026 exercice:2025 publication:rapport statut:prevision
+p181-t380	0:*			dispositif:participations-forfaitaires
+p181-t380	1:*			dispositif:franchises-medicales
+p181-t380	2:*			dispositif:franchises-et-participations-forfaitaires
+p181-t380	0:1	589000000	1000000	
+p181-t380	0:2	599000000	1000000	
+p181-t380	0:3	691000000	1000000	
+p181-t380	0:4	664000000	1000000	
+p181-t380	0:5	637000000	1000000	
+p181-t380	0:6	927000000	1000000	
+p181-t380	0:7	1107000000	1000000	
+p181-t380	1:1	798000000	1000000	
+p181-t380	1:2	775000000	1000000	
+p181-t380	1:3	810000000	1000000	
+p181-t380	1:4	832000000	1000000	
+p181-t380	1:5	833000000	1000000	
+p181-t380	1:6	1127000000	1000000	
+p181-t380	1:7	1183000000	1000000	
+p181-t380	2:1	1387000000	1000000	
+p181-t380	2:2	1374000000	1000000	
+p181-t380	2:3	1501000000	1000000	
+p181-t380	2:4	1496000000	1000000	
+p181-t380	2:5	1470000000	1000000	
+p181-t380	2:6	2054000000	1000000	
+p181-t380	2:7	2290000000	1000000	
+p301-t208	*			exercice:2023 statut:realisation
+p301-t208	*:1			grandeur:beneficiaires unite:retraite
+p301-t208	*:2			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p301-t208	*:3			grandeur:depense unite:euro
+p301-t208	0:*			prestation:minimum-contributif regime:regime-general
+p301-t208	1:*			prestation:minimum-contributif regime:msa
+p301-t208	2:*			prestation:minimum-garanti regime:sre
+p301-t208	3:*			prestation:minimum-garanti regime:cnracl
+p301-t208	4:*			prestation:pension-majoree-de-reference regime:msa
+p301-t208	5:*			prestation:complement-differentiel-rco regime:msa
+p301-t208	6:*			prestation:minima-de-pension
+p301-t208	0:1	4686000		
+p301-t208	0:2	114		
+p301-t208	0:3	6400000000	1000000000	
+p301-t208	1:1	960000		
+p301-t208	1:2	47		
+p301-t208	1:3	500000000	1000000000	
+p301-t208	2:1	158000		
+p301-t208	2:2	170		
+p301-t208	2:3	300000000	1000000000	
+p301-t208	3:1	504000		
+p301-t208	3:2	236		
+p301-t208	3:3	1400000000	1000000000	
+p301-t208	4:1	182000		
+p301-t208	4:2	108		
+p301-t208	4:3	200000000	1000000000	
+p301-t208	5:1	236000		
+p301-t208	5:2	141		
+p301-t208	5:3	400000000	1000000000	
+p301-t208	6:2	116		
+p301-t208	6:3	9300000000	1000000000	
+p316-t222	*			exercice:2024 prestation:majoration-exceptionnelle-de-pension regime:regime-general statut:realisation
+p316-t222	0:1	1288974		grandeur:beneficiaires unite:retraite
+p316-t222	0:2	51		calcul:moyenne-mensuelle grandeur:montant unite:euro
+p316-t222	0:3	800000000	1000000	grandeur:depense unite:euro

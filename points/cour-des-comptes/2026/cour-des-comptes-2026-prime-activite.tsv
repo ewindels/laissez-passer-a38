@@ -1,55 +1,55 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p072-t151	*	*			exercice:2023 prestation:prime-d-activite
-p072-t151	*	2			calcul:part grandeur:beneficiaires repartition:composition-familiale
-p072-t151	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
-p072-t151	0	*			composition-familiale:seul-sans-enfant
-p072-t151	1	*			composition-familiale:seul-avec-un-enfant
-p072-t151	2	*			composition-familiale:seul-avec-deux-enfants
-p072-t151	3	*			composition-familiale:seul-avec-trois-enfants
-p072-t151	4	*			composition-familiale:seul-avec-quatre-enfants-ou-plus
-p072-t151	5	*			composition-familiale:en-couple-sans-enfant
-p072-t151	6	*			composition-familiale:en-couple-avec-un-enfant
-p072-t151	7	*			composition-familiale:en-couple-avec-deux-enfants
-p072-t151	8	*			composition-familiale:en-couple-avec-trois-enfants
-p072-t151	0	2	56		
-p072-t151	0	3	138.35		
-p072-t151	1	2	12		
-p072-t151	1	3	253.61		
-p072-t151	2	2	7		
-p072-t151	2	3	255.06		
-p072-t151	3	2	2		
-p072-t151	3	3	228.36		
-p072-t151	4	2	1		
-p072-t151	4	3	239.11		
-p072-t151	5	2	6		
-p072-t151	5	3	185.18		
-p072-t151	6	2	6		
-p072-t151	6	3	229.49		
-p072-t151	7	2	6		
-p072-t151	7	3	246.68		
-p072-t151	8	2	3		
-p072-t151	8	3	244.39		
-p115-t149	*	3			grandeur:part-du-pib unite:pourcentage
-p115-t149	*	4			grandeur:beneficiaires prestation:complement-de-revenu-des-travailleurs-modestes unite:allocataire
-p115-t149	*	5			calcul:moyenne grandeur:montant unite:euro
-p115-t149	0	*			exercice:2024 prestation:complement-de-revenu-des-travailleurs-modestes territoire:suede
-p115-t149	1	*			exercice:2022 prestation:complement-de-revenu-des-travailleurs-modestes territoire:canada
-p115-t149	2	*			exercice:2023 territoire:irlande
-p115-t149	3	*			exercice:2022 territoire:nouvelle-zelande
-p115-t149	4	*			exercice:2024 prestation:prime-d-activite
-p115-t149	6	*			exercice:2023 prestation:complement-de-revenu-des-travailleurs-modestes territoire:etats-unis
-p115-t149	0	3	2.6		
-p115-t149	0	5	3000		
-p115-t149	1	3	0.15		
-p115-t149	1	5	840		
-p115-t149	2	3	0.08		prestation:complement-de-revenu-des-travailleurs-modestes
-p115-t149	2	4	46105		
-p115-t149	2	5	8500		prestation:complement-de-revenu-des-travailleurs-modestes
-p115-t149	3	3	0.1		prestation:complement-de-revenu-des-travailleurs-modestes
-p115-t149	3	4	163000		
-p115-t149	3	5	1460		prestation:complement-de-revenu-des-travailleurs-modestes
-p115-t149	4	3	0.36		
-p115-t149	4	5	2200		
-p115-t149	6	3	0.22		
-p115-t149	6	5	2743		
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p072-t151	*			exercice:2023 prestation:prime-d-activite
+p072-t151	*:2			calcul:part grandeur:beneficiaires repartition:composition-familiale
+p072-t151	*:3			calcul:moyenne-mensuelle grandeur:montant unite:euro
+p072-t151	0:*			composition-familiale:seul-sans-enfant
+p072-t151	1:*			composition-familiale:seul-avec-un-enfant
+p072-t151	2:*			composition-familiale:seul-avec-deux-enfants
+p072-t151	3:*			composition-familiale:seul-avec-trois-enfants
+p072-t151	4:*			composition-familiale:seul-avec-quatre-enfants-ou-plus
+p072-t151	5:*			composition-familiale:en-couple-sans-enfant
+p072-t151	6:*			composition-familiale:en-couple-avec-un-enfant
+p072-t151	7:*			composition-familiale:en-couple-avec-deux-enfants
+p072-t151	8:*			composition-familiale:en-couple-avec-trois-enfants
+p072-t151	0:2	56		
+p072-t151	0:3	138.35		
+p072-t151	1:2	12		
+p072-t151	1:3	253.61		
+p072-t151	2:2	7		
+p072-t151	2:3	255.06		
+p072-t151	3:2	2		
+p072-t151	3:3	228.36		
+p072-t151	4:2	1		
+p072-t151	4:3	239.11		
+p072-t151	5:2	6		
+p072-t151	5:3	185.18		
+p072-t151	6:2	6		
+p072-t151	6:3	229.49		
+p072-t151	7:2	6		
+p072-t151	7:3	246.68		
+p072-t151	8:2	3		
+p072-t151	8:3	244.39		
+p115-t149	*:3			grandeur:part-du-pib unite:pourcentage
+p115-t149	*:4			grandeur:beneficiaires prestation:complement-de-revenu-des-travailleurs-modestes unite:allocataire
+p115-t149	*:5			calcul:moyenne grandeur:montant unite:euro
+p115-t149	0:*			exercice:2024 prestation:complement-de-revenu-des-travailleurs-modestes territoire:suede
+p115-t149	1:*			exercice:2022 prestation:complement-de-revenu-des-travailleurs-modestes territoire:canada
+p115-t149	2:*			exercice:2023 territoire:irlande
+p115-t149	3:*			exercice:2022 territoire:nouvelle-zelande
+p115-t149	4:*			exercice:2024 prestation:prime-d-activite
+p115-t149	6:*			exercice:2023 prestation:complement-de-revenu-des-travailleurs-modestes territoire:etats-unis
+p115-t149	0:3	2.6		
+p115-t149	0:5	3000		
+p115-t149	1:3	0.15		
+p115-t149	1:5	840		
+p115-t149	2:3	0.08		prestation:complement-de-revenu-des-travailleurs-modestes
+p115-t149	2:4	46105		
+p115-t149	2:5	8500		prestation:complement-de-revenu-des-travailleurs-modestes
+p115-t149	3:3	0.1		prestation:complement-de-revenu-des-travailleurs-modestes
+p115-t149	3:4	163000		
+p115-t149	3:5	1460		prestation:complement-de-revenu-des-travailleurs-modestes
+p115-t149	4:3	0.36		
+p115-t149	4:5	2200		
+p115-t149	6:3	0.22		
+p115-t149	6:5	2743		

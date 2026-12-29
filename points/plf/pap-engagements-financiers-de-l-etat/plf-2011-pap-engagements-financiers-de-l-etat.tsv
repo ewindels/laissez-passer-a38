@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p104-t327	*	*			indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 publication:plf unite:pourcentage
-p104-t327	0	2	40		edition:2011 exercice:2008 statut:realisation
-p104-t327	0	3	40.8		edition:2011 exercice:2009 statut:realisation
-p104-t327	0	4	40		edition:2010 exercice:2010 statut:prevision
-p104-t327	0	5	40		edition:2011 exercice:2010 statut:prevision
-p104-t327	0	6	40		edition:2011 exercice:2011 statut:prevision
-p104-t327	0	7	40		edition:2011 exercice:2013 statut:objectif
+lieu	position	valeur	facteur	tags
+p104-t327	*			indicateur:part-de-l-assurance-vie-dans-l-epargne-financiere mission:engagements-financiers-de-l-etat point-de-vue:citoyen programme:p145 publication:plf unite:pourcentage
+p104-t327	0:2	40		edition:2011 exercice:2008 statut:realisation
+p104-t327	0:3	40.8		edition:2011 exercice:2009 statut:realisation
+p104-t327	0:4	40		edition:2010 exercice:2010 statut:prevision
+p104-t327	0:5	40		edition:2011 exercice:2010 statut:prevision
+p104-t327	0:6	40		edition:2011 exercice:2011 statut:prevision
+p104-t327	0:7	40		edition:2011 exercice:2013 statut:objectif

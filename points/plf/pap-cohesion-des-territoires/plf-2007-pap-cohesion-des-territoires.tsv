@@ -1,472 +1,472 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			mission:ville-et-logement
-p009-t170	*	*			budget:budget-general unite:euro
-p009-t170	*	2			etape:lfi exercice:2006 grandeur:ae maquette:2007
-p009-t170	*	3			etape:plf exercice:2007 grandeur:ae
-p009-t170	*	5			etape:lfi exercice:2006 grandeur:cp maquette:2007
-p009-t170	*	6			etape:plf exercice:2007 grandeur:cp
-p009-t170	0	*			programme:p202
-p009-t170	1	*			action:p202-01
-p009-t170	2	*			action:p202-02
-p009-t170	3	*			action:p202-03
-p009-t170	5	*			programme:p147
-p009-t170	6	*			action:p147-01
-p009-t170	7	*			action:p147-02
-p009-t170	8	*			action:p147-03
-p009-t170	9	*			programme:p109
-p009-t170	10	*			action:p109-01
-p009-t170	11	*			action:p109-02
-p009-t170	12	*			programme:p135
-p009-t170	13	*			action:p135-01
-p009-t170	14	*			action:p135-02
-p009-t170	15	*			action:p135-03
-p009-t170	16	*			action:p135-04
-p009-t170	17	*			action:p135-05
-p009-t170	0	2	305044500		
-p009-t170	0	3	400000000		
-p009-t170	0	5	233044500		
-p009-t170	0	6	386000000		
-p009-t170	1	2	213500000		
-p009-t170	1	5	133000000		
-p009-t170	2	2	91544500		
-p009-t170	2	5	100044500		
-p009-t170	3	3	400000000		
-p009-t170	3	6	356000000		
-p009-t170	4	6	30000000		action:p202-04
-p009-t170	5	2	767985980		
-p009-t170	5	3	755983000		
-p009-t170	5	5	793185980		
-p009-t170	5	6	794983000		
-p009-t170	6	2	361775980		
-p009-t170	6	3	353345000		
-p009-t170	6	5	381665980		
-p009-t170	6	6	383745000		
-p009-t170	7	2	372050000		
-p009-t170	7	3	359130000		
-p009-t170	7	5	377360000		
-p009-t170	7	6	366730000		
-p009-t170	8	2	34160000		
-p009-t170	8	3	43508000		
-p009-t170	8	5	34160000		
-p009-t170	8	6	44508000		
-p009-t170	9	2	5114676000		
-p009-t170	9	3	4918990000		
-p009-t170	9	5	5114676000		
-p009-t170	9	6	4918990000		
-p009-t170	10	2	5107000000		
-p009-t170	10	3	4911000000		
-p009-t170	10	5	5107000000		
-p009-t170	10	6	4911000000		
-p009-t170	11	2	7676000		
-p009-t170	11	3	7990000		
-p009-t170	11	5	7676000		
-p009-t170	11	6	7990000		
-p009-t170	12	2	1194947595		
-p009-t170	12	3	1231432000		
-p009-t170	12	5	1209832595		
-p009-t170	12	6	1058132000		
-p009-t170	13	2	996700000		
-p009-t170	13	3	1032660000		
-p009-t170	13	5	944700000		
-p009-t170	13	6	855360000		
-p009-t170	14	2	14743395		
-p009-t170	14	3	7700000		
-p009-t170	14	5	84743395		
-p009-t170	14	6	14700000		
-p009-t170	15	2	20000000		
-p009-t170	15	3	26000000		
-p009-t170	15	5	18000000		
-p009-t170	15	6	23000000		
-p009-t170	16	2	6600000		
-p009-t170	16	3	7400000		
-p009-t170	16	5	5900000		
-p009-t170	16	6	7400000		
-p009-t170	17	2	156904200		
-p009-t170	17	3	157672000		
-p009-t170	17	5	156489200		
-p009-t170	17	6	157672000		
-p010-t170	*	*			budget:budget-general unite:euro
-p010-t170	13	1	7382654075		etape:lfi exercice:2006 grandeur:ae maquette:2007
-p010-t170	13	2	7306405000		etape:plf exercice:2007 grandeur:ae
-p010-t170	13	4	7350739075		etape:lfi exercice:2006 grandeur:cp maquette:2007
-p010-t170	13	5	7158105000		etape:plf exercice:2007 grandeur:cp
-p016-t255	0	2	400000000		action:p202-03 budget:budget-general etape:plf exercice:2007 grandeur:ae titre:t6 unite:euro
-p016-t406	*	*			budget:budget-general etape:plf exercice:2007 grandeur:cp titre:t6 unite:euro
-p016-t406	0	2	356000000		action:p202-03
-p016-t406	1	2	30000000		action:p202-04
-p017-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 titre:t6 unite:euro
-p017-t255	0	2	213500000		action:p202-01
-p017-t255	1	2	91544500		action:p202-02
-p017-t406	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 titre:t6 unite:euro
-p017-t406	0	2	133000000		action:p202-01
-p017-t406	1	2	100044500		action:p202-02
-p020-t236	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p020-t236	*	2			grandeur:ae
-p020-t236	*	3			grandeur:cp
-p020-t236	0	*			action:p202-03
-p020-t236	2	*			programme:p202
-p020-t236	0	2	400000000		
-p020-t236	0	3	356000000		
-p020-t236	1	3	30000000		action:p202-04
-p020-t236	2	2	400000000		
-p020-t236	2	3	386000000		
-p030-t221	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p030-t221	*	3			grandeur:ae titre:hors-t2
-p030-t221	*	4			grandeur:ae
-p030-t221	*	6			grandeur:cp titre:hors-t2
-p030-t221	*	7			grandeur:cp
-p030-t221	0	*			action:p202-03
-p030-t221	1	*			action:p202-04
-p030-t221	2	*			programme:p202
-p030-t221	0	3	400000000		
-p030-t221	0	4	400000000		
-p030-t221	0	6	356000000		
-p030-t221	0	7	356000000		
-p030-t221	1	6	30000000		
-p030-t221	1	7	30000000		
-p030-t221	2	3	400000000		
-p030-t221	2	4	400000000		
-p030-t221	2	6	386000000		
-p030-t221	2	7	386000000		
-p046-t255	*	*			budget:budget-general etape:plf exercice:2007 grandeur:ae unite:euro
-p046-t255	*	2			titre:t3
-p046-t255	*	3			titre:t5
-p046-t255	*	4			titre:t6
-p046-t255	0	*			action:p147-01
-p046-t255	1	*			action:p147-02
-p046-t255	2	*			action:p147-03
-p046-t255	3	*			programme:p147
-p046-t255	0	4	353345000		
-p046-t255	0	5	353345000		
-p046-t255	1	4	359130000		
-p046-t255	1	5	359130000		
-p046-t255	2	2	8600000		
-p046-t255	2	3	358000		
-p046-t255	2	4	34550000		
-p046-t255	2	5	43508000		
-p046-t255	3	2	8600000		
-p046-t255	3	3	358000		
-p046-t255	3	4	747025000		
-p046-t255	3	5	755983000		
-p046-t419	*	*			budget:budget-general etape:plf exercice:2007 grandeur:cp unite:euro
-p046-t419	*	2			titre:t3
-p046-t419	*	3			titre:t5
-p046-t419	*	4			titre:t6
-p046-t419	0	*			action:p147-01
-p046-t419	1	*			action:p147-02
-p046-t419	2	*			action:p147-03
-p046-t419	3	*			programme:p147
-p046-t419	0	4	383745000		
-p046-t419	0	5	383745000		
-p046-t419	1	4	366730000		
-p046-t419	1	5	366730000		
-p046-t419	2	2	8600000		
-p046-t419	2	3	1358000		
-p046-t419	2	4	34550000		
-p046-t419	2	5	44508000		
-p046-t419	3	2	8600000		
-p046-t419	3	3	1358000		
-p046-t419	3	4	785025000		
-p046-t419	3	5	794983000		
-p047-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 unite:euro
-p047-t255	*	2			titre:t3
-p047-t255	*	3			titre:t5
-p047-t255	*	4			titre:t6
-p047-t255	0	*			action:p147-01
-p047-t255	1	*			action:p147-02
-p047-t255	2	*			action:p147-03
-p047-t255	3	*			programme:p147
-p047-t255	0	4	361775980		
-p047-t255	0	5	361775980		
-p047-t255	1	4	372050000		
-p047-t255	1	5	372050000		
-p047-t255	2	2	7600000		
-p047-t255	2	3	400000		
-p047-t255	2	4	26160000		
-p047-t255	2	5	34160000		
-p047-t255	3	2	7600000		
-p047-t255	3	3	400000		
-p047-t255	3	4	759985980		
-p047-t255	3	5	767985980		
-p047-t418	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 unite:euro
-p047-t418	*	2			titre:t3
-p047-t418	*	3			titre:t5
-p047-t418	*	4			titre:t6
-p047-t418	0	*			action:p147-01
-p047-t418	1	*			action:p147-02
-p047-t418	2	*			action:p147-03
-p047-t418	3	*			programme:p147
-p047-t418	0	4	381665980		
-p047-t418	0	5	381665980		
-p047-t418	1	4	377360000		
-p047-t418	1	5	377360000		
-p047-t418	2	2	7600000		
-p047-t418	2	3	400000		
-p047-t418	2	4	26160000		
-p047-t418	2	5	34160000		
-p047-t418	3	2	7600000		
-p047-t418	3	3	400000		
-p047-t418	3	4	785185980		
-p047-t418	3	5	793185980		
-p050-t236	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p050-t236	*	2			grandeur:ae
-p050-t236	*	3			grandeur:cp
-p050-t236	0	*			action:p147-01
-p050-t236	1	*			action:p147-02
-p050-t236	2	*			action:p147-03
-p050-t236	3	*			programme:p147
-p050-t236	0	2	353345000		
-p050-t236	0	3	383745000		
-p050-t236	1	2	359130000		
-p050-t236	1	3	366730000		
-p050-t236	2	2	43508000		
-p050-t236	2	3	44508000		
-p050-t236	3	2	755983000		
-p050-t236	3	3	794983000		
-p063-t221	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p063-t221	*	3			grandeur:ae titre:hors-t2
-p063-t221	*	4			grandeur:ae
-p063-t221	*	6			grandeur:cp titre:hors-t2
-p063-t221	*	7			grandeur:cp
-p063-t221	0	*			action:p147-01
-p063-t221	1	*			action:p147-02
-p063-t221	2	*			action:p147-03
-p063-t221	3	*			programme:p147
-p063-t221	0	3	353345000		
-p063-t221	0	4	353345000		
-p063-t221	0	6	383745000		
-p063-t221	0	7	383745000		
-p063-t221	1	3	359130000		
-p063-t221	1	4	359130000		
-p063-t221	1	6	366730000		
-p063-t221	1	7	366730000		
-p063-t221	2	3	43508000		
-p063-t221	2	4	43508000		
-p063-t221	2	6	44508000		
-p063-t221	2	7	44508000		
-p063-t221	3	3	755983000		
-p063-t221	3	4	755983000		
-p063-t221	3	6	794983000		
-p063-t221	3	7	794983000		
-p085-t255	*	*			budget:budget-general etape:plf exercice:2007 grandeur:ae titre:t6 unite:euro
-p085-t255	0	2	4911000000		action:p109-01
-p085-t255	1	2	7990000		action:p109-02
-p085-t398	*	*			budget:budget-general etape:plf exercice:2007 grandeur:cp titre:t6 unite:euro
-p085-t398	0	2	4911000000		action:p109-01
-p085-t398	1	2	7990000		action:p109-02
-p086-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 titre:t6 unite:euro
-p086-t255	0	2	5107000000		action:p109-01
-p086-t255	1	2	7676000		action:p109-02
-p086-t398	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 titre:t6 unite:euro
-p086-t398	0	2	5107000000		action:p109-01
-p086-t398	1	2	7676000		action:p109-02
-p089-t236	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p089-t236	*	2			grandeur:ae
-p089-t236	*	3			grandeur:cp
-p089-t236	0	*			action:p109-01
-p089-t236	1	*			action:p109-02
-p089-t236	2	*			programme:p109
-p089-t236	0	2	4911000000		
-p089-t236	0	3	4911000000		
-p089-t236	1	2	7990000		
-p089-t236	1	3	7990000		
-p089-t236	2	2	4918990000		
-p089-t236	2	3	4918990000		
-p098-t221	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p098-t221	*	3			grandeur:ae titre:hors-t2
-p098-t221	*	4			grandeur:ae
-p098-t221	*	6			grandeur:cp titre:hors-t2
-p098-t221	*	7			grandeur:cp
-p098-t221	0	*			action:p109-01
-p098-t221	1	*			action:p109-02
-p098-t221	2	*			programme:p109
-p098-t221	0	3	4911000000		
-p098-t221	0	4	4911000000		
-p098-t221	0	6	4911000000		
-p098-t221	0	7	4911000000		
-p098-t221	1	3	7990000		
-p098-t221	1	4	7990000		
-p098-t221	1	6	7990000		
-p098-t221	1	7	7990000		
-p098-t221	2	3	4918990000		
-p098-t221	2	4	4918990000		
-p098-t221	2	6	4918990000		
-p098-t221	2	7	4918990000		
-p111-t255	*	*			budget:budget-general etape:plf exercice:2007 grandeur:ae unite:euro
-p111-t255	*	2			titre:t2
-p111-t255	*	3			titre:t3
-p111-t255	*	4			titre:t6
-p111-t255	0	*			action:p135-01
-p111-t255	1	*			action:p135-02
-p111-t255	2	*			action:p135-03
-p111-t255	3	*			action:p135-04
-p111-t255	4	*			action:p135-05
-p111-t255	5	*			programme:p135
-p111-t255	0	3	5860000		
-p111-t255	0	4	1026800000		
-p111-t255	0	5	1032660000		
-p111-t255	1	3	4700000		
-p111-t255	1	4	3000000		
-p111-t255	1	5	7700000		
-p111-t255	2	4	26000000		
-p111-t255	2	5	26000000		
-p111-t255	3	3	100000		
-p111-t255	3	4	7300000		
-p111-t255	3	5	7400000		
-p111-t255	4	2	149447000		
-p111-t255	4	3	8225000		
-p111-t255	4	5	157672000		
-p111-t255	5	2	149447000		
-p111-t255	5	3	18885000		
-p111-t255	5	4	1063100000		
-p111-t255	5	5	1231432000		
-p111-t452	*	*			budget:budget-general etape:plf exercice:2007 grandeur:cp unite:euro
-p111-t452	*	2			titre:t2
-p111-t452	*	3			titre:t3
-p111-t452	*	4			titre:t6
-p111-t452	0	*			action:p135-01
-p111-t452	1	*			action:p135-02
-p111-t452	2	*			action:p135-03
-p111-t452	3	*			action:p135-04
-p111-t452	4	*			action:p135-05
-p111-t452	5	*			programme:p135
-p111-t452	0	3	5860000		
-p111-t452	0	4	849500000		
-p111-t452	0	5	855360000		
-p111-t452	1	3	4700000		
-p111-t452	1	4	10000000		
-p111-t452	1	5	14700000		
-p111-t452	2	4	23000000		
-p111-t452	2	5	23000000		
-p111-t452	3	3	100000		
-p111-t452	3	4	7300000		
-p111-t452	3	5	7400000		
-p111-t452	4	2	149447000		
-p111-t452	4	3	8225000		
-p111-t452	4	5	157672000		
-p111-t452	5	2	149447000		
-p111-t452	5	3	18885000		
-p111-t452	5	4	889800000		
-p111-t452	5	5	1058132000		
-p112-t255	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 unite:euro
-p112-t255	*	2			titre:t2
-p112-t255	*	3			titre:t3
-p112-t255	*	4			titre:t6
-p112-t255	0	*			action:p135-01
-p112-t255	1	*			action:p135-02
-p112-t255	2	*			action:p135-03
-p112-t255	3	*			action:p135-04
-p112-t255	4	*			action:p135-05
-p112-t255	5	*			programme:p135
-p112-t255	0	3	5700000		
-p112-t255	0	4	991000000		
-p112-t255	0	5	996700000		
-p112-t255	1	4	14743395		
-p112-t255	1	5	14743395		
-p112-t255	2	4	20000000		
-p112-t255	2	5	20000000		
-p112-t255	3	3	100000		
-p112-t255	3	4	6500000		
-p112-t255	3	5	6600000		
-p112-t255	4	2	148164200		
-p112-t255	4	3	8740000		
-p112-t255	4	5	156904200		
-p112-t255	5	2	148164200		
-p112-t255	5	3	14540000		
-p112-t255	5	4	1032243395		
-p112-t255	5	5	1194947595		
-p112-t451	*	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 unite:euro
-p112-t451	*	2			titre:t2
-p112-t451	*	3			titre:t3
-p112-t451	*	4			titre:t6
-p112-t451	0	*			action:p135-01
-p112-t451	1	*			action:p135-02
-p112-t451	2	*			action:p135-03
-p112-t451	3	*			action:p135-04
-p112-t451	4	*			action:p135-05
-p112-t451	5	*			programme:p135
-p112-t451	0	3	5700000		
-p112-t451	0	4	939000000		
-p112-t451	0	5	944700000		
-p112-t451	1	4	84743395		
-p112-t451	1	5	84743395		
-p112-t451	2	4	18000000		
-p112-t451	2	5	18000000		
-p112-t451	3	3	100000		
-p112-t451	3	4	5800000		
-p112-t451	3	5	5900000		
-p112-t451	4	2	148164200		
-p112-t451	4	3	8325000		
-p112-t451	4	5	156489200		
-p112-t451	5	2	148164200		
-p112-t451	5	3	14125000		
-p112-t451	5	4	1047543395		
-p112-t451	5	5	1209832595		
-p117-t236	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p117-t236	*	2			grandeur:ae
-p117-t236	*	3			grandeur:cp
-p117-t236	0	*			action:p135-01
-p117-t236	1	*			action:p135-02
-p117-t236	2	*			action:p135-03
-p117-t236	3	*			action:p135-04
-p117-t236	4	*			action:p135-05
-p117-t236	5	*			programme:p135
-p117-t236	0	2	1032660000		
-p117-t236	0	3	855360000		
-p117-t236	1	2	7700000		
-p117-t236	1	3	14700000		
-p117-t236	2	2	26000000		
-p117-t236	2	3	23000000		
-p117-t236	3	2	7400000		
-p117-t236	3	3	7400000		
-p117-t236	4	2	157672000		
-p117-t236	4	3	157672000		
-p117-t236	5	2	1231432000		
-p117-t236	5	3	1058132000		
-p130-t612	*	*			edition:2007 indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes programme:p135 publication:plf unite:pourcentage
-p130-t612	0	1	38		exercice:2004 statut:realisation
-p130-t612	0	3	43		exercice:2005 statut:realisation
-p130-t612	0	4	44		exercice:2006 statut:prevision
-p130-t612	0	5	45		exercice:2007 statut:prevision
-p130-t612	0	6	50		exercice:2010 statut:objectif
-p133-t221	*	*			budget:budget-general etape:plf exercice:2007 unite:euro
-p133-t221	*	2			grandeur:ae titre:t2
-p133-t221	*	3			grandeur:ae titre:hors-t2
-p133-t221	*	4			grandeur:ae
-p133-t221	*	5			grandeur:cp titre:t2
-p133-t221	*	6			grandeur:cp titre:hors-t2
-p133-t221	*	7			grandeur:cp
-p133-t221	0	*			action:p135-01
-p133-t221	1	*			action:p135-02
-p133-t221	2	*			action:p135-03
-p133-t221	3	*			action:p135-04
-p133-t221	4	*			action:p135-05
-p133-t221	5	*			programme:p135
-p133-t221	0	3	1032660000		
-p133-t221	0	4	1032660000		
-p133-t221	0	6	855360000		
-p133-t221	0	7	855360000		
-p133-t221	1	3	7700000		
-p133-t221	1	4	7700000		
-p133-t221	1	6	14700000		
-p133-t221	1	7	14700000		
-p133-t221	2	3	26000000		
-p133-t221	2	4	26000000		
-p133-t221	2	6	23000000		
-p133-t221	2	7	23000000		
-p133-t221	3	3	7400000		
-p133-t221	3	4	7400000		
-p133-t221	3	6	7400000		
-p133-t221	3	7	7400000		
-p133-t221	4	2	149447000		
-p133-t221	4	3	8225000		
-p133-t221	4	4	157672000		
-p133-t221	4	5	149447000		
-p133-t221	4	6	8225000		
-p133-t221	4	7	157672000		
-p133-t221	5	2	149447000		
-p133-t221	5	3	1081985000		
-p133-t221	5	4	1231432000		
-p133-t221	5	5	149447000		
-p133-t221	5	6	908685000		
-p133-t221	5	7	1058132000		
+lieu	position	valeur	facteur	tags
+*	*			mission:ville-et-logement
+p009-t170	*			budget:budget-general unite:euro
+p009-t170	*:2			etape:lfi exercice:2006 grandeur:ae maquette:2007
+p009-t170	*:3			etape:plf exercice:2007 grandeur:ae
+p009-t170	*:5			etape:lfi exercice:2006 grandeur:cp maquette:2007
+p009-t170	*:6			etape:plf exercice:2007 grandeur:cp
+p009-t170	0:*			programme:p202
+p009-t170	1:*			action:p202-01
+p009-t170	2:*			action:p202-02
+p009-t170	3:*			action:p202-03
+p009-t170	5:*			programme:p147
+p009-t170	6:*			action:p147-01
+p009-t170	7:*			action:p147-02
+p009-t170	8:*			action:p147-03
+p009-t170	9:*			programme:p109
+p009-t170	10:*			action:p109-01
+p009-t170	11:*			action:p109-02
+p009-t170	12:*			programme:p135
+p009-t170	13:*			action:p135-01
+p009-t170	14:*			action:p135-02
+p009-t170	15:*			action:p135-03
+p009-t170	16:*			action:p135-04
+p009-t170	17:*			action:p135-05
+p009-t170	0:2	305044500		
+p009-t170	0:3	400000000		
+p009-t170	0:5	233044500		
+p009-t170	0:6	386000000		
+p009-t170	1:2	213500000		
+p009-t170	1:5	133000000		
+p009-t170	2:2	91544500		
+p009-t170	2:5	100044500		
+p009-t170	3:3	400000000		
+p009-t170	3:6	356000000		
+p009-t170	4:6	30000000		action:p202-04
+p009-t170	5:2	767985980		
+p009-t170	5:3	755983000		
+p009-t170	5:5	793185980		
+p009-t170	5:6	794983000		
+p009-t170	6:2	361775980		
+p009-t170	6:3	353345000		
+p009-t170	6:5	381665980		
+p009-t170	6:6	383745000		
+p009-t170	7:2	372050000		
+p009-t170	7:3	359130000		
+p009-t170	7:5	377360000		
+p009-t170	7:6	366730000		
+p009-t170	8:2	34160000		
+p009-t170	8:3	43508000		
+p009-t170	8:5	34160000		
+p009-t170	8:6	44508000		
+p009-t170	9:2	5114676000		
+p009-t170	9:3	4918990000		
+p009-t170	9:5	5114676000		
+p009-t170	9:6	4918990000		
+p009-t170	10:2	5107000000		
+p009-t170	10:3	4911000000		
+p009-t170	10:5	5107000000		
+p009-t170	10:6	4911000000		
+p009-t170	11:2	7676000		
+p009-t170	11:3	7990000		
+p009-t170	11:5	7676000		
+p009-t170	11:6	7990000		
+p009-t170	12:2	1194947595		
+p009-t170	12:3	1231432000		
+p009-t170	12:5	1209832595		
+p009-t170	12:6	1058132000		
+p009-t170	13:2	996700000		
+p009-t170	13:3	1032660000		
+p009-t170	13:5	944700000		
+p009-t170	13:6	855360000		
+p009-t170	14:2	14743395		
+p009-t170	14:3	7700000		
+p009-t170	14:5	84743395		
+p009-t170	14:6	14700000		
+p009-t170	15:2	20000000		
+p009-t170	15:3	26000000		
+p009-t170	15:5	18000000		
+p009-t170	15:6	23000000		
+p009-t170	16:2	6600000		
+p009-t170	16:3	7400000		
+p009-t170	16:5	5900000		
+p009-t170	16:6	7400000		
+p009-t170	17:2	156904200		
+p009-t170	17:3	157672000		
+p009-t170	17:5	156489200		
+p009-t170	17:6	157672000		
+p010-t170	*			budget:budget-general unite:euro
+p010-t170	13:1	7382654075		etape:lfi exercice:2006 grandeur:ae maquette:2007
+p010-t170	13:2	7306405000		etape:plf exercice:2007 grandeur:ae
+p010-t170	13:4	7350739075		etape:lfi exercice:2006 grandeur:cp maquette:2007
+p010-t170	13:5	7158105000		etape:plf exercice:2007 grandeur:cp
+p016-t255	0:2	400000000		action:p202-03 budget:budget-general etape:plf exercice:2007 grandeur:ae titre:t6 unite:euro
+p016-t406	*			budget:budget-general etape:plf exercice:2007 grandeur:cp titre:t6 unite:euro
+p016-t406	0:2	356000000		action:p202-03
+p016-t406	1:2	30000000		action:p202-04
+p017-t255	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 titre:t6 unite:euro
+p017-t255	0:2	213500000		action:p202-01
+p017-t255	1:2	91544500		action:p202-02
+p017-t406	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 titre:t6 unite:euro
+p017-t406	0:2	133000000		action:p202-01
+p017-t406	1:2	100044500		action:p202-02
+p020-t236	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p020-t236	*:2			grandeur:ae
+p020-t236	*:3			grandeur:cp
+p020-t236	0:*			action:p202-03
+p020-t236	2:*			programme:p202
+p020-t236	0:2	400000000		
+p020-t236	0:3	356000000		
+p020-t236	1:3	30000000		action:p202-04
+p020-t236	2:2	400000000		
+p020-t236	2:3	386000000		
+p030-t221	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p030-t221	*:3			grandeur:ae titre:hors-t2
+p030-t221	*:4			grandeur:ae
+p030-t221	*:6			grandeur:cp titre:hors-t2
+p030-t221	*:7			grandeur:cp
+p030-t221	0:*			action:p202-03
+p030-t221	1:*			action:p202-04
+p030-t221	2:*			programme:p202
+p030-t221	0:3	400000000		
+p030-t221	0:4	400000000		
+p030-t221	0:6	356000000		
+p030-t221	0:7	356000000		
+p030-t221	1:6	30000000		
+p030-t221	1:7	30000000		
+p030-t221	2:3	400000000		
+p030-t221	2:4	400000000		
+p030-t221	2:6	386000000		
+p030-t221	2:7	386000000		
+p046-t255	*			budget:budget-general etape:plf exercice:2007 grandeur:ae unite:euro
+p046-t255	*:2			titre:t3
+p046-t255	*:3			titre:t5
+p046-t255	*:4			titre:t6
+p046-t255	0:*			action:p147-01
+p046-t255	1:*			action:p147-02
+p046-t255	2:*			action:p147-03
+p046-t255	3:*			programme:p147
+p046-t255	0:4	353345000		
+p046-t255	0:5	353345000		
+p046-t255	1:4	359130000		
+p046-t255	1:5	359130000		
+p046-t255	2:2	8600000		
+p046-t255	2:3	358000		
+p046-t255	2:4	34550000		
+p046-t255	2:5	43508000		
+p046-t255	3:2	8600000		
+p046-t255	3:3	358000		
+p046-t255	3:4	747025000		
+p046-t255	3:5	755983000		
+p046-t419	*			budget:budget-general etape:plf exercice:2007 grandeur:cp unite:euro
+p046-t419	*:2			titre:t3
+p046-t419	*:3			titre:t5
+p046-t419	*:4			titre:t6
+p046-t419	0:*			action:p147-01
+p046-t419	1:*			action:p147-02
+p046-t419	2:*			action:p147-03
+p046-t419	3:*			programme:p147
+p046-t419	0:4	383745000		
+p046-t419	0:5	383745000		
+p046-t419	1:4	366730000		
+p046-t419	1:5	366730000		
+p046-t419	2:2	8600000		
+p046-t419	2:3	1358000		
+p046-t419	2:4	34550000		
+p046-t419	2:5	44508000		
+p046-t419	3:2	8600000		
+p046-t419	3:3	1358000		
+p046-t419	3:4	785025000		
+p046-t419	3:5	794983000		
+p047-t255	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 unite:euro
+p047-t255	*:2			titre:t3
+p047-t255	*:3			titre:t5
+p047-t255	*:4			titre:t6
+p047-t255	0:*			action:p147-01
+p047-t255	1:*			action:p147-02
+p047-t255	2:*			action:p147-03
+p047-t255	3:*			programme:p147
+p047-t255	0:4	361775980		
+p047-t255	0:5	361775980		
+p047-t255	1:4	372050000		
+p047-t255	1:5	372050000		
+p047-t255	2:2	7600000		
+p047-t255	2:3	400000		
+p047-t255	2:4	26160000		
+p047-t255	2:5	34160000		
+p047-t255	3:2	7600000		
+p047-t255	3:3	400000		
+p047-t255	3:4	759985980		
+p047-t255	3:5	767985980		
+p047-t418	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 unite:euro
+p047-t418	*:2			titre:t3
+p047-t418	*:3			titre:t5
+p047-t418	*:4			titre:t6
+p047-t418	0:*			action:p147-01
+p047-t418	1:*			action:p147-02
+p047-t418	2:*			action:p147-03
+p047-t418	3:*			programme:p147
+p047-t418	0:4	381665980		
+p047-t418	0:5	381665980		
+p047-t418	1:4	377360000		
+p047-t418	1:5	377360000		
+p047-t418	2:2	7600000		
+p047-t418	2:3	400000		
+p047-t418	2:4	26160000		
+p047-t418	2:5	34160000		
+p047-t418	3:2	7600000		
+p047-t418	3:3	400000		
+p047-t418	3:4	785185980		
+p047-t418	3:5	793185980		
+p050-t236	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p050-t236	*:2			grandeur:ae
+p050-t236	*:3			grandeur:cp
+p050-t236	0:*			action:p147-01
+p050-t236	1:*			action:p147-02
+p050-t236	2:*			action:p147-03
+p050-t236	3:*			programme:p147
+p050-t236	0:2	353345000		
+p050-t236	0:3	383745000		
+p050-t236	1:2	359130000		
+p050-t236	1:3	366730000		
+p050-t236	2:2	43508000		
+p050-t236	2:3	44508000		
+p050-t236	3:2	755983000		
+p050-t236	3:3	794983000		
+p063-t221	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p063-t221	*:3			grandeur:ae titre:hors-t2
+p063-t221	*:4			grandeur:ae
+p063-t221	*:6			grandeur:cp titre:hors-t2
+p063-t221	*:7			grandeur:cp
+p063-t221	0:*			action:p147-01
+p063-t221	1:*			action:p147-02
+p063-t221	2:*			action:p147-03
+p063-t221	3:*			programme:p147
+p063-t221	0:3	353345000		
+p063-t221	0:4	353345000		
+p063-t221	0:6	383745000		
+p063-t221	0:7	383745000		
+p063-t221	1:3	359130000		
+p063-t221	1:4	359130000		
+p063-t221	1:6	366730000		
+p063-t221	1:7	366730000		
+p063-t221	2:3	43508000		
+p063-t221	2:4	43508000		
+p063-t221	2:6	44508000		
+p063-t221	2:7	44508000		
+p063-t221	3:3	755983000		
+p063-t221	3:4	755983000		
+p063-t221	3:6	794983000		
+p063-t221	3:7	794983000		
+p085-t255	*			budget:budget-general etape:plf exercice:2007 grandeur:ae titre:t6 unite:euro
+p085-t255	0:2	4911000000		action:p109-01
+p085-t255	1:2	7990000		action:p109-02
+p085-t398	*			budget:budget-general etape:plf exercice:2007 grandeur:cp titre:t6 unite:euro
+p085-t398	0:2	4911000000		action:p109-01
+p085-t398	1:2	7990000		action:p109-02
+p086-t255	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 titre:t6 unite:euro
+p086-t255	0:2	5107000000		action:p109-01
+p086-t255	1:2	7676000		action:p109-02
+p086-t398	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 titre:t6 unite:euro
+p086-t398	0:2	5107000000		action:p109-01
+p086-t398	1:2	7676000		action:p109-02
+p089-t236	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p089-t236	*:2			grandeur:ae
+p089-t236	*:3			grandeur:cp
+p089-t236	0:*			action:p109-01
+p089-t236	1:*			action:p109-02
+p089-t236	2:*			programme:p109
+p089-t236	0:2	4911000000		
+p089-t236	0:3	4911000000		
+p089-t236	1:2	7990000		
+p089-t236	1:3	7990000		
+p089-t236	2:2	4918990000		
+p089-t236	2:3	4918990000		
+p098-t221	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p098-t221	*:3			grandeur:ae titre:hors-t2
+p098-t221	*:4			grandeur:ae
+p098-t221	*:6			grandeur:cp titre:hors-t2
+p098-t221	*:7			grandeur:cp
+p098-t221	0:*			action:p109-01
+p098-t221	1:*			action:p109-02
+p098-t221	2:*			programme:p109
+p098-t221	0:3	4911000000		
+p098-t221	0:4	4911000000		
+p098-t221	0:6	4911000000		
+p098-t221	0:7	4911000000		
+p098-t221	1:3	7990000		
+p098-t221	1:4	7990000		
+p098-t221	1:6	7990000		
+p098-t221	1:7	7990000		
+p098-t221	2:3	4918990000		
+p098-t221	2:4	4918990000		
+p098-t221	2:6	4918990000		
+p098-t221	2:7	4918990000		
+p111-t255	*			budget:budget-general etape:plf exercice:2007 grandeur:ae unite:euro
+p111-t255	*:2			titre:t2
+p111-t255	*:3			titre:t3
+p111-t255	*:4			titre:t6
+p111-t255	0:*			action:p135-01
+p111-t255	1:*			action:p135-02
+p111-t255	2:*			action:p135-03
+p111-t255	3:*			action:p135-04
+p111-t255	4:*			action:p135-05
+p111-t255	5:*			programme:p135
+p111-t255	0:3	5860000		
+p111-t255	0:4	1026800000		
+p111-t255	0:5	1032660000		
+p111-t255	1:3	4700000		
+p111-t255	1:4	3000000		
+p111-t255	1:5	7700000		
+p111-t255	2:4	26000000		
+p111-t255	2:5	26000000		
+p111-t255	3:3	100000		
+p111-t255	3:4	7300000		
+p111-t255	3:5	7400000		
+p111-t255	4:2	149447000		
+p111-t255	4:3	8225000		
+p111-t255	4:5	157672000		
+p111-t255	5:2	149447000		
+p111-t255	5:3	18885000		
+p111-t255	5:4	1063100000		
+p111-t255	5:5	1231432000		
+p111-t452	*			budget:budget-general etape:plf exercice:2007 grandeur:cp unite:euro
+p111-t452	*:2			titre:t2
+p111-t452	*:3			titre:t3
+p111-t452	*:4			titre:t6
+p111-t452	0:*			action:p135-01
+p111-t452	1:*			action:p135-02
+p111-t452	2:*			action:p135-03
+p111-t452	3:*			action:p135-04
+p111-t452	4:*			action:p135-05
+p111-t452	5:*			programme:p135
+p111-t452	0:3	5860000		
+p111-t452	0:4	849500000		
+p111-t452	0:5	855360000		
+p111-t452	1:3	4700000		
+p111-t452	1:4	10000000		
+p111-t452	1:5	14700000		
+p111-t452	2:4	23000000		
+p111-t452	2:5	23000000		
+p111-t452	3:3	100000		
+p111-t452	3:4	7300000		
+p111-t452	3:5	7400000		
+p111-t452	4:2	149447000		
+p111-t452	4:3	8225000		
+p111-t452	4:5	157672000		
+p111-t452	5:2	149447000		
+p111-t452	5:3	18885000		
+p111-t452	5:4	889800000		
+p111-t452	5:5	1058132000		
+p112-t255	*			budget:budget-general etape:lfi exercice:2006 grandeur:ae maquette:2007 unite:euro
+p112-t255	*:2			titre:t2
+p112-t255	*:3			titre:t3
+p112-t255	*:4			titre:t6
+p112-t255	0:*			action:p135-01
+p112-t255	1:*			action:p135-02
+p112-t255	2:*			action:p135-03
+p112-t255	3:*			action:p135-04
+p112-t255	4:*			action:p135-05
+p112-t255	5:*			programme:p135
+p112-t255	0:3	5700000		
+p112-t255	0:4	991000000		
+p112-t255	0:5	996700000		
+p112-t255	1:4	14743395		
+p112-t255	1:5	14743395		
+p112-t255	2:4	20000000		
+p112-t255	2:5	20000000		
+p112-t255	3:3	100000		
+p112-t255	3:4	6500000		
+p112-t255	3:5	6600000		
+p112-t255	4:2	148164200		
+p112-t255	4:3	8740000		
+p112-t255	4:5	156904200		
+p112-t255	5:2	148164200		
+p112-t255	5:3	14540000		
+p112-t255	5:4	1032243395		
+p112-t255	5:5	1194947595		
+p112-t451	*			budget:budget-general etape:lfi exercice:2006 grandeur:cp maquette:2007 unite:euro
+p112-t451	*:2			titre:t2
+p112-t451	*:3			titre:t3
+p112-t451	*:4			titre:t6
+p112-t451	0:*			action:p135-01
+p112-t451	1:*			action:p135-02
+p112-t451	2:*			action:p135-03
+p112-t451	3:*			action:p135-04
+p112-t451	4:*			action:p135-05
+p112-t451	5:*			programme:p135
+p112-t451	0:3	5700000		
+p112-t451	0:4	939000000		
+p112-t451	0:5	944700000		
+p112-t451	1:4	84743395		
+p112-t451	1:5	84743395		
+p112-t451	2:4	18000000		
+p112-t451	2:5	18000000		
+p112-t451	3:3	100000		
+p112-t451	3:4	5800000		
+p112-t451	3:5	5900000		
+p112-t451	4:2	148164200		
+p112-t451	4:3	8325000		
+p112-t451	4:5	156489200		
+p112-t451	5:2	148164200		
+p112-t451	5:3	14125000		
+p112-t451	5:4	1047543395		
+p112-t451	5:5	1209832595		
+p117-t236	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p117-t236	*:2			grandeur:ae
+p117-t236	*:3			grandeur:cp
+p117-t236	0:*			action:p135-01
+p117-t236	1:*			action:p135-02
+p117-t236	2:*			action:p135-03
+p117-t236	3:*			action:p135-04
+p117-t236	4:*			action:p135-05
+p117-t236	5:*			programme:p135
+p117-t236	0:2	1032660000		
+p117-t236	0:3	855360000		
+p117-t236	1:2	7700000		
+p117-t236	1:3	14700000		
+p117-t236	2:2	26000000		
+p117-t236	2:3	23000000		
+p117-t236	3:2	7400000		
+p117-t236	3:3	7400000		
+p117-t236	4:2	157672000		
+p117-t236	4:3	157672000		
+p117-t236	5:2	1231432000		
+p117-t236	5:3	1058132000		
+p130-t612	*			edition:2007 indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes programme:p135 publication:plf unite:pourcentage
+p130-t612	0:1	38		exercice:2004 statut:realisation
+p130-t612	0:3	43		exercice:2005 statut:realisation
+p130-t612	0:4	44		exercice:2006 statut:prevision
+p130-t612	0:5	45		exercice:2007 statut:prevision
+p130-t612	0:6	50		exercice:2010 statut:objectif
+p133-t221	*			budget:budget-general etape:plf exercice:2007 unite:euro
+p133-t221	*:2			grandeur:ae titre:t2
+p133-t221	*:3			grandeur:ae titre:hors-t2
+p133-t221	*:4			grandeur:ae
+p133-t221	*:5			grandeur:cp titre:t2
+p133-t221	*:6			grandeur:cp titre:hors-t2
+p133-t221	*:7			grandeur:cp
+p133-t221	0:*			action:p135-01
+p133-t221	1:*			action:p135-02
+p133-t221	2:*			action:p135-03
+p133-t221	3:*			action:p135-04
+p133-t221	4:*			action:p135-05
+p133-t221	5:*			programme:p135
+p133-t221	0:3	1032660000		
+p133-t221	0:4	1032660000		
+p133-t221	0:6	855360000		
+p133-t221	0:7	855360000		
+p133-t221	1:3	7700000		
+p133-t221	1:4	7700000		
+p133-t221	1:6	14700000		
+p133-t221	1:7	14700000		
+p133-t221	2:3	26000000		
+p133-t221	2:4	26000000		
+p133-t221	2:6	23000000		
+p133-t221	2:7	23000000		
+p133-t221	3:3	7400000		
+p133-t221	3:4	7400000		
+p133-t221	3:6	7400000		
+p133-t221	3:7	7400000		
+p133-t221	4:2	149447000		
+p133-t221	4:3	8225000		
+p133-t221	4:4	157672000		
+p133-t221	4:5	149447000		
+p133-t221	4:6	8225000		
+p133-t221	4:7	157672000		
+p133-t221	5:2	149447000		
+p133-t221	5:3	1081985000		
+p133-t221	5:4	1231432000		
+p133-t221	5:5	149447000		
+p133-t221	5:6	908685000		
+p133-t221	5:7	1058132000		

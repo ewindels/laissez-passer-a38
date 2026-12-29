@@ -1,56 +1,56 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p020-t254	*	*			budget:comptes-speciaux exercice:2024 mission:avances-aux-collectivites-territoriales unite:euro
-p020-t254	*	2			grandeur:ae programme:p832 titre:t2
-p020-t254	*	3			grandeur:ae titre:hors-t2
-p020-t254	*	4			grandeur:ae
-p020-t254	*	5			grandeur:cp programme:p832 titre:t2
-p020-t254	*	6			grandeur:cp titre:hors-t2
-p020-t254	*	7			grandeur:cp
-p020-t254	0	*			action:p832-01 etape:lfi
-p020-t254	1	*			action:p832-01 etape:execution
-p020-t254	2	*			action:p832-02 etape:lfi fonds-de-concours:inclus
-p020-t254	3	*			action:p832-02 etape:execution
-p020-t254	4	*			action:p832-03 etape:lfi fonds-de-concours:inclus
-p020-t254	5	*			action:p832-03 etape:execution
-p020-t254	6	*			action:p832-04 etape:lfi fonds-de-concours:inclus
-p020-t254	7	*			action:p832-04 etape:execution
-p020-t254	8	*			action:p832-05 etape:lfi fonds-de-concours:inclus
-p020-t254	9	*			action:p832-05 etape:execution
-p020-t254	10	*			etape:lfi
-p020-t254	13	*			etape:execution
-p020-t254	0	3	6000000		
-p020-t254	0	4	6000000		fonds-de-concours:inclus
-p020-t254	0	6	6000000		
-p020-t254	0	7	6000000		fonds-de-concours:inclus
-p020-t254	1	4	0		
-p020-t254	1	7	0		
-p020-t254	2	4	0		
-p020-t254	2	7	0		
-p020-t254	3	4	0		
-p020-t254	3	7	0		
-p020-t254	4	4	0		
-p020-t254	4	7	0		
-p020-t254	5	4	0		
-p020-t254	5	7	0		
-p020-t254	6	4	0		
-p020-t254	6	7	0		
-p020-t254	7	4	0		
-p020-t254	7	7	0		
-p020-t254	8	4	0		
-p020-t254	8	7	0		
-p020-t254	9	3	154000000		
-p020-t254	9	4	154000000		
-p020-t254	9	6	154000000		
-p020-t254	9	7	154000000		
-p020-t254	10	2	0		
-p020-t254	10	3	6000000		programme:p832
-p020-t254	10	4	6000000		programme:p832
-p020-t254	10	5	0		
-p020-t254	10	6	6000000		programme:p832
-p020-t254	10	7	6000000		programme:p832
-p020-t254	13	2	0		
-p020-t254	13	3	154000000		programme:p832
-p020-t254	13	4	154000000		programme:p832
-p020-t254	13	5	0		
-p020-t254	13	6	154000000		programme:p832
-p020-t254	13	7	154000000		programme:p832
+lieu	position	valeur	facteur	tags
+p020-t254	*			budget:comptes-speciaux exercice:2024 mission:avances-aux-collectivites-territoriales unite:euro
+p020-t254	*:2			grandeur:ae programme:p832 titre:t2
+p020-t254	*:3			grandeur:ae titre:hors-t2
+p020-t254	*:4			grandeur:ae
+p020-t254	*:5			grandeur:cp programme:p832 titre:t2
+p020-t254	*:6			grandeur:cp titre:hors-t2
+p020-t254	*:7			grandeur:cp
+p020-t254	0:*			action:p832-01 etape:lfi
+p020-t254	1:*			action:p832-01 etape:execution
+p020-t254	2:*			action:p832-02 etape:lfi fonds-de-concours:inclus
+p020-t254	3:*			action:p832-02 etape:execution
+p020-t254	4:*			action:p832-03 etape:lfi fonds-de-concours:inclus
+p020-t254	5:*			action:p832-03 etape:execution
+p020-t254	6:*			action:p832-04 etape:lfi fonds-de-concours:inclus
+p020-t254	7:*			action:p832-04 etape:execution
+p020-t254	8:*			action:p832-05 etape:lfi fonds-de-concours:inclus
+p020-t254	9:*			action:p832-05 etape:execution
+p020-t254	10:*			etape:lfi
+p020-t254	13:*			etape:execution
+p020-t254	0:3	6000000		
+p020-t254	0:4	6000000		fonds-de-concours:inclus
+p020-t254	0:6	6000000		
+p020-t254	0:7	6000000		fonds-de-concours:inclus
+p020-t254	1:4	0		
+p020-t254	1:7	0		
+p020-t254	2:4	0		
+p020-t254	2:7	0		
+p020-t254	3:4	0		
+p020-t254	3:7	0		
+p020-t254	4:4	0		
+p020-t254	4:7	0		
+p020-t254	5:4	0		
+p020-t254	5:7	0		
+p020-t254	6:4	0		
+p020-t254	6:7	0		
+p020-t254	7:4	0		
+p020-t254	7:7	0		
+p020-t254	8:4	0		
+p020-t254	8:7	0		
+p020-t254	9:3	154000000		
+p020-t254	9:4	154000000		
+p020-t254	9:6	154000000		
+p020-t254	9:7	154000000		
+p020-t254	10:2	0		
+p020-t254	10:3	6000000		programme:p832
+p020-t254	10:4	6000000		programme:p832
+p020-t254	10:5	0		
+p020-t254	10:6	6000000		programme:p832
+p020-t254	10:7	6000000		programme:p832
+p020-t254	13:2	0		
+p020-t254	13:3	154000000		programme:p832
+p020-t254	13:4	154000000		programme:p832
+p020-t254	13:5	0		
+p020-t254	13:6	154000000		programme:p832
+p020-t254	13:7	154000000		programme:p832

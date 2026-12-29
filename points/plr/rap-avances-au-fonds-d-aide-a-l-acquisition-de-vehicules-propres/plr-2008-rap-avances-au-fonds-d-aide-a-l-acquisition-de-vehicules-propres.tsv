@@ -1,115 +1,115 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p011-t226	*	*			budget:comptes-speciaux etape:execution exercice:2008 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p011-t226	*	2			grandeur:ae
-p011-t226	*	4			grandeur:cp
-p011-t226	0	*			programme:p871
-p011-t226	1	*			action:p871-01
-p011-t226	2	*			programme:p872
-p011-t226	3	*			action:p872-01
-p011-t226	0	2	455700000		
-p011-t226	0	4	428190815		
-p011-t226	1	2	455700000		
-p011-t226	1	4	428190815		
-p011-t226	2	2	27300000		
-p011-t226	2	4	11182054		
-p011-t226	3	2	27300000		
-p011-t226	3	4	11182054		
-p017-t397	*	*			edition:2008 indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plr unite:pourcentage
-p017-t397	0	2	24		exercice:2006 statut:realisation
-p017-t397	0	3	24		exercice:2007 statut:realisation
-p017-t397	0	5	14.4		exercice:2008 statut:prevision
-p017-t397	0	6	14		exercice:2008 statut:realisation
-p018-t254	*	*			budget:comptes-speciaux exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p018-t254	*	3			titre:t7
-p018-t254	*	4			etape:lfi fonds-de-concours:inclus
-p018-t254	0	*			action:p871-01
-p018-t254	2	*			programme:p871
-p018-t254	0	3	455700000		etape:lfi
-p018-t254	0	4	455700000		
-p018-t254	1	3	455700000		action:p871-01 etape:execution
-p018-t254	2	3	455700000		etape:lfi
-p018-t254	2	4	455700000		
-p018-t254	5	3	455700000		etape:execution programme:p871
-p018-t445	*	*			budget:comptes-speciaux exercice:2008 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p018-t445	*	3			titre:t7
-p018-t445	*	4			etape:lfi fonds-de-concours:inclus
-p018-t445	0	*			action:p871-01
-p018-t445	2	*			programme:p871
-p018-t445	0	3	455700000		etape:lfi
-p018-t445	0	4	455700000		
-p018-t445	1	3	428190815		action:p871-01 etape:execution
-p018-t445	2	3	455700000		etape:lfi
-p018-t445	2	4	455700000		
-p018-t445	5	3	428190815		etape:execution programme:p871
-p022-t221	*	*			budget:comptes-speciaux exercice:2008 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p022-t221	*	4			grandeur:ae titre:hors-t2
-p022-t221	*	5			grandeur:ae
-p022-t221	*	7			grandeur:cp titre:hors-t2
-p022-t221	*	8			grandeur:cp
-p022-t221	0	*			action:p871-01 etape:lfi
-p022-t221	1	*			action:p871-01 etape:execution
-p022-t221	2	*			etape:lfi programme:p871
-p022-t221	5	*			etape:execution programme:p871
-p022-t221	0	4	455700000		
-p022-t221	0	5	455700000		fonds-de-concours:inclus
-p022-t221	0	7	455700000		
-p022-t221	0	8	455700000		fonds-de-concours:inclus
-p022-t221	1	4	455700000		
-p022-t221	1	5	455700000		
-p022-t221	1	7	428190815		
-p022-t221	1	8	428190815		
-p022-t221	2	4	455700000		
-p022-t221	2	5	455700000		fonds-de-concours:inclus
-p022-t221	2	7	455700000		
-p022-t221	2	8	455700000		fonds-de-concours:inclus
-p022-t221	5	4	455700000		
-p022-t221	5	5	455700000		
-p022-t221	5	7	428190815		
-p022-t221	5	8	428190815		
-p030-t254	*	*			budget:comptes-speciaux exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p030-t254	*	3			titre:t7
-p030-t254	*	4			etape:lfi fonds-de-concours:inclus
-p030-t254	0	*			action:p872-01
-p030-t254	2	*			programme:p872
-p030-t254	0	3	27300000		etape:lfi
-p030-t254	0	4	27300000		
-p030-t254	1	3	27300000		action:p872-01 etape:execution
-p030-t254	2	3	27300000		etape:lfi
-p030-t254	2	4	27300000		
-p030-t254	5	3	27300000		etape:execution programme:p872
-p030-t469	*	*			budget:comptes-speciaux exercice:2008 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p030-t469	*	3			titre:t7
-p030-t469	*	4			etape:lfi fonds-de-concours:inclus
-p030-t469	0	*			action:p872-01
-p030-t469	2	*			programme:p872
-p030-t469	0	3	27300000		etape:lfi
-p030-t469	0	4	27300000		
-p030-t469	1	3	11182054		action:p872-01 etape:execution
-p030-t469	2	3	27300000		etape:lfi
-p030-t469	2	4	27300000		
-p030-t469	5	3	11182054		etape:execution programme:p872
-p034-t221	*	*			budget:comptes-speciaux exercice:2008 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
-p034-t221	*	4			grandeur:ae titre:hors-t2
-p034-t221	*	5			grandeur:ae
-p034-t221	*	7			grandeur:cp titre:hors-t2
-p034-t221	*	8			grandeur:cp
-p034-t221	0	*			action:p872-01 etape:lfi
-p034-t221	1	*			action:p872-01 etape:execution
-p034-t221	2	*			etape:lfi programme:p872
-p034-t221	5	*			etape:execution programme:p872
-p034-t221	0	4	27300000		
-p034-t221	0	5	27300000		fonds-de-concours:inclus
-p034-t221	0	7	27300000		
-p034-t221	0	8	27300000		fonds-de-concours:inclus
-p034-t221	1	4	27300000		
-p034-t221	1	5	27300000		
-p034-t221	1	7	11182054		
-p034-t221	1	8	11182054		
-p034-t221	2	4	27300000		
-p034-t221	2	5	27300000		fonds-de-concours:inclus
-p034-t221	2	7	27300000		
-p034-t221	2	8	27300000		fonds-de-concours:inclus
-p034-t221	5	4	27300000		
-p034-t221	5	5	27300000		
-p034-t221	5	7	11182054		
-p034-t221	5	8	11182054		
+lieu	position	valeur	facteur	tags
+p011-t226	*			budget:comptes-speciaux etape:execution exercice:2008 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p011-t226	*:2			grandeur:ae
+p011-t226	*:4			grandeur:cp
+p011-t226	0:*			programme:p871
+p011-t226	1:*			action:p871-01
+p011-t226	2:*			programme:p872
+p011-t226	3:*			action:p872-01
+p011-t226	0:2	455700000		
+p011-t226	0:4	428190815		
+p011-t226	1:2	455700000		
+p011-t226	1:4	428190815		
+p011-t226	2:2	27300000		
+p011-t226	2:4	11182054		
+p011-t226	3:2	27300000		
+p011-t226	3:4	11182054		
+p017-t397	*			edition:2008 indicateur:part-des-vehicules-soumis-au-malus-dans-les-ventes-totales point-de-vue:citoyen programme:p871 publication:plr unite:pourcentage
+p017-t397	0:2	24		exercice:2006 statut:realisation
+p017-t397	0:3	24		exercice:2007 statut:realisation
+p017-t397	0:5	14.4		exercice:2008 statut:prevision
+p017-t397	0:6	14		exercice:2008 statut:realisation
+p018-t254	*			budget:comptes-speciaux exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p018-t254	*:3			titre:t7
+p018-t254	*:4			etape:lfi fonds-de-concours:inclus
+p018-t254	0:*			action:p871-01
+p018-t254	2:*			programme:p871
+p018-t254	0:3	455700000		etape:lfi
+p018-t254	0:4	455700000		
+p018-t254	1:3	455700000		action:p871-01 etape:execution
+p018-t254	2:3	455700000		etape:lfi
+p018-t254	2:4	455700000		
+p018-t254	5:3	455700000		etape:execution programme:p871
+p018-t445	*			budget:comptes-speciaux exercice:2008 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p018-t445	*:3			titre:t7
+p018-t445	*:4			etape:lfi fonds-de-concours:inclus
+p018-t445	0:*			action:p871-01
+p018-t445	2:*			programme:p871
+p018-t445	0:3	455700000		etape:lfi
+p018-t445	0:4	455700000		
+p018-t445	1:3	428190815		action:p871-01 etape:execution
+p018-t445	2:3	455700000		etape:lfi
+p018-t445	2:4	455700000		
+p018-t445	5:3	428190815		etape:execution programme:p871
+p022-t221	*			budget:comptes-speciaux exercice:2008 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p022-t221	*:4			grandeur:ae titre:hors-t2
+p022-t221	*:5			grandeur:ae
+p022-t221	*:7			grandeur:cp titre:hors-t2
+p022-t221	*:8			grandeur:cp
+p022-t221	0:*			action:p871-01 etape:lfi
+p022-t221	1:*			action:p871-01 etape:execution
+p022-t221	2:*			etape:lfi programme:p871
+p022-t221	5:*			etape:execution programme:p871
+p022-t221	0:4	455700000		
+p022-t221	0:5	455700000		fonds-de-concours:inclus
+p022-t221	0:7	455700000		
+p022-t221	0:8	455700000		fonds-de-concours:inclus
+p022-t221	1:4	455700000		
+p022-t221	1:5	455700000		
+p022-t221	1:7	428190815		
+p022-t221	1:8	428190815		
+p022-t221	2:4	455700000		
+p022-t221	2:5	455700000		fonds-de-concours:inclus
+p022-t221	2:7	455700000		
+p022-t221	2:8	455700000		fonds-de-concours:inclus
+p022-t221	5:4	455700000		
+p022-t221	5:5	455700000		
+p022-t221	5:7	428190815		
+p022-t221	5:8	428190815		
+p030-t254	*			budget:comptes-speciaux exercice:2008 grandeur:ae mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p030-t254	*:3			titre:t7
+p030-t254	*:4			etape:lfi fonds-de-concours:inclus
+p030-t254	0:*			action:p872-01
+p030-t254	2:*			programme:p872
+p030-t254	0:3	27300000		etape:lfi
+p030-t254	0:4	27300000		
+p030-t254	1:3	27300000		action:p872-01 etape:execution
+p030-t254	2:3	27300000		etape:lfi
+p030-t254	2:4	27300000		
+p030-t254	5:3	27300000		etape:execution programme:p872
+p030-t469	*			budget:comptes-speciaux exercice:2008 grandeur:cp mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p030-t469	*:3			titre:t7
+p030-t469	*:4			etape:lfi fonds-de-concours:inclus
+p030-t469	0:*			action:p872-01
+p030-t469	2:*			programme:p872
+p030-t469	0:3	27300000		etape:lfi
+p030-t469	0:4	27300000		
+p030-t469	1:3	11182054		action:p872-01 etape:execution
+p030-t469	2:3	27300000		etape:lfi
+p030-t469	2:4	27300000		
+p030-t469	5:3	11182054		etape:execution programme:p872
+p034-t221	*			budget:comptes-speciaux exercice:2008 mission:avances-au-fonds-d-aide-a-l-acquisition-de-vehicules-propres unite:euro
+p034-t221	*:4			grandeur:ae titre:hors-t2
+p034-t221	*:5			grandeur:ae
+p034-t221	*:7			grandeur:cp titre:hors-t2
+p034-t221	*:8			grandeur:cp
+p034-t221	0:*			action:p872-01 etape:lfi
+p034-t221	1:*			action:p872-01 etape:execution
+p034-t221	2:*			etape:lfi programme:p872
+p034-t221	5:*			etape:execution programme:p872
+p034-t221	0:4	27300000		
+p034-t221	0:5	27300000		fonds-de-concours:inclus
+p034-t221	0:7	27300000		
+p034-t221	0:8	27300000		fonds-de-concours:inclus
+p034-t221	1:4	27300000		
+p034-t221	1:5	27300000		
+p034-t221	1:7	11182054		
+p034-t221	1:8	11182054		
+p034-t221	2:4	27300000		
+p034-t221	2:5	27300000		fonds-de-concours:inclus
+p034-t221	2:7	27300000		
+p034-t221	2:8	27300000		fonds-de-concours:inclus
+p034-t221	5:4	27300000		
+p034-t221	5:5	27300000		
+p034-t221	5:7	11182054		
+p034-t221	5:8	11182054		

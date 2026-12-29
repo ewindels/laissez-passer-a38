@@ -1,76 +1,76 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p004-t386	*	*			edition:2023 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
-p004-t386	*	1			exercice:2022 unite:logement
-p004-t386	*	2			calcul:part exercice:2022
-p004-t386	*	3			exercice:2023 unite:logement
-p004-t386	*	4			calcul:part exercice:2023
-p004-t386	0	*			usage-du-logement:residence-principale
-p004-t386	1	*			type-de-logement:appartement usage-du-logement:residence-principale
-p004-t386	2	*			type-de-logement:maison usage-du-logement:residence-principale
-p004-t386	3	*			statut-d-occupation:locataire-du-parc-prive usage-du-logement:residence-principale
-p004-t386	4	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement usage-du-logement:residence-principale
-p004-t386	5	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison usage-du-logement:residence-principale
-p004-t386	6	*			statut-d-occupation:locataire-du-parc-social usage-du-logement:residence-principale
-p004-t386	7	*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement usage-du-logement:residence-principale
-p004-t386	8	*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison usage-du-logement:residence-principale
-p004-t386	9	*			statut-d-occupation:proprietaire-occupant usage-du-logement:residence-principale
-p004-t386	10	*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement usage-du-logement:residence-principale
-p004-t386	11	*			statut-d-occupation:proprietaire-occupant type-de-logement:maison usage-du-logement:residence-principale
-p004-t386	12	*			usage-du-logement:residence-secondaire
-p004-t386	13	*			usage-du-logement:logement-vacant
-p004-t386	0	1	5129000	1000	
-p004-t386	0	2	17.1		
-p004-t386	0	3	4751000	1000	
-p004-t386	0	4	15.7		
-p004-t386	1	1	2005000	1000	
-p004-t386	1	2	14.9		
-p004-t386	1	3	1800000	1000	
-p004-t386	1	4	13.4		
-p004-t386	2	1	3123000	1000	
-p004-t386	2	2	18.9		
-p004-t386	2	3	2951000	1000	
-p004-t386	2	4	17.5		
-p004-t386	3	1	1618000	1000	
-p004-t386	3	2	20.1		
-p004-t386	3	3	1494000	1000	
-p004-t386	3	4	18.5		
-p004-t386	4	1	1054000	1000	
-p004-t386	4	2	18.8		
-p004-t386	4	3	957000	1000	
-p004-t386	4	4	16.6		
-p004-t386	5	1	564000	1000	
-p004-t386	5	2	23.1		
-p004-t386	5	3	536000	1000	
-p004-t386	5	4	21.4		
-p004-t386	6	1	454000	1000	
-p004-t386	6	2	9.6		
-p004-t386	6	3	380000	1000	
-p004-t386	6	4	8.1		
-p004-t386	7	1	386000	1000	
-p004-t386	7	2	9.8		
-p004-t386	7	3	323000	1000	
-p004-t386	7	4	8.2		
-p004-t386	8	1	68000	1000	
-p004-t386	8	2	8.9		
-p004-t386	8	3	57000	1000	
-p004-t386	8	4	7.3		
-p004-t386	9	1	3057000	1000	
-p004-t386	9	2	17.7		
-p004-t386	9	3	2876000	1000	
-p004-t386	9	4	16.5		
-p004-t386	10	1	565000	1000	
-p004-t386	10	2	14.5		
-p004-t386	10	3	518000	1000	
-p004-t386	10	4	13.3		
-p004-t386	11	1	2492000	1000	
-p004-t386	11	2	18.7		
-p004-t386	11	3	2358000	1000	
-p004-t386	11	4	17.4		
-p004-t386	12	1	1174000	1000	
-p004-t386	12	2	32		
-p004-t386	12	3	1087000	1000	
-p004-t386	12	4	29.5		
-p004-t386	13	1	798000	1000	
-p004-t386	13	2	26.5		
-p004-t386	13	3	731000	1000	
-p004-t386	13	4	24.1		
+lieu	position	valeur	facteur	tags
+p004-t386	*			edition:2023 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
+p004-t386	*:1			exercice:2022 unite:logement
+p004-t386	*:2			calcul:part exercice:2022
+p004-t386	*:3			exercice:2023 unite:logement
+p004-t386	*:4			calcul:part exercice:2023
+p004-t386	0:*			usage-du-logement:residence-principale
+p004-t386	1:*			type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	2:*			type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	3:*			statut-d-occupation:locataire-du-parc-prive usage-du-logement:residence-principale
+p004-t386	4:*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	5:*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	6:*			statut-d-occupation:locataire-du-parc-social usage-du-logement:residence-principale
+p004-t386	7:*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	8:*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	9:*			statut-d-occupation:proprietaire-occupant usage-du-logement:residence-principale
+p004-t386	10:*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	11:*			statut-d-occupation:proprietaire-occupant type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	12:*			usage-du-logement:residence-secondaire
+p004-t386	13:*			usage-du-logement:logement-vacant
+p004-t386	0:1	5129000	1000	
+p004-t386	0:2	17.1		
+p004-t386	0:3	4751000	1000	
+p004-t386	0:4	15.7		
+p004-t386	1:1	2005000	1000	
+p004-t386	1:2	14.9		
+p004-t386	1:3	1800000	1000	
+p004-t386	1:4	13.4		
+p004-t386	2:1	3123000	1000	
+p004-t386	2:2	18.9		
+p004-t386	2:3	2951000	1000	
+p004-t386	2:4	17.5		
+p004-t386	3:1	1618000	1000	
+p004-t386	3:2	20.1		
+p004-t386	3:3	1494000	1000	
+p004-t386	3:4	18.5		
+p004-t386	4:1	1054000	1000	
+p004-t386	4:2	18.8		
+p004-t386	4:3	957000	1000	
+p004-t386	4:4	16.6		
+p004-t386	5:1	564000	1000	
+p004-t386	5:2	23.1		
+p004-t386	5:3	536000	1000	
+p004-t386	5:4	21.4		
+p004-t386	6:1	454000	1000	
+p004-t386	6:2	9.6		
+p004-t386	6:3	380000	1000	
+p004-t386	6:4	8.1		
+p004-t386	7:1	386000	1000	
+p004-t386	7:2	9.8		
+p004-t386	7:3	323000	1000	
+p004-t386	7:4	8.2		
+p004-t386	8:1	68000	1000	
+p004-t386	8:2	8.9		
+p004-t386	8:3	57000	1000	
+p004-t386	8:4	7.3		
+p004-t386	9:1	3057000	1000	
+p004-t386	9:2	17.7		
+p004-t386	9:3	2876000	1000	
+p004-t386	9:4	16.5		
+p004-t386	10:1	565000	1000	
+p004-t386	10:2	14.5		
+p004-t386	10:3	518000	1000	
+p004-t386	10:4	13.3		
+p004-t386	11:1	2492000	1000	
+p004-t386	11:2	18.7		
+p004-t386	11:3	2358000	1000	
+p004-t386	11:4	17.4		
+p004-t386	12:1	1174000	1000	
+p004-t386	12:2	32		
+p004-t386	12:3	1087000	1000	
+p004-t386	12:4	29.5		
+p004-t386	13:1	798000	1000	
+p004-t386	13:2	26.5		
+p004-t386	13:3	731000	1000	
+p004-t386	13:4	24.1		

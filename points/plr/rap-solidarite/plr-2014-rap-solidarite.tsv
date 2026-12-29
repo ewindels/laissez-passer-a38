@@ -1,8 +1,8 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p096-t596	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
-p096-t596	2	2	1.6		edition:2014 exercice:2012 publication:plr statut:realisation
-p096-t596	2	3	1.4		edition:2014 exercice:2013 publication:plr statut:realisation
-p096-t596	2	4	1.3		edition:2014 exercice:2014 publication:plf statut:prevision
-p096-t596	2	5	1.3		edition:2015 exercice:2014 publication:plf statut:prevision
-p096-t596	2	6	1.6		edition:2014 exercice:2014 publication:plr statut:realisation
-p096-t596	2	7	0.7		edition:2014 exercice:2015 publication:plf statut:objectif
+lieu	position	valeur	facteur	tags
+p096-t596	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-59-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
+p096-t596	2:2	1.6		edition:2014 exercice:2012 publication:plr statut:realisation
+p096-t596	2:3	1.4		edition:2014 exercice:2013 publication:plr statut:realisation
+p096-t596	2:4	1.3		edition:2014 exercice:2014 publication:plf statut:prevision
+p096-t596	2:5	1.3		edition:2015 exercice:2014 publication:plf statut:prevision
+p096-t596	2:6	1.6		edition:2014 exercice:2014 publication:plr statut:realisation
+p096-t596	2:7	0.7		edition:2014 exercice:2015 publication:plf statut:objectif

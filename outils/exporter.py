@@ -65,9 +65,8 @@ CREATE TABLE points (
     valeur REAL NOT NULL,
     tolerance REAL NOT NULL,
     doc TEXT NOT NULL,
-    bloc TEXT NOT NULL,
-    rangee INTEGER NOT NULL,
-    colonne INTEGER NOT NULL,
+    lieu TEXT NOT NULL,
+    position TEXT NOT NULL,
     brut TEXT NOT NULL,
     sens TEXT NOT NULL,
     rattachement TEXT NOT NULL
@@ -198,9 +197,8 @@ def exporter(sortie=DEFAUT, racine=RACINE):
                         p["valeur"],
                         p["tolerance"],
                         p["doc"],
-                        p["tableau"],
-                        p["rangee"],
-                        p["colonne"],
+                        p["lieu"],
+                        p["position"],
                         p["brut"],
                         json.dumps(p["sens"], ensure_ascii=False, separators=(",", ":")),
                         json.dumps(p["rattachement"], ensure_ascii=False, separators=(",", ":")),
@@ -213,7 +211,7 @@ def exporter(sortie=DEFAUT, racine=RACINE):
             n_points += len(pts)
 
         conn.executemany(
-            "INSERT INTO points VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", pt_rows
+            "INSERT INTO points VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)", pt_rows
         )
         conn.executemany("INSERT INTO point_tags VALUES (?, ?, ?, ?)", tag_rows)
 

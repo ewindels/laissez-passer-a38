@@ -1,210 +1,210 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p011-t054	*	*			grandeur:cout unite:euro
-p011-t054	*	2			etape:execution exercice:2017
-p011-t054	*	3			edition:2019 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
-p011-t054	*	5			edition:2019 exercice:2019 publication:plfss scenario:tendanciel statut:prevision
-p011-t054	0	*			administration:robss categorie-exoneration:allegements-generaux
-p011-t054	1	*			administration:robss dispositif:reduction-generale
-p011-t054	3	*			administration:asso-hors-robss dispositif:reduction-generale
-p011-t054	4	*			administration:robss dispositif:baisse-taux-allocations-familiales
-p011-t054	5	*			administration:robss dispositif:baisse-taux-maladie-travailleurs-independants
-p011-t054	6	*			administration:robss dispositif:baisse-taux-allocations-familiales-travailleurs-independants
-p011-t054	8	*			administration:robss categorie-exoneration:exonerations-ciblees-compensees
-p011-t054	10	*			administration:robss dispositif:deductions-heures-supplementaires
-p011-t054	11	*			administration:robss dispositif:apprentissage
-p011-t054	12	*			administration:robss dispositif:apprentissage-compense
-p011-t054	13	*			administration:robss dispositif:apprentissage-loi-1979
-p011-t054	14	*			administration:robss dispositif:apprentissage-loi-1987
-p011-t054	15	*			administration:robss dispositif:apprentissage-loi-1992
-p011-t054	19	*			administration:robss dispositif:contrat-de-professionnalisation
-p011-t054	20	*			administration:robss dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p011-t054	21	*			administration:robss dispositif:cumul-auto-entrepreneur-et-accre
-p011-t054	22	*			administration:asso-hors-robss dispositif:cumul-auto-entrepreneur-et-accre
-p011-t054	23	*			administration:robss dispositif:deduction-forfaitaire-service-a-la-personne
-p011-t054	24	*			administration:robss dispositif:correspondants-locaux-de-presse
-p011-t054	25	*			administration:robss dispositif:aide-a-domicile-particulier
-p011-t054	26	*			administration:robss dispositif:aide-a-domicile-association-ou-entreprise
-p011-t054	27	*			administration:robss dispositif:zfrr-zrr-employeurs
-p011-t054	28	*			administration:robss dispositif:zfrr-zrr-organismes-d-interet-general
-p011-t054	29	*			administration:robss dispositif:bassins-d-emploi-a-redynamiser
-p011-t054	30	*			administration:robss dispositif:zones-de-restructuration-de-la-defense
-p011-t054	31	*			administration:robss dispositif:structures-de-reinsertion
-p011-t054	32	*			administration:robss dispositif:volontariat-pour-l-insertion
-p011-t054	33	*			administration:robss dispositif:associations-intermediaires
-p011-t054	34	*			administration:robss dispositif:ateliers-et-chantiers-d-insertion
-p011-t054	36	*			administration:robss dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p011-t054	39	*			administration:robss dispositif:caedom
-p011-t054	40	*			administration:robss dispositif:lodeom
-p011-t054	41	*			administration:robss dispositif:travailleurs-independants-outre-mer
-p011-t054	42	*			administration:robss dispositif:deduction-forfaitaire-particuliers-employeurs-dom
-p011-t054	44	*			administration:robss dispositif:contribution-diffuseur-oeuvres-d-art
-p011-t054	46	*			administration:robss dispositif:entreprises-maritimes
-p011-t054	47	*			administration:robss dispositif:marins-salaries
-p011-t054	49	*			administration:robss dispositif:porteurs-de-presse
-p011-t054	51	*			administration:robss dispositif:jeunes-entreprises-innovantes
-p011-t054	52	*			administration:robss dispositif:jeunes-entreprises-universitaires
-p011-t054	54	*			administration:robss dispositif:zones-de-redynamisation-urbaine
-p011-t054	55	*			administration:robss dispositif:zones-franches-urbaines
-p011-t054	57	*			administration:robss dispositif:arbitres-sportifs
-p011-t054	0	2	30089000000	1000000	
-p011-t054	0	3	31623000000	1000000	
-p011-t054	0	5	56890000000	1000000	
-p011-t054	1	2	22890000000	1000000	
-p011-t054	1	3	23696000000	1000000	
-p011-t054	1	5	26826000000	1000000	
-p011-t054	3	2	572000000	1000000	
-p011-t054	3	3	592000000	1000000	
-p011-t054	3	5	7262000000	1000000	
-p011-t054	4	2	7046000000	1000000	
-p011-t054	4	3	7178000000	1000000	
-p011-t054	4	5	7491000000	1000000	
-p011-t054	5	2	33000000	1000000	
-p011-t054	5	3	31000000	1000000	
-p011-t054	5	5	32000000	1000000	
-p011-t054	6	2	121000000	1000000	
-p011-t054	6	3	718000000	1000000	
-p011-t054	6	5	363000000	1000000	
-p011-t054	7	5	22177000000	1000000	administration:robss dispositif:baisse-taux-maladie-6-points
-p011-t054	8	2	6615400000	1000000	
-p011-t054	8	3	6147200000	1000000	
-p011-t054	8	5	5894500000	1000000	
-p011-t054	10	2	521600000	1000000	
-p011-t054	10	3	540700000	1000000	
-p011-t054	10	5	568600000	1000000	
-p011-t054	11	2	927200000	1000000	
-p011-t054	11	3	982600000	1000000	
-p011-t054	12	2	200000	1000000	
-p011-t054	12	3	13700000	1000000	
-p011-t054	13	2	420200000	1000000	
-p011-t054	13	3	452000000	1000000	
-p011-t054	14	2	387300000	1000000	
-p011-t054	14	3	402700000	1000000	
-p011-t054	15	2	68900000	1000000	
-p011-t054	15	3	76600000	1000000	
-p011-t054	16	5	324400000	1000000	administration:robss dispositif:apprentissage
-p011-t054	17	5	265000000	1000000	administration:robss dispositif:apprentissage-exoneration-salariale-secteur-prive
-p011-t054	18	5	59400000	1000000	administration:robss dispositif:apprentissage-exoneration-patronale-secteur-public
-p011-t054	19	2	12600000	1000000	
-p011-t054	19	3	17800000	1000000	
-p011-t054	20	2	318200000	1000000	
-p011-t054	20	3	316700000	1000000	
-p011-t054	20	5	551000000	1000000	
-p011-t054	21	2	36300000	1000000	
-p011-t054	21	3	23400000	1000000	
-p011-t054	21	5	53400000	1000000	
-p011-t054	22	2	3300000	1000000	
-p011-t054	22	3	2800000	1000000	
-p011-t054	22	5	6500000	1000000	
-p011-t054	23	2	409500000	1000000	
-p011-t054	23	3	403400000	1000000	
-p011-t054	23	5	405400000	1000000	
-p011-t054	24	2	0	1000000	
-p011-t054	24	3	0	1000000	
-p011-t054	24	5	0	1000000	
-p011-t054	25	2	767700000	1000000	
-p011-t054	25	3	849400000	1000000	
-p011-t054	25	5	842600000	1000000	
-p011-t054	26	2	909600000	1000000	
-p011-t054	26	3	906300000	1000000	
-p011-t054	26	5	1073000000	1000000	
-p011-t054	27	2	10300000	1000000	
-p011-t054	27	3	22800000	1000000	
-p011-t054	27	5	25800000	1000000	
-p011-t054	28	2	90900000	1000000	
-p011-t054	28	3	87400000	1000000	
-p011-t054	28	5	79200000	1000000	
-p011-t054	29	2	16500000	1000000	
-p011-t054	29	3	17700000	1000000	
-p011-t054	29	5	19000000	1000000	
-p011-t054	30	2	1900000	1000000	
-p011-t054	30	3	1700000	1000000	
-p011-t054	30	5	2000000	1000000	
-p011-t054	31	2	11000000	1000000	
-p011-t054	31	3	12000000	1000000	
-p011-t054	31	5	12100000	1000000	
-p011-t054	32	2	0	1000000	
-p011-t054	32	3	0	1000000	
-p011-t054	32	5	0	1000000	
-p011-t054	33	2	81000000	1000000	
-p011-t054	33	3	81700000	1000000	
-p011-t054	34	2	119200000	1000000	
-p011-t054	34	3	125000000	1000000	
-p011-t054	34	5	19000000	1000000	
-p011-t054	36	2	404200000	1000000	
-p011-t054	36	3	409100000	1000000	
-p011-t054	37	2	615300000	1000000	administration:robss dispositif:baisse-cotisation-maladie-exploitants-agricoles
-p011-t054	39	2	4700000	1000000	
-p011-t054	39	3	1300000	1000000	
-p011-t054	39	5	500000	1000000	
-p011-t054	40	2	954600000	1000000	
-p011-t054	40	3	969300000	1000000	
-p011-t054	40	5	1184000000	1000000	
-p011-t054	41	2	117200000	1000000	
-p011-t054	41	3	86100000	1000000	
-p011-t054	41	5	86700000	1000000	
-p011-t054	42	2	18900000	1000000	
-p011-t054	42	3	19200000	1000000	
-p011-t054	42	5	19400000	1000000	
-p011-t054	44	2	2000000	1000000	
-p011-t054	44	3	2000000	1000000	
-p011-t054	44	5	2000000	1000000	
-p011-t054	46	2	11200000	1000000	
-p011-t054	46	3	10200000	1000000	
-p011-t054	46	5	10300000	1000000	
-p011-t054	47	2	40600000	1000000	
-p011-t054	47	3	41000000	1000000	
-p011-t054	47	5	41200000	1000000	
-p011-t054	49	2	15000000	1000000	
-p011-t054	49	3	14500000	1000000	
-p011-t054	49	5	14200000	1000000	
-p011-t054	51	2	195200000	1000000	
-p011-t054	51	3	201500000	1000000	
-p011-t054	51	5	272700000	1000000	
-p011-t054	52	2	800000	1000000	
-p011-t054	52	3	1100000	1000000	
-p011-t054	52	5	1000000	1000000	
-p011-t054	54	2	0	1000000	
-p011-t054	54	3	0	1000000	
-p011-t054	54	5	0	1000000	
-p011-t054	55	2	38600000	1000000	
-p011-t054	55	3	26300000	1000000	
-p011-t054	55	5	15700000	1000000	
-p011-t054	57	2	0	1000000	
-p011-t054	57	3	500000	1000000	
-p011-t054	57	5	500000	1000000	
-p012-t071	*	*			administration:robss grandeur:cout unite:euro
-p012-t071	*	2			etape:execution exercice:2017
-p012-t071	*	3			edition:2019 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
-p012-t071	*	5			edition:2019 exercice:2019 publication:plfss scenario:tendanciel statut:prevision
-p012-t071	0	*			categorie-exoneration:exonerations-non-compensees
-p012-t071	2	*			dispositif:apprentissage-part-vieillesse-non-compensee
-p012-t071	3	*			dispositif:stagiaires-en-milieu-professionnel
-p012-t071	4	*			dispositif:cui-cae-secteur-public
-p012-t071	5	*			dispositif:contrat-de-securisation-professionnelle
-p012-t071	6	*			dispositif:jeunes-chefs-d-exploitation-agricole
-p012-t071	0	2	1357500000	1000000	
-p012-t071	0	3	921600000	1000000	
-p012-t071	0	5	1116000000	1000000	
-p012-t071	1	5	631000000	1000000	dispositif:heures-supplementaires-part-salariale
-p012-t071	2	2	101900000	1000000	
-p012-t071	2	3	108100000	1000000	
-p012-t071	3	2	107700000	1000000	
-p012-t071	3	3	114000000	1000000	
-p012-t071	3	5	117400000	1000000	
-p012-t071	4	2	1049900000	1000000	
-p012-t071	4	3	612000000	1000000	
-p012-t071	4	5	290000000	1000000	
-p012-t071	5	2	67900000	1000000	
-p012-t071	5	3	58800000	1000000	
-p012-t071	5	5	50600000	1000000	
-p012-t071	6	2	30200000	1000000	
-p012-t071	6	3	28700000	1000000	
-p012-t071	6	5	27200000	1000000	
-p058-t270	*	*			dispositif:reduction-generale exercice:2017
-p058-t270	2	0	9800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
-p058-t270	3	0	1600000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
-p058-t270	4	0	22343000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
-p066-t224	*	*			dispositif:deductions-heures-supplementaires exercice:2017
-p066-t224	2	0	1638635		grandeur:beneficiaires statut:realisation unite:salarie
-p066-t224	3	0	614301		grandeur:beneficiaires statut:realisation unite:etablissement
-p066-t224	4	0	522000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+lieu	position	valeur	facteur	tags
+p011-t054	*			grandeur:cout unite:euro
+p011-t054	*:2			etape:execution exercice:2017
+p011-t054	*:3			edition:2019 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
+p011-t054	*:5			edition:2019 exercice:2019 publication:plfss scenario:tendanciel statut:prevision
+p011-t054	0:*			administration:robss categorie-exoneration:allegements-generaux
+p011-t054	1:*			administration:robss dispositif:reduction-generale
+p011-t054	3:*			administration:asso-hors-robss dispositif:reduction-generale
+p011-t054	4:*			administration:robss dispositif:baisse-taux-allocations-familiales
+p011-t054	5:*			administration:robss dispositif:baisse-taux-maladie-travailleurs-independants
+p011-t054	6:*			administration:robss dispositif:baisse-taux-allocations-familiales-travailleurs-independants
+p011-t054	8:*			administration:robss categorie-exoneration:exonerations-ciblees-compensees
+p011-t054	10:*			administration:robss dispositif:deductions-heures-supplementaires
+p011-t054	11:*			administration:robss dispositif:apprentissage
+p011-t054	12:*			administration:robss dispositif:apprentissage-compense
+p011-t054	13:*			administration:robss dispositif:apprentissage-loi-1979
+p011-t054	14:*			administration:robss dispositif:apprentissage-loi-1987
+p011-t054	15:*			administration:robss dispositif:apprentissage-loi-1992
+p011-t054	19:*			administration:robss dispositif:contrat-de-professionnalisation
+p011-t054	20:*			administration:robss dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p011-t054	21:*			administration:robss dispositif:cumul-auto-entrepreneur-et-accre
+p011-t054	22:*			administration:asso-hors-robss dispositif:cumul-auto-entrepreneur-et-accre
+p011-t054	23:*			administration:robss dispositif:deduction-forfaitaire-service-a-la-personne
+p011-t054	24:*			administration:robss dispositif:correspondants-locaux-de-presse
+p011-t054	25:*			administration:robss dispositif:aide-a-domicile-particulier
+p011-t054	26:*			administration:robss dispositif:aide-a-domicile-association-ou-entreprise
+p011-t054	27:*			administration:robss dispositif:zfrr-zrr-employeurs
+p011-t054	28:*			administration:robss dispositif:zfrr-zrr-organismes-d-interet-general
+p011-t054	29:*			administration:robss dispositif:bassins-d-emploi-a-redynamiser
+p011-t054	30:*			administration:robss dispositif:zones-de-restructuration-de-la-defense
+p011-t054	31:*			administration:robss dispositif:structures-de-reinsertion
+p011-t054	32:*			administration:robss dispositif:volontariat-pour-l-insertion
+p011-t054	33:*			administration:robss dispositif:associations-intermediaires
+p011-t054	34:*			administration:robss dispositif:ateliers-et-chantiers-d-insertion
+p011-t054	36:*			administration:robss dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p011-t054	39:*			administration:robss dispositif:caedom
+p011-t054	40:*			administration:robss dispositif:lodeom
+p011-t054	41:*			administration:robss dispositif:travailleurs-independants-outre-mer
+p011-t054	42:*			administration:robss dispositif:deduction-forfaitaire-particuliers-employeurs-dom
+p011-t054	44:*			administration:robss dispositif:contribution-diffuseur-oeuvres-d-art
+p011-t054	46:*			administration:robss dispositif:entreprises-maritimes
+p011-t054	47:*			administration:robss dispositif:marins-salaries
+p011-t054	49:*			administration:robss dispositif:porteurs-de-presse
+p011-t054	51:*			administration:robss dispositif:jeunes-entreprises-innovantes
+p011-t054	52:*			administration:robss dispositif:jeunes-entreprises-universitaires
+p011-t054	54:*			administration:robss dispositif:zones-de-redynamisation-urbaine
+p011-t054	55:*			administration:robss dispositif:zones-franches-urbaines
+p011-t054	57:*			administration:robss dispositif:arbitres-sportifs
+p011-t054	0:2	30089000000	1000000	
+p011-t054	0:3	31623000000	1000000	
+p011-t054	0:5	56890000000	1000000	
+p011-t054	1:2	22890000000	1000000	
+p011-t054	1:3	23696000000	1000000	
+p011-t054	1:5	26826000000	1000000	
+p011-t054	3:2	572000000	1000000	
+p011-t054	3:3	592000000	1000000	
+p011-t054	3:5	7262000000	1000000	
+p011-t054	4:2	7046000000	1000000	
+p011-t054	4:3	7178000000	1000000	
+p011-t054	4:5	7491000000	1000000	
+p011-t054	5:2	33000000	1000000	
+p011-t054	5:3	31000000	1000000	
+p011-t054	5:5	32000000	1000000	
+p011-t054	6:2	121000000	1000000	
+p011-t054	6:3	718000000	1000000	
+p011-t054	6:5	363000000	1000000	
+p011-t054	7:5	22177000000	1000000	administration:robss dispositif:baisse-taux-maladie-6-points
+p011-t054	8:2	6615400000	1000000	
+p011-t054	8:3	6147200000	1000000	
+p011-t054	8:5	5894500000	1000000	
+p011-t054	10:2	521600000	1000000	
+p011-t054	10:3	540700000	1000000	
+p011-t054	10:5	568600000	1000000	
+p011-t054	11:2	927200000	1000000	
+p011-t054	11:3	982600000	1000000	
+p011-t054	12:2	200000	1000000	
+p011-t054	12:3	13700000	1000000	
+p011-t054	13:2	420200000	1000000	
+p011-t054	13:3	452000000	1000000	
+p011-t054	14:2	387300000	1000000	
+p011-t054	14:3	402700000	1000000	
+p011-t054	15:2	68900000	1000000	
+p011-t054	15:3	76600000	1000000	
+p011-t054	16:5	324400000	1000000	administration:robss dispositif:apprentissage
+p011-t054	17:5	265000000	1000000	administration:robss dispositif:apprentissage-exoneration-salariale-secteur-prive
+p011-t054	18:5	59400000	1000000	administration:robss dispositif:apprentissage-exoneration-patronale-secteur-public
+p011-t054	19:2	12600000	1000000	
+p011-t054	19:3	17800000	1000000	
+p011-t054	20:2	318200000	1000000	
+p011-t054	20:3	316700000	1000000	
+p011-t054	20:5	551000000	1000000	
+p011-t054	21:2	36300000	1000000	
+p011-t054	21:3	23400000	1000000	
+p011-t054	21:5	53400000	1000000	
+p011-t054	22:2	3300000	1000000	
+p011-t054	22:3	2800000	1000000	
+p011-t054	22:5	6500000	1000000	
+p011-t054	23:2	409500000	1000000	
+p011-t054	23:3	403400000	1000000	
+p011-t054	23:5	405400000	1000000	
+p011-t054	24:2	0	1000000	
+p011-t054	24:3	0	1000000	
+p011-t054	24:5	0	1000000	
+p011-t054	25:2	767700000	1000000	
+p011-t054	25:3	849400000	1000000	
+p011-t054	25:5	842600000	1000000	
+p011-t054	26:2	909600000	1000000	
+p011-t054	26:3	906300000	1000000	
+p011-t054	26:5	1073000000	1000000	
+p011-t054	27:2	10300000	1000000	
+p011-t054	27:3	22800000	1000000	
+p011-t054	27:5	25800000	1000000	
+p011-t054	28:2	90900000	1000000	
+p011-t054	28:3	87400000	1000000	
+p011-t054	28:5	79200000	1000000	
+p011-t054	29:2	16500000	1000000	
+p011-t054	29:3	17700000	1000000	
+p011-t054	29:5	19000000	1000000	
+p011-t054	30:2	1900000	1000000	
+p011-t054	30:3	1700000	1000000	
+p011-t054	30:5	2000000	1000000	
+p011-t054	31:2	11000000	1000000	
+p011-t054	31:3	12000000	1000000	
+p011-t054	31:5	12100000	1000000	
+p011-t054	32:2	0	1000000	
+p011-t054	32:3	0	1000000	
+p011-t054	32:5	0	1000000	
+p011-t054	33:2	81000000	1000000	
+p011-t054	33:3	81700000	1000000	
+p011-t054	34:2	119200000	1000000	
+p011-t054	34:3	125000000	1000000	
+p011-t054	34:5	19000000	1000000	
+p011-t054	36:2	404200000	1000000	
+p011-t054	36:3	409100000	1000000	
+p011-t054	37:2	615300000	1000000	administration:robss dispositif:baisse-cotisation-maladie-exploitants-agricoles
+p011-t054	39:2	4700000	1000000	
+p011-t054	39:3	1300000	1000000	
+p011-t054	39:5	500000	1000000	
+p011-t054	40:2	954600000	1000000	
+p011-t054	40:3	969300000	1000000	
+p011-t054	40:5	1184000000	1000000	
+p011-t054	41:2	117200000	1000000	
+p011-t054	41:3	86100000	1000000	
+p011-t054	41:5	86700000	1000000	
+p011-t054	42:2	18900000	1000000	
+p011-t054	42:3	19200000	1000000	
+p011-t054	42:5	19400000	1000000	
+p011-t054	44:2	2000000	1000000	
+p011-t054	44:3	2000000	1000000	
+p011-t054	44:5	2000000	1000000	
+p011-t054	46:2	11200000	1000000	
+p011-t054	46:3	10200000	1000000	
+p011-t054	46:5	10300000	1000000	
+p011-t054	47:2	40600000	1000000	
+p011-t054	47:3	41000000	1000000	
+p011-t054	47:5	41200000	1000000	
+p011-t054	49:2	15000000	1000000	
+p011-t054	49:3	14500000	1000000	
+p011-t054	49:5	14200000	1000000	
+p011-t054	51:2	195200000	1000000	
+p011-t054	51:3	201500000	1000000	
+p011-t054	51:5	272700000	1000000	
+p011-t054	52:2	800000	1000000	
+p011-t054	52:3	1100000	1000000	
+p011-t054	52:5	1000000	1000000	
+p011-t054	54:2	0	1000000	
+p011-t054	54:3	0	1000000	
+p011-t054	54:5	0	1000000	
+p011-t054	55:2	38600000	1000000	
+p011-t054	55:3	26300000	1000000	
+p011-t054	55:5	15700000	1000000	
+p011-t054	57:2	0	1000000	
+p011-t054	57:3	500000	1000000	
+p011-t054	57:5	500000	1000000	
+p012-t071	*			administration:robss grandeur:cout unite:euro
+p012-t071	*:2			etape:execution exercice:2017
+p012-t071	*:3			edition:2019 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
+p012-t071	*:5			edition:2019 exercice:2019 publication:plfss scenario:tendanciel statut:prevision
+p012-t071	0:*			categorie-exoneration:exonerations-non-compensees
+p012-t071	2:*			dispositif:apprentissage-part-vieillesse-non-compensee
+p012-t071	3:*			dispositif:stagiaires-en-milieu-professionnel
+p012-t071	4:*			dispositif:cui-cae-secteur-public
+p012-t071	5:*			dispositif:contrat-de-securisation-professionnelle
+p012-t071	6:*			dispositif:jeunes-chefs-d-exploitation-agricole
+p012-t071	0:2	1357500000	1000000	
+p012-t071	0:3	921600000	1000000	
+p012-t071	0:5	1116000000	1000000	
+p012-t071	1:5	631000000	1000000	dispositif:heures-supplementaires-part-salariale
+p012-t071	2:2	101900000	1000000	
+p012-t071	2:3	108100000	1000000	
+p012-t071	3:2	107700000	1000000	
+p012-t071	3:3	114000000	1000000	
+p012-t071	3:5	117400000	1000000	
+p012-t071	4:2	1049900000	1000000	
+p012-t071	4:3	612000000	1000000	
+p012-t071	4:5	290000000	1000000	
+p012-t071	5:2	67900000	1000000	
+p012-t071	5:3	58800000	1000000	
+p012-t071	5:5	50600000	1000000	
+p012-t071	6:2	30200000	1000000	
+p012-t071	6:3	28700000	1000000	
+p012-t071	6:5	27200000	1000000	
+p058-t270	*			dispositif:reduction-generale exercice:2017
+p058-t270	2	9800000	1000000	grandeur:beneficiaires statut:realisation unite:salarie
+p058-t270	3	1600000	1000000	grandeur:beneficiaires statut:realisation unite:etablissement
+p058-t270	4	22343000000	1000000	administration:robss etape:execution grandeur:cout unite:euro
+p066-t224	*			dispositif:deductions-heures-supplementaires exercice:2017
+p066-t224	2	1638635		grandeur:beneficiaires statut:realisation unite:salarie
+p066-t224	3	614301		grandeur:beneficiaires statut:realisation unite:etablissement
+p066-t224	4	522000000	1000000	administration:robss etape:execution grandeur:cout unite:euro

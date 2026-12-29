@@ -1,228 +1,228 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p019-t292	*	*			administration:antai grandeur:effectifs unite:etpt
-p019-t292	0	1	56		exercice:2020
-p019-t292	0	2	58		exercice:2021
-p019-t292	0	3	63		exercice:2022
-p019-t292	0	4	70		exercice:2023
-p019-t292	0	5	77		exercice:2024
-p019-t292	0	6	78		exercice:2025
-p020-t136	*	*			administration:antai grandeur:depense unite:euro
-p020-t136	*	1			exercice:2020
-p020-t136	*	2			exercice:2021
-p020-t136	*	3			exercice:2022
-p020-t136	*	4			exercice:2023
-p020-t136	*	5			exercice:2024
-p020-t136	*	6			exercice:2025
-p020-t136	0	*			poste:personnel
-p020-t136	1	*			poste:fonctionnement-et-intervention
-p020-t136	2	*			poste:investissement
-p020-t136	0	1	4100000	1000000	
-p020-t136	0	2	4700000	1000000	
-p020-t136	0	3	5200000	1000000	
-p020-t136	0	4	6100000	1000000	
-p020-t136	0	5	6800000	1000000	
-p020-t136	0	6	7800000	1000000	
-p020-t136	1	1	75600000	1000000	
-p020-t136	1	2	91300000	1000000	
-p020-t136	1	3	99100000	1000000	
-p020-t136	1	4	120800000	1000000	
-p020-t136	1	5	115500000	1000000	
-p020-t136	1	6	122000000	1000000	
-p020-t136	2	1	9900000	1000000	
-p020-t136	2	2	38500000	1000000	
-p020-t136	2	3	19300000	1000000	
-p020-t136	2	4	21700000	1000000	
-p020-t136	2	5	26100000	1000000	
-p020-t136	2	6	41100000	1000000	
-p020-t136	3	1	89600000	1000000	
-p020-t136	3	2	134500000	1000000	
-p020-t136	3	3	123600000	1000000	
-p020-t136	3	4	148600000	1000000	
-p020-t136	3	5	148400000	1000000	
-p020-t136	3	6	170900000	1000000	
-p038-t136	*	*			calcul:evolution grandeur:poursuites periode:2017-2023
-p038-t136	*	2			dispositif:hors-amende-forfaitaire-delictuelle
-p038-t136	0	*			infraction:usage-de-stupefiants
-p038-t136	1	*			infraction:vente-a-la-sauvette
-p038-t136	2	*			infraction:conduite-sans-assurance
-p038-t136	3	*			infraction:vol-simple
-p038-t136	4	*			infraction:conduite-sans-permis
-p038-t136	0	1	159		
-p038-t136	0	2	-58		
-p038-t136	1	1	155		
-p038-t136	1	2	-15		
-p038-t136	2	1	425		
-p038-t136	2	2	-41		
-p038-t136	3	1	-11		
-p038-t136	3	2	-29		
-p038-t136	4	1	54		
-p038-t136	4	2	-44		
-p041-t258	*	*			unite:euro
-p041-t258	*	1			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
-p041-t258	*	2			calcul:moyenne grandeur:amende-prononcee
-p041-t258	*	3			grandeur:amende-encourue
-p041-t258	0	*			infraction:transport-d-arme-de-categorie-d
-p041-t258	1	*			infraction:port-d-arme-de-categorie-d
-p041-t258	2	*			infraction:usage-de-stupefiants
-p041-t258	3	*			infraction:vente-a-la-sauvette
-p041-t258	4	*			infraction:conduite-sans-assurance
-p041-t258	5	*			infraction:vol-simple
-p041-t258	6	*			infraction:conduite-sans-permis
-p041-t258	7	*			infraction:occupation-d-espaces-communs-d-immeuble
-p041-t258	8	*			infraction:fumigenes-dans-une-enceinte-sportive
-p041-t258	0	1	500		
-p041-t258	0	2	318		
-p041-t258	0	3	15000		
-p041-t258	1	1	500		
-p041-t258	1	2	289		
-p041-t258	1	3	15000		
-p041-t258	2	1	200		
-p041-t258	2	2	435		
-p041-t258	2	3	3750		
-p041-t258	3	1	300		
-p041-t258	3	2	343		
-p041-t258	3	3	3750		
-p041-t258	4	1	750		
-p041-t258	4	2	383		
-p041-t258	4	3	3750		
-p041-t258	5	1	300		
-p041-t258	5	2	383		
-p041-t258	5	3	45000		
-p041-t258	6	1	800		
-p041-t258	6	2	394		
-p041-t258	6	3	15000		
-p041-t258	7	1	200		
-p041-t258	7	2	200		
-p041-t258	7	3	3750		
-p041-t258	8	1	500		
-p041-t258	8	3	15000		
-p099-t177	*	*			exercice:2026 unite:euro
-p099-t177	*	2			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-minoree
-p099-t177	*	3			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
-p099-t177	*	4			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-majoree
-p099-t177	*	5			grandeur:amende-encourue
-p099-t177	0	*			infraction:conduite-sans-permis
-p099-t177	1	*			infraction:conduite-avec-un-permis-d-une-autre-categorie
-p099-t177	2	*			infraction:conduite-sans-assurance
-p099-t177	3	*			infraction:usage-de-stupefiants
-p099-t177	4	*			infraction:occupation-d-espaces-communs-d-immeuble
-p099-t177	5	*			infraction:vol-simple
-p099-t177	6	*			infraction:vente-a-la-sauvette
-p099-t177	7	*			infraction:fumigenes-dans-une-enceinte-sportive
-p099-t177	8	*			infraction:boisson-alcoolisee-dans-une-enceinte-sportive
-p099-t177	9	*			infraction:entree-sur-une-aire-de-jeu
-p099-t177	10	*			infraction:entrave-a-la-circulation
-p099-t177	11	*			infraction:exercice-illegal-de-l-activite-de-taxi
-p099-t177	12	*			infraction:prise-en-charge-d-un-client-sans-reservation
-p099-t177	13	*			infraction:exploitation-de-vtc-sans-inscription-au-registre
-p099-t177	14	*			infraction:installation-sur-le-terrain-d-autrui
-p099-t177	15	*			infraction:depot-illegal-de-dechets
-p099-t177	16	*			infraction:port-ou-transport-d-arme-de-categorie-d
-p099-t177	17	*			infraction:vente-a-la-sauvette-aggravee
-p099-t177	18	*			infraction:outrage-sexiste-aggrave
-p099-t177	19	*			infraction:vente-d-alcool-aux-mineurs
-p099-t177	20	*			infraction:filouterie
-p099-t177	21	*			infraction:inscriptions-sur-les-facades
-p099-t177	22	*			infraction:intrusion-dans-un-etablissement-scolaire
-p099-t177	23	*			infraction:acquisition-de-chien-de-premiere-categorie
-p099-t177	24	*			infraction:cession-de-chien-de-premiere-categorie
-p099-t177	25	*			infraction:detention-de-chien-non-sterilise
-p099-t177	26	*			infraction:detention-sans-permis-de-chien-dangereux
-p099-t177	27	*			infraction:dressage-de-chien-au-mordant
-p099-t177	28	*			infraction:dressage-de-chien-au-mordant-sans-certificat
-p099-t177	29	*			infraction:importation-de-chien-d-attaque
-p099-t177	0	2	640		
-p099-t177	0	3	800		
-p099-t177	0	4	1600		
-p099-t177	1	2	640		
-p099-t177	1	3	800		
-p099-t177	1	4	1600		
-p099-t177	2	2	400		
-p099-t177	2	3	500		
-p099-t177	2	4	1000		
-p099-t177	2	5	3750		
-p099-t177	3	2	150		
-p099-t177	3	3	200		
-p099-t177	3	4	450		
-p099-t177	4	2	150		
-p099-t177	4	3	200		
-p099-t177	4	4	450		
-p099-t177	5	2	250		
-p099-t177	5	3	300		
-p099-t177	5	4	600		
-p099-t177	6	2	250		
-p099-t177	6	3	300		
-p099-t177	6	4	600		
-p099-t177	7	2	400		
-p099-t177	7	3	500		
-p099-t177	7	4	1000		
-p099-t177	8	2	400		
-p099-t177	8	3	500		
-p099-t177	8	4	1000		
-p099-t177	9	2	400		
-p099-t177	9	3	500		
-p099-t177	9	4	1000		
-p099-t177	10	2	640		
-p099-t177	10	3	800		
-p099-t177	10	4	1600		
-p099-t177	11	2	400		
-p099-t177	11	3	500		
-p099-t177	11	4	1000		
-p099-t177	12	2	400		
-p099-t177	12	3	500		
-p099-t177	12	4	1000		
-p099-t177	13	2	400		
-p099-t177	13	3	500		
-p099-t177	13	4	1000		
-p099-t177	14	2	400		
-p099-t177	14	3	500		
-p099-t177	14	4	1000		
-p099-t177	15	2	1000		
-p099-t177	15	3	1500		
-p099-t177	15	4	2500		
-p099-t177	16	2	400		
-p099-t177	16	3	500		
-p099-t177	16	4	1000		
-p099-t177	17	2	400		
-p099-t177	17	3	500		
-p099-t177	17	4	1000		
-p099-t177	18	2	250		
-p099-t177	18	3	300		
-p099-t177	18	4	600		
-p099-t177	18	5	3750		
-p099-t177	19	2	250		
-p099-t177	19	3	300		
-p099-t177	19	4	600		
-p099-t177	19	5	7500		
-p099-t177	20	2	250		
-p099-t177	20	3	300		
-p099-t177	20	4	600		
-p099-t177	21	2	150		
-p099-t177	21	3	200		
-p099-t177	21	4	450		
-p099-t177	21	5	3750		
-p099-t177	22	2	400		
-p099-t177	22	3	500		
-p099-t177	22	4	1000		
-p099-t177	23	2	250		
-p099-t177	23	3	300		
-p099-t177	23	4	600		
-p099-t177	24	2	250		
-p099-t177	24	3	300		
-p099-t177	24	4	600		
-p099-t177	25	2	250		
-p099-t177	25	3	300		
-p099-t177	25	4	600		
-p099-t177	26	2	250		
-p099-t177	26	3	300		
-p099-t177	26	4	600		
-p099-t177	27	2	250		
-p099-t177	27	3	300		
-p099-t177	27	4	600		
-p099-t177	28	2	250		
-p099-t177	28	3	300		
-p099-t177	28	4	600		
-p099-t177	29	2	250		
-p099-t177	29	3	300		
-p099-t177	29	4	600		
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p019-t292	*			administration:antai grandeur:effectifs unite:etpt
+p019-t292	0:1	56		exercice:2020
+p019-t292	0:2	58		exercice:2021
+p019-t292	0:3	63		exercice:2022
+p019-t292	0:4	70		exercice:2023
+p019-t292	0:5	77		exercice:2024
+p019-t292	0:6	78		exercice:2025
+p020-t136	*			administration:antai grandeur:depense unite:euro
+p020-t136	*:1			exercice:2020
+p020-t136	*:2			exercice:2021
+p020-t136	*:3			exercice:2022
+p020-t136	*:4			exercice:2023
+p020-t136	*:5			exercice:2024
+p020-t136	*:6			exercice:2025
+p020-t136	0:*			poste:personnel
+p020-t136	1:*			poste:fonctionnement-et-intervention
+p020-t136	2:*			poste:investissement
+p020-t136	0:1	4100000	1000000	
+p020-t136	0:2	4700000	1000000	
+p020-t136	0:3	5200000	1000000	
+p020-t136	0:4	6100000	1000000	
+p020-t136	0:5	6800000	1000000	
+p020-t136	0:6	7800000	1000000	
+p020-t136	1:1	75600000	1000000	
+p020-t136	1:2	91300000	1000000	
+p020-t136	1:3	99100000	1000000	
+p020-t136	1:4	120800000	1000000	
+p020-t136	1:5	115500000	1000000	
+p020-t136	1:6	122000000	1000000	
+p020-t136	2:1	9900000	1000000	
+p020-t136	2:2	38500000	1000000	
+p020-t136	2:3	19300000	1000000	
+p020-t136	2:4	21700000	1000000	
+p020-t136	2:5	26100000	1000000	
+p020-t136	2:6	41100000	1000000	
+p020-t136	3:1	89600000	1000000	
+p020-t136	3:2	134500000	1000000	
+p020-t136	3:3	123600000	1000000	
+p020-t136	3:4	148600000	1000000	
+p020-t136	3:5	148400000	1000000	
+p020-t136	3:6	170900000	1000000	
+p038-t136	*			calcul:evolution grandeur:poursuites periode:2017-2023
+p038-t136	*:2			dispositif:hors-amende-forfaitaire-delictuelle
+p038-t136	0:*			infraction:usage-de-stupefiants
+p038-t136	1:*			infraction:vente-a-la-sauvette
+p038-t136	2:*			infraction:conduite-sans-assurance
+p038-t136	3:*			infraction:vol-simple
+p038-t136	4:*			infraction:conduite-sans-permis
+p038-t136	0:1	159		
+p038-t136	0:2	-58		
+p038-t136	1:1	155		
+p038-t136	1:2	-15		
+p038-t136	2:1	425		
+p038-t136	2:2	-41		
+p038-t136	3:1	-11		
+p038-t136	3:2	-29		
+p038-t136	4:1	54		
+p038-t136	4:2	-44		
+p041-t258	*			unite:euro
+p041-t258	*:1			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
+p041-t258	*:2			calcul:moyenne grandeur:amende-prononcee
+p041-t258	*:3			grandeur:amende-encourue
+p041-t258	0:*			infraction:transport-d-arme-de-categorie-d
+p041-t258	1:*			infraction:port-d-arme-de-categorie-d
+p041-t258	2:*			infraction:usage-de-stupefiants
+p041-t258	3:*			infraction:vente-a-la-sauvette
+p041-t258	4:*			infraction:conduite-sans-assurance
+p041-t258	5:*			infraction:vol-simple
+p041-t258	6:*			infraction:conduite-sans-permis
+p041-t258	7:*			infraction:occupation-d-espaces-communs-d-immeuble
+p041-t258	8:*			infraction:fumigenes-dans-une-enceinte-sportive
+p041-t258	0:1	500		
+p041-t258	0:2	318		
+p041-t258	0:3	15000		
+p041-t258	1:1	500		
+p041-t258	1:2	289		
+p041-t258	1:3	15000		
+p041-t258	2:1	200		
+p041-t258	2:2	435		
+p041-t258	2:3	3750		
+p041-t258	3:1	300		
+p041-t258	3:2	343		
+p041-t258	3:3	3750		
+p041-t258	4:1	750		
+p041-t258	4:2	383		
+p041-t258	4:3	3750		
+p041-t258	5:1	300		
+p041-t258	5:2	383		
+p041-t258	5:3	45000		
+p041-t258	6:1	800		
+p041-t258	6:2	394		
+p041-t258	6:3	15000		
+p041-t258	7:1	200		
+p041-t258	7:2	200		
+p041-t258	7:3	3750		
+p041-t258	8:1	500		
+p041-t258	8:3	15000		
+p099-t177	*			exercice:2026 unite:euro
+p099-t177	*:2			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-minoree
+p099-t177	*:3			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
+p099-t177	*:4			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-majoree
+p099-t177	*:5			grandeur:amende-encourue
+p099-t177	0:*			infraction:conduite-sans-permis
+p099-t177	1:*			infraction:conduite-avec-un-permis-d-une-autre-categorie
+p099-t177	2:*			infraction:conduite-sans-assurance
+p099-t177	3:*			infraction:usage-de-stupefiants
+p099-t177	4:*			infraction:occupation-d-espaces-communs-d-immeuble
+p099-t177	5:*			infraction:vol-simple
+p099-t177	6:*			infraction:vente-a-la-sauvette
+p099-t177	7:*			infraction:fumigenes-dans-une-enceinte-sportive
+p099-t177	8:*			infraction:boisson-alcoolisee-dans-une-enceinte-sportive
+p099-t177	9:*			infraction:entree-sur-une-aire-de-jeu
+p099-t177	10:*			infraction:entrave-a-la-circulation
+p099-t177	11:*			infraction:exercice-illegal-de-l-activite-de-taxi
+p099-t177	12:*			infraction:prise-en-charge-d-un-client-sans-reservation
+p099-t177	13:*			infraction:exploitation-de-vtc-sans-inscription-au-registre
+p099-t177	14:*			infraction:installation-sur-le-terrain-d-autrui
+p099-t177	15:*			infraction:depot-illegal-de-dechets
+p099-t177	16:*			infraction:port-ou-transport-d-arme-de-categorie-d
+p099-t177	17:*			infraction:vente-a-la-sauvette-aggravee
+p099-t177	18:*			infraction:outrage-sexiste-aggrave
+p099-t177	19:*			infraction:vente-d-alcool-aux-mineurs
+p099-t177	20:*			infraction:filouterie
+p099-t177	21:*			infraction:inscriptions-sur-les-facades
+p099-t177	22:*			infraction:intrusion-dans-un-etablissement-scolaire
+p099-t177	23:*			infraction:acquisition-de-chien-de-premiere-categorie
+p099-t177	24:*			infraction:cession-de-chien-de-premiere-categorie
+p099-t177	25:*			infraction:detention-de-chien-non-sterilise
+p099-t177	26:*			infraction:detention-sans-permis-de-chien-dangereux
+p099-t177	27:*			infraction:dressage-de-chien-au-mordant
+p099-t177	28:*			infraction:dressage-de-chien-au-mordant-sans-certificat
+p099-t177	29:*			infraction:importation-de-chien-d-attaque
+p099-t177	0:2	640		
+p099-t177	0:3	800		
+p099-t177	0:4	1600		
+p099-t177	1:2	640		
+p099-t177	1:3	800		
+p099-t177	1:4	1600		
+p099-t177	2:2	400		
+p099-t177	2:3	500		
+p099-t177	2:4	1000		
+p099-t177	2:5	3750		
+p099-t177	3:2	150		
+p099-t177	3:3	200		
+p099-t177	3:4	450		
+p099-t177	4:2	150		
+p099-t177	4:3	200		
+p099-t177	4:4	450		
+p099-t177	5:2	250		
+p099-t177	5:3	300		
+p099-t177	5:4	600		
+p099-t177	6:2	250		
+p099-t177	6:3	300		
+p099-t177	6:4	600		
+p099-t177	7:2	400		
+p099-t177	7:3	500		
+p099-t177	7:4	1000		
+p099-t177	8:2	400		
+p099-t177	8:3	500		
+p099-t177	8:4	1000		
+p099-t177	9:2	400		
+p099-t177	9:3	500		
+p099-t177	9:4	1000		
+p099-t177	10:2	640		
+p099-t177	10:3	800		
+p099-t177	10:4	1600		
+p099-t177	11:2	400		
+p099-t177	11:3	500		
+p099-t177	11:4	1000		
+p099-t177	12:2	400		
+p099-t177	12:3	500		
+p099-t177	12:4	1000		
+p099-t177	13:2	400		
+p099-t177	13:3	500		
+p099-t177	13:4	1000		
+p099-t177	14:2	400		
+p099-t177	14:3	500		
+p099-t177	14:4	1000		
+p099-t177	15:2	1000		
+p099-t177	15:3	1500		
+p099-t177	15:4	2500		
+p099-t177	16:2	400		
+p099-t177	16:3	500		
+p099-t177	16:4	1000		
+p099-t177	17:2	400		
+p099-t177	17:3	500		
+p099-t177	17:4	1000		
+p099-t177	18:2	250		
+p099-t177	18:3	300		
+p099-t177	18:4	600		
+p099-t177	18:5	3750		
+p099-t177	19:2	250		
+p099-t177	19:3	300		
+p099-t177	19:4	600		
+p099-t177	19:5	7500		
+p099-t177	20:2	250		
+p099-t177	20:3	300		
+p099-t177	20:4	600		
+p099-t177	21:2	150		
+p099-t177	21:3	200		
+p099-t177	21:4	450		
+p099-t177	21:5	3750		
+p099-t177	22:2	400		
+p099-t177	22:3	500		
+p099-t177	22:4	1000		
+p099-t177	23:2	250		
+p099-t177	23:3	300		
+p099-t177	23:4	600		
+p099-t177	24:2	250		
+p099-t177	24:3	300		
+p099-t177	24:4	600		
+p099-t177	25:2	250		
+p099-t177	25:3	300		
+p099-t177	25:4	600		
+p099-t177	26:2	250		
+p099-t177	26:3	300		
+p099-t177	26:4	600		
+p099-t177	27:2	250		
+p099-t177	27:3	300		
+p099-t177	27:4	600		
+p099-t177	28:2	250		
+p099-t177	28:3	300		
+p099-t177	28:4	600		
+p099-t177	29:2	250		
+p099-t177	29:3	300		
+p099-t177	29:4	600		

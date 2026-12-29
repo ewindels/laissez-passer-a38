@@ -1,173 +1,173 @@
-tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p120-t113	*	*			periode:2019-2020
-p120-t113	*	1			dispositif:cpf-avant-mon-compte-formation
-p120-t113	*	2			dispositif:mon-compte-formation
-p120-t113	*	3			dispositif:cpf-avant-mon-compte-formation situation:non-inscrits-a-france-travail
-p120-t113	*	4			dispositif:mon-compte-formation situation:non-inscrits-a-france-travail
-p120-t113	*	5			dispositif:cpf-avant-mon-compte-formation situation:inscrits-a-france-travail
-p120-t113	*	6			dispositif:mon-compte-formation situation:inscrits-a-france-travail
-p120-t113	0	*			grandeur:entrees-en-formation unite:nombre
-p120-t113	2	*			calcul:part grandeur:beneficiaires sexe:femmes
-p120-t113	3	*			calcul:part grandeur:beneficiaires sexe:hommes
-p120-t113	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires
-p120-t113	6	*			age:25-39 calcul:part grandeur:beneficiaires
-p120-t113	7	*			age:40-49 calcul:part grandeur:beneficiaires
-p120-t113	8	*			age:50-et-plus calcul:part grandeur:beneficiaires
-p120-t113	10	*			calcul:part diplome:sans-diplome-ou-bepc grandeur:beneficiaires
-p120-t113	11	*			calcul:part diplome:prequalification grandeur:beneficiaires
-p120-t113	12	*			calcul:part diplome:niveau-3 grandeur:beneficiaires
-p120-t113	13	*			calcul:part diplome:niveau-4 grandeur:beneficiaires
-p120-t113	14	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
-p120-t113	15	*			calcul:part diplome:non-renseigne grandeur:beneficiaires
-p120-t113	17	*			calcul:part categorie-sociale:employes grandeur:beneficiaires
-p120-t113	18	*			calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires
-p120-t113	19	*			calcul:part categorie-sociale:ouvriers grandeur:beneficiaires
-p120-t113	20	*			calcul:part categorie-sociale:professions-intermediaires grandeur:beneficiaires
-p120-t113	0	1	539382		
-p120-t113	0	2	1059249		
-p120-t113	0	3	346828		
-p120-t113	0	4	681171		
-p120-t113	0	5	192554		
-p120-t113	0	6	378078		
-p120-t113	2	1	45.3		
-p120-t113	2	2	49.4		
-p120-t113	2	3	47.3		
-p120-t113	2	4	51.1		
-p120-t113	2	5	41.7		
-p120-t113	2	6	46.2		
-p120-t113	3	1	54.7		
-p120-t113	3	2	50.6		
-p120-t113	3	3	52.7		
-p120-t113	3	4	48.9		
-p120-t113	3	5	58.3		
-p120-t113	3	6	53.8		
-p120-t113	5	1	5.6		
-p120-t113	5	2	6.3		
-p120-t113	5	3	3.5		
-p120-t113	5	4	5		
-p120-t113	5	5	9.2		
-p120-t113	5	6	8.7		
-p120-t113	6	1	45.6		
-p120-t113	6	2	47.2		
-p120-t113	6	3	44.2		
-p120-t113	6	4	44.7		
-p120-t113	6	5	48.2		
-p120-t113	6	6	51.8		
-p120-t113	7	1	29.2		
-p120-t113	7	2	26.5		
-p120-t113	7	3	31.4		
-p120-t113	7	4	28.1		
-p120-t113	7	5	25.2		
-p120-t113	7	6	23.5		
-p120-t113	8	1	19.6		
-p120-t113	8	2	20		
-p120-t113	8	3	20.9		
-p120-t113	8	4	22.2		
-p120-t113	8	5	17.4		
-p120-t113	8	6	16.1		
-p120-t113	10	1	0.3		
-p120-t113	10	2	0.4		
-p120-t113	10	3	0.4		
-p120-t113	10	4	0.4		
-p120-t113	10	5	0		
-p120-t113	10	6	0.4		
-p120-t113	11	1	7.4		
-p120-t113	11	2	18		
-p120-t113	11	3	7.6		
-p120-t113	11	4	17.3		
-p120-t113	11	5	7		
-p120-t113	11	6	19.2		
-p120-t113	12	1	20.7		
-p120-t113	12	2	20.9		
-p120-t113	12	3	17.7		
-p120-t113	12	4	18.8		
-p120-t113	12	5	26		
-p120-t113	12	6	24.8		
-p120-t113	13	1	18.4		
-p120-t113	13	2	21.4		
-p120-t113	13	3	17.4		
-p120-t113	13	4	20.6		
-p120-t113	13	5	20.2		
-p120-t113	13	6	22.8		
-p120-t113	14	1	36.9		
-p120-t113	14	2	39.3		
-p120-t113	14	3	42.3		
-p120-t113	14	4	43		
-p120-t113	14	5	27.2		
-p120-t113	14	6	32.8		
-p120-t113	15	1	16.4		
-p120-t113	15	2	0		
-p120-t113	15	3	14.6		
-p120-t113	15	5	19.5		
-p120-t113	17	1	40.6		
-p120-t113	17	2	63.1		
-p120-t113	17	3	40.6		
-p120-t113	17	4	64.2		
-p120-t113	18	1	24.9		
-p120-t113	18	2	19.9		
-p120-t113	18	3	25		
-p120-t113	18	4	21		
-p120-t113	19	1	18.6		
-p120-t113	19	2	10.3		
-p120-t113	19	3	18.6		
-p120-t113	19	4	8.7		
-p120-t113	20	1	15.9		
-p120-t113	20	2	6.7		
-p120-t113	20	3	15.8		
-p120-t113	20	4	6.1		
-p155-t134	*	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail
-p155-t134	*	1			exercice:2015 unite:nombre
-p155-t134	*	2			calcul:part exercice:2015
-p155-t134	*	3			exercice:2016 unite:nombre
-p155-t134	*	4			calcul:part exercice:2016
-p155-t134	*	5			exercice:2017 unite:nombre
-p155-t134	*	6			calcul:part exercice:2017
-p155-t134	*	7			exercice:2018 unite:nombre
-p155-t134	*	8			calcul:part exercice:2018
-p155-t134	*	9			exercice:2019 unite:nombre
-p155-t134	*	10			calcul:part exercice:2019
-p155-t134	*	11			exercice:2020 unite:nombre
-p155-t134	*	12			calcul:part exercice:2020
-p155-t134	6	*			financeur:france-travail
-p155-t134	8	*			financeur:conseils-regionaux
-p155-t134	10	*			dispositif:cpf-autonome
-p155-t134	13	*			dispositif:formations-hors-cpf-autonome
-p155-t134	6	1	242203		
-p155-t134	6	2	47		
-p155-t134	6	3	525136		
-p155-t134	6	4	59		
-p155-t134	6	5	366298		
-p155-t134	6	6	52		
-p155-t134	6	7	386539		
-p155-t134	6	8	53		
-p155-t134	6	9	487565		
-p155-t134	6	10	58		
-p155-t134	6	11	325032		
-p155-t134	6	12	34		
-p155-t134	8	1	138643		
-p155-t134	8	2	27		
-p155-t134	8	3	276119		
-p155-t134	8	4	31		
-p155-t134	8	5	256617		
-p155-t134	8	6	36		
-p155-t134	8	7	264051		
-p155-t134	8	8	36		
-p155-t134	8	9	295546		
-p155-t134	8	10	35		
-p155-t134	8	11	260678		
-p155-t134	8	12	28		
-p155-t134	10	11	314709		
-p155-t134	10	12	33		
-p155-t134	12	1	518796		
-p155-t134	12	3	889537		
-p155-t134	12	5	704072		
-p155-t134	12	7	725000		
-p155-t134	12	9	846127		
-p155-t134	12	11	946428		
-p155-t134	13	1	518796		
-p155-t134	13	3	889537		
-p155-t134	13	5	704072		
-p155-t134	13	7	725000		
-p155-t134	13	9	846127		
-p155-t134	13	11	631719		
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p120-t113	*			periode:2019-2020
+p120-t113	*:1			dispositif:cpf-avant-mon-compte-formation
+p120-t113	*:2			dispositif:mon-compte-formation
+p120-t113	*:3			dispositif:cpf-avant-mon-compte-formation situation:non-inscrits-a-france-travail
+p120-t113	*:4			dispositif:mon-compte-formation situation:non-inscrits-a-france-travail
+p120-t113	*:5			dispositif:cpf-avant-mon-compte-formation situation:inscrits-a-france-travail
+p120-t113	*:6			dispositif:mon-compte-formation situation:inscrits-a-france-travail
+p120-t113	0:*			grandeur:entrees-en-formation unite:nombre
+p120-t113	2:*			calcul:part grandeur:beneficiaires sexe:femmes
+p120-t113	3:*			calcul:part grandeur:beneficiaires sexe:hommes
+p120-t113	5:*			age:moins-de-25 calcul:part grandeur:beneficiaires
+p120-t113	6:*			age:25-39 calcul:part grandeur:beneficiaires
+p120-t113	7:*			age:40-49 calcul:part grandeur:beneficiaires
+p120-t113	8:*			age:50-et-plus calcul:part grandeur:beneficiaires
+p120-t113	10:*			calcul:part diplome:sans-diplome-ou-bepc grandeur:beneficiaires
+p120-t113	11:*			calcul:part diplome:prequalification grandeur:beneficiaires
+p120-t113	12:*			calcul:part diplome:niveau-3 grandeur:beneficiaires
+p120-t113	13:*			calcul:part diplome:niveau-4 grandeur:beneficiaires
+p120-t113	14:*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
+p120-t113	15:*			calcul:part diplome:non-renseigne grandeur:beneficiaires
+p120-t113	17:*			calcul:part categorie-sociale:employes grandeur:beneficiaires
+p120-t113	18:*			calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires
+p120-t113	19:*			calcul:part categorie-sociale:ouvriers grandeur:beneficiaires
+p120-t113	20:*			calcul:part categorie-sociale:professions-intermediaires grandeur:beneficiaires
+p120-t113	0:1	539382		
+p120-t113	0:2	1059249		
+p120-t113	0:3	346828		
+p120-t113	0:4	681171		
+p120-t113	0:5	192554		
+p120-t113	0:6	378078		
+p120-t113	2:1	45.3		
+p120-t113	2:2	49.4		
+p120-t113	2:3	47.3		
+p120-t113	2:4	51.1		
+p120-t113	2:5	41.7		
+p120-t113	2:6	46.2		
+p120-t113	3:1	54.7		
+p120-t113	3:2	50.6		
+p120-t113	3:3	52.7		
+p120-t113	3:4	48.9		
+p120-t113	3:5	58.3		
+p120-t113	3:6	53.8		
+p120-t113	5:1	5.6		
+p120-t113	5:2	6.3		
+p120-t113	5:3	3.5		
+p120-t113	5:4	5		
+p120-t113	5:5	9.2		
+p120-t113	5:6	8.7		
+p120-t113	6:1	45.6		
+p120-t113	6:2	47.2		
+p120-t113	6:3	44.2		
+p120-t113	6:4	44.7		
+p120-t113	6:5	48.2		
+p120-t113	6:6	51.8		
+p120-t113	7:1	29.2		
+p120-t113	7:2	26.5		
+p120-t113	7:3	31.4		
+p120-t113	7:4	28.1		
+p120-t113	7:5	25.2		
+p120-t113	7:6	23.5		
+p120-t113	8:1	19.6		
+p120-t113	8:2	20		
+p120-t113	8:3	20.9		
+p120-t113	8:4	22.2		
+p120-t113	8:5	17.4		
+p120-t113	8:6	16.1		
+p120-t113	10:1	0.3		
+p120-t113	10:2	0.4		
+p120-t113	10:3	0.4		
+p120-t113	10:4	0.4		
+p120-t113	10:5	0		
+p120-t113	10:6	0.4		
+p120-t113	11:1	7.4		
+p120-t113	11:2	18		
+p120-t113	11:3	7.6		
+p120-t113	11:4	17.3		
+p120-t113	11:5	7		
+p120-t113	11:6	19.2		
+p120-t113	12:1	20.7		
+p120-t113	12:2	20.9		
+p120-t113	12:3	17.7		
+p120-t113	12:4	18.8		
+p120-t113	12:5	26		
+p120-t113	12:6	24.8		
+p120-t113	13:1	18.4		
+p120-t113	13:2	21.4		
+p120-t113	13:3	17.4		
+p120-t113	13:4	20.6		
+p120-t113	13:5	20.2		
+p120-t113	13:6	22.8		
+p120-t113	14:1	36.9		
+p120-t113	14:2	39.3		
+p120-t113	14:3	42.3		
+p120-t113	14:4	43		
+p120-t113	14:5	27.2		
+p120-t113	14:6	32.8		
+p120-t113	15:1	16.4		
+p120-t113	15:2	0		
+p120-t113	15:3	14.6		
+p120-t113	15:5	19.5		
+p120-t113	17:1	40.6		
+p120-t113	17:2	63.1		
+p120-t113	17:3	40.6		
+p120-t113	17:4	64.2		
+p120-t113	18:1	24.9		
+p120-t113	18:2	19.9		
+p120-t113	18:3	25		
+p120-t113	18:4	21		
+p120-t113	19:1	18.6		
+p120-t113	19:2	10.3		
+p120-t113	19:3	18.6		
+p120-t113	19:4	8.7		
+p120-t113	20:1	15.9		
+p120-t113	20:2	6.7		
+p120-t113	20:3	15.8		
+p120-t113	20:4	6.1		
+p155-t134	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail
+p155-t134	*:1			exercice:2015 unite:nombre
+p155-t134	*:2			calcul:part exercice:2015
+p155-t134	*:3			exercice:2016 unite:nombre
+p155-t134	*:4			calcul:part exercice:2016
+p155-t134	*:5			exercice:2017 unite:nombre
+p155-t134	*:6			calcul:part exercice:2017
+p155-t134	*:7			exercice:2018 unite:nombre
+p155-t134	*:8			calcul:part exercice:2018
+p155-t134	*:9			exercice:2019 unite:nombre
+p155-t134	*:10			calcul:part exercice:2019
+p155-t134	*:11			exercice:2020 unite:nombre
+p155-t134	*:12			calcul:part exercice:2020
+p155-t134	6:*			financeur:france-travail
+p155-t134	8:*			financeur:conseils-regionaux
+p155-t134	10:*			dispositif:cpf-autonome
+p155-t134	13:*			dispositif:formations-hors-cpf-autonome
+p155-t134	6:1	242203		
+p155-t134	6:2	47		
+p155-t134	6:3	525136		
+p155-t134	6:4	59		
+p155-t134	6:5	366298		
+p155-t134	6:6	52		
+p155-t134	6:7	386539		
+p155-t134	6:8	53		
+p155-t134	6:9	487565		
+p155-t134	6:10	58		
+p155-t134	6:11	325032		
+p155-t134	6:12	34		
+p155-t134	8:1	138643		
+p155-t134	8:2	27		
+p155-t134	8:3	276119		
+p155-t134	8:4	31		
+p155-t134	8:5	256617		
+p155-t134	8:6	36		
+p155-t134	8:7	264051		
+p155-t134	8:8	36		
+p155-t134	8:9	295546		
+p155-t134	8:10	35		
+p155-t134	8:11	260678		
+p155-t134	8:12	28		
+p155-t134	10:11	314709		
+p155-t134	10:12	33		
+p155-t134	12:1	518796		
+p155-t134	12:3	889537		
+p155-t134	12:5	704072		
+p155-t134	12:7	725000		
+p155-t134	12:9	846127		
+p155-t134	12:11	946428		
+p155-t134	13:1	518796		
+p155-t134	13:3	889537		
+p155-t134	13:5	704072		
+p155-t134	13:7	725000		
+p155-t134	13:9	846127		
+p155-t134	13:11	631719		

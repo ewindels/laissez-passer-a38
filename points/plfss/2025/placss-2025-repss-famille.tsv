@@ -1,26 +1,26 @@
-tableau	rangee	colonne	valeur	facteur	tags
-p090-t533	*	*			exercice:2021 prestation:rsa statut:realisation territoire:france-metropolitaine
-p090-t533	*	1			scenario:estimation-basse
-p090-t533	*	2			scenario:estimation-haute
-p090-t533	*	3			scenario:estimation-basse
-p090-t533	*	4			scenario:estimation-haute
-p090-t533	0	*			population:foyers-eligibles
-p090-t533	1	*			population:foyers-recourants
-p090-t533	2	*			population:foyers-non-recourants
-p090-t533	3	*			unite:pourcentage
-p090-t533	0	1	1683000	1000	grandeur:foyers unite:foyer
-p090-t533	0	2	1505000	1000	grandeur:foyers unite:foyer
-p090-t533	0	3	2145000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p090-t533	0	4	1981000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p090-t533	1	1	1122000	1000	grandeur:foyers unite:foyer
-p090-t533	1	2	944000	1000	grandeur:foyers unite:foyer
-p090-t533	1	3	1519000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p090-t533	1	4	1355000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p090-t533	2	1	561000	1000	grandeur:foyers unite:foyer
-p090-t533	2	2	561000	1000	grandeur:foyers unite:foyer
-p090-t533	2	3	626000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p090-t533	2	4	626000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p090-t533	3	1	33		grandeur:taux-de-non-recours
-p090-t533	3	2	37		grandeur:taux-de-non-recours
-p090-t533	3	3	29		grandeur:taux-de-non-recours-en-montant
-p090-t533	3	4	32		grandeur:taux-de-non-recours-en-montant
+lieu	position	valeur	facteur	tags
+p090-t533	*			exercice:2021 prestation:rsa statut:realisation territoire:france-metropolitaine
+p090-t533	*:1			scenario:estimation-basse
+p090-t533	*:2			scenario:estimation-haute
+p090-t533	*:3			scenario:estimation-basse
+p090-t533	*:4			scenario:estimation-haute
+p090-t533	0:*			population:foyers-eligibles
+p090-t533	1:*			population:foyers-recourants
+p090-t533	2:*			population:foyers-non-recourants
+p090-t533	3:*			unite:pourcentage
+p090-t533	0:1	1683000	1000	grandeur:foyers unite:foyer
+p090-t533	0:2	1505000	1000	grandeur:foyers unite:foyer
+p090-t533	0:3	2145000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p090-t533	0:4	1981000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p090-t533	1:1	1122000	1000	grandeur:foyers unite:foyer
+p090-t533	1:2	944000	1000	grandeur:foyers unite:foyer
+p090-t533	1:3	1519000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p090-t533	1:4	1355000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p090-t533	2:1	561000	1000	grandeur:foyers unite:foyer
+p090-t533	2:2	561000	1000	grandeur:foyers unite:foyer
+p090-t533	2:3	626000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p090-t533	2:4	626000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
+p090-t533	3:1	33		grandeur:taux-de-non-recours
+p090-t533	3:2	37		grandeur:taux-de-non-recours
+p090-t533	3:3	29		grandeur:taux-de-non-recours-en-montant
+p090-t533	3:4	32		grandeur:taux-de-non-recours-en-montant
