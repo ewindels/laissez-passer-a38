@@ -1,0 +1,37 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p091-t254	*	*			grandeur:cout unite:euro
+p091-t254	*	1			exercice:1999 statut:realisation
+p091-t254	*	2			exercice:2000 statut:realisation
+p091-t254	*	3			exercice:2001 statut:realisation
+p091-t254	*	4			exercice:2002 statut:realisation
+p091-t254	*	5			exercice:2003
+p091-t254	0	*			dispositif:reduction-bas-salaires-et-exonerations-d-allocations-familiales edition:2004 publication:rapport scenario:sans-les-35-heures
+p091-t254	1	*			dispositif:reduction-temps-de-travail-robien
+p091-t254	2	*			categorie-exoneration:allegements-generaux edition:2004 publication:rapport scenario:sans-les-35-heures
+p091-t254	3	*			categorie-exoneration:allegements-generaux
+p091-t254	4	*			dispositif:passage-aux-35-heures edition:2004 methode:estimation-contrefactuelle publication:rapport scenario:cout-total-des-allegements-generaux
+p091-t254	0	1	6300000000	1000000000	
+p091-t254	0	2	6600000000	1000000000	
+p091-t254	0	3	6900000000	1000000000	
+p091-t254	0	4	7200000000	1000000000	
+p091-t254	0	5	7300000000	1000000000	
+p091-t254	1	1	600000000	1000000000	
+p091-t254	1	2	600000000	1000000000	
+p091-t254	1	3	500000000	1000000000	
+p091-t254	1	4	500000000	1000000000	
+p091-t254	1	5	500000000	1000000000	
+p091-t254	2	1	6900000000	1000000000	
+p091-t254	2	2	7200000000	1000000000	
+p091-t254	2	3	7400000000	1000000000	
+p091-t254	2	4	7700000000	1000000000	
+p091-t254	2	5	7900000000	1000000000	
+p091-t254	3	1	7400000000	1000000000	
+p091-t254	3	2	12200000000	1000000000	
+p091-t254	3	3	14400000000	1000000000	
+p091-t254	3	4	15400000000	1000000000	
+p091-t254	3	5	15900000000	1000000000	
+p091-t254	4	1	500000000	1000000000	
+p091-t254	4	2	5000000000	1000000000	
+p091-t254	4	3	7000000000	1000000000	
+p091-t254	4	4	7700000000	1000000000	
+p091-t254	4	5	8000000000	1000000000	

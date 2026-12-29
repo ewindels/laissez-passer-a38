@@ -2432,9 +2432,9 @@ généraux (et dont le rendement avait été estimé à environ 2 milliards d’
 - **Source** : Réponse de la direction du Budget à une question de la rapporteure
 <!-- /tableau -->
 
-<!-- tableau id=p109-t395 pages=109 -->
-- **Titre** : « Si l’on compare le scenario de référence au coût effectif, tel que retracé chaque année en PLFSS, des allègements généraux (AG), les résultats seraient les suivants :
+« Si l’on compare le scenario de référence au coût effectif, tel que retracé chaque année en PLFSS, des allègements généraux (AG), les résultats seraient les suivants :
 
+<!-- tableau id=p109-t395 pages=109 -->
 | en Md€ | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Scénario de référence sans 35 heures (1) | 8,2 | 8,3 | 8,2 | 8,5 | 8,9 | 9,2 | 9,1 | 9,3 | 9,6 | 9,8 | 9,9 |
