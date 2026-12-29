@@ -163,7 +163,7 @@ valeurs:
   zones-franches-urbaines:
     nom: "Création d'emplois en zones franches urbaines (ZFU)"
     motifs:
-    - ^creation d emplois en zones franches urbaines\b
+    - ^creation d emplois? en zones franches urbaines\b
     - ^zones franches urbaines\b
   arbitres-sportifs:
     nom: "Arbitres sportifs"
@@ -222,7 +222,7 @@ valeurs:
   reduction-temps-de-travail-robien:
     nom: "Réduction pour l'aménagement et la réduction conventionnelle du temps de travail (loi de Robien)"
     motifs:
-    - ^reduction des cotisations patronales en faveur de l amenagement et de la reduction conventionnelle du temps de travail\b
+    - ^reduction des cotisations (patronales )?en faveur de l amenagement et de la reduction (conventionnelle )?du temps de travail\b
   exoneration-allocations-familiales-regimes-speciaux:
     nom: "Exonération des cotisations d'allocations familiales, régimes spéciaux (« exo AF »)"
     motifs:
