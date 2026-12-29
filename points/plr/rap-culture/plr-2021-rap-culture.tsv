@@ -1050,6 +1050,15 @@ p312-t258	11	4	645927174		programme:p361
 p312-t258	11	5	0		
 p312-t258	11	6	651952264		programme:p361
 p312-t258	11	7	651952264		programme:p361
+p327-t625	*	*			action:p361-02 dispositif:pass-culture exercice:2021 programme:p361 titre:t6
+p327-t625	*	1			etape:lfi grandeur:ae
+p327-t625	*	2			etape:lfi grandeur:cp
+p327-t625	*	3			etape:execution grandeur:ae
+p327-t625	*	4			etape:execution grandeur:cp
+p327-t625	7	1	59000000		
+p327-t625	7	2	59000000		
+p327-t625	7	3	93549973		
+p327-t625	7	4	93549973		
 p412-t263	*	*			exercice:2021 grandeur:ae
 p412-t263	*	2			titre:t2
 p412-t263	*	3			titre:t3

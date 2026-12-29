@@ -1,0 +1,11 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p061-t124	*	*			budget:budget-general dispositif:pass-culture unite:euro
+p061-t124	*	1			etape:lfi exercice:2025 grandeur:ae maquette:2026
+p061-t124	*	2			etape:lfi exercice:2025 grandeur:cp maquette:2026
+p061-t124	*	3			etape:plf exercice:2026 grandeur:ae
+p061-t124	*	4			etape:plf exercice:2026 grandeur:cp
+p061-t124	111	*			titre:t6
+p061-t124	111	1	0	1000	
+p061-t124	111	2	0	1000	
+p061-t124	111	3	189297000	1000	
+p061-t124	111	4	189297000	1000	

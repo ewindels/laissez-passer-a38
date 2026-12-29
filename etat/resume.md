@@ -4,7 +4,7 @@
 
 ## Points
 
-- 565787 points dans 998 documents ; 414280 valeurs distinctes, dont 108177 imprimées plus d'une fois.
+- 565959 points dans 1000 documents ; 414403 valeurs distinctes, dont 108226 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
@@ -16,7 +16,7 @@
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
 | `cascade-de-niveaux` | 487 | 0 | 263 |
-| `cellules-indiscernables` | 50 | 0 | 26 |
+| `cellules-indiscernables` | 51 | 0 | 27 |
 | `chevron-seul` | 15868 | 0 | 2148 |
 | `contradiction` | 103 | 2 | 89 |
 | `couverture-en-titres` | 2675 | 0 | 2675 |
@@ -26,7 +26,7 @@
 | `hors-vocabulaire` | 141 | 0 | 30 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
-| `montant-en-double` | 1156 | 0 | 547 |
+| `montant-en-double` | 1155 | 0 | 547 |
 | `montant-illisible` | 673 | 0 | 199 |
 | `nombres-isoles` | 9165 | 0 | 1324 |
 | `note-en-double-page` | 426 | 0 | 282 |

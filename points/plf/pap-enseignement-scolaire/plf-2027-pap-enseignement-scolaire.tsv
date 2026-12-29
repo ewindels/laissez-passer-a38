@@ -1315,6 +1315,20 @@ p141-t296	*	*			budget:budget-general grandeur:restes-a-payer programme:p230 uni
 p141-t296	0	0	28379466		edition:2025 exercice:2025 publication:plr statut:realisation
 p141-t296	0	1	0		edition:2027 exercice:2025 publication:plf statut:realisation
 p141-t296	0	4	19557725		edition:2027 exercice:2026 publication:plf statut:prevision
+p161-t199	*	*			budget:budget-general dispositif:pass-culture programme:p230 unite:euro
+p161-t199	*	1			etape:lfi exercice:2026 grandeur:ae maquette:2027
+p161-t199	*	2			etape:lfi exercice:2026 grandeur:cp maquette:2027
+p161-t199	*	3			etape:plf exercice:2027 grandeur:ae
+p161-t199	*	4			etape:plf exercice:2027 grandeur:cp
+p161-t199	1	*			titre:t6
+p161-t199	0	1	61797025		
+p161-t199	0	2	61797025		
+p161-t199	0	3	55266057		
+p161-t199	0	4	55266057		
+p161-t199	1	1	61797025		
+p161-t199	1	2	61797025		
+p161-t199	1	3	55266057		
+p161-t199	1	4	55266057		
 p168-t611	*	*			point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
 p168-t611	*	2			edition:2027 exercice:2024 statut:realisation
 p168-t611	*	3			edition:2027 exercice:2025 statut:realisation

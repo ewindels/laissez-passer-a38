@@ -1260,3 +1260,12 @@ p288-t272	13	4	1152783084
 p288-t272	13	5	650091504		
 p288-t272	13	6	504887702		
 p288-t272	13	7	1154979206		
+p309-t406	*	*			action:p224-02 dispositif:pass-culture exercice:2020 programme:p224 titre:t6
+p309-t406	*	1			etape:lfi grandeur:ae
+p309-t406	*	2			etape:lfi grandeur:cp
+p309-t406	*	3			etape:execution grandeur:ae
+p309-t406	*	4			etape:execution grandeur:cp
+p309-t406	5	1	39000000		
+p309-t406	5	2	39000000		
+p309-t406	5	3	24710000		
+p309-t406	5	4	24710000		

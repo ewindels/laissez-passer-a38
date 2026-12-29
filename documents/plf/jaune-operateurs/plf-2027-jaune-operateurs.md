@@ -23473,12 +23473,15 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
-| Personnel dont contributions employeur au CAS pensions | 15 551 | Subventions de l'Etat | 169 873 |
-|  |  | - subventions pour charges de service public |  |
+| Personnel | 15 551 | Subventions de l'Etat | 169 873 |
+| dont contributions employeur au CAS pensions |  | - subventions pour charges de service public |  |
 |  |  | - crédits d'intervention (transfert) | 169 873 |
 | Fonctionnement autre que les charges de personnel | 11 051 | Fiscalité affectée |  |
 | Intervention (le cas échéant) | 195 770 | Autres subventions | 94 |
-| Opérations d'ordre (incluses dans fonctionnement et/ou intervention) dont dotations aux amortissements et provisions dont valeur nette comptable des éléments d'actifs cédés |  | Autres produits dont reprises aux amortissements et provisions dont produits de cession d’éléments d’actif dont quote-part reprise au résultat des financements rattachés à des actifs | 4 080 4 080 |
+| Opérations d'ordre (incluses dans fonctionnement et/ou intervention) |  | Autres produits | 4 080 |
+| dont dotations aux amortissements et provisions |  | dont reprises aux amortissements et provisions | 4 080 |
+| dont valeur nette comptable des éléments d'actifs cédés |  | dont produits de cession d’éléments d’actif |  |
+|  |  | dont quote-part reprise au résultat des financements rattachés à des actifs |  |
 | Total des charges | 222 372 | Total des produits | 174 048 |
 | Résultat : bénéfice |  | Résultat : perte | 48 325 |
 | Total : équilibre du CR | 222 372 | Total : équilibre du CR | 222 372 |
@@ -23498,7 +23501,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 |  |  | Financement de l'actif par les tiers autres que l'Etat |  |
 |  |  | Autres ressources |  |
 | Remboursement des dettes financières |  | Augmentation des dettes financières |  |
-| Total Augmentation du fonds de roulement | 52 405 | Total des ressources Diminution du fonds de roulement | 52 405 |
+| Total | 52 405 | Total des ressources |  |
+| Augmentation du fonds de roulement |  | Diminution du fonds de roulement | 52 405 |
 <!-- /tableau -->
 
 #### DEPENSES PAR DESTINATION
