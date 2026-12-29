@@ -1,9 +1,11 @@
 cle: population
-sens: le public cible que compte ou que concerne la valeur (éligibilité, recours, santé ou statut de droit), hors axes démographiques dédiés (`sexe`, `age`, `diplome`, `categorie-sociale`, `composition-familiale`, `revenu`)
+sens: le public cible que compte ou que concerne la valeur (éligibilité, recours, santé, statut juridique ou groupe de bénéficiaires), hors axes démographiques dédiés (`sexe`, `age`, `diplome`, `categorie-sociale`, `composition-familiale`, `revenu`) et hors modalités de parcours (`situation`)
 absent: toute la population concernée
 valeurs:
   femmes-enceintes:
     nom: Femmes enceintes
+    implique:
+      sexe: femmes
   beneficiaires-de-l-aide-medicale-d-etat:
     nom: Bénéficiaires de l'aide médicale d'État
   titulaires-d-une-pension-militaire-d-invalidite:
@@ -45,13 +47,11 @@ valeurs:
     nom: "Boursiers du supérieur"
   personnes-handicapees:
     nom: "Personnes handicapées"
-  bacheliers-generaux-s:
-    nom: "Bacheliers généraux S"
-  bacheliers-generaux-es:
-    nom: "Bacheliers généraux ES"
-  bacheliers-generaux-l:
-    nom: "Bacheliers généraux L"
-  bacheliers-technologiques:
-    nom: "Bacheliers technologiques"
-  bacheliers-professionnels:
-    nom: "Bacheliers professionnels"
+  salaries:
+    nom: "Salariés"
+  entreprises:
+    nom: "Entreprises"
+  10-pour-cent-les-plus-aides:
+    nom: "Les 10 % les plus aidés"
+  20-pour-cent-les-plus-aides:
+    nom: "Les 20 % les plus aidés"

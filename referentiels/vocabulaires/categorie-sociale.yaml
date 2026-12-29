@@ -1,5 +1,5 @@
 cle: categorie-sociale
-sens: la catégorie socioprofessionnelle, le métier ou le statut d'emploi des personnes
+sens: la catégorie socioprofessionnelle (PCS), le métier ou le statut d'emploi des personnes (jamais de quantiles d'aide ou de revenu, qui vont dans `population` ou `revenu`)
 absent: toutes les catégories socioprofessionnelles
 valeurs:
   agriculteurs-exploitants:
@@ -32,14 +32,6 @@ valeurs:
     nom: Médecins généralistes libéraux
   medecins-non-generalistes:
     nom: Médecins non généralistes
-  10-pour-cent-des-medecins-les-plus-aides:
-    nom: Les 10 % des médecins les plus aidés
-  20-pour-cent-des-medecins-les-plus-aides:
-    nom: Les 20 % des médecins les plus aidés
-  20-pour-cent-des-medecins-les-plus-aides-generalistes:
-    nom: Généralistes parmi les 20 % des médecins les plus aidés
-  20-pour-cent-des-medecins-les-plus-aides-specialistes:
-    nom: Spécialistes parmi les 20 % des médecins les plus aidés
   metiers-de-l-action-sociale:
     nom: Métiers de l'action sociale
   metiers-de-l-administration:
