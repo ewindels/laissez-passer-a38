@@ -4580,7 +4580,7 @@ Consommations sur le titre 4 : 2 923
 | + |  | Consommation 2011 | 2 704 940 | 42 |  |  |  |  | 2 704 982 |
 | › 01-14 | Systèmes d’information et de communication | Prévision LFI 2011 | 534 014 695 | 63 085 000 | 88 154 000 |  |  | 685 253 695 | 685 343 695 |
 | + |  | Consommation 2011 | 515 435 260 | 126 621 505 | 19 151 375 | -914 |  |  | 661 207 226 |
-| › 01-15 | Soutien - autres programmes |  | 3 227 246 | 4 242 |  |  |  |  | 3 231 488 |
+| › 01-15 | Soutien - autres programmes | Consommation 2011 | 3 227 246 | 4 242 |  |  |  |  | 3 231 488 |
 | 02 | Préparation des forces terrestres | Prévision LFI 2011 | 6 926 520 319 | 1 284 918 000 | 155 522 000 | 5 729 000 |  | 8 372 689 319 | 8 388 236 209 |
 | + |  | Consommation 2011 | 7 160 509 789 | 1 474 934 536 | 68 449 020 | 10 083 153 | 57 |  | 8 713 976 555 |
 | › 02-20 | Commandement - forces terrestres | Prévision LFI 2011 | 481 522 508 | 32 562 570 |  | 1 000 |  | 514 086 078 | 514 390 358 |
@@ -4607,7 +4607,7 @@ Consommations sur le titre 4 : 2 923
 | + |  | Consommation 2011 | 107 366 177 | 321 030 344 | 16 657 690 |  |  |  | 445 054 211 |
 | › 02-34 | Autres soutiens des forces terrestres | Prévision LFI 2011 | 24 209 266 | 18 855 185 | 109 251 000 | 5 728 000 |  | 158 043 451 | 169 376 858 |
 | + |  | Consommation 2011 | 427 120 554 | 94 203 816 | 27 946 261 | 8 101 946 |  |  | 557 372 577 |
-| › 02-35 | Plan de relance - Soutien terrestre |  |  | -133 618 |  |  |  |  | -133 618 |
+| › 02-35 | Plan de relance - Soutien terrestre | Consommation 2011 |  | -133 618 |  |  |  |  | -133 618 |
 | 03 | Préparation des forces navales | Prévision LFI 2011 | 2 492 177 398 | 1 696 426 000 | 34 411 000 | 5 000 |  | 4 223 019 398 | 4 235 274 848 |
 | + |  | Consommation 2011 | 2 611 757 950 | 1 681 286 757 | 168 854 634 | 17 434 | 3 438 |  | 4 461 953 487 |
 | › 03-40 | Commandement - forces navales | Prévision LFI 2011 | 145 081 941 | 126 715 000 |  | 5 000 |  | 271 801 941 | 278 694 161 |
@@ -4634,8 +4634,8 @@ Consommations sur le titre 4 : 2 923
 | + |  | Consommation 2011 | 16 738 796 | 2 559 720 | 1 276 960 | 14 434 |  |  | 20 589 910 |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2011 | 381 999 619 | 153 015 000 | 20 932 000 |  |  | 555 946 619 | 557 526 619 |
 | + |  | Consommation 2011 | 501 270 461 | 178 418 719 | 21 220 246 |  | 3 438 |  | 700 946 138 |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -1 303 363 | 543 |  |  |  |  | -1 302 820 |
-| › 03-56 | Plan de relance - Soutien marine |  |  | 1 805 625 |  |  |  |  | 1 805 625 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2011 | -1 303 363 | 543 |  |  |  |  | -1 302 820 |
+| › 03-56 | Plan de relance - Soutien marine | Consommation 2011 |  | 1 805 625 |  |  |  |  | 1 805 625 |
 | 04 | Préparation des forces aériennes | Prévision LFI 2011 | 2 874 722 443 | 2 009 632 000 | 82 224 000 |  |  | 4 966 578 443 | 4 991 902 919 |
 | + |  | Consommation 2011 | 2 891 768 327 | 1 978 524 512 | 42 500 922 | 2 112 810 |  |  | 4 914 907 074 |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2011 | 39 518 761 | 14 910 000 |  |  |  | 54 428 761 | 54 656 761 |
@@ -4660,10 +4660,10 @@ Consommations sur le titre 4 : 2 923
 | + |  | Consommation 2011 | 1 015 589 971 | 139 428 757 | 22 747 757 | 14 434 |  |  | 1 177 780 919 |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2011 |  | 90 012 000 |  |  |  | 90 012 000 | 110 710 476 |
 | + |  | Consommation 2011 | 679 520 | 63 277 342 | 102 256 |  |  |  | 64 059 118 |
-| › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) |  | 3 806 875 | 1 520 845 |  |  |  |  | 5 327 720 |
+| › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) | Consommation 2011 | 3 806 875 | 1 520 845 |  |  |  |  | 5 327 720 |
 | › 04-76 | Activités de préparation et de mise en service des capacités opérationnelles des forces aériennes | Prévision LFI 2011 | 5 691 713 |  |  |  |  | 5 691 713 | 5 691 713 |
 | + |  | Consommation 2011 | 11 803 218 | 9 864 |  |  |  |  | 11 813 082 |
-| › 04-77 | Plan de relance - Soutien air |  |  | 904 039 |  |  |  |  | 904 039 |
+| › 04-77 | Plan de relance - Soutien air | Consommation 2011 |  | 904 039 |  |  |  |  | 904 039 |
 | 05 | Logistique et soutien interarmées | Prévision LFI 2011 | 1 766 900 516 | 1 007 322 000 | 48 136 000 | 292 000 |  | 2 822 650 516 | 3 319 115 516 |
 | + |  | Consommation 2011 | 1 940 294 634 | 1 128 924 426 | 129 903 141 | 303 972 |  |  | 3 199 427 948 |
 | › 05-80 | Fonction santé | Prévision LFI 2011 | 742 370 330 | 217 333 000 | 32 426 000 | 292 000 |  | 992 421 330 | 1 473 081 330 |
@@ -4709,7 +4709,7 @@ Consommations sur le titre 4 : 35 552
 | + |  | Consommation 2011 | 2 704 940 | 42 |  |  |  |  | 2 704 982 |
 | › 01-14 | Systèmes d’information et de communication | Prévision LFI 2011 | 534 014 695 | 51 804 000 | 85 200 000 |  |  | 671 018 695 | 671 108 695 |
 | + |  | Consommation 2011 | 515 435 260 | 120 406 114 | 27 026 903 | 7 591 |  |  | 662 875 868 |
-| › 01-15 | Soutien - autres programmes |  | 3 227 246 | 4 242 |  |  |  |  | 3 231 488 |
+| › 01-15 | Soutien - autres programmes | Consommation 2011 | 3 227 246 | 4 242 |  |  |  |  | 3 231 488 |
 | 02 | Préparation des forces terrestres | Prévision LFI 2011 | 6 926 520 319 | 1 289 164 000 | 155 674 000 | 5 729 000 |  | 8 377 087 319 | 8 392 634 209 |
 | + |  | Consommation 2011 | 7 160 509 789 | 1 480 567 755 | 99 894 228 | 8 298 212 | 297 |  | 8 749 270 281 |
 | › 02-20 | Commandement - forces terrestres | Prévision LFI 2011 | 481 522 508 | 32 562 570 |  | 1 000 |  | 514 086 078 | 514 390 358 |
@@ -4736,7 +4736,7 @@ Consommations sur le titre 4 : 35 552
 | + |  | Consommation 2011 | 107 366 177 | 322 246 581 | 11 585 091 |  |  |  | 441 197 849 |
 | › 02-34 | Autres soutiens des forces terrestres | Prévision LFI 2011 | 24 209 266 | 18 855 185 | 107 011 000 | 5 728 000 |  | 155 803 451 | 167 136 858 |
 | + |  | Consommation 2011 | 427 120 554 | 90 065 237 | 52 483 526 | 8 107 250 |  |  | 577 776 567 |
-| › 02-35 | Plan de relance - Soutien terrestre |  |  | -132 643 |  |  |  |  | -132 643 |
+| › 02-35 | Plan de relance - Soutien terrestre | Consommation 2011 |  | -132 643 |  |  |  |  | -132 643 |
 | 03 | Préparation des forces navales | Prévision LFI 2011 | 2 492 177 398 | 1 703 660 000 | 29 659 000 | 5 000 |  | 4 225 501 398 | 4 237 756 848 |
 | + |  | Consommation 2011 | 2 611 757 950 | 1 587 865 202 | 289 394 652 | 17 434 | 0 |  | 4 489 074 389 |
 | › 03-40 | Commandement - forces navales | Prévision LFI 2011 | 145 081 941 | 126 715 000 |  | 5 000 |  | 271 801 941 | 278 694 161 |
@@ -4763,8 +4763,8 @@ Consommations sur le titre 4 : 35 552
 | + |  | Consommation 2011 | 16 738 796 | 13 406 730 | 1 530 184 | 14 434 |  |  | 31 690 144 |
 | › 03-54 | Soutiens transverses des forces navales | Prévision LFI 2011 | 381 999 619 | 165 029 000 | 16 316 000 |  |  | 563 344 619 | 564 924 619 |
 | + |  | Consommation 2011 | 501 270 461 | 244 141 326 | 15 655 148 |  | 0 |  | 761 103 086 |
-| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales |  | -1 303 363 | 543 |  |  |  |  | -1 302 820 |
-| › 03-56 | Plan de relance - Soutien marine |  |  | 1 692 747 |  |  |  |  | 1 692 747 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Consommation 2011 | -1 303 363 | 543 |  |  |  |  | -1 302 820 |
+| › 03-56 | Plan de relance - Soutien marine | Consommation 2011 |  | 1 692 747 |  |  |  |  | 1 692 747 |
 | 04 | Préparation des forces aériennes | Prévision LFI 2011 | 2 874 722 443 | 1 616 402 000 | 79 677 000 |  |  | 4 570 801 443 | 4 596 125 919 |
 | + |  | Consommation 2011 | 2 891 768 327 | 1 942 580 992 | 63 382 275 | 2 128 008 |  |  | 4 899 860 105 |
 | › 04-60 | Commandement - forces aériennes | Prévision LFI 2011 | 39 518 761 | 14 910 000 |  |  |  | 54 428 761 | 54 656 761 |
@@ -4789,10 +4789,10 @@ Consommations sur le titre 4 : 35 552
 | + |  | Consommation 2011 | 1 015 589 971 | 102 338 947 | 39 961 272 | 14 434 |  |  | 1 157 904 624 |
 | › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI 2011 |  | 90 012 000 |  |  |  | 90 012 000 | 110 710 476 |
 | + |  | Consommation 2011 | 679 520 | 72 304 579 | 217 008 |  |  |  | 73 201 107 |
-| › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) |  | 3 806 875 | 1 520 845 |  |  |  |  | 5 327 720 |
+| › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) | Consommation 2011 | 3 806 875 | 1 520 845 |  |  |  |  | 5 327 720 |
 | › 04-76 | Activités de préparation et de mise en service des capacités opérationnelles des forces aériennes | Prévision LFI 2011 | 5 691 713 |  |  |  |  | 5 691 713 | 5 691 713 |
 | + |  | Consommation 2011 | 11 803 218 | 9 864 |  |  |  |  | 11 813 082 |
-| › 04-77 | Plan de relance - Soutien air |  |  | 6 037 465 |  |  |  |  | 6 037 465 |
+| › 04-77 | Plan de relance - Soutien air | Consommation 2011 |  | 6 037 465 |  |  |  |  | 6 037 465 |
 | 05 | Logistique et soutien interarmées | Prévision LFI 2011 | 1 766 900 516 | 760 486 000 | 28 136 000 | 292 000 |  | 2 555 814 516 | 3 052 279 516 |
 | + |  | Consommation 2011 | 1 940 294 634 | 988 756 690 | 53 848 600 | 308 879 |  |  | 2 983 211 744 |
 | › 05-80 | Fonction santé | Prévision LFI 2011 | 742 370 330 | 140 403 000 | 12 426 000 | 292 000 |  | 895 491 330 | 1 376 151 330 |
@@ -5041,131 +5041,124 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## JUSTIFICATION AU PREMIER EURO
 
-<!-- tableau id=p137-t221 pages=137-139 -->
+<!-- tableau id=p137-t221 pages=137-139 lignes="Prévision LFI|Consommation" -->
 - **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Planification des moyens et conduite des opérations | 1 072 470 116 | 611 143 000 | 1 683 613 116 | 1 072 470 116 | 431 143 000 | 1 503 613 116 |
-| + |  | 1 114 412 275 | 388 869 106 | 1 503 281 381 | 1 114 412 275 | 401 874 904 | 1 516 287 179 |
-|  | 01-10 Emploi des forces | 461 311 227 | 415 088 000 | 876 399 227 | 461 311 227 | 245 088 000 | 706 399 227 |
-| + |  | 481 240 767 | 211 479 351 | 692 720 118 | 481 240 767 | 213 179 356 | 694 420 123 |
-|  | 01-11 Renseignement d’intérêt militaire | 111 850 861 | 35 390 000 | 147 240 861 | 111 850 861 | 35 390 000 | 147 240 861 |
-| + |  | 120 290 059 | 35 527 320 | 155 817 379 | 120 290 059 | 39 185 752 | 159 475 811 |
-|  | 01-12 Posture de dissuasion nucléaire | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | 3 378 275 | 0 | 3 378 275 | 3 378 275 | 0 | 3 378 275 |
-|  | 01-14 Systèmes d’information et de communication | 499 308 028 | 160 665 000 | 659 973 028 | 499 308 028 | 150 665 000 | 649 973 028 |
-| + |  | 509 503 174 | 141 862 435 | 651 365 609 | 509 503 174 | 149 509 796 | 659 012 970 |
-| › 02 | Préparation des forces terrestres | 6 213 631 806 | 1 338 297 915 | 7 564 429 721 | 6 213 631 806 | 1 351 251 037 | 7 577 382 843 |
-| + |  | 6 643 021 056 | 1 302 093 881 | 7 945 114 937 | 6 643 021 056 | 1 448 870 282 | 8 091 891 338 |
-|  | 02-20 Commandement - forces terrestres | 417 475 079 | 21 318 085 | 439 022 664 | 417 475 079 | 21 318 085 | 439 022 664 |
-| + |  | 354 655 698 | 22 987 895 | 377 643 593 | 354 655 698 | 24 485 258 | 379 140 956 |
-|  | 02-21 Activités des brigades interarmes | 2 472 292 032 | 127 211 164 | 2 599 503 196 | 2 472 292 032 | 130 923 164 | 2 603 215 196 |
-| + |  | 2 529 657 392 | 133 824 796 | 2 663 482 188 | 2 529 657 392 | 142 165 480 | 2 671 822 872 |
-|  | 02-22 Activités des brigades d’appui spécialisées | 894 935 988 | 23 224 615 | 918 160 603 | 894 935 988 | 24 962 615 | 919 898 603 |
-| + |  | 673 125 583 | 13 095 809 | 686 221 392 | 673 125 583 | 18 688 211 | 691 813 794 |
-|  | 02-23 Activités des brigades logistiques | 680 353 390 | 9 239 339 | 689 592 729 | 680 353 390 | 9 239 339 | 689 592 729 |
-| + |  | 460 899 985 | 10 627 275 | 471 527 260 | 460 899 985 | 10 342 322 | 471 242 307 |
-|  | 02-24 Activités des autres forces terrestres | 498 765 008 | 26 971 461 | 525 736 469 | 498 765 008 | 26 971 461 | 525 736 469 |
-| + |  | 556 153 087 | 29 840 878 | 585 993 965 | 556 153 087 | 30 639 151 | 586 792 238 |
-|  | 02-25 Activités du niveau supérieur au niveau brigade | 142 038 835 | 10 919 622 | 152 958 457 | 142 038 835 | 10 919 622 | 152 958 457 |
-| + |  | 110 599 588 | 8 991 012 | 119 590 600 | 110 599 588 | 8 963 330 | 119 562 918 |
-|  | 02-26 Formation du personnel - forces terrestres | 764 233 457 | 36 190 455 | 800 673 977 | 764 233 457 | 36 190 455 | 800 673 977 |
-| + |  | 719 792 143 | 35 098 970 | 754 891 113 | 719 792 143 | 35 348 799 | 755 140 942 |
-|  | 02-27 Gestion, recrutement, fidélisation et reconversion des ressources | 191 406 009 | 83 200 259 | 274 606 268 | 191 406 009 | 83 200 259 | 274 606 268 |
-| + |  | 349 046 406 | 96 543 568 | 445 589 974 | 349 046 406 | 92 802 289 | 441 848 695 |
-|  | humaines - forces terrestres |  |  |  |  |  |  |
-|  | 02-28 Soutien des matériels tactiques | 120 092 837 | 328 361 880 | 449 872 457 | 120 092 837 | 369 131 880 | 490 642 457 |
-| + |  | 450 766 254 | 323 969 265 | 774 735 519 | 450 766 254 | 371 584 712 | 822 350 966 |
-|  | 02-30 Soutien des matériels aéronautiques - forces terrestres | 10 633 813 | 262 400 080 | 274 505 916 | 10 633 813 | 226 923 202 | 239 029 038 |
-| + |  | 13 984 052 | 243 488 672 | 257 472 724 | 13 984 052 | 228 981 379 | 242 965 431 |
-|  | 02-33 Soutien de l’homme | 0 | 310 948 482 | 311 569 912 | 0 | 310 948 482 | 311 569 912 |
-| + |  | 75 788 608 | 275 263 675 | 351 052 283 | 75 788 608 | 352 814 545 | 428 603 153 |
-|  | 02-34 Autres soutiens des forces terrestres | 21 405 358 | 98 312 473 | 128 227 073 | 21 405 358 | 100 522 473 | 130 437 073 |
-| + |  | 348 552 260 | 108 362 066 | 456 914 326 | 348 552 260 | 132 054 806 | 480 607 066 |
-| › 03 | Préparation des forces navales | 2 337 470 253 | 2 174 541 000 | 4 522 157 253 | 2 337 470 253 | 1 838 701 000 | 4 186 317 253 |
-| + |  | 2 498 079 452 | 2 095 564 869 | 4 593 644 321 | 2 498 079 452 | 1 876 446 835 | 4 374 526 287 |
-|  | 03-40 Commandement - forces navales | 123 994 120 | 58 825 000 | 184 519 120 | 123 994 120 | 58 825 000 | 184 519 120 |
-| + |  | 161 744 355 | 134 154 128 | 295 898 483 | 161 744 355 | 135 969 038 | 297 713 393 |
-|  | 03-41 Activités de la force d’action navale | 752 218 693 | 113 248 000 | 868 162 693 | 752 218 693 | 114 648 000 | 869 562 693 |
-| + |  | 750 972 088 | 120 204 956 | 871 177 044 | 750 972 088 | 118 298 516 | 869 270 604 |
-|  | 03-42 Activités des forces sous-marines | 165 307 210 | 0 | 165 307 210 | 165 307 210 | 0 | 165 307 210 |
-| + |  | 175 551 708 | 1 327 877 | 176 879 585 | 175 551 708 | 1 251 073 | 176 802 781 |
-| Consommation |  |  |  |  |  |  |  |
-| › | 03-43 Activités de l’aviation navale | 269 873 112 | 51 775 000 | 321 668 112 | 269 873 112 | 51 775 000 | 321 668 112 |
-| + |  | 258 305 306 | 63 292 914 | 321 598 220 | 258 305 306 | 67 623 266 | 325 928 572 |
-| › | 03-44 Activités de la force des fusiliers marins et commandos | 130 749 734 | 0 | 130 749 734 | 130 749 734 | 0 | 130 749 734 |
-| + |  | 111 582 089 | 1 084 395 | 112 666 484 | 111 582 089 | 874 140 | 112 456 229 |
-| › | 03-46 Formation du personnel - forces navales | 333 106 503 | 22 242 000 | 359 598 503 | 333 106 503 | 22 202 000 | 359 558 503 |
-| + |  | 291 605 156 | 22 404 548 | 314 009 704 | 291 605 156 | 25 507 768 | 317 112 924 |
-| › | 03-47 Gestion, recrutement, fidélisation et reconversion des ressources | 46 961 156 | 29 551 000 | 76 512 156 | 46 961 156 | 29 551 000 | 76 512 156 |
-| + |  | 120 706 650 | 45 844 801 | 166 551 451 | 120 706 650 | 48 262 288 | 168 968 938 |
-| › | humaines - forces navales |  |  |  |  |  |  |
-| › | 03-48 Soutien de la force d’action navale | 101 218 764 | 584 240 000 | 685 958 764 | 101 218 764 | 419 338 175 | 521 056 939 |
-| + |  | 72 378 162 | 585 529 361 | 657 907 523 | 72 378 162 | 412 408 467 | 484 786 629 |
-| › | 03-49 Soutien de la force sous-marine | 47 370 260 | 662 087 000 | 709 457 260 | 47 370 260 | 469 717 000 | 517 087 260 |
-| + |  | 31 176 333 | 638 191 234 | 669 367 567 | 31 176 333 | 437 548 371 | 468 724 704 |
-| › | 03-50 Soutien de l’aviation navale | 50 772 739 | 398 967 000 | 449 739 739 | 50 772 739 | 411 502 712 | 462 275 451 |
-| + |  | 46 472 941 | 335 278 814 | 381 751 755 | 46 472 941 | 452 054 447 | 498 527 388 |
-| › | 03-51 Soutien de la force des fusiliers marins et commandos | 14 890 399 | 21 350 000 | 36 240 399 | 14 890 399 | 22 350 000 | 37 240 399 |
-| + |  | 13 158 135 | 14 282 727 | 27 440 862 | 13 158 135 | 11 607 519 | 24 765 654 |
-| › | 03-54 Soutiens transverses des forces navales | 301 007 563 | 232 256 000 | 534 243 563 | 301 007 563 | 238 792 113 | 540 779 676 |
-| + |  | 465 102 647 | 133 969 114 | 599 071 761 | 465 102 647 | 165 041 942 | 630 144 589 |
-| › | 03-55 Rémunérations des ouvriers de l’Etat de la direction des chantiers | 0 | 0 | 0 | 0 | 0 | 0 |
-| + |  | -676 118 | 0 | -676 118 | -676 118 | 0 | -676 118 |
-| › | naval (DCN) - forces navales |  |  |  |  |  |  |
-| ›› 04 | Préparation des forces aériennes | 2 594 262 762 | 1 910 244 000 | 4 537 492 762 | 2 594 262 762 | 1 798 969 000 | 4 426 217 762 |
-| + |  | 2 766 444 248 | 1 642 931 770 | 4 409 376 018 | 2 766 444 248 | 1 851 748 038 | 4 618 192 286 |
-| › | 04-60 Commandement - forces aériennes | 41 229 310 | 6 835 000 | 48 792 310 | 41 229 310 | 6 835 000 | 48 792 310 |
-| + |  | 102 304 925 | 7 816 288 | 110 121 213 | 102 304 925 | 10 391 243 | 112 696 168 |
-| › | 04-61 Activités des forces aériennes de combat, de projection, de | 954 210 396 | 277 312 000 | 1 231 522 396 | 954 210 396 | 277 312 000 | 1 231 522 396 |
-| + |  | 836 945 018 | 315 036 413 | 1 151 981 431 | 836 945 018 | 314 318 479 | 1 151 263 497 |
-| › | protection et de détection |  |  |  |  |  |  |
-| › | 04-62 Activités des forces aériennes stratégiques | 85 277 153 | 28 715 000 | 113 992 153 | 85 277 153 | 28 715 000 | 113 992 153 |
-| + |  | 109 323 378 | 35 880 836 | 145 204 214 | 109 323 378 | 36 461 054 | 145 784 432 |
-| › | 04-66 Formation du personnel - forces aériennes | 284 952 879 | 56 339 000 | 346 605 879 | 284 952 879 | 56 339 000 | 346 605 879 |
-| + |  | 221 751 997 | 71 873 587 | 293 625 584 | 221 751 997 | 69 528 404 | 291 280 401 |
-| › | 04-67 Gestion, recrutement, fidélisation et reconversion des ressources | 265 059 816 | 55 485 000 | 320 654 816 | 265 059 816 | 55 485 000 | 320 654 816 |
-| + |  | 421 033 257 | 59 532 359 | 480 565 616 | 421 033 257 | 60 849 128 | 481 882 385 |
-| › | humaines - forces aériennes |  |  |  |  |  |  |
-| › | 04-68 Activités des forces aériennes de défense et d’opérations aériennes | 64 850 305 | 11 584 000 | 76 434 305 | 64 850 305 | 11 584 000 | 76 434 305 |
-| + |  | 64 656 578 | 11 382 077 | 76 038 655 | 64 656 578 | 11 235 570 | 75 892 148 |
-| › | 04-69 Activités d’assistance et de sécurité - Gendarmerie de l’air | 53 522 123 | 200 000 | 53 722 123 | 53 522 123 | 200 000 | 53 722 123 |
-| + |  | 48 956 620 | 216 907 | 49 173 527 | 48 956 620 | 213 172 | 49 169 792 |
-| › | 04-70 Soutien des matériels aéronautiques - forces aériennes | 34 816 927 | 1 302 839 000 | 1 347 855 927 | 34 816 927 | 1 187 548 000 | 1 232 564 927 |
-| + |  | 37 526 580 | 961 876 737 | 999 403 317 | 37 526 580 | 1 139 782 868 | 1 177 309 448 |
-| › | 04-73 Forces aériennes de soutien | 804 266 249 | 126 483 000 | 930 859 249 | 804 266 249 | 130 499 000 | 934 875 249 |
-| + |  | 913 356 799 | 120 872 732 | 1 034 229 531 | 913 356 799 | 146 451 993 | 1 059 808 792 |
-| › | 04-74 Soutien du réseau des bases des forces aériennes | 0 | 44 452 000 | 60 976 000 | 0 | 44 452 000 | 60 976 000 |
-| + |  | 120 298 | 58 336 225 | 58 456 523 | 120 298 | 62 422 471 | 62 542 769 |
-| › | 04-75 Service industriel aéronautique | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | (SIAé) (personnel et fonctionnement) | -3 237 746 | 107 642 | -3 130 104 | -3 237 746 | 93 689 | -3 144 057 |
-| › | 04-76 Activités de préparation et de mise en service des capacités | 6 077 604 | 0 | 6 077 604 | 6 077 604 | 0 | 6 077 604 |
-| + |  | 13 706 544 | -33 | 13 706 511 | 13 706 544 | -33 | 13 706 511 |
-| › | opérationnelles des forces aériennes |  |  |  |  |  |  |
-| ›› 05 | Logistique et soutien interarmées | 3 005 683 874 | 1 011 562 000 | 4 562 287 682 | 3 005 683 874 | 930 462 000 | 4 481 187 682 |
-| + |  | 2 963 023 011 | 1 192 002 083 | 4 155 025 094 | 2 963 023 011 | 1 148 423 729 | 4 111 446 740 |
-| › | 05-80 Fonction santé | 733 739 947 | 251 905 000 | 1 510 166 755 | 733 739 947 | 154 905 000 | 1 413 166 755 |
-| + |  | 1 127 618 409 | 322 854 178 | 1 450 472 587 | 1 127 618 409 | 335 963 461 | 1 463 581 870 |
-| › | 05-81 Fonction pétrolière | 152 227 823 | 24 010 000 | 176 537 823 | 152 227 823 | 24 010 000 | 176 537 823 |
-| + |  | 124 373 915 | 24 312 106 | 148 686 021 | 124 373 915 | 23 458 234 | 147 832 149 |
-| › | 05-82 Soutien des forces par les bases de défense | 1 672 910 028 | 621 762 000 | 2 314 672 028 | 1 672 910 028 | 629 762 000 | 2 322 672 028 |
-| + |  | 1 344 261 948 | 735 861 940 | 2 080 123 888 | 1 344 261 948 | 710 274 276 | 2 054 536 224 |
-| › | 05-83 Soutiens complémentaires | 13 334 446 | 65 038 000 | 78 592 446 | 13 334 446 | 72 938 000 | 86 492 446 |
-| + |  | 19 265 969 | 62 907 793 | 82 173 762 | 19 265 969 | 50 776 925 | 70 042 894 |
-| › | 05-84 Service interarmées des munitions | 91 989 941 | 8 956 000 | 100 945 941 | 91 989 941 | 8 956 000 | 100 945 941 |
-| + |  | 82 216 457 | 9 654 081 | 91 870 538 | 82 216 457 | 3 629 481 | 85 845 938 |
-| › | 05-85 Service du commissariat aux armées | 341 481 689 | 39 891 000 | 381 372 689 | 341 481 689 | 39 891 000 | 381 372 689 |
-| + |  | 265 286 313 | 36 411 985 | 301 698 298 | 265 286 313 | 24 321 352 | 289 607 665 |
-| ›› 06 | Surcoûts liés aux opérations extérieures | 310 000 000 | 320 000 000 | 685 800 000 | 310 000 000 | 320 000 000 | 685 800 000 |
-| + |  | 315 417 833 | 413 777 421 | 729 195 254 | 315 417 833 | 411 389 675 | 726 807 508 |
-| ›› 07 | Surcoûts liés aux opérations intérieures | 360 000 | 0 | 360 000 | 360 000 | 0 | 360 000 |
-| + |  | 6 216 487 | 0 | 6 216 487 | 6 216 487 | 0 | 6 216 487 |
-| Total des crédits prévus en LFI |  | 15 533 878 811 | 7 365 787 915 | 23 556 140 534 | 15 533 878 811 | 6 670 526 037 | 22 860 878 656 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+778 724 598 | \+1 569 796 529 | \+2 348 521 127 | \+778 724 598 | \+498 470 340 | \+1 277 194 938 |
-| Total des crédits ouverts |  | 16 312 603 409 | 8 935 584 444 | 25 248 187 853 | 16 312 603 409 | 7 168 996 377 | 23 481 599 786 |
-| Total des crédits consommés |  | 16 306 614 362 | 7 035 239 130 | 23 341 853 492 | 16 306 614 362 | 7 138 753 463 | 23 445 367 825 |
-| Crédits ouverts - crédits consommés |  | \+5 989 047 | \+1 900 345 314 | \+1 906 334 361 | \+5 989 047 | \+30 242 914 | \+36 231 961 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Planification des moyens et conduite des opérations | Prévision LFI | 1 072 470 116 | 611 143 000 | 1 683 613 116 | 1 072 470 116 | 431 143 000 | 1 503 613 116 |
+| + |  | Consommation | 1 114 412 275 | 388 869 106 | 1 503 281 381 | 1 114 412 275 | 401 874 904 | 1 516 287 179 |
+| › 01-10 | Emploi des forces | Prévision LFI | 461 311 227 | 415 088 000 | 876 399 227 | 461 311 227 | 245 088 000 | 706 399 227 |
+| + |  | Consommation | 481 240 767 | 211 479 351 | 692 720 118 | 481 240 767 | 213 179 356 | 694 420 123 |
+| › 01-11 | Renseignement d’intérêt militaire | Prévision LFI | 111 850 861 | 35 390 000 | 147 240 861 | 111 850 861 | 35 390 000 | 147 240 861 |
+| + |  | Consommation | 120 290 059 | 35 527 320 | 155 817 379 | 120 290 059 | 39 185 752 | 159 475 811 |
+| › 01-12 | Posture de dissuasion nucléaire | Prévision LFI | 0 | 0 | 0 | 0 | 0 | 0 |
+| + |  | Consommation | 3 378 275 | 0 | 3 378 275 | 3 378 275 | 0 | 3 378 275 |
+| › 01-14 | Systèmes d’information et de communication | Prévision LFI | 499 308 028 | 160 665 000 | 659 973 028 | 499 308 028 | 150 665 000 | 649 973 028 |
+| + |  | Consommation | 509 503 174 | 141 862 435 | 651 365 609 | 509 503 174 | 149 509 796 | 659 012 970 |
+| 02 | Préparation des forces terrestres | Prévision LFI | 6 213 631 806 | 1 338 297 915 | 7 564 429 721 | 6 213 631 806 | 1 351 251 037 | 7 577 382 843 |
+| + |  | Consommation | 6 643 021 056 | 1 302 093 881 | 7 945 114 937 | 6 643 021 056 | 1 448 870 282 | 8 091 891 338 |
+| › 02-20 | Commandement - forces terrestres | Prévision LFI | 417 475 079 | 21 318 085 | 439 022 664 | 417 475 079 | 21 318 085 | 439 022 664 |
+| + |  | Consommation | 354 655 698 | 22 987 895 | 377 643 593 | 354 655 698 | 24 485 258 | 379 140 956 |
+| › 02-21 | Activités des brigades interarmes | Prévision LFI | 2 472 292 032 | 127 211 164 | 2 599 503 196 | 2 472 292 032 | 130 923 164 | 2 603 215 196 |
+| + |  | Consommation | 2 529 657 392 | 133 824 796 | 2 663 482 188 | 2 529 657 392 | 142 165 480 | 2 671 822 872 |
+| › 02-22 | Activités des brigades d’appui spécialisées | Prévision LFI | 894 935 988 | 23 224 615 | 918 160 603 | 894 935 988 | 24 962 615 | 919 898 603 |
+| + |  | Consommation | 673 125 583 | 13 095 809 | 686 221 392 | 673 125 583 | 18 688 211 | 691 813 794 |
+| › 02-23 | Activités des brigades logistiques | Prévision LFI | 680 353 390 | 9 239 339 | 689 592 729 | 680 353 390 | 9 239 339 | 689 592 729 |
+| + |  | Consommation | 460 899 985 | 10 627 275 | 471 527 260 | 460 899 985 | 10 342 322 | 471 242 307 |
+| › 02-24 | Activités des autres forces terrestres | Prévision LFI | 498 765 008 | 26 971 461 | 525 736 469 | 498 765 008 | 26 971 461 | 525 736 469 |
+| + |  | Consommation | 556 153 087 | 29 840 878 | 585 993 965 | 556 153 087 | 30 639 151 | 586 792 238 |
+| › 02-25 | Activités du niveau supérieur au niveau brigade | Prévision LFI | 142 038 835 | 10 919 622 | 152 958 457 | 142 038 835 | 10 919 622 | 152 958 457 |
+| + |  | Consommation | 110 599 588 | 8 991 012 | 119 590 600 | 110 599 588 | 8 963 330 | 119 562 918 |
+| › 02-26 | Formation du personnel - forces terrestres | Prévision LFI | 764 233 457 | 36 190 455 | 800 673 977 | 764 233 457 | 36 190 455 | 800 673 977 |
+| + |  | Consommation | 719 792 143 | 35 098 970 | 754 891 113 | 719 792 143 | 35 348 799 | 755 140 942 |
+| › 02-27 | Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces terrestres | Prévision LFI | 191 406 009 | 83 200 259 | 274 606 268 | 191 406 009 | 83 200 259 | 274 606 268 |
+| + |  | Consommation | 349 046 406 | 96 543 568 | 445 589 974 | 349 046 406 | 92 802 289 | 441 848 695 |
+| › 02-28 | Soutien des matériels tactiques | Prévision LFI | 120 092 837 | 328 361 880 | 449 872 457 | 120 092 837 | 369 131 880 | 490 642 457 |
+| + |  | Consommation | 450 766 254 | 323 969 265 | 774 735 519 | 450 766 254 | 371 584 712 | 822 350 966 |
+| › 02-30 | Soutien des matériels aéronautiques - forces terrestres | Prévision LFI | 10 633 813 | 262 400 080 | 274 505 916 | 10 633 813 | 226 923 202 | 239 029 038 |
+| + |  | Consommation | 13 984 052 | 243 488 672 | 257 472 724 | 13 984 052 | 228 981 379 | 242 965 431 |
+| › 02-33 | Soutien de l’homme | Prévision LFI | 0 | 310 948 482 | 311 569 912 | 0 | 310 948 482 | 311 569 912 |
+| + |  | Consommation | 75 788 608 | 275 263 675 | 351 052 283 | 75 788 608 | 352 814 545 | 428 603 153 |
+| › 02-34 | Autres soutiens des forces terrestres | Prévision LFI | 21 405 358 | 98 312 473 | 128 227 073 | 21 405 358 | 100 522 473 | 130 437 073 |
+| + |  | Consommation | 348 552 260 | 108 362 066 | 456 914 326 | 348 552 260 | 132 054 806 | 480 607 066 |
+| 03 | Préparation des forces navales | Prévision LFI | 2 337 470 253 | 2 174 541 000 | 4 522 157 253 | 2 337 470 253 | 1 838 701 000 | 4 186 317 253 |
+| + |  | Consommation | 2 498 079 452 | 2 095 564 869 | 4 593 644 321 | 2 498 079 452 | 1 876 446 835 | 4 374 526 287 |
+| › 03-40 | Commandement - forces navales | Prévision LFI | 123 994 120 | 58 825 000 | 184 519 120 | 123 994 120 | 58 825 000 | 184 519 120 |
+| + |  | Consommation | 161 744 355 | 134 154 128 | 295 898 483 | 161 744 355 | 135 969 038 | 297 713 393 |
+| › 03-41 | Activités de la force d’action navale | Prévision LFI | 752 218 693 | 113 248 000 | 868 162 693 | 752 218 693 | 114 648 000 | 869 562 693 |
+| + |  | Consommation | 750 972 088 | 120 204 956 | 871 177 044 | 750 972 088 | 118 298 516 | 869 270 604 |
+| › 03-42 | Activités des forces sous-marines | Prévision LFI | 165 307 210 | 0 | 165 307 210 | 165 307 210 | 0 | 165 307 210 |
+| + |  | Consommation | 175 551 708 | 1 327 877 | 176 879 585 | 175 551 708 | 1 251 073 | 176 802 781 |
+| › 03-43 | Activités de l’aviation navale | Prévision LFI | 269 873 112 | 51 775 000 | 321 668 112 | 269 873 112 | 51 775 000 | 321 668 112 |
+| + |  | Consommation | 258 305 306 | 63 292 914 | 321 598 220 | 258 305 306 | 67 623 266 | 325 928 572 |
+| › 03-44 | Activités de la force des fusiliers marins et commandos | Prévision LFI | 130 749 734 | 0 | 130 749 734 | 130 749 734 | 0 | 130 749 734 |
+| + |  | Consommation | 111 582 089 | 1 084 395 | 112 666 484 | 111 582 089 | 874 140 | 112 456 229 |
+| › 03-46 | Formation du personnel - forces navales | Prévision LFI | 333 106 503 | 22 242 000 | 359 598 503 | 333 106 503 | 22 202 000 | 359 558 503 |
+| + |  | Consommation | 291 605 156 | 22 404 548 | 314 009 704 | 291 605 156 | 25 507 768 | 317 112 924 |
+| › 03-47 | Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces navales | Prévision LFI | 46 961 156 | 29 551 000 | 76 512 156 | 46 961 156 | 29 551 000 | 76 512 156 |
+| + |  | Consommation | 120 706 650 | 45 844 801 | 166 551 451 | 120 706 650 | 48 262 288 | 168 968 938 |
+| › 03-48 | Soutien de la force d’action navale | Prévision LFI | 101 218 764 | 584 240 000 | 685 958 764 | 101 218 764 | 419 338 175 | 521 056 939 |
+| + |  | Consommation | 72 378 162 | 585 529 361 | 657 907 523 | 72 378 162 | 412 408 467 | 484 786 629 |
+| › 03-49 | Soutien de la force sous-marine | Prévision LFI | 47 370 260 | 662 087 000 | 709 457 260 | 47 370 260 | 469 717 000 | 517 087 260 |
+| + |  | Consommation | 31 176 333 | 638 191 234 | 669 367 567 | 31 176 333 | 437 548 371 | 468 724 704 |
+| › 03-50 | Soutien de l’aviation navale | Prévision LFI | 50 772 739 | 398 967 000 | 449 739 739 | 50 772 739 | 411 502 712 | 462 275 451 |
+| + |  | Consommation | 46 472 941 | 335 278 814 | 381 751 755 | 46 472 941 | 452 054 447 | 498 527 388 |
+| › 03-51 | Soutien de la force des fusiliers marins et commandos | Prévision LFI | 14 890 399 | 21 350 000 | 36 240 399 | 14 890 399 | 22 350 000 | 37 240 399 |
+| + |  | Consommation | 13 158 135 | 14 282 727 | 27 440 862 | 13 158 135 | 11 607 519 | 24 765 654 |
+| › 03-54 | Soutiens transverses des forces navales | Prévision LFI | 301 007 563 | 232 256 000 | 534 243 563 | 301 007 563 | 238 792 113 | 540 779 676 |
+| + |  | Consommation | 465 102 647 | 133 969 114 | 599 071 761 | 465 102 647 | 165 041 942 | 630 144 589 |
+| › 03-55 | Rémunérations des ouvriers de l’Etat de la direction des chantiers naval (DCN) - forces navales | Prévision LFI | 0 | 0 | 0 | 0 | 0 | 0 |
+| + |  | Consommation | -676 118 | 0 | -676 118 | -676 118 | 0 | -676 118 |
+| 04 | Préparation des forces aériennes | Prévision LFI | 2 594 262 762 | 1 910 244 000 | 4 537 492 762 | 2 594 262 762 | 1 798 969 000 | 4 426 217 762 |
+| + |  | Consommation | 2 766 444 248 | 1 642 931 770 | 4 409 376 018 | 2 766 444 248 | 1 851 748 038 | 4 618 192 286 |
+| › 04-60 | Commandement - forces aériennes | Prévision LFI | 41 229 310 | 6 835 000 | 48 792 310 | 41 229 310 | 6 835 000 | 48 792 310 |
+| + |  | Consommation | 102 304 925 | 7 816 288 | 110 121 213 | 102 304 925 | 10 391 243 | 112 696 168 |
+| › 04-61 | Activités des forces aériennes de combat, de projection, de protection et de détection | Prévision LFI | 954 210 396 | 277 312 000 | 1 231 522 396 | 954 210 396 | 277 312 000 | 1 231 522 396 |
+| + |  | Consommation | 836 945 018 | 315 036 413 | 1 151 981 431 | 836 945 018 | 314 318 479 | 1 151 263 497 |
+| › 04-62 | Activités des forces aériennes stratégiques | Prévision LFI | 85 277 153 | 28 715 000 | 113 992 153 | 85 277 153 | 28 715 000 | 113 992 153 |
+| + |  | Consommation | 109 323 378 | 35 880 836 | 145 204 214 | 109 323 378 | 36 461 054 | 145 784 432 |
+| › 04-66 | Formation du personnel - forces aériennes | Prévision LFI | 284 952 879 | 56 339 000 | 346 605 879 | 284 952 879 | 56 339 000 | 346 605 879 |
+| + |  | Consommation | 221 751 997 | 71 873 587 | 293 625 584 | 221 751 997 | 69 528 404 | 291 280 401 |
+| › 04-67 | Gestion, recrutement, fidélisation et reconversion des ressources humaines - forces aériennes | Prévision LFI | 265 059 816 | 55 485 000 | 320 654 816 | 265 059 816 | 55 485 000 | 320 654 816 |
+| + |  | Consommation | 421 033 257 | 59 532 359 | 480 565 616 | 421 033 257 | 60 849 128 | 481 882 385 |
+| › 04-68 | Activités des forces aériennes de défense et d’opérations aériennes | Prévision LFI | 64 850 305 | 11 584 000 | 76 434 305 | 64 850 305 | 11 584 000 | 76 434 305 |
+| + |  | Consommation | 64 656 578 | 11 382 077 | 76 038 655 | 64 656 578 | 11 235 570 | 75 892 148 |
+| › 04-69 | Activités d’assistance et de sécurité - Gendarmerie de l’air | Prévision LFI | 53 522 123 | 200 000 | 53 722 123 | 53 522 123 | 200 000 | 53 722 123 |
+| + |  | Consommation | 48 956 620 | 216 907 | 49 173 527 | 48 956 620 | 213 172 | 49 169 792 |
+| › 04-70 | Soutien des matériels aéronautiques - forces aériennes | Prévision LFI | 34 816 927 | 1 302 839 000 | 1 347 855 927 | 34 816 927 | 1 187 548 000 | 1 232 564 927 |
+| + |  | Consommation | 37 526 580 | 961 876 737 | 999 403 317 | 37 526 580 | 1 139 782 868 | 1 177 309 448 |
+| › 04-73 | Forces aériennes de soutien | Prévision LFI | 804 266 249 | 126 483 000 | 930 859 249 | 804 266 249 | 130 499 000 | 934 875 249 |
+| + |  | Consommation | 913 356 799 | 120 872 732 | 1 034 229 531 | 913 356 799 | 146 451 993 | 1 059 808 792 |
+| › 04-74 | Soutien du réseau des bases des forces aériennes | Prévision LFI | 0 | 44 452 000 | 60 976 000 | 0 | 44 452 000 | 60 976 000 |
+| + |  | Consommation | 120 298 | 58 336 225 | 58 456 523 | 120 298 | 62 422 471 | 62 542 769 |
+| › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) | Prévision LFI | 0 | 0 | 0 | 0 | 0 | 0 |
+| + |  | Consommation | -3 237 746 | 107 642 | -3 130 104 | -3 237 746 | 93 689 | -3 144 057 |
+| › 04-76 | Activités de préparation et de mise en service des capacités opérationnelles des forces aériennes | Prévision LFI | 6 077 604 | 0 | 6 077 604 | 6 077 604 | 0 | 6 077 604 |
+| + |  | Consommation | 13 706 544 | -33 | 13 706 511 | 13 706 544 | -33 | 13 706 511 |
+| 05 | Logistique et soutien interarmées | Prévision LFI | 3 005 683 874 | 1 011 562 000 | 4 562 287 682 | 3 005 683 874 | 930 462 000 | 4 481 187 682 |
+| + |  | Consommation | 2 963 023 011 | 1 192 002 083 | 4 155 025 094 | 2 963 023 011 | 1 148 423 729 | 4 111 446 740 |
+| › 05-80 | Fonction santé | Prévision LFI | 733 739 947 | 251 905 000 | 1 510 166 755 | 733 739 947 | 154 905 000 | 1 413 166 755 |
+| + |  | Consommation | 1 127 618 409 | 322 854 178 | 1 450 472 587 | 1 127 618 409 | 335 963 461 | 1 463 581 870 |
+| › 05-81 | Fonction pétrolière | Prévision LFI | 152 227 823 | 24 010 000 | 176 537 823 | 152 227 823 | 24 010 000 | 176 537 823 |
+| + |  | Consommation | 124 373 915 | 24 312 106 | 148 686 021 | 124 373 915 | 23 458 234 | 147 832 149 |
+| › 05-82 | Soutien des forces par les bases de défense | Prévision LFI | 1 672 910 028 | 621 762 000 | 2 314 672 028 | 1 672 910 028 | 629 762 000 | 2 322 672 028 |
+| + |  | Consommation | 1 344 261 948 | 735 861 940 | 2 080 123 888 | 1 344 261 948 | 710 274 276 | 2 054 536 224 |
+| › 05-83 | Soutiens complémentaires | Prévision LFI | 13 334 446 | 65 038 000 | 78 592 446 | 13 334 446 | 72 938 000 | 86 492 446 |
+| + |  | Consommation | 19 265 969 | 62 907 793 | 82 173 762 | 19 265 969 | 50 776 925 | 70 042 894 |
+| › 05-84 | Service interarmées des munitions | Prévision LFI | 91 989 941 | 8 956 000 | 100 945 941 | 91 989 941 | 8 956 000 | 100 945 941 |
+| + |  | Consommation | 82 216 457 | 9 654 081 | 91 870 538 | 82 216 457 | 3 629 481 | 85 845 938 |
+| › 05-85 | Service du commissariat aux armées | Prévision LFI | 341 481 689 | 39 891 000 | 381 372 689 | 341 481 689 | 39 891 000 | 381 372 689 |
+| + |  | Consommation | 265 286 313 | 36 411 985 | 301 698 298 | 265 286 313 | 24 321 352 | 289 607 665 |
+| 06 | Surcoûts liés aux opérations extérieures | Prévision LFI | 310 000 000 | 320 000 000 | 685 800 000 | 310 000 000 | 320 000 000 | 685 800 000 |
+| + |  | Consommation | 315 417 833 | 413 777 421 | 729 195 254 | 315 417 833 | 411 389 675 | 726 807 508 |
+| 07 | Surcoûts liés aux opérations intérieures | Prévision LFI | 360 000 | 0 | 360 000 | 360 000 | 0 | 360 000 |
+| + |  | Consommation | 6 216 487 | 0 | 6 216 487 | 6 216 487 | 0 | 6 216 487 |
+| Total des crédits prévus en LFI |  |  | 15 533 878 811 | 7 365 787 915 | 23 556 140 534 | 15 533 878 811 | 6 670 526 037 | 22 860 878 656 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+778 724 598 | \+1 569 796 529 | \+2 348 521 127 | \+778 724 598 | \+498 470 340 | \+1 277 194 938 |
+| Total des crédits ouverts |  |  | 16 312 603 409 | 8 935 584 444 | 25 248 187 853 | 16 312 603 409 | 7 168 996 377 | 23 481 599 786 |
+| Total des crédits consommés |  |  | 16 306 614 362 | 7 035 239 130 | 23 341 853 492 | 16 306 614 362 | 7 138 753 463 | 23 445 367 825 |
+| Crédits ouverts - crédits consommés |  |  | \+5 989 047 | \+1 900 345 314 | \+1 906 334 361 | \+5 989 047 | \+30 242 914 | \+36 231 961 |
 <!-- /tableau -->
 
 <!-- p. 139 -->
@@ -8715,7 +8708,7 @@ Cet objectif se décline sur deux axes principaux :
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-<!-- tableau id=p241-t254 pages=241 lignes="Prévision LFI 2012|Consommation 2012" -->
+<!-- tableau id=p241-t254 pages=241-242 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -8766,20 +8759,15 @@ Cet objectif se décline sur deux axes principaux :
 | + |  | Consommation 2012 | 23 915 | 19 674 254 | 129 776 493 | 0 |  | 149 474 662 |  |
 | › 10-03 | Accompagnement économique des restructurations | Prévision LFI 2012 | 0 | 1 000 000 |  | 61 352 400 |  | 62 352 400 | 62 352 400 |
 | + |  | Consommation 2012 |  | 705 917 |  | 55 703 533 |  | 56 409 450 |  |
+| Total des AE prévues en LFI |  |  | 1 171 145 996 | 839 062 888 | 1 292 300 689 | 64 512 400 | 8 870 000 | 3 375 891 973 | 3 393 792 198 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+19 121 750 |  |  |  | \+19 121 750 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | \+25 305 000 | \+267 924 412 |  |  |  | \+293 229 412 |  |
+| Total des AE ouvertes |  |  | 1 196 450 996 | 2 491 792 139 |  |  |  | 3 688 243 135 |  |
+| Total des AE consommées |  |  | 1 193 356 864 | 1 060 379 434 | 910 520 257 | 58 648 913 | 9 719 137 | 3 232 971 991 |  |
 <!-- /tableau -->
 
 <!-- p. 242 -->
 <!-- entete-page: 242 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
-
-<!-- tableau id=p242-t113 pages=242 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des AE prévues en LFI | 1 171 145 996 | 839 062 888 | 1 292 300 689 | 64 512 400 | 8 870 000 | 3 375 891 973 | 3 393 792 198 |
-| Ouvertures par voie de FDC et ADP | 0 | \+19 121 750 |  |  |  | \+19 121 750 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+25 305 000 | \+267 924 412 |  |  |  | \+293 229 412 |  |
-| Total des AE ouvertes | 1 196 450 996 | 2 491 792 139 |  |  |  | 3 688 243 135 |  |
-| Total des AE consommées | 1 193 356 864 | 1 060 379 434 | 910 520 257 | 58 648 913 | 9 719 137 | 3 232 971 991 |  |
-<!-- /tableau -->
 
 Consommations sur le titre 1 : 347 325
 
@@ -8788,7 +8776,7 @@ Consommations sur le titre 4 : 61
 <!-- p. 243 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 243 -->
 
-<!-- tableau id=p243-t254 pages=243 lignes="Prévision LFI 2012|Consommation 2012" -->
+<!-- tableau id=p243-t254 pages=243-244 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -8839,20 +8827,15 @@ Consommations sur le titre 4 : 61
 | + |  | Consommation 2012 | 23 915 | 20 695 344 | 297 435 321 | 94 551 |  | 318 249 131 |  |
 | › 10-03 | Accompagnement économique des restructurations | Prévision LFI 2012 | 0 | 1 000 000 |  | 29 389 381 |  | 30 389 381 | 30 389 381 |
 | + |  | Consommation 2012 |  | 641 541 |  | 23 177 877 |  | 23 819 418 |  |
+| Total des CP prévus en LFI |  |  | 1 171 145 996 | 894 105 811 | 936 217 642 | 35 184 647 | 8 870 000 | 3 045 524 096 | 3 063 424 321 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+15 971 750 |  |  |  | \+15 971 750 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | \+25 305 000 | \+37 314 220 |  |  |  | \+62 619 220 |  |
+| Total des CP ouverts |  |  | 1 196 450 996 | 1 927 664 070 |  |  |  | 3 124 115 066 |  |
+| Total des CP consommés |  |  | 1 193 356 864 | 1 092 778 195 | 788 649 696 | 28 845 409 | 9 719 137 | 3 113 696 687 |  |
 <!-- /tableau -->
 
 <!-- p. 244 -->
 <!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
-
-<!-- tableau id=p244-t113 pages=244 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des CP prévus en LFI | 1 171 145 996 | 894 105 811 | 936 217 642 | 35 184 647 | 8 870 000 | 3 045 524 096 | 3 063 424 321 |
-| Ouvertures par voie de FDC et ADP | 0 | \+15 971 750 |  |  |  | \+15 971 750 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+25 305 000 | \+37 314 220 |  |  |  | \+62 619 220 |  |
-| Total des CP ouverts | 1 196 450 996 | 1 927 664 070 |  |  |  | 3 124 115 066 |  |
-| Total des CP consommés | 1 193 356 864 | 1 092 778 195 | 788 649 696 | 28 845 409 | 9 719 137 | 3 113 696 687 |  |
-<!-- /tableau -->
 
 Consommations sur le titre 1 : 347 325
 
@@ -8863,7 +8846,7 @@ Consommations sur le titre 4 : 61
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-<!-- tableau id=p245-t255 pages=245 lignes="Prévision LFI 2011|Consommation 2011" -->
+<!-- tableau id=p245-t255 pages=245-246 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
@@ -8886,7 +8869,7 @@ Consommations sur le titre 4 : 61
 | + |  | Consommation 2011 | 1 743 574 | 87 644 533 | 32 869 309 |  |  |  | 122 257 416 |
 | › 04-02 | Infrastructure | Prévision LFI 2011 | 275 320 439 | 329 025 559 | 1 806 166 095 |  |  | 2 410 512 093 | 2 412 128 093 |
 | + |  | Consommation 2011 | 267 339 034 | 510 112 366 | 565 544 234 | 44 680 272 |  |  | 1 387 676 684 |
-| › 04-03 | Plan de relance - Immobilier défense |  |  | 2 184 940 | -10 499 |  |  |  | 2 174 441 |
+| › 04-03 | Plan de relance - Immobilier défense | Consommation 2011 |  | 2 184 940 | -10 499 |  |  |  | 2 174 441 |
 | 05 | Systèmes d’information, d’administration et de gestion | Prévision LFI 2011 |  | 66 648 238 | 44 432 159 |  |  | 111 080 397 | 111 080 397 |
 | + |  | Consommation 2011 |  | 77 956 162 | 48 842 966 | 2 500 |  |  | 126 801 628 |
 | 06 | Accompagnement de la politique des ressources humaines | Prévision LFI 2011 | 276 636 897 | 120 004 072 | 437 097 |  |  | 397 078 066 | 398 581 644 |
@@ -8913,24 +8896,19 @@ Consommations sur le titre 4 : 61
 | + |  | Consommation 2011 |  | 29 064 427 | 299 848 628 | 152 549 |  |  | 329 065 604 |
 | › 10-03 | Accompagnement économique des restructurations | Prévision LFI 2011 |  | 800 000 |  | 64 372 800 |  | 65 172 800 | 65 172 800 |
 | + |  | Consommation 2011 |  | 107 516 |  | 34 156 200 |  |  | 34 263 716 |
+| Total des AE prévues en LFI |  |  | 1 031 717 235 | 817 470 537 | 2 453 126 351 | 64 532 800 | 7 150 000 | 4 373 996 923 | 4 379 447 701 |
+| Total des AE consommées |  |  | 1 034 863 451 | 1 258 244 003 | 1 902 079 585 | 82 373 698 | 6 792 500 |  | 4 284 354 334 |
 <!-- /tableau -->
 
 <!-- p. 246 -->
 <!-- entete-page: 246 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
-
-<!-- tableau id=p246-t113 pages=246 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des AE prévues en LFI | 1 031 717 235 | 817 470 537 | 2 453 126 351 | 64 532 800 | 7 150 000 | 4 373 996 923 | 4 379 447 701 |
-| Total des AE consommées | 1 034 863 451 | 1 258 244 003 | 1 902 079 585 | 82 373 698 | 6 792 500 |  | 4 284 354 334 |
-<!-- /tableau -->
 
 Consommations sur le titre 4 : 1 097
 
 <!-- p. 247 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 247 -->
 
-<!-- tableau id=p247-t254 pages=247 lignes="Prévision LFI 2011|Consommation 2011" -->
+<!-- tableau id=p247-t254 pages=247-248 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
@@ -8953,7 +8931,7 @@ Consommations sur le titre 4 : 1 097
 | + |  | Consommation 2011 | 1 743 574 | 80 227 363 | 14 714 000 |  |  |  | 96 684 937 |
 | › 04-02 | Infrastructure | Prévision LFI 2011 | 275 320 439 | 329 025 559 | 603 662 804 |  |  | 1 208 008 802 | 1 209 624 802 |
 | + |  | Consommation 2011 | 267 339 034 | 455 810 533 | 486 580 341 | 44 275 463 |  |  | 1 254 006 149 |
-| › 04-03 | Plan de relance - Immobilier défense |  |  | 1 271 865 | 8 801 492 |  |  |  | 10 073 357 |
+| › 04-03 | Plan de relance - Immobilier défense | Consommation 2011 |  | 1 271 865 | 8 801 492 |  |  |  | 10 073 357 |
 | 05 | Systèmes d’information, d’administration et de gestion | Prévision LFI 2011 |  | 66 648 238 | 44 432 159 |  |  | 111 080 397 | 111 080 397 |
 | + |  | Consommation 2011 |  | 70 440 964 | 27 887 157 | 2 500 |  |  | 98 330 621 |
 | 06 | Accompagnement de la politique des ressources humaines | Prévision LFI 2011 | 276 636 897 | 120 004 072 | 437 097 |  |  | 397 078 066 | 398 581 644 |
@@ -8980,17 +8958,12 @@ Consommations sur le titre 4 : 1 097
 | + |  | Consommation 2011 |  | 26 516 573 | 280 926 313 | 57 998 |  |  | 307 500 884 |
 | › 10-03 | Accompagnement économique des restructurations | Prévision LFI 2011 |  | 1 000 000 |  | 37 423 920 |  | 38 423 920 | 38 423 920 |
 | + |  | Consommation 2011 |  | 497 185 |  | 7 953 292 |  |  | 8 450 477 |
+| Total des CP prévus en LFI |  |  | 1 031 717 235 | 874 308 387 | 1 060 588 478 | 40 296 080 | 7 150 000 | 3 014 060 180 | 3 019 510 958 |
+| Total des CP consommés |  |  | 1 034 863 451 | 1 034 116 385 | 821 568 036 | 56 647 258 | 6 792 500 |  | 2 954 295 672 |
 <!-- /tableau -->
 
 <!-- p. 248 -->
 <!-- entete-page: 248 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
-
-<!-- tableau id=p248-t113 pages=248 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Total des CP prévus en LFI | 1 031 717 235 | 874 308 387 | 1 060 588 478 | 40 296 080 | 7 150 000 | 3 014 060 180 | 3 019 510 958 |
-| Total des CP consommés | 1 034 863 451 | 1 034 116 385 | 821 568 036 | 56 647 258 | 6 792 500 |  | 2 954 295 672 |
-<!-- /tableau -->
 
 Consommations sur le titre 1 : 306 945
 
@@ -9240,7 +9213,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## JUSTIFICATION AU PREMIER EURO
 
-<!-- tableau id=p257-t221 pages=257 lignes="Prévision LFI|Consommation" -->
+<!-- tableau id=p257-t221 pages=257-258 lignes="Prévision LFI|Consommation" -->
 - **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -9289,22 +9262,17 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 | + |  | Consommation | 84 172 038 | 3 786 992 | 87 959 030 | 84 172 038 | 3 849 831 | 88 021 869 |
 | › 10-02 | Mise en oeuvre du nouveau plan de stationnement | Prévision LFI | 0 | 361 180 000 | 361 180 000 | 0 | 395 000 000 | 395 000 000 |
 | + |  | Consommation | 23 915 | 149 450 747 | 149 474 662 | 23 915 | 318 225 216 | 318 249 131 |
+| › 10-03 | Accompagnement économique des restructurations | Prévision LFI | 0 | 62 352 400 | 62 352 400 | 0 | 30 389 381 | 30 389 381 |
+| + |  | Consommation |  | 56 409 450 | 56 409 450 |  | 23 819 418 | 23 819 418 |
+| Total des crédits prévus en LFI |  |  | 1 171 145 996 | 2 204 745 977 | 3 393 792 198 | 1 171 145 996 | 1 874 378 100 | 3 063 424 321 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+25 305 000 | \+287 046 162 | \+312 351 162 | \+25 305 000 | \+53 285 970 | \+78 590 970 |
+| Total des crédits ouverts |  |  | 1 196 450 996 | 2 491 792 139 | 3 688 243 135 | 1 196 450 996 | 1 927 664 070 | 3 124 115 066 |
+| Total des crédits consommés |  |  | 1 193 356 864 | 2 039 615 127 | 3 232 971 991 | 1 193 356 864 | 1 920 339 823 | 3 113 696 687 |
+| Crédits ouverts - crédits consommés |  |  | \+3 094 132 | \+452 177 012 | \+455 271 144 | \+3 094 132 | \+7 324 247 | \+10 418 379 |
 <!-- /tableau -->
 
 <!-- p. 258 -->
 <!-- entete-page: 258 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
-
-<!-- tableau id=p258-t113 pages=258 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10-03 Accompagnement économique | 0 | 62 352 400 | 62 352 400 | 0 | 30 389 381 | 30 389 381 |
-| des restructurations |  | 56 409 450 | 56 409 450 |  | 23 819 418 | 23 819 418 |
-| Total des crédits prévus en LFI | 1 171 145 996 | 2 204 745 977 | 3 393 792 198 | 1 171 145 996 | 1 874 378 100 | 3 063 424 321 |
-| Ouvertures / annulations y.c. FDC et ADP | \+25 305 000 | \+287 046 162 | \+312 351 162 | \+25 305 000 | \+53 285 970 | \+78 590 970 |
-| Total des crédits ouverts | 1 196 450 996 | 2 491 792 139 | 3 688 243 135 | 1 196 450 996 | 1 927 664 070 | 3 124 115 066 |
-| Total des crédits consommés | 1 193 356 864 | 2 039 615 127 | 3 232 971 991 | 1 193 356 864 | 1 920 339 823 | 3 113 696 687 |
-| Crédits ouverts - crédits consommés | \+3 094 132 | \+452 177 012 | \+455 271 144 | \+3 094 132 | \+7 324 247 | \+10 418 379 |
-<!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -14891,7 +14859,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-<!-- tableau id=p391-t254 pages=391-393 lignes="Prévision LFI 2012|Consommation 2012" -->
+<!-- tableau id=p391-t254 pages=391-394 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -14906,7 +14874,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | 482 570 | 234 615 390 |  | 235 097 960 |  |
 | › 06-16 | Assurer la crédibilité technique de la dissuasion - Mirage 2000 N - K3 | Prévision LFI 2012 |  | 2 086 894 | 6 213 714 |  | 8 300 608 | 8 300 608 |
 | + |  | Consommation 2012 |  | 2 840 531 | -2 793 548 |  | 46 983 |  |
-| › 06-17 | Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) |  |  | 12 196 914 | -15 679 228 |  | -3 482 314 |  |
+| › 06-17 | Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | Consommation 2012 |  | 12 196 914 | -15 679 228 |  | -3 482 314 |  |
 | › 06-18 | Assurer la crédibilité technique de la dissuasion Simulation | Prévision LFI 2012 |  |  | 620 779 711 |  | 620 779 711 | 620 779 711 |
 | + |  | Consommation 2012 |  |  | 620 780 389 |  | 620 780 389 |  |
 | › 06-19 | Assurer la crédibilité technique de la dissuasion - Autres opérations | Prévision LFI 2012 |  | 67 407 710 | 418 520 309 |  | 485 928 019 | 485 928 019 |
@@ -14939,7 +14907,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | -5 867 614 | 1 240 407 |  | -4 627 207 |  |
 | › 07-39 | Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI 2012 |  | 74 632 709 | 519 743 894 |  | 594 376 603 | 594 376 603 |
 | + |  | Consommation 2012 |  | 99 868 381 | -51 312 942 |  | 48 555 439 |  |
-| › 07-40 | Renseigner, surveiller, acquérir et reconnaître - MUSIS |  |  | 31 772 | 356 080 080 | 0 | 356 111 852 |  |
+| › 07-40 | Renseigner, surveiller, acquérir et reconnaître - MUSIS | Consommation 2012 |  | 31 772 | 356 080 080 | 0 | 356 111 852 |  |
 | 08 | Projection - mobilité - soutien | Prévision LFI 2012 |  | 500 519 000 | 1 237 084 791 | 3 000 000 | 1 740 603 791 | 1 740 603 791 |
 | + |  | Consommation 2012 |  | 305 311 483 | 166 459 945 | 25 500 000 | 497 271 428 |  |
 | › 08-42 | Projeter les forces - Avion de transport futur (A400M) | Prévision LFI 2012 |  | 348 000 000 | 160 863 178 |  | 508 863 178 | 508 863 178 |
@@ -14956,15 +14924,15 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | 201 448 | 0 |  | 201 448 |  |
 | › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI 2012 |  | 22 200 000 |  |  | 22 200 000 | 22 200 000 |
 | + |  | Consommation 2012 |  | 22 839 978 | 7 153 401 |  | 29 993 379 |  |
-| › 08-54 | Plan de relance - Projection |  |  | 95 432 | -5 545 279 |  | -5 449 847 |  |
+| › 08-54 | Plan de relance - Projection | Consommation 2012 |  | 95 432 | -5 545 279 |  | -5 449 847 |  |
 | 09 | Engagement et combat | Prévision LFI 2012 |  | 199 756 216 | 1 948 349 438 |  | 2 148 105 654 | 2 148 355 654 |
 | + |  | Consommation 2012 |  | 503 324 497 | 832 167 029 | 17 714 468 | 1 353 205 994 |  |
-| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) |  |  | 8 863 917 | 34 890 453 | 204 000 | 43 958 370 |  |
+| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Consommation 2012 |  | 8 863 917 | 34 890 453 | 204 000 | 43 958 370 |  |
 | › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) |  |  |  |  |  |  |  |
-| › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) |  |  | -1 025 323 | -3 319 019 | 60 000 | -4 284 342 |  |
+| › 09-58 | Frapper à distance - Armement air-sol modulaire (AASM) | Consommation 2012 |  | -1 025 323 | -3 319 019 | 60 000 | -4 284 342 |  |
 | › 09-59 | Frapper à distance - RAFALE | Prévision LFI 2012 |  | 18 244 022 | 96 159 453 |  | 114 403 475 | 114 403 475 |
 | + |  | Consommation 2012 |  | 229 529 767 | 81 040 602 |  | 310 570 369 |  |
-| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) |  |  | 112 412 |  |  | 112 412 |  |
+| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) | Consommation 2012 |  | 112 412 |  |  | 112 412 |  |
 | › 09-61 | Frapper à distance - Autres opérations | Prévision LFI 2012 |  | 68 644 131 | 298 710 376 |  | 367 354 507 | 367 354 507 |
 | + |  | Consommation 2012 |  | 64 991 379 | 403 039 444 | 1 134 000 | 469 164 823 |  |
 | › 09-65 | Opérer en milieu hostile - Fantassin à équipement et liaisons intégrés (FELIN) | Prévision LFI 2012 |  |  | 46 239 931 |  | 46 239 931 | 46 239 931 |
@@ -14975,7 +14943,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | 8 073 452 | 19 742 087 | 0 | 27 815 539 |  |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2012 |  |  | 20 043 638 |  | 20 043 638 | 20 043 638 |
 | + |  | Consommation 2012 |  | 257 245 | 98 989 |  | 356 234 |  |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 |  |  | 36 440 | -153 810 |  | -117 370 | 250 000 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI 2012 |  |  |  |  |  | 250 000 |
+| + |  | Consommation 2012 |  | 36 440 | -153 810 |  | -117 370 |  |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2012 |  |  | 13 000 000 |  | 13 000 000 | 13 000 000 |
 | + |  | Consommation 2012 |  | 11 477 629 | -1 699 548 |  | 9 778 081 |  |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2012 |  |  | 6 234 264 |  | 6 234 264 | 6 234 264 |
@@ -14986,12 +14955,12 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | 1 000 917 | 77 690 125 |  | 78 691 042 |  |
 | › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI 2012 |  | 92 563 518 | 1 222 928 181 |  | 1 315 491 699 | 1 315 491 699 |
 | + |  | Consommation 2012 |  | 101 405 792 | 105 468 259 | 14 578 000 | 221 452 051 |  |
-| › 09-76 | Plan de relance - Engagement |  |  | -550 025 | -1 865 442 |  | -2 415 467 |  |
+| › 09-76 | Plan de relance - Engagement | Consommation 2012 |  | -550 025 | -1 865 442 |  | -2 415 467 |  |
 | › 09-77 | Opérer en milieu hostile - SCORPION | Prévision LFI 2012 |  |  | 8 860 069 |  | 8 860 069 | 8 860 069 |
 | + |  | Consommation 2012 |  | 819 257 | 1 368 480 |  | 2 187 737 |  |
 | 10 | Protection et sauvegarde | Prévision LFI 2012 |  | 24 603 834 | 1 160 606 425 |  | 1 185 210 259 | 1 185 210 259 |
 | + |  | Consommation 2012 |  | 24 965 568 | 17 847 414 | 7 690 219 | 50 503 201 |  |
-| › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) |  |  | 1 522 013 | 8 167 293 |  | 9 689 306 |  |
+| › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Consommation 2012 |  | 1 522 013 | 8 167 293 |  | 9 689 306 |  |
 | › 10-79 | Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens | Prévision LFI 2012 |  | 11 793 834 | 707 463 683 |  | 719 257 517 | 719 257 517 |
 | + |  | Consommation 2012 |  | -2 193 874 | -18 988 718 | 2 870 219 | -18 312 373 |  |
 | › 10-80 | Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |  |  |
@@ -15019,10 +14988,14 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 | 16 428 436 | 778 670 |  |  | 17 207 106 |  |
 | › 11-95 | Soutien - Expérimentation Air | Prévision LFI 2012 | 56 140 745 | 1 327 750 |  |  | 57 468 495 | 57 468 495 |
 | + |  | Consommation 2012 | 47 873 209 | 1 338 812 |  |  | 49 212 021 |  |
-| 12 | Parts étrangères et programmes civils |  |  | 8 362 349 | 5 251 019 |  | 13 613 368 |  |
-| › 12-96 | Parts étrangères |  |  | 23 763 | -549 149 |  | -525 386 |  |
-| › 12-97 | Programmes civils |  |  | 8 338 586 | 5 800 168 |  | 14 138 754 |  |
+| 12 | Parts étrangères et programmes civils | Consommation 2012 |  | 8 362 349 | 5 251 019 |  | 13 613 368 |  |
+| › 12-96 | Parts étrangères | Consommation 2012 |  | 23 763 | -549 149 |  | -525 386 |  |
+| › 12-97 | Programmes civils | Consommation 2012 |  | 8 338 586 | 5 800 168 |  | 14 138 754 |  |
 | Total des AE prévues en LFI |  |  | 1 893 664 546 | 1 765 393 528 | 8 119 586 341 | 4 900 000 | 11 783 544 415 | 11 864 913 347 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+78 840 415 |  | \+78 840 415 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 560 000 |  | \+6 413 283 567 |  | \+6 423 843 567 |  |
+| Total des AE ouvertes |  |  | 1 904 224 546 |  | 16 382 003 851 |  | 18 286 228 397 |  |
+| Total des AE consommées |  |  | 1 904 099 866 | 1 315 947 879 | 3 198 525 238 | 53 104 418 | 6 471 677 401 |  |
 <!-- /tableau -->
 
 <!-- p. 393 -->
@@ -15031,21 +15004,10 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 <!-- p. 394 -->
 <!-- entete-page: 394 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-<!-- tableau id=p394-t113 pages=394 -->
-| Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |
-| Ouvertures par voie de FDC et ADP | 0 |  | \+78 840 415 |  | \+78 840 415 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+10 560 000 |  | \+6 413 283 567 |  | \+6 423 843 567 |  |
-| Total des AE ouvertes | 1 904 224 546 |  | 16 382 003 851 |  | 18 286 228 397 |  |
-| Total des AE consommées | 1 904 099 866 | 1 315 947 879 | 3 198 525 238 | 53 104 418 | 6 471 677 401 |  |
-<!-- /tableau -->
-
 <!-- p. 395 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 395 -->
 
-<!-- tableau id=p395-t254 pages=395-397 lignes="Prévision LFI 2012|Consommation 2012" -->
+<!-- tableau id=p395-t254 pages=395-398 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
@@ -15072,7 +15034,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | -34 874 805 | 20 700 623 |  | -14 174 182 |  |
 | 07 | Commandement et maîtrise de l’information | Prévision LFI 2012 |  | 121 922 525 | 292 509 587 |  | 414 432 112 | 445 981 044 |
 | + |  | Consommation 2012 |  | 127 483 635 | 321 409 506 | 423 966 | 449 317 107 |  |
-| › 07-24 | Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) |  |  | 4 934 984 | 5 636 065 |  | 10 571 049 |  |
+| › 07-24 | Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Consommation 2012 |  | 4 934 984 | 5 636 065 |  | 10 571 049 |  |
 | › 07-25 | Commander et conduire - Système d’information TERRE | Prévision LFI 2012 |  | 19 510 898 | 39 911 467 |  | 59 422 365 | 59 422 365 |
 | + |  | Consommation 2012 |  | 22 241 861 | 31 577 976 |  | 53 819 837 |  |
 | › 07-26 | Commander et conduire - Système d’information du 21ème siècle (SIC 21) | Prévision LFI 2012 |  |  | 9 000 000 |  | 9 000 000 | 9 000 000 |
@@ -15083,10 +15045,11 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 |  | 35 198 601 | 55 857 018 |  | 91 055 619 |  |
 | › 07-29 | Commander et conduire - Système d’information des armées (SIA) | Prévision LFI 2012 |  | 4 600 000 | 10 975 969 |  | 15 575 969 | 15 575 969 |
 | + |  | Consommation 2012 |  | 7 241 007 | 11 259 628 |  | 18 500 635 |  |
-| › 07-32 | Communiquer - SYRACUSE III |  |  | -20 350 025 | 4 655 587 |  | -15 694 438 |  |
-| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) |  |  | -655 635 | -29 176 655 |  | -29 832 290 |  |
-| › 07-35 | Communiquer - Autres opérations |  |  | -42 042 093 | -18 519 191 | 358 159 | -60 203 125 | 805 917 |
-| › 07-36 | Communiquer - CONTACT |  |  | 8 138 360 | 1 497 144 |  | 9 635 504 |  |
+| › 07-32 | Communiquer - SYRACUSE III | Consommation 2012 |  | -20 350 025 | 4 655 587 |  | -15 694 438 |  |
+| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Consommation 2012 |  | -655 635 | -29 176 655 |  | -29 832 290 |  |
+| › 07-35 | Communiquer - Autres opérations | Prévision LFI 2012 |  |  |  |  |  | 805 917 |
+| + |  | Consommation 2012 |  | -42 042 093 | -18 519 191 | 358 159 | -60 203 125 |  |
+| › 07-36 | Communiquer - CONTACT | Consommation 2012 |  | 8 138 360 | 1 497 144 |  | 9 635 504 |  |
 | › 07-39 | Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI 2012 |  | 46 044 459 | 43 281 787 |  | 89 326 246 | 89 326 246 |
 | + |  | Consommation 2012 |  | 80 495 436 | 10 198 954 |  | 90 694 390 |  |
 | › 07-40 | Renseigner, surveiller, acquérir et reconnaître - MUSIS | Prévision LFI 2012 |  | 1 600 000 | 131 912 272 |  | 133 512 272 | 133 512 272 |
@@ -15177,10 +15140,14 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2012 | 16 428 436 | 759 327 |  |  | 17 187 763 |  |
 | › 11-95 | Soutien - Expérimentation Air | Prévision LFI 2012 | 56 140 745 | 1 327 750 |  |  | 57 468 495 | 57 468 495 |
 | + |  | Consommation 2012 | 47 873 209 | 1 374 265 |  |  | 49 247 474 |  |
-| 12 | Parts étrangères et programmes civils |  |  | 10 223 436 | 26 105 190 |  | 36 328 626 |  |
-| › 12-96 | Parts étrangères |  |  | 27 095 | 600 633 |  | 627 728 |  |
-| › 12-97 | Programmes civils |  |  | 10 196 341 | 25 504 557 |  | 35 700 898 |  |
+| 12 | Parts étrangères et programmes civils | Consommation 2012 |  | 10 223 436 | 26 105 190 |  | 36 328 626 |  |
+| › 12-96 | Parts étrangères | Consommation 2012 |  | 27 095 | 600 633 |  | 627 728 |  |
+| › 12-97 | Programmes civils | Consommation 2012 |  | 10 196 341 | 25 504 557 |  | 35 700 898 |  |
 | Total des CP prévus en LFI |  |  | 1 893 664 546 | 1 244 243 174 | 7 816 988 268 | 7 615 481 | 10 962 511 469 | 11 043 880 401 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+78 840 415 |  | \+78 840 415 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 560 000 |  | -486 536 340 |  | -475 976 340 |  |
+| Total des CP ouverts |  |  | 1 904 224 546 |  | 8 661 150 998 |  | 10 565 375 544 |  |
+| Total des CP consommés |  |  | 1 904 099 866 | 1 472 620 078 | 7 131 359 305 | 27 950 936 | 10 536 030 185 |  |
 <!-- /tableau -->
 
 <!-- p. 397 -->
@@ -15189,23 +15156,12 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 <!-- p. 398 -->
 <!-- entete-page: 398 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-<!-- tableau id=p398-t113 pages=398 -->
-| Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |
-| Ouvertures par voie de FDC et ADP | 0 |  | \+78 840 415 |  | \+78 840 415 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+10 560 000 |  | -486 536 340 |  | -475 976 340 |  |
-| Total des CP ouverts | 1 904 224 546 |  | 8 661 150 998 |  | 10 565 375 544 |  |
-| Total des CP consommés | 1 904 099 866 | 1 472 620 078 | 7 131 359 305 | 27 950 936 | 10 536 030 185 |  |
-<!-- /tableau -->
-
 <!-- p. 399 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 399 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-<!-- tableau id=p399-t255 pages=399-401 lignes="Prévision LFI 2011|Consommation 2011" -->
+<!-- tableau id=p399-t255 pages=399-402 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
@@ -15296,7 +15252,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  | Consommation 2011 |  | 6 394 515 | 268 986 783 | 7 200 000 |  | 282 581 298 |
 | › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI 2011 |  |  | 159 521 916 |  | 159 521 916 | 159 521 916 |
 | + |  | Consommation 2011 |  | 16 188 448 | 114 626 657 |  |  | 130 815 105 |
-| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Consommation 2011 |  | -6 327 515 | 6 429 935 |  |  | 150 000 102 420 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI 2011 |  |  |  |  |  | 150 000 |
+| + |  | Consommation 2011 |  | -6 327 515 | 6 429 935 |  |  | 102 420 |
 | › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI 2011 |  |  | 3 550 000 |  | 3 550 000 | 3 550 000 |
 | + |  | Consommation 2011 |  | 23 652 676 | 195 707 015 |  |  | 219 359 691 |
 | › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI 2011 |  |  | 17 004 579 |  | 17 004 579 | 17 004 579 |
@@ -15345,6 +15302,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | › 12-96 | Parts étrangères | Consommation 2011 |  | -1 148 558 | -15 175 |  |  | -1 163 733 |
 | › 12-97 | Programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | 99 359 | -2 051 983 |  |  | -1 952 624 |
+| Total des AE prévues en LFI |  |  | 1 869 692 673 | 2 364 808 251 | 8 957 431 968 | 1 720 000 | 13 193 652 892 | 13 270 635 422 |
+| Total des AE consommées |  |  | 1 861 693 959 | 2 115 582 194 | 5 452 533 907 | 27 628 082 |  | 9 457 438 142 |
 <!-- /tableau -->
 
 <!-- p. 401 -->
@@ -15353,17 +15312,10 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 <!-- p. 402 -->
 <!-- entete-page: 402 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-<!-- tableau id=p402-t113 pages=402 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total des AE prévues en LFI | 1 869 692 673 | 2 364 808 251 | 8 957 431 968 | 1 720 000 | 13 193 652 892 | 13 270 635 422 |
-| Total des AE consommées | 1 861 693 959 | 2 115 582 194 | 5 452 533 907 | 27 628 082 |  | 9 457 438 142 |
-<!-- /tableau -->
-
 <!-- p. 403 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 403 -->
 
-<!-- tableau id=p403-t254 pages=403-405 lignes="Prévision LFI 2011|Consommation 2011" -->
+<!-- tableau id=p403-t254 pages=403-406 lignes="Prévision LFI 2011|Consommation 2011" -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
@@ -15504,6 +15456,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | › 12-96 | Parts étrangères | Consommation 2011 |  | -871 838 | 60 461 |  |  | -811 377 |
 | › 12-97 | Programmes civils | Prévision LFI 2011 |  |  |  |  |  | 1 700 000 |
 | + |  | Consommation 2011 |  | 11 445 427 | 39 393 580 |  |  | 50 839 007 |
+| Total des CP prévus en LFI |  |  | 1 869 692 673 | 1 019 115 969 | 7 821 524 867 | 1 720 000 | 10 712 053 509 | 10 789 036 039 |
+| Total des CP consommés |  |  | 1 861 693 959 | 1 918 782 735 | 6 805 416 691 | 31 208 935 |  | 10 617 102 320 |
 <!-- /tableau -->
 
 <!-- p. 405 -->
@@ -15511,13 +15465,6 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 
 <!-- p. 406 -->
 <!-- entete-page: 406 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
-
-<!-- tableau id=p406-t113 pages=406 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total des CP prévus en LFI | 1 869 692 673 | 1 019 115 969 | 7 821 524 867 | 1 720 000 | 10 712 053 509 | 10 789 036 039 |
-| Total des CP consommés | 1 861 693 959 | 1 918 782 735 | 6 805 416 691 | 31 208 935 |  | 10 617 102 320 |
-<!-- /tableau -->
 
 <!-- p. 407 -->
 <!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 407 -->
@@ -15701,163 +15648,151 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 ## JUSTIFICATION AU PREMIER EURO
 
-<!-- tableau id=p412-t221 pages=412-414 -->
+<!-- tableau id=p412-t221 pages=412-415 lignes="Prévision LFI|Consommation" -->
 - **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 06 | Dissuasion |  | 3 120 372 237 | 3 120 372 237 |  | 2 605 509 352 | 2 605 509 352 |
-| + |  |  | 2 050 764 059 | 2 050 764 059 |  | 2 544 565 425 | 2 544 565 425 |
-|  | 06-13 Assurer la crédibilité technique de la dissuasion SNLE NG |  | 15 354 014 | 15 354 014 |  | 28 072 739 | 28 072 739 |
-| + |  |  | 39 670 880 | 39 670 880 |  | 29 331 275 | 29 331 275 |
-|  | 06-14 Assurer la crédibilité technique de la dissuasion M51 |  | 1 022 409 499 | 1 022 409 499 |  | 646 918 607 | 646 918 607 |
-| + |  |  | 358 541 064 | 358 541 064 |  | 623 284 712 | 623 284 712 |
-|  | 06-15 Assurer la crédibilité technique de la dissuasion SNLE NG : |  | 182 694 187 | 182 694 187 |  | 209 912 715 | 209 912 715 |
-| + |  |  | 235 097 960 | 235 097 960 |  | 266 204 210 | 266 204 210 |
-|  | adaptation M51 |  |  |  |  |  |  |
-|  | 06-16 Assurer la crédibilité technique de la dissuasion - Mirage 2000 N - K3 |  | 8 300 608 | 8 300 608 |  | 18 252 296 | 18 252 296 |
-| + |  |  | 46 983 | 46 983 |  | 10 100 025 | 10 100 025 |
-|  | 06-17 Assurer la crédibilité technique de la dissuasion - Air sol moyenne |  |  |  |  | 51 208 397 | 51 208 397 |
-| + |  |  | -3 482 314 | -3 482 314 |  | 43 640 342 | 43 640 342 |
-|  | portée amélioré (ASMPA) |  |  |  |  |  |  |
-|  | 06-18 Assurer la crédibilité technique de la dissuasion Simulation |  | 620 779 711 | 620 779 711 |  | 647 690 440 | 647 690 440 |
-| + |  |  | 620 780 389 | 620 780 389 |  | 689 191 420 | 689 191 420 |
-|  | 06-19 Assurer la crédibilité technique de la dissuasion - Autres opérations |  | 485 928 019 | 485 928 019 |  | 437 662 420 | 437 662 420 |
-| + |  |  | 426 403 743 | 426 403 743 |  | 425 699 142 | 425 699 142 |
-|  | 06-22 Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise |  | 505 660 311 | 505 660 311 |  | 513 096 087 | 513 096 087 |
-| + |  |  | 452 939 525 | 452 939 525 |  | 471 288 481 | 471 288 481 |
-|  | en oeuvre des forces - toutes opérations |  |  |  |  |  |  |
-| › | 06-23 Assurer la crédibilité technique de la posture - toutes opérations |  | 279 245 888 | 279 245 888 |  | 52 695 651 | 52 695 651 |
-| + |  |  | -79 234 171 | -79 234 171 |  | -14 174 182 | -14 174 182 |
-| › 07 | Commandement et maîtrise de l’information |  | 1 481 262 546 | 1 512 811 478 |  | 414 432 112 | 445 981 044 |
-| + |  |  | 349 675 540 | 349 675 540 |  | 449 317 107 | 449 317 107 |
-|  | 07-24 Commander et conduire - Système de commandement et de conduite |  | 14 875 444 | 14 875 444 |  |  |  |
-| + |  |  | -38 621 723 | -38 621 723 |  | 10 571 049 | 10 571 049 |
-|  | des opérations aériennes |  |  |  |  |  |  |
-|  | (SCCOA) |  |  |  |  |  |  |
-|  | 07-25 Commander et conduire - Système d’information TERRE |  | 52 319 400 | 52 319 400 |  | 59 422 365 | 59 422 365 |
-| + |  |  | 53 617 692 | 53 617 692 |  | 53 819 837 | 53 819 837 |
-|  | 07-26 Commander et conduire - Système d’information du 21ème siècle (SIC |  | 2 145 646 | 2 145 646 |  | 9 000 000 | 9 000 000 |
-| + |  |  | 3 196 055 | 3 196 055 |  | 11 316 857 | 11 316 857 |
-|  | 21) |  |  |  |  |  |  |
-|  | 07-27 Commander et conduire - |  | 31 560 000 | 31 560 000 |  | 38 200 000 | 38 200 000 |
-|  | Données numériques géographiques et 3D (DNG 3D) |  | 28 523 796 | 28 523 796 |  | 30 925 966 | 30 925 966 |
-|  | 07-28 Commander et conduire - Autres opérations |  | 110 663 950 | 141 406 965 |  | 69 395 260 | 100 138 275 |
-| + |  |  | 95 971 931 | 95 971 931 |  | 91 055 619 | 91 055 619 |
-|  | 07-29 Commander et conduire - Système d’information des armées (SIA) |  | 125 810 000 | 125 810 000 |  | 15 575 969 | 15 575 969 |
-| + |  |  | 96 801 296 | 96 801 296 |  | 18 500 635 | 18 500 635 |
-|  | 07-32 Communiquer - SYRACUSE III |  | 60 851 400 | 60 851 400 |  |  |  |
-| + |  |  | -159 557 280 | -159 557 280 |  | -15 694 438 | -15 694 438 |
-|  | 07-33 Communiquer - Moyen d’élongation pour les |  | 16 120 000 | 16 120 000 |  |  |  |
-| + |  |  | -9 831 679 | -9 831 679 |  | -29 832 290 | -29 832 290 |
-|  | communications HF interarmées et |  |  |  |  |  |  |
-|  | OTAN en réseau (MELCHIOR) |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |  |
-| › | 07-35 Communiquer - Autres opérations |  | 322 540 103 | 323 346 020 |  |  | 805 917 |
-| + |  |  | -120 464 632 | -120 464 632 |  | -60 203 125 | -60 203 125 |
-| › | 07-36 Communiquer - CONTACT |  | 150 000 000 | 150 000 000 |  |  |  |
-| + |  |  | -4 627 207 | -4 627 207 |  | 9 635 504 | 9 635 504 |
-| › | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 594 376 603 | 594 376 603 |  | 89 326 246 | 89 326 246 |
-| + |  |  | 48 555 439 | 48 555 439 |  | 90 694 390 | 90 694 390 |
-| › | 07-40 Renseigner, surveiller, acquérir et reconnaître - MUSIS |  |  |  |  | 133 512 272 | 133 512 272 |
-| + |  |  | 356 111 852 | 356 111 852 |  | 238 527 103 | 238 527 103 |
-| ›› 08 | Projection - mobilité - soutien |  | 1 740 603 791 | 1 740 603 791 |  | 960 327 873 | 960 327 873 |
-| + |  |  | 497 271 428 | 497 271 428 |  | 713 531 656 | 713 531 656 |
-| › | 08-42 Projeter les forces - Avion de transport futur (A400M) |  | 508 863 178 | 508 863 178 |  | 172 887 694 | 172 887 694 |
-| + |  |  | 260 083 045 | 260 083 045 |  | 129 814 033 | 129 814 033 |
-| › | 08-43 Projeter les forces - Autres opérations |  | 167 029 000 | 167 029 000 |  | 100 908 028 | 100 908 028 |
-| + |  |  | 60 465 500 | 60 465 500 |  | 166 553 519 | 166 553 519 |
-| › | 08-46 Assurer la mobilité - Rénovation |  | 21 871 975 | 21 871 975 |  | 64 740 000 | 64 740 000 |
-| › | Cougar |  | 807 498 | 807 498 |  | 25 220 158 | 25 220 158 |
-| › | 08-47 Assurer la mobilité - Hélicoptère |  | 835 120 000 | 835 120 000 |  | 457 300 000 | 457 300 000 |
-| › | NH 90 |  | 131 645 722 | 131 645 722 |  | 229 143 244 | 229 143 244 |
-| › | 08-48 Assurer la mobilité - Autres opérations |  | 183 392 510 | 183 392 510 |  | 92 117 294 | 92 117 294 |
-| + |  |  | 19 524 683 | 19 524 683 |  | 80 040 989 | 80 040 989 |
-| › | 08-51 Maintenir le potentiel ami et autre - |  | 2 127 128 | 2 127 128 |  | 7 098 234 | 7 098 234 |
-| › | Porteur polyvalent terrestre (PPT) |  | 201 448 | 201 448 |  | 7 706 724 | 7 706 724 |
-| › | 08-53 Maintenir le potentiel ami et autre - |  | 22 200 000 | 22 200 000 |  | 33 627 054 | 33 627 054 |
-| › | Autres opérations |  | 29 993 379 | 29 993 379 |  | 43 813 116 | 43 813 116 |
-| › | 08-54 Plan de relance - Projection |  |  |  |  | 31 649 569 | 31 649 569 |
-| + |  |  | -5 449 847 | -5 449 847 |  | 31 239 873 | 31 239 873 |
-| ›› 09 | Engagement et combat |  | 2 148 105 654 | 2 148 355 654 |  | 4 447 371 772 | 4 447 621 772 |
-| + |  |  | 1 353 205 994 | 1 353 205 994 |  | 4 189 180 214 | 4 189 180 214 |
-| › | 09-56 Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  | 188 600 000 | 188 600 000 |
-| + |  |  | 43 958 370 | 43 958 370 |  | 137 170 675 | 137 170 675 |
-| ›› 09-57 | Frapper à distance - Deuxième porte-avions(PA2) |  |  |  |  |  |  |
-| › | 09-58 Frapper à distance - Armement air-sol modulaire (AASM) |  |  |  |  | 37 617 905 | 37 617 905 |
-| + |  |  | -4 284 342 | -4 284 342 |  | 45 735 638 | 45 735 638 |
-| › | 09-59 Frapper à distance - RAFALE |  | 114 403 475 | 114 403 475 |  | 1 575 703 098 | 1 575 703 098 |
-| + |  |  | 310 570 369 | 310 570 369 |  | 1 583 239 008 | 1 583 239 008 |
-| › | 09-60 Frapper à distance - Automoteur à roues de 155mm/52 cal. |  |  |  |  | 7 369 666 | 7 369 666 |
-| + |  |  | 112 412 | 112 412 |  | 8 613 533 | 8 613 533 |
-| › | (CAESAR) |  |  |  |  |  |  |
-| › | 09-61 Frapper à distance - Autres opérations |  | 367 354 507 | 367 354 507 |  | 228 407 780 | 228 407 780 |
-| + |  |  | 469 164 823 | 469 164 823 |  | 159 755 048 | 159 755 048 |
-| › | 09-65 Opérer en milieu hostile - |  | 46 239 931 | 46 239 931 |  | 114 303 352 | 114 303 352 |
-| › | Fantassin à équipement et liaisons intégrés (FELIN) |  | 59 495 531 | 59 495 531 |  | 134 239 990 | 134 239 990 |
-| › | 09-66 Opérer en milieu hostile - Véhicule blindé de combat d’infanterie |  | 117 939 980 | 117 939 980 |  | 293 450 342 | 293 450 342 |
-| + |  |  | 106 604 253 | 106 604 253 |  | 287 343 573 | 287 343 573 |
-| › | (VBCI) |  |  |  |  |  |  |
-| › | 09-68 Opérer en milieu hostile - |  | 98 290 000 | 98 290 000 |  | 179 456 545 | 179 456 545 |
-| › | Hélicoptère HAP/HAD TIGRE |  | 27 815 539 | 27 815 539 |  | 145 337 903 | 145 337 903 |
-| › | 09-69 Opérer en milieu hostile - Future torpille lourde (FTL) |  | 20 043 638 | 20 043 638 |  | 66 241 471 | 66 241 471 |
-| + |  |  | 356 234 | 356 234 |  | 25 681 835 | 25 681 835 |
-| › | 09-70 Opérer en milieu hostile - Torpille |  |  | 250 000 |  | 3 150 000 | 3 400 000 |
-| › | MU 90 |  | -117 370 | -117 370 |  | 7 281 442 | 7 281 442 |
-| › | 09-71 Opérer en milieu hostile - Evolution |  | 13 000 000 | 13 000 000 |  | 70 800 000 | 70 800 000 |
-| › | Exocet |  | 9 778 081 | 9 778 081 |  | 49 907 805 | 49 907 805 |
-| › | 09-72 Opérer en milieu hostile - Véhicule haute mobilité (VHM) |  | 6 234 264 | 6 234 264 |  | 43 737 280 | 43 737 280 |
-| + |  |  | 7 426 091 | 7 426 091 |  | 67 549 282 | 67 549 282 |
-| › | 09-73 Opérer en milieu hostile - Frégates multi-missions (FREMM) |  | 2 287 084 | 2 287 084 |  | 556 669 629 | 556 669 629 |
-| + |  |  | 22 410 640 | 22 410 640 |  | 467 896 820 | 467 896 820 |
-| › | 09-74 Opérer en milieu hostile - SNA |  | 37 961 007 | 37 961 007 |  | 621 108 458 | 621 108 458 |
-| › | Barracuda |  | 78 691 042 | 78 691 042 |  | 568 101 832 | 568 101 832 |
-| › | 09-75 Opérer en milieu hostile - Autres opérations et conduire des |  | 1 315 491 699 | 1 315 491 699 |  | 402 202 999 | 402 202 999 |
-| + |  |  | 221 452 051 | 221 452 051 |  | 464 974 454 | 464 974 454 |
-| › | opérations spéciales |  |  |  |  |  |  |
-| › | 09-76 Plan de relance - Engagement |  |  |  |  | 31 650 000 | 31 650 000 |
-| + |  |  | -2 415 467 | -2 415 467 |  | 7 959 972 | 7 959 972 |
-| › | 09-77 Opérer en milieu hostile - |  | 8 860 069 | 8 860 069 |  | 26 903 247 | 26 903 247 |
-| › | SCORPION |  | 2 187 737 | 2 187 737 |  | 28 391 404 | 28 391 404 |
-| ›› 10 | Protection et sauvegarde |  | 1 185 210 259 | 1 185 210 259 |  | 428 235 119 | 428 235 119 |
-| + |  |  | 50 503 201 | 50 503 201 |  | 425 917 581 | 425 917 581 |
-| › | 10-78 Assurer la sûreté des approches - |  |  |  |  | 11 700 000 | 11 700 000 |
-| › | Missile d’interception de combat et d’autodéfense (MICA) |  | 9 689 306 | 9 689 306 |  | 23 958 685 | 23 958 685 |
-| › | 10-79 Assurer la sûreté des approches - |  | 719 257 517 | 719 257 517 |  | 74 819 993 | 74 819 993 |
-| › | Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens |  | -18 312 373 | -18 312 373 |  | 66 925 994 | 66 925 994 |
-| ›› 10-80 | Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |  |
-| › | 10-82 Assurer la protection des forces et des sites - Famille de systèmes |  | 331 830 000 | 331 830 000 |  | 116 599 775 | 116 599 775 |
-| + |  |  | 4 626 764 | 4 626 764 |  | 114 122 827 | 114 122 827 |
-| › | sol-air futurs (FSAF) |  |  |  |  |  |  |
-| › | 10-83 Assurer la protection des forces et des sites - Rénovation à mi-vie |  | 13 934 606 | 13 934 606 |  | 63 800 000 | 63 800 000 |
-| + |  |  | 3 364 658 | 3 364 658 |  | 37 297 431 | 37 297 431 |
-| › | MISTRAL |  |  |  |  |  |  |
-| › | 10-84 Assurer la protection des forces et des sites - Frégate anti-aérienne |  | 3 359 403 | 3 359 403 |  | 22 157 974 | 22 157 974 |
-| + |  |  | 1 113 558 | 1 113 558 |  | 30 320 810 | 30 320 810 |
-| › | HORIZON |  |  |  |  |  |  |
-| ›› | 10-85 Assurer la protection des forces et des sites - Système principal de |  | 1 000 000 | 1 000 000 |  | 11 100 000 | 11 100 000 |
-| + |  |  | 5 652 165 | 5 652 165 |  | 17 687 519 | 17 687 519 |
-| ›› | missiles anti-aériens (PAAMS) |  |  |  |  |  |  |
-| › | 10-86 Assurer la protection des forces et des sites - Autres opérations et |  | 115 828 733 | 115 828 733 |  | 128 057 377 | 128 057 377 |
-| + |  |  | 44 369 123 | 44 369 123 |  | 135 604 315 | 135 604 315 |
-| › | assurer la protection de l’homme |  |  |  |  |  |  |
-| ›› 11 | Préparation et conduite des opérations d’armement | 1 893 664 546 | 214 325 382 | 2 157 559 928 | 1 893 664 546 | 212 970 695 | 2 156 205 241 |
-| + |  | 1 904 099 866 | 252 543 945 | 2 156 643 811 | 1 904 099 866 | 273 089 710 | 2 177 189 576 |
-| › | 11-89 Soutien DGA et subvention au | 1 771 243 612 | 80 484 381 | 1 901 297 993 | 1 771 243 612 | 84 484 982 | 1 905 298 594 |
-| › | FSPOEIE | 1 791 047 973 | 138 072 723 | 1 929 120 696 | 1 791 047 973 | 150 434 655 | 1 941 482 628 |
-| › | 11-90 Investissements pour les opérations d’armement |  | 127 610 000 | 127 610 000 |  | 122 254 712 | 122 254 712 |
-| + |  |  | 108 389 808 | 108 389 808 |  | 116 448 332 | 116 448 332 |
-| › | 11-91 Soutien DGA autres programmes | 2 834 669 | 0 | 2 834 669 | 2 834 669 | 0 | 2 834 669 |
-| + |  |  | 86 | 86 |  | 86 | 86 |
-| › | 11-93 Soutien - Expérimentation Terre | 45 414 886 | 4 066 251 | 49 481 137 | 45 414 886 | 4 066 251 | 49 481 137 |
-| + |  | 48 750 248 | 3 963 846 | 52 714 094 | 48 750 248 | 4 073 045 | 52 823 293 |
-| › | 11-94 Soutien - Expérimentation Marine | 18 030 634 | 837 000 | 18 867 634 | 18 030 634 | 837 000 | 18 867 634 |
-| + |  | 16 428 436 | 778 670 | 17 207 106 | 16 428 436 | 759 327 | 17 187 763 |
-| › | 11-95 Soutien - Expérimentation Air | 56 140 745 | 1 327 750 | 57 468 495 | 56 140 745 | 1 327 750 | 57 468 495 |
-| + |  | 47 873 209 | 1 338 812 | 49 212 021 | 47 873 209 | 1 374 265 | 49 247 474 |
-| ›› 12 | Parts étrangères et programmes civils |  | 13 613 368 | 13 613 368 |  | 36 328 626 | 36 328 626 |
-| ›› 12-96 | Parts étrangères |  | -525 386 | -525 386 |  | 627 728 | 627 728 |
-| ›› 12-97 | Programmes civils |  | 14 138 754 | 14 138 754 |  | 35 700 898 | 35 700 898 |
+| Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 06 | Dissuasion | Prévision LFI |  | 3 120 372 237 | 3 120 372 237 |  | 2 605 509 352 | 2 605 509 352 |
+| + |  | Consommation |  | 2 050 764 059 | 2 050 764 059 |  | 2 544 565 425 | 2 544 565 425 |
+| › 06-13 | Assurer la crédibilité technique de la dissuasion SNLE NG | Prévision LFI |  | 15 354 014 | 15 354 014 |  | 28 072 739 | 28 072 739 |
+| + |  | Consommation |  | 39 670 880 | 39 670 880 |  | 29 331 275 | 29 331 275 |
+| › 06-14 | Assurer la crédibilité technique de la dissuasion M51 | Prévision LFI |  | 1 022 409 499 | 1 022 409 499 |  | 646 918 607 | 646 918 607 |
+| + |  | Consommation |  | 358 541 064 | 358 541 064 |  | 623 284 712 | 623 284 712 |
+| › 06-15 | Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | Prévision LFI |  | 182 694 187 | 182 694 187 |  | 209 912 715 | 209 912 715 |
+| + |  | Consommation |  | 235 097 960 | 235 097 960 |  | 266 204 210 | 266 204 210 |
+| › 06-16 | Assurer la crédibilité technique de la dissuasion - Mirage 2000 N - K3 | Prévision LFI |  | 8 300 608 | 8 300 608 |  | 18 252 296 | 18 252 296 |
+| + |  | Consommation |  | 46 983 | 46 983 |  | 10 100 025 | 10 100 025 |
+| › 06-17 | Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | Prévision LFI |  |  |  |  | 51 208 397 | 51 208 397 |
+| + |  | Consommation |  | -3 482 314 | -3 482 314 |  | 43 640 342 | 43 640 342 |
+| › 06-18 | Assurer la crédibilité technique de la dissuasion Simulation | Prévision LFI |  | 620 779 711 | 620 779 711 |  | 647 690 440 | 647 690 440 |
+| + |  | Consommation |  | 620 780 389 | 620 780 389 |  | 689 191 420 | 689 191 420 |
+| › 06-19 | Assurer la crédibilité technique de la dissuasion - Autres opérations | Prévision LFI |  | 485 928 019 | 485 928 019 |  | 437 662 420 | 437 662 420 |
+| + |  | Consommation |  | 426 403 743 | 426 403 743 |  | 425 699 142 | 425 699 142 |
+| › 06-22 | Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | Prévision LFI |  | 505 660 311 | 505 660 311 |  | 513 096 087 | 513 096 087 |
+| + |  | Consommation |  | 452 939 525 | 452 939 525 |  | 471 288 481 | 471 288 481 |
+| › 06-23 | Assurer la crédibilité technique de la posture - toutes opérations | Prévision LFI |  | 279 245 888 | 279 245 888 |  | 52 695 651 | 52 695 651 |
+| + |  | Consommation |  | -79 234 171 | -79 234 171 |  | -14 174 182 | -14 174 182 |
+| 07 | Commandement et maîtrise de l’information | Prévision LFI |  | 1 481 262 546 | 1 512 811 478 |  | 414 432 112 | 445 981 044 |
+| + |  | Consommation |  | 349 675 540 | 349 675 540 |  | 449 317 107 | 449 317 107 |
+| › 07-24 | Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | Prévision LFI |  | 14 875 444 | 14 875 444 |  |  |  |
+| + |  | Consommation |  | -38 621 723 | -38 621 723 |  | 10 571 049 | 10 571 049 |
+| › 07-25 | Commander et conduire - Système d’information TERRE | Prévision LFI |  | 52 319 400 | 52 319 400 |  | 59 422 365 | 59 422 365 |
+| + |  | Consommation |  | 53 617 692 | 53 617 692 |  | 53 819 837 | 53 819 837 |
+| › 07-26 | Commander et conduire - Système d’information du 21ème siècle (SIC 21) | Prévision LFI |  | 2 145 646 | 2 145 646 |  | 9 000 000 | 9 000 000 |
+| + |  | Consommation |  | 3 196 055 | 3 196 055 |  | 11 316 857 | 11 316 857 |
+| › 07-27 | Commander et conduire - Données numériques géographiques et 3D (DNG 3D) | Prévision LFI |  | 31 560 000 | 31 560 000 |  | 38 200 000 | 38 200 000 |
+| + |  | Consommation |  | 28 523 796 | 28 523 796 |  | 30 925 966 | 30 925 966 |
+| › 07-28 | Commander et conduire - Autres opérations | Prévision LFI |  | 110 663 950 | 141 406 965 |  | 69 395 260 | 100 138 275 |
+| + |  | Consommation |  | 95 971 931 | 95 971 931 |  | 91 055 619 | 91 055 619 |
+| › 07-29 | Commander et conduire - Système d’information des armées (SIA) | Prévision LFI |  | 125 810 000 | 125 810 000 |  | 15 575 969 | 15 575 969 |
+| + |  | Consommation |  | 96 801 296 | 96 801 296 |  | 18 500 635 | 18 500 635 |
+| › 07-32 | Communiquer - SYRACUSE III | Prévision LFI |  | 60 851 400 | 60 851 400 |  |  |  |
+| + |  | Consommation |  | -159 557 280 | -159 557 280 |  | -15 694 438 | -15 694 438 |
+| › 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) | Prévision LFI |  | 16 120 000 | 16 120 000 |  |  |  |
+| + |  | Consommation |  | -9 831 679 | -9 831 679 |  | -29 832 290 | -29 832 290 |
+| › 07-35 | Communiquer - Autres opérations | Prévision LFI |  | 322 540 103 | 323 346 020 |  |  | 805 917 |
+| + |  | Consommation |  | -120 464 632 | -120 464 632 |  | -60 203 125 | -60 203 125 |
+| › 07-36 | Communiquer - CONTACT | Prévision LFI |  | 150 000 000 | 150 000 000 |  |  |  |
+| + |  | Consommation |  | -4 627 207 | -4 627 207 |  | 9 635 504 | 9 635 504 |
+| › 07-39 | Renseigner, surveiller, acquérir et reconnaître - Autres opérations | Prévision LFI |  | 594 376 603 | 594 376 603 |  | 89 326 246 | 89 326 246 |
+| + |  | Consommation |  | 48 555 439 | 48 555 439 |  | 90 694 390 | 90 694 390 |
+| › 07-40 | Renseigner, surveiller, acquérir et reconnaître - MUSIS | Prévision LFI |  |  |  |  | 133 512 272 | 133 512 272 |
+| + |  | Consommation |  | 356 111 852 | 356 111 852 |  | 238 527 103 | 238 527 103 |
+| 08 | Projection - mobilité - soutien | Prévision LFI |  | 1 740 603 791 | 1 740 603 791 |  | 960 327 873 | 960 327 873 |
+| + |  | Consommation |  | 497 271 428 | 497 271 428 |  | 713 531 656 | 713 531 656 |
+| › 08-42 | Projeter les forces - Avion de transport futur (A400M) | Prévision LFI |  | 508 863 178 | 508 863 178 |  | 172 887 694 | 172 887 694 |
+| + |  | Consommation |  | 260 083 045 | 260 083 045 |  | 129 814 033 | 129 814 033 |
+| › 08-43 | Projeter les forces - Autres opérations | Prévision LFI |  | 167 029 000 | 167 029 000 |  | 100 908 028 | 100 908 028 |
+| + |  | Consommation |  | 60 465 500 | 60 465 500 |  | 166 553 519 | 166 553 519 |
+| › 08-46 | Assurer la mobilité - Rénovation Cougar | Prévision LFI |  | 21 871 975 | 21 871 975 |  | 64 740 000 | 64 740 000 |
+| + |  | Consommation |  | 807 498 | 807 498 |  | 25 220 158 | 25 220 158 |
+| › 08-47 | Assurer la mobilité - Hélicoptère NH 90 | Prévision LFI |  | 835 120 000 | 835 120 000 |  | 457 300 000 | 457 300 000 |
+| + |  | Consommation |  | 131 645 722 | 131 645 722 |  | 229 143 244 | 229 143 244 |
+| › 08-48 | Assurer la mobilité - Autres opérations | Prévision LFI |  | 183 392 510 | 183 392 510 |  | 92 117 294 | 92 117 294 |
+| + |  | Consommation |  | 19 524 683 | 19 524 683 |  | 80 040 989 | 80 040 989 |
+| › 08-51 | Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | Prévision LFI |  | 2 127 128 | 2 127 128 |  | 7 098 234 | 7 098 234 |
+| + |  | Consommation |  | 201 448 | 201 448 |  | 7 706 724 | 7 706 724 |
+| › 08-53 | Maintenir le potentiel ami et autre - Autres opérations | Prévision LFI |  | 22 200 000 | 22 200 000 |  | 33 627 054 | 33 627 054 |
+| + |  | Consommation |  | 29 993 379 | 29 993 379 |  | 43 813 116 | 43 813 116 |
+| › 08-54 | Plan de relance - Projection | Prévision LFI |  |  |  |  | 31 649 569 | 31 649 569 |
+| + |  | Consommation |  | -5 449 847 | -5 449 847 |  | 31 239 873 | 31 239 873 |
+| 09 | Engagement et combat | Prévision LFI |  | 2 148 105 654 | 2 148 355 654 |  | 4 447 371 772 | 4 447 621 772 |
+| + |  | Consommation |  | 1 353 205 994 | 1 353 205 994 |  | 4 189 180 214 | 4 189 180 214 |
+| › 09-56 | Frapper à distance - Missile de croisière naval (MDCN) | Prévision LFI |  |  |  |  | 188 600 000 | 188 600 000 |
+| + |  | Consommation |  | 43 958 370 | 43 958 370 |  | 137 170 675 | 137 170 675 |
+| › 09-57 | Frapper à distance - Deuxième porte-avions(PA2) |  |  |  |  |  |  |  |
+| › 09-58 | Frapper à distance - Armement air- sol modulaire (AASM) | Prévision LFI |  |  |  |  | 37 617 905 | 37 617 905 |
+| + |  | Consommation |  | -4 284 342 | -4 284 342 |  | 45 735 638 | 45 735 638 |
+| › 09-59 | Frapper à distance - RAFALE | Prévision LFI |  | 114 403 475 | 114 403 475 |  | 1 575 703 098 | 1 575 703 098 |
+| + |  | Consommation |  | 310 570 369 | 310 570 369 |  | 1 583 239 008 | 1 583 239 008 |
+| › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) | Prévision LFI |  |  |  |  | 7 369 666 | 7 369 666 |
+| + |  | Consommation |  | 112 412 | 112 412 |  | 8 613 533 | 8 613 533 |
+| › 09-61 | Frapper à distance - Autres opérations | Prévision LFI |  | 367 354 507 | 367 354 507 |  | 228 407 780 | 228 407 780 |
+| + |  | Consommation |  | 469 164 823 | 469 164 823 |  | 159 755 048 | 159 755 048 |
+| › 09-65 | Opérer en milieu hostile - Fantassin à équipement et liaisons intégrés (FELIN) | Prévision LFI |  | 46 239 931 | 46 239 931 |  | 114 303 352 | 114 303 352 |
+| + |  | Consommation |  | 59 495 531 | 59 495 531 |  | 134 239 990 | 134 239 990 |
+| › 09-66 | Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) | Prévision LFI |  | 117 939 980 | 117 939 980 |  | 293 450 342 | 293 450 342 |
+| + |  | Consommation |  | 106 604 253 | 106 604 253 |  | 287 343 573 | 287 343 573 |
+| › 09-68 | Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | Prévision LFI |  | 98 290 000 | 98 290 000 |  | 179 456 545 | 179 456 545 |
+| + |  | Consommation |  | 27 815 539 | 27 815 539 |  | 145 337 903 | 145 337 903 |
+| › 09-69 | Opérer en milieu hostile - Future torpille lourde (FTL) | Prévision LFI |  | 20 043 638 | 20 043 638 |  | 66 241 471 | 66 241 471 |
+| + |  | Consommation |  | 356 234 | 356 234 |  | 25 681 835 | 25 681 835 |
+| › 09-70 | Opérer en milieu hostile - Torpille MU 90 | Prévision LFI |  |  | 250 000 |  | 3 150 000 | 3 400 000 |
+| + |  | Consommation |  | -117 370 | -117 370 |  | 7 281 442 | 7 281 442 |
+| › 09-71 | Opérer en milieu hostile - Evolution Exocet | Prévision LFI |  | 13 000 000 | 13 000 000 |  | 70 800 000 | 70 800 000 |
+| + |  | Consommation |  | 9 778 081 | 9 778 081 |  | 49 907 805 | 49 907 805 |
+| › 09-72 | Opérer en milieu hostile - Véhicule haute mobilité (VHM) | Prévision LFI |  | 6 234 264 | 6 234 264 |  | 43 737 280 | 43 737 280 |
+| + |  | Consommation |  | 7 426 091 | 7 426 091 |  | 67 549 282 | 67 549 282 |
+| › 09-73 | Opérer en milieu hostile - Frégates multi-missions (FREMM) | Prévision LFI |  | 2 287 084 | 2 287 084 |  | 556 669 629 | 556 669 629 |
+| + |  | Consommation |  | 22 410 640 | 22 410 640 |  | 467 896 820 | 467 896 820 |
+| › 09-74 | Opérer en milieu hostile - SNA Barracuda | Prévision LFI |  | 37 961 007 | 37 961 007 |  | 621 108 458 | 621 108 458 |
+| + |  | Consommation |  | 78 691 042 | 78 691 042 |  | 568 101 832 | 568 101 832 |
+| › 09-75 | Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | Prévision LFI |  | 1 315 491 699 | 1 315 491 699 |  | 402 202 999 | 402 202 999 |
+| + |  | Consommation |  | 221 452 051 | 221 452 051 |  | 464 974 454 | 464 974 454 |
+| › 09-76 | Plan de relance - Engagement | Prévision LFI |  |  |  |  | 31 650 000 | 31 650 000 |
+| + |  | Consommation |  | -2 415 467 | -2 415 467 |  | 7 959 972 | 7 959 972 |
+| › 09-77 | Opérer en milieu hostile - SCORPION | Prévision LFI |  | 8 860 069 | 8 860 069 |  | 26 903 247 | 26 903 247 |
+| + |  | Consommation |  | 2 187 737 | 2 187 737 |  | 28 391 404 | 28 391 404 |
+| 10 | Protection et sauvegarde | Prévision LFI |  | 1 185 210 259 | 1 185 210 259 |  | 428 235 119 | 428 235 119 |
+| + |  | Consommation |  | 50 503 201 | 50 503 201 |  | 425 917 581 | 425 917 581 |
+| › 10-78 | Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) | Prévision LFI |  |  |  |  | 11 700 000 | 11 700 000 |
+| + |  | Consommation |  | 9 689 306 | 9 689 306 |  | 23 958 685 | 23 958 685 |
+| › 10-79 | Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens | Prévision LFI |  | 719 257 517 | 719 257 517 |  | 74 819 993 | 74 819 993 |
+| + |  | Consommation |  | -18 312 373 | -18 312 373 |  | 66 925 994 | 66 925 994 |
+| › 10-80 | Assurer la sûreté des approches - Alerte avancée |  |  |  |  |  |  |  |
+| › 10-82 | Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | Prévision LFI |  | 331 830 000 | 331 830 000 |  | 116 599 775 | 116 599 775 |
+| + |  | Consommation |  | 4 626 764 | 4 626 764 |  | 114 122 827 | 114 122 827 |
+| › 10-83 | Assurer la protection des forces et des sites - Rénovation à mi-vie MISTRAL | Prévision LFI |  | 13 934 606 | 13 934 606 |  | 63 800 000 | 63 800 000 |
+| + |  | Consommation |  | 3 364 658 | 3 364 658 |  | 37 297 431 | 37 297 431 |
+| › 10-84 | Assurer la protection des forces et des sites - Frégate anti-aérienne HORIZON | Prévision LFI |  | 3 359 403 | 3 359 403 |  | 22 157 974 | 22 157 974 |
+| + |  | Consommation |  | 1 113 558 | 1 113 558 |  | 30 320 810 | 30 320 810 |
+| › 10-85 | Assurer la protection des forces et des sites - Système principal de missiles anti-aériens (PAAMS) | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 11 100 000 | 11 100 000 |
+| + |  | Consommation |  | 5 652 165 | 5 652 165 |  | 17 687 519 | 17 687 519 |
+| › 10-86 | Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l’homme | Prévision LFI |  | 115 828 733 | 115 828 733 |  | 128 057 377 | 128 057 377 |
+| + |  | Consommation |  | 44 369 123 | 44 369 123 |  | 135 604 315 | 135 604 315 |
+| 11 | Préparation et conduite des opérations d’armement | Prévision LFI | 1 893 664 546 | 214 325 382 | 2 157 559 928 | 1 893 664 546 | 212 970 695 | 2 156 205 241 |
+| + |  | Consommation | 1 904 099 866 | 252 543 945 | 2 156 643 811 | 1 904 099 866 | 273 089 710 | 2 177 189 576 |
+| › 11-89 | Soutien DGA et subvention au FSPOEIE | Prévision LFI | 1 771 243 612 | 80 484 381 | 1 901 297 993 | 1 771 243 612 | 84 484 982 | 1 905 298 594 |
+| + |  | Consommation | 1 791 047 973 | 138 072 723 | 1 929 120 696 | 1 791 047 973 | 150 434 655 | 1 941 482 628 |
+| › 11-90 | Investissements pour les opérations d’armement | Prévision LFI |  | 127 610 000 | 127 610 000 |  | 122 254 712 | 122 254 712 |
+| + |  | Consommation |  | 108 389 808 | 108 389 808 |  | 116 448 332 | 116 448 332 |
+| › 11-91 | Soutien DGA autres programmes | Prévision LFI | 2 834 669 | 0 | 2 834 669 | 2 834 669 | 0 | 2 834 669 |
+| + |  | Consommation |  | 86 | 86 |  | 86 | 86 |
+| › 11-93 | Soutien - Expérimentation Terre | Prévision LFI | 45 414 886 | 4 066 251 | 49 481 137 | 45 414 886 | 4 066 251 | 49 481 137 |
+| + |  | Consommation | 48 750 248 | 3 963 846 | 52 714 094 | 48 750 248 | 4 073 045 | 52 823 293 |
+| › 11-94 | Soutien - Expérimentation Marine | Prévision LFI | 18 030 634 | 837 000 | 18 867 634 | 18 030 634 | 837 000 | 18 867 634 |
+| + |  | Consommation | 16 428 436 | 778 670 | 17 207 106 | 16 428 436 | 759 327 | 17 187 763 |
+| › 11-95 | Soutien - Expérimentation Air | Prévision LFI | 56 140 745 | 1 327 750 | 57 468 495 | 56 140 745 | 1 327 750 | 57 468 495 |
+| + |  | Consommation | 47 873 209 | 1 338 812 | 49 212 021 | 47 873 209 | 1 374 265 | 49 247 474 |
+| 12 | Parts étrangères et programmes civils | Consommation |  | 13 613 368 | 13 613 368 |  | 36 328 626 | 36 328 626 |
+| › 12-96 | Parts étrangères | Consommation |  | -525 386 | -525 386 |  | 627 728 | 627 728 |
+| › 12-97 | Programmes civils | Consommation |  | 14 138 754 | 14 138 754 |  | 35 700 898 | 35 700 898 |
+| Total des crédits prévus en LFI |  |  | 1 893 664 546 | 9 889 879 869 | 11 864 913 347 | 1 893 664 546 | 9 068 846 923 | 11 043 880 401 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+10 560 000 | \+6 492 123 982 | \+6 502 683 982 | \+10 560 000 | -407 695 925 | -397 135 925 |
+| Total des crédits ouverts |  |  | 1 904 224 546 | 16 382 003 851 | 18 286 228 397 | 1 904 224 546 | 8 661 150 998 | 10 565 375 544 |
+| Total des crédits consommés |  |  | 1 904 099 866 | 4 567 577 535 | 6 471 677 401 | 1 904 099 866 | 8 631 930 319 | 10 536 030 185 |
+| Crédits ouverts - crédits consommés |  |  | \+124 680 | \+11 814 426 316 | \+11 814 550 996 | \+124 680 | \+29 220 679 | \+29 345 359 |
 <!-- /tableau -->
 
 <!-- p. 414 -->
@@ -15865,16 +15800,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 <!-- p. 415 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 415 -->
-
-<!-- tableau id=p415-t113 pages=415 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Total des crédits prévus en LFI | 1 893 664 546 | 9 889 879 869 | 11 864 913 347 | 1 893 664 546 | 9 068 846 923 | 11 043 880 401 |
-| Ouvertures / annulations y.c. FDC et ADP | \+10 560 000 | \+6 492 123 982 | \+6 502 683 982 | \+10 560 000 | -407 695 925 | -397 135 925 |
-| Total des crédits ouverts | 1 904 224 546 | 16 382 003 851 | 18 286 228 397 | 1 904 224 546 | 8 661 150 998 | 10 565 375 544 |
-| Total des crédits consommés | 1 904 099 866 | 4 567 577 535 | 6 471 677 401 | 1 904 099 866 | 8 631 930 319 | 10 536 030 185 |
-| Crédits ouverts - crédits consommés | \+124 680 | \+11 814 426 316 | \+11 814 550 996 | \+124 680 | \+29 220 679 | \+29 345 359 |
-<!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 

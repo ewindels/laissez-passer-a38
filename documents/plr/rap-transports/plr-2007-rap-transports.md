@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 277
+    tableau: p276-t255
+    imprime: "1 378 233"
+    motif: 'libellé omis : la page laisse vides le numéro et l’intitulé de cette ligne. C’est l’action 21 (« Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" »), à qui le tableau p011-t226 donne ce montant en AE 2006'
+  - page: 279
+    tableau: p278-t254
+    imprime: "1 378 233"
+    motif: 'libellé omis : la page laisse vides le numéro et l’intitulé de cette ligne. C’est l’action 21 (« Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" »), à qui le tableau p011-t226 donne ce montant en CP 2006'
+  - page: 296
+    tableau: p295-t221
+    imprime: "1 082 637 084"
+    motif: 'libellé omis : la page laisse vides le numéro et l’intitulé de cette rangée (prévision 1 082 637 084, consommation 950 581 059). C’est l’action 22 (« Personnels des services transférés aux collectivités territoriales (nouveau) »), à qui les tableaux p272-t254 et p274-t254 donnent ces montants'
 ---
 
 <!-- p. 1 -->
