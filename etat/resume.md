@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129331 anomalies dans 3602 documents.
+129260 anomalies dans 3602 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -21,7 +21,7 @@
 | `contradiction` | 99 | 83 |
 | `couverture-en-titres` | 2671 | 2671 |
 | `donnee-en-tete` | 208 | 35 |
-| `en-tete-repete` | 25971 | 2364 |
+| `en-tete-repete` | 25900 | 2364 |
 | `folio-en-entete` | 2995 | 2995 |
 | `hors-vocabulaire` | 141 | 31 |
 | `legende-dans-en-tete` | 412 | 276 |

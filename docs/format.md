@@ -345,6 +345,7 @@ guillemet).
 - Le texte **tel qu'imprimé** : `1 234,5`, `(12 000)`, `–`, `n.d.`, `ε`, `1 000 (a)`, `12 %`. Le nombre se lit
   par un seul lecteur, partagé par tous les outils.
 - Une cellule tient un seul montant. Deux montants lus comme un seul nombre se séparent.
+- Une cellule que la source laisse en blanc reste vide. Elle ne dit ni zéro ni « sans objet », et ne donne pas de point.
 - Échappements : `\|` pour une barre, `\\` pour une barre oblique inverse, `\›` ou `\+` pour un libellé qui
   commencerait par ces signes, `<br>` pour un retour à la ligne dans la cellule.
 - **Tableau comparatif** (article avant | article après modification) : dans la colonne « après », le texte que la
