@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p009-t114	*	*			unite:euro
+*	*	*			unite:euro
 p009-t114	*	1			etape:lfi exercice:2005
 p009-t114	*	2			edition:2006 exercice:2005 publication:plf statut:prevision
 p009-t114	*	6			etape:plf exercice:2006
@@ -92,7 +92,6 @@ p009-t114	21	2	241056000000	1000000
 p009-t114	21	6	217328000000	1000000	
 p009-t114	22	6	4024000000	1000000	budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
 p009-t114	23	6	221352000000	1000000	budget:budget-general grandeur:recette-nette
-p028-t122	*	*			unite:euro
 p028-t122	*	2			etape:lfi exercice:2005
 p028-t122	*	3			edition:2006 exercice:2005 publication:plf statut:prevision
 p028-t122	*	6			etape:plf exercice:2006
@@ -108,7 +107,6 @@ p028-t122	1	6	48509000000	1000
 p028-t122	2	2	1000000000	1000	
 p028-t122	2	3	890000000	1000	
 p028-t122	2	6	930000000	1000	
-p036-t122	*	*			unite:euro
 p036-t122	*	2			etape:lfi exercice:2005
 p036-t122	*	3			edition:2006 exercice:2005 publication:plf statut:prevision
 p036-t122	*	7			etape:plf exercice:2006
@@ -188,7 +186,6 @@ p036-t122	17	7	0	1000
 p036-t122	18	2	0	1000	
 p036-t122	18	3	0	1000	
 p036-t122	18	7	0	1000	
-p048-t104	*	*			unite:euro
 p048-t104	*	2			etape:lfi exercice:2005
 p048-t104	*	3			edition:2006 exercice:2005 publication:plf statut:prevision
 p048-t104	*	7			etape:plf exercice:2006

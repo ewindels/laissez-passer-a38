@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p010-t225	*	*			budget:budget-general mission:outre-mer unite:euro
+*	*	*			budget:budget-general mission:outre-mer unite:euro
 p010-t225	*	2			grandeur:ae
 p010-t225	*	5			grandeur:cp
 p010-t225	0	*			etape:lfi exercice:2025 maquette:2026 programme:p138
@@ -92,7 +92,7 @@ p010-t225	28	2	3537488428
 p010-t225	28	5	2980130886		
 p010-t225	29	2	2909644695		
 p010-t225	29	5	2826970646		
-p021-t251	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p138 unite:euro
+p021-t251	*	*			grandeur:ae programme:p138
 p021-t251	*	2			titre:t3
 p021-t251	*	3			titre:t5
 p021-t251	*	4			titre:t6
@@ -157,7 +157,7 @@ p021-t251	9	3	28754953
 p021-t251	9	4	1523501437		
 p021-t251	9	5	213051761		
 p021-t251	9	6	1822301072		
-p021-t436	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p138 unite:euro
+p021-t436	*	*			grandeur:cp programme:p138
 p021-t436	*	2			titre:t3
 p021-t436	*	3			titre:t5
 p021-t436	*	4			titre:t6
@@ -222,7 +222,7 @@ p021-t436	9	3	14673976
 p021-t436	9	4	1516856028		
 p021-t436	9	5	213051761		
 p021-t436	9	6	1800443127		
-p027-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:outre-mer programme:p138 unite:euro
+p027-t238	*	*			etape:plf exercice:2026 programme:p138
 p027-t238	*	1			grandeur:ae titre:t2
 p027-t238	*	2			grandeur:ae titre:hors-t2
 p027-t238	*	3			grandeur:ae
@@ -263,7 +263,7 @@ p027-t238	4	3	1822301072
 p027-t238	4	4	213051761		
 p027-t238	4	5	1587391366		
 p027-t238	4	6	1800443127		
-p062-t251	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p123 unite:euro
+p062-t251	*	*			grandeur:ae programme:p123
 p062-t251	*	2			titre:t3
 p062-t251	*	3			titre:t5
 p062-t251	*	4			titre:t6
@@ -357,7 +357,7 @@ p062-t251	17	2	3982101
 p062-t251	17	3	6780000		
 p062-t251	17	4	1076581522		
 p062-t251	17	5	1087343623		
-p062-t518	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p123 unite:euro
+p062-t518	*	*			grandeur:cp programme:p123
 p062-t518	*	2			titre:t3
 p062-t518	*	3			titre:t5
 p062-t518	*	4			titre:t6
@@ -451,7 +451,7 @@ p062-t518	17	2	3982101
 p062-t518	17	3	2370000		
 p062-t518	17	4	1020175418		
 p062-t518	17	5	1026527519		
-p073-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:outre-mer programme:p123 unite:euro
+p073-t238	*	*			etape:plf exercice:2026 programme:p123
 p073-t238	*	1			grandeur:ae titre:t2
 p073-t238	*	2			grandeur:ae titre:hors-t2
 p073-t238	*	3			grandeur:ae

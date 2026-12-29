@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t243	*	*			budget:budget-general mission:outre-mer unite:euro
+*	*	*			budget:budget-general mission:outre-mer unite:euro
 p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -72,12 +72,11 @@ p011-t243	13	1	46469582
 p011-t243	13	2	39346328		
 p011-t243	13	4	17331633		
 p011-t243	13	5	32432206		
-p012-t243	*	*			budget:budget-general mission:outre-mer unite:euro
 p012-t243	10	1	2103170349		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	10	2	2576366115		etape:plf exercice:2019 grandeur:ae
 p012-t243	10	4	2066674758		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	10	5	2490696928		etape:plf exercice:2019 grandeur:cp
-p022-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:outre-mer programme:p138 unite:euro
+p022-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p138
 p022-t255	*	1			titre:t2
 p022-t255	*	2			titre:t3
 p022-t255	*	3			titre:t5
@@ -105,7 +104,7 @@ p022-t255	4	3	14186130
 p022-t255	4	4	1469142963		
 p022-t255	4	5	2300000		
 p022-t255	4	6	1688260158		
-p022-t424	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:outre-mer programme:p138 unite:euro
+p022-t424	*	*			etape:plf exercice:2019 grandeur:cp programme:p138
 p022-t424	*	1			titre:t2
 p022-t424	*	2			titre:t3
 p022-t424	*	3			titre:t5
@@ -133,7 +132,7 @@ p022-t424	4	3	17642589
 p022-t424	4	4	1469367226		
 p022-t424	4	5	1900000		
 p022-t424	4	6	1691540880		
-p023-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:outre-mer programme:p138 unite:euro
+p023-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p138
 p023-t255	*	1			titre:t2
 p023-t255	*	2			titre:t3
 p023-t255	*	3			titre:t5
@@ -155,7 +154,7 @@ p023-t255	3	2	43375000
 p023-t255	3	3	17206000		
 p023-t255	3	4	1091815495		
 p023-t255	3	5	1306566781		
-p023-t408	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:outre-mer programme:p138 unite:euro
+p023-t408	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p138
 p023-t408	*	1			titre:t2
 p023-t408	*	2			titre:t3
 p023-t408	*	3			titre:t5
@@ -177,7 +176,7 @@ p023-t408	3	2	43375000
 p023-t408	3	3	21559458		
 p023-t408	3	4	1114163012		
 p023-t408	3	5	1333267756		
-p027-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:outre-mer programme:p138 unite:euro
+p027-t224	*	*			etape:plf exercice:2019 programme:p138
 p027-t224	*	1			grandeur:ae titre:t2
 p027-t224	*	2			grandeur:ae titre:hors-t2
 p027-t224	*	3			grandeur:ae
@@ -212,7 +211,7 @@ p027-t224	4	3	1688260158
 p027-t224	4	4	159681065		
 p027-t224	4	5	1531859815		
 p027-t224	4	6	1691540880		
-p063-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:outre-mer programme:p123 unite:euro
+p063-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p123
 p063-t255	*	1			titre:t3
 p063-t255	*	2			titre:t6
 p063-t255	0	*			action:p123-01
@@ -245,7 +244,7 @@ p063-t255	7	3	39346328
 p063-t255	8	1	916101		
 p063-t255	8	2	887189856		
 p063-t255	8	3	888105957		
-p063-t487	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:outre-mer programme:p123 unite:euro
+p063-t487	*	*			etape:plf exercice:2019 grandeur:cp programme:p123
 p063-t487	*	1			titre:t3
 p063-t487	*	2			titre:t6
 p063-t487	0	*			action:p123-01
@@ -278,7 +277,7 @@ p063-t487	7	3	32432206
 p063-t487	8	1	916101		
 p063-t487	8	2	798239947		
 p063-t487	8	3	799156048		
-p064-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:outre-mer programme:p123 unite:euro
+p064-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p123
 p064-t255	*	1			titre:t3
 p064-t255	*	2			titre:t6
 p064-t255	0	*			action:p123-01
@@ -311,7 +310,7 @@ p064-t255	7	3	46469582
 p064-t255	8	1	2516101		
 p064-t255	8	2	794087467		
 p064-t255	8	3	796603568		
-p064-t487	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:outre-mer programme:p123 unite:euro
+p064-t487	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p123
 p064-t487	*	1			titre:t3
 p064-t487	*	2			titre:t6
 p064-t487	0	*			action:p123-01
@@ -344,7 +343,7 @@ p064-t487	7	3	17331633
 p064-t487	8	1	2516101		
 p064-t487	8	2	730890901		
 p064-t487	8	3	733407002		
-p070-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:outre-mer programme:p123 unite:euro
+p070-t224	*	*			etape:plf exercice:2019 programme:p123
 p070-t224	*	2			grandeur:ae titre:hors-t2
 p070-t224	*	3			grandeur:ae
 p070-t224	*	5			grandeur:cp titre:hors-t2

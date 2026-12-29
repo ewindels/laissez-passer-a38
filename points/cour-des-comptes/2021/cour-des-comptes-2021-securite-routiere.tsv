@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p038-t319	*	*			grandeur:radars statut:realisation unite:nombre
+*	*	*			statut:realisation
+p038-t319	*	*			grandeur:radars unite:nombre
 p038-t319	*	1			exercice:2008
 p038-t319	*	2			exercice:2013
 p038-t319	*	3			exercice:2016
@@ -59,7 +60,7 @@ p038-t319	8	2	4097
 p038-t319	8	3	4398		
 p038-t319	8	4	4428		
 p038-t319	8	5	4094		
-p039-t283	*	*			grandeur:infractions infraction:exces-de-vitesse statut:realisation unite:nombre
+p039-t283	*	*			grandeur:infractions infraction:exces-de-vitesse unite:nombre
 p039-t283	*	1			exercice:2001
 p039-t283	*	2			exercice:2005
 p039-t283	*	3			exercice:2008
@@ -88,7 +89,7 @@ p039-t283	3	2	8960000	1000000
 p039-t283	3	3	9090000	1000000	
 p039-t283	3	4	17800000	1000000	
 p039-t283	3	5	14800000	1000000	
-p039-t414	*	*			grandeur:infractions infraction:exces-de-vitesse statut:realisation unite:nombre
+p039-t414	*	*			grandeur:infractions infraction:exces-de-vitesse unite:nombre
 p039-t414	*	1			exercice:2001
 p039-t414	*	2			exercice:2005
 p039-t414	*	3			exercice:2008
@@ -117,7 +118,7 @@ p039-t414	3	2	8960000	1000000
 p039-t414	3	3	9090000	1000000	
 p039-t414	3	4	17800000	1000000	
 p039-t414	3	5	14800000	1000000	
-p047-t367	*	*			dispositif:controle-automatise statut:realisation
+p047-t367	*	*			dispositif:controle-automatise
 p047-t367	*	1			exercice:2008
 p047-t367	*	2			exercice:2013
 p047-t367	*	3			exercice:2015
@@ -145,7 +146,7 @@ p047-t367	2	3	12.83
 p047-t367	2	4	13.42		
 p047-t367	2	5	13.31		
 p047-t367	2	6	18.7		
-p077-t381	*	*			statut:realisation territoire:france-metropolitaine
+p077-t381	*	*			territoire:france-metropolitaine
 p077-t381	*	2			exercice:2008 unite:personne
 p077-t381	*	3			exercice:2013 unite:personne
 p077-t381	*	4			exercice:2017 unite:personne
@@ -202,7 +203,7 @@ p077-t381	5	6	483
 p077-t381	5	7	-11.9		grandeur:tues
 p077-t381	5	8	-5.1		grandeur:tues
 p077-t381	5	9	3.9		grandeur:tues
-p078-t364	*	*			grandeur:blesses-hospitalises statut:realisation
+p078-t364	*	*			grandeur:blesses-hospitalises
 p078-t364	0	1	36179		exercice:2008 unite:personne
 p078-t364	0	2	30390		exercice:2010 unite:personne
 p078-t364	0	3	25732		exercice:2013 unite:personne
@@ -210,13 +211,13 @@ p078-t364	0	4	29413		exercice:2017 unite:personne
 p078-t364	0	5	-18.7		calcul:evolution periode:2008-2017 unite:pourcentage
 p078-t364	0	6	-28.8		calcul:evolution periode:2008-2013 unite:pourcentage
 p078-t364	0	7	14.8		calcul:evolution periode:2013-2017 unite:pourcentage
-p092-t495	*	*			dispositif:controle-automatise grandeur:taux-de-transformation-en-avis-de-contravention infraction:exces-de-vitesse statut:realisation unite:pourcentage
+p092-t495	*	*			dispositif:controle-automatise grandeur:taux-de-transformation-en-avis-de-contravention infraction:exces-de-vitesse unite:pourcentage
 p092-t495	0	1	68.5		exercice:2011
 p092-t495	0	2	76.5		exercice:2013
 p092-t495	0	3	75.8		exercice:2017
 p092-t495	0	4	66.5		exercice:2018
 p092-t495	0	5	65.1		exercice:2019
-p161-t222	*	*			dispositif:limitation-a-80-km-h exercice:2018 methode:estimation-contrefactuelle statut:realisation unite:euro
+p161-t222	*	*			dispositif:limitation-a-80-km-h exercice:2018 methode:estimation-contrefactuelle unite:euro
 p161-t222	*	1			scenario:circulation-basse
 p161-t222	*	2			scenario:circulation-haute
 p161-t222	0	*			grandeur:gain-en-vies-sauvees

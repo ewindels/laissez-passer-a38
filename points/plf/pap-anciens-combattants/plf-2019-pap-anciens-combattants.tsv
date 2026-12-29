@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t243	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
+*	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
 p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -59,12 +59,11 @@ p011-t243	10	1	54383318
 p011-t243	10	2	52439897		
 p011-t243	10	4	54383318		
 p011-t243	10	5	52439897		
-p012-t243	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
 p012-t243	12	1	2460511265		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	12	2	2334181617		etape:plf exercice:2019 grandeur:ae
 p012-t243	12	4	2461147844		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	12	5	2301878893		etape:plf exercice:2019 grandeur:cp
-p020-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p167 unite:euro
+p020-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p167
 p020-t255	*	1			titre:t3
 p020-t255	*	2			titre:t6
 p020-t255	0	*			action:p167-01
@@ -77,7 +76,7 @@ p020-t255	1	3	16020000
 p020-t255	2	1	26302623		
 p020-t255	2	2	7510000		
 p020-t255	2	3	33812623		
-p020-t388	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p167 unite:euro
+p020-t388	*	*			etape:plf exercice:2019 grandeur:cp programme:p167
 p020-t388	*	1			titre:t3
 p020-t388	*	2			titre:t6
 p020-t388	0	*			action:p167-01
@@ -90,7 +89,7 @@ p020-t388	1	3	16020000
 p020-t388	2	1	26299899		
 p020-t388	2	2	7510000		
 p020-t388	2	3	33809899		
-p021-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p167 unite:euro
+p021-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p167
 p021-t255	*	1			titre:t3
 p021-t255	*	2			titre:t6
 p021-t255	0	*			action:p167-01
@@ -103,7 +102,7 @@ p021-t255	1	3	28056938
 p021-t255	2	1	19787483		
 p021-t255	2	2	23056938		
 p021-t255	2	3	42844421		
-p021-t387	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p167 unite:euro
+p021-t387	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p167
 p021-t387	*	1			titre:t3
 p021-t387	*	2			titre:t6
 p021-t387	0	*			action:p167-01
@@ -116,7 +115,7 @@ p021-t387	1	3	28056938
 p021-t387	2	1	19624062		
 p021-t387	2	2	23056938		
 p021-t387	2	3	42681000		
-p023-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p167 unite:euro
+p023-t224	*	*			etape:plf exercice:2019 programme:p167
 p023-t224	*	2			grandeur:ae titre:hors-t2
 p023-t224	*	3			grandeur:ae
 p023-t224	*	5			grandeur:cp titre:hors-t2
@@ -135,7 +134,7 @@ p023-t224	2	2	33812623
 p023-t224	2	3	33812623		
 p023-t224	2	5	33809899		
 p023-t224	2	6	33809899		
-p042-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p042-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p169
 p042-t255	*	1			titre:t3
 p042-t255	*	2			titre:t6
 p042-t255	*	3			titre:t7
@@ -193,7 +192,7 @@ p042-t255	17	1	76126311
 p042-t255	17	2	2083334181		
 p042-t255	17	3	35000000		
 p042-t255	17	4	2194460492		
-p043-t256	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p043-t256	*	*			etape:plf exercice:2019 grandeur:cp programme:p169
 p043-t256	*	1			titre:t3
 p043-t256	*	2			titre:t6
 p043-t256	*	3			titre:t7
@@ -251,7 +250,7 @@ p043-t256	17	1	76126311
 p043-t256	17	2	2083334181		
 p043-t256	17	3	2700000		
 p043-t256	17	4	2162160492		
-p044-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p044-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p169
 p044-t255	*	1			titre:t3
 p044-t255	*	2			titre:t6
 p044-t255	0	*			action:p169-01
@@ -308,7 +307,7 @@ p044-t255	16	4	17570000
 p044-t255	17	1	77550945		
 p044-t255	17	2	2239323717		
 p044-t255	17	4	2316874662		
-p045-t132	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p045-t132	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p169
 p045-t132	*	1			titre:t3
 p045-t132	*	2			titre:t6
 p045-t132	*	3			titre:t7
@@ -369,7 +368,7 @@ p045-t132	17	1	77550945
 p045-t132	17	2	2239323717		
 p045-t132	17	3	800000		
 p045-t132	17	4	2317674662		
-p049-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p049-t224	*	*			etape:plf exercice:2019 programme:p169
 p049-t224	*	2			grandeur:ae titre:hors-t2
 p049-t224	*	3			grandeur:ae
 p049-t224	*	5			grandeur:cp titre:hors-t2
@@ -453,7 +452,7 @@ p049-t224	17	2	2194460492
 p049-t224	17	3	2194460492		
 p049-t224	17	5	2162160492		
 p049-t224	17	6	2162160492		
-p083-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p083-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p158
 p083-t255	*	1			titre:t2
 p083-t255	*	2			titre:t3
 p083-t255	*	3			titre:t6
@@ -470,7 +469,7 @@ p083-t255	2	1	1534987
 p083-t255	2	2	728763		
 p083-t255	2	3	103644752		
 p083-t255	2	4	105908502		
-p083-t430	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p083-t430	*	*			etape:plf exercice:2019 grandeur:cp programme:p158
 p083-t430	*	1			titre:t2
 p083-t430	*	2			titre:t3
 p083-t430	*	3			titre:t6
@@ -487,7 +486,7 @@ p083-t430	2	1	1534987
 p083-t430	2	2	728763		
 p083-t430	2	3	103644752		
 p083-t430	2	4	105908502		
-p084-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p084-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p158
 p084-t255	*	1			titre:t2
 p084-t255	*	2			titre:t3
 p084-t255	*	3			titre:t6
@@ -504,7 +503,7 @@ p084-t255	2	1	1749981
 p084-t255	2	2	745854		
 p084-t255	2	3	98296347		
 p084-t255	2	4	100792182		
-p084-t430	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p084-t430	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p158
 p084-t430	*	1			titre:t2
 p084-t430	*	2			titre:t3
 p084-t430	*	3			titre:t6
@@ -521,7 +520,7 @@ p084-t430	2	1	1749981
 p084-t430	2	2	745854		
 p084-t430	2	3	98296347		
 p084-t430	2	4	100792182		
-p087-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p087-t224	*	*			etape:plf exercice:2019 programme:p158
 p087-t224	*	1			grandeur:ae titre:t2
 p087-t224	*	2			grandeur:ae titre:hors-t2
 p087-t224	*	3			grandeur:ae

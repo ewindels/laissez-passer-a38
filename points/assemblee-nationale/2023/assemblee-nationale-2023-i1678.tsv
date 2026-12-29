@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p069-t315	*	*			grandeur:redevables impot:impot-de-solidarite-sur-la-fortune statut:realisation unite:foyer-fiscal
+*	*	*			grandeur:redevables statut:realisation unite:foyer-fiscal
+p069-t315	*	*			impot:impot-de-solidarite-sur-la-fortune
 p069-t315	0	1	527000	1000	exercice:2007
 p069-t315	0	2	565000	1000	exercice:2008
 p069-t315	0	3	559000	1000	exercice:2009
@@ -11,7 +12,6 @@ p069-t315	0	8	331000	1000	exercice:2014
 p069-t315	0	9	342000	1000	exercice:2015
 p069-t315	0	10	351000	1000	exercice:2016
 p069-t315	0	11	358000	1000	exercice:2017
-p178-t090	*	*			grandeur:redevables statut:realisation unite:foyer-fiscal
 p178-t090	0	1	290000	1000	exercice:2012 impot:impot-de-solidarite-sur-la-fortune
 p178-t090	1	1	312000	1000	exercice:2013 impot:impot-de-solidarite-sur-la-fortune
 p178-t090	2	1	331000	1000	exercice:2014 impot:impot-de-solidarite-sur-la-fortune
@@ -23,7 +23,7 @@ p178-t090	7	1	139000	1000	exercice:2019 impot:impot-sur-la-fortune-immobiliere
 p178-t090	8	1	143000	1000	exercice:2020 impot:impot-sur-la-fortune-immobiliere
 p178-t090	9	1	153000	1000	exercice:2021 impot:impot-sur-la-fortune-immobiliere
 p178-t090	10	1	164000	1000	exercice:2022 impot:impot-sur-la-fortune-immobiliere
-p179-t631	*	*			grandeur:redevables impot:impot-sur-la-fortune-immobiliere statut:realisation unite:foyer-fiscal
+p179-t631	*	*			impot:impot-sur-la-fortune-immobiliere
 p179-t631	0	1	133000	1000	exercice:2018
 p179-t631	0	2	139000	1000	exercice:2019
 p179-t631	0	3	143000	1000	exercice:2020

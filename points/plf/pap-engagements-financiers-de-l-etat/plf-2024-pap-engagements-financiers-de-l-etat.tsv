@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t250	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p012-t250	*	2			grandeur:ae
 p012-t250	*	5			grandeur:cp
 p012-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p117
@@ -121,21 +121,21 @@ p012-t250	46	2	54416946497
 p012-t250	46	5	61189283120		
 p012-t250	47	2	54155502785		
 p012-t250	47	5	60818123694		
-p026-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p026-t265	*	*			grandeur:ae programme:p117 titre:t4
 p026-t265	0	2	49957000000		action:p117-01 etape:lfi exercice:2023 maquette:2024
 p026-t265	1	2	50863000000		action:p117-01 etape:plf exercice:2024
 p026-t265	2	2	868000000		action:p117-03 etape:lfi exercice:2023 maquette:2024
 p026-t265	3	2	512000000		action:p117-03 etape:plf exercice:2024
 p026-t265	4	2	50825000000		etape:lfi exercice:2023 maquette:2024
 p026-t265	5	2	51375000000		etape:plf exercice:2024
-p026-t422	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p026-t422	*	*			grandeur:cp programme:p117 titre:t4
 p026-t422	0	2	49957000000		action:p117-01 etape:lfi exercice:2023 maquette:2024
 p026-t422	1	2	50863000000		action:p117-01 etape:plf exercice:2024
 p026-t422	2	2	868000000		action:p117-03 etape:lfi exercice:2023 maquette:2024
 p026-t422	3	2	512000000		action:p117-03 etape:plf exercice:2024
 p026-t422	4	2	50825000000		etape:lfi exercice:2023 maquette:2024
 p026-t422	5	2	51375000000		etape:plf exercice:2024
-p028-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p028-t261	*	*			etape:plf exercice:2024 programme:p117
 p028-t261	*	1			grandeur:ae titre:t2
 p028-t261	*	2			grandeur:ae titre:hors-t2
 p028-t261	*	3			grandeur:ae
@@ -162,7 +162,7 @@ p028-t261	2	3	51375000000
 p028-t261	2	4	0		
 p028-t261	2	5	51375000000		
 p028-t261	2	6	51375000000		
-p054-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p054-t265	*	*			grandeur:ae programme:p114 titre:t6
 p054-t265	0	2	100000		action:p114-01 etape:lfi exercice:2023 maquette:2024
 p054-t265	1	2	100000		action:p114-01 etape:plf exercice:2024
 p054-t265	2	2	39700000		action:p114-02 etape:lfi exercice:2023 maquette:2024
@@ -181,7 +181,7 @@ p054-t265	14	2	415236463		action:p114-05 etape:lfi exercice:2023 maquette:2024
 p054-t265	15	2	193236463		action:p114-05 etape:plf exercice:2024
 p054-t265	16	2	2582736463		etape:lfi exercice:2023 maquette:2024
 p054-t265	17	2	1902436463		etape:plf exercice:2024
-p054-t551	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p054-t551	*	*			grandeur:cp programme:p114 titre:t6
 p054-t551	0	2	100000		action:p114-01 etape:lfi exercice:2023 maquette:2024
 p054-t551	1	2	100000		action:p114-01 etape:plf exercice:2024
 p054-t551	2	2	39700000		action:p114-02 etape:lfi exercice:2023 maquette:2024
@@ -200,7 +200,7 @@ p054-t551	14	2	415236463		action:p114-05 etape:lfi exercice:2023 maquette:2024
 p054-t551	15	2	193236463		action:p114-05 etape:plf exercice:2024
 p054-t551	16	2	2582736463		etape:lfi exercice:2023 maquette:2024
 p054-t551	17	2	1902436463		etape:plf exercice:2024
-p056-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p056-t261	*	*			etape:plf exercice:2024 programme:p114
 p056-t261	*	1			grandeur:ae titre:t2
 p056-t261	*	2			grandeur:ae titre:hors-t2
 p056-t261	*	3			grandeur:ae
@@ -304,7 +304,7 @@ p056-t261	13	3	1902436463
 p056-t261	13	4	0		
 p056-t261	13	5	1902436463		
 p056-t261	13	6	1902436463		
-p076-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p076-t265	*	*			grandeur:ae programme:p145
 p076-t265	*	2			titre:t3
 p076-t265	*	3			titre:t6
 p076-t265	0	*			action:p145-01 etape:lfi exercice:2023 maquette:2024
@@ -331,7 +331,7 @@ p076-t265	4	4	59210034
 p076-t265	5	2	1200000		
 p076-t265	5	3	69866322		
 p076-t265	5	4	71066322		
-p076-t422	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p076-t422	*	*			grandeur:cp programme:p145
 p076-t422	*	2			titre:t3
 p076-t422	*	3			titre:t6
 p076-t422	0	*			action:p145-01 etape:lfi exercice:2023 maquette:2024
@@ -358,7 +358,7 @@ p076-t422	4	4	59210034
 p076-t422	5	2	1200000		
 p076-t422	5	3	69866322		
 p076-t422	5	4	71066322		
-p083-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p083-t261	*	*			etape:plf exercice:2024 programme:p145
 p083-t261	*	1			grandeur:ae titre:t2
 p083-t261	*	2			grandeur:ae titre:hors-t2
 p083-t261	*	3			grandeur:ae
@@ -385,17 +385,17 @@ p083-t261	2	3	71066322
 p083-t261	2	4	0		
 p083-t261	2	5	71066322		
 p083-t261	2	6	71066322		
-p095-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p355 titre:t4 unite:euro
+p095-t265	*	*			grandeur:ae programme:p355 titre:t4
 p095-t265	0	2	900000000		action:p355-01 etape:lfi exercice:2023 maquette:2024
 p095-t265	1	2	807000000		action:p355-01 etape:plf exercice:2024
 p095-t265	2	2	900000000		etape:lfi exercice:2023 maquette:2024
 p095-t265	3	2	807000000		etape:plf exercice:2024
-p095-t401	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p355 titre:t4 unite:euro
+p095-t401	*	*			grandeur:cp programme:p355 titre:t4
 p095-t401	0	2	900000000		action:p355-01 etape:lfi exercice:2023 maquette:2024
 p095-t401	1	2	807000000		action:p355-01 etape:plf exercice:2024
 p095-t401	2	2	900000000		etape:lfi exercice:2023 maquette:2024
 p095-t401	3	2	807000000		etape:plf exercice:2024
-p097-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p355 unite:euro
+p097-t261	*	*			etape:plf exercice:2024 programme:p355
 p097-t261	*	1			grandeur:ae titre:t2
 p097-t261	*	2			grandeur:ae titre:hors-t2
 p097-t261	*	3			grandeur:ae
@@ -415,17 +415,17 @@ p097-t261	1	3	807000000
 p097-t261	1	4	0		
 p097-t261	1	5	807000000		
 p097-t261	1	6	807000000		
-p105-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:t6 unite:euro
+p105-t265	*	*			grandeur:ae programme:p336 titre:t6
 p105-t265	0	2	50000000		action:p336-01 etape:lfi exercice:2023 maquette:2024
 p105-t265	1	2	0		action:p336-01 etape:plf exercice:2024
 p105-t265	2	2	50000000		etape:lfi exercice:2023 maquette:2024
 p105-t265	3	2	0		etape:plf exercice:2024
-p105-t401	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:t6 unite:euro
+p105-t401	*	*			grandeur:cp programme:p336 titre:t6
 p105-t401	0	2	50000000		action:p336-01 etape:lfi exercice:2023 maquette:2024
 p105-t401	1	2	0		action:p336-01 etape:plf exercice:2024
 p105-t401	2	2	50000000		etape:lfi exercice:2023 maquette:2024
 p105-t401	3	2	0		etape:plf exercice:2024
-p107-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p107-t261	*	*			etape:plf exercice:2024 programme:p336
 p107-t261	*	1			grandeur:ae titre:t2
 p107-t261	*	2			grandeur:ae titre:hors-t2
 p107-t261	*	3			grandeur:ae
@@ -445,7 +445,7 @@ p107-t261	1	3	0
 p107-t261	1	4	0		
 p107-t261	1	5	0		
 p107-t261	1	6	0		
-p115-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p115-t261	*	*			etape:plf exercice:2024 programme:p338
 p115-t261	*	1			grandeur:ae titre:t2
 p115-t261	*	2			grandeur:ae titre:hors-t2
 p115-t261	*	3			grandeur:ae
@@ -465,7 +465,7 @@ p115-t261	1	3	0
 p115-t261	1	4	0		
 p115-t261	1	5	0		
 p115-t261	1	6	0		
-p124-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p124-t265	*	*			grandeur:ae programme:p344
 p124-t265	*	2			titre:t3
 p124-t265	*	3			titre:t6
 p124-t265	0	*			action:p344-01 etape:lfi exercice:2023 maquette:2024
@@ -484,7 +484,7 @@ p124-t265	2	4	0
 p124-t265	3	2	0		
 p124-t265	3	3	0		
 p124-t265	3	4	0		
-p124-t401	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p124-t401	*	*			grandeur:cp programme:p344
 p124-t401	*	2			titre:t3
 p124-t401	*	3			titre:t6
 p124-t401	0	*			action:p344-01 etape:lfi exercice:2023 maquette:2024
@@ -503,7 +503,7 @@ p124-t401	2	4	185850311
 p124-t401	3	2	90000		
 p124-t401	3	3	187579310		
 p124-t401	3	4	187669310		
-p126-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p126-t261	*	*			etape:plf exercice:2024 programme:p344
 p126-t261	*	1			grandeur:ae titre:t2
 p126-t261	*	2			grandeur:ae titre:hors-t2
 p126-t261	*	3			grandeur:ae
@@ -523,17 +523,17 @@ p126-t261	1	3	0
 p126-t261	1	4	0		
 p126-t261	1	5	187669310		
 p126-t261	1	6	187669310		
-p136-t265	*	*			budget:budget-general grandeur:ae mission:engagements-financiers-de-l-etat programme:p369 titre:t7 unite:euro
+p136-t265	*	*			grandeur:ae programme:p369 titre:t7
 p136-t265	0	2	0		action:p369-01 etape:lfi exercice:2023 maquette:2024
 p136-t265	1	2	0		action:p369-01 etape:plf exercice:2024
 p136-t265	2	2	0		etape:lfi exercice:2023 maquette:2024
 p136-t265	3	2	0		etape:plf exercice:2024
-p136-t401	*	*			budget:budget-general grandeur:cp mission:engagements-financiers-de-l-etat programme:p369 titre:t7 unite:euro
+p136-t401	*	*			grandeur:cp programme:p369 titre:t7
 p136-t401	0	2	6586486312		action:p369-01 etape:lfi exercice:2023 maquette:2024
 p136-t401	1	2	6474951599		action:p369-01 etape:plf exercice:2024
 p136-t401	2	2	6586486312		etape:lfi exercice:2023 maquette:2024
 p136-t401	3	2	6474951599		etape:plf exercice:2024
-p138-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:engagements-financiers-de-l-etat programme:p369 unite:euro
+p138-t261	*	*			etape:plf exercice:2024 programme:p369
 p138-t261	*	1			grandeur:ae titre:t2
 p138-t261	*	2			grandeur:ae titre:hors-t2
 p138-t261	*	3			grandeur:ae

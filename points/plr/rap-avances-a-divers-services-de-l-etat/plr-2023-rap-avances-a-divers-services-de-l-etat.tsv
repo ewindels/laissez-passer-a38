@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p062-t254	*	*			budget:comptes-speciaux exercice:2023 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p826 unite:euro
+*	*	*			budget:comptes-speciaux exercice:2023 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics unite:euro
+p062-t254	*	*			programme:p826
 p062-t254	*	2			grandeur:ae titre:t2
 p062-t254	*	3			grandeur:ae titre:hors-t2
 p062-t254	*	4			grandeur:ae
@@ -26,7 +27,7 @@ p062-t254	5	4	0
 p062-t254	5	5	0		
 p062-t254	5	6	0		
 p062-t254	5	7	0		
-p070-t254	*	*			budget:comptes-speciaux exercice:2023 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p827 unite:euro
+p070-t254	*	*			programme:p827
 p070-t254	*	2			grandeur:ae titre:t2
 p070-t254	*	3			grandeur:ae titre:hors-t2
 p070-t254	*	4			grandeur:ae
@@ -53,7 +54,7 @@ p070-t254	5	4	0
 p070-t254	5	5	0		
 p070-t254	5	6	0		
 p070-t254	5	7	0		
-p079-t254	*	*			budget:comptes-speciaux exercice:2023 mission:prets-et-avances-a-divers-services-de-l-etat-ou-organismes-gerant-des-services-publics programme:p828 unite:euro
+p079-t254	*	*			programme:p828
 p079-t254	*	2			grandeur:ae titre:t2
 p079-t254	*	3			grandeur:ae titre:hors-t2
 p079-t254	*	4			grandeur:ae

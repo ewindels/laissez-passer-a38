@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t239	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
+*	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
 p014-t239	*	2			grandeur:ae
 p014-t239	*	5			grandeur:cp
 p014-t239	0	*			etape:lfi exercice:2025 maquette:2026 programme:p156
@@ -152,7 +152,7 @@ p014-t239	48	2	10952740475
 p014-t239	48	5	10859308458		
 p014-t239	49	2	11186640643		
 p014-t239	49	5	11049696313		
-p038-t267	*	*			budget:budget-general grandeur:ae mission:gestion-des-finances-publiques programme:p156 unite:euro
+p038-t267	*	*			grandeur:ae programme:p156
 p038-t267	*	2			titre:t2
 p038-t267	*	3			titre:t3
 p038-t267	*	4			titre:t5
@@ -277,7 +277,7 @@ p038-t267	19	3	1098458723
 p038-t267	19	4	236735597		
 p038-t267	19	5	460000		
 p038-t267	19	6	8299787952		
-p038-t585	*	*			budget:budget-general grandeur:cp mission:gestion-des-finances-publiques programme:p156 unite:euro
+p038-t585	*	*			grandeur:cp programme:p156
 p038-t585	*	2			titre:t2
 p038-t585	*	3			titre:t3
 p038-t585	*	4			titre:t5
@@ -402,7 +402,7 @@ p038-t585	19	3	1094674907
 p038-t585	19	4	170674466		
 p038-t585	19	5	460000		
 p038-t585	19	6	8229943005		
-p042-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:gestion-des-finances-publiques programme:p156 unite:euro
+p042-t254	*	*			etape:plf exercice:2026 programme:p156
 p042-t254	*	1			grandeur:ae titre:t2
 p042-t254	*	2			grandeur:ae titre:hors-t2
 p042-t254	*	3			grandeur:ae
@@ -478,7 +478,7 @@ p042-t254	9	3	8299787952
 p042-t254	9	4	6964133632		
 p042-t254	9	5	1265809373		
 p042-t254	9	6	8229943005		
-p103-t267	*	*			budget:budget-general grandeur:ae mission:gestion-des-finances-publiques programme:p218 unite:euro
+p103-t267	*	*			grandeur:ae programme:p218
 p103-t267	*	2			titre:t2
 p103-t267	*	3			titre:t3
 p103-t267	*	4			titre:t5
@@ -568,7 +568,7 @@ p103-t267	11	4	41922909
 p103-t267	11	5	350000		
 p103-t267	11	6	627544		
 p103-t267	11	7	1047246634		
-p103-t495	*	*			budget:budget-general grandeur:cp mission:gestion-des-finances-publiques programme:p218 unite:euro
+p103-t495	*	*			grandeur:cp programme:p218
 p103-t495	*	2			titre:t2
 p103-t495	*	3			titre:t3
 p103-t495	*	4			titre:t5
@@ -658,7 +658,7 @@ p103-t495	11	4	44973810
 p103-t495	11	5	350000		
 p103-t495	11	6	626713		
 p103-t495	11	7	998860691		
-p106-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:gestion-des-finances-publiques programme:p218 unite:euro
+p106-t254	*	*			etape:plf exercice:2026 programme:p218
 p106-t254	*	1			grandeur:ae titre:t2
 p106-t254	*	2			grandeur:ae titre:hors-t2
 p106-t254	*	3			grandeur:ae
@@ -706,7 +706,7 @@ p106-t254	5	3	1047246634
 p106-t254	5	4	540525394		
 p106-t254	5	5	458335297		
 p106-t254	5	6	998860691		
-p147-t267	*	*			budget:budget-general grandeur:ae mission:gestion-des-finances-publiques programme:p302 unite:euro
+p147-t267	*	*			grandeur:ae programme:p302
 p147-t267	*	2			titre:t2
 p147-t267	*	3			titre:t3
 p147-t267	*	4			titre:t5
@@ -807,7 +807,7 @@ p147-t267	16	3	263016720
 p147-t267	16	4	115435334		
 p147-t267	16	5	74344374		
 p147-t267	16	6	1839606057		
-p147-t561	*	*			budget:budget-general grandeur:cp mission:gestion-des-finances-publiques programme:p302 unite:euro
+p147-t561	*	*			grandeur:cp programme:p302
 p147-t561	*	2			titre:t2
 p147-t561	*	3			titre:t3
 p147-t561	*	4			titre:t5
@@ -908,7 +908,7 @@ p147-t561	16	3	277254342
 p147-t561	16	4	87489410		
 p147-t561	16	5	69339236		
 p147-t561	16	6	1820892617		
-p150-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:gestion-des-finances-publiques programme:p302 unite:euro
+p150-t254	*	*			etape:plf exercice:2026 programme:p302
 p150-t254	*	1			grandeur:ae titre:t2
 p150-t254	*	2			grandeur:ae titre:hors-t2
 p150-t254	*	3			grandeur:ae

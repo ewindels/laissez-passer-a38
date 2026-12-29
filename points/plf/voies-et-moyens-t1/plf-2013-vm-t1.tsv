@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p016-t154	*	*			unite:euro
+*	*	*			unite:euro
 p016-t154	*	1			etape:execution exercice:2011
 p016-t154	*	2			etape:lfr exercice:2012
 p016-t154	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -140,7 +140,6 @@ p016-t154	26	2	3310000000	1000000
 p016-t154	26	8	3320000000	1000000	
 p016-t154	27	2	216739000000	1000000	
 p016-t154	27	8	240696000000	1000000	
-p019-t198	*	*			unite:euro
 p019-t198	*	1			etape:execution exercice:2011
 p019-t198	*	2			etape:lfr exercice:2012
 p019-t198	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -155,7 +154,6 @@ p019-t198	1	1	58544776000	1000
 p019-t198	1	2	66206118000	1000	
 p019-t198	1	3	65280500000	1000	
 p019-t198	1	8	77932650000	1000	
-p029-t198	*	*			unite:euro
 p029-t198	*	1			etape:execution exercice:2011
 p029-t198	*	2			etape:lfr exercice:2012
 p029-t198	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -170,12 +168,12 @@ p029-t198	1	1	52974816000	1000
 p029-t198	1	2	55070919000	1000	
 p029-t198	1	3	55070919000	1000	
 p029-t198	1	8	67926000000	1000	
-p038-t198	*	*			ligne-recette:1302 unite:euro
+p038-t198	*	*			ligne-recette:1302
 p038-t198	0	1	0	1000	etape:execution exercice:2011
 p038-t198	0	2	156000000	1000	etape:lfr exercice:2012
 p038-t198	0	3	156000000	1000	edition:2013 exercice:2012 publication:plf statut:prevision
 p038-t198	0	8	1132000000	1000	etape:plf exercice:2013
-p039-t212	*	*			ligne-recette:1501 unite:euro
+p039-t212	*	*			ligne-recette:1501
 p039-t212	*	1			etape:execution exercice:2011
 p039-t212	*	2			etape:lfr exercice:2012
 p039-t212	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -188,7 +186,6 @@ p039-t212	1	1	14260509000	1000
 p039-t212	1	2	14072760000	1000	
 p039-t212	1	3	13602468000	1000	
 p039-t212	1	8	13845508000	1000	
-p042-t198	*	*			unite:euro
 p042-t198	*	1			etape:execution exercice:2011
 p042-t198	*	2			etape:lfr exercice:2012
 p042-t198	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -203,7 +200,6 @@ p042-t198	1	1	178751790000	1000
 p042-t198	1	2	184407728000	1000	
 p042-t198	1	3	188179789000	1000	
 p042-t198	1	8	195934928000	1000	
-p045-t198	*	*			unite:euro
 p045-t198	*	1			etape:execution exercice:2011
 p045-t198	*	2			etape:lfr exercice:2012
 p045-t198	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -218,7 +214,6 @@ p045-t198	1	1	5668028000	1000
 p045-t198	1	2	5598358000	1000	
 p045-t198	1	3	6672000000	1000	
 p045-t198	1	8	4192022000	1000	
-p047-t198	*	*			unite:euro
 p047-t198	*	1			etape:execution exercice:2011
 p047-t198	*	2			etape:lfr exercice:2012
 p047-t198	*	3			edition:2013 exercice:2012 publication:plf statut:prevision
@@ -322,7 +317,6 @@ p047-t198	19	1	900633000	1000
 p047-t198	19	2	2008102000	1000	
 p047-t198	19	3	2008102000	1000	
 p047-t198	19	8	4561650000	1000	
-p054-t212	*	*			unite:euro
 p054-t212	*	1			etape:execution exercice:2011
 p054-t212	*	2			etape:lfr exercice:2012
 p054-t212	*	3			edition:2013 exercice:2012 publication:plf statut:prevision

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p017-t198	*	*			unite:euro
+*	*	*			unite:euro
 p017-t198	*	1			etape:execution exercice:2013
 p017-t198	*	2			etape:lfr exercice:2014
 p017-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -140,7 +140,6 @@ p017-t198	26	2	3906000000	1000000
 p017-t198	26	8	3925000000	1000000	
 p017-t198	27	2	222893000000	1000000	
 p017-t198	27	8	224945000000	1000000	
-p021-t198	*	*			unite:euro
 p021-t198	*	1			etape:execution exercice:2013
 p021-t198	*	2			etape:lfr exercice:2014
 p021-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -155,7 +154,6 @@ p021-t198	1	1	72518664000	1000
 p021-t198	1	2	77147000000	1000	
 p021-t198	1	3	75298000000	1000	
 p021-t198	1	8	75808000000	1000	
-p033-t198	*	*			unite:euro
 p033-t198	*	1			etape:execution exercice:2013
 p033-t198	*	2			etape:lfr exercice:2014
 p033-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -170,7 +168,6 @@ p033-t198	1	1	60625162000	1000
 p033-t198	1	2	58660000000	1000	
 p033-t198	1	3	55933000000	1000	
 p033-t198	1	8	55823000000	1000	
-p043-t198	*	*			unite:euro
 p043-t198	*	1			etape:execution exercice:2013
 p043-t198	*	2			etape:lfr exercice:2014
 p043-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -185,7 +182,7 @@ p043-t198	1	1	1289316000	1000
 p043-t198	1	2	1114000000	1000	
 p043-t198	1	3	1140000000	1000	
 p043-t198	1	8	1176000000	1000	
-p045-t212	*	*			ligne-recette:1501 unite:euro
+p045-t212	*	*			ligne-recette:1501
 p045-t212	*	1			etape:execution exercice:2013
 p045-t212	*	2			etape:lfr exercice:2014
 p045-t212	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -198,7 +195,6 @@ p045-t212	1	1	13758938000	1000
 p045-t212	1	2	13554050000	1000	
 p045-t212	1	3	13396000000	1000	
 p045-t212	1	8	14573234000	1000	
-p048-t198	*	*			unite:euro
 p048-t198	*	1			etape:execution exercice:2013
 p048-t198	*	2			etape:lfr exercice:2014
 p048-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -213,7 +209,6 @@ p048-t198	1	1	185488038000	1000
 p048-t198	1	2	190198000000	1000	
 p048-t198	1	3	187823000000	1000	
 p048-t198	1	8	193235170000	1000	
-p053-t198	*	*			unite:euro
 p053-t198	*	1			etape:execution exercice:2013
 p053-t198	*	2			etape:lfr exercice:2014
 p053-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -228,7 +223,6 @@ p053-t198	1	1	4287286000	1000
 p053-t198	1	2	3019733000	1000	
 p053-t198	1	3	2828000000	1000	
 p053-t198	1	8	2947800000	1000	
-p055-t198	*	*			unite:euro
 p055-t198	*	1			etape:execution exercice:2013
 p055-t198	*	2			etape:lfr exercice:2014
 p055-t198	*	3			edition:2015 exercice:2014 publication:plf statut:prevision
@@ -323,7 +317,6 @@ p055-t198	17	1	4027926000	1000
 p055-t198	17	2	3859000000	1000	
 p055-t198	17	3	3752000000	1000	
 p055-t198	17	8	4162683000	1000	
-p063-t212	*	*			unite:euro
 p063-t212	*	1			etape:execution exercice:2013
 p063-t212	*	2			etape:lfr exercice:2014
 p063-t212	*	3			edition:2015 exercice:2014 publication:plf statut:prevision

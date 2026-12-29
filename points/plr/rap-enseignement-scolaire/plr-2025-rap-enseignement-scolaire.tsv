@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p030-t366	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
+*	*	*			mission:enseignement-scolaire
+p030-t366	*	*			edition:2025 point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
 p030-t366	*	2			exercice:2023 statut:realisation
 p030-t366	*	3			exercice:2024 statut:realisation
 p030-t366	*	4			exercice:2025 statut:objectif
@@ -41,7 +42,7 @@ p030-t366	10	5	57.2
 p030-t366	11	2	69.9		
 p030-t366	11	3	70.5		
 p030-t366	11	5	71.6		
-p032-t178	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
+p032-t178	*	*			edition:2025 point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
 p032-t178	*	2			exercice:2023 statut:realisation
 p032-t178	*	3			exercice:2024 statut:realisation
 p032-t178	*	4			exercice:2025 statut:objectif
@@ -83,7 +84,7 @@ p032-t178	10	5	44.8
 p032-t178	11	2	61.1		
 p032-t178	11	3	62.3		
 p032-t178	11	5	62.3		
-p044-t254	*	*			budget:budget-general exercice:2025 mission:enseignement-scolaire programme:p140 unite:euro
+p044-t254	*	*			budget:budget-general exercice:2025 programme:p140 unite:euro
 p044-t254	*	2			grandeur:ae titre:t2
 p044-t254	*	3			grandeur:ae titre:hors-t2
 p044-t254	*	4			grandeur:ae
@@ -198,7 +199,7 @@ p044-t254	17	4	27346307582
 p044-t254	17	5	27277406728		
 p044-t254	17	6	81101094		
 p044-t254	17	7	27358507822		
-p194-t366	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
+p194-t366	*	*			edition:2025 point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
 p194-t366	*	2			exercice:2023 statut:realisation
 p194-t366	*	3			exercice:2024 statut:realisation
 p194-t366	*	4			exercice:2025 statut:objectif
@@ -216,7 +217,7 @@ p194-t366	3	3	76.7
 p194-t366	3	4	77		
 p194-t366	3	5	77.3		
 p194-t366	3	7	77.2		
-p196-t178	*	*			edition:2025 mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
+p196-t178	*	*			edition:2025 point-de-vue:citoyen programme:p139 publication:plr unite:pourcentage
 p196-t178	*	2			exercice:2023 statut:realisation
 p196-t178	*	3			exercice:2024 statut:realisation
 p196-t178	*	4			exercice:2025 statut:objectif
@@ -234,7 +235,7 @@ p196-t178	3	3	68.1
 p196-t178	3	4	68		
 p196-t178	3	5	69.7		
 p196-t178	3	7	69		
-p214-t254	*	*			budget:budget-general exercice:2025 mission:enseignement-scolaire programme:p139 unite:euro
+p214-t254	*	*			budget:budget-general exercice:2025 programme:p139 unite:euro
 p214-t254	*	2			grandeur:ae titre:t2
 p214-t254	*	3			grandeur:ae titre:hors-t2
 p214-t254	*	4			grandeur:ae

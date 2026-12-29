@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p258-t274	*	*			dispositif:composante-carbone grandeur:tarif scenario:trajectoire-de-la-loi-de-transition-energetique unite:euro-par-tonne-de-co2
+*	*	*			dispositif:composante-carbone grandeur:tarif unite:euro-par-tonne-de-co2
+p258-t274	*	*			scenario:trajectoire-de-la-loi-de-transition-energetique
 p258-t274	*	1			exercice:2014
 p258-t274	*	2			exercice:2015
 p258-t274	*	3			exercice:2016
@@ -22,7 +23,7 @@ p258-t274	1	4	8.5
 p258-t274	1	5	8.5		
 p258-t274	1	6	8.5		
 p258-t274	1	7	8.5		
-p270-t098	*	*			dispositif:composante-carbone grandeur:tarif scenario:trajectoire-de-la-loi-de-finances-pour-2018 unite:euro-par-tonne-de-co2
+p270-t098	*	*			scenario:trajectoire-de-la-loi-de-finances-pour-2018
 p270-t098	*	1			exercice:2014
 p270-t098	*	2			exercice:2015
 p270-t098	*	3			exercice:2016

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p020-t203	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine usage-du-logement:residence-principale
+*	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p020-t203	*	*			usage-du-logement:residence-principale
 p020-t203	*	1			performance-energetique:a
 p020-t203	*	2			performance-energetique:b
 p020-t203	*	3			performance-energetique:c
@@ -75,7 +76,7 @@ p020-t203	6	7	7.7
 p020-t203	6	8	100		
 p020-t203	6	9	19.6		
 p020-t203	6	10	1.9		
-p022-t122	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine usage-du-logement:residence-principale
+p022-t122	*	*			usage-du-logement:residence-principale
 p022-t122	*	1			performance-energetique:a
 p022-t122	*	2			performance-energetique:b
 p022-t122	*	3			performance-energetique:c
@@ -283,7 +284,6 @@ p022-t122	20	7	7.7
 p022-t122	20	8	100		
 p022-t122	20	9	19.6		
 p022-t122	20	10	2		
-p025-t122	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
 p025-t122	*	1			performance-energetique:a
 p025-t122	*	2			performance-energetique:b
 p025-t122	*	3			performance-energetique:c

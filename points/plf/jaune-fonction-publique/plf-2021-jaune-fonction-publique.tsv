@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p150-t369	*	*			statut:realisation temps-de-travail:temps-complet
+*	*	*			statut:realisation
+p150-t369	*	*			temps-de-travail:temps-complet
 p150-t369	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants
 p150-t369	*	2			employeur:fonction-publique-territoriale
 p150-t369	*	3			employeur:fonction-publique-hospitaliere
@@ -41,7 +42,7 @@ p150-t369	6	2	0.1
 p150-t369	6	3	-0.1		
 p150-t369	6	4	0.1		
 p150-t369	6	5	-0.2		
-p153-t135	*	*			statut:realisation temps-de-travail:temps-complet
+p153-t135	*	*			temps-de-travail:temps-complet
 p153-t135	*	1			employeur:fonction-publique-hors-enseignants sexe:hommes
 p153-t135	*	2			employeur:fonction-publique-hors-enseignants sexe:femmes
 p153-t135	*	3			employeur:fonction-publique-hors-enseignants
@@ -90,7 +91,7 @@ p153-t135	6	3	0.1
 p153-t135	6	4	-0.2		
 p153-t135	6	5	0		
 p153-t135	6	6	-0.2		
-p153-t480	*	*			statut:realisation temps-de-travail:temps-complet
+p153-t480	*	*			temps-de-travail:temps-complet
 p153-t480	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants sexe:hommes
 p153-t480	*	2			employeur:fonction-publique-de-l-etat-hors-enseignants sexe:femmes
 p153-t480	*	3			employeur:fonction-publique-territoriale sexe:hommes
@@ -139,7 +140,7 @@ p153-t480	6	3	0.4
 p153-t480	6	4	-0.2		
 p153-t480	6	5	-0.6		
 p153-t480	6	6	0.1		
-p154-t329	*	*			employeur:fonction-publique-hors-enseignants statut:realisation temps-de-travail:temps-complet
+p154-t329	*	*			employeur:fonction-publique-hors-enseignants temps-de-travail:temps-complet
 p154-t329	*	1			categorie-sociale:cadres-et-professions-intellectuelles-superieures
 p154-t329	*	2			categorie-sociale:professions-intermediaires
 p154-t329	*	3			categorie-sociale:employes-et-ouvriers
@@ -173,7 +174,7 @@ p154-t329	6	1	0.1
 p154-t329	6	2	-0.2		
 p154-t329	6	3	0		
 p154-t329	6	4	0.1		
-p155-t248	*	*			employeur:fonction-publique-hors-enseignants statut:realisation temps-de-travail:temps-complet
+p155-t248	*	*			employeur:fonction-publique-hors-enseignants temps-de-travail:temps-complet
 p155-t248	*	1			exercice:2019 grandeur:duree-annuelle-du-travail unite:heure
 p155-t248	*	2			exercice:2019 grandeur:duree-hebdomadaire-habituelle-du-travail unite:heure
 p155-t248	*	3			calcul:moyenne exercice:2019 grandeur:heures-supplementaires unite:heure
@@ -264,7 +265,7 @@ p155-t248	11	3	49.2
 p155-t248	11	4	34		
 p155-t248	11	5	12		
 p155-t248	11	6	-0.1		
-p156-t390	*	*			employeur:fonction-publique-hors-enseignants statut:realisation temps-de-travail:temps-complet
+p156-t390	*	*			employeur:fonction-publique-hors-enseignants temps-de-travail:temps-complet
 p156-t390	*	1			age:moins-de-30
 p156-t390	*	2			age:30-49
 p156-t390	*	3			age:50-et-plus
@@ -298,7 +299,7 @@ p156-t390	6	1	0.4
 p156-t390	6	2	0.1		
 p156-t390	6	3	-0.2		
 p156-t390	6	4	0.1		
-p461-t129	*	*			exercice:2019 statut:realisation unite:heure
+p461-t129	*	*			exercice:2019 unite:heure
 p461-t129	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-complet
 p461-t129	*	2			grandeur:duree-annuelle-du-travail temps-de-travail:temps-partiel
 p461-t129	*	3			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet

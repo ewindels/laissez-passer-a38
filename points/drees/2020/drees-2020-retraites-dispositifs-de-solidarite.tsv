@@ -1,10 +1,11 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p001-t004	*	*			exercice:2016 prestation:minima-de-pension statut:realisation
+*	*	*			prestation:minima-de-pension statut:realisation
+p001-t004	*	*			exercice:2016
 p001-t004	12	1	8500000000	1000000000	grandeur:depense unite:euro
 p001-t004	12	2	3.2		calcul:part grandeur:depense unite:pourcentage
 p001-t004	12	3	6300000	1000000	grandeur:beneficiaires unite:retraite
 p001-t004	12	4	39		grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
-p010-t001	*	*			grandeur:depense prestation:minima-de-pension statut:realisation
+p010-t001	*	*			grandeur:depense
 p010-t001	11	5	8500000000	1000000000	exercice:2016 unite:euro
 p010-t001	11	6	3.2		calcul:part exercice:2016 unite:pourcentage
 p010-t001	11	7	3.4		calcul:part exercice:2012 unite:pourcentage

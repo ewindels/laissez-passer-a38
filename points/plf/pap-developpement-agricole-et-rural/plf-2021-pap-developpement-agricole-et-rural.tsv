@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t249	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
+*	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
 p014-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t249	*	2			etape:plf exercice:2021 grandeur:ae
 p014-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -38,12 +38,11 @@ p014-t249	6	1	136000000
 p014-t249	6	2	126000000		
 p014-t249	6	4	136000000		
 p014-t249	6	5	126000000		
-p015-t249	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
 p015-t249	6	1	136000000		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p015-t249	6	2	126000000		etape:plf exercice:2021 grandeur:ae
 p015-t249	6	4	136000000		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p015-t249	6	5	126000000		etape:plf exercice:2021 grandeur:cp
-p021-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
+p021-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p775
 p021-t262	*	1			titre:t3
 p021-t262	*	2			titre:t6
 p021-t262	0	*			action:p775-01
@@ -57,7 +56,7 @@ p021-t262	1	3	75000
 p021-t262	2	1	75000		
 p021-t262	2	2	59990400		
 p021-t262	2	3	60065400		
-p021-t389	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
+p021-t389	*	*			etape:plf exercice:2021 grandeur:cp programme:p775
 p021-t389	*	1			titre:t3
 p021-t389	*	2			titre:t6
 p021-t389	0	*			action:p775-01
@@ -71,7 +70,7 @@ p021-t389	1	3	75000
 p021-t389	2	1	75000		
 p021-t389	2	2	59990400		
 p021-t389	2	3	60065400		
-p022-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p022-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p775
 p022-t263	*	1			titre:t3
 p022-t263	*	2			titre:t6
 p022-t263	0	*			action:p775-01
@@ -85,7 +84,7 @@ p022-t263	1	3	100000
 p022-t263	2	1	100000		
 p022-t263	2	2	64900000		
 p022-t263	2	3	65000000		
-p022-t390	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p022-t390	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p775
 p022-t390	*	1			titre:t3
 p022-t390	*	2			titre:t6
 p022-t390	0	*			action:p775-01
@@ -99,7 +98,7 @@ p022-t390	1	3	100000
 p022-t390	2	1	100000		
 p022-t390	2	2	64900000		
 p022-t390	2	3	65000000		
-p024-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p024-t286	*	*			etape:plf exercice:2021 programme:p775
 p024-t286	*	1			grandeur:ae titre:t2
 p024-t286	*	2			grandeur:ae titre:hors-t2
 p024-t286	*	3			grandeur:ae
@@ -126,7 +125,7 @@ p024-t286	2	3	60065400
 p024-t286	2	4	0		
 p024-t286	2	5	60065400		
 p024-t286	2	6	60065400		
-p037-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
+p037-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p776
 p037-t262	*	1			titre:t3
 p037-t262	*	2			titre:t6
 p037-t262	0	*			action:p776-01
@@ -140,7 +139,7 @@ p037-t262	1	3	300000
 p037-t262	2	1	3350000		
 p037-t262	2	2	62584600		
 p037-t262	2	3	65934600		
-p037-t389	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
+p037-t389	*	*			etape:plf exercice:2021 grandeur:cp programme:p776
 p037-t389	*	1			titre:t3
 p037-t389	*	2			titre:t6
 p037-t389	0	*			action:p776-01
@@ -154,7 +153,7 @@ p037-t389	1	3	300000
 p037-t389	2	1	3350000		
 p037-t389	2	2	62584600		
 p037-t389	2	3	65934600		
-p038-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p038-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p776
 p038-t263	*	1			titre:t3
 p038-t263	*	2			titre:t6
 p038-t263	0	*			action:p776-01
@@ -168,7 +167,7 @@ p038-t263	1	3	300000
 p038-t263	2	1	300000		
 p038-t263	2	2	70700000		
 p038-t263	2	3	71000000		
-p038-t390	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p038-t390	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p776
 p038-t390	*	1			titre:t3
 p038-t390	*	2			titre:t6
 p038-t390	0	*			action:p776-01
@@ -182,7 +181,7 @@ p038-t390	1	3	300000
 p038-t390	2	1	300000		
 p038-t390	2	2	70700000		
 p038-t390	2	3	71000000		
-p040-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p040-t286	*	*			etape:plf exercice:2021 programme:p776
 p040-t286	*	1			grandeur:ae titre:t2
 p040-t286	*	2			grandeur:ae titre:hors-t2
 p040-t286	*	3			grandeur:ae

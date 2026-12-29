@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t391	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable unite:euro
+*	*	*			budget:budget-general mission:ecologie-et-developpement-durable unite:euro
+p007-t391	*	*			exercice:2007
 p007-t391	*	3			grandeur:ae
 p007-t391	*	4			grandeur:cp
 p007-t391	16	*			etape:execution
@@ -7,7 +8,6 @@ p007-t391	16	3	263942467
 p007-t391	16	4	410146042		
 p007-t391	17	3	451141349		
 p007-t391	17	4	425053568		
-p008-t226	*	*			budget:budget-general mission:ecologie-et-developpement-durable unite:euro
 p008-t226	*	2			exercice:2006 grandeur:ae maquette:2007
 p008-t226	*	3			exercice:2007 grandeur:ae
 p008-t226	*	4			exercice:2006 grandeur:cp maquette:2007
@@ -218,7 +218,7 @@ p008-t226	41	2	1534944
 p008-t226	41	3	1146272		
 p008-t226	41	4	1509857		
 p008-t226	41	5	1171565		
-p016-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p016-t254	*	*			exercice:2007 grandeur:ae programme:p181
 p016-t254	*	3			titre:t3
 p016-t254	*	4			titre:t5
 p016-t254	*	5			titre:t6
@@ -286,7 +286,7 @@ p016-t254	14	3	-58206175
 p016-t254	14	4	12999077		
 p016-t254	14	5	33133022		
 p016-t254	14	6	-12074076		
-p016-t525	*	*			budget:budget-general exercice:2007 grandeur:cp mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p016-t525	*	*			exercice:2007 grandeur:cp programme:p181
 p016-t525	*	3			titre:t3
 p016-t525	*	4			titre:t5
 p016-t525	*	5			titre:t6
@@ -354,7 +354,7 @@ p016-t525	14	3	86858832
 p016-t525	14	4	7141344		
 p016-t525	14	5	50831965		
 p016-t525	14	6	144832141		
-p017-t255	*	*			budget:budget-general exercice:2006 grandeur:ae maquette:2007 mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p017-t255	*	*			exercice:2006 grandeur:ae maquette:2007 programme:p181
 p017-t255	*	3			titre:t3
 p017-t255	*	4			titre:t5
 p017-t255	*	5			titre:t6
@@ -431,7 +431,7 @@ p017-t255	13	3	118217453
 p017-t255	13	4	8106685		
 p017-t255	13	5	40458936		
 p017-t255	13	7	166783074		
-p017-t511	*	*			budget:budget-general exercice:2006 grandeur:cp maquette:2007 mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p017-t511	*	*			exercice:2006 grandeur:cp maquette:2007 programme:p181
 p017-t511	*	3			titre:t3
 p017-t511	*	4			titre:t5
 p017-t511	*	5			titre:t6
@@ -508,7 +508,7 @@ p017-t511	13	3	113038022
 p017-t511	13	4	5526526		
 p017-t511	13	5	33696115		
 p017-t511	13	7	152260663		
-p036-t221	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable programme:p181 unite:euro
+p036-t221	*	*			exercice:2007 programme:p181
 p036-t221	*	4			grandeur:ae titre:hors-t2
 p036-t221	*	5			grandeur:ae
 p036-t221	*	7			grandeur:cp titre:hors-t2
@@ -573,7 +573,7 @@ p036-t221	13	4	-12074076
 p036-t221	13	5	-12074076		
 p036-t221	13	7	144832141		
 p036-t221	13	8	144832141		
-p077-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p077-t254	*	*			exercice:2007 grandeur:ae programme:p153
 p077-t254	*	3			titre:t3
 p077-t254	*	4			titre:t5
 p077-t254	*	5			titre:t6
@@ -630,7 +630,7 @@ p077-t254	12	3	127950617
 p077-t254	12	4	3175366		
 p077-t254	12	5	58156091		
 p077-t254	12	6	189282074		
-p077-t513	*	*			budget:budget-general exercice:2007 grandeur:cp mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p077-t513	*	*			exercice:2007 grandeur:cp programme:p153
 p077-t513	*	3			titre:t3
 p077-t513	*	4			titre:t5
 p077-t513	*	5			titre:t6
@@ -687,7 +687,7 @@ p077-t513	12	3	120096508
 p077-t513	12	4	2045056		
 p077-t513	12	5	58796325		
 p077-t513	12	6	180937889		
-p078-t255	*	*			budget:budget-general exercice:2006 grandeur:ae maquette:2007 mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p078-t255	*	*			exercice:2006 grandeur:ae maquette:2007 programme:p153
 p078-t255	*	3			titre:t3
 p078-t255	*	4			titre:t5
 p078-t255	*	5			titre:t6
@@ -744,7 +744,7 @@ p078-t255	9	3	103462277
 p078-t255	9	4	2602317		
 p078-t255	9	5	52525039		
 p078-t255	9	7	158589633		
-p078-t476	*	*			budget:budget-general exercice:2006 grandeur:cp maquette:2007 mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p078-t476	*	*			exercice:2006 grandeur:cp maquette:2007 programme:p153
 p078-t476	*	3			titre:t3
 p078-t476	*	4			titre:t5
 p078-t476	*	5			titre:t6
@@ -800,7 +800,7 @@ p078-t476	9	3	96865516
 p078-t476	9	4	2706691		
 p078-t476	9	5	54232523		
 p078-t476	9	7	153804730		
-p094-t221	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable programme:p153 unite:euro
+p094-t221	*	*			exercice:2007 programme:p153
 p094-t221	*	4			grandeur:ae titre:hors-t2
 p094-t221	*	5			grandeur:ae
 p094-t221	*	7			grandeur:cp titre:hors-t2
@@ -855,7 +855,7 @@ p094-t221	11	4	189282074
 p094-t221	11	5	189282074		
 p094-t221	11	7	180937889		
 p094-t221	11	8	180937889		
-p142-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p142-t254	*	*			exercice:2007 grandeur:ae programme:p211
 p142-t254	*	3			titre:t2
 p142-t254	*	4			titre:t3
 p142-t254	*	5			titre:t5
@@ -949,7 +949,7 @@ p142-t254	20	4	63747976
 p142-t254	20	5	3147240		
 p142-t254	20	6	10569806		
 p142-t254	20	7	86734469		
-p143-t254	*	*			budget:budget-general exercice:2007 grandeur:cp mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p143-t254	*	*			exercice:2007 grandeur:cp programme:p211
 p143-t254	*	3			titre:t2
 p143-t254	*	4			titre:t3
 p143-t254	*	5			titre:t5
@@ -1041,7 +1041,7 @@ p143-t254	20	4	58577231
 p143-t254	20	5	4695434		
 p143-t254	20	6	11833900		
 p143-t254	20	7	84376012		
-p144-t255	*	*			budget:budget-general exercice:2006 grandeur:ae maquette:2007 mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p144-t255	*	*			exercice:2006 grandeur:ae maquette:2007 programme:p211
 p144-t255	*	3			titre:t2
 p144-t255	*	4			titre:t3
 p144-t255	*	5			titre:t5
@@ -1136,7 +1136,7 @@ p144-t255	17	4	46643460
 p144-t255	17	5	7200427		
 p144-t255	17	6	10964572		
 p144-t255	17	8	72946831		
-p145-t254	*	*			budget:budget-general exercice:2006 grandeur:cp maquette:2007 mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p145-t254	*	*			exercice:2006 grandeur:cp maquette:2007 programme:p211
 p145-t254	*	3			titre:t2
 p145-t254	*	4			titre:t3
 p145-t254	*	5			titre:t5
@@ -1228,7 +1228,7 @@ p145-t254	17	4	40969431
 p145-t254	17	5	6074718		
 p145-t254	17	6	11338669		
 p145-t254	17	8	66521190		
-p161-t221	*	*			budget:budget-general exercice:2007 mission:ecologie-et-developpement-durable programme:p211 unite:euro
+p161-t221	*	*			exercice:2007 programme:p211
 p161-t221	*	3			grandeur:ae titre:t2
 p161-t221	*	4			grandeur:ae titre:hors-t2
 p161-t221	*	5			grandeur:ae

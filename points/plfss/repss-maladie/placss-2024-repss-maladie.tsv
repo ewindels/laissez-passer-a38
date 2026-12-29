@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p133-t501	*	*			statut:realisation
+*	*	*			statut:realisation
 p133-t501	*	1			exercice:2015
 p133-t501	*	2			exercice:2016
 p133-t501	*	3			exercice:2017
@@ -35,7 +35,7 @@ p133-t501	2	5	3.5
 p133-t501	2	6	3.4		
 p133-t501	2	7	3.3		
 p133-t501	2	8	3.3		
-p214-t148	*	*			administration:assurance-maladie-du-regime-general exercice:2022 grandeur:montant-du statut:realisation unite:euro
+p214-t148	*	*			administration:assurance-maladie-du-regime-general exercice:2022 grandeur:montant-du unite:euro
 p214-t148	*	1			dispositif:franchises-medicales
 p214-t148	*	2			dispositif:participations-forfaitaires
 p214-t148	0	1	80000000	1000000	soin:actes-infirmiers
@@ -46,7 +46,7 @@ p214-t148	4	1	631000000	1000000	soin:medicaments
 p214-t148	5	2	177000000	1000000	soin:consultations-de-medecins-generalistes
 p214-t148	6	2	166000000	1000000	soin:consultations-de-medecins-specialistes
 p214-t148	7	2	263000000	1000000	soin:analyses-biologiques
-p214-t390	*	*			administration:assurance-maladie-du-regime-general statut:realisation
+p214-t390	*	*			administration:assurance-maladie-du-regime-general
 p214-t390	*	1			exercice:2009
 p214-t390	*	2			exercice:2022 grandeur:montant-du unite:euro
 p214-t390	*	3			exercice:2023
@@ -61,7 +61,7 @@ p214-t390	1	2	832000000	1000000
 p214-t390	1	3	832300000	1000000	grandeur:montant-du unite:euro
 p214-t390	2	1	0.9		
 p214-t390	2	3	0.6		
-p215-t134	*	*			administration:assurance-maladie-du-regime-general grandeur:taux-de-recouvrement statut:realisation unite:pourcentage
+p215-t134	*	*			administration:assurance-maladie-du-regime-general grandeur:taux-de-recouvrement unite:pourcentage
 p215-t134	*	1			exercice:2010
 p215-t134	*	2			exercice:2011
 p215-t134	*	3			exercice:2012
@@ -125,7 +125,7 @@ p215-t134	2	12	85.7
 p215-t134	2	13	83.1		
 p215-t134	2	14	78.7		
 p215-t134	2	15	60.7		
-p215-t200	*	*			administration:assurance-maladie-du-regime-general statut:realisation unite:euro
+p215-t200	*	*			administration:assurance-maladie-du-regime-general unite:euro
 p215-t200	*	1			exercice:2010
 p215-t200	*	2			exercice:2011
 p215-t200	*	3			exercice:2012

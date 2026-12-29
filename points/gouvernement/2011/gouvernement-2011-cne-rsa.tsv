@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p052-t104	*	*			exercice:2010 statut:realisation territoire:france-metropolitaine
+*	*	*			exercice:2010 statut:realisation territoire:france-metropolitaine
 p052-t104	*	1			prestation:rsa situation:socle-seul
 p052-t104	*	2			prestation:rsa situation:socle-et-activite
 p052-t104	*	3			prestation:rsa-activite situation:sans-rsa-socle
@@ -23,7 +23,6 @@ p052-t104	3	1	1825000	1000
 p052-t104	3	2	307000	1000	
 p052-t104	3	3	1437000	1000	
 p052-t104	3	4	3569000	1000	
-p053-t118	*	*			exercice:2010 statut:realisation territoire:france-metropolitaine
 p053-t118	*	1			prestation:rsa situation:socle-seul
 p053-t118	*	2			prestation:rsa situation:socle-et-activite
 p053-t118	*	3			prestation:rsa-activite situation:sans-rsa-socle
@@ -42,7 +41,7 @@ p053-t118	2	1	258000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
 p053-t118	2	2	39000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
 p053-t118	2	3	136000000	1000000	grandeur:montant-des-droits-par-mois unite:euro
 p053-t118	2	4	432000000	1000000	
-p054-t104	*	*			calcul:moyenne-mensuelle exercice:2010 grandeur:montant statut:realisation territoire:france-metropolitaine unite:euro
+p054-t104	*	*			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p054-t104	*	1			prestation:rsa situation:socle-seul
 p054-t104	*	2			prestation:rsa situation:socle-et-activite
 p054-t104	*	3			prestation:rsa-activite situation:sans-rsa-socle

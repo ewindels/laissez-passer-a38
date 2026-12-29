@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t249	*	*			budget:budget-general mission:sante unite:euro
+*	*	*			mission:sante
+p012-t249	*	*			budget:budget-general unite:euro
 p012-t249	*	1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p012-t249	*	2			etape:plf exercice:2020 grandeur:ae
 p012-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
@@ -68,18 +69,18 @@ p012-t249	12	1	1420161592
 p012-t249	12	2	1140232772		
 p012-t249	12	4	1421461592		
 p012-t249	12	5	1143532772		
-p013-t249	*	*			budget:budget-general mission:sante unite:euro
+p013-t249	*	*			budget:budget-general unite:euro
 p013-t249	7	1	1420161592		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p013-t249	7	2	1140232772		etape:plf exercice:2020 grandeur:ae
 p013-t249	7	4	1421461592		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	7	5	1143532772		etape:plf exercice:2020 grandeur:cp
-p021-t345	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
+p021-t345	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
 p021-t345	0	3	25.4		edition:2020 exercice:2018 statut:realisation
 p021-t345	0	4	25.9		edition:2019 exercice:2019 statut:prevision
 p021-t345	0	5	25		edition:2020 exercice:2019 statut:prevision
 p021-t345	0	6	24		edition:2020 exercice:2020 statut:prevision
 p021-t345	0	7	25		edition:2020 exercice:2020 statut:objectif
-p025-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:sante programme:p204 unite:euro
+p025-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae programme:p204 unite:euro
 p025-t262	*	1			titre:t2
 p025-t262	*	2			titre:t3
 p025-t262	*	3			titre:t6
@@ -127,7 +128,7 @@ p025-t262	8	1	1442239
 p025-t262	8	2	86373644		
 p025-t262	8	3	110026110		
 p025-t262	8	4	197841993		
-p025-t502	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:sante programme:p204 unite:euro
+p025-t502	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp programme:p204 unite:euro
 p025-t502	*	1			titre:t2
 p025-t502	*	2			titre:t3
 p025-t502	*	3			titre:t6
@@ -175,7 +176,7 @@ p025-t502	8	1	1442239
 p025-t502	8	2	86373644		
 p025-t502	8	3	113326110		
 p025-t502	8	4	201141993		
-p026-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:sante programme:p204 unite:euro
+p026-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p204 unite:euro
 p026-t263	*	1			titre:t2
 p026-t263	*	2			titre:t3
 p026-t263	*	3			titre:t6
@@ -218,7 +219,7 @@ p026-t263	7	1	1442239
 p026-t263	7	2	350888407		
 p026-t263	7	3	125440167		
 p026-t263	7	4	477770813		
-p026-t489	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:sante programme:p204 unite:euro
+p026-t489	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p204 unite:euro
 p026-t489	*	1			titre:t2
 p026-t489	*	2			titre:t3
 p026-t489	*	3			titre:t6
@@ -261,7 +262,7 @@ p026-t489	7	1	1442239
 p026-t489	7	2	349888407		
 p026-t489	7	3	127740167		
 p026-t489	7	4	479070813		
-p030-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:sante programme:p204 unite:euro
+p030-t232	*	*			budget:budget-general etape:plf exercice:2020 programme:p204 unite:euro
 p030-t232	*	1			grandeur:ae titre:t2
 p030-t232	*	2			grandeur:ae titre:hors-t2
 p030-t232	*	3			grandeur:ae
@@ -330,23 +331,23 @@ p030-t232	8	3	197841993
 p030-t232	8	4	1442239		
 p030-t232	8	5	199699754		
 p030-t232	8	6	201141993		
-p065-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p065-t262	*	*			budget:budget-general etape:plf exercice:2020 grandeur:ae programme:p183 titre:t6 unite:euro
 p065-t262	0	1	934390779		action:p183-02
 p065-t262	1	1	8000000		action:p183-03
 p065-t262	2	1	942390779		
-p065-t397	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p065-t397	*	*			budget:budget-general etape:plf exercice:2020 grandeur:cp programme:p183 titre:t6 unite:euro
 p065-t397	0	1	934390779		action:p183-02
 p065-t397	1	1	8000000		action:p183-03
 p065-t397	2	1	942390779		
-p066-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:sante programme:p183 titre:t6 unite:euro
+p066-t263	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p183 titre:t6 unite:euro
 p066-t263	0	1	934390779		action:p183-02
 p066-t263	1	1	8000000		action:p183-03
 p066-t263	2	1	942390779		
-p066-t398	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:sante programme:p183 titre:t6 unite:euro
+p066-t398	*	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p183 titre:t6 unite:euro
 p066-t398	0	1	934390779		action:p183-02
 p066-t398	1	1	8000000		action:p183-03
 p066-t398	2	1	942390779		
-p069-t232	*	*			budget:budget-general etape:plf exercice:2020 mission:sante programme:p183 unite:euro
+p069-t232	*	*			budget:budget-general etape:plf exercice:2020 programme:p183 unite:euro
 p069-t232	*	1			grandeur:ae titre:t2
 p069-t232	*	2			grandeur:ae titre:hors-t2
 p069-t232	*	3			grandeur:ae

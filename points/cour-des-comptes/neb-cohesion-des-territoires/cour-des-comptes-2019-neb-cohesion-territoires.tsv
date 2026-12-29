@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p144-t223	*	*			grandeur:beneficiaires statut:realisation unite:allocataire
+*	*	*			statut:realisation
+p144-t223	*	*			grandeur:beneficiaires unite:allocataire
 p144-t223	*	1			exercice:2009
 p144-t223	*	2			exercice:2010
 p144-t223	*	3			exercice:2011
@@ -54,7 +55,7 @@ p144-t223	3	7	6521000	1000
 p144-t223	3	8	6482000	1000	
 p144-t223	3	9	6517000	1000	
 p144-t223	3	10	6606000	1000	
-p144-t350	*	*			exercice:2018 grandeur:depense statut:realisation unite:euro
+p144-t350	*	*			exercice:2018 grandeur:depense unite:euro
 p144-t350	0	4	7639000000	1000000	prestation:aide-personnalisee-au-logement
 p144-t350	1	4	5104000000	1000000	prestation:allocation-de-logement-sociale
 p144-t350	2	4	4217000000	1000000	prestation:allocation-de-logement-familiale

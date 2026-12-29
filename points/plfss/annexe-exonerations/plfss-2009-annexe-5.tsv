@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p178-t168	*	*			administration:robss grandeur:cout unite:euro
+*	*	*			administration:robss grandeur:cout unite:euro
 p178-t168	*	2			etape:execution exercice:2007
 p178-t168	*	3			edition:2009 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
 p178-t168	*	5			edition:2009 exercice:2009 publication:plfss scenario:tendanciel statut:prevision
@@ -264,7 +264,6 @@ p178-t168	52	3	30363000000	1000000
 p178-t168	52	5	29919000000	1000000	
 p178-t168	52	7	30372000000	1000000	
 p178-t168	52	9	30849000000	1000000	
-p179-t118	*	*			administration:robss grandeur:cout unite:euro
 p179-t118	*	2			etape:execution exercice:2007
 p179-t118	*	3			edition:2009 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
 p179-t118	*	5			edition:2009 exercice:2009 publication:plfss scenario:tendanciel statut:prevision

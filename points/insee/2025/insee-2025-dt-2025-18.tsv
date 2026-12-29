@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p037-t248	*	*			grandeur:taux-normal impot:impot-sur-les-societes statut:realisation unite:pourcentage
+*	*	*			impot:impot-sur-les-societes statut:realisation
+p037-t248	*	*			grandeur:taux-normal unite:pourcentage
 p037-t248	0	1	33.3		exercice:2016
 p037-t248	0	2	33.3		exercice:2017
 p037-t248	0	3	33.3		exercice:2018
@@ -7,7 +8,7 @@ p037-t248	0	4	33.3		exercice:2019 taille-d-entreprise:entreprises-de-plus-de-250
 p037-t248	0	5	31		exercice:2020 taille-d-entreprise:entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires
 p037-t248	0	6	27.5		exercice:2021 taille-d-entreprise:entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires
 p037-t248	0	7	25		exercice:2022
-p059-t218	*	*			grandeur:taux-normal impot:impot-sur-les-societes statut:realisation unite:pourcentage
+p059-t218	*	*			grandeur:taux-normal unite:pourcentage
 p059-t218	0	1	33.3		exercice:2016
 p059-t218	0	2	33.3		exercice:2017
 p059-t218	0	3	33.3		exercice:2018
@@ -15,7 +16,7 @@ p059-t218	0	4	33.3		exercice:2019 taille-d-entreprise:entreprises-de-plus-de-250
 p059-t218	0	5	31		exercice:2020 taille-d-entreprise:entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires
 p059-t218	0	6	27.5		exercice:2021 taille-d-entreprise:entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires
 p059-t218	0	7	25		exercice:2022
-p075-t399	*	*			grandeur:redevables impot:impot-sur-les-societes statut:realisation unite:unite-legale
+p075-t399	*	*			grandeur:redevables unite:unite-legale
 p075-t399	0	2	1708000	1000	exercice:2016
 p075-t399	0	3	1765000	1000	exercice:2017
 p075-t399	0	4	1897000	1000	exercice:2018

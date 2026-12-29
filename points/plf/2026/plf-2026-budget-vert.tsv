@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p269-t117	*	*			dispositif:maprimerenov-par-geste grandeur:dossiers statut:realisation territoire:france-metropolitaine
+*	*	*			statut:realisation
+p269-t117	*	*			dispositif:maprimerenov-par-geste grandeur:dossiers territoire:france-metropolitaine
 p269-t117	*	1			exercice:2020 unite:nombre
 p269-t117	*	2			exercice:2021 unite:nombre
 p269-t117	*	3			exercice:2022 unite:nombre
@@ -39,8 +40,8 @@ p269-t117	3	4	504000
 p269-t117	3	5	246000		
 p269-t117	3	6	1690000		
 p269-t117	3	7	67		
-p270-t099	6	3	779600000	1000	avancement:solde dispositif:maprimerenov-par-geste exercice:2024 grandeur:montant statut:realisation unite:euro
-p271-t133	*	*			avancement:solde dispositif:maprimerenov-par-geste exercice:2024 statut:realisation territoire:france-metropolitaine
+p270-t099	6	3	779600000	1000	avancement:solde dispositif:maprimerenov-par-geste exercice:2024 grandeur:montant unite:euro
+p271-t133	*	*			avancement:solde dispositif:maprimerenov-par-geste exercice:2024 territoire:france-metropolitaine
 p271-t133	*	1			grandeur:beneficiaires unite:menage
 p271-t133	*	2			calcul:part grandeur:beneficiaires unite:pourcentage
 p271-t133	*	3			grandeur:montant-des-travaux unite:euro
@@ -109,10 +110,10 @@ p271-t133	5	6	100
 p271-t133	5	7	12700		
 p271-t133	5	8	3200		
 p271-t133	5	9	26.4		
-p272-t353	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres statut:realisation
+p272-t353	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
 p272-t353	0	1	200000		grandeur:beneficiaires unite:vehicule
 p272-t353	1	1	1031000000	1000000	grandeur:depense unite:euro
-p273-t071	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres statut:realisation
+p273-t071	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
 p273-t071	*	1			calcul:part grandeur:beneficiaires unite:pourcentage
 p273-t071	*	2			calcul:moyenne grandeur:montant unite:euro
 p273-t071	0	*			situation:bonus-avec-majoration
@@ -126,7 +127,7 @@ p273-t071	2	1	11.8
 p273-t071	2	2	3040		
 p273-t071	3	1	100		
 p273-t071	3	2	5150		
-p299-t519	*	*			dispositif:composante-carbone edition:2026 grandeur:recette-nette impot:accise-sur-les-energies publication:plf statut:realisation unite:euro
+p299-t519	*	*			dispositif:composante-carbone edition:2026 grandeur:recette-nette impot:accise-sur-les-energies publication:plf unite:euro
 p299-t519	0	1	1300000000	1000000000	exercice:2014
 p299-t519	0	2	2600000000	1000000000	exercice:2015
 p299-t519	0	3	4100000000	1000000000	exercice:2016

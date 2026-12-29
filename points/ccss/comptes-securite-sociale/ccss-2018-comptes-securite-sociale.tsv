@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p145-t077	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
+*	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
 p145-t077	57	1	3093000000	1000000	exercice:2016 regime:regime-general statut:realisation unite:euro
 p145-t077	57	2	2228000000	1000000	exercice:2017 regime:regime-general statut:realisation unite:euro
 p145-t077	57	3	-28		calcul:evolution-annuelle exercice:2017 regime:regime-general statut:realisation unite:pourcentage
@@ -8,7 +8,6 @@ p145-t077	57	5	1590000000	1000000	edition:2018 exercice:2018 publication:ccss re
 p145-t077	57	6	-30.9		calcul:evolution-annuelle edition:2018 exercice:2018 publication:ccss regime:regime-general statut:prevision unite:pourcentage
 p145-t077	57	7	885000000	1000000	edition:2018 exercice:2019 publication:ccss regime:regime-general statut:prevision unite:euro
 p145-t077	57	8	-44.3		calcul:evolution-annuelle edition:2018 exercice:2019 publication:ccss regime:regime-general statut:prevision unite:pourcentage
-p153-t405	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
 p153-t405	12	1	3494000000	1000000	exercice:2016 statut:realisation unite:euro
 p153-t405	12	2	2514000000	1000000	exercice:2017 statut:realisation unite:euro
 p153-t405	12	3	-28		calcul:evolution-annuelle exercice:2017 statut:realisation unite:pourcentage

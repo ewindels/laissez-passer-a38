@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p082-t681	*	*			point-de-vue:citoyen publication:plf unite:pourcentage
+*	*	*			point-de-vue:citoyen publication:plf
+p082-t681	*	*			unite:pourcentage
 p082-t681	*	2			edition:2021 exercice:2018 statut:realisation
 p082-t681	*	3			edition:2021 exercice:2019 statut:realisation
 p082-t681	*	4			edition:2020 exercice:2020 statut:prevision
@@ -20,17 +21,17 @@ p082-t681	1	4	75
 p082-t681	1	5	60		
 p082-t681	1	6	75		
 p082-t681	1	7	75		
-p083-t482	*	*			edition:2021 indicateur:evolution-des-vitesses-moyennes point-de-vue:citoyen publication:plf statut:realisation unite:kilometre-par-heure
+p083-t482	*	*			edition:2021 indicateur:evolution-des-vitesses-moyennes statut:realisation unite:kilometre-par-heure
 p083-t482	0	2	79.6		exercice:2018
 p083-t482	0	3	78.3		exercice:2019
-p084-t630	*	*			indicateur:taux-de-disponibilite-des-radars point-de-vue:citoyen publication:plf unite:pourcentage
+p084-t630	*	*			indicateur:taux-de-disponibilite-des-radars unite:pourcentage
 p084-t630	0	2	88.87		edition:2021 exercice:2018 statut:realisation
 p084-t630	0	3	74.2		edition:2021 exercice:2019 statut:realisation
 p084-t630	0	4	93		edition:2020 exercice:2020 statut:prevision
 p084-t630	0	5	90		edition:2021 exercice:2020 statut:prevision
 p084-t630	0	6	93		edition:2021 exercice:2021 statut:prevision
 p084-t630	0	7	93		edition:2021 exercice:2023 statut:objectif
-p086-t450	*	*			indicateur:taux-de-transformation-des-infractions-relevees-par-verbalisation-electronique-en-avis-de-contravention point-de-vue:citoyen publication:plf unite:pourcentage
+p086-t450	*	*			indicateur:taux-de-transformation-des-infractions-relevees-par-verbalisation-electronique-en-avis-de-contravention unite:pourcentage
 p086-t450	0	2	98.1		edition:2021 exercice:2018 statut:realisation
 p086-t450	0	3	94.4		edition:2021 exercice:2019 statut:realisation
 p086-t450	0	4	96		edition:2020 exercice:2020 statut:prevision

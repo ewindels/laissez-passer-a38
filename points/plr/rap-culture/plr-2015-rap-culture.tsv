@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t316	*	*			budget:budget-general exercice:2015 mission:culture unite:euro
+*	*	*			budget:budget-general mission:culture unite:euro
+p013-t316	*	*			exercice:2015
 p013-t316	*	1			grandeur:ae
 p013-t316	*	2			grandeur:cp
 p013-t316	16	*			etape:execution
@@ -7,7 +8,6 @@ p013-t316	16	1	2588126199
 p013-t316	16	2	2601280920		
 p013-t316	17	1	2690859435		
 p013-t316	17	2	2640282437		
-p014-t243	*	*			budget:budget-general mission:culture unite:euro
 p014-t243	*	2			exercice:2014 grandeur:ae maquette:2015
 p014-t243	*	3			exercice:2015 grandeur:ae
 p014-t243	*	4			exercice:2014 grandeur:cp maquette:2015
@@ -178,7 +178,7 @@ p014-t243	33	2	741111191
 p014-t243	33	3	746409203		
 p014-t243	33	4	737290372		
 p014-t243	33	5	747472715		
-p038-t255	*	*			budget:budget-general exercice:2015 grandeur:ae mission:culture programme:p175 unite:euro
+p038-t255	*	*			exercice:2015 grandeur:ae programme:p175
 p038-t255	*	2			titre:t3
 p038-t255	*	3			titre:t5
 p038-t255	*	4			titre:t6
@@ -276,7 +276,7 @@ p038-t255	18	3	103719745
 p038-t255	18	4	172095286		
 p038-t255	18	5	97883003		
 p038-t255	18	6	763580253		
-p039-t256	*	*			budget:budget-general exercice:2015 grandeur:cp mission:culture programme:p175 unite:euro
+p039-t256	*	*			exercice:2015 grandeur:cp programme:p175
 p039-t256	*	2			titre:t3
 p039-t256	*	3			titre:t5
 p039-t256	*	4			titre:t6
@@ -375,7 +375,7 @@ p039-t256	18	3	109735844
 p039-t256	18	4	181346215		
 p039-t256	18	5	91479052		
 p039-t256	18	6	768924508		
-p040-t255	*	*			budget:budget-general exercice:2014 grandeur:ae maquette:2015 mission:culture programme:p175 unite:euro
+p040-t255	*	*			exercice:2014 grandeur:ae maquette:2015 programme:p175
 p040-t255	*	2			titre:t3
 p040-t255	*	3			titre:t5
 p040-t255	*	4			titre:t6
@@ -475,7 +475,7 @@ p040-t255	15	3	107837762
 p040-t255	15	4	205978891		
 p040-t255	15	5	65387132		
 p040-t255	15	7	715586892		
-p040-t543	*	*			budget:budget-general exercice:2014 grandeur:cp maquette:2015 mission:culture programme:p175 unite:euro
+p040-t543	*	*			exercice:2014 grandeur:cp maquette:2015 programme:p175
 p040-t543	*	2			titre:t3
 p040-t543	*	3			titre:t5
 p040-t543	*	4			titre:t6
@@ -575,7 +575,7 @@ p040-t543	15	3	114390733
 p040-t543	15	4	210842177		
 p040-t543	15	5	58865410		
 p040-t543	15	7	727181456		
-p048-t224	*	*			budget:budget-general exercice:2015 mission:culture programme:p175 unite:euro
+p048-t224	*	*			exercice:2015 programme:p175
 p048-t224	*	3			grandeur:ae titre:hors-t2
 p048-t224	*	4			grandeur:ae
 p048-t224	*	6			grandeur:cp titre:hors-t2
@@ -660,7 +660,7 @@ p048-t224	17	3	763580253
 p048-t224	17	4	763580253		
 p048-t224	17	6	768924508		
 p048-t224	17	7	768924508		
-p145-t255	*	*			budget:budget-general exercice:2015 grandeur:ae mission:culture programme:p131 unite:euro
+p145-t255	*	*			exercice:2015 grandeur:ae programme:p131
 p145-t255	*	2			titre:t3
 p145-t255	*	3			titre:t5
 p145-t255	*	4			titre:t6
@@ -704,7 +704,7 @@ p145-t255	8	3	-550188
 p145-t255	8	4	418974894		
 p145-t255	8	5	27438158		
 p145-t255	8	6	722877905		
-p145-t470	*	*			budget:budget-general exercice:2015 grandeur:cp mission:culture programme:p131 unite:euro
+p145-t470	*	*			exercice:2015 grandeur:cp programme:p131
 p145-t470	*	2			titre:t3
 p145-t470	*	3			titre:t5
 p145-t470	*	4			titre:t6
@@ -748,7 +748,7 @@ p145-t470	8	3	5114835
 p145-t470	8	4	433247472		
 p145-t470	8	5	25638158		
 p145-t470	8	6	740844006		
-p146-t255	*	*			budget:budget-general exercice:2014 grandeur:ae maquette:2015 mission:culture programme:p131 unite:euro
+p146-t255	*	*			exercice:2014 grandeur:ae maquette:2015 programme:p131
 p146-t255	*	2			titre:t3
 p146-t255	*	3			titre:t5
 p146-t255	*	4			titre:t6
@@ -792,7 +792,7 @@ p146-t255	5	3	290230
 p146-t255	5	4	428432853		
 p146-t255	5	5	24727461		
 p146-t255	5	7	733188386		
-p146-t428	*	*			budget:budget-general exercice:2014 grandeur:cp maquette:2015 mission:culture programme:p131 unite:euro
+p146-t428	*	*			exercice:2014 grandeur:cp maquette:2015 programme:p131
 p146-t428	*	2			titre:t3
 p146-t428	*	3			titre:t5
 p146-t428	*	4			titre:t6
@@ -836,7 +836,7 @@ p146-t428	5	3	4902331
 p146-t428	5	4	465056290		
 p146-t428	5	5	16124961		
 p146-t428	5	7	765772339		
-p153-t224	*	*			budget:budget-general exercice:2015 mission:culture programme:p131 unite:euro
+p153-t224	*	*			exercice:2015 programme:p131
 p153-t224	*	3			grandeur:ae titre:hors-t2
 p153-t224	*	4			grandeur:ae
 p153-t224	*	6			grandeur:cp titre:hors-t2
@@ -871,7 +871,7 @@ p153-t224	7	3	722877905
 p153-t224	7	4	722877905		
 p153-t224	7	6	740844006		
 p153-t224	7	7	740844006		
-p226-t255	*	*			budget:budget-general exercice:2015 grandeur:ae mission:culture programme:p224 unite:euro
+p226-t255	*	*			exercice:2015 grandeur:ae programme:p224
 p226-t255	*	2			titre:t2
 p226-t255	*	3			titre:t3
 p226-t255	*	4			titre:t5
@@ -937,7 +937,7 @@ p226-t255	12	4	33886477
 p226-t255	12	5	171307194		
 p226-t255	12	6	12818282		
 p226-t255	12	7	1101668041		
-p226-t509	*	*			budget:budget-general exercice:2015 grandeur:cp mission:culture programme:p224 unite:euro
+p226-t509	*	*			exercice:2015 grandeur:cp programme:p224
 p226-t509	*	2			titre:t2
 p226-t509	*	3			titre:t3
 p226-t509	*	4			titre:t5
@@ -1003,7 +1003,7 @@ p226-t509	12	4	25797139
 p226-t509	12	5	173646424		
 p226-t509	12	6	10864507		
 p226-t509	12	7	1091512406		
-p227-t255	*	*			budget:budget-general exercice:2014 grandeur:ae maquette:2015 mission:culture programme:p224 unite:euro
+p227-t255	*	*			exercice:2014 grandeur:ae maquette:2015 programme:p224
 p227-t255	*	2			titre:t2
 p227-t255	*	3			titre:t3
 p227-t255	*	4			titre:t5
@@ -1075,7 +1075,7 @@ p227-t255	11	4	7953547
 p227-t255	11	5	162759084		
 p227-t255	11	6	11170149		
 p227-t255	11	8	1054166306		
-p227-t495	*	*			budget:budget-general exercice:2014 grandeur:cp maquette:2015 mission:culture programme:p224 unite:euro
+p227-t495	*	*			exercice:2014 grandeur:cp maquette:2015 programme:p224
 p227-t495	*	2			titre:t2
 p227-t495	*	3			titre:t3
 p227-t495	*	4			titre:t5
@@ -1147,7 +1147,7 @@ p227-t495	11	4	15093043
 p227-t495	11	5	166639946		
 p227-t495	11	6	11020149		
 p227-t495	11	8	1061865539		
-p233-t224	*	*			budget:budget-general exercice:2015 mission:culture programme:p224 unite:euro
+p233-t224	*	*			exercice:2015 programme:p224
 p233-t224	*	2			grandeur:ae titre:t2
 p233-t224	*	3			grandeur:ae titre:hors-t2
 p233-t224	*	4			grandeur:ae

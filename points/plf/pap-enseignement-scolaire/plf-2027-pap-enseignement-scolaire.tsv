@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p022-t169	*	*			budget:budget-general mission:enseignement-scolaire unite:euro
+*	*	*			mission:enseignement-scolaire
+p022-t169	*	*			budget:budget-general unite:euro
 p022-t169	*	2			grandeur:ae
 p022-t169	*	5			grandeur:cp
 p022-t169	0	*			etape:lfi exercice:2026 maquette:2027 programme:p140
@@ -368,7 +369,7 @@ p022-t169	120	2	89600182989
 p022-t169	120	5	89621003132		
 p022-t169	121	2	90750676412		
 p022-t169	121	5	90859899196		
-p035-t191	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p035-t191	*	*			point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
 p035-t191	*	2			edition:2027 exercice:2024 statut:realisation
 p035-t191	*	3			edition:2027 exercice:2025 statut:realisation
 p035-t191	*	4			edition:2026 exercice:2026 statut:objectif
@@ -407,7 +408,7 @@ p035-t191	10	2	54.8
 p035-t191	10	3	57.2		
 p035-t191	11	2	70.5		
 p035-t191	11	3	71.6		
-p036-t657	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p036-t657	*	*			point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
 p036-t657	*	2			edition:2027 exercice:2024 statut:realisation
 p036-t657	*	3			edition:2027 exercice:2025 statut:realisation
 p036-t657	*	4			edition:2026 exercice:2026 statut:objectif
@@ -446,7 +447,7 @@ p036-t657	10	2	44.8
 p036-t657	10	3	44.8		
 p036-t657	11	2	62.3		
 p036-t657	11	3	62.3		
-p044-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
+p044-t267	*	*			budget:budget-general grandeur:ae programme:p140 unite:euro
 p044-t267	*	2			titre:t2
 p044-t267	*	3			titre:t3
 p044-t267	*	4			titre:t6
@@ -530,7 +531,7 @@ p044-t267	15	2	28469740041
 p044-t267	15	3	46085352		
 p044-t267	15	4	9148537		
 p044-t267	15	5	28524973930		
-p044-t528	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p140 unite:euro
+p044-t528	*	*			budget:budget-general grandeur:cp programme:p140 unite:euro
 p044-t528	*	2			titre:t2
 p044-t528	*	3			titre:t3
 p044-t528	*	4			titre:t6
@@ -614,7 +615,7 @@ p044-t528	15	2	28469740041
 p044-t528	15	3	46085352		
 p044-t528	15	4	9148537		
 p044-t528	15	5	28524973930		
-p047-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:enseignement-scolaire programme:p140 unite:euro
+p047-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p140 unite:euro
 p047-t254	*	1			grandeur:ae titre:t2
 p047-t254	*	2			grandeur:ae titre:hors-t2
 p047-t254	*	3			grandeur:ae
@@ -676,7 +677,7 @@ p047-t254	7	3	28524973930
 p047-t254	7	4	28469740041		
 p047-t254	7	5	55233889		
 p047-t254	7	6	28524973930		
-p090-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p141 unite:euro
+p090-t267	*	*			budget:budget-general grandeur:ae programme:p141 unite:euro
 p090-t267	*	2			titre:t2
 p090-t267	*	3			titre:t3
 p090-t267	*	4			titre:t6
@@ -820,7 +821,7 @@ p090-t267	27	2	39942061326
 p090-t267	27	3	59880417		
 p090-t267	27	4	281792645		
 p090-t267	27	5	40283734388		
-p091-t136	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p141 unite:euro
+p091-t136	*	*			budget:budget-general grandeur:cp programme:p141 unite:euro
 p091-t136	*	2			titre:t2
 p091-t136	*	3			titre:t3
 p091-t136	*	4			titre:t6
@@ -964,7 +965,7 @@ p091-t136	27	2	39942061326
 p091-t136	27	3	59880417		
 p091-t136	27	4	281736080		
 p091-t136	27	5	40283677823		
-p095-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:enseignement-scolaire programme:p141 unite:euro
+p095-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p141 unite:euro
 p095-t254	*	1			grandeur:ae titre:t2
 p095-t254	*	2			grandeur:ae titre:hors-t2
 p095-t254	*	3			grandeur:ae
@@ -1068,7 +1069,7 @@ p095-t254	13	3	40283734388
 p095-t254	13	4	39942061326		
 p095-t254	13	5	341616497		
 p095-t254	13	6	40283677823		
-p129-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p230 unite:euro
+p129-t267	*	*			budget:budget-general grandeur:ae programme:p230 unite:euro
 p129-t267	*	2			titre:t2
 p129-t267	*	3			titre:t3
 p129-t267	*	4			titre:t6
@@ -1142,7 +1143,7 @@ p129-t267	13	2	5873622329
 p129-t267	13	3	51841983		
 p129-t267	13	4	2319713028		
 p129-t267	13	5	8245177340		
-p129-t507	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p230 unite:euro
+p129-t507	*	*			budget:budget-general grandeur:cp programme:p230 unite:euro
 p129-t507	*	2			titre:t2
 p129-t507	*	3			titre:t3
 p129-t507	*	4			titre:t6
@@ -1216,7 +1217,7 @@ p129-t507	13	2	5873622329
 p129-t507	13	3	51841983		
 p129-t507	13	4	2327052822		
 p129-t507	13	5	8252517134		
-p133-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:enseignement-scolaire programme:p230 unite:euro
+p133-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p230 unite:euro
 p133-t254	*	1			grandeur:ae titre:t2
 p133-t254	*	2			grandeur:ae titre:hors-t2
 p133-t254	*	3			grandeur:ae
@@ -1278,7 +1279,7 @@ p133-t254	7	3	8245177340
 p133-t254	7	4	5873622329		
 p133-t254	7	5	2378894805		
 p133-t254	7	6	8252517134		
-p168-t611	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
+p168-t611	*	*			point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
 p168-t611	*	2			edition:2027 exercice:2024 statut:realisation
 p168-t611	*	3			edition:2027 exercice:2025 statut:realisation
 p168-t611	*	4			edition:2026 exercice:2026 statut:objectif
@@ -1299,7 +1300,7 @@ p168-t611	3	4	77.2
 p168-t611	3	5	77.5		
 p168-t611	3	6	77.8		
 p168-t611	3	7	78.1		
-p170-t218	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
+p170-t218	*	*			point-de-vue:citoyen programme:p139 publication:plf unite:pourcentage
 p170-t218	*	2			edition:2027 exercice:2024 statut:realisation
 p170-t218	*	3			edition:2027 exercice:2025 statut:realisation
 p170-t218	*	4			edition:2026 exercice:2026 statut:objectif
@@ -1320,7 +1321,7 @@ p170-t218	3	4	69
 p170-t218	3	5	70		
 p170-t218	3	6	71		
 p170-t218	3	7	72		
-p183-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p139 unite:euro
+p183-t267	*	*			budget:budget-general grandeur:ae programme:p139 unite:euro
 p183-t267	*	2			titre:t2
 p183-t267	*	3			titre:t3
 p183-t267	*	4			titre:t6
@@ -1454,7 +1455,7 @@ p183-t267	25	2	8060647420
 p183-t267	25	3	3495516		
 p183-t267	25	4	875540769		
 p183-t267	25	5	8939683705		
-p184-t136	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p139 unite:euro
+p184-t136	*	*			budget:budget-general grandeur:cp programme:p139 unite:euro
 p184-t136	*	2			titre:t2
 p184-t136	*	3			titre:t3
 p184-t136	*	4			titre:t6
@@ -1588,7 +1589,7 @@ p184-t136	25	2	8060647420
 p184-t136	25	3	3495516		
 p184-t136	25	4	875505733		
 p184-t136	25	5	8939648669		
-p187-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:enseignement-scolaire programme:p139 unite:euro
+p187-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p139 unite:euro
 p187-t254	*	1			grandeur:ae titre:t2
 p187-t254	*	2			grandeur:ae titre:hors-t2
 p187-t254	*	3			grandeur:ae
@@ -1685,7 +1686,7 @@ p187-t254	12	3	8939683705
 p187-t254	12	4	8060647420		
 p187-t254	12	5	879001249		
 p187-t254	12	6	8939648669		
-p235-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p214 unite:euro
+p235-t267	*	*			budget:budget-general grandeur:ae programme:p214 unite:euro
 p235-t267	*	2			titre:t2
 p235-t267	*	3			titre:t3
 p235-t267	*	4			titre:t5
@@ -1834,7 +1835,7 @@ p235-t267	23	3	676833375
 p235-t267	23	4	46444033		
 p235-t267	23	5	8423735		
 p235-t267	23	6	2984463261		
-p236-t136	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p214 unite:euro
+p236-t136	*	*			budget:budget-general grandeur:cp programme:p214 unite:euro
 p236-t136	*	2			titre:t2
 p236-t136	*	3			titre:t3
 p236-t136	*	4			titre:t5
@@ -1983,7 +1984,7 @@ p236-t136	23	3	646293002
 p236-t136	23	4	179743253		
 p236-t136	23	5	8423735		
 p236-t136	23	6	3087222108		
-p239-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:enseignement-scolaire programme:p214 unite:euro
+p239-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p214 unite:euro
 p239-t254	*	1			grandeur:ae titre:t2
 p239-t254	*	2			grandeur:ae titre:hors-t2
 p239-t254	*	3			grandeur:ae
@@ -2073,7 +2074,7 @@ p239-t254	11	3	2984463261
 p239-t254	11	4	2252762118		
 p239-t254	11	5	834459990		
 p239-t254	11	6	3087222108		
-p305-t267	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p143 unite:euro
+p305-t267	*	*			budget:budget-general grandeur:ae programme:p143 unite:euro
 p305-t267	*	2			titre:t2
 p305-t267	*	3			titre:t3
 p305-t267	*	4			titre:t6
@@ -2150,7 +2151,7 @@ p305-t267	11	3	24392936
 p305-t267	11	4	588433405		
 p305-t267	11	5	733000		
 p305-t267	11	6	1772643788		
-p305-t487	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p143 unite:euro
+p305-t487	*	*			budget:budget-general grandeur:cp programme:p143 unite:euro
 p305-t487	*	2			titre:t2
 p305-t487	*	3			titre:t3
 p305-t487	*	4			titre:t6
@@ -2227,7 +2228,7 @@ p305-t487	11	3	21162513
 p305-t487	11	4	588133405		
 p305-t487	11	5	3479167		
 p305-t487	11	6	1771859532		
-p309-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:enseignement-scolaire programme:p143 unite:euro
+p309-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p143 unite:euro
 p309-t254	*	1			grandeur:ae titre:t2
 p309-t254	*	2			grandeur:ae titre:hors-t2
 p309-t254	*	3			grandeur:ae

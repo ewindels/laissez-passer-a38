@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t243	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
+*	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
 p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -49,12 +49,11 @@ p012-t243	8	1	15253415
 p012-t243	8	2	15606051		
 p012-t243	8	4	15253415		
 p012-t243	8	5	15606051		
-p013-t243	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
 p013-t243	8	1	545857952		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	8	2	563963387		etape:plf exercice:2019 grandeur:ae
 p013-t243	8	4	554613604		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p013-t243	8	5	581353604		etape:plf exercice:2019 grandeur:cp
-p026-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p026-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p180
 p026-t255	*	1			titre:t3
 p026-t255	*	2			titre:t6
 p026-t255	0	*			action:p180-01
@@ -77,7 +76,7 @@ p026-t255	4	3	1666500
 p026-t255	5	1	21778375		
 p026-t255	5	2	259173564		
 p026-t255	5	3	280951939		
-p026-t442	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p026-t442	*	*			etape:plf exercice:2019 grandeur:cp programme:p180
 p026-t442	*	1			titre:t3
 p026-t442	*	2			titre:t6
 p026-t442	0	*			action:p180-01
@@ -100,7 +99,7 @@ p026-t442	4	3	1666500
 p026-t442	5	1	21778375		
 p026-t442	5	2	259173564		
 p026-t442	5	3	280951939		
-p027-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p027-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p180
 p027-t255	*	1			titre:t3
 p027-t255	*	2			titre:t6
 p027-t255	0	*			action:p180-01
@@ -123,7 +122,7 @@ p027-t255	4	3	1666500
 p027-t255	5	1	21778375		
 p027-t255	5	2	262173564		
 p027-t255	5	3	283951939		
-p027-t441	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p027-t441	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p180
 p027-t441	*	1			titre:t3
 p027-t441	*	2			titre:t6
 p027-t441	0	*			action:p180-01
@@ -146,7 +145,7 @@ p027-t441	4	3	1666500
 p027-t441	5	1	21778375		
 p027-t441	5	2	262173564		
 p027-t441	5	3	283951939		
-p031-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p031-t224	*	*			etape:plf exercice:2019 programme:p180
 p031-t224	*	2			grandeur:ae titre:hors-t2
 p031-t224	*	3			grandeur:ae
 p031-t224	*	5			grandeur:cp titre:hors-t2
@@ -180,7 +179,7 @@ p031-t224	5	2	280951939
 p031-t224	5	3	280951939		
 p031-t224	5	5	280951939		
 p031-t224	5	6	280951939		
-p055-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p055-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p334
 p055-t255	*	1			titre:t3
 p055-t255	*	3			titre:t6
 p055-t255	*	4			titre:t7
@@ -196,7 +195,7 @@ p055-t255	2	1	225180769
 p055-t255	2	3	33320084		
 p055-t255	2	4	24510595		
 p055-t255	2	5	283011448		
-p055-t395	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p055-t395	*	*			etape:plf exercice:2019 grandeur:cp programme:p334
 p055-t395	*	1			titre:t3
 p055-t395	*	2			titre:t5
 p055-t395	*	3			titre:t6
@@ -215,7 +214,7 @@ p055-t395	2	2	15000000
 p055-t395	2	3	33320084		
 p055-t395	2	4	26900812		
 p055-t395	2	5	300401665		
-p056-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p056-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p334
 p056-t255	*	1			titre:t3
 p056-t255	*	2			titre:t5
 p056-t255	*	3			titre:t6
@@ -234,7 +233,7 @@ p056-t255	2	2	8940000
 p056-t255	2	3	39238084		
 p056-t255	2	4	26005160		
 p056-t255	2	5	261906013		
-p056-t394	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p056-t394	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p334
 p056-t394	*	1			titre:t3
 p056-t394	*	2			titre:t5
 p056-t394	*	3			titre:t6
@@ -253,7 +252,7 @@ p056-t394	2	2	16000000
 p056-t394	2	3	39238084		
 p056-t394	2	4	27700812		
 p056-t394	2	5	270661665		
-p059-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p059-t224	*	*			etape:plf exercice:2019 programme:p334
 p059-t224	*	2			grandeur:ae titre:hors-t2
 p059-t224	*	3			grandeur:ae
 p059-t224	*	5			grandeur:cp titre:hors-t2

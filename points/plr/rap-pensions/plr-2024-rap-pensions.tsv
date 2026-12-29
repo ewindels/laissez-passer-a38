@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p058-t254	*	*			budget:comptes-speciaux exercice:2024 mission:pensions programme:p742 unite:euro
+*	*	*			budget:comptes-speciaux exercice:2024 mission:pensions unite:euro
+p058-t254	*	*			programme:p742
 p058-t254	*	2			grandeur:ae titre:t2
 p058-t254	*	3			grandeur:ae titre:hors-t2
 p058-t254	*	4			grandeur:ae
@@ -66,7 +67,7 @@ p058-t254	11	4	2083210067
 p058-t254	11	5	2076399851		
 p058-t254	11	6	6810217		
 p058-t254	11	7	2083210067		
-p072-t254	*	*			budget:comptes-speciaux exercice:2024 mission:pensions programme:p743 unite:euro
+p072-t254	*	*			programme:p743
 p072-t254	*	2			grandeur:ae titre:t2
 p072-t254	*	3			grandeur:ae titre:hors-t2
 p072-t254	*	4			grandeur:ae

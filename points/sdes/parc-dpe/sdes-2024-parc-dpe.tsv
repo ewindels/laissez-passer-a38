@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p004-t348	*	*			edition:2024 exercice:2024 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine usage-du-logement:residence-principale
+*	*	*			edition:2024 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
+p004-t348	*	*			exercice:2024 usage-du-logement:residence-principale
 p004-t348	*	1			unite:logement
 p004-t348	*	2			calcul:part unite:pourcentage
 p004-t348	*	3			scenario:dpe-apres-la-reforme-des-petites-surfaces unite:logement
@@ -33,7 +34,6 @@ p004-t348	11	1	2588000	1000
 p004-t348	11	2	14.6		
 p004-t348	11	3	2567000	1000	
 p004-t348	11	4	14.5		
-p008-t126	*	*			edition:2024 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
 p008-t126	*	1			exercice:2022 unite:logement
 p008-t126	*	2			calcul:part exercice:2022 unite:pourcentage
 p008-t126	*	3			exercice:2023 unite:logement

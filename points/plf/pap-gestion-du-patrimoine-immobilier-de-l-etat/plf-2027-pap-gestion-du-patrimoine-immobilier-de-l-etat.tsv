@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t262	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
+*	*	*			budget:comptes-speciaux mission:gestion-du-patrimoine-immobilier-de-l-etat unite:euro
 p015-t262	*	2			grandeur:ae
 p015-t262	*	5			grandeur:cp
 p015-t262	0	*			etape:lfi exercice:2026 maquette:2027 programme:p723
@@ -38,7 +38,7 @@ p015-t262	10	2	204000000
 p015-t262	10	5	315500000		
 p015-t262	11	2	240000000		
 p015-t262	11	5	197000000		
-p023-t254	*	*			budget:comptes-speciaux etape:plf exercice:2027 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p721 unite:euro
+p023-t254	*	*			etape:plf exercice:2027 programme:p721
 p023-t254	*	1			grandeur:ae titre:t2
 p023-t254	*	2			grandeur:ae titre:hors-t2
 p023-t254	*	3			grandeur:ae
@@ -58,7 +58,7 @@ p023-t254	1	3	0
 p023-t254	1	4	0		
 p023-t254	1	5	0		
 p023-t254	1	6	0		
-p032-t266	*	*			budget:comptes-speciaux grandeur:ae mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p032-t266	*	*			grandeur:ae programme:p723
 p032-t266	*	2			titre:t3
 p032-t266	*	3			titre:t5
 p032-t266	*	4			titre:t6
@@ -123,7 +123,7 @@ p032-t266	9	3	74000000
 p032-t266	9	4	4000000		
 p032-t266	9	5	3000000		
 p032-t266	9	6	240000000		
-p032-t465	*	*			budget:comptes-speciaux grandeur:cp mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p032-t465	*	*			grandeur:cp programme:p723
 p032-t465	*	2			titre:t3
 p032-t465	*	3			titre:t5
 p032-t465	*	4			titre:t6
@@ -188,7 +188,7 @@ p032-t465	9	3	51500000
 p032-t465	9	4	4000000		
 p032-t465	9	5	0		
 p032-t465	9	6	197000000		
-p035-t254	*	*			budget:comptes-speciaux etape:plf exercice:2027 mission:gestion-du-patrimoine-immobilier-de-l-etat programme:p723 unite:euro
+p035-t254	*	*			etape:plf exercice:2027 programme:p723
 p035-t254	*	1			grandeur:ae titre:t2
 p035-t254	*	2			grandeur:ae titre:hors-t2
 p035-t254	*	3			grandeur:ae

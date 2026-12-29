@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:culture unite:euro
+*	*	*			mission:culture
+p013-t249	*	*			budget:budget-general unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -103,12 +104,12 @@ p013-t249	19	1	3228433707
 p013-t249	19	2	3490641382		
 p013-t249	19	4	3201179486		
 p013-t249	19	5	3460921639		
-p015-t249	*	*			budget:budget-general mission:culture unite:euro
+p015-t249	*	*			budget:budget-general unite:euro
 p015-t249	21	1	3228433707		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	21	2	3490641382		etape:plf exercice:2022 grandeur:ae
 p015-t249	21	4	3201179486		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	21	5	3460921639		etape:plf exercice:2022 grandeur:cp
-p032-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:culture programme:p175 unite:euro
+p032-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p175 unite:euro
 p032-t262	*	1			titre:t3
 p032-t262	*	2			titre:t5
 p032-t262	*	3			titre:t6
@@ -154,7 +155,7 @@ p032-t262	6	2	121839945
 p032-t262	6	3	296843968		
 p032-t262	6	4	96078191		
 p032-t262	6	5	1035099343		
-p032-t463	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:culture programme:p175 unite:euro
+p032-t463	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p175 unite:euro
 p032-t463	*	1			titre:t3
 p032-t463	*	2			titre:t5
 p032-t463	*	3			titre:t6
@@ -200,7 +201,7 @@ p032-t463	6	2	112369833
 p032-t463	6	3	295704193		
 p032-t463	6	4	91531939		
 p032-t463	6	5	1022662444		
-p033-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p175 unite:euro
+p033-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p175 unite:euro
 p033-t263	*	1			titre:t3
 p033-t263	*	2			titre:t5
 p033-t263	*	3			titre:t6
@@ -246,7 +247,7 @@ p033-t263	6	2	131139944
 p033-t263	6	3	293065468		
 p033-t263	6	4	70331939		
 p033-t263	6	5	1007142665		
-p033-t463	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p175 unite:euro
+p033-t463	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p175 unite:euro
 p033-t463	*	1			titre:t3
 p033-t463	*	2			titre:t5
 p033-t463	*	3			titre:t6
@@ -292,7 +293,7 @@ p033-t463	6	2	110916833
 p033-t463	6	3	291925692		
 p033-t463	6	4	94031939		
 p033-t463	6	5	1012331538		
-p038-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:culture programme:p175 unite:euro
+p038-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p175 unite:euro
 p038-t286	*	1			grandeur:ae titre:t2
 p038-t286	*	2			grandeur:ae titre:hors-t2
 p038-t286	*	3			grandeur:ae
@@ -347,7 +348,7 @@ p038-t286	6	3	1035099343
 p038-t286	6	4	0		
 p038-t286	6	5	1022662444		
 p038-t286	6	6	1022662444		
-p123-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:culture programme:p131 unite:euro
+p123-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p131 unite:euro
 p123-t262	*	1			titre:t3
 p123-t262	*	2			titre:t5
 p123-t262	*	3			titre:t6
@@ -375,7 +376,7 @@ p123-t262	3	2	53357000
 p123-t262	3	3	568293187		
 p123-t262	3	4	17853781		
 p123-t262	3	5	921773137		
-p123-t430	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:culture programme:p131 unite:euro
+p123-t430	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p131 unite:euro
 p123-t430	*	1			titre:t3
 p123-t430	*	2			titre:t5
 p123-t430	*	3			titre:t6
@@ -403,7 +404,7 @@ p123-t430	3	2	51107000
 p123-t430	3	3	564393184		
 p123-t430	3	4	17853781		
 p123-t430	3	5	914874024		
-p124-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p131 unite:euro
+p124-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p131 unite:euro
 p124-t263	*	1			titre:t3
 p124-t263	*	2			titre:t5
 p124-t263	*	3			titre:t6
@@ -431,7 +432,7 @@ p124-t263	3	2	53107000
 p124-t263	3	3	540623187		
 p124-t263	3	4	17126000		
 p124-t263	3	5	884486888		
-p124-t431	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p131 unite:euro
+p124-t431	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p131 unite:euro
 p124-t431	*	1			titre:t3
 p124-t431	*	2			titre:t5
 p124-t431	*	3			titre:t6
@@ -459,7 +460,7 @@ p124-t431	3	2	33957000
 p124-t431	3	3	536723184		
 p124-t431	3	4	17126000		
 p124-t431	3	5	860687775		
-p129-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:culture programme:p131 unite:euro
+p129-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p131 unite:euro
 p129-t286	*	1			grandeur:ae titre:t2
 p129-t286	*	2			grandeur:ae titre:hors-t2
 p129-t286	*	3			grandeur:ae
@@ -493,8 +494,8 @@ p129-t286	3	3	921773137
 p129-t286	3	4	0		
 p129-t286	3	5	914874024		
 p129-t286	3	6	914874024		
-p192-t172	0	6	78		edition:2022 exercice:2022 indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plf statut:prevision unite:pourcentage
-p196-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:culture programme:p361 unite:euro
+p192-t172	0	6	78		edition:2022 exercice:2022 indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte point-de-vue:usager programme:p361 publication:plf statut:prevision unite:pourcentage
+p196-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p361 unite:euro
 p196-t262	*	1			titre:t3
 p196-t262	*	2			titre:t5
 p196-t262	*	3			titre:t6
@@ -528,7 +529,7 @@ p196-t262	4	2	21248309
 p196-t262	4	3	474729755		
 p196-t262	4	4	11116990		
 p196-t262	4	5	756386793		
-p196-t452	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:culture programme:p361 unite:euro
+p196-t452	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p361 unite:euro
 p196-t452	*	1			titre:t3
 p196-t452	*	2			titre:t5
 p196-t452	*	3			titre:t6
@@ -562,7 +563,7 @@ p196-t452	4	2	14932166
 p196-t452	4	3	473150594		
 p196-t452	4	4	11116990		
 p196-t452	4	5	747929511		
-p197-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p361 unite:euro
+p197-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p361 unite:euro
 p197-t263	*	1			titre:t3
 p197-t263	*	2			titre:t5
 p197-t263	*	3			titre:t6
@@ -596,7 +597,7 @@ p197-t263	4	2	6300294
 p197-t263	4	3	314196838		
 p197-t263	4	4	11044771		
 p197-t263	4	5	581536863		
-p197-t452	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p361 unite:euro
+p197-t452	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p361 unite:euro
 p197-t452	*	1			titre:t3
 p197-t452	*	2			titre:t5
 p197-t452	*	3			titre:t6
@@ -630,7 +631,7 @@ p197-t452	4	2	3684151
 p197-t452	4	3	312617677		
 p197-t452	4	4	11044771		
 p197-t452	4	5	576647061		
-p199-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:culture programme:p361 unite:euro
+p199-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p361 unite:euro
 p199-t286	*	1			grandeur:ae titre:t2
 p199-t286	*	2			grandeur:ae titre:hors-t2
 p199-t286	*	3			grandeur:ae
@@ -671,7 +672,7 @@ p199-t286	4	3	756386793
 p199-t286	4	4	0		
 p199-t286	4	5	747929511		
 p199-t286	4	6	747929511		
-p271-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:culture programme:p224 unite:euro
+p271-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p224 unite:euro
 p271-t262	*	1			titre:t2
 p271-t262	*	2			titre:t3
 p271-t262	*	3			titre:t5
@@ -693,7 +694,7 @@ p271-t262	2	2	76552492
 p271-t262	2	3	10605843		
 p271-t262	2	4	7385969		
 p271-t262	2	5	777382109		
-p271-t389	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:culture programme:p224 unite:euro
+p271-t389	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p224 unite:euro
 p271-t389	*	1			titre:t2
 p271-t389	*	2			titre:t3
 p271-t389	*	3			titre:t5
@@ -715,7 +716,7 @@ p271-t389	2	2	74626043
 p271-t389	2	3	10605843		
 p271-t389	2	4	7385969		
 p271-t389	2	5	775455660		
-p272-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:culture programme:p224 unite:euro
+p272-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p224 unite:euro
 p272-t263	*	1			titre:t2
 p272-t263	*	2			titre:t3
 p272-t263	*	3			titre:t5
@@ -737,7 +738,7 @@ p272-t263	2	2	72062009
 p272-t263	2	3	10605843		
 p272-t263	2	4	7385969		
 p272-t263	2	5	755267291		
-p272-t390	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:culture programme:p224 unite:euro
+p272-t390	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p224 unite:euro
 p272-t390	*	1			titre:t2
 p272-t390	*	2			titre:t3
 p272-t390	*	3			titre:t5
@@ -759,7 +760,7 @@ p272-t390	2	2	68307830
 p272-t390	2	3	10605843		
 p272-t390	2	4	7385969		
 p272-t390	2	5	751513112		
-p274-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:culture programme:p224 unite:euro
+p274-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p224 unite:euro
 p274-t286	*	1			grandeur:ae titre:t2
 p274-t286	*	2			grandeur:ae titre:hors-t2
 p274-t286	*	3			grandeur:ae

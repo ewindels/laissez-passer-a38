@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p027-t127	*	*			dispositif:parcoursup exercice:2025 grandeur:formations-proposees statut:realisation unite:nombre
+*	*	*			statut:realisation unite:nombre
+p027-t127	*	*			dispositif:parcoursup exercice:2025 grandeur:formations-proposees
 p027-t127	0	1	14810		formation:bts
 p027-t127	1	1	3674		formation:licence
 p027-t127	2	1	986		formation:cpge
@@ -19,7 +20,7 @@ p027-t127	15	1	141		formation:ecoles-de-commerce
 p027-t127	16	1	126		formation:diplome-d-etat-assistant-de-service-social
 p027-t127	17	1	119		formation:diplome-d-etat-educateur-de-jeunes-enfants
 p027-t127	18	1	107		formation:fcil
-p095-t279	*	*			dispositif:saisine-du-recteur-pour-un-master statut:realisation unite:nombre
+p095-t279	*	*			dispositif:saisine-du-recteur-pour-un-master
 p095-t279	*	1			exercice:2017
 p095-t279	*	2			exercice:2018
 p095-t279	*	3			exercice:2019

@@ -1,15 +1,16 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p155-t223	*	*			dispositif:catalogue-mon-compte-formation exercice:2025 statut:realisation
+*	*	*			exercice:2025 statut:realisation
+p155-t223	*	*			dispositif:catalogue-mon-compte-formation
 p155-t223	0	0	14100		grandeur:organismes-de-formation unite:nombre
 p155-t223	0	1	185500		grandeur:formations-proposees unite:nombre
 p155-t223	0	2	3670		grandeur:certifications-proposees unite:nombre
 p155-t223	0	3	2440		calcul:moyenne grandeur:montant unite:euro
 p155-t223	0	4	92		calcul:moyenne grandeur:duree unite:heure
-p155-t477	*	*			dispositif:compte-personnel-de-formation exercice:2025 grandeur:entrees-en-formation statut:realisation unite:nombre
+p155-t477	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:nombre
 p155-t477	0	1	515900		situation:inscrits-a-france-travail
 p155-t477	1	1	720300		situation:non-inscrits-a-france-travail
 p155-t477	2	1	1236200		
-p156-t089	*	*			dispositif:compte-personnel-de-formation exercice:2025 grandeur:beneficiaires statut:realisation
+p156-t089	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
 p156-t089	*	2			situation:inscrits-a-france-travail
 p156-t089	*	3			situation:non-inscrits-a-france-travail
 p156-t089	0	*			unite:personne

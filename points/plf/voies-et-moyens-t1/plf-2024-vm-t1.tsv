@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p008-t419	*	*			budget:budget-general unite:euro
+*	*	*			unite:euro
+p008-t419	*	*			budget:budget-general
 p008-t419	*	1			etape:execution exercice:2022
 p008-t419	*	2			etape:lfi exercice:2023
 p008-t419	*	3			edition:2024 exercice:2023 publication:plf statut:prevision
@@ -44,7 +45,7 @@ p008-t419	7	1	354200000000	1000000000
 p008-t419	7	2	359100000000	1000000000	
 p008-t419	7	3	358000000000	1000000000	
 p008-t419	7	5	372100000000	1000000000	
-p016-t114	*	*			impot:impot-sur-le-revenu unite:euro
+p016-t114	*	*			impot:impot-sur-le-revenu
 p016-t114	*	1			etape:execution exercice:2022
 p016-t114	*	2			edition:2024 exercice:2023 publication:plf statut:prevision
 p016-t114	*	3			etape:plf exercice:2024
@@ -100,7 +101,6 @@ p016-t114	11	3	-23500000000	1000000000
 p016-t114	12	1	89000000000	1000000000	
 p016-t114	12	2	90700000000	1000000000	
 p016-t114	12	3	94100000000	1000000000	
-p031-t134	*	*			unite:euro
 p031-t134	*	1			etape:execution exercice:2022
 p031-t134	*	2			edition:2024 exercice:2023 publication:plf statut:prevision
 p031-t134	*	3			etape:plf exercice:2024
@@ -133,7 +133,7 @@ p031-t134	6	3	-2000000000	1000000000
 p031-t134	7	1	18000000000	1000000000	
 p031-t134	7	2	16399999999.999998	1000000000	
 p031-t134	7	3	16399999999.999998	1000000000	
-p034-t456	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
+p034-t456	*	*			impot:taxe-sur-la-valeur-ajoutee
 p034-t456	*	1			etape:execution exercice:2022
 p034-t456	*	2			edition:2024 exercice:2023 publication:plf statut:prevision
 p034-t456	*	3			etape:plf exercice:2024
@@ -165,7 +165,6 @@ p034-t456	5	3	-4000000000	1000000000
 p034-t456	6	1	100800000000	1000000000	
 p034-t456	6	2	96300000000	1000000000	
 p034-t456	6	3	100400000000	1000000000	
-p036-t552	*	*			unite:euro
 p036-t552	*	1			etape:execution exercice:2022
 p036-t552	*	2			edition:2024 exercice:2023 publication:plf statut:prevision
 p036-t552	*	3			etape:plf exercice:2024

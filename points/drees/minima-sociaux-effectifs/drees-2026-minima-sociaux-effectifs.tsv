@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p002-t003	*	*			grandeur:beneficiaires statut:realisation territoire:france-metropolitaine unite:allocataire
+*	*	*			statut:realisation
+p002-t003	*	*			grandeur:beneficiaires territoire:france-metropolitaine unite:allocataire
 p002-t003	*	1			exercice:1990
 p002-t003	*	2			exercice:1991
 p002-t003	*	3			exercice:1992
@@ -431,7 +432,7 @@ p002-t003	12	36	4000800
 p002-t003	12	37	4022700		
 p002-t003	12	38	4083900		
 p002-t003	12	39	4181300		
-p003-t003	*	*			grandeur:beneficiaires statut:realisation unite:allocataire
+p003-t003	*	*			grandeur:beneficiaires unite:allocataire
 p003-t003	*	1			exercice:1999
 p003-t003	*	2			exercice:2000
 p003-t003	*	3			exercice:2001
@@ -810,7 +811,7 @@ p003-t003	14	27	4339200
 p003-t003	14	28	4359200		
 p003-t003	14	29	4418500		
 p003-t003	14	30	4519200		
-p004-t003	*	*			grandeur:personnes-couvertes statut:realisation unite:personne
+p004-t003	*	*			grandeur:personnes-couvertes unite:personne
 p004-t003	*	1			exercice:2009
 p004-t003	*	2			exercice:2010
 p004-t003	*	3			exercice:2011

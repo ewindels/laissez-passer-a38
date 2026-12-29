@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t193	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+*	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
 p012-t193	*	2			grandeur:ae
 p012-t193	*	5			grandeur:cp
 p012-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p348
@@ -85,7 +85,7 @@ p012-t193	31	2	537213328
 p012-t193	31	5	518293247		
 p012-t193	32	2	327144499		
 p012-t193	32	5	516393391		
-p027-t267	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p027-t267	*	*			grandeur:ae programme:p348
 p027-t267	*	2			titre:t3
 p027-t267	*	3			titre:t5
 p027-t267	0	*			action:p348-11 etape:lfi exercice:2026 maquette:2027
@@ -128,7 +128,7 @@ p027-t267	8	4	217292748
 p027-t267	9	2	8000000		
 p027-t267	9	3	49141756		
 p027-t267	9	4	57141756		
-p027-t463	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p027-t463	*	*			grandeur:cp programme:p348
 p027-t463	*	2			titre:t3
 p027-t463	*	3			titre:t5
 p027-t463	0	*			action:p348-11 etape:lfi exercice:2026 maquette:2027
@@ -171,7 +171,7 @@ p027-t463	8	4	200671667
 p027-t463	9	2	8000000		
 p027-t463	9	3	229026648		
 p027-t463	9	4	237026648		
-p030-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p030-t254	*	*			etape:plf exercice:2027 programme:p348
 p030-t254	*	1			grandeur:ae titre:t2
 p030-t254	*	2			grandeur:ae titre:hors-t2
 p030-t254	*	3			grandeur:ae
@@ -212,7 +212,7 @@ p030-t254	4	3	57141756
 p030-t254	4	4	0		
 p030-t254	4	5	237026648		
 p030-t254	4	6	237026648		
-p046-t267	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p046-t267	*	*			grandeur:ae programme:p349
 p046-t267	*	2			titre:t3
 p046-t267	*	3			titre:t5
 p046-t267	*	4			titre:t2
@@ -265,7 +265,7 @@ p046-t267	7	3	3000000
 p046-t267	7	4	22886031		
 p046-t267	7	5	480000		
 p046-t267	7	6	44856031		
-p046-t441	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p046-t441	*	*			grandeur:cp programme:p349
 p046-t441	*	2			titre:t3
 p046-t441	*	3			titre:t5
 p046-t441	*	4			titre:t2
@@ -318,7 +318,7 @@ p046-t441	7	3	3500000
 p046-t441	7	4	22886031		
 p046-t441	7	5	480000		
 p046-t441	7	6	52519031		
-p049-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p049-t254	*	*			etape:plf exercice:2027 programme:p349
 p049-t254	*	1			grandeur:ae titre:t2
 p049-t254	*	2			grandeur:ae titre:hors-t2
 p049-t254	*	3			grandeur:ae
@@ -352,7 +352,7 @@ p049-t254	3	3	44856031
 p049-t254	3	4	22886031		
 p049-t254	3	5	29633000		
 p049-t254	3	6	52519031		
-p073-t267	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p073-t267	*	*			grandeur:ae programme:p148
 p073-t267	*	2			titre:t3
 p073-t267	*	3			titre:t5
 p073-t267	*	4			titre:t2
@@ -405,7 +405,7 @@ p073-t267	7	3	4222950
 p073-t267	7	4	290000		
 p073-t267	7	5	46705606		
 p073-t267	7	6	225146712		
-p073-t441	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p073-t441	*	*			grandeur:cp programme:p148
 p073-t441	*	2			titre:t3
 p073-t441	*	3			titre:t5
 p073-t441	*	4			titre:t2
@@ -458,7 +458,7 @@ p073-t441	7	3	5734323
 p073-t441	7	4	290000		
 p073-t441	7	5	46705561		
 p073-t441	7	6	226847712		
-p076-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p076-t254	*	*			etape:plf exercice:2027 programme:p148
 p076-t254	*	1			grandeur:ae titre:t2
 p076-t254	*	2			grandeur:ae titre:hors-t2
 p076-t254	*	3			grandeur:ae

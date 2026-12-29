@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t349	*	*			exercice:2025 grandeur:recette statut:realisation
+*	*	*			exercice:2025 grandeur:recette statut:realisation
 p007-t349	*	1			unite:euro
 p007-t349	*	2			calcul:part unite:pourcentage
 p007-t349	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
@@ -17,7 +17,7 @@ p007-t349	3	1	1182000000	1000000
 p007-t349	3	2	55.5		
 p007-t349	4	1	2129000000	1000000	
 p007-t349	4	2	100		
-p011-t456	*	*			dispositif:amendes-de-la-police-de-circulation exercice:2025 grandeur:recette statut:realisation
+p011-t456	*	*			dispositif:amendes-de-la-police-de-circulation
 p011-t456	*	1			unite:euro
 p011-t456	*	2			calcul:part unite:pourcentage
 p011-t456	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire

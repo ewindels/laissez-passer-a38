@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p006-t004	*	*			unite:euro
+*	*	*			unite:euro
 p006-t004	*	2			etape:execution exercice:2024
 p006-t004	*	3			etape:lfi exercice:2025
 p006-t004	*	4			edition:2026 exercice:2025 publication:plf statut:prevision
@@ -294,7 +294,6 @@ p006-t004	62	2	597000000	1000000
 p006-t004	62	3	464000000	1000000	
 p006-t004	62	4	464000000	1000000	
 p006-t004	62	9	464000000	1000000	
-p007-t004	*	*			unite:euro
 p007-t004	*	2			etape:execution exercice:2024
 p007-t004	*	3			etape:lfi exercice:2025
 p007-t004	*	4			edition:2026 exercice:2025 publication:plf statut:prevision
@@ -754,7 +753,7 @@ p007-t004	102	3	609000000	1000000
 p007-t004	102	4	440000000	1000000	
 p007-t004	102	9	387000000	1000000	
 p007-t004	103	9	50000000	1000000	action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-10
-p008-t004	*	*			budget:budget-general grandeur:remboursements-et-degrevements programme:p200 unite:euro
+p008-t004	*	*			budget:budget-general grandeur:remboursements-et-degrevements programme:p200
 p008-t004	*	2			etape:execution exercice:2024
 p008-t004	*	3			etape:lfi exercice:2025
 p008-t004	*	4			edition:2026 exercice:2025 publication:plf statut:prevision

@@ -238,6 +238,33 @@ class TestPoints(unittest.TestCase):
             points.ENTETE + "\n" + base + "action:p105-02 exercice:2025 grandeur:ae sous-action:p105-01-01 unite:euro\n"
         ))
 
+    def test_portee_document(self):
+        pts = [
+            {"tableau": "p001-t001", "rangee": 0, "colonne": 1, "valeur": 100.0, "facteur": 1.0,
+             "tags": {"budget": "budget-general", "exercice": 2025, "grandeur": "ae", "unite": "euro"}},
+            {"tableau": "p002-t002", "rangee": 0, "colonne": 1, "valeur": 200.0, "facteur": 1.0,
+             "tags": {"budget": "budget-general", "exercice": 2026, "grandeur": "cp", "unite": "euro"}},
+        ]
+        tsv = points.ecrire(pts)
+        self.assertIn("*\t*\t*\t\t\tbudget:budget-general unite:euro\n", tsv)
+        relus, errs = points.lire(tsv)
+        self.assertEqual(errs, [])
+        self.assertEqual([p["tags"] for p in relus], [p["tags"] for p in pts])
+        # conflit entre portée document et cellule
+        conflit = (
+            points.ENTETE
+            + "\n*\t*\t*\t\t\tunite:euro\n"
+            + "p001-t001\t0\t1\t1000\t\tetape:lfi exercice:2025 grandeur:ae unite:euro\n"
+        )
+        self.assertIn("plusieurs portées", self.verifier_tmp(conflit))
+        # portée document placée après un tableau
+        mal_placee = (
+            points.ENTETE
+            + "\np001-t001\t0\t1\t1000\t\tetape:lfi exercice:2025 grandeur:ae unite:euro\n"
+            + "*\t*\t*\t\t\tbudget:budget-general\n"
+        )
+        self.assertIn("ordre strict", self.verifier_tmp(mal_placee))
+
 
 if __name__ == "__main__":
     unittest.main()

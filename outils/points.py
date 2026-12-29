@@ -244,6 +244,7 @@ def lire(texte):
     if not lignes or lignes[0] != ENTETE:
         return [], [f"en-tête attendu : {ENTETE!r}"]
     bruts, erreurs = [], []
+    portee_doc = None
     portee_tab, portee_col, portee_ran = {}, {}, {}
     portees_lignes = {}
     precedent = None
@@ -271,7 +272,12 @@ def lire(texte):
             erreurs.append(f"ligne {n} : rangee/colonne doivent être des entiers positifs ou nuls, ou `*`")
             continue
 
-        if r_star and c_star:
+        if tab == "*":
+            if not (r_star and c_star):
+                erreurs.append(f"ligne {n} : tableau `*` impose rangee=`*` et colonne=`*`")
+                continue
+            rang, pos = -1, ("", -1, -1, -1)
+        elif r_star and c_star:
             rang, pos = 0, (tab, 0, -1, -1)
         elif r_star:
             rang, pos = 1, (tab, 1, -1, c)
@@ -294,7 +300,10 @@ def lire(texte):
             tags = _lire_tags(tags_s, n, erreurs, obligatoire=True)
             if tags is None:
                 continue
-            if rang == 0:
+            if rang == -1:
+                portee_doc = tags
+                portees_lignes[("*", "*", "*")] = n
+            elif rang == 0:
                 portee_tab[tab] = tags
                 portees_lignes[(tab, "*", "*")] = n
             elif rang == 1:
@@ -333,6 +342,7 @@ def lire(texte):
         tags = {}
         conflit = False
         for clef_portee, source in (
+            (("*", "*", "*"), portee_doc),
             ((tab, "*", "*"), portee_tab.get(tab)),
             ((tab, "*", c), portee_col.get((tab, c))),
             ((tab, r, "*"), portee_ran.get((tab, r))),
@@ -396,9 +406,21 @@ def ecrire(points):
         par_tab[p["tableau"]].append(p)
 
     lignes = [ENTETE]
+    doc_comm = (
+        dict(set.intersection(*(set(p["tags"].items()) for tpts in par_tab.values() for p in tpts)))
+        if len(par_tab) >= 2
+        else {}
+    )
+    if doc_comm:
+        lignes.append(f"*\t*\t*\t\t\t{_fmt_tags(doc_comm)}")
+
     for tab, tpts in sorted(par_tab.items()):
         t_comm = (
-            dict(set.intersection(*(set(p["tags"].items()) for p in tpts)))
+            {
+                k: v
+                for k, v in set.intersection(*(set(p["tags"].items()) for p in tpts))
+                if k not in doc_comm
+            }
             if len(tpts) >= 2
             else {}
         )
@@ -414,7 +436,7 @@ def ecrire(points):
                 {
                     k: v
                     for k, v in set.intersection(*(set(p["tags"].items()) for p in cpts))
-                    if k not in t_comm
+                    if k not in doc_comm and k not in t_comm
                 }
                 if len(cpts) >= 2
                 else {}
@@ -433,7 +455,7 @@ def ecrire(points):
                 {
                     k: v
                     for k, v in set.intersection(*(set(p["tags"].items()) for p in rpts))
-                    if k not in t_comm and k not in cles_cols
+                    if k not in doc_comm and k not in t_comm and k not in cles_cols
                 }
                 if len(rpts) >= 2
                 else {}
@@ -446,7 +468,10 @@ def ecrire(points):
             propres = {
                 k: v
                 for k, v in p["tags"].items()
-                if k not in t_comm and k not in c_comm[p["colonne"]] and k not in r_comm[p["rangee"]]
+                if k not in doc_comm
+                and k not in t_comm
+                and k not in c_comm[p["colonne"]]
+                and k not in r_comm[p["rangee"]]
             }
             k_str = "" if p["facteur"] == 1.0 else _fmt_nombre(p["facteur"])
             lignes.append(

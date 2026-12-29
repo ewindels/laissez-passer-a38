@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p003-t094	*	*			dispositif:amende-forfaitaire-delictuelle statut:realisation
+*	*	*			dispositif:amende-forfaitaire-delictuelle statut:realisation
 p003-t094	*	1			exercice:2019
 p003-t094	*	2			exercice:2020
 p003-t094	*	3			exercice:2021
@@ -20,7 +20,7 @@ p003-t094	1	3	5
 p003-t094	1	4	6		
 p003-t094	1	5	7		
 p003-t094	1	6	10		
-p003-t293	*	*			dispositif:amende-forfaitaire-delictuelle grandeur:amendes statut:realisation
+p003-t293	*	*			grandeur:amendes
 p003-t293	*	2			periode:2019-2024 unite:nombre
 p003-t293	*	3			calcul:part periode:2019-2024 unite:pourcentage
 p003-t293	*	4			exercice:2024 unite:nombre
@@ -74,7 +74,7 @@ p003-t293	9	2	1585200
 p003-t293	9	3	100		
 p003-t293	9	4	500330		
 p003-t293	9	5	100		
-p004-t456	*	*			dispositif:amende-forfaitaire-delictuelle grandeur:part-des-delits-enregistres statut:realisation unite:pourcentage
+p004-t456	*	*			grandeur:part-des-delits-enregistres unite:pourcentage
 p004-t456	*	1			exercice:2019
 p004-t456	*	2			exercice:2020
 p004-t456	*	3			exercice:2021

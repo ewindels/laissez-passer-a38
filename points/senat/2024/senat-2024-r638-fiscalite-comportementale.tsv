@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p059-t368	*	*			grandeur:recette unite:euro
+*	*	*			grandeur:recette unite:euro
 p059-t368	*	1			exercice:2012 statut:realisation
 p059-t368	*	2			exercice:2013 statut:realisation
 p059-t368	*	3			exercice:2014 statut:realisation
@@ -55,7 +55,6 @@ p059-t368	2	10	14739000000	1000000
 p059-t368	2	11	13764000000	1000000	
 p059-t368	2	12	13614000000	1000000	
 p059-t368	2	13	13952000000	1000000	
-p077-t382	*	*			grandeur:recette unite:euro
 p077-t382	*	1			exercice:2012 statut:realisation
 p077-t382	*	2			exercice:2013 statut:realisation
 p077-t382	*	3			exercice:2014 statut:realisation
@@ -153,7 +152,7 @@ p077-t382	5	10	4268000000	1000000
 p077-t382	5	11	4347000000	1000000	
 p077-t382	5	12	4203000000	1000000	
 p077-t382	5	13	4565000000	1000000	
-p088-t137	*	*			grandeur:recette statut:realisation unite:euro
+p088-t137	*	*			statut:realisation
 p088-t137	*	1			exercice:2018
 p088-t137	*	2			exercice:2019
 p088-t137	*	3			exercice:2020
@@ -181,7 +180,6 @@ p088-t137	2	3	422000000	1000000
 p088-t137	2	4	451000000	1000000	
 p088-t137	2	5	494000000	1000000	
 p088-t137	2	6	486000000	1000000	
-p145-t121	*	*			grandeur:recette unite:euro
 p145-t121	*	1			exercice:2012 statut:realisation
 p145-t121	*	2			exercice:2013 statut:realisation
 p145-t121	*	3			exercice:2014 statut:realisation

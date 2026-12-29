@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t249	*	*			budget:comptes-speciaux mission:prets-a-des-etats-etrangers unite:euro
+*	*	*			budget:comptes-speciaux mission:prets-a-des-etats-etrangers unite:euro
 p012-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p012-t249	*	2			etape:plf exercice:2021 grandeur:ae
 p012-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -48,24 +48,23 @@ p012-t249	8	1	1250296650
 p012-t249	8	2	1554744526		
 p012-t249	8	4	1041669980		
 p012-t249	8	5	1274302676		
-p013-t249	*	*			budget:comptes-speciaux mission:prets-a-des-etats-etrangers unite:euro
 p013-t249	7	1	1250296650		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p013-t249	7	2	1554744526		etape:plf exercice:2021 grandeur:ae
 p013-t249	7	4	1041669980		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p013-t249	7	5	1274302676		etape:plf exercice:2021 grandeur:cp
-p018-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p018-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p851 titre:t7
 p018-t262	0	1	1000000000		action:p851-01
 p018-t262	1	1	1000000000		
-p018-t403	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p018-t403	*	*			etape:plf exercice:2021 grandeur:cp programme:p851 titre:t7
 p018-t403	0	1	461558150		action:p851-01
 p018-t403	1	1	461558150		
-p019-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p851 titre:t7
 p019-t263	0	1	1000000000		action:p851-01
 p019-t263	1	1	1000000000		
-p019-t404	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p019-t404	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p851 titre:t7
 p019-t404	0	1	367073330		action:p851-01
 p019-t404	1	1	367073330		
-p020-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p020-t286	*	*			etape:plf exercice:2021 programme:p851
 p020-t286	*	1			grandeur:ae titre:t2
 p020-t286	*	2			grandeur:ae titre:hors-t2
 p020-t286	*	3			grandeur:ae
@@ -85,19 +84,19 @@ p020-t286	1	3	1000000000
 p020-t286	1	4	0		
 p020-t286	1	5	461558150		
 p020-t286	1	6	461558150		
-p029-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p029-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p852 titre:t7
 p029-t262	0	1	554744526		action:p852-01
 p029-t262	1	1	554744526		
-p029-t403	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p029-t403	*	*			etape:plf exercice:2021 grandeur:cp programme:p852 titre:t7
 p029-t403	0	1	554744526		action:p852-01
 p029-t403	1	1	554744526		
-p030-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p030-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p852 titre:t7
 p030-t263	0	1	250296650		action:p852-01
 p030-t263	1	1	250296650		
-p030-t404	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p030-t404	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p852 titre:t7
 p030-t404	0	1	250296650		action:p852-01
 p030-t404	1	1	250296650		
-p031-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p031-t286	*	*			etape:plf exercice:2021 programme:p852
 p031-t286	*	1			grandeur:ae titre:t2
 p031-t286	*	2			grandeur:ae titre:hors-t2
 p031-t286	*	3			grandeur:ae
@@ -117,19 +116,19 @@ p031-t286	1	3	554744526
 p031-t286	1	4	0		
 p031-t286	1	5	554744526		
 p031-t286	1	6	554744526		
-p037-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p037-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p853 titre:t7
 p037-t262	0	1	0		action:p853-01
 p037-t262	1	1	0		
-p037-t403	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p037-t403	*	*			etape:plf exercice:2021 grandeur:cp programme:p853 titre:t7
 p037-t403	0	1	258000000		action:p853-01
 p037-t403	1	1	258000000		
-p038-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p038-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p853 titre:t7
 p038-t263	0	1	0		action:p853-01
 p038-t263	1	1	0		
-p038-t404	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p038-t404	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p853 titre:t7
 p038-t404	0	1	424300000		action:p853-01
 p038-t404	1	1	424300000		
-p039-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p039-t286	*	*			etape:plf exercice:2021 programme:p853
 p039-t286	*	1			grandeur:ae titre:t2
 p039-t286	*	2			grandeur:ae titre:hors-t2
 p039-t286	*	3			grandeur:ae

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p134-t115	*	*			dispositif:compte-personnel-de-formation exercice:2022 statut:realisation
+*	*	*			dispositif:compte-personnel-de-formation statut:realisation
+p134-t115	*	*			exercice:2022
 p134-t115	*	4			situation:inscrits-a-france-travail
 p134-t115	*	6			situation:non-inscrits-a-france-travail
 p134-t115	1	*			grandeur:entrees-en-formation unite:nombre
@@ -52,7 +53,7 @@ p134-t115	15	4	0.2
 p134-t115	15	6	0.2		
 p134-t115	17	6	14.9		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
 p134-t115	18	6	85.1		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires unite:pourcentage
-p135-t255	*	*			calcul:moyenne dispositif:compte-personnel-de-formation statut:realisation
+p135-t255	*	*			calcul:moyenne
 p135-t255	*	1			exercice:2021 grandeur:montant unite:euro
 p135-t255	*	2			exercice:2021 grandeur:duree unite:heure
 p135-t255	*	3			exercice:2022 grandeur:montant unite:euro

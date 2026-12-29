@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p022-t453	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+*	*	*			statut:realisation
+p022-t453	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute
 p022-t453	*	2			mode-de-deplacement:pieton
 p022-t453	*	3			mode-de-deplacement:velo
 p022-t453	*	4			mode-de-deplacement:edpm unite:personne
@@ -47,7 +48,7 @@ p022-t453	3	6	-11
 p022-t453	3	7	6		
 p022-t453	3	8	114		
 p022-t453	3	9	27		
-p023-t550	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p023-t550	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute
 p023-t550	*	1			exercice:2019 territoire:departements-a-ruralite-dominante unite:personne
 p023-t550	*	2			exercice:2022 territoire:departements-a-ruralite-dominante unite:personne
 p023-t550	*	3			calcul:evolution periode:2019-2022 territoire:departements-a-ruralite-dominante unite:pourcentage
@@ -124,7 +125,7 @@ p023-t550	6	6	9
 p023-t550	6	7	6		
 p023-t550	6	8	6		
 p023-t550	6	9	0		
-p024-t553	*	*			dispositif:maintien-a-80-km-h grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p024-t553	*	*			dispositif:maintien-a-80-km-h grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute
 p024-t553	*	2			mode-de-deplacement:pieton
 p024-t553	*	3			mode-de-deplacement:velo
 p024-t553	*	4			mode-de-deplacement:edpm unite:personne
@@ -172,7 +173,7 @@ p024-t553	3	6	-14
 p024-t553	3	7	24		
 p024-t553	3	8	50		
 p024-t553	3	9	100		
-p025-t072	*	*			dispositif:relevement-a-90-km-h grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p025-t072	*	*			dispositif:relevement-a-90-km-h grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute
 p025-t072	*	2			mode-de-deplacement:pieton
 p025-t072	*	3			mode-de-deplacement:velo
 p025-t072	*	4			mode-de-deplacement:edpm unite:personne
@@ -220,7 +221,7 @@ p025-t072	3	6	-5.6
 p025-t072	3	7	-16		
 p025-t072	3	8	275		
 p025-t072	3	9	-35		
-p026-t132	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation territoire:departements-a-ruralite-dominante
+p026-t132	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute territoire:departements-a-ruralite-dominante
 p026-t132	*	1			dispositif:maintien-a-80-km-h exercice:2019 unite:personne
 p026-t132	*	2			dispositif:maintien-a-80-km-h exercice:2022 unite:personne
 p026-t132	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022 unite:pourcentage
@@ -295,7 +296,7 @@ p026-t132	7	5	7
 p026-t132	7	6	133		
 p026-t132	7	7	12		
 p026-t132	7	8	5		
-p027-t174	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation territoire:departements-avec-poles-urbains
+p027-t174	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute territoire:departements-avec-poles-urbains
 p027-t174	*	1			dispositif:maintien-a-80-km-h exercice:2019 unite:personne
 p027-t174	*	2			dispositif:maintien-a-80-km-h exercice:2022 unite:personne
 p027-t174	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022 unite:pourcentage
@@ -370,7 +371,6 @@ p027-t174	7	5	8
 p027-t174	7	6	700		
 p027-t174	7	7	1		
 p027-t174	7	8	-7		
-p031-t196	*	*			statut:realisation
 p031-t196	*	4			categorie-de-route:route-departementale exercice:2022 grandeur:longueur-de-routes unite:kilometre
 p031-t196	*	5			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-principales unite:kilometre
 p031-t196	*	6			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-relevees-a-90-km-h unite:kilometre
@@ -688,7 +688,6 @@ p031-t196	51	5	799
 p031-t196	51	6	0		
 p031-t196	51	7	10		
 p031-t196	51	8	6		
-p032-t071	*	*			statut:realisation
 p032-t071	*	4			categorie-de-route:route-departementale exercice:2022 grandeur:longueur-de-routes unite:kilometre
 p032-t071	*	5			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-principales unite:kilometre
 p032-t071	*	6			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-relevees-a-90-km-h unite:kilometre

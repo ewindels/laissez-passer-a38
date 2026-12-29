@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t261	*	*			calcul:moyenne dispositif:maprimerenov-par-geste exercice:2025 statut:realisation unite:euro
+*	*	*			calcul:moyenne statut:realisation unite:euro
+p012-t261	*	*			dispositif:maprimerenov-par-geste exercice:2025
 p012-t261	*	1			grandeur:montant-des-travaux
 p012-t261	*	2			avancement:engage grandeur:montant
 p012-t261	0	*			revenu:menages-tres-modestes
@@ -11,9 +12,9 @@ p012-t261	1	1	12818
 p012-t261	1	2	3100		
 p012-t261	2	1	12458		
 p012-t261	2	2	1832		
-p014-t206	*	*			avancement:engage calcul:moyenne dispositif:maprimerenov-parcours-accompagne exercice:2025 grandeur:montant statut:realisation unite:euro
+p014-t206	*	*			avancement:engage dispositif:maprimerenov-parcours-accompagne exercice:2025 grandeur:montant
 p014-t206	0	2	45396		revenu:menages-modestes-et-tres-modestes
 p014-t206	1	2	25867		revenu:menages-intermediaires-et-superieurs
-p014-t374	*	*			avancement:engage calcul:moyenne dispositif:maprimerenov-parcours-accompagne exercice:2024 grandeur:montant statut:realisation unite:euro
+p014-t374	*	*			avancement:engage dispositif:maprimerenov-parcours-accompagne exercice:2024 grandeur:montant
 p014-t374	0	2	39680		revenu:menages-modestes-et-tres-modestes
 p014-t374	1	2	23017		revenu:menages-intermediaires-et-superieurs

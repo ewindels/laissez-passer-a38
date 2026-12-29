@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p054-t491	*	*			exercice:2023 statut:realisation
+*	*	*			statut:realisation
+p054-t491	*	*			exercice:2023
 p054-t491	*	1			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p054-t491	*	2			grandeur:beneficiaires unite:retraite
 p054-t491	*	3			grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
@@ -27,7 +28,7 @@ p054-t491	4	3	17
 p054-t491	5	1	141		
 p054-t491	5	2	235602		
 p054-t491	5	3	23		
-p055-t290	*	*			grandeur:nouveaux-beneficiaires statut:realisation unite:retraite
+p055-t290	*	*			grandeur:nouveaux-beneficiaires unite:retraite
 p055-t290	*	3			exercice:2007 prestation:minimum-contributif
 p055-t290	*	4			exercice:2009
 p055-t290	*	5			exercice:2011
@@ -108,7 +109,7 @@ p055-t290	5	11	5100
 p055-t290	5	12	5900		
 p055-t290	5	13	5700		
 p055-t290	5	14	5100		
-p055-t389	*	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites statut:realisation unite:pourcentage
+p055-t389	*	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
 p055-t389	*	3			exercice:2007 prestation:minimum-contributif
 p055-t389	*	4			exercice:2011
 p055-t389	*	5			exercice:2012
@@ -184,7 +185,7 @@ p055-t389	5	10	17
 p055-t389	5	11	21		
 p055-t389	5	12	19		
 p055-t389	5	13	17		
-p055-t603	*	*			grandeur:beneficiaires statut:realisation unite:retraite
+p055-t603	*	*			grandeur:beneficiaires unite:retraite
 p055-t603	*	1			exercice:2003 prestation:minimum-contributif
 p055-t603	*	2			exercice:2005 prestation:minimum-contributif
 p055-t603	*	3			exercice:2007 prestation:minimum-contributif
@@ -261,7 +262,7 @@ p055-t603	5	11	207700
 p055-t603	5	12	246300		
 p055-t603	5	13	241000		
 p055-t603	5	14	235600		
-p056-t269	*	*			edition:2024 prestation:minimum-contributif publication:placss regime:regime-general statut:realisation
+p056-t269	*	*			edition:2024 prestation:minimum-contributif publication:placss regime:regime-general
 p056-t269	*	1			exercice:2012
 p056-t269	*	2			exercice:2013
 p056-t269	*	3			exercice:2014

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p129-t226	*	*			administration:robss grandeur:cout unite:euro
+*	*	*			administration:robss grandeur:cout unite:euro
 p129-t226	*	2			etape:execution exercice:2005
 p129-t226	*	3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
 p129-t226	*	5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
@@ -123,7 +123,6 @@ p129-t226	38	5	2701000000	1000000
 p129-t226	39	2	20263000000	1000000	
 p129-t226	39	3	22254000000	1000000	
 p129-t226	39	5	22864000000	1000000	
-p130-t140	*	*			administration:robss grandeur:cout unite:euro
 p130-t140	*	2			etape:execution exercice:2005
 p130-t140	*	3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
 p130-t140	*	5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision

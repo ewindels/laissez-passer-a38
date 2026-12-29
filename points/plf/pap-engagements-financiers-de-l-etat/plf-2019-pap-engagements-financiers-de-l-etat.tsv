@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p010-t243	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p010-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p010-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p010-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -100,28 +100,27 @@ p010-t243	19	1	0
 p010-t243	19	2	0		
 p010-t243	19	4	183916762		
 p010-t243	19	5	183275842		
-p011-t243	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p011-t243	17	1	41592883752		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	17	2	42288681941		etape:plf exercice:2019 grandeur:ae
 p011-t243	17	4	41776800514		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p011-t243	17	5	42471957783		etape:plf exercice:2019 grandeur:cp
-p021-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p021-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p117 titre:t4
 p021-t260	0	1	41105000000		action:p117-01
 p021-t260	1	1	956000000		action:p117-03
 p021-t260	2	1	42061000000		
-p021-t392	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p021-t392	*	*			etape:plf exercice:2019 grandeur:cp programme:p117 titre:t4
 p021-t392	0	1	41105000000		action:p117-01
 p021-t392	1	1	956000000		action:p117-03
 p021-t392	2	1	42061000000		
-p022-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p117 titre:t4
 p022-t259	0	1	40235000000		action:p117-01
 p022-t259	1	1	962000000		action:p117-03
 p022-t259	2	1	41197000000		
-p022-t392	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p022-t392	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p117 titre:t4
 p022-t392	0	1	40235000000		action:p117-01
 p022-t392	1	1	962000000		action:p117-03
 p022-t392	2	1	41197000000		
-p024-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p024-t224	*	*			etape:plf exercice:2019 programme:p117
 p024-t224	*	2			grandeur:ae titre:hors-t2
 p024-t224	*	3			grandeur:ae
 p024-t224	*	5			grandeur:cp titre:hors-t2
@@ -140,7 +139,7 @@ p024-t224	2	2	42061000000
 p024-t224	2	3	42061000000		
 p024-t224	2	5	42061000000		
 p024-t224	2	6	42061000000		
-p049-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p049-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p114 titre:t6
 p049-t260	0	1	900000		action:p114-01
 p049-t260	1	1	53000000		action:p114-02
 p049-t260	2	1	1400000		action:p114-03
@@ -150,7 +149,7 @@ p049-t260	6	1	1000000		action:p114-04 sous-action:p114-04-03
 p049-t260	9	1	25000000		action:p114-04 sous-action:p114-04-06
 p049-t260	10	1	500000		action:p114-05
 p049-t260	11	1	125300000		
-p049-t536	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p049-t536	*	*			etape:plf exercice:2019 grandeur:cp programme:p114 titre:t6
 p049-t536	0	1	900000		action:p114-01
 p049-t536	1	1	53000000		action:p114-02
 p049-t536	2	1	1400000		action:p114-03
@@ -160,7 +159,7 @@ p049-t536	6	1	1000000		action:p114-04 sous-action:p114-04-03
 p049-t536	9	1	25000000		action:p114-04 sous-action:p114-04-06
 p049-t536	10	1	500000		action:p114-05
 p049-t536	11	1	125300000		
-p050-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p050-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p114 titre:t6
 p050-t259	0	1	900000		action:p114-01
 p050-t259	1	1	38290000		action:p114-02
 p050-t259	2	1	1400000		action:p114-03
@@ -170,7 +169,7 @@ p050-t259	6	1	1000000		action:p114-04 sous-action:p114-04-03
 p050-t259	9	1	30000000		action:p114-04 sous-action:p114-04-06
 p050-t259	10	1	500000		action:p114-05
 p050-t259	11	1	104090000		
-p050-t536	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p050-t536	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p114 titre:t6
 p050-t536	0	1	900000		action:p114-01
 p050-t536	1	1	38290000		action:p114-02
 p050-t536	2	1	1400000		action:p114-03
@@ -180,7 +179,7 @@ p050-t536	6	1	1000000		action:p114-04 sous-action:p114-04-03
 p050-t536	9	1	30000000		action:p114-04 sous-action:p114-04-06
 p050-t536	10	1	500000		action:p114-05
 p050-t536	11	1	104090000		
-p052-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p052-t224	*	*			etape:plf exercice:2019 programme:p114
 p052-t224	*	2			grandeur:ae titre:hors-t2
 p052-t224	*	3			grandeur:ae
 p052-t224	*	5			grandeur:cp titre:hors-t2
@@ -229,7 +228,7 @@ p052-t224	11	2	125300000
 p052-t224	11	3	125300000		
 p052-t224	11	5	125300000		
 p052-t224	11	6	125300000		
-p074-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p074-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p145
 p074-t255	*	1			titre:t3
 p074-t255	*	2			titre:t6
 p074-t255	0	*			action:p145-01
@@ -243,7 +242,7 @@ p074-t255	1	3	880000
 p074-t255	2	1	1955941		
 p074-t255	2	2	100426000		
 p074-t255	2	3	102381941		
-p074-t396	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p074-t396	*	*			etape:plf exercice:2019 grandeur:cp programme:p145
 p074-t396	*	1			titre:t3
 p074-t396	*	2			titre:t6
 p074-t396	0	*			action:p145-01
@@ -257,7 +256,7 @@ p074-t396	1	3	880000
 p074-t396	2	1	1955941		
 p074-t396	2	2	100426000		
 p074-t396	2	3	102381941		
-p075-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p075-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p145
 p075-t255	*	1			titre:t3
 p075-t255	*	2			titre:t6
 p075-t255	0	*			action:p145-01
@@ -271,7 +270,7 @@ p075-t255	1	3	1072000
 p075-t255	2	1	1870213		
 p075-t255	2	2	148123539		
 p075-t255	2	3	149993752		
-p075-t396	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p075-t396	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p145
 p075-t396	*	1			titre:t3
 p075-t396	*	2			titre:t6
 p075-t396	0	*			action:p145-01
@@ -285,7 +284,7 @@ p075-t396	1	3	1072000
 p075-t396	2	1	1870213		
 p075-t396	2	2	148123539		
 p075-t396	2	3	149993752		
-p081-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p081-t224	*	*			etape:plf exercice:2019 programme:p145
 p081-t224	*	2			grandeur:ae titre:hors-t2
 p081-t224	*	3			grandeur:ae
 p081-t224	*	5			grandeur:cp titre:hors-t2
@@ -304,19 +303,19 @@ p081-t224	2	2	102381941
 p081-t224	2	3	102381941		
 p081-t224	2	5	102381941		
 p081-t224	2	6	102381941		
-p096-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:t3 unite:euro
+p096-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p336 titre:t3
 p096-t260	0	1	0		action:p336-01
 p096-t260	1	1	0		
-p096-t388	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:t3 unite:euro
+p096-t388	*	*			etape:plf exercice:2019 grandeur:cp programme:p336 titre:t3
 p096-t388	0	1	0		action:p336-01
 p096-t388	1	1	0		
-p097-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:engagements-financiers-de-l-etat programme:p336 titre:t3 unite:euro
+p097-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p336 titre:t3
 p097-t259	0	1	0		action:p336-01
 p097-t259	1	1	0		
-p097-t387	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:engagements-financiers-de-l-etat programme:p336 titre:t3 unite:euro
+p097-t387	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p336 titre:t3
 p097-t387	0	1	0		action:p336-01
 p097-t387	1	1	0		
-p099-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p099-t224	*	*			etape:plf exercice:2019 programme:p336
 p099-t224	*	2			grandeur:ae titre:hors-t2
 p099-t224	*	3			grandeur:ae
 p099-t224	*	5			grandeur:cp titre:hors-t2
@@ -330,13 +329,13 @@ p099-t224	1	2	0
 p099-t224	1	3	0		
 p099-t224	1	5	0		
 p099-t224	1	6	0		
-p104-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:engagements-financiers-de-l-etat programme:p338 titre:t3 unite:euro
+p104-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p338 titre:t3
 p104-t260	0	1	0		action:p338-01
 p104-t260	1	1	0		
-p104-t388	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:engagements-financiers-de-l-etat programme:p338 titre:t3 unite:euro
+p104-t388	*	*			etape:plf exercice:2019 grandeur:cp programme:p338 titre:t3
 p104-t388	0	1	0		action:p338-01
 p104-t388	1	1	0		
-p105-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p105-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p338
 p105-t255	*	1			titre:t3
 p105-t255	*	2			titre:t7
 p105-t255	0	*			action:p338-01
@@ -346,7 +345,7 @@ p105-t255	0	3	0
 p105-t255	1	1	0		
 p105-t255	1	2	0		
 p105-t255	1	3	0		
-p105-t390	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p105-t390	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p338
 p105-t390	*	1			titre:t3
 p105-t390	*	2			titre:t7
 p105-t390	0	*			action:p338-01
@@ -356,7 +355,7 @@ p105-t390	0	3	0
 p105-t390	1	1	0		
 p105-t390	1	2	0		
 p105-t390	1	3	0		
-p107-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p107-t224	*	*			etape:plf exercice:2019 programme:p338
 p107-t224	*	2			grandeur:ae titre:hors-t2
 p107-t224	*	3			grandeur:ae
 p107-t224	*	5			grandeur:cp titre:hors-t2
@@ -370,7 +369,7 @@ p107-t224	1	2	0
 p107-t224	1	3	0		
 p107-t224	1	5	0		
 p107-t224	1	6	0		
-p114-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p114-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p344
 p114-t255	*	1			titre:t3
 p114-t255	*	2			titre:t6
 p114-t255	0	*			action:p344-01
@@ -380,7 +379,7 @@ p114-t255	0	3	0
 p114-t255	1	1	0		
 p114-t255	1	2	0		
 p114-t255	1	3	0		
-p114-t383	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p114-t383	*	*			etape:plf exercice:2019 grandeur:cp programme:p344
 p114-t383	*	1			titre:t3
 p114-t383	*	2			titre:t6
 p114-t383	0	*			action:p344-01
@@ -390,7 +389,7 @@ p114-t383	0	3	183275842
 p114-t383	1	1	94500		
 p114-t383	1	2	183181342		
 p114-t383	1	3	183275842		
-p115-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p115-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p344
 p115-t255	*	1			titre:t3
 p115-t255	*	2			titre:t6
 p115-t255	0	*			action:p344-01
@@ -400,7 +399,7 @@ p115-t255	0	3	0
 p115-t255	1	1	0		
 p115-t255	1	2	0		
 p115-t255	1	3	0		
-p115-t383	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p115-t383	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p344
 p115-t383	*	1			titre:t3
 p115-t383	*	2			titre:t6
 p115-t383	0	*			action:p344-01
@@ -410,7 +409,7 @@ p115-t383	0	3	183916762
 p115-t383	1	1	91731		
 p115-t383	1	2	183825031		
 p115-t383	1	3	183916762		
-p117-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p117-t224	*	*			etape:plf exercice:2019 programme:p344
 p117-t224	*	2			grandeur:ae titre:hors-t2
 p117-t224	*	3			grandeur:ae
 p117-t224	*	5			grandeur:cp titre:hors-t2

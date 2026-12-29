@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t696	*	*			mission:enseignement-scolaire point-de-vue:citoyen publication:plf unite:pourcentage
+*	*	*			mission:enseignement-scolaire publication:plf unite:pourcentage
+p013-t696	*	*			point-de-vue:citoyen
 p013-t696	*	3			edition:2015 exercice:2013 statut:realisation
 p013-t696	*	4			edition:2014 exercice:2014 statut:prevision
 p013-t696	*	6			edition:2015 exercice:2015 statut:prevision
@@ -12,7 +13,7 @@ p013-t696	4	2	67.7		edition:2015 exercice:2012 statut:realisation
 p013-t696	4	3	69.6		
 p013-t696	4	4	71		
 p013-t696	4	6	72		
-p034-t379	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p034-t379	*	*			point-de-vue:citoyen programme:p140
 p034-t379	*	4			edition:2014 exercice:2014 statut:prevision
 p034-t379	*	5			edition:2015 exercice:2014 statut:prevision
 p034-t379	*	7			edition:2015 exercice:2017 statut:objectif
@@ -24,7 +25,7 @@ p034-t379	0	7	85
 p034-t379	4	4	82		
 p034-t379	4	5	81.5		
 p034-t379	4	7	84		
-p035-t449	*	*			mission:enseignement-scolaire programme:p140 publication:plf unite:pourcentage
+p035-t449	*	*			programme:p140
 p035-t449	*	3			edition:2015 exercice:2013 statut:realisation
 p035-t449	*	4			edition:2014 exercice:2014 statut:prevision
 p035-t449	*	6			edition:2015 exercice:2015 statut:prevision

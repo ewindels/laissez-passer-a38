@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t239	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
+*	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
 p014-t239	*	2			grandeur:ae
 p014-t239	*	5			grandeur:cp
 p014-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p775
@@ -44,7 +44,7 @@ p014-t239	12	2	146000000
 p014-t239	12	5	146000000		
 p014-t239	13	2	146000000		
 p014-t239	13	5	146000000		
-p022-t266	*	*			budget:comptes-speciaux grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
+p022-t266	*	*			grandeur:ae programme:p775
 p022-t266	*	2			titre:t3
 p022-t266	*	3			titre:t6
 p022-t266	0	*			action:p775-01 etape:lfi exercice:2024 maquette:2025
@@ -71,7 +71,7 @@ p022-t266	4	4	67930000
 p022-t266	5	2	74400		
 p022-t266	5	3	67855600		
 p022-t266	5	4	67930000		
-p022-t420	*	*			budget:comptes-speciaux grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
+p022-t420	*	*			grandeur:cp programme:p775
 p022-t420	*	2			titre:t3
 p022-t420	*	3			titre:t6
 p022-t420	0	*			action:p775-01 etape:lfi exercice:2024 maquette:2025
@@ -98,7 +98,7 @@ p022-t420	4	4	67930000
 p022-t420	5	2	74400		
 p022-t420	5	3	67855600		
 p022-t420	5	4	67930000		
-p024-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p024-t254	*	*			etape:plf exercice:2025 programme:p775
 p024-t254	*	1			grandeur:ae titre:t2
 p024-t254	*	2			grandeur:ae titre:hors-t2
 p024-t254	*	3			grandeur:ae
@@ -125,7 +125,7 @@ p024-t254	2	3	67930000
 p024-t254	2	4	0		
 p024-t254	2	5	67930000		
 p024-t254	2	6	67930000		
-p038-t266	*	*			budget:comptes-speciaux grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
+p038-t266	*	*			grandeur:ae programme:p776
 p038-t266	*	2			titre:t3
 p038-t266	*	3			titre:t6
 p038-t266	0	*			action:p776-01 etape:lfi exercice:2024 maquette:2025
@@ -152,7 +152,7 @@ p038-t266	4	4	78070000
 p038-t266	5	2	500000		
 p038-t266	5	3	77570000		
 p038-t266	5	4	78070000		
-p038-t420	*	*			budget:comptes-speciaux grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
+p038-t420	*	*			grandeur:cp programme:p776
 p038-t420	*	2			titre:t3
 p038-t420	*	3			titre:t6
 p038-t420	0	*			action:p776-01 etape:lfi exercice:2024 maquette:2025
@@ -179,7 +179,7 @@ p038-t420	4	4	78070000
 p038-t420	5	2	500000		
 p038-t420	5	3	77570000		
 p038-t420	5	4	78070000		
-p040-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p040-t254	*	*			etape:plf exercice:2025 programme:p776
 p040-t254	*	1			grandeur:ae titre:t2
 p040-t254	*	2			grandeur:ae titre:hors-t2
 p040-t254	*	3			grandeur:ae

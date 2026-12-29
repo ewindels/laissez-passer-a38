@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t243	*	*			budget:budget-general mission:culture unite:euro
+*	*	*			budget:budget-general mission:culture unite:euro
 p013-t243	*	1			etape:lfi exercice:2016 grandeur:ae maquette:2017
 p013-t243	*	2			etape:plf exercice:2017 grandeur:ae
 p013-t243	*	4			etape:lfi exercice:2016 grandeur:cp maquette:2017
@@ -87,12 +87,11 @@ p013-t243	15	4	758256071
 p013-t243	15	5	778904954		
 p013-t243	16	2	90000000		
 p013-t243	16	5	55000000		
-p014-t243	*	*			budget:budget-general mission:culture unite:euro
 p014-t243	20	1	2788715030		etape:lfi exercice:2016 grandeur:ae maquette:2017
 p014-t243	20	2	3020688114		etape:plf exercice:2017 grandeur:ae
 p014-t243	20	4	2750143450		etape:lfi exercice:2016 grandeur:cp maquette:2017
 p014-t243	20	5	2909404597		etape:plf exercice:2017 grandeur:cp
-p034-t255	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae mission:culture programme:p175 unite:euro
+p034-t255	*	*			etape:plf exercice:2017 grandeur:ae programme:p175
 p034-t255	*	1			titre:t3
 p034-t255	*	2			titre:t5
 p034-t255	*	3			titre:t6
@@ -139,7 +138,7 @@ p034-t255	7	2	146090814
 p034-t255	7	3	273058719		
 p034-t255	7	4	108645195		
 p034-t255	7	5	964015427		
-p034-t473	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp mission:culture programme:p175 unite:euro
+p034-t473	*	*			etape:plf exercice:2017 grandeur:cp programme:p175
 p034-t473	*	1			titre:t3
 p034-t473	*	2			titre:t5
 p034-t473	*	3			titre:t6
@@ -186,7 +185,7 @@ p034-t473	7	2	104307328
 p034-t473	7	3	269996715		
 p034-t473	7	4	89800002		
 p034-t473	7	5	903641815		
-p035-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:culture programme:p175 unite:euro
+p035-t255	*	*			etape:lfi exercice:2016 grandeur:ae maquette:2017 programme:p175
 p035-t255	*	1			titre:t3
 p035-t255	*	2			titre:t5
 p035-t255	*	3			titre:t6
@@ -233,7 +232,7 @@ p035-t255	7	2	132164471
 p035-t255	7	3	253127890		
 p035-t255	7	4	89025910		
 p035-t255	7	5	908529275		
-p035-t473	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:culture programme:p175 unite:euro
+p035-t473	*	*			etape:lfi exercice:2016 grandeur:cp maquette:2017 programme:p175
 p035-t473	*	1			titre:t3
 p035-t473	*	2			titre:t5
 p035-t473	*	3			titre:t6
@@ -281,7 +280,7 @@ p035-t473	7	2	101023855
 p035-t473	7	3	265613856		
 p035-t473	7	4	75957250		
 p035-t473	7	5	869769558		
-p040-t224	*	*			budget:budget-general etape:plf exercice:2017 mission:culture programme:p175 unite:euro
+p040-t224	*	*			etape:plf exercice:2017 programme:p175
 p040-t224	*	2			grandeur:ae titre:hors-t2
 p040-t224	*	3			grandeur:ae
 p040-t224	*	5			grandeur:cp titre:hors-t2
@@ -325,7 +324,7 @@ p040-t224	7	2	964015427
 p040-t224	7	3	964015427		
 p040-t224	7	5	903641815		
 p040-t224	7	6	903641815		
-p144-t255	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae mission:culture programme:p131 unite:euro
+p144-t255	*	*			etape:plf exercice:2017 grandeur:ae programme:p131
 p144-t255	*	1			titre:t3
 p144-t255	*	2			titre:t5
 p144-t255	*	3			titre:t6
@@ -347,7 +346,7 @@ p144-t255	2	2	43586834
 p144-t255	2	3	447343487		
 p144-t255	2	4	13126000		
 p144-t255	2	5	795655964		
-p144-t411	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp mission:culture programme:p131 unite:euro
+p144-t411	*	*			etape:plf exercice:2017 grandeur:cp programme:p131
 p144-t411	*	1			titre:t3
 p144-t411	*	2			titre:t5
 p144-t411	*	3			titre:t6
@@ -369,7 +368,7 @@ p144-t411	2	2	23316834
 p144-t411	2	3	446078793		
 p144-t411	2	4	16326000		
 p144-t411	2	5	777289371		
-p145-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:culture programme:p131 unite:euro
+p145-t255	*	*			etape:lfi exercice:2016 grandeur:ae maquette:2017 programme:p131
 p145-t255	*	1			titre:t3
 p145-t255	*	2			titre:t5
 p145-t255	*	3			titre:t6
@@ -391,7 +390,7 @@ p145-t255	2	2	11786834
 p145-t255	2	3	429768467		
 p145-t255	2	4	12526000		
 p145-t255	2	5	737246588		
-p145-t410	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:culture programme:p131 unite:euro
+p145-t410	*	*			etape:lfi exercice:2016 grandeur:cp maquette:2017 programme:p131
 p145-t410	*	1			titre:t3
 p145-t410	*	2			titre:t5
 p145-t410	*	3			titre:t6
@@ -413,7 +412,7 @@ p145-t410	2	2	14566834
 p145-t410	2	3	429863793		
 p145-t410	2	4	19926000		
 p145-t410	2	5	747388344		
-p150-t224	*	*			budget:budget-general etape:plf exercice:2017 mission:culture programme:p131 unite:euro
+p150-t224	*	*			etape:plf exercice:2017 programme:p131
 p150-t224	*	2			grandeur:ae titre:hors-t2
 p150-t224	*	3			grandeur:ae
 p150-t224	*	5			grandeur:cp titre:hors-t2
@@ -432,7 +431,7 @@ p150-t224	2	2	795655964
 p150-t224	2	3	795655964		
 p150-t224	2	5	777289371		
 p150-t224	2	6	777289371		
-p226-t255	*	*			budget:budget-general etape:plf exercice:2017 grandeur:ae mission:culture programme:p224 unite:euro
+p226-t255	*	*			etape:plf exercice:2017 grandeur:ae programme:p224
 p226-t255	*	1			titre:t2
 p226-t255	*	2			titre:t3
 p226-t255	*	3			titre:t5
@@ -464,7 +463,7 @@ p226-t255	5	3	28827323
 p226-t255	5	4	307735507		
 p226-t255	5	5	8896581		
 p226-t255	5	6	1261016723		
-p226-t458	*	*			budget:budget-general etape:plf exercice:2017 grandeur:cp mission:culture programme:p224 unite:euro
+p226-t458	*	*			etape:plf exercice:2017 grandeur:cp programme:p224
 p226-t458	*	1			titre:t2
 p226-t458	*	2			titre:t3
 p226-t458	*	3			titre:t5
@@ -496,7 +495,7 @@ p226-t458	5	3	37424239
 p226-t458	5	4	272735507		
 p226-t458	5	5	8896581		
 p226-t458	5	6	1228473411		
-p227-t255	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 mission:culture programme:p224 unite:euro
+p227-t255	*	*			etape:lfi exercice:2016 grandeur:ae maquette:2017 programme:p224
 p227-t255	*	1			titre:t2
 p227-t255	*	2			titre:t3
 p227-t255	*	3			titre:t5
@@ -528,7 +527,7 @@ p227-t255	4	3	40703000
 p227-t255	4	4	200323507		
 p227-t255	4	5	9396581		
 p227-t255	4	6	1142939167		
-p227-t439	*	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 mission:culture programme:p224 unite:euro
+p227-t439	*	*			etape:lfi exercice:2016 grandeur:cp maquette:2017 programme:p224
 p227-t439	*	1			titre:t2
 p227-t439	*	2			titre:t3
 p227-t439	*	3			titre:t5
@@ -560,7 +559,7 @@ p227-t439	4	3	29559340
 p227-t439	4	4	200323507		
 p227-t439	4	5	11496581		
 p227-t439	4	6	1132985548		
-p229-t224	*	*			budget:budget-general etape:plf exercice:2017 mission:culture programme:p224 unite:euro
+p229-t224	*	*			etape:plf exercice:2017 programme:p224
 p229-t224	*	1			grandeur:ae titre:t2
 p229-t224	*	2			grandeur:ae titre:hors-t2
 p229-t224	*	3			grandeur:ae

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t526	*	*			budget:comptes-speciaux mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
+*	*	*			budget:comptes-speciaux mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
 p012-t526	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p012-t526	*	2			etape:plf exercice:2021 grandeur:ae
 p012-t526	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -33,26 +33,25 @@ p012-t526	5	1	480560000
 p012-t526	5	2	0		
 p012-t526	5	4	263710000		
 p012-t526	5	5	117950000		
-p013-t249	*	*			budget:comptes-speciaux mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
 p013-t249	3	1	480560000		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p013-t249	3	2	0		etape:plf exercice:2021 grandeur:ae
 p013-t249	3	4	263710000		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p013-t249	3	5	117950000		etape:plf exercice:2021 grandeur:cp
-p017-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p017-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p795 titre:t6
 p017-t262	0	1	0		action:p795-01
 p017-t262	1	1	0		action:p795-02
 p017-t262	2	1	0		
-p017-t454	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p017-t454	*	*			etape:plf exercice:2021 grandeur:cp programme:p795 titre:t6
 p017-t454	0	1	0		action:p795-01
 p017-t454	1	1	117950000		action:p795-02
 p017-t454	2	1	117950000		
-p018-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p018-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p795 titre:t6
 p018-t263	0	1	480560000		action:p795-02
 p018-t263	1	1	480560000		
-p018-t408	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p018-t408	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p795 titre:t6
 p018-t408	0	1	263710000		action:p795-02
 p018-t408	1	1	263710000		
-p019-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 unite:euro
+p019-t286	*	*			etape:plf exercice:2021 programme:p795
 p019-t286	*	1			grandeur:ae titre:t2
 p019-t286	*	2			grandeur:ae titre:hors-t2
 p019-t286	*	3			grandeur:ae

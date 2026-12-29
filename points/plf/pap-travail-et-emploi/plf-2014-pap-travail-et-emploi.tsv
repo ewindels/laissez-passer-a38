@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t257	*	*			budget:budget-general mission:travail-et-emploi unite:euro
+*	*	*			budget:budget-general mission:travail-et-emploi unite:euro
 p012-t257	*	2			etape:lfi exercice:2013 grandeur:ae maquette:2014
 p012-t257	*	3			etape:plf exercice:2014 grandeur:ae
 p012-t257	*	5			etape:lfi exercice:2013 grandeur:cp maquette:2014
@@ -95,12 +95,11 @@ p012-t257	20	3	150000000
 p012-t257	20	6	150000000		
 p012-t257	21	3	150000000		
 p012-t257	21	6	150000000		
-p014-t242	*	*			budget:budget-general mission:travail-et-emploi unite:euro
 p014-t242	17	1	12442811331		etape:lfi exercice:2013 grandeur:ae maquette:2014
 p014-t242	17	2	12289765211		etape:plf exercice:2014 grandeur:ae
 p014-t242	17	4	10316124705		etape:lfi exercice:2013 grandeur:cp maquette:2014
 p014-t242	17	5	11143987216		etape:plf exercice:2014 grandeur:cp
-p031-t254	*	*			budget:budget-general etape:plf exercice:2014 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p031-t254	*	*			etape:plf exercice:2014 grandeur:ae programme:p102
 p031-t254	*	2			titre:t3
 p031-t254	*	3			titre:t6
 p031-t254	0	*			action:p102-01
@@ -130,7 +129,7 @@ p031-t254	5	4	938560374
 p031-t254	6	2	1648224885		
 p031-t254	6	3	5900470292		
 p031-t254	6	4	7548695177		
-p031-t499	*	*			budget:budget-general etape:plf exercice:2014 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p031-t499	*	*			etape:plf exercice:2014 grandeur:cp programme:p102
 p031-t499	*	2			titre:t3
 p031-t499	*	3			titre:t6
 p031-t499	0	*			action:p102-01
@@ -160,7 +159,7 @@ p031-t499	5	4	942160374
 p031-t499	6	2	1651824885		
 p031-t499	6	3	5570631115		
 p031-t499	6	4	7222456000		
-p032-t255	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:ae maquette:2014 mission:travail-et-emploi programme:p102 unite:euro
+p032-t255	*	*			etape:lfi exercice:2013 grandeur:ae maquette:2014 programme:p102
 p032-t255	*	2			titre:t3
 p032-t255	*	3			titre:t6
 p032-t255	0	*			action:p102-01
@@ -190,7 +189,7 @@ p032-t255	5	4	906405319
 p032-t255	6	2	1585947577		
 p032-t255	6	3	6236730850		
 p032-t255	6	4	7822678427		
-p032-t499	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:cp maquette:2014 mission:travail-et-emploi programme:p102 unite:euro
+p032-t499	*	*			etape:lfi exercice:2013 grandeur:cp maquette:2014 programme:p102
 p032-t499	*	2			titre:t3
 p032-t499	*	3			titre:t6
 p032-t499	0	*			action:p102-01
@@ -220,7 +219,7 @@ p032-t499	5	4	906405319
 p032-t499	6	2	1585947577		
 p032-t499	6	3	4129647103		
 p032-t499	6	4	5715594680		
-p035-t221	*	*			budget:budget-general etape:plf exercice:2014 mission:travail-et-emploi programme:p102 unite:euro
+p035-t221	*	*			etape:plf exercice:2014 programme:p102
 p035-t221	*	3			grandeur:ae titre:hors-t2
 p035-t221	*	4			grandeur:ae
 p035-t221	*	6			grandeur:cp titre:hors-t2
@@ -259,7 +258,7 @@ p035-t221	6	3	7548695177
 p035-t221	6	4	7548695177		
 p035-t221	6	6	7222456000		
 p035-t221	6	7	7222456000		
-p094-t254	*	*			budget:budget-general etape:plf exercice:2014 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p094-t254	*	*			etape:plf exercice:2014 grandeur:ae programme:p103
 p094-t254	*	2			titre:t3
 p094-t254	*	3			titre:t6
 p094-t254	0	*			action:p103-01
@@ -299,7 +298,7 @@ p094-t254	8	4	142389910
 p094-t254	9	2	64982200		
 p094-t254	9	3	3626169461		
 p094-t254	9	4	3691151661		
-p095-t254	*	*			budget:budget-general etape:plf exercice:2014 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p095-t254	*	*			etape:plf exercice:2014 grandeur:cp programme:p103
 p095-t254	*	2			titre:t3
 p095-t254	*	3			titre:t6
 p095-t254	0	*			action:p103-01
@@ -339,7 +338,7 @@ p095-t254	8	4	134500000
 p095-t254	9	2	64982200		
 p095-t254	9	3	2849106521		
 p095-t254	9	4	2914088721		
-p096-t255	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:ae maquette:2014 mission:travail-et-emploi programme:p103 unite:euro
+p096-t255	*	*			etape:lfi exercice:2013 grandeur:ae maquette:2014 programme:p103
 p096-t255	*	2			titre:t3
 p096-t255	*	3			titre:t6
 p096-t255	0	*			action:p103-01
@@ -379,7 +378,7 @@ p096-t255	8	4	119400410
 p096-t255	9	2	74691500		
 p096-t255	9	3	3646913154		
 p096-t255	9	4	3721604654		
-p097-t254	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:cp maquette:2014 mission:travail-et-emploi programme:p103 unite:euro
+p097-t254	*	*			etape:lfi exercice:2013 grandeur:cp maquette:2014 programme:p103
 p097-t254	*	2			titre:t3
 p097-t254	*	3			titre:t6
 p097-t254	0	*			action:p103-01
@@ -419,7 +418,7 @@ p097-t254	8	4	101010500
 p097-t254	9	2	74691500		
 p097-t254	9	3	3664350214		
 p097-t254	9	4	3739041714		
-p102-t221	*	*			budget:budget-general etape:plf exercice:2014 mission:travail-et-emploi programme:p103 unite:euro
+p102-t221	*	*			etape:plf exercice:2014 programme:p103
 p102-t221	*	3			grandeur:ae titre:hors-t2
 p102-t221	*	4			grandeur:ae
 p102-t221	*	6			grandeur:cp titre:hors-t2
@@ -473,7 +472,7 @@ p102-t221	9	3	3691151661
 p102-t221	9	4	3691151661		
 p102-t221	9	6	2914088721		
 p102-t221	9	7	2914088721		
-p145-t254	*	*			budget:budget-general etape:plf exercice:2014 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p145-t254	*	*			etape:plf exercice:2014 grandeur:ae programme:p111
 p145-t254	*	2			titre:t3
 p145-t254	*	3			titre:t6
 p145-t254	0	*			action:p111-01
@@ -491,7 +490,7 @@ p145-t254	2	4	77065102
 p145-t254	5	2	33763602		
 p145-t254	5	3	89680000		
 p145-t254	5	4	123443602		
-p145-t438	*	*			budget:budget-general etape:plf exercice:2014 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p145-t438	*	*			etape:plf exercice:2014 grandeur:cp programme:p111
 p145-t438	*	2			titre:t3
 p145-t438	*	3			titre:t6
 p145-t438	0	*			action:p111-01
@@ -509,7 +508,7 @@ p145-t438	2	4	29240321
 p145-t438	5	2	30467321		
 p145-t438	5	3	40430000		
 p145-t438	5	4	70897321		
-p146-t255	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:ae maquette:2014 mission:travail-et-emploi programme:p111 unite:euro
+p146-t255	*	*			etape:lfi exercice:2013 grandeur:ae maquette:2014 programme:p111
 p146-t255	*	2			titre:t3
 p146-t255	*	3			titre:t6
 p146-t255	0	*			action:p111-01
@@ -527,7 +526,7 @@ p146-t255	2	4	6946757
 p146-t255	5	2	61135757		
 p146-t255	5	3	17433900		
 p146-t255	5	4	78569657		
-p146-t438	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:cp maquette:2014 mission:travail-et-emploi programme:p111 unite:euro
+p146-t438	*	*			etape:lfi exercice:2013 grandeur:cp maquette:2014 programme:p111
 p146-t438	*	2			titre:t3
 p146-t438	*	3			titre:t6
 p146-t438	0	*			action:p111-01
@@ -545,7 +544,7 @@ p146-t438	2	4	32427553
 p146-t438	5	2	36607553		
 p146-t438	5	3	42212165		
 p146-t438	5	4	78819718		
-p150-t221	*	*			budget:budget-general etape:plf exercice:2014 mission:travail-et-emploi programme:p111 unite:euro
+p150-t221	*	*			etape:plf exercice:2014 programme:p111
 p150-t221	*	3			grandeur:ae titre:hors-t2
 p150-t221	*	4			grandeur:ae
 p150-t221	*	6			grandeur:cp titre:hors-t2
@@ -569,7 +568,7 @@ p150-t221	5	3	123443602
 p150-t221	5	4	123443602		
 p150-t221	5	6	70897321		
 p150-t221	5	7	70897321		
-p175-t254	*	*			budget:budget-general etape:plf exercice:2014 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p175-t254	*	*			etape:plf exercice:2014 grandeur:ae programme:p155
 p175-t254	*	2			titre:t2
 p175-t254	*	3			titre:t3
 p175-t254	*	4			titre:t5
@@ -598,7 +597,7 @@ p175-t254	7	3	133082370
 p175-t254	7	4	3142413		
 p175-t254	7	5	300000		
 p175-t254	7	6	776474771		
-p175-t515	*	*			budget:budget-general etape:plf exercice:2014 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p175-t515	*	*			etape:plf exercice:2014 grandeur:cp programme:p155
 p175-t515	*	2			titre:t2
 p175-t515	*	3			titre:t3
 p175-t515	*	4			titre:t5
@@ -627,7 +626,7 @@ p175-t515	7	3	142286283
 p175-t515	7	4	4008903		
 p175-t515	7	5	300000		
 p175-t515	7	6	786545174		
-p176-t255	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:ae maquette:2014 mission:travail-et-emploi programme:p155 unite:euro
+p176-t255	*	*			etape:lfi exercice:2013 grandeur:ae maquette:2014 programme:p155
 p176-t255	*	2			titre:t2
 p176-t255	*	3			titre:t3
 p176-t255	*	4			titre:t5
@@ -656,7 +655,7 @@ p176-t255	7	3	175594865
 p176-t255	7	4	5536995		
 p176-t255	7	5	311000		
 p176-t255	7	6	819958593		
-p176-t515	*	*			budget:budget-general etape:lfi exercice:2013 grandeur:cp maquette:2014 mission:travail-et-emploi programme:p155 unite:euro
+p176-t515	*	*			etape:lfi exercice:2013 grandeur:cp maquette:2014 programme:p155
 p176-t515	*	2			titre:t2
 p176-t515	*	3			titre:t3
 p176-t515	*	4			titre:t5
@@ -685,7 +684,7 @@ p176-t515	7	3	137117533
 p176-t515	7	4	6724327		
 p176-t515	7	5	311000		
 p176-t515	7	6	782668593		
-p178-t221	*	*			budget:budget-general etape:plf exercice:2014 mission:travail-et-emploi programme:p155 unite:euro
+p178-t221	*	*			etape:plf exercice:2014 programme:p155
 p178-t221	*	2			grandeur:ae titre:t2
 p178-t221	*	3			grandeur:ae titre:hors-t2
 p178-t221	*	4			grandeur:ae
@@ -733,9 +732,9 @@ p178-t221	6	4	776474771
 p178-t221	6	5	639949988		
 p178-t221	6	6	146595186		
 p178-t221	6	7	786545174		
-p212-t254	*	*			budget:budget-general etape:plf exercice:2014 grandeur:ae mission:travail-et-emploi programme:p412 titre:t6 unite:euro
+p212-t254	*	*			etape:plf exercice:2014 grandeur:ae programme:p412 titre:t6
 p212-t254	0	2	150000000		action:p412-01
 p212-t254	1	2	150000000		
-p212-t380	*	*			budget:budget-general etape:plf exercice:2014 grandeur:cp mission:travail-et-emploi programme:p412 titre:t6 unite:euro
+p212-t380	*	*			etape:plf exercice:2014 grandeur:cp programme:p412 titre:t6
 p212-t380	0	2	150000000		action:p412-01
 p212-t380	1	2	150000000		

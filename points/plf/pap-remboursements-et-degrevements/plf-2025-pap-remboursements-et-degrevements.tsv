@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p009-t239	*	*			budget:budget-general mission:remboursements-et-degrevements unite:euro
+*	*	*			budget:budget-general mission:remboursements-et-degrevements unite:euro
 p009-t239	*	2			grandeur:ae
 p009-t239	*	5			grandeur:cp
 p009-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p200
@@ -218,7 +218,7 @@ p009-t239	70	2	140480146022
 p009-t239	70	5	140480146022		
 p009-t239	71	2	147140795835		
 p009-t239	71	5	147140795835		
-p020-t224	*	*			budget:budget-general grandeur:ae mission:remboursements-et-degrevements programme:p200 unite:euro
+p020-t224	*	*			grandeur:ae programme:p200
 p020-t224	*	2			titre:t3
 p020-t224	*	3			titre:t6
 p020-t224	0	*			action:p200-11 etape:lfi exercice:2024 maquette:2025
@@ -429,7 +429,7 @@ p020-t224	50	4	136189146022
 p020-t224	51	2	3657999724		
 p020-t224	51	3	139083971120		
 p020-t224	51	4	142741970844		
-p021-t245	*	*			budget:budget-general grandeur:cp mission:remboursements-et-degrevements programme:p200 unite:euro
+p021-t245	*	*			grandeur:cp programme:p200
 p021-t245	*	2			titre:t3
 p021-t245	*	3			titre:t6
 p021-t245	0	*			action:p200-11 etape:lfi exercice:2024 maquette:2025
@@ -640,7 +640,7 @@ p021-t245	50	4	136189146022
 p021-t245	51	2	3657999724		
 p021-t245	51	3	139083971120		
 p021-t245	51	4	142741970844		
-p024-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:remboursements-et-degrevements programme:p200 unite:euro
+p024-t254	*	*			etape:plf exercice:2025 programme:p200
 p024-t254	*	1			grandeur:ae titre:t2
 p024-t254	*	2			grandeur:ae titre:hors-t2
 p024-t254	*	3			grandeur:ae
@@ -842,7 +842,7 @@ p024-t254	27	3	142741970844
 p024-t254	27	4	0		
 p024-t254	27	5	142741970844		
 p024-t254	27	6	142741970844		
-p041-t266	*	*			budget:budget-general grandeur:ae mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t266	*	*			grandeur:ae programme:p201 titre:t6
 p041-t266	0	2	1612000000		action:p201-01 etape:lfi exercice:2024 maquette:2025
 p041-t266	1	2	1421999991		action:p201-01 etape:plf exercice:2025
 p041-t266	2	2	1612000000		action:p201-01 etape:lfi exercice:2024 maquette:2025 sous-action:p201-01-01
@@ -861,7 +861,7 @@ p041-t266	14	2	443000000		action:p201-04 etape:lfi exercice:2024 maquette:2025 s
 p041-t266	15	2	466825000		action:p201-04 etape:plf exercice:2025 sous-action:p201-04-01
 p041-t266	16	2	4291000000		etape:lfi exercice:2024 maquette:2025
 p041-t266	17	2	4398824991		etape:plf exercice:2025
-p041-t550	*	*			budget:budget-general grandeur:cp mission:remboursements-et-degrevements programme:p201 titre:t6 unite:euro
+p041-t550	*	*			grandeur:cp programme:p201 titre:t6
 p041-t550	0	2	1612000000		action:p201-01 etape:lfi exercice:2024 maquette:2025
 p041-t550	1	2	1421999991		action:p201-01 etape:plf exercice:2025
 p041-t550	2	2	1612000000		action:p201-01 etape:lfi exercice:2024 maquette:2025 sous-action:p201-01-01
@@ -880,7 +880,7 @@ p041-t550	14	2	443000000		action:p201-04 etape:lfi exercice:2024 maquette:2025 s
 p041-t550	15	2	466825000		action:p201-04 etape:plf exercice:2025 sous-action:p201-04-01
 p041-t550	16	2	4291000000		etape:lfi exercice:2024 maquette:2025
 p041-t550	17	2	4398824991		etape:plf exercice:2025
-p043-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:remboursements-et-degrevements programme:p201 unite:euro
+p043-t254	*	*			etape:plf exercice:2025 programme:p201
 p043-t254	*	1			grandeur:ae titre:t2
 p043-t254	*	2			grandeur:ae titre:hors-t2
 p043-t254	*	3			grandeur:ae

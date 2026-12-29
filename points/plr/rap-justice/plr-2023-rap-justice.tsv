@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p055-t254	*	*			budget:budget-general exercice:2023 mission:justice programme:p166 unite:euro
+*	*	*			budget:budget-general exercice:2023 mission:justice unite:euro
+p055-t254	*	*			programme:p166
 p055-t254	*	2			grandeur:ae titre:t2
 p055-t254	*	3			grandeur:ae titre:hors-t2
 p055-t254	*	4			grandeur:ae
@@ -106,7 +107,7 @@ p055-t254	17	4	4245122577
 p055-t254	17	5	2715890232		
 p055-t254	17	6	1408758113		
 p055-t254	17	7	4124648345		
-p234-t254	*	*			budget:budget-general exercice:2023 mission:justice programme:p101 unite:euro
+p234-t254	*	*			programme:p101
 p234-t254	*	2			grandeur:ae titre:t2
 p234-t254	*	3			grandeur:ae titre:hors-t2
 p234-t254	*	4			grandeur:ae
@@ -173,7 +174,7 @@ p234-t254	13	4	703878067
 p234-t254	13	5	0		
 p234-t254	13	6	704028574		
 p234-t254	13	7	704028574		
-p275-t254	*	*			budget:budget-general exercice:2023 mission:justice programme:p310 unite:euro
+p275-t254	*	*			programme:p310
 p275-t254	*	2			grandeur:ae titre:t2
 p275-t254	*	3			grandeur:ae titre:hors-t2
 p275-t254	*	4			grandeur:ae

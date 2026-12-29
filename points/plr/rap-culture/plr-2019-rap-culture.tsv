@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t325	*	*			budget:budget-general exercice:2019 mission:culture unite:euro
+*	*	*			budget:budget-general mission:culture unite:euro
+p015-t325	*	*			exercice:2019
 p015-t325	*	1			grandeur:ae
 p015-t325	*	2			grandeur:cp
 p015-t325	17	*			etape:execution
@@ -7,7 +8,6 @@ p015-t325	16	1	3280714918
 p015-t325	16	2	3032453375		
 p015-t325	17	1	3120652160		
 p015-t325	17	2	2947265640		
-p016-t249	*	*			budget:budget-general mission:culture unite:euro
 p016-t249	*	2			exercice:2018 grandeur:ae maquette:2019
 p016-t249	*	3			exercice:2019 grandeur:ae
 p016-t249	*	4			exercice:2018 grandeur:cp maquette:2019
@@ -182,7 +182,7 @@ p016-t249	33	2	0
 p016-t249	33	3	3416477		
 p016-t249	33	4	0		
 p016-t249	33	5	3371764		
-p036-t262	*	*			budget:budget-general exercice:2019 grandeur:ae mission:culture programme:p175 unite:euro
+p036-t262	*	*			exercice:2019 grandeur:ae programme:p175
 p036-t262	*	2			titre:t3
 p036-t262	*	3			titre:t5
 p036-t262	*	4			titre:t6
@@ -274,7 +274,7 @@ p036-t262	16	3	129075812
 p036-t262	16	4	252688920		
 p036-t262	16	5	212905033		
 p036-t262	16	6	1063066942		
-p036-t558	*	*			budget:budget-general exercice:2019 grandeur:cp mission:culture programme:p175 unite:euro
+p036-t558	*	*			exercice:2019 grandeur:cp programme:p175
 p036-t558	*	2			titre:t3
 p036-t558	*	3			titre:t5
 p036-t558	*	4			titre:t6
@@ -366,7 +366,7 @@ p036-t558	16	3	148953267
 p036-t558	16	4	220104812		
 p036-t558	16	5	113286760		
 p036-t558	16	6	946761166		
-p037-t262	*	*			budget:budget-general exercice:2018 grandeur:ae maquette:2019 mission:culture programme:p175 unite:euro
+p037-t262	*	*			exercice:2018 grandeur:ae maquette:2019 programme:p175
 p037-t262	*	2			titre:t3
 p037-t262	*	3			titre:t5
 p037-t262	*	4			titre:t6
@@ -458,7 +458,7 @@ p037-t262	13	3	81635874
 p037-t262	13	4	244130937		
 p037-t262	13	5	119253825		
 p037-t262	13	7	896621402		
-p037-t517	*	*			budget:budget-general exercice:2018 grandeur:cp maquette:2019 mission:culture programme:p175 unite:euro
+p037-t517	*	*			exercice:2018 grandeur:cp maquette:2019 programme:p175
 p037-t517	*	2			titre:t3
 p037-t517	*	3			titre:t5
 p037-t517	*	4			titre:t6
@@ -550,7 +550,7 @@ p037-t517	13	3	115072050
 p037-t517	13	4	216253475		
 p037-t517	13	5	119232178		
 p037-t517	13	7	895107724		
-p045-t264	*	*			budget:budget-general exercice:2019 mission:culture programme:p175 unite:euro
+p045-t264	*	*			exercice:2019 programme:p175
 p045-t264	*	3			grandeur:ae titre:hors-t2
 p045-t264	*	4			grandeur:ae
 p045-t264	*	6			grandeur:cp titre:hors-t2
@@ -625,7 +625,7 @@ p045-t264	15	3	1063066942
 p045-t264	15	4	1063066942		
 p045-t264	15	6	946761166		
 p045-t264	15	7	946761166		
-p178-t262	*	*			budget:budget-general exercice:2019 grandeur:ae mission:culture programme:p131 unite:euro
+p178-t262	*	*			exercice:2019 grandeur:ae programme:p131
 p178-t262	*	2			titre:t3
 p178-t262	*	3			titre:t5
 p178-t262	*	4			titre:t6
@@ -669,7 +669,7 @@ p178-t262	8	3	8458385
 p178-t262	8	4	442505723		
 p178-t262	8	5	41832198		
 p178-t262	8	6	790684326		
-p178-t472	*	*			budget:budget-general exercice:2019 grandeur:cp mission:culture programme:p131 unite:euro
+p178-t472	*	*			exercice:2019 grandeur:cp programme:p131
 p178-t472	*	2			titre:t3
 p178-t472	*	3			titre:t5
 p178-t472	*	4			titre:t6
@@ -713,7 +713,7 @@ p178-t472	8	3	3963667
 p178-t472	8	4	445300549		
 p178-t472	8	5	37022198		
 p178-t472	8	6	779464324		
-p179-t259	*	*			budget:budget-general exercice:2018 grandeur:ae maquette:2019 mission:culture programme:p131 unite:euro
+p179-t259	*	*			exercice:2018 grandeur:ae maquette:2019 programme:p131
 p179-t259	*	2			titre:t3
 p179-t259	*	3			titre:t5
 p179-t259	*	4			titre:t6
@@ -757,7 +757,7 @@ p179-t259	5	3	38743953
 p179-t259	5	4	446680027		
 p179-t259	5	5	73346440		
 p179-t259	5	7	850313075		
-p179-t428	*	*			budget:budget-general exercice:2018 grandeur:cp maquette:2019 mission:culture programme:p131 unite:euro
+p179-t428	*	*			exercice:2018 grandeur:cp maquette:2019 programme:p131
 p179-t428	*	2			titre:t3
 p179-t428	*	3			titre:t5
 p179-t428	*	4			titre:t6
@@ -801,7 +801,7 @@ p179-t428	5	3	5906114
 p179-t428	5	4	440199185		
 p179-t428	5	5	58447440		
 p179-t428	5	7	795783728		
-p184-t264	*	*			budget:budget-general exercice:2019 mission:culture programme:p131 unite:euro
+p184-t264	*	*			exercice:2019 programme:p131
 p184-t264	*	3			grandeur:ae titre:hors-t2
 p184-t264	*	4			grandeur:ae
 p184-t264	*	6			grandeur:cp titre:hors-t2
@@ -836,7 +836,7 @@ p184-t264	7	3	790684326
 p184-t264	7	4	790684326		
 p184-t264	7	6	779464324		
 p184-t264	7	7	779464324		
-p276-t262	*	*			budget:budget-general exercice:2019 grandeur:ae mission:culture programme:p224 unite:euro
+p276-t262	*	*			exercice:2019 grandeur:ae programme:p224
 p276-t262	*	2			titre:t2
 p276-t262	*	3			titre:t3
 p276-t262	*	4			titre:t5
@@ -918,7 +918,7 @@ p276-t262	16	4	43446384
 p276-t262	16	5	286837086		
 p276-t262	16	6	7826266		
 p276-t262	16	7	1266900893		
-p277-t164	*	*			budget:budget-general exercice:2019 grandeur:cp mission:culture programme:p224 unite:euro
+p277-t164	*	*			exercice:2019 grandeur:cp programme:p224
 p277-t164	*	2			titre:t2
 p277-t164	*	3			titre:t3
 p277-t164	*	4			titre:t5
@@ -1000,7 +1000,7 @@ p277-t164	16	4	9629610
 p277-t164	16	5	270021643		
 p277-t164	16	6	15216266		
 p277-t164	16	7	1221040151		
-p278-t259	*	*			budget:budget-general exercice:2018 grandeur:ae maquette:2019 mission:culture programme:p224 unite:euro
+p278-t259	*	*			exercice:2018 grandeur:ae maquette:2019 programme:p224
 p278-t259	*	2			titre:t2
 p278-t259	*	3			titre:t3
 p278-t259	*	4			titre:t5
@@ -1074,7 +1074,7 @@ p278-t259	12	4	18746735
 p278-t259	12	5	239926691		
 p278-t259	12	6	19930953		
 p278-t259	12	8	1225439637		
-p278-t531	*	*			budget:budget-general exercice:2018 grandeur:cp maquette:2019 mission:culture programme:p224 unite:euro
+p278-t531	*	*			exercice:2018 grandeur:cp maquette:2019 programme:p224
 p278-t531	*	2			titre:t2
 p278-t531	*	3			titre:t3
 p278-t531	*	4			titre:t5
@@ -1148,7 +1148,7 @@ p278-t531	12	4	21303945
 p278-t531	12	5	235521015		
 p278-t531	12	6	17730953		
 p278-t531	12	8	1218964769		
-p283-t264	*	*			budget:budget-general exercice:2019 mission:culture programme:p224 unite:euro
+p283-t264	*	*			exercice:2019 programme:p224
 p283-t264	*	2			grandeur:ae titre:t2
 p283-t264	*	3			grandeur:ae titre:hors-t2
 p283-t264	*	4			grandeur:ae

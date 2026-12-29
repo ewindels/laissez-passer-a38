@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p052-t141	*	*			dispositif:maprimerenov-par-geste statut:realisation unite:euro
+*	*	*			statut:realisation
+p052-t141	*	*			dispositif:maprimerenov-par-geste unite:euro
 p052-t141	*	1			avancement:engage exercice:2020 grandeur:montant
 p052-t141	*	2			exercice:2020 grandeur:montant-des-travaux
 p052-t141	*	3			avancement:engage exercice:2021 grandeur:montant
@@ -48,7 +49,7 @@ p052-t141	4	5	2328000000	1000000
 p052-t141	4	6	6963000000	1000000	
 p052-t141	4	7	1173000000	1000000	
 p052-t141	4	8	3619000000	1000000	
-p066-t363	*	*			avancement:engage statut:realisation
+p066-t363	*	*			avancement:engage
 p066-t363	*	1			exercice:2022 grandeur:dossiers unite:nombre
 p066-t363	*	2			exercice:2023 grandeur:dossiers mois:janvier-a-juin unite:nombre
 p066-t363	*	3			exercice:2022 grandeur:montant unite:euro

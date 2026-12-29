@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t250	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
 p014-t250	*	2			grandeur:ae
 p014-t250	*	5			grandeur:cp
 p014-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p105
@@ -122,7 +122,7 @@ p014-t250	38	2	3055713556
 p014-t250	38	5	3058628529		
 p014-t250	39	2	3220167697		
 p014-t250	39	5	3218125876		
-p040-t263	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p040-t263	*	*			grandeur:ae programme:p105
 p040-t263	*	2			titre:t2
 p040-t263	*	3			titre:t3
 p040-t263	*	4			titre:t5
@@ -211,7 +211,7 @@ p040-t263	13	3	341706109
 p040-t263	13	4	101728853		
 p040-t263	13	5	866622880		
 p040-t263	13	6	2084769415		
-p040-t505	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p040-t505	*	*			grandeur:cp programme:p105
 p040-t505	*	2			titre:t2
 p040-t505	*	3			titre:t3
 p040-t505	*	4			titre:t5
@@ -300,7 +300,7 @@ p040-t505	13	3	348991654
 p040-t505	13	4	92631487		
 p040-t505	13	5	866622880		
 p040-t505	13	6	2082957594		
-p043-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p043-t258	*	*			etape:plf exercice:2023 programme:p105
 p043-t258	*	1			grandeur:ae titre:t2
 p043-t258	*	2			grandeur:ae titre:hors-t2
 p043-t258	*	3			grandeur:ae
@@ -355,7 +355,7 @@ p043-t258	6	3	2084769415
 p043-t258	6	4	774711573		
 p043-t258	6	5	1308246021		
 p043-t258	6	6	2082957594		
-p110-t263	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p110-t263	*	*			grandeur:ae programme:p185
 p110-t263	*	2			titre:t2
 p110-t263	*	3			titre:t3
 p110-t263	*	4			titre:t6
@@ -439,7 +439,7 @@ p110-t263	15	2	72584671
 p110-t263	15	3	524247532		
 p110-t263	15	4	146930247		
 p110-t263	15	5	743762450		
-p110-t527	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p110-t527	*	*			grandeur:cp programme:p185
 p110-t527	*	2			titre:t2
 p110-t527	*	3			titre:t3
 p110-t527	*	4			titre:t6
@@ -523,7 +523,7 @@ p110-t527	15	2	72584671
 p110-t527	15	3	524247532		
 p110-t527	15	4	146930247		
 p110-t527	15	5	743762450		
-p113-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p113-t258	*	*			etape:plf exercice:2023 programme:p185
 p113-t258	*	1			grandeur:ae titre:t2
 p113-t258	*	2			grandeur:ae titre:hors-t2
 p113-t258	*	3			grandeur:ae
@@ -585,7 +585,7 @@ p113-t258	7	3	743762450
 p113-t258	7	4	72584671		
 p113-t258	7	5	671177779		
 p113-t258	7	6	743762450		
-p174-t263	*	*			budget:budget-general grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p174-t263	*	*			grandeur:ae programme:p151
 p174-t263	*	2			titre:t2
 p174-t263	*	3			titre:t3
 p174-t263	*	4			titre:t6
@@ -629,7 +629,7 @@ p174-t263	7	2	250332832
 p174-t263	7	3	13503000		
 p174-t263	7	4	127800000		
 p174-t263	7	5	391635832		
-p174-t441	*	*			budget:budget-general grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p174-t441	*	*			grandeur:cp programme:p151
 p174-t441	*	2			titre:t2
 p174-t441	*	3			titre:t3
 p174-t441	*	4			titre:t6
@@ -673,7 +673,7 @@ p174-t441	7	2	250332832
 p174-t441	7	3	13273000		
 p174-t441	7	4	127800000		
 p174-t441	7	5	391405832		
-p176-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p176-t258	*	*			etape:plf exercice:2023 programme:p151
 p176-t258	*	1			grandeur:ae titre:t2
 p176-t258	*	2			grandeur:ae titre:hors-t2
 p176-t258	*	3			grandeur:ae

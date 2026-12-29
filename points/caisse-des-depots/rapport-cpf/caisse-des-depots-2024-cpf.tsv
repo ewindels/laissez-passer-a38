@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t260	*	*			dispositif:compte-personnel-de-formation exercice:2024 statut:realisation
+*	*	*			dispositif:compte-personnel-de-formation statut:realisation
+p015-t260	*	*			exercice:2024
 p015-t260	*	2			situation:inscrits-a-france-travail
 p015-t260	*	3			situation:non-inscrits-a-france-travail
 p015-t260	0	*			grandeur:entrees-en-formation unite:nombre
@@ -50,7 +51,7 @@ p015-t260	13	3	44.2
 p015-t260	14	1	1.4		
 p015-t260	14	2	1.7		
 p015-t260	14	3	1.3		
-p015-t699	*	*			calcul:moyenne dispositif:compte-personnel-de-formation statut:realisation
+p015-t699	*	*			calcul:moyenne
 p015-t699	*	1			exercice:2023 grandeur:montant unite:euro
 p015-t699	*	2			exercice:2023 grandeur:duree unite:heure
 p015-t699	*	3			exercice:2024 grandeur:montant unite:euro

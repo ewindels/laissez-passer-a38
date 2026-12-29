@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t198	*	*			unite:euro
+*	*	*			unite:euro
 p014-t198	*	1			etape:execution exercice:2009
 p014-t198	*	2			etape:lfi exercice:2010
 p014-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -135,7 +135,7 @@ p014-t198	25	2	3122000000	1000000
 p014-t198	25	8	3226000000	1000000	
 p014-t198	26	2	166186000000	1000000	
 p014-t198	26	8	201053000000	1000000	
-p017-t198	*	*			ligne-recette:1101 unite:euro
+p017-t198	*	*			ligne-recette:1101
 p017-t198	*	1			etape:execution exercice:2009
 p017-t198	*	2			etape:lfi exercice:2010
 p017-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -148,7 +148,6 @@ p017-t198	1	1	55057000000	1000
 p017-t198	1	2	54677000000	1000	
 p017-t198	1	3	55485000000	1000	
 p017-t198	1	8	59539000000	1000	
-p025-t198	*	*			unite:euro
 p025-t198	*	1			etape:execution exercice:2009
 p025-t198	*	2			etape:lfi exercice:2010
 p025-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -163,7 +162,7 @@ p025-t198	1	1	6742000000	1000
 p025-t198	1	2	8422000000	1000	
 p025-t198	1	3	7863040000	1000	
 p025-t198	1	8	6032230000	1000	
-p027-t198	*	*			ligne-recette:1301 unite:euro
+p027-t198	*	*			ligne-recette:1301
 p027-t198	*	1			etape:execution exercice:2009
 p027-t198	*	2			etape:lfi exercice:2010
 p027-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -176,7 +175,6 @@ p027-t198	1	1	49476195000	1000
 p027-t198	1	2	50400000000	1000	
 p027-t198	1	3	52140000000	1000	
 p027-t198	1	8	56654218000	1000	
-p034-t198	*	*			unite:euro
 p034-t198	*	1			etape:execution exercice:2009
 p034-t198	*	2			etape:lfi exercice:2010
 p034-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -281,7 +279,6 @@ p034-t198	19	1	246512000	1000
 p034-t198	19	2	388000000	1000	
 p034-t198	19	3	322000000	1000	
 p034-t198	19	8	767000000	1000	
-p040-t198	*	*			unite:euro
 p040-t198	*	1			etape:execution exercice:2009
 p040-t198	*	2			etape:lfi exercice:2010
 p040-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -296,7 +293,7 @@ p040-t198	1	1	14902419000	1000
 p040-t198	1	2	14498143000	1000	
 p040-t198	1	3	14212030000	1000	
 p040-t198	1	8	14154845000	1000	
-p042-t198	*	*			ligne-recette:1601 unite:euro
+p042-t198	*	*			ligne-recette:1601
 p042-t198	*	1			etape:execution exercice:2009
 p042-t198	*	2			etape:lfi exercice:2010
 p042-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
@@ -309,7 +306,6 @@ p042-t198	1	1	168113621000	1000
 p042-t198	1	2	170990051000	1000	
 p042-t198	1	3	170457000000	1000	
 p042-t198	1	8	175056216000	1000	
-p045-t212	*	*			unite:euro
 p045-t212	*	1			etape:execution exercice:2009
 p045-t212	*	2			etape:lfi exercice:2010
 p045-t212	*	3			edition:2011 exercice:2010 publication:plf statut:prevision

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t249	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
+*	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
 p014-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p014-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p014-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -53,12 +53,11 @@ p014-t249	9	1	623087989
 p014-t249	9	2	698217328		
 p014-t249	9	4	604289591		
 p014-t249	9	5	675192674		
-p015-t249	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
 p015-t249	8	1	623087989		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	8	2	698217328		etape:plf exercice:2022 grandeur:ae
 p015-t249	8	4	604289591		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	8	5	675192674		etape:plf exercice:2022 grandeur:cp
-p029-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p029-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p180
 p029-t262	*	1			titre:t3
 p029-t262	*	2			titre:t6
 p029-t262	0	*			action:p180-01
@@ -84,7 +83,7 @@ p029-t262	4	3	1666500
 p029-t262	5	1	21782374		
 p029-t262	5	2	328976989		
 p029-t262	5	3	350759363		
-p029-t430	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p029-t430	*	*			etape:plf exercice:2022 grandeur:cp programme:p180
 p029-t430	*	1			titre:t3
 p029-t430	*	2			titre:t6
 p029-t430	0	*			action:p180-01
@@ -110,7 +109,7 @@ p029-t430	4	3	1666500
 p029-t430	5	1	21782374		
 p029-t430	5	2	328976989		
 p029-t430	5	3	350759363		
-p030-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p180
 p030-t263	*	1			titre:t3
 p030-t263	*	2			titre:t6
 p030-t263	0	*			action:p180-01
@@ -136,7 +135,7 @@ p030-t263	4	3	1666500
 p030-t263	5	1	21782374		
 p030-t263	5	2	265576989		
 p030-t263	5	3	287359363		
-p030-t430	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p030-t430	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p180
 p030-t430	*	1			titre:t3
 p030-t430	*	2			titre:t6
 p030-t430	0	*			action:p180-01
@@ -162,7 +161,7 @@ p030-t430	4	3	1666500
 p030-t430	5	1	21782374		
 p030-t430	5	2	265576989		
 p030-t430	5	3	287359363		
-p034-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p034-t286	*	*			etape:plf exercice:2022 programme:p180
 p034-t286	*	1			grandeur:ae titre:t2
 p034-t286	*	2			grandeur:ae titre:hors-t2
 p034-t286	*	3			grandeur:ae
@@ -210,7 +209,7 @@ p034-t286	5	3	350759363
 p034-t286	5	4	0		
 p034-t286	5	5	350759363		
 p034-t286	5	6	350759363		
-p062-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p062-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p334
 p062-t262	*	1			titre:t3
 p062-t262	*	2			titre:t5
 p062-t262	*	3			titre:t6
@@ -232,7 +231,7 @@ p062-t262	2	2	0
 p062-t262	2	3	20109375		
 p062-t262	2	4	63665595		
 p062-t262	2	5	347457965		
-p062-t392	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p062-t392	*	*			etape:plf exercice:2022 grandeur:cp programme:p334
 p062-t392	*	1			titre:t3
 p062-t392	*	2			titre:t5
 p062-t392	*	3			titre:t6
@@ -254,7 +253,7 @@ p062-t392	2	2	0
 p062-t392	2	3	20109375		
 p062-t392	2	4	40640941		
 p062-t392	2	5	324433311		
-p063-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p334
 p063-t263	*	1			titre:t3
 p063-t263	*	2			titre:t5
 p063-t263	*	3			titre:t6
@@ -276,7 +275,7 @@ p063-t263	2	2	0
 p063-t263	2	3	31270084		
 p063-t263	2	4	58135595		
 p063-t263	2	5	335728626		
-p063-t393	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p063-t393	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p334
 p063-t393	*	1			titre:t3
 p063-t393	*	2			titre:t5
 p063-t393	*	3			titre:t6
@@ -298,7 +297,7 @@ p063-t393	2	2	8023500
 p063-t393	2	3	31270084		
 p063-t393	2	4	31313697		
 p063-t393	2	5	316930228		
-p067-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p067-t286	*	*			etape:plf exercice:2022 programme:p334
 p067-t286	*	1			grandeur:ae titre:t2
 p067-t286	*	2			grandeur:ae titre:hors-t2
 p067-t286	*	3			grandeur:ae

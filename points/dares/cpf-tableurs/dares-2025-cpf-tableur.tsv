@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p002-t020	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:entrees-en-formation publication:rapport statut:realisation
+*	*	*			edition:2025 publication:rapport statut:realisation
+p002-t020	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p002-t020	0	1	942735		exercice:2020 unite:nombre
 p002-t020	0	2	1980810		exercice:2021 unite:nombre
 p002-t020	0	3	1846520		exercice:2022 unite:nombre
@@ -12,7 +13,7 @@ p002-t020	0	9	-28		calcul:evolution-annuelle exercice:2023 unite:pourcentage
 p002-t020	0	10	4		calcul:evolution-annuelle exercice:2024 unite:pourcentage
 p002-t020	0	11	-11		calcul:evolution-annuelle exercice:2025 unite:pourcentage
 p002-t020	0	12	-8		calcul:evolution periode:2023-2025 unite:pourcentage
-p003-t003	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:entrees-en-formation publication:rapport statut:realisation
+p003-t003	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p003-t003	*	1			exercice:2023 unite:nombre
 p003-t003	*	2			exercice:2024 unite:nombre
 p003-t003	*	3			exercice:2025 unite:nombre
@@ -51,7 +52,7 @@ p003-t003	2	6	100
 p003-t003	2	7	4		
 p003-t003	2	8	-11		
 p003-t003	2	9	-8		
-p004-t003	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:entrees-en-formation publication:rapport statut:realisation
+p004-t003	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p004-t003	*	1			exercice:2023 unite:nombre
 p004-t003	*	2			exercice:2024 unite:nombre
 p004-t003	*	3			exercice:2025 unite:nombre
@@ -290,7 +291,7 @@ p004-t003	20	7	4
 p004-t003	20	8	-11		
 p004-t003	20	9	-8		
 p004-t003	20	10	-11.5		
-p005-t002	*	*			calcul:part dispositif:compte-personnel-de-formation edition:2025 exercice:2025 grandeur:entrees-en-formation publication:rapport statut:realisation unite:pourcentage
+p005-t002	*	*			calcul:part dispositif:compte-personnel-de-formation exercice:2025 grandeur:entrees-en-formation unite:pourcentage
 p005-t002	*	1			repartition:sexe sexe:femmes
 p005-t002	*	2			repartition:sexe sexe:hommes
 p005-t002	*	3			age:moins-de-30 repartition:age
@@ -821,7 +822,7 @@ p005-t002	17	24	28
 p005-t002	17	25	70		
 p005-t002	17	26	2		
 p005-t002	17	27	100		
-p006-t003	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:entrees-en-formation publication:rapport statut:realisation unite:pourcentage
+p006-t003	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:pourcentage
 p006-t003	*	1			calcul:part exercice:2020 repartition:categorie-de-formation
 p006-t003	*	2			calcul:part exercice:2021 repartition:categorie-de-formation
 p006-t003	*	3			calcul:part exercice:2022 repartition:categorie-de-formation
@@ -881,7 +882,7 @@ p006-t003	3	8	0
 p006-t003	3	9	34		
 p006-t003	3	10	-13		
 p006-t003	3	11	59		
-p007-t022	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:entrees-en-formation publication:rapport statut:realisation
+p007-t022	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p007-t022	*	1			exercice:2020 unite:nombre
 p007-t022	*	2			exercice:2021 unite:nombre
 p007-t022	*	3			exercice:2022 unite:nombre
@@ -950,7 +951,7 @@ p007-t022	3	10	100
 p007-t022	3	11	100		
 p007-t022	3	12	100		
 p007-t022	3	13	-11		
-p008-t002	*	*			dispositif:compte-personnel-de-formation edition:2025 exercice:2025 grandeur:entrees-en-formation publication:rapport statut:realisation
+p008-t002	*	*			dispositif:compte-personnel-de-formation exercice:2025 grandeur:entrees-en-formation
 p008-t002	*	1			modalite-pedagogique:presentiel unite:nombre
 p008-t002	*	2			modalite-pedagogique:mixte unite:nombre
 p008-t002	*	3			modalite-pedagogique:a-distance unite:nombre
@@ -1120,7 +1121,7 @@ p008-t002	17	5	42
 p008-t002	17	6	28		
 p008-t002	17	7	30		
 p008-t002	17	8	100		
-p009-t002	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:beneficiaires publication:rapport statut:realisation
+p009-t002	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
 p009-t002	*	1			exercice:2023 unite:personne
 p009-t002	*	2			exercice:2024 unite:personne
 p009-t002	*	3			exercice:2025 unite:personne
@@ -1189,7 +1190,7 @@ p009-t002	5	6	100
 p009-t002	5	7	6		
 p009-t002	5	8	-10		
 p009-t002	5	9	-4		
-p009-t014	*	*			dispositif:compte-personnel-de-formation edition:2025 exercice:2025 grandeur:beneficiaires publication:rapport statut:realisation
+p009-t014	*	*			dispositif:compte-personnel-de-formation exercice:2025 grandeur:beneficiaires
 p009-t014	*	1			unite:personne
 p009-t014	*	2			calcul:part unite:pourcentage
 p009-t014	1	*			situation:sans-formation-anterieure
@@ -1212,7 +1213,7 @@ p009-t014	5	1	105392
 p009-t014	5	2	9		
 p009-t014	6	1	58976		
 p009-t014	6	2	5		
-p010-t005	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:beneficiaires publication:rapport statut:realisation
+p010-t005	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
 p010-t005	*	1			exercice:2023 unite:personne
 p010-t005	*	2			exercice:2024 unite:personne
 p010-t005	*	3			exercice:2025 unite:personne
@@ -1441,7 +1442,7 @@ p010-t005	26	6	100
 p010-t005	26	7	6		
 p010-t005	26	8	-10		
 p010-t005	26	9	-4		
-p011-t002	*	*			calcul:part edition:2025 publication:rapport statut:realisation unite:pourcentage
+p011-t002	*	*			calcul:part unite:pourcentage
 p011-t002	*	1			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
 p011-t002	*	2			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
 p011-t002	*	3			dispositif:compte-personnel-de-formation exercice:2025 grandeur:beneficiaires
@@ -1581,7 +1582,7 @@ p011-t002	22	3	2
 p011-t002	22	4	2		
 p011-t002	22	5	3		
 p011-t002	22	6	2		
-p012-t002	*	*			edition:2025 publication:rapport statut:realisation unite:pourcentage
+p012-t002	*	*			unite:pourcentage
 p012-t002	*	1			exercice:2023 situation:inscrits-a-france-travail
 p012-t002	*	2			exercice:2023 situation:non-inscrits-a-france-travail
 p012-t002	*	3			exercice:2023

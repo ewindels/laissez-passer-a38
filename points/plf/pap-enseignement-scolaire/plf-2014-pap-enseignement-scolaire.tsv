@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p030-t160	*	*			edition:2014 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+*	*	*			mission:enseignement-scolaire programme:p140 publication:plf unite:pourcentage
+p030-t160	*	*			edition:2014 point-de-vue:citoyen
 p030-t160	*	2			exercice:2011 statut:realisation
 p030-t160	*	6			exercice:2014 statut:prevision
 p030-t160	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-total
@@ -8,7 +9,6 @@ p030-t160	0	2	77.4
 p030-t160	0	6	81.5		
 p030-t160	4	2	77.8		
 p030-t160	4	6	82		
-p031-t289	*	*			mission:enseignement-scolaire programme:p140 publication:plf unite:pourcentage
 p031-t289	*	2			edition:2014 exercice:2011 statut:realisation
 p031-t289	*	4			edition:2013 exercice:2013 statut:prevision
 p031-t289	*	5			edition:2014 exercice:2013 statut:prevision

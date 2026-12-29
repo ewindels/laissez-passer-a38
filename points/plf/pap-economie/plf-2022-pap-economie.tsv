@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t249	*	*			budget:budget-general mission:economie unite:euro
+*	*	*			budget:budget-general mission:economie unite:euro
 p015-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p015-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -128,12 +128,11 @@ p015-t249	24	1	2076212455
 p015-t249	24	2	3246089425		
 p015-t249	24	4	2689645138		
 p015-t249	24	5	3854309254		
-p017-t249	*	*			budget:budget-general mission:economie unite:euro
 p017-t249	22	1	2076212455		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p017-t249	22	2	3246089425		etape:plf exercice:2022 grandeur:ae
 p017-t249	22	4	2689645138		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p017-t249	22	5	3854309254		etape:plf exercice:2022 grandeur:cp
-p029-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:economie programme:p134 unite:euro
+p029-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p134
 p029-t262	*	1			titre:t2
 p029-t262	*	2			titre:t3
 p029-t262	*	3			titre:t5
@@ -201,7 +200,7 @@ p029-t262	8	3	630000
 p029-t262	8	4	1030469171		
 p029-t262	8	5	3710000		
 p029-t262	8	6	1626717099		
-p030-t136	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:economie programme:p134 unite:euro
+p030-t136	*	*			etape:plf exercice:2022 grandeur:cp programme:p134
 p030-t136	*	1			titre:t2
 p030-t136	*	2			titre:t3
 p030-t136	*	3			titre:t5
@@ -269,7 +268,7 @@ p030-t136	8	3	580000
 p030-t136	8	4	1031969171		
 p030-t136	8	5	3710000		
 p030-t136	8	6	1631448370		
-p031-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:economie programme:p134 unite:euro
+p031-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p134
 p031-t263	*	1			titre:t2
 p031-t263	*	2			titre:t3
 p031-t263	*	3			titre:t5
@@ -330,7 +329,7 @@ p031-t263	7	3	350000
 p031-t263	7	4	632255254		
 p031-t263	7	5	3912000		
 p031-t263	7	6	1234410217		
-p031-t549	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:economie programme:p134 unite:euro
+p031-t549	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p134
 p031-t549	*	1			titre:t2
 p031-t549	*	2			titre:t3
 p031-t549	*	3			titre:t5
@@ -391,7 +390,7 @@ p031-t549	7	3	280000
 p031-t549	7	4	636755254		
 p031-t549	7	5	3912000		
 p031-t549	7	6	1242741822		
-p043-t268	*	*			budget:budget-general etape:plf exercice:2022 mission:economie programme:p134 unite:euro
+p043-t268	*	*			etape:plf exercice:2022 programme:p134
 p043-t268	*	1			grandeur:ae titre:t2
 p043-t268	*	2			grandeur:ae titre:hors-t2
 p043-t268	*	3			grandeur:ae
@@ -460,21 +459,21 @@ p043-t268	8	3	1626717099
 p043-t268	8	4	386253978		
 p043-t268	8	5	1245194392		
 p043-t268	8	6	1631448370		
-p084-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p084-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p343 titre:t6
 p084-t262	0	1	0		action:p343-01
 p084-t262	1	1	22000000		action:p343-02
 p084-t262	2	1	22000000		
-p084-t397	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p084-t397	*	*			etape:plf exercice:2022 grandeur:cp programme:p343 titre:t6
 p084-t397	0	1	600000000		action:p343-01
 p084-t397	1	1	22000000		action:p343-02
 p084-t397	2	1	622000000		
-p085-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:economie programme:p343 titre:t6 unite:euro
+p085-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p343 titre:t6
 p085-t263	0	1	250000		action:p343-01
 p085-t263	1	1	250000		
-p085-t376	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:economie programme:p343 titre:t6 unite:euro
+p085-t376	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p343 titre:t6
 p085-t376	0	1	609334823		action:p343-01
 p085-t376	1	1	609334823		
-p088-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:economie programme:p343 unite:euro
+p088-t286	*	*			etape:plf exercice:2022 programme:p343
 p088-t286	*	1			grandeur:ae titre:t2
 p088-t286	*	2			grandeur:ae titre:hors-t2
 p088-t286	*	3			grandeur:ae
@@ -501,7 +500,7 @@ p088-t286	2	3	22000000
 p088-t286	2	4	0		
 p088-t286	2	5	622000000		
 p088-t286	2	6	622000000		
-p101-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:economie programme:p220 unite:euro
+p101-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p220
 p101-t262	*	1			titre:t2
 p101-t262	*	2			titre:t3
 p101-t262	*	3			titre:t5
@@ -535,7 +534,7 @@ p101-t262	4	2	40787181
 p101-t262	4	3	0		
 p101-t262	4	4	23243781		
 p101-t262	4	5	432644764		
-p101-t432	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:economie programme:p220 unite:euro
+p101-t432	*	*			etape:plf exercice:2022 grandeur:cp programme:p220
 p101-t432	*	1			titre:t2
 p101-t432	*	2			titre:t3
 p101-t432	*	3			titre:t5
@@ -569,7 +568,7 @@ p101-t432	4	2	43657175
 p101-t432	4	3	0		
 p101-t432	4	4	23243781		
 p101-t432	4	5	435514758		
-p102-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:economie programme:p220 unite:euro
+p102-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p220
 p102-t263	*	1			titre:t2
 p102-t263	*	2			titre:t3
 p102-t263	*	3			titre:t5
@@ -603,7 +602,7 @@ p102-t263	4	2	45782036
 p102-t263	4	3	4528021		
 p102-t263	4	4	5258781		
 p102-t263	4	5	424559210		
-p102-t433	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:economie programme:p220 unite:euro
+p102-t433	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p220
 p102-t433	*	1			titre:t2
 p102-t433	*	2			titre:t3
 p102-t433	*	3			titre:t5
@@ -637,7 +636,7 @@ p102-t433	4	2	41205555
 p102-t433	4	3	4502193		
 p102-t433	4	4	5258781		
 p102-t433	4	5	419956901		
-p104-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:economie programme:p220 unite:euro
+p104-t286	*	*			etape:plf exercice:2022 programme:p220
 p104-t286	*	1			grandeur:ae titre:t2
 p104-t286	*	2			grandeur:ae titre:hors-t2
 p104-t286	*	3			grandeur:ae
@@ -678,7 +677,7 @@ p104-t286	4	3	432644764
 p104-t286	4	4	368613802		
 p104-t286	4	5	66900956		
 p104-t286	4	6	435514758		
-p128-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:economie programme:p305 unite:euro
+p128-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p305
 p128-t262	*	1			titre:t2
 p128-t262	*	2			titre:t3
 p128-t262	*	3			titre:t6
@@ -701,7 +700,7 @@ p128-t262	3	1	129725382
 p128-t262	3	2	266900000		
 p128-t262	3	3	20102180		
 p128-t262	3	4	416727562		
-p128-t419	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:economie programme:p305 unite:euro
+p128-t419	*	*			etape:plf exercice:2022 grandeur:cp programme:p305
 p128-t419	*	1			titre:t2
 p128-t419	*	2			titre:t3
 p128-t419	*	3			titre:t6
@@ -724,7 +723,7 @@ p128-t419	3	1	129725382
 p128-t419	3	2	266900000		
 p128-t419	3	3	20720744		
 p128-t419	3	4	417346126		
-p129-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:economie programme:p305 unite:euro
+p129-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p305
 p129-t263	*	1			titre:t2
 p129-t263	*	2			titre:t3
 p129-t263	*	3			titre:t6
@@ -747,7 +746,7 @@ p129-t263	3	1	127599806
 p129-t263	3	2	265081042		
 p129-t263	3	3	24312180		
 p129-t263	3	4	416993028		
-p129-t419	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:economie programme:p305 unite:euro
+p129-t419	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p305
 p129-t419	*	1			titre:t2
 p129-t419	*	2			titre:t3
 p129-t419	*	3			titre:t6
@@ -770,7 +769,7 @@ p129-t419	3	1	127599806
 p129-t419	3	2	265081042		
 p129-t419	3	3	24930744		
 p129-t419	3	4	417611592		
-p132-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:economie programme:p305 unite:euro
+p132-t286	*	*			etape:plf exercice:2022 programme:p305
 p132-t286	*	1			grandeur:ae titre:t2
 p132-t286	*	2			grandeur:ae titre:hors-t2
 p132-t286	*	3			grandeur:ae
@@ -804,13 +803,13 @@ p132-t286	3	3	416727562
 p132-t286	3	4	129725382		
 p132-t286	3	5	287620744		
 p132-t286	3	6	417346126		
-p153-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:economie programme:p367 titre:t3 unite:euro
+p153-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p367 titre:t3
 p153-t262	0	1	748000000		action:p367-01
 p153-t262	1	1	748000000		
-p153-t384	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:economie programme:p367 titre:t3 unite:euro
+p153-t384	*	*			etape:plf exercice:2022 grandeur:cp programme:p367 titre:t3
 p153-t384	0	1	748000000		action:p367-01
 p153-t384	1	1	748000000		
-p156-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:economie programme:p367 unite:euro
+p156-t286	*	*			etape:plf exercice:2022 programme:p367
 p156-t286	*	1			grandeur:ae titre:t2
 p156-t286	*	2			grandeur:ae titre:hors-t2
 p156-t286	*	3			grandeur:ae

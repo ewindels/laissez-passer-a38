@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t243	*	*			budget:budget-general mission:investissements-d-avenir unite:euro
+*	*	*			budget:budget-general mission:investissements-d-avenir unite:euro
 p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -105,19 +105,18 @@ p011-t243	22	5	0
 p011-t243	23	1	0		
 p011-t243	23	4	0		
 p011-t243	23	5	0		
-p012-t243	*	*			budget:budget-general mission:investissements-d-avenir unite:euro
 p012-t243	11	1	0		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	11	2	0		etape:plf exercice:2019 grandeur:ae
 p012-t243	11	4	1079500000		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	11	5	1049500000		etape:plf exercice:2019 grandeur:cp
-p019-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:investissements-d-avenir programme:p421 unite:euro
+p019-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p421
 p019-t255	*	2			titre:t6
 p019-t255	0	*			action:p421-01
 p019-t255	0	2	0		
 p019-t255	0	3	0		
 p019-t255	7	2	0		
 p019-t255	7	3	0		
-p019-t475	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:investissements-d-avenir programme:p421 unite:euro
+p019-t475	*	*			etape:plf exercice:2019 grandeur:cp programme:p421
 p019-t475	*	1			titre:t3
 p019-t475	*	2			titre:t6
 p019-t475	0	*			action:p421-01
@@ -144,7 +143,7 @@ p019-t475	6	3	20000000
 p019-t475	7	1	50000000		
 p019-t475	7	2	162500000		
 p019-t475	7	3	212500000		
-p020-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:investissements-d-avenir programme:p421 unite:euro
+p020-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p421
 p020-t255	*	1			titre:t3
 p020-t255	*	2			titre:t6
 p020-t255	0	*			action:p421-01
@@ -171,7 +170,7 @@ p020-t255	6	3	0
 p020-t255	7	1	0		
 p020-t255	7	2	0		
 p020-t255	7	3	0		
-p020-t474	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:investissements-d-avenir programme:p421 unite:euro
+p020-t474	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p421
 p020-t474	*	1			titre:t3
 p020-t474	*	2			titre:t6
 p020-t474	0	*			action:p421-01
@@ -195,7 +194,7 @@ p020-t474	6	3	30000000
 p020-t474	7	1	50000000		
 p020-t474	7	2	92500000		
 p020-t474	7	3	142500000		
-p022-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:investissements-d-avenir programme:p421 unite:euro
+p022-t224	*	*			etape:plf exercice:2019 programme:p421
 p022-t224	*	2			grandeur:ae titre:hors-t2
 p022-t224	*	3			grandeur:ae
 p022-t224	*	5			grandeur:cp titre:hors-t2
@@ -227,14 +226,14 @@ p022-t224	7	2	0
 p022-t224	7	3	0		
 p022-t224	7	5	212500000		
 p022-t224	7	6	212500000		
-p038-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:investissements-d-avenir programme:p422 unite:euro
+p038-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p422
 p038-t255	*	2			titre:t6
 p038-t255	0	*			action:p422-01
 p038-t255	0	2	0		
 p038-t255	0	4	0		
 p038-t255	5	2	0		
 p038-t255	5	4	0		
-p038-t466	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:investissements-d-avenir programme:p422 unite:euro
+p038-t466	*	*			etape:plf exercice:2019 grandeur:cp programme:p422
 p038-t466	*	1			titre:t3
 p038-t466	*	2			titre:t6
 p038-t466	*	3			titre:t7
@@ -260,7 +259,7 @@ p038-t466	5	1	100000000
 p038-t466	5	2	309000000		
 p038-t466	5	3	24000000		
 p038-t466	5	4	433000000		
-p039-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:investissements-d-avenir programme:p422 unite:euro
+p039-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p422
 p039-t255	*	1			titre:t3
 p039-t255	*	2			titre:t6
 p039-t255	*	3			titre:t7
@@ -287,7 +286,7 @@ p039-t255	5	1	0
 p039-t255	5	2	0		
 p039-t255	5	3	0		
 p039-t255	5	4	0		
-p039-t466	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:investissements-d-avenir programme:p422 unite:euro
+p039-t466	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p422
 p039-t466	*	1			titre:t3
 p039-t466	*	2			titre:t6
 p039-t466	*	3			titre:t7
@@ -314,7 +313,7 @@ p039-t466	5	1	150000000
 p039-t466	5	2	77000000		
 p039-t466	5	3	0		
 p039-t466	5	4	227000000		
-p041-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:investissements-d-avenir programme:p422 unite:euro
+p041-t224	*	*			etape:plf exercice:2019 programme:p422
 p041-t224	*	2			grandeur:ae titre:hors-t2
 p041-t224	*	3			grandeur:ae
 p041-t224	*	5			grandeur:cp titre:hors-t2
@@ -340,7 +339,7 @@ p041-t224	5	2	0
 p041-t224	5	3	0		
 p041-t224	5	5	433000000		
 p041-t224	5	6	433000000		
-p056-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:investissements-d-avenir programme:p423 unite:euro
+p056-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p423
 p056-t255	*	2			titre:t6
 p056-t255	*	3			titre:t7
 p056-t255	0	*			action:p423-01
@@ -350,7 +349,7 @@ p056-t255	0	4	0
 p056-t255	9	2	0		
 p056-t255	9	3	0		
 p056-t255	9	4	0		
-p056-t508	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:investissements-d-avenir programme:p423 unite:euro
+p056-t508	*	*			etape:plf exercice:2019 grandeur:cp programme:p423
 p056-t508	*	1			titre:t3
 p056-t508	*	2			titre:t6
 p056-t508	*	3			titre:t7
@@ -390,7 +389,7 @@ p056-t508	9	1	200000000
 p056-t508	9	2	123000000		
 p056-t508	9	3	81000000		
 p056-t508	9	4	404000000		
-p057-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:investissements-d-avenir programme:p423 unite:euro
+p057-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p423
 p057-t255	*	1			titre:t3
 p057-t255	*	2			titre:t6
 p057-t255	*	3			titre:t7
@@ -430,7 +429,7 @@ p057-t255	9	1	0
 p057-t255	9	2	0		
 p057-t255	9	3	0		
 p057-t255	9	4	0		
-p057-t508	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:investissements-d-avenir programme:p423 unite:euro
+p057-t508	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p423
 p057-t508	*	1			titre:t3
 p057-t508	*	2			titre:t6
 p057-t508	*	3			titre:t7
@@ -470,7 +469,7 @@ p057-t508	9	1	550000000
 p057-t508	9	2	110000000		
 p057-t508	9	3	50000000		
 p057-t508	9	4	710000000		
-p059-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:investissements-d-avenir programme:p423 unite:euro
+p059-t224	*	*			etape:plf exercice:2019 programme:p423
 p059-t224	*	2			grandeur:ae titre:hors-t2
 p059-t224	*	3			grandeur:ae
 p059-t224	*	5			grandeur:cp titre:hors-t2

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t242	*	*			budget:budget-general mission:plan-de-relance-de-l-economie unite:euro
+*	*	*			budget:budget-general mission:plan-de-relance-de-l-economie unite:euro
 p011-t242	*	2			etape:execution exercice:2009 grandeur:ae maquette:2010
 p011-t242	*	3			exercice:2010 grandeur:ae
 p011-t242	*	4			etape:execution exercice:2009 grandeur:cp maquette:2010
@@ -120,7 +120,7 @@ p011-t242	32	2	204000000
 p011-t242	32	3	122000000		etape:execution
 p011-t242	32	4	204000000		
 p011-t242	32	5	122000000		etape:execution
-p018-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:plan-de-relance-de-l-economie programme:p315 unite:euro
+p018-t254	*	*			exercice:2010 grandeur:ae programme:p315
 p018-t254	*	2			titre:t3
 p018-t254	*	4			titre:t6
 p018-t254	0	*			action:p315-01 etape:lfi
@@ -174,7 +174,7 @@ p018-t254	29	5	0
 p018-t254	36	2	0		
 p018-t254	36	4	15988000		
 p018-t254	36	5	15988000		
-p020-t254	*	*			budget:budget-general exercice:2010 grandeur:cp mission:plan-de-relance-de-l-economie programme:p315 unite:euro
+p020-t254	*	*			exercice:2010 grandeur:cp programme:p315
 p020-t254	*	3			titre:t3
 p020-t254	*	4			etape:lfi titre:t5
 p020-t254	*	5			titre:t6
@@ -329,7 +329,7 @@ p020-t254	44	7	1454000000
 p020-t254	48	3	367676000		
 p020-t254	48	5	101678000		
 p020-t254	48	6	469354000		
-p022-t255	*	*			budget:budget-general etape:lfi exercice:2009 grandeur:ae maquette:2010 mission:plan-de-relance-de-l-economie programme:p315 unite:euro
+p022-t255	*	*			etape:lfi exercice:2009 grandeur:ae maquette:2010 programme:p315
 p022-t255	*	2			titre:t3
 p022-t255	*	3			titre:t6
 p022-t255	*	5			fonds-de-concours:inclus
@@ -401,11 +401,11 @@ p022-t255	19	3	6450000
 p022-t255	19	5	6450000		
 p022-t255	20	2	20000000		
 p022-t255	20	5	20000000		
-p023-t113	*	*			budget:budget-general etape:execution exercice:2009 grandeur:ae maquette:2010 mission:plan-de-relance-de-l-economie programme:p315 unite:euro
+p023-t113	*	*			etape:execution exercice:2009 grandeur:ae maquette:2010 programme:p315
 p023-t113	1	1	856334000		titre:t3
 p023-t113	1	2	291456000		titre:t6
 p023-t113	1	4	1147790000		
-p023-t208	*	*			budget:budget-general exercice:2009 grandeur:cp maquette:2010 mission:plan-de-relance-de-l-economie programme:p315 unite:euro
+p023-t208	*	*			exercice:2009 grandeur:cp maquette:2010 programme:p315
 p023-t208	*	2			titre:t3
 p023-t208	*	3			titre:t6
 p023-t208	0	*			action:p315-01 etape:lfi
@@ -480,7 +480,7 @@ p023-t208	20	5	20000000		fonds-de-concours:inclus
 p023-t208	22	2	488658000		
 p023-t208	22	3	205766000		
 p023-t208	22	5	694424000		
-p037-t221	*	*			budget:budget-general exercice:2010 mission:plan-de-relance-de-l-economie programme:p315 unite:euro
+p037-t221	*	*			exercice:2010 programme:p315
 p037-t221	*	4			etape:execution grandeur:ae titre:hors-t2
 p037-t221	*	5			etape:execution grandeur:ae
 p037-t221	*	7			grandeur:cp titre:hors-t2
@@ -633,7 +633,7 @@ p037-t221	47	4	15988000
 p037-t221	47	5	15988000		
 p037-t221	47	7	469354000		etape:execution
 p037-t221	47	8	469354000		etape:execution
-p076-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:plan-de-relance-de-l-economie programme:p316 unite:euro
+p076-t254	*	*			exercice:2010 grandeur:ae programme:p316
 p076-t254	*	3			titre:t3
 p076-t254	*	4			titre:t6
 p076-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -675,7 +675,7 @@ p076-t254	10	6	2050000000
 p076-t254	14	3	48565036		
 p076-t254	14	4	1310608662		
 p076-t254	14	5	1359173698		
-p077-t254	*	*			budget:budget-general exercice:2010 grandeur:cp mission:plan-de-relance-de-l-economie programme:p316 unite:euro
+p077-t254	*	*			exercice:2010 grandeur:cp programme:p316
 p077-t254	*	3			titre:t3
 p077-t254	*	4			titre:t6
 p077-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -717,15 +717,15 @@ p077-t254	10	6	2050000000
 p077-t254	14	3	48825151		
 p077-t254	14	4	1546192178		
 p077-t254	14	5	1595017329		
-p078-t255	*	*			budget:budget-general etape:execution exercice:2009 grandeur:ae maquette:2010 mission:plan-de-relance-de-l-economie programme:p316 unite:euro
+p078-t255	*	*			etape:execution exercice:2009 grandeur:ae maquette:2010 programme:p316
 p078-t255	15	2	2943841781		titre:t3
 p078-t255	15	3	2724160650		titre:t6
 p078-t255	15	5	5668002431		
-p078-t516	*	*			budget:budget-general etape:execution exercice:2009 grandeur:cp maquette:2010 mission:plan-de-relance-de-l-economie programme:p316 unite:euro
+p078-t516	*	*			etape:execution exercice:2009 grandeur:cp maquette:2010 programme:p316
 p078-t516	15	2	2943581667		titre:t3
 p078-t516	15	3	2488577135		titre:t6
 p078-t516	15	5	5432158802		
-p092-t221	*	*			budget:budget-general exercice:2010 mission:plan-de-relance-de-l-economie programme:p316 unite:euro
+p092-t221	*	*			exercice:2010 programme:p316
 p092-t221	*	4			grandeur:ae titre:hors-t2
 p092-t221	*	5			grandeur:ae
 p092-t221	*	7			grandeur:cp titre:hors-t2
@@ -780,7 +780,7 @@ p092-t221	13	4	1359173698
 p092-t221	13	5	1359173698		
 p092-t221	13	7	1595017329		
 p092-t221	13	8	1595017329		
-p118-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:plan-de-relance-de-l-economie programme:p317 unite:euro
+p118-t254	*	*			exercice:2010 grandeur:ae programme:p317
 p118-t254	*	3			etape:execution titre:t3
 p118-t254	*	4			titre:t6
 p118-t254	*	5			etape:execution titre:t7
@@ -814,7 +814,7 @@ p118-t254	12	3	10000000
 p118-t254	12	4	119715996		etape:execution
 p118-t254	12	5	0		
 p118-t254	12	6	129715996		etape:execution
-p119-t254	*	*			budget:budget-general exercice:2010 grandeur:cp mission:plan-de-relance-de-l-economie programme:p317 unite:euro
+p119-t254	*	*			exercice:2010 grandeur:cp programme:p317
 p119-t254	*	3			etape:execution titre:t3
 p119-t254	*	4			titre:t6
 p119-t254	*	5			etape:execution titre:t7
@@ -862,17 +862,17 @@ p119-t254	14	3	10000000
 p119-t254	14	4	339428811		etape:execution
 p119-t254	14	5	25000000		
 p119-t254	14	6	374428811		etape:execution
-p120-t255	*	*			budget:budget-general etape:execution exercice:2009 grandeur:ae maquette:2010 mission:plan-de-relance-de-l-economie programme:p317 unite:euro
+p120-t255	*	*			etape:execution exercice:2009 grandeur:ae maquette:2010 programme:p317
 p120-t255	15	2	9000000		titre:t3
 p120-t255	15	3	2113743300		titre:t6
 p120-t255	15	4	37000000		titre:t7
 p120-t255	15	6	2159743300		
-p120-t518	*	*			budget:budget-general etape:execution exercice:2009 grandeur:cp maquette:2010 mission:plan-de-relance-de-l-economie programme:p317 unite:euro
+p120-t518	*	*			etape:execution exercice:2009 grandeur:cp maquette:2010 programme:p317
 p120-t518	15	2	9000000		titre:t3
 p120-t518	15	3	1894030485		titre:t6
 p120-t518	15	4	12000000		titre:t7
 p120-t518	15	6	1915030485		
-p132-t221	*	*			budget:budget-general exercice:2010 mission:plan-de-relance-de-l-economie programme:p317 unite:euro
+p132-t221	*	*			exercice:2010 programme:p317
 p132-t221	*	4			grandeur:ae titre:hors-t2
 p132-t221	*	5			grandeur:ae
 p132-t221	*	7			grandeur:cp titre:hors-t2

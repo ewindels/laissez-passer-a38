@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p025-t249	*	*			budget:budget-general mission:recherche-et-enseignement-superieur unite:euro
+*	*	*			mission:recherche-et-enseignement-superieur
+p025-t249	*	*			budget:budget-general unite:euro
 p025-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p025-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p025-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -283,12 +284,12 @@ p025-t249	55	1	28606736805
 p025-t249	55	2	29245652274		
 p025-t249	55	4	28475676950		
 p025-t249	55	5	29235552299		
-p029-t249	*	*			budget:budget-general mission:recherche-et-enseignement-superieur unite:euro
+p029-t249	*	*			budget:budget-general unite:euro
 p029-t249	34	1	28606736805		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p029-t249	34	2	29245652274		etape:plf exercice:2022 grandeur:ae
 p029-t249	34	4	28475676950		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p029-t249	34	5	29235552299		etape:plf exercice:2022 grandeur:cp
-p065-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p065-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p150 unite:euro
 p065-t262	*	1			titre:t2
 p065-t262	*	2			titre:t3
 p065-t262	*	3			titre:t5
@@ -363,7 +364,7 @@ p065-t262	9	3	34048782
 p065-t262	9	4	148454042		
 p065-t262	9	5	153785744		
 p065-t262	9	6	14157715162		
-p065-t527	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p065-t527	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p150 unite:euro
 p065-t527	*	1			titre:t2
 p065-t527	*	2			titre:t3
 p065-t527	*	3			titre:t5
@@ -438,7 +439,7 @@ p065-t527	9	3	41917082
 p065-t527	9	4	148454042		
 p065-t527	9	5	198535444		
 p065-t527	9	6	14210333162		
-p066-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p066-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p150 unite:euro
 p066-t263	*	1			titre:t2
 p066-t263	*	2			titre:t3
 p066-t263	*	3			titre:t5
@@ -513,7 +514,7 @@ p066-t263	9	3	26548782
 p066-t263	9	4	125939042		
 p066-t263	9	5	137174316		
 p066-t263	9	6	13904787316		
-p066-t528	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p066-t528	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p150 unite:euro
 p066-t528	*	1			titre:t2
 p066-t528	*	2			titre:t3
 p066-t528	*	3			titre:t5
@@ -588,7 +589,7 @@ p066-t528	9	3	46436382
 p066-t528	9	4	125939042		
 p066-t528	9	5	215788016		
 p066-t528	9	6	14003288616		
-p070-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p070-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p150 unite:euro
 p070-t286	*	1			grandeur:ae titre:t2
 p070-t286	*	2			grandeur:ae titre:hors-t2
 p070-t286	*	3			grandeur:ae
@@ -664,7 +665,7 @@ p070-t286	9	3	14157715162
 p070-t286	9	4	416934735		
 p070-t286	9	5	13793398427		
 p070-t286	9	6	14210333162		
-p153-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p153-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p231 unite:euro
 p153-t262	*	1			titre:t3
 p153-t262	*	2			titre:t5
 p153-t262	*	3			titre:t6
@@ -698,7 +699,7 @@ p153-t262	4	2	16600000
 p153-t262	4	3	2518446984		
 p153-t262	4	4	95220167		
 p153-t262	4	5	3088989689		
-p153-t428	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p153-t428	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p231 unite:euro
 p153-t428	*	1			titre:t3
 p153-t428	*	2			titre:t5
 p153-t428	*	3			titre:t6
@@ -732,7 +733,7 @@ p153-t428	4	2	15570000
 p153-t428	4	3	2518446984		
 p153-t428	4	4	87220167		
 p153-t428	4	5	3079959689		
-p154-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p154-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p231 unite:euro
 p154-t263	*	1			titre:t3
 p154-t263	*	2			titre:t5
 p154-t263	*	3			titre:t6
@@ -766,7 +767,7 @@ p154-t263	4	2	16600000
 p154-t263	4	3	2357886983		
 p154-t263	4	4	95220167		
 p154-t263	4	5	2901879456		
-p154-t428	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p154-t428	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p231 unite:euro
 p154-t428	*	1			titre:t3
 p154-t428	*	2			titre:t5
 p154-t428	*	3			titre:t6
@@ -800,7 +801,7 @@ p154-t428	4	2	15570000
 p154-t428	4	3	2357886983		
 p154-t428	4	4	95220167		
 p154-t428	4	5	2900849456		
-p158-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p158-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p231 unite:euro
 p158-t286	*	1			grandeur:ae titre:t2
 p158-t286	*	2			grandeur:ae titre:hors-t2
 p158-t286	*	3			grandeur:ae
@@ -841,7 +842,7 @@ p158-t286	4	3	3088989689
 p158-t286	4	4	0		
 p158-t286	4	5	3079959689		
 p158-t286	4	6	3079959689		
-p189-t187	*	*			mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf
+p189-t187	*	*			point-de-vue:contribuable programme:p172 publication:plf
 p189-t187	*	2			edition:2022 exercice:2019 statut:realisation
 p189-t187	*	3			edition:2022 exercice:2020 statut:realisation
 p189-t187	*	4			edition:2021 exercice:2021 statut:prevision
@@ -860,7 +861,7 @@ p189-t187	1	3	21.2
 p189-t187	1	4	20		
 p189-t187	1	5	20.4		
 p189-t187	1	6	20		
-p198-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p198-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p172 unite:euro
 p198-t262	*	1			titre:t3
 p198-t262	*	2			titre:t6
 p198-t262	*	3			titre:t7
@@ -923,7 +924,7 @@ p198-t262	11	1	5823420181
 p198-t262	11	2	1760920947		
 p198-t262	11	3	136118916		
 p198-t262	11	4	7720460044		
-p198-t562	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p198-t562	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p172 unite:euro
 p198-t562	*	1			titre:t3
 p198-t562	*	2			titre:t6
 p198-t562	*	3			titre:t7
@@ -986,7 +987,7 @@ p198-t562	11	1	5822554346
 p198-t562	11	2	1583584924		
 p198-t562	11	3	77248916		
 p198-t562	11	4	7483388186		
-p200-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p200-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p172 unite:euro
 p200-t263	*	1			titre:t3
 p200-t263	*	2			titre:t6
 p200-t263	*	3			titre:t7
@@ -1049,7 +1050,7 @@ p200-t263	11	1	5678511444
 p200-t263	11	2	1602558098		
 p200-t263	11	3	34218916		
 p200-t263	11	4	7315288458		
-p200-t563	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p200-t563	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p172 unite:euro
 p200-t563	*	1			titre:t3
 p200-t563	*	2			titre:t6
 p200-t563	*	3			titre:t7
@@ -1112,7 +1113,7 @@ p200-t563	11	1	5678101123
 p200-t563	11	2	1450803233		
 p200-t563	11	3	34218916		
 p200-t563	11	4	7163123272		
-p204-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p204-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p172 unite:euro
 p204-t286	*	1			grandeur:ae titre:t2
 p204-t286	*	2			grandeur:ae titre:hors-t2
 p204-t286	*	3			grandeur:ae
@@ -1202,7 +1203,7 @@ p204-t286	11	3	7720460044
 p204-t286	11	4	0		
 p204-t286	11	5	7483388186		
 p204-t286	11	6	7483388186		
-p302-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p302-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p193 unite:euro
 p302-t262	*	1			titre:t3
 p302-t262	*	2			titre:t6
 p302-t262	0	*			action:p193-01
@@ -1236,7 +1237,7 @@ p302-t262	6	3	61500000
 p302-t262	7	1	471550000		
 p302-t262	7	2	1190736109		
 p302-t262	7	3	1662286109		
-p302-t473	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p302-t473	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p193 unite:euro
 p302-t473	*	1			titre:t3
 p302-t473	*	2			titre:t6
 p302-t473	0	*			action:p193-01
@@ -1270,7 +1271,7 @@ p302-t473	6	3	61500000
 p302-t473	7	1	471550000		
 p302-t473	7	2	1190736109		
 p302-t473	7	3	1662286109		
-p303-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p303-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p193 unite:euro
 p303-t263	*	1			titre:t3
 p303-t263	*	2			titre:t6
 p303-t263	0	*			action:p193-01
@@ -1304,7 +1305,7 @@ p303-t263	6	3	69014001
 p303-t263	7	1	491554739		
 p303-t263	7	2	1144331370		
 p303-t263	7	3	1635886109		
-p303-t473	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p303-t473	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p193 unite:euro
 p303-t473	*	1			titre:t3
 p303-t473	*	2			titre:t6
 p303-t473	0	*			action:p193-01
@@ -1338,7 +1339,7 @@ p303-t473	6	3	69014001
 p303-t473	7	1	491554739		
 p303-t473	7	2	1144331370		
 p303-t473	7	3	1635886109		
-p305-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p305-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p193 unite:euro
 p305-t286	*	1			grandeur:ae titre:t2
 p305-t286	*	2			grandeur:ae titre:hors-t2
 p305-t286	*	3			grandeur:ae
@@ -1400,7 +1401,7 @@ p305-t286	7	3	1662286109
 p305-t286	7	4	0		
 p305-t286	7	5	1662286109		
 p305-t286	7	6	1662286109		
-p340-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p340-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p190 unite:euro
 p340-t262	*	1			titre:t3
 p340-t262	*	2			titre:t6
 p340-t262	*	3			titre:t7
@@ -1553,7 +1554,7 @@ p340-t262	29	1	1597898971
 p340-t262	29	2	0		
 p340-t262	29	3	16223403		
 p340-t262	29	4	1614122374		
-p341-t238	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p341-t238	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p190 unite:euro
 p341-t238	*	1			titre:t3
 p341-t238	*	2			titre:t6
 p341-t238	*	3			titre:t7
@@ -1706,7 +1707,7 @@ p341-t238	29	1	1597898971
 p341-t238	29	2	101025600		
 p341-t238	29	3	30196204		
 p341-t238	29	4	1729120775		
-p343-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p343-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p190 unite:euro
 p343-t263	*	1			titre:t3
 p343-t263	*	2			titre:t6
 p343-t263	*	3			titre:t7
@@ -1799,7 +1800,7 @@ p343-t263	17	1	1627898971
 p343-t263	17	2	240000000		
 p343-t263	17	3	46223403		
 p343-t263	17	4	1914122374		
-p343-t690	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p343-t690	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p190 unite:euro
 p343-t690	*	1			titre:t3
 p343-t690	*	2			titre:t6
 p343-t690	*	3			titre:t7
@@ -1892,7 +1893,7 @@ p343-t690	17	1	1627898971
 p343-t690	17	2	96771660		
 p343-t690	17	3	30750320		
 p343-t690	17	4	1755420951		
-p346-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p346-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p190 unite:euro
 p346-t286	*	1			grandeur:ae titre:t2
 p346-t286	*	2			grandeur:ae titre:hors-t2
 p346-t286	*	3			grandeur:ae
@@ -2108,7 +2109,7 @@ p346-t286	29	3	1614122374
 p346-t286	29	4	0		
 p346-t286	29	5	1729120775		
 p346-t286	29	6	1729120775		
-p386-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p386-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p192 unite:euro
 p386-t262	*	1			titre:t3
 p386-t262	*	2			titre:t6
 p386-t262	*	3			titre:t7
@@ -2131,7 +2132,7 @@ p386-t262	3	1	337333954
 p386-t262	3	2	275769400		
 p386-t262	3	3	6476908		
 p386-t262	3	4	619580262		
-p386-t406	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p386-t406	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p192 unite:euro
 p386-t406	*	1			titre:t3
 p386-t406	*	2			titre:t6
 p386-t406	*	3			titre:t7
@@ -2154,7 +2155,7 @@ p386-t406	3	1	337333954
 p386-t406	3	2	352674543		
 p386-t406	3	3	2476908		
 p386-t406	3	4	692485405		
-p387-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p387-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p192 unite:euro
 p387-t263	*	1			titre:t3
 p387-t263	*	2			titre:t6
 p387-t263	*	3			titre:t7
@@ -2177,7 +2178,7 @@ p387-t263	3	1	335939711
 p387-t263	3	2	233606218		
 p387-t263	3	3	2976908		
 p387-t263	3	4	572522837		
-p387-t406	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p387-t406	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p192 unite:euro
 p387-t406	*	1			titre:t3
 p387-t406	*	2			titre:t6
 p387-t406	*	3			titre:t7
@@ -2200,7 +2201,7 @@ p387-t406	3	1	335939711
 p387-t406	3	2	315078951		
 p387-t406	3	3	2976908		
 p387-t406	3	4	653995570		
-p391-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p391-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p192 unite:euro
 p391-t286	*	1			grandeur:ae titre:t2
 p391-t286	*	2			grandeur:ae titre:hors-t2
 p391-t286	*	3			grandeur:ae
@@ -2234,7 +2235,7 @@ p391-t286	3	3	619580262
 p391-t286	3	4	0		
 p391-t286	3	5	692485405		
 p391-t286	3	6	692485405		
-p418-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p418-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p191 unite:euro
 p418-t286	*	1			grandeur:ae titre:t2
 p418-t286	*	2			grandeur:ae titre:hors-t2
 p418-t286	*	3			grandeur:ae
@@ -2275,7 +2276,7 @@ p418-t286	4	3	0
 p418-t286	4	4	0		
 p418-t286	4	5	0		
 p418-t286	4	6	0		
-p431-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p431-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae programme:p142 unite:euro
 p431-t262	*	1			titre:t2
 p431-t262	*	2			titre:t3
 p431-t262	*	3			titre:t6
@@ -2297,7 +2298,7 @@ p431-t262	2	2	73884805
 p431-t262	2	3	49138286		
 p431-t262	2	4	21384305		
 p431-t262	2	5	382498634		
-p431-t401	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p431-t401	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp programme:p142 unite:euro
 p431-t401	*	1			titre:t2
 p431-t401	*	2			titre:t3
 p431-t401	*	3			titre:t6
@@ -2319,7 +2320,7 @@ p431-t401	2	2	73884805
 p431-t401	2	3	49138286		
 p431-t401	2	4	16864644		
 p431-t401	2	5	377978973		
-p432-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p432-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p142 unite:euro
 p432-t263	*	1			titre:t2
 p432-t263	*	2			titre:t3
 p432-t263	*	3			titre:t6
@@ -2341,7 +2342,7 @@ p432-t263	2	2	70032302
 p432-t263	2	3	48605768		
 p432-t263	2	4	15157704		
 p432-t263	2	5	362250255		
-p432-t401	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p432-t401	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p142 unite:euro
 p432-t401	*	1			titre:t2
 p432-t401	*	2			titre:t3
 p432-t401	*	3			titre:t6
@@ -2363,7 +2364,7 @@ p432-t401	2	2	70032302
 p432-t401	2	3	48605768		
 p432-t401	2	4	16020425		
 p432-t401	2	5	363112976		
-p435-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p435-t286	*	*			budget:budget-general etape:plf exercice:2022 programme:p142 unite:euro
 p435-t286	*	1			grandeur:ae titre:t2
 p435-t286	*	2			grandeur:ae titre:hors-t2
 p435-t286	*	3			grandeur:ae

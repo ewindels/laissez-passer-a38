@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t243	*	*			budget:comptes-speciaux mission:transition-energetique unite:euro
+*	*	*			budget:comptes-speciaux mission:transition-energetique unite:euro
 p013-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p013-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -47,31 +47,31 @@ p013-t243	8	1	20000000
 p013-t243	8	2	0		
 p013-t243	8	4	20000000		
 p013-t243	8	5	0		
-p020-t260	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:transition-energetique programme:p764 titre:t6 unite:euro
+p020-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p764 titre:t6
 p020-t260	0	1	5261909997		action:p764-01
 p020-t260	1	1	45000000		action:p764-02
 p020-t260	2	1	132090003		action:p764-03
 p020-t260	3	1	1400000		action:p764-04
 p020-t260	4	1	5440400000		
-p020-t433	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:transition-energetique programme:p764 titre:t6 unite:euro
+p020-t433	*	*			etape:plf exercice:2019 grandeur:cp programme:p764 titre:t6
 p020-t433	0	1	5261909997		action:p764-01
 p020-t433	1	1	45000000		action:p764-02
 p020-t433	2	1	132090003		action:p764-03
 p020-t433	3	1	1400000		action:p764-04
 p020-t433	4	1	5440400000		
-p021-t259	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:transition-energetique programme:p764 titre:t6 unite:euro
+p021-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p764 titre:t6
 p021-t259	0	1	5424947056		action:p764-01
 p021-t259	1	1	17900000		action:p764-02
 p021-t259	2	1	99470167		action:p764-03
 p021-t259	3	1	0		action:p764-04
 p021-t259	4	1	5542317223		
-p021-t433	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:transition-energetique programme:p764 titre:t6 unite:euro
+p021-t433	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p764 titre:t6
 p021-t433	0	1	5424947056		action:p764-01
 p021-t433	1	1	17900000		action:p764-02
 p021-t433	2	1	99470167		action:p764-03
 p021-t433	3	1	0		action:p764-04
 p021-t433	4	1	5542317223		
-p023-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:transition-energetique programme:p764 unite:euro
+p023-t224	*	*			etape:plf exercice:2019 programme:p764
 p023-t224	*	2			grandeur:ae titre:hors-t2
 p023-t224	*	3			grandeur:ae
 p023-t224	*	5			grandeur:cp titre:hors-t2
@@ -100,25 +100,25 @@ p023-t224	4	2	5440400000
 p023-t224	4	3	5440400000		
 p023-t224	4	5	5440400000		
 p023-t224	4	6	5440400000		
-p031-t260	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:transition-energetique programme:p765 titre:t6 unite:euro
+p031-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p765 titre:t6
 p031-t260	0	1	1839000000		action:p765-01
 p031-t260	1	1	0		action:p765-03
 p031-t260	2	1	1839000000		
-p031-t416	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:transition-energetique programme:p765 titre:t6 unite:euro
+p031-t416	*	*			etape:plf exercice:2019 grandeur:cp programme:p765 titre:t6
 p031-t416	0	1	1839000000		action:p765-01
 p031-t416	1	1	0		action:p765-03
 p031-t416	2	1	1839000000		
-p032-t259	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:transition-energetique programme:p765 titre:t6 unite:euro
+p032-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p765 titre:t6
 p032-t259	0	1	1622000000		action:p765-01
 p032-t259	1	1	0		action:p765-02
 p032-t259	2	1	20000000		action:p765-03
 p032-t259	3	1	1642000000		
-p032-t436	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:transition-energetique programme:p765 titre:t6 unite:euro
+p032-t436	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p765 titre:t6
 p032-t436	0	1	1622000000		action:p765-01
 p032-t436	1	1	0		action:p765-02
 p032-t436	2	1	20000000		action:p765-03
 p032-t436	3	1	1642000000		
-p034-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:transition-energetique programme:p765 unite:euro
+p034-t224	*	*			etape:plf exercice:2019 programme:p765
 p034-t224	*	2			grandeur:ae titre:hors-t2
 p034-t224	*	3			grandeur:ae
 p034-t224	*	5			grandeur:cp titre:hors-t2

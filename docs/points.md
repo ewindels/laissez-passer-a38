@@ -52,14 +52,17 @@ Chaque ligne suivante a six colonnes séparées par une tabulation :
 
 ### Lignes de portée (`*`)
 
-Au sein d'un même tableau, quatre sortes de lignes se succèdent dans cet ordre strict :
+En tête de fichier (juste après l'en-tête), une ligne optionnelle de portée **Document** (`tableau=*`, `rangee=*`,
+`colonne=*`) peut factoriser les tags communs à tous les points de tous les tableaux du fichier.
+
+Puis, au sein de chaque tableau, quatre sortes de lignes se succèdent dans cet ordre strict :
 
 1. **Tableau** (`rangee=*`, `colonne=*`) : tags communs à tous les points du tableau.
 2. **Colonne** (`rangee=*`, `colonne=<n>`) : tags communs à tous les points de la colonne `<n>`, triées par `<n>`.
 3. **Rangée** (`rangee=<n>`, `colonne=*`) : tags communs à tous les points de la rangée `<n>`, triées par `<n>`.
 4. **Cellule** (`rangee=<n>`, `colonne=<m>`) : un point, triées par `(rangee, colonne)`.
 
-Les tags d'un point sont l'union stricte de ses quatre portées (tableau, colonne, rangée, cellule) :
+Les tags d'un point sont l'union stricte de ses cinq portées (document, tableau, colonne, rangée, cellule) :
 
 - **Aucune clé ne peut apparaître dans deux portées d'un même point** (pas de surcharge silencieuse).
 - Sur une ligne `*`, `valeur` et `facteur` sont vides et `tags` est non vide.

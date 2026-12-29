@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p010-t325	*	*			budget:budget-general exercice:2012 mission:travail-et-emploi unite:euro
+*	*	*			budget:budget-general mission:travail-et-emploi unite:euro
+p010-t325	*	*			exercice:2012
 p010-t325	*	1			grandeur:ae
 p010-t325	*	2			grandeur:cp
 p010-t325	20	*			etape:execution
@@ -7,7 +8,6 @@ p010-t325	20	1	10631766897
 p010-t325	20	2	10344254822		
 p010-t325	21	1	10909908652		
 p010-t325	21	2	10621734526		
-p011-t230	*	*			budget:budget-general mission:travail-et-emploi unite:euro
 p011-t230	*	2			exercice:2011 grandeur:ae maquette:2012
 p011-t230	*	3			exercice:2012 grandeur:ae
 p011-t230	*	4			exercice:2011 grandeur:cp maquette:2012
@@ -203,7 +203,7 @@ p011-t230	38	2	8602546
 p011-t230	38	3	12037654		
 p011-t230	38	4	10098159		
 p011-t230	38	5	10025270		
-p028-t254	*	*			budget:budget-general exercice:2012 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p028-t254	*	*			exercice:2012 grandeur:ae programme:p102
 p028-t254	*	3			titre:t3
 p028-t254	*	4			titre:t6
 p028-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -269,7 +269,7 @@ p028-t254	12	6	5466112408
 p028-t254	16	3	1589289362		
 p028-t254	16	4	4467214608		
 p028-t254	16	5	6056503970		
-p029-t254	*	*			budget:budget-general exercice:2012 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p029-t254	*	*			exercice:2012 grandeur:cp programme:p102
 p029-t254	*	3			titre:t3
 p029-t254	*	4			titre:t6
 p029-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -335,7 +335,7 @@ p029-t254	12	6	5417600753
 p029-t254	16	3	1593583303		
 p029-t254	16	4	4121049853		
 p029-t254	16	5	5714633156		
-p030-t255	*	*			budget:budget-general exercice:2011 grandeur:ae maquette:2012 mission:travail-et-emploi programme:p102 unite:euro
+p030-t255	*	*			exercice:2011 grandeur:ae maquette:2012 programme:p102
 p030-t255	*	3			titre:t3
 p030-t255	*	4			etape:execution titre:t5
 p030-t255	*	5			titre:t6
@@ -404,7 +404,7 @@ p030-t255	13	3	1643771261		etape:execution
 p030-t255	13	4	-4586		
 p030-t255	13	5	5102941753		etape:execution
 p030-t255	13	7	6746708428		etape:execution
-p030-t524	*	*			budget:budget-general exercice:2011 grandeur:cp maquette:2012 mission:travail-et-emploi programme:p102 unite:euro
+p030-t524	*	*			exercice:2011 grandeur:cp maquette:2012 programme:p102
 p030-t524	*	3			titre:t3
 p030-t524	*	4			etape:execution titre:t5
 p030-t524	*	5			titre:t6
@@ -473,7 +473,7 @@ p030-t524	13	3	1625859779		etape:execution
 p030-t524	13	4	0		
 p030-t524	13	5	4695610684		etape:execution
 p030-t524	13	7	6321470463		etape:execution
-p036-t221	*	*			budget:budget-general exercice:2012 mission:travail-et-emploi programme:p102 unite:euro
+p036-t221	*	*			exercice:2012 programme:p102
 p036-t221	*	4			grandeur:ae titre:hors-t2
 p036-t221	*	5			grandeur:ae
 p036-t221	*	7			grandeur:cp titre:hors-t2
@@ -548,7 +548,7 @@ p036-t221	15	4	6056503970
 p036-t221	15	5	6056503970		
 p036-t221	15	7	5714633156		
 p036-t221	15	8	5714633156		
-p094-t254	*	*			budget:budget-general exercice:2012 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p094-t254	*	*			exercice:2012 grandeur:ae programme:p103
 p094-t254	*	3			titre:t3
 p094-t254	*	4			titre:t6
 p094-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -636,7 +636,7 @@ p094-t254	18	6	3868710367
 p094-t254	22	3	58469445		
 p094-t254	22	4	3701901456		
 p094-t254	22	5	3760370901		
-p095-t254	*	*			budget:budget-general exercice:2012 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p095-t254	*	*			exercice:2012 grandeur:cp programme:p103
 p095-t254	*	3			titre:t3
 p095-t254	*	4			titre:t6
 p095-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -724,7 +724,7 @@ p095-t254	18	6	3928210367
 p095-t254	22	3	51123026		
 p095-t254	22	4	3730123703		
 p095-t254	22	5	3781246729		
-p096-t255	*	*			budget:budget-general exercice:2011 grandeur:ae maquette:2012 mission:travail-et-emploi programme:p103 unite:euro
+p096-t255	*	*			exercice:2011 grandeur:ae maquette:2012 programme:p103
 p096-t255	*	3			titre:t3
 p096-t255	*	4			etape:execution titre:t5
 p096-t255	*	5			titre:t6
@@ -815,7 +815,7 @@ p096-t255	19	3	64386752		etape:execution
 p096-t255	19	4	-3108		
 p096-t255	19	5	4520165513		etape:execution
 p096-t255	19	7	4584549157		etape:execution
-p097-t254	*	*			budget:budget-general exercice:2011 grandeur:cp maquette:2012 mission:travail-et-emploi programme:p103 unite:euro
+p097-t254	*	*			exercice:2011 grandeur:cp maquette:2012 programme:p103
 p097-t254	*	3			titre:t3
 p097-t254	*	4			etape:execution titre:t5
 p097-t254	*	5			titre:t6
@@ -906,7 +906,7 @@ p097-t254	19	3	48354532		etape:execution
 p097-t254	19	4	0		
 p097-t254	19	5	4561234010		etape:execution
 p097-t254	19	7	4609588542		etape:execution
-p105-t221	*	*			budget:budget-general exercice:2012 mission:travail-et-emploi programme:p103 unite:euro
+p105-t221	*	*			exercice:2012 programme:p103
 p105-t221	*	4			grandeur:ae titre:hors-t2
 p105-t221	*	5			grandeur:ae
 p105-t221	*	7			grandeur:cp titre:hors-t2
@@ -1011,7 +1011,7 @@ p105-t221	21	4	3760370901
 p105-t221	21	5	3760370901		
 p105-t221	21	7	3781246729		
 p105-t221	21	8	3781246729		
-p157-t254	*	*			budget:budget-general exercice:2012 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p157-t254	*	*			exercice:2012 grandeur:ae programme:p111
 p157-t254	*	3			titre:t3
 p157-t254	*	4			etape:execution titre:t5
 p157-t254	*	5			titre:t6
@@ -1058,7 +1058,7 @@ p157-t254	12	3	37632340		etape:execution
 p157-t254	12	4	448299		
 p157-t254	12	5	29435247		etape:execution
 p157-t254	12	6	67515886		etape:execution
-p157-t525	*	*			budget:budget-general exercice:2012 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p157-t525	*	*			exercice:2012 grandeur:cp programme:p111
 p157-t525	*	3			titre:t3
 p157-t525	*	4			etape:execution titre:t5
 p157-t525	*	5			titre:t6
@@ -1105,7 +1105,7 @@ p157-t525	12	3	38315967		etape:execution
 p157-t525	12	4	453319		
 p157-t525	12	5	47910145		etape:execution
 p157-t525	12	6	86679431		etape:execution
-p158-t255	*	*			budget:budget-general exercice:2011 grandeur:ae maquette:2012 mission:travail-et-emploi programme:p111 unite:euro
+p158-t255	*	*			exercice:2011 grandeur:ae maquette:2012 programme:p111
 p158-t255	*	3			titre:t3
 p158-t255	*	4			etape:execution titre:t5
 p158-t255	*	5			titre:t6
@@ -1153,7 +1153,7 @@ p158-t255	9	3	27630112		etape:execution
 p158-t255	9	4	760800		
 p158-t255	9	5	87011484		etape:execution
 p158-t255	9	7	115402396		etape:execution
-p158-t464	*	*			budget:budget-general exercice:2011 grandeur:cp maquette:2012 mission:travail-et-emploi programme:p111 unite:euro
+p158-t464	*	*			exercice:2011 grandeur:cp maquette:2012 programme:p111
 p158-t464	*	3			titre:t3
 p158-t464	*	4			etape:execution titre:t5
 p158-t464	*	5			titre:t6
@@ -1201,7 +1201,7 @@ p158-t464	9	3	23601011		etape:execution
 p158-t464	9	4	500979		
 p158-t464	9	5	42480962		etape:execution
 p158-t464	9	7	66582952		etape:execution
-p164-t221	*	*			budget:budget-general exercice:2012 mission:travail-et-emploi programme:p111 unite:euro
+p164-t221	*	*			exercice:2012 programme:p111
 p164-t221	*	4			grandeur:ae titre:hors-t2
 p164-t221	*	5			grandeur:ae
 p164-t221	*	7			grandeur:cp titre:hors-t2
@@ -1256,7 +1256,7 @@ p164-t221	11	4	67515886
 p164-t221	11	5	67515886		
 p164-t221	11	7	86679431		
 p164-t221	11	8	86679431		
-p192-t254	*	*			budget:budget-general exercice:2012 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t254	*	*			exercice:2012 grandeur:ae programme:p155
 p192-t254	*	3			titre:t2
 p192-t254	*	4			titre:t3
 p192-t254	*	5			titre:t5
@@ -1327,7 +1327,7 @@ p192-t254	16	4	146035709
 p192-t254	16	5	5641236		
 p192-t254	16	6	700018		
 p192-t254	16	7	747376140		
-p193-t254	*	*			budget:budget-general exercice:2012 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p193-t254	*	*			exercice:2012 grandeur:cp programme:p155
 p193-t254	*	3			titre:t2
 p193-t254	*	4			titre:t3
 p193-t254	*	5			titre:t5
@@ -1398,7 +1398,7 @@ p193-t254	16	4	158861074
 p193-t254	16	5	7144625		
 p193-t254	16	6	690630		
 p193-t254	16	7	761695506		
-p194-t255	*	*			budget:budget-general exercice:2011 grandeur:ae maquette:2012 mission:travail-et-emploi programme:p155 unite:euro
+p194-t255	*	*			exercice:2011 grandeur:ae maquette:2012 programme:p155
 p194-t255	*	3			titre:t2
 p194-t255	*	4			titre:t3
 p194-t255	*	5			titre:t5
@@ -1469,7 +1469,7 @@ p194-t255	13	4	240902879
 p194-t255	13	5	9930148		
 p194-t255	13	6	838080		
 p194-t255	13	8	838234266		
-p195-t254	*	*			budget:budget-general exercice:2011 grandeur:cp maquette:2012 mission:travail-et-emploi programme:p155 unite:euro
+p195-t254	*	*			exercice:2011 grandeur:cp maquette:2012 programme:p155
 p195-t254	*	3			titre:t2
 p195-t254	*	4			titre:t3
 p195-t254	*	5			titre:t5
@@ -1540,7 +1540,7 @@ p195-t254	13	4	152600469
 p195-t254	13	5	7887865		
 p195-t254	13	6	877412		
 p195-t254	13	8	747928905		
-p201-t221	*	*			budget:budget-general exercice:2012 mission:travail-et-emploi programme:p155 unite:euro
+p201-t221	*	*			exercice:2012 programme:p155
 p201-t221	*	3			grandeur:ae titre:t2
 p201-t221	*	4			grandeur:ae titre:hors-t2
 p201-t221	*	5			grandeur:ae

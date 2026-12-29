@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p032-t208	*	*			edition:2025 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine unite:logement
+*	*	*			edition:2025 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p032-t208	*	*			unite:logement
 p032-t208	*	2			exercice:2022
 p032-t208	*	3			exercice:2022 statut-d-occupation:locataire-du-parc-prive
 p032-t208	*	4			exercice:2024
@@ -40,7 +41,6 @@ p032-t208	8	4	37189000
 p032-t208	8	5	8185000		
 p032-t208	8	6	523000		
 p032-t208	8	7	225000		
-p087-t254	*	*			edition:2025 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
 p087-t254	*	1			exercice:2022 unite:logement
 p087-t254	*	2			calcul:part exercice:2022 unite:pourcentage
 p087-t254	*	3			exercice:2023 unite:logement

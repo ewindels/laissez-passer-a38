@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t220	*	*			budget:budget-general mission:administration-generale-et-territoriale-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:administration-generale-et-territoriale-de-l-etat unite:euro
 p015-t220	*	2			grandeur:ae
 p015-t220	*	5			grandeur:cp
 p015-t220	0	*			etape:lfi exercice:2023 maquette:2024 programme:p354
@@ -137,7 +137,7 @@ p015-t220	44	2	4859598566
 p015-t220	44	5	4568766349		
 p015-t220	45	2	5596173769		
 p015-t220	45	5	4657691472		
-p044-t265	*	*			budget:budget-general grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p044-t265	*	*			grandeur:ae programme:p354
 p044-t265	*	2			titre:t2
 p044-t265	*	3			titre:t3
 p044-t265	*	4			titre:t5
@@ -226,7 +226,7 @@ p044-t265	13	3	512089248
 p044-t265	13	4	88233877		
 p044-t265	13	5	0		
 p044-t265	13	6	2633815008		
-p044-t516	*	*			budget:budget-general grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p044-t516	*	*			grandeur:cp programme:p354
 p044-t516	*	2			titre:t2
 p044-t516	*	3			titre:t3
 p044-t516	*	4			titre:t5
@@ -315,7 +315,7 @@ p044-t516	13	3	480763133
 p044-t516	13	4	69486484		
 p044-t516	13	5	0		
 p044-t516	13	6	2583741500		
-p047-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:administration-generale-et-territoriale-de-l-etat programme:p354 unite:euro
+p047-t261	*	*			etape:plf exercice:2024 programme:p354
 p047-t261	*	1			grandeur:ae titre:t2
 p047-t261	*	2			grandeur:ae titre:hors-t2
 p047-t261	*	3			grandeur:ae
@@ -370,7 +370,7 @@ p047-t261	6	3	2633815008
 p047-t261	6	4	2033491883		
 p047-t261	6	5	550249617		
 p047-t261	6	6	2583741500		
-p085-t265	*	*			budget:budget-general grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p085-t265	*	*			grandeur:ae programme:p232
 p085-t265	*	2			titre:t2
 p085-t265	*	3			titre:t3
 p085-t265	*	4			titre:t5
@@ -423,7 +423,7 @@ p085-t265	7	3	156633708
 p085-t265	7	4	191268		
 p085-t265	7	5	77055672		
 p085-t265	7	6	257725252		
-p085-t452	*	*			budget:budget-general grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p085-t452	*	*			grandeur:cp programme:p232
 p085-t452	*	2			titre:t2
 p085-t452	*	3			titre:t3
 p085-t452	*	4			titre:t5
@@ -476,7 +476,7 @@ p085-t452	7	3	156410296
 p085-t452	7	4	311177		
 p085-t452	7	5	77055672		
 p085-t452	7	6	257621749		
-p088-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:administration-generale-et-territoriale-de-l-etat programme:p232 unite:euro
+p088-t261	*	*			etape:plf exercice:2024 programme:p232
 p088-t261	*	1			grandeur:ae titre:t2
 p088-t261	*	2			grandeur:ae titre:hors-t2
 p088-t261	*	3			grandeur:ae
@@ -510,7 +510,7 @@ p088-t261	3	3	257725252
 p088-t261	3	4	23844604		
 p088-t261	3	5	233777145		
 p088-t261	3	6	257621749		
-p114-t265	*	*			budget:budget-general grandeur:ae mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p114-t265	*	*			grandeur:ae programme:p216
 p114-t265	*	2			titre:t2
 p114-t265	*	3			titre:t3
 p114-t265	*	4			titre:t5
@@ -647,7 +647,7 @@ p114-t265	21	3	503502656
 p114-t265	21	4	1250688608		
 p114-t265	21	5	89239627		
 p114-t265	21	6	2704633509		
-p115-t180	*	*			budget:budget-general grandeur:cp mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p115-t180	*	*			grandeur:cp programme:p216
 p115-t180	*	2			titre:t2
 p115-t180	*	3			titre:t3
 p115-t180	*	4			titre:t5
@@ -784,7 +784,7 @@ p115-t180	21	3	538720509
 p115-t180	21	4	327165469		
 p115-t180	21	5	89239627		
 p115-t180	21	6	1816328223		
-p117-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p117-t261	*	*			etape:plf exercice:2024 programme:p216
 p117-t261	*	1			grandeur:ae titre:t2
 p117-t261	*	2			grandeur:ae titre:hors-t2
 p117-t261	*	3			grandeur:ae

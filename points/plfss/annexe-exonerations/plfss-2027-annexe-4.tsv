@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p026-t112	*	*			administration:robss grandeur:cout unite:euro
+*	*	*			grandeur:cout unite:euro
+p026-t112	*	*			administration:robss
 p026-t112	*	1			etape:execution exercice:2025
 p026-t112	*	2			edition:2027 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
 p026-t112	*	4			etape:plfss exercice:2027
@@ -19,7 +20,7 @@ p026-t112	2	4	8700000	1000000
 p026-t112	3	1	2700000	1000000	
 p026-t112	3	2	300000	1000000	
 p026-t112	3	4	300000	1000000	
-p044-t250	*	*			administration:robss grandeur:cout unite:euro
+p044-t250	*	*			administration:robss
 p044-t250	*	1			etape:execution exercice:2025
 p044-t250	*	2			edition:2027 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
 p044-t250	*	4			edition:2027 exercice:2027 publication:plfss scenario:tendanciel statut:prevision
@@ -175,7 +176,7 @@ p044-t250	47	4	2000000	1000000
 p044-t250	48	1	0	1000000	
 p044-t250	48	2	0	1000000	
 p044-t250	48	4	0	1000000	
-p045-t084	*	*			administration:robss grandeur:cout unite:euro
+p045-t084	*	*			administration:robss
 p045-t084	*	1			etape:execution exercice:2025
 p045-t084	*	2			edition:2027 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
 p045-t084	*	4			edition:2027 exercice:2027 publication:plfss scenario:tendanciel statut:prevision
@@ -189,7 +190,7 @@ p045-t084	1	2	37460000	1000000
 p045-t084	1	4	36820000	1000000	
 p045-t084	2	1	2350520000	1000000	dispositif:heures-supplementaires-part-salariale
 p045-t084	3	1	74770000	1000000	dispositif:cui-cae-secteur-public
-p051-t116	*	*			administration:asso-hors-robss grandeur:cout unite:euro
+p051-t116	*	*			administration:asso-hors-robss
 p051-t116	*	1			etape:execution exercice:2025
 p051-t116	*	2			edition:2027 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
 p051-t116	*	3			edition:2027 exercice:2027 publication:plfss scenario:tendanciel statut:prevision
@@ -233,7 +234,7 @@ p051-t116	13	3	4000000	1000000
 p051-t116	15	1	12000000	1000000	
 p051-t116	15	2	15000000	1000000	
 p051-t116	15	3	14000000	1000000	
-p052-t125	*	*			edition:2027 exercice:2026 grandeur:cout publication:plfss scenario:tendanciel statut:prevision unite:euro
+p052-t125	*	*			edition:2027 exercice:2026 publication:plfss scenario:tendanciel statut:prevision
 p052-t125	*	1			administration:securite-sociale
 p052-t125	*	2			administration:robss
 p052-t125	*	8			administration:asso-hors-robss
@@ -372,7 +373,7 @@ p052-t125	55	1	97000000	1000000
 p052-t125	55	2	97000000	1000000	
 p052-t125	56	1	46000000	1000000	
 p052-t125	56	2	46000000	1000000	
-p055-t090	*	*			administration:robss exercice:2027 grandeur:cout unite:euro
+p055-t090	*	*			administration:robss exercice:2027
 p055-t090	*	1			edition:2027 publication:plfss scenario:tendanciel statut:prevision
 p055-t090	*	2			etape:plfss
 p055-t090	0	*			categorie-exoneration:allegements-generaux
@@ -496,7 +497,7 @@ p055-t090	50	1	37000000	1000000
 p055-t090	50	2	37000000	1000000	
 p055-t090	53	1	64016000000	1000000	
 p055-t090	53	2	60765000000	1000000	
-p062-t096	*	*			administration:asso-hors-robss exercice:2027 grandeur:cout unite:euro
+p062-t096	*	*			administration:asso-hors-robss exercice:2027
 p062-t096	*	1			edition:2027 publication:plfss scenario:tendanciel statut:prevision
 p062-t096	*	2			etape:plfss
 p062-t096	0	*			categorie-exoneration:allegements-generaux
