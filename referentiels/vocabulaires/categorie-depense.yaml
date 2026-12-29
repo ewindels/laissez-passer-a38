@@ -7,115 +7,81 @@ absent: tout le titre (ou tous les titres, sans la clé `titre`)
 valeurs:
   remunerations-d-activite:
     nom: "Rémunérations d'activité"
-    motifs:
-    - ^remunerations? d activite$
     implique:
       titre: t2
   cotisations-et-contributions-sociales:
     nom: "Cotisations et contributions sociales"
-    motifs:
-    - ^cotisations et contributions sociales$
     implique:
       titre: t2
   prestations-sociales-et-allocations-diverses:
     nom: "Prestations sociales et allocations diverses"
-    motifs:
-    - ^prestations sociales et allocations diverses$
     implique:
       titre: t2
   depenses-de-fonctionnement-autres-que-celles-de-personnel:
     nom: "Dépenses de fonctionnement autres que celles de personnel"
-    motifs:
-    - ^depenses de fonctionnement autres que celles de personnel$
     implique:
       titre: t3
   subventions-pour-charges-de-service-public:
     nom: "Subventions pour charges de service public"
-    motifs:
-    - ^subventions pour charges de service public$
     implique:
       titre: t3
   interet-de-la-dette-financiere-negociable:
     nom: "Intérêt de la dette financière négociable"
-    motifs:
-    - ^interets? de la dette financiere negociable$
+    alias:
+    - interets de la dette financiere negociable
     implique:
       titre: t4
   interet-de-la-dette-financiere-non-negociable:
     nom: "Intérêt de la dette financière non négociable"
-    motifs:
-    - ^interets? de la dette financiere non negociable$
+    alias:
+    - interets de la dette financiere non negociable
     implique:
       titre: t4
   charges-financieres-diverses:
     nom: "Charges financières diverses"
-    motifs:
-    - ^charges financieres diverses$
     implique:
       titre: t4
   depenses-pour-immobilisations-corporelles-de-l-etat:
     nom: "Dépenses pour immobilisations corporelles de l'État"
-    motifs:
-    - ^depenses pour immobilisations corporelles de l etat$
     implique:
       titre: t5
   depenses-pour-immobilisations-incorporelles-de-l-etat:
     nom: "Dépenses pour immobilisations incorporelles de l'État"
-    motifs:
-    - ^depenses pour immobilisations incorporelles de l etat$
     implique:
       titre: t5
   subventions-pour-charges-d-investissement:
     nom: "Subventions pour charges d'investissement"
-    motifs:
-    - ^subventions pour charges d investissement$
     implique:
       titre: t5
   transferts-aux-menages:
     nom: "Transferts aux ménages"
-    motifs:
-    - ^transferts aux menages$
     implique:
       titre: t6
   transferts-aux-entreprises:
     nom: "Transferts aux entreprises"
-    motifs:
-    - ^transferts aux entreprises$
     implique:
       titre: t6
   transferts-aux-collectivites-territoriales:
     nom: "Transferts aux collectivités territoriales"
-    motifs:
-    - ^transferts aux collectivites territoriales$
     implique:
       titre: t6
   transferts-aux-autres-collectivites:
     nom: "Transferts aux autres collectivités"
-    motifs:
-    - ^transferts aux autres collectivites$
     implique:
       titre: t6
   appels-en-garantie:
     nom: "Appels en garantie"
-    motifs:
-    - ^appels en garantie$
     implique:
       titre: t6
   prets-et-avances:
     nom: "Prêts et avances"
-    motifs:
-    - ^prets et avances$
     implique:
       titre: t7
   dotations-en-fonds-propres:
     nom: "Dotations en fonds propres"
-    motifs:
-    - ^dotations en fonds propres$
     implique:
       titre: t7
   depenses-de-participations-financieres:
     nom: "Dépenses de participations financières"
-    motifs:
-    - ^depenses de participations financieres$
     implique:
       titre: t7

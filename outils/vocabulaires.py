@@ -13,7 +13,7 @@ RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 CHAMPS_CLE = {"cle", "sens", "absent", "valeurs", "ouvert", "forme", "regles", "rattachement-avec", "exclusif-avec", "avec"}
-CHAMPS_VALEUR = {"nom", "motifs", "implique"}
+CHAMPS_VALEUR = {"nom", "alias", "implique"}
 CHAMPS_REGLE = {"motif", "implique", "pourquoi", "reciproque", "remplace-par"}
 
 
@@ -72,11 +72,10 @@ def forme(nom, v):
             es += [
                 f"{vid} : champ inconnu : {k}" for k in val if k not in CHAMPS_VALEUR
             ]
-            es += [
-                f"{vid} : motif invalide : {m}"
-                for m in val.get("motifs", [])
-                if not regex_valide(m)
-            ]
+            alias = val.get("alias")
+            if alias is not None:
+                if not isinstance(alias, list) or not all(isinstance(a, str) and a.strip() for a in alias):
+                    es.append(f"{vid} : `alias` est une liste de libellés non vides")
     for r in v.get("regles", []) or []:
         if (
             not isinstance(r, dict)

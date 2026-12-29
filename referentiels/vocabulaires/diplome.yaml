@@ -14,14 +14,14 @@ valeurs:
     nom: Préqualification, BEPC ou sans diplôme
   niveau-3:
     nom: Diplôme de niveau 3 (CAP, BEP)
-    motifs:
-    - ^cap ou bep$
-    - ^niveau 3\b
+    alias:
+    - cap ou bep
+    - niveau 3
   niveau-4:
     nom: Diplôme de niveau 4 (baccalauréat, BP, BT)
-    motifs:
-    - ^baccalaureat ou brevet professionnel$
-    - ^niveau 4\b
+    alias:
+    - baccalaureat ou brevet professionnel
+    - niveau 4
   niveau-5:
     nom: Diplôme de niveau 5 (BTS, DUT, DEUG)
   niveau-6:
@@ -44,5 +44,5 @@ valeurs:
     nom: Bacheliers professionnels
   non-renseigne:
     nom: Diplôme non renseigné
-    motifs:
-    - ^(niveau de )?diplome non renseigne$
+    alias:
+    - niveau de diplome non renseigne

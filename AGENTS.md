@@ -19,7 +19,7 @@ outils de vérification (`outils/`).
 4. **Combiner avant de créer** : avant d'ajouter une valeur au vocabulaire (et plus encore une clé), suivre
    l'ordre de `referentiels/vocabulaires/README.md` (utiliser `calcul`, `repartition`, les axes démographiques
    dédiés `sexe`/`age`/`diplome`/`categorie-sociale`/`composition-familiale`/`revenu`, `territoire`, `regime`,
-   `couverture`, etc., et ajouter un `motif` plutôt qu'un nouvel `id` en cas de synonyme).
+   `couverture`, etc., et ajouter un `alias` plutôt qu'un nouvel `id` en cas de synonyme).
 5. **Écrire les `.tsv` au format canonique factorisé** via `outils.points.ecrire` (lignes de portée `*`, tags
    triés par clé, pas de tags déduits par `implique`).
 

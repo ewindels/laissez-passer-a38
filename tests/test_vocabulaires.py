@@ -90,6 +90,12 @@ class TestVocabulaires(unittest.TestCase):
         _, erreurs = lire(NATURE, {**REFERENCE, "exclusif-avec": ["nature"], "avec": {"nature": "prevision"}})
         self.assertEqual(erreurs, {})
 
+    def test_alias(self):
+        _, erreurs = lire({**NATURE, "valeurs": {"prevision": {"nom": "Prévision", "alias": ["prévisionnel", "estimé"]}}})
+        self.assertEqual(erreurs, {})
+        _, erreurs = lire({**NATURE, "valeurs": {"prevision": {"nom": "Prévision", "alias": [""]}}})
+        self.assertIn("alias", " | ".join(erreurs["nature.yaml"]))
+
 
 if __name__ == "__main__":
     unittest.main()

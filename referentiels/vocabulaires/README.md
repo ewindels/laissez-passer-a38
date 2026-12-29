@@ -57,7 +57,7 @@ absent: valeur hors cycle budgétaire        # ce que veut dire l'absence de la 
 valeurs:
   lfi:
     nom: Loi de finances initiale           # nom canonique
-    motifs: ['^lfi\b']                      # facultatif : ce qui la reconnaît dans un libellé
+    alias: ['LFI']                          # facultatif : synonymes, anciens noms, sigles
     implique: {statut: prevision}           # facultatif : ce qui s'en déduit
 ```
 
@@ -68,7 +68,8 @@ valeurs:
 - **Une `regle`** déduit des tags d'un code : `motif`, `implique`, `pourquoi`. Si elle est `reciproque`, elle vaut
   aussi dans l'autre sens : un point qui porte tous les tags que le code implique reçoit le code.
   Avec `remplace-par`, elle remplace un code renuméroté par son dernier code : le `.tsv` garde le code imprimé.
-- **Les motifs** se lisent sur le libellé sans accents ni casse, ancrés au début (`^impot sur le revenu`).
+- **Les alias** listent en texte clair les synonymes, anciens noms ou sigles rencontrés dans les documents.
+- **`exclusif-avec`** et **`avec`** déclarent les invariants inter-clés directement sur la clé (vérifiés par `outils/points.py` et `outils/audit_vocabulaire.py`).
 
 ## Les ids
 
@@ -76,7 +77,7 @@ valeurs:
   `accise-sur-l-electricite`. Clés au singulier.
 - Trois exceptions : les sigles officiels (`plf`, `lfi`, `ae`, `cp`), les sigles d'unités (`etpt`), les codes
   d'une nomenclature (`t2`, `p105`, `1101`).
-- Le nom canonique est le nom officiel actuel, sans parenthèse d'histoire (« ex-TICPE » va dans les motifs).
+- Le nom canonique est le nom officiel actuel, sans parenthèse d'histoire (« ex-TICPE » va dans `alias`).
 
 ## Arbre de décision pour tagger un point
 
@@ -122,7 +123,7 @@ Avant d'ajouter une valeur — et plus encore une clé — suivre cet ordre stri
    `calcul` (+ `repartition` si plusieurs axes peuvent sommer à 100 %), jamais dans une nouvelle `grandeur`. Un
    filtre démographique ou géographique va dans son axe dédié, jamais recodé dans `grandeur`, `population`,
    `situation` ou `dispositif`.
-2. **Vérifier les synonymes.** Si le concept existe déjà sous un autre libellé, ajouter un `motif` à la valeur
+2. **Vérifier les synonymes.** Si le concept existe déjà sous un autre libellé, ajouter un `alias` à la valeur
    existante plutôt qu'un nouvel id. Ne jamais dupliquer un id dans deux clés différentes.
 3. **Frontières entre clés proches :**
    - `grandeur` vs `calcul` : `grandeur` porte la quantité de base (ou un ratio métier à dénominateur externe fixe

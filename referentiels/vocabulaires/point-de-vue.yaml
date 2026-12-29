@@ -6,13 +6,13 @@ rattachement-avec:
 valeurs:
   citoyen:
     nom: Citoyen (efficacité socio-économique)
-    motifs:
-    - \bcitoyen\b
+    alias:
+    - citoyen
   contribuable:
     nom: Contribuable (efficience de la gestion)
-    motifs:
-    - \bcontribuable\b
+    alias:
+    - contribuable
   usager:
     nom: Usager (qualité de service)
-    motifs:
-    - \busager\b
+    alias:
+    - usager
