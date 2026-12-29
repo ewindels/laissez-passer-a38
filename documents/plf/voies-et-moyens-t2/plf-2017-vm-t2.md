@@ -27,6 +27,10 @@ errata:
   imprime: '220104'
   correct: '210204'
   motif: numéro de dépense fiscale erroné
+- page: 177
+  tableau: p177-c01
+  imprime: "2 990"
+  motif: "nombre de bénéficiaires impossible : 1 595 M€ en 2015 feraient 533 000 € par ménage ; les éditions voisines donnent 3 658 000 (2014, PLF 2016) et 3 935 000 (2016, PLF 2018), sans doute des milliers"
 ---
 
 <!-- p. 1 -->

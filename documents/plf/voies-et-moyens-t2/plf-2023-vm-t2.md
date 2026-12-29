@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 28
+    tableau: p028-t459
+    cellule: ["Total", "2023"]
+    imprime: "-152"
+    correct: "152"
+    motif: "signe : les lignes sont des coûts positifs, 150 + 2 + 0 = 152"
 ---
 
 <!-- p. 1 -->

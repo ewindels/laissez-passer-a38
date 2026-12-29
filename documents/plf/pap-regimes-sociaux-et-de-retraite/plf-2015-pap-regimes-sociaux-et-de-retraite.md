@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 30
+    tableau: p030-t519
+    cellule: ["Cotisations", "LFI 2014"]
+    imprime: "445,7"
+    correct: "451,5"
+    motif: "valeur de 2013 : le PAP 2014 (p. 29) donne 445,7 pour 2013 et 451,5 pour 2014, et 451,5 + 0,4 + 634,1 = 1 086,0, le total imprimé"
+  - page: 30
+    tableau: p030-t519
+    cellule: ["Subvention de l’Etat", "LFI 2014"]
+    imprime: "618,5"
+    correct: "634,1"
+    motif: "valeur de 2013 : le PAP 2014 (p. 29) donne 618,5 pour 2013 et 634,1 pour 2014, et 451,5 + 0,4 + 634,1 = 1 086,0, le total imprimé"
 ---
 
 <!-- p. 1 -->

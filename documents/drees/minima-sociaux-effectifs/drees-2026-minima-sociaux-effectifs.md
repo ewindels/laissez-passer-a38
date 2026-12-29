@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: Tableau 2
+    tableau: p003-t003
+    cellule: ["Ensemble (7)", "2002"]
+    imprime: "3 378 700"
+    correct: "3 258 700"
+    motif: "total incohérent : les lignes font 3 258 700, et toutes les années voisines retombent ; le Panorama 2025 de la Drees dit aussi que le nombre d’allocations a diminué de 2000 à 2002"
 ---
 
 # Sommaire
