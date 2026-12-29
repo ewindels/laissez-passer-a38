@@ -5,25 +5,6 @@
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p191-t234"}
 {"controle": "folio-en-entete", "page": 5}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:contribution-exceptionnelle"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:gestion-des-recouvrements"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:mecanique-de-l-impot"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:penalites-et-autres"}
-{"controle": "hors-vocabulaire", "tableau": "p030-t500", "tag": "composante:politiques-publiques"}
-{"controle": "hors-vocabulaire", "tableau": "p038-t626", "tag": "composante:transfert-au-cas-transition-energetique"}
-{"controle": "hors-vocabulaire", "tableau": "p042-t526", "tag": "composante:transfert-aux-regions"}
-{"controle": "hors-vocabulaire", "tableau": "p053-t358", "tag": "composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses"}
-{"controle": "hors-vocabulaire", "tableau": "p056-t537", "tag": "composante:donations-hors-stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p057-t312", "tag": "composante:successions-hors-stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p060-t420", "tag": "composante:autres"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:agence-francaise-pour-le-developpement-afd"}
-{"controle": "hors-vocabulaire", "tableau": "p066-t675", "tag": "composante:fonds-de-solidarite-pour-le-developpement-fsd"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:3-dividendes"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:contentieux-fiscaux-de-serie"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:de-ruyter"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:messer-cspe"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:steria"}
-{"controle": "hors-vocabulaire", "tableau": "p072-t591", "tag": "composante:total"}
 {"controle": "montant-en-double", "tableau": "p129-t178"}
 {"controle": "montant-illisible", "tableau": "p140-t151"}
 {"controle": "montant-illisible", "tableau": "p143-t155"}

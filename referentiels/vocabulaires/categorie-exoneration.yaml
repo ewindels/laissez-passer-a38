@@ -29,3 +29,31 @@ valeurs:
     nom: Exemptions d'assiette
   exonerations-et-exemptions-d-assiette:
     nom: Total des exonérations et des exemptions d'assiette
+  exonerations-non-compensees-et-exemptions-d-assiette:
+    nom: Exonérations non compensées et exemptions d'assiette
+  mesures-nouvelles-a-vocation-generale:
+    nom: Mesures nouvelles à vocation générale (annexe 2008)
+  mesures-nouvelles-ciblees:
+    nom: Mesures nouvelles ciblées (annexe 2008)
+  mesures-pouvoir-d-achat-en-faveur-des-actifs:
+    nom: Mesures de pouvoir d'achat en faveur des actifs (PLFSS 2018)
+  exonerations-ciblees-compensees-publics:
+    nom: Exonérations ciblées compensées sur certains publics
+  exonerations-ciblees-compensees-secteurs-economiques:
+    nom: Exonérations ciblées compensées sur certains secteurs économiques
+  exonerations-ciblees-compensees-secteurs-geographiques:
+    nom: Exonérations ciblées compensées sur certains secteurs géographiques
+  exonerations-ciblees-non-compensees-publics:
+    nom: Exonérations ciblées non compensées sur certains publics
+  exonerations-ciblees-non-compensees-secteurs-economiques:
+    nom: Exonérations ciblées non compensées sur certains secteurs économiques
+  exonerations-ciblees-non-compensees-secteurs-geographiques:
+    nom: Exonérations ciblées non compensées sur certains secteurs géographiques
+  exonerations-ciblees-non-compensees-avant-2017:
+    nom: Exonérations ciblées non compensées en 2015 et 2016, compensées à partir de 2017
+  exonerations-ciblees-non-compensees-avant-2017-publics:
+    nom: Exonérations ciblées sur certains publics, non compensées avant 2017
+  exonerations-ciblees-non-compensees-avant-2017-secteurs-economiques:
+    nom: Exonérations ciblées sur certains secteurs économiques, non compensées avant 2017
+  autres-dispositifs-en-voie-d-extinction:
+    nom: Autres dispositifs en voie d'extinction

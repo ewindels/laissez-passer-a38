@@ -8,7 +8,7 @@ p009-t206	2	*			dispositif:exoneration-allocations-familiales-regimes-speciaux
 p009-t206	3	*			categorie-exoneration:exonerations-ciblees-compensees
 p009-t206	4	*			dispositif:deductions-heures-supplementaires
 p009-t206	5	*			dispositif:deductions-heures-supplementaires
-p009-t206	6	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-publics
+p009-t206	6	*			categorie-exoneration:exonerations-ciblees-compensees-publics
 p009-t206	7	*			dispositif:apprentissage
 p009-t206	8	*			dispositif:contrat-de-professionnalisation
 p009-t206	9	*			dispositif:pacte-fonction-publique
@@ -20,7 +20,7 @@ p009-t206	14	*			dispositif:volontariat-pour-l-insertion
 p009-t206	15	*			dispositif:volontariat-associatif
 p009-t206	16	*			dispositif:service-civique
 p009-t206	17	*			dispositif:contrat-initiative-emploi
-p009-t206	18	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p009-t206	18	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
 p009-t206	19	*			dispositif:deduction-forfaitaire-service-a-la-personne
 p009-t206	20	*			dispositif:contrat-vendanges
 p009-t206	21	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
@@ -30,7 +30,7 @@ p009-t206	24	*			dispositif:marins-salaries
 p009-t206	25	*			dispositif:entreprises-maritimes
 p009-t206	26	*			dispositif:porteurs-de-presse
 p009-t206	27	*			dispositif:correspondants-locaux-de-presse
-p009-t206	28	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p009-t206	28	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
 p009-t206	29	*			dispositif:zfrr-zrr-employeurs
 p009-t206	30	*			dispositif:zfrr-zrr-organismes-d-interet-general
 p009-t206	31	*			dispositif:zones-de-redynamisation-urbaine
@@ -41,7 +41,7 @@ p009-t206	35	*			dispositif:entreprises-et-travailleurs-independants-outre-mer
 p009-t206	36	*			dispositif:zones-de-restructuration-de-la-defense
 p009-t206	37	*			dispositif:bonus-exceptionnel-outre-mer-prolongation
 p009-t206	38	*			categorie-exoneration:exonerations-non-compensees
-p009-t206	39	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-publics
+p009-t206	39	*			categorie-exoneration:exonerations-ciblees-non-compensees-publics
 p009-t206	40	*			dispositif:stagiaires-en-milieu-professionnel
 p009-t206	41	*			dispositif:cui-cae-secteur-public
 p009-t206	42	*			dispositif:contrat-d-avenir
@@ -51,13 +51,13 @@ p009-t206	45	*			dispositif:contrat-de-transition-professionnelle
 p009-t206	46	*			dispositif:contrat-de-securisation-professionnelle
 p009-t206	47	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
 p009-t206	48	*			dispositif:baisse-taux-maladie-travailleurs-independants
-p009-t206	49	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p009-t206	49	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-economiques
 p009-t206	50	*			dispositif:associations-intermediaires
 p009-t206	51	*			dispositif:aide-a-domicile-particulier
 p009-t206	52	*			dispositif:aide-a-domicile-association-ou-entreprise
 p009-t206	53	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p009-t206	54	*			dispositif:arbitres-sportifs
-p009-t206	55	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p009-t206	55	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-geographiques
 p009-t206	56	*			dispositif:bonus-exceptionnel-outre-mer
 p009-t206	57	*			dispositif:contrat-d-insertion-par-l-activite-dom
 p009-t206	58	*			categorie-exoneration:exemptions-d-assiette

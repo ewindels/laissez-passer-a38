@@ -108,8 +108,8 @@ p028-t129	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetique
 p028-t129	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
 p028-t129	2	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
 p028-t129	3	*			administration:ile-de-france-mobilites grandeur:recette impot:accise-sur-les-produits-energetiques
-p028-t129	4	*			composante:fraction-zni--fraction-cspe grandeur:recette impot:accise-sur-les-produits-energetiques
-p028-t129	5	*			composante:autres grandeur:recette impot:accise-sur-les-produits-energetiques
+p028-t129	4	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:fraction-zni-et-cspe
+p028-t129	5	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:autres
 p028-t129	6	*			ligne-recette:1501
 p028-t129	7	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
 p028-t129	8	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques

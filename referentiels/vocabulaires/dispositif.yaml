@@ -620,3 +620,23 @@ valeurs:
     # sur les ressources fiscales des communes qui n'ont pas assez de logements sociaux (article L. 302-7 du code de la
     # construction et de l'habitation). `recette-brute` avant les dépenses déductibles, `recette-nette` après ; la part
     # majorée des communes carencées est `poste:majoration`, le reste `poste:hors-majoration`
+  plan-de-developpement-des-services-a-la-personne:
+    nom: "Plan de développement des services à la personne"
+  exoneration-emplois-familiaux:
+    nom: "Exonération emplois familiaux"
+  aide-a-domicile-particuliers-fragiles:
+    nom: "Aide à domicile auprès de particuliers fragiles"
+  travailleurs-occasionnels-extension-etarf:
+    nom: "Travailleurs occasionnels, extension aux entreprises de travaux agricoles, ruraux et forestiers"
+  apprentissage-compense:
+    nom: "Apprentissage, part compensée"
+  apprentissage-loi-1979:
+    nom: "Apprentissage, loi de 1979"
+  apprentissage-loi-1987:
+    nom: "Apprentissage, loi de 1987"
+  apprentissage-loi-1992:
+    nom: "Apprentissage, loi de 1992"
+  apprentissage-exoneration-salariale-secteur-prive:
+    nom: "Apprentissage, exonération salariale secteur privé"
+  apprentissage-exoneration-patronale-secteur-public:
+    nom: "Apprentissage, exonération patronale secteur public"

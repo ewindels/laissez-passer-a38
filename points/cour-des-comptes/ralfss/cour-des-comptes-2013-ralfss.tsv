@@ -29,7 +29,7 @@ p169-t213	*	3			exercice:2011 statut:realisation
 p169-t213	*	4			edition:2013 exercice:2012 publication:plfss scenario:tendanciel statut:prevision
 p169-t213	0	*			categorie-exoneration:allegements-generaux
 p169-t213	1	*			categorie-exoneration:exonerations-ciblees-compensees
-p169-t213	2	*			composante:mesures-non-compensees-et-exemptions-d-assiette
+p169-t213	2	*			categorie-exoneration:exonerations-non-compensees-et-exemptions-d-assiette
 p169-t213	3	*			categorie-exoneration:exonerations-et-exemptions-d-assiette
 p169-t213	0	1	22400000000	1000000000	
 p169-t213	0	2	21800000000	1000000000	

@@ -126,14 +126,14 @@ p129-t226	39	5	22864000000	1000000
 p130-t140	*	2			etape:execution exercice:2005
 p130-t140	*	3			edition:2007 exercice:2006 publication:plfss scenario:tendanciel statut:prevision
 p130-t140	*	5			edition:2007 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
-p130-t140	1	*			composante:plan-de-developpement-des-services-a-la-personne
+p130-t140	1	*			dispositif:plan-de-developpement-des-services-a-la-personne
 p130-t140	9	*			categorie-exoneration:mesures-nouvelles
 p130-t140	10	*			categorie-exoneration:mesures-compensees-y-compris-mesures-nouvelles
 p130-t140	13	*			dispositif:cui-cae-secteur-public
 p130-t140	14	*			dispositif:contrat-d-avenir
 p130-t140	17	*			dispositif:associations-intermediaires
-p130-t140	18	*			composante:exoneration-emplois-familiaux
-p130-t140	19	*			composante:aide-a-domicile-aupres-de-particuliers-fragiles
+p130-t140	18	*			dispositif:exoneration-emplois-familiaux
+p130-t140	19	*			dispositif:aide-a-domicile-particuliers-fragiles
 p130-t140	20	*			dispositif:contrat-d-insertion-par-l-activite-dom
 p130-t140	21	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
 p130-t140	23	*			dispositif:contrat-de-retour-a-l-emploi-metropole-part-non-compensee
@@ -146,8 +146,8 @@ p130-t140	30	*			categorie-exoneration:exonerations-non-compensees
 p130-t140	31	*			categorie-exoneration:exonerations
 p130-t140	1	3	292000000	1000000	
 p130-t140	1	5	160000000	1000000	
-p130-t140	2	5	13000000	1000000	composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-agricoles-extension-de-l-exoneration-aux-entreprises-de-travaux-agricoles-ruraux-et-forestiers
-p130-t140	3	5	4000000	1000000	composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-agricoles-extension-a-119-jours-de-la-duree-d-exoneration
+p130-t140	2	5	13000000	1000000	dispositif:travailleurs-occasionnels-extension-etarf
+p130-t140	3	5	4000000	1000000	dispositif:travailleurs-occasionnels-extension-119-jours
 p130-t140	6	5	5000000	1000000	dispositif:jeunes-travailleurs-occasionnels
 p130-t140	8	5	1200000	1000000	dispositif:volontariat-associatif
 p130-t140	9	3	292000000	1000000	

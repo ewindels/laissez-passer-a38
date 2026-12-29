@@ -11,12 +11,12 @@ p010-t229	4	*			dispositif:baisse-taux-allocations-familiales-travailleurs-indep
 p010-t229	5	*			categorie-exoneration:exonerations-ciblees-compensees
 p010-t229	6	*			dispositif:deductions-heures-supplementaires
 p010-t229	7	*			dispositif:deductions-heures-supplementaires
-p010-t229	8	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-publics
+p010-t229	8	*			categorie-exoneration:exonerations-ciblees-compensees-publics
 p010-t229	9	*			dispositif:apprentissage
 p010-t229	10	*			dispositif:contrat-de-professionnalisation
 p010-t229	11	*			dispositif:structures-de-reinsertion
 p010-t229	12	*			dispositif:volontariat-pour-l-insertion
-p010-t229	13	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p010-t229	13	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
 p010-t229	14	*			dispositif:lodeom
 p010-t229	15	*			dispositif:travailleurs-independants-outre-mer
 p010-t229	16	*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
@@ -26,7 +26,7 @@ p010-t229	19	*			dispositif:zfrr-zrr-employeurs
 p010-t229	20	*			dispositif:bassins-d-emploi-a-redynamiser
 p010-t229	21	*			dispositif:caedom
 p010-t229	22	*			dispositif:zones-de-restructuration-de-la-defense
-p010-t229	23	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p010-t229	23	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
 p010-t229	25	*			dispositif:deduction-forfaitaire-service-a-la-personne
 p010-t229	26	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
 p010-t229	27	*			dispositif:jeunes-entreprises-innovantes
@@ -36,10 +36,10 @@ p010-t229	30	*			dispositif:porteurs-de-presse
 p010-t229	31	*			dispositif:entreprises-maritimes
 p010-t229	32	*			dispositif:correspondants-locaux-de-presse
 p010-t229	33	*			dispositif:sportifs-de-haut-niveau
-p010-t229	35	*			composante:mesures-ciblees-non-compensees-en-2015-et-2016-compensees-a-partir-de-2017
-p010-t229	36	*			composante:mesures-ciblees-sur-certains-publics-non-compensees-avant-2017
+p010-t229	35	*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017
+p010-t229	36	*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017-publics
 p010-t229	37	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p010-t229	39	*			composante:mesures-ciblees-sur-certains-secteurs-economiques-non-compensees-avant-2017
+p010-t229	39	*			categorie-exoneration:exonerations-ciblees-non-compensees-avant-2017-secteurs-economiques
 p010-t229	40	*			dispositif:aide-a-domicile-association-ou-entreprise
 p010-t229	41	*			dispositif:aide-a-domicile-particulier
 p010-t229	42	*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs

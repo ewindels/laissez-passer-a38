@@ -51,3 +51,5 @@ valeurs:
     nom: "Contributions exceptionnelles des affectataires"
   taxes-affectees-plafonnees-incluses-dans-la-norme-de-depense:
     nom: "Taxes affectées plafonnées incluses dans la norme de dépense"
+  recettes-d-ordre:
+    nom: "Recettes d'ordre"

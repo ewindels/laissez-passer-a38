@@ -8,14 +8,14 @@ p010-t054	2	*			dispositif:baisse-taux-allocations-familiales
 p010-t054	3	*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
 p010-t054	4	*			categorie-exoneration:exonerations-ciblees-compensees
 p010-t054	5	*			dispositif:deductions-heures-supplementaires
-p010-t054	6	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-publics
+p010-t054	6	*			categorie-exoneration:exonerations-ciblees-compensees-publics
 p010-t054	7	*			dispositif:apprentissage
 p010-t054	8	*			dispositif:contrat-de-professionnalisation
 p010-t054	9	*			dispositif:structures-de-reinsertion
 p010-t054	10	*			dispositif:auto-entrepreneur
 p010-t054	11	*			dispositif:volontariat-pour-l-insertion
 p010-t054	12	*			dispositif:service-civique
-p010-t054	13	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p010-t054	13	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
 p010-t054	14	*			dispositif:deduction-forfaitaire-service-a-la-personne-0-75
 p010-t054	17	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
 p010-t054	18	*			dispositif:jeunes-entreprises-innovantes
@@ -24,7 +24,7 @@ p010-t054	20	*			dispositif:marins-salaries
 p010-t054	21	*			dispositif:entreprises-maritimes
 p010-t054	22	*			dispositif:porteurs-de-presse
 p010-t054	23	*			dispositif:correspondants-locaux-de-presse
-p010-t054	24	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p010-t054	24	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
 p010-t054	25	*			dispositif:zfrr-zrr-employeurs
 p010-t054	26	*			dispositif:zfrr-zrr-organismes-d-interet-general
 p010-t054	27	*			dispositif:zones-de-redynamisation-urbaine
@@ -36,20 +36,20 @@ p010-t054	32	*			dispositif:travailleurs-independants-outre-mer
 p010-t054	33	*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
 p010-t054	34	*			dispositif:zones-de-restructuration-de-la-defense
 p010-t054	35	*			categorie-exoneration:exonerations-non-compensees
-p010-t054	36	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-publics
+p010-t054	36	*			categorie-exoneration:exonerations-ciblees-non-compensees-publics
 p010-t054	37	*			dispositif:stagiaires-en-milieu-professionnel
 p010-t054	38	*			dispositif:apprentissage-part-vieillesse-non-compensee
 p010-t054	39	*			dispositif:cui-cae-secteur-public
 p010-t054	40	*			dispositif:contrat-de-securisation-professionnelle
 p010-t054	41	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p010-t054	43	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p010-t054	43	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-economiques
 p010-t054	44	*			dispositif:associations-intermediaires
 p010-t054	45	*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
 p010-t054	46	*			dispositif:aide-a-domicile-particulier
 p010-t054	47	*			dispositif:aide-a-domicile-association-ou-entreprise
 p010-t054	48	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p010-t054	49	*			dispositif:arbitres-sportifs
-p010-t054	50	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p010-t054	50	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-geographiques
 p010-t054	51	*			dispositif:contrat-d-insertion-par-l-activite-dom
 p010-t054	52	*			categorie-exoneration:exemptions-d-assiette
 p010-t054	53	*			dispositif:participation
@@ -236,7 +236,7 @@ p308-t098	*	5			edition:2016 exercice:2016 publication:plfss scenario:tendanciel
 p308-t098	0	*			categorie-exoneration:exonerations-ciblees-compensees
 p308-t098	1	*			dispositif:deductions-heures-supplementaires
 p308-t098	2	*			dispositif:deductions-heures-supplementaires
-p308-t098	3	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-publics
+p308-t098	3	*			categorie-exoneration:exonerations-ciblees-compensees-publics
 p308-t098	4	*			dispositif:apprentissage
 p308-t098	5	*			dispositif:contrat-de-professionnalisation
 p308-t098	6	*			dispositif:pacte-fonction-publique
@@ -245,7 +245,7 @@ p308-t098	8	*			dispositif:auto-entrepreneur
 p308-t098	9	*			dispositif:salaries-createurs-ou-repreneurs-d-entreprise
 p308-t098	10	*			dispositif:volontariat-pour-l-insertion
 p308-t098	11	*			dispositif:service-civique
-p308-t098	12	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p308-t098	12	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
 p308-t098	13	*			dispositif:deduction-forfaitaire-service-a-la-personne-0-75
 p308-t098	14	*			dispositif:deduction-forfaitaire-service-a-la-personne-1-50
 p308-t098	15	*			dispositif:contrat-vendanges
@@ -257,7 +257,7 @@ p308-t098	20	*			dispositif:entreprises-maritimes
 p308-t098	21	*			dispositif:porteurs-de-presse
 p308-t098	22	*			dispositif:correspondants-locaux-de-presse
 p308-t098	23	*			dispositif:sportifs-de-haut-niveau
-p308-t098	24	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p308-t098	24	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
 p308-t098	25	*			dispositif:zfrr-zrr-employeurs
 p308-t098	26	*			dispositif:zfrr-zrr-organismes-d-interet-general
 p308-t098	27	*			dispositif:zones-de-redynamisation-urbaine
@@ -378,7 +378,7 @@ p308-t543	*	2			etape:execution exercice:2014
 p308-t543	*	3			edition:2016 exercice:2015 publication:plfss scenario:tendanciel statut:prevision
 p308-t543	*	5			edition:2016 exercice:2016 publication:plfss scenario:tendanciel statut:prevision
 p308-t543	0	*			categorie-exoneration:exonerations-non-compensees
-p308-t543	1	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-publics
+p308-t543	1	*			categorie-exoneration:exonerations-ciblees-non-compensees-publics
 p308-t543	2	*			dispositif:stagiaires-en-milieu-professionnel
 p308-t543	3	*			dispositif:apprentissage-part-vieillesse-non-compensee
 p308-t543	4	*			dispositif:cui-cae-secteur-public
@@ -386,14 +386,14 @@ p308-t543	5	*			dispositif:contrat-d-avenir
 p308-t543	6	*			dispositif:contrat-de-securisation-professionnelle
 p308-t543	7	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
 p308-t543	8	*			dispositif:baisse-taux-maladie-travailleurs-independants
-p308-t543	9	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p308-t543	9	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-economiques
 p308-t543	10	*			dispositif:associations-intermediaires
 p308-t543	11	*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
 p308-t543	12	*			dispositif:aide-a-domicile-particulier
 p308-t543	13	*			dispositif:aide-a-domicile-association-ou-entreprise
 p308-t543	14	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p308-t543	15	*			dispositif:arbitres-sportifs
-p308-t543	16	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p308-t543	16	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-geographiques
 p308-t543	17	*			dispositif:contrat-d-insertion-par-l-activite-dom
 p308-t543	0	2	3694000000	1000000	
 p308-t543	0	3	3775000000	1000000	

@@ -51,7 +51,7 @@ p179-t196	4	2	35000000	1000000
 p179-t196	4	3	6000000	1000000	
 p179-t196	5	2	8000000	1000000	
 p179-t196	5	3	100000	1000000	
-p179-t196	6	2	-1600000	1000000	composante:autres-dispositifs-en-voie-d-extinction
+p179-t196	6	2	-1600000	1000000	categorie-exoneration:autres-dispositifs-en-voie-d-extinction
 p179-t196	7	2	19490000000	1000000	
 p179-t196	7	3	21532000000	1000000	
 p179-t196	7	5	22721000000	1000000	
@@ -150,14 +150,14 @@ p180-t133	*	2			etape:execution exercice:2006
 p180-t133	*	3			edition:2008 exercice:2007 publication:plfss scenario:tendanciel statut:prevision
 p180-t133	*	5			edition:2008 exercice:2008 publication:plfss scenario:tendanciel statut:prevision
 p180-t133	2	*			dispositif:exoneration-heures-supplementaires-tepa
-p180-t133	3	*			composante:mesures-nouvelles-a-vocation-generale
+p180-t133	3	*			categorie-exoneration:mesures-nouvelles-a-vocation-generale
 p180-t133	5	*			dispositif:bassins-d-emploi-a-redynamiser
 p180-t133	6	*			dispositif:entreprises-maritimes
 p180-t133	7	*			dispositif:auto-entrepreneur
 p180-t133	8	*			dispositif:volontariat-associatif
 p180-t133	9	*			dispositif:indemnites-de-rupture-accord-gpec
 p180-t133	10	*			dispositif:cheque-transport
-p180-t133	11	*			composante:mesures-nouvelles-ciblees
+p180-t133	11	*			categorie-exoneration:mesures-nouvelles-ciblees
 p180-t133	12	*			categorie-exoneration:mesures-nouvelles
 p180-t133	13	*			categorie-exoneration:mesures-compensees-y-compris-mesures-nouvelles
 p180-t133	16	*			dispositif:cui-cae-secteur-public

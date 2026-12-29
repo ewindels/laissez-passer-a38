@@ -146,8 +146,8 @@ p021-t186	*	3			edition:2017 exercice:2016 publication:plf statut:prevision
 p021-t186	*	8			etape:plf exercice:2017
 p021-t186	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p021-t186	1	*			ligne-recette:1101
-p021-t186	2	*			budget:budget-general composante:remboursements-de-prime-pour-l-emploi grandeur:recette-brute
-p021-t186	3	*			budget:budget-general composante:autres grandeur:recette-brute
+p021-t186	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
+p021-t186	3	*			budget:budget-general grandeur:recette-brute poste:autres
 p021-t186	0	1	69327035000	1000	
 p021-t186	0	2	72142770000	1000	
 p021-t186	0	3	71543000000	1000	

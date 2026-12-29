@@ -183,3 +183,7 @@ valeurs:
     # y compris l'office foncier de la Corse
   etablissements-publics-fonciers-de-l-etat:
     nom: "Établissements publics fonciers de l'État"
+  agence-francaise-de-developpement:
+    nom: "Agence française de développement (AFD)"
+  regions:
+    nom: "Régions"

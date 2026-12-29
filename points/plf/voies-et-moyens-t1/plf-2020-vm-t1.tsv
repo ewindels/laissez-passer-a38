@@ -193,7 +193,7 @@ p016-t201	*	3			edition:2020 exercice:2019 publication:plf statut:prevision
 p016-t201	*	8			etape:plf exercice:2020
 p016-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p016-t201	1	*			ligne-recette:1101
-p016-t201	3	*			budget:budget-general composante:autres grandeur:recette-brute
+p016-t201	3	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:autres
 p016-t201	0	1	73009838000	1000	
 p016-t201	0	2	70426322000	1000	
 p016-t201	0	3	72607751000	1000	
@@ -202,7 +202,7 @@ p016-t201	1	1	79214501000	1000
 p016-t201	1	2	86907322000	1000	
 p016-t201	1	3	88489000000	1000	
 p016-t201	1	8	94550000000	1000	
-p016-t201	2	1	323000	1000	budget:budget-general composante:remboursements-de-prime-pour-l-emploi grandeur:recette-brute
+p016-t201	2	1	323000	1000	budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
 p016-t201	3	1	6204340000	1000	
 p016-t201	3	2	16481000000	1000	
 p016-t201	3	3	15881249000	1000	
@@ -213,16 +213,16 @@ p021-t120	*	2			edition:2020 exercice:2019 publication:plf statut:prevision
 p021-t120	*	3			etape:plf exercice:2020
 p021-t120	0	*			grandeur:recette-brute
 p021-t120	1	*			grandeur:recette poste:exercice-courant
-p021-t120	2	*			composante:hors-stdr-et-hors-pas grandeur:recette
+p021-t120	2	*			grandeur:recette poste:hors-stdr-et-hors-pas
 p021-t120	3	*			grandeur:recette poste:stdr
-p021-t120	4	*			composante:decalage-pas grandeur:recette
+p021-t120	4	*			grandeur:recette poste:decalage-pas
 p021-t120	5	*			grandeur:recette poste:exercice-precedent
 p021-t120	6	*			grandeur:recette poste:exercice-anterieur
 p021-t120	7	*			grandeur:recette poste:plus-values-immobilieres
 p021-t120	8	*			grandeur:recette poste:pfo-pfu
 p021-t120	9	*			grandeur:remboursements-et-degrevements
-p021-t120	10	*			composante:mesures-anterieures grandeur:recette
-p021-t120	11	*			composante:baisse-d-impot grandeur:recette
+p021-t120	10	*			grandeur:recette poste:mesures-anterieures
+p021-t120	11	*			grandeur:recette poste:baisse-d-impot
 p021-t120	12	*			grandeur:recette-nette
 p021-t120	0	1	79200000000	1000000000	
 p021-t120	0	2	88500000000	1000000000	
@@ -403,8 +403,8 @@ p040-t352	*	3			etape:plf exercice:2020
 p040-t352	0	*			grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
 p040-t352	1	*			grandeur:recette impot:taxe-de-risque-systemique
 p040-t352	2	*			grandeur:recette impot:contribution-additionnelle-sur-les-dividendes
-p040-t352	3	*			composante:ecretemement-cci grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
-p040-t352	4	*			composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p040-t352	3	*			ligne-recette:1499 poste:ecretement-cci
+p040-t352	4	*			ligne-recette:1499 poste:taxes-directes-plafonnees-et-recettes-diverses
 p040-t352	5	*			ligne-recette:1499
 p040-t352	0	1	148000000	1000000	
 p040-t352	0	2	237000000	1000000	
@@ -441,7 +441,7 @@ p043-t135	*	1			etape:execution exercice:2018
 p043-t135	*	2			edition:2020 exercice:2019 publication:plf statut:prevision
 p043-t135	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p043-t135	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
-p043-t135	2	*			composante:transfert-au-cas-transition-energetique grandeur:recette impot:accise-sur-les-produits-energetiques
+p043-t135	2	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:transfert-cas-transition-energetique
 p043-t135	3	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
 p043-t135	4	*			ligne-recette:1501
 p043-t135	0	1	33299999999.999996	1000000000	
@@ -641,7 +641,7 @@ p049-t433	*	*			ligne-recette:1705
 p049-t433	*	1			etape:execution exercice:2018
 p049-t433	*	2			edition:2020 exercice:2019 publication:plf statut:prevision
 p049-t433	*	3			etape:plf exercice:2020
-p049-t433	0	*			composante:donations-hors-stdr grandeur:recette
+p049-t433	0	*			grandeur:recette poste:hors-stdr
 p049-t433	1	*			grandeur:recette poste:retard-de-comptabilisation
 p049-t433	2	*			grandeur:recette poste:stdr
 p049-t433	3	*			grandeur:recette poste:operations-exceptionnelles
@@ -664,7 +664,7 @@ p050-t281	*	*			ligne-recette:1706
 p050-t281	*	1			etape:execution exercice:2018
 p050-t281	*	2			edition:2020 exercice:2019 publication:plf statut:prevision
 p050-t281	*	3			etape:plf exercice:2020
-p050-t281	0	*			composante:successions-hors-stdr grandeur:recette
+p050-t281	0	*			grandeur:recette poste:hors-stdr
 p050-t281	1	*			grandeur:recette poste:retard-de-comptabilisation
 p050-t281	2	*			grandeur:recette poste:stdr
 p050-t281	3	*			grandeur:recette poste:operations-exceptionnelles
@@ -683,15 +683,14 @@ p050-t281	3	3	350000000	1000000
 p050-t281	4	1	13492000000	1000000	
 p050-t281	4	2	11806000000	1000000	
 p050-t281	4	3	11949000000	1000000	
-p054-t621	*	*			grandeur:recette
 p054-t621	*	1			etape:execution exercice:2018
 p054-t621	*	2			edition:2020 exercice:2019 publication:plf statut:prevision
 p054-t621	*	3			etape:plf exercice:2020
-p054-t621	0	*			impot:accise-sur-l-electricite
-p054-t621	1	*			impot:accise-sur-les-gaz-naturels
-p054-t621	2	*			impot:accise-sur-les-charbons
-p054-t621	3	*			composante:autres-taxes impot:accise-sur-l-electricite
-p054-t621	4	*			composante:total-autres-taxes-interieures impot:accise-sur-l-electricite
+p054-t621	0	*			grandeur:recette impot:accise-sur-l-electricite
+p054-t621	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels
+p054-t621	2	*			grandeur:recette impot:accise-sur-les-charbons
+p054-t621	3	*			ligne-recette:1753 poste:autres
+p054-t621	4	*			ligne-recette:1753
 p054-t621	0	1	7710000000	1000000	
 p054-t621	0	2	7840000000	1000000	
 p054-t621	0	3	7971000000	1000000	
@@ -707,15 +706,14 @@ p054-t621	3	3	54000000	1000000
 p054-t621	4	1	9982000000	1000000	
 p054-t621	4	2	10337000000	1000000	
 p054-t621	4	3	10499000000	1000000	
-p089-t327	*	*			grandeur:recette
+p089-t327	*	*			ligne-recette:2401
 p089-t327	*	1			etape:execution exercice:2018
 p089-t327	*	2			edition:2020 exercice:2019 publication:plf statut:prevision
 p089-t327	*	3			etape:plf exercice:2020
-p089-t327	0	*			composante:total
-p089-t327	1	*			composante:prets-pour-developper-le-commerce-exterieur
-p089-t327	2	*			composante:prets-pour-la-consolidation-de-dettes-envers-la-france
-p089-t327	3	*			composante:prets-a-l-agence-francaise-de-developpement
-p089-t327	4	*			composante:prets-a-des-etats-membres-de-l-union-europeenne
+p089-t327	1	*			programme:p851
+p089-t327	2	*			programme:p852
+p089-t327	3	*			programme:p853
+p089-t327	4	*			programme:p854
 p089-t327	0	1	83000000	1000000	
 p089-t327	0	2	81000000	1000000	
 p089-t327	0	3	198000000	1000000	

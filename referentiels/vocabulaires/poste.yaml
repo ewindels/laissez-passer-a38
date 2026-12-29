@@ -124,3 +124,59 @@ valeurs:
     nom: "Logements très sociaux"
   support-et-aleas-contentieux:
     nom: "Support et aléas contentieux"
+  autres:
+    nom: "Autres"
+  prime-pour-l-emploi:
+    nom: "Prime pour l'emploi (PPE)"
+  contribution-exceptionnelle:
+    nom: "Contribution exceptionnelle"
+  penalites-et-autres:
+    nom: "Pénalités et autres"
+  mecanique-de-l-impot:
+    nom: "Mécanique de l'impôt"
+  politiques-publiques:
+    nom: "Politiques publiques"
+  gestion-des-recouvrements:
+    nom: "Gestion des recouvrements"
+  hors-stdr:
+    nom: "Hors STDR"
+  hors-stdr-et-hors-pas:
+    nom: "Hors STDR et hors prélèvement à la source"
+  decalage-pas:
+    nom: "Décalage du prélèvement à la source"
+  mesures-anterieures:
+    nom: "Mesures antérieures"
+  baisse-d-impot:
+    nom: "Baisse d'impôt"
+  impacts-de-gestion:
+    nom: "Impacts de gestion"
+  transfert-cas-transition-energetique:
+    nom: "Transfert au CAS Transition énergétique"
+  rebudgetisation-cas-transition-energetique:
+    nom: "Rebudgétisation du CAS Transition énergétique"
+  ecretement-cci:
+    nom: "Écrêtement des chambres de commerce et d'industrie (CCI)"
+  taxes-directes-plafonnees-et-recettes-diverses:
+    nom: "Rendement des taxes directes plafonnées et recettes diverses"
+  plafonnement-des-taxes-directes-affectees:
+    nom: "Rendement du plafonnement des taxes directes affectées"
+  fraction-zni-et-cspe:
+    nom: "Fraction ZNI et fraction CSPE"
+  fraction-zni-cspe-et-autres:
+    nom: "Fraction ZNI, fraction CSPE et autres"
+  transferts-zni-et-cea:
+    nom: "Transferts ZNI et CEA"
+  autres-transferts-zni-cas-face-cea:
+    nom: "Autres transferts (ZNI, CAS Facé, CEA)"
+  contentieux-fiscaux:
+    nom: "Contentieux fiscaux"
+  contentieux-fiscaux-de-serie:
+    nom: "Contentieux fiscaux de série"
+  contentieux-de-ruyter:
+    nom: "Contentieux De Ruyter"
+  contentieux-steria:
+    nom: "Contentieux Stéria"
+  contentieux-3-pour-cent-dividendes:
+    nom: "Contentieux contribution de 3 % sur les dividendes"
+  contentieux-messer-cspe:
+    nom: "Contentieux Messer (CSPE)"

@@ -197,7 +197,7 @@ p215-t128	2	*			dispositif:cui-cae-secteur-public
 p215-t128	4	*			dispositif:associations-intermediaires
 p215-t128	5	*			dispositif:aide-a-domicile-particulier
 p215-t128	6	*			dispositif:aide-a-domicile-association-ou-entreprise
-p215-t128	7	*			composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-demandeurs-d-emploi-agricoles-assurances-sociales-et-allocations-familiales-1
+p215-t128	7	*			dispositif:travailleurs-occasionnels-taux-reduits
 p215-t128	8	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p215-t128	9	*			dispositif:contrat-d-insertion-par-l-activite-dom
 p215-t128	10	*			dispositif:arbitres-sportifs
