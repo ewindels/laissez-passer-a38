@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-129382 anomalies dans 3603 documents.
+129375 anomalies dans 3602 documents.
 
 | Détecteur | Anomalies | Documents |
 | --- | --- | --- |
@@ -28,12 +28,12 @@
 | `masse-salariale-en-texte` | 43 | 23 |
 | `montant-en-double` | 1161 | 547 |
 | `montant-illisible` | 683 | 198 |
-| `nombres-isoles` | 9063 | 1315 |
+| `nombres-isoles` | 9062 | 1314 |
 | `note-en-double-page` | 425 | 281 |
-| `pied-de-tableau-hors-bloc` | 751 | 560 |
+| `pied-de-tableau-hors-bloc` | 749 | 559 |
 | `plusieurs-montants` | 4926 | 1189 |
-| `rangee-coupee` | 984 | 509 |
-| `saut-niveau-titre` | 49208 | 3308 |
+| `rangee-coupee` | 983 | 508 |
+| `saut-niveau-titre` | 49205 | 3307 |
 | `somme-des-actions` | 4 | 3 |
 | `sous-code-sans-niveau` | 191 | 61 |
 | `suivi-cp-en-grille` | 11 | 10 |
