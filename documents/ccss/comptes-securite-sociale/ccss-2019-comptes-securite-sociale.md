@@ -6660,7 +6660,7 @@ Les transferts reçus par la branche vieillesse ont diminué en 2018, freinant d
 | Autres (stagiaires formation professionnelle, apprentis) | 228 | 203 | -11,0 | 203 | 181 | -11,1 | 183 | 1,5 | 186 | 1,3 |  |
 | Prises en charge de prestations par le FSV | 5 416 | 4 503 | -16,9 | 4 626 | 4 054 | -12,4 | 3 606 | -11 | 2 927 | -18,8 |  |
 | Au titre du minimum vieillesse | 2 295 | 2 275 | -0,9 | 2 325 | 2 460 | 5,8 | 2 718 | 10,5 | 2 927 | 7,7 |  |
-| Au titre du minimum contributif | 3 093 | 2 228 | -28,0 | 2 301 | 1 594 | -30,7 | 888 | -44,3 | 0 -- |  | m |
+| Au titre du minimum contributif | 3 093 | 2 228 | -28,0 | 2 301 | 1 594 | -30,7 | 888 | -44,3 | 0 | -- |  |
 | Au titre des majorations de pensions Autres transferts Autres transferts | 28 10 9 | 0 --4 --8 -13,5 |  | 0 4 8 | 0 - 0 --8 2,9 |  | 0 - 0 - 8 0,0 |  | 0 - 0 - 8 0,0 |  | Les co |
 | AUTRES PRODUITS NETS | 276 | 284 2,8 |  | 338 | 310 -8,3 |  | 330 6,5 |  | 326 -1,3 |  |  |
 | RÉSULTAT NET | 883 | 1 797 |  | 1 797 | 161 |  | -835 |  | -3 363 |  |  |
