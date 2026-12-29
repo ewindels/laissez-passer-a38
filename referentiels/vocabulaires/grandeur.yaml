@@ -517,3 +517,9 @@ valeurs:
   taux-d-execution:
     nom: "Taux d'exécution"
     # les dépenses exécutées rapportées au budget primitif
+  recette-brute-apres-plafonnement:
+    nom: "Recette brute après plafonnement"
+    # le prélèvement SRU et sa majoration, plafonnés pour chaque commune, avant les dépenses déductibles
+  tresorerie:
+    nom: "Trésorerie"
+    # le niveau de fin d'année

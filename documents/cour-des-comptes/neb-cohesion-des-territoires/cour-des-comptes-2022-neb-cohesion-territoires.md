@@ -2443,17 +2443,17 @@ Dans un récent référé62, la Cour avait adressé deux recommandations :
 | Ressources (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 |
 | --- | --- | --- | --- |
 | Recettes globalisées | 476,34 | 489,34 | 627,25 |
-| Subvention pour charges de service public | 0,00 |  |  |
-| Autres financements de l’État | 8,00 |  |  |
-| Versement CGLLS | 75,00 | 75,00 | 75,00 |
-| Autres financements publics | 3,24 | 0,54 | 0,88 |
-| Recettes propres | 390,10 | 413,80 | 551,37 |
-| Action Logement |  | 350,00 | 350,00 |
-| État |  | 63,80 | 201,37 |
+| › Subvention pour charges de service public | 0,00 |  |  |
+| › Autres financements de l’État | 8,00 |  |  |
+| › Versement CGLLS | 75,00 | 75,00 | 75,00 |
+| › Autres financements publics | 3,24 | 0,54 | 0,88 |
+| › Recettes propres | 390,10 | 413,80 | 551,37 |
+| ›› Action Logement |  | 350,00 | 350,00 |
+| ›› État |  | 63,80 | 201,37 |
 | Recettes fléchées | 35,59 | 47,55 | 69,56 |
-| Financements de l’État fléchés |  |  |  |
-| Majoration SRU | 35,59 | 27,00 | 27,00 |
-| Recettes propres fléchées |  | 20,55 | 42,56 |
+| › Financements de l’État fléchés |  |  |  |
+| › Majoration SRU | 35,59 | 27,00 | 27,00 |
+| › Recettes propres fléchées |  | 20,55 | 42,56 |
 | Total des recettes | 511,93 | 536,89 | 696,81 |
 <!-- /tableau -->
 
@@ -2463,15 +2463,17 @@ Dans un récent référé62, la Cour avait adressé deux recommandations :
 <!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t086 pages=88 -->
-| Dépenses (En M€) › Personnel (dont CAS Pension) | Dépenses (En M€) › AE › CP | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 |
+| Dépenses (En M€) | + | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 |
 | --- | --- | --- | --- | --- |
-|  | AE | 0,005 | 0,01 | 0,01 |
-| › Fonctionnement | CP | 0,005 | 0,01 | 0,01 |
-|  | AE | 565,84 | 545,75 | 537,76 |
-| › Intervention | CP | 565,84 | 545,75 | 537,76 |
-|  | AE |  |  |  |
-| › Investissement | CP |  |  |  |
-|  | AE | 565,84 | 545,76 | 537,77 |
+| Personnel (dont CAS Pension) | AE |  |  |  |
+| Personnel (dont CAS Pension) | CP |  |  |  |
+| Fonctionnement | AE | 0,005 | 0,01 | 0,01 |
+| Fonctionnement | CP | 0,005 | 0,01 | 0,01 |
+| Intervention | AE | 565,84 | 545,75 | 537,76 |
+| Intervention | CP | 565,84 | 545,75 | 537,76 |
+| Investissement | AE |  |  |  |
+| Investissement | CP |  |  |  |
+| Total des dépenses | AE | 565,84 | 545,76 | 537,77 |
 | Total des dépenses | CP | 565,84 | 545,76 | 537,77 |
 <!-- /tableau -->
 

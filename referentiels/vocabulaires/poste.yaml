@@ -76,3 +76,51 @@ valeurs:
     nom: "Autres produits"
   reprises-sur-amortissements-et-provisions:
     nom: "Reprises sur amortissements et provisions"
+  majoration:
+    nom: "Majoration"
+    # la majoration du prélèvement SRU des communes carencées
+  hors-majoration:
+    nom: "Hors majoration"
+    # le prélèvement SRU sans la majoration des communes carencées
+  versement-de-la-cglls:
+    nom: "Versement de la CGLLS"
+    # la part des cotisations des bailleurs sociaux que la Caisse de garantie du logement locatif social reverse
+  contribution-d-action-logement:
+    nom: "Contribution d'Action Logement"
+  solde-des-anciens-fonds:
+    nom: "Solde des anciens fonds"
+    # les fonds de péréquation et FNDOLLTS, repris par le Fnap en 2016
+  recettes-exceptionnelles:
+    nom: "Recettes exceptionnelles"
+  taxes-affectees:
+    nom: "Taxes affectées"
+  recettes-globalisees:
+    nom: "Recettes globalisées"
+    # les recettes sans emploi imposé
+  subvention-pour-charges-de-service-public:
+    nom: "Subvention pour charges de service public"
+  autres-financements-de-l-etat:
+    nom: "Autres financements de l'État"
+    # hors subvention pour charges de service public
+  autres-financements-publics:
+    nom: "Autres financements publics"
+  recettes-propres:
+    nom: "Recettes propres"
+    # non fléchées
+  recettes-propres-provenant-de-l-etat:
+    nom: "Recettes propres provenant de l'État"
+  recettes-flechees:
+    nom: "Recettes fléchées"
+    # les recettes dont l'emploi est imposé
+  financements-de-l-etat-fleches:
+    nom: "Financements de l'État fléchés"
+  recettes-propres-flechees:
+    nom: "Recettes propres fléchées"
+  actions-annexes:
+    nom: "Actions annexes"
+  aides-a-la-pierre-hors-logements-tres-sociaux:
+    nom: "Aides à la pierre, hors logements très sociaux"
+  logements-tres-sociaux:
+    nom: "Logements très sociaux"
+  support-et-aleas-contentieux:
+    nom: "Support et aléas contentieux"
