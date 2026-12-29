@@ -598,9 +598,11 @@ def _entete(lignes):
             raise ErreurFormat(2, f"erratum {k} : une suite de « clé: valeur »")
         if inconnues := set(er) - CLES_ERRATUM:
             raise ErreurFormat(2, f"erratum {k} : clé inconnue {', '.join(sorted(map(str, inconnues)))}")
-        if manquantes := [c for c in ("imprime", "correct", "motif") if er.get(c) in (None, "")] \
+        if manquantes := [c for c in ("imprime", "motif") if er.get(c) in (None, "")] \
                 + ([] if er.get("page") is not None or er.get("feuille") else ["page ou feuille"]):
             raise ErreurFormat(2, f"erratum {k} : {', '.join(manquantes)} manquant")
+        if "correct" in er and er["correct"] in (None, ""):
+            raise ErreurFormat(2, f"erratum {k} : correct vide ; sans valeur juste connue, ne pas écrire la clé")
     return meta, fin + 1
 
 
