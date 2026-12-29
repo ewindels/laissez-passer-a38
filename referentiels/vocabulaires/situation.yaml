@@ -86,3 +86,31 @@ valeurs:
   hors-locaux-d-hebergement-collectif:
     nom: "Hors locaux d'hébergement collectif"
     # les allocataires en logement ordinaire, sans ceux des foyers et des résidences
+  blocage-ordonne-par-le-juge:
+    nom: "Blocage ordonné par le juge"
+  blocage-demande-par-l-arcom:
+    nom: "Blocage demandé par l'Arcom"
+  parcours-15-17-ans:
+    nom: "Parcours du pass Culture à 15-17 ans"
+  parcours-18-ans:
+    nom: "Parcours du pass Culture à 18 ans"
+  parcours-15-17-puis-18-ans:
+    nom: "Parcours du pass Culture à 15-17 puis 18 ans"
+  credit-de-300-euros:
+    nom: "Crédit de 300 euros"
+  credits-de-20-ou-30-euros:
+    nom: "Crédits de 20 ou 30 euros"
+  credit-de-300-euros-et-credits-de-20-ou-30-euros:
+    nom: "Crédit de 300 euros et crédits de 20 ou 30 euros"
+  credits-de-20-ou-30-euros-seulement:
+    nom: "Crédits de 20 ou 30 euros seulement"
+  offres-gratuites:
+    nom: "Offres gratuites"
+  offres-payantes:
+    nom: "Offres payantes"
+  apres-un-premier-avertissement:
+    nom: "Après un premier avertissement"
+  apres-un-deuxieme-avertissement:
+    nom: "Après un deuxième avertissement"
+  apres-un-constat-de-negligence-caracterisee:
+    nom: "Après un constat de négligence caractérisée"

@@ -1,0 +1,1012 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p022-t453	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p022-t453	*	2			mode-de-deplacement:pieton
+p022-t453	*	3			mode-de-deplacement:velo
+p022-t453	*	4			mode-de-deplacement:edpm unite:personne
+p022-t453	*	5			mode-de-deplacement:deux-roues-motorise
+p022-t453	*	6			mode-de-deplacement:vehicule-de-tourisme
+p022-t453	*	7			mode-de-deplacement:vehicule-utilitaire
+p022-t453	*	8			mode-de-deplacement:poids-lourd
+p022-t453	*	9			mode-de-deplacement:autre
+p022-t453	0	*			exercice:2019
+p022-t453	1	*			exercice:2022
+p022-t453	2	*			calcul:variation periode:2019-2022
+p022-t453	3	*			calcul:evolution periode:2019-2022 unite:pourcentage
+p022-t453	0	1	1944		unite:personne
+p022-t453	0	2	98		unite:personne
+p022-t453	0	3	94		unite:personne
+p022-t453	0	4	1		
+p022-t453	0	5	426		unite:personne
+p022-t453	0	6	1205		unite:personne
+p022-t453	0	7	69		unite:personne
+p022-t453	0	8	14		unite:personne
+p022-t453	0	9	37		unite:personne
+p022-t453	1	1	1934		unite:personne
+p022-t453	1	2	128		unite:personne
+p022-t453	1	3	135		unite:personne
+p022-t453	1	4	9		
+p022-t453	1	5	438		unite:personne
+p022-t453	1	6	1074		unite:personne
+p022-t453	1	7	73		unite:personne
+p022-t453	1	8	30		unite:personne
+p022-t453	1	9	47		unite:personne
+p022-t453	2	1	-10		unite:personne
+p022-t453	2	2	30		unite:personne
+p022-t453	2	3	41		unite:personne
+p022-t453	2	4	8		
+p022-t453	2	5	12		unite:personne
+p022-t453	2	6	-131		unite:personne
+p022-t453	2	7	4		unite:personne
+p022-t453	2	8	16		unite:personne
+p022-t453	2	9	10		unite:personne
+p022-t453	3	1	-0.5		
+p022-t453	3	2	31		
+p022-t453	3	3	44		
+p022-t453	3	5	2.8		
+p022-t453	3	6	-11		
+p022-t453	3	7	6		
+p022-t453	3	8	114		
+p022-t453	3	9	27		
+p023-t550	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p023-t550	*	1			exercice:2019 territoire:departements-a-ruralite-dominante unite:personne
+p023-t550	*	2			exercice:2022 territoire:departements-a-ruralite-dominante unite:personne
+p023-t550	*	3			calcul:evolution periode:2019-2022 territoire:departements-a-ruralite-dominante unite:pourcentage
+p023-t550	*	4			exercice:2019 territoire:departements-avec-poles-urbains unite:personne
+p023-t550	*	5			exercice:2022 territoire:departements-avec-poles-urbains unite:personne
+p023-t550	*	6			calcul:evolution periode:2019-2022 territoire:departements-avec-poles-urbains unite:pourcentage
+p023-t550	*	7			exercice:2019 territoire:departements-tres-urbains unite:personne
+p023-t550	*	8			exercice:2022 territoire:departements-tres-urbains unite:personne
+p023-t550	*	9			calcul:evolution periode:2019-2022 territoire:departements-tres-urbains unite:pourcentage
+p023-t550	1	*			mode-de-deplacement:pieton
+p023-t550	2	*			mode-de-deplacement:velo
+p023-t550	3	*			mode-de-deplacement:edpm
+p023-t550	4	*			mode-de-deplacement:deux-roues-motorise
+p023-t550	5	*			mode-de-deplacement:vehicule-de-tourisme
+p023-t550	6	*			mode-de-deplacement:vehicule-utilitaire
+p023-t550	0	1	768		
+p023-t550	0	2	760		
+p023-t550	0	3	-1		
+p023-t550	0	4	1031		
+p023-t550	0	5	991		
+p023-t550	0	6	-4		
+p023-t550	0	7	145		
+p023-t550	0	8	183		
+p023-t550	0	9	26		
+p023-t550	1	1	35		
+p023-t550	1	2	39		
+p023-t550	1	3	11		
+p023-t550	1	4	50		
+p023-t550	1	5	73		
+p023-t550	1	6	46		
+p023-t550	1	7	13		
+p023-t550	1	8	16		
+p023-t550	1	9	23		
+p023-t550	2	1	37		
+p023-t550	2	2	61		
+p023-t550	2	3	65		
+p023-t550	2	4	51		
+p023-t550	2	5	64		
+p023-t550	2	6	25		
+p023-t550	2	7	6		
+p023-t550	2	8	10		
+p023-t550	2	9	67		
+p023-t550	3	1	0		
+p023-t550	3	2	0		
+p023-t550	3	4	0		
+p023-t550	3	5	7		
+p023-t550	3	7	1		
+p023-t550	3	8	2		
+p023-t550	3	9	100		
+p023-t550	4	1	171		
+p023-t550	4	2	176		
+p023-t550	4	3	3		
+p023-t550	4	4	215		
+p023-t550	4	5	212		
+p023-t550	4	6	-1		
+p023-t550	4	7	40		
+p023-t550	4	8	50		
+p023-t550	4	9	25		
+p023-t550	5	1	479		
+p023-t550	5	2	423		
+p023-t550	5	3	-12		
+p023-t550	5	4	650		
+p023-t550	5	5	558		
+p023-t550	5	6	-14		
+p023-t550	5	7	76		
+p023-t550	5	8	93		
+p023-t550	5	9	22		
+p023-t550	6	1	28		
+p023-t550	6	2	29		
+p023-t550	6	3	4		
+p023-t550	6	4	35		
+p023-t550	6	5	38		
+p023-t550	6	6	9		
+p023-t550	6	7	6		
+p023-t550	6	8	6		
+p023-t550	6	9	0		
+p024-t553	*	*			dispositif:maintien-a-80-km-h grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p024-t553	*	2			mode-de-deplacement:pieton
+p024-t553	*	3			mode-de-deplacement:velo
+p024-t553	*	4			mode-de-deplacement:edpm unite:personne
+p024-t553	*	5			mode-de-deplacement:deux-roues-motorise
+p024-t553	*	6			mode-de-deplacement:vehicule-de-tourisme
+p024-t553	*	7			mode-de-deplacement:vehicule-utilitaire
+p024-t553	*	8			mode-de-deplacement:poids-lourd
+p024-t553	*	9			mode-de-deplacement:autre
+p024-t553	0	*			exercice:2019
+p024-t553	1	*			exercice:2022
+p024-t553	2	*			calcul:variation periode:2019-2022
+p024-t553	3	*			calcul:evolution periode:2019-2022 unite:pourcentage
+p024-t553	0	1	1181		unite:personne
+p024-t553	0	2	67		unite:personne
+p024-t553	0	3	59		unite:personne
+p024-t553	0	4	1		
+p024-t553	0	5	268		unite:personne
+p024-t553	0	6	722		unite:personne
+p024-t553	0	7	37		unite:personne
+p024-t553	0	8	10		unite:personne
+p024-t553	0	9	17		unite:personne
+p024-t553	1	1	1160		unite:personne
+p024-t553	1	2	88		unite:personne
+p024-t553	1	3	80		unite:personne
+p024-t553	1	4	8		
+p024-t553	1	5	271		unite:personne
+p024-t553	1	6	618		unite:personne
+p024-t553	1	7	46		unite:personne
+p024-t553	1	8	15		unite:personne
+p024-t553	1	9	34		unite:personne
+p024-t553	2	1	-21		unite:personne
+p024-t553	2	2	21		unite:personne
+p024-t553	2	3	21		unite:personne
+p024-t553	2	4	7		
+p024-t553	2	5	3		unite:personne
+p024-t553	2	6	-104		unite:personne
+p024-t553	2	7	9		unite:personne
+p024-t553	2	8	5		unite:personne
+p024-t553	2	9	17		unite:personne
+p024-t553	3	1	-1.8		
+p024-t553	3	2	31		
+p024-t553	3	3	36		
+p024-t553	3	5	1.1		
+p024-t553	3	6	-14		
+p024-t553	3	7	24		
+p024-t553	3	8	50		
+p024-t553	3	9	100		
+p025-t072	*	*			dispositif:relevement-a-90-km-h grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation
+p025-t072	*	2			mode-de-deplacement:pieton
+p025-t072	*	3			mode-de-deplacement:velo
+p025-t072	*	4			mode-de-deplacement:edpm unite:personne
+p025-t072	*	5			mode-de-deplacement:deux-roues-motorise
+p025-t072	*	6			mode-de-deplacement:vehicule-de-tourisme
+p025-t072	*	7			mode-de-deplacement:vehicule-utilitaire
+p025-t072	*	8			mode-de-deplacement:poids-lourd
+p025-t072	*	9			mode-de-deplacement:autre
+p025-t072	0	*			exercice:2019
+p025-t072	1	*			exercice:2022
+p025-t072	2	*			calcul:variation periode:2019-2022
+p025-t072	3	*			calcul:evolution periode:2019-2022 unite:pourcentage
+p025-t072	0	1	763		unite:personne
+p025-t072	0	2	31		unite:personne
+p025-t072	0	3	35		unite:personne
+p025-t072	0	4	0		
+p025-t072	0	5	158		unite:personne
+p025-t072	0	6	483		unite:personne
+p025-t072	0	7	32		unite:personne
+p025-t072	0	8	4		unite:personne
+p025-t072	0	9	20		unite:personne
+p025-t072	1	1	774		unite:personne
+p025-t072	1	2	40		unite:personne
+p025-t072	1	3	55		unite:personne
+p025-t072	1	4	1		
+p025-t072	1	5	167		unite:personne
+p025-t072	1	6	456		unite:personne
+p025-t072	1	7	27		unite:personne
+p025-t072	1	8	15		unite:personne
+p025-t072	1	9	13		unite:personne
+p025-t072	2	1	11		unite:personne
+p025-t072	2	2	9		unite:personne
+p025-t072	2	3	20		unite:personne
+p025-t072	2	4	1		
+p025-t072	2	5	9		unite:personne
+p025-t072	2	6	-27		unite:personne
+p025-t072	2	7	-5		unite:personne
+p025-t072	2	8	11		unite:personne
+p025-t072	2	9	-7		unite:personne
+p025-t072	3	1	1.4		
+p025-t072	3	2	29		
+p025-t072	3	3	57		
+p025-t072	3	5	5.7		
+p025-t072	3	6	-5.6		
+p025-t072	3	7	-16		
+p025-t072	3	8	275		
+p025-t072	3	9	-35		
+p026-t132	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation territoire:departements-a-ruralite-dominante
+p026-t132	*	1			dispositif:maintien-a-80-km-h exercice:2019 unite:personne
+p026-t132	*	2			dispositif:maintien-a-80-km-h exercice:2022 unite:personne
+p026-t132	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022 unite:pourcentage
+p026-t132	*	4			dispositif:relevement-a-90-km-h exercice:2019 unite:personne
+p026-t132	*	5			dispositif:relevement-a-90-km-h exercice:2022 unite:personne
+p026-t132	*	6			calcul:evolution dispositif:relevement-a-90-km-h periode:2019-2022 unite:pourcentage
+p026-t132	*	7			dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
+p026-t132	*	8			calcul:variation dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
+p026-t132	1	*			mode-de-deplacement:pieton
+p026-t132	2	*			mode-de-deplacement:velo
+p026-t132	3	*			mode-de-deplacement:edpm
+p026-t132	4	*			mode-de-deplacement:deux-roues-motorise
+p026-t132	5	*			mode-de-deplacement:vehicule-de-tourisme
+p026-t132	6	*			mode-de-deplacement:vehicule-utilitaire
+p026-t132	7	*			mode-de-deplacement:poids-lourd
+p026-t132	0	1	365		
+p026-t132	0	2	323		
+p026-t132	0	3	-12		
+p026-t132	0	4	403		
+p026-t132	0	5	437		
+p026-t132	0	6	8		
+p026-t132	0	8	-83		
+p026-t132	1	1	19		
+p026-t132	1	2	21		
+p026-t132	1	3	11		
+p026-t132	1	4	16		
+p026-t132	1	5	18		
+p026-t132	1	6	12		
+p026-t132	1	7	18		
+p026-t132	1	8	0		
+p026-t132	2	1	22		
+p026-t132	2	2	23		
+p026-t132	2	3	5		
+p026-t132	2	4	15		
+p026-t132	2	5	38		
+p026-t132	2	6	153		
+p026-t132	2	7	16		
+p026-t132	2	8	-22		
+p026-t132	3	1	0		
+p026-t132	3	2	0		
+p026-t132	3	4	0		
+p026-t132	3	5	0		
+p026-t132	4	1	91		
+p026-t132	4	2	86		
+p026-t132	4	3	-5		
+p026-t132	4	4	80		
+p026-t132	4	5	90		
+p026-t132	4	6	12		
+p026-t132	4	7	76		
+p026-t132	4	8	-14		
+p026-t132	5	1	217		
+p026-t132	5	2	166		
+p026-t132	5	3	-24		
+p026-t132	5	4	262		
+p026-t132	5	5	257		
+p026-t132	5	6	-2		
+p026-t132	5	7	200		
+p026-t132	5	8	-57		
+p026-t132	6	1	9		
+p026-t132	6	2	11		
+p026-t132	6	3	22		
+p026-t132	6	4	19		
+p026-t132	6	5	18		
+p026-t132	6	6	-5		
+p026-t132	6	7	23		
+p026-t132	6	8	5		
+p026-t132	7	1	1		
+p026-t132	7	2	4		
+p026-t132	7	3	300		
+p026-t132	7	4	3		
+p026-t132	7	5	7		
+p026-t132	7	6	133		
+p026-t132	7	7	12		
+p026-t132	7	8	5		
+p027-t174	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute statut:realisation territoire:departements-avec-poles-urbains
+p027-t174	*	1			dispositif:maintien-a-80-km-h exercice:2019 unite:personne
+p027-t174	*	2			dispositif:maintien-a-80-km-h exercice:2022 unite:personne
+p027-t174	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022 unite:pourcentage
+p027-t174	*	4			dispositif:relevement-a-90-km-h exercice:2019 unite:personne
+p027-t174	*	5			dispositif:relevement-a-90-km-h exercice:2022 unite:personne
+p027-t174	*	6			calcul:evolution dispositif:relevement-a-90-km-h periode:2019-2022 unite:pourcentage
+p027-t174	*	7			dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
+p027-t174	*	8			calcul:variation dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
+p027-t174	1	*			mode-de-deplacement:pieton
+p027-t174	2	*			mode-de-deplacement:velo
+p027-t174	3	*			mode-de-deplacement:edpm
+p027-t174	4	*			mode-de-deplacement:deux-roues-motorise
+p027-t174	5	*			mode-de-deplacement:vehicule-de-tourisme
+p027-t174	6	*			mode-de-deplacement:vehicule-utilitaire
+p027-t174	7	*			mode-de-deplacement:poids-lourd
+p027-t174	0	1	671		
+p027-t174	0	2	654		
+p027-t174	0	3	-3		
+p027-t174	0	4	360		
+p027-t174	0	5	337		
+p027-t174	0	6	-6		
+p027-t174	0	8	0		
+p027-t174	1	1	35		
+p027-t174	1	2	51		
+p027-t174	1	3	46		
+p027-t174	1	4	15		
+p027-t174	1	5	22		
+p027-t174	1	6	47		
+p027-t174	1	7	22		
+p027-t174	1	8	0		
+p027-t174	2	1	31		
+p027-t174	2	2	47		
+p027-t174	2	3	52		
+p027-t174	2	4	20		
+p027-t174	2	5	17		
+p027-t174	2	6	-15		
+p027-t174	2	7	30		
+p027-t174	2	8	13		
+p027-t174	3	1	0		
+p027-t174	3	2	6		
+p027-t174	3	4	0		
+p027-t174	3	5	1		
+p027-t174	4	1	137		
+p027-t174	4	2	135		
+p027-t174	4	3	-1		
+p027-t174	4	4	78		
+p027-t174	4	5	77		
+p027-t174	4	6	-1		
+p027-t174	4	7	77		
+p027-t174	4	8	0		
+p027-t174	5	1	429		
+p027-t174	5	2	359		
+p027-t174	5	3	-16		
+p027-t174	5	4	221		
+p027-t174	5	5	199		
+p027-t174	5	6	-10		
+p027-t174	5	7	185		
+p027-t174	5	8	-14		
+p027-t174	6	1	22		
+p027-t174	6	2	29		
+p027-t174	6	3	32		
+p027-t174	6	4	13		
+p027-t174	6	5	9		
+p027-t174	6	6	-31		
+p027-t174	6	7	17		
+p027-t174	6	8	8		
+p027-t174	7	1	9		
+p027-t174	7	2	8		
+p027-t174	7	3	-11		
+p027-t174	7	4	1		
+p027-t174	7	5	8		
+p027-t174	7	6	700		
+p027-t174	7	7	1		
+p027-t174	7	8	-7		
+p031-t196	*	*			statut:realisation
+p031-t196	*	4			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales unite:kilometre
+p031-t196	*	5			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-principales unite:kilometre
+p031-t196	*	6			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-relevees-a-90-km-h unite:kilometre
+p031-t196	*	7			exercice:2019 grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute unite:personne
+p031-t196	*	8			exercice:2022 grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute unite:personne
+p031-t196	0	*			dispositif:maintien-a-80-km-h territoire:ain
+p031-t196	1	*			dispositif:maintien-a-80-km-h territoire:aisne
+p031-t196	2	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:allier
+p031-t196	3	*			dispositif:maintien-a-80-km-h territoire:alpes-de-haute-provence
+p031-t196	4	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:hautes-alpes
+p031-t196	5	*			dispositif:maintien-a-80-km-h territoire:alpes-maritimes
+p031-t196	6	*			dispositif:maintien-a-80-km-h territoire:ardeche
+p031-t196	7	*			dispositif:relevement-a-90-km-h-en-2022 territoire:ardeche
+p031-t196	8	*			dispositif:maintien-a-80-km-h territoire:ardennes
+p031-t196	9	*			dispositif:maintien-a-80-km-h territoire:ariege
+p031-t196	10	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:aube
+p031-t196	11	*			dispositif:maintien-a-80-km-h territoire:aude
+p031-t196	12	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:aveyron
+p031-t196	13	*			dispositif:relevement-a-90-km-h-en-2022 territoire:aveyron
+p031-t196	14	*			dispositif:maintien-a-80-km-h territoire:bouches-du-rhone
+p031-t196	15	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:calvados
+p031-t196	16	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:cantal
+p031-t196	17	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:charente
+p031-t196	18	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:charente-maritime
+p031-t196	19	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:cher
+p031-t196	20	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:correze
+p031-t196	21	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:cote-d-or
+p031-t196	22	*			dispositif:maintien-a-80-km-h territoire:cotes-d-armor
+p031-t196	23	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:creuse
+p031-t196	24	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:dordogne
+p031-t196	25	*			dispositif:maintien-a-80-km-h territoire:doubs
+p031-t196	26	*			dispositif:maintien-a-80-km-h territoire:drome
+p031-t196	27	*			dispositif:maintien-a-80-km-h territoire:eure
+p031-t196	28	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:eure-et-loir
+p031-t196	29	*			dispositif:maintien-a-80-km-h territoire:finistere
+p031-t196	30	*			dispositif:maintien-a-80-km-h territoire:corse-du-sud
+p031-t196	31	*			dispositif:maintien-a-80-km-h territoire:haute-corse
+p031-t196	32	*			dispositif:maintien-a-80-km-h territoire:gard
+p031-t196	33	*			dispositif:maintien-a-80-km-h territoire:haute-garonne
+p031-t196	34	*			dispositif:maintien-a-80-km-h territoire:gers
+p031-t196	35	*			dispositif:relevement-a-90-km-h-en-2022 territoire:gers
+p031-t196	36	*			dispositif:maintien-a-80-km-h territoire:gironde
+p031-t196	37	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:herault
+p031-t196	38	*			dispositif:maintien-a-80-km-h territoire:ille-et-vilaine
+p031-t196	39	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:indre
+p031-t196	40	*			dispositif:relevement-a-90-km-h-en-2022 territoire:indre
+p031-t196	41	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:indre-et-loire
+p031-t196	42	*			dispositif:maintien-a-80-km-h territoire:isere
+p031-t196	43	*			dispositif:relevement-a-90-km-h-en-2022 territoire:isere
+p031-t196	44	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:jura
+p031-t196	45	*			dispositif:maintien-a-80-km-h territoire:landes
+p031-t196	46	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:loir-et-cher
+p031-t196	47	*			dispositif:maintien-a-80-km-h territoire:loire
+p031-t196	48	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:haute-loire
+p031-t196	49	*			dispositif:maintien-a-80-km-h territoire:loire-atlantique
+p031-t196	50	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:loiret
+p031-t196	51	*			dispositif:maintien-a-80-km-h territoire:lot
+p031-t196	0	4	4453		
+p031-t196	0	5	1562		
+p031-t196	0	6	0		
+p031-t196	0	7	28		
+p031-t196	0	8	31		
+p031-t196	1	4	5430		
+p031-t196	1	5	1037		
+p031-t196	1	6	0		
+p031-t196	1	7	23		
+p031-t196	1	8	22		
+p031-t196	2	4	5284		
+p031-t196	2	5	1690		
+p031-t196	2	6	5284		
+p031-t196	2	7	14		
+p031-t196	2	8	12		
+p031-t196	3	4	2506		
+p031-t196	3	5	752		
+p031-t196	3	6	0		
+p031-t196	3	7	16		
+p031-t196	3	8	14		
+p031-t196	4	4	1933		
+p031-t196	4	5	694		
+p031-t196	4	6	308		
+p031-t196	4	7	12		
+p031-t196	4	8	7		
+p031-t196	5	4	1713		
+p031-t196	5	5	735		
+p031-t196	5	6	0		
+p031-t196	5	7	12		
+p031-t196	5	8	19		
+p031-t196	6	4	3792		
+p031-t196	6	5	892		
+p031-t196	6	6	0		
+p031-t196	6	7	19		
+p031-t196	6	8	8		
+p031-t196	7	4	3792		
+p031-t196	7	5	892		
+p031-t196	7	6	3218		
+p031-t196	7	7	8		
+p031-t196	7	8	3		
+p031-t196	8	4	3376		
+p031-t196	8	5	1189		
+p031-t196	8	6	0		
+p031-t196	8	7	17		
+p031-t196	8	8	11		
+p031-t196	9	4	2669		
+p031-t196	9	5	332		
+p031-t196	9	6	0		
+p031-t196	9	7	5		
+p031-t196	9	8	16		
+p031-t196	10	4	4497		
+p031-t196	10	5	635		
+p031-t196	10	6	225		
+p031-t196	10	7	14		
+p031-t196	10	8	11		
+p031-t196	11	4	4300		
+p031-t196	11	5	1083		
+p031-t196	11	6	0		
+p031-t196	11	7	26		
+p031-t196	11	8	14		
+p031-t196	12	4	5908		
+p031-t196	12	5	552		
+p031-t196	12	6	1040		
+p031-t196	12	7	5		
+p031-t196	12	8	8		
+p031-t196	13	4	5908		
+p031-t196	13	5	552		
+p031-t196	13	6	5908		
+p031-t196	13	7	10		
+p031-t196	13	8	22		
+p031-t196	14	4	3001		
+p031-t196	14	5	761		
+p031-t196	14	6	0		
+p031-t196	14	7	43		
+p031-t196	14	8	61		
+p031-t196	15	4	5737		
+p031-t196	15	5	973		
+p031-t196	15	6	393		
+p031-t196	15	7	24		
+p031-t196	15	8	22		
+p031-t196	16	4	3975		
+p031-t196	16	5	1225		
+p031-t196	16	6	3520		
+p031-t196	16	7	7		
+p031-t196	16	8	10		
+p031-t196	17	4	5144		
+p031-t196	17	5	1430		
+p031-t196	17	6	449		
+p031-t196	17	7	12		
+p031-t196	17	8	17		
+p031-t196	18	4	6080		
+p031-t196	18	5	1807		
+p031-t196	18	6	228		
+p031-t196	18	7	44		
+p031-t196	18	8	45		
+p031-t196	19	4	4604		
+p031-t196	19	5	556		
+p031-t196	19	6	337		
+p031-t196	19	7	14		
+p031-t196	19	8	11		
+p031-t196	20	4	4754		
+p031-t196	20	5	995		
+p031-t196	20	6	4000		
+p031-t196	20	7	4		
+p031-t196	20	8	9		
+p031-t196	21	4	5673		
+p031-t196	21	5	2209		
+p031-t196	21	6	1135		
+p031-t196	21	7	17		
+p031-t196	21	8	20		
+p031-t196	22	4	4617		
+p031-t196	22	5	974		
+p031-t196	22	6	0		
+p031-t196	22	7	25		
+p031-t196	22	8	36		
+p031-t196	23	4	4395		
+p031-t196	23	5	933		
+p031-t196	23	6	4394		
+p031-t196	23	7	6		
+p031-t196	23	8	8		
+p031-t196	24	4	4985		
+p031-t196	24	5	1413		
+p031-t196	24	6	287		
+p031-t196	24	7	18		
+p031-t196	24	8	22		
+p031-t196	25	4	3690		
+p031-t196	25	5	1093		
+p031-t196	25	6	0		
+p031-t196	25	7	27		
+p031-t196	25	8	13		
+p031-t196	26	4	4216		
+p031-t196	26	5	865		
+p031-t196	26	6	0		
+p031-t196	26	7	24		
+p031-t196	26	8	19		
+p031-t196	27	4	4325		
+p031-t196	27	5	1234		
+p031-t196	27	6	0		
+p031-t196	27	7	21		
+p031-t196	27	8	19		
+p031-t196	28	4	7438		
+p031-t196	28	5	1408		
+p031-t196	28	6	240		
+p031-t196	28	7	21		
+p031-t196	28	8	15		
+p031-t196	29	4	3503		
+p031-t196	29	5	1300		
+p031-t196	29	6	0		
+p031-t196	29	7	25		
+p031-t196	29	8	32		
+p031-t196	30	4	1959		
+p031-t196	30	5	761		
+p031-t196	30	6	0		
+p031-t196	30	7	7		
+p031-t196	30	8	11		
+p031-t196	31	4	2448		
+p031-t196	31	5	310		
+p031-t196	31	6	0		
+p031-t196	31	7	20		
+p031-t196	31	8	13		
+p031-t196	32	4	4726		
+p031-t196	32	5	1599		
+p031-t196	32	6	0		
+p031-t196	32	7	27		
+p031-t196	32	8	40		
+p031-t196	33	4	6149		
+p031-t196	33	5	2745		
+p031-t196	33	6	0		
+p031-t196	33	7	21		
+p031-t196	33	8	24		
+p031-t196	34	4	3558		
+p031-t196	34	5	440		
+p031-t196	34	6	0		
+p031-t196	34	7	9		
+p031-t196	34	8	2		
+p031-t196	35	4	3558		
+p031-t196	35	5	440		
+p031-t196	35	6	350		
+p031-t196	35	7	10		
+p031-t196	35	8	6		
+p031-t196	36	4	6373		
+p031-t196	36	5	1100		
+p031-t196	36	6	0		
+p031-t196	36	7	43		
+p031-t196	36	8	41		
+p031-t196	37	4	4685		
+p031-t196	37	5	628		
+p031-t196	37	6	350		
+p031-t196	37	7	36		
+p031-t196	37	8	42		
+p031-t196	38	4	4653		
+p031-t196	38	5	715		
+p031-t196	38	6	0		
+p031-t196	38	7	35		
+p031-t196	38	8	34		
+p031-t196	39	4	4982		
+p031-t196	39	5	1426		
+p031-t196	39	6	220		
+p031-t196	39	7	0		
+p031-t196	39	8	2		
+p031-t196	40	4	4982		
+p031-t196	40	5	1426		
+p031-t196	40	6	400		
+p031-t196	40	7	14		
+p031-t196	40	8	10		
+p031-t196	41	4	3650		
+p031-t196	41	5	1158		
+p031-t196	41	6	292		
+p031-t196	41	7	19		
+p031-t196	41	8	20		
+p031-t196	42	4	4649		
+p031-t196	42	5	1248		
+p031-t196	42	6	0		
+p031-t196	42	7	15		
+p031-t196	42	8	7		
+p031-t196	43	4	4649		
+p031-t196	43	5	1248		
+p031-t196	43	6	165		
+p031-t196	43	7	33		
+p031-t196	43	8	21		
+p031-t196	44	4	3539		
+p031-t196	44	5	966		
+p031-t196	44	6	300		
+p031-t196	44	7	12		
+p031-t196	44	8	26		
+p031-t196	45	4	4289		
+p031-t196	45	5	1634		
+p031-t196	45	6	0		
+p031-t196	45	7	19		
+p031-t196	45	8	24		
+p031-t196	46	4	3424		
+p031-t196	46	5	1143		
+p031-t196	46	6	330		
+p031-t196	46	7	23		
+p031-t196	46	8	18		
+p031-t196	47	4	3799		
+p031-t196	47	5	1015		
+p031-t196	47	6	0		
+p031-t196	47	7	17		
+p031-t196	47	8	23		
+p031-t196	48	4	3411		
+p031-t196	48	5	813		
+p031-t196	48	6	270		
+p031-t196	48	7	9		
+p031-t196	48	8	23		
+p031-t196	49	4	4291		
+p031-t196	49	5	1137		
+p031-t196	49	6	0		
+p031-t196	49	7	38		
+p031-t196	49	8	41		
+p031-t196	50	4	3613		
+p031-t196	50	5	1050		
+p031-t196	50	6	363		
+p031-t196	50	7	23		
+p031-t196	50	8	17		
+p031-t196	51	4	4017		
+p031-t196	51	5	799		
+p031-t196	51	6	0		
+p031-t196	51	7	10		
+p031-t196	51	8	6		
+p032-t071	*	*			statut:realisation
+p032-t071	*	4			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales unite:kilometre
+p032-t071	*	5			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-principales unite:kilometre
+p032-t071	*	6			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-relevees-a-90-km-h unite:kilometre
+p032-t071	*	7			exercice:2019 grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute unite:personne
+p032-t071	*	8			exercice:2022 grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute unite:personne
+p032-t071	0	*			dispositif:maintien-a-80-km-h territoire:lot-et-garonne
+p032-t071	1	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:lozere
+p032-t071	2	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:maine-et-loire
+p032-t071	3	*			dispositif:maintien-a-80-km-h territoire:manche
+p032-t071	4	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:marne
+p032-t071	5	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:haute-marne
+p032-t071	6	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:mayenne
+p032-t071	7	*			dispositif:maintien-a-80-km-h territoire:meurthe-et-moselle
+p032-t071	8	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:meuse
+p032-t071	9	*			dispositif:maintien-a-80-km-h territoire:morbihan
+p032-t071	10	*			dispositif:maintien-a-80-km-h territoire:moselle
+p032-t071	11	*			dispositif:maintien-a-80-km-h territoire:nievre
+p032-t071	12	*			dispositif:maintien-a-80-km-h territoire:nord
+p032-t071	13	*			dispositif:maintien-a-80-km-h territoire:oise
+p032-t071	14	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:orne
+p032-t071	15	*			dispositif:maintien-a-80-km-h territoire:pas-de-calais
+p032-t071	16	*			dispositif:maintien-a-80-km-h territoire:puy-de-dome
+p032-t071	17	*			dispositif:relevement-a-90-km-h-en-2022 territoire:puy-de-dome
+p032-t071	18	*			dispositif:maintien-a-80-km-h territoire:pyrenees-atlantiques
+p032-t071	19	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:hautes-pyrenees
+p032-t071	20	*			dispositif:maintien-a-80-km-h territoire:pyrenees-orientales
+p032-t071	21	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:bas-rhin
+p032-t071	22	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:haut-rhin
+p032-t071	23	*			dispositif:maintien-a-80-km-h territoire:rhone
+p032-t071	24	*			dispositif:maintien-a-80-km-h territoire:haute-saone
+p032-t071	25	*			dispositif:relevement-a-90-km-h-en-2022 territoire:haute-saone
+p032-t071	26	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:saone-et-loire
+p032-t071	27	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:sarthe
+p032-t071	28	*			dispositif:maintien-a-80-km-h territoire:savoie
+p032-t071	29	*			dispositif:maintien-a-80-km-h territoire:haute-savoie
+p032-t071	30	*			dispositif:maintien-a-80-km-h territoire:seine-maritime
+p032-t071	31	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:seine-et-marne
+p032-t071	32	*			dispositif:relevement-a-90-km-h-en-2022 territoire:seine-et-marne
+p032-t071	33	*			dispositif:maintien-a-80-km-h territoire:yvelines
+p032-t071	34	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:deux-sevres
+p032-t071	35	*			dispositif:maintien-a-80-km-h territoire:somme
+p032-t071	36	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:tarn
+p032-t071	37	*			dispositif:relevement-a-90-km-h-en-2022 territoire:tarn
+p032-t071	38	*			dispositif:maintien-a-80-km-h territoire:tarn-et-garonne
+p032-t071	39	*			dispositif:maintien-a-80-km-h territoire:var
+p032-t071	40	*			dispositif:maintien-a-80-km-h territoire:vaucluse
+p032-t071	41	*			dispositif:maintien-a-80-km-h territoire:vendee
+p032-t071	42	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:vienne
+p032-t071	43	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:haute-vienne
+p032-t071	44	*			dispositif:relevement-a-90-km-h-avant-2022 territoire:vosges
+p032-t071	45	*			dispositif:maintien-a-80-km-h territoire:yonne
+p032-t071	46	*			dispositif:relevement-a-90-km-h-en-2022 territoire:yonne
+p032-t071	47	*			dispositif:maintien-a-80-km-h territoire:territoire-de-belfort
+p032-t071	48	*			dispositif:maintien-a-80-km-h territoire:essonne
+p032-t071	49	*			dispositif:maintien-a-80-km-h territoire:hauts-de-seine
+p032-t071	50	*			dispositif:maintien-a-80-km-h territoire:seine-saint-denis
+p032-t071	51	*			dispositif:maintien-a-80-km-h territoire:val-de-marne
+p032-t071	52	*			dispositif:maintien-a-80-km-h territoire:val-d-oise
+p032-t071	0	4	2954		
+p032-t071	0	5	1000		
+p032-t071	0	6	0		
+p032-t071	0	7	19		
+p032-t071	0	8	20		
+p032-t071	1	4	2262		
+p032-t071	1	5	746		
+p032-t071	1	6	2050		
+p032-t071	1	7	2		
+p032-t071	1	8	5		
+p032-t071	2	4	4759		
+p032-t071	2	5	754		
+p032-t071	2	6	410		
+p032-t071	2	7	19		
+p032-t071	2	8	28		
+p032-t071	3	4	7767		
+p032-t071	3	5	1676		
+p032-t071	3	6	0		
+p032-t071	3	7	29		
+p032-t071	3	8	23		
+p032-t071	4	4	4166		
+p032-t071	4	5	915		
+p032-t071	4	6	530		
+p032-t071	4	7	19		
+p032-t071	4	8	26		
+p032-t071	5	4	3895		
+p032-t071	5	5	670		
+p032-t071	5	7	10		
+p032-t071	5	8	11		
+p032-t071	6	4	3675		
+p032-t071	6	5	1278		
+p032-t071	6	6	228		
+p032-t071	6	7	6		
+p032-t071	6	8	16		
+p032-t071	7	4	3217		
+p032-t071	7	5	787		
+p032-t071	7	6	0		
+p032-t071	7	7	17		
+p032-t071	7	8	19		
+p032-t071	8	4	3529		
+p032-t071	8	5	1060		
+p032-t071	8	6	1000		
+p032-t071	8	7	12		
+p032-t071	8	8	10		
+p032-t071	9	4	4172		
+p032-t071	9	5	1291		
+p032-t071	9	6	0		
+p032-t071	9	7	40		
+p032-t071	9	8	27		
+p032-t071	10	4	4300		
+p032-t071	10	5	1463		
+p032-t071	10	6	0		
+p032-t071	10	7	23		
+p032-t071	10	8	24		
+p032-t071	11	4	4362		
+p032-t071	11	5	450		
+p032-t071	11	6	0		
+p032-t071	11	7	15		
+p032-t071	11	8	14		
+p032-t071	12	4	4494		
+p032-t071	12	5	1248		
+p032-t071	12	6	0		
+p032-t071	12	7	36		
+p032-t071	12	8	38		
+p032-t071	13	4	4264		
+p032-t071	13	5	589		
+p032-t071	13	6	0		
+p032-t071	13	7	26		
+p032-t071	13	8	21		
+p032-t071	14	4	5860		
+p032-t071	14	5	1502		
+p032-t071	14	6	2046		
+p032-t071	14	7	24		
+p032-t071	14	8	15		
+p032-t071	15	4	6204		
+p032-t071	15	5	2200		
+p032-t071	15	6	0		
+p032-t071	15	7	30		
+p032-t071	15	8	31		
+p032-t071	16	4	6964		
+p032-t071	16	5	1226		
+p032-t071	16	6	0		
+p032-t071	16	7	23		
+p032-t071	16	8	9		
+p032-t071	17	4	6964		
+p032-t071	17	5	1226		
+p032-t071	17	6	6965		
+p032-t071	17	7	13		
+p032-t071	17	8	16		
+p032-t071	18	4	4446		
+p032-t071	18	5	856		
+p032-t071	18	6	0		
+p032-t071	18	7	25		
+p032-t071	18	8	24		
+p032-t071	19	4	2962		
+p032-t071	19	5	840		
+p032-t071	19	6	227		
+p032-t071	19	7	4		
+p032-t071	19	8	9		
+p032-t071	20	4	2155		
+p032-t071	20	5	776		
+p032-t071	20	6	0		
+p032-t071	20	7	17		
+p032-t071	20	8	22		
+p032-t071	21	4	3446		
+p032-t071	21	5	1019		
+p032-t071	21	6	54		
+p032-t071	21	7	20		
+p032-t071	21	8	22		
+p032-t071	22	4	2675		
+p032-t071	22	5	913		
+p032-t071	22	6	16		
+p032-t071	22	7	13		
+p032-t071	22	8	11		
+p032-t071	23	4	2873		
+p032-t071	23	5	924		
+p032-t071	23	6	0		
+p032-t071	23	7	15		
+p032-t071	23	8	29		
+p032-t071	24	4	3423		
+p032-t071	24	5	516		
+p032-t071	24	6	0		
+p032-t071	24	7	2		
+p032-t071	24	8	0		
+p032-t071	25	4	3423		
+p032-t071	25	5	516		
+p032-t071	25	6	438		
+p032-t071	25	7	9		
+p032-t071	25	8	12		
+p032-t071	26	4	5487		
+p032-t071	26	5	1625		
+p032-t071	26	6	157		
+p032-t071	26	7	29		
+p032-t071	26	8	32		
+p032-t071	27	4	4275		
+p032-t071	27	5	1629		
+p032-t071	27	6	930		
+p032-t071	27	7	26		
+p032-t071	27	8	24		
+p032-t071	28	4	3121		
+p032-t071	28	5	895		
+p032-t071	28	6	0		
+p032-t071	28	7	21		
+p032-t071	28	8	18		
+p032-t071	29	4	2984		
+p032-t071	29	5	1050		
+p032-t071	29	6	0		
+p032-t071	29	7	42		
+p032-t071	29	8	25		
+p032-t071	30	4	5791		
+p032-t071	30	5	1834		
+p032-t071	30	6	0		
+p032-t071	30	7	21		
+p032-t071	30	8	25		
+p032-t071	31	4	4317		
+p032-t071	31	5	1064		
+p032-t071	31	6	487		
+p032-t071	31	7	8		
+p032-t071	31	8	4		
+p032-t071	32	4	4317		
+p032-t071	32	5	1064		
+p032-t071	32	6	1121		
+p032-t071	32	7	39		
+p032-t071	32	8	30		
+p032-t071	33	4	1577		
+p032-t071	33	5	587		
+p032-t071	33	6	0		
+p032-t071	33	7	17		
+p032-t071	33	8	17		
+p032-t071	34	4	4010		
+p032-t071	34	5	940		
+p032-t071	34	6	247		
+p032-t071	34	7	25		
+p032-t071	34	8	14		
+p032-t071	35	4	4521		
+p032-t071	35	5	1022		
+p032-t071	35	6	0		
+p032-t071	35	7	16		
+p032-t071	35	8	21		
+p032-t071	36	4	4154		
+p032-t071	36	5	1542		
+p032-t071	36	6	177		
+p032-t071	36	7	2		
+p032-t071	36	8	3		
+p032-t071	37	4	4154		
+p032-t071	37	5	1542		
+p032-t071	37	6	365		
+p032-t071	37	7	24		
+p032-t071	37	8	14		
+p032-t071	38	4	2542		
+p032-t071	38	5	759		
+p032-t071	38	6	0		
+p032-t071	38	7	19		
+p032-t071	38	8	18		
+p032-t071	39	4	2965		
+p032-t071	39	5	1108		
+p032-t071	39	6	0		
+p032-t071	39	7	50		
+p032-t071	39	8	37		
+p032-t071	40	4	2321		
+p032-t071	40	5	623		
+p032-t071	40	6	0		
+p032-t071	40	7	17		
+p032-t071	40	8	23		
+p032-t071	41	4	4681		
+p032-t071	41	5	363		
+p032-t071	41	6	0		
+p032-t071	41	7	31		
+p032-t071	41	8	33		
+p032-t071	42	4	4780		
+p032-t071	42	5	454		
+p032-t071	42	7	17		
+p032-t071	42	8	18		
+p032-t071	43	4	3998		
+p032-t071	43	5	1066		
+p032-t071	43	6	400		
+p032-t071	43	7	13		
+p032-t071	43	8	8		
+p032-t071	44	4	3244		
+p032-t071	44	5	682		
+p032-t071	44	6	235		
+p032-t071	44	7	14		
+p032-t071	44	8	17		
+p032-t071	45	4	5071		
+p032-t071	45	5	983		
+p032-t071	45	6	0		
+p032-t071	45	7	20		
+p032-t071	45	8	20		
+p032-t071	46	4	5071		
+p032-t071	46	5	983		
+p032-t071	46	6	450		
+p032-t071	46	7	3		
+p032-t071	46	8	2		
+p032-t071	47	4	547		
+p032-t071	47	5	84		
+p032-t071	47	6	0		
+p032-t071	47	7	7		
+p032-t071	47	8	3		
+p032-t071	48	4	1490		
+p032-t071	48	5	262		
+p032-t071	48	6	0		
+p032-t071	48	7	16		
+p032-t071	48	8	19		
+p032-t071	49	4	332		
+p032-t071	49	5	332		
+p032-t071	49	6	0		
+p032-t071	49	7	3		
+p032-t071	49	8	1		
+p032-t071	50	4	344		
+p032-t071	50	5	344		
+p032-t071	50	6	0		
+p032-t071	50	7	1		
+p032-t071	50	8	1		
+p032-t071	51	4	407		
+p032-t071	51	5	407		
+p032-t071	51	6	0		
+p032-t071	51	7	3		
+p032-t071	51	8	0		
+p032-t071	52	4	1080		
+p032-t071	52	5	409		
+p032-t071	52	6	0		
+p032-t071	52	7	11		
+p032-t071	52	8	17		

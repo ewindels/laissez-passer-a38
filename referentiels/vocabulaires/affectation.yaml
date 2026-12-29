@@ -1,0 +1,27 @@
+cle: affectation
+sens: "l'emploi auquel est affectée une recette partagée entre plusieurs emplois"
+absent: "toute la recette, ou une recette qui n'est pas partagée"
+# Dit où va la part. `administration` dit qui la reçoit, quand c'est une administration publique.
+valeurs:
+  radars-et-fichier-national-du-permis-de-conduire:
+    nom: "Radars et fichier national du permis de conduire"
+    # programme 751
+  equipements-des-collectivites-territoriales:
+    nom: "Équipements des collectivités territoriales"
+    # programme 754
+  infrastructures-de-transport:
+    nom: "Infrastructures de transport"
+    # l'AFITF
+  modernisation-des-etablissements-de-sante:
+    nom: "Modernisation des établissements de santé"
+    # le FMESPP, devenu FMIS
+  desendettement-de-l-etat:
+    nom: "Désendettement de l'État"
+  budget-general:
+    nom: "Budget général"
+    # le FIPD
+  proces-verbal-electronique:
+    nom: "Procès-verbal électronique"
+    # programme 753
+  antai:
+    nom: "ANTAI"

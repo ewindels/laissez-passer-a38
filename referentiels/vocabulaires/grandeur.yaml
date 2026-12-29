@@ -224,3 +224,194 @@ valeurs:
     # la baisse de consommation d'un logement rénové, en %
   economie-d-energie:
     nom: Économie d'énergie, par an
+  depense-hors-amortissements-et-provisions:
+    nom: "Dépense hors amortissements et provisions"
+  tues:
+    nom: "Tués"
+    # personnes tuées dans un accident de la route
+  blesses:
+    nom: "Blessés"
+  blesses-hospitalises:
+    nom: "Blessés hospitalisés"
+  blesses-legers:
+    nom: "Blessés légers"
+  accidents-corporels:
+    nom: "Accidents corporels"
+  tues-pour-100-accidents:
+    nom: "Tués pour 100 accidents"
+  victimes-pour-100-accidents:
+    nom: "Victimes pour 100 accidents"
+  vitesse:
+    nom: "Vitesse"
+  vitesse-v15:
+    nom: "Vitesse V15"
+    # la vitesse que 85 % des véhicules dépassent
+  vitesse-v85:
+    nom: "Vitesse V85"
+    # la vitesse que 15 % des véhicules dépassent
+  ecart-v85-v15:
+    nom: "Écart V85-V15"
+  part-des-vehicules-a-plus-de-80-km-h:
+    nom: "Part des véhicules à plus de 80 km/h"
+  part-des-vehicules-a-plus-de-90-km-h:
+    nom: "Part des véhicules à plus de 90 km/h"
+  part-des-vehicules-a-plus-de-100-km-h:
+    nom: "Part des véhicules à plus de 100 km/h"
+  part-des-vehicules-a-plus-de-110-km-h:
+    nom: "Part des véhicules à plus de 110 km/h"
+  passages-de-vehicules:
+    nom: "Passages de véhicules"
+  trafic-journalier-par-site:
+    nom: "Trafic journalier par site"
+  longueur-de-routes:
+    nom: "Longueur de routes"
+  infractions:
+    nom: "Infractions"
+    # infractions relevées
+  radars:
+    nom: "Radars"
+  taux-de-transformation-en-avis-de-contravention:
+    nom: "Taux de transformation en avis de contravention"
+    # le ratio ACO/MIF
+  gain-en-vies-sauvees:
+    nom: "Gain en vies sauvées"
+  gain-en-blesses-hospitalises-evites:
+    nom: "Gain en blessés hospitalisés évités"
+  gain-en-blesses-legers-evites:
+    nom: "Gain en blessés légers évités"
+  gain-d-accidentalite:
+    nom: "Gain d'accidentalité"
+  gain-de-temps:
+    nom: "Gain de temps"
+  gain-de-carburant:
+    nom: "Gain de carburant"
+  gain-d-emissions-de-co2:
+    nom: "Gain d'émissions de CO2"
+  gain-de-cout-des-panneaux:
+    nom: "Gain de coût des panneaux"
+  gain-de-cout-de-communication:
+    nom: "Gain de coût de communication"
+  gain-de-cout-de-mise-en-oeuvre:
+    nom: "Gain de coût de mise en œuvre"
+  bilan-socio-economique:
+    nom: "Bilan socio-économique"
+  amendes:
+    nom: "Amendes"
+    # amendes émises ou enregistrées
+  amendes-recues:
+    nom: "Amendes reçues"
+    # reçues par le centre national de traitement
+  part-des-delits-enregistres:
+    nom: "Part des délits enregistrés"
+    # la part des délits enregistrés que traite le dispositif
+  poursuites:
+    nom: "Poursuites"
+  amende-forfaitaire:
+    nom: "Amende forfaitaire"
+  amende-forfaitaire-minoree:
+    nom: "Amende forfaitaire minorée"
+  amende-forfaitaire-majoree:
+    nom: "Amende forfaitaire majorée"
+  amende-prononcee:
+    nom: "Amende prononcée"
+    # par les tribunaux
+  amende-encourue:
+    nom: "Amende encourue"
+  candidats:
+    nom: "Candidats"
+  affectes:
+    nom: "Affectés"
+    # candidats qui ont accepté une proposition
+  inscrits:
+    nom: "Inscrits"
+  taux-d-affectation:
+    nom: "Taux d'affectation"
+    # affectés rapportés aux candidats
+  taux-d-inscription:
+    nom: "Taux d'inscription"
+    # inscrits rapportés aux affectés, ou aux personnes éligibles
+  propositions-d-admission:
+    nom: "Propositions d'admission"
+  propositions-d-admission-par-candidat:
+    nom: "Propositions d'admission par candidat"
+  acceptations:
+    nom: "Acceptations"
+  taux-d-acceptation:
+    nom: "Taux d'acceptation"
+  part-des-boursiers-parmi-les-admis:
+    nom: "Part des boursiers parmi les admis"
+  places-financees:
+    nom: "Places financées"
+  places-sans-admis:
+    nom: "Places sans admis"
+  part-de-places-vacantes:
+    nom: "Part de places vacantes"
+  formations-a-tri-automatise:
+    nom: "Formations à tri automatisé"
+    # qui utilisent l'outil d'aide à la décision du ministère
+  candidatures-triees:
+    nom: "Candidatures triées"
+  candidatures-a-tri-automatise:
+    nom: "Candidatures à tri automatisé"
+  candidats-tries:
+    nom: "Candidats triés"
+  candidats-a-tri-automatise:
+    nom: "Candidats à tri automatisé"
+  saisines:
+    nom: "Saisines"
+  saisines-restees-au-stade-de-brouillon:
+    nom: "Saisines restées au stade de brouillon"
+  saisines-abandonnees:
+    nom: "Saisines abandonnées"
+  saisines-recevables:
+    nom: "Saisines recevables"
+  taux-de-couverture:
+    nom: "Taux de couverture"
+    # la part des personnes éligibles qui utilisent le dispositif
+  taux-d-activation:
+    nom: "Taux d'activation"
+  score-de-diversification:
+    nom: "Score de diversification"
+  taux-de-structure:
+    nom: "Taux de structure"
+  credit-par-beneficiaire:
+    nom: "Crédit par bénéficiaire"
+    # le montant auquel chacun a droit
+  volume-d-affaires:
+    nom: "Volume d'affaires"
+  contributions-des-offreurs:
+    nom: "Contributions des offreurs"
+  remboursements-aux-offreurs:
+    nom: "Remboursements aux offreurs"
+  offres-proposees:
+    nom: "Offres proposées"
+  etablissements-participants:
+    nom: "Établissements participants"
+  part-d-etablissements-participants:
+    nom: "Part d'établissements participants"
+  population-eligible:
+    nom: "Population éligible"
+  ecoles:
+    nom: "Écoles"
+  eleves:
+    nom: "Élèves"
+  audience-illicite:
+    nom: "Audience illicite"
+    # personnes qui consultent des sites et applications illicites
+  premiers-avertissements:
+    nom: "Premiers avertissements"
+  deuxiemes-avertissements:
+    nom: "Deuxièmes avertissements"
+  constats-de-negligence-caracterisee:
+    nom: "Constats de négligence caractérisée"
+  transmissions-au-parquet:
+    nom: "Transmissions au parquet"
+  taux-de-passage-a-la-phase-suivante:
+    nom: "Taux de passage à la phase suivante"
+    # de la réponse graduée
+  taux-de-sanctions-pecuniaires:
+    nom: "Taux de sanctions pécuniaires"
+  noms-de-domaine-bloques:
+    nom: "Noms de domaine bloqués"
+  dereferencements:
+    nom: "Déréférencements"

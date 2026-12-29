@@ -37,3 +37,11 @@ valeurs:
     nom: "De janvier à mars"
   janvier-au-16-juin:
     nom: "Du 1er janvier au 16 juin"
+  janvier-a-septembre:
+    nom: "De janvier à septembre"
+  juillet-a-decembre:
+    nom: "De juillet à décembre"
+  octobre-a-decembre:
+    nom: "D'octobre à décembre"
+  janvier-a-juillet:
+    nom: "De janvier à juillet"

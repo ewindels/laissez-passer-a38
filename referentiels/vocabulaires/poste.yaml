@@ -1,6 +1,6 @@
 cle: poste
-sens: un poste du produit d'un impôt, par mode de recouvrement ou par assiette
-absent: tout le produit
+sens: un poste du produit d'un impôt ou d'une amende (par mode de recouvrement ou par assiette), ou du budget d'un organisme
+absent: tout le produit, ou tout le budget
 # Ancien slug « composante », hors vocabulaire. Les transferts à une administration vont dans
 # administration, pas ici.
 valeurs:
@@ -68,3 +68,26 @@ valeurs:
     nom: Opérations exceptionnelles
     motifs:
     - ^operations exceptionnelles\b
+  amendes-forfaitaires:
+    nom: "Amendes forfaitaires"
+  amendes-forfaitaires-majorees:
+    nom: "Amendes forfaitaires majorées"
+  personnel:
+    nom: "Personnel"
+  fonctionnement:
+    nom: "Fonctionnement"
+  fonctionnement-et-intervention:
+    nom: "Fonctionnement et intervention"
+  investissement:
+    nom: "Investissement"
+  intervention:
+    nom: "Intervention"
+  structure:
+    nom: "Structure"
+    # fonctionnement et investissement
+  fonctionnement-des-directions:
+    nom: "Fonctionnement des directions"
+  couts-externes:
+    nom: "Coûts externes"
+  subvention-de-l-etat:
+    nom: "Subvention de l'État"

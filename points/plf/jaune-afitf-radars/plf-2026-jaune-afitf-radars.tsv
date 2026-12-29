@@ -1,0 +1,45 @@
+tableau	rangee	colonne	valeur	facteur	tags
+p008-t373	*	*			exercice:2024 grandeur:recette statut:realisation
+p008-t373	*	1			unite:euro
+p008-t373	*	2			calcul:part unite:pourcentage
+p008-t373	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
+p008-t373	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
+p008-t373	2	*			dispositif:controle-automatise
+p008-t373	3	*			dispositif:amendes-hors-controle-automatise
+p008-t373	4	*			dispositif:amendes-de-la-police-de-circulation
+p008-t373	0	1	658000000	1000000	
+p008-t373	0	2	31.8		
+p008-t373	1	1	231000000	1000000	
+p008-t373	1	2	11.2		
+p008-t373	2	1	889000000	1000000	
+p008-t373	2	2	43		
+p008-t373	3	1	1181000000	1000000	
+p008-t373	3	2	57		
+p008-t373	4	1	2070000000	1000000	
+p008-t373	4	2	100		
+p012-t443	*	*			dispositif:amendes-de-la-police-de-circulation exercice:2024 grandeur:recette statut:realisation
+p012-t443	*	1			unite:euro
+p012-t443	*	2			calcul:part unite:pourcentage
+p012-t443	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
+p012-t443	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
+p012-t443	2	*			administration:afitf affectation:infrastructures-de-transport
+p012-t443	3	*			affectation:modernisation-des-etablissements-de-sante
+p012-t443	4	*			affectation:desendettement-de-l-etat
+p012-t443	5	*			affectation:budget-general
+p012-t443	6	*			affectation:proces-verbal-electronique
+p012-t443	0	1	340000000	1000000	
+p012-t443	0	2	16.4		
+p012-t443	1	1	782000000	1000000	
+p012-t443	1	2	37.8		
+p012-t443	2	1	122000000	1000000	
+p012-t443	2	2	5.9		
+p012-t443	3	1	26000000	1000000	
+p012-t443	3	2	1.3		
+p012-t443	4	1	729000000	1000000	
+p012-t443	4	2	35.2		
+p012-t443	5	1	45000000	1000000	
+p012-t443	5	2	2.2		
+p012-t443	6	1	26000000	1000000	
+p012-t443	6	2	1.3		
+p012-t443	7	1	2070000000	1000000	
+p012-t443	7	2	100		

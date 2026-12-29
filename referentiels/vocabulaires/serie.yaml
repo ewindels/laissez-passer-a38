@@ -7,3 +7,8 @@ valeurs:
     nom: Ancienne série, avant la rupture
   donnees-semi-definitives:
     nom: "Données semi-définitives, avant les données définitives"
+  corrigee-des-variations-saisonnieres:
+    nom: "Corrigée des variations saisonnières"
+  tables-pour-les-saio:
+    nom: "Tables pour les SAIO"
+    # les affectés tels que le ministère les transmet aux services académiques, avant le recalcul de la Cour

@@ -789,3 +789,91 @@ valeurs:
     # ou contribution climat-énergie ; en parler comme d'une « taxe carbone » désigne la même chose
   encadrement-des-loyers:
     nom: "Encadrement des loyers"
+  amendes-de-la-police-de-circulation:
+    nom: "Amendes de la police de circulation"
+  controle-automatise:
+    nom: "Contrôle automatisé"
+    # les radars : amendes, infractions, coût
+  amendes-hors-controle-automatise:
+    nom: "Amendes hors contrôle automatisé"
+  controle-par-les-forces-de-l-ordre:
+    nom: "Contrôle par les forces de l'ordre"
+  controle-par-les-polices-municipales:
+    nom: "Contrôle par les polices municipales"
+  radars-fixes:
+    nom: "Radars fixes"
+  radars-discriminants:
+    nom: "Radars discriminants"
+  radars-mobiles:
+    nom: "Radars mobiles"
+  radars-de-vitesse-moyenne:
+    nom: "Radars de vitesse moyenne"
+  radars-de-feu-rouge:
+    nom: "Radars de feu rouge"
+  radars-de-passage-a-niveau:
+    nom: "Radars de passage à niveau"
+  radars-autonomes:
+    nom: "Radars autonomes"
+  radars-tourelles:
+    nom: "Radars tourelles"
+  limitation-a-80-km-h:
+    nom: "Limitation à 80 km/h"
+  maintien-a-80-km-h:
+    nom: "Maintien à 80 km/h"
+    # le « Groupe 80 » de l'ONISR
+  relevement-a-90-km-h:
+    nom: "Relèvement à 90 km/h"
+    # le « Groupe 90 » de l'ONISR
+  relevement-a-90-km-h-avant-2022:
+    nom: "Relèvement à 90 km/h avant 2022"
+  relevement-a-90-km-h-en-2022:
+    nom: "Relèvement à 90 km/h en 2022"
+  amende-forfaitaire-delictuelle:
+    nom: "Amende forfaitaire délictuelle"
+  hors-amende-forfaitaire-delictuelle:
+    nom: "Hors amende forfaitaire délictuelle"
+  pass-culture:
+    nom: "Pass Culture"
+  pass-culture-part-individuelle:
+    nom: "Pass Culture, part individuelle"
+  pass-culture-part-collective:
+    nom: "Pass Culture, part collective"
+  parcoursup:
+    nom: "Parcoursup"
+  admission-post-bac:
+    nom: "Admission Post-Bac"
+  saisine-du-recteur-pour-un-master:
+    nom: "Saisine du recteur pour un master"
+    # les étudiants sans place en master
+  education-prioritaire-rep:
+    nom: "Éducation prioritaire REP"
+  education-prioritaire-rep-plus:
+    nom: "Éducation prioritaire REP+"
+  lutte-contre-le-piratage:
+    nom: "Lutte contre le piratage"
+  reponse-graduee:
+    nom: "Réponse graduée"
+  lutte-contre-le-piratage-sportif:
+    nom: "Lutte contre le piratage sportif"
+  lutte-contre-les-sites-miroirs:
+    nom: "Lutte contre les sites miroirs"
+  caracterisation-des-sites-illicites:
+    nom: "Caractérisation des sites illicites"
+  evaluation-des-mesures-techniques-d-identification:
+    nom: "Évaluation des mesures techniques d'identification"
+    # et de l'offre légale
+  autorisation-des-operateurs-audiovisuels:
+    nom: "Autorisation des opérateurs audiovisuels"
+    # destination du budget de l'Arcom
+  protection-des-publics-et-du-pluralisme:
+    nom: "Protection des publics et du pluralisme"
+    # destination du budget de l'Arcom
+  protection-de-la-creation-a-l-ere-numerique:
+    nom: "Protection de la création à l'ère numérique"
+    # destination du budget de l'Arcom
+  observation-et-cooperation-de-l-arcom:
+    nom: "Observation et coopération de l'Arcom"
+    # destination du budget de l'Arcom
+  pilotage-de-l-arcom:
+    nom: "Pilotage de l'Arcom"
+    # destination du budget de l'Arcom

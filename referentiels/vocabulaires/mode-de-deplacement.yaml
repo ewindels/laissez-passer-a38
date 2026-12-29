@@ -1,0 +1,25 @@
+cle: mode-de-deplacement
+sens: "le mode de déplacement des usagers de la route ou des véhicules que compte la valeur"
+absent: "tous les modes de déplacement"
+# Un produit acheté (« voitures particulières ») reste dans `produit`.
+valeurs:
+  pieton:
+    nom: "Piéton"
+  velo:
+    nom: "Vélo"
+  edpm:
+    nom: "EDPm"
+    # engin de déplacement personnel motorisé
+  deux-roues-motorise:
+    nom: "Deux-roues motorisé"
+  vehicule-de-tourisme:
+    nom: "Véhicule de tourisme"
+  vehicule-utilitaire:
+    nom: "Véhicule utilitaire"
+  vehicule-leger:
+    nom: "Véhicule léger"
+    # longueur mesurée par un compteur : voitures et utilitaires
+  poids-lourd:
+    nom: "Poids lourd"
+  autre:
+    nom: "Autre mode de déplacement"

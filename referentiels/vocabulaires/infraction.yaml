@@ -1,0 +1,77 @@
+cle: infraction
+sens: "l'infraction que la valeur compte ou sanctionne"
+absent: "toutes les infractions, ou une valeur qui ne porte pas sur une infraction"
+# L'infraction seule : la réponse pénale (amende forfaitaire délictuelle, par exemple) va dans `dispositif`.
+valeurs:
+  conduite-sans-assurance:
+    nom: "Conduite sans assurance"
+  conduite-sans-permis:
+    nom: "Conduite sans permis"
+  conduite-avec-un-permis-d-une-autre-categorie:
+    nom: "Conduite avec un permis d'une autre catégorie"
+  defaut-de-permis:
+    nom: "Défaut de permis"
+    # sans permis ou avec un permis d'une autre catégorie, ensemble, dans les données du SSMSI
+  usage-de-stupefiants:
+    nom: "Usage de stupéfiants"
+  occupation-d-espaces-communs-d-immeuble:
+    nom: "Occupation d'espaces communs d'immeuble"
+  vol-simple:
+    nom: "Vol simple"
+    # natinf 7151
+  vente-a-la-sauvette:
+    nom: "Vente à la sauvette"
+  vente-a-la-sauvette-aggravee:
+    nom: "Vente à la sauvette aggravée"
+  fumigenes-dans-une-enceinte-sportive:
+    nom: "Fumigènes dans une enceinte sportive"
+    # introduction, détention ou usage de fusées ou d'artifices
+  installation-sur-le-terrain-d-autrui:
+    nom: "Installation sur le terrain d'autrui"
+  depot-illegal-de-dechets:
+    nom: "Dépôt illégal de déchets"
+  boisson-alcoolisee-dans-une-enceinte-sportive:
+    nom: "Boisson alcoolisée dans une enceinte sportive"
+  entree-sur-une-aire-de-jeu:
+    nom: "Entrée sur une aire de jeu"
+  entrave-a-la-circulation:
+    nom: "Entrave à la circulation"
+  exercice-illegal-de-l-activite-de-taxi:
+    nom: "Exercice illégal de l'activité de taxi"
+  prise-en-charge-d-un-client-sans-reservation:
+    nom: "Prise en charge d'un client sans réservation"
+  exploitation-de-vtc-sans-inscription-au-registre:
+    nom: "Exploitation de VTC sans inscription au registre"
+  port-d-arme-de-categorie-d:
+    nom: "Port d'arme de catégorie D"
+  transport-d-arme-de-categorie-d:
+    nom: "Transport d'arme de catégorie D"
+  port-ou-transport-d-arme-de-categorie-d:
+    nom: "Port ou transport d'arme de catégorie D"
+  outrage-sexiste-aggrave:
+    nom: "Outrage sexiste aggravé"
+  vente-d-alcool-aux-mineurs:
+    nom: "Vente d'alcool aux mineurs"
+  filouterie:
+    nom: "Filouterie"
+  inscriptions-sur-les-facades:
+    nom: "Inscriptions sur les façades"
+  intrusion-dans-un-etablissement-scolaire:
+    nom: "Intrusion dans un établissement scolaire"
+  acquisition-de-chien-de-premiere-categorie:
+    nom: "Acquisition de chien de première catégorie"
+  cession-de-chien-de-premiere-categorie:
+    nom: "Cession de chien de première catégorie"
+  detention-de-chien-non-sterilise:
+    nom: "Détention de chien non stérilisé"
+    # chien de première catégorie
+  detention-sans-permis-de-chien-dangereux:
+    nom: "Détention sans permis de chien dangereux"
+  dressage-de-chien-au-mordant:
+    nom: "Dressage de chien au mordant"
+  dressage-de-chien-au-mordant-sans-certificat:
+    nom: "Dressage de chien au mordant sans certificat"
+  importation-de-chien-d-attaque:
+    nom: "Importation de chien d'attaque"
+  exces-de-vitesse:
+    nom: "Excès de vitesse"
