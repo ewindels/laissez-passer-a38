@@ -30,6 +30,8 @@ CONTROLES_POINTS = frozenset({
     "contradiction",
     "somme-des-actions",
 })
+# Ceux dont l'anomalie peut venir de la source elle-même : un erratum sans `correct` l'explique.
+CONTROLES_SOURCE = frozenset({"contradiction", "somme-des-actions"})
 
 
 # ---------------------------------------------------------------------------
@@ -68,8 +70,10 @@ def verifier():
         textes = []
         for n, a in _lignes(f, es):
             lieux = [c for c in ("tableau", "page", "tableaux") if c in a]
-            if not isinstance(a.get("controle"), str) or len(lieux) != 1 or set(a) - {"controle", "tag", *lieux}:
-                es.append(f"ligne {n} : controle et un seul lieu (tableau, page ou tableaux), rien d'autre que tag")
+            if not isinstance(a.get("controle"), str) or len(lieux) != 1 or set(a) - {"controle", "tag", "source", *lieux}:
+                es.append(f"ligne {n} : controle et un seul lieu (tableau, page ou tableaux), rien d'autre que tag et source")
+            if "source" in a and (a["source"] is not True or a.get("controle") not in CONTROLES_SOURCE):
+                es.append(f"ligne {n} : source vaut true, et seulement pour {', '.join(sorted(CONTROLES_SOURCE))}")
             textes.append(json.dumps(a, ensure_ascii=False, sort_keys=True))
         if textes != sorted(set(textes)):
             es.append("les anomalies sont triées, sans doublon")
@@ -137,6 +141,22 @@ def lire_points_corpus(racine=None, vocs=None, docs_filtre=None):
     return par_doc, erreurs
 
 
+def marquer_ecarts(par_doc, chemins):
+    """Pose `ecart` sur les points dont la cellule porte un erratum sans `correct` (`docs/format.md`, § 3.2)."""
+    for doc, pts in par_doc.items():
+        if not pts or doc not in chemins:
+            continue
+        texte = pathlib.Path(chemins[doc]).read_text(encoding="utf-8")
+        if "\nerrata:\n" not in texte.split("\n---\n", 1)[0] + "\n":
+            continue
+        if all("correct" in er for er in op.fmt.lire_entete(texte).get("errata") or ()):
+            continue
+        cellules = op.ecarts_sans_correction(*op.fmt.lire(texte))
+        for p in pts:
+            if (p["tableau"], p["rangee"], p["colonne"]) in cellules:
+                p["ecart"] = True
+
+
 # ---------------------------------------------------------------------------
 # Détecteurs sur les points
 # ---------------------------------------------------------------------------
@@ -168,24 +188,41 @@ def indiscernables(pts):
     ]
 
 
+def _de_fond(controle, vus):
+    """Les anomalies de `vus` ({lieu: expliquée}, le lieu étant `(docs, tableau ou tableaux)`)."""
+    return [
+        _anomalie(controle, docs, **{"tableaux" if isinstance(t, tuple) else "tableau": list(t) if isinstance(t, tuple) else t},
+                  **({"source": True} if expliquee else {}))
+        for (docs, t), expliquee in vus.items()
+    ]
+
+
+def _se_contredisent(ps):
+    if len({(p["doc"], p["tableau"]) for p in ps}) < 2:
+        return False
+    hi, lo = max(ps, key=lambda p: p["valeur"]), min(ps, key=lambda p: p["valeur"])
+    return hi["valeur"] - lo["valeur"] > hi["tolerance"] + lo["tolerance"] + 1e-9
+
+
 def contradictions(pts):
+    """Elle vient de la source si les valeurs s'accordent une fois mis à part les écarts reconnus. Une seule autre
+    contradiction entre les mêmes tableaux la laisse à examiner."""
     par = collections.defaultdict(list)
     for p in pts:
         par[p["id"]].append(p)
-    vus = set()
+    vus = {}
     for ps in par.values():
-        tableaux = tuple(sorted({f"{p['doc']}#{p['tableau']}" for p in ps}))
-        if len(tableaux) < 2:
-            continue
-        hi, lo = max(ps, key=lambda p: p["valeur"]), min(ps, key=lambda p: p["valeur"])
-        if hi["valeur"] - lo["valeur"] > hi["tolerance"] + lo["tolerance"] + 1e-9:
-            vus.add(tableaux)
-    return [_anomalie("contradiction", {t.split("#")[0] for t in ts}, tableaux=list(ts)) for ts in vus]
+        if _se_contredisent(ps):
+            lieu = (frozenset(p["doc"] for p in ps), tuple(sorted({f"{p['doc']}#{p['tableau']}" for p in ps})))
+            expliquee = not _se_contredisent([p for p in ps if not p.get("ecart")])
+            vus[lieu] = vus.get(lieu, True) and expliquee
+    return _de_fond("contradiction", vus)
 
 
 def somme_des_actions(pts):
     """Dans un tableau, le total d'un programme (point sans action) contre la somme de ses actions (mêmes tags,
-    plus `action`), quand le tableau en donne au moins deux. Une sous-action n'entre pas dans la somme."""
+    plus `action`), quand le tableau en donne au moins deux. Une sous-action n'entre pas dans la somme.
+    L'anomalie vient de la source si chaque total faux du tableau est un écart reconnu."""
     cle_f = lambda p, sans: (p["doc"], p["tableau"], tuple(sorted((k, v) for k, v in p["sens"].items() if k not in sans)))
     totaux, actions = collections.defaultdict(list), collections.defaultdict(dict)
     for p in pts:
@@ -196,7 +233,7 @@ def somme_des_actions(pts):
             actions[cle_f(p, ("action",))].setdefault(s["action"], p)
         else:
             totaux[cle_f(p, ())].append(p)
-    vus = set()
+    vus = {}
     for k, ts in totaux.items():
         termes = actions.get(k, {})
         if len(termes) < 2:
@@ -205,8 +242,9 @@ def somme_des_actions(pts):
         tol = sum(p["tolerance"] for p in termes.values())
         for t in ts:
             if abs(t["valeur"] - somme) > tol + t["tolerance"] + 1e-6:
-                vus.add((t["doc"], t["tableau"]))
-    return [_anomalie("somme-des-actions", [d], tableau=t) for d, t in vus]
+                lieu = (frozenset([t["doc"]]), t["tableau"])
+                vus[lieu] = vus.get(lieu, True) and bool(t.get("ecart"))
+    return _de_fond("somme-des-actions", vus)
 
 
 def controler(pts, vocs):
@@ -657,6 +695,8 @@ def ligne(a):
 
 
 def cle(doc, texte):
+    """Ce qui fait qu'une anomalie est la même d'un état à l'autre : tout, sauf qu'elle vienne ou non de la source."""
+    texte = texte.replace('"source": true, ', "")
     return texte if '"tableaux"' in texte else (doc, texte)
 
 
@@ -695,6 +735,7 @@ def resume(par_doc, anomalies, erreurs):
     pts = [p for ps in par_doc.values() for p in ps]
     ids = collections.Counter(p["id"] for p in pts)
     ctrl = collections.Counter(a["controle"] for a in anomalies)
+    source = collections.Counter(a["controle"] for a in anomalies if a.get("source"))
     docs = {d for a in anomalies for d in a["_docs"]}
     tags = collections.Counter(a["tag"].split(":")[0] for a in anomalies if a["controle"] == "hors-vocabulaire")
     lignes = [
@@ -706,10 +747,11 @@ def resume(par_doc, anomalies, erreurs):
         f"- Documents lus sans aucun point : {sum(1 for ps in par_doc.values() if not ps)} ; en échec : {len(erreurs)}.",
         "",
         "## Anomalies", "",
-        f"{len(anomalies)} anomalies dans {len(docs)} documents.", "",
-        "| Détecteur | Anomalies | Documents |", "| --- | --- | --- |",
+        f"{len(anomalies)} anomalies dans {len(docs)} documents : {len(anomalies) - source.total()} à examiner, "
+        f"{source.total()} venant de la source (`errata` sans `correct`).", "",
+        "| Détecteur | À examiner | Venant de la source | Documents |", "| --- | --- | --- | --- |",
         *(
-            f"| `{k}` | {ctrl[k]} | {len({d for a in anomalies if a['controle'] == k for d in a['_docs']})} |"
+            f"| `{k}` | {ctrl[k] - source[k]} | {source[k]} | {len({d for a in anomalies if a['controle'] == k for d in a['_docs']})} |"
             for k in sorted(ctrl)
         ),
         "",
@@ -841,15 +883,25 @@ def effet(ref, par_doc, anomalies, vocs, racine=None):
     revelees = [x for x in nouvelles if x[1]["controle"] not in connus]
     nouvelles = [x for x in nouvelles if x[1]["controle"] in connus]
     reglees = [avant[k] for k in avant if k not in apres]
+    reconnues = [
+        apres[k] for k in apres if apres[k][1].get("source") and not (k in avant and avant[k][1].get("source"))
+    ]
+    rouvertes = [
+        apres[k] for k in apres if k in avant and avant[k][1].get("source") and not apres[k][1].get("source")
+    ]
     out += [
         f"- Anomalies nouvelles : **{len(nouvelles)}**",
         f"- Anomalies réglées : {len(reglees)}",
+        f"- Anomalies reconnues comme venant de la source : {len(reconnues)}",
+        f"- Anomalies à examiner de nouveau : {len(rouvertes)}",
     ]
     if revelees:
         par = collections.Counter(a["controle"] for _, a in revelees)
         out.append("- Détecteurs nouveaux (défauts déjà là, révélés) : " + ", ".join(f"`{k}` {n}" for k, n in sorted(par.items())))
     out.append("")
-    for titre, liste in (("Nouvelles", nouvelles), ("Réglées", reglees)):
+    for titre, liste in (
+        ("Nouvelles", nouvelles), ("Réglées", reglees), ("Venant de la source", reconnues), ("À examiner de nouveau", rouvertes)
+    ):
         if liste:
             out += [f"### {titre}", ""] + [f"- {decrire(d, a)}" for d, a in sorted(liste, key=str)[:30]]
             if len(liste) > 30:
@@ -903,6 +955,7 @@ def main(argv=None):
         du_texte = detecteurs_texte(tous)
         par_doc, erreurs = lire_points_corpus(RACINE, vocs)
 
+    marquer_ecarts(par_doc, tous)
     anomalies = controler([p for ps in par_doc.values() for p in ps], vocs) + du_texte
     texte = resume(par_doc, anomalies, erreurs)
     if not a.ids:

@@ -245,6 +245,10 @@ class TestFormatMarkdown(unittest.TestCase):
             "", "erratum 1 : motif manquant",
             entete=ENTETE + "errata:\n  - {page: 3, imprime: a, correct: b}\n---\n",
         )
+        self.refus(
+            "", "erratum 1 : correct vide",
+            entete=ENTETE + "errata:\n  - {page: 3, imprime: a, correct: '', motif: m}\n---\n",
+        )
 
     def test_refus_regions(self):
         grille = "| A | B |\n| --- | --- |\n| 1 | 2 |\n"

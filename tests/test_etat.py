@@ -60,6 +60,36 @@ class TestEtat(unittest.TestCase):
         self.assertIn("cellules-indiscernables", controles)
         self.assertIn("contradiction", controles)
 
+    def test_ecart_de_la_source(self):
+        """Une anomalie vient de la source si tous ses écarts sont reconnus, cellule par cellule."""
+        def point(doc, tableau, rangee, valeur, ecart=False, **sens):
+            return {"id": str(sorted(sens.items())), "sens": sens, "valeur": valeur, "tolerance": 0.5, "doc": doc,
+                    "tableau": tableau, "rangee": rangee, "colonne": 1, **({"ecart": True} if ecart else {})}
+
+        def somme(ecart, second=None):
+            pts = [point("d", "t", 0, 10, programme="p1", action="1"), point("d", "t", 1, 20, programme="p1", action="2"),
+                   point("d", "t", 2, 40, ecart, programme="p1")]
+            if second is not None:
+                pts += [point("d", "t", 3, 1, programme="p2", action="1"), point("d", "t", 4, 2, programme="p2", action="2"),
+                        point("d", "t", 5, 9, second, programme="p2")]
+            return [a.get("source") for a in etat.somme_des_actions(pts)]
+
+        self.assertEqual(somme(False), [None])
+        self.assertEqual(somme(True), [True])
+        self.assertEqual(somme(True, False), [None])
+        self.assertEqual(somme(True, True), [True])
+
+        def contradiction(*pts):
+            return [a.get("source") for a in etat.contradictions([point(d, "t", 0, v, e, x="y") for d, v, e in pts])]
+
+        self.assertEqual(contradiction(("a", 10, False), ("b", 20, False)), [None])
+        self.assertEqual(contradiction(("a", 10, False), ("b", 20, True)), [True])
+        self.assertEqual(contradiction(("a", 10, False), ("b", 20, True), ("c", 30, False)), [None])
+
+        a = '{"controle": "contradiction", "tableaux": ["a#t", "b#t"]}'
+        self.assertEqual(etat.cle("a", a), etat.cle("a", a.replace('"tableaux"', '"source": true, "tableaux"')))
+        self.assertIn("source vaut true", self.erreurs('{"controle": "chevron-seul", "source": true, "tableau": "t"}\n'))
+
     def test_detecteurs_structure(self):
         md = (
             "<!-- p. 1 -->\n\n"

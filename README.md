@@ -25,7 +25,7 @@ titres, ses paragraphes, ses notes et ses tableaux.
 ## Le principe
 
 - **Le fichier dit ce que dit la source.** La mise en page est normalisée (tableaux réunis, colonnes vides
-  retirées) ; le texte imprimé ne change pas. Une erreur sûre de la source se note dans l'en-tête (`errata`),
+  retirées) ; le texte imprimé ne change pas. Une erreur avérée de la source se note dans l'en-tête (`errata`),
   pas dans le texte.
 - **Chaque modification se vérifie à la source,** en ouvrant le document d'origine à la page indiquée.
 - **Les tableaux sont faits pour être lus par des programmes.** Leur forme est stricte (`docs/format.md`,

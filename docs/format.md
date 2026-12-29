@@ -13,7 +13,7 @@
     purement mécaniques de composition (tableaux coupés entre pages, colonnes vides, en-têtes répétés, césures
     de fin de ligne, lettrines, puces typographiques converties en `- `), et le retrait du chrome de page
     répétitif (pieds de page, numéros de page imprimés).
-  - *Intouchable (contenu imprimé)* : les mots, l'orthographe (une erreur sûre de la source va dans `errata`,
+  - *Intouchable (contenu imprimé)* : les mots, l'orthographe (une erreur avérée de la source va dans `errata`,
     section 3.2, jamais dans le corps), les nombres et leurs formats (`1 234,5`, `n.d.`, `12 %`), les
     formulations exactes des titres, unités, sources et notes, la casse imprimée. La normalisation sémantique
     (unités canoniques, facteurs, grandeurs, périmètres) est le rôle de `points/*.tsv`.
@@ -137,9 +137,9 @@ Toute autre clé est refusée. Les clés suivent le vocabulaire Dublin Core, en 
 
 ### 3.2 Les errata
 
-Une erreur **sûre** de la source (coquille évidente, total qui ne fait pas la somme de ses termes, numéro
-d'article faux) ne se corrige pas dans le texte : elle s'écrit ici. Le texte reste tel qu'imprimé ; une
-édition corrigée s'obtient en appliquant les errata.
+Un écart **avéré** de la source (coquille évidente, total qui ne fait pas la somme de ses termes, numéro
+d'article faux) ne se corrige pas dans le texte : il s'écrit ici, qu'on connaisse ou non la valeur juste. Le texte
+reste tel qu'imprimé ; une édition corrigée s'obtient en appliquant les errata qui ont un `correct`.
 
 ```yaml
 errata:
@@ -152,12 +152,25 @@ errata:
     cellule: [Total, "CP › 2024"]
     imprime: "1 245"
     correct: "1 254"
-    motif: total incohérent
+    motif: "total incohérent : 1 000 + 254 = 1 254, que reprend le tableau p. 32"
+  - page: 40
+    tableau: p040-t118
+    cellule: [Total, "CP › 2024"]
+    imprime: "460,1"
+    motif: "total incohérent : les cinq lignes font 438,2 ; cellule fausse inconnue"
 ```
 
-- `page` (ou `feuille` pour un tableur), `imprime`, `correct` et `motif` sont obligatoires.
+- `page` (ou `feuille` pour un tableur), `imprime` et `motif` sont obligatoires.
+- `correct` est la valeur juste, quand elle est **sûre** : un second indice la confirme (l'autre total, un autre
+  passage). Sinon la clé ne s'écrit pas : la source se contredit, sans qu'on sache où est la faute. La valeur
+  imprimée reste alors dans les points, et l'anomalie qu'elle provoque est marquée « venant de la source » dans
+  `etat/` (`etat/README.md`).
+- `motif` donne la preuve, qu'on puisse la refaire : le calcul, ou l'autre passage. Une valeur seulement étonnante
+  n'est pas un écart avéré.
 - `tableau` et `cellule` (libellé de la rangée, chemin de la colonne) situent une erreur dans un tableau.
-- Une erreur douteuse ne va pas ici : elle s'ouvre en *issue*.
+  Pour une somme qui ne retombe pas, sans `correct`, la cellule est celle du total.
+- Un écart qu'on n'a pas encore vérifié sur la source ne va pas ici : il s'ouvre en *issue*, fermée une fois
+  l'écart vérifié et écrit ici (ou la transcription corrigée).
 
 ## 4. Le flux
 

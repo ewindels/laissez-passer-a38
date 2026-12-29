@@ -131,8 +131,9 @@ provoque efface le signal et laisse le problème.
 | --- | --- |
 | Le Markdown transcrit mal la page | Corriger le document, puis le point |
 | Il manque un tag ou une valeur au vocabulaire | L'ajouter, et tagger les points concernés |
-| La source se trompe, c'est sûr | Un `errata` dans l'en-tête du document |
-| La source dit vraiment les deux | Rien : les deux points restent, et l'anomalie aussi, tant qu'aucun tag ne les distingue |
+| La source se trompe, et la valeur juste est sûre | Un `errata` avec `correct` dans l'en-tête du document : le point la prend, l'anomalie disparaît |
+| La source se contredit, vérifié sur la page, sans valeur juste sûre | Un `errata` sans `correct` : le point garde la valeur imprimée, l'anomalie reste, marquée « venant de la source » |
+| La source dit vraiment les deux, sans erreur (un autre périmètre, une autre date) | Rien : les deux points restent, et l'anomalie aussi, tant qu'aucun tag ne les distingue |
 | Le détecteur se trompe | Resserrer le détecteur |
 
 Une cause qu'on ne règle pas tout de suite laisse l'anomalie dans `etat/`.

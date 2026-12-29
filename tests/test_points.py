@@ -76,6 +76,14 @@ class TestPoints(unittest.TestCase):
         self.assertEqual(pts[1]["valeur"], 1200.0)
         self.assertEqual(pts[1]["brut"], "1 200")
 
+    def test_erratum_sans_correct(self):
+        """La valeur imprimée reste dans les points ; l'écart désigne sa cellule."""
+        md = MD.replace('  correct: "1 200"\n', "")
+        self.assertEqual(self.verifier_tmp(TSV_OK.replace("1200", "999"), md), "")
+        meta, blocs = points.fmt.lire(md)
+        self.assertEqual(points.ecarts_sans_correction(meta, blocs), {("p001-t001", 0, 2)})
+        self.assertEqual(points.ecarts_sans_correction(*points.fmt.lire(MD)), set())
+
     def test_depense_fiscale_renumerotee(self):
         """Le `.tsv` garde le numéro imprimé ; le point compilé porte le dernier, et le même id que lui."""
         def compiler(numero):

@@ -19,9 +19,11 @@ Ce qui se corrige dans le texte :
 
 Ce qui ne se corrige pas dans le texte :
 
-- **une erreur de la source** (coquille, total faux) : le texte reste tel qu'imprimé, l'erreur s'ajoute à
-  `errata` dans l'en-tête, avec la page et un motif (`docs/format.md`, section 3.2) ;
-- **une erreur douteuse** : ouvrez une *issue* ;
+- **une erreur de la source** (coquille, total faux), vérifiée sur la page : le texte reste tel qu'imprimé, l'erreur
+  s'ajoute à `errata` dans l'en-tête, avec la page et un motif, même si la valeur juste n'est pas connue
+  (`docs/format.md`, section 3.2) ;
+- **un écart pas encore vérifié**, qu'aucun détecteur de `etat/` ne voit : ouvrez une *issue*. Elle dit une chose à
+  faire, et se ferme une fois l'écart vérifié : les *issues* ne sont pas l'inventaire des erreurs des sources ;
 - **le fond** : le corpus transcrit ce que disent les documents, il ne les juge pas.
 
 ## Ajouter un document

@@ -11,6 +11,14 @@ Une ligne par anomalie, triée : son détecteur (`controle`) et son lieu, un `ta
 Une contradiction nomme ses `tableaux` (`plf-2026-vm-t1#p028-t129`) et s'écrit chez chacun de leurs documents ;
 `hors-vocabulaire` donne aussi le `tag`. Une anomalie par tableau ou par page, quel que soit le nombre de cas.
 
+## À examiner, ou venant de la source
+
+Une anomalie est **à examiner** tant qu'on n'en connaît pas la cause ; c'est le plus souvent notre transcription ou
+nos tags. Elle **vient de la source** (`"source": true`) quand le document lui-même se contredit : l'écart est vérifié
+sur la page et écrit dans ses `errata`, sans `correct` (`docs/format.md`, section 3.2). L'état le déduit des errata.
+Seules `contradiction` et `somme-des-actions` peuvent l'être, et cellule par cellule : un autre écart dans le même
+tableau laisse l'anomalie à examiner.
+
 ## La règle
 
 Une anomalie nouvelle est utile : elle montre un problème du Markdown, du schéma, des tags ou de la source. **On

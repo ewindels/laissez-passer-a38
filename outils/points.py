@@ -137,21 +137,43 @@ def _tables_et_champs(blocs):
     return tables, champs_blocs
 
 
+def cellules_erratum(er, t):
+    """Les cellules `(rangée, colonne)` du tableau `t` que désigne la `cellule` d'un erratum."""
+    libelle, chemin = er["cellule"]
+    js = [j for j, c in enumerate(t["chemins"]) if " › ".join(c) == chemin]
+    return [
+        (k, j)
+        for k, ligne in enumerate(t["lignes"])
+        if _rangee_erratum(t, k, libelle)
+        for j in js
+        if j < len(ligne) and ligne[j].strip() == str(er["imprime"])
+    ]
+
+
+def ecarts_sans_correction(meta, blocs):
+    """Les cellules `(tableau, rangée, colonne)` des errata sans `correct` : la source s'y contredit, et la valeur
+    juste n'est pas connue."""
+    tables, _ = _tables_et_champs(blocs)
+    return {
+        (er["tableau"], k, j)
+        for er in meta.get("errata") or ()
+        if "correct" not in er and er.get("cellule") and er.get("tableau") in tables
+        for k, j in cellules_erratum(er, tables[er["tableau"]])
+    }
+
+
 def appliquer_errata(meta, blocs):
-    """Applique les `errata` de l'en-tête aux blocs lus par `format.lire`."""
+    """Applique les `errata` de l'en-tête aux blocs lus par `format.lire`. Un erratum sans `correct` ne change rien."""
     tables, champs_blocs = _tables_et_champs(blocs)
     for er in meta.get("errata") or ():
+        if "correct" not in er:
+            continue
         imp, cor = str(er["imprime"]), str(er["correct"])
         t = tables.get(er.get("tableau"))
         ch = champs_blocs.get(er.get("tableau"))
         if t is not None and er.get("cellule"):
-            libelle, chemin = er["cellule"]
-            js = [j for j, c in enumerate(t["chemins"]) if " › ".join(c) == chemin]
-            for k, ligne in enumerate(t["lignes"]):
-                if _rangee_erratum(t, k, libelle):
-                    for j in js:
-                        if j < len(ligne) and ligne[j].strip() == imp:
-                            ligne[j] = cor
+            for k, j in cellules_erratum(er, t):
+                t["lignes"][k][j] = cor
         elif t is not None:
             for c in t["chemins"]:
                 for s, x in enumerate(c):
