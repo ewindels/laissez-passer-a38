@@ -4,12 +4,12 @@
 
 ## Points
 
-- 562872 points dans 988 documents ; 411386 valeurs distinctes, dont 108156 imprimées plus d'une fois.
+- 565431 points dans 996 documents ; 413945 valeurs distinctes, dont 108156 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-129718 anomalies dans 3614 documents : 129718 à examiner, 0 venant de la source (`errata` sans `correct`).
+129710 anomalies dans 3614 documents : 129710 à examiner, 0 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | `caractere-prive` | 160 | 0 | 68 |
 | `cascade-de-niveaux` | 487 | 0 | 263 |
 | `cellules-indiscernables` | 50 | 0 | 26 |
-| `chevron-seul` | 15872 | 0 | 2148 |
+| `chevron-seul` | 15868 | 0 | 2148 |
 | `contradiction` | 104 | 0 | 88 |
 | `couverture-en-titres` | 2675 | 0 | 2675 |
 | `donnee-en-tete` | 208 | 0 | 35 |
@@ -26,7 +26,7 @@
 | `hors-vocabulaire` | 141 | 0 | 30 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
-| `montant-en-double` | 1160 | 0 | 548 |
+| `montant-en-double` | 1156 | 0 | 547 |
 | `montant-illisible` | 673 | 0 | 199 |
 | `nombres-isoles` | 9167 | 0 | 1324 |
 | `note-en-double-page` | 426 | 0 | 282 |

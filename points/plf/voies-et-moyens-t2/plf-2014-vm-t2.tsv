@@ -1440,3 +1440,204 @@ p198-t644	*	*			depense-fiscale:090201 grandeur:cout unite:euro
 p198-t644	0	0	1000000	1000000	exercice:2012 statut:realisation
 p198-t644	0	1	1000000	1000000	exercice:2013 statut:prevision
 p198-t644	0	2	1000000	1000000	exercice:2014 statut:prevision
+p248-c01	1	0	1042580		classement:modalite-de-calcul-de-l-impot depense-fiscale:100112 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p248-c02	1	0	1730000		classement:modalite-de-calcul-de-l-impot depense-fiscale:110101 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p248-c03	1	0	1735000		classement:modalite-de-calcul-de-l-impot depense-fiscale:110106 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p248-t320	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:100112 grandeur:cout unite:euro
+p248-t320	0	0	405000000	1000000	exercice:2012 statut:realisation
+p248-t320	0	1	420000000	1000000	exercice:2013 statut:prevision
+p248-t320	0	2	440000000	1000000	exercice:2014 statut:prevision
+p248-t535	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110101 grandeur:cout unite:euro
+p248-t535	0	0	565000000	1000000	exercice:2012 statut:realisation
+p248-t535	0	1	580000000	1000000	exercice:2013 statut:prevision
+p248-t535	0	2	595000000	1000000	exercice:2014 statut:prevision
+p248-t633	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110106 grandeur:cout unite:euro
+p248-t633	0	0	2200000000	1000000	exercice:2012 statut:realisation
+p248-t633	0	1	2160000000	1000000	exercice:2013 statut:prevision
+p248-t633	0	2	2120000000	1000000	exercice:2014 statut:prevision
+p249-c01	1	0	2750		classement:modalite-de-calcul-de-l-impot depense-fiscale:110303 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p249-c02	1	0	593000		classement:modalite-de-calcul-de-l-impot depense-fiscale:110304 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p249-c03	1	0	13277200		classement:modalite-de-calcul-de-l-impot depense-fiscale:110306 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p249-c04	1	0	385		classement:modalite-de-calcul-de-l-impot depense-fiscale:120308 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p249-t180	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110303 grandeur:cout unite:euro
+p249-t180	0	0	1000000	1000000	exercice:2012 statut:realisation
+p249-t180	0	1	1000000	1000000	exercice:2013 statut:prevision
+p249-t180	0	2	1000000	1000000	exercice:2014 statut:prevision
+p249-t269	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110304 grandeur:cout unite:euro
+p249-t269	0	0	21000000	1000000	exercice:2012 statut:realisation
+p249-t269	0	1	21000000	1000000	exercice:2013 statut:prevision
+p249-t269	0	2	21000000	1000000	exercice:2014 statut:prevision
+p249-t359	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110306 grandeur:cout unite:euro
+p249-t359	0	0	1990000000	1000000	exercice:2012 statut:realisation
+p249-t359	0	1	2145000000	1000000	exercice:2013 statut:prevision
+p249-t359	0	2	2410000000	1000000	exercice:2014 statut:prevision
+p250-c02	1	0	10053590		classement:modalite-de-calcul-de-l-impot depense-fiscale:140203 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p250-c03	1	0	7192530		classement:modalite-de-calcul-de-l-impot depense-fiscale:140302 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p250-t192	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:130303 grandeur:cout unite:euro
+p250-t192	0	0	100000000	1000000	exercice:2012 statut:realisation
+p250-t192	0	1	100000000	1000000	exercice:2013 statut:prevision
+p250-t192	0	2	100000000	1000000	exercice:2014 statut:prevision
+p250-t378	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:140203 grandeur:cout unite:euro
+p250-t378	0	0	1365000000	1000000	exercice:2012 statut:realisation
+p250-t378	0	1	1540000000	1000000	exercice:2013 statut:prevision
+p250-t494	0	0	160000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:140302 exercice:2012 grandeur:cout statut:realisation unite:euro
+p251-t192	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:150113 grandeur:cout unite:euro
+p251-t192	0	0	1530000000	1000000	exercice:2012 statut:realisation
+p251-t192	0	1	1340000000	1000000	exercice:2013 statut:prevision
+p251-t192	0	2	1230000000	1000000	exercice:2014 statut:prevision
+p251-t282	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:150115 grandeur:cout unite:euro
+p251-t282	0	0	30000000	1000000	exercice:2012 statut:realisation
+p251-t282	0	1	30000000	1000000	exercice:2013 statut:prevision
+p251-t282	0	2	30000000	1000000	exercice:2014 statut:prevision
+p251-t607	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:150208 grandeur:cout unite:euro
+p251-t607	0	0	1580000000	1000000	exercice:2012 statut:realisation
+p251-t607	0	1	1160000000	1000000	exercice:2013 statut:prevision
+p251-t607	0	2	1355000000	1000000	exercice:2014 statut:prevision
+p252-c01	1	0	278500		classement:modalite-de-calcul-de-l-impot depense-fiscale:150510 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p252-t188	0	0	1150000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:150510 exercice:2012 grandeur:cout statut:realisation unite:euro
+p252-t438	0	0	94000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:150516 exercice:2012 grandeur:cout statut:realisation unite:euro
+p253-c02	1	0	231000		classement:modalite-de-calcul-de-l-impot depense-fiscale:160401 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p253-t164	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:160104 grandeur:cout unite:euro
+p253-t164	0	0	10000000	1000000	exercice:2012 statut:realisation
+p253-t164	0	1	10000000	1000000	exercice:2013 statut:prevision
+p253-t164	0	2	10000000	1000000	exercice:2014 statut:prevision
+p253-t305	0	0	101000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:160401 exercice:2012 grandeur:cout statut:realisation unite:euro
+p254-c05	1	0	500000		classement:modalite-de-calcul-de-l-impot depense-fiscale:180302 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p254-t192	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:170301 grandeur:cout unite:euro
+p254-t192	0	0	30000000	1000000	exercice:2012 statut:realisation
+p254-t192	0	1	30000000	1000000	exercice:2013 statut:prevision
+p254-t192	0	2	30000000	1000000	exercice:2014 statut:prevision
+p254-t358	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:170304 grandeur:cout unite:euro
+p254-t358	0	0	70000000	1000000	exercice:2012 statut:realisation
+p254-t358	0	1	70000000	1000000	exercice:2013 statut:prevision
+p254-t358	0	2	70000000	1000000	exercice:2014 statut:prevision
+p254-t643	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:180302 grandeur:cout unite:euro
+p254-t643	0	0	107000000	1000000	exercice:2012 statut:realisation
+p254-t643	0	1	107000000	1000000	exercice:2013 statut:prevision
+p254-t643	0	2	107000000	1000000	exercice:2014 statut:prevision
+p255-t204	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190101 grandeur:cout unite:euro
+p255-t204	0	0	1065000000	1000000	exercice:2012 statut:realisation
+p255-t204	0	1	1235000000	1000000	exercice:2013 statut:prevision
+p255-t204	0	2	1255000000	1000000	exercice:2014 statut:prevision
+p255-t522	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190203 grandeur:cout unite:euro
+p255-t522	0	0	10000000	1000000	exercice:2012 statut:realisation
+p255-t522	0	1	10000000	1000000	exercice:2013 statut:prevision
+p255-t522	0	2	10000000	1000000	exercice:2014 statut:prevision
+p255-t639	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190204 grandeur:cout unite:euro
+p255-t639	0	0	170000000	1000000	exercice:2012 statut:realisation
+p255-t639	0	1	170000000	1000000	exercice:2013 statut:prevision
+p255-t639	0	2	170000000	1000000	exercice:2014 statut:prevision
+p256-t267	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190206 grandeur:cout unite:euro
+p256-t267	0	0	20000000	1000000	exercice:2012 statut:realisation
+p256-t267	0	1	20000000	1000000	exercice:2013 statut:prevision
+p256-t267	0	2	20000000	1000000	exercice:2014 statut:prevision
+p256-t384	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190207 grandeur:cout unite:euro
+p256-t384	0	0	230000000	1000000	exercice:2012 statut:realisation
+p256-t384	0	1	230000000	1000000	exercice:2013 statut:prevision
+p256-t384	0	2	230000000	1000000	exercice:2014 statut:prevision
+p256-t493	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190209 grandeur:cout unite:euro
+p256-t493	0	0	80000000	1000000	exercice:2012 statut:realisation
+p256-t493	0	1	80000000	1000000	exercice:2013 statut:prevision
+p256-t493	0	2	80000000	1000000	exercice:2014 statut:prevision
+p258-t251	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:210319 grandeur:cout unite:euro
+p258-t251	0	0	90000000	1000000	exercice:2012 statut:realisation
+p258-t251	0	1	90000000	1000000	exercice:2013 statut:prevision
+p258-t251	0	2	90000000	1000000	exercice:2014 statut:prevision
+p260-c01	1	0	5300		classement:modalite-de-calcul-de-l-impot depense-fiscale:320103 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p260-c03	1	0	670000		classement:modalite-de-calcul-de-l-impot depense-fiscale:320117 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p260-c04	1	0	43000		classement:modalite-de-calcul-de-l-impot depense-fiscale:330101 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p260-t290	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:320103 grandeur:cout unite:euro
+p260-t290	0	0	7050000000	1000000	exercice:2012 statut:realisation
+p260-t290	0	1	3060000000	1000000	exercice:2013 statut:prevision
+p260-t482	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:320117 grandeur:cout unite:euro
+p260-t482	0	0	2680000000	1000000	exercice:2012 statut:realisation
+p260-t482	0	1	2730000000	1000000	exercice:2013 statut:prevision
+p260-t482	0	2	2730000000	1000000	exercice:2014 statut:prevision
+p260-t660	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:330101 grandeur:cout unite:euro
+p260-t660	0	0	25600000000	1000000	exercice:2012 statut:realisation
+p260-t660	0	1	24000000000	1000000	exercice:2013 statut:prevision
+p261-c02	1	0	105000		classement:modalite-de-calcul-de-l-impot depense-fiscale:330104 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p261-c04	1	0	1360000		classement:modalite-de-calcul-de-l-impot depense-fiscale:340106 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p261-t164	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:330102 grandeur:cout unite:euro
+p261-t164	0	0	30000000	1000000	exercice:2012 statut:realisation
+p261-t164	0	1	30000000	1000000	exercice:2013 statut:prevision
+p261-t164	0	2	30000000	1000000	exercice:2014 statut:prevision
+p261-t232	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:330104 grandeur:cout unite:euro
+p261-t232	0	0	19400000000	1000000	exercice:2012 statut:realisation
+p261-t232	0	1	18500000000	1000000	exercice:2013 statut:prevision
+p261-t470	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:340106 grandeur:cout unite:euro
+p261-t470	0	0	2015000000	1000000	exercice:2012 statut:realisation
+p261-t470	0	1	2000000000	1000000	exercice:2013 statut:prevision
+p261-t656	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:350101 grandeur:cout unite:euro
+p261-t656	0	0	2000000	1000000	exercice:2012 statut:realisation
+p261-t656	0	1	2000000	1000000	exercice:2013 statut:prevision
+p261-t656	0	2	2000000	1000000	exercice:2014 statut:prevision
+p262-t305	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:400204 grandeur:cout statut:prevision unite:euro
+p262-t305	0	1	500000000	1000000	exercice:2013
+p262-t305	0	2	500000000	1000000	exercice:2014
+p262-t418	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:400302 grandeur:cout unite:euro
+p262-t418	0	0	240000000	1000000	exercice:2012 statut:realisation
+p262-t418	0	1	495000000	1000000	exercice:2013 statut:prevision
+p262-t418	0	2	495000000	1000000	exercice:2014 statut:prevision
+p263-c02	1	0	200000		classement:modalite-de-calcul-de-l-impot depense-fiscale:520119 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p263-c03	1	0	1700		classement:modalite-de-calcul-de-l-impot depense-fiscale:520120 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p263-c04	1	0	52200		classement:modalite-de-calcul-de-l-impot depense-fiscale:520203 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p263-t403	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520119 grandeur:cout unite:euro
+p263-t403	0	0	400000000	1000000	exercice:2012 statut:realisation
+p263-t403	0	1	400000000	1000000	exercice:2013 statut:prevision
+p263-t403	0	2	400000000	1000000	exercice:2014 statut:prevision
+p263-t539	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520120 grandeur:cout unite:euro
+p263-t539	0	0	70000000	1000000	exercice:2012 statut:realisation
+p263-t539	0	1	70000000	1000000	exercice:2013 statut:prevision
+p263-t539	0	2	70000000	1000000	exercice:2014 statut:prevision
+p263-t672	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520203 grandeur:cout unite:euro
+p263-t672	0	0	130000000	1000000	exercice:2012 statut:realisation
+p263-t672	0	1	80000000	1000000	exercice:2013 statut:prevision
+p263-t672	0	2	80000000	1000000	exercice:2014 statut:prevision
+p264-c02	1	0	7300		classement:modalite-de-calcul-de-l-impot depense-fiscale:520206 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p264-c03	1	0	800		classement:modalite-de-calcul-de-l-impot depense-fiscale:520207 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p264-c04	1	0	400		classement:modalite-de-calcul-de-l-impot depense-fiscale:520208 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p264-c05	1	0	25000		classement:modalite-de-calcul-de-l-impot depense-fiscale:520301 exercice:2012 grandeur:beneficiaires statut:realisation unite:menage
+p264-t164	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520204 grandeur:cout unite:euro
+p264-t164	0	0	17000000	1000000	exercice:2012 statut:realisation
+p264-t164	0	1	20000000	1000000	exercice:2013 statut:prevision
+p264-t164	0	2	18000000	1000000	exercice:2014 statut:prevision
+p264-t254	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520206 grandeur:cout unite:euro
+p264-t254	0	0	27000000	1000000	exercice:2012 statut:realisation
+p264-t254	0	1	16000000	1000000	exercice:2013 statut:prevision
+p264-t254	0	2	16000000	1000000	exercice:2014 statut:prevision
+p264-t355	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520207 grandeur:cout unite:euro
+p264-t355	0	0	1000000	1000000	exercice:2012 statut:realisation
+p264-t355	0	1	1000000	1000000	exercice:2013 statut:prevision
+p264-t355	0	2	1000000	1000000	exercice:2014 statut:prevision
+p264-t456	0	0	2000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:520208 exercice:2012 grandeur:cout statut:realisation unite:euro
+p264-t588	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520301 grandeur:cout unite:euro
+p264-t588	0	0	25000000	1000000	exercice:2012 statut:realisation
+p264-t588	0	1	25000000	1000000	exercice:2013 statut:prevision
+p264-t588	0	2	25000000	1000000	exercice:2014 statut:prevision
+p265-c02	1	0	159500		classement:modalite-de-calcul-de-l-impot depense-fiscale:570103 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p265-t164	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520305 grandeur:cout unite:euro
+p265-t164	0	0	10000000	1000000	exercice:2012 statut:realisation
+p265-t164	0	1	10000000	1000000	exercice:2013 statut:prevision
+p265-t164	0	2	10000000	1000000	exercice:2014 statut:prevision
+p265-t380	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:570103 grandeur:cout unite:euro
+p265-t380	0	0	60000000	1000000	exercice:2012 statut:realisation
+p265-t380	0	1	60000000	1000000	exercice:2013 statut:prevision
+p265-t380	0	2	60000000	1000000	exercice:2014 statut:prevision
+p266-t290	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:740104 grandeur:cout unite:euro
+p266-t290	0	0	380000000	1000000	exercice:2012 statut:realisation
+p266-t290	0	1	385000000	1000000	exercice:2013 statut:prevision
+p266-t290	0	2	395000000	1000000	exercice:2014 statut:prevision
+p267-c02	1	0	9		classement:modalite-de-calcul-de-l-impot depense-fiscale:800102 exercice:2012 grandeur:beneficiaires statut:realisation unite:entreprise
+p267-t305	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:800101 grandeur:cout unite:euro
+p267-t305	0	0	265000000	1000000	exercice:2012 statut:realisation
+p267-t305	0	1	265000000	1000000	exercice:2013 statut:prevision
+p267-t305	0	2	265000000	1000000	exercice:2014 statut:prevision
+p267-t414	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:800102 grandeur:cout unite:euro
+p267-t414	0	0	60000000	1000000	exercice:2012 statut:realisation
+p267-t414	0	1	60000000	1000000	exercice:2013 statut:prevision
+p267-t414	0	2	60000000	1000000	exercice:2014 statut:prevision
+p267-t523	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:800109 grandeur:cout unite:euro
+p267-t523	0	0	2680000000	1000000	exercice:2012 statut:realisation
+p267-t523	0	1	2700000000	1000000	exercice:2013 statut:prevision
+p267-t523	0	2	2700000000	1000000	exercice:2014 statut:prevision

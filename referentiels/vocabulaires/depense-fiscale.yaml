@@ -2,8 +2,8 @@ cle: depense-fiscale
 sens: une dépense fiscale, par son dernier numéro dans le tome II des Voies et moyens
 absent: toutes les dépenses fiscales (un total), ou une valeur qui n'en est pas une
 # Le `.tsv` garde le numéro imprimé sur la fiche (« 200302 ») ; les règles ci-dessous le remplacent à la lecture par
-# son dernier numéro, pour qu'une dépense se suive d'une édition à l'autre. Les modalités de calcul de l'impôt,
-# numérotées comme elles, ne sont pas des dépenses fiscales.
+# son dernier numéro, pour qu'une dépense se suive d'une édition à l'autre. Une dépense déclassée en modalité de calcul
+# de l'impôt garde son numéro et n'est plus une dépense fiscale : ses points portent aussi `classement`.
 ouvert: true
 forme: \d{6}
 # Seulement les renumérotations à périmètre égal. Une fusion (140202 dans 140119 en 2011, 730229 dans 730230 en 2021)

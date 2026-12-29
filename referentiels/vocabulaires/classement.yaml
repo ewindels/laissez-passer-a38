@@ -1,0 +1,11 @@
+cle: classement
+sens: le classement d'une mesure numérotée des Voies et moyens (tome II) qui n'est plus une dépense fiscale
+absent: une dépense fiscale en vigueur dans l'édition, ou une valeur qui n'est pas une mesure du tome II
+# Une dépense fiscale déclassée garde son numéro (`depense-fiscale`), et le tome II continue de la chiffrer à part. Pour
+# suivre une mesure avant et après son déclassement, filtre sur son seul numéro ; pour les seules dépenses fiscales
+# d'une édition, écarte les points qui ont un `classement`.
+valeurs:
+  modalite-de-calcul-de-l-impot:
+    nom: Modalité de calcul de l'impôt
+    alias:
+    - Dépense fiscale déclassée
