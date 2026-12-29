@@ -2963,7 +2963,7 @@ Cette annexe présente les comptages détaillés nécessaires au calcul de la pe
 <!-- tableau id=p160-t232 pages=160 -->
 - **Titre** : Tableau n° 19 : évolution du ratio du nombre d’affectés sur le nombre de candidats de 2017 à 2019.
 
-|  | + | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
+|  |  | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
 | --- | --- | --- | --- | --- |
 | Nombre d’affectés (A) – Tables pour les SAIO | Ensemble des formations proposées | 477 281 | 583 274 | 638 896 |
 | Nombre d’affectés (A) – Tables pour les SAIO | Formations communes aux trois années uniquement | 430 755 | 529 237 | 542 239 |
@@ -3007,7 +3007,7 @@ En regroupant l’ensemble des procédures d’admission d’APB 2017 sur les m�
 <!-- tableau id=p162-t137 pages=162 -->
 - **Titre** : Tableau n° 20 : évolution du ratio du nombre d’inscrits à la rentrée académique sur le nombre d’affectés de 2017 à 2019.
 
-|  | + | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
+|  |  | APB 2017 | Parcoursup 2018 | Parcoursup 2019 |
 | --- | --- | --- | --- | --- |
 | Nombre d’inscrits à la rentrée académique (I) | Ensemble des formations proposées | 412 474 | 432 896 | ND |
 | Nombre d’inscrits à la rentrée académique (I) | Formations communes aux trois années uniquement | 406 949 | 426 689 | ND |

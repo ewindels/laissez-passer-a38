@@ -1477,7 +1477,7 @@ Pour ce faire, la comparaison est menée en prenant pour base 100 les valeurs de
 <!-- tableau id=p044-t403 pages=44 -->
 - **Titre** : Tableau 5 - Données moyennes CVS du nombre de tués de référence pour une période de 18 mois, établis sur les données CVS de la période 2013-2017
 
-|  | + | 2nd semestres 2013-2017 | Année moyenne 2013-2017 | Total période de référence |
+|  |  | 2nd semestres 2013-2017 | Année moyenne 2013-2017 | Total période de référence |
 | --- | --- | --- | --- | --- |
 | Reseau considéré | K | 1087,5 | 2151,0 | 3238,5 |
 | Reste du réseau | M | 635,9 | 1256,6 | 1892,5 |
@@ -3767,7 +3767,7 @@ de l’observatoire VMA80 (Source : Cerema)
 
 ### A 4.1 - Nombre de tués
 
-###### Réseau considéré
+#### Réseau considéré
 
 <!-- tableau id=p102-t159 pages=102 -->
 - **Titre** : Tableau 28 - Nombre de tués mensuels sur le réseau considéré, par année
@@ -3793,7 +3793,7 @@ de l’observatoire VMA80 (Source : Cerema)
 - **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
-###### Reste du réseau
+#### Reste du réseau
 
 <!-- tableau id=p102-t450 pages=102 -->
 - **Titre** : Tableau 29 - Nombre de tués mensuels sur le reste du réseau, par année
@@ -3823,7 +3823,7 @@ de l’observatoire VMA80 (Source : Cerema)
 
 ### A 4.2 - Nombre d’accidents corporels
 
-###### Réseau considéré
+#### Réseau considéré
 
 <!-- tableau id=p103-t256 pages=103 -->
 - **Titre** : Tableau 30 - Nombre d’accidents corporels mensuels sur le réseau considéré, par année
@@ -3849,7 +3849,7 @@ de l’observatoire VMA80 (Source : Cerema)
 - **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
-###### Reste du réseau
+#### Reste du réseau
 
 <!-- tableau id=p103-t561 pages=103 -->
 - **Titre** : Tableau 31 - Nombre d’accidents corporels mensuels sur le reste du réseau, par année
@@ -3879,7 +3879,7 @@ de l’observatoire VMA80 (Source : Cerema)
 
 ### A 4.3 - Nombre de blessés
 
-###### Réseau considéré
+#### Réseau considéré
 
 <!-- tableau id=p104-t248 pages=104 -->
 - **Titre** : Tableau 32 - Nombre de blessés mensuels sur le réseau considéré, par année
@@ -3905,7 +3905,7 @@ de l’observatoire VMA80 (Source : Cerema)
 - **Source** : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020
 <!-- /tableau -->
 
-###### Reste du réseau
+#### Reste du réseau
 
 <!-- tableau id=p104-t554 pages=104 -->
 - **Titre** : Tableau 33 - Nombre de blessés mensuels sur le reste du réseau, par année
@@ -3935,7 +3935,7 @@ de l’observatoire VMA80 (Source : Cerema)
 
 ### A 4.4 - Taux de tués et de victimes par accident
 
-###### Réseau considéré
+#### Réseau considéré
 
 <!-- tableau id=p105-t121 pages=105 -->
 - **Titre** : Tableau 34 - Taux de tués pour 100 accidents mensuels sur réseau considéré par année
@@ -3987,7 +3987,7 @@ de l’observatoire VMA80 (Source : Cerema)
 
 <!-- p. 106 -->
 
-###### Reste du réseau
+#### Reste du réseau
 
 <!-- tableau id=p106-t094 pages=106 -->
 - **Titre** : Tableau 36 - Taux de tués pour 100 accidents mensuels sur le reste du réseau par année

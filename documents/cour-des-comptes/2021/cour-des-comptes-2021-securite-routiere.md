@@ -1219,7 +1219,7 @@ L’évolution de l’accidentalité des piétons, favorable, est cependant en r
 <!-- tableau id=p077-t381 pages=77 -->
 - **Titre** : Tableau n° 7 : résultats de sécurité routière par catégorie d’usagers
 
-|  | + | 2008 | 2013 | 2017 | 2018 | 2019 | 2008-2019 | 2008-2013 | 2013-2019 |
+|  |  | 2008 | 2013 | 2017 | 2018 | 2019 | 2008-2019 | 2008-2013 | 2013-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vélos | Hospit | 1 559 | 1 344 | 1 652 | ND | ND | \+6% | -13,70% | \+22,90% |
 | Vélos | Morts | 148 | 147 | 173 | 175 | 197 | \+33,10% | -0,70% | \+33,10% |

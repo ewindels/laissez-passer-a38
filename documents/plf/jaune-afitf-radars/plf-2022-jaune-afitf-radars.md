@@ -17,7 +17,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 7
+    tableau: p007-t580
+    cellule: ["Amendes forfaitaires majorées contrôle automatisé", "Part du total"]
+    imprime: "10,0%"
+    correct: "10,9%"
+    motif: "part fausse : 151 M€ sur 1 386 M€"
+  - page: 7
+    tableau: p007-t580
+    cellule: ["Total", "2020"]
+    imprime: "1 397 M€"
+    correct: "1 386 M€"
+    motif: "total incohérent : la somme et le tableau de la page 11 donnent 1 386"
 ---
 
 <!-- p. 1 -->
