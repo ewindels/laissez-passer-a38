@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 171
+    tableau: p171-t313
+    cellule: ["Total", "CP › Consommés"]
+    imprime: "33,62"
+    motif: "le total additionne des lignes déjà arrondies (22,98 + 8,03 + 2,61) ; les p. 139 et 168 donnent 33 627 186 €, soit 33,63 M€"
 ---
 
 <!-- p. 1 -->
