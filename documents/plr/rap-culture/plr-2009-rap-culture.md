@@ -6100,7 +6100,7 @@ Concernant les crédits « Livre », la consommation de 16,66 M€ contre une pr
 - un abondement de 0,18 M€ à partir des crédits d’intervention livre et lecture de l’action 03. Concernant les crédits « Spectacle vivant », hors HADOPI, la consommation a été conforme à la prévision, la majorité des dispositifs d’intervention de cette action ayant bénéficié de la levée de la réserve de précaution. Les erreurs d’imputation comptable constatées au RAP 2008 n’ont pas été reproduites en 2009. Au total, la consommation des crédits centraux d’intervention aura été la suivante :
 
 <!-- tableau id=p170-t380 pages=170 -->
-| En M€ | AE › LFI | Consommés | CP › LFI | Consommés |
+| En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
 | Industries culturelles dans le domaine du livre | 19,81 | 16,66 | 19,81 | 16,66 |
 | Droit de prêt en bibliothèque | 11,37 | 10,34 | 11,37 | 10,34 |
@@ -6131,8 +6131,7 @@ Concernant les crédits « Livre », la consommation de 16,66 M€ contre une pr
 | Cinéma | 2,50 | 2,47 | 2,50 | 2,61 | 197 |
 | › Soutien aux festivals de cinéma |  | 1,20 |  | 1,29 | 110 |
 | › Aides aux réseaux régionaux des salles art et essai |  | 0,53 |  | 0,53 | 30 |
-| › Soutien à de nouveaux supports de diffusion des œuvres | 2,50 | 0,05 | 2,50 | 0,05 |  |
-| › cinématographiques |  |  |  |  | 5 |
+| › Soutien à de nouveaux supports de diffusion des œuvres cinématographiques | 2,50 | 0,05 | 2,50 | 0,05 | 5 |
 | › Aide aux lieux et outils de diffusion |  | 0,46 |  | 0,49 | 50 |
 | › Autres dispositifs |  | 0,23 |  | 0,25 | 2 |
 | Total | 5,50 | 5,48 | 5,50 | 5,71 | 576 |

@@ -492,3 +492,28 @@ valeurs:
     nom: "Part de véhicules accidentés avec un facteur véhicule"
   pietons-et-vehicules-impliques-dans-un-accident-corporel:
     nom: "Piétons et véhicules impliqués dans un accident corporel"
+  benefice:
+    nom: "Bénéfice"
+    # les produits moins les charges d'un compte de résultat, quand le solde est positif
+  perte:
+    nom: "Perte"
+    # les charges moins les produits d'un compte de résultat, quand les charges l'emportent
+  total-equilibre-du-compte-de-resultat:
+    nom: "Total équilibré du compte de résultat"
+    # les charges et le bénéfice, ou les produits et la perte
+  insuffisance-d-autofinancement:
+    nom: "Insuffisance d'autofinancement"
+  capacite-d-autofinancement:
+    nom: "Capacité d'autofinancement"
+  emplois-du-tableau-de-financement:
+    nom: "Emplois du tableau de financement"
+    # l'investissement et l'insuffisance d'autofinancement
+  ressources-du-tableau-de-financement:
+    nom: "Ressources du tableau de financement"
+  apport-au-fonds-de-roulement:
+    nom: "Apport au fonds de roulement"
+  prelevement-sur-le-fonds-de-roulement:
+    nom: "Prélèvement sur le fonds de roulement"
+  taux-d-execution:
+    nom: "Taux d'exécution"
+    # les dépenses exécutées rapportées au budget primitif

@@ -1,0 +1,8 @@
+cle: echelon-de-gestion
+sens: "l'échelon de l'État qui gère les crédits, quand la source les ventile entre l'administration centrale et ses services déconcentrés"
+absent: les deux échelons (ou valeur hors budget de l'État)
+valeurs:
+  credits-centraux:
+    nom: "Crédits centraux"
+  credits-deconcentres:
+    nom: "Crédits déconcentrés"

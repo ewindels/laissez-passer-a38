@@ -572,3 +572,45 @@ valeurs:
   pilotage-de-l-arcom:
     nom: "Pilotage de l'Arcom"
     # destination du budget de l'Arcom
+  financement-de-la-hadopi:
+    nom: "Financement de la Hadopi"
+    # les crédits que l'État lui consacre ; ce que la Hadopi reçoit et dépense porte `administration:hadopi`
+  observation-des-usages-licites-et-illicites:
+    nom: "Observation des usages licites et illicites"
+    # mission de la Hadopi
+  offre-legale-et-regulation-des-mesures-techniques-de-protection:
+    nom: "Offre légale et régulation des mesures techniques de protection"
+    # mission de la Hadopi
+  industries-culturelles-dans-le-domaine-du-livre:
+    nom: "Industries culturelles dans le domaine du livre"
+    # action 4 du programme 131, jusqu'en 2010
+  industries-culturelles-dans-le-domaine-du-spectacle-vivant:
+    nom: "Industries culturelles dans le domaine du spectacle vivant"
+    # action 4 du programme 131, jusqu'en 2010
+  industries-culturelles-dans-le-domaine-du-cinema:
+    nom: "Industries culturelles dans le domaine du cinéma"
+    # action 4 du programme 131, jusqu'en 2010
+  droit-de-pret-en-bibliotheque:
+    nom: "Droit de prêt en bibliothèque"
+  centrale-de-l-edition:
+    nom: "Centrale de l'édition"
+  aide-sur-projets-du-syndicat-national-de-l-edition:
+    nom: "Aide sur projets du Syndicat national de l'édition"
+  programme-plus:
+    nom: "Programme +"
+  autres-depenses-dans-le-domaine-du-livre:
+    nom: "Autres dépenses dans le domaine du livre"
+  soutien-au-theatre-prive:
+    nom: "Soutien au théâtre privé"
+    # subvention à l'association du même nom (ASTP)
+  centre-de-ressources-irma:
+    nom: "Centre de ressources IRMA"
+    # Centre d'information et de ressources pour les musiques actuelles
+  organismes-professionnels-et-syndicaux-du-spectacle-vivant:
+    nom: "Organismes professionnels et syndicaux du spectacle vivant"
+  soutien-a-l-industrie-du-disque:
+    nom: "Soutien à l'industrie du disque"
+  soutien-a-l-edition-et-au-multimedia-dans-le-spectacle-vivant:
+    nom: "Soutien à l'édition et au multimédia dans le spectacle vivant"
+  carte-musique-jeunes:
+    nom: "Carte musique Jeunes"

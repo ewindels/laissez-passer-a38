@@ -52,6 +52,7 @@ valeurs:
     nom: "Intervention"
   structure:
     nom: "Structure"
+    alias: ["Fonctionnement et investissement"]
     # fonctionnement et investissement
   fonctionnement-des-directions:
     nom: "Fonctionnement des directions"
@@ -59,3 +60,9 @@ valeurs:
     nom: "Coûts externes"
   subvention-de-l-etat:
     nom: "Subvention de l'État"
+  personnel-et-fonctionnement:
+    nom: "Personnel et fonctionnement"
+    # les charges du compte de résultat, amortissements compris, sans l'investissement
+  autres-ressources:
+    nom: "Autres ressources"
+    # hors subvention de l'État

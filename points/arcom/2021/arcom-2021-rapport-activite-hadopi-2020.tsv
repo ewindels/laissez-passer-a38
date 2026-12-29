@@ -1,0 +1,147 @@
+tableau	rangee	colonne	valeur	facteur	tags
+*	*	*			administration:hadopi
+p051-f01	*	*			calcul:part grandeur:depense statut:realisation unite:pourcentage
+p051-f01	*	1			exercice:2019
+p051-f01	*	2			exercice:2020
+p051-f01	0	*			dispositif:offre-legale-et-regulation-des-mesures-techniques-de-protection
+p051-f01	1	*			dispositif:observation-des-usages-licites-et-illicites
+p051-f01	2	*			dispositif:reponse-graduee
+p051-f01	0	1	12		
+p051-f01	0	2	13.3		
+p051-f01	1	1	21		
+p051-f01	1	2	24.4		
+p051-f01	2	1	67		
+p051-f01	2	2	62.3		
+p051-t126	*	*			unite:euro
+p051-t126	*	1			edition:2021 exercice:2019 publication:rapport statut:prevision
+p051-t126	*	2			exercice:2019 statut:realisation
+p051-t126	*	3			edition:2021 exercice:2020 publication:rapport statut:prevision
+p051-t126	*	4			exercice:2020 statut:realisation
+p051-t126	0	*			grandeur:depense poste:personnel
+p051-t126	1	*			grandeur:depense poste:fonctionnement
+p051-t126	2	*			grandeur:depense poste:personnel-et-fonctionnement
+p051-t126	3	*			grandeur:benefice
+p051-t126	4	*			grandeur:total-equilibre-du-compte-de-resultat
+p051-t126	0	1	4850000		
+p051-t126	0	2	4231120		
+p051-t126	0	3	4700000		
+p051-t126	0	4	4284888		
+p051-t126	1	1	4100000		
+p051-t126	1	2	3950592		
+p051-t126	1	3	4100000		
+p051-t126	1	4	3742904		
+p051-t126	2	1	8950000		
+p051-t126	2	2	8181711		
+p051-t126	2	3	8800000		
+p051-t126	2	4	8027792		
+p051-t126	3	2	239112		
+p051-t126	3	4	438105		
+p051-t126	4	1	8950000		
+p051-t126	4	2	8420823		
+p051-t126	4	3	8800000		
+p051-t126	4	4	8465898		
+p051-t316	*	*			unite:euro
+p051-t316	*	1			edition:2021 exercice:2019 publication:rapport statut:prevision
+p051-t316	*	2			exercice:2019 statut:realisation
+p051-t316	*	3			edition:2021 exercice:2020 publication:rapport statut:prevision
+p051-t316	*	4			exercice:2020 statut:realisation
+p051-t316	0	*			grandeur:recette poste:subvention-de-l-etat
+p051-t316	1	*			grandeur:recette poste:autres-ressources
+p051-t316	2	*			grandeur:recette
+p051-t316	3	*			grandeur:perte
+p051-t316	4	*			grandeur:total-equilibre-du-compte-de-resultat
+p051-t316	0	1	8388000		
+p051-t316	0	2	8387943		
+p051-t316	0	3	8388000		
+p051-t316	0	4	8301469		
+p051-t316	1	2	32880		
+p051-t316	1	4	164429		
+p051-t316	2	1	8388000		
+p051-t316	2	2	8420823		
+p051-t316	2	3	8388000		
+p051-t316	2	4	8465898		
+p051-t316	3	1	562000		
+p051-t316	3	3	412000		
+p051-t316	4	1	8950000		
+p051-t316	4	2	8420823		
+p051-t316	4	3	8800000		
+p051-t316	4	4	8465898		
+p051-t495	*	*			poste:personnel-et-fonctionnement
+p051-t495	0	1	8800000		edition:2021 exercice:2020 grandeur:depense publication:rapport statut:prevision unite:euro
+p051-t495	1	1	8027792		exercice:2020 grandeur:depense statut:realisation unite:euro
+p051-t495	2	1	91.2		exercice:2020 grandeur:taux-d-execution statut:realisation unite:pourcentage
+p051-t495	3	1	9150000		edition:2021 exercice:2019 grandeur:depense publication:rapport statut:prevision unite:euro
+p051-t495	4	1	8181711		exercice:2019 grandeur:depense statut:realisation unite:euro
+p051-t495	5	1	89.4		exercice:2019 grandeur:taux-d-execution statut:realisation unite:pourcentage
+p051-t516	*	*			unite:euro
+p051-t516	*	1			edition:2021 exercice:2019 publication:rapport statut:prevision
+p051-t516	*	2			exercice:2019 statut:realisation
+p051-t516	*	3			edition:2021 exercice:2020 publication:rapport statut:prevision
+p051-t516	*	4			exercice:2020 statut:realisation
+p051-t516	0	*			grandeur:insuffisance-d-autofinancement
+p051-t516	1	*			grandeur:depense poste:investissement
+p051-t516	2	*			grandeur:emplois-du-tableau-de-financement
+p051-t516	3	*			grandeur:apport-au-fonds-de-roulement
+p051-t516	0	1	412000		
+p051-t516	0	3	262000		
+p051-t516	1	1	300000		
+p051-t516	1	2	215245		
+p051-t516	1	3	300000		
+p051-t516	1	4	216394		
+p051-t516	2	1	712000		
+p051-t516	2	2	215245		
+p051-t516	2	3	562000		
+p051-t516	2	4	216394		
+p051-t516	3	2	204227		
+p051-t516	3	4	398323		
+p052-f01	*	*			calcul:part edition:2021 grandeur:depense publication:rapport statut:prevision unite:pourcentage
+p052-f01	*	1			exercice:2020
+p052-f01	*	2			exercice:2021
+p052-f01	0	*			dispositif:reponse-graduee
+p052-f01	1	*			dispositif:observation-des-usages-licites-et-illicites
+p052-f01	2	*			dispositif:offre-legale-et-regulation-des-mesures-techniques-de-protection
+p052-f01	0	1	66		
+p052-f01	0	2	60		
+p052-f01	1	1	20		
+p052-f01	1	2	26		
+p052-f01	2	1	14		
+p052-f01	2	2	14		
+p052-t057	*	*			unite:euro
+p052-t057	*	1			edition:2021 exercice:2019 publication:rapport statut:prevision
+p052-t057	*	2			exercice:2019 statut:realisation
+p052-t057	*	3			edition:2021 exercice:2020 publication:rapport statut:prevision
+p052-t057	*	4			exercice:2020 statut:realisation
+p052-t057	0	*			grandeur:capacite-d-autofinancement
+p052-t057	2	*			grandeur:ressources-du-tableau-de-financement
+p052-t057	3	*			grandeur:prelevement-sur-le-fonds-de-roulement
+p052-t057	0	2	419472		
+p052-t057	0	4	614717		
+p052-t057	2	1	0		
+p052-t057	2	2	419472		
+p052-t057	2	3	0		
+p052-t057	2	4	614717		
+p052-t057	3	1	712000		
+p052-t057	3	3	562000		
+p052-t172	*	*			edition:2021 exercice:2021 grandeur:depense publication:rapport statut:prevision unite:euro
+p052-t172	*	1			dispositif:reponse-graduee
+p052-t172	*	2			dispositif:observation-des-usages-licites-et-illicites
+p052-t172	*	3			dispositif:offre-legale-et-regulation-des-mesures-techniques-de-protection
+p052-t172	0	*			poste:personnel
+p052-t172	1	*			poste:fonctionnement
+p052-t172	2	*			poste:investissement
+p052-t172	3	*			poste:structure
+p052-t172	0	1	2777671		
+p052-t172	0	2	1017740		
+p052-t172	0	3	704589		
+p052-t172	1	1	2484382		
+p052-t172	1	2	1235855		
+p052-t172	1	3	479763		
+p052-t172	2	1	217680		
+p052-t172	2	2	61294		
+p052-t172	2	3	71026		
+p052-t172	3	1	2702061		
+p052-t172	3	2	1297149		
+p052-t172	3	3	550789		
+p052-t172	4	1	5479732		
+p052-t172	4	2	2314889		
+p052-t172	4	3	1255378		
