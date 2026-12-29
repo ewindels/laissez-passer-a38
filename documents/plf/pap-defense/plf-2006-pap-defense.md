@@ -38,14 +38,20 @@ errata:
     correct: "16,80"
     motif: "terme incohérent : le total de la ligne (229,51) et celui de la colonne (23,91) supposent 16,80"
   - page: 244
-    tableau: p244-t559
-    cellule: ["TOTAL", "Engagements envisagés en 2006 › 2006"]
+    tableau: p244-t650
+    cellule: ["TOTAL", "Paiements sur engagements envisagés en 2006 › 2006"]
     imprime: "16,38"
     correct: "13,66"
     motif: "total incohérent : 13,66 + 0 = 13,66, et 13,66 + 119,03 = 132,69"
   - page: 258
     tableau: p258-t305
     cellule: ["TOTAL", "Total engagements à fin 2006 › Total"]
+    imprime: "1599,31"
+    correct: "1602,31"
+    motif: "total incohérent : 264,85 + 97,09 + 1240,37 = 1458,04 + 144,27 = 1602,31"
+  - page: 258
+    tableau: p258-t409
+    cellule: ["TOTAL", "Total"]
     imprime: "1599,31"
     correct: "1602,31"
     motif: "total incohérent : 264,85 + 97,09 + 1240,37 = 1458,04 + 144,27 = 1602,31"
@@ -62,17 +68,17 @@ errata:
     correct: "91,98"
     motif: "chiffre faux : 1447,25 - 1355,27 = 91,98, et le total 132,55 le suppose"
   - page: 269
-    tableau: p269-t078
-    cellule: ["SIR 1", "Engagements antérieurs à 2006 › Total"]
+    tableau: p269-t195
+    cellule: ["SIR 1", "Paiements sur engagements antérieurs à 2006 › Total"]
     imprime: "46138"
     correct: "461,38"
-    motif: "virgule omise : 461,38 au premier volet du tableau"
+    motif: "virgule omise : 461,38 au tableau des engagements"
   - page: 269
-    tableau: p269-t078
-    cellule: ["TOTAL", "Engagements antérieurs à 2006 › Total"]
+    tableau: p269-t195
+    cellule: ["TOTAL", "Paiements sur engagements antérieurs à 2006 › Total"]
     imprime: "2804,24"
     correct: "2804,29"
-    motif: "total incohérent : la somme des lignes fait 2804,29, imprimé au premier volet"
+    motif: "total incohérent : la somme des lignes fait 2804,29, imprimé au tableau des engagements"
   - page: 271
     tableau: p271-t078
     cellule: ["Autres", "Engagements envisagés en 2006 › 2006"]
@@ -85,48 +91,60 @@ errata:
     imprime: "33,91"
     correct: "39,21"
     motif: "terme incohérent : 705,91 - 666,70 = 39,21, et le total 97,58 le suppose"
+  - page: 271
+    tableau: p271-t182
+    cellule: ["Autres", "Paiements sur engagements envisagés en 2006 › Total"]
+    imprime: "33,91"
+    correct: "39,21"
+    motif: "total incohérent : 1,88 + 37,33 = 39,21, et le total 97,58 le suppose"
   - page: 274
-    tableau: p274-t078
-    cellule: ["SPRAT", "Engagements antérieurs à 2006 › Prévisions 2005"]
+    tableau: p274-t169
+    cellule: ["SPRAT", "Paiements sur engagements antérieurs à 2006 › Prévisions 2005"]
     imprime: "11,09"
     correct: "11,90"
     motif: "chiffres intervertis : le total de la ligne (81,11) et celui de la colonne (76,01) supposent 11,90"
   - page: 274
-    tableau: p274-t078
-    cellule: ["Autres opérations", "Engagements antérieurs à 2006"]
+    tableau: p274-t169
+    cellule: ["Autres opérations", "Paiements sur engagements antérieurs à 2006 › 2006"]
     imprime: "64,11"
     correct: "45,30"
     motif: "recopie de la colonne précédente : 573,25 - 408,82 - 64,11 - 55,02 = 45,30, comme 49,30 - 4"
   - page: 274
-    tableau: p274-t078
-    cellule: ["TOTAL", "Engagements antérieurs à 2006"]
+    tableau: p274-t169
+    cellule: ["TOTAL", "Paiements sur engagements antérieurs à 2006 › 2006"]
     imprime: "76,01"
     correct: "59,29"
     motif: "recopie de la colonne précédente : 654,36 - 418,06 - 76,01 - 101,00 = 59,29, comme 66,29 - 7"
   - page: 343
-    tableau: p343-t078
-    cellule: ["SCCOA 2", "Engagements antérieurs à 2006 › Total"]
+    tableau: p343-t202
+    cellule: ["SCCOA 2", "Paiements sur engagements antérieurs à 2006 › Total"]
     imprime: "265,76"
     correct: "305,49"
-    motif: "total incohérent : 237,06 + 28,70 + 28,00 + 11,73 = 305,49, imprimé au premier volet"
+    motif: "total incohérent : 237,06 + 28,70 + 28,00 + 11,73 = 305,49, imprimé au tableau des engagements"
   - page: 343
-    tableau: p343-t078
-    cellule: ["SCCOA 3", "Engagements antérieurs à 2006 › Total"]
+    tableau: p343-t202
+    cellule: ["SCCOA 3", "Paiements sur engagements antérieurs à 2006 › Total"]
     imprime: "344,07"
     correct: "670,83"
-    motif: "total incohérent : 186,82 + 157,25 + 125,70 + 201,06 = 670,83, imprimé au premier volet"
+    motif: "total incohérent : 186,82 + 157,25 + 125,70 + 201,06 = 670,83, imprimé au tableau des engagements"
   - page: 343
-    tableau: p343-t078
-    cellule: ["TOTAL", "Engagements antérieurs à 2006 › Total"]
+    tableau: p343-t202
+    cellule: ["TOTAL", "Paiements sur engagements antérieurs à 2006 › Total"]
     imprime: "1217,75"
     correct: "1652,11"
-    motif: "total incohérent : 1008,30 + 209,45 + 168,01 + 266,35 = 1652,11, imprimé au premier volet"
+    motif: "total incohérent : 1008,30 + 209,45 + 168,01 + 266,35 = 1652,11, imprimé au tableau des engagements"
   - page: 356
-    tableau: p356-t078
-    cellule: ["TOTAL", "Engagements envisagés en 2006 › Total"]
+    tableau: p356-t377
+    cellule: ["TOTAL", "Paiements sur engagements envisagés en 2006 › Total"]
     imprime: "269,05"
     correct: "425,87"
-    motif: "total incohérent : 40,34 + 385,53 = 425,87, imprimé au premier volet"
+    motif: "total incohérent : 40,34 + 385,53 = 425,87, imprimé au tableau des engagements"
+  - page: 361
+    tableau: p361-t231
+    cellule: ["Investissements SPN", "Paiements sur engagements envisagés en 2006 › Après 2006"]
+    imprime: "13,60"
+    correct: "12,60"
+    motif: "terme incohérent : 3,15 + 12,60 = 15,75, et le total 25,33 le suppose"
 ---
 
 <!-- p. 1 -->
@@ -9751,18 +9769,19 @@ Charge utile TNA : CEA/DAM.
 
 (1) autres : charges et adaptations.
 
-<!-- tableau id=p225-t284 pages=225 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p225-t284 pages=225 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ASMPA | 745,75 | 80,14 | 825,89 | 236,28 | 236,28 | 1062,17 |
+| AUTRES | 448,06 | 75,97 | 524,03 | 73,32 | 73,32 | 597,35 |
+| TOTAL | 1193,81 | 156,11 | 1349,92 | 309,6 | 309,6 | 1659,52 |
+<!-- /tableau -->
+
+<!-- tableau id=p225-t374 pages=225 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ASMPA | 745,75 | 80,14 |  |  | 825,89 | 236,28 |  | 236,28 |  |  | 1062,17 |
-| AUTRES | 448,06 | 75,97 |  |  | 524,03 | 73,32 |  | 73,32 |  |  | 597,35 |
-| TOTAL | 1193,81 | 156,11 |  |  | 1349,92 | 309,6 |  | 309,6 |  |  | 1659,52 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  | Avant 2005 | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | ASMPA | 369,16 | 128,1 | 98,51 | 230,12 | 825,89 | 20,47 | 215,81 | 236,28 | 118,98 | 445,93 | 1062,17 |
 | AUTRES | 426,02 | 77 | 0 | 21,01 | 524,03 | 68,09 | 5,23 | 73,32 | 68,09 | 26,24 | 597,35 |
 | TOTAL | 795,18 | 205,1 | 98,51 | 251,13 | 1349,92 | 88,56 | 221,04 | 309,6 | 187,07 | 472,17 | 1659,52 |
@@ -9852,19 +9871,19 @@ Charge utile TNO : CEA/DAM ;
 |  | TOTAL | 725,91 |
 <!-- /tableau -->
 
-<!-- tableau id=p227-t284 pages=227 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p227-t284 pages=227 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| M 51 | 5417,66 | 818,62 | 6236,28 | 797,57 | 797,57 | 7033,85 |
+| AUTRES | 678,24 | 113,53 | 791,77 | 108,73 | 108,73 | 900,5 |
+| TOTAL | 6095,9 | 932,15 | 7028,05 | 906,23 | 906,23 | 7934,35 |
+<!-- /tableau -->
+
+<!-- tableau id=p227-t374 pages=227 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| M 51 | 5417,66 | 818,62 |  |  | 6236,28 | 797,57 |  | 797,57 |  |  | 7033,85 |
-| AUTRES | 678,24 | 113,53 |  |  | 791,77 | 108,73 |  | 108,73 |  |  | 900,5 |
-| TOTAL | 6095,9 | 932,15 |  |  | 7028,05 | 906,23 |  | 906,23 |  |  | 7934,35 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | M 51 | 3274,84 | 774,85 | 559,52 | 1627,07 | 6236,28 | 48,49 | 749,08 | 797,57 | 608,01 | 2376,15 | 7033,85 |
 | AUTRES | 666,37 | 109,06 | 9,17 | 7,17 | 791,77 | 108,73 | 0 | 108,73 | 117,9 | 7,17 | 900,5 |
 | TOTAL | 3941,21 | 883,91 | 568,69 | 1634,24 | 7028,05 | 157,22 | 749,08 | 906,23 | 725,91 | 2383,32 | 7934,35 |
@@ -9956,14 +9975,14 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p229-t078 pages=229 -->
-|  | Engagements antérieurement à 2006 › Avant 2005 | Engagements antérieurement à 2006 › Prévisions › 2005 | Engagements antérieurement à 2006 | Engagements antérieurement à 2006 | Engagements antérieurement à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 11919,29 | 248,06 | 12167,35 | 260,54 | 260,54 | 12427,89 |
+<!-- /tableau -->
+
+<!-- tableau id=p229-t142 pages=229 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 11919,29 | 248,06 |  |  | 12167,35 | 260,54 |  | 260,54 |  |  | 12427,89 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | TOTAL | 11605,71 | 241,7 | 126,99 | 192,95 | 12167,35 | 84,26 | 176,28 | 260,54 | 211,25 | 369,23 | 12427,89 |
 <!-- /tableau -->
 
@@ -10080,18 +10099,18 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p231-t078 pages=231 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| HELIOS II | 1578,71 | 6,94 | 1585,65 | 71,70 | 71,70 | 1657,35 |
+| autres | 17,69 | 64,63 | 82,32 | 58,10 | 58,10 | 140,42 |
+| TOTAL | 1596,40 | 71,57 | 1667,97 | 129,80 | 129,80 | 1797,77 |
+<!-- /tableau -->
+
+<!-- tableau id=p231-t169 pages=231 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| HELIOS II autres | 1578,71 | 6,94 |  |  | 1585,65 | 71,70 |  | 71,70 |  |  | 1657,35 |
-| + | 17,69 | 64,63 |  |  | 82,32 | 58,10 |  | 58,10 |  |  | 140,42 |
-| TOTAL | 1596,40 | 71,57 |  |  | 1667,97 | 129,80 |  | 129,80 |  |  | 1797,77 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-| HELIOS II autres | 1523,68 | 45,70 | 8,95 | 7,32 | 1585,65 | 24,04 | 47,66 | 71,70 | 32,99 | 54,98 | 1657,35 |
-| + | 4,05 | 20,43 | 31,81 | 26,03 | 82,32 | 31,60 | 26,50 | 58,10 | 63,41 | 52,53 | 140,42 |
+| HELIOS II | 1523,68 | 45,70 | 8,95 | 7,32 | 1585,65 | 24,04 | 47,66 | 71,70 | 32,99 | 54,98 | 1657,35 |
+| autres | 4,05 | 20,43 | 31,81 | 26,03 | 82,32 | 31,60 | 26,50 | 58,10 | 63,41 | 52,53 | 140,42 |
 | TOTAL | 1527,73 | 66,13 | 40,76 | 33,35 | 1667,97 | 55,64 | 75,16 | 129,80 | 96,40 | 107,51 | 1797,77 |
 <!-- /tableau -->
 
@@ -10191,15 +10210,16 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p233-t078 pages=233 -->
-|  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SOCRATE | 617,79 | 49,08 | 666,87 | 37,01 | 37,01 | 703,88 |
+| Autres | 118,73 | 40,23 | 158,96 | 30,56 | 30,56 | 189,52 |
+| TOTAL | 736,52 | 89,31 | 825,83 | 67,57 | 67,57 | 893,4 |
+<!-- /tableau -->
+
+<!-- tableau id=p233-t169 pages=233 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SOCRATE | 617,79 | 49,08 |  |  | 666,87 | 37,01 |  | 37,01 |  |  | 703,88 |
-| Autres | 118,73 | 40,23 |  |  | 158,96 | 30,56 |  | 30,56 |  |  | 189,52 |
-| TOTAL | 736,52 | 89,31 |  |  | 825,83 | 67,57 |  | 67,57 |  |  | 893,4 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  | Avant | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | 2005 | 2005 |  |  |  |  |  |  |  |  |  |
 | SOCRATE | 577,64 | 26,13 | 34,71 | 28,39 | 666,87 | 9,86 | 27,15 | 37,01 | 44,57 | 55,54 | 703,88 |
 | Autres | 76,05 | 29,36 | 29,45 | 24,10 | 158,96 | 1,65 | 42,85 | 30,56 | 31,10 | 66,95 | 189,52 |
 | TOTAL | 653,69 | 55,49 | 64,16 | 52,49 | 825,83 | 11,51 | 70 | 67,57 | 75,67 | 122,49 | 893,4 |
@@ -10325,19 +10345,19 @@ L'offre européenne a été choisie dans le cadre du projet SATCOM OTAN post 200
 |  | TOTAL | 276,03 |
 <!-- /tableau -->
 
-<!-- tableau id=p235-t268 pages=235 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p235-t268 pages=235 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SYRACUSE III | 1152,36 | 241,70 | 1394,06 | 215,56 | 215,56 | 1609,62 |
+| AUTRES | 0 | 39,62 | 250,04 | 37,4 | 37,4 | 287,44 |
+| TOTAL | 1152,36 | 281,32 | 1644,1 | 252,96 | 252,96 | 1897,06 |
+<!-- /tableau -->
+
+<!-- tableau id=p235-t359 pages=235 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SYRACUSE III | 1152,36 | 241,70 |  |  | 1394,06 | 215,56 |  | 215,56 |  |  | 1609,62 |
-| AUTRES | 0 | 39,62 |  |  | 250,04 | 37,4 |  | 37,4 |  |  | 287,44 |
-| TOTAL | 1152,36 | 281,32 |  |  | 1644,1 | 252,96 |  | 252,96 |  |  | 1897,06 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | SYRACUSE III | 735,53 | 250,04 | 183,66 | 224,83 | 1394,06 | 56,39 | 308,57 | 215,56 | 240,05 | 533,4 | 1609,62 |
 | AUTRES | 0 | 8,64 | 13,94 | 17,04 | 250,04 | 22,04 | 15,96 | 37,4 | 35,98 | 33 | 287,44 |
 | TOTAL | 735,53 | 258,68 | 197,6 | 241,87 | 1644,1 | 78,43 | 324,53 | 252,96 | 276,03 | 566,4 | 1897,06 |
@@ -10434,14 +10454,14 @@ Un contrat a été passé pour assurer la continuité du soutien des terminaux p
 |  | TOTAL | 20,99 |
 <!-- /tableau -->
 
-<!-- tableau id=p237-t302 pages=237 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIDS et suivi en service | 203,31 | 26,20 |  | 229,51 | 2,56 |  | 2,56 |  | 232,07 |
-| terminaux MIDS terre | 53,84 | 1,3 |  | 55,14 | 10,6 |  | 10,6 |  | 65,74 |
-| TOTAL | 257,15 | 27,5 |  | 284,65 | 13,16 |  | 13,16 |  | 297,81 |
+<!-- tableau id=p237-t302 pages=237 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MIDS et suivi en service | 203,31 | 26,20 | 229,51 | 2,56 | 2,56 | 232,07 |
+| terminaux MIDS terre | 53,84 | 1,3 | 55,14 | 10,6 | 10,6 | 65,74 |
+| TOTAL | 257,15 | 27,5 | 284,65 | 13,16 | 13,16 | 297,81 |
 <!-- /tableau -->
 
 <!-- tableau id=p237-t400 pages=237 -->
@@ -10545,21 +10565,20 @@ La sous-action comprend notamment les programmes SSO étape 1 (production et exp
 
 (1) Autres : SSO, SICA, multiples opérations SIC (aucune opération n'est d'un montant significatif).
 
-<!-- tableau id=p239-t300 pages=239 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p239-t300 pages=239 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SELTIC | 78,86 | 11,04 | 89,90 | 13,01 | 13,01 | 102,91 |
+| AUTRES | 4236,78 | 115,87 | 4352,65 | 324,05 | 324,05 | 4676,70 |
+| TOTAL | 4315,64 | 126,91 | 4442,55 | 337,06 | 337,06 | 4779,61 |
+<!-- /tableau -->
+
+<!-- tableau id=p239-t391 pages=239 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SELTIC | 78,86 | 11,04 |  |  | 89,90 | 13,01 |  | 13,01 |  |  | 102,91 |
-| AUTRES | 4236,78 | 115,87 |  |  | 4352,65 | 324,05 |  | 324,05 |  |  | 4676,70 |
-| TOTAL | 4315,64 | 126,91 |  |  | 4442,55 | 337,06 |  | 337,06 |  |  | 4779,61 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 89,90 | 6,83 | 6,17 | 13,01 | 19,58 | 21,75 | 102,91 |
-| SELTIC | 40,64 | 20,93 | 12,75 | 15,58 |  |  |  |  |  |  |  |
+| SELTIC | 40,64 | 20,93 | 12,75 | 15,58 | 89,90 | 6,83 | 6,17 | 13,01 | 19,58 | 21,75 | 102,91 |
 | AUTRES | 3922,37 | 174,61 | 115,05 | 140,62 | 4352,65 | 17,01 | 316,13 | 324,05 | 132,06 | 456,75 | 4676,70 |
 | TOTAL | 3963,01 | 195,54 | 127,8 | 156,20 | 4442,55 | 23,84 | 322,30 | 337,06 | 151,64 | 478,51 | 4779,61 |
 <!-- /tableau -->
@@ -10654,19 +10673,19 @@ La sous-action comprend notamment les programmes DETECBIO (détection au plus t�
 |  | TOTAL | 149,78 |
 <!-- /tableau -->
 
-<!-- tableau id=p241-t300 pages=241 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p241-t300 pages=241 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| DNG3D | 55,91 | 20,29 | 76,20 | 51,9 | 51,9 | 128,1 |
+| AUTRES | 526,46 | 94,55 | 621,01 | 184,54 | 184,54 | 805,55 |
+| TOTAL | 582,37 | 114,84 | 697,21 | 236,44 | 236,44 | 933,65 |
+<!-- /tableau -->
+
+<!-- tableau id=p241-t391 pages=241 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DNG3D | 55,91 | 20,29 |  |  | 76,20 | 51,9 |  | 51,9 |  |  | 128,1 |
-| AUTRES | 526,46 | 94,55 |  |  | 621,01 | 184,54 |  | 184,54 |  |  | 805,55 |
-| TOTAL | 582,37 | 114,84 |  |  | 697,21 | 236,44 |  | 236,44 |  |  | 933,65 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | DNG3D | 41,86 | 13,81 | 5,13 | 15,4 | 76,20 | 18,36 | 33,54 | 51,9 | 23,49 | 48,94 | 128,1 |
 | AUTRES | 238,13 | 173,14 | 113,28 | 96,46 | 621,01 | 13,01 | 171,53 | 184,54 | 126,29 | 267,99 | 805,55 |
 | TOTAL | 279,99 | 186,95 | 118,41 | 111,86 | 697,21 | 31,37 | 205,07 | 236,44 | 149,78 | 316,93 | 933,65 |
@@ -10764,14 +10783,17 @@ Le programme est conduit par l'OTAN avec la NAHEMO (NATO Helicopter Management O
 |  | TOTAL | 20,54 |
 <!-- /tableau -->
 
-<!-- tableau id=p243-t229 pages=243 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p243-t229 pages=243 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| NH 90 | 634,10 | 12,30 | 646,40 | 40,07 | 40,07 | 686,47 |
+<!-- /tableau -->
+
+<!-- tableau id=p243-t294 pages=243 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NH 90 | 634,10 | 12,30 |  |  | 646,40 | 40,07 |  | 40,07 |  |  | 686,47 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | NH 90 | 569,30 | 34,40 | 17,20 | 25,50 | 646,40 | 3.34 | 36.73 | 40,07 | 20,54 | 62,63 | 686,47 |
 <!-- /tableau -->
 
@@ -10855,16 +10877,19 @@ Référence initiale
 | › | TOTAL | 192,77 |
 <!-- /tableau -->
 
-<!-- tableau id=p244-t559 pages=244 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p244-t559 pages=244 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TIGRE | 3523,70 | 132,10 | 3655,80 | 132,69 | 132,69 | 3788,49 |
+| AUTRES | 27,08 | 0 | 27,08 | 0 | 0 | 27,08 |
+| TOTAL | 3550,78 | 132,10 | 3682,88 | 132,69 | 132,69 | 3815,57 |
+<!-- /tableau -->
+
+<!-- tableau id=p244-t650 pages=244 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TIGRE | 3523,70 | 132,10 |  |  | 3655,80 | 132,69 |  | 132,69 |  |  | 3788,49 |
-| AUTRES | 27,08 | 0 |  |  | 27,08 | 0 |  | 0 |  |  | 27,08 |
-| TOTAL | 3550,78 | 132,10 |  |  | 3682,88 | 132,69 |  | 132,69 |  |  | 3815,57 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | TIGRE | 2032,70 | 163,9 | 178,5 | 1280,70 | 3655,8 | 13,66 | 119,03 | 132,69 | 192,16 | 1399,73 | 3788,49 |
 | AUTRES | 25,67 | 0,77 | 0,61 | 0,03 | 27,08 | 0 | 0 | 0 | 0,61 | 0,03 | 27,08 |
 | TOTAL | 2058,37 | 164,67 | 179,11 | 1280,73 | 3682,88 | 16,38 | 119,03 | 132,69 | 192,77 | 1399,76 | 3815,57 |
@@ -10935,11 +10960,14 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p246-t078 pages=246 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 1600,35 | 62,50 | 1662,85 | 111,41 | 111,41 | 1774,26 |
+<!-- /tableau -->
+
+<!-- tableau id=p246-t142 pages=246 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 1600,35 | 62,50 |  |  | 1662,85 | 111,41 |  | 111,41 |  |  | 1774,26 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | TOTAL | 1494,81 | 51,35 | 44,16 | 72,53 | 1662,85 | 13,52 | 97.89 | 111,41 | 57,68 | 170,42 | 1774,26 |
 <!-- /tableau -->
 
@@ -11048,14 +11076,17 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p248-t078 pages=248 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| LECLERC | 3808,45 | 29,34 | 3837,79 | 39,28 | 39,28 | 3877,07 |
+| DCL | 149,97 | 0,50 | 150,47 | 10,56 | 10,56 | 161,03 |
+| AUTRES | 200,39 | 7,68 | 208,07 | 45.76 | 45.76 | 253,83 |
+| TOTAL | 4158,81 | 37,52 | 4196,33 | 95,06 | 95,06 | 4291,93 |
+<!-- /tableau -->
+
+<!-- tableau id=p248-t182 pages=248 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| LECLERC | 3808,45 | 29,34 |  |  | 3837,79 | 39,28 |  | 39,28 |  |  | 3877,07 |
-| DCL | 149,97 | 0,50 |  |  | 150,47 | 10,56 |  | 10,56 |  |  | 161,03 |
-| AUTRES | 200,39 | 7,68 |  |  | 208,07 | 45.76 |  | 45.76 |  |  | 253,83 |
-| TOTAL | 4158,81 | 37,52 |  |  | 4196,33 | 95,06 |  | 95,06 |  |  | 4291,93 |
-| Paiements sur engagements antérieurs à 2006 |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | LECLERC | 3338,25 | 225,01 | 190 | 84,53 | 3837,79 | 2,45 | 36,83 | 39,28 | 192,45 | 121,36 | 3877,07 |
 | DCL | 86,03 | 29,5 | 26,43 | 8,51 | 150,47 | 0,60 | 9,96 | 10,56 | 27,03 | 18,47 | 161,03 |
 | AUTRES | 163,39 | 13,49 | 17,27 | 13,92 | 208,07 | 2,50 | 43.26 | 45,76 | 19,77 | 57,18 | 253,83 |
@@ -11158,14 +11189,17 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p250-t078 pages=250 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| RENO 10 RC | 118,90 | 32,51 | 151,41 | 50,08 | 50,08 | 201,49 |
+| VBL | 255,32 | 19,62 | 274,94 | 31,47 | 31,47 | 306,41 |
+| AUTRES | 302,84 | 109,21 | 412,05 | 79,32 | 79,32 | 491,37 |
+| TOTAL | 677,06 | 161,34 | 838,40 | 160,87 | 160,87 | 999,27 |
+<!-- /tableau -->
+
+<!-- tableau id=p250-t182 pages=250 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RENO 10 RC | 118,90 | 32,51 |  |  | 151,41 | 50,08 |  | 50,08 |  |  | 201,49 |
-| VBL | 255,32 | 19,62 |  |  | 274,94 | 31,47 |  | 31,47 |  |  | 306,41 |
-| AUTRES | 302,84 | 109,21 |  |  | 412,05 | 79,32 |  | 79,32 |  |  | 491,37 |
-| TOTAL | 677,06 | 161,34 |  |  | 838,40 | 160,87 |  | 160,87 |  |  | 999,27 |
-| Paiements sur engagements antérieurs à 2006 |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | RENO 10 RC | 68,54 | 22,80 | 38,44 | 21,63 | 151,41 | 2,50 | 47,58 | 50,08 | 40,94 | 69,21 | 201,49 |
 | VBL | 174,44 | 31,16 | 24,34 | 45 | 274,94 | 1,50 | 29,97 | 31,47 | 25,84 | 74,97 | 306,41 |
 | AUTRES | 206,61 | 44,30 | 44,69 | 116,45 | 412,05 | 4,50 | 74,82 | 79,32 | 49,19 | 191,27 | 491,37 |
@@ -11245,15 +11279,18 @@ Maîtrise d'œuvre assurée par la société SAGEM, à l'issue d'une mise en con
 |  | TOTAL | 54,68 |
 <!-- /tableau -->
 
-<!-- tableau id=p251-t447 pages=251 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p251-t447 pages=251 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FELIN | 67,69 | 151,17 | 218,86 | 177,27 | 177,27 | 396,13 |
+| TOTAL | 67,69 | 151,17 | 218,86 | 177,27 | 177,27 | 396,13 |
+<!-- /tableau -->
+
+<!-- tableau id=p251-t524 pages=251 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FELIN | 67,69 | 151,17 |  |  | 218,86 | 177,27 |  | 177,27 |  |  | 396,13 |
-| TOTAL | 67,69 | 151,17 |  |  | 218,86 | 177,27 |  | 177,27 |  |  | 396,13 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | FELIN | 22,28 | 32,56 | 45,84 | 118,18 | 218,86 | 8,84 | 168,43 | 177,27 | 54,68 | 286,61 | 396,13 |
 | TOTAL | 22,28 | 32,56 | 45,84 | 118,18 | 218,86 | 8,84 | 168,43 | 177,27 | 54,68 | 286,61 | 396,13 |
 <!-- /tableau -->
@@ -11349,14 +11386,17 @@ Maîtrise d'ouvrage industriel (MOI) assurée par un groupement d'entreprises co
 |  | TOTAL | 60,30 |
 <!-- /tableau -->
 
-<!-- tableau id=p253-t229 pages=253 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p253-t229 pages=253 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| VBCI | 506,84 | 15,45 | 522,29 | 87,86 | 87,86 | 610,15 |
+<!-- /tableau -->
+
+<!-- tableau id=p253-t294 pages=253 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VBCI | 506,84 | 15,45 |  |  | 522,29 | 87,86 |  | 87,86 |  |  | 610,15 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | VBCI | 122,64 | 84,26 | 55,98 | 259,41 | 522,29 | 4,32 | 83.54 | 87,86 | 60,30 | 342,95 | 610,15 |
 <!-- /tableau -->
 
@@ -11454,14 +11494,17 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p255-t092 pages=255 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Valo VAB | 298,19 | 3,00 | 301,19 | 11,17 | 11,17 | 312,36 |
+| ERYX | 117,96 | 4,22 | 122,18 | 6,01 | 6,01 | 128,19 |
+| Autres opérations | 2107,08 | 53,14 | 2160,22 | 185,05 | 185,05 | 2345,27 |
+| TOTAL | 2523,23 | 60,36 | 2583,59 | 202,23 | 202,23 | 2785,82 |
+<!-- /tableau -->
+
+<!-- tableau id=p255-t196 pages=255 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Valo VAB | 298,19 | 3,00 |  |  | 301,19 | 11,17 |  | 11,17 |  |  | 312,36 |
-| ERYX | 117,96 | 4,22 |  |  | 122,18 | 6,01 |  | 6,01 |  |  | 128,19 |
-| Autres opérations | 2107,08 | 53,14 |  |  | 2160,22 | 185,05 |  | 185,05 |  |  | 2345,27 |
-| TOTAL | 2523,23 | 60,36 |  |  | 2583,59 | 202,23 |  | 202,23 |  |  | 2785,82 |
-| Paiements sur engagements antérieurs à 2006 |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | Valo VAB | 135,84 | 51,00 | 46,59 | 67,76 | 301,19 | 1,00 | 10,17 | 11,17 | 47,59 | 77,93 | 312,36 |
 | ERYX | 111,87 | 1,49 | 4,07 | 4,75 | 122,18 | 0,60 | 5,41 | 6,01 | 4,67 | 10,16 | 128,19 |
 | Autres opérations | 1762,78 | 94,04 | 104,57 | 197,83 | 2160,22 | 7,80 | 177,25 | 185,05 | 112,37 | 375,08 | 2345,27 |
@@ -11548,15 +11591,18 @@ Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et
 |  | TOTAL | 137,31 |
 <!-- /tableau -->
 
-<!-- tableau id=p256-t501 pages=256 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p256-t501 pages=256 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FSAF | 1378,79 | 5,70 | 1384,49 | 40,70 | 40,70 | 1425,19 |
+| TOTAL | 1378,79 | 5,70 | 1384,49 | 40,70 | 40,70 | 1425,19 |
+<!-- /tableau -->
+
+<!-- tableau id=p256-t579 pages=256 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FSAF | 1378,79 | 5,70 |  |  | 1384,49 | 40,70 |  | 40,70 |  |  | 1425,19 |
-| TOTAL | 1378,79 | 5,70 |  |  | 1384,49 | 40,70 |  | 40,70 |  |  | 1425,19 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | FSAF | 503,09 | 52,07 | 125,51 | 703,82 | 1384,49 | 11,80 | 28,90 | 40,70 | 137,31 | 732,72 | 1425,19 |
 | TOTAL | 503,09 | 52,07 | 125,51 | 703,82 | 1384,49 | 11,80 | 28,90 | 40,70 | 137,31 | 732,72 | 1425,19 |
 <!-- /tableau -->
@@ -11644,17 +11690,20 @@ RMV Mistral : lancement de la réalisation en 2005, premières livraisons en 201
 | › | TOTAL | 43,91 |
 <!-- /tableau -->
 
-<!-- tableau id=p258-t305 pages=258 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p258-t305 pages=258 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Martha 2 | 131,41 | 62,09 | 193,50 | 71,35 | 71,35 | 264,85 |
+| RMV MISTRAL | 4,30 | 24,89 | 29,19 | 67,90 | 67,90 | 97,09 |
+| Autres | 1227,08 | 8,27 | 1235,35 | 5,02 | 5,02 | 1240,37 |
+| TOTAL | 1362,79 | 95,25 | 1458,04 | 144,27 | 144,27 | 1599,31 |
+<!-- /tableau -->
+
+<!-- tableau id=p258-t409 pages=258 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Martha 2 | 131,41 | 62,09 |  |  | 193,50 | 71,35 |  | 71,35 |  |  | 264,85 |
-| RMV MISTRAL | 4,30 | 24,89 |  |  | 29,19 | 67,90 |  | 67,90 |  |  | 97,09 |
-| Autres | 1227,08 | 8,27 |  |  | 1235,35 | 5,02 |  | 5,02 |  |  | 1240,37 |
-| TOTAL | 1362,79 | 95,25 |  |  | 1458,04 | 144,27 |  | 144,27 |  |  | 1599,31 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | Martha 2 | 46,32 | 24,09 | 23,20 | 99,89 | 193,50 | 2,50 | 68,85 | 71,35 | 25,70 | 168,74 | 264,85 |
 | RMV MISTRAL | 3,45 | 3,60 | 5,85 | 16,29 | 29,19 | 4,30 | 63,60 | 67,90 | 10,15 | 79,89 | 97,09 |
 | Autres | 1195,65 | 5,27 | 6,86 | 27,57 | 1235,35 | 1,20 | 3,82 | 5,02 | 8,06 | 31,39 | 1240,37 |
@@ -11744,12 +11793,15 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p260-t078 pages=260 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| COBRA | 230,78 | 13,85 | 244,63 | 19,18 | 19,18 | 263,81 |
+| TOTAL | 230,78 | 13,85 | 244,63 | 19,18 | 19,18 | 263,81 |
+<!-- /tableau -->
+
+<!-- tableau id=p260-t156 pages=260 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| COBRA | 230,78 | 13,85 |  |  | 244,63 | 19,18 |  | 19,18 |  |  | 263,81 |
-| TOTAL | 230,78 | 13,85 |  |  | 244,63 | 19,18 |  | 19,18 |  |  | 263,81 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | COBRA | 174,89 | 26,00 | 28,77 | 14,97 | 244,63 | 6,00 | 13,18 | 19,18 | 34,77 | 28,15 | 263,81 |
 | TOTAL | 174,89 | 26,00 | 28,77 | 14,97 | 244,63 | 6,00 | 13,18 | 19,18 | 34,77 | 28,15 | 263,81 |
 <!-- /tableau -->
@@ -11848,15 +11900,18 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p262-t078 pages=262 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| ACED | 164,75 | 0 | 164,75 | 10,15 | 10,15 | 174,90 |
+| CANON CAESAR | 222,86 | 43 | 265,86 | 1,01 | 1,01 | 266,87 |
+| LRM NG | 60,67 | 16,79 | 77,46 | 0,29 | 0,29 | 77,75 |
+| Autres | 487,87 | 29,55 | 517,42 | 41,21 | 41,21 | 558,63 |
+| TOTAL | 936,15 | 89,34 | 1025,49 | 52,66 | 52,66 | 1078,15 |
+<!-- /tableau -->
+
+<!-- tableau id=p262-t196 pages=262 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACED | 164,75 | 0 |  |  | 164,75 | 10,15 |  | 10,15 |  |  | 174,90 |
-| CANON CAESAR | 222,86 | 43 |  |  | 265,86 | 1,01 |  | 1,01 |  |  | 266,87 |
-| LRM NG | 60,67 | 16,79 |  |  | 77,46 | 0,29 |  | 0,29 |  |  | 77,75 |
-| Autres | 487,87 | 29,55 |  |  | 517,42 | 41,21 |  | 41,21 |  |  | 558,63 |
-| TOTAL | 936,15 | 89,34 |  |  | 1025,49 | 52,66 |  | 52,66 |  |  | 1078,15 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | ACED | 106,10 | 26,00 | 26,61 | 6,04 | 164,75 | 0,50 | 9,65 | 10,15 | 27,11 | 15,69 | 174,90 |
 | CANON CAESAR | 15,32 | 34,90 | 39,41 | 176,23 | 265,86 | 0 | 1,01 | 1,01 | 39,41 | 177,24 | 266,87 |
 | LRM NG | 37,08 | 10,50 | 9,41 | 20,47 | 77,46 | 0 | 0,29 | 0,29 | 9,41 | 20,76 | 77,75 |
@@ -11944,18 +11999,21 @@ version V1+ et fabrication du prototype
 | › | TOTAL | 20,45 |
 <!-- /tableau -->
 
-<!-- tableau id=p263-t519 pages=263 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p263-t519 pages=263 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Valo SGEA | 108,65 | 3,96 | 112,61 | 7,43 | 7,43 | 120,04 |
+| SAEC | 234,87 | 41,69 | 276,56 | 24,64 | 24,64 | 301,20 |
+| TOTAL | 343,52 | 45,65 | 389,17 | 32,07 | 32,07 | 421,24 |
+<!-- /tableau -->
+
+<!-- tableau id=p263-t609 pages=263 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Valo SGEA SAEC | 108,65 | 3,96 |  |  | 112,61 | 7,43 |  | 7,43 |  |  | 120,04 |
-| + | 234,87 | 41,69 |  |  | 276,56 | 24,64 |  | 24,64 |  |  | 301,20 |
-| TOTAL | 343,52 | 45,65 |  |  | 389,17 | 32,07 |  | 32,07 |  |  | 421,24 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après2006 |  |
-| Valo SGEA SAEC | 70,88 | 20,48 | 10,62 | 10,63 | 112,61 | 3,31 | 4,12 | 7,43 | 13,93 | 14,75 | 120,04 |
-| + | 196,36 | 11,99 | 5,46 | 62,75 | 276,56 | 1,06 | 23,59 | 24,64 | 6,52 | 86,34 | 301,20 |
+| Valo SGEA | 70,88 | 20,48 | 10,62 | 10,63 | 112,61 | 3,31 | 4,12 | 7,43 | 13,93 | 14,75 | 120,04 |
+| SAEC | 196,36 | 11,99 | 5,46 | 62,75 | 276,56 | 1,06 | 23,59 | 24,64 | 6,52 | 86,34 | 301,20 |
 | TOTAL | 267,24 | 32,47 | 16,08 | 73,38 | 389,17 | 4,37 | 27,71 | 32,07 | 20,45 | 101,09 | 421,24 |
 <!-- /tableau -->
 
@@ -12012,15 +12070,18 @@ En 2006, il n'y a pas de commandes ou de livraisons majeures dans cette fonction
 |  | TOTAL | 17,14 |
 <!-- /tableau -->
 
-<!-- tableau id=p264-t595 pages=264 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p264-t595 pages=264 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SIMULATION | 171,04 | 17,16 | 188,20 | 48,06 | 48,06 | 236,26 |
+| TOTAL | 171,04 | 17,16 | 188,20 | 48,06 | 48,06 | 236,26 |
+<!-- /tableau -->
+
+<!-- tableau id=p264-t673 pages=264 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SIMULATION | 171,04 | 17,16 |  |  | 188,20 | 48,06 |  | 48,06 |  |  | 236,26 |
-| TOTAL | 171,04 | 17,16 |  |  | 188,20 | 48,06 |  | 48,06 |  |  | 236,26 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | SIMULATION | 134,53 | 21,92 | 14,64 | 17,11 | 188,20 | 2,50 | 45,56 | 48,06 | 17,14 | 62,67 | 236,26 |
 | TOTAL | 134,53 | 21,92 | 14,64 | 17,11 | 188,20 | 2,50 | 45,56 | 48,06 | 17,14 | 62,67 | 236,26 |
 <!-- /tableau -->
@@ -12109,16 +12170,19 @@ Maître d'œuvre : THALES COMMUNICATIONS.
 | › | TOTAL | 59.01 |
 <!-- /tableau -->
 
-<!-- tableau id=p266-t284 pages=266 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p266-t284 pages=266 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PR4G VS4-IP | 104,58 | 52,22 | 156,80 | 43,80 | 43,80 | 200,60 |
+| Autres opérations | 746,56 | -0,41 | 746,15 | 18,70 | 18,70 | 764,85 |
+| TOTAL | 85,14 | 51,81 | 902,95 | 62,50 | 62,50 | 965,45 |
+<!-- /tableau -->
+
+<!-- tableau id=p266-t374 pages=266 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PR4G VS4-IP | 104,58 | 52,22 |  |  | 156,80 | 43,80 |  | 43,80 |  |  | 200,60 |
-| Autres opérations | 746,56 | -0,41 |  |  | 746,15 | 18,70 |  | 18,70 |  |  | 764,85 |
-| TOTAL | 85,14 | 51,81 |  |  | 902,95 | 62,50 |  | 62,50 |  |  | 965,45 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | PR4G VS4-IP | 38,80 | 37,97 | 36,01 | 44.02 | 156,80 | 13,79 | 30,01 | 43,80 | 49,80 | 74,03 | 200,60 |
 | Autres opérations | 701,87 | 12,02 | 6,45 | 25.81 | 746,15 | 2,76 | 15,94 | 18,70 | 9,21 | 41,75 | 764,85 |
 | TOTAL | 740,67 | 49,99 | 42,46 | 69.83 | 902,95 | 16,55 | 45,95 | 62,50 | 59,01 | 115,78 | 965,45 |
@@ -12229,15 +12293,18 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p269-t078 pages=269 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SIR 1 | 430,36 | 31,02 | 461,38 | 48,15 | 48,15 | 509,53 |
+| ATLAS 1 | 244,16 | 7,31 | 251,47 | 30,50 | 30,50, | 281,97 |
+| Valo RITA | 641,95 | 2,24 | 644,19 | 4,10 | 4,10 | 648,29 |
+| Autres | 1355,27 | 9,98 | 1447,25 | 233,79 | 233,79 | 1681,04 |
+| TOTAL | 2671,74 | 132,55 | 2804,29 | 316,54 | 316,54 | 3120,83 |
+<!-- /tableau -->
+
+<!-- tableau id=p269-t195 pages=269 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SIR 1 | 430,36 | 31,02 |  |  | 461,38 | 48,15 |  | 48,15 |  |  | 509,53 |
-| ATLAS 1 | 244,16 | 7,31 |  |  | 251,47 | 30,50 |  | 30,50, |  |  | 281,97 |
-| Valo RITA | 641,95 | 2,24 |  |  | 644,19 | 4,10 |  | 4,10 |  |  | 648,29 |
-| Autres | 1355,27 | 9,98 |  |  | 1447,25 | 233,79 |  | 233,79 |  |  | 1681,04 |
-| TOTAL | 2671,74 | 132,55 |  |  | 2804,29 | 316,54 |  | 316,54 |  |  | 3120,83 |
-| Paiements sur engagements antérieurs à 2006 |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | SIR 1 | 251,00 | 48,23 | 63,70 | 98,45 | 46138 | 3,00 | 45,15 | 48,15 | 66,70 | 142,11 | 509,53 |
 | ATLAS 1 | 193,79 | 31,99 | 23,30 | 2,39 | 251,47 | 2,00 | 28,50 | 30,50, | 25,30 | 25,89 | 281,97 |
 | Valo RITA | 576,03 | 35,95 | 20,94 | 11,27 | 644,19 | 0,36 | 3,74 | 4,10 | 21,30 | 12,56 | 648,29 |
@@ -12331,14 +12398,17 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p271-t078 pages=271 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| DRAC | 6,80 | 0,05 | 6,85 | 6,40 | 6,40 | 13,25 |
+| RAPSODIE | 12,06 | 0 | 12,06 | 51,97 | 51,97 | 64,03 |
+| Autres | 649,57 | 17,13 | 666,70 | 33,91 | 33,91 | 705,91 |
+| TOTAL | 668,43 | 17,18 | 685,61 | 97,58 | 97,58 | 783,19 |
+<!-- /tableau -->
+
+<!-- tableau id=p271-t182 pages=271 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| DRAC | 6,80 | 0,05 |  |  | 6,85 | 6,40 |  | 6,40 |  |  | 13,25 |
-| RAPSODIE | 12,06 | 0 |  |  | 12,06 | 51,97 |  | 51,97 |  |  | 64,03 |
-| Autres | 649,57 | 17,13 |  |  | 666,70 | 33,91 |  | 33,91 |  |  | 705,91 |
-| TOTAL | 668,43 | 17,18 |  |  | 685,61 | 97,58 |  | 97,58 |  |  | 783,19 |
-| Paiements sur engagements antérieurs à 2006 |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | DRAC | 0 | 1,42 | 2,19 | 3,24 | 6,85 | 0,30 | 6,10 | 6,40 | 2,49 | 9,34 | 13,25 |
 | RAPSODIE | 10,48 | 0,80 | 0,78 | 0 | 12,06 | 3,85 | 48,12 | 51,97 | 4,63 | 48,12 | 64,03 |
 | Autres | 587,70 | 19,42 | 17,70 | 42,38 | 666,70 | 1,88 | 37,33 | 33,91 | 19,58 | 79,71 | 705,91 |
@@ -12411,16 +12481,19 @@ PPT: Porteur Polyvalent Terrestre, porteur logistique adapté, disposant d'une b
 | › | TOTAL | 9,94 |
 <!-- /tableau -->
 
-<!-- tableau id=p272-t284 pages=272 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p272-t284 pages=272 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PPT | 0 | 0 | 0 | 9,38 | 9,38 | 9,38 |
+| AUTRES | 89,61 | 0,50 | 90,11 | 11,16 | 11,16 | 101,27 |
+| TOTAL | 89,61 | 0,50 | 90,11 | 20,54 | 20,54 | 110,65 |
+<!-- /tableau -->
+
+<!-- tableau id=p272-t374 pages=272 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PPT | 0 | 0 |  |  | 0 | 9,38 |  | 9,38 |  |  | 9,38 |
-| AUTRES | 89,61 | 0,50 |  |  | 90,11 | 11,16 |  | 11,16 |  |  | 101,27 |
-| TOTAL | 89,61 | 0,50 |  |  | 90,11 | 20,54 |  | 20,54 |  |  | 110,65 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | PPT | 0 | 0 | 0 | 0 | 0 | 0 | 9,38 | 9,38 | 0 | 9,38 | 9,38 |
 | AUTRES | 69,11 | 11 | 8,94 | 1,06 | 90,11 | 1 | 10,16 | 11,16 | 9,94 | 10,22 | 101,27 |
 | TOTAL | 69,11 | 11 | 8,94 | 1,06 | 90,11 | 1 | 19,54 | 20,54 | 9,94 | 20,60 | 110,65 |
@@ -12508,13 +12581,16 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p274-t078 pages=274 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SPRAT | 81,11 | 0 | 81,11 | 57,72 | 57,72 | 138,83 |
+| Autres opérations | 507,98 | 65,27 | 573,25 | 116,46 | 116,46 | 689,71 |
+| TOTAL | 589,09 | 65,27 | 654,36 | 174,18 | 174,18 | 828,54 |
+<!-- /tableau -->
+
+<!-- tableau id=p274-t169 pages=274 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SPRAT | 81,11 | 0 |  |  | 81,11 | 57,72 |  | 57,72 |  |  | 138,83 |
-| Autres opérations | 507,98 | 65,27 |  |  | 573,25 | 116,46 |  | 116,46 |  |  | 689,71 |
-| TOTAL | 589,09 | 65,27 |  |  | 654,36 | 174,18 |  | 174,18 |  |  | 828,54 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | SPRAT | 9,24 | 11,09 | 13,99 | 45,98 | 81,11 | 3 | 54,72 | 57,72 | 16,99 | 100,70 | 138,83 |
 | Autres opérations | 408,82 | 64,11 | 64,11 | 55,02 | 573,25 | 4 | 112,46 | 116,46 | 49,30 | 167,48 | 689,71 |
 | TOTAL | 418,06 | 76,01 | 76,01 | 101,00 | 654,36 | 7 | 167,18 | 174,18 | 66,29 | 268,18 | 828,54 |
@@ -12580,14 +12656,17 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 |  | 28,46 |
 <!-- /tableau -->
 
-<!-- tableau id=p275-t318 pages=275 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p275-t318 pages=275 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 296,74 | 21,37 | 318,11 | 46,94 | 46,94 | 365,05 |
+<!-- /tableau -->
+
+<!-- tableau id=p275-t383 pages=275 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 296,74 | 21,37 |  |  | 318,11 | 46,94 |  | 46,94 |  |  | 365,05 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | TOTAL | 239,46 | 37,34 | 24,49 | 16,82 | 318,11 | 3,97 | 42,98 | 46,94 | 28,46 | 59,80 | 365,05 |
 <!-- /tableau -->
 
@@ -12786,20 +12865,20 @@ SNLE NG :
 |  | TOTAL | 537,87 |
 <!-- /tableau -->
 
-<!-- tableau id=p279-t322 pages=279 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p279-t322 pages=279 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SNLE NG | 8140,59 | 330 | 8470,59 | 398,33 | 398,33 | 8868,92 |
+| Adaptation au M51 | 258,27 | 62 | 320,27 | 127,9 | 127,9 | 448,17 |
+| Autres | 138,61 | 43,03 | 181,64 | 60,14 | 60,14 | 241,78 |
+| TOTAL | 8537,47 | 435,03 | 8972,5 | 586,37 | 586,37 | 9558,87 |
+<!-- /tableau -->
+
+<!-- tableau id=p279-t426 pages=279 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SNLE NG | 8140,59 | 330 |  |  | 8470,59 | 398,33 |  | 398,33 |  |  | 8868,92 |
-| Adaptation au M51 | 258,27 | 62 |  |  | 320,27 | 127,9 |  | 127,9 |  |  | 448,17 |
-| Autres | 138,61 | 43,03 |  |  | 181,64 | 60,14 |  | 60,14 |  |  | 241,78 |
-| TOTAL | 8537,47 | 435,03 |  |  | 8972,5 | 586,37 |  | 586,37 |  |  | 9558,87 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | SNLE NG | 7151,92 | 488,61 | 328 | 502,06 | 8470,59 | 93,43 | 304,9 | 398,33 | 421,43 | 806,96 | 8868,92 |
 | Adaptation au M51 | 95,26 | 96,42 | 46 | 82,59 | 320,27 | 9,98 | 117,92 | 127,9 | 55,98 | 200,51 | 448,17 |
 | Autres | 26,29 | 61,20 | 58,58 | 35,57 | 181,64 | 1,88 | 58,26 | 60,14 | 60,46 | 93,83 | 241,78 |
@@ -12868,17 +12947,17 @@ S.O.
 | CP | TOTAL | 136,96 |
 <!-- /tableau -->
 
-<!-- tableau id=p280-t617 pages=280 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p280-t617 pages=280 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 338,7 | 133,94 | 472,64 | 152,21 | 152,21 | 624,85 |
+<!-- /tableau -->
+
+<!-- tableau id=p280-t681 pages=280 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 338,7 | 133,94 |  |  | 472,64 | 152,21 |  | 152,21 |  |  | 624,85 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | TOTAL | 170,77 | 94,30 | 100,17 | 107,4 | 472,64 | 36,79 | 112,98 | 152,21 | 136,96 | 220,38 | 624,85 |
 <!-- /tableau -->
 
@@ -12970,17 +13049,17 @@ Financement par la défense (part marine 19 M€) et par le ministère de l'équ
 | CP | TOTAL | 14,84 |
 <!-- /tableau -->
 
-<!-- tableau id=p282-t493 pages=282 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p282-t493 pages=282 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 182,2 | 13,88 | 196,08 | 62,68 | 62,68 | 258,76 |
+<!-- /tableau -->
+
+<!-- tableau id=p282-t557 pages=282 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 182,2 | 13,88 |  |  | 196,08 | 62,68 |  | 62,68 |  |  | 258,76 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | TOTAL | 150,4 | 17,26 | 14,4 | 14,02 | 196,08 | 0,44 | 62,24 | 62,68 | 14,84 | 76,26 | 258,76 |
 <!-- /tableau -->
 
@@ -13059,14 +13138,17 @@ La coopération avec le Royaume-Uni conduira vraisemblablement à une optimisati
 | CP | PA2 | 52,63 |
 <!-- /tableau -->
 
-<!-- tableau id=p284-t225 pages=284 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006l | Total engagements à fin 2006l | Total engagements à fin 2006l › Total |
+<!-- tableau id=p284-t225 pages=284 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PA2 | 0 | 16,81 | 16,81 | 1026,72 | 1026,72 | 1043,53 |
+<!-- /tableau -->
+
+<!-- tableau id=p284-t289 pages=284 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PA2 | 0 | 16,81 |  |  | 16,81 | 1026,72 |  | 1026,72 |  |  | 1043,53 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | PA2 | 0 | 6,50 | 10,31 | 0 | 16,81 | 43,32 | 983,4 | 1026,72 | 52,63 | 983,40 | 1043,53 |
 <!-- /tableau -->
 
@@ -13163,16 +13245,19 @@ Le Rafale est en concurrence au plan international avec le Typhoon (EADS), le F-
 |  | TOTAL | 539,41 |
 <!-- /tableau -->
 
-<!-- tableau id=p286-t286 pages=286 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p286-t286 pages=286 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Rafale ACT et M88 | 5392,40 | 298,93 | 5691,33 | 231,19 | 231,19 | 5922,52 |
+| Rafale Marine – Post F3 | 12,95 | 5,07 | 18,02 | 2,29 | 2,29 | 20,31 |
+| TOTAL | 5405,35 | 304 | 5709,35 | 233,48 | 233,48 | 5942,83 |
+<!-- /tableau -->
+
+<!-- tableau id=p286-t383 pages=286 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rafale ACT et M88 | 5392,40 | 298,93 |  |  | 5691,33 | 231,19 |  | 231,19 |  |  | 5922,52 |
-| Rafale Marine – Post F3 | 12,95 | 5,07 |  |  | 18,02 | 2,29 |  | 2,29 |  |  | 20,31 |
-| TOTAL | 5405,35 | 304 |  |  | 5709,35 | 233,48 |  | 233,48 |  |  | 5942,83 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | Rafale ACT et M88 | 3395,47 | 483 | 467,91 | 1344,95 | 5691,33 | 66,83 | 164,36 | 231,19 | 534,74 | 1509,31 | 5922,52 |
 | Rafale Marine – Post F3 | 3,76 | 4,9 | 3,94 | 5,42 | 18,02 | 0,73 | 1,56 | 2,29 | 4,67 | 6,98 | 20,31 |
 | TOTAL | 3399,23 | 487,9 | 471,85 | 1350,37 | 5709,35 | 67,56 | 165,92 | 233,48 | 539,41 | 1516,29 | 5942,83 |
@@ -13255,11 +13340,14 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p288-t078 pages=288 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SCALP EG | 55,02 | 2,00 | 57,02 | 6,74 | 6,74 | 63,76 |
+<!-- /tableau -->
+
+<!-- tableau id=p288-t142 pages=288 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SCALP EG | 55,02 | 2,00 |  |  | 57,02 | 6,74 |  | 6,74 |  |  | 63,76 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | SCALP EG | 21,96 | 17,56 | 13,20 | 4,30 | 57,02 | 0 | 6,74 | 6,74 | 13,20 | 11,04 | 63,76 |
 <!-- /tableau -->
 
@@ -13338,14 +13426,17 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 | CP | AASM | 12,52 |
 <!-- /tableau -->
 
-<!-- tableau id=p289-t480 pages=289 -->
-- **Titre** : Les montants  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p289-t480 pages=289 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| AASM | 75,76 | 1,64 | 77,4 | 5,93 | 5,93 | 83,33 |
+<!-- /tableau -->
+
+<!-- tableau id=p289-t545 pages=289 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AASM | 75,76 | 1,64 |  |  | 77,4 | 5,93 |  | 5,93 |  |  | 83,33 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | AASM | 33,82 | 13,92 | 12,02 | 17,64 | 77,4 | 0,5 | 5,43 | 5,93 | 12,52 | 23,07 | 83,33 |
 <!-- /tableau -->
 
@@ -13571,16 +13662,19 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p294-t078 pages=294 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MDCN | 25,24 | 0,51 | 25,75 | 552,74 | 552,74 | 578,49 |
+| SEM Std 5 | 150 | 13,58 | 163,58 | 5,96 | 5,96 | 169,54 |
+| Post Mod SEM | 568,24 | 10,5 | 578,74 | 13,07 | 13,07 | 591,81 |
+| SLPRM | 104,10 | 7 | 111,1 | 6,87 | 6,87 | 117,97 |
+| PCO | 681,21 | 40,7 | 721,91 | 44,4 | 44,4 | 766,31 |
+| TOTAL | 1528,79 | 72,29 | 1601,08 | 623,04 | 623,04 | 2224,12 |
+<!-- /tableau -->
+
+<!-- tableau id=p294-t215 pages=294 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MDCN | 25,24 | 0,51 |  |  | 25,75 | 552,74 |  | 552,74 |  |  | 578,49 |
-| SEM Std 5 | 150 | 13,58 |  |  | 163,58 | 5,96 |  | 5,96 |  |  | 169,54 |
-| Post Mod SEM | 568,24 | 10,5 |  |  | 578,74 | 13,07 |  | 13,07 |  |  | 591,81 |
-| SLPRM | 104,10 | 7 |  |  | 111,1 | 6,87 |  | 6,87 |  |  | 117,97 |
-| PCO | 681,21 | 40,7 |  |  | 721,91 | 44,4 |  | 44,4 |  |  | 766,31 |
-| TOTAL | 1528,79 | 72,29 |  |  | 1601,08 | 623,04 |  | 623,04 |  |  | 2224,12 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | MDCN | 19,98 | 4,60 | 1,17 | 0 | 25,75 | 9,04 | 543,7 | 552,74 | 10,21 | 543,7 | 578,49 |
 | SEM Std 5 | 71,9 | 34,93 | 25,94 | 30,81 | 163,58 | 0,40 | 5,56 | 5,96 | 26,34 | 36,37 | 169,54 |
 | Post Mod SEM | 555,36 | 5,77 | 6,25 | 11,36 | 578,74 | 2,50 | 10,57 | 13,07 | 8,75 | 21,93 | 591,81 |
@@ -13656,19 +13750,18 @@ Le programme est conduit par l'OTAN sous l'égide de la NAHEMO (NATO Helicopter 
 | CP | NH90 | 88,82 |
 <!-- /tableau -->
 
-<!-- tableau id=p295-t530 pages=295 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p295-t530 pages=295 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| NH90 | 1522,80 | 28,80 | 1551,60 | 90,63 | 90,63 | 1642,23 |
+<!-- /tableau -->
+
+<!-- tableau id=p295-t594 pages=295 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| NH90 | 1522,80 | 28,80 |  |  | 1551,60 | 90,63 |  | 90,63 |  |  | 1642,23 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 1551,60 | 24,42 | 66,21 | 90,63 | 88,82 | 965,51 | 1642,23 |
-| NH90 | 517,70 | 70,20 | 64,40 | 899,30 |  |  |  |  |  |  |  |
+| NH90 | 517,70 | 70,20 | 64,40 | 899,30 | 1551,60 | 24,42 | 66,21 | 90,63 | 88,82 | 965,51 | 1642,23 |
 <!-- /tableau -->
 
 ###### Sous-action 51 - lutte sur mer contre menaces aérienne, maritime et sous-marine
@@ -13747,19 +13840,18 @@ Exportations : l'Allemagne a commandé 285 torpilles ; le Danemark  30 torpilles
 | CP | MU90 | 28,44 |
 <!-- /tableau -->
 
-<!-- tableau id=p297-t210 pages=297 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p297-t210 pages=297 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MU90 | 343,26 | 2,69 | 345,95 | 11,04 | 11,04 | 356,99 |
+<!-- /tableau -->
+
+<!-- tableau id=p297-t274 pages=297 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MU90 | 343,26 | 2,69 |  |  | 345,95 | 11,04 |  | 11,04 |  |  | 356,99 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 345,95 | 0 | 11,04 | 11,04 | 28,44 | 68,95 | 356,99 |
-| MU90 | 233,38 | 26,22 | 28,44 | 57,91 |  |  |  |  |  |  |  |
+| MU90 | 233,38 | 26,22 | 28,44 | 57,91 | 345,95 | 0 | 11,04 | 11,04 | 28,44 | 68,95 | 356,99 |
 <!-- /tableau -->
 
 ###### Sous-action 52 - lutte sur mer contre menaces aérienne, maritime et sous-marine – MICA
@@ -13846,11 +13938,14 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p299-t078 pages=299 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MICA | 206,23 | 46,66 | 252,89 | 6,30 | 6,30 | 259,19 |
+<!-- /tableau -->
+
+<!-- tableau id=p299-t142 pages=299 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MICA | 206,23 | 46,66 |  |  | 252,89 | 6,30 |  | 6,30 |  |  | 259,19 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | MICA | 135,7 | 36,40 | 37,94 | 42,85 | 252,89 | 0 | 6,30 | 6,30 | 37,94 | 49,15 | 259,19 |
 <!-- /tableau -->
 
@@ -13926,16 +14021,18 @@ La maîtrise d'œuvre d'ensemble du navire est confiée à la société DCN. Dan
 | CP | BARRACUDA | 159,1 |
 <!-- /tableau -->
 
-<!-- tableau id=p300-t469 pages=300 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p300-t469 pages=300 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| BARRACUDA | 307,03 | 25,06 | 332,09 | 1333,54 | 1333,54 | 1665,63 |
+<!-- /tableau -->
+
+<!-- tableau id=p300-t534 pages=300 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BARRACUDA | 307,03 | 25,06 |  |  | 332,09 | 1333,54 |  | 1333,54 |  |  | 1665,63 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  |  |  |  |  | 332,09 | 128,10 | 1205,44 | 1333,54 | 159,10 | 1211,99 | 1665,63 |
-| BARRACUDA | 181,99 | 112,55 | 31,00 | 6,55 |  |  |  |  |  |  |  |
+| BARRACUDA | 181,99 | 112,55 | 31,00 | 6,55 | 332,09 | 128,10 | 1205,44 | 1333,54 | 159,10 | 1211,99 | 1665,63 |
 <!-- /tableau -->
 
 ###### Sous-action 54 - lutte sur mer contre menaces aérienne, maritime et sous-marine
@@ -14036,11 +14133,14 @@ Ce programme est conduit en coopération avec l'Italie. Le marché de réalisati
 Le cas échéant, les crédits supplémentaires nécessaires aux besoins à couvrir en gestion 2006 seront ouverts en sus des crédits de la LPM. En outre, les montant s d’AE 2006 ne tiennent pas compte des reports d’AP 2005 qui interviendront en début de gestion 2006.
 
 <!-- tableau id=p302-t498 pages=302 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FREMM | 21,75 | 4580,00 | 4601,75 | 23,33 | 23,33 | 4625,08 |
+<!-- /tableau -->
+
+<!-- tableau id=p302-t563 pages=302 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FREMM | 21,75 | 4580,00 |  |  | 4601,75 | 23,33 |  | 23,33 |  |  | 4625,08 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | FREMM | 15,44 | 57,46 | 199,32 | 4329,53 | 4601,75 | 0 | 23,33 | 23,33 | 199,32 | 4352,86 | 4625,08 |
 <!-- /tableau -->
 
@@ -14120,19 +14220,18 @@ Données classifiées
 | CP | PAAMS | 37,41 |
 <!-- /tableau -->
 
-<!-- tableau id=p304-t210 pages=304 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p304-t210 pages=304 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PAAMS | 641,36 | 29,98 | 671,34 | 27,81 | 27,81 | 699,15 |
+<!-- /tableau -->
+
+<!-- tableau id=p304-t274 pages=304 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PAAMS | 641,36 | 29,98 |  |  | 671,34 | 27,81 |  | 27,81 |  |  | 699,15 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 671,34 | 6,40 | 21,41 | 27,81 | 37,41 | 174,96 | 699,15 |
-| PAAMS | 411,78 | 75,00 | 31,01 | 153,55 |  |  |  |  |  |  |  |
+| PAAMS | 411,78 | 75,00 | 31,01 | 153,55 | 671,34 | 6,40 | 21,41 | 27,81 | 37,41 | 174,96 | 699,15 |
 <!-- /tableau -->
 
 ###### Sous-action 56, lutte sur mer contre menaces aérienne, maritime et sous-marine
@@ -14234,17 +14333,15 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p306-t078 pages=306 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Frégates anti-aériennes HORIZON | 1849,79 | 8,42 | 1858,21 | 98,24 | 98,24 | 1956,45 |
+<!-- /tableau -->
+
+<!-- tableau id=p306-t149 pages=306 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Frégates anti-aériennes HORIZON | 1849,79 | 8,42 |  |  | 1858,21 | 98,24 |  | 98,24 |  |  | 1956,45 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-| Frégates anti- |  |  |  |  | 1858,21 | 4,33 | 93,91 | 98,24 | 90,71 | 267,1 | 1956,45 |
-|  | 1397,45 | 201,19 | 86,38 | 173,19 |  |  |  |  |  |  |  |
-| aériennes HORIZON |  |  |  |  |  |  |  |  |  |  |  |
+| Frégates anti-aériennes HORIZON | 1397,45 | 201,19 | 86,38 | 173,19 | 1858,21 | 4,33 | 93,91 | 98,24 | 90,71 | 267,1 | 1956,45 |
 <!-- /tableau -->
 
 ###### Sous-action 57 - Lutte sur mer contre menaces aérienne, maritime et sous marine – FSAF
@@ -14317,19 +14414,18 @@ Programme en coopération franco-italienne dont le gestion est confiée à l'OCC
 | CP | FSAF | 35,79 |
 <!-- /tableau -->
 
-<!-- tableau id=p307-t477 pages=307 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p307-t477 pages=307 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FSAF | 477,11 | -2,97 | 474,14 | 14,93 | 14,93 | 489,07 |
+<!-- /tableau -->
+
+<!-- tableau id=p307-t541 pages=307 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FSAF | 477,11 | -2,97 |  |  | 474,14 | 14,93 |  | 14,93 |  |  | 489,07 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 474,14 | 5,70 | 9,23 | 14,93 | 35,79 | 12,08 | 489,07 |
-| FSAF | 404,34 | 36,86 | 30,09 | 2,85 |  |  |  |  |  |  |  |
+| FSAF | 404,34 | 36,86 | 30,09 | 2,85 | 474,14 | 5,70 | 9,23 | 14,93 | 35,79 | 12,08 | 489,07 |
 <!-- /tableau -->
 
 Sous-action 58 - lutte sur mer contre menaces aérienne, maritime et sous-marine
@@ -14524,26 +14620,28 @@ Systèmes acoustiques et de guerre des mines : Thales, DCN.
 |  | TOTAL | 130,33 |
 <!-- /tableau -->
 
-<!-- tableau id=p311-t470 pages=311 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p311-t470 pages=311 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| RMV MISTRAL | 3,51 | 6,22 | 9,73 | 9,90 | 9,90 | 19,63 |
+| ATL 2 | 2497,61 | 10 | 2507,61 | 12,32 | 12,32 | 2519,93 |
+| PANTHER STD 2 | 185,5 | 0 | 185,5 | 53,29 | 53,29 | 238,79 |
+| Intg MU 90 sur Lynx | 10,46 | 0,20 | 10,66 | 2,31 | 2,31 | 12,97 |
+| DIVERS | 1282,34 | 62,31 | 1344,65 | 206,23 | 206,23 | 1550,88 |
+| TOTAL | 3979,42 | 78,73 | 4058,15 | 284,05 | 284,05 | 4342,20 |
+<!-- /tableau -->
+
+<!-- tableau id=p311-t613 pages=311 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RMV MISTRAL | 3,51 | 6,22 |  |  | 9,73 | 9,90 |  | 9,90 |  |  | 19,63 |
-| ATL 2 | 2497,61 | 10 |  |  | 2507,61 | 12,32 |  | 12,32 |  |  | 2519,93 |
-| PANTHER STD 2 | 185,5 | 0 |  |  | 185,5 | 53,29 |  | 53,29 |  |  | 238,79 |
-| Intg MU 90 sur Lynx | 10,46 | 0,20 |  |  | 10,66 | 2,31 |  | 2,31 |  |  | 12,97 |
-| DIVERS | 1282,34 | 62,31 |  |  | 1344,65 | 206,23 |  | 206,23 |  |  | 1550,88 |
-| TOTAL | 3979,42 | 78,73 |  |  | 4058,15 | 284,05 |  | 284,05 |  |  | 4342,20 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | RMV MISTRAL | 3,47 | 2,20 | 2,29 | 1,77 | 9,73 | 3,33 | 6,57 | 9,90 | 5,62 | 8,34 | 19,63 |
 | ATL 2 | 2418,27 | 19,40 | 15,13 | 54,81 | 2507,61 | 2,50 | 9,82 | 12,32 | 17,63 | 64,63 | 2519,93 |
 | PANTHER STD 2 | 170,25 | 5,63 | 2,91 | 6,71 | 185,5 | 1,50 | 51,79 | 53,29 | 4,41 | 58,5 | 238,79 |
 | Intg MU 90 sur Lynx | 5,16 | 5,14 | 0,33 | 0,03 | 10,66 | 2,31 | 0 | 2,31 | 2,64 | 0,03 | 12,97 |
 | DIVERS | 1015,66 | 96,34 | 78,18 | 154,47 | 1344,65 | 21,85 | 184,38 | 206,23 | 96,07 | 338,85 | 1550,88 |
-|  |  |  |  |  | 4058,15 | 31,49 | 252,56 | 284,05 | 130,33 | 470,35 | 4342,20 |
-| TOTAL | 3612,81 | 128,71 | 98,84 | 217,79 |  |  |  |  |  |  |  |
+| TOTAL | 3612,81 | 128,71 | 98,84 | 217,79 | 4058,15 | 31,49 | 252,56 | 284,05 | 130,33 | 470,35 | 4342,20 |
 <!-- /tableau -->
 
 <!-- p. 312 -->
@@ -14617,14 +14715,14 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p313-t078 pages=313 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 143,29 | 0,11 | 143,4 | 8,82 | 8,82 | 152,22 |
+<!-- /tableau -->
+
+<!-- tableau id=p313-t142 pages=313 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 143,29 | 0,11 |  |  | 143,4 | 8,82 |  | 8,82 |  |  | 152,22 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | TOTAL | 122,41 | 20,94 | 0,05 | 0 | 143,4 | 8,2 | 0,62 | 8,82 | 8,25 | 0,62 | 152,22 |
 <!-- /tableau -->
 
@@ -14703,14 +14801,17 @@ Maîtrise d'œuvre industrielle DCN
 | CP | BPC | 36,21 |
 <!-- /tableau -->
 
-<!-- tableau id=p314-t578 pages=314 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p314-t578 pages=314 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| BPC | 638,19 | 5,50 | 643,69 | 6,16 | 6,16 | 649,85 |
+<!-- /tableau -->
+
+<!-- tableau id=p314-t643 pages=314 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| BPC | 638,19 | 5,50 |  |  | 643,69 | 6,16 |  | 6,16 |  |  | 649,85 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | BPC | 543,78 | 67,98 | 31,93 | 0 | 643,69 | 4,28 | 1,88 | 6,16 | 36,21 | 1,88 | 649,85 |
 <!-- /tableau -->
 
@@ -14853,16 +14954,19 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p318-t078 pages=318 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| AGE | 910,08 | -17,20 | 892,88 | 17,2 | 17,2 | 910,08 |
+| SIC 21 | 26,87 | 7,63 | 34,5 | 57,42 | 57,42 | 91,92 |
+| OMAR HF | 96,15 | -0,32 | 95,83 | 0,32 | 0,32 | 96,15 |
+| MINREM | 43,52 | 0 | 43,52 | 2,13 | 2,13 | 45,65 |
+| AUTRES | 681,52 | 101,8 | 783,32 | 128,11 | 128,11 | 911,43 |
+| TOTAL | 1758,14 | 91,91 | 1850,05 | 205,18 | 205,18 | 2055,23 |
+<!-- /tableau -->
+
+<!-- tableau id=p318-t214 pages=318 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AGE | 910,08 | -17,20 |  |  | 892,88 | 17,2 |  | 17,2 |  |  | 910,08 |
-| SIC 21 | 26,87 | 7,63 |  |  | 34,5 | 57,42 |  | 57,42 |  |  | 91,92 |
-| OMAR HF | 96,15 | -0,32 |  |  | 95,83 | 0,32 |  | 0,32 |  |  | 96,15 |
-| MINREM | 43,52 | 0 |  |  | 43,52 | 2,13 |  | 2,13 |  |  | 45,65 |
-| AUTRES | 681,52 | 101,8 |  |  | 783,32 | 128,11 |  | 128,11 |  |  | 911,43 |
-| TOTAL | 1758,14 | 91,91 |  |  | 1850,05 | 205,18 |  | 205,18 |  |  | 2055,23 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | AGE | 805,3 | 33,8 | 25,74 | 28,04 | 892,88 | 2,5 | 14,7 | 17,2 | 28,24 | 42,74 | 910,08 |
 | SIC 21 | 3,75 | 14,64 | 7,25 | 8,86 | 34,5 | 9,72 | 47,7 | 57,42 | 16,97 | 56,56 | 91,92 |
 | OMAR HF | 68 | 19,6 | 5,86 | 2,37 | 95,83 | 0 | 0,32 | 0,32 | 5,86 | 2,69 | 96,15 |
@@ -14905,14 +15009,17 @@ Sans objet s'agissant d'actions diverses destinées à assurer la cohérence d'e
 | CP | TOTAL | 20,57 |
 <!-- /tableau -->
 
-<!-- tableau id=p319-t208 pages=319 -->
-- **Titre** : Les montant  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montant  d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p319-t208 pages=319 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 329,11 | 29,91 | 359,02 | 35,81 | 35,81 | 394,83 |
+<!-- /tableau -->
+
+<!-- tableau id=p319-t281 pages=319 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 329,11 | 29,91 |  |  | 359,02 | 35,81 |  | 35,81 |  |  | 394,83 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | TOTAL | 293,78 | 27,16 | 17,9 | 20,18 | 359,02 | 2,67 | 33,14 | 35,81 | 20,57 | 53,32 | 394,83 |
 <!-- /tableau -->
 
@@ -15112,21 +15219,20 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p323-t078 pages=323 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| RAFALE ASMPA | 33,29 | 4,70 | 37,99 | 47,43 | 47,43 | 85,42 |
+| C135 | 434,70 | 11,30 | 446,00 | 100,00 | 100,00 | 546,00 |
+| M2000N-K3 | 119,52 | 17,93 | 137,45 | 29,98 | 29,98 | 167,43 |
+| Prépa Miss | 6,00 | 0,00 | 6,00 | 5,05 | 5,05 | 11,05 |
+| VSRE | 34,09 | 3,12 | 37,21 | 0,83 | 0,83 | 38,04 |
+| Autres* | 2102,16 | 7,90 | 2110,06 | 35,46 | 35,46 | 2145,52 |
+| TOTAL | 2729,76 | 44,95 | 2774,71 | 218,75 | 218,75 | 2993,46 |
+<!-- /tableau -->
+
+<!-- tableau id=p323-t223 pages=323 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RAFALE ASMPA | 33,29 | 4,70 |  |  | 37,99 | 47,43 |  | 47,43 |  |  | 85,42 |
-| C135 | 434,70 | 11,30 |  |  | 446,00 | 100,00 |  | 100,00 |  |  | 546,00 |
-| M2000N-K3 | 119,52 | 17,93 |  |  | 137,45 | 29,98 |  | 29,98 |  |  | 167,43 |
-|  |  |  |  |  | 6,00 | 5,05 |  | 5,05 |  |  | 11,05 |
-| Prépa Miss | 6,00 | 0,00 |  |  |  |  |  |  |  |  |  |
-| VSRE | 34,09 | 3,12 |  |  | 37,21 | 0,83 |  | 0,83 |  |  | 38,04 |
-| Autres* | 2102,16 | 7,90 |  |  | 2110,06 | 35,46 |  | 35,46 |  |  | 2145,52 |
-| TOTAL | 2729,76 | 44,95 |  |  | 2774,71 | 218,75 |  | 218,75 |  |  | 2993,46 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | RAFALE ASMPA | 12,06 | 14,19 | 11,00 | 0,74 | 37,99 | 6,09 | 41,34 | 47,43 | 17,09 | 42,08 | 85,42 |
 | C135 | 415,56 | 11,69 | 8,10 | 10,65 | 446,00 | 9,59 | 90,41 | 100,00 | 17,69 | 101,06 | 546,00 |
 | M2000N-K3 | 20,34 | 31,67 | 20,03 | 65,41 | 137,45 | 2,73 | 27,25 | 29,98 | 22,76 | 92,66 | 167,43 |
@@ -15232,16 +15338,15 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p325-t078 pages=325 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TLRA | 0,00 | 164,60 | 164,60 | 11,50 | 11,50 | 176,10 |
+<!-- /tableau -->
+
+<!-- tableau id=p325-t142 pages=325 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TLRA | 0,00 | 164,60 |  |  | 164,60 | 11,50 |  | 11,50 |  |  | 176,10 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 164,60 | 2,44 | 9,06 | 11,50 | 4,61 | 169,69 | 176,10 |
-| TLRA | 0,00 | 1,80 | 2,17 | 160,63 |  |  |  |  |  |  |  |
+| TLRA | 0,00 | 1,80 | 2,17 | 160,63 | 164,60 | 2,44 | 9,06 | 11,50 | 4,61 | 169,69 | 176,10 |
 <!-- /tableau -->
 
 ###### Sous-action 67 - Projection de forces A400M
@@ -15322,19 +15427,18 @@ Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagn
 |  | TOTAL | 326,05 |
 <!-- /tableau -->
 
-<!-- tableau id=p326-t563 pages=326 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p326-t563 pages=326 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| A400M | 6676,63 | 0 | 6676,63 | 0,00 | 0,00 | 6676,63 |
+<!-- /tableau -->
+
+<!-- tableau id=p326-t628 pages=326 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A400M | 6676,63 | 0 |  |  | 6676,63 | 0,00 |  | 0,00 |  |  | 6676,63 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 6676,63 | 0,00 | 0,00 | 0,00 | 326,05 | 5808,68 | 6676,63 |
-| A400M | 271,60 | 270,30 | 326,05 | 5808,68 |  |  |  |  |  |  |  |
+| A400M | 271,60 | 270,30 | 326,05 | 5808,68 | 6676,63 | 0,00 | 0,00 | 0,00 | 326,05 | 5808,68 | 6676,63 |
 <!-- /tableau -->
 
 <!-- p. 327 -->
@@ -15412,20 +15516,20 @@ Réno C130 : Garantir le maintien de la navigabilité des C130 par mise à nivea
 |  | TOTAL | 2,74 |
 <!-- /tableau -->
 
-<!-- tableau id=p328-t338 pages=328 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p328-t338 pages=328 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| CASA 235 | 317,25 | 0,00 | 317,25 | 3,7 | 3,7 | 320,95 |
+| Airbus | 165,08 | 0,00 | 165,08 | 11,01 | 11,01 | 176,09 |
+| Réno C130 | 0,00 | 0,00 | 0,00 | 20,30 | 20,30 | 20,30 |
+| TOTAL | 482,33 | 0,00 | 482,33 | 35,01 | 35,01 | 517,34 |
+<!-- /tableau -->
+
+<!-- tableau id=p328-t442 pages=328 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CASA 235 | 317,25 | 0,00 |  |  | 317,25 | 3,7 |  | 3,7 |  |  | 320,95 |
-| Airbus | 165,08 | 0,00 |  |  | 165,08 | 11,01 |  | 11,01 |  |  | 176,09 |
-| Réno C130 | 0,00 | 0,00 |  |  | 0,00 | 20,30 |  | 20,30 |  |  | 20,30 |
-| TOTAL | 482,33 | 0,00 |  |  | 482,33 | 35,01 |  | 35,01 |  |  | 517,34 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
 | CASA 235 | 315,09 | 0,00 | 0,00 | 2,16 | 317,25 | 0,00 | 3,7 | 3,7 | 0,00 | 5,86 | 320,95 |
 | Airbus | 162,00 | 1,04 | 2,52 | 0,56 | 165,08 | 0,20 | 10,81 | 11,01 | 2,72 | 11,37 | 176,09 |
 | Réno C130 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,02 | 20,28 | 20,30 | 0,02 | 20,28 | 20,30 |
@@ -15536,14 +15640,17 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p331-t078 pages=331 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Rafale ACT et M88 | 13575,98 | 723,82 | 14299,79 | 652,08 | 652,08 | 14951,87 |
+| Rafale Post F3 | 50,79 | 20,33 | 71,12 | 9,17 | 9,17 | 80,29 |
+| Rafale suivi en service et moyens d'essais | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| TOTAL | 13626,77 | 744,15 | 14370,92 | 661,25 | 661,25 | 15032,16 |
+<!-- /tableau -->
+
+<!-- tableau id=p331-t198 pages=331 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Rafale ACT et M88 | 13575,98 | 723,82 |  |  | 14299,79 | 652,08 |  | 652,08 |  |  | 14951,87 |
-| Rafale Post F3 | 50,79 | 20,33 |  |  | 71,12 | 9,17 |  | 9,17 |  |  | 80,29 |
-| Rafale suivi en service et moyens d'essais | 0,00 | 0,00 |  |  | 0,00 | 0,00 |  | 0,00 |  |  | 0,00 |
-| TOTAL | 13626,77 | 744,15 |  |  | 14370,92 | 661,25 |  | 661,25 |  |  | 15032,16 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | Rafale ACT et M88 | 8577,51 | 1241,39 | 906,75 | 3574,14 | 14299,79 | 172,92 | 479,16 | 652,08 | 1079,67 | 4053,30 | 14951,87 |
 | Rafale Post F3 | 13,87 | 20,00 | 15,86 | 21,39 | 71,12 | 2,94 | 6,23 | 9,17 | 18,80 | 27,62 | 80,29 |
 | Rafale suivi en service et moyens d'essais | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -15646,11 +15753,14 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p333-t078 pages=333 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MIRAGE 2000D | 3049,08 | -8,50 | 3040,58 | 0,00 | 0,00 | 3040,58 |
+<!-- /tableau -->
+
+<!-- tableau id=p333-t142 pages=333 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIRAGE 2000D | 3049,08 | -8,50 |  |  | 3040,58 | 0,00 |  | 0,00 |  |  | 3040,58 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | MIRAGE 200D | 2927,87 | 15,88 | 11,80 | 85,03 | 3040,58 | 0,00 | 0,00 | 0,00 | 11,80 | 85,03 | 3040,58 |
 <!-- /tableau -->
 
@@ -15739,14 +15849,17 @@ L'AASM est proposé à l'exportation.
 |  | TOTAL | 21,50 |
 <!-- /tableau -->
 
-<!-- tableau id=p334-t547 pages=334 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p334-t547 pages=334 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| AASM | 140,08 | 0,90 | 140,98 | 15,67 | 15,67 | 156,65 |
+<!-- /tableau -->
+
+<!-- tableau id=p334-t628 pages=334 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AASM | 140,08 | 0,90 |  |  | 140,98 | 15,67 |  | 15,67 |  |  | 156,65 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | AASM | 65,38 | 12,78 | 16,60 | 46,22 | 140,98 | 4,90 | 10,77 | 15,67 | 21,50 | 56,99 | 156,65 |
 <!-- /tableau -->
 
@@ -15827,18 +15940,18 @@ Le programme fait l'objet d'une coopération industrielle avec le Royaume-Uni (M
 |  | TOTAL | 52,92 |
 <!-- /tableau -->
 
-<!-- tableau id=p336-t278 pages=336 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p336-t278 pages=336 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SCALP EG | 706,76 | 1,28 | 708,04 | 17,20 | 17,20 | 725,24 |
+<!-- /tableau -->
+
+<!-- tableau id=p336-t343 pages=336 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SCALP EG | 706,76 | 1,28 |  |  | 708,04 | 17,20 |  | 17,20 |  |  | 725,24 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  | Avant | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | 2005 | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 708,04 | 2,00 | 15,20 | 17,20 | 52,92 | 85,07 | 725,24 |
-| SCALP EG | 487,99 | 99,27 | 50,92 | 69,87 |  |  |  |  |  |  |  |
+| SCALP EG | 487,99 | 99,27 | 50,92 | 69,87 | 708,04 | 2,00 | 15,20 | 17,20 | 52,92 | 85,07 | 725,24 |
 <!-- /tableau -->
 
 ###### Sous-action 74 - Frappe dans la profondeur
@@ -15913,16 +16026,19 @@ PDL : Thalès est maître d'œuvre pour la nacelle nouvelle génération DAMOCLE
 |  | TOTAL | 18,63 |
 <!-- /tableau -->
 
-<!-- tableau id=p337-t562 pages=337 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p337-t562 pages=337 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PDL | 309,83 | 0,40 | 310,23 | 1,23 | 1,23 | 311,46 |
+| Bombes et munitions | 590,74 | -0,88 | 589,86 | 11,65 | 11,65 | 601,51 |
+| TOTAL | 900,57 | -0,48 | 900,09 | 12,88 | 12,88 | 912,97 |
+<!-- /tableau -->
+
+<!-- tableau id=p337-t653 pages=337 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PDL | 309,83 | 0,40 |  |  | 310,23 | 1,23 |  | 1,23 |  |  | 311,46 |
-| Bombes et munitions | 590,74 | -0,88 |  |  | 589,86 | 11,65 |  | 11,65 |  |  | 601,51 |
-| TOTAL | 900,57 | -0,48 |  |  | 900,09 | 12,88 |  | 12,88 |  |  | 912,97 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | PDL | 294,87 | 7,29 | 7,07 | 1,00 | 310,23 | 0,10 | 1,13 | 1,23 | 7,17 | 2,13 | 311,46 |
 | Bombes et munitions | 502,37 | 13,56 | 1,95 | 71,98 | 589,86 | 9,51 | 2,14 | 11,65 | 11,46 | 74,12 | 601,51 |
 | TOTAL | 797,24 | 20,85 | 9,02 | 72,98 | 900,09 | 9,61 | 3,27 | 12,88 | 18,63 | 76,25 | 912,97 |
@@ -15996,18 +16112,18 @@ Parmi les 6 EC 725 commandés avant 2003, 2 sont issus d'un programme (programme
 <!-- p. 339 -->
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
-<!-- tableau id=p339-t108 pages=339 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p339-t108 pages=339 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| EC 725 MK2 | 186,25 | 3,70 | 189,95 | 0,24 | 0,24 | 190,19 |
+<!-- /tableau -->
+
+<!-- tableau id=p339-t172 pages=339 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| EC 725 MK2 | 186,25 | 3,70 |  |  | 189,95 | 0,24 |  | 0,24 |  |  | 190,19 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  | Avant | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | 2005 | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 189,95 | 0,24 | 0,00 | 0,24 | 26,50 | 2,76 | 190,19 |
-| EC 725 MK2 | 108,62 | 52,31 | 26,26 | 2,76 |  |  |  |  |  |  |  |
+| EC 725 MK2 | 108,62 | 52,31 | 26,26 | 2,76 | 189,95 | 0,24 | 0,00 | 0,24 | 26,50 | 2,76 | 190,19 |
 <!-- /tableau -->
 
 ###### Sous-action 76 - Mirage 2000-5
@@ -16098,14 +16214,17 @@ Dassault-Aviation est architecte industriel du système d'armes et assure la coo
 |  | TOTAL | 5,17 |
 <!-- /tableau -->
 
-<!-- tableau id=p340-t616 pages=340 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p340-t616 pages=340 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MIRAGE 2000-5 | 690,61 | 0,77 | 691,38 | 0,00 | 0,00 | 691,38 |
+<!-- /tableau -->
+
+<!-- tableau id=p340-t680 pages=340 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MIRAGE 2000-5 | 690,61 | 0,77 |  |  | 691,38 | 0,00 |  | 0,00 |  |  | 691,38 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | MIRAGE 2000-5 | 664,14 | 15,93 | 5,17 | 6,14 | 691,38 | 0,00 | 0,00 | 0,00 | 5,17 | 6,14 | 691,38 |
 <!-- /tableau -->
 
@@ -16222,15 +16341,18 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p343-t078 pages=343 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SCCOA 1 | 638,99 | -1,00 | 637,99 | 0,51 | 0,51 | 638,50 |
+| SCCOA 2 | 301,79 | 3,70 | 305,49 | 2,44 | 2,44 | 307,93 |
+| SCCOA 3 | 599,76 | 71,07 | 670,83 | 147,65 | 147,65 | 818,48 |
+| Genie civil | 20,80 | 17,00 | 37,80 | 6,09 | 6,09 | 43,89 |
+| TOTAL | 1561,34 | 90,77 | 1652,11 | 156,69 | 156,69 | 1808,80 |
+<!-- /tableau -->
+
+<!-- tableau id=p343-t202 pages=343 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| SCCOA 1 | 638,99 | -1,00 |  |  | 637,99 | 0,51 |  | 0,51 |  |  | 638,50 |
-| SCCOA 2 | 301,79 | 3,70 |  |  | 305,49 | 2,44 |  | 2,44 |  |  | 307,93 |
-| SCCOA 3 | 599,76 | 71,07 |  |  | 670,83 | 147,65 |  | 147,65 |  |  | 818,48 |
-| Genie civil | 20,80 | 17,00 |  |  | 37,80 | 6,09 |  | 6,09 |  |  | 43,89 |
-| TOTAL | 1561,34 | 90,77 |  |  | 1652,11 | 156,69 |  | 156,69 |  |  | 1808,80 |
-| Paiements sur engagements antérieurs à 2006 |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | SCCOA 1 | 578,72 | 14,50 | 8,00 | 36,77 | 637,99 | 3,34 | -2,83 | 0,51 | 11,34 | 33,94 | 638,50 |
 | SCCOA 2 | 237,06 | 28,70 | 28,00 | 11,73 | 265,76 | -12,42 | 14,86 | 2,44 | 15,58 | 26,59 | 307,93 |
 | SCCOA 3 | 186,82 | 157,25 | 125,70 | 201,06 | 344,07 | 17,32 | 130,33 | 147,65 | 143,03 | 331,39 | 818,48 |
@@ -16313,14 +16435,17 @@ Export vers Taïwan, le Qatar, les EAU et la Grèce.
 |  | TOTAL | 83,92 |
 <!-- /tableau -->
 
-<!-- tableau id=p344-t496 pages=344 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p344-t496 pages=344 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| MICA | 995,05 | 163,47 | 1158,52 | 105,00 | 105,00 | 1263,52 |
+<!-- /tableau -->
+
+<!-- tableau id=p344-t577 pages=344 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| MICA | 995,05 | 163,47 |  |  | 1158,52 | 105,00 |  | 105,00 |  |  | 1263,52 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | MICA | 775,94 | 54,43 | 81,42 | 246,63 | 1158,52 | 2,50 | 102,50 | 105,00 | 83,92 | 349,13 | 1263,52 |
 <!-- /tableau -->
 
@@ -16405,14 +16530,17 @@ Coopération franco-italienne.
 |  | TOTAL | 44,89 |
 <!-- /tableau -->
 
-<!-- tableau id=p346-t346 pages=346 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p346-t346 pages=346 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| FSAF | 1120,48 | 3,54 | 1124,02 | 25,43 | 25,43 | 1149,45 |
+<!-- /tableau -->
+
+<!-- tableau id=p346-t410 pages=346 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| FSAF | 1120,48 | 3,54 |  |  | 1124,02 | 25,43 |  | 25,43 |  |  | 1149,45 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | FSAF | 450,78 | 22,32 | 39,74 | 611,18 | 1124,02 | 5,15 | 20,28 | 25,43 | 44,89 | 631,46 | 1149,45 |
 <!-- /tableau -->
 
@@ -16496,25 +16624,19 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p348-t078 pages=348 -->
-|  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| SDCA | 1174,79 | 3,00 | 1177,79 | 14,62 | 14,62 | 1192,41 |
+| Autres* | 545,63 | 6,73 | 552,36 | 3,89 | 3,89 | 556,25 |
+| TOTAL | 1720,42 | 9,73 | 1730,15 | 18,51 | 18,51 | 1748,66 |
+<!-- /tableau -->
+
+<!-- tableau id=p348-t213 pages=348 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | 1177,79 | 14,62 |  | 14,62 |  |  | 1192,41 |
-| SDCA | 1174,79 | 3,00 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 552,36 | 3,89 |  | 3,89 |  |  | 556,25 |
-| Autres* | 545,63 | 6,73 |  |  |  |  |  |  |  |  |  |
-| + |  |  |  |  | 1730,15 | 18,51 |  | 18,51 |  |  | 1748,66 |
-| TOTAL | 1720,42 | 9,73 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  |  | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant | Prévisions |  |  |  |  |  |  |  |  |  |
-|  | 2005 | 2005 |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | 1177,79 | 3,09 | 11,53 | 14,62 | 27,34 | 65,66 | 1192,41 |
-| SDCA | 1026,06 | 73,35 | 24,25 | 54,13 |  |  |  |  |  |  |  |
-| + |  |  |  |  | 552,36 | 1,46 | 2,43 | 3,89 | 26,06 | 33,19 | 556,25 |
-| Autres* | 479,71 | 17,29 | 24,60 | 30,76 |  |  |  |  |  |  |  |
-| + |  |  |  |  | 1730,15 | 4,55 | 13,96 | 18,51 | 53,40 | 98,85 | 1748,66 |
-| TOTAL | 1505,77 | 90,64 | 48,85 | 84,89 |  |  |  |  |  |  |  |
+| SDCA | 1026,06 | 73,35 | 24,25 | 54,13 | 1177,79 | 3,09 | 11,53 | 14,62 | 27,34 | 65,66 | 1192,41 |
+| Autres* | 479,71 | 17,29 | 24,60 | 30,76 | 552,36 | 1,46 | 2,43 | 3,89 | 26,06 | 33,19 | 556,25 |
+| TOTAL | 1505,77 | 90,64 | 48,85 | 84,89 | 1730,15 | 4,55 | 13,96 | 18,51 | 53,40 | 98,85 | 1748,66 |
 
 - **Note** : * Cf. paragraphe 1.3 Description technique
 <!-- /tableau -->
@@ -16613,14 +16735,17 @@ Sous-traitants : Alcatel ABS, Alcatel CIT, Alcatel ATA, Sagem (groupe SAFRAN), C
 | TOTAL CP | 30,91 |
 <!-- /tableau -->
 
-<!-- tableau id=p350-t207 pages=350 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p350-t207 pages=350 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 426,77 | 17,54 | 444,31 | 26,71 | 26,71 | 471,02 |
+<!-- /tableau -->
+
+<!-- tableau id=p350-t271 pages=350 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 426,77 | 17,54 |  |  | 444,31 | 26,71 |  | 26,71 |  |  | 471,02 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | TOTAL | 384,60 | 34,07 | 14,10 | 11,54 | 444,31 | 16,81 | 9,90 | 26,71 | 30,91 | 21,44 | 471,02 |
 <!-- /tableau -->
 
@@ -16692,16 +16817,17 @@ Sans objet (cf. remarque du § 1.2)
 | TOTAL CP | 27,96 |
 <!-- /tableau -->
 
-<!-- tableau id=p351-t534 pages=351 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant › 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p351-t534 pages=351 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL | 999,65 | 30,61 | 1030,26 | 41,51 | 41,51 | 1071,77 |
+<!-- /tableau -->
+
+<!-- tableau id=p351-t598 pages=351 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL | 999,65 | 30,61 |  |  | 1030,26 | 41,51 |  | 41,51 |  |  | 1071,77 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  | Avant | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | 2005 | 2005 |  |  |  |  |  |  |  |  |  |
 | TOTAL | 916,86 | 51,86 | 21,10 | 40,44 | 1030,26 | 6,86 | 34,65 | 41,51 | 27,96 | 75,09 | 1071,77 |
 <!-- /tableau -->
 
@@ -16781,22 +16907,24 @@ RECO NG : Maître d'œuvre industriel : THALES; Export envisageable, lié au pro
 *comprend le système de drone intérimaire MALE SIDM
 <!-- /tableau -->
 
-<!-- tableau id=p353-t322 pages=353 -->
-- **Titre** : Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
+Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront en début de gestion 2006.
 
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+<!-- tableau id=p353-t322 pages=353 -->
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| RECO NG | 154,64 | 91,00 | 245,64 | 4,87 | 4,87 | 250,51 |
+| UAV MALE | 0,94 | 0,00 | 0,94 | 24,99 | 24,99 | 25,93 |
+| AUTRES* | 103,71 | 0,00 | 103,71 | 12,34 | 12,34 | 116,05 |
+| TOTAL | 259,29 | 91,00 | 350,29 | 42,20 | 42,20 | 392,49 |
+<!-- /tableau -->
+
+<!-- tableau id=p353-t458 pages=353 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| RECO NG | 154,64 | 91,00 |  |  | 245,64 | 4,87 |  | 4,87 |  |  | 250,51 |
-| UAV MALE | 0,94 | 0,00 |  |  | 0,94 | 24,99 |  | 24,99 |  |  | 25,93 |
-| AUTRES* | 103,71 | 0,00 |  |  | 103,71 | 12,34 |  | 12,34 |  |  | 116,05 |
-| TOTAL | 259,29 | 91,00 |  |  | 350,29 | 42,20 |  | 42,20 |  |  | 392,49 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | RECO NG | 80,37 | 19,30 | 32,88 | 113,09 | 245,64 | 0,00 | 4,87 | 4,87 | 32,88 | 117,96 | 250,51 |
 | UAV MALE | 0,72 | 0,20 | 0,00 | 0,02 | 0,94 | 0,00 | 24,99 | 24,99 | 0,00 | 25,01 | 25,93 |
 | AUTRES* | 70,1 | 0,42 | 4,34 | 28,85 | 103,71 | 0,75 | 11,59 | 12,34 | 4,34 | 41,49 | 116,05 |
-|  |  |  |  |  | 350,29 | 0,75 | 41,45 | 42,20 | 37,22 | 184,16 | 392,49 |
-| TOTAL | 151,19 | 19,92 | 37,22 | 141,96 |  |  |  |  |  |  |  |
+| TOTAL | 151,19 | 19,92 | 37,22 | 141,96 | 350,29 | 0,75 | 41,45 | 42,20 | 37,22 | 184,16 | 392,49 |
 
 - **Note** : * comprend le système de drone intérimaire MALE SIDM
 <!-- /tableau -->
@@ -16880,74 +17008,38 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p356-t078 pages=356 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Matériels électroniques sol | 1875,46 | 4,88 | 1880,34 | 26,84 | 26,84 | 1907,18 |
+| Matériels électroniques bord | 554,46 | 34,17 | 588,63 | 30,97 | 30,97 | 619,60 |
+| Simulateurs Rafale | 11,05 | 0,00 | 11,05 | 0,00 | 0,00 | 11,05 |
+| Simulateurs (hors Rafale) | 249,79 | 0,15 | 249,94 | 9,51 | 9,51 | 259,45 |
+| Avions et matériels en service | 8069,57 | 52,96 | 8122,53 | 121,80 | 121,80 | 8244,33 |
+| Divers air | 271,50 | 0,42 | 271,92 | 6,09 | 6,09 | 278,01 |
+| Préparation et restitution des missions | 0,00 | 11,76 | 11,76 | 2,08 | 2,08 | 13,84 |
+| M2000D évolutions standard post R2 | 234,34 | 18,95 | 253,29 | 108,94 | 108,94 | 362,23 |
+| Moteurs en service | 236,60 | 26,90 | 263,50 | 26,39 | 26,39 | 289,89 |
+| Intégration MIDS au 2000-5 | 27,52 | 3,45 | 30,97 | 62,80 | 62,80 | 93,77 |
+| TBM 700 | 34,41 | 0,00 | 34,41 | 0,00 | 0,00 | 34,41 |
+| Alpha-jet rénovation | 0,00 | 0,00 | 0,00 | 30,45 | 30,45 | 30,45 |
+| TOTAL | 11564,70 | 153,64 | 11718,34 | 425,87 | 425,87 | 12144,21 |
+<!-- /tableau -->
+
+<!-- tableau id=p356-t377 pages=356 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Matériels |  |  |  |  | 1880,34 | 26,84 |  | 26,84 |  |  | 1907,18 |
-| + | 1875,46 | 4,88 |  |  |  |  |  |  |  |  |  |
-| électroniques sol |  |  |  |  |  |  |  |  |  |  |  |
-| Matériels |  |  |  |  | 588,63 | 30,97 |  | 30,97 |  |  | 619,60 |
-| + | 554,46 | 34,17 |  |  |  |  |  |  |  |  |  |
-| électroniques bord |  |  |  |  |  |  |  |  |  |  |  |
-| Simulateurs Rafale | 11,05 | 0,00 |  |  | 11,05 | 0,00 |  | 0,00 |  |  | 11,05 |
-| Simulateurs (hors |  |  |  |  | 249,94 | 9,51 |  | 9,51 |  |  | 259,45 |
-| + | 249,79 | 0,15 |  |  |  |  |  |  |  |  |  |
-| Rafale) |  |  |  |  |  |  |  |  |  |  |  |
-| Avions et matériels en |  |  |  |  | 8122,53 | 121,80 |  | 121,80 |  |  | 8244,33 |
-| + | 8069,57 | 52,96 |  |  |  |  |  |  |  |  |  |
-| service |  |  |  |  |  |  |  |  |  |  |  |
-| Divers air | 271,50 | 0,42 |  |  | 271,92 | 6,09 |  | 6,09 |  |  | 278,01 |
-| Préparation et restitution des |  |  |  |  | 11,76 | 2,08 |  | 2,08 |  |  | 13,84 |
-| + | 0,00 | 11,76 |  |  |  |  |  |  |  |  |  |
-| missions |  |  |  |  |  |  |  |  |  |  |  |
-| M2000D évolutions |  |  |  |  | 253,29 | 108,94 |  | 108,94 |  |  | 362,23 |
-| + | 234,34 | 18,95 |  |  |  |  |  |  |  |  |  |
-| standard post R2 |  |  |  |  |  |  |  |  |  |  |  |
-| Moteurs |  |  |  |  | 263,50 | 26,39 |  | 26,39 |  |  | 289,89 |
-| + | 236,60 | 26,90 |  |  |  |  |  |  |  |  |  |
-| en service |  |  |  |  |  |  |  |  |  |  |  |
-| Intégration MIDS |  |  |  |  | 30,97 | 62,80 |  | 62,80 |  |  | 93,77 |
-| + | 27,52 | 3,45 |  |  |  |  |  |  |  |  |  |
-| au 2000-5 |  |  |  |  |  |  |  |  |  |  |  |
-| TBM 700 | 34,41 | 0,00 |  |  | 34,41 | 0,00 |  | 0,00 |  |  | 34,41 |
-| Alpha-jet |  |  |  |  | 0,00 | 30,45 |  | 30,45 |  |  | 30,45 |
-| + | 0,00 | 0,00 |  |  |  |  |  |  |  |  |  |
-| rénovation |  |  |  |  |  |  |  |  |  |  |  |
-| TOTAL | 11564,70 | 153,64 |  |  | 11718,34 | 425,87 |  | 425,87 |  |  | 12144,21 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-|  |  | 2005 |  |  |  |  |  |  |  |  |  |
-| Matériels |  |  |  |  | 1880,34 | 1,70 | 25,14 | 26,84 | 30,23 | 74,26 | 1907,18 |
-| + | 1770,59 | 32,10 | 28,53 | 49,12 |  |  |  |  |  |  |  |
-| électroniques sol |  |  |  |  |  |  |  |  |  |  |  |
-| Matériels |  |  |  |  | 588,63 | 7,85 | 23,12 | 30,97 | 32,90 | 88,42 | 619,60 |
-| + | 472,41 | 25,87 | 25,05 | 65,30 |  |  |  |  |  |  |  |
-| électroniques bord |  |  |  |  |  |  |  |  |  |  |  |
+| Matériels électroniques sol | 1770,59 | 32,10 | 28,53 | 49,12 | 1880,34 | 1,70 | 25,14 | 26,84 | 30,23 | 74,26 | 1907,18 |
+| Matériels électroniques bord | 472,41 | 25,87 | 25,05 | 65,30 | 588,63 | 7,85 | 23,12 | 30,97 | 32,90 | 88,42 | 619,60 |
 | Simulateurs Rafale | 10,63 | 0,12 | 0,00 | 0,31 | 11,05 | 0,00 | 0,00 | 0,00 | 0,00 | 0,31 | 11,05 |
-| Simulateurs (hors |  |  |  |  | 249,94 | 2,25 | 7,26 | 9,51 | 11,06 | 19,09 | 259,45 |
-| + | 220,85 | 8,45 | 8,81 | 11,83 |  |  |  |  |  |  |  |
-| Rafale) |  |  |  |  |  |  |  |  |  |  |  |
-| Avions et matériels en |  |  |  |  | 8122,53 | 17,55 | 104,25 | 121,80 | 106,90 | 337,30 | 8244,33 |
-| + | 7729,92 | 70,21 | 89,35 | 233,05 |  |  |  |  |  |  |  |
-| service |  |  |  |  |  |  |  |  |  |  |  |
+| Simulateurs (hors Rafale) | 220,85 | 8,45 | 8,81 | 11,83 | 249,94 | 2,25 | 7,26 | 9,51 | 11,06 | 19,09 | 259,45 |
+| Avions et matériels en service | 7729,92 | 70,21 | 89,35 | 233,05 | 8122,53 | 17,55 | 104,25 | 121,80 | 106,90 | 337,30 | 8244,33 |
 | Divers air | 262,40 | 2,09 | 0,21 | 7,23 | 271,92 | 0,50 | 5,59 | 6,09 | 0,71 | 12,82 | 278,01 |
-| Préparation et restitution des |  |  |  |  | 11,76 | 0,90 | 1,18 | 2,08 | 8,92 | 4,92 | 13,84 |
-| + | 0,00 | 0,00 | 8,02 | 3,74 |  |  |  |  |  |  |  |
-| missions |  |  |  |  |  |  |  |  |  |  |  |
-| M2000D évolutions |  |  |  |  | 253,29 | 2,84 | 106,10 | 108,94 | 37,76 | 164,74 | 362,23 |
-| + | 88,34 | 71,39 | 34,92 | 58,64 |  |  |  |  |  |  |  |
-| standard post R2 |  |  |  |  |  |  |  |  |  |  |  |
-| Moteurs |  |  |  |  | 263,50 | 1,10 | 25,29 | 26,39 | 20,30 | 52,48 | 289,89 |
-| + | 192,85 | 24,26 | 19,20 | 27,19 |  |  |  |  |  |  |  |
-| en service |  |  |  |  |  |  |  |  |  |  |  |
-| Intégration MIDS |  |  |  |  | 30,97 | 1,87 | 60,93 | 62,80 | 10,18 | 74,41 | 93,77 |
-| + | 0,00 | 9,18 | 8,31 | 13,48 |  |  |  |  |  |  |  |
-| au 2000-5 |  |  |  |  |  |  |  |  |  |  |  |
+| Préparation et restitution des missions | 0,00 | 0,00 | 8,02 | 3,74 | 11,76 | 0,90 | 1,18 | 2,08 | 8,92 | 4,92 | 13,84 |
+| M2000D évolutions standard post R2 | 88,34 | 71,39 | 34,92 | 58,64 | 253,29 | 2,84 | 106,10 | 108,94 | 37,76 | 164,74 | 362,23 |
+| Moteurs en service | 192,85 | 24,26 | 19,20 | 27,19 | 263,50 | 1,10 | 25,29 | 26,39 | 20,30 | 52,48 | 289,89 |
+| Intégration MIDS au 2000-5 | 0,00 | 9,18 | 8,31 | 13,48 | 30,97 | 1,87 | 60,93 | 62,80 | 10,18 | 74,41 | 93,77 |
 | TBM 700 | 33,91 | 0,00 | 0,00 | 0,50 | 34,41 | 0,00 | 0,00 | 0,00 | 0,00 | 0,50 | 34,41 |
-| Alpha-jet |  |  |  |  | 0,00 | 3,78 | 26,67 | 30,45 | 3,78 | 26,67 | 30,45 |
-| + | 0,00 | 0,00 | 0,00 | 0,00 |  |  |  |  |  |  |  |
-| rénovation |  |  |  |  |  |  |  |  |  |  |  |
+| Alpha-jet rénovation | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 3,78 | 26,67 | 30,45 | 3,78 | 26,67 | 30,45 |
 | TOTAL | 10781,89 | 243,67 | 222,40 | 470,39 | 11718,35 | 40,34 | 385,53 | 269,05 | 262,74 | 855,92 | 12144,21 |
 <!-- /tableau -->
 
@@ -17167,14 +17259,17 @@ Sans objet : opérations à flux.
 <!-- entete-page: PLF 2006 Programme 146 : Équipement des forces -->
 
 <!-- tableau id=p361-t108 pages=361 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Etudes communes | 615,91 | 7,04 | 622,95 | 9,13 | 9,13 | 632,08 |
+| Investissements SPN | 36,90 | 12,00 | 48,90 | 15,75 | 15,75 | 64,65 |
+| Informatique générale | 105,00 | 16,20 | 121,20 | 11,26 | 11,26 | 132,46 |
+| TOTAL | 757,81 | 35,24 | 793,05 | 36,14 | 36,14 | 829,19 |
+<!-- /tableau -->
+
+<!-- tableau id=p361-t231 pages=361 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Etudes communes | 615,91 | 7,04 |  |  | 622,95 | 9,13 |  | 9,13 |  |  | 632,08 |
-| Investissements SPN | 36,90 | 12,00 |  |  | 48,90 | 15,75 |  | 15,75 |  |  | 64,65 |
-| Informatique générale | 105,00 | 16,20 |  |  | 121,20 | 11,26 |  | 11,26 |  |  | 132,46 |
-| TOTAL | 757,81 | 35,24 |  |  | 793,05 | 36,14 |  | 36,14 |  |  | 829,19 |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | Etudes communes | 604,99 | 2,66 | 8,06 | 7,24 | 622,95 | 0,91 | 8,22 | 9,13 | 8,97 | 15,46 | 632,08 |
 | Investissements SPN | 17,34 | 18,00 | 9,63 | 3,93 | 48,90 | 3,15 | 13,60 | 15,75 | 12,78 | 16,53 | 64,65 |
 | Informatique générale | 88,62 | 14,00 | 6,23 | 12,35 | 121,20 | 6,75 | 4,51 | 11,26 | 12,98 | 16,86 | 132,46 |
@@ -17238,17 +17333,18 @@ Sans objet
 <!-- /tableau -->
 
 <!-- tableau id=p362-t335 pages=362 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions › 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| aéronefs | 0,00 | 0,00 | 0,00 | 8,00 | 8,00 | 8,00 |
+| investissements | 280,48 | 128,52 | 409,00 | 176,40 | 176,40 | 585,40 |
+| TOTAL | 280,48 | 128,52 | 409,00 | 184,40 | 184,40 | 593,40 |
+<!-- /tableau -->
+
+<!-- tableau id=p362-t426 pages=362 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| aéronefs investissements | 0,00 | 0,00 |  |  | 0,00 | 8,00 |  | 8,00 |  |  | 8,00 |
-| + | 280,48 | 128,52 |  |  | 409,00 | 176,40 |  | 176,40 |  |  | 585,40 |
-| TOTAL | 280,48 | 128,52 |  |  | 409,00 | 184,40 |  | 184,40 |  |  | 593,40 |
-|  |  |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  |  |  |  |  |  |  |
-|  |  | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
-|  | Avant 2005 |  |  |  |  |  |  |  |  |  |  |
-| aéronefs investissements | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 | 0,00 | 8,00 | 8,00 | 0,00 | 8,00 |
-| + | 42,44 | 186,46 | 70,86 | 109,24 | 409,00 | 34,49 | 92,23 | 176,40 | 105,35 | 201,47 | 585,40 |
+| aéronefs | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 8,00 | 0,00 | 8,00 | 8,00 | 0,00 | 8,00 |
+| investissements | 42,44 | 186,46 | 70,86 | 109,24 | 409,00 | 34,49 | 92,23 | 176,40 | 105,35 | 201,47 | 585,40 |
 | TOTAL | 42,44 | 186,46 | 70,86 | 109,24 | 409,00 | 42,49 | 92,23 | 184,40 | 113,35 | 201,47 | 593,40 |
 <!-- /tableau -->
 
@@ -17299,11 +17395,14 @@ En cohérence avec les besoins opérationnels.
 <!-- /tableau -->
 
 <!-- tableau id=p363-t322 pages=363 -->
-|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 | Total engagements à fin 2006 | Total engagements à fin 2006 › Total |
+|  | Engagements antérieurs à 2006 › Avant 2005 | Engagements antérieurs à 2006 › Prévisions 2005 | Engagements antérieurs à 2006 › Total | Engagements envisagés en 2006 › 2006 | Engagements envisagés en 2006 › Total | Total engagements à fin 2006 › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| TOTAL |  |  |  | 883,84 | 883,84 |  |
+<!-- /tableau -->
+
+<!-- tableau id=p363-t397 pages=363 -->
+|  | Paiements sur engagements antérieurs à 2006 › Avant 2005 | Paiements sur engagements antérieurs à 2006 › Prévisions 2005 | Paiements sur engagements antérieurs à 2006 › 2006 | Paiements sur engagements antérieurs à 2006 › Après 2006 | Paiements sur engagements antérieurs à 2006 › Total | Paiements sur engagements envisagés en 2006 › 2006 | Paiements sur engagements envisagés en 2006 › Après 2006 | Paiements sur engagements envisagés en 2006 › Total | Paiements restants › 2006 | Paiements restants › Après 2006 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TOTAL |  |  |  |  |  | 883,84 |  | 883,84 |  |  |  |
-|  | Paiements sur engagements antérieurs à 2006 |  |  |  |  | Paiements sur engagements envisagés en 2006 |  |  | Paiements restants |  | Total |
-|  | Avant 2005 | Prévisions 2005 | 2006 | Après 2006 | Total | 2006 | Après 2006 | Total | 2006 | Après 2006 |  |
 | TOTAL |  |  |  |  |  |  |  | 883,84 | 925,65 |  |  |
 <!-- /tableau -->
 
