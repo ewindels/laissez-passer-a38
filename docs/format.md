@@ -347,6 +347,10 @@ guillemet).
 - Une cellule tient un seul montant. Deux montants lus comme un seul nombre se séparent.
 - Échappements : `\|` pour une barre, `\\` pour une barre oblique inverse, `\›` ou `\+` pour un libellé qui
   commencerait par ces signes, `<br>` pour un retour à la ligne dans la cellule.
+- **Tableau comparatif** (article avant | article après modification) : dans la colonne « après », le texte que la
+  page barre s'écrit `~~supprimé~~`, celui qu'elle met en gras de couleur s'écrit `**ajouté**`. Tout le texte
+  imprimé reste ; le texte modifié se lit en sautant ce qui est barré. Une marque ne passe pas un `<br>` : elle se
+  ferme avant et se rouvre après. Le gras d'un intitulé ne se marque pas, ni aucun gras ou barré ailleurs.
 - Toutes les rangées ont le nombre de cellules de l'en-tête.
 
 ### 5.7 Les figures et graphiques (`figure`)
@@ -467,7 +471,7 @@ les sources.
 
 | Perdu | Conséquence |
 | --- | --- |
-| Positions sur la page, retrait, gras | La structure ne se devine plus de la géométrie : les niveaux `›`, les lignes `+` et leurs termes la disent. |
+| Positions sur la page, retrait, gras (sauf les ajouts d'un tableau comparatif, section 5.6) | La structure ne se devine plus de la géométrie : les niveaux `›`, les lignes `+` et leurs termes la disent. |
 | Identifiants des paragraphes | Un renvoi se fait à la page et au titre. |
 | Défauts d'extraction attachés aux cellules | Le fichier se corrige : une cellule = un montant. |
 | Plus de six niveaux de titre | Les niveaux en trop se fondent dans le sixième. |
