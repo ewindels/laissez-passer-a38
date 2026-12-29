@@ -17,7 +17,30 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 45
+    tableau: p045-t114
+    cellule: ["BPI", "2025 › Prévision 01/01/25-31/12/25 (A+B+C)"]
+    imprime: "290 570 381"
+    correct: "461 087 151"
+    motif: "l'addition (A+B+C) oublie C : 290 570 381 + 170 516 770 = 461 087 151, que suppose le total général à 1 € près"
+  - page: 45
+    tableau: p045-t114
+    cellule: ["Remboursements de prets", "2025 › Prévision 01/01/25-31/12/25 (A+B+C)"]
+    imprime: "112 270 699"
+    correct: "188 540 699"
+    motif: "l'addition (A+B+C) oublie C : 112 270 699 + 76 270 000 = 188 540 699 ; le détail de BPI fait alors 461 087 153, comme A+B+C à l'arrondi"
+  - page: 45
+    tableau: p045-t114
+    cellule: ["Total général", "2025 › Execution 01/01/25-30/06/25 (A)"]
+    imprime: "151 203 303"
+    correct: "263 373 248"
+    motif: "total incohérent : les opérateurs font 263 373 248, et (A+B) - B = 263 373 247"
+  - page: 45
+    tableau: p045-t114
+    cellule: ["Total général", "2026 › Prévision 01/01/26-31/12/26"]
+    imprime: "708 907 253"
+    motif: "total incohérent : les opérateurs font 606 106 598"
 ---
 
 <!-- p. 1 -->

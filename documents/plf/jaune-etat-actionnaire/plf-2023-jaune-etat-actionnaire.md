@@ -17,7 +17,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 98
+    tableau: p098-t168
+    cellule: ["Total comptes publiés", "Dettes financières nettes"]
+    imprime: "162 178"
+    motif: "total incohérent : les entreprises font 165 827 ; le total des comptes combinés (109 236) suppose 162 178"
 ---
 
 <!-- p. 1 -->

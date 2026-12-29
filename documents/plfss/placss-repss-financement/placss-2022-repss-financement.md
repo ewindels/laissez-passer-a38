@@ -18,7 +18,18 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 79
+    tableau: p079-t290
+    cellule: ["CNAF", "2015"]
+    imprime: "259"
+    correct: "284"
+    motif: "total incohérent : -243 - 45 - 15 + 259 = -44 pour un total de -19 ; les REPSS des PLFSS 2018, 2019 et 2020 donnent 284, qui fait le total"
+  - page: 79
+    tableau: p079-t290
+    cellule: ["Total régime général", "2020"]
+    imprime: "-380"
+    motif: "total incohérent : somme des quatre branches 121 et non -380 ; « Total tous régimes » (-373) suppose -380. Une ligne au moins est fausse, ou manque"
 ---
 
 <!-- p. 1 -->

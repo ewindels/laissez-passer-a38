@@ -17,7 +17,25 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 52
+    tableau: p052-t190
+    cellule: ["Total", "Mise à disposition"]
+    imprime: "9 108 761 882"
+    correct: "5 451 166 605"
+    motif: "total incohérent : les ministères font 5 451 166 605, comme les totaux des p. 50 et 54"
+  - page: 54
+    tableau: p054-t143
+    cellule: ["Total", "Propriétaire État"]
+    imprime: "30 965 046 266"
+    correct: "19 687 540 721"
+    motif: "total incohérent : les régions font 19 687 540 721, comme les totaux des p. 50 et 52"
+  - page: 54
+    tableau: p054-t143
+    cellule: ["Total", "Total (arrondi à l'unité la plus proche)"]
+    imprime: "36 416 212 871"
+    correct: "25 138 707 326"
+    motif: "total incohérent : 19 687 540 721 + 5 451 166 605 = 25 138 707 326, comme le total de la p. 50"
 ---
 
 <!-- p. 1 -->

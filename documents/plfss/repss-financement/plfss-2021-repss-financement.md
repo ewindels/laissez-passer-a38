@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 72
+    tableau: p072-t169
+    cellule: ["CNAF", "2015"]
+    imprime: "259"
+    correct: "284"
+    motif: "total incohérent : -243 - 45 - 15 + 259 = -44 pour un total de -19 ; les REPSS des PLFSS 2018, 2019 et 2020 donnent 284, qui fait le total"
 ---
 
 <!-- p. 1 -->

@@ -31,6 +31,16 @@ errata:
     imprime: "l’entreprise contrôlé représente"
     correct: "l’entreprise contrôlée représente"
     motif: coquille
+  - page: 4
+    imprime: "par exemple à 1,5 Md€"
+    motif: "le tableau 3, cité, donne 1,6 pour 2015"
+  - page: 9
+    imprime: "entre 1,2 Md€ et 1,6 Md€"
+    motif: "le tableau 3, cité, va de 0,6 à 1,7 Md€ selon l'année"
+  - page: 10
+    imprime: "services aux entreprises (10 %)"
+    correct: "services aux entreprises (12 %)"
+    motif: "le tableau 6, cité, donne 12,3 %, soit 1,0 Md€ sur 8,0 ; 10,2 % est la part des activités immobilières"
 ---
 
 <!-- p. 1 -->

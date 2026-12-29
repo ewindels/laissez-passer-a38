@@ -17,7 +17,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 135
+    tableau: p135-t514
+    cellule: ["Total", "2013"]
+    imprime: "222 420"
+    motif: "total incohérent : les sept lignes font 222 410 ; même écart dans les autres éditions du jaune"
 ---
 
 <!-- p. 1 -->

@@ -37,6 +37,27 @@ errata:
     imprime: "334,4"
     correct: "337,1"
     motif: "total incohérent : 323,1 + 7,5 + 6,5 = 337,1, imprimé dans la note sur l'exécution 2019"
+  - page: 14
+    tableau: p014-t138
+    cellule: ["Programme 204", "Mesures de périmètre et de transfert"]
+    imprime: "+ 67,7"
+    correct: "+ 54,2"
+    motif: "total incohérent : ses titres font 0,2 + 54 = 54,2, les LFI passent de 216 à 270, et le total de la mission (-631) suppose 54"
+  - page: 14
+    tableau: p014-t138
+    cellule: ["Pilotage de la santé publique", "Mesures de périmètre et de transfert"]
+    imprime: "+62"
+    motif: "incohérent avec la rangée : de 68 à 72,5, l'écart est de 4,5 ; ailleurs la colonne est la différence des deux LFI"
+  - page: 14
+    tableau: p014-t138
+    cellule: ["Veille et sécurité sanitaire", "Mesures de périmètre et de transfert"]
+    imprime: "+43,4"
+    motif: "incohérent avec la rangée : de 3,6 à 57, l'écart est de 53,4 ; ailleurs la colonne est la différence des deux LFI"
+  - page: 27
+    tableau: p027-t185
+    cellule: ["Total des crédits ouverts", "Programme 204 › CP"]
+    imprime: "508,8"
+    motif: "total incohérent : 270,6 + 69,8 + 154,3 + 10 de LFG = 504,7 ; le même calcul retombe en AE, et les crédits disponibles (488,8) supposent 508,8"
 ---
 
 <!-- p. 1 -->

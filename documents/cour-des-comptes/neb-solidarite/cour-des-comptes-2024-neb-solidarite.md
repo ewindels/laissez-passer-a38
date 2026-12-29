@@ -25,6 +25,21 @@ errata:
     imprime: "115 541 67"
     correct: "115 541 672"
     motif: "chiffre tombé à l'impression : le Total action 17 (325 439 516) donne 115 541 672"
+  - page: 24
+    tableau: p024-t333
+    cellule: ["Total", "Charges à payer automatiques au 31 décembre en € › 2024 (provisoire)"]
+    imprime: "4 754 462"
+    correct: "7 194 276"
+    motif: "total recopié du programme 124 : les quatre programmes font 7 194 276, et le total de 2023 est bien leur somme"
+  - page: 24
+    imprime: "de 16,3 M€ à 4,8 M€"
+    correct: "de 16,3 M€ à 7,2 M€"
+    motif: "reprend le total faux du tableau n° 6 : les quatre programmes font 7 194 276 €"
+  - page: 42
+    tableau: p042-t545
+    cellule: ["Total action 14", "Exécution 2024 › AE"]
+    imprime: "187 257 522"
+    motif: "total incohérent : les lignes font 187 261 887 ; le total omet exactement la subvention nationale FEAD (4 365)"
 ---
 
 <!-- p. 1 -->

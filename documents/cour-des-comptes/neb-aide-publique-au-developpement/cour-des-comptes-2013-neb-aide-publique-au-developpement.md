@@ -18,7 +18,22 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 37
+    tableau: p037-t231
+    cellule: ["Total des crédits disponibles", "AE en €"]
+    imprime: "1 897 385 035"
+    motif: "total incohérent : LFI - LFR + mouvements + fonds de concours = 1 897 503 412, soit 118 377 de plus, comme en CP ; un mouvement manque peut-être au détail"
+  - page: 37
+    tableau: p037-t231
+    cellule: ["Total des crédits disponibles", "CP en €"]
+    imprime: "1874972708"
+    motif: "total incohérent : LFI - LFR + mouvements + fonds de concours = 1 875 091 085, soit 118 377 de plus, comme en AE ; un mouvement manque peut-être au détail"
+  - page: 41
+    tableau: p041-t209
+    cellule: ["Total des dépenses d’intervention", "2013 › AE en €"]
+    imprime: "1 608 853 353"
+    motif: "total incohérent : les lignes font 1 608 853 253 ; la colonne CP retombe"
 ---
 
 <!-- p. 1 -->

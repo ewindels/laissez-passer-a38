@@ -14,7 +14,56 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 54
+    tableau: p054-t137
+    cellule: ["hors bénéficiaires de la CSS", "2019"]
+    imprime: "25 %"
+    motif: "parts incohérentes : hors CSS, les trois paniers font 28 + 25 + 59 = 112 % ; et 25 % dépasse la moyenne (16 %) alors que les bénéficiaires sont aussi à 16 %"
+  - page: 73
+    tableau: p073-t337
+    cellule: ["Économie cumulée", "Total"]
+    imprime: "- 308"
+    correct: "- 162"
+    motif: "le total additionne les cumuls de 2019, 2020 et 2021 ; le cumul de 2021 et le total des économies annuelles donnent - 162"
+  - page: 73
+    tableau: p073-t337
+    cellule: ["Dépense cumulée", "Total"]
+    imprime: "394"
+    correct: "274"
+    motif: "le total additionne les cumuls de 2019, 2020 et 2021 ; le cumul de 2021 et le total des dépenses annuelles donnent 274"
+  - page: 73
+    tableau: p073-t337
+    cellule: ["Dépense cumulée", "Total"]
+    imprime: "41"
+    correct: "162"
+    motif: "le total additionne les cumuls de 2019, 2020 et 2021 ; le cumul de 2021 et le total des dépenses annuelles donnent 162"
+  - page: 73
+    tableau: p073-t337
+    cellule: ["Total (dépenses cumulées)", "Total"]
+    imprime: "127"
+    correct: "274"
+    motif: "somme de trois totaux faux : - 162 + 274 + 162 = 274"
+  - page: 11
+    imprime: "alors que 150 M€ de dépenses"
+    correct: "alors que 114 M€ de dépenses"
+    motif: "le calcul additionne des cumuls ; les évolutions annuelles du tableau n° 13 font - 16 - 40 + 170 = 114"
+  - page: 11
+    imprime: "un surcoût de 127 M€ seulement"
+    correct: "un surcoût de 274 M€"
+    motif: "le calcul additionne des cumuls ; les évolutions annuelles du tableau n° 14 font 274, plus que prévu et non moins"
+  - page: 73
+    imprime: "150 M€ (+ 320 M€ pour les audioprothèses, - 90 M€ en dentaire et - 80 M€ en optique)"
+    correct: "114 M€ (+ 170 M€ pour les audioprothèses, - 16 M€ en dentaire et - 40 M€ en optique)"
+    motif: "le calcul additionne les cumuls de 2019, 2020 et 2021 ; les évolutions annuelles du tableau n° 13 donnent 170, - 16 et - 40"
+  - page: 73
+    imprime: "127 M€ seulement (+ 394 M€ pour les audioprothèses, + 41 M€ en dentaire et - 308 M€ en optique"
+    correct: "274 M€ (+ 274 M€ pour les audioprothèses, + 162 M€ en dentaire et - 162 M€ en optique"
+    motif: "reprend les totaux faux du tableau n° 14, qui additionnent des cumuls ; la dépense dépasse donc la prévision"
+  - page: 74
+    imprime: "(127 M€ contre 150 M€ annoncés)"
+    correct: "(274 M€ contre 114 M€ annoncés)"
+    motif: "les deux montants additionnent des cumuls ; les évolutions annuelles des tableaux n° 13 et 14 donnent 114 et 274"
 ---
 
 <!-- p. 1 -->
