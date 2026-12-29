@@ -858,27 +858,21 @@ CONSÉQUENTIELLE
 
 Selon le code de l’action sociale et des familles, en cas de non-paiement des factures d’élec-tricité ou de gaz par les clients domestiques, les  fournisseurs ne peuvent procéder à une interruption d’alimentation  de la fourniture d’électricité, de chaleur ou de gaz dans les résidences principales pendant la trêve hiver-nale (du 01/11 au 31/03 de l’année suivante). Ils peuvent en revanche réduire la puissance en électricité des logements, à l’exception de ceux des bénéficiaires du chèque énergie et du FSL.
 
-###### Fig. 13 • Nombre d’interventions (en milliers) des fournisseurs d’énergie pour impayés d’énergie
-
 ###### Pour en savoir plus :
-
-1246
-
-1250
-
-1201
 
 1,2 million
 
-<!-- tableau id=p016-t191 pages=16 -->
-|  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1000 |  |  |  |  |  |  |  | 1003 |  |
-| 850 |  |  |  |  |  |  | 971 |  | Total Gaz |
-| › 700 |  |  |  |  |  | 785 |  |  | (interruption de fourniture ou résiliation) |
-| › 550 | 604 | 549 | 572 | 672 | 552 |  |  |  | Électricité (interruption de fourniture ou résiliation) |
-| 400 |  |  |  |  |  |  |  |  | Électricité (réduction de puissance) |
-<!-- /tableau -->
+<!-- figure id=p016-f01 pages=16 -->
+- **Titre** : Fig. 13 • Nombre d’interventions (en milliers) des fournisseurs d’énergie pour impayés d’énergie
+
+|  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total | 604 | 549 | 572 | 672 | 552 | 785 | 971 | 1003 | 1246 | 1201 |
+
+- **Note** : Gaz (interruption de fourniture ou résiliation)
+- **Note** : Électricité (interruption de fourniture ou résiliation)
+- **Note** : Électricité (réduction de puissance)
+<!-- /figure -->
 
 d’interventions pour impayés de factures d’énergie en 2025 (médiateur national de l’énergie, 3 mars 2026)
 
@@ -891,8 +885,6 @@ En dehors de la trêve hivernale, les fournis-seurs peuvent suspendre la fournit
 Directive sur
 
 l’amélioration de l’organisation du marché de l’électricité de l’Union Européenne (Union Européenne, 7 mai 2024)
-
-2016 2017 2018 2019 2020 2023 2022 2025 2024 2021
 
 ###### Le médiateur national de l’énergie demande un renfort des mesures de protection des consommateurs
 
@@ -910,7 +902,7 @@ La mise en place d’un fournisseur d’électricité de dernier
 
 recours
 
-##### 1,2
+##### 1,2 million
 
 L’interdiction des coupures et l’instauration d’un droit à une
 
@@ -1170,61 +1162,41 @@ qualitatif de la pauvreté et l’exclusion sociale : hiver 2025-2026 (CNLE, fé
 
 Les unités de consommation sont généra-
 
-###### Fig. 17 • Repères sur les niveaux de vie et barèmes de l’Anah en 2024
-
 lement calculées selon l’échelle d’équivalence dite de l’OCDE modifiée qui attribue 1 UC au premier adulte du ménage, 0,5 UC aux autres personnes de 14 ans ou plus et 0,3 UC aux enfants de moins de 14 ans.
-
-Hors IdF IdF
-
-Modeste 2 388 €
 
 Baromètre de la
 
-2 228 €
-
-Niveau de vie médian (50 % de la population vit avec moins de 2 228 €)
-
 pauvreté et de la précarité auprès des Français : 19e édition (Secours Populaire Français, juin 2025)
-
-Très modeste 1 962 €
 
 Le taux de pauvreté monétaire correspond à la proportion de ménages dont le niveau de vie est inférieur pour une année donnée à un seuil de pauvreté (exprimé en €). Ce seuil est déterminé par rapport à la distribution des niveaux de vie de l’ensemble de la population. Le seuil retenu ici est le seuil de 60 % du niveau de vie médian, utilisé par les organismes européens.
 
-Modeste
-
-1 748 €
-
-3e décile de niveau de vie
-
-SMIC* net - 1 426 €
-
-1 475 €
-
-2e décile de niveau de vie
-
 Rapport sur les
 
-Très modeste
-
 inégalités en France (Observatoire des inégalités, 2025)
-
-Seuil de pauvreté
-
-1 164 €
-
-1er décile de niveau de vie
-
-de 60 % - 1 337 €
 
 Précaution de lecture : (*) les niveaux de vie de l’INSEE sont calculés à partir du revenu disponible, c’est-à-dire incluant les prestations sociales, alors que le barème de l’Anah est construit sur le RFR
 
 Le rapport interdécile D9/D1 mesure les inéga-lités de revenus. C’est le rapport entre le revenu minimum des 10 % les plus riches (le 9e décile de revenus), avec le revenu maximum des 10 % les plus pauvres (le premier décile de revenus).
 
-RSA* - 636 €
+<!-- figure id=p021-f01 pages=21 -->
+- **Titre** : Fig. 17 • Repères sur les niveaux de vie et barèmes de l’Anah en 2024
 
-[^1]: 1 817 €
+|  | Montant par mois, pour une personne seule |
+| --- | --- |
+| Niveau de vie médian (50 % de la population vit avec moins de 2 228 €) | 2 228 € |
+| 3e décile de niveau de vie | 1 748 € |
+| 2e décile de niveau de vie | 1 475 € |
+| SMIC* net | 1 426 € |
+| Seuil de pauvreté de 60 % | 1 337 € |
+| 1er décile de niveau de vie | 1 164 € |
+| RSA* | 636 € |
+| Barème Anah mensualisé, Hors IdF, Modeste | 1 817 € |
+| Barème Anah mensualisé, Hors IdF, Très modeste | 1 417 € |
+| Barème Anah mensualisé, IdF, Modeste | 2 388 € |
+| Barème Anah mensualisé, IdF, Très modeste | 1 962 € |
 
-[^1]: 1 417 €
+- **Note** : Barème Anah mensualisé : Calculé selon RFR de l’année N-1, mensualisé pour des besoins de comparaison
+<!-- /figure -->
 
 <!-- p. 22 -->
 <!-- entete-page: 9,8 de personnes résidant en logement ordinaire en France métropolitaine -->
@@ -1417,41 +1389,21 @@ En 2025, les prix des carburants sont en légère baisse (entre 4,5 % et 5,2�
 
 ###### L’hiver 2024-2025 relativement doux
 
-###### Fig. 22 • DJU de chauffe (base 17°C)
-
 #### DEGRÉS JOURS UNIFIÉS DJU DE CHAUFFE ET DE RAFRAÎCHISSEMENT
-
-3000
 
 L’hiver a été, pour la 6e année consécutive, plus chaud que la normale, avec plusieurs épisodes de douceur entre janvier et février 2025.
 
-2250
-
-Lille
-
 Le degré jour unifié (DJU) est l’unité de mesure de l’écart entre la température extérieure moyenne et une valeur de référence. Sont distin-gués :
-
-Nantes
-
-1500
 
 La rigueur de l’hiver influence directement le besoin de confort thermique dans le logement. Par ailleurs, les ménages craignant de ne pas pouvoir honorer les factures énergétiques ont souvent recours à l’auto-restriction, pour minimiser la future facture énergétique.
 
-Cannes
-
 ###### Pour en savoir plus :
 
-750
-
 Les DJU de chauffe (la valeur de réfé- rence est 17°C, et le résultat le besoin conventionnel de chauffer le logement du fait de la rigueur de l’hiver)
-
-0
 
 CLIMAT HD : explorer
 
 l’évolution constatée du climat (Météo France)
-
-2016 2017 2018 2019 2020 2021 2023 2022 2025 2024
 
 Les DJU de rafraîchissement (la
 
@@ -1469,43 +1421,41 @@ Les DJU sont cumulés sur une année civile. Ils permettent d’exprimer une for
 
 Chaleur et santé : bilan
 
-###### Fig. 23 • DJU de rafraîchissement (base 25°C)
-
 de l’été 2025 en France hexagonale (Santé Publique France, février 2026)
-
-180 Cannes
 
 Selon Santé publique France, 5 722 décès (+ 54 % par rapport à 2024) sont attribuables à la chaleur en France en 2025 pendant la période de surveillance (du 1er juin au 15 septembre). Cela représente 3 % de l’ensemble des décès observés ; les plus de 75 ans représentent trois quarts de ces décès.
 
 Canicule et santé : excès
 
-150
-
 de mortalité durant l’épisode de canicule du 27 juillet au 20 août 2026 (Santé Publique France, 16 septembre 2026)
 
 ###### 2025, 4e année la plus chaude en France depuis 1900
 
-120
-
 La température moyenne nationale s’élève à 14,0 °C, soit une anomalie de 1,0 °C par rapport à la normale 1991-2020. L’ensoleillement a été excédentaire de près de 10 % sur le pays, et le cumul de précipitations légèrement déficitaire.
-
-90
-
-Nantes
-
-60
 
 Sources :  CEGIBAT (simulateur de DJU et méthode de calculs des DJU)
 
 Le bilan provisoire de la surmortalité estivale de l’été 2026 s’élève au 15 septembre) à 7 824 décès.
 
-Lille
+<!-- figure id=p024-f01 pages=24 -->
+- **Titre** : Fig. 22 • DJU de chauffe (base 17°C)
 
-30
+|  | 2025 |
+| --- | --- |
+| Lille | 2 124 |
+| Nantes | 1 735 |
+| Cannes | 1 036 |
+<!-- /figure -->
 
-0
+<!-- figure id=p024-f02 pages=24 -->
+- **Titre** : Fig. 23 • DJU de rafraîchissement (base 25°C)
 
-2016 2017 2018 2019 2020 2021 2023 2022 2025 2024
+|  | 2025 |
+| --- | --- |
+| Cannes | 162 |
+| Nantes | 75 |
+| Lille | 42 |
+<!-- /figure -->
 
 <!-- p. 25 -->
 
@@ -1554,7 +1504,7 @@ thermique des logements sur la consommation réelle d’énergie résidentielle 
 
 <!-- p. 26 -->
 
-### 3,9
+### 3,9 millions
 
 ##### de résidences principales sont des passoires énergétiques
 
@@ -1698,73 +1648,51 @@ réseau des acteurs contre la pauvreté et la précarité énergétique dans le 
 
 Cette frise chronologique vise à faciliter l’interprétation de l’évolution du recours aux aides par les bénéficiaires, au regard de l’évolution des dispositifs. Pour plus de détails, l’ONPE invite à consulter les tableaux de bord de la précarité énergétique des années passées.
 
-<!-- tableau id=p029-t160 pages=29 -->
-- **Titre** : 2025 2026 2016 2017 2018 2019 2020 2021 2022 2023 2024
-
-|  |
-| --- |
-| CONTEXTE  	  INTERNATIONAL  |
-|   	    CADRE LÉGISLATIF NATIONAL   	  |
-<!-- /tableau -->
-
-
-
-
-
-
-
-				
-
-AIDES AUX FACTURES
-
-	
+<!-- figure id=p029-f01 pages=29 -->
+|  | 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 | LÉGENDE |
+| --- | --- | --- |
+| CONTEXTE INTERNATIONAL | 1er confinement COVID |  |
+| CONTEXTE INTERNATIONAL | Invasion russe en Ukraine |  |
+| CONTEXTE INTERNATIONAL | Guerre américano-israélienne en Iran |  |
+| CADRE LÉGISLATIF NATIONAL | Programmation Pluriannuelle de l’énergie (PPE)1 |  |
+| CADRE LÉGISLATIF NATIONAL | Loi ELAN, opposabilité du DPE |  |
+| CADRE LÉGISLATIF NATIONAL | PPE 2 |  |
+| CADRE LÉGISLATIF NATIONAL | Loi Énergie Climat, Priorité à la rénovation |  |
+| CADRE LÉGISLATIF NATIONAL | Règlementation Environnementale (RE 2020) |  |
+| CADRE LÉGISLATIF NATIONAL | Loi Climat et Résilience, Interdiction de la location des passoires énergétiques |  |
+| CADRE LÉGISLATIF NATIONAL | PPE 3 |  |
+| CADRE LÉGISLATIF NATIONAL | Plan d’électrification des usages |  |
+| AIDES AUX FACTURES D’ÉNERGIES | Fonds de solidarité logement | Existant |
+| AIDES AUX FACTURES D’ÉNERGIES | Tarifs sociaux des énergies | Terminé |
+| AIDES AUX FACTURES D’ÉNERGIES | Chèque énergie | Existant |
+| AIDES AUX FACTURES D’ÉNERGIES | Blocage des tarifs réglementés de vente (gaz, électricité) | Terminé |
+| AIDES AUX FACTURES D’ÉNERGIES | Chèques énergie exceptionnels | Bouclier tarifaire exeptionnel (terminé) |
+| AIDES AUX FACTURES D’ÉNERGIES | « Opération fioul » | Bouclier tarifaire exeptionnel (terminé) |
+| AIDES AUX FACTURES D’ÉNERGIES | « Opération bois » | Bouclier tarifaire exeptionnel (terminé) |
+| AIDES AUX FACTURES D’ÉNERGIES | Aide aux grands rouleurs | Existant |
+| AIDES AUX FACTURES D’ÉNERGIES | Remise des carburants à la pompe | Bouclier tarifaire exeptionnel (terminé) |
+| AIDES AUX FACTURES D’ÉNERGIES | Indemnité carburants | Bouclier tarifaire exeptionnel (terminé) |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Habiter Mieux | Terminé |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Habiter Mieux Sérénité | Terminé |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | MaPrimeRénov’ Sérénité | Terminé |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | MaPrimeRénov’ Parcours Accompagné | Existant |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Propriétaires occupants (M/TM) | Cible concernée |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Propriétaires bailleurs(M/TM) | Cible concernée |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Syndics de copropriétés | Cible concernée |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | MaPrimeRénov’ Copropriétés | Existant |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | CITE | Terminé |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Habiter Mieux Agilité | Terminé |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Ma Prime Rénov’ | Terminé |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | MaPrimeRénov’ par geste | Existant |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Propriétaires occupants (M/TM) | Cible concernée |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Propriétaires bailleurs(M/TM) | Cible concernée |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Loc’Avantage | Existant |
+| AIDES À LA PERFORMANCE ÉNERGÉTIQUE | Certificats d’économie d’énergie (opérations standardisées et programmes d’accompagnement) | Existant |
+<!-- /figure -->
 
 ###### Pour en savoir plus :
 
-DʼÉNERGIES
-
-Tableaux de bord 2015
-
-
-
-à 2024 (ONPE)
-
- 
-
- ­
-
-­			  ­
-
-<!-- tableau id=p029-t425 pages=29 -->
-- **Titre** : ­	
-
-|  |  |
-| --- | --- |
-|  |  |
-| › |  |
-|  |  |
-<!-- /tableau -->
-
-LÉGENDE
-
-­	
-
-AIDES À LA PERFORMANCE
-
-
-
-­	
-
-ÉNERGÉTIQUE
-
- ­
- ­	
-
-
-
-		
-
-
+Tableaux de bord 2015 à 2024 (ONPE)
 
 <!-- p. 30 -->
 <!-- entete-page: Fig. 29 • Ménages bénéficiaires du FSL énergie -->
@@ -2055,19 +1983,11 @@ La carte du bas illustre le taux d’utilisation du chèque énergie. Il dépass
 
 #### ZOOM SUR LES PRATIQUES DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE DE QUATRE CCAS
 
-##### CCAS du Val dʼOust
-
-##### CCAS de Flers
-
 FACTURES
 
 Le CCAS/CIAS est un établissement public administratif dont le conseil d’administration est constitué paritairement d’élus locaux et de personnalités qualifiées dans le secteur de l’action sociale (famille, handicap, personnes âgées, lutte contre l’exclusion…). Le CCAS/CIAS anime une action générale de préven-tion et de développement social dans le territoire.
 
 En particulier, il participe à l’instruction des demandes d’aides sociales légales (aide médicale, RSA, aide aux personnes âgées...) et les transmet aux autorités décisionnelles compétentes (conseil départemental, préfecture, organismes de sécurité sociale…). Il intervient également dans l’aide sociale facultative (secours d’urgence, colis alimentaires, chèques d’accompagnement personnalisé, prise en charge de factures d’énergie ou d’eau…).
-
-##### CCAS de Limoges
-
-##### CCAS dʼAgde
 
 ###### Les politiques de soutien à l’énergie : zoom dans quatre CCAS/CIAS en 2025
 
@@ -2082,6 +2002,18 @@ Cette photographie présente les résultats 2025 des CCAS à propos des ménages
 À Flers et Limoges, une tendance à la baisse du nombre de ménages accom-pagnés, y compris sur les sujets de l’énergie, est notable. Elle s’accompagne, à Flers, d’une augmentation du montant moyen distribué (144 € contre 123 € en 2024).
 
 L’enquête est réalisée auprès de structures volontaires, sélectionnées pour leur hétérogénéité en termes
+
+<!-- tableau id=p034-t100 pages=34 -->
+|  | CCAS du Val d’Oust | CCAS de Flers | CCAS de Limoges | CCAS d’Agde |
+| --- | --- | --- | --- | --- |
+| hab. | 2 782 | 15 000 | 128 000 | 34 000 |
+| agent(s) | 1 | 12 | 450 | 172 |
+| accompagnements | 27 | 1 102 | 759 | 28 |
+| demandes d’aide à l’énergie | 12 | 82 | 152 | 4 |
+| bénéficiaires | 12 | 63 | 101 | 4 |
+| en moyenne | 282 € | 144 € | 225 € | 234 € |
+| du budget des aides est dédié à l’énergie | 75 % | 6 % | 11 % | 11 % |
+<!-- /tableau -->
 
 <!-- p. 35 -->
 

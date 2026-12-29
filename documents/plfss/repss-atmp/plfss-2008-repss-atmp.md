@@ -1767,7 +1767,9 @@ Résultats : pour les entreprises « faiblement accidentogènes », les résulta
 | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte |
 | --- | --- | --- | --- | --- |
 |  | Taux 2004 (N-1) | Taux net de 2005 (N) | cotisations Variation du taux 2004/2005 | Objectif |
-| › Survenue d’un sinistre supplémentaire non grave en N, par rapport à N-1 Survenue d’un sinistre supplémentaire grave dans l’année (décès), par rapport à N-1 Doublement de la fréquence des sinistres en N, par rapport à N-1 ; aucun décès | 1,30 % 1,30 % 1,30 % | 1,35 % 2,30 % 1,39 % | 0,05 pt soit 3 % 1 pt soit 77 % 0,09 pt soit 7 % | existence d’une incitation |
+| Survenue d’un sinistre supplémentaire non grave en N, par rapport à N-1 | 1,30 % | 1,35 % | 0,05 pt soit 3 % | existence d’une incitation |
+| Survenue d’un sinistre supplémentaire grave dans l’année (décès), par rapport à N-1 | 1,30 % | 2,30 % | 1 pt soit 77 % | existence d’une incitation |
+| Doublement de la fréquence des sinistres en N, par rapport à N-1 ; aucun décès | 1,30 % | 1,39 % | 0,09 pt soit 7 % | existence d’une incitation |
 
 - **Source** : calculs DSS sur données CNAMTS.
 <!-- /tableau -->
@@ -1825,7 +1827,9 @@ Résultats : pour les entreprises « fortement accidentogènes », les résultat
 | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte | Entreprises de 50 salariés, à tarification mixte |
 | --- | --- | --- | --- | --- |
 |  | 2004 (N-1) | Taux net de 2005 (N) | cotisations Variation du taux 2004/2005 | Objectif |
-| › Survenue d’un sinistre supplémentaire non grave en N, par rapport à N-1 Survenue d’un sinistre supplémentaire grave dans l’année (décès), par rapport à N-1 Doublement de la fréquence des sinistres en N, par rapport à N-1 ; aucun décès | 4,62 % 4,62 % 4,62 % | 4,87 % 5,78 % 4,92 % | 0,25 pt soit 5 % 1,16 pt soit 25 % 0,3 pt soit 7 % | existence d’une incitation |
+| Survenue d’un sinistre supplémentaire non grave en N, par rapport à N-1 | 4,62 % | 4,87 % | 0,25 pt soit 5 % | existence d’une incitation |
+| Survenue d’un sinistre supplémentaire grave dans l’année (décès), par rapport à N-1 | 4,62 % | 5,78 % | 1,16 pt soit 25 % | existence d’une incitation |
+| Doublement de la fréquence des sinistres en N, par rapport à N-1 ; aucun décès | 4,62 % | 4,92 % | 0,3 pt soit 7 % | existence d’une incitation |
 
 - **Source** : calculs DSS sur données CNAMTS.
 <!-- /tableau -->

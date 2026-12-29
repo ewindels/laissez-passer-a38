@@ -5140,24 +5140,63 @@ Le document transmis au Parlement, conformément à l’article L. 111-10-1 du c
 
 <!-- tableau id=p178-t168 pages=178 -->
 - **Titre** : Tableau 1 : Coût des exonérations - Synthèse par dispositifs
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS › n° de fiche EXONERATIONS A VOCATION GENERALE | En millions d'euros DISPOSITIFS › MESURES COMPENSEES | 2007 Coût * | 2008 Evolution Coût * 2008/2007 | 2008 Evolution Coût * 2008/2007 | 2009 Evolution Coût * 2009/2008 | 2009 Evolution Coût * 2009/2008 | 2010 Evolution Coût * 2010/2009 | 2010 Evolution Coût * 2010/2009 | 2011 Evolution Coût * 2011/2010 | 2011 Evolution Coût * 2011/2010 |
+| n° de fiche | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 (réduction "Fillon" ) (1) | Réduction générale des cotisations patronales de sécurité sociale | 21 433 | 22 820 | 6% | 23 378 | 2% | 23 678 | 1% | 23 980 | 1% |
+|  | MESURES COMPENSEES |  |  |  |  |  |  |  |  |  |
+|  | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |  |  |  |  |
+| 1 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon" ) (1) | 21 433 | 22 820 | 6% | 23 378 | 2% | 23 678 | 1% | 23 980 | 1% |
 | 2/3 | Exonérations des heures supplémentaires et complémentaires | 263 | 2 925 | \++ | 3 143 | 7% | 3 239 | 3% | 3 344 | 3% |
-| 3 février 2008 pour le pouvoir d'achat) | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du 8 |  | 146 |  |  |  |  |  |  |  |
+| 3 | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du 8 février 2008 pour le pouvoir d'achat) |  | 146 |  |  |  |  |  |  |  |
 | 37 | Exonération des cotisations d'allocations familiales ("exo AF") | 26 | 26 | -3% | 25 | -4% | 25 | 0% | 25 | 0% |
-| 46 Aide incitative à la RTT ("Aubry I") |  | 2,6 | 0,026 | -- | 0 |  |  |  |  |  |
-| 46 du temps de travail (exonération "Robien") | Réduction des cotisations en faveur de l'aménagement et de la réduction | 1,0 | 0,001 | -- | 0 |  |  |  |  |  |
+| 46 | Aide incitative à la RTT ("Aubry I") | 2,6 | 0,026 | -- | 0 |  |  |  |  |  |
+| 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | 1,0 | 0,001 | -- | 0 |  |  |  |  |  |
 |  | TOTAL EXONERATIONS A VOCATION GENERALE | 21 726 | 25 917 | 19% | 26 546,06 | 2,4% | 26 941 | 1,5% | 27 349 | 1,5% |
-| EXONERATIONS CIBLEES 4 Contrat d'apprentissage 5 Contrat de professionnalisation 6 Parcours d’accès aux 12/46 Structures d'aide sociale travail temporaire d'insertion) 39 Régime micro social Salariés créateurs ou 41 1er août 2003) D Volontariat pour l’insertion D Volontariat associatif 64 Indemnités de rupture 2007) 59 Chèque transport (loi du participation et de 45 Contrats de retour à 51 Contrat de qualification 51 Contrat d'insertion - revenu 18 janvier 2005 Contrats initiative emploi | et contrats de formation agricole carrières de la fonction publique (PACTE) / Entreprises d'insertion (y c. entreprises de repreneurs d'entreprise (loi initiative économique du versées dans le cadre d'un accord de GPEC (LFSS 30 décembre 2006 pour le développement de la l'actionnariat salarié) l'emploi (métropole) minimum d'activité antérieurement à la loi du (CIE) | 862 915 6% 880 -4% 919 4% 958 4% 503 439 -13% 79 -82% 20 -75% 22 13% 2 4 76% 2,5 -30% 2 -25% 0 14 12 -11% 12 -6% 12 2% 12 3% 2 0 5 1 4 8 - 2 8 % 1 4 8 0 % 1 4 9 1 % 12 14 16% 11 -19% 11 0% 11 0% 0 0 , 7 0 1,0 4,2 ++ 3,8 -10% 3,8 0% 3,8 0% 4 0 2 , 0 --2 , 0 0 % 2 , 0 0 % 0 0 4,6 3,5 -24% 3,1 -12% 2,2 -29% 1,6 -27% - 0 , 8 0 , 5 0 -0,3 0 50 34 -32% 20 -40% 16 -29% 12 -29% |  |  |  |  |  |  |  |  |
-| Sous-total exonérations | ciblées sur des publics particuliers | 1 446 | 1 671 | 16% | 1 161 | -31% | 1 136 | -2% | 1 171 | 3% |
-| 17 Aide à domicile employé d'une personne non fragile 18 Abattement pour les 19 Contrats vendanges 20 Extension de l'exonération aux groupements d'employeurs Extension de l'exonération 20 (augmentation de la durée 21 Embauches de salariés agricoles 22 Transformation de CDD agricole 23 Embauche de jeunes 33 Avantages en nature repas 34 Jeunes entreprises innovantes 34 Jeunes entreprises universitaires 35 Exploitation de l'image 38 Exonération en faveur des directement aux armateurs, 38 Exonération de cotisations entreprises d'armement 44 Correspondants locaux de | par une association ou une entreprise auprès particuliers employeurs cotisant sur l'assiette réelle travailleurs occasionnels demandeurs d'emploi (ETARF) travailleurs occasionnels demandeurs d'emploi de la mesure de 100 à 119 jours) sous CDI par les groupements d'employeurs en CDI par les employeurs de main d'œuvre travailleurs occasionnels de moins de 26 ans dans les hôtels, cafés, restaurants collective du sportif marins salariés (auparavant remboursée à c. de 2006 à l'ENIM) patronales d'allocations familiales pour les maritime (LF 2007) presse | 169 225 15 11 15 1,2 6,3 1,6 156 107 26 41 7,7 0,049 | 185 253 13 7,2 54 1,2 9,0 2,0 159 112 25 41 9,1 0,053 | 9% 12% -10% -34% ++ 3% 43% 26% 1% 6% -2% 0% 17% 8% | 163 170 14 7,1 18 1,3 7,1 2,2 150 105 5 , 0 26 43 8,5 0,100 | -12% -33% 7% -1% -67% 8% -21% 8% -5% -7% 2% 4% -6% 89% | 173 186 7,1 0,4 2,4 2,2 160 105 5 , 8,7 0,100 | 7% 9% 14 0% 0% 24 31% -67% -67% 0% 7% 0% 0 0 % 26 0% 45 5% 2% 0% | 172 198 14 7,1 26 0 0 2,2 168 105 5 , 0 26 45 9,0 0,100 | -0,5% 7% 0% 0% 12% 0% 5% 0% 0 % 0% 0% 3% 0% |
-| Sous-total exonérations | ciblées sur des secteurs économiques | 782 | 872 | 11% | 720 | -17% | 759 | 5% | 778 | 3% |
-| 26 Création d'emplois en 26/29/42 Création d'emplois en 27 Organismes d'intérêt 28/29/42 Création d'emploi en Zones 30 Bassins d'emploi à 31 Contrats d'accès à l'emploi 32/43 Entreprises et travailleurs 45 Contrats de retour à 46 Zone franche de Corse | zones de revitalisation rurale (ZRR) zones de redynamisation urbaine (ZRU) général et associations en ZRR Franches Urbaines (ZFU) redynamiser (LFR 2006) dans les DOM indépendants implantés dans les DOM l'emploi (DOM) | 115 10 303 336 0,5 21 1 122 0,110 - 0 , 2 9 5 | 74 9,9 299 349 2,8 19 1 150 0,092 0 , 0 9 3 | -36% -3% -1% 4% ++ -7% 3% -16% | 70 11 158 239 4,1 18 993 0,100 0 , 1 0 0 | -6% 11% -47% -31% 47% -7% -14% 9% 8 % | 150 236 4,2 1 043 0,100 0 , 1 0 | 75 8% 11 0% -5% -1% 2% 17 -5% 5% 0% 0 0 % | 81 11 143 213 4,3 16,3 1 082 0,029 0 , 1 0 0 | 8% 0% -5% -10% 2% -6% 4% -71% 0 % |
-| Sous-total exonérations | ciblées selon le secteur géographique | 1 907 | 1 903 | -0,2% | 1 493 | -22% | 1 537 | 3% | 1 551 | 0,9% |
-| TOTAL EXONERATIONS | CIBLEES | 4 135 | 4 446 | 8% | 3 373 | -24% | 3 431 | 1,7% | 3 500 | 2,0% |
-| TOTAL MESURES | COMPENSEES [I] | 25 861 | 30 363 | 17% | 29 919 | -1,5% | 30 372 | 1,5% | 30 849 | 1,6% |
+|  | EXONERATIONS CIBLEES |  |  |  |  |  |  |  |  |  |
+| 4 | Contrat d'apprentissage | 862 | 915 | 6% | 880 | -4% | 919 | 4% | 958 | 4% |
+| 5 | Contrat de professionnalisation et contrats de formation agricole | 503 | 439 | -13% | 79 | -82% | 20 | -75% | 22 | 13% |
+| 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 2 | 4 | 76% | 2,5 | -30% | 2 | -25% | 0 |  |
+| 12/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 14 | 12 | -11% | 12 | -6% | 12 | 2% | 12 | 3% |
+| 39 | Régime micro social |  | 205 |  | 148 | -28% | 148 | 0% | 149 | 1% |
+| 41 | Salariés créateurs ou repreneurs d'entreprise (loi initiative économique du 1er août 2003) | 12 | 14 | 16% | 11 | -19% | 11 | 0% | 11 | 0% |
+| D | Volontariat pour l’insertion | 0 | 0,7 |  | 0 |  |  |  |  |  |
+| D | Volontariat associatif | 1,0 | 4,2 | \++ | 3,8 | -10% | 3,8 | 0% | 3,8 | 0% |
+| 64 | Indemnités de rupture versées dans le cadre d'un accord de GPEC (LFSS 2007) |  | 40 |  | 2,0 | -- | 2,0 | 0% | 2,0 | 0% |
+| 59 | Chèque transport (loi du 30 décembre 2006 pour le développement de la participation et de l'actionnariat salarié) | 0 | 0 |  |  |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (métropole) | 4,6 | 3,5 | -24% | 3,1 | -12% | 2,2 | -29% | 1,6 | -27% |
+| 51 | Contrat de qualification | -0,8 | 0,5 |  | 0 |  |  |  |  |  |
+| 51 | Contrat d'insertion - revenu minimum d'activité antérieurement à la loi du 18 janvier 2005 | -0,3 | 0 |  |  |  |  |  |  |  |
+|  | Contrats initiative emploi (CIE) | 50 | 34 | -32% | 20 | -40% | 16 | -29% | 12 | -29% |
+|  | Sous-total exonérations ciblées sur des publics particuliers | 1 446 | 1 671 | 16% | 1 161 | -31% | 1 136 | -2% | 1 171 | 3% |
+| 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 169 | 185 | 9% | 163 | -12% | 173 | 7% | 172 | -0,5% |
+| 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 225 | 253 | 12% | 170 | -33% | 186 | 9% | 198 | 7% |
+| 19 | Contrats vendanges | 15 | 13 | -10% | 14 | 7% | 14 | 0% | 14 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi aux groupements d'employeurs (ETARF) | 11 | 7,2 | -34% | 7,1 | -1% | 7,1 | 0% | 7,1 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 15 | 54 | \++ | 18 | -67% | 24 | 31% | 26 | 12% |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 1,2 | 1,2 | 3% | 1,3 | 8% | 0,4 | -67% | 0 |  |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 6,3 | 9,0 | 43% | 7,1 | -21% | 2,4 | -67% | 0 |  |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans | 1,6 | 2,0 | 26% | 2,2 | 8% | 2,2 | 0% | 2,2 | 0% |
+| 33 | Avantages en nature repas dans les hôtels, cafés, restaurants | 156 | 159 | 1% | 150 | -5% | 160 | 7% | 168 | 5% |
+| 34 | Jeunes entreprises innovantes | 107 | 112 | 6% | 105 | -7% | 105 | 0% | 105 | 0% |
+| 34 | Jeunes entreprises universitaires |  |  |  | 5,0 |  | 5,0 | 0% | 5,0 | 0% |
+| 35 | Exploitation de l'image collective du sportif | 26 | 25 | -2% | 26 | 2% | 26 | 0% | 26 | 0% |
+| 38 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM) | 41 | 41 | 0% | 43 | 4% | 45 | 5% | 45 | 0% |
+| 38 | Exonération de cotisations patronales d'allocations familiales pour les entreprises d'armement maritime (LF 2007) | 7,7 | 9,1 | 17% | 8,5 | -6% | 8,7 | 2% | 9,0 | 3% |
+| 44 | Correspondants locaux de presse | 0,049 | 0,053 | 8% | 0,100 | 89% | 0,100 | 0% | 0,100 | 0% |
+|  | Sous-total exonérations ciblées sur des secteurs économiques | 782 | 872 | 11% | 720 | -17% | 759 | 5% | 778 | 3% |
+| 26 | Création d'emplois en zones de revitalisation rurale (ZRR) | 115 | 74 | -36% | 70 | -6% | 75 | 8% | 81 | 8% |
+| 26/29/42 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 10 | 9,9 | -3% | 11 | 11% | 11 | 0% | 11 | 0% |
+| 27 | Organismes d'intérêt général et associations en ZRR | 303 | 299 | -1% | 158 | -47% | 150 | -5% | 143 | -5% |
+| 28/29/42 | Création d'emploi en Zones Franches Urbaines (ZFU) | 336 | 349 | 4% | 239 | -31% | 236 | -1% | 213 | -10% |
+| 30 | Bassins d'emploi à redynamiser (LFR 2006) | 0,5 | 2,8 | \++ | 4,1 | 47% | 4,2 | 2% | 4,3 | 2% |
+| 31 | Contrats d'accès à l'emploi dans les DOM | 21 | 19 | -7% | 18 | -7% | 17 | -5% | 16,3 | -6% |
+| 32/43 | Entreprises et travailleurs indépendants implantés dans les DOM | 1 122 | 1 150 | 3% | 993 | -14% | 1 043 | 5% | 1 082 | 4% |
+| 45 | Contrats de retour à l'emploi (DOM) | 0,110 | 0,092 | -16% | 0,100 | 9% | 0,100 | 0% | 0,029 | -71% |
+| 46 | Zone franche de Corse | -0,295 | 0,093 |  | 0,100 | 8% | 0,100 | 0% | 0,100 | 0% |
+|  | Sous-total exonérations ciblées selon le secteur géographique | 1 907 | 1 903 | -0,2% | 1 493 | -22% | 1 537 | 3% | 1 551 | 0,9% |
+|  | TOTAL EXONERATIONS CIBLEES | 4 135 | 4 446 | 8% | 3 373 | -24% | 3 431 | 1,7% | 3 500 | 2,0% |
+|  | TOTAL MESURES COMPENSEES [I] | 25 861 | 30 363 | 17% | 29 919 | -1,5% | 30 372 | 1,5% | 30 849 | 1,6% |
 
 - **Note** : * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
@@ -5205,23 +5244,61 @@ TOTAL EXONERATIONS COMPENSEES ET NON COMPENSEES [I]+[II] 28 912 33 291 15% 32 58
 
 <!-- tableau id=p180-t135 pages=180 -->
 - **Titre** : Tableau 2.1 : Coût des exonérations – Branche maladie
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS › n° de fiche EXONERATIONS A VOCATION GENERALE | En millions d'euros DISPOSITIFS › MESURES COMPENSEES | 2007 Coût * | 2008 Evolution Coût * 2008/2007 | 2008 Evolution Coût * 2008/2007 | 2009 Evolution Coût * 2009/2008 | 2009 Evolution Coût * 2009/2008 | 2010 Evolution Coût * 2010/2009 | 2010 Evolution Coût * 2010/2009 | 2011 Evolution Coût * 2011/2010 | 2011 Evolution Coût * 2011/2010 |
+| n° de fiche | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 (réduction "Fillon" ) (1) | Réduction générale des cotisations patronales de sécurité sociale | 9 044 | 9 640 | 7% | 9 893 | 3% | 10 020 | 1% | 10 147 | 1% |
+|  | MESURES COMPENSEES |  |  |  |  |  |  |  |  |  |
+|  | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |  |  |  |  |
+| 1 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon" ) (1) | 9 044 | 9 640 | 7% | 9 893 | 3% | 10 020 | 1% | 10 147 | 1% |
 | 2/3 | Exonérations des heures supplémentaires et complémentaires | 50 | 505 | \++ | 545 | 8% | 563 | 3% | 580 | 3% |
-| 3 8 février 2008 pour le pouvoir d'achat) | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du |  | 5 | 2 |  |  | 0 |  |  |  |
-| 46 Aide incitative à la RTT ("Aubry I") |  | 1,5 | 0,012 | -- | 0 |  |  |  |  |  |
-| › 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | 0,6 | 0,001 | -- | 0 |  |  |  |  |  |
+| 3 | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du 8 février 2008 pour le pouvoir d'achat) |  | 52 |  |  |  | 0 |  |  |  |
+| 46 | Aide incitative à la RTT ("Aubry I") | 1,5 | 0,012 | -- | 0 |  |  |  |  |  |
+| 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | 0,6 | 0,001 | -- | 0 |  |  |  |  |  |
 |  | TOTAL EXONERATIONS A VOCATION GENERALE | 9 095 | 10 198 | 12% | 10 439 | 2,4% | 10 583 | 1,4% | 10 728 | 1,4% |
-| EXONERATIONS CIBLEES 4 Contrat d'apprentissage 5 Contrat de professionnalisation 6 Parcours d’accès aux 12/46 Structures d'aide sociale travail temporaire d'insertion) 39 Régime micro social Salariés créateurs ou 41 du 1er août 2003) D Volontariat pour l’insertion D Volontariat associatif Indemnités de rupture 64 (LFSS 2007) 59 Chèque transport (loi du la participation et de 45 Contrats de retour à 51 Contrat de qualification 51 Contrat d'insertion - revenu du 18 janvier 2005 Contrats initiative emploi | et contrats de formation agricole carrières de la fonction publique (PACTE) / Entreprises d'insertion (y c. entreprises de repreneurs d'entreprise (loi initiative économique versées dans le cadre d'un accord de GPEC 30 décembre 2006 pour le développement de l'actionnariat salarié) l'emploi (métropole) minimum d'activité antérieurement à la loi (CIE) | 310 348 12% 338 -3% 353 4% 368 4% 215 201 -6% 36 -82% 9 -75% 10 13% 1 2 76% 1,1 -29% 1 -26% 0 5,8 5,7 -2% 5,3 -5% 5,5 2% 5,6 3% 1 4 8 8 4 - 4 3 % 9 5 1 3 % 9 5 1 % 1,1 2,0 72% 1,5 -23% 1,4 -6% 1,3 -8% 0 0 , 3 0 0,5 1,9 ++ 1,7 -10% 1,7 0% 1,7 0% 1 7 0 , 8 --0 , 8 0 % 0 , 8 0 % 0 0 2,1 1,5 -30% 1,3 -12% 0,9 -29% 0,7 -27% - 0 , 3 0 , 2 0 -0,1 0 21 14 -31% 9 -40% 6,9 -29% 4,9 -29% |  |  |  |  |  |  |  |  |
-| Sous-total exonérations | ciblées sur des publics particuliers | 555 | 741 | 741 33% | 479 | -35% | 475 | -0,6% | 489 | 3% |
-| 17 Aide à domicile employé d'une personne non fragile 18 Abattement pour les réelle 19 Contrats vendanges 20 Extension de l'exonération d'emploi aux groupements Extension de l'exonération 20 d'emploi (augmentation 21 Embauches de salariés agricoles 22 Transformation de CDD agricole 23 Embauche de jeunes 33 Avantages en nature repas 34 Jeunes entreprises 34 Jeunes entreprises universitaires 35 Exploitation de l'image 38 Exonération en faveur des directement aux armateurs, 44 Correspondants locaux de | par une association ou une entreprise auprès particuliers employeurs cotisant sur l'assiette travailleurs occasionnels demandeurs d'employeurs (ETARF) travailleurs occasionnels demandeurs de la durée de la mesure de 100 à 119 jours) sous CDI par les groupements d'employeurs en CDI par les employeurs de main d'œuvre travailleurs occasionnels de moins de 26 ans dans les hôtels, cafés, restaurants innovantes collective du sportif marins salariés (auparavant remboursée à c. de 2006 à l'ENIM) presse | 72 91 2,1 4,0 7,1 0,5 2,6 0,2 67 51 14 1 7 0,043 | 107 1 0,043 | 84 17% 17% 1,4 -35% 3,4 -15% 26 ++ 0,6 17% 4,1 61% 0,2 28% 72 8% 51 0% 15 8% 7 0% 0% | 74 71 1,4 3,3 8,7 0,6 3,3 0,2 68 49 2 , 3 15 4 3 0,081 | -12% -33% 7% -1% -67% 8% -21% 8% -6% -5% 1% + + 89% | 78 78 1,4 3,3 11 0,2 1,1 0,2 72 49 2 , 3 15 4 5 0,082 | 6% 9% 0% 0% 31% -67% -67% 0% 7% 0% 0 % 0% 5 % 0% | 78 83 1,4 3,3 13 0 0 0,2 76 49 2 , 3 15 4 5 0,082 | -0,5% 7% 0% 0% 12% 0% 5% 0% 0 % 0% 0 % 0% |
-| Sous-total exonérations | ciblées sur des secteurs économiques | 328 | 382 | 382 16% | 339 | -11% | 357 | 5% | 366 | 2% |
-| 26 Création d'emplois en 26/29/42 Création d'emplois en 27 Organismes d'intérêt 28/29/42 Création d'emploi en Zones 30 Bassins d'emploi à 31 Contrats d'accès à l'emploi 32/43 Entreprises et travailleurs 45 Contrats de retour à 46 Zone franche de Corse | zones de revitalisation rurale (ZRR) zones de redynamisation urbaine (ZRU) général et associations en ZRR Franches Urbaines (ZFU) redynamiser (LFR 2006) dans les DOM indépendants implantés dans les DOM l'emploi (DOM) | 48 5,5 130 141 0,2 8,6 460 0,060 - 0 , 0 9 8 | 137 163 544 0,039 0 , 0 | 34 -30% 6,1 10% 6% 15% 1,3 ++ 8,9 3% 18% -35% 3 9 | 32 7,1 73 113 1,9 8,4 473 0,042 0 , 0 4 2 | -4% 17% -47% -30% 47% -6% -13% 9% 8 % | 35 7,2 70 112 1,9 8,0 497 0,042 0 , 0 4 4 | 8% 1% -5% -1% 2% -5% 5% 0% 5 % | 38 7,2 66 101 1,9 7,6 515 0,014 0 , 0 4 4 | 8% 1% -4% -10% 2% -5% 4% -68% 0 % |
-| Sous-total exonérations | ciblées sur des secteurs géographiques | 794 | 894 | 894 13% | 709 | -21% | 731 | 3% | 738 | 1,0% |
-| TOTAL EXONERATIONS | CIBLEES | 1 677 | 2 | 018 20% | 1 527 | -24% | 1 563 | 2,4% | 1 592 | 1,9% |
-| TOTAL MESURES | COMPENSEES [I] | 10 773 | 12 215 | 13% | 11 966 | -2,0% | 12 146 | 1,5% | 12 320 | 1,4% |
+|  | EXONERATIONS CIBLEES |  |  |  |  |  |  |  |  |  |
+| 4 | Contrat d'apprentissage | 310 | 348 | 12% | 338 | -3% | 353 | 4% | 368 | 4% |
+| 5 | Contrat de professionnalisation et contrats de formation agricole | 215 | 201 | -6% | 36 | -82% | 9 | -75% | 10 | 13% |
+| 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 1 | 2 | 76% | 1,1 | -29% | 1 | -26% | 0 |  |
+| 12/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 5,8 | 5,7 | -2% | 5,3 | -5% | 5,5 | 2% | 5,6 | 3% |
+| 39 | Régime micro social |  | 148 |  | 84 | -43% | 95 | 13% | 95 | 1% |
+| 41 | Salariés créateurs ou repreneurs d'entreprise (loi initiative économique du 1er août 2003) | 1,1 | 2,0 | 72% | 1,5 | -23% | 1,4 | -6% | 1,3 | -8% |
+| D | Volontariat pour l’insertion | 0 | 0,3 |  | 0 |  |  |  |  |  |
+| D | Volontariat associatif | 0,5 | 1,9 | \++ | 1,7 | -10% | 1,7 | 0% | 1,7 | 0% |
+| 64 | Indemnités de rupture versées dans le cadre d'un accord de GPEC (LFSS 2007) |  | 17 |  | 0,8 | -- | 0,8 | 0% | 0,8 | 0% |
+| 59 | Chèque transport (loi du 30 décembre 2006 pour le développement de la participation et de l'actionnariat salarié) | 0 | 0 |  |  |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (métropole) | 2,1 | 1,5 | -30% | 1,3 | -12% | 0,9 | -29% | 0,7 | -27% |
+| 51 | Contrat de qualification | -0,3 | 0,2 |  | 0 |  |  |  |  |  |
+| 51 | Contrat d'insertion - revenu minimum d'activité antérieurement à la loi du 18 janvier 2005 | -0,1 | 0 |  |  |  |  |  |  |  |
+|  | Contrats initiative emploi (CIE) | 21 | 14 | -31% | 9 | -40% | 6,9 | -29% | 4,9 | -29% |
+|  | Sous-total exonérations ciblées sur des publics particuliers | 555 | 741 | 33% | 479 | -35% | 475 | -0,6% | 489 | 3% |
+| 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 72 | 84 | 17% | 74 | -12% | 78 | 6% | 78 | -0,5% |
+| 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 91 | 107 | 17% | 71 | -33% | 78 | 9% | 83 | 7% |
+| 19 | Contrats vendanges | 2,1 | 1,4 | -35% | 1,4 | 7% | 1,4 | 0% | 1,4 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi aux groupements d'employeurs (ETARF) | 4,0 | 3,4 | -15% | 3,3 | -1% | 3,3 | 0% | 3,3 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 7,1 | 26 | \++ | 8,7 | -67% | 11 | 31% | 13 | 12% |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0,5 | 0,6 | 17% | 0,6 | 8% | 0,2 | -67% | 0 |  |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 2,6 | 4,1 | 61% | 3,3 | -21% | 1,1 | -67% | 0 |  |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans | 0,2 | 0,2 | 28% | 0,2 | 8% | 0,2 | 0% | 0,2 | 0% |
+| 33 | Avantages en nature repas dans les hôtels, cafés, restaurants | 67 | 72 | 8% | 68 | -6% | 72 | 7% | 76 | 5% |
+| 34 | Jeunes entreprises innovantes | 51 | 51 | 0% | 49 | -5% | 49 | 0% | 49 | 0% |
+| 34 | Jeunes entreprises universitaires |  |  |  | 2,3 |  | 2,3 | 0% | 2,3 | 0% |
+| 35 | Exploitation de l'image collective du sportif | 14 | 15 | 8% | 15 | 1% | 15 | 0% | 15 | 0% |
+| 38 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM) | 17 | 17 | 0% | 43 | \++ | 45 | 5% | 45 | 0% |
+| 44 | Correspondants locaux de presse | 0,043 | 0,043 | 0% | 0,081 | 89% | 0,082 | 0% | 0,082 | 0% |
+|  | Sous-total exonérations ciblées sur des secteurs économiques | 328 | 382 | 16% | 339 | -11% | 357 | 5% | 366 | 2% |
+| 26 | Création d'emplois en zones de revitalisation rurale (ZRR) | 48 | 34 | -30% | 32 | -4% | 35 | 8% | 38 | 8% |
+| 26/29/42 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 5,5 | 6,1 | 10% | 7,1 | 17% | 7,2 | 1% | 7,2 | 1% |
+| 27 | Organismes d'intérêt général et associations en ZRR | 130 | 137 | 6% | 73 | -47% | 70 | -5% | 66 | -4% |
+| 28/29/42 | Création d'emploi en Zones Franches Urbaines (ZFU) | 141 | 163 | 15% | 113 | -30% | 112 | -1% | 101 | -10% |
+| 30 | Bassins d'emploi à redynamiser (LFR 2006) | 0,2 | 1,3 | \++ | 1,9 | 47% | 1,9 | 2% | 1,9 | 2% |
+| 31 | Contrats d'accès à l'emploi dans les DOM | 8,6 | 8,9 | 3% | 8,4 | -6% | 8,0 | -5% | 7,6 | -5% |
+| 32/43 | Entreprises et travailleurs indépendants implantés dans les DOM | 460 | 544 | 18% | 473 | -13% | 497 | 5% | 515 | 4% |
+| 45 | Contrats de retour à l'emploi (DOM) | 0,060 | 0,039 | -35% | 0,042 | 9% | 0,042 | 0% | 0,014 | -68% |
+| 46 | Zone franche de Corse | -0,098 | 0,039 |  | 0,042 | 8% | 0,044 | 5% | 0,044 | 0% |
+|  | Sous-total exonérations ciblées sur des secteurs géographiques | 794 | 894 | 13% | 709 | -21% | 731 | 3% | 738 | 1,0% |
+|  | TOTAL EXONERATIONS CIBLEES | 1 677 | 2 018 | 20% | 1 527 | -24% | 1 563 | 2,4% | 1 592 | 1,9% |
+|  | TOTAL MESURES COMPENSEES [I] | 10 773 | 12 215 | 13% | 11 966 | -2,0% | 12 146 | 1,5% | 12 320 | 1,4% |
 
 - **Note** : * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
@@ -5269,23 +5346,55 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p182-t135 pages=182 -->
 - **Titre** : Tableau 2.2 : Coût des exonérations – Branche AT-MP
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS › n° de fiche EXONERATIONS A VOCATION GENERALE | En millions d'euros DISPOSITIFS › MESURES COMPENSEES | 2007 Coût * | 2008 Evolution Coût * 2008/2007 | 2008 Evolution Coût * 2008/2007 | 2009 Evolution Coût * 2009/2008 | 2009 Evolution Coût * 2009/2008 | 2010 Evolution Coût * 2010/2009 | 2010 Evolution Coût * 2010/2009 | 2011 Evolution Coût * 2011/2010 | 2011 Evolution Coût * 2011/2010 |
+| n° de fiche | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 (réduction "Fillon" ) (1) | Réduction générale des cotisations patronales de sécurité sociale | 1 882 | 2 008 | 7% | 2 035 | 1% | 2 061 | 1% | 2 087 | 1% |
+|  | MESURES COMPENSEES |  |  |  |  |  |  |  |  |  |
+|  | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |  |  |  |  |
+| 1 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon" ) (1) | 1 882 | 2 008 | 7% | 2 035 | 1% | 2 061 | 1% | 2 087 | 1% |
 | 2/3 | Exonérations des heures supplémentaires et complémentaires | 6 | 61 | \++ | 65 | 6% | 68 | 4% | 70 | 3% |
-| 3 8 février 2008 pour le pouvoir d'achat) | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du |  | 8,8 |  |  |  |  |  |  |  |
-| 46 Aide incitative à la RTT ("Aubry I") |  | -0,2 | 0 |  |  |  |  |  |  |  |
-| › 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | -0,3 | 0 |  |  |  |  |  |  |  |
+| 3 | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du 8 février 2008 pour le pouvoir d'achat) |  | 8,8 |  |  |  |  |  |  |  |
+| 46 | Aide incitative à la RTT ("Aubry I") | -0,2 | 0 |  |  |  |  |  |  |  |
+| 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | -0,3 | 0 |  |  |  |  |  |  |  |
 |  | TOTAL EXONERATIONS A VOCATION GENERALE | 1 888 | 2 078 | 10% | 2 101 | 1,1% | 2 129 | 1,3% | 2 157 | 1,3% |
-| EXONERATIONS CIBLEES 4 Contrat d'apprentissage 5 Contrat de professionnalisation 6 Parcours d’accès aux Structures d'aide sociale 12/46 travail temporaire d'insertion) 41 Salariés créateurs ou du 1er août 2003) Indemnités de rupture 64 (LFSS 2007) 59 Chèque transport (loi du la participation et de 45 Contrats de retour à 51 Contrat de qualification 51 Contrat d'insertion - revenu du 18 janvier 2005 Contrats initiative emploi | et contrats de formation agricole carrières de la fonction publique (PACTE) / Entreprises d'insertion (y c. entreprises de repreneurs d'entreprise (loi initiative économique versées dans le cadre d'un accord de GPEC 30 décembre 2006 pour le développement de l'actionnariat salarié) l'emploi (métropole) minimum d'activité antérieurement à la loi (CIE) | 47 11 -76% 0 --0 31 2,5 --0 0 0 0 0 0 1,2 0,179 -85% 0,068 -62% 0,019 -72% 0 0,080 0,228 ++ 0,173 -24% 0,162 -6% 0,149 -8% 2 0 , 1 --0 , 1 0 % 0 , 1 0 % 0 0 0,4 0,3 -18% 0,3 -11% 0,2 -29% 0,1 -27% -0,2 0 -0,010 0 4,2 3,0 -28% 1,8 -41% 1,4 -30% 1,0 -29% |  |  |  |  |  |  |  |  |
-| Sous-total exonérations | ciblées sur des publics particuliers | 84 | 20 | -77% | 3 | -86% | 1,9 | -28% | 1 | -2,6% |
-| 17 Aide à domicile employé d'une personne non fragile 18 Abattement pour les réelle 19 Contrats vendanges Extension de l'exonération 20 d'emploi aux groupements Extension de l'exonération 20 d'emploi (augmentation 21 Embauches de salariés agricoles 22 Transformation de CDD agricole 33 Avantages en nature repas 34 Jeunes entreprises 34 Jeunes entreprises universitaires 35 Exploitation de l'image | par une association ou une entreprise auprès particuliers employeurs cotisant sur l'assiette travailleurs occasionnels demandeurs d'employeurs (ETARF) travailleurs occasionnels demandeurs de la durée de la mesure de 100 à 119 jours) sous CDI par les groupements d'employeurs en CDI par les employeurs de main d'œuvre dans les hôtels, cafés, restaurants innovantes collective du sportif | 12 25 1 , 4 1 , 4 0,1 0,6 11 4,9 4,6 | 1,5 19 0 , 7 4 , 8 0 0 0 1,6 2,5 | -88% -23% - 5 0 % + + -67% -45% | 0 13 0 , 7 1 , 6 0 2,6 | -33% - 1 % - 6 7 % 1% | 14 0 , 7 2 , 1 2,6 | 9% 0% | 15 0 , 7 2 , 4 2,6 | 7% 0% |
-| Sous-total exonérations | ciblées sur des secteurs économiques | 61 | 30 | -51% | 17 | -42% | 19 | 10% | 20 | 6% |
-| 26 Création d'emplois en 26/29/42 Création d'emplois en 27 Organismes d'intérêt 28/29/42 Création d'emploi en Zones 30 Bassins d'emploi à 31 Contrats d'accès à l'emploi 32/43 Entreprises et travailleurs 45 Contrats de retour à 46 Zone franche de Corse | zones de revitalisation rurale (ZRR) zones de redynamisation urbaine (ZRU) général et associations en ZRR Franches Urbaines (ZFU) redynamiser (LFR 2006) dans les DOM indépendants implantés dans les DOM l'emploi (DOM) | 10 0,9 20 34 0,1 2,1 95 0,010 - 0 , 0 7 9 | 1,1 0,1 2,3 4,8 0,0 0,3 14 0,008 0 , 0 0 8 | -89% -85% -88% -86% -60% -86% -85% -19% | 0 0 0 0 0 0,004 0 0,009 0 , 0 0 9 | --9% 8 % | 0,005 0,009 0 | 25% 0% | 0 0 |  |
-| Sous-total exonérations | ciblées sur des secteurs géographiques | 162 | 23 | -86% | 0,02 | -- | 0,014 | -36% | 0 |  |
-| TOTAL EXONERATIONS | CIBLEES | 307 | 72 | -76% | 20 | -72% | 21 | 4,5% | 22 | 3,0% |
-| TOTAL MESURES | COMPENSEES [I] | 2 194 | 2 151 | -2% | 2 121 | -1,4% | 2 150 | 1,4% | 2 179 | 1,3% |
+|  | EXONERATIONS CIBLEES |  |  |  |  |  |  |  |  |  |
+| 4 | Contrat d'apprentissage | 47 | 11 | -76% | 0 | -- | 0 |  |  |  |
+| 5 | Contrat de professionnalisation et contrats de formation agricole | 31 | 2,5 | -- | 0 |  |  |  |  |  |
+| 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 0 | 0 |  | 0 |  | 0 |  | 0 |  |
+| 12/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 1,2 | 0,179 | -85% | 0,068 | -62% | 0,019 | -72% | 0 |  |
+| 41 | Salariés créateurs ou repreneurs d'entreprise (loi initiative économique du 1er août 2003) | 0,080 | 0,228 | \++ | 0,173 | -24% | 0,162 | -6% | 0,149 | -8% |
+| 64 | Indemnités de rupture versées dans le cadre d'un accord de GPEC (LFSS 2007) |  | 2 |  | 0,1 | -- | 0,1 | 0% | 0,1 | 0% |
+| 59 | Chèque transport (loi du 30 décembre 2006 pour le développement de la participation et de l'actionnariat salarié) | 0 | 0 |  |  |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (métropole) | 0,4 | 0,3 | -18% | 0,3 | -11% | 0,2 | -29% | 0,1 | -27% |
+| 51 | Contrat de qualification | -0,2 | 0 |  |  |  |  |  |  |  |
+| 51 | Contrat d'insertion - revenu minimum d'activité antérieurement à la loi du 18 janvier 2005 | -0,010 | 0 |  |  |  |  |  |  |  |
+|  | Contrats initiative emploi (CIE) | 4,2 | 3,0 | -28% | 1,8 | -41% | 1,4 | -30% | 1,0 | -29% |
+|  | Sous-total exonérations ciblées sur des publics particuliers | 84 | 20 | -77% | 3 | -86% | 1,9 | -28% | 1 | -2,6% |
+| 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 12 | 1,5 | -88% | 0 |  |  |  |  |  |
+| 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 25 | 19 | -23% | 13 | -33% | 14 | 9% | 15 | 7% |
+| 19 | Contrats vendanges |  |  |  |  |  |  |  |  |  |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi aux groupements d'employeurs (ETARF) | 1,4 | 0,7 | -50% | 0,7 | -1% | 0,7 |  | 0,7 |  |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 1,4 | 4,8 | \++ | 1,6 | -67% | 2,1 |  | 2,4 |  |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0,1 | 0 |  |  |  |  |  |  |  |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 0,6 | 0 |  |  |  |  |  |  |  |
+| 33 | Avantages en nature repas dans les hôtels, cafés, restaurants | 11 | 0 |  |  |  |  |  |  |  |
+| 34 | Jeunes entreprises innovantes | 4,9 | 1,6 | -67% | 0 |  |  |  |  |  |
+| 34 | Jeunes entreprises universitaires |  |  |  |  |  |  |  |  |  |
+| 35 | Exploitation de l'image collective du sportif | 4,6 | 2,5 | -45% | 2,6 | 1% | 2,6 | 0% | 2,6 | 0% |
+|  | Sous-total exonérations ciblées sur des secteurs économiques | 61 | 30 | -51% | 17 | -42% | 19 | 10% | 20 | 6% |
+| 26 | Création d'emplois en zones de revitalisation rurale (ZRR) | 10 | 1,1 | -89% | 0 |  |  |  |  |  |
+| 26/29/42 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 0,9 | 0,1 | -85% | 0 |  |  |  |  |  |
+| 27 | Organismes d'intérêt général et associations en ZRR | 20 | 2,3 | -88% | 0 |  |  |  |  |  |
+| 28/29/42 | Création d'emploi en Zones Franches Urbaines (ZFU) | 34 | 4,8 | -86% | 0 |  |  |  |  |  |
+| 30 | Bassins d'emploi à redynamiser (LFR 2006) | 0,1 | 0,0 | -60% | 0 |  |  |  |  |  |
+| 31 | Contrats d'accès à l'emploi dans les DOM | 2,1 | 0,3 | -86% | 0,004 | -- | 0,005 | 25% | 0 |  |
+| 32/43 | Entreprises et travailleurs indépendants implantés dans les DOM | 95 | 14 | -85% | 0 |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (DOM) | 0,010 | 0,008 | -19% | 0,009 | 9% | 0,009 | 0% | 0 |  |
+| 46 | Zone franche de Corse | -0,079 | 0,008 |  | 0,009 | 8% | 0 |  |  |  |
+|  | Sous-total exonérations ciblées sur des secteurs géographiques | 162 | 23 | -86% | 0,02 | -- | 0,014 | -36% | 0 |  |
+|  | TOTAL EXONERATIONS CIBLEES | 307 | 72 | -76% | 20 | -72% | 21 | 4,5% | 22 | 3,0% |
+|  | TOTAL MESURES COMPENSEES [I] | 2 194 | 2 151 | -2% | 2 121 | -1,4% | 2 150 | 1,4% | 2 179 | 1,3% |
 
 - **Note** : * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
@@ -5315,23 +5424,59 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p184-t135 pages=184 -->
 - **Titre** : Tableau 2.3 : Coût des exonérations – Branche Vieillesse
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS › n° de fiche EXONERATIONS A VOCATION GENERALE | En millions d'euros DISPOSITIFS › MESURES COMPENSEES | 2007 Coût * | 2008 Evolution Coût * 2008/2007 | 2008 Evolution Coût * 2008/2007 | 2009 Evolution Coût * 2009/2008 | 2009 Evolution Coût * 2009/2008 | 2010 Evolution Coût * 2010/2009 | 2010 Evolution Coût * 2010/2009 | 2011 Evolution Coût * 2011/2010 | 2011 Evolution Coût * 2011/2010 |
+| n° de fiche | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 (réduction "Fillon" ) (1) | Réduction générale des cotisations patronales de sécurité sociale | 6 658 | 7 097 | 7% | 7 285 | 3% | 7 378 | 1% | 7 473 | 1% |
+|  | MESURES COMPENSEES |  |  |  |  |  |  |  |  |  |
+|  | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |  |  |  |  |
+| 1 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon" ) (1) | 6 658 | 7 097 | 7% | 7 285 | 3% | 7 378 | 1% | 7 473 | 1% |
 | 2/3 | Exonérations des heures supplémentaires et complémentaires | 197 | 2 241 | \++ | 2 407 | 7% | 2 479 | 3% | 2 562 | 3% |
-| 3 8 février 2008 pour le pouvoir d'achat) | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du |  | 64 |  |  |  |  |  |  |  |
-| 46 Aide incitative à la RTT ("Aubry I") |  | 0,8 | 0,01 | -- | 0 |  |  |  |  |  |
-| › 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | 0,4 | 0 |  |  |  |  |  |  |  |
-| TOTAL EXONERATIONS | A VOCATION GENERALE | 6 856 | 9 402 | 37% | 9 692 | 3% | 9 857 | 1,7% | 10 035 | 1,8% |
-| EXONERATIONS CIBLEES 4 Contrat d'apprentissage 5 Contrat de professionnalisation 6 Parcours d’accès aux 12/46 Structures d'aide sociale travail temporaire d'insertion) 39 Régime micro social Salariés créateurs ou 41 du 1er août 2003) 64 Indemnités de rupture (LFSS 2007) 59 Chèque transport (loi du la participation et de 45 Contrats de retour à 51 Contrat de qualification 51 Contrat d'insertion - revenu du 18 janvier 2005 Contrats initiative emploi | et contrats de formation agricole carrières de la fonction publique (PACTE) / Entreprises d'insertion (y c. entreprises de repreneurs d'entreprise (loi initiative économique versées dans le cadre d'un accord de GPEC 30 décembre 2006 pour le développement de l'actionnariat salarié) l'emploi (métropole) minimum d'activité antérieurement à la loi (CIE) | 381 417 9% 406 -3% 424 4% 442 4% 167 151 -10% 27 -82% 6,7 -75% 7,6 13% 1 1 77% 0,8 -37% 0,7 -15% 0,0 4,5 4,2 -7% 3,9 -5% 4,0 2% 4,1 3% 1 1 3 0 + + 1 6 - 4 5 % 1 7 1 % 8,8 11 24% 9,0 -18% 9,1 1% 9,2 2% 1 5 0 , 8 --0 , 8 0 % 0 , 8 0 % 0 0 1,2 1,1 -12% 1,0 -12% 0,7 -29% 0,5 -27% - 0 , 2 0 , 2 0 -0,1 0 16 10 -35% 6,2 -41% 5,1 -29% 3,6 -29% |  |  |  |  |  |  |  |  |
-| Sous-total exonérations | ciblées sur des publics particuliers | 579 | 622 | 7% | 485 | -22% | 467 | -4% | 484 | 4% |
-| 17 Aide à domicile employé d'une personne non fragile 18 Abattement pour les réelle 19 Contrats vendanges 20 Extension de l'exonération d'emploi aux groupements Extension de l'exonération 20 d'emploi (augmentation 21 Embauches de salariés agricoles 22 Transformation de CDD agricole 23 Embauche de jeunes 33 Avantages en nature repas 34 Jeunes entreprises 34 Jeunes entreprises universitaires 35 Exploitation de l'image 38 Exonération en faveur des directement aux armateurs, 44 Correspondants locaux de | par une association ou une entreprise auprès particuliers employeurs cotisant sur l'assiette travailleurs occasionnels demandeurs d'employeurs (ETARF) travailleurs occasionnels demandeurs de la durée de la mesure de 100 à 119 jours) sous CDI par les groupements d'employeurs en CDI par les employeurs de main d'œuvre travailleurs occasionnels de moins de 26 ans dans les hôtels, cafés, restaurants innovantes collective du sportif marins salariés (auparavant remboursée à c. de 2006 à l'ENIM) presse | 0,006 | 55 65 71 82 13 12 3,0 2,5 5,7 20 0,4 0,4 2,0 3,1 1,5 1,8 50 56 29 38 1,8 1,9 24 24 0,010 | 17% 17% -6% -17% ++ 13% 56% 25% 12% 30% 8% 0% 69% | 58 56 13 2,5 6,7 0,4 2,4 2,0 54 36 1 , 7 2 0 0,019 | -10% -32% 7% -1% -67% 8% -21% 8% -4% -5% 15% 85% | 62 61 13 2,5 8,7 0,2 0,8 2,0 57 36 1 , 0,018 | 7% 9% 0% 0% 31% -66% -67% 0% 7% 0% 7 0 % 2 1% -2% | 62 65 13 2,5 10 0 0 2,0 60 36 1 , 7 2 0,018 | -0,5% 7% 0% 0% 12% 0% 5% 0% 0 % 0% -2% |
-| Sous-total exonérations | ciblées sur des secteurs économiques | 255,55 | 306,25 | 20% | 234,20 | -24% | 247,27 | 6% | 253,93 | 3% |
-| 26 Création d'emplois en 26/29/42 Création d'emplois en 27 Organismes d'intérêt 28/29/42 Création d'emploi en Zones 30 Bassins d'emploi à 31 Contrats d'accès à l'emploi 32/43 Entreprises et travailleurs 45 Contrats de retour à 46 Zone franche de Corse | zones de revitalisation rurale (ZRR) zones de redynamisation urbaine (ZRU) général et associations en ZRR Franches Urbaines (ZFU) redynamiser (LFR 2006) dans les DOM indépendants implantés dans les DOM l'emploi (DOM) | 104 362 0,020 - 0 , 0 7 | 37 25 2,5 2,4 99 101 115 0,1 1,0 6,6 6,5 400 0,029 9 0 , 0 2 9 | -33% -3% 2% 11% ++ -2% 10% 43% | 24 2,5 54 80 1,5 6,2 348 0,031 0 , 0 3 1 | -4% 5% -47% -31% 50% -6% -13% 9% 8 % | 26 2,4 51 79 1,5 5,8 365 0,031 0 , 0 3 | 8% -1% -5% -1% 3% -5% 5% 0% 3 7 % | 28 2,4 49 71 1,5 5,5 378 0,010 0 , 0 3 3 | 8% -2% -5% -10% 2% -6% 4% -68% 0 % |
-| Sous-total exonérations | ciblées sur des secteurs géographiques | 611 | 650 | 6% | 515 | -21% | 530 | 2,9% | 535 | 0,9% |
-| TOTAL EXONERATIONS | CIBLEES | 1 445 | 1 578 | 9% | 1 234 | -22% | 1 245 | 0,9% | 1 273 | 2,3% |
-| TOTAL MESURES | COMPENSEES [I] | 8 301 | 10 980 | 32% | 10 926 | -0,5% | 11 101 | 1,6% | 11 307 | 1,9% |
+| 3 | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du 8 février 2008 pour le pouvoir d'achat) |  | 64 |  |  |  |  |  |  |  |
+| 46 | Aide incitative à la RTT ("Aubry I") | 0,8 | 0,01 | -- | 0 |  |  |  |  |  |
+| 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | 0,4 | 0 |  |  |  |  |  |  |  |
+|  | TOTAL EXONERATIONS A VOCATION GENERALE | 6 856 | 9 402 | 37% | 9 692 | 3% | 9 857 | 1,7% | 10 035 | 1,8% |
+|  | EXONERATIONS CIBLEES |  |  |  |  |  |  |  |  |  |
+| 4 | Contrat d'apprentissage | 381 | 417 | 9% | 406 | -3% | 424 | 4% | 442 | 4% |
+| 5 | Contrat de professionnalisation et contrats de formation agricole | 167 | 151 | -10% | 27 | -82% | 6,7 | -75% | 7,6 | 13% |
+| 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 1 | 1 | 77% | 0,8 | -37% | 0,7 | -15% | 0,0 |  |
+| 12/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 4,5 | 4,2 | -7% | 3,9 | -5% | 4,0 | 2% | 4,1 | 3% |
+| 39 | Régime micro social |  | 11 |  | 30 | \++ | 16 | -45% | 17 | 1% |
+| 41 | Salariés créateurs ou repreneurs d'entreprise (loi initiative économique du 1er août 2003) | 8,8 | 11 | 24% | 9,0 | -18% | 9,1 | 1% | 9,2 | 2% |
+| 64 | Indemnités de rupture versées dans le cadre d'un accord de GPEC (LFSS 2007) |  | 15 |  | 0,8 | -- | 0,8 | 0% | 0,8 | 0% |
+| 59 | Chèque transport (loi du 30 décembre 2006 pour le développement de la participation et de l'actionnariat salarié) | 0 | 0 |  |  |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (métropole) | 1,2 | 1,1 | -12% | 1,0 | -12% | 0,7 | -29% | 0,5 | -27% |
+| 51 | Contrat de qualification | -0,2 | 0,2 |  | 0 |  |  |  |  |  |
+| 51 | Contrat d'insertion - revenu minimum d'activité antérieurement à la loi du 18 janvier 2005 | -0,1 | 0 |  |  |  |  |  |  |  |
+|  | Contrats initiative emploi (CIE) | 16 | 10 | -35% | 6,2 | -41% | 5,1 | -29% | 3,6 | -29% |
+|  | Sous-total exonérations ciblées sur des publics particuliers | 579 | 622 | 7% | 485 | -22% | 467 | -4% | 484 | 4% |
+| 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 55 | 65 | 17% | 58 | -10% | 62 | 7% | 62 | -0,5% |
+| 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 71 | 82 | 17% | 56 | -32% | 61 | 9% | 65 | 7% |
+| 19 | Contrats vendanges | 13 | 12 | -6% | 13 | 7% | 13 | 0% | 13 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi aux groupements d'employeurs (ETARF) | 3,0 | 2,5 | -17% | 2,5 | -1% | 2,5 | 0% | 2,5 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 5,7 | 20 | \++ | 6,7 | -67% | 8,7 | 31% | 10 | 12% |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0,4 | 0,4 | 13% | 0,4 | 8% | 0,2 | -66% | 0 |  |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 2,0 | 3,1 | 56% | 2,4 | -21% | 0,8 | -67% | 0 |  |
+| 23 | Embauche de jeunes travailleurs occasionnels de moins de 26 ans | 1,5 | 1,8 | 25% | 2,0 | 8% | 2,0 | 0% | 2,0 | 0% |
+| 33 | Avantages en nature repas dans les hôtels, cafés, restaurants | 50 | 56 | 12% | 54 | -4% | 57 | 7% | 60 | 5% |
+| 34 | Jeunes entreprises innovantes | 29 | 38 | 30% | 36 | -5% | 36 | 0% | 36 | 0% |
+| 34 | Jeunes entreprises universitaires |  |  |  | 1,7 |  | 1,7 | 0% | 1,7 | 0% |
+| 35 | Exploitation de l'image collective du sportif | 1,8 | 1,9 | 8% | 2 | 15% | 2 | 1% | 2 | 0% |
+| 38 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM) | 24 | 24 | 0% | 0 |  |  |  |  |  |
+| 44 | Correspondants locaux de presse | 0,006 | 0,010 | 69% | 0,019 | 85% | 0,018 | -2% | 0,018 | -2% |
+|  | Sous-total exonérations ciblées sur des secteurs économiques | 255,55 | 306,25 | 20% | 234,20 | -24% | 247,27 | 6% | 253,93 | 3% |
+| 26 | Création d'emplois en zones de revitalisation rurale (ZRR) | 37 | 25 | -33% | 24 | -4% | 26 | 8% | 28 | 8% |
+| 26/29/42 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 2,5 | 2,4 | -3% | 2,5 | 5% | 2,4 | -1% | 2,4 | -2% |
+| 27 | Organismes d'intérêt général et associations en ZRR | 99 | 101 | 2% | 54 | -47% | 51 | -5% | 49 | -5% |
+| 28/29/42 | Création d'emploi en Zones Franches Urbaines (ZFU) | 104 | 115 | 11% | 80 | -31% | 79 | -1% | 71 | -10% |
+| 30 | Bassins d'emploi à redynamiser (LFR 2006) | 0,1 | 1,0 | \++ | 1,5 | 50% | 1,5 | 3% | 1,5 | 2% |
+| 31 | Contrats d'accès à l'emploi dans les DOM | 6,6 | 6,5 | -2% | 6,2 | -6% | 5,8 | -5% | 5,5 | -6% |
+| 32/43 | Entreprises et travailleurs indépendants implantés dans les DOM | 362 | 400 | 10% | 348 | -13% | 365 | 5% | 378 | 4% |
+| 45 | Contrats de retour à l'emploi (DOM) | 0,020 | 0,029 | 43% | 0,031 | 9% | 0,031 | 0% | 0,010 | -68% |
+| 46 | Zone franche de Corse | -0,079 | 0,029 |  | 0,031 | 8% | 0,033 | 7% | 0,033 | 0% |
+|  | Sous-total exonérations ciblées sur des secteurs géographiques | 611 | 650 | 6% | 515 | -21% | 530 | 2,9% | 535 | 0,9% |
+|  | TOTAL EXONERATIONS CIBLEES | 1 445 | 1 578 | 9% | 1 234 | -22% | 1 245 | 0,9% | 1 273 | 2,3% |
+|  | TOTAL MESURES COMPENSEES [I] | 8 301 | 10 980 | 32% | 10 926 | -0,5% | 11 101 | 1,6% | 11 307 | 1,9% |
 
 - **Note** : * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
@@ -5377,16 +5522,62 @@ Source:données des régimes jusqu'en 2008, prévisions du gouvernement ensuite
 
 <!-- tableau id=p186-t135 pages=186 -->
 - **Titre** : Tableau 2.4 : Coût des exonérations – Branche Famille
+- **Unité** : En millions d'euros
 
-| En millions d'euros DISPOSITIFS › MESURES n° de fiche EXONERATIONS A 1 Réduction générale des (réduction "Fillon" ) (1) 2/3 Exonérations des heures 3 Rachat des jours de congés 8 février 2008 pour le 37 Exonération des cotisations 46 Aide incitative à la RTT 46 Réduction des cotisations réduction du temps de TOTAL EXONERATIONS › EXONERATIONS CIBLEES 4 Contrat d'apprentissage 5 Contrat de professionnalisation 6 Parcours d’accès aux 12/46 Structures d'aide sociale travail temporaire d'insertion) 39 Régime micro social Salariés créateurs ou 41 du 1er août 2003) D Volontariat pour l’insertion D Volontariat associatif 64 Indemnités de rupture (LFSS 2007) 59 Chèque transport (loi du la participation et de 45 Contrats de retour à 51 Contrat de qualification 51 Contrat d'insertion - revenu du 18 janvier 2005 Contrats initiative emploi | En millions d'euros DISPOSITIFS › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › A VOCATION GENERALE et contrats de formation agricole carrières de la fonction publique (PACTE) / Entreprises d'insertion (y c. entreprises de repreneurs d'entreprise (loi initiative économique versées dans le cadre d'un accord de GPEC 30 décembre 2006 pour le développement de l'actionnariat salarié) l'emploi (métropole) minimum d'activité antérieurement à la loi (CIE) | 2007 Coût * › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2008 Evolution Coût * 2008/2007 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2008 Evolution Coût * 2008/2007 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2009 Evolution Coût * 2009/2008 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2009 Evolution Coût * 2009/2008 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2010 Evolution Coût * 2010/2009 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2010 Evolution Coût * 2010/2009 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2011 Evolution Coût * 2011/2010 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% | 2011 Evolution Coût * 2011/2010 › COMPENSEES VOCATION GENERALE cotisations patronales de sécurité sociale 3 849 4 075 6% 4 165 2% 4 218 1% 4 272 1% supplémentaires et complémentaires 10 118 ++ 125 6% 129 3% 133 3% acquis jusqu'au 31 décembre 2007 (loi du 21 pouvoir d'achat) d'allocations familiales ("exo AF") 26 26 -3% 25 -4% 25 0% 25 0% ("Aubry I") 0,6 0,005 --0 en faveur de l'aménagement et de la 0,3 0 travail (exonération "Robien") › 3 887 4 240 9% 4 315 1,8% 4 372 1,3% 4 430 1,3% › 124 139 12% 135 -3% 142 5% 148 4% 90 85 -6% 15 -82% 3,8 -75% 4,3 13% 0 1 76% 0,6 -19% 0,4 -36% 0,0 2,4 2,4 -3% 2,3 -5% 2,3 2% 2,4 3% 4 6 3 4 - 2 5 % 3 7 8 % 3 7 0 % 1,7 0,5 -73% 0,4 -24% 0,3 -6% 0,3 -8% 0 , 0 0 , 4 0 0,6 2,3 ++ 2,1 -10% 2,1 0% 2,1 0% 5 , 8 0 , 3 --0 , 3 0 % 0 , 3 0 % 0 0 0,9 0,6 -30% 0,6 -12% 0,4 -29% 0,3 -27% - 0 , 1 0 , 1 0 -0,1 0 8,7 6,0 -31% 3,6 -40% 2,9 -29% 2,1 -29% |
+| n° de fiche | DISPOSITIFS | 2007 › Coût * | 2008 › Coût * | 2008 › Evolution 2008/2007 | 2009 › Coût * | 2009 › Evolution 2009/2008 | 2010 › Coût * | 2010 › Evolution 2010/2009 | 2011 › Coût * | 2011 › Evolution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Sous-total exonérations | ciblées sur des publics particuliers | 229 | 288 | 26% | 194 | -33% | 191 | -2% |  | 196 3% |
-| Aide à domicile employé 17 d'une personne non fragile 18 Abattement pour les réelle 19 Contrats vendanges 20 Extension de l'exonération d'emploi aux groupements Extension de l'exonération 20 d'emploi (augmentation Embauches de salariés 21 agricoles 22 Transformation de CDD agricole 33 Avantages en nature repas 34 Jeunes entreprises 34 Jeunes entreprises universitaires 35 Exploitation de l'image Exonération en faveur des 38 directement aux armateurs, Exonération de cotisations 38 entreprises d'armement 44 Correspondants locaux de | par une association ou une entreprise auprès particuliers employeurs cotisant sur l'assiette travailleurs occasionnels demandeurs d'employeurs (ETARF) travailleurs occasionnels demandeurs de la durée de la mesure de 100 à 119 jours) sous CDI par les groupements d'employeurs en CDI par les employeurs de main d'œuvre dans les hôtels, cafés, restaurants innovantes collective du sportif marins salariés (auparavant remboursée à c. de 2006 à l'ENIM) patronales d'allocations familiales pour les maritime (LF 2007) presse | 30 39 2,6 0,8 0,2 1,1 28 22 5,6 7,7 | 35 45 0,7 3,2 0,2 1,7 30 22 6,0 9,1 | 17% 16% -75% ++ 16% 60% 8% 1% 8% 17% | 31 30 0,7 1,1 0,3 1,4 29 21 1 , 6,1 8,5 | -12% -33% -1% -67% 8% -21% -6% -5% 0 1% -6% | 33 33 0,7 1,4 0,1 0,5 30 21 1 , 0 6,1 8,7 | 6% 9% 0% 31% -67% -67% 7% 0% 0 % 0% 2% |  | 33 -0,5% 35 7% 0,7 0% 1,6 12% 0 0 32 5% 21 0% 1 , 0 0 % 6,1 0% 9,0 3% |
-| Sous-total exonérations | ciblées sur des secteurs économiques | 137 | 153 | 12% | 129 | -16% | 135 | 5% |  | 139 3% |
-| 26 Création d'emplois en 26/29/42 Création d'emplois en 27 Organismes d'intérêt 28/29/42 Création d'emploi en Zones 30 Bassins d'emploi à 31 Contrats d'accès à l'emploi 32/43 Entreprises et travailleurs 45 Contrats de retour à 46 Zone franche de Corse | zones de revitalisation rurale (ZRR) zones de redynamisation urbaine (ZRU) général et associations en ZRR Franches Urbaines (ZFU) redynamiser (LFR 2006) dans les DOM indépendants implantés dans les DOM l'emploi (DOM) | 20 1,3 55 57 0,1 3,6 204 0,020 - 0 , 0 3 9 | 14 1,4 58 66 0,5 3,8 191 0,016 0 , 0 1 7 | -30% 2% 6% 16% ++ 4% -6% -18% | 14 1,4 31 46 0,8 3,6 172 0,018 0 , 0 1 | -4% 4% -47% -31% 47% -6% -10% 9% 8 8 % | 15 1,4 29 45 0,8 3,4 181 0,018 0 , 0 2 2 | 8% -1% -5% -1% 2% -5% 5% 0% 2 4 % | 0 , 0 | 16 8% 1,4 -2% 28 -5% 41 -10% 0,8 2% 3,2 -6% 189 4% 0,006 -68% 2 2 0 % |
-| Sous-total exonérations | ciblées sur des secteurs géographiques | 341 | 336 | -1,5% | 268 | -20% | 276 | 3% |  | 279 0,9% |
-| TOTAL EXONERATIONS | CIBLEES | 706 | 777 | 10% | 592 | -24% | 603 | 1,8% |  | 614 1,8% |
-| TOTAL MESURES | COMPENSEES [I] | 4 593 | 5 017 | 9% | 4 907 | -2,2% | 4 975 | 1,4% | 5 | 043 1,4% |
+|  | MESURES COMPENSEES |  |  |  |  |  |  |  |  |  |
+|  | EXONERATIONS A VOCATION GENERALE |  |  |  |  |  |  |  |  |  |
+| 1 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon" ) (1) | 3 849 | 4 075 | 6% | 4 165 | 2% | 4 218 | 1% | 4 272 | 1% |
+| 2/3 | Exonérations des heures supplémentaires et complémentaires | 10 | 118 | \++ | 125 | 6% | 129 | 3% | 133 | 3% |
+| 3 | Rachat des jours de congés acquis jusqu'au 31 décembre 2007 (loi du 8 février 2008 pour le pouvoir d'achat) |  | 21 |  |  |  |  |  |  |  |
+| 37 | Exonération des cotisations d'allocations familiales ("exo AF") | 26 | 26 | -3% | 25 | -4% | 25 | 0% | 25 | 0% |
+| 46 | Aide incitative à la RTT ("Aubry I") | 0,6 | 0,005 | -- | 0 |  |  |  |  |  |
+| 46 | Réduction des cotisations en faveur de l'aménagement et de la réduction du temps de travail (exonération "Robien") | 0,3 | 0 |  |  |  |  |  |  |  |
+|  | TOTAL EXONERATIONS A VOCATION GENERALE | 3 887 | 4 240 | 9% | 4 315 | 1,8% | 4 372 | 1,3% | 4 430 | 1,3% |
+|  | EXONERATIONS CIBLEES |  |  |  |  |  |  |  |  |  |
+| 4 | Contrat d'apprentissage | 124 | 139 | 12% | 135 | -3% | 142 | 5% | 148 | 4% |
+| 5 | Contrat de professionnalisation et contrats de formation agricole | 90 | 85 | -6% | 15 | -82% | 3,8 | -75% | 4,3 | 13% |
+| 6 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 0 | 1 | 76% | 0,6 | -19% | 0,4 | -36% | 0,0 |  |
+| 12/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 2,4 | 2,4 | -3% | 2,3 | -5% | 2,3 | 2% | 2,4 | 3% |
+| 39 | Régime micro social |  | 46 |  | 34 | -25% | 37 | 8% | 37 | 0% |
+| 41 | Salariés créateurs ou repreneurs d'entreprise (loi initiative économique du 1er août 2003) | 1,7 | 0,5 | -73% | 0,4 | -24% | 0,3 | -6% | 0,3 | -8% |
+| D | Volontariat pour l’insertion | 0,0 | 0,4 |  | 0 |  |  |  |  |  |
+| D | Volontariat associatif | 0,6 | 2,3 | \++ | 2,1 | -10% | 2,1 | 0% | 2,1 | 0% |
+| 64 | Indemnités de rupture versées dans le cadre d'un accord de GPEC (LFSS 2007) |  | 5,8 |  | 0,3 | -- | 0,3 | 0% | 0,3 | 0% |
+| 59 | Chèque transport (loi du 30 décembre 2006 pour le développement de la participation et de l'actionnariat salarié) | 0 | 0 |  |  |  |  |  |  |  |
+| 45 | Contrats de retour à l'emploi (métropole) | 0,9 | 0,6 | -30% | 0,6 | -12% | 0,4 | -29% | 0,3 | -27% |
+| 51 | Contrat de qualification | -0,1 | 0,1 |  | 0 |  |  |  |  |  |
+| 51 | Contrat d'insertion - revenu minimum d'activité antérieurement à la loi du 18 janvier 2005 | -0,1 | 0 |  |  |  |  |  |  |  |
+|  | Contrats initiative emploi (CIE) | 8,7 | 6,0 | -31% | 3,6 | -40% | 2,9 | -29% | 2,1 | -29% |
+|  | Sous-total exonérations ciblées sur des publics particuliers | 229 | 288 | 26% | 194 | -33% | 191 | -2% | 196 | 3% |
+| 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 30 | 35 | 17% | 31 | -12% | 33 | 6% | 33 | -0,5% |
+| 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 39 | 45 | 16% | 30 | -33% | 33 | 9% | 35 | 7% |
+| 19 | Contrats vendanges |  |  |  |  |  |  |  |  |  |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi aux groupements d'employeurs (ETARF) | 2,6 | 0,7 | -75% | 0,7 | -1% | 0,7 | 0% | 0,7 | 0% |
+| 20 | Extension de l'exonération travailleurs occasionnels demandeurs d'emploi (augmentation de la durée de la mesure de 100 à 119 jours) | 0,8 | 3,2 | \++ | 1,1 | -67% | 1,4 | 31% | 1,6 | 12% |
+| 21 | Embauches de salariés sous CDI par les groupements d'employeurs agricoles | 0,2 | 0,2 | 16% | 0,3 | 8% | 0,1 | -67% | 0 |  |
+| 22 | Transformation de CDD en CDI par les employeurs de main d'œuvre agricole | 1,1 | 1,7 | 60% | 1,4 | -21% | 0,5 | -67% | 0 |  |
+| 33 | Avantages en nature repas dans les hôtels, cafés, restaurants | 28 | 30 | 8% | 29 | -6% | 30 | 7% | 32 | 5% |
+| 34 | Jeunes entreprises innovantes | 22 | 22 | 1% | 21 | -5% | 21 | 0% | 21 | 0% |
+| 34 | Jeunes entreprises universitaires |  |  |  | 1,0 |  | 1,0 | 0% | 1,0 | 0% |
+| 35 | Exploitation de l'image collective du sportif | 5,6 | 6,0 | 8% | 6,1 | 1% | 6,1 | 0% | 6,1 | 0% |
+| 38 | Exonération en faveur des marins salariés (auparavant remboursée directement aux armateurs, à c. de 2006 à l'ENIM) |  |  |  |  |  |  |  |  |  |
+| 38 | Exonération de cotisations patronales d'allocations familiales pour les entreprises d'armement maritime (LF 2007) | 7,7 | 9,1 | 17% | 8,5 | -6% | 8,7 | 2% | 9,0 | 3% |
+| 44 | Correspondants locaux de presse |  |  |  |  |  |  |  |  |  |
+|  | Sous-total exonérations ciblées sur des secteurs économiques | 137 | 153 | 12% | 129 | -16% | 135 | 5% | 139 | 3% |
+| 26 | Création d'emplois en zones de revitalisation rurale (ZRR) | 20 | 14 | -30% | 14 | -4% | 15 | 8% | 16 | 8% |
+| 26/29/42 | Création d'emplois en zones de redynamisation urbaine (ZRU) | 1,3 | 1,4 | 2% | 1,4 | 4% | 1,4 | -1% | 1,4 | -2% |
+| 27 | Organismes d'intérêt général et associations en ZRR | 55 | 58 | 6% | 31 | -47% | 29 | -5% | 28 | -5% |
+| 28/29/42 | Création d'emploi en Zones Franches Urbaines (ZFU) | 57 | 66 | 16% | 46 | -31% | 45 | -1% | 41 | -10% |
+| 30 | Bassins d'emploi à redynamiser (LFR 2006) | 0,1 | 0,5 | \++ | 0,8 | 47% | 0,8 | 2% | 0,8 | 2% |
+| 31 | Contrats d'accès à l'emploi dans les DOM | 3,6 | 3,8 | 4% | 3,6 | -6% | 3,4 | -5% | 3,2 | -6% |
+| 32/43 | Entreprises et travailleurs indépendants implantés dans les DOM | 204 | 191 | -6% | 172 | -10% | 181 | 5% | 189 | 4% |
+| 45 | Contrats de retour à l'emploi (DOM) | 0,020 | 0,016 | -18% | 0,018 | 9% | 0,018 | 0% | 0,006 | -68% |
+| 46 | Zone franche de Corse | -0,039 | 0,017 |  | 0,018 | 8% | 0,022 | 24% | 0,022 | 0% |
+|  | Sous-total exonérations ciblées sur des secteurs géographiques | 341 | 336 | -1,5% | 268 | -20% | 276 | 3% | 279 | 0,9% |
+|  | TOTAL EXONERATIONS CIBLEES | 706 | 777 | 10% | 592 | -24% | 603 | 1,8% | 614 | 1,8% |
+|  | TOTAL MESURES COMPENSEES [I] | 4 593 | 5 017 | 9% | 4 907 | -2,2% | 4 975 | 1,4% | 5 043 | 1,4% |
 
 - **Note** : * Coût associé aux cotisations liquidées dans l'année
 <!-- /tableau -->
@@ -5677,17 +5868,35 @@ En millions d'euros
 
 <!-- tableau id=p197-t133 pages=197 -->
 - **Titre** : Tableau 4.4 : Compensation budgétaire 2010-2011
+- **Unité** : En millions d'euros
 
-| En millions d'euros n° de fiche MESURES | ET LEUR IMPUTATION BUDGETAIRE* | 2010 › Projections pluriannuelles | 2011 › Projections pluriannuelles |
+| n° de fiche | MESURES ET LEUR IMPUTATION BUDGETAIRE* | 2010 › Projections pluriannuelles | 2011 › Projections pluriannuelles |
 | --- | --- | --- | --- |
-| Mission "Travail" |  |  |  |
-| Programme "Accès et | retour à l'emploi" (n°102) |  |  |
-| D Volontariat pour l’insertion 11/46 Structures d'aide sociale / 45 Contrats de retour à l'emploi Contrats initiative emploi 46 Contrat d'insertion - revenu | Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) (métropole) (CIE) minimum d'activité antérieur à la loi du 18 janvier 2005 | 0 , 0 11,8 2 , 2 16,3 | 0 , 0 12,1 1 , 6 11,6 |
-| Sous-total programme | "accès et retour à l'emploi" | 30,3 | 25,3 |
-| Programme "Accompagnement | des mutations économiques et développement de l'emploi" (n°103) |  |  |
-| 4 Contrats d'apprentissage (**) 5 Contrats de professionnalisation 5 Parcours d’accès aux carrières 17 Aide à domicile employé par 18 Abattement pour les particuliers 26 Création d'emploi en zones 27 Organismes d'intérêt général 30 Bassin d'emplois à redynamiser 33 Avantages en nature repas 39 Régime social des micro 41 Salariés créateurs ou repreneurs 44 Correspondants locaux de la 64 Indemnités de rupture versée 46 Zone franche Corse | de la fonction publique (PACTE) une association ou une entreprise auprès d'une personne non fragile employeurs cotisant sur l'assiette réelle de revitalisation rurale (ZRR) et associations en ZRR dans les hôtels, cafés, restaurants entreprises d'entreprise (loi initiative économique du 1er août 2003) presse dans le cadre d'un accord de GPEC | 919,0 19,7 1 , 9 173,2 185,5 75,4 150,0 4 , 2 160,0 148,0 11,0 0 , 1 2 , 0 0 , 1 | 957,6 22,2 0 , 0 172,4 197,6 81,3 142,9 4 , 3 168,0 149,0 11,0 0 , 1 2 , 0 0 , 1 |
-| Sous-total programme démographiques" | "Accompagnement des mutations économiques, sociales et | 1 850,1 | 1 908,5 |
-| TOTAL EXONERATIONS | TRAVAIL" | 1 880,4 | 1 933,8 |
+|  | Mission "Travail" |  |  |
+|  | Programme "Accès et retour à l'emploi" (n°102) |  |  |
+| D | Volontariat pour l’insertion | 0,0 | 0,0 |
+| 11/46 | Structures d'aide sociale / Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 11,8 | 12,1 |
+| 45 | Contrats de retour à l'emploi (métropole) | 2,2 | 1,6 |
+|  | Contrats initiative emploi (CIE) | 16,3 | 11,6 |
+| 46 | Contrat d'insertion - revenu minimum d'activité antérieur à la loi du 18 janvier 2005 |  |  |
+|  | Sous-total programme "accès et retour à l'emploi" | 30,3 | 25,3 |
+|  | Programme "Accompagnement des mutations économiques et développement de l'emploi" (n°103) |  |  |
+| 4 | Contrats d'apprentissage (**) | 919,0 | 957,6 |
+| 5 | Contrats de professionnalisation | 19,7 | 22,2 |
+| 5 | Parcours d’accès aux carrières de la fonction publique (PACTE) | 1,9 | 0,0 |
+| 17 | Aide à domicile employé par une association ou une entreprise auprès d'une personne non fragile | 173,2 | 172,4 |
+| 18 | Abattement pour les particuliers employeurs cotisant sur l'assiette réelle | 185,5 | 197,6 |
+| 26 | Création d'emploi en zones de revitalisation rurale (ZRR) | 75,4 | 81,3 |
+| 27 | Organismes d'intérêt général et associations en ZRR | 150,0 | 142,9 |
+| 30 | Bassin d'emplois à redynamiser | 4,2 | 4,3 |
+| 33 | Avantages en nature repas dans les hôtels, cafés, restaurants | 160,0 | 168,0 |
+| 39 | Régime social des micro entreprises | 148,0 | 149,0 |
+| 41 | Salariés créateurs ou repreneurs d'entreprise (loi initiative économique du 1er août 2003) | 11,0 | 11,0 |
+| 44 | Correspondants locaux de la presse | 0,1 | 0,1 |
+| 64 | Indemnités de rupture versée dans le cadre d'un accord de GPEC | 2,0 | 2,0 |
+| 46 | Zone franche Corse | 0,1 | 0,1 |
+|  | Sous-total programme "Accompagnement des mutations économiques, sociales et démographiques" | 1 850,1 | 1 908,5 |
+|  | TOTAL EXONERATIONS TRAVAIL" | 1 880,4 | 1 933,8 |
 
 - **Source** : Données établies dans le cadre de la LPFP
 <!-- /tableau -->
@@ -5899,13 +6108,25 @@ TOTAL coût des allègements généraux 22 846
 
 |  | 2009 | Assiettes exemptées | Cotisations équivalentes |
 | --- | --- | --- | --- |
-| I. 48 Dont 47 49 51 | Participation financière et actionnariat salarié :Particip a it o n I n t é r e s s e m e n t Plan d’Epargne en Entreprises (PEE) Stock options | 20,0 8 ,7 7 ,9 1,3 2,1 | 4,0 1,8 1,7 0,3 0,3 |
-| › II. 61 Dont 61 62 | Protection sociale complémentaire en entreprise :Prévoyance comp l é m e n t ria e Retraite supp l é m e n t ria e Plan d’épargne retraite c o ll e c vit e | 17,1 1 3 ,1 3 ,8 0 ,2 | 3,1 2,3 0,8 0,0 |
-| ›› III. 55 Dont 56 57 58 | Aides directes consenties aux salariés :Titres r e s t a u r a n t Chèques vacances Avantages accordés par les comités d'entreprise CESU préfi n a n c é | 5,4 2 ,4 0,3 2,6 0 ,1 | 1,7 0,7 0,1 0,8 0,0 |
-| ›› IV. 63 Dont 63 | Indemnités de rupture : Indemnités de cil e n ic e m e n t Indemnités de mise à la r e t r tia e | 3,5 3 ,2 0 ,4 | 0,5 0,8 -0,3 |
+|  | I. Participation financière et actionnariat salarié | 20,0 | 4,0 |
+| 48 | Dont : Participation | 8,7 |  |
+| 47 | Intéressement | 7,9 |  |
+| 49 | Plan d’Epargne en Entreprises (PEE) | 1,3 |  |
+| 51 | Stock options | 2,1 |  |
+|  | II. Protection sociale complémentaire en entreprise | 17,1 | 3,1 |
+| 61 | Dont : Prévoyance complémentaire | 13,1 |  |
+| 61 | Retraite supplémentaire | 3,8 |  |
+| 62 | Plan d’épargne retraite collective | 0,2 |  |
+|  | III. Aides directes consenties aux salariés | 5,4 | 1,7 |
+| 55 | Dont : Titres restaurant | 2,4 |  |
+| 56 | Chèques vacances | 0,3 |  |
+| 57 | Avantages accordés par les comités d'entreprise | 2,6 |  |
+| 58 | CESU préfinancé | 0,1 |  |
+|  | IV. Indemnités de rupture | 3,5 | 0,5 |
+| 63 | Dont : Indemnités de licenciement | 3,2 |  |
+| 63 | Indemnités de mise à la retraite | 0,4 |  |
+|  | TOTAL | 46,1 | 9,4 |
 <!-- /tableau -->
-
-TOTAL 46,1 9,4
 
 <!-- p. 204 -->
 

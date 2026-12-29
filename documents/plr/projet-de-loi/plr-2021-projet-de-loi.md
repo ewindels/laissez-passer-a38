@@ -375,7 +375,7 @@ Charges de fonctionnement nettes
 <!-- p. 17 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-2.2.1.1. Une diminution des charges d’intervention qui traduit la sortie progressive des dispositifs d’urgence mis en place en réponse à la crise
+###### 2.2.1.1. Une diminution des charges d’intervention qui traduit la sortie progressive des dispositifs d’urgence mis en place en réponse à la crise
 
 Les charges d’intervention nettes de l’État s’élèvent à 201,6 Md€ et affichent une diminution sensible par rapport à l’exercice 2020 (- 21,6 Md€).
 
@@ -383,7 +383,7 @@ Cette évolution s’explique notamment par une évolution de périmètre, soit 
 
 Les produits d’intervention, hors reprises sur provisions et dépréciations, s’élèvent à 15,3 Md€ et comprennent la comptabilisation des fonds versés par l’Union européenne au titre de la Facilité pour la reprise et la résilience (FRR), qui représentent un produit d’intervention d’un montant de 8,5 Md€ correspondant aux objectifs et jalons atteints en 2021 (la comptabilité générale rattache à l’exercice la part pour 2021 du préfinancement de 5,1 Md€ encaissé en 2021, soit 1,1 Md€, et 7,4 Md€ au titre de la tranche 2021 perçue début 2022).
 
-2.2.1.2. Une baisse marquée des charges financières nettes en lien avec la reprise de la dette SNCF Réseau en 2020
+###### 2.2.1.2. Une baisse marquée des charges financières nettes en lien avec la reprise de la dette SNCF Réseau en 2020
 
 En 2021, les charges financières nettes s’établissent à 25,9 Md€. Elles connaissent une forte diminution de 15,8 Md€ par rapport à l’exercice 2020. Cette évolution s’explique principalement par la comptabilisation exceptionnelle en 2020 d’une charge financière de 25,0 Md€ au titre de la reprise de la dette de SNCF Réseau par l’État, sans équivalent en 2021.
 
@@ -391,7 +391,7 @@ En 2021, les charges financières nettes s’établissent à 25,9 Md€. Elles c
 
 Les charges de fonctionnement nettes de l’État s’élèvent à 205,0 Md€ en 2021, en hausse de 13,5 Md€ par rapport à l’exercice 2020. Cette évolution résulte tout d’abord d’une forte progression des subventions pour charges de service public. Leur hausse de 4,1 Md€ s’explique par le versement en 2021 d’une subvention de 2,7 Md€ à l’établissement public France compétences et des subventions allouées dans le cadre du plan de relance (1,4 Md€). Par ailleurs, les achats, variations de stocks et prestations externes sont en hausse de 3,1 Md€, notamment liée au renforcement des mesures de prévention et de protection dans le cadre de la crise sanitaire. Enfin, les charges de personnel augmentent de 2,0 Md€ en raison notamment de l’augmentation des rémunérations versées dans les secteurs prioritaires (enseignement, armées, police et gendarmerie nationales).
 
-2.2.1.4. Des produits régaliens nets qui demeurent relativement stables malgré des variations structurelles significatives
+###### 2.2.1.4. Des produits régaliens nets qui demeurent relativement stables malgré des variations structurelles significatives
 
 Les produits régaliens nets s’élèvent à 290,4 Md€ en 2021, en baisse de 0,3 Md€ par rapport à 2020. Le produit net de TVA baisse de 19,3 Md€ en raison principalement de la fraction de TVA attribuée aux collectivités territoriales dans le cadre de la réforme de la taxe d’habitation. Cette diminution est atténuée par la progression du produit de la taxe d’habitation sur les résidences principales (+ 5,5 Md€) en raison de son affectation temporaire aux comptes de l’État. La forte hausse de la contribution française au budget de l’Union européenne, de 2,7 Md€ en 2021, ressort en premier lieu de l’augmentation substantielle des moyens programmés pour le cadre financier pluriannuel pour 2021-2027 ainsi que du rehaussement de la contribution française à la suite de la sortie du Royaume-Uni de l’Union européenne.
 
@@ -467,7 +467,7 @@ La valeur nette des immobilisations corporelles a augmenté de 25,1 Md€ en 202
 
 Cette augmentation est principalement due à la hausse de la valeur brute des actifs concédés (+ 13,4 Md€), en particulier + 8,9 Md€ au titre des actifs routiers concédés sur la base de la forte variation positive de l'indice des coûts à la construction (TP01) en 2021, après une baisse en 2020 (variations fortement liées à l'impact de la crise sanitaire), ainsi qu’à la progression de 5,1 Md€ des immobilisations corporelles en cours (essentiellement le matériel militaire et les constructions).
 
-2.2.2.2. Une progression des immobilisations financières liée à la hausse de la valeur nette des participations de l’État
+###### 2.2.2.2. Une progression des immobilisations financières liée à la hausse de la valeur nette des participations de l’État
 
 La valeur nette des immobilisations financières de l’État progresse de 12,2 Md€. Cette évolution concerne principalement les participations de l’État et s’explique notamment par :
 
@@ -481,7 +481,7 @@ La valeur nette des immobilisations financières de l’État progresse de 12,2 
 
 - de la hausse des prêts et avances dans le cadre du soutien aux autorités organisatrices de la mobilité (1,4 Md€).
 
-2.2.2.3. Une augmentation des dettes non financières qui reflète notamment certains impacts de la reprise économique
+###### 2.2.2.3. Une augmentation des dettes non financières qui reflète notamment certains impacts de la reprise économique
 
 Les dettes non financières augmentent de 15,8 Md€, du fait notamment :
 
@@ -904,10 +904,23 @@ Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages 
 <!-- tableau id=p030-t380 pages=30 -->
 - **Titre** : Le tableau ci-dessous détaille le passage des dépenses du budget général et des prélèvements sur recettes à la norme de dépenses pilotables :
 
-| (en M€) DÉPENSES BG + PSR (-) Prélèvements sur recettes Dépenses du budget général | Exécution 2021 496 295 -74 393 421 902 |
+| (en M€) | Exécution 2021 |
 | --- | --- |
-| (-) Charge de la dette (-) PIA 3 (-) Plan d'urgence face à la crise sanitaire (-) Plan de relance (-) Renforcement des fonds propres de l'AFD (-) Contributions au CAS Pensions (T2 CAS) Dépenses des ministères | -38 496 3 823 -34 351 -18 849 -1 420 -58 855 273 753 |
-| › (+) Taxes et recettes affectées (+) Comptes spéciaux sous norme (+) Budgets annexes sous norme (+) Retraitement des flux internes au budget de l'État NORME DE DÉPENSES PILOTABLES | 18 809 4 609 2 054 -5 947 293 279 |
+| DÉPENSES BG + PSR | 496 295 |
+| (-) Prélèvements sur recettes | -74 393 |
+| Dépenses du budget général | 421 902 |
+| (-) Charge de la dette | -38 496 |
+| (-) PIA 3 | 3 823 |
+| (-) Plan d'urgence face à la crise sanitaire | -34 351 |
+| (-) Plan de relance | -18 849 |
+| (-) Renforcement des fonds propres de l'AFD | -1 420 |
+| (-) Contributions au CAS Pensions (T2 CAS) | -58 855 |
+| Dépenses des ministères | 273 753 |
+| (+) Taxes et recettes affectées | 18 809 |
+| (+) Comptes spéciaux sous norme | 4 609 |
+| (+) Budgets annexes sous norme | 2 054 |
+| (+) Retraitement des flux internes au budget de l'État | -5 947 |
+| NORME DE DÉPENSES PILOTABLES | 293 279 |
 <!-- /tableau -->
 
 L’objectif de dépenses totales de l’État (ODETE), défini au même article, y agrège les autres dépenses, comme par exemple les dépenses d’investissements d’avenir, la charge de la dette, les prélèvements sur recettes à destination de l’Union européenne et des collectivités territoriales qui, de par leur nature, sont moins pilotables par l’action de l’État.
@@ -975,7 +988,7 @@ L’exécution de la charge de la dette ressort enfin en hausse par rapport au n
 
 La mission « Plan d’urgence face à la crise sanitaire » a été dotée en LFI 2021 de 6,0 Md€, puis abondée de 9,8 Md€ en LFR 1. En LFR 2, 2,1 Md€ ont été annulés sur la mission. La consommation s’élève à 34,4 Md€. Ce niveau s’explique par la consommation de reports entrants importants de la mission (28,8 Md€). Composée de quatre programmes budgétaires, la mission a apporté une réponse ciblée, adaptée au cours de l’exercice, de soutien et d’urgence aux particuliers et aux entreprises face à la crise sanitaire et ses conséquences.
 
-4.3.1.1. Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire
+###### 4.3.1.1. Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire
 
 Les mesures mises en œuvre pour lutter contre la crise sanitaire en 2020 ont été reconduites en 2021 tout en tenant compte de l’évolution de la situation sanitaire et de la réouverture progressive et différenciée des secteurs d’activité. Le programme 356 qui finance l’activité partielle, ne disposant pas de crédits ouverts en LFI 2021, a bénéficié de 2,5 Md€ de reports de crédits 2020 sur 2021, complétés par une ouverture de 0,5 Md€ dans le cadre du décret d’avance du 19 mai 2021 et un abondement en LFR 1 de + 2,2 Md€. Par ailleurs, en LFR 1 également, compte tenu de l’aggravation de la situation sanitaire, une dotation de 4,1 Md€ a été votée sur le programme 364 « Cohésion » de la mission « Plan de relance ».
 
@@ -985,18 +998,18 @@ Le retour progressif au dispositif d’activité partielle de droit commun engag
 
 In fine, en LFR 2, des annulations ont été faites sur ce programme à hauteur de 1,4 Md€ ; la reprise de l’activité économique, plus rapide qu’anticipée, et la décrue du recours à l’activité partielle de crise expliquent cette annulation. La consommation s’élève à 2,6 Md€ sur la mission « Plan d’urgence face à la crise sanitaire », soit une sous-exécution de 1,2 Md€, avec une partie des dépenses qui s’est décalée sur 2022.
 
-4.3.1.2. Fonds de solidarité pour les entreprises face à la crise sanitaire
+###### 4.3.1.2. Fonds de solidarité pour les entreprises face à la crise sanitaire
 
 En 2021, un effort sans précédent a été mobilisé sur le fonds de solidarité pour répondre aux besoins des entreprises touchées par la crise sanitaire et mettre en œuvre des aides plus ciblées offrant une compensation (plafond de 10 M€) pour les plus grandes entreprises, celles dont les coûts fixes sont particulièrement importants ou encore celles soumises à une forte saisonnalité. 26,8 Md€ ont été exécutés sur le programme, laissant un reliquat de - 2,5 Md€ dont 1 Md€ a fait l’objet de reports anticipés sur 2022 afin de pouvoir réaliser les premiers paiements sur le premier trimestre. L’exécution 2021 a permis de financer : le volet 1 du fonds de solidarité pour 23,9 Md€, les restes-à-payer du volet 2 et 2bis pour 33 M€, les aides « coûts fixes » pour 1,7 Md€, les remontées mécaniques pour 0,6 Md€, les aides stocks pour 0,2 Md€, les aides régies pour 0,2 Md€ et l’aide à la reprise d’entreprises pour 7 M€.
 
 <!-- p. 34 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-4.3.1.3. Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire
+###### 4.3.1.3. Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire
 
 Le dispositif « Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire » a été doté sur l’année d’une ressource de 4,1 Md€. L’exécution sur ce programme atteint 0,7 Md€ au titre de l’augmentation de capital d’Air France-KLM (0,5 Md€), de l’abondement du fonds avenir automobile « FAA2 » (0,1 Md€) et de l’abondement du fonds nucléaire (0,1 Md€).
 
-4.3.1.4. Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire
+###### 4.3.1.4. Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire
 
 Face à la poursuite de la crise sanitaire, le gouvernement a réactivé début 2021 le dispositif d’exonérations et aide au paiement « Covid » au bénéfice des employeurs, travailleurs indépendants et artistes-auteurs (article 9 de la loi de financement de la sécurité sociale pour 2021). Les périodes d’emploi concernées ont été étendues par décrets jusqu’au 30 avril 2021. Ce dispositif a été réactivé pour les régions soumises à des mesures de restriction de déplacement au cours de l’été 2021 (Guadeloupe, Martinique, Guyane et la Réunion notamment).
 
@@ -1006,7 +1019,7 @@ Enfin, faisant suite à l’annonce début décembre 2021 de la fermeture pour d
 
 Au total, 4 Md€ de crédits budgétaires ont été consommés sur ce programme en 2021.
 
-4.3.1.5. Matériels sanitaires pour faire face à la crise de la Covid-19
+###### 4.3.1.5. Matériels sanitaires pour faire face à la crise de la Covid-19
 
 Le programme 366 « Matériels sanitaires pour faire face à la crise de la Covid-19 » a permis de prendre en charge les dépenses de masques au titre de l’État « protecteur » et « employeur », ainsi que les tests antigéniques pour les agents de l’État. En 2021, 223,5 millions de masques au total ont ainsi été commandés, dont 74 millions pour reconstituer le stock stratégique de l'État, et 149,5 millions pour être distribués aux publics bénéficiaires, pour un coût global de 262 M€ en AE et 308 M€ en CP.
 
@@ -1016,7 +1029,7 @@ Le programme 366 « Matériels sanitaires pour faire face à la crise de la Covi
 
 À fin 2021, l’objectif fixé par le Premier ministre d’engager au moins 70 % du plan a été atteint, puisque plus de 72 Md€ ont été engagés et plus de 42 milliards d’euros décaissés au service de la relance de l’économie française. Grâce à la célérité de déploiement du plan, les deux objectifs macro-économiques de court terme qui lui avaient été assignés lors de sa présentation en septembre 2020 (retrouver notre niveau d’activité d’avant crise et faire baisser dès 2021 le niveau du chômage) ont été atteints plus rapidement que prévu.
 
-4.3.2.1. Le plan France Relance a contribué à l’accélération de la transition écologique
+###### 4.3.2.1. Le plan France Relance a contribué à l’accélération de la transition écologique
 
 Le plan France Relance a consacré 6,7 Md€ à la rénovation énergétique du parc immobilier public et privé. En 2021, 765 000 ménages ont formulé une demande au titre de MaPrimeRénov’ pour assurer la rénovation de leur logement. Près de 40 000 logements ont bénéficié à fin 2021 de la rénovation énergétique et de la réhabilitation lourde des logements sociaux. Plus de 16 000 marchés de travaux ont été notifiés au titre de la rénovation énergétique de l’immobilier de l’État et de ses universités (2,7 Md€ intégralement engagés), avec en moyenne 30 % d’économie d’énergie pour les bâtiments concernés.
 
@@ -1033,7 +1046,7 @@ En matière de transition agricole, à fin décembre 2021, 15 100 exploitations 
 
 Enfin, le plan soutient également le secteur ferroviaire à hauteur de 4,7 Md€, à travers la recapitalisation de la SNCF et des opérations de modernisation du réseau ferroviaire (régénération de près de  550 km de petites lignes et réouverture de deux lignes de trains de nuit).
 
-4.3.2.2. Le plan France Relance a renforcé la compétitivité de l’économie française
+###### 4.3.2.2. Le plan France Relance a renforcé la compétitivité de l’économie française
 
 À compter de 2021, plus de 700 000 entreprises ont bénéficié de la baisse des impôts de production, pour un total d’environ 10 Md€.
 
@@ -1045,7 +1058,7 @@ Le plan de soutien à l’export a bénéficié aux PME et aux ETI notamment gr�
 
 Enfin, le plan apporte un soutien majeur à l’ensemble du secteur culturel, à hauteur de 2 Md€, notamment au travers du soutien aux filières (plus de 8 000 bénéficiaires dans les régions de France métropolitaine et d’outre-mer), aux opérateurs nationaux de la création et du patrimoine et aux rénovations patrimoniales (cathédrales et monuments historiques).
 
-4.3.2.3. Le plan France Relance a protégé et accru la cohésion sociale et territoriale
+###### 4.3.2.3. Le plan France Relance a protégé et accru la cohésion sociale et territoriale
 
 Quatre millions de jeunes ont directement bénéficié du plan « 1 jeune, 1 solution » pour se former ou être accompagnés vers l’emploi, notamment grâce à l’aide exceptionnelle aux employeurs d’apprentis qui a permis un flux d’entrées en apprentissage d’un niveau inédit, à hauteur de plus de 732 000 jeunes à fin 2021, pour un total de 1 100 000 contrats d’apprentissage entre 2020 et 2021 et 1 260 000 contrats à ce jour. De nombreux autres dispositifs ont connu un succès conséquent, à l’image de l’aide à l’embauche des jeunes (plus de 490 000 demandes d’aides accordées entre 2020 et juillet 2021), des dispositifs du plan d’investissement dans les compétences (520 000 jeunes entrés dans les « parcours qualifiants) ou encore des parcours contractualisés d’accompagnement vers l’emploi et l’autonomie (plus de 440 000 entrées dans ces dispositifs en 2021).
 
@@ -1060,7 +1073,7 @@ Pour atténuer les conséquences de la crise sanitaire pour les collectivités l
 
 Enfin, le plan France Relance consacre 6 Md€ au Ségur de la santé, ce qui a permis de porter l’enveloppe des investissements pour les infrastructures de santé à 19 Md€. À fin 2021, 1,7 Md€ avaient été engagés au bénéfice des investissements du quotidien, immobiliers ou dans les systèmes d’information.
 
-4.3.2.4. Le plan France Relance a été mis en œuvre conformément à nos engagements européens
+###### 4.3.2.4. Le plan France Relance a été mis en œuvre conformément à nos engagements européens
 
 La mise en œuvre du plan France Relance s’est conformée aux engagements pris par la France dans le cadre de son plan national de relance et de résilience (PNRR), présenté en avril 2021 et adopté par l’Union européenne en juillet 2021, dans le cadre du plan de relance européen NextGenerationEU. Conformément aux modalités d’allocation et de décaissement de la facilité pour la relance et la résilience (FRR), principal instrument du plan NextGenerationEU, la France devrait ainsi percevoir, selon les estimations à date, près de 40 Md€ au titre de la bonne réalisation de son plan. Au-delà du préfinancement de 5,1 Md€ (13 % de l’enveloppe totale) perçu en août 2021, la France a ainsi pu bénéficier d’un premier versement de 7,4 Md€ en mars 2022 à la suite de la validation de sa première demande de paiement déposée fin 2021, l’ensemble des objectifs fixés au titre de cette première tranche ayant été atteints dans les délais impartis.
 
@@ -1184,7 +1197,7 @@ Enfin, au titre des comptes de concours financiers, les ouvertures se sont élev
 
 Aux mesures exposées précédemment se sont ajoutées des mesures de gestion à caractère réglementaire. Celles-ci peuvent être classées en deux groupes :
 
-4.5.2.1. Les modifications affectant la répartition des crédits
+###### 4.5.2.1. Les modifications affectant la répartition des crédits
 
 Le décret n° 2021-620 du 19 mai 2021 portant ouverture et annulation de crédits à titre d'avance a procédé à l’ouverture de crédits sur les programmes « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire » (6,7 Md€ en AE et en CP) et « Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire » (0,5 Md€ en AE et en CP), gagée par une annulation de crédits sur le programme « Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire » (- 7,2 Md€ en AE et en CP).
 
@@ -1195,7 +1208,7 @@ Enfin, 6 décrets de virement (0,2 Md€ en AE et 0,1 Md€ en CP) et 6 décrets
 <!-- p. 40 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2021 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-4.5.2.2. Les modifications affectant le volume de crédits
+###### 4.5.2.2. Les modifications affectant le volume de crédits
 
 Sont venus modifier le volume des crédits, les crédits reportés de 2020 vers 2021, les ouvertures de crédits et les annulations de crédits au titre des fonds de concours et des attributions de produits, les annulations de crédits ainsi que les modifications de crédits liées à des plus-values de recettes sur les comptes d’affectation spéciale.
 
@@ -2553,12 +2566,17 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Compétitivité | 5 234 747 363,75 |  | 9 562,43 |
 | › - Cohésion | 15 946 179 538,48 |  | 0,52 |
 | Plan d'urgence face à la crise sanitaire | 34 326 074 353,22 |  | 3 922,78 |
-| - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire - Matériels sanitaires pour faire face à la crise de la Covid-19 | 2 606 573 070,76 26 785 287 360,70 671 821 978,34 4 000 000 000,00 262 391 943,42 |  | 0,24 3 921,30 0,66 0,58 |
+| - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | 2 606 573 070,76 |  | 0,24 |
+| - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 26 785 287 360,70 |  | 3 921,30 |
+| - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 671 821 978,34 |  | 0,66 |
+| - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | 4 000 000 000,00 |  |  |
+| - Matériels sanitaires pour faire face à la crise de la Covid-19 | 262 391 943,42 |  | 0,58 |
 | Pouvoirs publics | 993 954 491,00 |  |  |
 | › - Présidence de la République | 105 300 000,00 |  |  |
 | › - Assemblée nationale | 517 890 000,00 |  |  |
 | › - Sénat | 323 584 600,00 |  |  |
-| › - La Chaîne parlementaire - Indemnités des représentants français au Parlement européen | 34 289 162,00 |  |  |
+| › - La Chaîne parlementaire | 34 289 162,00 |  |  |
+| - Indemnités des représentants français au Parlement européen |  |  |  |
 | › - Conseil constitutionnel | 12 019 229,00 |  |  |
 | › - Haute Cour |  |  |  |
 | › - Cour de justice de la République | 871 500,00 |  |  |
@@ -2570,7 +2588,8 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 | › - Recherche dans les domaines de |  |  |  |
 | › l'énergie, du développement et de la mobilité durables | 2 675 893 404,47 |  | 1 001 992,53 |
 | › - Recherche et enseignement supérieur en matière économique et industrielle | 331 888 889,95 |  | 227 304 360,65 |
-| › - Recherche duale (civile et militaire) - Enseignement supérieur et recherche agricoles | 350 385 757,84 |  | 5 757 695,16 |
+| › - Recherche duale (civile et militaire) |  |  |  |
+| - Enseignement supérieur et recherche agricoles | 350 385 757,84 |  | 5 757 695,16 |
 | Régimes sociaux et de retraite | 6 107 488 154,85 |  | 266 005,15 |
 | › - Régimes sociaux et de retraite des transports terrestres | 4 168 116 500,00 |  |  |
 | › - Régimes de retraite et de sécurité sociale des marins | 809 570 163,00 |  |  |
@@ -2752,7 +2771,11 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Compétitivité | 2 943 380 661,41 |  | 0,59 |
 | › - Cohésion | 12 095 641 226,72 |  | 0,28 |
 | Plan d'urgence face à la crise sanitaire | 34 352 366 355,52 |  | 1,48 |
-| - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire - Matériels sanitaires pour faire face à la crise de la Covid-19 | 2 601 087 108,95 26 771 843 521,70 671 821 978,34 4 000 000 000,00 307 613 746,53 |  | 0,05 0,30 0,66 0,47 |
+| - Prise en charge du chômage partiel et financement des aides d'urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire | 2 601 087 108,95 |  | 0,05 |
+| - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 26 771 843 521,70 |  | 0,30 |
+| - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 671 821 978,34 |  | 0,66 |
+| - Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | 4 000 000 000,00 |  |  |
+| - Matériels sanitaires pour faire face à la crise de la Covid-19 | 307 613 746,53 |  | 0,47 |
 | Pouvoirs publics | 993 954 491,00 |  |  |
 | › - Présidence de la République | 105 300 000,00 |  |  |
 | › - Assemblée nationale | 517 890 000,00 |  |  |
@@ -2780,8 +2803,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › - Concours financiers aux collectivités territoriales et à leurs groupements | 3 987 433 445,78 |  | 27 358 259,22 |
 | › - Concours spécifiques et administration | 200 634 087,92 |  | 1 253 669,76 |
 | Remboursements et dégrèvements | 130 386 436 546,67 | 328 146 637,81 | 690 452 093,14 |
-| › - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 122 287 289 908,86 8 099 146 637,81 | 328 146 637,81 | 690 452 093,14 |
-| › - Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) |  |  |  |
+| › - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 122 287 289 908,86 |  | 690 452 093,14 |
+| › - Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 8 099 146 637,81 | 328 146 637,81 |  |
 | Santé | 1 495 207 694,75 |  | 19 898 967,09 |
 | › - Prévention, sécurité sanitaire et offre de soins | 493 173 394,47 |  | 19 898 966,37 |
 | › - Protection maladie | 1 002 034 300,28 |  | 0,72 |
@@ -2860,9 +2883,12 @@ I. Le montant des autorisations d’engagement consommées sur les budgets annex
 | 2 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) |  |
 |  |  |  | Ouvertures d'autorisations d'engagement complémentaires | Annulations d'autorisations d'engagement non engagées et non reportées |
 | › | Contrôle et exploitation aériens | 2 230 756 021,97 | 0,00 | 11 925 553,70 |
-| › | - Soutien aux prestations de l'aviation civile - Navigation aérienne - Transports aériens, surveillance et certification | 1 584 873 699,78 600 896 235,84 44 986 086,35 |  | 11 429 225,46 125 481,69 370 846,55 |
+|  | - Soutien aux prestations de l'aviation civile | 1 584 873 699,78 |  | 11 429 225,46 |
+|  | - Navigation aérienne | 600 896 235,84 |  | 125 481,69 |
+|  | - Transports aériens, surveillance et certification | 44 986 086,35 |  | 370 846,55 |
 | › | Publications officielles et information administrative | 135 548 273,83 | 0,00 | 14 091 038,34 |
-|  | - Édition et diffusion - Pilotage et ressources humaines | 37 000 348,48 98 547 925,35 |  | 7 694 207,65 6 396 830,69 |
+|  | - Édition et diffusion | 37 000 348,48 |  | 7 694 207,65 |
+|  | - Pilotage et ressources humaines | 98 547 925,35 |  | 6 396 830,69 |
 |  | Total des budgets annexes | 2 366 304 295,80 | 0,00 | 26 016 592,04 |
 <!-- /tableau -->
 
@@ -2921,11 +2947,14 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 | › - Opérations de maîtrise de la demande d'électricité, de |  |  |  |
 | › production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 601 268,19 |  | 171 527,81 |
 | Gestion du patrimoine immobilier de l'État | 337 372 794,86 |  | 8 179 966,61 |
-| › - Contributions des cessions immobilières au désendettement de l'État - Opérations immobilières et entretien des bâtiments de l'État | 337 372 794,86 |  | 8 179 966,61 |
+| › - Contributions des cessions immobilières au désendettement de l'État |  |  |  |
+| - Opérations immobilières et entretien des bâtiments de l'État | 337 372 794,86 |  | 8 179 966,61 |
 | Participation de la France au désendettement de la Grèce |  |  |  |
-| › - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs - Rétrocessions de trop-perçus à la Banque de France |  |  |  |
+| › - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs |  |  |  |
+| - Rétrocessions de trop-perçus à la Banque de France |  |  |  |
 | › Participations financières de l'État | 5 535 534 308,09 |  | 4 454 650 834,91 |
-| ›› - Opérations en capital intéressant les participations financières de l'État - Désendettement de l'État et d'établissements publics de l'État | 5 535 534 308,09 |  | 4 454 650 834,91 |
+| ›› - Opérations en capital intéressant les participations financières de l'État | 5 535 534 308,09 |  | 4 454 650 834,91 |
+| - Désendettement de l'État et d'établissements publics de l'État |  |  |  |
 | › Pensions | 60 393 617 063,33 |  | 2,67 |
 | ›› - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 933 098 925,37 |  | 0,63 |
 | ›› - Ouvriers des établissements industriels de l'État | 1 922 337 500,05 |  | 0,95 |
@@ -2933,9 +2962,17 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 | Total des comptes d'affectation spéciale | 67 973 115 731,44 |  | 4 503 337 721,38 |
 | Comptes de concours financiers |  |  |  |
 | Accords monétaires internationaux |  |  |  |
-| › - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores |  |  |  |
+| › - Relations avec l'Union monétaire ouest-africaine |  |  |  |
+| - Relations avec l'Union monétaire d'Afrique centrale |  |  |  |
+| - Relations avec l'Union des Comores |  |  |  |
 | › Avances à divers services de l'État ou organismes gérant des services publics | 11 028 095 365,62 |  | 494 843 325,38 |
-| › - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune - Avances à des organismes distincts de l'État et gérant des services publics - Avances à des services de l'État - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 8 067 896 000,00 162 363 458,00 1 100 575 233,00 249 951 109,00 800 000 000,00 647 309 565,62 |  | 232 104 000,00 160 000 000,00 48 891,00 102 690 434,38 |
+| › - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 8 067 896 000,00 |  | 232 104 000,00 |
+| - Avances à des organismes distincts de l'État et gérant des services publics | 162 363 458,00 |  |  |
+| - Avances à des services de l'État | 1 100 575 233,00 |  | 160 000 000,00 |
+| - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |
+| - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité | 249 951 109,00 |  | 48 891,00 |
+| - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 800 000 000,00 |  |  |
+| - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 647 309 565,62 |  | 102 690 434,38 |
 | › Avances à l'audiovisuel public | 3 719 020 269,00 |  |  |
 | ›› - France Télévisions | 2 421 053 594,00 |  |  |
 | ›› - ARTE France | 279 047 063,00 |  |  |
@@ -2944,15 +2981,22 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 | ›› - Institut national de l'audiovisuel | 89 738 042,00 |  |  |
 | ›› - TV5 Monde | 77 749 150,00 |  |  |
 | › Avances aux collectivités territoriales | 107 824 589 474,07 |  | 2 790 551 337,93 |
-| › - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 | 108 121 533 656,07 -296 944 182,00 |  | 6 000 000,00 2 462 607 155,93 321 944 182,00 |
+| › - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  | 6 000 000,00 |
+| - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 108 121 533 656,07 |  | 2 462 607 155,93 |
+| - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 | -296 944 182,00 |  | 321 944 182,00 |
 | › Prêts à des États étrangers | 756 904 275,65 |  | 797 840 250,35 |
-| ›› - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France - Prêts à des États étrangers pour consolidation de dettes envers la France - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 756 904 275,65 |  | 243 095 724,35 554 744 526,00 |
+| ›› - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 756 904 275,65 |  | 243 095 724,35 |
+| - Prêts à des États étrangers pour consolidation de dettes envers la France |  |  | 554 744 526,00 |
+| - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  |  |  |
+| - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  |  |
 | › Prêts et avances à des particuliers ou à des organismes privés | 734 480 948,00 |  | 3 350 000,00 |
 | ›› - Prêts et avances pour le logement des agents de l'État |  |  | 50 000,00 |
 | ›› - Prêts pour le développement économique et social | 411 108 448,00 |  | 3 300 000,00 |
 | ›› - Prêts et avances pour le développement du commerce avec l'Iran |  |  |  |
 | ›› - Soutien à la filière nickel en Nouvelle Calédonie | 200 000 000,00 |  |  |
-| ›› - Prêts octroyés dans le cadre des programmes d'investissements d'avenir - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 | 123 372 500,00 |  |  |
+| ›› - Prêts octroyés dans le cadre des programmes d'investissements d'avenir |  |  |  |
+| - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  |  |  |
+| - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 | 123 372 500,00 |  |  |
 | Total des comptes de concours financiers | 124 063 090 332,34 |  | 4 086 584 913,66 |
 <!-- /tableau -->
 
@@ -2986,11 +3030,14 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 | › - Opérations de maîtrise de la demande d'électricité, de |  |  |  |  |
 | › production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2 546 261,67 |  |  | 0,33 |
 | Gestion du patrimoine immobilier de l'État | 426 922 815,81 | 333 011 368,48 |  | 0,22 |
-| › - Contributions des cessions immobilières au désendettement de l'État - Opérations immobilières et entretien des bâtiments de l'État | 426 922 815,81 |  |  | 0,22 |
+| › - Contributions des cessions immobilières au désendettement de l'État |  |  |  |  |
+| - Opérations immobilières et entretien des bâtiments de l'État | 426 922 815,81 |  |  | 0,22 |
 | Participation de la France au désendettement de la Grèce | 209 300 000,00 | 132 770 000,00 |  |  |
-| › - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs - Rétrocessions de trop-perçus à la Banque de France | 209 300 000,00 |  |  |  |
+| › - Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus sur les titres grecs | 209 300 000,00 |  |  |  |
+| - Rétrocessions de trop-perçus à la Banque de France |  |  |  |  |
 | Participations financières de l'État | 5 535 534 308,09 | 4 766 549 165,90 |  | 4 454 650 834,91 |
-| › - Opérations en capital intéressant les participations financières de l'État - Désendettement de l'État et d'établissements publics de l'État | 5 535 534 308,09 |  |  | 4 454 650 834,91 |
+| › - Opérations en capital intéressant les participations financières de l'État | 5 535 534 308,09 |  |  | 4 454 650 834,91 |
+| - Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |
 | Pensions | 60 393 617 063,33 | 60 763 940 948,28 |  | 2,67 |
 | › - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 933 098 925,37 |  |  | 0,63 |
 | › - Ouvriers des établissements industriels de l'État | 1 922 337 500,05 |  |  | 0,95 |
@@ -2998,9 +3045,17 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 | Total des comptes d'affectation spéciale | 68 256 783 125,65 | 67 893 819 711,54 |  | 4 484 742 842,38 |
 | Comptes de concours financiers |  |  |  |  |
 | Accords monétaires internationaux |  |  |  |  |
-| › - Relations avec l'Union monétaire ouest-africaine - Relations avec l'Union monétaire d'Afrique centrale - Relations avec l'Union des Comores |  |  |  |  |
+| › - Relations avec l'Union monétaire ouest-africaine |  |  |  |  |
+| - Relations avec l'Union monétaire d'Afrique centrale |  |  |  |  |
+| - Relations avec l'Union des Comores |  |  |  |  |
 | › Avances à divers services de l'État ou organismes gérant des services publics | 10 971 327 365,62 | 8 384 054 265,48 |  | 494 843 325,38 |
-| › - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune - Avances à des organismes distincts de l'État et gérant des services publics - Avances à des services de l'État - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 8 067 896 000,00 105 595 458,00 1 100 575 233,00 249 951 109,00 800 000 000,00 647 309 565,62 |  |  | 232 104 000,00 160 000 000,00 48 891,00 102 690 434,38 |
+| › - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 8 067 896 000,00 |  |  | 232 104 000,00 |
+| - Avances à des organismes distincts de l'État et gérant des services publics | 105 595 458,00 |  |  |  |
+| - Avances à des services de l'État | 1 100 575 233,00 |  |  | 160 000 000,00 |
+| - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
+| - Avances aux exploitants d’aéroports touchés par la crise de la Covid-19 au titre des dépenses de sûreté-sécurité | 249 951 109,00 |  |  | 48 891,00 |
+| - Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 800 000 000,00 |  |  |  |
+| - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la Covid-19 | 647 309 565,62 |  |  | 102 690 434,38 |
 | › Avances à l'audiovisuel public | 3 719 020 269,00 | 3 719 079 295,27 |  |  |
 | ›› - France Télévisions | 2 421 053 594,00 |  |  |  |
 | ›› - ARTE France | 279 047 063,00 |  |  |  |
@@ -3009,9 +3064,14 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2021, p
 | ›› - Institut national de l'audiovisuel | 89 738 042,00 |  |  |  |
 | ›› - TV5 Monde | 77 749 150,00 |  |  |  |
 | › Avances aux collectivités territoriales | 107 824 589 554,07 | 110 241 630 281,29 |  | 2 790 551 257,93 |
-| › - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de la Covid-19 | 108 121 533 736,07 -296 944 182,00 |  |  | 6 000 000,00 2 462 607 075,93 321 944 182,00 |
+| › - Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  |  | 6 000 000,00 |
+| - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 108 121 533 736,07 |  |  | 2 462 607 075,93 |
+| - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de la Covid-19 | -296 944 182,00 |  |  | 321 944 182,00 |
 | › Prêts à des États étrangers | 430 045 395,02 | 1 686 559 718,00 |  | 844 257 280,98 |
-| › - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France - Prêts à des États étrangers pour consolidation de dettes envers la France - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro | 205 045 395,02 225 000 000,00 |  |  | 256 512 754,98 554 744 526,00 33 000 000,00 |
+| › - Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 205 045 395,02 |  |  | 256 512 754,98 |
+| - Prêts à des États étrangers pour consolidation de dettes envers la France |  |  |  | 554 744 526,00 |
+| - Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 225 000 000,00 |  |  | 33 000 000,00 |
+| - Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  |  |  |
 | › Prêts et avances à des particuliers ou à des organismes privés | 996 124 150,57 | 557 587 282,82 |  | 44 006 797,43 |
 | ›› - Prêts et avances pour le logement des agents de l'Etat |  |  |  | 50 000,00 |
 | ›› - Prêts pour le développement économique et social | 350 708 448,00 |  |  |  |
