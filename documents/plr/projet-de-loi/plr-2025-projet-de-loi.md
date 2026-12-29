@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 99
+    tableau: p099-t112
+    cellule: ["Total des comptes spéciaux", "Soldes au 31 décembre 2025 (en euros) › Créditeurs"]
+    imprime: "16 086 246 596,53"
+    motif: "total incohérent : les quatre catégories font 16 090 232 015,79 ; le total omet exactement les comptes de concours financiers (3 985 419,26)"
 ---
 
 <!-- p. 1 -->

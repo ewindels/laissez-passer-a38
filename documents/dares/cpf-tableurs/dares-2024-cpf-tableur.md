@@ -28,6 +28,49 @@ errata:
     imprime: "-2"
     correct: "2"
     motif: "signe faux : 853 486 entrants de 30 ans et plus en 2023, 870 138 en 2024 (graphique C), soit +2 % ; l'édition 2025 donne 2"
+  - feuille: Tableau F en ligne
+    tableau: p013-t005
+    cellule: ["30 ans et plus", "Evolution du nombre d'entrants en formation › 2023-2024 hors permis moto"]
+    imprime: "-8"
+    motif: "incohérent avec ses tranches (-3, -5, -11 et -12), qui font au plus -6,5 en tenant compte des arrondis"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "1.Moins de 30 ans"]
+    imprime: "19"
+    motif: "part de 2022 incohérente avec les effectifs du même graphique, qui donnent 21,0"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "1.Moins de 30 ans"]
+    imprime: "20"
+    correct: "21"
+    motif: "part de 2023 : les effectifs du même graphique donnent 21,1, et l'édition 2025 donne 21"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "2.30-39 ans"]
+    imprime: "24"
+    correct: "23"
+    motif: "parts de 2022 et 2023 : les effectifs du même graphique donnent 23,2 et 23,0 ; l'édition 2025 donne 23 pour 2023"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "3.40-49 ans"]
+    imprime: "26"
+    motif: "part de 2022 incohérente avec les effectifs du même graphique, qui donnent 24,5"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "3.40-49 ans"]
+    imprime: "25"
+    correct: "24"
+    motif: "parts de 2023 et 2024 : les effectifs du même graphique donnent 24,2 et 23,9, et l'édition 2025 donne 24"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "4.50-59 ans"]
+    imprime: "25"
+    motif: "part de 2022 incohérente avec les effectifs du même graphique, qui donnent 24,2"
+  - feuille: Graphique C en ligne
+    tableau: p014-t034
+    cellule: ["Population active", "5.60 ans ou plus"]
+    imprime: "7"
+    motif: "parts de 2023 et 2024 : les effectifs du même graphique donnent 7,6 et 8,1, et l'édition 2025 donne 8 ; en 2022, 7 est juste"
 ---
 
 # Lisez-moi

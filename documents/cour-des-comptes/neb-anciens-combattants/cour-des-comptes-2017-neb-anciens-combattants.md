@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 15
+    tableau: p015-t272
+    cellule: ["Total mission hors CAS", "Tendanciel"]
+    imprime: "2606,0"
+    motif: "total incohérent : les lignes font 2 516,8, CAS pensions compris"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 67
+    tableau: p067-t468
+    cellule: ["Total régime général", "2020"]
+    imprime: "-380"
+    motif: "total incohérent : somme des quatre branches 121 et non -380 ; « Total tous régimes » (-373) suppose -380. Une ligne au moins est fausse, ou manque"
 ---
 
 <!-- p. 1 -->

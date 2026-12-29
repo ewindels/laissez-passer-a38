@@ -18,7 +18,18 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 16
+    tableau: p016-t212
+    cellule: ["livre et industries culturelles", "État de la réserve avant le décret d'avance fin novembre* › HT2"]
+    imprime: "1 086 228"
+    correct: "2 860 184"
+    motif: "montant recopié de la colonne suivante : le Total (43 014 170) moins les deux autres programmes donne 2 860 184, dont 1 086 228 font bien les 38 % imprimés"
+  - page: 16
+    tableau: p016-t212
+    cellule: ["Total", "Crédits annulés par le décret d'avance de fin novembre › HT2"]
+    imprime: "1 084 517"
+    motif: "total incohérent : une seule ligne, de 1 086 228"
 ---
 
 <!-- p. 1 -->

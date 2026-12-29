@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 49
+    tableau: p049-t206
+    cellule: ["Total", "T 7"]
+    imprime: "93 171"
+    motif: "total incohérent : 322 + 92 171 = 92 493 ; en CP (p. 50) le total retombe"
 ---
 
 <!-- p. 1 -->

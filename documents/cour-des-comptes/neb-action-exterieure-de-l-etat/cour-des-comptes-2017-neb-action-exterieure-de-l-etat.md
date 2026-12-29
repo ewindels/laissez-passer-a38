@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 78
+    tableau: p078-t469
+    cellule: ["Dépenses discrétionnaires", "AE (en M€)"]
+    imprime: "102,93"
+    correct: "114,8"
+    motif: "sous-total incohérent : 99,2 + 13,3 + 2,3 = 114,8, comme le Total et la colonne CP"
 ---
 
 <!-- p. 1 -->

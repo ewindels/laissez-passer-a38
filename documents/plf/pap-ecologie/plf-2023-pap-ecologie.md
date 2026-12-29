@@ -31,6 +31,16 @@ errata:
     imprime: "1 374 500"
     correct: "1 523 500"
     motif: "total incohérent (149 000 + 1 374 500 = 1 523 500 ; le Total général 9 199 261 le confirme)"
+  - page: 72
+    tableau: p072-t119
+    cellule: ["Total opérations routières", "Estimation de l’avant-projet détaillé ou de la déclaration d’utilité publique (DUP)en M€ valeur fév. 2014"]
+    imprime: "460,1"
+    motif: "total incohérent : les cinq opérations de 2023 font 438,2 ; l'évolution imprimée (+18,75 %) suit les totaux imprimés"
+  - page: 72
+    tableau: p072-t119
+    cellule: ["Total opérations routières", "Coût final (réel ou prévisionnel) en M€ valeur fév. 2014"]
+    imprime: "546,4"
+    motif: "total incohérent : les cinq opérations de 2023 font 462,57 ; l'évolution imprimée (+18,75 %) suit les totaux imprimés"
 ---
 
 <!-- p. 1 -->

@@ -18,7 +18,27 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 27
+    tableau: p027-t292
+    cellule: ["Total dépenses discrétionnaires", "Exéc. 2024"]
+    imprime: "674,9"
+    motif: "total incohérent : les huit lignes font 528,2 ; les colonnes LFI retombent"
+  - page: 27
+    tableau: p027-t292
+    cellule: ["Total dépenses discrétionnaires", "Exéc. 2025"]
+    imprime: "566,7"
+    motif: "total incohérent : les huit lignes font 520,3 ; les colonnes LFI retombent"
+  - page: 27
+    tableau: p027-t292
+    cellule: ["Total dépenses d'intervention", "Exéc. 2024"]
+    imprime: "1 555,9"
+    motif: "total incohérent : 368,1 + 674,9 + 393,2 + 111,2 = 1 547,4 ; les colonnes LFI retombent"
+  - page: 27
+    tableau: p027-t292
+    cellule: ["Total dépenses d'intervention", "Exéc. 2025"]
+    imprime: "1 397,3"
+    motif: "total incohérent : 315 + 566,7 + 395,5 + 112 = 1 389,2 ; les colonnes LFI retombent"
 ---
 
 <!-- p. 1 -->

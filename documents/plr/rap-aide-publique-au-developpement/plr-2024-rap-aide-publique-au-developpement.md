@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 123
+    tableau: p123-t472
+    cellule: ["Total", "Prévu 2024 (en M EUR) › Part État"]
+    imprime: "370 148 192"
+    motif: "total incohérent : les cinq pays font 370 148 372 ; le total AFD + État (393 008 187) suppose 370 148 192"
 ---
 
 <!-- p. 1 -->

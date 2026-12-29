@@ -17,7 +17,47 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Concours externe › H"]
+    imprime: "13 799"
+    motif: "total incohérent : les ministères font 13831 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Concours externe › F"]
+    imprime: "22 723"
+    motif: "total incohérent : les ministères font 22737 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Concours externe › Total"]
+    imprime: "36 522"
+    motif: "total incohérent : les ministères font 36568 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Concours unique › H"]
+    imprime: "540"
+    motif: "total incohérent : les ministères font 580 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Concours unique › Total"]
+    imprime: "1 112"
+    motif: "total incohérent : les ministères font 1152 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Externe sans concours › H"]
+    imprime: "261"
+    motif: "total incohérent : les ministères font 264 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Externe sans concours › Total"]
+    imprime: "724"
+    motif: "total incohérent : les ministères font 727 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
+  - page: 79
+    tableau: p079-t129
+    cellule: ["Total résultats partiels", "Total"]
+    imprime: "39 633"
+    motif: "total incohérent : les ministères font 39722 en résultats partiels ; le total général imprimé (39 633) revient pourtant dans les autres tableaux du chapitre"
 ---
 
 <!-- p. 1 -->

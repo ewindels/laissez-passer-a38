@@ -14,7 +14,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 224
+    tableau: p224-t082
+    cellule: ["Bien cuit", "55-79 ans"]
+    imprime: "54,6 (36,8–45,1)"
+    motif: "54,6 est hors de son intervalle, qui répète celui de la ligne « À point » ; les cinq cuissons font 100 avec 54,6"
+  - page: 226
+    tableau: p226-t082
+    cellule: ["Très cuit", "Global"]
+    imprime: "7,3 (9,1–8,3)"
+    motif: "intervalle impossible : la borne basse dépasse la borne haute et la valeur ; les cinq cuissons font 100 avec 7,3"
 ---
 
 <!-- p. 1 -->

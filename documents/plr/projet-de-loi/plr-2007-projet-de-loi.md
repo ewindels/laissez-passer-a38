@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 29
+    tableau: p029-t159
+    cellule: ["Total des mesures votées", "Mesures de LFI 2007"]
+    imprime: "-4 936"
+    motif: "total incohérent : les deux colonnes font -4 971 ; le total omet exactement l'affectation à l'ANCSEC (-35)"
 ---
 
 <!-- p. 1 -->

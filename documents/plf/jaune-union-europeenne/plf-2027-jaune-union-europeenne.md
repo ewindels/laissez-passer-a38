@@ -17,7 +17,18 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 190
+    tableau: p190-t285
+    cellule: ["ASP", "2022"]
+    imprime: "7 657"
+    correct: "8 657"
+    motif: "total incohérent : les lignes font 8 445 pour un TOTAL de 9 445 ; les jaunes 2025 et 2026 donnent 8 657"
+  - page: 205
+    tableau: p205-t093
+    cellule: ["Total", "2013"]
+    imprime: "222 420"
+    motif: "total incohérent : les sept lignes font 222 410 ; même écart dans les autres éditions du jaune"
 ---
 
 <!-- p. 1 -->

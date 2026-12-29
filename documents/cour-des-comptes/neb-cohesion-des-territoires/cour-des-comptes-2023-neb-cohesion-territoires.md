@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 46
+    tableau: p046-t497
+    cellule: ["Total crédits ouverts", "Fdc 480 › AE"]
+    imprime: "47 009 924"
+    motif: "total incohérent : 22 157 732 + 47 009 924 - 22 361 813 = 46 805 843 ; le total répète la ligne « Fdc 2023 », et le taux de consommation (63,0 %) le suit"
 ---
 
 <!-- p. 1 -->

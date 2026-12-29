@@ -17,7 +17,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 42
+    tableau: p042-t413
+    cellule: ["Sous-total des opérations ayant un impact négatif sur la trésorerie de l'organisme (1) = D2+(b1)+(c1)+(e1)", "BR1 2019"]
+    imprime: "82 479 844"
+    motif: "détail incomplet : la ligne (b1) est vide, mais le sous-total compte 16 233 000 de plus que les autres, son montant au BI"
+  - page: 42
+    tableau: p042-t413
+    cellule: ["Sous-total des opérations ayant un impact positif sur la trésorerie de l'organisme (2) = D1+(b2)+(c2)+(e2)", "BR1 2019"]
+    imprime: "59 109 126"
+    motif: "détail incomplet : la ligne (b2) est vide, mais le sous-total compte 13 709 126 de plus que les autres, son montant au BI"
 ---
 
 <!-- p. 1 -->
