@@ -1428,9 +1428,13 @@ L’écart à la prévision de titre 2 est la traduction en crédits de l’éca
 
 DESCRIPTIF DE L’ACTIVITE
 
-<!-- tableau id=p048-t676 pages=48 -->
-- **Titre** : Voir descriptif en PAP 2007. Pour contribuer à cette action, 3 416 ETPT magistrats et 6 524 ETPT fonctionnaires ont été affectés à cette action. Ventilation des effectifs par catégorie d’emplois :
+Voir descriptif en PAP 2007.
 
+Pour contribuer à cette action, 3 416 ETPT magistrats et 6 524 ETPT fonctionnaires ont été affectés à cette action.
+
+Ventilation des effectifs par catégorie d’emplois :
+
+<!-- tableau id=p048-t676 pages=48 -->
 | Catégorie d’emplois | ETPT |
 | --- | --- |
 | Magistrats de l’ordre judiciaire | 3 254 |
