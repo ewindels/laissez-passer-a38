@@ -1,6 +1,7 @@
 cle: categorie-recette
 sens: une catégorie de recettes, pour un total qui n'est ni un impôt ni une ligne
 absent: toutes les recettes du budget
+exclusif-avec: [impot, ligne-recette]
 # Seulement sur les totaux : un impôt ou une ligne ne porte pas sa catégorie.
 valeurs:
   recettes-fiscales:

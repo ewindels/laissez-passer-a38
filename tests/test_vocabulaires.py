@@ -82,6 +82,14 @@ class TestVocabulaires(unittest.TestCase):
         ):
             self.assertIn(attendu, str(lire(cle(*regles))[1]))
 
+    def test_exclusif_et_avec(self):
+        _, erreurs = lire(NATURE, {**REFERENCE, "exclusif-avec": ["inconnue"]})
+        self.assertIn("exclusif-avec : aucune clé inconnue", " | ".join(erreurs["reference.yaml"]))
+        _, erreurs = lire(NATURE, {**REFERENCE, "avec": {"nature": "inconnue"}})
+        self.assertIn("avec : nature n'a pas la valeur inconnue", " | ".join(erreurs["reference.yaml"]))
+        _, erreurs = lire(NATURE, {**REFERENCE, "exclusif-avec": ["nature"], "avec": {"nature": "prevision"}})
+        self.assertEqual(erreurs, {})
+
 
 if __name__ == "__main__":
     unittest.main()

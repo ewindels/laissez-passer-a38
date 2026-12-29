@@ -198,7 +198,7 @@ class TestPoints(unittest.TestCase):
             points.ENTETE
             + "\np001-t001\t0\t1\t1\t\tetape:lfi exercice:2024 grandeur:cout publication:plf unite:ratio\n"
         )
-        self.assertIn("etape et edition/publication", self.verifier_tmp(avec_etape, md=md_ind))
+        self.assertIn("etape et publication sont exclusifs", self.verifier_tmp(avec_etape, md=md_ind))
 
     def test_invariants_structurels(self):
         base = "p001-t001\t0\t1\t1000\t\t"

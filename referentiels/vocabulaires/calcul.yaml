@@ -4,18 +4,30 @@ absent: niveau (valeur brute, non transformée)
 valeurs:
   part:
     nom: Part (en %)
+    implique:
+      unite: pourcentage
   evolution-annuelle:
     nom: Évolution annuelle (d'une année sur l'autre, en %)
+    implique:
+      unite: pourcentage
   evolution-mensuelle:
     nom: Évolution mensuelle (par rapport au mois précédent, en %)
+    implique:
+      unite: pourcentage
   evolution-annuelle-moyenne:
     nom: Évolution annuelle moyenne (sur la période, en %)
+    implique:
+      unite: pourcentage
   evolution:
     nom: Évolution (sur la période, en %)
+    implique:
+      unite: pourcentage
   variation:
     nom: Variation en niveau (d'une année sur l'autre ou sur la période)
   contribution-evolution-annuelle:
     nom: Contribution à l'évolution annuelle (en points)
+    implique:
+      unite: point
   moyenne:
     nom: Moyenne (par bénéficiaire, salarié ou unité sur la période)
   moyenne-mensuelle:
