@@ -55,6 +55,12 @@ errata:
     imprime: "-46 828 298"
     correct: "-46 228 298"
     motif: "écart calculé sur la prévision fausse : 13 788 602 - 60 016 900 = -46 228 298, et le total -31 753 860 le suppose"
+  - page: 299
+    tableau: p298-t377
+    cellule: ["Programme d'infrastructure « Accueil et soutien SNA BARRACUDA »", "TOTAL"]
+    imprime: "3 027 556"
+    correct: "3 027 576"
+    motif: "total de la rangée incohérent : 220 576 + 2 807 000 = 3 027 576, que suppose aussi le total juste de la colonne (594 849 526, p. 317)"
 ---
 
 <!-- p. 1 -->
