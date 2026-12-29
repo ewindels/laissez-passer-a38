@@ -101,11 +101,7 @@ def compiler_tsv(doc_id, tsv_texte, vocs):
         return [], errs
     out = []
     for p in bruts:
-        tags = op._remplacer(dict(p["tags"]), vocs)
-        if "ligne-recette" in tags:
-            for k, v in op._regles("ligne-recette", tags["ligne-recette"], vocs).items():
-                tags.setdefault(k, v)
-        tags = op._reciproques(op._impliques(tags, vocs), vocs)
+        tags = op.resoudre_tags(p["tags"], vocs)
         hors = op._rattachement(tags, vocs)
         sens = {a: b for a, b in tags.items() if a not in hors}
         out.append({

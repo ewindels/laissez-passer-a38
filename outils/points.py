@@ -501,6 +501,22 @@ def _rattachement(tags, voc):
     }
 
 
+def resoudre_tags(tags, vocs):
+    """Résout tous les tags déduits d'un point (`remplace-par`, hiérarchie budgétaire
+    `sous-action` -> `action` -> `programme`, règles, `implique` et `reciproque`) sans muter l'entrée."""
+    out = _remplacer(dict(tags), vocs)
+    sa = out.get("sous-action")
+    if sa is not None and re.fullmatch(r"p\d{3}-\d{2}-\d{2}", str(sa)):
+        out.setdefault("action", str(sa)[:7])
+    act = out.get("action")
+    if act is not None and re.fullmatch(r"p\d{3}-\d{2}", str(act)):
+        out.setdefault("programme", str(act)[:4])
+    if "ligne-recette" in out:
+        for k, v in _regles("ligne-recette", out["ligne-recette"], vocs).items():
+            out.setdefault(k, v)
+    return _reciproques(_impliques(out, vocs), vocs)
+
+
 def tolerance(brut, k):
     """La moitié du dernier chiffre imprimé, dans l'unité canonique."""
     c = UNITE_FIN.sub("", NOTE_FIN.sub("", (brut or "").strip()).strip())
@@ -580,11 +596,17 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
             erreurs.append(f"ligne {n} : bloc {p['tableau']} introuvable dans le Markdown")
             continue
 
-        tags = _remplacer(dict(p["tags"]), vocs)
-        if "ligne-recette" in tags:
-            for k, v in _regles("ligne-recette", tags["ligne-recette"], vocs).items():
-                tags.setdefault(k, v)
-        tags = _reciproques(_impliques(tags, vocs), vocs)
+        tags = resoudre_tags(p["tags"], vocs)
+        if "sous-action" in tags and "action" in tags and str(tags["sous-action"])[:7] != str(tags["action"]):
+            erreurs.append(
+                f"ligne {n} : sous-action:{tags['sous-action']} incohérente avec action:{tags['action']}"
+            )
+            continue
+        if "action" in tags and "programme" in tags and str(tags["action"])[:4] != str(tags["programme"]):
+            erreurs.append(
+                f"ligne {n} : action:{tags['action']} incohérente avec programme:{tags['programme']}"
+            )
+            continue
         if comp_md != tags.get("comparateur"):
             erreurs.append(
                 f"ligne {n} : comparateur en désaccord avec le Markdown ({p['tableau']} r{r} c{c}) : "

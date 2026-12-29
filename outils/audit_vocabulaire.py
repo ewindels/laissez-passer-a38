@@ -97,11 +97,7 @@ def collecter_usage(racine=RACINE):
                     if not voc.get("ouvert") and vs not in (voc.get("valeurs") or {}):
                         oov_vals[k][vs] += 1
 
-            eff = op._impliques(dict(raw), vocs)
-            if "ligne-recette" in eff:
-                for rk, rv in op._regles("ligne-recette", eff["ligne-recette"], vocs).items():
-                    eff.setdefault(rk, rv)
-                eff = op._impliques(eff, vocs)
+            eff = op.resoudre_tags(raw, vocs)
             for k, v in eff.items():
                 val_pts_effectifs[k][str(v)] += 1
             if "unite" not in eff:

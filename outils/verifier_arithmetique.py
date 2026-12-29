@@ -62,11 +62,7 @@ def _tol(p):
 
 
 def _tags_effectifs(p, vocs):
-    tags = op._remplacer(dict(p["tags"]), vocs)
-    if "ligne-recette" in tags:
-        for k, v in op._regles("ligne-recette", tags["ligne-recette"], vocs).items():
-            tags.setdefault(k, v)
-    return op._impliques(tags, vocs)
+    return op.resoudre_tags(p["tags"], vocs)
 
 
 def verifier_points(pts, vocs):
