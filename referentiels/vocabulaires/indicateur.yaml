@@ -133,6 +133,36 @@ valeurs:
     nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), total (enseignement public)
   ? proportion-d-eleves-ayant-la-maitrise-attendue-a-l-entree-en-cm1-resoudre-des-problemes-total-enseignement-prive-sous-contrat
   : nom: Proportion d'élèves ayant la maîtrise attendue à l'entrée en CM1 (« résoudre des problèmes »), total (enseignement privé sous contrat)
+  # Élèves par classe des écoles publiques (P140). Le périmètre de l'éducation prioritaire change : RAR et RRS
+  # (jusqu'au RAP 2011), ECLAIR et RRS (du PAP 2012 au RAP 2014), REP+/ECLAIR et RRS (PAP et RAP 2015), REP+ et REP ensuite.
+  ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-plus-et-hors-rep-et-rep:
+    nom: Écart de taux d'encadrement (élèves par classe) à l'école primaire entre REP+ et hors REP+ et REP
+  ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-et-hors-rep-et-rep:
+    nom: Écart de taux d'encadrement (élèves par classe) à l'école primaire entre REP et hors REP+ et REP
+  ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rep-plus-eclair-et-hors-education-prioritaire:
+    nom: Écart de taux d'encadrement (élèves par classe) à l'école primaire entre REP+/ECLAIR et hors éducation prioritaire
+  ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-eclair-et-hors-education-prioritaire:
+    nom: Écart de taux d'encadrement (élèves par classe) à l'école primaire entre ECLAIR et hors éducation prioritaire
+  ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rar-et-hors-education-prioritaire:
+    nom: Écart de taux d'encadrement (élèves par classe) à l'école primaire entre RAR et hors éducation prioritaire
+  ecart-de-taux-d-encadrement-a-l-ecole-primaire-entre-rrs-et-hors-education-prioritaire:
+    nom: Écart de taux d'encadrement (élèves par classe) à l'école primaire entre RRS et hors éducation prioritaire
+  taux-d-encadrement-a-l-ecole-primaire-en-rep-plus:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, en REP+
+  taux-d-encadrement-a-l-ecole-primaire-en-rep:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, en REP
+  taux-d-encadrement-a-l-ecole-primaire-en-rep-plus-eclair:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, en REP+/ECLAIR
+  taux-d-encadrement-a-l-ecole-primaire-en-eclair:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, en ECLAIR
+  taux-d-encadrement-a-l-ecole-primaire-en-rar:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, en RAR
+  taux-d-encadrement-a-l-ecole-primaire-en-rrs:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, en RRS
+  taux-d-encadrement-a-l-ecole-primaire-hors-rep-et-rep:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, hors REP+ et REP
+  taux-d-encadrement-a-l-ecole-primaire-hors-education-prioritaire:
+    nom: Taux d'encadrement (élèves par classe) à l'école primaire, hors éducation prioritaire
   part-de-l-assurance-vie-dans-l-epargne-financiere:
     nom: Part de l'assurance-vie dans l'épargne financière
   prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans:

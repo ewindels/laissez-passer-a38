@@ -94,3 +94,5 @@ valeurs:
     nom: "Kilomètre"
   vehicule-kilometre:
     nom: "Véhicule-kilomètre"
+  eleve-par-classe:
+    nom: Élève par classe

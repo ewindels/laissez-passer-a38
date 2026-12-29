@@ -9389,7 +9389,8 @@ Projets immobiliers : Administration centrale Les bâtiments de l’administrati
 | + |  | Consommation 2012 | 323 | 197 081 608 |  |  |  | 197 081 931 |  |
 | 08 | Logistique, système d’information, immobilier | Prévision LFI 2012 | 245 667 158 | 262 692 181 | 55 590 241 | 11 875 000 |  | 575 824 580 | 575 934 580 |
 | + |  | Consommation 2012 | 256 137 325 | 248 641 614 | 80 331 257 | 18 340 149 | 1 600 | 603 451 945 |  |
-| 09 | Certification |  | 157 498 627 128 118 384 | 33 003 112 26 178 056 | 14 105 | 4 455 781 |  | 190 501 739 158 766 326 | 190 501 739 |
+| 09 | Certification | Prévision LFI 2012 | 157 498 627 | 33 003 112 |  |  |  | 190 501 739 | 190 501 739 |
+| + |  | Consommation 2012 | 128 118 384 | 26 178 056 | 14 105 | 4 455 781 |  | 158 766 326 |  |
 | 10 | Transports scolaires | Prévision LFI 2012 |  |  |  | 3 822 845 |  | 3 822 845 | 3 822 845 |
 | + |  | Consommation 2012 |  | 20 000 |  | 3 649 697 |  | 3 669 697 |  |
 | Total des CP prévus en LFI |  |  | 1 367 074 424 | 626 288 809 | 55 590 241 | 44 865 587 |  | 2 093 819 061 | 2 099 929 061 |
