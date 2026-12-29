@@ -3,16 +3,14 @@
 {"controle": "chevron-seul", "tableau": "p093-t109"}
 {"controle": "chevron-seul", "tableau": "p094-t109"}
 {"controle": "chevron-seul", "tableau": "p095-t109"}
-{"controle": "en-tete-repete", "tableau": "p089-t230"}
+{"controle": "contradiction", "tableaux": ["arcom-2025-instruments-piratage#p041-t144", "senat-2025-r68-arcom#p036-t257"]}
 {"controle": "en-tete-repete", "tableau": "p090-t158"}
-{"controle": "en-tete-repete", "tableau": "p091-t202"}
 {"controle": "en-tete-repete", "tableau": "p092-t490"}
 {"controle": "en-tete-repete", "tableau": "p093-t109"}
 {"controle": "en-tete-repete", "tableau": "p094-t109"}
 {"controle": "en-tete-repete", "tableau": "p095-t109"}
 {"controle": "en-tete-repete", "tableau": "p099-t540"}
 {"controle": "en-tete-repete", "tableau": "p103-t446"}
-{"controle": "nombres-isoles", "page": 24}
 {"controle": "nombres-isoles", "page": 35}
 {"controle": "saut-niveau-titre", "page": 101}
 {"controle": "saut-niveau-titre", "page": 103}
