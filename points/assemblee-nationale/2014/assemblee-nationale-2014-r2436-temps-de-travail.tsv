@@ -55,14 +55,14 @@ p109-t215	*	8			exercice:2010
 p109-t215	*	9			exercice:2011
 p109-t215	*	10			exercice:2012
 p109-t215	*	11			exercice:2013
-p109-t215	0	*			dispositif:reduction-bas-salaires scenario:sans-les-35-heures
+p109-t215	0	*			dispositif:reduction-bas-salaires edition:2014 publication:rapport scenario:sans-les-35-heures
 p109-t215	1	*			dispositif:reduction-temps-de-travail-robien
-p109-t215	2	*			categorie-exoneration:allegements-generaux scenario:sans-les-35-heures
+p109-t215	2	*			categorie-exoneration:allegements-generaux edition:2014 publication:rapport scenario:sans-les-35-heures
 p109-t215	3	*			dispositif:aide-rtt-aubry-i
 p109-t215	4	*			dispositif:allegement-rtt-aubry-ii
 p109-t215	5	*			dispositif:reduction-generale
-p109-t215	6	*			categorie-exoneration:allegements-generaux scenario:avec-les-35-heures
-p109-t215	7	*			dispositif:passage-aux-35-heures methode:estimation-contrefactuelle
+p109-t215	6	*			categorie-exoneration:allegements-generaux edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	7	*			dispositif:passage-aux-35-heures edition:2014 methode:estimation-contrefactuelle publication:rapport scenario:cout-conventionnel-des-allegements-generaux
 p109-t215	0	1	7600000000	1000000000	
 p109-t215	0	2	7800000000	1000000000	
 p109-t215	0	3	8100000000	1000000000	
@@ -103,13 +103,13 @@ p109-t215	5	1	7000000000	1000000000
 p109-t215	5	2	15300000000	1000000000	
 p109-t215	5	3	17100000000.000002	1000000000	
 p109-t215	5	4	19400000000	1000000000	
-p109-t215	5	5	20400000000	1000000000	
-p109-t215	5	6	21100000000	1000000000	
-p109-t215	5	7	20900000000	1000000000	
-p109-t215	5	8	21300000000	1000000000	
-p109-t215	5	9	22000000000	1000000000	
-p109-t215	5	10	22500000000	1000000000	
-p109-t215	5	11	22800000000	1000000000	
+p109-t215	5	5	20400000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	5	6	21100000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	5	7	20900000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	5	8	21300000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	5	9	22000000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	5	10	22500000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
+p109-t215	5	11	22800000000	1000000000	edition:2014 publication:rapport scenario:avec-les-35-heures
 p109-t215	6	1	13200000000	1000000000	
 p109-t215	6	2	16300000000	1000000000	
 p109-t215	6	3	17300000000	1000000000	
@@ -144,9 +144,9 @@ p109-t395	*	8			exercice:2010
 p109-t395	*	9			exercice:2011
 p109-t395	*	10			exercice:2012
 p109-t395	*	11			exercice:2013
-p109-t395	0	*			categorie-exoneration:allegements-generaux scenario:sans-les-35-heures
+p109-t395	0	*			categorie-exoneration:allegements-generaux edition:2014 publication:rapport scenario:sans-les-35-heures
 p109-t395	1	*			categorie-exoneration:allegements-generaux
-p109-t395	2	*			dispositif:passage-aux-35-heures methode:estimation-contrefactuelle
+p109-t395	2	*			dispositif:passage-aux-35-heures edition:2014 methode:estimation-contrefactuelle publication:rapport scenario:cout-total-des-allegements-generaux
 p109-t395	0	1	8199999999.999999	1000000000	
 p109-t395	0	2	8300000000.000001	1000000000	
 p109-t395	0	3	8199999999.999999	1000000000	

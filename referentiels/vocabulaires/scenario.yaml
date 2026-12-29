@@ -9,6 +9,13 @@ valeurs:
   avec-les-35-heures:
     nom: Avec les 35 heures
     # la reconstitution du coût des seuls dispositifs du rapport, à comparer à « sans les 35 heures »
+  cout-conventionnel-des-allegements-generaux:
+    nom: "Coût conventionnel des allègements généraux"
+    # le coût des 35 heures par la direction du Budget (rapport n° 2436, 2014) : allègements constatés jusqu'en 2006,
+    # puis indexés sur la masse salariale, pour laisser de côté les réformes des allègements postérieures à 2006
+  cout-total-des-allegements-generaux:
+    nom: "Coût total des allègements généraux"
+    # le coût des 35 heures par différence avec tous les allègements constatés, y compris leurs réformes
   estimation-avant-la-reforme:
     nom: Estimation avant la réforme
   sans-la-reforme:

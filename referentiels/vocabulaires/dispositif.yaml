@@ -99,6 +99,8 @@ valeurs:
     nom: "Contrat d'accès à l'emploi en outre-mer (CAEDOM)"
   reduction-bas-salaires:
     nom: "Réduction bas salaires (loi de 1995)"
+  reduction-bas-salaires-et-exonerations-d-allocations-familiales:
+    nom: "Réduction bas salaires et exonérations d'allocations familiales"
   aide-rtt-aubry-i:
     nom: "Aide incitative à la réduction du temps de travail (loi Aubry I)"
   allegement-rtt-aubry-ii:
