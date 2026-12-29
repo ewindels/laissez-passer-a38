@@ -12,7 +12,7 @@ import yaml
 RACINE = pathlib.Path(__file__).resolve().parent.parent
 DOSSIER = "referentiels/vocabulaires"
 ID = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
-CHAMPS_CLE = {"cle", "sens", "absent", "valeurs", "ouvert", "forme", "regles", "rattachement-avec"}
+CHAMPS_CLE = {"cle", "sens", "absent", "valeurs", "ouvert", "forme", "regles", "rattachement-avec", "exclusif-avec", "avec"}
 CHAMPS_VALEUR = {"nom", "motifs", "implique"}
 CHAMPS_REGLE = {"motif", "implique", "pourquoi", "reciproque", "remplace-par"}
 
@@ -125,6 +125,15 @@ def impliques(v, vocs):
     es = [
         f"rattachement-avec : aucune clé {c}" for c in v.get("rattachement-avec", []) or [] if c not in vocs
     ]
+    es += [
+        f"exclusif-avec : aucune clé {c}" for c in v.get("exclusif-avec", []) or [] if c not in vocs
+    ]
+    for cle, vid in (v.get("avec") or {}).items():
+        cible = vocs.get(cle)
+        if cible is None:
+            es.append(f"avec : aucune clé {cle}")
+        elif vid is not None and not cible.get("ouvert") and vid not in cible.get("valeurs", {}):
+            es.append(f"avec : {cle} n'a pas la valeur {vid}")
     for qui, imp in sources:
         for cle, vid in (imp or {}).items():
             cible = vocs.get(cle)

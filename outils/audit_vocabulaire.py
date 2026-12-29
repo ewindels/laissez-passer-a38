@@ -22,14 +22,13 @@ MOTS_VIDES = frozenset({
 })
 CONNECTEURS = frozenset({"et", "ou", "hors", "avec", "sans", "par", "dans", "en"})
 
-# Paires de clés mutuellement exclusives.
-EXCLUSIONS_ATTENDUES = (
-    ("exercice", "periode"),
-    ("grandeur", "indicateur"),
-    ("categorie-exoneration", "dispositif"),
-    ("categorie-recette", "impot"),
-    ("categorie-recette", "ligne-recette"),
-)
+def _exclusions(vocs):
+    """Paires uniques `(a, b)` déclarées `exclusif-avec` dans les vocabulaires."""
+    paires = set()
+    for k, v in vocs.items():
+        for autre in v.get("exclusif-avec") or ():
+            paires.add(tuple(sorted((k, autre))))
+    return sorted(paires)
 
 
 def _tokens(slug):
@@ -104,7 +103,7 @@ def collecter_usage(racine=RACINE):
                 sans_unite += 1
             if "grandeur" not in eff and "indicateur" not in eff:
                 sans_grandeur_ni_indicateur += 1
-            for a, b in EXCLUSIONS_ATTENDUES:
+            for a, b in _exclusions(vocs):
                 if a in eff and b in eff:
                     exclusions[f"{a} + {b}"] += 1
 

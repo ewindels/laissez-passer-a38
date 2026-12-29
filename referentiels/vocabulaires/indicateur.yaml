@@ -1,6 +1,7 @@
 cle: indicateur
 sens: un indicateur ou sous-indicateur de performance (PAP et RAP)
 absent: valeur qui n'est pas un indicateur de performance
+exclusif-avec: [grandeur]
 # Un id par indicateur (ou sous-indicateur) officiel PAP/RAP à périmètre constant ; les variantes de rédaction
 # vont dans `motifs`. Un changement de périmètre ouvre un nouvel id.
 # Règle d'atomicité : un `indicateur` porte son propre périmètre (territoire, tranche d'âge, REP/REP+…) dans

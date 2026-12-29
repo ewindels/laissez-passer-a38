@@ -1,6 +1,7 @@
 cle: grandeur
 sens: la quantité de base que mesure la valeur (sans sa transformation statistique, portée par `calcul`)
 absent: la quantité est déjà portée par la clé indicateur
+exclusif-avec: [indicateur]
 # ae et cp sont des sigles officiels de la LOLF, comme plf et lfi.
 # Les parts, évolutions, variations et moyennes génériques vont dans `calcul` (+ `repartition` si besoin),
 # pas dans de nouvelles grandeurs composées (ne jamais encoder `moyen`/`moyenne` dans une grandeur, ni préfixer

@@ -613,14 +613,29 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
                 f"{brut!r} implique {comp_md or 'aucun'}, tag={tags.get('comparateur') or 'aucun'}"
             )
             continue
-        if "etape" in tags and ("edition" in tags or "publication" in tags):
-            erreurs.append(
-                f"ligne {n} : etape et edition/publication ensemble (un acte ou une estimation, pas les deux)"
-            )
-            continue
         if "maquette" in tags and ("etape" not in tags or tags["maquette"] == tags.get("exercice")):
             erreurs.append(f"ligne {n} : une maquette va avec une etape, et n'est pas celle de l'exercice")
 
+        invalide = False
+        for k in sorted(tags):
+            vk = vocs.get(k) or {}
+            for autre in vk.get("exclusif-avec") or ():
+                if autre in tags:
+                    erreurs.append(f"ligne {n} : {k} et {autre} sont exclusifs")
+                    invalide = True
+                    break
+            if invalide:
+                break
+            for req_k, req_v in (vk.get("avec") or {}).items():
+                if req_k not in tags or (req_v is not None and tags.get(req_k) != req_v):
+                    attendu = f"{req_k}:{req_v}" if req_v is not None else req_k
+                    erreurs.append(f"ligne {n} : {k} va toujours avec {attendu}")
+                    invalide = True
+                    break
+            if invalide:
+                break
+        if invalide:
+            continue
         if ("edition" in tags) != ("publication" in tags):
             erreurs.append(f"ligne {n} : edition et publication vont toujours ensemble")
             continue
@@ -630,29 +645,15 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
         if "unite" not in tags:
             erreurs.append(f"ligne {n} : tout point a une unite")
             continue
-        if ("grandeur" in tags) == ("indicateur" in tags):
+        if "grandeur" not in tags and "indicateur" not in tags:
             erreurs.append(f"ligne {n} : un point porte soit grandeur, soit indicateur (pas les deux ni aucun)")
             continue
-        if "exercice" in tags and "periode" in tags:
-            erreurs.append(f"ligne {n} : exercice et periode sont exclusifs")
-            continue
-        if "categorie-exoneration" in tags and "dispositif" in tags:
-            erreurs.append(f"ligne {n} : categorie-exoneration et dispositif sont exclusifs")
-            continue
-        if "categorie-recette" in tags and ("impot" in tags or "ligne-recette" in tags):
-            erreurs.append(f"ligne {n} : categorie-recette est exclusif avec impot et ligne-recette")
-            continue
-        if "repartition" in tags and tags.get("calcul") != "part":
-            erreurs.append(f"ligne {n} : repartition va toujours avec calcul:part")
-            continue
         calc = tags.get("calcul")
-        if calc in ("part", "evolution", "evolution-annuelle", "evolution-annuelle-moyenne", "evolution-mensuelle"):
-            if tags.get("unite") != "pourcentage":
-                erreurs.append(f"ligne {n} : calcul:{calc} impose unite:pourcentage (reçu {tags.get('unite')})")
+        if calc:
+            imp_u = ((vocs.get("calcul", {}).get("valeurs") or {}).get(calc) or {}).get("implique", {}).get("unite")
+            if imp_u and tags.get("unite") != imp_u:
+                erreurs.append(f"ligne {n} : calcul:{calc} impose unite:{imp_u} (reçu {tags.get('unite')})")
                 continue
-        if calc == "contribution-evolution-annuelle" and tags.get("unite") != "point":
-            erreurs.append(f"ligne {n} : calcul:{calc} impose unite:point (reçu {tags.get('unite')})")
-            continue
         if calc == "part" and (tags.get("grandeur") or "").startswith(("part-", "taux-")):
             erreurs.append(
                 f"ligne {n} : calcul:part ne se combine pas avec une grandeur déjà exprimée en part ou taux ({tags['grandeur']})"

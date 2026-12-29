@@ -1,6 +1,7 @@
 cle: etape
 sens: l'acte du cycle budgétaire qui arrête la valeur (le projet, la loi votée, l'exécution)
 absent: "valeur qu'aucun acte n'arrête : une estimation (elle a alors une edition), une statistique"
+exclusif-avec: [edition, publication]
 # Un acte arrête une valeur une fois pour toutes : il n'y a qu'un PLF 2026, qu'une LFI 2026. Une estimation
 # (prévision révisée, chiffrage d'une dépense fiscale, cible d'indicateur) n'a pas d'étape, même imprimée dans
 # un PLF : elle porte l'edition où elle est faite. Jamais etape et edition sur un même point.
