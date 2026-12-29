@@ -4,21 +4,21 @@
 
 ## Points
 
-- 484562 points dans 945 documents ; 367241 valeurs distinctes, dont 86145 imprimées plus d'une fois.
+- 485601 points dans 973 documents ; 367961 valeurs distinctes, dont 86348 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-129755 anomalies dans 3614 documents : 129755 à examiner, 0 venant de la source (`errata` sans `correct`).
+129756 anomalies dans 3614 documents : 129756 à examiner, 0 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
-| `cascade-de-niveaux` | 477 | 0 | 263 |
-| `cellules-indiscernables` | 49 | 0 | 25 |
-| `chevron-seul` | 15887 | 0 | 2148 |
-| `contradiction` | 102 | 0 | 85 |
+| `cascade-de-niveaux` | 487 | 0 | 263 |
+| `cellules-indiscernables` | 50 | 0 | 26 |
+| `chevron-seul` | 15886 | 0 | 2148 |
+| `contradiction` | 104 | 0 | 88 |
 | `couverture-en-titres` | 2675 | 0 | 2675 |
 | `donnee-en-tete` | 208 | 0 | 35 |
 | `en-tete-repete` | 25913 | 0 | 2372 |
@@ -27,12 +27,12 @@
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1160 | 0 | 548 |
-| `montant-illisible` | 683 | 0 | 199 |
+| `montant-illisible` | 673 | 0 | 199 |
 | `nombres-isoles` | 9169 | 0 | 1324 |
 | `note-en-double-page` | 427 | 0 | 282 |
 | `pied-de-tableau-hors-bloc` | 749 | 0 | 559 |
 | `plusieurs-montants` | 4936 | 0 | 1194 |
-| `rangee-coupee` | 991 | 0 | 511 |
+| `rangee-coupee` | 990 | 0 | 511 |
 | `saut-niveau-titre` | 49499 | 0 | 3318 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 191 | 0 | 61 |

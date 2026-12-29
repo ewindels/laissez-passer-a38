@@ -7,6 +7,9 @@
 {"controle": "chevron-seul", "tableau": "p139-t117"}
 {"controle": "chevron-seul", "tableau": "p139-t538"}
 {"controle": "chevron-seul", "tableau": "p140-t056"}
+{"controle": "contradiction", "tableaux": ["ccss-2021-comptes-securite-sociale#p156-t097", "placss-2022-repss-retraites#p055-t323", "placss-2024-repss-retraites#p055-t603", "placss-2025-repss-retraites#p060-t669"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2026-ralfss#p301-t208", "placss-2024-repss-retraites#p054-t491", "placss-2024-repss-retraites#p055-t603", "placss-2025-repss-retraites#p060-t669"]}
+{"controle": "contradiction", "tableaux": ["placss-2022-repss-retraites#p054-t454", "placss-2022-repss-retraites#p055-t323", "placss-2024-repss-retraites#p055-t603", "placss-2025-repss-retraites#p060-t669"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p080-t710"}
 {"controle": "nombres-isoles", "page": 103}
