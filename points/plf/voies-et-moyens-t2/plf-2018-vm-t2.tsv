@@ -1443,3 +1443,168 @@ p171-t380	*	*			depense-fiscale:090110 grandeur:cout statut:prevision unite:euro
 p171-t380	0	1	11000000	1000000	exercice:2017
 p171-t380	0	2	11000000	1000000	exercice:2018
 p171-t512	0	0	3000000	1000000	depense-fiscale:090201 exercice:2016 grandeur:cout statut:realisation unite:euro
+p218-c01	0	0	1069658		classement:modalite-de-calcul-de-l-impot depense-fiscale:100112 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p218-c02	0	0	1825528		classement:modalite-de-calcul-de-l-impot depense-fiscale:110101 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p218-c03	0	0	1677833		classement:modalite-de-calcul-de-l-impot depense-fiscale:110106 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p218-c04	0	0	233818		classement:modalite-de-calcul-de-l-impot depense-fiscale:110304 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p218-t309	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:100112 grandeur:cout unite:euro
+p218-t309	0	0	690000000	1000000	exercice:2016 statut:realisation
+p218-t309	0	1	725000000	1000000	exercice:2017 statut:prevision
+p218-t309	0	2	750000000	1000000	exercice:2018 statut:prevision
+p218-t503	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110101 grandeur:cout unite:euro
+p218-t503	0	0	586000000	1000000	exercice:2016 statut:realisation
+p218-t503	0	1	595000000	1000000	exercice:2017 statut:prevision
+p218-t503	0	2	595000000	1000000	exercice:2018 statut:prevision
+p218-t590	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110106 grandeur:cout unite:euro
+p218-t590	0	0	1910000000	1000000	exercice:2016 statut:realisation
+p218-t590	0	1	1900000000	1000000	exercice:2017 statut:prevision
+p218-t590	0	2	1900000000	1000000	exercice:2018 statut:prevision
+p218-t691	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110304 grandeur:cout unite:euro
+p218-t691	0	0	10000000	1000000	exercice:2016 statut:realisation
+p218-t691	0	1	12000000	1000000	exercice:2017 statut:prevision
+p218-t691	0	2	12000000	1000000	exercice:2018 statut:prevision
+p219-c01	0	0	14919119		classement:modalite-de-calcul-de-l-impot depense-fiscale:110306 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p219-c02	0	0	3019		classement:modalite-de-calcul-de-l-impot depense-fiscale:120308 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p219-c04	0	0	8857764		classement:modalite-de-calcul-de-l-impot depense-fiscale:140203 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p219-t155	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:110306 grandeur:cout unite:euro
+p219-t155	0	0	5740000000	1000000	exercice:2016 statut:realisation
+p219-t155	0	1	4655000000	1000000	exercice:2017 statut:prevision
+p219-t155	0	2	4705000000	1000000	exercice:2018 statut:prevision
+p219-t331	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:120308 grandeur:cout unite:euro
+p219-t331	0	0	2000000	1000000	exercice:2016 statut:realisation
+p219-t331	0	1	2000000	1000000	exercice:2017 statut:prevision
+p219-t331	0	2	2000000	1000000	exercice:2018 statut:prevision
+p219-t526	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:130303 grandeur:cout unite:euro
+p219-t526	0	0	155000000	1000000	exercice:2016 statut:realisation
+p219-t526	0	1	155000000	1000000	exercice:2017 statut:prevision
+p219-t526	0	2	155000000	1000000	exercice:2018 statut:prevision
+p219-t691	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:140203 grandeur:cout unite:euro
+p219-t691	0	0	1960000000	1000000	exercice:2016 statut:realisation
+p219-t691	0	1	2085000000	1000000	exercice:2017 statut:prevision
+p219-t691	0	2	2160000000	1000000	exercice:2018 statut:prevision
+p220-t339	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:150113 grandeur:cout unite:euro
+p220-t339	0	0	1000000000	1000000	exercice:2016 statut:realisation
+p220-t339	0	1	1100000000	1000000	exercice:2017 statut:prevision
+p220-t339	0	2	1160000000	1000000	exercice:2018 statut:prevision
+p220-t419	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:150115 grandeur:cout unite:euro
+p220-t419	0	0	15000000	1000000	exercice:2016 statut:realisation
+p220-t419	0	1	15000000	1000000	exercice:2017 statut:prevision
+p220-t419	0	2	15000000	1000000	exercice:2018 statut:prevision
+p220-t721	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:150208 grandeur:cout unite:euro
+p220-t721	0	0	1780000000	1000000	exercice:2016 statut:realisation
+p220-t721	0	1	1960000000	1000000	exercice:2017 statut:prevision
+p220-t721	0	2	2110000000	1000000	exercice:2018 statut:prevision
+p221-t676	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:160104 grandeur:cout unite:euro
+p221-t676	0	0	10000000	1000000	exercice:2016 statut:realisation
+p221-t676	0	1	10000000	1000000	exercice:2017 statut:prevision
+p221-t676	0	2	10000000	1000000	exercice:2018 statut:prevision
+p222-c01	0	0	309500		classement:modalite-de-calcul-de-l-impot depense-fiscale:160401 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p222-t170	0	0	67000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:160401 exercice:2016 grandeur:cout statut:realisation unite:euro
+p222-t602	0	0	30000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:170301 exercice:2016 grandeur:cout statut:realisation unite:euro
+p223-c03	0	0	584000		classement:modalite-de-calcul-de-l-impot depense-fiscale:180302 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p223-t408	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:180302 grandeur:cout unite:euro
+p223-t408	0	0	303000000	1000000	exercice:2016 statut:realisation
+p223-t408	0	1	300000000	1000000	exercice:2017 statut:prevision
+p223-t408	0	2	300000000	1000000	exercice:2018 statut:prevision
+p223-t624	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190101 grandeur:cout unite:euro
+p223-t624	0	0	1350000000	1000000	exercice:2016 statut:realisation
+p223-t624	0	1	1530000000	1000000	exercice:2017 statut:prevision
+p224-t174	0	0	3000000	1000000	classement:modalite-de-calcul-de-l-impot depense-fiscale:190202 exercice:2016 grandeur:cout statut:realisation unite:euro
+p224-t260	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190203 grandeur:cout unite:euro
+p224-t260	0	0	10000000	1000000	exercice:2016 statut:realisation
+p224-t260	0	1	10000000	1000000	exercice:2017 statut:prevision
+p224-t260	0	2	10000000	1000000	exercice:2018 statut:prevision
+p224-t366	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190204 grandeur:cout unite:euro
+p224-t366	0	0	120000000	1000000	exercice:2016 statut:realisation
+p224-t366	0	1	120000000	1000000	exercice:2017 statut:prevision
+p224-t366	0	2	120000000	1000000	exercice:2018 statut:prevision
+p224-t685	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190207 grandeur:cout unite:euro
+p224-t685	0	0	180000000	1000000	exercice:2016 statut:realisation
+p224-t685	0	1	180000000	1000000	exercice:2017 statut:prevision
+p224-t685	0	2	180000000	1000000	exercice:2018 statut:prevision
+p224-t782	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:190209 grandeur:cout unite:euro
+p224-t782	0	0	35000000	1000000	exercice:2016 statut:realisation
+p224-t782	0	1	35000000	1000000	exercice:2017 statut:prevision
+p224-t782	0	2	35000000	1000000	exercice:2018 statut:prevision
+p227-t174	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:210319 grandeur:cout unite:euro
+p227-t174	0	0	75000000	1000000	exercice:2016 statut:realisation
+p227-t174	0	1	75000000	1000000	exercice:2017 statut:prevision
+p227-t174	0	2	75000000	1000000	exercice:2018 statut:prevision
+p228-c01	0	0	6030		classement:modalite-de-calcul-de-l-impot depense-fiscale:320103 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p228-c03	0	0	708000		classement:modalite-de-calcul-de-l-impot depense-fiscale:320117 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p228-c04	0	0	46000		classement:modalite-de-calcul-de-l-impot depense-fiscale:330101 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p228-t291	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:320103 grandeur:cout unite:euro
+p228-t291	0	0	5590000000	1000000	exercice:2016 statut:realisation
+p228-t291	0	1	4270000000	1000000	exercice:2017 statut:prevision
+p228-t462	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:320117 grandeur:cout unite:euro
+p228-t462	0	0	2720000000	1000000	exercice:2016 statut:realisation
+p228-t462	0	1	2750000000	1000000	exercice:2017 statut:prevision
+p228-t462	0	2	1980000000	1000000	exercice:2018 statut:prevision
+p228-t620	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:330101 grandeur:cout unite:euro
+p228-t620	0	0	24900000000	1000000	exercice:2016 statut:realisation
+p228-t620	0	1	19200000000	1000000	exercice:2017 statut:prevision
+p229-c01	0	0	12000		classement:modalite-de-calcul-de-l-impot depense-fiscale:330104 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p229-t155	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:330104 grandeur:cout unite:euro
+p229-t155	0	0	19000000000	1000000	exercice:2016 statut:realisation
+p229-t155	0	1	17600000000	1000000	exercice:2017 statut:prevision
+p229-t370	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:350101 grandeur:cout unite:euro
+p229-t370	0	0	3000000	1000000	exercice:2016 statut:realisation
+p229-t370	0	1	3000000	1000000	exercice:2017 statut:prevision
+p229-t370	0	2	3000000	1000000	exercice:2018 statut:prevision
+p230-c01	0	0	10359		classement:modalite-de-calcul-de-l-impot depense-fiscale:400204 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p230-t306	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:400204 grandeur:cout unite:euro
+p230-t306	0	0	1143000000	1000000	exercice:2016 statut:realisation
+p230-t306	0	1	1200000000	1000000	exercice:2017 statut:prevision
+p230-t419	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:400302 grandeur:cout unite:euro
+p230-t419	0	0	500000000	1000000	exercice:2016 statut:realisation
+p230-t419	0	1	510000000	1000000	exercice:2017 statut:prevision
+p231-c02	0	0	187823		classement:modalite-de-calcul-de-l-impot depense-fiscale:520119 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p231-c04	0	0	38000		classement:modalite-de-calcul-de-l-impot depense-fiscale:520203 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p231-t393	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520119 grandeur:cout unite:euro
+p231-t393	0	0	429000000	1000000	exercice:2016 statut:realisation
+p231-t393	0	1	429000000	1000000	exercice:2017 statut:prevision
+p231-t393	0	2	429000000	1000000	exercice:2018 statut:prevision
+p231-t517	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520120 grandeur:cout unite:euro
+p231-t517	0	0	92000000	1000000	exercice:2016 statut:realisation
+p231-t517	0	1	95000000	1000000	exercice:2017 statut:prevision
+p231-t517	0	2	95000000	1000000	exercice:2018 statut:prevision
+p231-t638	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520203 grandeur:cout unite:euro
+p231-t638	0	0	170000000	1000000	exercice:2016 statut:realisation
+p231-t638	0	1	180000000	1000000	exercice:2017 statut:prevision
+p231-t638	0	2	180000000	1000000	exercice:2018 statut:prevision
+p231-t728	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520204 grandeur:cout unite:euro
+p231-t728	0	0	30000000	1000000	exercice:2016 statut:realisation
+p231-t728	0	1	30000000	1000000	exercice:2017 statut:prevision
+p231-t728	0	2	30000000	1000000	exercice:2018 statut:prevision
+p232-c01	0	0	3800		classement:modalite-de-calcul-de-l-impot depense-fiscale:520206 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p232-c02	0	0	894		classement:modalite-de-calcul-de-l-impot depense-fiscale:520207 exercice:2016 grandeur:beneficiaires statut:realisation unite:menage
+p232-c05	0	0	188800		classement:modalite-de-calcul-de-l-impot depense-fiscale:570103 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p232-t155	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520206 grandeur:cout unite:euro
+p232-t155	0	0	27000000	1000000	exercice:2016 statut:realisation
+p232-t155	0	1	29000000	1000000	exercice:2017 statut:prevision
+p232-t155	0	2	29000000	1000000	exercice:2018 statut:prevision
+p232-t351	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:520301 grandeur:cout unite:euro
+p232-t351	0	0	22000000	1000000	exercice:2016 statut:realisation
+p232-t351	0	1	13000000	1000000	exercice:2017 statut:prevision
+p232-t351	0	2	13000000	1000000	exercice:2018 statut:prevision
+p232-t647	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:570103 grandeur:cout unite:euro
+p232-t647	0	0	73000000	1000000	exercice:2016 statut:realisation
+p232-t647	0	1	73000000	1000000	exercice:2017 statut:prevision
+p232-t647	0	2	73000000	1000000	exercice:2018 statut:prevision
+p234-t291	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:740104 grandeur:cout unite:euro
+p234-t291	0	0	570000000	1000000	exercice:2016 statut:realisation
+p234-t291	0	1	590000000	1000000	exercice:2017 statut:prevision
+p234-t291	0	2	600000000	1000000	exercice:2018 statut:prevision
+p235-c02	0	0	8		classement:modalite-de-calcul-de-l-impot depense-fiscale:800102 exercice:2016 grandeur:beneficiaires statut:realisation unite:entreprise
+p235-t306	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:800101 grandeur:cout unite:euro
+p235-t306	0	0	377000000	1000000	exercice:2016 statut:realisation
+p235-t306	0	1	434000000	1000000	exercice:2017 statut:prevision
+p235-t306	0	2	434000000	1000000	exercice:2018 statut:prevision
+p235-t404	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:800102 grandeur:cout unite:euro
+p235-t404	0	0	265000000	1000000	exercice:2016 statut:realisation
+p235-t404	0	1	355000000	1000000	exercice:2017 statut:prevision
+p235-t404	0	2	355000000	1000000	exercice:2018 statut:prevision
+p235-t501	*	*			classement:modalite-de-calcul-de-l-impot depense-fiscale:800109 grandeur:cout unite:euro
+p235-t501	0	0	2835000000	1000000	exercice:2016 statut:realisation
+p235-t501	0	1	3015000000	1000000	exercice:2017 statut:prevision
+p235-t501	0	2	3015000000	1000000	exercice:2018 statut:prevision

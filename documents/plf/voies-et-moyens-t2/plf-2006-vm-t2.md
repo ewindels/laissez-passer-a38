@@ -10667,36 +10667,26 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p181-t138 pages=181 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
 
-| Numéro de la mesure | Mesure | Résultat Evaluation estimé pour pour 2005 2004 (en M€) (en M€) | Evaluation pour 2006 (en M€) |
-| --- | --- | --- | --- |
-| 110101 | Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge à compter du troisième Code général des impôts: 194 | 515 530 | 550 |
-| 110106 | Demi-part supplémentaire par orphelin majeur recueilli ou enfant célibataire majeur, ayant demandé son rattachement au foyer fiscal Code général des impôts: 196 B | 1600 1650 | 1700 |
-| 110303 | Limites d'exonération concernant les contribuables à revenus modestes | 0 0 | 0 |
-| › | Code général des impôts: 5-2° et 2° bis |  |  |
-| 110304 | Minimum de perception des cotisations d'impôt sur le revenu | 15 15 | 15 |
-|  | Code général des impôts: 1657-1 bis |  |  |
-| 110306 | Système de décote | 1690 1740 | 1800 |
-|  | Code général des impôts: 197-4 |  |  |
-| 130301 | Régime d'imposition simplifié des revenus fonciers n'excédant pas 15 000 € | 130 145 | 150 |
-|  | Code général des impôts: 32 |  |  |
-| 140301 | Avoir fiscal attaché aux dividendes de sociétés françaises | 4090 4070 | _ |
-| › | Code général des impôts: 158 bis, 158 ter et 209 bis |  |  |
-| › 150109 | Exonération des plus-values d'expropriation sous condition du remploi des indemnités Code général des impôts: 150 E | 10 _ | _ |
-| › 150111 | Exonération des plus-values immobilières issues de petits patrimoines et des plus-values de cessions de faible importance Code général des impôts: 150 B, 150 F | nc _ | _ |
-| › 150112 | Exonération des plus-values de cession des résidences principales et de certains logements Code général des impôts: 150 C-I et 150-C-II | 370 _ | _ |
-| › 150113 | Exonération des plus-values de cession des résidences principales | 500 650 | 650 |
-| › | Code général des impôts: 150 U-II-1° |  |  |
-| › 150115 | Exonération des plus-values de cession des biens expropriés sous condition de remploi de l'indemnité Code général des impôts: 150 U-II-4° | 10 15 | 15 |
-| › 150116 | Exonération des plus-values de cessions de biens dont le prix de cession est | 40 40 | 40 |
-| › | inférieur à 15 000 € Code général des impôts: 150 U-II-6° |  |  |
-| › 150202 | Cessions aux collectivités publiques et apports aux sociétés civiles de construction : | nc nc | nc |
-| › | report de la taxation à la date de perception effective de l'indemnité ou de la dernière cession des immeubles Code général des impôts: 238 nonies, 238 decies-I, 238 decies-II, 238 undecies |  |  |
-| 150204 | Abattements divers sur le montant de la plus-value imposable | 50 _ | _ |
-| › | Code général des impôts: 150 Q, DA |  |  |
-| › 150205 | Abattement par année de détention du bien au-delà de la deuxième en cas de cession réalisée plus de deux ans après l'acquisition du bien Code général des impôts: 150 M | 180 _ | _ |
-| › 150206 | Report de la taxation des plus-values à la date de cession des biens reçus lors d'opérations de remembrements urbains et ruraux Code général des impôts: 150 U-II-5° | nc nc | nc |
-| › 150207 | Abattement fixe sur le montant de la plus-value brute | 35 35 | 35 |
-|  | Code général des impôts: 150 VE |  |  |
+| Numéro de la mesure | Mesure | Résultat estimé pour 2004 (en M€) | Evaluation pour 2005 (en M€) | Evaluation pour 2006 (en M€) |
+| --- | --- | --- | --- | --- |
+| 110101 | Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge à compter du troisième<br>Code général des impôts: 194 | 515 | 530 | 550 |
+| 110106 | Demi-part supplémentaire par orphelin majeur recueilli ou enfant célibataire majeur, ayant demandé son rattachement au foyer fiscal<br>Code général des impôts: 196 B | 1600 | 1650 | 1700 |
+| 110303 | Limites d'exonération concernant les contribuables à revenus modestes<br>Code général des impôts: 5-2° et 2° bis | 0 | 0 | 0 |
+| 110304 | Minimum de perception des cotisations d'impôt sur le revenu<br>Code général des impôts: 1657-1 bis | 15 | 15 | 15 |
+| 110306 | Système de décote<br>Code général des impôts: 197-4 | 1690 | 1740 | 1800 |
+| 130301 | Régime d'imposition simplifié des revenus fonciers n'excédant pas 15 000 €<br>Code général des impôts: 32 | 130 | 145 | 150 |
+| 140301 | Avoir fiscal attaché aux dividendes de sociétés françaises<br>Code général des impôts: 158 bis, 158 ter et 209 bis | 4090 | 4070 | _ |
+| 150109 | Exonération des plus-values d'expropriation sous condition du remploi des indemnités<br>Code général des impôts: 150 E | 10 | _ | _ |
+| 150111 | Exonération des plus-values immobilières issues de petits patrimoines et des plus-values de cessions de faible importance<br>Code général des impôts: 150 B, 150 F | nc | _ | _ |
+| 150112 | Exonération des plus-values de cession des résidences principales et de certains logements<br>Code général des impôts: 150 C-I et 150-C-II | 370 | _ | _ |
+| 150113 | Exonération des plus-values de cession des résidences principales<br>Code général des impôts: 150 U-II-1° | 500 | 650 | 650 |
+| 150115 | Exonération des plus-values de cession des biens expropriés sous condition de remploi de l'indemnité<br>Code général des impôts: 150 U-II-4° | 10 | 15 | 15 |
+| 150116 | Exonération des plus-values de cessions de biens dont le prix de cession est inférieur à 15 000 €<br>Code général des impôts: 150 U-II-6° | 40 | 40 | 40 |
+| 150202 | Cessions aux collectivités publiques et apports aux sociétés civiles de construction : report de la taxation à la date de perception effective de l'indemnité ou de la dernière cession des immeubles<br>Code général des impôts: 238 nonies, 238 decies-I, 238 decies-II, 238 undecies | nc | nc | nc |
+| 150204 | Abattements divers sur le montant de la plus-value imposable<br>Code général des impôts: 150 Q, DA | 50 | _ | _ |
+| 150205 | Abattement par année de détention du bien au-delà de la deuxième en cas de cession réalisée plus de deux ans après l'acquisition du bien<br>Code général des impôts: 150 M | 180 | _ | _ |
+| 150206 | Report de la taxation des plus-values à la date de cession des biens reçus lors d'opérations de remembrements urbains et ruraux<br>Code général des impôts: 150 U-II-5° | nc | nc | nc |
+| 150207 | Abattement fixe sur le montant de la plus-value brute<br>Code général des impôts: 150 VE | 35 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- p. 182 -->
@@ -10705,29 +10695,23 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p182-t138 pages=182 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
 
-| Numéro de la mesure | Mesure | Résultat Evaluation estimé pour pour 2005 2004 (en M€) (en M€) | Evaluation pour 2006 (en M€) |
-| --- | --- | --- | --- |
-| 150208 | Abattement au-delà de la cinquième année par année de détention de biens immobiliers ou de droits relatifs à ces biens Code général des impôts: 150 VC-I | 300 300 | 300 |
-| 150404 | Exonération des plus-values de cession de meubles meublants, d'appareils ménagers, de voitures automobiles et des biens de faible valeur Code général des impôts: 150 UA-II- 1° et 150 UA-II- 2° | nc nc | nc |
-| 150510 | Imposition forfaitaire au taux de 16% des gains de cession de valeurs mobilières, de droits sociaux et titres assimilés Code général des impôts: 150-0 A, 200 A-2, 150 ter, 150 quinquies, 150 sexies, 150 octies, 150 nonies, 150 decies, 150 undecies | 2250 2250 | 2250 |
-| 150511 | Sursis d'imposition des plus-values réalisées en cas d'échange de titres | nc nc | nc |
-| › | Code général des impôts: 150 A bis, 150-0 B |  |  |
-| › 150513 | Abattement au-delà de la deuxième année par année de détention de biens meubles ou de droits relatifs à ces biens Code général des impôts: 150 VC-I | nc nc | nc |
-| › 160401 | Abattement de 35 % sur les recettes retirées d'une exploitation non commerciale | 20 20 | 25 |
-| › | lorsque leur montant annuel n'excède pas 27 000 € hors taxes (taux porté à 37 % à compter de l'imposition des revenus de 2002) Code général des impôts: 102 ter |  |  |
-| › 160404 | Sursis d'imposition de la plus-value réalisée lors de l'échange de droits sociaux affectés à l'exercice d'une profession non commerciale Code général des impôts: 93 quater-V | nc nc | nc |
-| › 170301 | Mode d'évaluation des immobilisations amortissables en cas de passage du forfait à un régime d'imposition d'après le bénéfice réel Code général des impôts: 38 sexdecies L de l'annexe III | 40 40 | 40 |
-| 170302 | Dispositif permanent d'étalement des revenus agricoles | nc nc | nc |
-| › | Code général des impôts: 75-0 B |  |  |
-| › 170304 | Régime forfaitaire spécial des bois et forêts | 70 70 | 70 |
-| › | Code général des impôts: 76 |  |  |
-| › 180201 | Contribuables exerçant pour la première fois l'option pour un régime réel d'imposition : exonération des plus-values acquises, à la date de prise d'effet de l'option, par les éléments non amortissables de l'actif immobilisé Code général des impôts: 39 octodecies | nc nc | nc |
-| › 180302 | Abattement forfaitaire sur les chiffres d'affaires ou sur les recettes dont le montant | 45 50 | 50 |
-| › | n'excède pas certaines limites : - recettes de locations meublées non professionnelles et entreprises BIC réalisant des opérations d'achat-revente ou assimilées d'un montant n'excédant pas 76 300 euros : abattement de 72 % - entreprises BIC réalisant des prestations de services d'un montant n'excédant pas 27 000 euros : abattement de 52 % Code général des impôts: 50-0 |  |  |
-| 190201 | Imposition des plus-values nettes constatées en cas de décès de l'exploitant selon le régime fiscal des plus-values à long terme Code général des impôts: 39 terdecies 2, 93 quater-I | 10 10 | 10 |
-| 190202 | Etalement de l'imposition de la plus-value nette à court terme pour les entreprises soumises à l'impôt sur le revenu Code général des impôts: 39 quaterdecies-1 | e e | e |
-| 320101 | Avoir fiscal attaché aux dividendes de sociétés françaises | 245 _ | _ |
-|  | Code général des impôts: 158 bis, 158 ter, 209 bis |  |  |
+| Numéro de la mesure | Mesure | Résultat estimé pour 2004 (en M€) | Evaluation pour 2005 (en M€) | Evaluation pour 2006 (en M€) |
+| --- | --- | --- | --- | --- |
+| 150208 | Abattement au-delà de la cinquième année par année de détention de biens immobiliers ou de droits relatifs à ces biens<br>Code général des impôts: 150 VC-I | 300 | 300 | 300 |
+| 150404 | Exonération des plus-values de cession de meubles meublants, d'appareils ménagers, de voitures automobiles et des biens de faible valeur<br>Code général des impôts: 150 UA-II- 1° et 150 UA-II- 2° | nc | nc | nc |
+| 150510 | Imposition forfaitaire au taux de 16% des gains de cession de valeurs mobilières, de droits sociaux et titres assimilés<br>Code général des impôts: 150-0 A, 200 A-2, 150 ter, 150 quinquies, 150 sexies, 150 octies, 150 nonies, 150 decies, 150 undecies | 2250 | 2250 | 2250 |
+| 150511 | Sursis d'imposition des plus-values réalisées en cas d'échange de titres<br>Code général des impôts: 150 A bis, 150-0 B | nc | nc | nc |
+| 150513 | Abattement au-delà de la deuxième année par année de détention de biens meubles ou de droits relatifs à ces biens<br>Code général des impôts: 150 VC-I | nc | nc | nc |
+| 160401 | Abattement de 35 % sur les recettes retirées d'une exploitation non commerciale lorsque leur montant annuel n'excède pas 27 000 € hors taxes (taux porté à 37 % à compter de l'imposition des revenus de 2002)<br>Code général des impôts: 102 ter | 20 | 20 | 25 |
+| 160404 | Sursis d'imposition de la plus-value réalisée lors de l'échange de droits sociaux affectés à l'exercice d'une profession non commerciale<br>Code général des impôts: 93 quater-V | nc | nc | nc |
+| 170301 | Mode d'évaluation des immobilisations amortissables en cas de passage du forfait à un régime d'imposition d'après le bénéfice réel<br>Code général des impôts: 38 sexdecies L de l'annexe III | 40 | 40 | 40 |
+| 170302 | Dispositif permanent d'étalement des revenus agricoles<br>Code général des impôts: 75-0 B | nc | nc | nc |
+| 170304 | Régime forfaitaire spécial des bois et forêts<br>Code général des impôts: 76 | 70 | 70 | 70 |
+| 180201 | Contribuables exerçant pour la première fois l'option pour un régime réel d'imposition : exonération des plus-values acquises, à la date de prise d'effet de l'option, par les éléments non amortissables de l'actif immobilisé<br>Code général des impôts: 39 octodecies | nc | nc | nc |
+| 180302 | Abattement forfaitaire sur les chiffres d'affaires ou sur les recettes dont le montant n'excède pas certaines limites :<br>- recettes de locations meublées non professionnelles et entreprises BIC réalisant des opérations d'achat-revente ou assimilées d'un montant n'excédant pas 76 300 euros : abattement de 72 %<br>- entreprises BIC réalisant des prestations de services d'un montant n'excédant pas 27 000 euros : abattement de 52 %<br>Code général des impôts: 50-0 | 45 | 50 | 50 |
+| 190201 | Imposition des plus-values nettes constatées en cas de décès de l'exploitant selon le régime fiscal des plus-values à long terme<br>Code général des impôts: 39 terdecies 2, 93 quater-I | 10 | 10 | 10 |
+| 190202 | Etalement de l'imposition de la plus-value nette à court terme pour les entreprises soumises à l'impôt sur le revenu<br>Code général des impôts: 39 quaterdecies-1 | e | e | e |
+| 320101 | Avoir fiscal attaché aux dividendes de sociétés françaises<br>Code général des impôts: 158 bis, 158 ter, 209 bis | 245 | _ | _ |
 <!-- /tableau -->
 
 <!-- p. 183 -->
@@ -10736,33 +10720,25 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p183-t138 pages=183 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
 
-| Numéro de la mesure | Mesure | Résultat Evaluation estimé pour pour 2005 2004 (en M€) (en M€) | Evaluation pour 2006 (en M€) |
-| --- | --- | --- | --- |
-| 320110 | Régime du report en arrière des déficits (carry back) | nc nc | nc |
-| › | Code général des impôts: 220 quinquies |  |  |
-| › 320117 | Taxation à un taux réduit d'une partie du bénéfice fiscal réalisé par les petites entreprises Code général des impôts: 219-1-b | 1440 1520 | 1570 |
-| › 330101 | Régime des sociétés mères et filiales : non-imposition, sur option, des produits de participations représentant au moins 5 % du capital d'autres sociétés Code général des impôts: 216 | 12200 12200 | 12200 |
-| › 330102 | Régime spécial des fusions de sociétés et opérations assimilées (apports partiels d'actif et scissions). Transfert des déficits sans limitation Code général des impôts: 209-II, 210 A, 210 B, 210 B bis | nc nc | nc |
-| › 330104 | Régime d'intégration fiscale de droit commun des résultats des groupes de sociétés françaises Code général des impôts: 223 A à U | 2500 2500 | 2500 |
-| › 330105 | Régime spécial destiné à faciliter la transformation de sociétés préexistantes en | nc nc | nc |
-| › | SCOP Code général des impôts: 210 D |  |  |
-| › 340106 | Exonération de l'imposition forfaitaire annuelle des personnes morales passibles de | 70 70 | 100 |
-| › | l'impôt sur les sociétés dont le chiffre d'affaires majoré des produits financiers est inférieur à 76 000 euros (150 000 € à compter de 2006) Code général des impôts: 223 septies |  |  |
-| › 400202 | Limitation du total formé par l'impôt sur le revenu et l'impôt de solidarité sur la fortune à 85 % des revenus du redevable pour l'année précédente Code général des impôts: 885 V bis | 290 310 | 330 |
-| › 400302 | Abattement sur la résidence principale | 155 170 | 180 |
-| › | Code général des impôts: 885 S |  |  |
-| › 410203 | Décote en faveur des redevables dont le montant annuel de la taxe est supérieur à | 20 20 | 20 |
-| › | 840 € sans excéder 1 680 € Code général des impôts: 1679 |  |  |
-| › 410204 | Franchise en faveur des redevables dont le montant annuel de la taxe n'excède pas | 40 40 | 40 |
-| › | 840 € Code général des impôts: 1679 |  |  |
-| › 420103 | Avoir fiscal attaché aux dividendes de source française, transféré aux non-résidents | 600 400 | _ |
-| › | Code général des impôts: 242 quater |  |  |
-| › 500103 | Exonération des opérations d'augmentation ou de réduction de capital social rendues nécessaires pour la conversion en euros du capital des sociétés Code général des impôts: 834 bis | e e | e |
-| › 500104 | Suppression temporaire de la taxation des actes portant changement de régime matrimonial en vue de l'adoption d'un régime communautaire Code général des impôts: 1133 bis | nc nc | nc |
-| › 520113 | Dispense de dépôt de la déclaration des successions dont l'actif brut successoral est inférieur à un certain montant, et du paiement des droits y afférents Code général des impôts: 796-0 et 800 | 2 2 | 2 |
-| › 520204 | Abattement sur la résidence principale | 150 100 | 110 |
-| › | Code général des impôts: 764 bis |  |  |
-| › 570103 | Exonération de droit fixe des apports purs et simples ainsi que certains apports onéreux effectués lors de la constitution des sociétés Code général des impôts: 810 bis et 810 ter | 20 20 | 20 |
+| Numéro de la mesure | Mesure | Résultat estimé pour 2004 (en M€) | Evaluation pour 2005 (en M€) | Evaluation pour 2006 (en M€) |
+| --- | --- | --- | --- | --- |
+| 320110 | Régime du report en arrière des déficits (carry back)<br>Code général des impôts: 220 quinquies | nc | nc | nc |
+| 320117 | Taxation à un taux réduit d'une partie du bénéfice fiscal réalisé par les petites entreprises<br>Code général des impôts: 219-1-b | 1440 | 1520 | 1570 |
+| 330101 | Régime des sociétés mères et filiales : non-imposition, sur option, des produits de participations représentant au moins 5 % du capital d'autres sociétés<br>Code général des impôts: 216 | 12200 | 12200 | 12200 |
+| 330102 | Régime spécial des fusions de sociétés et opérations assimilées (apports partiels d'actif et scissions). Transfert des déficits sans limitation<br>Code général des impôts: 209-II, 210 A, 210 B, 210 B bis | nc | nc | nc |
+| 330104 | Régime d'intégration fiscale de droit commun des résultats des groupes de sociétés françaises<br>Code général des impôts: 223 A à U | 2500 | 2500 | 2500 |
+| 330105 | Régime spécial destiné à faciliter la transformation de sociétés préexistantes en SCOP<br>Code général des impôts: 210 D | nc | nc | nc |
+| 340106 | Exonération de l'imposition forfaitaire annuelle des personnes morales passibles de l'impôt sur les sociétés dont le chiffre d'affaires majoré des produits financiers est inférieur à 76 000 euros (150 000 € à compter de 2006)<br>Code général des impôts: 223 septies | 70 | 70 | 100 |
+| 400202 | Limitation du total formé par l'impôt sur le revenu et l'impôt de solidarité sur la fortune à 85 % des revenus du redevable pour l'année précédente<br>Code général des impôts: 885 V bis | 290 | 310 | 330 |
+| 400302 | Abattement sur la résidence principale<br>Code général des impôts: 885 S | 155 | 170 | 180 |
+| 410203 | Décote en faveur des redevables dont le montant annuel de la taxe est supérieur à 840 € sans excéder 1 680 €<br>Code général des impôts: 1679 | 20 | 20 | 20 |
+| 410204 | Franchise en faveur des redevables dont le montant annuel de la taxe n'excède pas 840 €<br>Code général des impôts: 1679 | 40 | 40 | 40 |
+| 420103 | Avoir fiscal attaché aux dividendes de source française, transféré aux non-résidents<br>Code général des impôts: 242 quater | 600 | 400 | _ |
+| 500103 | Exonération des opérations d'augmentation ou de réduction de capital social rendues nécessaires pour la conversion en euros du capital des sociétés<br>Code général des impôts: 834 bis | e | e | e |
+| 500104 | Suppression temporaire de la taxation des actes portant changement de régime matrimonial en vue de l'adoption d'un régime communautaire<br>Code général des impôts: 1133 bis | nc | nc | nc |
+| 520113 | Dispense de dépôt de la déclaration des successions dont l'actif brut successoral est inférieur à un certain montant, et du paiement des droits y afférents<br>Code général des impôts: 796-0 et 800 | 2 | 2 | 2 |
+| 520204 | Abattement sur la résidence principale<br>Code général des impôts: 764 bis | 150 | 100 | 110 |
+| 570103 | Exonération de droit fixe des apports purs et simples ainsi que certains apports onéreux effectués lors de la constitution des sociétés<br>Code général des impôts: 810 bis et 810 ter | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -10771,16 +10747,13 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p184-t138 pages=184 -->
 - **Titre** : Mesures constituant des modalités particulières de calcul de l'impôt
 
-| Numéro de la mesure | Mesure | Résultat Evaluation estimé pour pour 2005 2004 (en M€) (en M€) | Evaluation pour 2006 (en M€) |
-| --- | --- | --- | --- |
-| 570201 | Dispense de droits d'enregistrement pour les fonds communs de placement | nc nc | nc |
-| › | Code général des impôts: 832 |  |  |
-| › 570203 | Enregistrement gratis des constitutions et dissolutions d'organismes d'habitation à loyer modéré Code général des impôts: 1052-I | nc nc | nc |
-| 580101 | Exonérations diverses en matière de droits de timbre | nc nc | nc |
-| › | Code général des impôts: 902, 903, 904, 1089 B |  |  |
-| › 590104 | Abattement de 23 euros et limitation à 610 euros de l'impôt dû au titre de chaque opération Code général des impôts: 978 | 80 80 | 80 |
-| › 740104 | Franchise en base pour les assujettis dont le chiffre d'affaires n'excède pas 76 300 | 280 285 | 290 |
-| › | euros s'ils réalisent des livraisons de biens, des ventes à consommer sur place ou des prestations d'hébergement, 27 000 euros s'ils réalisent d'autres prestations de services Code général des impôts: 293 B-I |  |  |
+| Numéro de la mesure | Mesure | Résultat estimé pour 2004 (en M€) | Evaluation pour 2005 (en M€) | Evaluation pour 2006 (en M€) |
+| --- | --- | --- | --- | --- |
+| 570201 | Dispense de droits d'enregistrement pour les fonds communs de placement<br>Code général des impôts: 832 | nc | nc | nc |
+| 570203 | Enregistrement gratis des constitutions et dissolutions d'organismes d'habitation à loyer modéré<br>Code général des impôts: 1052-I | nc | nc | nc |
+| 580101 | Exonérations diverses en matière de droits de timbre<br>Code général des impôts: 902, 903, 904, 1089 B | nc | nc | nc |
+| 590104 | Abattement de 23 euros et limitation à 610 euros de l'impôt dû au titre de chaque opération<br>Code général des impôts: 978 | 80 | 80 | 80 |
+| 740104 | Franchise en base pour les assujettis dont le chiffre d'affaires n'excède pas 76 300 euros s'ils réalisent des livraisons de biens, des ventes à consommer sur place ou des prestations d'hébergement, 27 000 euros s'ils réalisent d'autres prestations de services<br>Code général des impôts: 293 B-I | 280 | 285 | 290 |
 <!-- /tableau -->
 
 <!-- p. 185 -->
