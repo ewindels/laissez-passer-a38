@@ -24,7 +24,7 @@ p010-t185	0	*			administration:collectivites-locales affectation:equipements-des
 p010-t185	1	*			affectation:desendettement-de-l-etat
 p010-t185	2	*			administration:afitf affectation:infrastructures-de-transport
 p010-t185	3	*			affectation:radars-et-fichier-national-du-permis-de-conduire
-p010-t185	4	*			affectation:budget-general
+p010-t185	4	*			affectation:dotation-au-budget-general
 p010-t185	5	*			affectation:proces-verbal-electronique
 p010-t185	0	1	743770000	1000000	
 p010-t185	0	2	37.6		

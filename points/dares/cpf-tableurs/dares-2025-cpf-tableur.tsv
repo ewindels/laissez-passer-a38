@@ -315,7 +315,7 @@ p005-t002	*	21			repartition:situation situation:inscrits-a-france-travail-avec-
 p005-t002	*	22			repartition:situation situation:inscrits-a-france-travail
 p005-t002	*	23			repartition:situation situation:non-inscrits-a-france-travail
 p005-t002	*	24			repartition:territoire territoire:ile-de-france
-p005-t002	*	25			repartition:territoire territoire:autres-regions-metropolitaines
+p005-t002	*	25			repartition:territoire territoire:france-metropolitaine-hors-ile-de-france
 p005-t002	*	26			repartition:territoire territoire:dom-tom
 p005-t002	*	27			repartition:ensemble
 p005-t002	0	*			formation:transports-manutention-magasinage
@@ -1239,7 +1239,7 @@ p010-t005	16	*			diplome:niveau-5
 p010-t005	17	*			diplome:niveau-6
 p010-t005	18	*			diplome:niveaux-7-et-8
 p010-t005	20	*			territoire:ile-de-france
-p010-t005	21	*			territoire:autres-regions-metropolitaines
+p010-t005	21	*			territoire:france-metropolitaine-hors-ile-de-france
 p010-t005	22	*			territoire:dom-tom
 p010-t005	24	*			situation:inscrits-a-france-travail
 p010-t005	25	*			situation:non-inscrits-a-france-travail
@@ -1465,7 +1465,7 @@ p011-t002	16	*			diplome:niveau-5
 p011-t002	17	*			diplome:niveau-6
 p011-t002	18	*			diplome:niveaux-7-et-8
 p011-t002	20	*			territoire:ile-de-france
-p011-t002	21	*			territoire:autres-regions-metropolitaines
+p011-t002	21	*			territoire:france-metropolitaine-hors-ile-de-france
 p011-t002	22	*			territoire:dom-tom
 p011-t002	1	1	49		
 p011-t002	1	2	46		

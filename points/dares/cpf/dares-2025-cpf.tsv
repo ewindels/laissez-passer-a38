@@ -152,7 +152,7 @@ p003-t074	16	*			diplome:niveau-5
 p003-t074	17	*			diplome:niveau-6
 p003-t074	18	*			diplome:niveaux-7-et-8
 p003-t074	20	*			territoire:ile-de-france
-p003-t074	21	*			territoire:autres-regions-metropolitaines
+p003-t074	21	*			territoire:france-metropolitaine-hors-ile-de-france
 p003-t074	22	*			territoire:dom-tom
 p003-t074	24	*			situation:inscrits-a-france-travail
 p003-t074	25	*			situation:non-inscrits-a-france-travail

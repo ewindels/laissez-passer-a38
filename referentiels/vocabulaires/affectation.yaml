@@ -1,7 +1,8 @@
 cle: affectation
 sens: "l'emploi auquel est affectée une recette partagée entre plusieurs emplois"
 absent: "toute la recette, ou une recette qui n'est pas partagée"
-# Dit où va la part. `administration` dit qui la reçoit, quand c'est une administration publique.
+# Dit à quel emploi est affectée une part d'une recette partagée. Ne jamais reprendre un slug nu de
+# `budget` ou d'`administration` (`administration` dit qui porte la recette ou la dépense).
 valeurs:
   radars-et-fichier-national-du-permis-de-conduire:
     nom: "Radars et fichier national du permis de conduire"
@@ -17,11 +18,11 @@ valeurs:
     # le FMESPP, devenu FMIS
   desendettement-de-l-etat:
     nom: "Désendettement de l'État"
-  budget-general:
-    nom: "Budget général"
+  dotation-au-budget-general:
+    nom: "Dotation au budget général"
     # le FIPD
   proces-verbal-electronique:
     nom: "Procès-verbal électronique"
     # programme 753
-  antai:
-    nom: "ANTAI"
+  dotation-a-l-antai:
+    nom: "Dotation à l'ANTAI"

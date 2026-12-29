@@ -25,8 +25,8 @@ p011-t456	1	*			administration:collectivites-locales affectation:equipements-des
 p011-t456	2	*			administration:afitf affectation:infrastructures-de-transport
 p011-t456	3	*			affectation:modernisation-des-etablissements-de-sante
 p011-t456	4	*			affectation:desendettement-de-l-etat
-p011-t456	5	*			affectation:budget-general
-p011-t456	6	*			affectation:antai
+p011-t456	5	*			affectation:dotation-au-budget-general
+p011-t456	6	*			affectation:dotation-a-l-antai
 p011-t456	7	*			affectation:proces-verbal-electronique
 p011-t456	0	1	336000000	1000000	
 p011-t456	0	2	15.8		
