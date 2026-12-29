@@ -18,7 +18,47 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 99
+    tableau: p099-t540
+    cellule: ["Total des plafonds des taxes affectées plafonnées LFI 2023 format 2024", ""]
+    imprime: "20 219"
+    motif: "total incohérent : 20 218 + 0 - 1 = 20 217 ; le total du PLF 2024 (21 848) suppose 20 219, et le texte sous le tableau annonce une mesure de transfert de 1 M€ que le tableau donne à 0"
+  - page: 102
+    tableau: p102-t410
+    cellule: ["Organismes d'administration centrale", "Prévision 2024"]
+    imprime: "44 770 321"
+    motif: "sous-total incohérent : 23 433 544 + 20 914 259 + 380 518 = 44 728 321, soit 42 000 de moins ; le total (360 731 914) suppose 44 770 321"
+  - page: 104
+    tableau: p103-t284
+    cellule: ["LFI 2013 et de la LFR-III 2012", "2023 › Produit"]
+    imprime: "1 145 000"
+    motif: "sous-total incohérent : les lignes font 1 200 000, soit 55 000 de plus ; le total (22 289 494) suppose 1 145 000"
+  - page: 104
+    tableau: p103-t284
+    cellule: ["LFI 2013 et de la LFR-III 2012", "2023 › Reversement"]
+    imprime: "38 883"
+    motif: "sous-total incohérent : 12 000 + 49 883 + 32 000 = 93 883, soit 55 000 de plus ; le total (2 561 487) suppose 38 883"
+  - page: 107
+    tableau: p103-t284
+    cellule: ["LFR 2017 et LFI 2018", "2023 › Produit"]
+    imprime: "318 404"
+    motif: "sous-total incohérent : les lignes font 322 656, soit 4 252 de plus ; le total (22 289 494) suppose 318 404"
+  - page: 107
+    tableau: p103-t284
+    cellule: ["LFR 2017 et LFI 2018", "2023 › Reversement"]
+    imprime: "40 599"
+    motif: "sous-total incohérent : la seule ligne avec un reversement donne 44 851, soit 4 252 de plus ; le total (2 561 487) suppose 40 599"
+  - page: 109
+    tableau: p103-t284
+    cellule: ["Total", "2024 › Produit"]
+    imprime: "24 383 634"
+    motif: "total incohérent : les sous-totaux font 24 341 633, soit 42 001 de moins"
+  - page: 109
+    tableau: p103-t284
+    cellule: ["Total", "2024 › Plafond"]
+    imprime: "21 848 098"
+    motif: "total incohérent : les sous-totaux font 21 806 098, soit 42 000 de moins ; le tableau p. 99 donne aussi 21 848 M€"
 ---
 
 <!-- p. 1 -->

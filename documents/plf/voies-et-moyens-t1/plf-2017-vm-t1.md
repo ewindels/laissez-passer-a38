@@ -25,6 +25,11 @@ errata:
     imprime: "316 678"
     correct: "316 378"
     motif: "total incohérent : la somme des tranches fait 316 378, et le total de la ligne (1 964 330) le suppose"
+  - page: 148
+    tableau: p148-t143
+    cellule: ["Sous-total des mesures de la LFR 2015 et de la LFI 2016 [5]", "PLF 2017 - Prévision 2016 › Plafond"]
+    imprime: "2 702 413"
+    motif: "sous-total incohérent : les lignes font 2 434 163, soit 268 250 de moins, et la case de la taxe sur les transactions financières est vide ; le total (9 072 522) suppose 2 702 413"
 ---
 
 <!-- p. 1 -->
