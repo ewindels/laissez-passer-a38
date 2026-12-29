@@ -1,1416 +1,1417 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p031-c03	3	0	2700		depense-fiscale:100105 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p031-t218	*	*			depense-fiscale:100101 edition:2008 grandeur:cout publication:plf unite:euro
+*	*	*			edition:2008 publication:plf
+p031-c03	3	0	2700		depense-fiscale:100105 grandeur:beneficiaires statut:realisation unite:menage
+p031-t218	*	*			depense-fiscale:100101 grandeur:cout unite:euro
 p031-t218	0	0	80000000	1000000	exercice:2006 statut:realisation
 p031-t218	0	1	60000000	1000000	exercice:2007 statut:prevision
 p031-t218	0	2	70000000	1000000	exercice:2008 statut:prevision
-p031-t408	*	*			depense-fiscale:100102 edition:2008 grandeur:cout publication:plf unite:euro
+p031-t408	*	*			depense-fiscale:100102 grandeur:cout unite:euro
 p031-t408	0	0	10000000	1000000	exercice:2006 statut:realisation
 p031-t408	0	1	10000000	1000000	exercice:2007 statut:prevision
 p031-t408	0	2	10000000	1000000	exercice:2008 statut:prevision
-p031-t570	*	*			depense-fiscale:100105 edition:2008 grandeur:cout publication:plf unite:euro
+p031-t570	*	*			depense-fiscale:100105 grandeur:cout unite:euro
 p031-t570	0	0	2000000	1000000	exercice:2006 statut:realisation
 p031-t570	0	1	1000000	1000000	exercice:2007 statut:prevision
 p031-t570	0	2	1000000	1000000	exercice:2008 statut:prevision
-p032-c01	4	0	4450		depense-fiscale:100106 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p032-c02	3	0	1900		depense-fiscale:100108 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p032-c03	3	0	630		depense-fiscale:100110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p032-t182	0	0	20000000	1000000	depense-fiscale:100106 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p032-t382	*	*			depense-fiscale:100108 edition:2008 grandeur:cout publication:plf unite:euro
+p032-c01	4	0	4450		depense-fiscale:100106 grandeur:beneficiaires statut:realisation unite:menage
+p032-c02	3	0	1900		depense-fiscale:100108 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p032-c03	3	0	630		depense-fiscale:100110 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p032-t182	0	0	20000000	1000000	depense-fiscale:100106 exercice:2006 grandeur:cout statut:realisation unite:euro
+p032-t382	*	*			depense-fiscale:100108 grandeur:cout unite:euro
 p032-t382	0	0	5000000	1000000	exercice:2006 statut:realisation
 p032-t382	0	1	4000000	1000000	exercice:2007 statut:prevision
-p032-t552	0	0	5000000	1000000	depense-fiscale:100110 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p033-c01	3	0	170		depense-fiscale:100111 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p033-c02	3	0	1180000	1000000	depense-fiscale:100112 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p033-t182	0	0	1000000	1000000	depense-fiscale:100111 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p033-t344	*	*			depense-fiscale:100112 edition:2008 grandeur:cout publication:plf unite:euro
+p032-t552	0	0	5000000	1000000	depense-fiscale:100110 exercice:2006 grandeur:cout statut:realisation unite:euro
+p033-c01	3	0	170		depense-fiscale:100111 grandeur:beneficiaires statut:realisation unite:menage
+p033-c02	3	0	1180000	1000000	depense-fiscale:100112 grandeur:beneficiaires statut:realisation unite:menage
+p033-t182	0	0	1000000	1000000	depense-fiscale:100111 exercice:2006 grandeur:cout statut:realisation unite:euro
+p033-t344	*	*			depense-fiscale:100112 grandeur:cout unite:euro
 p033-t344	0	0	490000000	1000000	exercice:2006 statut:realisation
 p033-t344	0	1	380000000	1000000	exercice:2007 statut:prevision
 p033-t344	0	2	400000000	1000000	exercice:2008 statut:prevision
-p033-t506	0	2	10000000	1000000	depense-fiscale:100113 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p034-c01	3	0	5400000	1000000	depense-fiscale:100201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p034-c02	3	0	4250		depense-fiscale:100202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p034-t199	*	*			depense-fiscale:100201 edition:2008 grandeur:cout publication:plf unite:euro
+p033-t506	0	2	10000000	1000000	depense-fiscale:100113 exercice:2008 grandeur:cout statut:prevision unite:euro
+p034-c01	3	0	5400000	1000000	depense-fiscale:100201 grandeur:beneficiaires statut:realisation unite:menage
+p034-c02	3	0	4250		depense-fiscale:100202 grandeur:beneficiaires statut:realisation unite:menage
+p034-t199	*	*			depense-fiscale:100201 grandeur:cout unite:euro
 p034-t199	0	0	240000000	1000000	exercice:2006 statut:realisation
 p034-t199	0	1	240000000	1000000	exercice:2007 statut:prevision
 p034-t199	0	2	260000000	1000000	exercice:2008 statut:prevision
-p034-t361	*	*			depense-fiscale:100202 edition:2008 grandeur:cout publication:plf unite:euro
+p034-t361	*	*			depense-fiscale:100202 grandeur:cout unite:euro
 p034-t361	0	0	5000000	1000000	exercice:2006 statut:realisation
 p034-t361	0	1	5000000	1000000	exercice:2007 statut:prevision
 p034-t361	0	2	5000000	1000000	exercice:2008 statut:prevision
-p035-c01	3	0	4280000	1000000	depense-fiscale:110102 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p035-c02	3	0	413000		depense-fiscale:110103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p035-c03	3	0	1380000	1000000	depense-fiscale:110104 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p035-t218	*	*			depense-fiscale:110102 edition:2008 grandeur:cout publication:plf unite:euro
+p035-c01	3	0	4280000	1000000	depense-fiscale:110102 grandeur:beneficiaires statut:realisation unite:menage
+p035-c02	3	0	413000		depense-fiscale:110103 grandeur:beneficiaires statut:realisation unite:menage
+p035-c03	3	0	1380000	1000000	depense-fiscale:110104 grandeur:beneficiaires statut:realisation unite:menage
+p035-t218	*	*			depense-fiscale:110102 grandeur:cout unite:euro
 p035-t218	0	0	1560000000	1000000	exercice:2006 statut:realisation
 p035-t218	0	1	1500000000	1000000	exercice:2007 statut:prevision
 p035-t218	0	2	1640000000	1000000	exercice:2008 statut:prevision
-p035-t389	*	*			depense-fiscale:110103 edition:2008 grandeur:cout publication:plf unite:euro
+p035-t389	*	*			depense-fiscale:110103 grandeur:cout unite:euro
 p035-t389	0	0	180000000	1000000	exercice:2006 statut:realisation
 p035-t389	0	1	180000000	1000000	exercice:2007 statut:prevision
 p035-t389	0	2	200000000	1000000	exercice:2008 statut:prevision
-p035-t570	*	*			depense-fiscale:110104 edition:2008 grandeur:cout publication:plf unite:euro
+p035-t570	*	*			depense-fiscale:110104 grandeur:cout unite:euro
 p035-t570	0	0	340000000	1000000	exercice:2006 statut:realisation
 p035-t570	0	1	340000000	1000000	exercice:2007 statut:prevision
 p035-t570	0	2	380000000	1000000	exercice:2008 statut:prevision
-p036-c01	3	0	135000		depense-fiscale:110107 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p036-c02	4	0	258000		depense-fiscale:110109 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p036-c03	3	0	1360000	1000000	depense-fiscale:110110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p036-t182	*	*			depense-fiscale:110107 edition:2008 grandeur:cout publication:plf unite:euro
+p036-c01	3	0	135000		depense-fiscale:110107 grandeur:beneficiaires statut:realisation unite:menage
+p036-c02	4	0	258000		depense-fiscale:110109 grandeur:beneficiaires statut:realisation unite:menage
+p036-c03	3	0	1360000	1000000	depense-fiscale:110110 grandeur:beneficiaires statut:realisation unite:menage
+p036-t182	*	*			depense-fiscale:110107 grandeur:cout unite:euro
 p036-t182	0	0	60000000	1000000	exercice:2006 statut:realisation
 p036-t182	0	1	60000000	1000000	exercice:2007 statut:prevision
 p036-t182	0	2	65000000	1000000	exercice:2008 statut:prevision
-p036-t353	*	*			depense-fiscale:110109 edition:2008 grandeur:cout publication:plf unite:euro
+p036-t353	*	*			depense-fiscale:110109 grandeur:cout unite:euro
 p036-t353	0	0	90000000	1000000	exercice:2006 statut:realisation
 p036-t353	0	1	90000000	1000000	exercice:2007 statut:prevision
 p036-t353	0	2	100000000	1000000	exercice:2008 statut:prevision
-p036-t563	*	*			depense-fiscale:110110 edition:2008 grandeur:cout publication:plf unite:euro
+p036-t563	*	*			depense-fiscale:110110 grandeur:cout unite:euro
 p036-t563	0	0	370000000	1000000	exercice:2006 statut:realisation
 p036-t563	0	1	365000000	1000000	exercice:2007 statut:prevision
 p036-t563	0	2	390000000	1000000	exercice:2008 statut:prevision
-p037-c01	4	0	6310000	1000000	depense-fiscale:110201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p037-c02	3	0	1560000	1000000	depense-fiscale:110202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p037-c03	4	0	1380000	1000000	depense-fiscale:110203 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p037-t199	*	*			depense-fiscale:110201 edition:2008 grandeur:cout publication:plf unite:euro
+p037-c01	4	0	6310000	1000000	depense-fiscale:110201 grandeur:beneficiaires statut:realisation unite:menage
+p037-c02	3	0	1560000	1000000	depense-fiscale:110202 grandeur:beneficiaires statut:realisation unite:menage
+p037-c03	4	0	1380000	1000000	depense-fiscale:110203 grandeur:beneficiaires statut:realisation unite:menage
+p037-t199	*	*			depense-fiscale:110201 grandeur:cout unite:euro
 p037-t199	0	0	820000000	1000000	exercice:2006 statut:realisation
 p037-t199	0	1	880000000	1000000	exercice:2007 statut:prevision
 p037-t199	0	2	820000000	1000000	exercice:2008 statut:prevision
-p037-t418	*	*			depense-fiscale:110202 edition:2008 grandeur:cout publication:plf unite:euro
+p037-t418	*	*			depense-fiscale:110202 grandeur:cout unite:euro
 p037-t418	0	0	115000000	1000000	exercice:2006 statut:realisation
 p037-t418	0	1	120000000	1000000	exercice:2007 statut:prevision
 p037-t418	0	2	125000000	1000000	exercice:2008 statut:prevision
-p037-t589	*	*			depense-fiscale:110203 edition:2008 grandeur:cout publication:plf unite:euro
+p037-t589	*	*			depense-fiscale:110203 grandeur:cout unite:euro
 p037-t589	0	0	350000000	1000000	exercice:2006 statut:realisation
 p037-t589	0	1	800000000	1000000	exercice:2007 statut:prevision
 p037-t589	0	2	800000000	1000000	exercice:2008 statut:prevision
-p038-c01	3	0	53000		depense-fiscale:110205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p038-c02	4	0	29000		depense-fiscale:110210 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p038-c03	3	0	65000		depense-fiscale:110211 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p038-t182	*	*			depense-fiscale:110205 edition:2008 grandeur:cout publication:plf unite:euro
+p038-c01	3	0	53000		depense-fiscale:110205 grandeur:beneficiaires statut:realisation unite:menage
+p038-c02	4	0	29000		depense-fiscale:110210 grandeur:beneficiaires statut:realisation unite:menage
+p038-c03	3	0	65000		depense-fiscale:110211 grandeur:beneficiaires statut:realisation unite:entreprise
+p038-t182	*	*			depense-fiscale:110205 grandeur:cout unite:euro
 p038-t182	0	0	10000000	1000000	exercice:2006 statut:realisation
 p038-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p038-t182	0	2	10000000	1000000	exercice:2008 statut:prevision
-p038-t344	*	*			depense-fiscale:110210 edition:2008 grandeur:cout publication:plf unite:euro
+p038-t344	*	*			depense-fiscale:110210 grandeur:cout unite:euro
 p038-t344	0	0	200000000	1000000	exercice:2006 statut:realisation
 p038-t344	0	1	220000000	1000000	exercice:2007 statut:prevision
 p038-t344	0	2	230000000	1000000	exercice:2008 statut:prevision
-p038-t544	*	*			depense-fiscale:110211 edition:2008 grandeur:cout publication:plf unite:euro
+p038-t544	*	*			depense-fiscale:110211 grandeur:cout unite:euro
 p038-t544	0	0	30000000	1000000	exercice:2006 statut:realisation
 p038-t544	0	1	30000000	1000000	exercice:2007 statut:prevision
 p038-t544	0	2	30000000	1000000	exercice:2008 statut:prevision
-p039-c01	3	0	223000		depense-fiscale:110213 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p039-c02	4	0	2730000	1000000	depense-fiscale:110214 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p039-c03	4	0	2250000	1000000	depense-fiscale:110215 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p039-t182	*	*			depense-fiscale:110213 edition:2008 grandeur:cout publication:plf unite:euro
+p039-c01	3	0	223000		depense-fiscale:110213 grandeur:beneficiaires statut:realisation unite:menage
+p039-c02	4	0	2730000	1000000	depense-fiscale:110214 grandeur:beneficiaires statut:realisation unite:menage
+p039-c03	4	0	2250000	1000000	depense-fiscale:110215 grandeur:beneficiaires statut:realisation unite:menage
+p039-t182	*	*			depense-fiscale:110213 grandeur:cout unite:euro
 p039-t182	0	0	50000000	1000000	exercice:2006 statut:realisation
 p039-t182	0	1	120000000	1000000	exercice:2007 statut:prevision
 p039-t182	0	2	120000000	1000000	exercice:2008 statut:prevision
-p039-t353	*	*			depense-fiscale:110214 edition:2008 grandeur:cout publication:plf unite:euro
+p039-t353	*	*			depense-fiscale:110214 grandeur:cout unite:euro
 p039-t353	0	0	2060000000	1000000	exercice:2006 statut:realisation
 p039-t353	0	1	2100000000	1000000	exercice:2007 statut:prevision
 p039-t353	0	2	1040000000	1000000	exercice:2008 statut:prevision
-p039-t591	*	*			depense-fiscale:110215 edition:2008 grandeur:cout publication:plf unite:euro
+p039-t591	*	*			depense-fiscale:110215 grandeur:cout unite:euro
 p039-t591	0	0	220000000	1000000	exercice:2006 statut:realisation
 p039-t591	0	1	235000000	1000000	exercice:2007 statut:prevision
 p039-t591	0	2	235000000	1000000	exercice:2008 statut:prevision
-p040-c01	3	0	95000		depense-fiscale:110216 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p040-c02	3	0	67900		depense-fiscale:110218 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p040-c03	3	0	9900		depense-fiscale:110221 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p040-t182	*	*			depense-fiscale:110216 edition:2008 grandeur:cout publication:plf unite:euro
+p040-c01	3	0	95000		depense-fiscale:110216 grandeur:beneficiaires statut:realisation unite:menage
+p040-c02	3	0	67900		depense-fiscale:110218 grandeur:beneficiaires statut:realisation unite:menage
+p040-c03	3	0	9900		depense-fiscale:110221 grandeur:beneficiaires statut:realisation unite:menage
+p040-t182	*	*			depense-fiscale:110216 grandeur:cout unite:euro
 p040-t182	0	0	150000000	1000000	exercice:2006 statut:realisation
 p040-t182	0	1	160000000	1000000	exercice:2007 statut:prevision
 p040-t182	0	2	140000000	1000000	exercice:2008 statut:prevision
-p040-t362	*	*			depense-fiscale:110218 edition:2008 grandeur:cout publication:plf unite:euro
+p040-t362	*	*			depense-fiscale:110218 grandeur:cout unite:euro
 p040-t362	0	0	110000000	1000000	exercice:2006 statut:realisation
 p040-t362	0	1	140000000	1000000	exercice:2007 statut:prevision
 p040-t362	0	2	140000000	1000000	exercice:2008 statut:prevision
-p040-t534	*	*			depense-fiscale:110221 edition:2008 grandeur:cout publication:plf unite:euro
+p040-t534	*	*			depense-fiscale:110221 grandeur:cout unite:euro
 p040-t534	0	0	30000000	1000000	exercice:2006 statut:realisation
 p040-t534	0	1	40000000	1000000	exercice:2007 statut:prevision
 p040-t534	0	2	40000000	1000000	exercice:2008 statut:prevision
-p041-c01	4	0	990000		depense-fiscale:110222 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p041-c02	3	0	15700		depense-fiscale:110223 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p041-c03	3	0	9870		depense-fiscale:110224 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p041-t182	*	*			depense-fiscale:110222 edition:2008 grandeur:cout publication:plf unite:euro
+p041-c01	4	0	990000		depense-fiscale:110222 grandeur:beneficiaires statut:realisation unite:menage
+p041-c02	3	0	15700		depense-fiscale:110223 grandeur:beneficiaires statut:realisation unite:menage
+p041-c03	3	0	9870		depense-fiscale:110224 grandeur:beneficiaires statut:realisation unite:menage
+p041-t182	*	*			depense-fiscale:110222 grandeur:cout unite:euro
 p041-t182	0	0	990000000	1000000	exercice:2006 statut:realisation
 p041-t182	0	1	1900000000	1000000	exercice:2007 statut:prevision
 p041-t182	0	2	2400000000	1000000	exercice:2008 statut:prevision
-p041-t391	*	*			depense-fiscale:110223 edition:2008 grandeur:cout publication:plf unite:euro
+p041-t391	*	*			depense-fiscale:110223 grandeur:cout unite:euro
 p041-t391	0	0	35000000	1000000	exercice:2006 statut:realisation
 p041-t391	0	1	35000000	1000000	exercice:2007 statut:prevision
 p041-t391	0	2	35000000	1000000	exercice:2008 statut:prevision
-p041-t572	*	*			depense-fiscale:110224 edition:2008 grandeur:cout publication:plf unite:euro
+p041-t572	*	*			depense-fiscale:110224 grandeur:cout unite:euro
 p041-t572	0	0	450000000	1000000	exercice:2006 statut:realisation
 p041-t572	0	1	500000000	1000000	exercice:2007 statut:prevision
 p041-t572	0	2	550000000	1000000	exercice:2008 statut:prevision
-p042-c01	3	0	8800		depense-fiscale:110225 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p042-c02	3	0	1700		depense-fiscale:110226 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p042-c03	3	0	8590000	1000000	depense-fiscale:110227 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p042-t182	*	*			depense-fiscale:110225 edition:2008 grandeur:cout publication:plf unite:euro
+p042-c01	3	0	8800		depense-fiscale:110225 grandeur:beneficiaires statut:realisation unite:menage
+p042-c02	3	0	1700		depense-fiscale:110226 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p042-c03	3	0	8590000	1000000	depense-fiscale:110227 grandeur:beneficiaires statut:realisation unite:menage
+p042-t182	*	*			depense-fiscale:110225 grandeur:cout unite:euro
 p042-t182	0	0	15000000	1000000	exercice:2006 statut:realisation
 p042-t182	0	1	20000000	1000000	exercice:2007 statut:prevision
 p042-t182	0	2	20000000	1000000	exercice:2008 statut:prevision
-p042-t382	*	*			depense-fiscale:110226 edition:2008 grandeur:cout publication:plf unite:euro
+p042-t382	*	*			depense-fiscale:110226 grandeur:cout unite:euro
 p042-t382	0	0	3000000	1000000	exercice:2006 statut:realisation
 p042-t382	0	1	3000000	1000000	exercice:2007 statut:prevision
 p042-t382	0	2	3000000	1000000	exercice:2008 statut:prevision
-p042-t534	*	*			depense-fiscale:110227 edition:2008 grandeur:cout publication:plf unite:euro
+p042-t534	*	*			depense-fiscale:110227 grandeur:cout unite:euro
 p042-t534	0	0	3240000000	1000000	exercice:2006 statut:realisation
 p042-t534	0	1	4230000000	1000000	exercice:2007 statut:prevision
 p042-t534	0	2	4230000000	1000000	exercice:2008 statut:prevision
-p043-c01	3	0	16800		depense-fiscale:110228 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p043-c02	3	0	1580		depense-fiscale:110229 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p043-c03	3	0	4650000	1000000	depense-fiscale:110230 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p043-t182	*	*			depense-fiscale:110228 edition:2008 grandeur:cout publication:plf unite:euro
+p043-c01	3	0	16800		depense-fiscale:110228 grandeur:beneficiaires statut:realisation unite:menage
+p043-c02	3	0	1580		depense-fiscale:110229 grandeur:beneficiaires statut:realisation unite:menage
+p043-c03	3	0	4650000	1000000	depense-fiscale:110230 grandeur:beneficiaires statut:realisation unite:menage
+p043-t182	*	*			depense-fiscale:110228 grandeur:cout unite:euro
 p043-t182	0	0	30000000	1000000	exercice:2006 statut:realisation
 p043-t182	0	1	50000000	1000000	exercice:2007 statut:prevision
 p043-t182	0	2	50000000	1000000	exercice:2008 statut:prevision
-p043-t362	*	*			depense-fiscale:110229 edition:2008 grandeur:cout publication:plf unite:euro
+p043-t362	*	*			depense-fiscale:110229 grandeur:cout unite:euro
 p043-t362	0	0	1000000	1000000	exercice:2006 statut:realisation
 p043-t362	0	1	1000000	1000000	exercice:2007 statut:prevision
 p043-t362	0	2	1000000	1000000	exercice:2008 statut:prevision
-p043-t553	*	*			depense-fiscale:110230 edition:2008 grandeur:cout publication:plf unite:euro
+p043-t553	*	*			depense-fiscale:110230 grandeur:cout unite:euro
 p043-t553	0	0	75000000	1000000	exercice:2006 statut:realisation
 p043-t553	0	1	100000000	1000000	exercice:2007 statut:prevision
-p044-c01	3	0	3200000	1000000	depense-fiscale:110231 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p044-c02	3	0	5740000	1000000	depense-fiscale:110232 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p044-t182	0	0	190000000	1000000	depense-fiscale:110231 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p044-t353	*	*			depense-fiscale:110232 edition:2008 grandeur:cout publication:plf unite:euro
+p044-c01	3	0	3200000	1000000	depense-fiscale:110231 grandeur:beneficiaires statut:realisation unite:menage
+p044-c02	3	0	5740000	1000000	depense-fiscale:110232 grandeur:beneficiaires statut:realisation unite:menage
+p044-t182	0	0	190000000	1000000	depense-fiscale:110231 exercice:2006 grandeur:cout statut:realisation unite:euro
+p044-t353	*	*			depense-fiscale:110232 grandeur:cout unite:euro
 p044-t353	0	0	440000000	1000000	exercice:2006 statut:realisation
 p044-t353	0	1	520000000	1000000	exercice:2007 statut:prevision
 p044-t353	0	2	520000000	1000000	exercice:2008 statut:prevision
-p045-c01	3	0	26000		depense-fiscale:110234 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p045-c02	3	0	18000		depense-fiscale:110235 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p045-c03	4	0	50000		depense-fiscale:110236 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p045-t182	*	*			depense-fiscale:110234 edition:2008 grandeur:cout publication:plf unite:euro
+p045-c01	3	0	26000		depense-fiscale:110234 grandeur:beneficiaires statut:realisation unite:menage
+p045-c02	3	0	18000		depense-fiscale:110235 grandeur:beneficiaires statut:realisation unite:menage
+p045-c03	4	0	50000		depense-fiscale:110236 grandeur:beneficiaires statut:realisation unite:menage
+p045-t182	*	*			depense-fiscale:110234 grandeur:cout unite:euro
 p045-t182	0	0	3000000	1000000	exercice:2006 statut:realisation
 p045-t182	0	1	5000000	1000000	exercice:2007 statut:prevision
 p045-t182	0	2	5000000	1000000	exercice:2008 statut:prevision
-p045-t334	*	*			depense-fiscale:110235 edition:2008 grandeur:cout publication:plf unite:euro
+p045-t334	*	*			depense-fiscale:110235 grandeur:cout unite:euro
 p045-t334	0	0	15000000	1000000	exercice:2006 statut:realisation
 p045-t334	0	1	20000000	1000000	exercice:2007 statut:prevision
 p045-t334	0	2	20000000	1000000	exercice:2008 statut:prevision
-p045-t506	*	*			depense-fiscale:110236 edition:2008 grandeur:cout publication:plf unite:euro
+p045-t506	*	*			depense-fiscale:110236 grandeur:cout unite:euro
 p045-t506	0	0	30000000	1000000	exercice:2006 statut:realisation
 p045-t506	0	1	30000000	1000000	exercice:2007 statut:prevision
 p045-t506	0	2	30000000	1000000	exercice:2008 statut:prevision
-p046-c01	3	0	41000		depense-fiscale:110237 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p046-c02	3	0	17000		depense-fiscale:110238 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p046-c03	3	0	2		depense-fiscale:110239 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p046-t182	*	*			depense-fiscale:110237 edition:2008 grandeur:cout publication:plf unite:euro
+p046-c01	3	0	41000		depense-fiscale:110237 grandeur:beneficiaires statut:realisation unite:menage
+p046-c02	3	0	17000		depense-fiscale:110238 grandeur:beneficiaires statut:realisation unite:menage
+p046-c03	3	0	2		depense-fiscale:110239 grandeur:beneficiaires statut:realisation unite:menage
+p046-t182	*	*			depense-fiscale:110237 grandeur:cout unite:euro
 p046-t182	0	0	60000000	1000000	exercice:2006 statut:realisation
 p046-t182	0	1	70000000	1000000	exercice:2007 statut:prevision
 p046-t182	0	2	70000000	1000000	exercice:2008 statut:prevision
-p046-t334	*	*			depense-fiscale:110238 edition:2008 grandeur:cout publication:plf unite:euro
+p046-t334	*	*			depense-fiscale:110238 grandeur:cout unite:euro
 p046-t334	0	0	1000000	1000000	exercice:2006 statut:realisation
 p046-t334	0	1	1000000	1000000	exercice:2007 statut:prevision
 p046-t334	0	2	1000000	1000000	exercice:2008 statut:prevision
-p047-c01	3	0	2		depense-fiscale:110240 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p047-c03	4	0	989000		depense-fiscale:110242 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p047-t182	*	*			depense-fiscale:110240 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p047-c01	3	0	2		depense-fiscale:110240 grandeur:beneficiaires statut:realisation unite:menage
+p047-c03	4	0	989000		depense-fiscale:110242 grandeur:beneficiaires statut:realisation unite:menage
+p047-t182	*	*			depense-fiscale:110240 grandeur:cout statut:prevision unite:euro
 p047-t182	0	1	5000000	1000000	exercice:2007
 p047-t182	0	2	5000000	1000000	exercice:2008
-p047-t544	*	*			depense-fiscale:110242 edition:2008 grandeur:cout publication:plf unite:euro
+p047-t544	*	*			depense-fiscale:110242 grandeur:cout unite:euro
 p047-t544	0	0	165000000	1000000	exercice:2006 statut:realisation
 p047-t544	0	1	175000000	1000000	exercice:2007 statut:prevision
 p047-t544	0	2	175000000	1000000	exercice:2008 statut:prevision
-p048-c02	4	0	4450		depense-fiscale:110244 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p048-t182	0	2	10000000	1000000	depense-fiscale:110243 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p048-t382	*	*			depense-fiscale:110244 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p048-c02	4	0	4450		depense-fiscale:110244 grandeur:beneficiaires statut:realisation unite:menage
+p048-t182	0	2	10000000	1000000	depense-fiscale:110243 exercice:2008 grandeur:cout statut:prevision unite:euro
+p048-t382	*	*			depense-fiscale:110244 grandeur:cout statut:prevision unite:euro
 p048-t382	0	1	30000000	1000000	exercice:2007
 p048-t382	0	2	30000000	1000000	exercice:2008
-p048-t591	0	2	1000000	1000000	depense-fiscale:110245 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p049-c01	4	0	970000		depense-fiscale:110246 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p049-c02	3	0	480000		depense-fiscale:110247 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p049-c03	3	0	284000		depense-fiscale:110302 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p049-t182	0	2	1260000000	1000000	depense-fiscale:110246 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p049-t400	0	2	220000000	1000000	depense-fiscale:110247 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p049-t580	*	*			depense-fiscale:110302 edition:2008 grandeur:cout publication:plf unite:euro
+p048-t591	0	2	1000000	1000000	depense-fiscale:110245 exercice:2008 grandeur:cout statut:prevision unite:euro
+p049-c01	4	0	970000		depense-fiscale:110246 grandeur:beneficiaires statut:realisation unite:menage
+p049-c02	3	0	480000		depense-fiscale:110247 grandeur:beneficiaires statut:realisation unite:menage
+p049-c03	3	0	284000		depense-fiscale:110302 grandeur:beneficiaires statut:realisation unite:menage
+p049-t182	0	2	1260000000	1000000	depense-fiscale:110246 exercice:2008 grandeur:cout statut:prevision unite:euro
+p049-t400	0	2	220000000	1000000	depense-fiscale:110247 exercice:2008 grandeur:cout statut:prevision unite:euro
+p049-t580	*	*			depense-fiscale:110302 grandeur:cout unite:euro
 p049-t580	0	0	250000000	1000000	exercice:2006 statut:realisation
 p049-t580	0	1	250000000	1000000	exercice:2007 statut:prevision
 p049-t580	0	2	270000000	1000000	exercice:2008 statut:prevision
-p051-t218	*	*			depense-fiscale:120101 edition:2008 grandeur:cout publication:plf unite:euro
+p051-t218	*	*			depense-fiscale:120101 grandeur:cout unite:euro
 p051-t218	0	0	1000000	1000000	exercice:2006 statut:realisation
 p051-t218	0	1	1000000	1000000	exercice:2007 statut:prevision
 p051-t218	0	2	1000000	1000000	exercice:2008 statut:prevision
-p051-t579	*	*			depense-fiscale:120108 edition:2008 grandeur:cout publication:plf unite:euro
+p051-t579	*	*			depense-fiscale:120108 grandeur:cout unite:euro
 p051-t579	0	0	900000000	1000000	exercice:2006 statut:realisation
 p051-t579	0	1	900000000	1000000	exercice:2007 statut:prevision
 p051-t579	0	2	900000000	1000000	exercice:2008 statut:prevision
-p052-c02	4	0	1200000	1000000	depense-fiscale:120110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p052-c03	3	0	2500000	1000000	depense-fiscale:120111 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p052-t182	*	*			depense-fiscale:120109 edition:2008 grandeur:cout publication:plf unite:euro
+p052-c02	4	0	1200000	1000000	depense-fiscale:120110 grandeur:beneficiaires statut:realisation unite:menage
+p052-c03	3	0	2500000	1000000	depense-fiscale:120111 grandeur:beneficiaires statut:realisation unite:menage
+p052-t182	*	*			depense-fiscale:120109 grandeur:cout unite:euro
 p052-t182	0	0	200000000	1000000	exercice:2006 statut:realisation
 p052-t182	0	1	220000000	1000000	exercice:2007 statut:prevision
 p052-t182	0	2	250000000	1000000	exercice:2008 statut:prevision
-p052-t381	*	*			depense-fiscale:120110 edition:2008 grandeur:cout publication:plf unite:euro
+p052-t381	*	*			depense-fiscale:120110 grandeur:cout unite:euro
 p052-t381	0	0	30000000	1000000	exercice:2006 statut:realisation
 p052-t381	0	1	35000000	1000000	exercice:2007 statut:prevision
 p052-t381	0	2	45000000	1000000	exercice:2008 statut:prevision
-p052-t581	*	*			depense-fiscale:120111 edition:2008 grandeur:cout publication:plf unite:euro
+p052-t581	*	*			depense-fiscale:120111 grandeur:cout unite:euro
 p052-t581	0	0	200000000	1000000	exercice:2006 statut:realisation
 p052-t581	0	1	210000000	1000000	exercice:2007 statut:prevision
 p052-t581	0	2	220000000	1000000	exercice:2008 statut:prevision
-p053-c01	3	0	2200000	1000000	depense-fiscale:120112 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p053-c02	4	0	1600000	1000000	depense-fiscale:120113 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p053-t182	*	*			depense-fiscale:120112 edition:2008 grandeur:cout publication:plf unite:euro
+p053-c01	3	0	2200000	1000000	depense-fiscale:120112 grandeur:beneficiaires statut:realisation unite:menage
+p053-c02	4	0	1600000	1000000	depense-fiscale:120113 grandeur:beneficiaires statut:realisation unite:menage
+p053-t182	*	*			depense-fiscale:120112 grandeur:cout unite:euro
 p053-t182	0	0	20000000	1000000	exercice:2006 statut:realisation
 p053-t182	0	1	20000000	1000000	exercice:2007 statut:prevision
 p053-t182	0	2	20000000	1000000	exercice:2008 statut:prevision
-p053-t372	*	*			depense-fiscale:120113 edition:2008 grandeur:cout publication:plf unite:euro
+p053-t372	*	*			depense-fiscale:120113 grandeur:cout unite:euro
 p053-t372	0	0	60000000	1000000	exercice:2006 statut:realisation
 p053-t372	0	1	60000000	1000000	exercice:2007 statut:prevision
 p053-t372	0	2	60000000	1000000	exercice:2008 statut:prevision
-p053-t572	*	*			depense-fiscale:120114 edition:2008 grandeur:cout publication:plf unite:euro
+p053-t572	*	*			depense-fiscale:120114 grandeur:cout unite:euro
 p053-t572	0	0	520000000	1000000	exercice:2006 statut:realisation
 p053-t572	0	1	520000000	1000000	exercice:2007 statut:prevision
 p053-t572	0	2	570000000	1000000	exercice:2008 statut:prevision
-p054-c02	3	0	400000		depense-fiscale:120116 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p054-t182	*	*			depense-fiscale:120115 edition:2008 grandeur:cout publication:plf unite:euro
+p054-c02	3	0	400000		depense-fiscale:120116 grandeur:beneficiaires statut:realisation unite:menage
+p054-t182	*	*			depense-fiscale:120115 grandeur:cout unite:euro
 p054-t182	0	0	25000000	1000000	exercice:2006 statut:realisation
 p054-t182	0	1	30000000	1000000	exercice:2007 statut:prevision
 p054-t182	0	2	30000000	1000000	exercice:2008 statut:prevision
-p054-t353	*	*			depense-fiscale:120116 edition:2008 grandeur:cout publication:plf unite:euro
+p054-t353	*	*			depense-fiscale:120116 grandeur:cout unite:euro
 p054-t353	0	0	5000000	1000000	exercice:2006 statut:realisation
 p054-t353	0	1	5000000	1000000	exercice:2007 statut:prevision
 p054-t353	0	2	5000000	1000000	exercice:2008 statut:prevision
-p054-t534	*	*			depense-fiscale:120117 edition:2008 grandeur:cout publication:plf unite:euro
+p054-t534	*	*			depense-fiscale:120117 grandeur:cout unite:euro
 p054-t534	0	0	900000000	1000000	exercice:2006 statut:realisation
 p054-t534	0	1	800000000	1000000	exercice:2007 statut:prevision
 p054-t534	0	2	850000000	1000000	exercice:2008 statut:prevision
-p055-c03	3	0	93000		depense-fiscale:120124 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p055-t353	*	*			depense-fiscale:120123 edition:2008 grandeur:cout publication:plf unite:euro
+p055-c03	3	0	93000		depense-fiscale:120124 grandeur:beneficiaires statut:realisation unite:menage
+p055-t353	*	*			depense-fiscale:120123 grandeur:cout unite:euro
 p055-t353	0	0	20000000	1000000	exercice:2006 statut:realisation
 p055-t353	0	1	20000000	1000000	exercice:2007 statut:prevision
 p055-t353	0	2	20000000	1000000	exercice:2008 statut:prevision
-p055-t524	*	*			depense-fiscale:120124 edition:2008 grandeur:cout publication:plf unite:euro
+p055-t524	*	*			depense-fiscale:120124 grandeur:cout unite:euro
 p055-t524	0	0	110000000	1000000	exercice:2006 statut:realisation
 p055-t524	0	1	110000000	1000000	exercice:2007 statut:prevision
 p055-t524	0	2	110000000	1000000	exercice:2008 statut:prevision
-p056-c01	3	0	2250000	1000000	depense-fiscale:120126 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p056-t182	*	*			depense-fiscale:120126 edition:2008 grandeur:cout publication:plf unite:euro
+p056-c01	3	0	2250000	1000000	depense-fiscale:120126 grandeur:beneficiaires statut:realisation unite:menage
+p056-t182	*	*			depense-fiscale:120126 grandeur:cout unite:euro
 p056-t182	0	0	250000000	1000000	exercice:2006 statut:realisation
 p056-t182	0	1	250000000	1000000	exercice:2007 statut:prevision
 p056-t182	0	2	270000000	1000000	exercice:2008 statut:prevision
-p056-t400	*	*			depense-fiscale:120127 edition:2008 grandeur:cout publication:plf unite:euro
+p056-t400	*	*			depense-fiscale:120127 grandeur:cout unite:euro
 p056-t400	0	0	20000000	1000000	exercice:2006 statut:realisation
 p056-t400	0	1	20000000	1000000	exercice:2007 statut:prevision
 p056-t400	0	2	20000000	1000000	exercice:2008 statut:prevision
-p056-t607	*	*			depense-fiscale:120128 edition:2008 grandeur:cout publication:plf unite:euro
+p056-t607	*	*			depense-fiscale:120128 grandeur:cout unite:euro
 p056-t607	0	0	1000000	1000000	exercice:2006 statut:realisation
 p056-t607	0	1	1000000	1000000	exercice:2007 statut:prevision
 p056-t607	0	2	1000000	1000000	exercice:2008 statut:prevision
-p057-t553	*	*			depense-fiscale:120131 edition:2008 grandeur:cout publication:plf unite:euro
+p057-t553	*	*			depense-fiscale:120131 grandeur:cout unite:euro
 p057-t553	0	0	50000000	1000000	exercice:2006 statut:realisation
 p057-t553	0	1	50000000	1000000	exercice:2007 statut:prevision
 p057-t553	0	2	50000000	1000000	exercice:2008 statut:prevision
-p058-c02	3	0	15000		depense-fiscale:120133 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p058-t182	*	*			depense-fiscale:120132 edition:2008 grandeur:cout publication:plf unite:euro
+p058-c02	3	0	15000		depense-fiscale:120133 grandeur:beneficiaires statut:realisation unite:menage
+p058-t182	*	*			depense-fiscale:120132 grandeur:cout unite:euro
 p058-t182	0	0	10000000	1000000	exercice:2006 statut:realisation
 p058-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p058-t182	0	2	50000000	1000000	exercice:2008 statut:prevision
-p058-t363	*	*			depense-fiscale:120133 edition:2008 grandeur:cout publication:plf unite:euro
+p058-t363	*	*			depense-fiscale:120133 grandeur:cout unite:euro
 p058-t363	0	0	10000000	1000000	exercice:2006 statut:realisation
 p058-t363	0	1	10000000	1000000	exercice:2007 statut:prevision
 p058-t363	0	2	10000000	1000000	exercice:2008 statut:prevision
-p058-t533	*	*			depense-fiscale:120134 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p058-t533	*	*			depense-fiscale:120134 grandeur:cout statut:prevision unite:euro
 p058-t533	0	1	5000000	1000000	exercice:2007
 p058-t533	0	2	5000000	1000000	exercice:2008
-p059-c03	3	0	4820000	1000000	depense-fiscale:120201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p059-t182	0	2	5000000	1000000	depense-fiscale:120135 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p059-t372	0	2	400000000	1000000	depense-fiscale:120136 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p059-t552	*	*			depense-fiscale:120201 edition:2008 grandeur:cout publication:plf unite:euro
+p059-c03	3	0	4820000	1000000	depense-fiscale:120201 grandeur:beneficiaires statut:realisation unite:menage
+p059-t182	0	2	5000000	1000000	depense-fiscale:120135 exercice:2008 grandeur:cout statut:prevision unite:euro
+p059-t372	0	2	400000000	1000000	depense-fiscale:120136 exercice:2008 grandeur:cout statut:prevision unite:euro
+p059-t552	*	*			depense-fiscale:120201 grandeur:cout unite:euro
 p059-t552	0	0	30000000	1000000	exercice:2006 statut:realisation
 p059-t552	0	1	30000000	1000000	exercice:2007 statut:prevision
 p059-t552	0	2	30000000	1000000	exercice:2008 statut:prevision
-p060-t182	*	*			depense-fiscale:120202 edition:2008 grandeur:cout publication:plf unite:euro
+p060-t182	*	*			depense-fiscale:120202 grandeur:cout unite:euro
 p060-t182	0	0	1600000000	1000000	exercice:2006 statut:realisation
 p060-t182	0	1	1600000000	1000000	exercice:2007 statut:prevision
 p060-t182	0	2	1700000000	1000000	exercice:2008 statut:prevision
-p060-t429	*	*			depense-fiscale:120203 edition:2008 grandeur:cout publication:plf unite:euro
+p060-t429	*	*			depense-fiscale:120203 grandeur:cout unite:euro
 p060-t429	0	0	20000000	1000000	exercice:2006 statut:realisation
 p060-t429	0	1	20000000	1000000	exercice:2007 statut:prevision
 p060-t429	0	2	20000000	1000000	exercice:2008 statut:prevision
-p060-t610	*	*			depense-fiscale:120204 edition:2008 grandeur:cout publication:plf unite:euro
+p060-t610	*	*			depense-fiscale:120204 grandeur:cout unite:euro
 p060-t610	0	0	250000000	1000000	exercice:2006 statut:realisation
 p060-t610	0	1	210000000	1000000	exercice:2007 statut:prevision
 p060-t610	0	2	210000000	1000000	exercice:2008 statut:prevision
-p061-c01	3	0	938000		depense-fiscale:120205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p061-t182	*	*			depense-fiscale:120205 edition:2008 grandeur:cout publication:plf unite:euro
+p061-c01	3	0	938000		depense-fiscale:120205 grandeur:beneficiaires statut:realisation unite:menage
+p061-t182	*	*			depense-fiscale:120205 grandeur:cout unite:euro
 p061-t182	0	0	210000000	1000000	exercice:2006 statut:realisation
 p061-t182	0	1	220000000	1000000	exercice:2007 statut:prevision
 p061-t182	0	2	250000000	1000000	exercice:2008 statut:prevision
-p061-t353	*	*			depense-fiscale:120206 edition:2008 grandeur:cout publication:plf unite:euro
+p061-t353	*	*			depense-fiscale:120206 grandeur:cout unite:euro
 p061-t353	0	0	10000000	1000000	exercice:2006 statut:realisation
 p061-t353	0	1	10000000	1000000	exercice:2007 statut:prevision
 p061-t353	0	2	25000000	1000000	exercice:2008 statut:prevision
-p061-t543	*	*			depense-fiscale:120207 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p061-t543	*	*			depense-fiscale:120207 grandeur:cout statut:prevision unite:euro
 p061-t543	0	1	10000000	1000000	exercice:2007
 p061-t543	0	2	10000000	1000000	exercice:2008
-p062-c01	3	0	37000		depense-fiscale:120208 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p062-c03	3	0	650000		depense-fiscale:120306 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p062-t371	*	*			depense-fiscale:120301 edition:2008 grandeur:cout publication:plf unite:euro
+p062-c01	3	0	37000		depense-fiscale:120208 grandeur:beneficiaires statut:realisation unite:menage
+p062-c03	3	0	650000		depense-fiscale:120306 grandeur:beneficiaires statut:realisation unite:menage
+p062-t371	*	*			depense-fiscale:120301 grandeur:cout unite:euro
 p062-t371	0	0	1000000	1000000	exercice:2006 statut:realisation
 p062-t371	0	1	1000000	1000000	exercice:2007 statut:prevision
 p062-t371	0	2	1000000	1000000	exercice:2008 statut:prevision
-p062-t561	*	*			depense-fiscale:120306 edition:2008 grandeur:cout publication:plf unite:euro
+p062-t561	*	*			depense-fiscale:120306 grandeur:cout unite:euro
 p062-t561	0	0	2000000	1000000	exercice:2006 statut:realisation
 p062-t561	0	1	2000000	1000000	exercice:2007 statut:prevision
 p062-t561	0	2	2000000	1000000	exercice:2008 statut:prevision
-p063-c02	3	0	12560000	1000000	depense-fiscale:120401 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p063-t390	*	*			depense-fiscale:120401 edition:2008 grandeur:cout publication:plf unite:euro
+p063-c02	3	0	12560000	1000000	depense-fiscale:120401 grandeur:beneficiaires statut:realisation unite:menage
+p063-t390	*	*			depense-fiscale:120401 grandeur:cout unite:euro
 p063-t390	0	0	2350000000	1000000	exercice:2006 statut:realisation
 p063-t390	0	1	2330000000	1000000	exercice:2007 statut:prevision
 p063-t390	0	2	2550000000	1000000	exercice:2008 statut:prevision
-p063-t579	*	*			depense-fiscale:120501 edition:2008 grandeur:cout publication:plf unite:euro
+p063-t579	*	*			depense-fiscale:120501 grandeur:cout unite:euro
 p063-t579	0	0	140000000	1000000	exercice:2006 statut:realisation
 p063-t579	0	1	140000000	1000000	exercice:2007 statut:prevision
 p063-t579	0	2	140000000	1000000	exercice:2008 statut:prevision
-p064-c01	3	0	9000		depense-fiscale:120503 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p064-c03	3	0	50		depense-fiscale:120505 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p064-t182	*	*			depense-fiscale:120503 edition:2008 grandeur:cout publication:plf unite:euro
+p064-c01	3	0	9000		depense-fiscale:120503 grandeur:beneficiaires statut:realisation unite:menage
+p064-c03	3	0	50		depense-fiscale:120505 grandeur:beneficiaires statut:realisation unite:menage
+p064-t182	*	*			depense-fiscale:120503 grandeur:cout unite:euro
 p064-t182	0	0	130000000	1000000	exercice:2006 statut:realisation
 p064-t182	0	1	90000000	1000000	exercice:2007 statut:prevision
 p064-t182	0	2	100000000	1000000	exercice:2008 statut:prevision
-p066-c01	4	0	2430000	1000000	depense-fiscale:130201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p066-c02	3	0	61000		depense-fiscale:130202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p066-c03	3	0	20000		depense-fiscale:130203 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p066-t218	*	*			depense-fiscale:130201 edition:2008 grandeur:cout publication:plf unite:euro
+p066-c01	4	0	2430000	1000000	depense-fiscale:130201 grandeur:beneficiaires statut:realisation unite:menage
+p066-c02	3	0	61000		depense-fiscale:130202 grandeur:beneficiaires statut:realisation unite:menage
+p066-c03	3	0	20000		depense-fiscale:130203 grandeur:beneficiaires statut:realisation unite:menage
+p066-t218	*	*			depense-fiscale:130201 grandeur:cout unite:euro
 p066-t218	0	0	1270000000	1000000	exercice:2006 statut:realisation
 p066-t218	0	1	1100000000	1000000	exercice:2007 statut:prevision
 p066-t218	0	2	1100000000	1000000	exercice:2008 statut:prevision
-p066-t398	0	0	10000000	1000000	depense-fiscale:130202 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p066-t570	*	*			depense-fiscale:130203 edition:2008 grandeur:cout publication:plf unite:euro
+p066-t398	0	0	10000000	1000000	depense-fiscale:130202 exercice:2006 grandeur:cout statut:realisation unite:euro
+p066-t570	*	*			depense-fiscale:130203 grandeur:cout unite:euro
 p066-t570	0	0	5000000	1000000	exercice:2006 statut:realisation
 p066-t570	0	1	5000000	1000000	exercice:2007 statut:prevision
 p066-t570	0	2	5000000	1000000	exercice:2008 statut:prevision
-p067-t182	*	*			depense-fiscale:130204 edition:2008 grandeur:cout publication:plf unite:euro
+p067-t182	*	*			depense-fiscale:130204 grandeur:cout unite:euro
 p067-t182	0	0	90000000	1000000	exercice:2006 statut:realisation
 p067-t182	0	1	80000000	1000000	exercice:2007 statut:prevision
 p067-t182	0	2	80000000	1000000	exercice:2008 statut:prevision
-p067-t363	0	0	1000000	1000000	depense-fiscale:130205 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p067-t534	*	*			depense-fiscale:130206 edition:2008 grandeur:cout publication:plf unite:euro
+p067-t363	0	0	1000000	1000000	depense-fiscale:130205 exercice:2006 grandeur:cout statut:realisation unite:euro
+p067-t534	*	*			depense-fiscale:130206 grandeur:cout unite:euro
 p067-t534	0	0	5000000	1000000	exercice:2006 statut:realisation
 p067-t534	0	1	5000000	1000000	exercice:2007 statut:prevision
 p067-t534	0	2	1000000	1000000	exercice:2008 statut:prevision
-p068-c01	3	0	3500		depense-fiscale:130207 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p068-c02	3	0	120000		depense-fiscale:130208 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p068-c03	3	0	65000		depense-fiscale:130209 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p068-t182	*	*			depense-fiscale:130207 edition:2008 grandeur:cout publication:plf unite:euro
+p068-c01	3	0	3500		depense-fiscale:130207 grandeur:beneficiaires statut:realisation unite:menage
+p068-c02	3	0	120000		depense-fiscale:130208 grandeur:beneficiaires statut:realisation unite:menage
+p068-c03	3	0	65000		depense-fiscale:130209 grandeur:beneficiaires statut:realisation unite:menage
+p068-t182	*	*			depense-fiscale:130207 grandeur:cout unite:euro
 p068-t182	0	0	55000000	1000000	exercice:2006 statut:realisation
 p068-t182	0	1	50000000	1000000	exercice:2007 statut:prevision
 p068-t182	0	2	50000000	1000000	exercice:2008 statut:prevision
-p068-t372	*	*			depense-fiscale:130208 edition:2008 grandeur:cout publication:plf unite:euro
+p068-t372	*	*			depense-fiscale:130208 grandeur:cout unite:euro
 p068-t372	0	0	200000000	1000000	exercice:2006 statut:realisation
 p068-t372	0	1	300000000	1000000	exercice:2007 statut:prevision
 p068-t372	0	2	400000000	1000000	exercice:2008 statut:prevision
-p068-t554	*	*			depense-fiscale:130209 edition:2008 grandeur:cout publication:plf unite:euro
+p068-t554	*	*			depense-fiscale:130209 grandeur:cout unite:euro
 p068-t554	0	0	120000000	1000000	exercice:2006 statut:realisation
 p068-t554	0	1	90000000	1000000	exercice:2007 statut:prevision
 p068-t554	0	2	90000000	1000000	exercice:2008 statut:prevision
-p069-c01	3	0	7000		depense-fiscale:130211 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p069-t182	*	*			depense-fiscale:130211 edition:2008 grandeur:cout publication:plf unite:euro
+p069-c01	3	0	7000		depense-fiscale:130211 grandeur:beneficiaires statut:realisation unite:menage
+p069-t182	*	*			depense-fiscale:130211 grandeur:cout unite:euro
 p069-t182	0	0	5000000	1000000	exercice:2006 statut:realisation
 p069-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p069-t182	0	2	15000000	1000000	exercice:2008 statut:prevision
-p069-t352	*	*			depense-fiscale:130212 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p069-t352	*	*			depense-fiscale:130212 grandeur:cout statut:prevision unite:euro
 p069-t352	0	1	5000000	1000000	exercice:2007
 p069-t352	0	2	10000000	1000000	exercice:2008
-p069-t515	0	1	0	1000000	depense-fiscale:130213 edition:2008 exercice:2007 grandeur:cout publication:plf statut:prevision unite:euro
-p070-t182	*	*			depense-fiscale:130214 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p069-t515	0	1	0	1000000	depense-fiscale:130213 exercice:2007 grandeur:cout statut:prevision unite:euro
+p070-t182	*	*			depense-fiscale:130214 grandeur:cout statut:prevision unite:euro
 p070-t182	0	1	10000000	1000000	exercice:2007
 p070-t182	0	2	50000000	1000000	exercice:2008
-p070-t372	*	*			depense-fiscale:130215 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p070-t372	*	*			depense-fiscale:130215 grandeur:cout statut:prevision unite:euro
 p070-t372	0	1	5000000	1000000	exercice:2007
 p070-t372	0	2	30000000	1000000	exercice:2008
-p070-t552	0	2	5000000	1000000	depense-fiscale:130216 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p071-t361	*	*			depense-fiscale:130302 edition:2008 grandeur:cout publication:plf unite:euro
+p070-t552	0	2	5000000	1000000	depense-fiscale:130216 exercice:2008 grandeur:cout statut:prevision unite:euro
+p071-t361	*	*			depense-fiscale:130302 grandeur:cout unite:euro
 p071-t361	0	0	20000000	1000000	exercice:2006 statut:realisation
 p071-t361	0	1	20000000	1000000	exercice:2007 statut:prevision
 p071-t361	0	2	20000000	1000000	exercice:2008 statut:prevision
-p072-t218	*	*			depense-fiscale:140101 edition:2008 grandeur:cout publication:plf unite:euro
+p072-t218	*	*			depense-fiscale:140101 grandeur:cout unite:euro
 p072-t218	0	0	1500000000	1000000	exercice:2006 statut:realisation
 p072-t218	0	1	1000000000	1000000	exercice:2007 statut:prevision
 p072-t218	0	2	900000000	1000000	exercice:2008 statut:prevision
-p072-t389	*	*			depense-fiscale:140102 edition:2008 grandeur:cout publication:plf unite:euro
+p072-t389	*	*			depense-fiscale:140102 grandeur:cout unite:euro
 p072-t389	0	0	240000000	1000000	exercice:2006 statut:realisation
 p072-t389	0	1	220000000	1000000	exercice:2007 statut:prevision
 p072-t389	0	2	280000000	1000000	exercice:2008 statut:prevision
-p072-t550	*	*			depense-fiscale:140103 edition:2008 grandeur:cout publication:plf unite:euro
+p072-t550	*	*			depense-fiscale:140103 grandeur:cout unite:euro
 p072-t550	0	0	20000000	1000000	exercice:2006 statut:realisation
 p072-t550	0	1	15000000	1000000	exercice:2007 statut:prevision
 p072-t550	0	2	15000000	1000000	exercice:2008 statut:prevision
-p073-t182	*	*			depense-fiscale:140104 edition:2008 grandeur:cout publication:plf unite:euro
+p073-t182	*	*			depense-fiscale:140104 grandeur:cout unite:euro
 p073-t182	0	0	100000000	1000000	exercice:2006 statut:realisation
 p073-t182	0	1	100000000	1000000	exercice:2007 statut:prevision
 p073-t182	0	2	140000000	1000000	exercice:2008 statut:prevision
-p073-t400	*	*			depense-fiscale:140105 edition:2008 grandeur:cout publication:plf unite:euro
+p073-t400	*	*			depense-fiscale:140105 grandeur:cout unite:euro
 p073-t400	0	0	90000000	1000000	exercice:2006 statut:realisation
 p073-t400	0	1	70000000	1000000	exercice:2007 statut:prevision
 p073-t400	0	2	80000000	1000000	exercice:2008 statut:prevision
-p073-t562	*	*			depense-fiscale:140106 edition:2008 grandeur:cout publication:plf unite:euro
+p073-t562	*	*			depense-fiscale:140106 grandeur:cout unite:euro
 p073-t562	0	0	30000000	1000000	exercice:2006 statut:realisation
 p073-t562	0	1	30000000	1000000	exercice:2007 statut:prevision
 p073-t562	0	2	30000000	1000000	exercice:2008 statut:prevision
-p074-t324	*	*			depense-fiscale:140109 edition:2008 grandeur:cout publication:plf unite:euro
+p074-t324	*	*			depense-fiscale:140109 grandeur:cout unite:euro
 p074-t324	0	0	300000000	1000000	exercice:2006 statut:realisation
 p074-t324	0	1	250000000	1000000	exercice:2007 statut:prevision
 p074-t324	0	2	300000000	1000000	exercice:2008 statut:prevision
-p075-t363	*	*			depense-fiscale:140117 edition:2008 grandeur:cout publication:plf unite:euro
+p075-t363	*	*			depense-fiscale:140117 grandeur:cout unite:euro
 p075-t363	0	0	250000000	1000000	exercice:2006 statut:realisation
 p075-t363	0	1	250000000	1000000	exercice:2007 statut:prevision
 p075-t363	0	2	250000000	1000000	exercice:2008 statut:prevision
-p075-t543	*	*			depense-fiscale:140119 edition:2008 grandeur:cout publication:plf unite:euro
+p075-t543	*	*			depense-fiscale:140119 grandeur:cout unite:euro
 p075-t543	0	0	3600000000	1000000	exercice:2006 statut:realisation
 p075-t543	0	1	2800000000	1000000	exercice:2007 statut:prevision
 p075-t543	0	2	3200000000	1000000	exercice:2008 statut:prevision
-p076-t476	*	*			depense-fiscale:140122 edition:2008 grandeur:cout publication:plf unite:euro
+p076-t476	*	*			depense-fiscale:140122 grandeur:cout unite:euro
 p076-t476	0	0	10000000	1000000	exercice:2006 statut:realisation
 p076-t476	0	1	10000000	1000000	exercice:2007 statut:prevision
 p076-t476	0	2	10000000	1000000	exercice:2008 statut:prevision
-p077-t182	*	*			depense-fiscale:140123 edition:2008 grandeur:cout publication:plf unite:euro
+p077-t182	*	*			depense-fiscale:140123 grandeur:cout unite:euro
 p077-t182	0	0	550000000	1000000	exercice:2006 statut:realisation
 p077-t182	0	1	400000000	1000000	exercice:2007 statut:prevision
 p077-t182	0	2	400000000	1000000	exercice:2008 statut:prevision
-p077-t524	*	*			depense-fiscale:140125 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p077-t524	*	*			depense-fiscale:140125 grandeur:cout statut:prevision unite:euro
 p077-t524	0	1	3000000	1000000	exercice:2007
 p077-t524	0	2	8000000	1000000	exercice:2008
-p078-c01	3	0	4900000	1000000	depense-fiscale:140201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p078-c02	3	0	240000		depense-fiscale:140202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p078-c03	3	0	4900000	1000000	depense-fiscale:140203 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p078-t199	*	*			depense-fiscale:140201 edition:2008 grandeur:cout publication:plf unite:euro
+p078-c01	3	0	4900000	1000000	depense-fiscale:140201 grandeur:beneficiaires statut:realisation unite:menage
+p078-c02	3	0	240000		depense-fiscale:140202 grandeur:beneficiaires statut:realisation unite:menage
+p078-c03	3	0	4900000	1000000	depense-fiscale:140203 grandeur:beneficiaires statut:realisation unite:menage
+p078-t199	*	*			depense-fiscale:140201 grandeur:cout unite:euro
 p078-t199	0	0	290000000	1000000	exercice:2006 statut:realisation
 p078-t199	0	1	290000000	1000000	exercice:2007 statut:prevision
 p078-t199	0	2	300000000	1000000	exercice:2008 statut:prevision
-p078-t370	*	*			depense-fiscale:140202 edition:2008 grandeur:cout publication:plf unite:euro
+p078-t370	*	*			depense-fiscale:140202 grandeur:cout unite:euro
 p078-t370	0	0	40000000	1000000	exercice:2006 statut:realisation
 p078-t370	0	1	35000000	1000000	exercice:2007 statut:prevision
 p078-t370	0	2	35000000	1000000	exercice:2008 statut:prevision
-p078-t542	*	*			depense-fiscale:140203 edition:2008 grandeur:cout publication:plf unite:euro
+p078-t542	*	*			depense-fiscale:140203 grandeur:cout unite:euro
 p078-t542	0	0	2470000000	1000000	exercice:2006 statut:realisation
 p078-t542	0	1	1690000000	1000000	exercice:2007 statut:prevision
 p078-t542	0	2	1790000000	1000000	exercice:2008 statut:prevision
-p079-c03	3	0	870		depense-fiscale:140306 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p079-t199	*	*			depense-fiscale:140302 edition:2008 grandeur:cout publication:plf unite:euro
+p079-c03	3	0	870		depense-fiscale:140306 grandeur:beneficiaires statut:realisation unite:entreprise
+p079-t199	*	*			depense-fiscale:140302 grandeur:cout unite:euro
 p079-t199	0	0	400000000	1000000	exercice:2006 statut:realisation
 p079-t199	0	1	100000000	1000000	exercice:2007 statut:prevision
 p079-t199	0	2	200000000	1000000	exercice:2008 statut:prevision
-p079-t515	*	*			depense-fiscale:140306 edition:2008 grandeur:cout publication:plf unite:euro
+p079-t515	*	*			depense-fiscale:140306 grandeur:cout unite:euro
 p079-t515	0	0	5000000	1000000	exercice:2006 statut:realisation
 p079-t515	0	1	5000000	1000000	exercice:2007 statut:prevision
 p079-t515	0	2	5000000	1000000	exercice:2008 statut:prevision
-p080-t218	*	*			depense-fiscale:150114 edition:2008 grandeur:cout publication:plf unite:euro
+p080-t218	*	*			depense-fiscale:150114 grandeur:cout unite:euro
 p080-t218	0	0	20000000	1000000	exercice:2006 statut:realisation
 p080-t218	0	1	20000000	1000000	exercice:2007 statut:prevision
 p080-t218	0	2	20000000	1000000	exercice:2008 statut:prevision
-p080-t408	*	*			depense-fiscale:150117 edition:2008 grandeur:cout publication:plf unite:euro
+p080-t408	*	*			depense-fiscale:150117 grandeur:cout unite:euro
 p080-t408	0	0	20000000	1000000	exercice:2006 statut:realisation
 p080-t408	0	1	20000000	1000000	exercice:2007 statut:prevision
 p080-t408	0	2	20000000	1000000	exercice:2008 statut:prevision
-p080-t589	*	*			depense-fiscale:150118 edition:2008 grandeur:cout publication:plf unite:euro
+p080-t589	*	*			depense-fiscale:150118 grandeur:cout unite:euro
 p080-t589	0	0	10000000	1000000	exercice:2006 statut:realisation
 p080-t589	0	1	10000000	1000000	exercice:2007 statut:prevision
 p080-t589	0	2	10000000	1000000	exercice:2008 statut:prevision
-p081-t562	*	*			depense-fiscale:150405 edition:2008 grandeur:cout publication:plf unite:euro
+p081-t562	*	*			depense-fiscale:150405 grandeur:cout unite:euro
 p081-t562	0	0	5000000	1000000	exercice:2006 statut:realisation
 p081-t562	0	1	5000000	1000000	exercice:2007 statut:prevision
 p081-t562	0	2	5000000	1000000	exercice:2008 statut:prevision
-p082-c01	3	0	0		depense-fiscale:150506 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p082-c02	3	0	120		depense-fiscale:150512 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p082-t210	0	0	0	1000000	depense-fiscale:150506 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p082-t402	*	*			depense-fiscale:150512 edition:2008 grandeur:cout publication:plf unite:euro
+p082-c01	3	0	0		depense-fiscale:150506 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p082-c02	3	0	120		depense-fiscale:150512 grandeur:beneficiaires statut:realisation unite:menage
+p082-t210	0	0	0	1000000	depense-fiscale:150506 exercice:2006 grandeur:cout statut:realisation unite:euro
+p082-t402	*	*			depense-fiscale:150512 grandeur:cout unite:euro
 p082-t402	0	0	4000000	1000000	exercice:2006 statut:realisation
 p082-t402	0	1	4000000	1000000	exercice:2007 statut:prevision
 p082-t402	0	2	4000000	1000000	exercice:2008 statut:prevision
-p082-t573	*	*			depense-fiscale:150514 edition:2008 grandeur:cout publication:plf unite:euro
+p082-t573	*	*			depense-fiscale:150514 grandeur:cout unite:euro
 p082-t573	0	0	2000000	1000000	exercice:2006 statut:realisation
 p082-t573	0	1	2000000	1000000	exercice:2007 statut:prevision
 p082-t573	0	2	2000000	1000000	exercice:2008 statut:prevision
-p083-t182	*	*			depense-fiscale:150515 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p083-t182	*	*			depense-fiscale:150515 grandeur:cout statut:prevision unite:euro
 p083-t182	0	1	10000000	1000000	exercice:2007
 p083-t182	0	2	10000000	1000000	exercice:2008
-p083-t562	*	*			depense-fiscale:150701 edition:2008 grandeur:cout publication:plf unite:euro
+p083-t562	*	*			depense-fiscale:150701 grandeur:cout unite:euro
 p083-t562	0	0	500000000	1000000	exercice:2006 statut:realisation
 p083-t562	0	1	500000000	1000000	exercice:2007 statut:prevision
 p083-t562	0	2	500000000	1000000	exercice:2008 statut:prevision
-p084-c01	3	0	2300000	1000000	depense-fiscale:150702 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p084-t182	*	*			depense-fiscale:150702 edition:2008 grandeur:cout publication:plf unite:euro
+p084-c01	3	0	2300000	1000000	depense-fiscale:150702 grandeur:beneficiaires statut:realisation unite:menage
+p084-t182	*	*			depense-fiscale:150702 grandeur:cout unite:euro
 p084-t182	0	0	100000000	1000000	exercice:2006 statut:realisation
 p084-t182	0	1	100000000	1000000	exercice:2007 statut:prevision
 p084-t182	0	2	120000000	1000000	exercice:2008 statut:prevision
-p085-t350	*	*			depense-fiscale:150708 edition:2008 grandeur:cout publication:plf unite:euro
+p085-t350	*	*			depense-fiscale:150708 grandeur:cout unite:euro
 p085-t350	0	0	1000000000	1000000	exercice:2006 statut:realisation
 p085-t350	0	1	1000000000	1000000	exercice:2007 statut:prevision
 p085-t350	0	2	1000000000	1000000	exercice:2008 statut:prevision
-p088-c03	3	0	1600		depense-fiscale:160204 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p088-t332	*	*			depense-fiscale:160203 edition:2008 grandeur:cout publication:plf unite:euro
+p088-c03	3	0	1600		depense-fiscale:160204 grandeur:beneficiaires statut:realisation unite:entreprise
+p088-t332	*	*			depense-fiscale:160203 grandeur:cout unite:euro
 p088-t332	0	0	1000000	1000000	exercice:2006 statut:realisation
 p088-t332	0	1	1000000	1000000	exercice:2007 statut:prevision
 p088-t332	0	2	1000000	1000000	exercice:2008 statut:prevision
-p088-t522	*	*			depense-fiscale:160204 edition:2008 grandeur:cout publication:plf unite:euro
+p088-t522	*	*			depense-fiscale:160204 grandeur:cout unite:euro
 p088-t522	0	0	2000000	1000000	exercice:2006 statut:realisation
 p088-t522	0	1	2000000	1000000	exercice:2007 statut:prevision
 p088-t522	0	2	2000000	1000000	exercice:2008 statut:prevision
-p089-c01	3	0	100000		depense-fiscale:160205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p089-t182	0	2	15000000	1000000	depense-fiscale:160205 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p089-t371	*	*			depense-fiscale:160301 edition:2008 grandeur:cout publication:plf unite:euro
+p089-c01	3	0	100000		depense-fiscale:160205 grandeur:beneficiaires statut:realisation unite:menage
+p089-t182	0	2	15000000	1000000	depense-fiscale:160205 exercice:2008 grandeur:cout statut:prevision unite:euro
+p089-t371	*	*			depense-fiscale:160301 grandeur:cout unite:euro
 p089-t371	0	0	20000000	1000000	exercice:2006 statut:realisation
 p089-t371	0	1	20000000	1000000	exercice:2007 statut:prevision
 p089-t371	0	2	20000000	1000000	exercice:2008 statut:prevision
-p089-t533	*	*			depense-fiscale:160302 edition:2008 grandeur:cout publication:plf unite:euro
+p089-t533	*	*			depense-fiscale:160302 grandeur:cout unite:euro
 p089-t533	0	0	5000000	1000000	exercice:2006 statut:realisation
 p089-t533	0	1	5000000	1000000	exercice:2007 statut:prevision
 p089-t533	0	2	5000000	1000000	exercice:2008 statut:prevision
-p091-t182	*	*			depense-fiscale:160406 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p091-t182	*	*			depense-fiscale:160406 grandeur:cout statut:prevision unite:euro
 p091-t182	0	1	2000000	1000000	exercice:2007
 p091-t182	0	2	3000000	1000000	exercice:2008
-p092-t218	*	*			depense-fiscale:170103 edition:2008 grandeur:cout publication:plf unite:euro
+p092-t218	*	*			depense-fiscale:170103 grandeur:cout unite:euro
 p092-t218	0	0	190000000	1000000	exercice:2006 statut:realisation
 p092-t218	0	1	140000000	1000000	exercice:2007 statut:prevision
 p092-t218	0	2	140000000	1000000	exercice:2008 statut:prevision
-p092-t400	0	0	35000000	1000000	depense-fiscale:170104 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p093-c01	3	0	16000		depense-fiscale:170201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p093-t199	*	*			depense-fiscale:170201 edition:2008 grandeur:cout publication:plf unite:euro
+p092-t400	0	0	35000000	1000000	depense-fiscale:170104 exercice:2006 grandeur:cout statut:realisation unite:euro
+p093-c01	3	0	16000		depense-fiscale:170201 grandeur:beneficiaires statut:realisation unite:entreprise
+p093-t199	*	*			depense-fiscale:170201 grandeur:cout unite:euro
 p093-t199	0	0	30000000	1000000	exercice:2006 statut:realisation
 p093-t199	0	1	35000000	1000000	exercice:2007 statut:prevision
 p093-t199	0	2	35000000	1000000	exercice:2008 statut:prevision
-p093-t388	*	*			depense-fiscale:170306 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p093-t388	*	*			depense-fiscale:170306 grandeur:cout statut:prevision unite:euro
 p093-t388	0	1	60000000	1000000	exercice:2007
 p093-t388	0	2	180000000	1000000	exercice:2008
-p094-t199	*	*			depense-fiscale:170501 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p094-t199	*	*			depense-fiscale:170501 grandeur:cout statut:prevision unite:euro
 p094-t199	0	1	1000000	1000000	exercice:2007
 p094-t199	0	2	1000000	1000000	exercice:2008
-p095-t531	0	2	10000000	1000000	depense-fiscale:180104 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p096-c01	3	0	150		depense-fiscale:180304 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p096-t380	*	*			depense-fiscale:180305 edition:2008 grandeur:cout publication:plf unite:euro
+p095-t531	0	2	10000000	1000000	depense-fiscale:180104 exercice:2008 grandeur:cout statut:prevision unite:euro
+p096-c01	3	0	150		depense-fiscale:180304 grandeur:beneficiaires statut:realisation unite:entreprise
+p096-t380	*	*			depense-fiscale:180305 grandeur:cout unite:euro
 p096-t380	0	0	1000000	1000000	exercice:2006 statut:realisation
 p096-t380	0	1	3000000	1000000	exercice:2007 statut:prevision
 p096-t380	0	2	3000000	1000000	exercice:2008 statut:prevision
-p097-t182	*	*			depense-fiscale:180307 edition:2008 grandeur:cout publication:plf unite:euro
+p097-t182	*	*			depense-fiscale:180307 grandeur:cout unite:euro
 p097-t182	0	0	20000000	1000000	exercice:2006 statut:realisation
 p097-t182	0	1	20000000	1000000	exercice:2007 statut:prevision
 p097-t182	0	2	20000000	1000000	exercice:2008 statut:prevision
-p098-t228	*	*			depense-fiscale:190101 edition:2008 grandeur:cout publication:plf unite:euro
+p098-t228	*	*			depense-fiscale:190101 grandeur:cout unite:euro
 p098-t228	0	0	500000000	1000000	exercice:2006 statut:realisation
 p098-t228	0	1	500000000	1000000	exercice:2007 statut:prevision
 p098-t228	0	2	500000000	1000000	exercice:2008 statut:prevision
-p098-t456	*	*			depense-fiscale:190203 edition:2008 grandeur:cout publication:plf unite:euro
+p098-t456	*	*			depense-fiscale:190203 grandeur:cout unite:euro
 p098-t456	0	0	10000000	1000000	exercice:2006 statut:realisation
 p098-t456	0	1	10000000	1000000	exercice:2007 statut:prevision
 p098-t456	0	2	10000000	1000000	exercice:2008 statut:prevision
-p099-t182	*	*			depense-fiscale:190204 edition:2008 grandeur:cout publication:plf unite:euro
+p099-t182	*	*			depense-fiscale:190204 grandeur:cout unite:euro
 p099-t182	0	0	200000000	1000000	exercice:2006 statut:realisation
 p099-t182	0	1	200000000	1000000	exercice:2007 statut:prevision
 p099-t182	0	2	200000000	1000000	exercice:2008 statut:prevision
-p099-t572	*	*			depense-fiscale:190206 edition:2008 grandeur:cout publication:plf unite:euro
+p099-t572	*	*			depense-fiscale:190206 grandeur:cout unite:euro
 p099-t572	0	0	20000000	1000000	exercice:2006 statut:realisation
 p099-t572	0	1	20000000	1000000	exercice:2007 statut:prevision
 p099-t572	0	2	20000000	1000000	exercice:2008 statut:prevision
-p100-c01	4	0	20000		depense-fiscale:190207 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p100-t182	*	*			depense-fiscale:190207 edition:2008 grandeur:cout publication:plf unite:euro
+p100-c01	4	0	20000		depense-fiscale:190207 grandeur:beneficiaires statut:realisation unite:entreprise
+p100-t182	*	*			depense-fiscale:190207 grandeur:cout unite:euro
 p100-t182	0	0	600000000	1000000	exercice:2006 statut:realisation
 p100-t182	0	1	600000000	1000000	exercice:2007 statut:prevision
 p100-t182	0	2	600000000	1000000	exercice:2008 statut:prevision
-p100-t388	*	*			depense-fiscale:190208 edition:2008 grandeur:cout publication:plf unite:euro
+p100-t388	*	*			depense-fiscale:190208 grandeur:cout unite:euro
 p100-t388	0	0	40000000	1000000	exercice:2006 statut:realisation
 p100-t388	0	1	40000000	1000000	exercice:2007 statut:prevision
 p100-t388	0	2	40000000	1000000	exercice:2008 statut:prevision
-p100-t578	*	*			depense-fiscale:190209 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p100-t578	*	*			depense-fiscale:190209 grandeur:cout statut:prevision unite:euro
 p100-t578	0	1	10000000	1000000	exercice:2007
 p100-t578	0	2	10000000	1000000	exercice:2008
-p102-t182	*	*			depense-fiscale:200206 edition:2008 grandeur:cout publication:plf unite:euro
+p102-t182	*	*			depense-fiscale:200206 grandeur:cout unite:euro
 p102-t182	0	0	1000000	1000000	exercice:2006 statut:realisation
 p102-t182	0	1	1000000	1000000	exercice:2007 statut:prevision
 p102-t182	0	2	1000000	1000000	exercice:2008 statut:prevision
-p102-t518	*	*			depense-fiscale:200212 edition:2008 grandeur:cout publication:plf unite:euro
+p102-t518	*	*			depense-fiscale:200212 grandeur:cout unite:euro
 p102-t518	0	0	0	1000000	exercice:2006 statut:realisation
 p102-t518	0	1	0	1000000	exercice:2007 statut:prevision
 p102-t518	0	2	5000000	1000000	exercice:2008 statut:prevision
-p103-t345	*	*			depense-fiscale:200214 edition:2008 grandeur:cout publication:plf unite:euro
+p103-t345	*	*			depense-fiscale:200214 grandeur:cout unite:euro
 p103-t345	0	0	3000000	1000000	exercice:2006 statut:realisation
 p103-t345	0	1	0	1000000	exercice:2007 statut:prevision
 p103-t345	0	2	0	1000000	exercice:2008 statut:prevision
-p103-t518	*	*			depense-fiscale:200215 edition:2008 grandeur:cout publication:plf unite:euro
+p103-t518	*	*			depense-fiscale:200215 grandeur:cout unite:euro
 p103-t518	0	0	2000000	1000000	exercice:2006 statut:realisation
 p103-t518	0	1	2000000	1000000	exercice:2007 statut:prevision
 p103-t518	0	2	2000000	1000000	exercice:2008 statut:prevision
-p104-t372	*	*			depense-fiscale:200302 edition:2008 grandeur:cout publication:plf unite:euro
+p104-t372	*	*			depense-fiscale:200302 grandeur:cout unite:euro
 p104-t372	0	0	800000000	1000000	exercice:2006 statut:realisation
 p104-t372	0	1	1000000000	1000000	exercice:2007 statut:prevision
 p104-t372	0	2	1390000000	1000000	exercice:2008 statut:prevision
-p105-c01	3	0	4000		depense-fiscale:200304 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p105-t182	*	*			depense-fiscale:200304 edition:2008 grandeur:cout publication:plf unite:euro
+p105-c01	3	0	4000		depense-fiscale:200304 grandeur:beneficiaires statut:realisation unite:entreprise
+p105-t182	*	*			depense-fiscale:200304 grandeur:cout unite:euro
 p105-t182	0	0	15000000	1000000	exercice:2006 statut:realisation
 p105-t182	0	1	3000000	1000000	exercice:2007 statut:prevision
 p105-t182	0	2	0	1000000	exercice:2008 statut:prevision
-p106-t342	*	*			depense-fiscale:200308 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p106-t342	*	*			depense-fiscale:200308 grandeur:cout statut:prevision unite:euro
 p106-t342	0	1	50000000	1000000	exercice:2007
 p106-t342	0	2	50000000	1000000	exercice:2008
-p107-t594	*	*			depense-fiscale:210108 edition:2008 grandeur:cout publication:plf unite:euro
+p107-t594	*	*			depense-fiscale:210108 grandeur:cout unite:euro
 p107-t594	0	0	10000000	1000000	exercice:2006 statut:realisation
 p107-t594	0	1	5000000	1000000	exercice:2007 statut:prevision
 p107-t594	0	2	0	1000000	exercice:2008 statut:prevision
-p108-t181	*	*			depense-fiscale:210109 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p108-t181	*	*			depense-fiscale:210109 grandeur:cout statut:prevision unite:euro
 p108-t181	0	1	0	1000000	exercice:2007
 p108-t181	0	2	0	1000000	exercice:2008
-p108-t401	*	*			depense-fiscale:210203 edition:2008 grandeur:cout publication:plf unite:euro
+p108-t401	*	*			depense-fiscale:210203 grandeur:cout unite:euro
 p108-t401	0	0	1000000	1000000	exercice:2006 statut:realisation
 p108-t401	0	1	1000000	1000000	exercice:2007 statut:prevision
 p108-t401	0	2	1000000	1000000	exercice:2008 statut:prevision
-p109-c01	3	0	3300		depense-fiscale:210303 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p109-t182	0	0	3000000	1000000	depense-fiscale:210303 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p109-t516	*	*			depense-fiscale:210305 edition:2008 grandeur:cout publication:plf unite:euro
+p109-c01	3	0	3300		depense-fiscale:210303 grandeur:beneficiaires statut:realisation unite:entreprise
+p109-t182	0	0	3000000	1000000	depense-fiscale:210303 exercice:2006 grandeur:cout statut:realisation unite:euro
+p109-t516	*	*			depense-fiscale:210305 grandeur:cout unite:euro
 p109-t516	0	0	39000000	1000000	exercice:2006 statut:realisation
 p109-t516	0	1	40000000	1000000	exercice:2007 statut:prevision
 p109-t516	0	2	40000000	1000000	exercice:2008 statut:prevision
-p110-c03	4	0	1600		depense-fiscale:210308 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p110-t514	*	*			depense-fiscale:210308 edition:2008 grandeur:cout publication:plf unite:euro
+p110-c03	4	0	1600		depense-fiscale:210308 grandeur:beneficiaires statut:realisation unite:entreprise
+p110-t514	*	*			depense-fiscale:210308 grandeur:cout unite:euro
 p110-t514	0	0	40000000	1000000	exercice:2006 statut:realisation
 p110-t514	0	1	55000000	1000000	exercice:2007 statut:prevision
 p110-t514	0	2	55000000	1000000	exercice:2008 statut:prevision
-p111-c01	4	0	7400		depense-fiscale:210309 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p111-c02	3	0	120000		depense-fiscale:210311 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p111-t182	*	*			depense-fiscale:210309 edition:2008 grandeur:cout publication:plf unite:euro
+p111-c01	4	0	7400		depense-fiscale:210309 grandeur:beneficiaires statut:realisation unite:entreprise
+p111-c02	3	0	120000		depense-fiscale:210311 grandeur:beneficiaires statut:realisation unite:entreprise
+p111-t182	*	*			depense-fiscale:210309 grandeur:cout unite:euro
 p111-t182	0	0	170000000	1000000	exercice:2006 statut:realisation
 p111-t182	0	1	235000000	1000000	exercice:2007 statut:prevision
 p111-t182	0	2	250000000	1000000	exercice:2008 statut:prevision
-p111-t410	*	*			depense-fiscale:210311 edition:2008 grandeur:cout publication:plf unite:euro
+p111-t410	*	*			depense-fiscale:210311 grandeur:cout unite:euro
 p111-t410	0	0	270000000	1000000	exercice:2006 statut:realisation
 p111-t410	0	1	300000000	1000000	exercice:2007 statut:prevision
 p111-t410	0	2	300000000	1000000	exercice:2008 statut:prevision
-p111-t571	*	*			depense-fiscale:210312 edition:2008 grandeur:cout publication:plf unite:euro
+p111-t571	*	*			depense-fiscale:210312 grandeur:cout unite:euro
 p111-t571	0	0	10000000	1000000	exercice:2006 statut:realisation
 p111-t571	0	1	10000000	1000000	exercice:2007 statut:prevision
 p111-t571	0	2	10000000	1000000	exercice:2008 statut:prevision
-p112-c01	3	0	195000		depense-fiscale:210313 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p112-c02	3	0	1100		depense-fiscale:210314 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p112-t182	*	*			depense-fiscale:210313 edition:2008 grandeur:cout publication:plf unite:euro
+p112-c01	3	0	195000		depense-fiscale:210313 grandeur:beneficiaires statut:realisation unite:menage
+p112-c02	3	0	1100		depense-fiscale:210314 grandeur:beneficiaires statut:realisation unite:entreprise
+p112-t182	*	*			depense-fiscale:210313 grandeur:cout unite:euro
 p112-t182	0	0	120000000	1000000	exercice:2006 statut:realisation
 p112-t182	0	1	300000000	1000000	exercice:2007 statut:prevision
 p112-t182	0	2	500000000	1000000	exercice:2008 statut:prevision
-p112-t353	*	*			depense-fiscale:210314 edition:2008 grandeur:cout publication:plf unite:euro
+p112-t353	*	*			depense-fiscale:210314 grandeur:cout unite:euro
 p112-t353	0	0	2000000	1000000	exercice:2006 statut:realisation
 p112-t353	0	1	2000000	1000000	exercice:2007 statut:prevision
 p112-t353	0	2	2000000	1000000	exercice:2008 statut:prevision
-p112-t523	*	*			depense-fiscale:210315 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p112-t523	*	*			depense-fiscale:210315 grandeur:cout statut:prevision unite:euro
 p112-t523	0	1	10000000	1000000	exercice:2007
 p112-t523	0	2	10000000	1000000	exercice:2008
-p113-c01	3	0	4300		depense-fiscale:210316 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p113-t182	*	*			depense-fiscale:210316 edition:2008 grandeur:cout publication:plf unite:euro
+p113-c01	3	0	4300		depense-fiscale:210316 grandeur:beneficiaires statut:realisation unite:entreprise
+p113-t182	*	*			depense-fiscale:210316 grandeur:cout unite:euro
 p113-t182	0	0	10000000	1000000	exercice:2006 statut:realisation
 p113-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p113-t182	0	2	10000000	1000000	exercice:2008 statut:prevision
-p113-t534	*	*			depense-fiscale:210318 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p113-t534	*	*			depense-fiscale:210318 grandeur:cout statut:prevision unite:euro
 p113-t534	0	1	5000000	1000000	exercice:2007
 p113-t534	0	2	5000000	1000000	exercice:2008
-p114-t182	*	*			depense-fiscale:210319 edition:2008 grandeur:cout publication:plf unite:euro
+p114-t182	*	*			depense-fiscale:210319 grandeur:cout unite:euro
 p114-t182	0	0	10000000	1000000	exercice:2006 statut:realisation
 p114-t182	0	1	300000000	1000000	exercice:2007 statut:prevision
 p114-t182	0	2	300000000	1000000	exercice:2008 statut:prevision
-p115-c01	4	0	15000		depense-fiscale:220101 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p115-t239	*	*			depense-fiscale:220101 edition:2008 grandeur:cout publication:plf unite:euro
+p115-c01	4	0	15000		depense-fiscale:220101 grandeur:beneficiaires statut:realisation unite:entreprise
+p115-t239	*	*			depense-fiscale:220101 grandeur:cout unite:euro
 p115-t239	0	0	100000000	1000000	exercice:2006 statut:realisation
 p115-t239	0	1	100000000	1000000	exercice:2007 statut:prevision
 p115-t239	0	2	100000000	1000000	exercice:2008 statut:prevision
-p115-t420	*	*			depense-fiscale:220102 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p115-t420	*	*			depense-fiscale:220102 grandeur:cout statut:prevision unite:euro
 p115-t420	0	1	30000000	1000000	exercice:2007
 p115-t420	0	2	40000000	1000000	exercice:2008
-p116-t199	0	0	300000000	1000000	depense-fiscale:220201 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p116-t436	0	2	5000000	1000000	depense-fiscale:220301 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p117-t380	*	*			depense-fiscale:230102 edition:2008 grandeur:cout publication:plf unite:euro
+p116-t199	0	0	300000000	1000000	depense-fiscale:220201 exercice:2006 grandeur:cout statut:realisation unite:euro
+p116-t436	0	2	5000000	1000000	depense-fiscale:220301 exercice:2008 grandeur:cout statut:prevision unite:euro
+p117-t380	*	*			depense-fiscale:230102 grandeur:cout unite:euro
 p117-t380	0	0	0	1000000	exercice:2006 statut:realisation
 p117-t380	0	1	0	1000000	exercice:2007 statut:prevision
 p117-t380	0	2	0	1000000	exercice:2008 statut:prevision
-p118-c03	3	0	1000		depense-fiscale:230303 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p118-t182	0	2	10000000	1000000	depense-fiscale:230203 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p118-t362	0	2	5000000	1000000	depense-fiscale:230204 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p118-t560	*	*			depense-fiscale:230303 edition:2008 grandeur:cout publication:plf unite:euro
+p118-c03	3	0	1000		depense-fiscale:230303 grandeur:beneficiaires statut:realisation unite:entreprise
+p118-t182	0	2	10000000	1000000	depense-fiscale:230203 exercice:2008 grandeur:cout statut:prevision unite:euro
+p118-t362	0	2	5000000	1000000	depense-fiscale:230204 exercice:2008 grandeur:cout statut:prevision unite:euro
+p118-t560	*	*			depense-fiscale:230303 grandeur:cout unite:euro
 p118-t560	0	0	5000000	1000000	exercice:2006 statut:realisation
 p118-t560	0	1	5000000	1000000	exercice:2007 statut:prevision
 p118-t560	0	2	5000000	1000000	exercice:2008 statut:prevision
-p119-t181	0	2	15000000	1000000	depense-fiscale:230304 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p119-t593	*	*			depense-fiscale:230404 edition:2008 grandeur:cout publication:plf unite:euro
+p119-t181	0	2	15000000	1000000	depense-fiscale:230304 exercice:2008 grandeur:cout statut:prevision unite:euro
+p119-t593	*	*			depense-fiscale:230404 grandeur:cout unite:euro
 p119-t593	0	0	5000000	1000000	exercice:2006 statut:realisation
 p119-t593	0	1	15000000	1000000	exercice:2007 statut:prevision
-p120-c01	3	0	7		depense-fiscale:230405 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p120-c03	3	0	2000		depense-fiscale:230409 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p120-t547	*	*			depense-fiscale:230409 edition:2008 grandeur:cout publication:plf unite:euro
+p120-c01	3	0	7		depense-fiscale:230405 grandeur:beneficiaires statut:realisation unite:entreprise
+p120-c03	3	0	2000		depense-fiscale:230409 grandeur:beneficiaires statut:realisation unite:entreprise
+p120-t547	*	*			depense-fiscale:230409 grandeur:cout unite:euro
 p120-t547	0	0	130000000	1000000	exercice:2006 statut:realisation
 p120-t547	0	1	140000000	1000000	exercice:2007 statut:prevision
 p120-t547	0	2	140000000	1000000	exercice:2008 statut:prevision
-p122-c03	3	0	150		depense-fiscale:230506 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p122-t525	*	*			depense-fiscale:230506 edition:2008 grandeur:cout publication:plf unite:euro
+p122-c03	3	0	150		depense-fiscale:230506 grandeur:beneficiaires statut:realisation unite:entreprise
+p122-t525	*	*			depense-fiscale:230506 grandeur:cout unite:euro
 p122-t525	0	0	1000000	1000000	exercice:2006 statut:realisation
 p122-t525	0	1	1000000	1000000	exercice:2007 statut:prevision
 p122-t525	0	2	1000000	1000000	exercice:2008 statut:prevision
-p123-t561	*	*			depense-fiscale:230601 edition:2008 grandeur:cout publication:plf unite:euro
+p123-t561	*	*			depense-fiscale:230601 grandeur:cout unite:euro
 p123-t561	0	0	1000000	1000000	exercice:2006 statut:realisation
 p123-t561	0	1	1000000	1000000	exercice:2007 statut:prevision
 p123-t561	0	2	1000000	1000000	exercice:2008 statut:prevision
-p124-c03	3	0	1600		depense-fiscale:230604 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p124-t182	0	0	40000000	1000000	depense-fiscale:230602 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p124-t516	*	*			depense-fiscale:230604 edition:2008 grandeur:cout publication:plf unite:euro
+p124-c03	3	0	1600		depense-fiscale:230604 grandeur:beneficiaires statut:realisation unite:entreprise
+p124-t182	0	0	40000000	1000000	depense-fiscale:230602 exercice:2006 grandeur:cout statut:realisation unite:euro
+p124-t516	*	*			depense-fiscale:230604 grandeur:cout unite:euro
 p124-t516	0	0	5000000	1000000	exercice:2006 statut:realisation
 p124-t516	0	1	5000000	1000000	exercice:2007 statut:prevision
 p124-t516	0	2	5000000	1000000	exercice:2008 statut:prevision
-p125-t216	0	0	10000000	1000000	depense-fiscale:240101 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p126-t408	*	*			depense-fiscale:300102 edition:2008 grandeur:cout publication:plf unite:euro
+p125-t216	0	0	10000000	1000000	depense-fiscale:240101 exercice:2006 grandeur:cout statut:realisation unite:euro
+p126-t408	*	*			depense-fiscale:300102 grandeur:cout unite:euro
 p126-t408	0	0	370000000	1000000	exercice:2006 statut:realisation
 p126-t408	0	1	370000000	1000000	exercice:2007 statut:prevision
 p126-t408	0	2	370000000	1000000	exercice:2008 statut:prevision
-p127-t182	*	*			depense-fiscale:300105 edition:2008 grandeur:cout publication:plf unite:euro
+p127-t182	*	*			depense-fiscale:300105 grandeur:cout unite:euro
 p127-t182	0	0	20000000	1000000	exercice:2006 statut:realisation
 p127-t182	0	1	5000000	1000000	exercice:2007 statut:prevision
 p127-t182	0	2	5000000	1000000	exercice:2008 statut:prevision
-p128-c01	3	0	20		depense-fiscale:300110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p128-t343	0	0	10000000	1000000	depense-fiscale:300111 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p129-t343	*	*			depense-fiscale:300203 edition:2008 grandeur:cout publication:plf unite:euro
+p128-c01	3	0	20		depense-fiscale:300110 grandeur:beneficiaires statut:realisation unite:entreprise
+p128-t343	0	0	10000000	1000000	depense-fiscale:300111 exercice:2006 grandeur:cout statut:realisation unite:euro
+p129-t343	*	*			depense-fiscale:300203 grandeur:cout unite:euro
 p129-t343	0	0	5000000	1000000	exercice:2006 statut:realisation
 p129-t343	0	1	15000000	1000000	exercice:2007 statut:prevision
 p129-t343	0	2	10000000	1000000	exercice:2008 statut:prevision
-p130-c02	3	0	50		depense-fiscale:300206 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p130-t372	0	0	0	1000000	depense-fiscale:300206 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p131-t182	*	*			depense-fiscale:300208 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p130-c02	3	0	50		depense-fiscale:300206 grandeur:beneficiaires statut:realisation unite:entreprise
+p130-t372	0	0	0	1000000	depense-fiscale:300206 exercice:2006 grandeur:cout statut:realisation unite:euro
+p131-t182	*	*			depense-fiscale:300208 grandeur:cout statut:prevision unite:euro
 p131-t182	0	1	5000000	1000000	exercice:2007
 p131-t182	0	2	5000000	1000000	exercice:2008
-p131-t391	*	*			depense-fiscale:300209 edition:2008 grandeur:cout publication:plf unite:euro
+p131-t391	*	*			depense-fiscale:300209 grandeur:cout unite:euro
 p131-t391	0	0	30000000	1000000	exercice:2006 statut:realisation
 p131-t391	0	1	30000000	1000000	exercice:2007 statut:prevision
 p131-t391	0	2	30000000	1000000	exercice:2008 statut:prevision
-p131-t580	*	*			depense-fiscale:300302 edition:2008 grandeur:cout publication:plf unite:euro
+p131-t580	*	*			depense-fiscale:300302 grandeur:cout unite:euro
 p131-t580	0	0	0	1000000	exercice:2006 statut:realisation
 p131-t580	0	2	0	1000000	exercice:2008 statut:prevision
-p133-t218	*	*			depense-fiscale:310101 edition:2008 grandeur:cout publication:plf unite:euro
+p133-t218	*	*			depense-fiscale:310101 grandeur:cout unite:euro
 p133-t218	0	0	0	1000000	exercice:2006 statut:realisation
 p133-t218	0	1	0	1000000	exercice:2007 statut:prevision
-p133-t427	0	1	7000000	1000000	depense-fiscale:310201 edition:2008 exercice:2007 grandeur:cout publication:plf statut:prevision unite:euro
-p134-t181	*	*			depense-fiscale:310202 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p133-t427	0	1	7000000	1000000	depense-fiscale:310201 exercice:2007 grandeur:cout statut:prevision unite:euro
+p134-t181	*	*			depense-fiscale:310202 grandeur:cout statut:prevision unite:euro
 p134-t181	0	1	0	1000000	exercice:2007
 p134-t181	0	2	0	1000000	exercice:2008
-p134-t383	*	*			depense-fiscale:310203 edition:2008 grandeur:cout publication:plf unite:euro
+p134-t383	*	*			depense-fiscale:310203 grandeur:cout unite:euro
 p134-t383	0	0	165000000	1000000	exercice:2006 statut:realisation
 p134-t383	0	1	205000000	1000000	exercice:2007 statut:prevision
 p134-t383	0	2	105000000	1000000	exercice:2008 statut:prevision
-p135-c01	3	0	0		depense-fiscale:310205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p135-t181	0	0	0	1000000	depense-fiscale:310205 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p136-c02	4	0	8600		depense-fiscale:320103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p136-t205	*	*			depense-fiscale:320102 edition:2008 grandeur:cout publication:plf unite:euro
+p135-c01	3	0	0		depense-fiscale:310205 grandeur:beneficiaires statut:realisation unite:entreprise
+p135-t181	0	0	0	1000000	depense-fiscale:310205 exercice:2006 grandeur:cout statut:realisation unite:euro
+p136-c02	4	0	8600		depense-fiscale:320103 grandeur:beneficiaires statut:realisation unite:entreprise
+p136-t205	*	*			depense-fiscale:320102 grandeur:cout unite:euro
 p136-t205	0	0	80000000	1000000	exercice:2006 statut:realisation
 p136-t205	0	1	85000000	1000000	exercice:2007 statut:prevision
 p136-t205	0	2	90000000	1000000	exercice:2008 statut:prevision
-p136-t377	*	*			depense-fiscale:320103 edition:2008 grandeur:cout publication:plf unite:euro
+p136-t377	*	*			depense-fiscale:320103 grandeur:cout unite:euro
 p136-t377	0	0	2600000000	1000000	exercice:2006 statut:realisation
 p136-t377	0	1	3200000000	1000000	exercice:2007 statut:prevision
 p136-t377	0	2	4000000000	1000000	exercice:2008 statut:prevision
-p136-t596	*	*			depense-fiscale:320105 edition:2008 grandeur:cout publication:plf unite:euro
+p136-t596	*	*			depense-fiscale:320105 grandeur:cout unite:euro
 p136-t596	0	0	10000000	1000000	exercice:2006 statut:realisation
 p136-t596	0	1	10000000	1000000	exercice:2007 statut:prevision
 p136-t596	0	2	10000000	1000000	exercice:2008 statut:prevision
-p137-t382	*	*			depense-fiscale:320107 edition:2008 grandeur:cout publication:plf unite:euro
+p137-t382	*	*			depense-fiscale:320107 grandeur:cout unite:euro
 p137-t382	0	0	30000000	1000000	exercice:2006 statut:realisation
 p137-t382	0	1	30000000	1000000	exercice:2007 statut:prevision
 p137-t382	0	2	30000000	1000000	exercice:2008 statut:prevision
-p137-t572	*	*			depense-fiscale:320108 edition:2008 grandeur:cout publication:plf unite:euro
+p137-t572	*	*			depense-fiscale:320108 grandeur:cout unite:euro
 p137-t572	0	0	1000000	1000000	exercice:2006 statut:realisation
 p137-t572	0	1	2000000	1000000	exercice:2007 statut:prevision
 p137-t572	0	2	3000000	1000000	exercice:2008 statut:prevision
-p138-c01	3	0	40		depense-fiscale:320109 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p138-c02	3	0	30		depense-fiscale:320111 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p138-t553	*	*			depense-fiscale:320113 edition:2008 grandeur:cout publication:plf unite:euro
+p138-c01	3	0	40		depense-fiscale:320109 grandeur:beneficiaires statut:realisation unite:entreprise
+p138-c02	3	0	30		depense-fiscale:320111 grandeur:beneficiaires statut:realisation unite:entreprise
+p138-t553	*	*			depense-fiscale:320113 grandeur:cout unite:euro
 p138-t553	0	0	140000000	1000000	exercice:2006 statut:realisation
 p138-t553	0	1	160000000	1000000	exercice:2007 statut:prevision
 p138-t553	0	2	180000000	1000000	exercice:2008 statut:prevision
-p139-c03	3	0	6		depense-fiscale:320118 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p139-t182	*	*			depense-fiscale:320115 edition:2008 grandeur:cout publication:plf unite:euro
+p139-c03	3	0	6		depense-fiscale:320118 grandeur:beneficiaires statut:realisation unite:entreprise
+p139-t182	*	*			depense-fiscale:320115 grandeur:cout unite:euro
 p139-t182	0	0	10000000	1000000	exercice:2006 statut:realisation
 p139-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p139-t182	0	2	10000000	1000000	exercice:2008 statut:prevision
-p139-t600	*	*			depense-fiscale:320118 edition:2008 grandeur:cout publication:plf unite:euro
+p139-t600	*	*			depense-fiscale:320118 grandeur:cout unite:euro
 p139-t600	0	0	20000000	1000000	exercice:2006 statut:realisation
 p139-t600	0	1	10000000	1000000	exercice:2007 statut:prevision
 p139-t600	0	2	20000000	1000000	exercice:2008 statut:prevision
-p140-t182	*	*			depense-fiscale:320119 edition:2008 grandeur:cout publication:plf unite:euro
+p140-t182	*	*			depense-fiscale:320119 grandeur:cout unite:euro
 p140-t182	0	0	160000000	1000000	exercice:2006 statut:realisation
 p140-t182	0	1	30000000	1000000	exercice:2007 statut:prevision
-p140-t353	0	0	150000000	1000000	depense-fiscale:320120 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p140-t543	*	*			depense-fiscale:320121 edition:2008 grandeur:cout publication:plf unite:euro
+p140-t353	0	0	150000000	1000000	depense-fiscale:320120 exercice:2006 grandeur:cout statut:realisation unite:euro
+p140-t543	*	*			depense-fiscale:320121 grandeur:cout unite:euro
 p140-t543	0	0	40000000	1000000	exercice:2006 statut:realisation
 p140-t543	0	1	50000000	1000000	exercice:2007 statut:prevision
 p140-t543	0	2	50000000	1000000	exercice:2008 statut:prevision
-p141-t372	0	0	150000000	1000000	depense-fiscale:320123 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p141-t553	0	0	10000000	1000000	depense-fiscale:320124 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p142-t182	*	*			depense-fiscale:320125 edition:2008 grandeur:cout publication:plf unite:euro
+p141-t372	0	0	150000000	1000000	depense-fiscale:320123 exercice:2006 grandeur:cout statut:realisation unite:euro
+p141-t553	0	0	10000000	1000000	depense-fiscale:320124 exercice:2006 grandeur:cout statut:realisation unite:euro
+p142-t182	*	*			depense-fiscale:320125 grandeur:cout unite:euro
 p142-t182	0	0	5000000	1000000	exercice:2006 statut:realisation
 p142-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p142-t182	0	2	10000000	1000000	exercice:2008 statut:prevision
-p142-t543	*	*			depense-fiscale:320127 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p142-t543	*	*			depense-fiscale:320127 grandeur:cout statut:prevision unite:euro
 p142-t543	0	1	5000000	1000000	exercice:2007
 p142-t543	0	2	5000000	1000000	exercice:2008
-p143-c01	3	0	10		depense-fiscale:320128 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p143-c03	3	0	350		depense-fiscale:320130 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p143-t181	*	*			depense-fiscale:320128 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p143-c01	3	0	10		depense-fiscale:320128 grandeur:beneficiaires statut:realisation unite:entreprise
+p143-c03	3	0	350		depense-fiscale:320130 grandeur:beneficiaires statut:realisation unite:entreprise
+p143-t181	*	*			depense-fiscale:320128 grandeur:cout statut:prevision unite:euro
 p143-t181	0	1	2000000	1000000	exercice:2007
 p143-t181	0	2	10000000	1000000	exercice:2008
-p143-t334	*	*			depense-fiscale:320129 edition:2008 grandeur:cout publication:plf unite:euro
+p143-t334	*	*			depense-fiscale:320129 grandeur:cout unite:euro
 p143-t334	0	0	40000000	1000000	exercice:2006 statut:realisation
 p143-t334	0	1	40000000	1000000	exercice:2007 statut:prevision
 p143-t334	0	2	40000000	1000000	exercice:2008 statut:prevision
-p143-t515	*	*			depense-fiscale:320130 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p143-t515	*	*			depense-fiscale:320130 grandeur:cout statut:prevision unite:euro
 p143-t515	0	1	25000000	1000000	exercice:2007
 p143-t515	0	2	30000000	1000000	exercice:2008
-p144-t181	0	2	10000000	1000000	depense-fiscale:320131 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p144-t555	*	*			depense-fiscale:320133 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p144-t181	0	2	10000000	1000000	depense-fiscale:320131 exercice:2008 grandeur:cout statut:prevision unite:euro
+p144-t555	*	*			depense-fiscale:320133 grandeur:cout statut:prevision unite:euro
 p144-t555	0	1	1000000	1000000	exercice:2007
 p144-t555	0	2	1000000	1000000	exercice:2008
-p145-c02	4	0	10		depense-fiscale:320135 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p145-t181	0	2	2000000	1000000	depense-fiscale:320134 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p145-t352	0	2	15000000	1000000	depense-fiscale:320135 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p145-t552	*	*			depense-fiscale:320137 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p145-c02	4	0	10		depense-fiscale:320135 grandeur:beneficiaires statut:realisation unite:entreprise
+p145-t181	0	2	2000000	1000000	depense-fiscale:320134 exercice:2008 grandeur:cout statut:prevision unite:euro
+p145-t352	0	2	15000000	1000000	depense-fiscale:320135 exercice:2008 grandeur:cout statut:prevision unite:euro
+p145-t552	*	*			depense-fiscale:320137 grandeur:cout statut:prevision unite:euro
 p145-t552	0	1	5000000	1000000	exercice:2007
 p145-t552	0	2	5000000	1000000	exercice:2008
-p146-c01	3	0	7		depense-fiscale:330103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p146-t205	*	*			depense-fiscale:330103 edition:2008 grandeur:cout publication:plf unite:euro
+p146-c01	3	0	7		depense-fiscale:330103 grandeur:beneficiaires statut:realisation unite:entreprise
+p146-t205	*	*			depense-fiscale:330103 grandeur:cout unite:euro
 p146-t205	0	0	620000000	1000000	exercice:2006 statut:realisation
 p146-t205	0	1	620000000	1000000	exercice:2007 statut:prevision
 p146-t205	0	2	620000000	1000000	exercice:2008 statut:prevision
-p147-t205	*	*			depense-fiscale:350101 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p147-t205	*	*			depense-fiscale:350101 grandeur:cout statut:prevision unite:euro
 p147-t205	0	1	5000000	1000000	exercice:2007
 p147-t205	0	2	5000000	1000000	exercice:2008
-p148-c02	3	0	5220		depense-fiscale:400107 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p148-c03	3	0	55700		depense-fiscale:400108 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p148-t369	*	*			depense-fiscale:400107 edition:2008 grandeur:cout publication:plf unite:euro
+p148-c02	3	0	5220		depense-fiscale:400107 grandeur:beneficiaires statut:realisation unite:menage
+p148-c03	3	0	55700		depense-fiscale:400108 grandeur:beneficiaires statut:realisation unite:menage
+p148-t369	*	*			depense-fiscale:400107 grandeur:cout unite:euro
 p148-t369	0	0	80000000	1000000	exercice:2006 statut:realisation
 p148-t369	0	1	80000000	1000000	exercice:2007 statut:prevision
 p148-t369	0	2	80000000	1000000	exercice:2008 statut:prevision
-p148-t531	*	*			depense-fiscale:400108 edition:2008 grandeur:cout publication:plf unite:euro
+p148-t531	*	*			depense-fiscale:400108 grandeur:cout unite:euro
 p148-t531	0	0	40000000	1000000	exercice:2006 statut:realisation
 p148-t531	0	1	40000000	1000000	exercice:2007 statut:prevision
 p148-t531	0	2	35000000	1000000	exercice:2008 statut:prevision
-p149-c02	3	0	1860		depense-fiscale:400110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p149-c03	3	0	8700		depense-fiscale:400111 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p149-t334	*	*			depense-fiscale:400110 edition:2008 grandeur:cout publication:plf unite:euro
+p149-c02	3	0	1860		depense-fiscale:400110 grandeur:beneficiaires statut:realisation unite:menage
+p149-c03	3	0	8700		depense-fiscale:400111 grandeur:beneficiaires statut:realisation unite:menage
+p149-t334	*	*			depense-fiscale:400110 grandeur:cout unite:euro
 p149-t334	0	0	2000000	1000000	exercice:2006 statut:realisation
 p149-t334	0	1	2000000	1000000	exercice:2007 statut:prevision
 p149-t334	0	2	2000000	1000000	exercice:2008 statut:prevision
-p149-t514	*	*			depense-fiscale:400111 edition:2008 grandeur:cout publication:plf unite:euro
+p149-t514	*	*			depense-fiscale:400111 grandeur:cout unite:euro
 p149-t514	0	0	80000000	1000000	exercice:2006 statut:realisation
 p149-t514	0	1	75000000	1000000	exercice:2007 statut:prevision
 p149-t514	0	2	75000000	1000000	exercice:2008 statut:prevision
-p150-c01	3	0	8200		depense-fiscale:400112 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p150-c02	3	0	77000		depense-fiscale:400201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p150-t182	*	*			depense-fiscale:400112 edition:2008 grandeur:cout publication:plf unite:euro
+p150-c01	3	0	8200		depense-fiscale:400112 grandeur:beneficiaires statut:realisation unite:menage
+p150-c02	3	0	77000		depense-fiscale:400201 grandeur:beneficiaires statut:realisation unite:menage
+p150-t182	*	*			depense-fiscale:400112 grandeur:cout unite:euro
 p150-t182	0	0	25000000	1000000	exercice:2006 statut:realisation
 p150-t182	0	1	25000000	1000000	exercice:2007 statut:prevision
 p150-t182	0	2	25000000	1000000	exercice:2008 statut:prevision
-p150-t370	*	*			depense-fiscale:400201 edition:2008 grandeur:cout publication:plf unite:euro
+p150-t370	*	*			depense-fiscale:400201 grandeur:cout unite:euro
 p150-t370	0	0	20000000	1000000	exercice:2006 statut:realisation
 p150-t370	0	1	20000000	1000000	exercice:2007 statut:prevision
 p150-t370	0	2	20000000	1000000	exercice:2008 statut:prevision
-p150-t532	0	2	380000000	1000000	depense-fiscale:400202 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p151-t182	0	2	160000000	1000000	depense-fiscale:400203 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p152-c02	4	0	20000		depense-fiscale:410102 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p152-t218	*	*			depense-fiscale:410101 edition:2008 grandeur:cout publication:plf unite:euro
+p150-t532	0	2	380000000	1000000	depense-fiscale:400202 exercice:2008 grandeur:cout statut:prevision unite:euro
+p151-t182	0	2	160000000	1000000	depense-fiscale:400203 exercice:2008 grandeur:cout statut:prevision unite:euro
+p152-c02	4	0	20000		depense-fiscale:410102 grandeur:beneficiaires statut:realisation unite:entreprise
+p152-t218	*	*			depense-fiscale:410101 grandeur:cout unite:euro
 p152-t218	0	0	25000000	1000000	exercice:2006 statut:realisation
 p152-t218	0	1	25000000	1000000	exercice:2007 statut:prevision
 p152-t218	0	2	25000000	1000000	exercice:2008 statut:prevision
-p152-t446	*	*			depense-fiscale:410102 edition:2008 grandeur:cout publication:plf unite:euro
+p152-t446	*	*			depense-fiscale:410102 grandeur:cout unite:euro
 p152-t446	0	0	1000000	1000000	exercice:2006 statut:realisation
 p152-t446	0	1	1000000	1000000	exercice:2007 statut:prevision
 p152-t446	0	2	1000000	1000000	exercice:2008 statut:prevision
-p153-t182	*	*			depense-fiscale:410103 edition:2008 grandeur:cout publication:plf unite:euro
+p153-t182	*	*			depense-fiscale:410103 grandeur:cout unite:euro
 p153-t182	0	0	2000000	1000000	exercice:2006 statut:realisation
 p153-t182	0	1	2000000	1000000	exercice:2007 statut:prevision
 p153-t182	0	2	2000000	1000000	exercice:2008 statut:prevision
-p153-t353	*	*			depense-fiscale:410104 edition:2008 grandeur:cout publication:plf unite:euro
+p153-t353	*	*			depense-fiscale:410104 grandeur:cout unite:euro
 p153-t353	0	0	10000000	1000000	exercice:2006 statut:realisation
 p153-t353	0	1	10000000	1000000	exercice:2007 statut:prevision
 p153-t353	0	2	10000000	1000000	exercice:2008 statut:prevision
-p154-c03	3	0	22000		depense-fiscale:410110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p154-t363	*	*			depense-fiscale:410109 edition:2008 grandeur:cout publication:plf unite:euro
+p154-c03	3	0	22000		depense-fiscale:410110 grandeur:beneficiaires statut:realisation unite:entreprise
+p154-t363	*	*			depense-fiscale:410109 grandeur:cout unite:euro
 p154-t363	0	0	1000000	1000000	exercice:2006 statut:realisation
 p154-t363	0	1	1000000	1000000	exercice:2007 statut:prevision
 p154-t363	0	2	1000000	1000000	exercice:2008 statut:prevision
-p155-t182	*	*			depense-fiscale:410111 edition:2008 grandeur:cout publication:plf unite:euro
+p155-t182	*	*			depense-fiscale:410111 grandeur:cout unite:euro
 p155-t182	0	0	1000000	1000000	exercice:2006 statut:realisation
 p155-t182	0	1	1000000	1000000	exercice:2007 statut:prevision
 p155-t182	0	2	1000000	1000000	exercice:2008 statut:prevision
-p155-t534	*	*			depense-fiscale:410113 edition:2008 grandeur:cout publication:plf unite:euro
+p155-t534	*	*			depense-fiscale:410113 grandeur:cout unite:euro
 p155-t534	0	0	3000000	1000000	exercice:2006 statut:realisation
 p155-t534	0	1	3000000	1000000	exercice:2007 statut:prevision
 p155-t534	0	2	3000000	1000000	exercice:2008 statut:prevision
-p156-c01	4	0	500		depense-fiscale:410114 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p156-t182	0	2	1000000	1000000	depense-fiscale:410114 edition:2008 exercice:2008 grandeur:cout publication:plf statut:prevision unite:euro
-p156-t409	*	*			depense-fiscale:410202 edition:2008 grandeur:cout publication:plf unite:euro
+p156-c01	4	0	500		depense-fiscale:410114 grandeur:beneficiaires statut:realisation unite:entreprise
+p156-t182	0	2	1000000	1000000	depense-fiscale:410114 exercice:2008 grandeur:cout statut:prevision unite:euro
+p156-t409	*	*			depense-fiscale:410202 grandeur:cout unite:euro
 p156-t409	0	0	15000000	1000000	exercice:2006 statut:realisation
 p156-t409	0	1	15000000	1000000	exercice:2007 statut:prevision
 p156-t409	0	2	15000000	1000000	exercice:2008 statut:prevision
-p157-t414	*	*			depense-fiscale:420106 edition:2008 grandeur:cout publication:plf unite:euro
+p157-t414	*	*			depense-fiscale:420106 grandeur:cout unite:euro
 p157-t414	0	0	5000000	1000000	exercice:2006 statut:realisation
 p157-t414	0	1	5000000	1000000	exercice:2007 statut:prevision
 p157-t414	0	2	5000000	1000000	exercice:2008 statut:prevision
-p157-t605	*	*			depense-fiscale:420107 edition:2008 grandeur:cout publication:plf unite:euro
+p157-t605	*	*			depense-fiscale:420107 grandeur:cout unite:euro
 p157-t605	0	0	100000000	1000000	exercice:2006 statut:realisation
 p157-t605	0	1	100000000	1000000	exercice:2007 statut:prevision
 p157-t605	0	2	100000000	1000000	exercice:2008 statut:prevision
-p158-t205	0	0	3000000	1000000	depense-fiscale:430101 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p159-c01	3	0	280		depense-fiscale:500101 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p159-t386	*	*			depense-fiscale:500102 edition:2008 grandeur:cout publication:plf unite:euro
+p158-t205	0	0	3000000	1000000	depense-fiscale:430101 exercice:2006 grandeur:cout statut:realisation unite:euro
+p159-c01	3	0	280		depense-fiscale:500101 grandeur:beneficiaires statut:realisation unite:entreprise
+p159-t386	*	*			depense-fiscale:500102 grandeur:cout unite:euro
 p159-t386	0	0	2000000	1000000	exercice:2006 statut:realisation
 p159-t386	0	1	2000000	1000000	exercice:2007 statut:prevision
 p159-t386	0	2	2000000	1000000	exercice:2008 statut:prevision
-p160-c01	3	0	0		depense-fiscale:510101 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p160-t205	*	*			depense-fiscale:510101 edition:2008 grandeur:cout publication:plf unite:euro
+p160-c01	3	0	0		depense-fiscale:510101 grandeur:beneficiaires statut:realisation unite:menage
+p160-t205	*	*			depense-fiscale:510101 grandeur:cout unite:euro
 p160-t205	0	0	0	1000000	exercice:2006 statut:realisation
 p160-t205	0	1	0	1000000	exercice:2007 statut:prevision
 p160-t205	0	2	0	1000000	exercice:2008 statut:prevision
-p161-c02	3	0	0		depense-fiscale:520105 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p161-t388	0	0	0	1000000	depense-fiscale:520105 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p162-t343	*	*			depense-fiscale:520109 edition:2008 grandeur:cout publication:plf unite:euro
+p161-c02	3	0	0		depense-fiscale:520105 grandeur:beneficiaires statut:realisation unite:menage
+p161-t388	0	0	0	1000000	depense-fiscale:520105 exercice:2006 grandeur:cout statut:realisation unite:euro
+p162-t343	*	*			depense-fiscale:520109 grandeur:cout unite:euro
 p162-t343	0	0	30000000	1000000	exercice:2006 statut:realisation
 p162-t343	0	1	30000000	1000000	exercice:2007 statut:prevision
 p162-t343	0	2	30000000	1000000	exercice:2008 statut:prevision
-p162-t534	*	*			depense-fiscale:520110 edition:2008 grandeur:cout publication:plf unite:euro
+p162-t534	*	*			depense-fiscale:520110 grandeur:cout unite:euro
 p162-t534	0	0	20000000	1000000	exercice:2006 statut:realisation
 p162-t534	0	1	20000000	1000000	exercice:2007 statut:prevision
 p162-t534	0	2	20000000	1000000	exercice:2008 statut:prevision
-p163-t353	*	*			depense-fiscale:520112 edition:2008 grandeur:cout publication:plf unite:euro
+p163-t353	*	*			depense-fiscale:520112 grandeur:cout unite:euro
 p163-t353	0	0	2000000	1000000	exercice:2006 statut:realisation
 p163-t353	0	1	2000000	1000000	exercice:2007 statut:prevision
 p163-t353	0	2	2000000	1000000	exercice:2008 statut:prevision
-p164-c01	3	0	160000		depense-fiscale:520115 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p164-c03	3	0	300		depense-fiscale:520117 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p164-t182	0	0	50000000	1000000	depense-fiscale:520115 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p165-t182	*	*			depense-fiscale:520118 edition:2008 grandeur:cout publication:plf unite:euro
+p164-c01	3	0	160000		depense-fiscale:520115 grandeur:beneficiaires statut:realisation unite:menage
+p164-c03	3	0	300		depense-fiscale:520117 grandeur:beneficiaires statut:realisation unite:menage
+p164-t182	0	0	50000000	1000000	depense-fiscale:520115 exercice:2006 grandeur:cout statut:realisation unite:euro
+p165-t182	*	*			depense-fiscale:520118 grandeur:cout unite:euro
 p165-t182	0	0	2000000	1000000	exercice:2006 statut:realisation
 p165-t182	0	1	2000000	1000000	exercice:2007 statut:prevision
 p165-t182	0	2	2000000	1000000	exercice:2008 statut:prevision
-p165-t401	*	*			depense-fiscale:520119 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p165-t401	*	*			depense-fiscale:520119 grandeur:cout statut:prevision unite:euro
 p165-t401	0	1	3000000	1000000	exercice:2007
 p165-t401	0	2	10000000	1000000	exercice:2008
-p165-t553	*	*			depense-fiscale:520120 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p165-t553	*	*			depense-fiscale:520120 grandeur:cout statut:prevision unite:euro
 p165-t553	0	1	5000000	1000000	exercice:2007
 p165-t553	0	2	60000000	1000000	exercice:2008
-p166-c03	3	0	210		depense-fiscale:520202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p166-t182	*	*			depense-fiscale:520121 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p166-c03	3	0	210		depense-fiscale:520202 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p166-t182	*	*			depense-fiscale:520121 grandeur:cout statut:prevision unite:euro
 p166-t182	0	1	5000000	1000000	exercice:2007
 p166-t182	0	2	10000000	1000000	exercice:2008
-p166-t408	*	*			depense-fiscale:520201 edition:2008 grandeur:cout publication:plf unite:euro
+p166-t408	*	*			depense-fiscale:520201 grandeur:cout unite:euro
 p166-t408	0	0	40000000	1000000	exercice:2006 statut:realisation
 p166-t408	0	1	40000000	1000000	exercice:2007 statut:prevision
 p166-t408	0	2	60000000	1000000	exercice:2008 statut:prevision
-p166-t580	*	*			depense-fiscale:520202 edition:2008 grandeur:cout publication:plf unite:euro
+p166-t580	*	*			depense-fiscale:520202 grandeur:cout unite:euro
 p166-t580	0	0	1000000	1000000	exercice:2006 statut:realisation
 p166-t580	0	1	1000000	1000000	exercice:2007 statut:prevision
 p166-t580	0	2	1000000	1000000	exercice:2008 statut:prevision
-p167-c01	3	0	69000		depense-fiscale:520203 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p167-c02	3	0	1900		depense-fiscale:520206 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p167-t182	*	*			depense-fiscale:520203 edition:2008 grandeur:cout publication:plf unite:euro
+p167-c01	3	0	69000		depense-fiscale:520203 grandeur:beneficiaires statut:realisation unite:menage
+p167-c02	3	0	1900		depense-fiscale:520206 grandeur:beneficiaires statut:realisation unite:menage
+p167-t182	*	*			depense-fiscale:520203 grandeur:cout unite:euro
 p167-t182	0	0	150000000	1000000	exercice:2006 statut:realisation
 p167-t182	0	1	130000000	1000000	exercice:2007 statut:prevision
 p167-t182	0	2	130000000	1000000	exercice:2008 statut:prevision
-p167-t343	*	*			depense-fiscale:520206 edition:2008 grandeur:cout publication:plf unite:euro
+p167-t343	*	*			depense-fiscale:520206 grandeur:cout unite:euro
 p167-t343	0	0	5000000	1000000	exercice:2006 statut:realisation
 p167-t343	0	1	5000000	1000000	exercice:2007 statut:prevision
 p167-t343	0	2	5000000	1000000	exercice:2008 statut:prevision
-p167-t505	*	*			depense-fiscale:520207 edition:2008 grandeur:cout publication:plf unite:euro
+p167-t505	*	*			depense-fiscale:520207 grandeur:cout unite:euro
 p167-t505	0	0	1000000	1000000	exercice:2006 statut:realisation
 p167-t505	0	1	1000000	1000000	exercice:2007 statut:prevision
 p167-t505	0	2	1000000	1000000	exercice:2008 statut:prevision
-p168-c01	3	0	2800		depense-fiscale:520208 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p168-c02	3	0	55000		depense-fiscale:520301 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p168-t182	*	*			depense-fiscale:520208 edition:2008 grandeur:cout publication:plf unite:euro
+p168-c01	3	0	2800		depense-fiscale:520208 grandeur:beneficiaires statut:realisation unite:menage
+p168-c02	3	0	55000		depense-fiscale:520301 grandeur:beneficiaires statut:realisation unite:menage
+p168-t182	*	*			depense-fiscale:520208 grandeur:cout unite:euro
 p168-t182	0	0	40000000	1000000	exercice:2006 statut:realisation
 p168-t182	0	1	40000000	1000000	exercice:2007 statut:prevision
 p168-t182	0	2	10000000	1000000	exercice:2008 statut:prevision
-p168-t390	*	*			depense-fiscale:520301 edition:2008 grandeur:cout publication:plf unite:euro
+p168-t390	*	*			depense-fiscale:520301 grandeur:cout unite:euro
 p168-t390	0	0	40000000	1000000	exercice:2006 statut:realisation
 p168-t390	0	1	40000000	1000000	exercice:2007 statut:prevision
 p168-t390	0	2	40000000	1000000	exercice:2008 statut:prevision
-p169-c01	3	0	86000		depense-fiscale:520305 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p169-t182	*	*			depense-fiscale:520305 edition:2008 grandeur:cout publication:plf unite:euro
+p169-c01	3	0	86000		depense-fiscale:520305 grandeur:beneficiaires statut:realisation unite:menage
+p169-t182	*	*			depense-fiscale:520305 grandeur:cout unite:euro
 p169-t182	0	0	700000000	1000000	exercice:2006 statut:realisation
 p169-t182	0	1	600000000	1000000	exercice:2007 statut:prevision
 p169-t182	0	2	600000000	1000000	exercice:2008 statut:prevision
-p170-c03	3	0	7700		depense-fiscale:530202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p170-t587	*	*			depense-fiscale:530202 edition:2008 grandeur:cout publication:plf unite:euro
+p170-c03	3	0	7700		depense-fiscale:530202 grandeur:beneficiaires statut:realisation unite:entreprise
+p170-t587	*	*			depense-fiscale:530202 grandeur:cout unite:euro
 p170-t587	0	0	5000000	1000000	exercice:2006 statut:realisation
 p170-t587	0	1	5000000	1000000	exercice:2007 statut:prevision
 p170-t587	0	2	5000000	1000000	exercice:2008 statut:prevision
-p171-c02	3	0	90		depense-fiscale:530204 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p171-c03	3	0	260		depense-fiscale:530205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p171-t182	*	*			depense-fiscale:530203 edition:2008 grandeur:cout publication:plf unite:euro
+p171-c02	3	0	90		depense-fiscale:530204 grandeur:beneficiaires statut:realisation unite:entreprise
+p171-c03	3	0	260		depense-fiscale:530205 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p171-t182	*	*			depense-fiscale:530203 grandeur:cout unite:euro
 p171-t182	0	0	10000000	1000000	exercice:2006 statut:realisation
 p171-t182	0	1	10000000	1000000	exercice:2007 statut:prevision
 p171-t182	0	2	10000000	1000000	exercice:2008 statut:prevision
-p172-c01	3	0	17400		depense-fiscale:530206 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p172-c03	3	0	20		depense-fiscale:530208 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p172-t182	0	0	35000000	1000000	depense-fiscale:530206 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p173-c02	4	0	3400		depense-fiscale:530210 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p173-t391	0	0	10000000	1000000	depense-fiscale:530210 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p175-t558	*	*			depense-fiscale:550103 edition:2008 grandeur:cout publication:plf unite:euro
+p172-c01	3	0	17400		depense-fiscale:530206 grandeur:beneficiaires statut:realisation unite:entreprise
+p172-c03	3	0	20		depense-fiscale:530208 grandeur:beneficiaires statut:realisation unite:entreprise
+p172-t182	0	0	35000000	1000000	depense-fiscale:530206 exercice:2006 grandeur:cout statut:realisation unite:euro
+p173-c02	4	0	3400		depense-fiscale:530210 grandeur:beneficiaires statut:realisation unite:entreprise
+p173-t391	0	0	10000000	1000000	depense-fiscale:530210 exercice:2006 grandeur:cout statut:realisation unite:euro
+p175-t558	*	*			depense-fiscale:550103 grandeur:cout unite:euro
 p175-t558	0	0	5000000	1000000	exercice:2006 statut:realisation
 p175-t558	0	1	5000000	1000000	exercice:2007 statut:prevision
 p175-t558	0	2	5000000	1000000	exercice:2008 statut:prevision
-p176-t348	*	*			depense-fiscale:560104 edition:2008 grandeur:cout publication:plf unite:euro
+p176-t348	*	*			depense-fiscale:560104 grandeur:cout unite:euro
 p176-t348	0	0	1600000000	1000000	exercice:2006 statut:realisation
 p176-t348	0	1	1700000000	1000000	exercice:2007 statut:prevision
 p176-t348	0	2	1700000000	1000000	exercice:2008 statut:prevision
-p181-t367	*	*			depense-fiscale:700102 edition:2008 grandeur:cout publication:plf unite:euro
+p181-t367	*	*			depense-fiscale:700102 grandeur:cout unite:euro
 p181-t367	0	0	1000000	1000000	exercice:2006 statut:realisation
 p181-t367	0	1	1000000	1000000	exercice:2007 statut:prevision
 p181-t367	0	2	1000000	1000000	exercice:2008 statut:prevision
-p182-c03	3	0	60000		depense-fiscale:710103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p182-t357	*	*			depense-fiscale:710102 edition:2008 grandeur:cout publication:plf unite:euro
+p182-c03	3	0	60000		depense-fiscale:710103 grandeur:beneficiaires statut:realisation unite:entreprise
+p182-t357	*	*			depense-fiscale:710102 grandeur:cout unite:euro
 p182-t357	0	0	80000000	1000000	exercice:2006 statut:realisation
 p182-t357	0	1	80000000	1000000	exercice:2007 statut:prevision
 p182-t357	0	2	80000000	1000000	exercice:2008 statut:prevision
-p182-t567	*	*			depense-fiscale:710103 edition:2008 grandeur:cout publication:plf unite:euro
+p182-t567	*	*			depense-fiscale:710103 grandeur:cout unite:euro
 p182-t567	0	0	1010000000	1000000	exercice:2006 statut:realisation
 p182-t567	0	1	1040000000	1000000	exercice:2007 statut:prevision
 p182-t567	0	2	1070000000	1000000	exercice:2008 statut:prevision
-p183-t182	*	*			depense-fiscale:710104 edition:2008 grandeur:cout publication:plf unite:euro
+p183-t182	*	*			depense-fiscale:710104 grandeur:cout unite:euro
 p183-t182	0	0	200000000	1000000	exercice:2006 statut:realisation
 p183-t182	0	1	200000000	1000000	exercice:2007 statut:prevision
 p183-t182	0	2	200000000	1000000	exercice:2008 statut:prevision
-p184-c03	4	0	830		depense-fiscale:720106 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p184-t579	*	*			depense-fiscale:720106 edition:2008 grandeur:cout publication:plf unite:euro
+p184-c03	4	0	830		depense-fiscale:720106 grandeur:beneficiaires statut:realisation unite:entreprise
+p184-t579	*	*			depense-fiscale:720106 grandeur:cout unite:euro
 p184-t579	0	0	70000000	1000000	exercice:2006 statut:realisation
 p184-t579	0	1	70000000	1000000	exercice:2007 statut:prevision
 p184-t579	0	2	70000000	1000000	exercice:2008 statut:prevision
-p185-t182	*	*			depense-fiscale:720107 edition:2008 grandeur:cout publication:plf unite:euro
+p185-t182	*	*			depense-fiscale:720107 grandeur:cout unite:euro
 p185-t182	0	0	450000000	1000000	exercice:2006 statut:realisation
 p185-t182	0	1	500000000	1000000	exercice:2007 statut:prevision
 p185-t182	0	2	550000000	1000000	exercice:2008 statut:prevision
-p185-t391	*	*			depense-fiscale:720108 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p185-t391	*	*			depense-fiscale:720108 grandeur:cout statut:prevision unite:euro
 p185-t391	0	1	1000000	1000000	exercice:2007
 p185-t391	0	2	1000000	1000000	exercice:2008
-p186-t199	*	*			depense-fiscale:720201 edition:2008 grandeur:cout publication:plf unite:euro
+p186-t199	*	*			depense-fiscale:720201 grandeur:cout unite:euro
 p186-t199	0	0	5000000	1000000	exercice:2006 statut:realisation
 p186-t199	0	1	5000000	1000000	exercice:2007 statut:prevision
 p186-t199	0	2	5000000	1000000	exercice:2008 statut:prevision
-p186-t380	*	*			depense-fiscale:720202 edition:2008 grandeur:cout publication:plf unite:euro
+p186-t380	*	*			depense-fiscale:720202 grandeur:cout unite:euro
 p186-t380	0	0	10000000	1000000	exercice:2006 statut:realisation
 p186-t380	0	1	10000000	1000000	exercice:2007 statut:prevision
 p186-t380	0	2	10000000	1000000	exercice:2008 statut:prevision
-p186-t561	*	*			depense-fiscale:720203 edition:2008 grandeur:cout publication:plf unite:euro
+p186-t561	*	*			depense-fiscale:720203 grandeur:cout unite:euro
 p186-t561	0	0	2000000	1000000	exercice:2006 statut:realisation
 p186-t561	0	1	2000000	1000000	exercice:2007 statut:prevision
 p186-t561	0	2	2000000	1000000	exercice:2008 statut:prevision
-p187-t182	*	*			depense-fiscale:720206 edition:2008 grandeur:cout publication:plf unite:euro
+p187-t182	*	*			depense-fiscale:720206 grandeur:cout unite:euro
 p187-t182	0	0	50000000	1000000	exercice:2006 statut:realisation
 p187-t182	0	1	50000000	1000000	exercice:2007 statut:prevision
 p187-t182	0	2	50000000	1000000	exercice:2008 statut:prevision
-p188-c03	3	0	37000		depense-fiscale:730205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p188-t218	*	*			depense-fiscale:730203 edition:2008 grandeur:cout publication:plf unite:euro
+p188-c03	3	0	37000		depense-fiscale:730205 grandeur:beneficiaires statut:realisation unite:entreprise
+p188-t218	*	*			depense-fiscale:730203 grandeur:cout unite:euro
 p188-t218	0	0	330000000	1000000	exercice:2006 statut:realisation
 p188-t218	0	1	350000000	1000000	exercice:2007 statut:prevision
 p188-t218	0	2	360000000	1000000	exercice:2008 statut:prevision
-p188-t398	*	*			depense-fiscale:730204 edition:2008 grandeur:cout publication:plf unite:euro
+p188-t398	*	*			depense-fiscale:730204 grandeur:cout unite:euro
 p188-t398	0	0	55000000	1000000	exercice:2006 statut:realisation
 p188-t398	0	1	60000000	1000000	exercice:2007 statut:prevision
 p188-t398	0	2	60000000	1000000	exercice:2008 statut:prevision
-p188-t589	*	*			depense-fiscale:730205 edition:2008 grandeur:cout publication:plf unite:euro
+p188-t589	*	*			depense-fiscale:730205 grandeur:cout unite:euro
 p188-t589	0	0	1650000000	1000000	exercice:2006 statut:realisation
 p188-t589	0	1	1700000000	1000000	exercice:2007 statut:prevision
 p188-t589	0	2	1750000000	1000000	exercice:2008 statut:prevision
-p189-c01	3	0	4600		depense-fiscale:730206 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p189-t182	*	*			depense-fiscale:730206 edition:2008 grandeur:cout publication:plf unite:euro
+p189-c01	3	0	4600		depense-fiscale:730206 grandeur:beneficiaires statut:realisation unite:entreprise
+p189-t182	*	*			depense-fiscale:730206 grandeur:cout unite:euro
 p189-t182	0	0	150000000	1000000	exercice:2006 statut:realisation
 p189-t182	0	1	150000000	1000000	exercice:2007 statut:prevision
 p189-t182	0	2	150000000	1000000	exercice:2008 statut:prevision
-p189-t362	*	*			depense-fiscale:730207 edition:2008 grandeur:cout publication:plf unite:euro
+p189-t362	*	*			depense-fiscale:730207 grandeur:cout unite:euro
 p189-t362	0	0	740000000	1000000	exercice:2006 statut:realisation
 p189-t362	0	1	760000000	1000000	exercice:2007 statut:prevision
 p189-t362	0	2	790000000	1000000	exercice:2008 statut:prevision
-p189-t572	*	*			depense-fiscale:730208 edition:2008 grandeur:cout publication:plf unite:euro
+p189-t572	*	*			depense-fiscale:730208 grandeur:cout unite:euro
 p189-t572	0	0	50000000	1000000	exercice:2006 statut:realisation
 p189-t572	0	1	50000000	1000000	exercice:2007 statut:prevision
 p189-t572	0	2	50000000	1000000	exercice:2008 statut:prevision
-p190-t182	*	*			depense-fiscale:730209 edition:2008 grandeur:cout publication:plf unite:euro
+p190-t182	*	*			depense-fiscale:730209 grandeur:cout unite:euro
 p190-t182	0	0	40000000	1000000	exercice:2006 statut:realisation
 p190-t182	0	1	45000000	1000000	exercice:2007 statut:prevision
 p190-t182	0	2	50000000	1000000	exercice:2008 statut:prevision
-p190-t353	*	*			depense-fiscale:730210 edition:2008 grandeur:cout publication:plf unite:euro
+p190-t353	*	*			depense-fiscale:730210 grandeur:cout unite:euro
 p190-t353	0	0	790000000	1000000	exercice:2006 statut:realisation
 p190-t353	0	1	910000000	1000000	exercice:2007 statut:prevision
 p190-t353	0	2	1040000000	1000000	exercice:2008 statut:prevision
-p190-t582	*	*			depense-fiscale:730212 edition:2008 grandeur:cout publication:plf unite:euro
+p190-t582	*	*			depense-fiscale:730212 grandeur:cout unite:euro
 p190-t582	0	0	50000000	1000000	exercice:2006 statut:realisation
 p190-t582	0	1	50000000	1000000	exercice:2007 statut:prevision
 p190-t582	0	2	50000000	1000000	exercice:2008 statut:prevision
-p191-c01	3	0	300000		depense-fiscale:730213 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p191-c02	4	0	2130		depense-fiscale:730214 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p191-t182	*	*			depense-fiscale:730213 edition:2008 grandeur:cout publication:plf unite:euro
+p191-c01	3	0	300000		depense-fiscale:730213 grandeur:beneficiaires statut:realisation unite:entreprise
+p191-c02	4	0	2130		depense-fiscale:730214 grandeur:beneficiaires statut:realisation unite:entreprise
+p191-t182	*	*			depense-fiscale:730213 grandeur:cout unite:euro
 p191-t182	0	0	4700000000	1000000	exercice:2006 statut:realisation
 p191-t182	0	1	5050000000	1000000	exercice:2007 statut:prevision
 p191-t182	0	2	5400000000	1000000	exercice:2008 statut:prevision
-p191-t363	*	*			depense-fiscale:730214 edition:2008 grandeur:cout publication:plf unite:euro
+p191-t363	*	*			depense-fiscale:730214 grandeur:cout unite:euro
 p191-t363	0	0	30000000	1000000	exercice:2006 statut:realisation
 p191-t363	0	1	50000000	1000000	exercice:2007 statut:prevision
 p191-t363	0	2	80000000	1000000	exercice:2008 statut:prevision
-p191-t572	*	*			depense-fiscale:730215 edition:2008 grandeur:cout publication:plf unite:euro
+p191-t572	*	*			depense-fiscale:730215 grandeur:cout unite:euro
 p191-t572	0	0	2000000	1000000	exercice:2006 statut:realisation
 p191-t572	0	1	2000000	1000000	exercice:2007 statut:prevision
 p191-t572	0	2	2000000	1000000	exercice:2008 statut:prevision
-p192-c03	3	0	1500		depense-fiscale:730301 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p192-t182	*	*			depense-fiscale:730216 edition:2008 grandeur:cout publication:plf unite:euro
+p192-c03	3	0	1500		depense-fiscale:730301 grandeur:beneficiaires statut:realisation unite:entreprise
+p192-t182	*	*			depense-fiscale:730216 grandeur:cout unite:euro
 p192-t182	0	0	50000000	1000000	exercice:2006 statut:realisation
 p192-t182	0	1	100000000	1000000	exercice:2007 statut:prevision
 p192-t182	0	2	150000000	1000000	exercice:2008 statut:prevision
-p192-t353	*	*			depense-fiscale:730218 edition:2008 grandeur:cout publication:plf unite:euro
+p192-t353	*	*			depense-fiscale:730218 grandeur:cout unite:euro
 p192-t353	0	0	5000000	1000000	exercice:2006 statut:realisation
 p192-t353	0	1	10000000	1000000	exercice:2007 statut:prevision
 p192-t353	0	2	10000000	1000000	exercice:2008 statut:prevision
-p192-t561	*	*			depense-fiscale:730301 edition:2008 grandeur:cout publication:plf unite:euro
+p192-t561	*	*			depense-fiscale:730301 grandeur:cout unite:euro
 p192-t561	0	0	45000000	1000000	exercice:2006 statut:realisation
 p192-t561	0	1	45000000	1000000	exercice:2007 statut:prevision
 p192-t561	0	2	50000000	1000000	exercice:2008 statut:prevision
-p193-c01	3	0	3000		depense-fiscale:730302 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p193-c02	3	0	24700		depense-fiscale:730303 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p193-c03	3	0	2320		depense-fiscale:730305 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p193-t182	*	*			depense-fiscale:730302 edition:2008 grandeur:cout publication:plf unite:euro
+p193-c01	3	0	3000		depense-fiscale:730302 grandeur:beneficiaires statut:realisation unite:entreprise
+p193-c02	3	0	24700		depense-fiscale:730303 grandeur:beneficiaires statut:realisation unite:entreprise
+p193-c03	3	0	2320		depense-fiscale:730305 grandeur:beneficiaires statut:realisation unite:entreprise
+p193-t182	*	*			depense-fiscale:730302 grandeur:cout unite:euro
 p193-t182	0	0	5000000	1000000	exercice:2006 statut:realisation
 p193-t182	0	1	5000000	1000000	exercice:2007 statut:prevision
 p193-t182	0	2	5000000	1000000	exercice:2008 statut:prevision
-p193-t353	*	*			depense-fiscale:730303 edition:2008 grandeur:cout publication:plf unite:euro
+p193-t353	*	*			depense-fiscale:730303 grandeur:cout unite:euro
 p193-t353	0	0	1050000000	1000000	exercice:2006 statut:realisation
 p193-t353	0	1	1070000000	1000000	exercice:2007 statut:prevision
 p193-t353	0	2	1090000000	1000000	exercice:2008 statut:prevision
-p193-t515	*	*			depense-fiscale:730305 edition:2008 grandeur:cout publication:plf unite:euro
+p193-t515	*	*			depense-fiscale:730305 grandeur:cout unite:euro
 p193-t515	0	0	200000000	1000000	exercice:2006 statut:realisation
 p193-t515	0	1	205000000	1000000	exercice:2007 statut:prevision
 p193-t515	0	2	210000000	1000000	exercice:2008 statut:prevision
-p194-c01	3	0	24000		depense-fiscale:730306 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p194-t182	*	*			depense-fiscale:730306 edition:2008 grandeur:cout publication:plf unite:euro
+p194-c01	3	0	24000		depense-fiscale:730306 grandeur:beneficiaires statut:realisation unite:entreprise
+p194-t182	*	*			depense-fiscale:730306 grandeur:cout unite:euro
 p194-t182	0	0	155000000	1000000	exercice:2006 statut:realisation
 p194-t182	0	1	160000000	1000000	exercice:2007 statut:prevision
 p194-t182	0	2	165000000	1000000	exercice:2008 statut:prevision
-p195-c01	3	0	10000		depense-fiscale:740102 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p195-c02	3	0	6000		depense-fiscale:740103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p195-t205	*	*			depense-fiscale:740102 edition:2008 grandeur:cout publication:plf unite:euro
+p195-c01	3	0	10000		depense-fiscale:740102 grandeur:beneficiaires statut:realisation unite:entreprise
+p195-c02	3	0	6000		depense-fiscale:740103 grandeur:beneficiaires statut:realisation unite:entreprise
+p195-t205	*	*			depense-fiscale:740102 grandeur:cout unite:euro
 p195-t205	0	0	10000000	1000000	exercice:2006 statut:realisation
 p195-t205	0	1	10000000	1000000	exercice:2007 statut:prevision
 p195-t205	0	2	10000000	1000000	exercice:2008 statut:prevision
-p195-t367	*	*			depense-fiscale:740103 edition:2008 grandeur:cout publication:plf unite:euro
+p195-t367	*	*			depense-fiscale:740103 grandeur:cout unite:euro
 p195-t367	0	0	5000000	1000000	exercice:2006 statut:realisation
 p195-t367	0	1	5000000	1000000	exercice:2007 statut:prevision
 p195-t367	0	2	5000000	1000000	exercice:2008 statut:prevision
-p196-c01	4	0	9		depense-fiscale:740106 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p196-t182	*	*			depense-fiscale:740106 edition:2008 grandeur:cout publication:plf unite:euro
+p196-c01	4	0	9		depense-fiscale:740106 grandeur:beneficiaires statut:realisation unite:entreprise
+p196-t182	*	*			depense-fiscale:740106 grandeur:cout unite:euro
 p196-t182	0	0	200000000	1000000	exercice:2006 statut:realisation
 p196-t182	0	1	200000000	1000000	exercice:2007 statut:prevision
 p196-t182	0	2	210000000	1000000	exercice:2008 statut:prevision
-p197-c02	3	0	5		depense-fiscale:800102 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p197-c03	4	0	28000		depense-fiscale:800103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p197-t205	*	*			depense-fiscale:800101 edition:2008 grandeur:cout publication:plf unite:euro
+p197-c02	3	0	5		depense-fiscale:800102 grandeur:beneficiaires statut:realisation unite:entreprise
+p197-c03	4	0	28000		depense-fiscale:800103 grandeur:beneficiaires statut:realisation unite:entreprise
+p197-t205	*	*			depense-fiscale:800101 grandeur:cout unite:euro
 p197-t205	0	0	142000000	1000000	exercice:2006 statut:realisation
 p197-t205	0	1	135000000	1000000	exercice:2007 statut:prevision
 p197-t205	0	2	140000000	1000000	exercice:2008 statut:prevision
-p197-t386	*	*			depense-fiscale:800102 edition:2008 grandeur:cout publication:plf unite:euro
+p197-t386	*	*			depense-fiscale:800102 grandeur:cout unite:euro
 p197-t386	0	0	98000000	1000000	exercice:2006 statut:realisation
 p197-t386	0	1	100000000	1000000	exercice:2007 statut:prevision
 p197-t386	0	2	100000000	1000000	exercice:2008 statut:prevision
-p197-t566	*	*			depense-fiscale:800103 edition:2008 grandeur:cout publication:plf unite:euro
+p197-t566	*	*			depense-fiscale:800103 grandeur:cout unite:euro
 p197-t566	0	0	82000000	1000000	exercice:2006 statut:realisation
 p197-t566	0	1	85000000	1000000	exercice:2007 statut:prevision
 p197-t566	0	2	30000000	1000000	exercice:2008 statut:prevision
-p198-c01	3	0	5400		depense-fiscale:800104 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p198-c02	3	0	60		depense-fiscale:800107 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p198-c03	3	0	2		depense-fiscale:800108 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p198-t182	0	0	4000000	1000000	depense-fiscale:800104 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p198-t363	*	*			depense-fiscale:800107 edition:2008 grandeur:cout publication:plf unite:euro
+p198-c01	3	0	5400		depense-fiscale:800104 grandeur:beneficiaires statut:realisation unite:entreprise
+p198-c02	3	0	60		depense-fiscale:800107 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p198-c03	3	0	2		depense-fiscale:800108 grandeur:beneficiaires statut:realisation unite:entreprise
+p198-t182	0	0	4000000	1000000	depense-fiscale:800104 exercice:2006 grandeur:cout statut:realisation unite:euro
+p198-t363	*	*			depense-fiscale:800107 grandeur:cout unite:euro
 p198-t363	0	0	259000000	1000000	exercice:2006 statut:realisation
 p198-t363	0	1	610000000	1000000	exercice:2007 statut:prevision
 p198-t363	0	2	1090000000	1000000	exercice:2008 statut:prevision
-p199-c01	3	0	400		depense-fiscale:800109 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p199-c03	3	0	1		depense-fiscale:800112 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p199-t182	*	*			depense-fiscale:800109 edition:2008 grandeur:cout publication:plf unite:euro
+p199-c01	3	0	400		depense-fiscale:800109 grandeur:beneficiaires statut:realisation unite:entreprise
+p199-c03	3	0	1		depense-fiscale:800112 grandeur:beneficiaires statut:realisation unite:entreprise
+p199-t182	*	*			depense-fiscale:800109 grandeur:cout unite:euro
 p199-t182	0	0	1395000000	1000000	exercice:2006 statut:realisation
 p199-t182	0	1	1430000000	1000000	exercice:2007 statut:prevision
-p199-t514	*	*			depense-fiscale:800112 edition:2008 grandeur:cout publication:plf unite:euro
+p199-t514	*	*			depense-fiscale:800112 grandeur:cout unite:euro
 p199-t514	0	0	36000000	1000000	exercice:2006 statut:realisation
 p199-t514	0	1	37000000	1000000	exercice:2007 statut:prevision
 p199-t514	0	2	38000000	1000000	exercice:2008 statut:prevision
-p200-t199	*	*			depense-fiscale:800201 edition:2008 grandeur:cout publication:plf unite:euro
+p200-t199	*	*			depense-fiscale:800201 grandeur:cout unite:euro
 p200-t199	0	0	1470000000	1000000	exercice:2006 statut:realisation
 p200-t199	0	1	1400000000	1000000	exercice:2007 statut:prevision
 p200-t199	0	2	1470000000	1000000	exercice:2008 statut:prevision
-p200-t380	*	*			depense-fiscale:800203 edition:2008 grandeur:cout publication:plf unite:euro
+p200-t380	*	*			depense-fiscale:800203 grandeur:cout unite:euro
 p200-t380	0	0	6000000	1000000	exercice:2006 statut:realisation
 p200-t380	0	1	6000000	1000000	exercice:2007 statut:prevision
 p200-t380	0	2	6000000	1000000	exercice:2008 statut:prevision
-p201-c02	3	0	150000		depense-fiscale:800302 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p201-t181	0	0	0	1000000	depense-fiscale:800206 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p201-t390	*	*			depense-fiscale:800302 edition:2008 grandeur:cout publication:plf unite:euro
+p201-c02	3	0	150000		depense-fiscale:800302 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p201-t181	0	0	0	1000000	depense-fiscale:800206 exercice:2006 grandeur:cout statut:realisation unite:euro
+p201-t390	*	*			depense-fiscale:800302 grandeur:cout unite:euro
 p201-t390	0	0	1000000	1000000	exercice:2006 statut:realisation
 p201-t390	0	1	1000000	1000000	exercice:2007 statut:prevision
 p201-t390	0	2	1000000	1000000	exercice:2008 statut:prevision
-p201-t569	*	*			depense-fiscale:800401 edition:2008 grandeur:cout publication:plf unite:euro
+p201-t569	*	*			depense-fiscale:800401 grandeur:cout unite:euro
 p201-t569	0	0	120000000	1000000	exercice:2006 statut:realisation
 p201-t569	0	1	130000000	1000000	exercice:2007 statut:prevision
 p201-t569	0	2	130000000	1000000	exercice:2008 statut:prevision
-p202-c02	3	0	25000		depense-fiscale:800403 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p202-c03	3	0	15000		depense-fiscale:800404 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p202-t182	*	*			depense-fiscale:800402 edition:2008 grandeur:cout publication:plf unite:euro
+p202-c02	3	0	25000		depense-fiscale:800403 grandeur:beneficiaires statut:realisation unite:entreprise
+p202-c03	3	0	15000		depense-fiscale:800404 grandeur:beneficiaires statut:realisation unite:entreprise
+p202-t182	*	*			depense-fiscale:800402 grandeur:cout unite:euro
 p202-t182	0	0	2000000	1000000	exercice:2006 statut:realisation
 p202-t182	0	1	2000000	1000000	exercice:2007 statut:prevision
 p202-t182	0	2	2000000	1000000	exercice:2008 statut:prevision
-p202-t382	*	*			depense-fiscale:800403 edition:2008 grandeur:cout publication:plf unite:euro
+p202-t382	*	*			depense-fiscale:800403 grandeur:cout unite:euro
 p202-t382	0	0	196000000	1000000	exercice:2006 statut:realisation
 p202-t382	0	1	240000000	1000000	exercice:2007 statut:prevision
 p202-t382	0	2	280000000	1000000	exercice:2008 statut:prevision
-p202-t562	*	*			depense-fiscale:800404 edition:2008 grandeur:cout publication:plf unite:euro
+p202-t562	*	*			depense-fiscale:800404 grandeur:cout unite:euro
 p202-t562	0	0	21000000	1000000	exercice:2006 statut:realisation
 p202-t562	0	1	25000000	1000000	exercice:2007 statut:prevision
 p202-t562	0	2	30000000	1000000	exercice:2008 statut:prevision
-p203-t182	*	*			depense-fiscale:800405 edition:2008 grandeur:cout publication:plf unite:euro
+p203-t182	*	*			depense-fiscale:800405 grandeur:cout unite:euro
 p203-t182	0	0	143000000	1000000	exercice:2006 statut:realisation
 p203-t182	0	1	76000000	1000000	exercice:2007 statut:prevision
-p205-c01	3	0	63000		depense-fiscale:940101 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p205-t205	0	0	2000000	1000000	depense-fiscale:940101 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p206-c01	3	0	1100000	1000000	depense-fiscale:050101 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p206-c02	3	0	1200000	1000000	depense-fiscale:050102 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p206-c03	3	0	2800		depense-fiscale:050103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p206-t218	*	*			depense-fiscale:050101 edition:2008 grandeur:cout publication:plf unite:euro
+p205-c01	3	0	63000		depense-fiscale:940101 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p205-t205	0	0	2000000	1000000	depense-fiscale:940101 exercice:2006 grandeur:cout statut:realisation unite:euro
+p206-c01	3	0	1100000	1000000	depense-fiscale:050101 grandeur:beneficiaires statut:realisation unite:menage
+p206-c02	3	0	1200000	1000000	depense-fiscale:050102 grandeur:beneficiaires statut:realisation unite:menage
+p206-c03	3	0	2800		depense-fiscale:050103 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p206-t218	*	*			depense-fiscale:050101 grandeur:cout unite:euro
 p206-t218	0	0	265000000	1000000	exercice:2006 statut:realisation
 p206-t218	0	1	278000000	1000000	exercice:2007 statut:prevision
 p206-t218	0	2	291000000	1000000	exercice:2008 statut:prevision
-p206-t379	*	*			depense-fiscale:050102 edition:2008 grandeur:cout publication:plf unite:euro
+p206-t379	*	*			depense-fiscale:050102 grandeur:cout unite:euro
 p206-t379	0	0	5000000	1000000	exercice:2006 statut:realisation
 p206-t379	0	1	5000000	1000000	exercice:2007 statut:prevision
 p206-t379	0	2	4000000	1000000	exercice:2008 statut:prevision
-p206-t541	*	*			depense-fiscale:050103 edition:2008 grandeur:cout publication:plf unite:euro
+p206-t541	*	*			depense-fiscale:050103 grandeur:cout unite:euro
 p206-t541	0	0	5000000	1000000	exercice:2006 statut:realisation
 p206-t541	0	1	3000000	1000000	exercice:2007 statut:prevision
 p206-t541	0	2	3000000	1000000	exercice:2008 statut:prevision
-p207-c01	3	0	3000		depense-fiscale:050104 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p207-c03	3	0	1200000	1000000	depense-fiscale:050106 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p207-t182	*	*			depense-fiscale:050104 edition:2008 grandeur:cout publication:plf unite:euro
+p207-c01	3	0	3000		depense-fiscale:050104 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p207-c03	3	0	1200000	1000000	depense-fiscale:050106 grandeur:beneficiaires statut:realisation unite:entreprise
+p207-t182	*	*			depense-fiscale:050104 grandeur:cout unite:euro
 p207-t182	0	0	6000000	1000000	exercice:2006 statut:realisation
 p207-t182	0	1	7000000	1000000	exercice:2007 statut:prevision
 p207-t182	0	2	7000000	1000000	exercice:2008 statut:prevision
-p207-t334	*	*			depense-fiscale:050105 edition:2008 grandeur:cout publication:plf unite:euro
+p207-t334	*	*			depense-fiscale:050105 grandeur:cout unite:euro
 p207-t334	0	0	2000000	1000000	exercice:2006 statut:realisation
 p207-t334	0	1	1000000	1000000	exercice:2007 statut:prevision
 p207-t334	0	2	1000000	1000000	exercice:2008 statut:prevision
-p207-t505	*	*			depense-fiscale:050106 edition:2008 grandeur:cout publication:plf unite:euro
+p207-t505	*	*			depense-fiscale:050106 grandeur:cout unite:euro
 p207-t505	0	0	95000000	1000000	exercice:2006 statut:realisation
 p207-t505	0	1	95000000	1000000	exercice:2007 statut:prevision
 p207-t505	0	2	96000000	1000000	exercice:2008 statut:prevision
-p208-c02	3	0	2000		depense-fiscale:050108 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise-et-menage
-p208-c03	3	0	531300		depense-fiscale:050201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p208-t524	*	*			depense-fiscale:050201 edition:2008 grandeur:cout publication:plf unite:euro
+p208-c02	3	0	2000		depense-fiscale:050108 grandeur:beneficiaires statut:realisation unite:entreprise-et-menage
+p208-c03	3	0	531300		depense-fiscale:050201 grandeur:beneficiaires statut:realisation unite:menage
+p208-t524	*	*			depense-fiscale:050201 grandeur:cout unite:euro
 p208-t524	0	0	52000000	1000000	exercice:2006 statut:realisation
 p208-t524	0	1	55000000	1000000	exercice:2007 statut:prevision
 p208-t524	0	2	57000000	1000000	exercice:2008 statut:prevision
-p210-t218	*	*			depense-fiscale:060101 edition:2008 grandeur:cout publication:plf unite:euro
+p210-t218	*	*			depense-fiscale:060101 grandeur:cout unite:euro
 p210-t218	0	0	322000000	1000000	exercice:2006 statut:realisation
 p210-t218	0	1	315000000	1000000	exercice:2007 statut:prevision
 p210-t218	0	2	319000000	1000000	exercice:2008 statut:prevision
-p210-t398	*	*			depense-fiscale:060102 edition:2008 grandeur:cout publication:plf unite:euro
+p210-t398	*	*			depense-fiscale:060102 grandeur:cout unite:euro
 p210-t398	0	0	163000000	1000000	exercice:2006 statut:realisation
 p210-t398	0	1	166000000	1000000	exercice:2007 statut:prevision
 p210-t398	0	2	170000000	1000000	exercice:2008 statut:prevision
-p210-t579	*	*			depense-fiscale:060103 edition:2008 grandeur:cout publication:plf unite:euro
+p210-t579	*	*			depense-fiscale:060103 grandeur:cout unite:euro
 p210-t579	0	0	6000000	1000000	exercice:2006 statut:realisation
 p210-t579	0	1	7000000	1000000	exercice:2007 statut:prevision
 p210-t579	0	2	7000000	1000000	exercice:2008 statut:prevision
-p211-t182	*	*			depense-fiscale:060104 edition:2008 grandeur:cout publication:plf unite:euro
+p211-t182	*	*			depense-fiscale:060104 grandeur:cout unite:euro
 p211-t182	0	0	2000000	1000000	exercice:2006 statut:realisation
 p211-t182	0	1	2000000	1000000	exercice:2007 statut:prevision
 p211-t182	0	2	2000000	1000000	exercice:2008 statut:prevision
-p211-t334	0	0	0	1000000	depense-fiscale:060105 edition:2008 exercice:2006 grandeur:cout publication:plf statut:realisation unite:euro
-p212-c02	3	0	960000		depense-fiscale:060201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p212-t351	*	*			depense-fiscale:060201 edition:2008 grandeur:cout publication:plf unite:euro
+p211-t334	0	0	0	1000000	depense-fiscale:060105 exercice:2006 grandeur:cout statut:realisation unite:euro
+p212-c02	3	0	960000		depense-fiscale:060201 grandeur:beneficiaires statut:realisation unite:entreprise
+p212-t351	*	*			depense-fiscale:060201 grandeur:cout unite:euro
 p212-t351	0	0	72000000	1000000	exercice:2006 statut:realisation
 p212-t351	0	1	72000000	1000000	exercice:2007 statut:prevision
 p212-t351	0	2	72000000	1000000	exercice:2008 statut:prevision
-p213-c01	3	0	80000		depense-fiscale:060203 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p213-t182	*	*			depense-fiscale:060203 edition:2008 grandeur:cout publication:plf unite:euro
+p213-c01	3	0	80000		depense-fiscale:060203 grandeur:beneficiaires statut:realisation unite:entreprise
+p213-t182	*	*			depense-fiscale:060203 grandeur:cout unite:euro
 p213-t182	0	0	11000000	1000000	exercice:2006 statut:realisation
 p213-t182	0	1	11000000	1000000	exercice:2007 statut:prevision
 p213-t182	0	2	11000000	1000000	exercice:2008 statut:prevision
-p214-c01	3	0	3500000	1000000	depense-fiscale:070101 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p214-c02	3	0	9200		depense-fiscale:070201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p214-c03	3	0	889000		depense-fiscale:070202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:menage
-p214-t218	*	*			depense-fiscale:070101 edition:2008 grandeur:cout publication:plf unite:euro
+p214-c01	3	0	3500000	1000000	depense-fiscale:070101 grandeur:beneficiaires statut:realisation unite:menage
+p214-c02	3	0	9200		depense-fiscale:070201 grandeur:beneficiaires statut:realisation unite:entreprise
+p214-c03	3	0	889000		depense-fiscale:070202 grandeur:beneficiaires statut:realisation unite:menage
+p214-t218	*	*			depense-fiscale:070101 grandeur:cout unite:euro
 p214-t218	0	0	1190000000	1000000	exercice:2006 statut:realisation
 p214-t218	0	1	1207000000	1000000	exercice:2007 statut:prevision
 p214-t218	0	2	1227000000	1000000	exercice:2008 statut:prevision
-p214-t407	*	*			depense-fiscale:070201 edition:2008 grandeur:cout publication:plf unite:euro
+p214-t407	*	*			depense-fiscale:070201 grandeur:cout unite:euro
 p214-t407	0	0	13000000	1000000	exercice:2006 statut:realisation
 p214-t407	0	1	14000000	1000000	exercice:2007 statut:prevision
 p214-t407	0	2	14000000	1000000	exercice:2008 statut:prevision
-p214-t578	*	*			depense-fiscale:070202 edition:2008 grandeur:cout publication:plf unite:euro
+p214-t578	*	*			depense-fiscale:070202 grandeur:cout unite:euro
 p214-t578	0	0	326000000	1000000	exercice:2006 statut:realisation
 p214-t578	0	1	350000000	1000000	exercice:2007 statut:prevision
 p214-t578	0	2	372000000	1000000	exercice:2008 statut:prevision
-p215-c02	3	0	3100		depense-fiscale:080102 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p215-c03	3	0	8300		depense-fiscale:080103 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p215-t218	*	*			depense-fiscale:080101 edition:2008 grandeur:cout publication:plf unite:euro
+p215-c02	3	0	3100		depense-fiscale:080102 grandeur:beneficiaires statut:realisation unite:entreprise
+p215-c03	3	0	8300		depense-fiscale:080103 grandeur:beneficiaires statut:realisation unite:entreprise
+p215-t218	*	*			depense-fiscale:080101 grandeur:cout unite:euro
 p215-t218	0	0	2000000	1000000	exercice:2006 statut:realisation
 p215-t218	0	1	2000000	1000000	exercice:2007 statut:prevision
 p215-t218	0	2	1000000	1000000	exercice:2008 statut:prevision
-p215-t389	*	*			depense-fiscale:080102 edition:2008 grandeur:cout publication:plf unite:euro
+p215-t389	*	*			depense-fiscale:080102 grandeur:cout unite:euro
 p215-t389	0	0	12000000	1000000	exercice:2006 statut:realisation
 p215-t389	0	1	16000000	1000000	exercice:2007 statut:prevision
 p215-t389	0	2	16000000	1000000	exercice:2008 statut:prevision
-p215-t541	*	*			depense-fiscale:080103 edition:2008 grandeur:cout publication:plf unite:euro
+p215-t541	*	*			depense-fiscale:080103 grandeur:cout unite:euro
 p215-t541	0	0	13000000	1000000	exercice:2006 statut:realisation
 p215-t541	0	1	11000000	1000000	exercice:2007 statut:prevision
 p215-t541	0	2	10000000	1000000	exercice:2008 statut:prevision
-p216-c01	3	0	1100		depense-fiscale:080105 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p216-c02	3	0	1700		depense-fiscale:080106 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p216-c03	3	0	21800		depense-fiscale:080107 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p216-t334	*	*			depense-fiscale:080106 edition:2008 grandeur:cout publication:plf unite:euro
+p216-c01	3	0	1100		depense-fiscale:080105 grandeur:beneficiaires statut:realisation unite:entreprise
+p216-c02	3	0	1700		depense-fiscale:080106 grandeur:beneficiaires statut:realisation unite:entreprise
+p216-c03	3	0	21800		depense-fiscale:080107 grandeur:beneficiaires statut:realisation unite:entreprise
+p216-t334	*	*			depense-fiscale:080106 grandeur:cout unite:euro
 p216-t334	0	0	2000000	1000000	exercice:2006 statut:realisation
 p216-t334	0	1	3000000	1000000	exercice:2007 statut:prevision
 p216-t334	0	2	3000000	1000000	exercice:2008 statut:prevision
-p216-t487	*	*			depense-fiscale:080107 edition:2008 grandeur:cout publication:plf unite:euro
+p216-t487	*	*			depense-fiscale:080107 grandeur:cout unite:euro
 p216-t487	0	0	63000000	1000000	exercice:2006 statut:realisation
 p216-t487	0	1	64000000	1000000	exercice:2007 statut:prevision
 p216-t487	0	2	66000000	1000000	exercice:2008 statut:prevision
-p217-c02	3	0	20400		depense-fiscale:080109 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p217-c03	3	0	6000		depense-fiscale:080110 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p217-t362	*	*			depense-fiscale:080109 edition:2008 grandeur:cout publication:plf unite:euro
+p217-c02	3	0	20400		depense-fiscale:080109 grandeur:beneficiaires statut:realisation unite:entreprise
+p217-c03	3	0	6000		depense-fiscale:080110 grandeur:beneficiaires statut:realisation unite:entreprise
+p217-t362	*	*			depense-fiscale:080109 grandeur:cout unite:euro
 p217-t362	0	0	45000000	1000000	exercice:2006 statut:realisation
 p217-t362	0	1	36000000	1000000	exercice:2007 statut:prevision
 p217-t362	0	2	31000000	1000000	exercice:2008 statut:prevision
-p217-t524	*	*			depense-fiscale:080110 edition:2008 grandeur:cout publication:plf unite:euro
+p217-t524	*	*			depense-fiscale:080110 grandeur:cout unite:euro
 p217-t524	0	0	17000000	1000000	exercice:2006 statut:realisation
 p217-t524	0	1	19000000	1000000	exercice:2007 statut:prevision
 p217-t524	0	2	19000000	1000000	exercice:2008 statut:prevision
-p218-c02	3	0	43600		depense-fiscale:080201 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p218-c03	3	0	4400		depense-fiscale:080202 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p218-t182	*	*			depense-fiscale:080111 edition:2008 grandeur:cout publication:plf statut:prevision unite:euro
+p218-c02	3	0	43600		depense-fiscale:080201 grandeur:beneficiaires statut:realisation unite:entreprise
+p218-c03	3	0	4400		depense-fiscale:080202 grandeur:beneficiaires statut:realisation unite:entreprise
+p218-t182	*	*			depense-fiscale:080111 grandeur:cout statut:prevision unite:euro
 p218-t182	0	1	6000000	1000000	exercice:2007
 p218-t182	0	2	6000000	1000000	exercice:2008
-p218-t371	*	*			depense-fiscale:080201 edition:2008 grandeur:cout publication:plf unite:euro
+p218-t371	*	*			depense-fiscale:080201 grandeur:cout unite:euro
 p218-t371	0	0	238000000	1000000	exercice:2006 statut:realisation
 p218-t371	0	1	248000000	1000000	exercice:2007 statut:prevision
 p218-t371	0	2	258000000	1000000	exercice:2008 statut:prevision
-p218-t542	*	*			depense-fiscale:080202 edition:2008 grandeur:cout publication:plf unite:euro
+p218-t542	*	*			depense-fiscale:080202 grandeur:cout unite:euro
 p218-t542	0	0	23000000	1000000	exercice:2006 statut:realisation
 p218-t542	0	1	18000000	1000000	exercice:2007 statut:prevision
 p218-t542	0	2	19000000	1000000	exercice:2008 statut:prevision
-p219-c01	3	0	370		depense-fiscale:080203 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p219-c02	3	0	1500		depense-fiscale:080204 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p219-c03	3	0	185000		depense-fiscale:080205 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p219-t182	*	*			depense-fiscale:080203 edition:2008 grandeur:cout publication:plf unite:euro
+p219-c01	3	0	370		depense-fiscale:080203 grandeur:beneficiaires statut:realisation unite:entreprise
+p219-c02	3	0	1500		depense-fiscale:080204 grandeur:beneficiaires statut:realisation unite:entreprise
+p219-c03	3	0	185000		depense-fiscale:080205 grandeur:beneficiaires statut:realisation unite:entreprise
+p219-t182	*	*			depense-fiscale:080203 grandeur:cout unite:euro
 p219-t182	0	0	30000000	1000000	exercice:2006 statut:realisation
 p219-t182	0	1	32000000	1000000	exercice:2007 statut:prevision
 p219-t182	0	2	33000000	1000000	exercice:2008 statut:prevision
-p219-t343	*	*			depense-fiscale:080204 edition:2008 grandeur:cout publication:plf unite:euro
+p219-t343	*	*			depense-fiscale:080204 grandeur:cout unite:euro
 p219-t343	0	0	19000000	1000000	exercice:2006 statut:realisation
 p219-t343	0	1	22000000	1000000	exercice:2007 statut:prevision
 p219-t343	0	2	23000000	1000000	exercice:2008 statut:prevision
-p219-t505	*	*			depense-fiscale:080205 edition:2008 grandeur:cout publication:plf unite:euro
+p219-t505	*	*			depense-fiscale:080205 grandeur:cout unite:euro
 p219-t505	0	0	321000000	1000000	exercice:2006 statut:realisation
 p219-t505	0	1	646000000	1000000	exercice:2007 statut:prevision
 p219-t505	0	2	517000000	1000000	exercice:2008 statut:prevision
-p220-c01	3	0	5900		depense-fiscale:080206 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p220-c02	3	0	0		depense-fiscale:080207 edition:2008 grandeur:beneficiaires publication:plf statut:realisation unite:entreprise
-p220-t182	*	*			depense-fiscale:080206 edition:2008 grandeur:cout publication:plf unite:euro
+p220-c01	3	0	5900		depense-fiscale:080206 grandeur:beneficiaires statut:realisation unite:entreprise
+p220-c02	3	0	0		depense-fiscale:080207 grandeur:beneficiaires statut:realisation unite:entreprise
+p220-t182	*	*			depense-fiscale:080206 grandeur:cout unite:euro
 p220-t182	0	0	300000000	1000000	exercice:2006 statut:realisation
 p220-t182	0	1	250000000	1000000	exercice:2007 statut:prevision
 p220-t182	0	2	200000000	1000000	exercice:2008 statut:prevision

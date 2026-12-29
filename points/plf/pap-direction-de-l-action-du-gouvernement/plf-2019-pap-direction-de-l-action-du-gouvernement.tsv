@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t243	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
+*	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
 p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -119,12 +119,11 @@ p011-t243	22	1	182499753
 p011-t243	22	2	182690065		
 p011-t243	22	4	182499753		
 p011-t243	22	5	182690065		
-p012-t243	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
 p012-t243	18	1	1606969646		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	18	2	1435620556		etape:plf exercice:2019 grandeur:ae
 p012-t243	18	4	1480444271		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p012-t243	18	5	1330028749		etape:plf exercice:2019 grandeur:cp
-p039-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p039-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p129
 p039-t255	*	1			titre:t2
 p039-t255	*	2			titre:t3
 p039-t255	*	3			titre:t5
@@ -177,7 +176,7 @@ p039-t255	8	3	109541187
 p039-t255	8	4	44380380		
 p039-t255	8	5	2847344		
 p039-t255	8	6	684469264		
-p039-t509	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p039-t509	*	*			etape:plf exercice:2019 grandeur:cp programme:p129
 p039-t509	*	1			titre:t2
 p039-t509	*	2			titre:t3
 p039-t509	*	3			titre:t5
@@ -230,7 +229,7 @@ p039-t509	8	3	107702394
 p039-t509	8	4	44448990		
 p039-t509	8	5	2847344		
 p039-t509	8	6	692139475		
-p040-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p129
 p040-t255	*	1			titre:t2
 p040-t255	*	2			titre:t3
 p040-t255	*	3			titre:t5
@@ -283,7 +282,7 @@ p040-t255	9	3	112479867
 p040-t255	9	4	43700613		
 p040-t255	9	5	2547344		
 p040-t255	9	6	684075912		
-p040-t521	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p040-t521	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p129
 p040-t521	*	1			titre:t2
 p040-t521	*	2			titre:t3
 p040-t521	*	3			titre:t5
@@ -336,7 +335,7 @@ p040-t521	9	3	113391566
 p040-t521	9	4	43895827		
 p040-t521	9	5	2547344		
 p040-t521	9	6	712190615		
-p043-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t224	*	*			etape:plf exercice:2019 programme:p129
 p043-t224	*	1			grandeur:ae titre:t2
 p043-t224	*	2			grandeur:ae titre:hors-t2
 p043-t224	*	3			grandeur:ae
@@ -403,7 +402,7 @@ p043-t224	8	3	684469264
 p043-t224	8	4	245462193		
 p043-t224	8	5	446677282		
 p043-t224	8	6	692139475		
-p117-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p117-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p308
 p117-t255	*	1			titre:t2
 p117-t255	*	2			titre:t3
 p117-t255	*	3			titre:t5
@@ -451,7 +450,7 @@ p117-t255	9	2	13596473
 p117-t255	9	3	138000		
 p117-t255	9	4	37652930		
 p117-t255	9	5	97314633		
-p117-t524	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p117-t524	*	*			etape:plf exercice:2019 grandeur:cp programme:p308
 p117-t524	*	1			titre:t2
 p117-t524	*	2			titre:t3
 p117-t524	*	3			titre:t5
@@ -499,7 +498,7 @@ p117-t524	9	2	14809887
 p117-t524	9	3	138000		
 p117-t524	9	4	37652930		
 p117-t524	9	5	98528047		
-p118-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p118-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p308
 p118-t255	*	1			titre:t2
 p118-t255	*	2			titre:t3
 p118-t255	*	3			titre:t6
@@ -544,7 +543,7 @@ p118-t255	9	1	44655968
 p118-t255	9	2	14319569		
 p118-t255	9	3	37540278		
 p118-t255	9	4	96515815		
-p118-t525	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p118-t525	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p308
 p118-t525	*	1			titre:t2
 p118-t525	*	2			titre:t3
 p118-t525	*	3			titre:t6
@@ -589,7 +588,7 @@ p118-t525	9	1	44655968
 p118-t525	9	2	15220559		
 p118-t525	9	3	37540278		
 p118-t525	9	4	97416805		
-p120-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p120-t224	*	*			etape:plf exercice:2019 programme:p308
 p120-t224	*	1			grandeur:ae titre:t2
 p120-t224	*	2			grandeur:ae titre:hors-t2
 p120-t224	*	3			grandeur:ae
@@ -663,7 +662,7 @@ p120-t224	9	3	97314633
 p120-t224	9	4	45927230		
 p120-t224	9	5	52600817		
 p120-t224	9	6	98528047		
-p152-t181	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p333 unite:euro
+p152-t181	*	*			etape:plf exercice:2019 grandeur:ae programme:p333
 p152-t181	*	1			titre:t2
 p152-t181	*	2			titre:t3
 p152-t181	*	3			titre:t5
@@ -682,7 +681,7 @@ p152-t181	3	1	182690065
 p152-t181	3	2	455883542		
 p152-t181	3	3	15263052		
 p152-t181	3	4	653836659		
-p152-t352	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p333 unite:euro
+p152-t352	*	*			etape:plf exercice:2019 grandeur:cp programme:p333
 p152-t352	*	1			titre:t2
 p152-t352	*	2			titre:t3
 p152-t352	*	3			titre:t5
@@ -701,7 +700,7 @@ p152-t352	3	1	182690065
 p152-t352	3	2	341408110		
 p152-t352	3	3	15263052		
 p152-t352	3	4	539361227		
-p153-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:direction-de-l-action-du-gouvernement programme:p333 unite:euro
+p153-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p333
 p153-t255	*	1			titre:t2
 p153-t255	*	2			titre:t3
 p153-t255	*	3			titre:t5
@@ -720,7 +719,7 @@ p153-t255	3	1	182499753
 p153-t255	3	2	628147418		
 p153-t255	3	3	15730748		
 p153-t255	3	4	826377919		
-p153-t426	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:direction-de-l-action-du-gouvernement programme:p333 unite:euro
+p153-t426	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p333
 p153-t426	*	1			titre:t2
 p153-t426	*	2			titre:t3
 p153-t426	*	3			titre:t5
@@ -739,7 +738,7 @@ p153-t426	3	1	182499753
 p153-t426	3	2	472606350		
 p153-t426	3	3	15730748		
 p153-t426	3	4	670836851		
-p155-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:direction-de-l-action-du-gouvernement programme:p333 unite:euro
+p155-t224	*	*			etape:plf exercice:2019 programme:p333
 p155-t224	*	1			grandeur:ae titre:t2
 p155-t224	*	2			grandeur:ae titre:hors-t2
 p155-t224	*	3			grandeur:ae

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p064-t230	*	*			grandeur:taux-normal impot:impot-sur-les-societes statut:realisation unite:pourcentage
+*	*	*			statut:realisation
+p064-t230	*	*			grandeur:taux-normal impot:impot-sur-les-societes unite:pourcentage
 p064-t230	*	5			exercice:2020
 p064-t230	*	6			exercice:2021
 p064-t230	*	7			exercice:2022
@@ -15,4 +16,4 @@ p064-t230	5	5	31
 p064-t230	5	6	27.5		
 p064-t230	5	7	25		
 p064-t230	5	8	25		
-p306-t514	5	1	163900	1000	exercice:2022 grandeur:redevables impot:impot-sur-la-fortune-immobiliere statut:realisation unite:foyer-fiscal
+p306-t514	5	1	163900	1000	exercice:2022 grandeur:redevables impot:impot-sur-la-fortune-immobiliere unite:foyer-fiscal

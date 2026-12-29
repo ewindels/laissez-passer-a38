@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t325	*	*			budget:budget-general exercice:2020 mission:culture unite:euro
+*	*	*			budget:budget-general mission:culture unite:euro
+p012-t325	*	*			exercice:2020
 p012-t325	*	1			grandeur:ae
 p012-t325	*	2			grandeur:cp
 p012-t325	17	*			etape:execution
@@ -7,7 +8,6 @@ p012-t325	16	1	3312922201
 p012-t325	16	2	3231794781		
 p012-t325	17	1	3160914160		
 p012-t325	17	2	3163089584		
-p013-t249	*	*			budget:budget-general mission:culture unite:euro
 p013-t249	*	2			exercice:2019 grandeur:ae maquette:2020
 p013-t249	*	3			exercice:2020 grandeur:ae
 p013-t249	*	4			exercice:2019 grandeur:cp maquette:2020
@@ -182,7 +182,7 @@ p013-t249	33	2	3416477
 p013-t249	33	3	3418630		
 p013-t249	33	4	3371764		
 p013-t249	33	5	3425047		
-p029-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:culture programme:p175 unite:euro
+p029-t262	*	*			exercice:2020 grandeur:ae programme:p175
 p029-t262	*	2			titre:t3
 p029-t262	*	3			titre:t5
 p029-t262	*	4			titre:t6
@@ -273,7 +273,7 @@ p029-t262	16	3	88842846
 p029-t262	16	4	253464677		
 p029-t262	16	5	151537315		
 p029-t262	16	6	1088528807		
-p029-t559	*	*			budget:budget-general exercice:2020 grandeur:cp mission:culture programme:p175 unite:euro
+p029-t559	*	*			exercice:2020 grandeur:cp programme:p175
 p029-t559	*	2			titre:t3
 p029-t559	*	3			titre:t5
 p029-t559	*	4			titre:t6
@@ -364,7 +364,7 @@ p029-t559	16	3	101642481
 p029-t559	16	4	230599352		
 p029-t559	16	5	202964426		
 p029-t559	16	6	1108552166		
-p030-t262	*	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:culture programme:p175 unite:euro
+p030-t262	*	*			exercice:2019 grandeur:ae maquette:2020 programme:p175
 p030-t262	*	2			titre:t3
 p030-t262	*	3			titre:t5
 p030-t262	*	4			titre:t6
@@ -456,7 +456,7 @@ p030-t262	13	3	129075812
 p030-t262	13	4	252688920		
 p030-t262	13	5	212905033		
 p030-t262	13	7	1063066942		
-p030-t518	*	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:culture programme:p175 unite:euro
+p030-t518	*	*			exercice:2019 grandeur:cp maquette:2020 programme:p175
 p030-t518	*	2			titre:t3
 p030-t518	*	3			titre:t5
 p030-t518	*	4			titre:t6
@@ -548,7 +548,7 @@ p030-t518	13	3	148953267
 p030-t518	13	4	220104812		
 p030-t518	13	5	113286760		
 p030-t518	13	7	946761166		
-p038-t272	*	*			budget:budget-general exercice:2020 mission:culture programme:p175 unite:euro
+p038-t272	*	*			exercice:2020 programme:p175
 p038-t272	*	2			grandeur:ae titre:t2
 p038-t272	*	3			grandeur:ae titre:hors-t2
 p038-t272	*	4			grandeur:ae
@@ -629,7 +629,7 @@ p038-t272	15	4	1088528807
 p038-t272	15	5	0		
 p038-t272	15	6	1108552166		
 p038-t272	15	7	1108552166		
-p176-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:culture programme:p131 unite:euro
+p176-t262	*	*			exercice:2020 grandeur:ae programme:p131
 p176-t262	*	2			titre:t3
 p176-t262	*	3			titre:t5
 p176-t262	*	4			titre:t6
@@ -681,7 +681,7 @@ p176-t262	10	3	19710878
 p176-t262	10	4	586578600		
 p176-t262	10	5	23140760		
 p176-t262	10	6	919602269		
-p176-t494	*	*			budget:budget-general exercice:2020 grandeur:cp mission:culture programme:p131 unite:euro
+p176-t494	*	*			exercice:2020 grandeur:cp programme:p131
 p176-t494	*	2			titre:t3
 p176-t494	*	3			titre:t5
 p176-t494	*	4			titre:t6
@@ -733,7 +733,7 @@ p176-t494	10	3	6435519
 p176-t494	10	4	581221401		
 p176-t494	10	5	23260760		
 p176-t494	10	6	899558212		
-p177-t263	*	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:culture programme:p131 unite:euro
+p177-t263	*	*			exercice:2019 grandeur:ae maquette:2020 programme:p131
 p177-t263	*	2			titre:t3
 p177-t263	*	3			titre:t5
 p177-t263	*	4			titre:t6
@@ -781,7 +781,7 @@ p177-t263	7	3	8458385
 p177-t263	7	4	442505723		
 p177-t263	7	5	41832198		
 p177-t263	7	7	790684326		
-p177-t454	*	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:culture programme:p131 unite:euro
+p177-t454	*	*			exercice:2019 grandeur:cp maquette:2020 programme:p131
 p177-t454	*	2			titre:t3
 p177-t454	*	3			titre:t5
 p177-t454	*	4			titre:t6
@@ -829,7 +829,7 @@ p177-t454	7	3	3963667
 p177-t454	7	4	445300549		
 p177-t454	7	5	37022198		
 p177-t454	7	7	779464324		
-p184-t272	*	*			budget:budget-general exercice:2020 mission:culture programme:p131 unite:euro
+p184-t272	*	*			exercice:2020 programme:p131
 p184-t272	*	2			grandeur:ae titre:t2
 p184-t272	*	3			grandeur:ae titre:hors-t2
 p184-t272	*	4			grandeur:ae
@@ -880,7 +880,7 @@ p184-t272	9	4	919602269
 p184-t272	9	5	0		
 p184-t272	9	6	899558212		
 p184-t272	9	7	899558212		
-p282-t262	*	*			budget:budget-general exercice:2020 grandeur:ae mission:culture programme:p224 unite:euro
+p282-t262	*	*			exercice:2020 grandeur:ae programme:p224
 p282-t262	*	2			titre:t2
 p282-t262	*	3			titre:t3
 p282-t262	*	4			titre:t5
@@ -952,7 +952,7 @@ p282-t262	14	4	2414500
 p282-t262	14	5	273834854		
 p282-t262	14	6	11345026		
 p282-t262	14	7	1152783084		
-p282-t570	*	*			budget:budget-general exercice:2020 grandeur:cp mission:culture programme:p224 unite:euro
+p282-t570	*	*			exercice:2020 grandeur:cp programme:p224
 p282-t570	*	2			titre:t2
 p282-t570	*	3			titre:t3
 p282-t570	*	4			titre:t5
@@ -1025,7 +1025,7 @@ p282-t570	14	4	7585437
 p282-t570	14	5	271164741		
 p282-t570	14	6	11182811		
 p282-t570	14	7	1154979206		
-p283-t347	*	*			budget:budget-general exercice:2019 grandeur:ae maquette:2020 mission:culture programme:p224 unite:euro
+p283-t347	*	*			exercice:2019 grandeur:ae maquette:2020 programme:p224
 p283-t347	*	2			titre:t2
 p283-t347	*	3			titre:t3
 p283-t347	*	4			titre:t5
@@ -1099,7 +1099,7 @@ p283-t347	11	4	43446384
 p283-t347	11	5	255046989		
 p283-t347	11	6	7826266		
 p283-t347	11	8	1234910795		
-p283-t598	*	*			budget:budget-general exercice:2019 grandeur:cp maquette:2020 mission:culture programme:p224 unite:euro
+p283-t598	*	*			exercice:2019 grandeur:cp maquette:2020 programme:p224
 p283-t598	*	2			titre:t2
 p283-t598	*	3			titre:t3
 p283-t598	*	4			titre:t5
@@ -1173,7 +1173,7 @@ p283-t598	11	4	9629610
 p283-t598	11	5	238231546		
 p283-t598	11	6	15216266		
 p283-t598	11	8	1189050053		
-p288-t272	*	*			budget:budget-general exercice:2020 mission:culture programme:p224 unite:euro
+p288-t272	*	*			exercice:2020 programme:p224
 p288-t272	*	2			grandeur:ae titre:t2
 p288-t272	*	3			grandeur:ae titre:hors-t2
 p288-t272	*	4			grandeur:ae

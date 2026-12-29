@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p009-f01	*	*			dispositif:reponse-graduee statut:realisation
+*	*	*			statut:realisation
+p009-f01	*	*			dispositif:reponse-graduee
 p009-f01	*	1			edition:2026 periode:2010-2025 publication:rapport unite:nombre
 p009-f01	*	2			exercice:2025 unite:nombre
 p009-f01	*	3			calcul:evolution-annuelle exercice:2025 unite:pourcentage
@@ -20,13 +21,13 @@ p009-f01	2	4	39		situation:apres-un-constat-de-negligence-caracterisee
 p009-f01	3	1	14347		
 p009-f01	3	2	1338		
 p009-f01	3	3	-17		
-p010-t095	*	*			dispositif:reponse-graduee grandeur:taux-de-sanctions-pecuniaires statut:realisation unite:pourcentage
+p010-t095	*	*			dispositif:reponse-graduee grandeur:taux-de-sanctions-pecuniaires unite:pourcentage
 p010-t095	0	1	29		exercice:2021
 p010-t095	0	2	29.2		exercice:2022
 p010-t095	0	3	27.7		exercice:2023
 p010-t095	0	4	44.4		exercice:2024
 p010-t095	0	5	47.5		exercice:2025
-p012-f01	*	*			grandeur:noms-de-domaine-bloques situation:blocage-demande-par-l-arcom statut:realisation
+p012-f01	*	*			grandeur:noms-de-domaine-bloques situation:blocage-demande-par-l-arcom
 p012-f01	*	1			exercice:2022 unite:nombre
 p012-f01	*	2			exercice:2023 unite:nombre
 p012-f01	*	3			exercice:2024 unite:nombre
@@ -44,7 +45,7 @@ p012-f01	1	2	549
 p012-f01	1	3	838		
 p012-f01	1	4	1154		
 p012-f01	1	5	37		
-p012-t118	*	*			edition:2026 grandeur:noms-de-domaine-bloques periode:2022-2025 publication:rapport statut:realisation unite:nombre
+p012-t118	*	*			edition:2026 grandeur:noms-de-domaine-bloques periode:2022-2025 publication:rapport unite:nombre
 p012-t118	*	1			dispositif:lutte-contre-les-sites-miroirs
 p012-t118	*	2			dispositif:lutte-contre-le-piratage-sportif
 p012-t118	*	3			dispositif:lutte-contre-le-piratage

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -108,28 +108,27 @@ p013-t249	20	1	38718422292
 p013-t249	20	2	205991117743		
 p013-t249	20	4	38907914058		
 p013-t249	20	5	43061812407		
-p015-t249	*	*			budget:budget-general mission:engagements-financiers-de-l-etat unite:euro
 p015-t249	15	1	38718422292		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	15	2	205991117743		etape:plf exercice:2022 grandeur:ae
 p015-t249	15	4	38907914058		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	15	5	43061812407		etape:plf exercice:2022 grandeur:cp
-p026-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p026-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p117 titre:t4
 p026-t262	0	1	36314000000		action:p117-01
 p026-t262	1	1	1209000000		action:p117-03
 p026-t262	2	1	37523000000		
-p026-t389	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p026-t389	*	*			etape:plf exercice:2022 grandeur:cp programme:p117 titre:t4
 p026-t389	0	1	36314000000		action:p117-01
 p026-t389	1	1	1209000000		action:p117-03
 p026-t389	2	1	37523000000		
-p027-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p027-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p117 titre:t4
 p027-t263	0	1	34824000000		action:p117-01
 p027-t263	1	1	1249000000		action:p117-03
 p027-t263	2	1	36073000000		
-p027-t390	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:engagements-financiers-de-l-etat programme:p117 titre:t4 unite:euro
+p027-t390	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p117 titre:t4
 p027-t390	0	1	34824000000		action:p117-01
 p027-t390	1	1	1249000000		action:p117-03
 p027-t390	2	1	36073000000		
-p029-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p117 unite:euro
+p029-t286	*	*			etape:plf exercice:2022 programme:p117
 p029-t286	*	1			grandeur:ae titre:t2
 p029-t286	*	2			grandeur:ae titre:hors-t2
 p029-t286	*	3			grandeur:ae
@@ -156,7 +155,7 @@ p029-t286	2	3	37523000000
 p029-t286	2	4	0		
 p029-t286	2	5	37523000000		
 p029-t286	2	6	37523000000		
-p053-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p053-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p114 titre:t6
 p053-t262	0	1	850000		action:p114-01
 p053-t262	1	1	50400000		action:p114-02
 p053-t262	2	1	2657650000		action:p114-03
@@ -170,7 +169,7 @@ p053-t262	9	1	18000000		action:p114-04 sous-action:p114-04-06
 p053-t262	10	1	0		action:p114-04 sous-action:p114-04-07
 p053-t262	11	1	514009318		action:p114-05
 p053-t262	12	1	3350909318		
-p053-t534	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p053-t534	*	*			etape:plf exercice:2022 grandeur:cp programme:p114 titre:t6
 p053-t534	0	1	850000		action:p114-01
 p053-t534	1	1	50400000		action:p114-02
 p053-t534	2	1	2657650000		action:p114-03
@@ -184,7 +183,7 @@ p053-t534	9	1	18000000		action:p114-04 sous-action:p114-04-06
 p053-t534	10	1	0		action:p114-04 sous-action:p114-04-07
 p053-t534	11	1	514009318		action:p114-05
 p053-t534	12	1	3350909318		
-p054-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p054-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p114 titre:t6
 p054-t263	0	1	1100000		action:p114-01
 p054-t263	1	1	57000000		action:p114-02
 p054-t263	2	1	1602200000		action:p114-03
@@ -194,7 +193,7 @@ p054-t263	5	1	1000000		action:p114-04 sous-action:p114-04-03
 p054-t263	6	1	5000000		action:p114-04 sous-action:p114-04-06
 p054-t263	7	1	731500000		action:p114-05
 p054-t263	8	1	2504800000		
-p054-t481	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:engagements-financiers-de-l-etat programme:p114 titre:t6 unite:euro
+p054-t481	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p114 titre:t6
 p054-t481	0	1	1100000		action:p114-01
 p054-t481	1	1	57000000		action:p114-02
 p054-t481	2	1	1602200000		action:p114-03
@@ -204,7 +203,7 @@ p054-t481	5	1	1000000		action:p114-04 sous-action:p114-04-03
 p054-t481	6	1	5000000		action:p114-04 sous-action:p114-04-06
 p054-t481	7	1	731500000		action:p114-05
 p054-t481	8	1	2504800000		
-p056-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p114 unite:euro
+p056-t286	*	*			etape:plf exercice:2022 programme:p114
 p056-t286	*	1			grandeur:ae titre:t2
 p056-t286	*	2			grandeur:ae titre:hors-t2
 p056-t286	*	3			grandeur:ae
@@ -301,7 +300,7 @@ p056-t286	12	3	3350909318
 p056-t286	12	4	0		
 p056-t286	12	5	3350909318		
 p056-t286	12	6	3350909318		
-p078-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p078-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p145
 p078-t262	*	1			titre:t3
 p078-t262	*	2			titre:t6
 p078-t262	0	*			action:p145-01
@@ -315,7 +314,7 @@ p078-t262	1	3	76541
 p078-t262	2	1	1104527		
 p078-t262	2	2	59103898		
 p078-t262	2	3	60208425		
-p078-t389	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p078-t389	*	*			etape:plf exercice:2022 grandeur:cp programme:p145
 p078-t389	*	1			titre:t3
 p078-t389	*	2			titre:t6
 p078-t389	0	*			action:p145-01
@@ -329,7 +328,7 @@ p078-t389	1	3	76541
 p078-t389	2	1	1104527		
 p078-t389	2	2	59103898		
 p078-t389	2	3	60208425		
-p079-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p079-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p145
 p079-t263	*	1			titre:t3
 p079-t263	*	2			titre:t6
 p079-t263	0	*			action:p145-01
@@ -343,7 +342,7 @@ p079-t263	1	3	151213
 p079-t263	2	1	1604519		
 p079-t263	2	2	60017773		
 p079-t263	2	3	61622292		
-p079-t390	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p079-t390	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p145
 p079-t390	*	1			titre:t3
 p079-t390	*	2			titre:t6
 p079-t390	0	*			action:p145-01
@@ -357,7 +356,7 @@ p079-t390	1	3	151213
 p079-t390	2	1	1604519		
 p079-t390	2	2	60017773		
 p079-t390	2	3	61622292		
-p086-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p145 unite:euro
+p086-t286	*	*			etape:plf exercice:2022 programme:p145
 p086-t286	*	1			grandeur:ae titre:t2
 p086-t286	*	2			grandeur:ae titre:hors-t2
 p086-t286	*	3			grandeur:ae
@@ -384,19 +383,19 @@ p086-t286	2	3	60208425
 p086-t286	2	4	0		
 p086-t286	2	5	60208425		
 p086-t286	2	6	60208425		
-p100-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:engagements-financiers-de-l-etat programme:p336 titre:t6 unite:euro
+p100-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p336 titre:t6
 p100-t262	0	1	57000000		action:p336-01
 p100-t262	1	1	57000000		
-p100-t376	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:engagements-financiers-de-l-etat programme:p336 titre:t6 unite:euro
+p100-t376	*	*			etape:plf exercice:2022 grandeur:cp programme:p336 titre:t6
 p100-t376	0	1	57000000		action:p336-01
 p100-t376	1	1	57000000		
-p101-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:engagements-financiers-de-l-etat programme:p336 titre:t6 unite:euro
+p101-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p336 titre:t6
 p101-t263	0	1	79000000		action:p336-01
 p101-t263	1	1	79000000		
-p101-t376	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:engagements-financiers-de-l-etat programme:p336 titre:t6 unite:euro
+p101-t376	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p336 titre:t6
 p101-t376	0	1	79000000		action:p336-01
 p101-t376	1	1	79000000		
-p103-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p336 unite:euro
+p103-t286	*	*			etape:plf exercice:2022 programme:p336
 p103-t286	*	1			grandeur:ae titre:t2
 p103-t286	*	2			grandeur:ae titre:hors-t2
 p103-t286	*	3			grandeur:ae
@@ -416,7 +415,7 @@ p103-t286	1	3	57000000
 p103-t286	1	4	0		
 p103-t286	1	5	57000000		
 p103-t286	1	6	57000000		
-p113-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p338 unite:euro
+p113-t286	*	*			etape:plf exercice:2022 programme:p338
 p113-t286	*	1			grandeur:ae titre:t2
 p113-t286	*	2			grandeur:ae titre:hors-t2
 p113-t286	*	3			grandeur:ae
@@ -436,7 +435,7 @@ p113-t286	1	3	0
 p113-t286	1	4	0		
 p113-t286	1	5	0		
 p113-t286	1	6	0		
-p122-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p122-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p344
 p122-t262	*	1			titre:t3
 p122-t262	*	2			titre:t6
 p122-t262	0	*			action:p344-01
@@ -446,7 +445,7 @@ p122-t262	0	3	0
 p122-t262	1	1	0		
 p122-t262	1	2	0		
 p122-t262	1	3	0		
-p122-t384	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p122-t384	*	*			etape:plf exercice:2022 grandeur:cp programme:p344
 p122-t384	*	1			titre:t3
 p122-t384	*	2			titre:t6
 p122-t384	0	*			action:p344-01
@@ -456,7 +455,7 @@ p122-t384	0	3	185644664
 p122-t384	1	1	90000		
 p122-t384	1	2	185554664		
 p122-t384	1	3	185644664		
-p123-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p123-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p344
 p123-t263	*	1			titre:t3
 p123-t263	*	2			titre:t6
 p123-t263	0	*			action:p344-01
@@ -466,7 +465,7 @@ p123-t263	0	3	0
 p123-t263	1	1	0		
 p123-t263	1	2	0		
 p123-t263	1	3	0		
-p123-t384	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p123-t384	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p344
 p123-t384	*	1			titre:t3
 p123-t384	*	2			titre:t6
 p123-t384	0	*			action:p344-01
@@ -476,7 +475,7 @@ p123-t384	0	3	189491766
 p123-t384	1	1	90000		
 p123-t384	1	2	189401766		
 p123-t384	1	3	189491766		
-p125-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p344 unite:euro
+p125-t286	*	*			etape:plf exercice:2022 programme:p344
 p125-t286	*	1			grandeur:ae titre:t2
 p125-t286	*	2			grandeur:ae titre:hors-t2
 p125-t286	*	3			grandeur:ae
@@ -496,13 +495,13 @@ p125-t286	1	3	0
 p125-t286	1	4	0		
 p125-t286	1	5	185644664		
 p125-t286	1	6	185644664		
-p134-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:engagements-financiers-de-l-etat programme:p369 titre:t7 unite:euro
+p134-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p369 titre:t7
 p134-t262	0	1	165000000000		action:p369-01
 p134-t262	1	1	165000000000		
-p134-t379	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:engagements-financiers-de-l-etat programme:p369 titre:t7 unite:euro
+p134-t379	*	*			etape:plf exercice:2022 grandeur:cp programme:p369 titre:t7
 p134-t379	0	1	1885050000		action:p369-01
 p134-t379	1	1	1885050000		
-p137-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:engagements-financiers-de-l-etat programme:p369 unite:euro
+p137-t286	*	*			etape:plf exercice:2022 programme:p369
 p137-t286	*	1			grandeur:ae titre:t2
 p137-t286	*	2			grandeur:ae titre:hors-t2
 p137-t286	*	3			grandeur:ae

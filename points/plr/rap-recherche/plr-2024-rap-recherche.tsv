@@ -1,11 +1,12 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p045-t242	*	*			edition:2024 indicateur:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermeture-de-parcoursup mission:recherche-et-enseignement-superieur point-de-vue:usager programme:p150 publication:plr unite:pourcentage
+*	*	*			edition:2024 mission:recherche-et-enseignement-superieur publication:plr
+p045-t242	*	*			indicateur:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermeture-de-parcoursup point-de-vue:usager programme:p150 unite:pourcentage
 p045-t242	0	2	94.8		exercice:2022 statut:realisation
 p045-t242	0	3	95		exercice:2023 statut:realisation
 p045-t242	0	4	94.5		exercice:2024 statut:objectif
 p045-t242	0	5	94.5		exercice:2024 statut:realisation
 p045-t242	0	7	93.5		exercice:2025 statut:objectif
-p244-t660	*	*			edition:2024 mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plr
+p244-t660	*	*			point-de-vue:contribuable programme:p172
 p244-t660	*	2			exercice:2022 statut:realisation
 p244-t660	*	3			exercice:2023 statut:realisation
 p244-t660	*	4			exercice:2024 statut:objectif

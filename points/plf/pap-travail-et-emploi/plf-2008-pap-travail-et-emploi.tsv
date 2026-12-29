@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p008-t227	*	*			budget:budget-general mission:travail-et-emploi unite:euro
+*	*	*			budget:budget-general mission:travail-et-emploi unite:euro
 p008-t227	*	2			etape:lfi exercice:2007 grandeur:ae maquette:2008
 p008-t227	*	3			etape:plf exercice:2008 grandeur:ae
 p008-t227	*	5			etape:lfi exercice:2007 grandeur:cp maquette:2008
@@ -95,12 +95,11 @@ p008-t227	18	5	36489802
 p008-t227	18	6	37070946		
 p008-t227	19	3	0		
 p008-t227	19	6	0		
-p009-t227	*	*			budget:budget-general mission:travail-et-emploi unite:euro
 p009-t227	17	1	11960215588		etape:lfi exercice:2007 grandeur:ae maquette:2008
 p009-t227	17	2	12360115780		etape:plf exercice:2008 grandeur:ae
 p009-t227	17	4	12146543588		etape:lfi exercice:2007 grandeur:cp maquette:2008
 p009-t227	17	5	12323313780		etape:plf exercice:2008 grandeur:cp
-p014-t254	*	*			budget:budget-general etape:plf exercice:2008 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p014-t254	*	*			etape:plf exercice:2008 grandeur:ae programme:p102
 p014-t254	*	2			titre:t3
 p014-t254	*	3			titre:t6
 p014-t254	0	*			action:p102-01
@@ -130,7 +129,7 @@ p014-t254	5	4	896564073
 p014-t254	6	2	1676292769		
 p014-t254	6	3	4598787231		
 p014-t254	6	4	6275080000		
-p014-t507	*	*			budget:budget-general etape:plf exercice:2008 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p014-t507	*	*			etape:plf exercice:2008 grandeur:cp programme:p102
 p014-t507	*	2			titre:t3
 p014-t507	*	3			titre:t6
 p014-t507	0	*			action:p102-01
@@ -160,7 +159,7 @@ p014-t507	5	4	896564073
 p014-t507	6	2	1676292769		
 p014-t507	6	3	4609027231		
 p014-t507	6	4	6285320000		
-p015-t255	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:ae maquette:2008 mission:travail-et-emploi programme:p102 unite:euro
+p015-t255	*	*			etape:lfi exercice:2007 grandeur:ae maquette:2008 programme:p102
 p015-t255	*	2			titre:t3
 p015-t255	*	3			titre:t6
 p015-t255	0	*			action:p102-01
@@ -190,7 +189,7 @@ p015-t255	5	4	903160028
 p015-t255	6	2	1596547000		
 p015-t255	6	3	4577836028		
 p015-t255	6	4	6174383028		
-p015-t507	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:cp maquette:2008 mission:travail-et-emploi programme:p102 unite:euro
+p015-t507	*	*			etape:lfi exercice:2007 grandeur:cp maquette:2008 programme:p102
 p015-t507	*	2			titre:t3
 p015-t507	*	3			titre:t6
 p015-t507	0	*			action:p102-01
@@ -220,7 +219,7 @@ p015-t507	5	4	903160028
 p015-t507	6	2	1596547000		
 p015-t507	6	3	4783806028		
 p015-t507	6	4	6380353028		
-p019-t236	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p102 unite:euro
+p019-t236	*	*			etape:plf exercice:2008 programme:p102
 p019-t236	*	2			grandeur:ae
 p019-t236	*	3			grandeur:cp
 p019-t236	0	*			action:p102-01
@@ -231,7 +230,7 @@ p019-t236	1	2	2876002947
 p019-t236	1	3	2886242947		
 p019-t236	2	2	6275080000		
 p019-t236	2	3	6285320000		
-p035-t221	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p102 unite:euro
+p035-t221	*	*			etape:plf exercice:2008 programme:p102
 p035-t221	*	3			grandeur:ae titre:hors-t2
 p035-t221	*	4			grandeur:ae
 p035-t221	*	6			grandeur:cp titre:hors-t2
@@ -270,7 +269,7 @@ p035-t221	6	3	6275080000
 p035-t221	6	4	6275080000		
 p035-t221	6	6	6285320000		
 p035-t221	6	7	6285320000		
-p075-t254	*	*			budget:budget-general etape:plf exercice:2008 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p075-t254	*	*			etape:plf exercice:2008 grandeur:ae programme:p103
 p075-t254	*	2			titre:t3
 p075-t254	*	3			titre:t6
 p075-t254	0	*			action:p103-01
@@ -311,7 +310,7 @@ p075-t254	8	4	144288605
 p075-t254	9	2	247488689		
 p075-t254	9	3	4907173318		
 p075-t254	9	4	5154662007		
-p076-t254	*	*			budget:budget-general etape:plf exercice:2008 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p076-t254	*	*			etape:plf exercice:2008 grandeur:cp programme:p103
 p076-t254	*	2			titre:t3
 p076-t254	*	3			titre:t6
 p076-t254	0	*			action:p103-01
@@ -352,7 +351,7 @@ p076-t254	8	4	144538605
 p076-t254	9	2	259488689		
 p076-t254	9	3	4916173318		
 p076-t254	9	4	5175662007		
-p077-t255	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:ae maquette:2008 mission:travail-et-emploi programme:p103 unite:euro
+p077-t255	*	*			etape:lfi exercice:2007 grandeur:ae maquette:2008 programme:p103
 p077-t255	*	2			titre:t3
 p077-t255	*	3			titre:t6
 p077-t255	0	*			action:p103-01
@@ -395,7 +394,7 @@ p077-t255	10	4	130799473
 p077-t255	11	2	211544546		
 p077-t255	11	3	4743427846		
 p077-t255	11	4	4954972392		
-p078-t254	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:cp maquette:2008 mission:travail-et-emploi programme:p103 unite:euro
+p078-t254	*	*			etape:lfi exercice:2007 grandeur:cp maquette:2008 programme:p103
 p078-t254	*	2			titre:t3
 p078-t254	*	3			titre:t6
 p078-t254	0	*			action:p103-01
@@ -438,7 +437,7 @@ p078-t254	10	4	130799473
 p078-t254	11	2	199544546		
 p078-t254	11	3	4743427846		
 p078-t254	11	4	4942972392		
-p083-t236	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p103 unite:euro
+p083-t236	*	*			etape:plf exercice:2008 programme:p103
 p083-t236	*	2			grandeur:ae
 p083-t236	*	3			grandeur:cp
 p083-t236	0	*			action:p103-01
@@ -452,7 +451,7 @@ p083-t236	2	2	1190000815
 p083-t236	2	3	1190250815		
 p083-t236	3	2	5154662007		
 p083-t236	3	3	5175662007		
-p104-t221	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p103 unite:euro
+p104-t221	*	*			etape:plf exercice:2008 programme:p103
 p104-t221	*	3			grandeur:ae titre:hors-t2
 p104-t221	*	4			grandeur:ae
 p104-t221	*	6			grandeur:cp titre:hors-t2
@@ -506,7 +505,7 @@ p104-t221	9	3	5154662007
 p104-t221	9	4	5154662007		
 p104-t221	9	6	5175662007		
 p104-t221	9	7	5175662007		
-p138-t254	*	*			budget:budget-general etape:plf exercice:2008 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p138-t254	*	*			etape:plf exercice:2008 grandeur:ae programme:p111
 p138-t254	*	2			titre:t2
 p138-t254	*	3			titre:t3
 p138-t254	*	4			titre:t6
@@ -526,7 +525,7 @@ p138-t254	4	2	4000000
 p138-t254	4	3	59470000		
 p138-t254	4	4	105250000		
 p138-t254	4	5	168720000		
-p138-t417	*	*			budget:budget-general etape:plf exercice:2008 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p138-t417	*	*			etape:plf exercice:2008 grandeur:cp programme:p111
 p138-t417	*	2			titre:t2
 p138-t417	*	3			titre:t3
 p138-t417	*	4			titre:t6
@@ -546,7 +545,7 @@ p138-t417	4	2	4000000
 p138-t417	4	3	74370000		
 p138-t417	4	4	50070000		
 p138-t417	4	5	128440000		
-p139-t255	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:ae maquette:2008 mission:travail-et-emploi programme:p111 unite:euro
+p139-t255	*	*			etape:lfi exercice:2007 grandeur:ae maquette:2008 programme:p111
 p139-t255	*	2			titre:t3
 p139-t255	*	3			titre:t6
 p139-t255	0	*			action:p111-01
@@ -563,7 +562,7 @@ p139-t255	2	4	4428221
 p139-t255	4	2	37470000		
 p139-t255	4	3	24936663		
 p139-t255	4	4	62406663		
-p139-t418	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:cp maquette:2008 mission:travail-et-emploi programme:p111 unite:euro
+p139-t418	*	*			etape:lfi exercice:2007 grandeur:cp maquette:2008 programme:p111
 p139-t418	*	2			titre:t3
 p139-t418	*	3			titre:t6
 p139-t418	0	*			action:p111-01
@@ -580,7 +579,7 @@ p139-t418	2	4	30038221
 p139-t418	4	2	35350000		
 p139-t418	4	3	47476663		
 p139-t418	4	4	82826663		
-p140-t255	*	*			budget:budget-general etape:execution exercice:2006 grandeur:ae maquette:2008 mission:travail-et-emploi programme:p111 unite:euro
+p140-t255	*	*			etape:execution exercice:2006 grandeur:ae maquette:2008 programme:p111
 p140-t255	*	2			titre:t3
 p140-t255	*	3			titre:t6
 p140-t255	0	*			action:p111-01
@@ -598,7 +597,7 @@ p140-t255	2	4	54493068
 p140-t255	4	2	48238957		
 p140-t255	4	3	73906638		
 p140-t255	4	4	122145595		
-p140-t418	*	*			budget:budget-general etape:execution exercice:2006 grandeur:cp maquette:2008 mission:travail-et-emploi programme:p111 unite:euro
+p140-t418	*	*			etape:execution exercice:2006 grandeur:cp maquette:2008 programme:p111
 p140-t418	*	2			titre:t3
 p140-t418	*	3			titre:t6
 p140-t418	0	*			action:p111-01
@@ -616,7 +615,7 @@ p140-t418	2	4	28436663
 p140-t418	4	2	30041850		
 p140-t418	4	3	43403197		
 p140-t418	4	4	73445047		
-p144-t236	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p111 unite:euro
+p144-t236	*	*			etape:plf exercice:2008 programme:p111
 p144-t236	*	2			grandeur:ae
 p144-t236	*	3			grandeur:cp
 p144-t236	0	*			action:p111-01
@@ -630,7 +629,7 @@ p144-t236	2	2	83200000
 p144-t236	2	3	29900000		
 p144-t236	3	2	168720000		
 p144-t236	3	3	128440000		
-p158-t221	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p111 unite:euro
+p158-t221	*	*			etape:plf exercice:2008 programme:p111
 p158-t221	*	2			grandeur:ae titre:t2
 p158-t221	*	3			grandeur:ae titre:hors-t2
 p158-t221	*	4			grandeur:ae
@@ -660,7 +659,7 @@ p158-t221	4	4	168720000
 p158-t221	4	5	4000000		
 p158-t221	4	6	124440000		
 p158-t221	4	7	128440000		
-p180-t254	*	*			budget:budget-general etape:plf exercice:2008 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p180-t254	*	*			etape:plf exercice:2008 grandeur:ae programme:p155
 p180-t254	*	2			titre:t2
 p180-t254	*	3			titre:t3
 p180-t254	*	4			titre:t5
@@ -692,7 +691,7 @@ p180-t254	7	3	207804733
 p180-t254	7	4	20514460		
 p180-t254	7	5	4008273		
 p180-t254	7	6	761653773		
-p180-t499	*	*			budget:budget-general etape:plf exercice:2008 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p180-t499	*	*			etape:plf exercice:2008 grandeur:cp programme:p155
 p180-t499	*	2			titre:t2
 p180-t499	*	3			titre:t3
 p180-t499	*	4			titre:t5
@@ -724,7 +723,7 @@ p180-t499	7	3	183089037
 p180-t499	7	4	17468156		
 p180-t499	7	5	4008273		
 p180-t499	7	6	733891773		
-p181-t255	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:ae maquette:2008 mission:travail-et-emploi programme:p155 unite:euro
+p181-t255	*	*			etape:lfi exercice:2007 grandeur:ae maquette:2008 programme:p155
 p181-t255	*	2			titre:t2
 p181-t255	*	3			titre:t3
 p181-t255	*	4			titre:t5
@@ -756,7 +755,7 @@ p181-t255	8	3	218070164
 p181-t255	8	4	14908470		
 p181-t255	8	5	1058569		
 p181-t255	8	6	768453505		
-p181-t520	*	*			budget:budget-general etape:lfi exercice:2007 grandeur:cp maquette:2008 mission:travail-et-emploi programme:p155 unite:euro
+p181-t520	*	*			etape:lfi exercice:2007 grandeur:cp maquette:2008 programme:p155
 p181-t520	*	2			titre:t2
 p181-t520	*	3			titre:t3
 p181-t520	*	4			titre:t5
@@ -788,7 +787,7 @@ p181-t520	8	3	187200360
 p181-t520	8	4	17716274		
 p181-t520	8	5	1058569		
 p181-t520	8	6	740391505		
-p182-t255	*	*			budget:budget-general etape:execution exercice:2006 grandeur:ae maquette:2008 mission:travail-et-emploi programme:p155 unite:euro
+p182-t255	*	*			etape:execution exercice:2006 grandeur:ae maquette:2008 programme:p155
 p182-t255	*	2			titre:t2
 p182-t255	*	3			titre:t3
 p182-t255	*	4			titre:t5
@@ -821,7 +820,7 @@ p182-t255	6	3	223804432
 p182-t255	6	4	12604645		
 p182-t255	6	5	1862239		
 p182-t255	6	6	745665436		
-p182-t499	*	*			budget:budget-general etape:execution exercice:2006 grandeur:cp maquette:2008 mission:travail-et-emploi programme:p155 unite:euro
+p182-t499	*	*			etape:execution exercice:2006 grandeur:cp maquette:2008 programme:p155
 p182-t499	*	2			titre:t2
 p182-t499	*	3			titre:t3
 p182-t499	*	4			titre:t5
@@ -853,7 +852,7 @@ p182-t499	6	3	185448364
 p182-t499	6	4	21234498		
 p182-t499	6	5	2189154		
 p182-t499	6	6	716266136		
-p184-t236	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p155 unite:euro
+p184-t236	*	*			etape:plf exercice:2008 programme:p155
 p184-t236	*	2			grandeur:ae
 p184-t236	*	3			grandeur:cp
 p184-t236	0	*			action:p155-02
@@ -876,7 +875,7 @@ p184-t236	5	2	0
 p184-t236	5	3	0		
 p184-t236	6	2	761653773		
 p184-t236	6	3	733891773		
-p195-t221	*	*			budget:budget-general etape:plf exercice:2008 mission:travail-et-emploi programme:p155 unite:euro
+p195-t221	*	*			etape:plf exercice:2008 programme:p155
 p195-t221	*	2			grandeur:ae titre:t2
 p195-t221	*	3			grandeur:ae titre:hors-t2
 p195-t221	*	4			grandeur:ae

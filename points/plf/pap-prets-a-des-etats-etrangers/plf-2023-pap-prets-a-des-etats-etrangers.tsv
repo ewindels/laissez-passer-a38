@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t250	*	*			budget:comptes-speciaux mission:prets-a-des-etats-etrangers unite:euro
+*	*	*			budget:comptes-speciaux mission:prets-a-des-etats-etrangers unite:euro
 p011-t250	*	2			grandeur:ae
 p011-t250	*	5			grandeur:cp
 p011-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p851
@@ -36,17 +36,17 @@ p011-t250	12	2	1724028997
 p011-t250	12	5	725331569		
 p011-t250	13	2	1217111952		
 p011-t250	13	5	1014624221		
-p020-t263	*	*			budget:comptes-speciaux grandeur:ae mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t263	*	*			grandeur:ae programme:p851 titre:t7
 p020-t263	0	2	1500000000		action:p851-01 etape:lfi exercice:2022 maquette:2023
 p020-t263	1	2	1000000000		action:p851-01 etape:plf exercice:2023
 p020-t263	2	2	1500000000		etape:lfi exercice:2022 maquette:2023
 p020-t263	3	2	1000000000		etape:plf exercice:2023
-p020-t398	*	*			budget:comptes-speciaux grandeur:cp mission:prets-a-des-etats-etrangers programme:p851 titre:t7 unite:euro
+p020-t398	*	*			grandeur:cp programme:p851 titre:t7
 p020-t398	0	2	311302572		action:p851-01 etape:lfi exercice:2022 maquette:2023
 p020-t398	1	2	647512269		action:p851-01 etape:plf exercice:2023
 p020-t398	2	2	311302572		etape:lfi exercice:2022 maquette:2023
 p020-t398	3	2	647512269		etape:plf exercice:2023
-p022-t258	*	*			budget:comptes-speciaux etape:plf exercice:2023 mission:prets-a-des-etats-etrangers programme:p851 unite:euro
+p022-t258	*	*			etape:plf exercice:2023 programme:p851
 p022-t258	*	1			grandeur:ae titre:t2
 p022-t258	*	2			grandeur:ae titre:hors-t2
 p022-t258	*	3			grandeur:ae
@@ -66,17 +66,17 @@ p022-t258	1	3	1000000000
 p022-t258	1	4	0		
 p022-t258	1	5	647512269		
 p022-t258	1	6	647512269		
-p031-t263	*	*			budget:comptes-speciaux grandeur:ae mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t263	*	*			grandeur:ae programme:p852 titre:t7
 p031-t263	0	2	224028997		action:p852-01 etape:lfi exercice:2022 maquette:2023
 p031-t263	1	2	217111952		action:p852-01 etape:plf exercice:2023
 p031-t263	2	2	224028997		etape:lfi exercice:2022 maquette:2023
 p031-t263	3	2	217111952		etape:plf exercice:2023
-p031-t398	*	*			budget:comptes-speciaux grandeur:cp mission:prets-a-des-etats-etrangers programme:p852 titre:t7 unite:euro
+p031-t398	*	*			grandeur:cp programme:p852 titre:t7
 p031-t398	0	2	224028997		action:p852-01 etape:lfi exercice:2022 maquette:2023
 p031-t398	1	2	217111952		action:p852-01 etape:plf exercice:2023
 p031-t398	2	2	224028997		etape:lfi exercice:2022 maquette:2023
 p031-t398	3	2	217111952		etape:plf exercice:2023
-p033-t258	*	*			budget:comptes-speciaux etape:plf exercice:2023 mission:prets-a-des-etats-etrangers programme:p852 unite:euro
+p033-t258	*	*			etape:plf exercice:2023 programme:p852
 p033-t258	*	1			grandeur:ae titre:t2
 p033-t258	*	2			grandeur:ae titre:hors-t2
 p033-t258	*	3			grandeur:ae
@@ -96,17 +96,17 @@ p033-t258	1	3	217111952
 p033-t258	1	4	0		
 p033-t258	1	5	217111952		
 p033-t258	1	6	217111952		
-p039-t263	*	*			budget:comptes-speciaux grandeur:ae mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t263	*	*			grandeur:ae programme:p853 titre:t7
 p039-t263	0	2	0		action:p853-01 etape:lfi exercice:2022 maquette:2023
 p039-t263	1	2	0		action:p853-01 etape:plf exercice:2023
 p039-t263	2	2	0		etape:lfi exercice:2022 maquette:2023
 p039-t263	3	2	0		etape:plf exercice:2023
-p039-t398	*	*			budget:comptes-speciaux grandeur:cp mission:prets-a-des-etats-etrangers programme:p853 titre:t7 unite:euro
+p039-t398	*	*			grandeur:cp programme:p853 titre:t7
 p039-t398	0	2	190000000		action:p853-01 etape:lfi exercice:2022 maquette:2023
 p039-t398	1	2	150000000		action:p853-01 etape:plf exercice:2023
 p039-t398	2	2	190000000		etape:lfi exercice:2022 maquette:2023
 p039-t398	3	2	150000000		etape:plf exercice:2023
-p041-t258	*	*			budget:comptes-speciaux etape:plf exercice:2023 mission:prets-a-des-etats-etrangers programme:p853 unite:euro
+p041-t258	*	*			etape:plf exercice:2023 programme:p853
 p041-t258	*	1			grandeur:ae titre:t2
 p041-t258	*	2			grandeur:ae titre:hors-t2
 p041-t258	*	3			grandeur:ae
@@ -126,7 +126,7 @@ p041-t258	1	3	0
 p041-t258	1	4	0		
 p041-t258	1	5	150000000		
 p041-t258	1	6	150000000		
-p049-t258	*	*			budget:comptes-speciaux etape:plf exercice:2023 mission:prets-a-des-etats-etrangers programme:p854 unite:euro
+p049-t258	*	*			etape:plf exercice:2023 programme:p854
 p049-t258	*	1			grandeur:ae titre:t2
 p049-t258	*	2			grandeur:ae titre:hors-t2
 p049-t258	*	3			grandeur:ae

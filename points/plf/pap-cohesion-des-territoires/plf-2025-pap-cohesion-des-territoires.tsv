@@ -1,12 +1,13 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t599	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen publication:plf unite:pourcentage
+*	*	*			mission:cohesion-des-territoires
+p012-t599	*	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen publication:plf unite:pourcentage
 p012-t599	0	2	19.3		edition:2025 exercice:2022 statut:realisation
 p012-t599	0	3	19.1		edition:2025 exercice:2023 statut:realisation
 p012-t599	0	4	19.9		edition:2024 exercice:2024 statut:objectif
 p012-t599	0	5	19.1		edition:2025 exercice:2025 statut:objectif
 p012-t599	0	6	19.1		edition:2025 exercice:2026 statut:objectif
 p012-t599	0	7	19.1		edition:2025 exercice:2027 statut:objectif
-p024-t239	*	*			budget:budget-general mission:cohesion-des-territoires unite:euro
+p024-t239	*	*			budget:budget-general unite:euro
 p024-t239	*	2			grandeur:ae
 p024-t239	*	5			grandeur:cp
 p024-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p177
@@ -203,7 +204,7 @@ p024-t239	66	2	19593284365
 p024-t239	66	5	19186932077		
 p024-t239	67	2	23485036733		
 p024-t239	67	5	23781229009		
-p036-t268	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p177 unite:euro
+p036-t268	*	*			budget:budget-general grandeur:ae programme:p177 unite:euro
 p036-t268	*	2			titre:t3
 p036-t268	*	3			titre:t6
 p036-t268	0	*			action:p177-11 etape:lfi exercice:2024 maquette:2025
@@ -238,7 +239,7 @@ p036-t268	6	4	2900915926
 p036-t268	7	2	2859000		
 p036-t268	7	3	2903286925		
 p036-t268	7	4	2906145925		
-p036-t442	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p177 unite:euro
+p036-t442	*	*			budget:budget-general grandeur:cp programme:p177 unite:euro
 p036-t442	*	2			titre:t3
 p036-t442	*	3			titre:t6
 p036-t442	0	*			action:p177-11 etape:lfi exercice:2024 maquette:2025
@@ -273,7 +274,7 @@ p036-t442	6	4	2925669370
 p036-t442	7	2	2859000		
 p036-t442	7	3	2928040369		
 p036-t442	7	4	2930899369		
-p040-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:cohesion-des-territoires programme:p177 unite:euro
+p040-t254	*	*			budget:budget-general etape:plf exercice:2025 programme:p177 unite:euro
 p040-t254	*	1			grandeur:ae titre:t2
 p040-t254	*	2			grandeur:ae titre:hors-t2
 p040-t254	*	3			grandeur:ae
@@ -307,21 +308,21 @@ p040-t254	3	3	2906145925
 p040-t254	3	4	0		
 p040-t254	3	5	2930899369		
 p040-t254	3	6	2930899369		
-p058-t266	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
+p058-t266	*	*			budget:budget-general grandeur:ae programme:p109 titre:t6 unite:euro
 p058-t266	0	2	13647000000		action:p109-01 etape:lfi exercice:2024 maquette:2025
 p058-t266	1	2	17006184000		action:p109-01 etape:plf exercice:2025
 p058-t266	2	2	9400000		action:p109-02 etape:lfi exercice:2024 maquette:2025
 p058-t266	3	2	9400000		action:p109-02 etape:plf exercice:2025
 p058-t266	4	2	13656400000		etape:lfi exercice:2024 maquette:2025
 p058-t266	5	2	17015584000		etape:plf exercice:2025
-p058-t420	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p109 titre:t6 unite:euro
+p058-t420	*	*			budget:budget-general grandeur:cp programme:p109 titre:t6 unite:euro
 p058-t420	0	2	13647000000		action:p109-01 etape:lfi exercice:2024 maquette:2025
 p058-t420	1	2	17006184000		action:p109-01 etape:plf exercice:2025
 p058-t420	2	2	9400000		action:p109-02 etape:lfi exercice:2024 maquette:2025
 p058-t420	3	2	9400000		action:p109-02 etape:plf exercice:2025
 p058-t420	4	2	13656400000		etape:lfi exercice:2024 maquette:2025
 p058-t420	5	2	17015584000		etape:plf exercice:2025
-p060-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:cohesion-des-territoires programme:p109 unite:euro
+p060-t254	*	*			budget:budget-general etape:plf exercice:2025 programme:p109 unite:euro
 p060-t254	*	1			grandeur:ae titre:t2
 p060-t254	*	2			grandeur:ae titre:hors-t2
 p060-t254	*	3			grandeur:ae
@@ -348,7 +349,7 @@ p060-t254	2	3	17015584000
 p060-t254	2	4	0		
 p060-t254	2	5	17015584000		
 p060-t254	2	6	17015584000		
-p077-t200	*	*			mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p077-t200	*	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
 p077-t200	*	2			edition:2025 exercice:2022 statut:realisation
 p077-t200	*	3			edition:2025 exercice:2023 statut:realisation
 p077-t200	*	4			edition:2024 exercice:2024 statut:objectif
@@ -369,7 +370,7 @@ p077-t200	1	4	20.07
 p077-t200	1	5	20.77		
 p077-t200	1	6	21		
 p077-t200	1	7	21.3		
-p089-t266	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p135 unite:euro
+p089-t266	*	*			budget:budget-general grandeur:ae programme:p135 unite:euro
 p089-t266	*	2			titre:t3
 p089-t266	*	3			titre:t5
 p089-t266	*	4			titre:t6
@@ -443,7 +444,7 @@ p089-t266	13	2	110314000
 p089-t266	13	3	3198000		
 p089-t266	13	4	2574556963		
 p089-t266	13	5	2688068963		
-p089-t507	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p135 unite:euro
+p089-t507	*	*			budget:budget-general grandeur:cp programme:p135 unite:euro
 p089-t507	*	2			titre:t3
 p089-t507	*	3			titre:t5
 p089-t507	*	4			titre:t6
@@ -517,7 +518,7 @@ p089-t507	13	2	110314000
 p089-t507	13	3	3198000		
 p089-t507	13	4	2882311013		
 p089-t507	13	5	2995823013		
-p099-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:cohesion-des-territoires programme:p135 unite:euro
+p099-t254	*	*			budget:budget-general etape:plf exercice:2025 programme:p135 unite:euro
 p099-t254	*	1			grandeur:ae titre:t2
 p099-t254	*	2			grandeur:ae titre:hors-t2
 p099-t254	*	3			grandeur:ae
@@ -586,7 +587,7 @@ p099-t254	8	3	2688068963
 p099-t254	8	4	0		
 p099-t254	8	5	2995823013		
 p099-t254	8	6	2995823013		
-p147-t266	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p112 unite:euro
+p147-t266	*	*			budget:budget-general grandeur:ae programme:p112 unite:euro
 p147-t266	*	2			titre:t2
 p147-t266	*	3			titre:t3
 p147-t266	*	4			titre:t5
@@ -651,7 +652,7 @@ p147-t266	9	3	68461442
 p147-t266	9	4	3000000		
 p147-t266	9	5	168764231		
 p147-t266	9	6	248332912		
-p147-t471	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p112 unite:euro
+p147-t471	*	*			budget:budget-general grandeur:cp programme:p112 unite:euro
 p147-t471	*	2			titre:t2
 p147-t471	*	3			titre:t3
 p147-t471	*	4			titre:t5
@@ -716,7 +717,7 @@ p147-t471	9	3	68461442
 p147-t471	9	4	3000000		
 p147-t471	9	5	132176631		
 p147-t471	9	6	211745312		
-p154-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:cohesion-des-territoires programme:p112 unite:euro
+p154-t254	*	*			budget:budget-general etape:plf exercice:2025 programme:p112 unite:euro
 p154-t254	*	1			grandeur:ae titre:t2
 p154-t254	*	2			grandeur:ae titre:hors-t2
 p154-t254	*	3			grandeur:ae
@@ -757,7 +758,7 @@ p154-t254	4	3	248332912
 p154-t254	4	4	8107239		
 p154-t254	4	5	203638073		
 p154-t254	4	6	211745312		
-p180-t266	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p147 unite:euro
+p180-t266	*	*			budget:budget-general grandeur:ae programme:p147 unite:euro
 p180-t266	*	2			titre:t2
 p180-t266	*	3			titre:t3
 p180-t266	*	4			titre:t6
@@ -811,7 +812,7 @@ p180-t266	9	2	19143320
 p180-t266	9	3	37954993		
 p180-t266	9	4	492481330		
 p180-t266	9	5	549579643		
-p180-t463	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p147 unite:euro
+p180-t463	*	*			budget:budget-general grandeur:cp programme:p147 unite:euro
 p180-t463	*	2			titre:t2
 p180-t463	*	3			titre:t3
 p180-t463	*	4			titre:t6
@@ -865,7 +866,7 @@ p180-t463	9	2	19143320
 p180-t463	9	3	37954993		
 p180-t463	9	4	492481330		
 p180-t463	9	5	549579643		
-p186-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:cohesion-des-territoires programme:p147 unite:euro
+p186-t254	*	*			budget:budget-general etape:plf exercice:2025 programme:p147 unite:euro
 p186-t254	*	1			grandeur:ae titre:t2
 p186-t254	*	2			grandeur:ae titre:hors-t2
 p186-t254	*	3			grandeur:ae
@@ -906,7 +907,7 @@ p186-t254	4	3	549579643
 p186-t254	4	4	19143320		
 p186-t254	4	5	530436323		
 p186-t254	4	6	549579643		
-p209-t266	*	*			budget:budget-general grandeur:ae mission:cohesion-des-territoires programme:p162 unite:euro
+p209-t266	*	*			budget:budget-general grandeur:ae programme:p162 unite:euro
 p209-t266	*	2			titre:t3
 p209-t266	*	3			titre:t5
 p209-t266	*	4			titre:t6
@@ -1000,7 +1001,7 @@ p209-t266	17	2	3304042
 p209-t266	17	3	0		
 p209-t266	17	4	74021248		
 p209-t266	17	5	77325290		
-p209-t550	*	*			budget:budget-general grandeur:cp mission:cohesion-des-territoires programme:p162 unite:euro
+p209-t550	*	*			budget:budget-general grandeur:cp programme:p162 unite:euro
 p209-t550	*	2			titre:t3
 p209-t550	*	3			titre:t5
 p209-t550	*	4			titre:t6
@@ -1094,7 +1095,7 @@ p209-t550	17	2	3168903
 p209-t550	17	3	0		
 p209-t550	17	4	74428769		
 p209-t550	17	5	77597672		
-p211-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:cohesion-des-territoires programme:p162 unite:euro
+p211-t254	*	*			budget:budget-general etape:plf exercice:2025 programme:p162 unite:euro
 p211-t254	*	1			grandeur:ae titre:t2
 p211-t254	*	2			grandeur:ae titre:hors-t2
 p211-t254	*	3			grandeur:ae

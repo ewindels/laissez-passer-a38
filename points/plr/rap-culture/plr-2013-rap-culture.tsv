@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t325	*	*			budget:budget-general exercice:2013 mission:culture unite:euro
+*	*	*			budget:budget-general mission:culture unite:euro
+p013-t325	*	*			exercice:2013
 p013-t325	*	1			grandeur:ae
 p013-t325	*	2			grandeur:cp
 p013-t325	16	*			etape:execution
@@ -7,7 +8,6 @@ p013-t325	16	1	2552363148
 p013-t325	16	2	2618121640		
 p013-t325	17	1	2700065040		
 p013-t325	17	2	2657777683		
-p014-t242	*	*			budget:budget-general mission:culture unite:euro
 p014-t242	*	2			exercice:2012 grandeur:ae maquette:2013
 p014-t242	*	3			exercice:2013 grandeur:ae
 p014-t242	*	4			exercice:2012 grandeur:cp maquette:2013
@@ -188,7 +188,7 @@ p014-t242	35	2	719363651
 p014-t242	35	3	725234702		
 p014-t242	35	4	722579446		
 p014-t242	35	5	728181621		
-p032-t254	*	*			budget:budget-general exercice:2013 grandeur:ae mission:culture programme:p175 unite:euro
+p032-t254	*	*			exercice:2013 grandeur:ae programme:p175
 p032-t254	*	3			titre:t3
 p032-t254	*	4			titre:t5
 p032-t254	*	5			titre:t6
@@ -288,7 +288,7 @@ p032-t254	18	4	128471478
 p032-t254	18	5	213183966		
 p032-t254	18	6	77192522		
 p032-t254	18	7	777589503		
-p033-t254	*	*			budget:budget-general exercice:2013 grandeur:cp mission:culture programme:p175 unite:euro
+p033-t254	*	*			exercice:2013 grandeur:cp programme:p175
 p033-t254	*	3			titre:t3
 p033-t254	*	4			titre:t5
 p033-t254	*	5			titre:t6
@@ -388,7 +388,7 @@ p033-t254	18	4	125885916
 p033-t254	18	5	230349744		
 p033-t254	18	6	79200527		
 p033-t254	18	7	797990541		
-p034-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:culture programme:p175 unite:euro
+p034-t255	*	*			exercice:2012 grandeur:ae maquette:2013 programme:p175
 p034-t255	*	3			titre:t3
 p034-t255	*	4			titre:t5
 p034-t255	*	5			titre:t6
@@ -483,7 +483,7 @@ p034-t255	15	4	108368910		etape:execution
 p034-t255	15	5	206703249		etape:execution
 p034-t255	15	6	70406340		
 p034-t255	15	8	774413866		etape:execution
-p034-t541	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:culture programme:p175 unite:euro
+p034-t541	*	*			exercice:2012 grandeur:cp maquette:2013 programme:p175
 p034-t541	*	3			titre:t3
 p034-t541	*	4			titre:t5
 p034-t541	*	5			titre:t6
@@ -578,7 +578,7 @@ p034-t541	15	4	176950071		etape:execution
 p034-t541	15	5	176296560		etape:execution
 p034-t541	15	6	54708678		
 p034-t541	15	8	801843415		etape:execution
-p042-t221	*	*			budget:budget-general exercice:2013 mission:culture programme:p175 unite:euro
+p042-t221	*	*			exercice:2013 programme:p175
 p042-t221	*	4			grandeur:ae titre:hors-t2
 p042-t221	*	5			grandeur:ae
 p042-t221	*	7			grandeur:cp titre:hors-t2
@@ -663,7 +663,7 @@ p042-t221	17	4	777589503
 p042-t221	17	5	777589503		
 p042-t221	17	7	797990541		
 p042-t221	17	8	797990541		
-p139-t254	*	*			budget:budget-general exercice:2013 grandeur:ae mission:culture programme:p131 unite:euro
+p139-t254	*	*			exercice:2013 grandeur:ae programme:p131
 p139-t254	*	3			titre:t3
 p139-t254	*	4			titre:t5
 p139-t254	*	5			titre:t6
@@ -707,7 +707,7 @@ p139-t254	8	4	6132713
 p139-t254	8	5	440351901		
 p139-t254	8	6	11606614		
 p139-t254	8	7	738655113		
-p139-t474	*	*			budget:budget-general exercice:2013 grandeur:cp mission:culture programme:p131 unite:euro
+p139-t474	*	*			exercice:2013 grandeur:cp programme:p131
 p139-t474	*	3			titre:t3
 p139-t474	*	4			titre:t5
 p139-t474	*	5			titre:t6
@@ -751,7 +751,7 @@ p139-t474	8	4	6729313
 p139-t474	8	5	460814968		
 p139-t474	8	6	10909114		
 p139-t474	8	7	761553260		
-p140-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:culture programme:p131 unite:euro
+p140-t255	*	*			exercice:2012 grandeur:ae maquette:2013 programme:p131
 p140-t255	*	3			titre:t3
 p140-t255	*	4			titre:t5
 p140-t255	*	5			titre:t6
@@ -791,7 +791,7 @@ p140-t255	5	4	7774217		etape:execution
 p140-t255	5	5	415683762		etape:execution
 p140-t255	5	6	14667125		
 p140-t255	5	8	727602178		etape:execution
-p140-t436	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:culture programme:p131 unite:euro
+p140-t436	*	*			exercice:2012 grandeur:cp maquette:2013 programme:p131
 p140-t436	*	3			titre:t3
 p140-t436	*	4			titre:t5
 p140-t436	*	5			titre:t6
@@ -831,7 +831,7 @@ p140-t436	5	4	13664909		etape:execution
 p140-t436	5	5	467677522		etape:execution
 p140-t436	5	6	14667125		
 p140-t436	5	8	787495950		etape:execution
-p148-t221	*	*			budget:budget-general exercice:2013 mission:culture programme:p131 unite:euro
+p148-t221	*	*			exercice:2013 programme:p131
 p148-t221	*	4			grandeur:ae titre:hors-t2
 p148-t221	*	5			grandeur:ae
 p148-t221	*	7			grandeur:cp titre:hors-t2
@@ -866,7 +866,7 @@ p148-t221	7	4	738655113
 p148-t221	7	5	738655113		
 p148-t221	7	7	761553260		
 p148-t221	7	8	761553260		
-p221-t254	*	*			budget:budget-general exercice:2013 grandeur:ae mission:culture programme:p224 unite:euro
+p221-t254	*	*			exercice:2013 grandeur:ae programme:p224
 p221-t254	*	3			titre:t2
 p221-t254	*	4			titre:t3
 p221-t254	*	5			titre:t5
@@ -936,7 +936,7 @@ p221-t254	14	5	6149172
 p221-t254	14	6	171606470		
 p221-t254	14	7	6597992		
 p221-t254	14	8	1036118532		
-p221-t533	*	*			budget:budget-general exercice:2013 grandeur:cp mission:culture programme:p224 unite:euro
+p221-t533	*	*			exercice:2013 grandeur:cp programme:p224
 p221-t533	*	3			titre:t2
 p221-t533	*	4			titre:t3
 p221-t533	*	5			titre:t5
@@ -1006,7 +1006,7 @@ p221-t533	14	5	19384983
 p221-t533	14	6	177952220		
 p221-t533	14	7	6597992		
 p221-t533	14	8	1058577839		
-p222-t255	*	*			budget:budget-general exercice:2012 grandeur:ae maquette:2013 mission:culture programme:p224 unite:euro
+p222-t255	*	*			exercice:2012 grandeur:ae maquette:2013 programme:p224
 p222-t255	*	3			titre:t2
 p222-t255	*	4			titre:t3
 p222-t255	*	5			titre:t5
@@ -1082,7 +1082,7 @@ p222-t255	13	5	12093792		etape:execution
 p222-t255	13	6	179455960		etape:execution
 p222-t255	13	7	7476026		
 p222-t255	13	9	1044413809		etape:execution
-p222-t519	*	*			budget:budget-general exercice:2012 grandeur:cp maquette:2013 mission:culture programme:p224 unite:euro
+p222-t519	*	*			exercice:2012 grandeur:cp maquette:2013 programme:p224
 p222-t519	*	3			titre:t2
 p222-t519	*	4			titre:t3
 p222-t519	*	5			titre:t5
@@ -1158,7 +1158,7 @@ p222-t519	13	5	26457163		etape:execution
 p222-t519	13	6	179097351		etape:execution
 p222-t519	13	7	7476026		
 p222-t519	13	9	1060851818		etape:execution
-p230-t221	*	*			budget:budget-general exercice:2013 mission:culture programme:p224 unite:euro
+p230-t221	*	*			exercice:2013 programme:p224
 p230-t221	*	3			grandeur:ae titre:t2
 p230-t221	*	4			grandeur:ae titre:hors-t2
 p230-t221	*	5			grandeur:ae

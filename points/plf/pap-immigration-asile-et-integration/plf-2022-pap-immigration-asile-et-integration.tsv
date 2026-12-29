@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t249	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
+*	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
 p015-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p015-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -63,12 +63,11 @@ p015-t249	11	1	1750731657
 p015-t249	11	2	1997189304		
 p015-t249	11	4	1841895327		
 p015-t249	11	5	1900269000		
-p016-t249	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
 p016-t249	7	1	1750731657		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p016-t249	7	2	1997189304		etape:plf exercice:2022 grandeur:ae
 p016-t249	7	4	1841895327		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p016-t249	7	5	1900269000		etape:plf exercice:2022 grandeur:cp
-p030-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p030-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p303
 p030-t262	*	1			titre:t3
 p030-t262	*	2			titre:t5
 p030-t262	*	3			titre:t6
@@ -96,7 +95,7 @@ p030-t262	4	1	186849008
 p030-t262	4	2	42454995		
 p030-t262	4	3	1329224483		
 p030-t262	4	4	1558528486		
-p030-t416	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p030-t416	*	*			etape:plf exercice:2022 grandeur:cp programme:p303
 p030-t416	*	1			titre:t3
 p030-t416	*	2			titre:t5
 p030-t416	*	3			titre:t6
@@ -124,7 +123,7 @@ p030-t416	4	1	182032812
 p030-t416	4	2	35044995		
 p030-t416	4	3	1244469044		
 p030-t416	4	4	1461546851		
-p031-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p303
 p031-t263	*	1			titre:t3
 p031-t263	*	2			titre:t5
 p031-t263	*	3			titre:t6
@@ -152,7 +151,7 @@ p031-t263	4	1	187076992
 p031-t263	4	2	25524995		
 p031-t263	4	3	1107230092		
 p031-t263	4	4	1319832079		
-p031-t417	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t417	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p303
 p031-t417	*	1			titre:t3
 p031-t417	*	2			titre:t5
 p031-t417	*	3			titre:t6
@@ -180,7 +179,7 @@ p031-t417	4	1	184804218
 p031-t417	4	2	24464995		
 p031-t417	4	3	1201665205		
 p031-t417	4	4	1410934418		
-p033-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:immigration-asile-et-integration programme:p303 unite:euro
+p033-t286	*	*			etape:plf exercice:2022 programme:p303
 p033-t286	*	1			grandeur:ae titre:t2
 p033-t286	*	2			grandeur:ae titre:hors-t2
 p033-t286	*	3			grandeur:ae
@@ -221,7 +220,7 @@ p033-t286	4	3	1558528486
 p033-t286	4	4	0		
 p033-t286	4	5	1461546851		
 p033-t286	4	6	1461546851		
-p062-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p062-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p104
 p062-t262	*	1			titre:t3
 p062-t262	*	2			titre:t6
 p062-t262	0	*			action:p104-11
@@ -247,7 +246,7 @@ p062-t262	4	3	8138000
 p062-t262	5	1	249824992		
 p062-t262	5	2	188835826		
 p062-t262	5	3	438660818		
-p062-t430	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p062-t430	*	*			etape:plf exercice:2022 grandeur:cp programme:p104
 p062-t430	*	1			titre:t3
 p062-t430	*	2			titre:t6
 p062-t430	0	*			action:p104-11
@@ -273,7 +272,7 @@ p062-t430	4	3	8138000
 p062-t430	5	1	249886323		
 p062-t430	5	2	188835826		
 p062-t430	5	3	438722149		
-p063-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:immigration-asile-et-integration programme:p104 unite:euro
+p063-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p104
 p063-t263	*	1			titre:t3
 p063-t263	*	2			titre:t6
 p063-t263	0	*			action:p104-11
@@ -299,7 +298,7 @@ p063-t263	4	3	8138000
 p063-t263	5	1	242063752		
 p063-t263	5	2	188835826		
 p063-t263	5	3	430899578		
-p063-t430	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:immigration-asile-et-integration programme:p104 unite:euro
+p063-t430	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p104
 p063-t430	*	1			titre:t3
 p063-t430	*	2			titre:t6
 p063-t430	0	*			action:p104-11
@@ -325,7 +324,7 @@ p063-t430	4	3	8138000
 p063-t430	5	1	242125083		
 p063-t430	5	2	188835826		
 p063-t430	5	3	430960909		
-p065-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:immigration-asile-et-integration programme:p104 unite:euro
+p065-t286	*	*			etape:plf exercice:2022 programme:p104
 p065-t286	*	1			grandeur:ae titre:t2
 p065-t286	*	2			grandeur:ae titre:hors-t2
 p065-t286	*	3			grandeur:ae

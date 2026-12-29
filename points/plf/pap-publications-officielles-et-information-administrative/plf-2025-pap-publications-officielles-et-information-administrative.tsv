@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p018-t239	*	*			budget:budgets-annexes mission:publications-officielles-et-information-administrative unite:euro
+*	*	*			budget:budgets-annexes mission:publications-officielles-et-information-administrative unite:euro
 p018-t239	*	2			grandeur:ae
 p018-t239	*	5			grandeur:cp
 p018-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p623
@@ -50,7 +50,7 @@ p018-t239	14	2	159167436
 p018-t239	14	5	151629490		
 p018-t239	15	2	147021085		
 p018-t239	15	5	150582108		
-p028-t266	*	*			budget:budgets-annexes grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p028-t266	*	*			grandeur:ae programme:p623
 p028-t266	*	2			titre:t3
 p028-t266	*	3			titre:t5
 p028-t266	0	*			action:p623-01 etape:lfi exercice:2024 maquette:2025
@@ -77,7 +77,7 @@ p028-t266	4	4	47882590
 p028-t266	5	2	31829784		
 p028-t266	5	3	9155000		
 p028-t266	5	4	40984784		
-p028-t420	*	*			budget:budgets-annexes grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p028-t420	*	*			grandeur:cp programme:p623
 p028-t420	*	2			titre:t3
 p028-t420	*	3			titre:t5
 p028-t420	0	*			action:p623-01 etape:lfi exercice:2024 maquette:2025
@@ -104,7 +104,7 @@ p028-t420	4	4	44171044
 p028-t420	5	2	32153666		
 p028-t420	5	3	10599591		
 p028-t420	5	4	42753257		
-p031-t254	*	*			budget:budgets-annexes etape:plf exercice:2025 mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p031-t254	*	*			etape:plf exercice:2025 programme:p623
 p031-t254	*	1			grandeur:ae titre:t2
 p031-t254	*	2			grandeur:ae titre:hors-t2
 p031-t254	*	3			grandeur:ae
@@ -131,7 +131,7 @@ p031-t254	2	3	40984784
 p031-t254	2	4	0		
 p031-t254	2	5	42753257		
 p031-t254	2	6	42753257		
-p052-t266	*	*			budget:budgets-annexes grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t266	*	*			grandeur:ae programme:p624
 p052-t266	*	2			titre:t2
 p052-t266	*	3			titre:t3
 p052-t266	*	4			titre:t5
@@ -175,7 +175,7 @@ p052-t266	7	2	66778694
 p052-t266	7	3	37135237		
 p052-t266	7	4	2122370		
 p052-t266	7	5	106036301		
-p052-t441	*	*			budget:budgets-annexes grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p052-t441	*	*			grandeur:cp programme:p624
 p052-t441	*	2			titre:t2
 p052-t441	*	3			titre:t3
 p052-t441	*	4			titre:t5
@@ -219,7 +219,7 @@ p052-t441	7	2	66778694
 p052-t441	7	3	36424537		
 p052-t441	7	4	4625620		
 p052-t441	7	5	107828851		
-p055-t254	*	*			budget:budgets-annexes etape:plf exercice:2025 mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p055-t254	*	*			etape:plf exercice:2025 programme:p624
 p055-t254	*	1			grandeur:ae titre:t2
 p055-t254	*	2			grandeur:ae titre:hors-t2
 p055-t254	*	3			grandeur:ae

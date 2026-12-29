@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p021-t256	*	*			budget:budget-general mission:recherche-et-enseignement-superieur unite:euro
+*	*	*			mission:recherche-et-enseignement-superieur
+p021-t256	*	*			budget:budget-general unite:euro
 p021-t256	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p021-t256	*	2			etape:plf exercice:2019 grandeur:ae
 p021-t256	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -293,12 +294,12 @@ p021-t256	58	1	35787099
 p021-t256	58	2	37253851		
 p021-t256	58	4	35787099		
 p021-t256	58	5	37253851		
-p024-t243	*	*			budget:budget-general mission:recherche-et-enseignement-superieur unite:euro
+p024-t243	*	*			budget:budget-general unite:euro
 p024-t243	43	1	27607701487		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p024-t243	43	2	27978771003		etape:plf exercice:2019 grandeur:ae
 p024-t243	43	4	27668964921		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p024-t243	43	5	28171307327		etape:plf exercice:2019 grandeur:cp
-p063-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p063-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p150 unite:euro
 p063-t255	*	1			titre:t2
 p063-t255	*	2			titre:t3
 p063-t255	*	3			titre:t5
@@ -353,7 +354,7 @@ p063-t255	9	3	46800500
 p063-t255	9	4	109416566		
 p063-t255	9	5	180405151		
 p063-t255	9	6	13524916764		
-p063-t499	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p063-t499	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p150 unite:euro
 p063-t499	*	1			titre:t2
 p063-t499	*	2			titre:t3
 p063-t499	*	3			titre:t5
@@ -408,7 +409,7 @@ p063-t499	9	3	54730096
 p063-t499	9	4	109416566		
 p063-t499	9	5	248606044		
 p063-t499	9	6	13601047253		
-p064-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p064-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p150 unite:euro
 p064-t255	*	1			titre:t2
 p064-t255	*	2			titre:t3
 p064-t255	*	3			titre:t5
@@ -463,7 +464,7 @@ p064-t255	9	3	49990500
 p064-t255	9	4	105167438		
 p064-t255	9	5	220450932		
 p064-t255	9	6	13437798685		
-p064-t498	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p064-t498	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p150 unite:euro
 p064-t498	*	1			titre:t2
 p064-t498	*	2			titre:t3
 p064-t498	*	3			titre:t5
@@ -518,7 +519,7 @@ p064-t498	9	3	60880960
 p064-t498	9	4	105167438		
 p064-t498	9	5	206940643		
 p064-t498	9	6	13435178856		
-p067-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p150 unite:euro
+p067-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p150 unite:euro
 p067-t224	*	1			grandeur:ae titre:t2
 p067-t224	*	2			grandeur:ae titre:hors-t2
 p067-t224	*	3			grandeur:ae
@@ -592,7 +593,7 @@ p067-t224	9	3	13524916764
 p067-t224	9	4	526808533		
 p067-t224	9	5	13074238720		
 p067-t224	9	6	13601047253		
-p142-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p142-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p231 unite:euro
 p142-t255	*	1			titre:t3
 p142-t255	*	2			titre:t5
 p142-t255	*	3			titre:t6
@@ -620,7 +621,7 @@ p142-t255	4	2	14764097
 p142-t255	4	3	2244376059		
 p142-t255	4	4	95220167		
 p142-t255	4	5	2704594039		
-p142-t428	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p142-t428	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p231 unite:euro
 p142-t428	*	1			titre:t3
 p142-t428	*	2			titre:t5
 p142-t428	*	3			titre:t6
@@ -648,7 +649,7 @@ p142-t428	4	2	16149297
 p142-t428	4	3	2244376059		
 p142-t428	4	4	95220167		
 p142-t428	4	5	2705979239		
-p143-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p143-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p231 unite:euro
 p143-t255	*	1			titre:t3
 p143-t255	*	2			titre:t5
 p143-t255	*	3			titre:t6
@@ -676,7 +677,7 @@ p143-t255	4	2	14764800
 p143-t255	4	3	2251127671		
 p143-t255	4	4	95220167		
 p143-t255	4	5	2694501688		
-p143-t428	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p143-t428	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p231 unite:euro
 p143-t428	*	1			titre:t3
 p143-t428	*	2			titre:t5
 p143-t428	*	3			titre:t6
@@ -704,7 +705,7 @@ p143-t428	4	2	19124000
 p143-t428	4	3	2251127671		
 p143-t428	4	4	95220167		
 p143-t428	4	5	2698860888		
-p147-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p231 unite:euro
+p147-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p231 unite:euro
 p147-t224	*	2			grandeur:ae titre:hors-t2
 p147-t224	*	3			grandeur:ae
 p147-t224	*	5			grandeur:cp titre:hors-t2
@@ -733,7 +734,7 @@ p147-t224	4	2	2704594039
 p147-t224	4	3	2704594039		
 p147-t224	4	5	2705979239		
 p147-t224	4	6	2705979239		
-p173-t563	*	*			mission:recherche-et-enseignement-superieur point-de-vue:contribuable programme:p172 publication:plf
+p173-t563	*	*			point-de-vue:contribuable programme:p172 publication:plf
 p173-t563	*	2			comparateur:superieur-ou-egal edition:2019 exercice:2016 statut:realisation
 p173-t563	*	3			edition:2019 exercice:2017 statut:realisation
 p173-t563	*	4			comparateur:superieur-ou-egal edition:2018 exercice:2018 statut:prevision
@@ -754,7 +755,7 @@ p173-t563	1	4	0
 p173-t563	1	5	0		
 p173-t563	1	6	0		
 p173-t563	1	7	0		
-p182-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p182-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p172 unite:euro
 p182-t255	*	1			titre:t3
 p182-t255	*	2			titre:t6
 p182-t255	*	3			titre:t7
@@ -804,7 +805,7 @@ p182-t255	11	1	5409325769
 p182-t255	11	2	1394622850		
 p182-t255	11	3	34218916		
 p182-t255	11	4	6838167535		
-p183-t256	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p183-t256	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p172 unite:euro
 p183-t256	*	1			titre:t3
 p183-t256	*	2			titre:t6
 p183-t256	*	3			titre:t7
@@ -854,7 +855,7 @@ p183-t256	11	1	5411134299
 p183-t256	11	2	1492725275		
 p183-t256	11	3	34218916		
 p183-t256	11	4	6938078490		
-p184-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p184-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p172 unite:euro
 p184-t255	*	1			titre:t3
 p184-t255	*	2			titre:t6
 p184-t255	*	3			titre:t7
@@ -904,7 +905,7 @@ p184-t255	11	1	5342687051
 p184-t255	11	2	1343778081		
 p184-t255	11	3	34218916		
 p184-t255	11	4	6720684048		
-p184-t614	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p184-t614	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p172 unite:euro
 p184-t614	*	1			titre:t3
 p184-t614	*	2			titre:t6
 p184-t614	*	3			titre:t7
@@ -954,7 +955,7 @@ p184-t614	11	1	5342114581
 p184-t614	11	2	1390270169		
 p184-t614	11	3	34218916		
 p184-t614	11	4	6766603666		
-p188-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p172 unite:euro
+p188-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p172 unite:euro
 p188-t224	*	2			grandeur:ae titre:hors-t2
 p188-t224	*	3			grandeur:ae
 p188-t224	*	5			grandeur:cp titre:hors-t2
@@ -1018,7 +1019,7 @@ p188-t224	11	2	6838167535
 p188-t224	11	3	6838167535		
 p188-t224	11	5	6938078490		
 p188-t224	11	6	6938078490		
-p258-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p258-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p193 unite:euro
 p258-t255	*	1			titre:t3
 p258-t255	*	2			titre:t6
 p258-t255	0	*			action:p193-01
@@ -1051,7 +1052,7 @@ p258-t255	6	3	81458051
 p258-t255	7	1	566554739		
 p258-t255	7	2	1256458051		
 p258-t255	7	3	1823012790		
-p258-t523	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p258-t523	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p193 unite:euro
 p258-t523	*	1			titre:t3
 p258-t523	*	2			titre:t6
 p258-t523	0	*			action:p193-01
@@ -1084,7 +1085,7 @@ p258-t523	6	3	81458051
 p258-t523	7	1	566554739		
 p258-t523	7	2	1256458051		
 p258-t523	7	3	1823012790		
-p259-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p259-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p193 unite:euro
 p259-t255	*	1			titre:t3
 p259-t255	*	2			titre:t6
 p259-t255	0	*			action:p193-01
@@ -1117,7 +1118,7 @@ p259-t255	6	3	83328827
 p259-t255	7	1	569774926		
 p259-t255	7	2	1048328827		
 p259-t255	7	3	1618103753		
-p259-t523	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p259-t523	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p193 unite:euro
 p259-t523	*	1			titre:t3
 p259-t523	*	2			titre:t6
 p259-t523	0	*			action:p193-01
@@ -1150,7 +1151,7 @@ p259-t523	6	3	83328827
 p259-t523	7	1	569774926		
 p259-t523	7	2	1048328827		
 p259-t523	7	3	1618103753		
-p261-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p193 unite:euro
+p261-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p193 unite:euro
 p261-t224	*	2			grandeur:ae titre:hors-t2
 p261-t224	*	3			grandeur:ae
 p261-t224	*	5			grandeur:cp titre:hors-t2
@@ -1194,7 +1195,7 @@ p261-t224	7	2	1823012790
 p261-t224	7	3	1823012790		
 p261-t224	7	5	1823012790		
 p261-t224	7	6	1823012790		
-p291-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p291-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p190 unite:euro
 p291-t255	*	1			titre:t3
 p291-t255	*	2			titre:t6
 p291-t255	*	3			titre:t7
@@ -1296,7 +1297,7 @@ p291-t255	30	1	1617247323
 p291-t255	30	2	120500000		
 p291-t255	30	3	29545140		
 p291-t255	30	4	1767292463		
-p293-t256	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p293-t256	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p190 unite:euro
 p293-t256	*	1			titre:t3
 p293-t256	*	2			titre:t6
 p293-t256	*	3			titre:t7
@@ -1398,7 +1399,7 @@ p293-t256	30	1	1617247323
 p293-t256	30	2	76535059		
 p293-t256	30	3	33173765		
 p293-t256	30	4	1726956147		
-p295-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p295-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p190 unite:euro
 p295-t255	*	1			titre:t3
 p295-t255	*	2			titre:t6
 p295-t255	*	3			titre:t7
@@ -1464,7 +1465,7 @@ p295-t255	28	1	1611353533
 p295-t255	28	2	100500000		
 p295-t255	28	3	49598930		
 p295-t255	28	4	1761452463		
-p296-t288	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p296-t288	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p190 unite:euro
 p296-t288	*	1			titre:t3
 p296-t288	*	2			titre:t6
 p296-t288	*	3			titre:t7
@@ -1552,7 +1553,7 @@ p296-t288	28	1	1611353533
 p296-t288	28	2	94336726		
 p296-t288	28	3	28464272		
 p296-t288	28	4	1734154531		
-p299-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p190 unite:euro
+p299-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p190 unite:euro
 p299-t224	*	2			grandeur:ae titre:hors-t2
 p299-t224	*	3			grandeur:ae
 p299-t224	*	5			grandeur:cp titre:hors-t2
@@ -1711,7 +1712,7 @@ p299-t224	30	2	1767292463
 p299-t224	30	3	1767292463		
 p299-t224	30	5	1726956147		
 p299-t224	30	6	1726956147		
-p339-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p339-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p192 unite:euro
 p339-t255	*	1			titre:t2
 p339-t255	*	2			titre:t3
 p339-t255	*	3			titre:t6
@@ -1735,7 +1736,7 @@ p339-t255	3	2	231804248
 p339-t255	3	3	337496876		
 p339-t255	3	4	3304000		
 p339-t255	3	5	678456343		
-p339-t431	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p339-t431	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p192 unite:euro
 p339-t431	*	1			titre:t2
 p339-t431	*	2			titre:t3
 p339-t431	*	3			titre:t6
@@ -1759,7 +1760,7 @@ p339-t431	3	2	231804248
 p339-t431	3	3	392856843		
 p339-t431	3	4	3304000		
 p339-t431	3	5	733816310		
-p340-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p340-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p192 unite:euro
 p340-t255	*	1			titre:t2
 p340-t255	*	2			titre:t3
 p340-t255	*	3			titre:t6
@@ -1782,7 +1783,7 @@ p340-t255	3	2	228609232
 p340-t255	3	3	402915276		
 p340-t255	3	4	1670000		
 p340-t255	3	5	738557054		
-p340-t431	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p340-t431	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p192 unite:euro
 p340-t431	*	1			titre:t2
 p340-t431	*	2			titre:t3
 p340-t431	*	3			titre:t6
@@ -1805,7 +1806,7 @@ p340-t431	3	2	228609232
 p340-t431	3	3	443035820		
 p340-t431	3	4	1670000		
 p340-t431	3	5	778677598		
-p344-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p192 unite:euro
+p344-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p192 unite:euro
 p344-t224	*	1			grandeur:ae titre:t2
 p344-t224	*	2			grandeur:ae titre:hors-t2
 p344-t224	*	3			grandeur:ae
@@ -1835,7 +1836,7 @@ p344-t224	3	3	678456343
 p344-t224	3	4	105851219		
 p344-t224	3	5	627965091		
 p344-t224	3	6	733816310		
-p376-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p376-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p191 unite:euro
 p376-t255	*	1			titre:t3
 p376-t255	*	2			titre:t7
 p376-t255	0	*			action:p191-01
@@ -1854,7 +1855,7 @@ p376-t255	3	3	12576122
 p376-t255	4	1	73145045		
 p376-t255	4	2	106374122		
 p376-t255	4	3	179519167		
-p376-t452	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p376-t452	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p191 unite:euro
 p376-t452	*	1			titre:t3
 p376-t452	*	2			titre:t7
 p376-t452	0	*			action:p191-01
@@ -1873,7 +1874,7 @@ p376-t452	3	3	12576122
 p376-t452	4	1	73145045		
 p376-t452	4	2	106374122		
 p376-t452	4	3	179519167		
-p377-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p377-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p191 unite:euro
 p377-t255	*	1			titre:t3
 p377-t255	*	2			titre:t7
 p377-t255	0	*			action:p191-01
@@ -1892,7 +1893,7 @@ p377-t255	3	3	12680000
 p377-t255	4	1	73145045		
 p377-t255	4	2	106374122		
 p377-t255	4	3	179519167		
-p377-t452	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p377-t452	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p191 unite:euro
 p377-t452	*	1			titre:t3
 p377-t452	*	2			titre:t7
 p377-t452	0	*			action:p191-01
@@ -1911,7 +1912,7 @@ p377-t452	3	3	12680000
 p377-t452	4	1	73145045		
 p377-t452	4	2	106374122		
 p377-t452	4	3	179519167		
-p379-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p191 unite:euro
+p379-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p191 unite:euro
 p379-t224	*	2			grandeur:ae titre:hors-t2
 p379-t224	*	3			grandeur:ae
 p379-t224	*	5			grandeur:cp titre:hors-t2
@@ -1940,7 +1941,7 @@ p379-t224	4	2	179519167
 p379-t224	4	3	179519167		
 p379-t224	4	5	179519167		
 p379-t224	4	6	179519167		
-p396-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p186 unite:euro
+p396-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p186 unite:euro
 p396-t255	*	1			titre:t3
 p396-t255	*	2			titre:t5
 p396-t255	*	3			titre:t6
@@ -1959,7 +1960,7 @@ p396-t255	2	2	503125
 p396-t255	2	3	4692058		
 p396-t255	2	4	1148190		
 p396-t255	2	5	110758665		
-p396-t395	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p186 unite:euro
+p396-t395	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p186 unite:euro
 p396-t395	*	1			titre:t3
 p396-t395	*	2			titre:t5
 p396-t395	*	3			titre:t6
@@ -1978,7 +1979,7 @@ p396-t395	2	2	503125
 p396-t395	2	3	4692058		
 p396-t395	2	4	1148190		
 p396-t395	2	5	109981973		
-p397-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p186 unite:euro
+p397-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p186 unite:euro
 p397-t255	*	1			titre:t3
 p397-t255	*	2			titre:t5
 p397-t255	*	3			titre:t6
@@ -1997,7 +1998,7 @@ p397-t255	2	2	503125
 p397-t255	2	3	4780783		
 p397-t255	2	4	3148190		
 p397-t255	2	5	111962861		
-p397-t394	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p186 unite:euro
+p397-t394	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p186 unite:euro
 p397-t394	*	1			titre:t3
 p397-t394	*	2			titre:t5
 p397-t394	*	3			titre:t6
@@ -2016,7 +2017,7 @@ p397-t394	2	2	503125
 p397-t394	2	3	4780783		
 p397-t394	2	4	3148190		
 p397-t394	2	5	111881973		
-p399-t216	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p186 unite:euro
+p399-t216	*	*			budget:budget-general etape:plf exercice:2019 programme:p186 unite:euro
 p399-t216	*	2			grandeur:ae titre:hors-t2
 p399-t216	*	3			grandeur:ae
 p399-t216	*	5			grandeur:cp titre:hors-t2
@@ -2035,7 +2036,7 @@ p399-t216	2	2	110758665
 p399-t216	2	3	110758665		
 p399-t216	2	5	109981973		
 p399-t216	2	6	109981973		
-p422-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p422-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae programme:p142 unite:euro
 p422-t255	*	1			titre:t2
 p422-t255	*	2			titre:t3
 p422-t255	*	3			titre:t6
@@ -2056,7 +2057,7 @@ p422-t255	2	2	67213843
 p422-t255	2	3	46814683		
 p422-t255	2	4	15780263		
 p422-t255	2	5	352053237		
-p422-t403	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p422-t403	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp programme:p142 unite:euro
 p422-t403	*	1			titre:t2
 p422-t403	*	2			titre:t3
 p422-t403	*	3			titre:t6
@@ -2077,7 +2078,7 @@ p422-t403	2	2	67213843
 p422-t403	2	3	46814683		
 p422-t403	2	4	16642984		
 p422-t403	2	5	352915958		
-p423-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p423-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p142 unite:euro
 p423-t255	*	1			titre:t2
 p423-t255	*	2			titre:t3
 p423-t255	*	3			titre:t6
@@ -2098,7 +2099,7 @@ p423-t255	2	2	66185486
 p423-t255	2	3	46828665		
 p423-t255	2	4	15780263		
 p423-t255	2	5	345121768		
-p423-t402	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p423-t402	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p142 unite:euro
 p423-t402	*	1			titre:t2
 p423-t402	*	2			titre:t3
 p423-t402	*	3			titre:t6
@@ -2119,7 +2120,7 @@ p423-t402	2	2	66185486
 p423-t402	2	3	46828665		
 p423-t402	2	4	16642984		
 p423-t402	2	5	345984489		
-p426-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:recherche-et-enseignement-superieur programme:p142 unite:euro
+p426-t224	*	*			budget:budget-general etape:plf exercice:2019 programme:p142 unite:euro
 p426-t224	*	1			grandeur:ae titre:t2
 p426-t224	*	2			grandeur:ae titre:hors-t2
 p426-t224	*	3			grandeur:ae

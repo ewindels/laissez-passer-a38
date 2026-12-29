@@ -1,8 +1,9 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p023-t435	*	*			edition:2024 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plr unite:pourcentage
+*	*	*			mission:sante
+p023-t435	*	*			edition:2024 indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans point-de-vue:citoyen programme:p204 publication:plr unite:pourcentage
 p023-t435	0	2	24.5		exercice:2022 statut:realisation
 p023-t435	0	7	22		exercice:2025 statut:objectif
-p098-t254	*	*			budget:budget-general exercice:2024 mission:sante programme:p379 unite:euro
+p098-t254	*	*			budget:budget-general exercice:2024 programme:p379 unite:euro
 p098-t254	*	2			grandeur:ae titre:t2
 p098-t254	*	3			grandeur:ae titre:hors-t2
 p098-t254	*	4			grandeur:ae

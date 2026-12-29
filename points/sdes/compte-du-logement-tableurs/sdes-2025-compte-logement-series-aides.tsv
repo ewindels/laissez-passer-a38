@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p005-t004	*	*			edition:2025 grandeur:beneficiaires publication:rapport statut:realisation unite:allocataire
+*	*	*			edition:2025 publication:rapport statut:realisation
+p005-t004	*	*			grandeur:beneficiaires unite:allocataire
 p005-t004	*	1			exercice:1984
 p005-t004	*	2			exercice:1985
 p005-t004	*	3			exercice:1986
@@ -515,7 +516,7 @@ p005-t004	30	39	5884000	1000
 p005-t004	30	40	5777000	1000	
 p005-t004	30	41	5729000	1000	
 p005-t004	30	42	5710000	1000	
-p006-t004	*	*			edition:2025 grandeur:depense publication:rapport statut:realisation unite:euro
+p006-t004	*	*			grandeur:depense unite:euro
 p006-t004	*	1			exercice:1984
 p006-t004	*	2			exercice:1985
 p006-t004	*	3			exercice:1986
@@ -1031,7 +1032,7 @@ p006-t004	29	39	15411000000	1000000
 p006-t004	29	40	15608000000	1000000	
 p006-t004	29	41	15944000000	1000000	
 p006-t004	29	42	16428000000	1000000	
-p007-t004	*	*			calcul:moyenne-mensuelle edition:2025 grandeur:montant publication:rapport statut:realisation unite:euro
+p007-t004	*	*			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p007-t004	*	1			exercice:1984
 p007-t004	*	2			exercice:1985
 p007-t004	*	3			exercice:1986

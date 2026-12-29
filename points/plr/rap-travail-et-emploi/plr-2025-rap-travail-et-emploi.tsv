@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t315	*	*			budget:budget-general exercice:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux unite:euro
+*	*	*			mission:travail-emploi-et-administration-des-ministeres-sociaux
+p015-t315	*	*			budget:budget-general exercice:2025 unite:euro
 p015-t315	*	1			grandeur:ae
 p015-t315	*	2			grandeur:cp
 p015-t315	22	*			etape:execution
@@ -7,7 +8,7 @@ p015-t315	21	1	21022610513
 p015-t315	21	2	20605667528		
 p015-t315	22	1	19650204568		
 p015-t315	22	2	20451931261		
-p016-t239	*	*			budget:budget-general mission:travail-emploi-et-administration-des-ministeres-sociaux unite:euro
+p016-t239	*	*			budget:budget-general unite:euro
 p016-t239	*	2			exercice:2024 grandeur:ae maquette:2025
 p016-t239	*	3			exercice:2025 grandeur:ae
 p016-t239	*	4			exercice:2024 grandeur:cp maquette:2025
@@ -342,7 +343,7 @@ p016-t239	65	2	0
 p016-t239	65	3	-67757000		
 p016-t239	65	4	0		
 p016-t239	65	5	0		
-p038-t244	*	*			budget:budget-general exercice:2025 grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p038-t244	*	*			budget:budget-general exercice:2025 grandeur:ae programme:p102 unite:euro
 p038-t244	*	2			titre:t3
 p038-t244	*	3			titre:t5
 p038-t244	*	4			titre:t6
@@ -467,7 +468,7 @@ p038-t244	27	2	69233734
 p038-t244	27	3	1931916		
 p038-t244	27	4	35217167		
 p038-t244	27	6	106382817		
-p039-t136	*	*			budget:budget-general exercice:2025 grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p039-t136	*	*			budget:budget-general exercice:2025 grandeur:cp programme:p102 unite:euro
 p039-t136	*	2			titre:t3
 p039-t136	*	3			titre:t5
 p039-t136	*	4			titre:t6
@@ -594,7 +595,7 @@ p039-t136	27	3	1931916		action:p102-04 etape:execution
 p039-t136	27	4	38508193		action:p102-04 etape:execution
 p039-t136	27	5	2626777		
 p039-t136	27	6	112368689		action:p102-04 etape:execution
-p040-t175	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p040-t175	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 programme:p102 unite:euro
 p040-t175	*	2			titre:t3
 p040-t175	*	3			titre:t5
 p040-t175	*	4			titre:t6
@@ -719,7 +720,7 @@ p040-t175	27	2	67086827
 p040-t175	27	3	1996412		
 p040-t175	27	4	31517216		
 p040-t175	27	7	100600454		
-p040-t634	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p040-t634	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 programme:p102 unite:euro
 p040-t634	*	1			titre:t3
 p040-t634	*	2			titre:t5
 p040-t634	*	3			titre:t6
@@ -842,7 +843,7 @@ p040-t634	27	2	1996412		action:p102-04 etape:execution
 p040-t634	27	3	42875051		action:p102-04 etape:execution
 p040-t634	27	4	8265633		
 p040-t634	27	7	120129381		action:p102-04 etape:execution
-p045-t254	*	*			budget:budget-general exercice:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p045-t254	*	*			budget:budget-general exercice:2025 programme:p102 unite:euro
 p045-t254	*	2			grandeur:ae titre:t2
 p045-t254	*	3			grandeur:ae titre:hors-t2
 p045-t254	*	4			grandeur:ae
@@ -1003,7 +1004,7 @@ p045-t254	33	4	6945899903
 p045-t254	33	5	0		
 p045-t254	33	6	6652552267		
 p045-t254	33	7	6652552267		
-p112-t719	*	*			edition:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux point-de-vue:citoyen programme:p103 publication:plr
+p112-t719	*	*			edition:2025 point-de-vue:citoyen programme:p103 publication:plr
 p112-t719	*	2			exercice:2023 statut:realisation
 p112-t719	*	3			exercice:2024 statut:realisation
 p112-t719	*	4			exercice:2025 statut:objectif
@@ -1021,7 +1022,7 @@ p112-t719	1	3	39.2
 p112-t719	1	4	57		
 p112-t719	1	5	40.9		
 p112-t719	1	7	57		
-p121-t244	*	*			budget:budget-general exercice:2025 grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p121-t244	*	*			budget:budget-general exercice:2025 grandeur:ae programme:p103 unite:euro
 p121-t244	*	2			titre:t3
 p121-t244	*	3			etape:execution titre:t5
 p121-t244	*	4			titre:t6
@@ -1215,7 +1216,7 @@ p121-t244	48	6	2465570747		etape:lfi
 p121-t244	48	7	2465570747		
 p121-t244	49	4	2528327727		
 p121-t244	49	6	2528327727		
-p122-t380	*	*			budget:budget-general exercice:2025 grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p122-t380	*	*			budget:budget-general exercice:2025 grandeur:cp programme:p103 unite:euro
 p122-t380	*	2			titre:t3
 p122-t380	*	3			etape:execution titre:t5
 p122-t380	*	4			titre:t6
@@ -1408,7 +1409,7 @@ p122-t380	46	6	2465570747		etape:lfi
 p122-t380	46	7	2465570747		
 p122-t380	47	4	2528327727		
 p122-t380	47	6	2528327727		
-p123-t616	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p123-t616	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 programme:p103 unite:euro
 p123-t616	*	2			titre:t3
 p123-t616	*	3			etape:execution titre:t5
 p123-t616	*	4			titre:t6
@@ -1609,7 +1610,7 @@ p123-t616	48	6	2324761773
 p123-t616	48	7	2324761773		etape:lfi fonds-de-concours:inclus
 p123-t616	49	4	2452954816		
 p123-t616	49	7	2452954816		
-p124-t713	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p124-t713	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 programme:p103 unite:euro
 p124-t713	*	1			titre:t3
 p124-t713	*	2			etape:execution titre:t5
 p124-t713	*	3			titre:t6
@@ -1805,7 +1806,7 @@ p124-t713	46	5	2324761773
 p124-t713	46	7	2324761773		etape:lfi fonds-de-concours:inclus
 p124-t713	47	3	2445816804		
 p124-t713	47	7	2445816804		
-p131-t254	*	*			budget:budget-general exercice:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p131-t254	*	*			budget:budget-general exercice:2025 programme:p103 unite:euro
 p131-t254	*	2			grandeur:ae titre:t2
 p131-t254	*	3			grandeur:ae titre:hors-t2
 p131-t254	*	4			grandeur:ae
@@ -2060,7 +2061,7 @@ p131-t254	53	4	10833612228
 p131-t254	53	5	0		
 p131-t254	53	6	11752208250		
 p131-t254	53	7	11752208250		
-p209-t245	*	*			budget:budget-general exercice:2025 grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p209-t245	*	*			budget:budget-general exercice:2025 grandeur:ae programme:p111 unite:euro
 p209-t245	*	2			titre:t3
 p209-t245	*	3			titre:t6
 p209-t245	*	5			etape:lfi fonds-de-concours:inclus
@@ -2101,7 +2102,7 @@ p209-t245	8	4	0		etape:lfi
 p209-t245	8	5	0		
 p209-t245	9	2	21436		
 p209-t245	9	4	21436		
-p209-t518	*	*			budget:budget-general exercice:2025 grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p209-t518	*	*			budget:budget-general exercice:2025 grandeur:cp programme:p111 unite:euro
 p209-t518	*	2			titre:t3
 p209-t518	*	3			titre:t6
 p209-t518	*	5			etape:lfi fonds-de-concours:inclus
@@ -2142,7 +2143,7 @@ p209-t518	8	4	0		etape:lfi
 p209-t518	8	5	0		
 p209-t518	9	2	183446		
 p209-t518	9	4	183446		
-p210-t175	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p210-t175	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 programme:p111 unite:euro
 p210-t175	*	2			titre:t3
 p210-t175	*	3			titre:t6
 p210-t175	*	4			etape:lfi
@@ -2184,7 +2185,7 @@ p210-t175	8	5	0		etape:lfi fonds-de-concours:inclus
 p210-t175	9	2	39782		
 p210-t175	9	3	9000		
 p210-t175	9	5	48782		
-p210-t406	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p210-t406	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 programme:p111 unite:euro
 p210-t406	*	2			titre:t3
 p210-t406	*	3			titre:t6
 p210-t406	*	4			etape:lfi
@@ -2226,7 +2227,7 @@ p210-t406	8	5	0		etape:lfi fonds-de-concours:inclus
 p210-t406	9	2	438933		
 p210-t406	9	3	24000		
 p210-t406	9	5	462933		
-p214-t254	*	*			budget:budget-general exercice:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p214-t254	*	*			budget:budget-general exercice:2025 programme:p111 unite:euro
 p214-t254	*	2			grandeur:ae titre:t2
 p214-t254	*	3			grandeur:ae titre:hors-t2
 p214-t254	*	4			grandeur:ae
@@ -2291,7 +2292,7 @@ p214-t254	13	4	39787485
 p214-t254	13	5	0		
 p214-t254	13	6	79379920		
 p214-t254	13	7	79379920		
-p248-t244	*	*			budget:budget-general exercice:2025 grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p248-t244	*	*			budget:budget-general exercice:2025 grandeur:ae programme:p155 unite:euro
 p248-t244	*	2			titre:t2
 p248-t244	*	3			titre:t3
 p248-t244	*	4			titre:t5
@@ -2419,7 +2420,7 @@ p248-t244	30	6	0		etape:lfi
 p248-t244	30	7	0		
 p248-t244	31	5	-67757000		
 p248-t244	31	6	-67757000		
-p249-t136	*	*			budget:budget-general exercice:2025 grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p249-t136	*	*			budget:budget-general exercice:2025 grandeur:cp programme:p155 unite:euro
 p249-t136	*	2			titre:t2
 p249-t136	*	3			titre:t3
 p249-t136	*	4			titre:t5
@@ -2544,7 +2545,7 @@ p249-t136	29	6	14806863
 p249-t136	30	6	0		etape:lfi
 p249-t136	30	7	0		
 p249-t136	31	6	0		action:p155-39 etape:execution
-p250-t175	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p250-t175	*	*			budget:budget-general exercice:2024 grandeur:ae maquette:2025 programme:p155 unite:euro
 p250-t175	*	2			titre:t2
 p250-t175	*	3			titre:t3
 p250-t175	*	5			etape:execution titre:t6
@@ -2648,7 +2649,7 @@ p250-t175	29	7	6491140		etape:execution
 p250-t175	30	6	0		
 p250-t175	30	7	0		etape:lfi fonds-de-concours:inclus
 p250-t175	31	7	0		action:p155-39 etape:execution
-p250-t669	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p250-t669	*	*			budget:budget-general exercice:2024 grandeur:cp maquette:2025 programme:p155 unite:euro
 p250-t669	*	2			titre:t2
 p250-t669	*	3			titre:t3
 p250-t669	*	5			etape:execution titre:t6
@@ -2753,7 +2754,7 @@ p250-t669	29	7	5298567		etape:execution
 p250-t669	30	6	0		
 p250-t669	30	7	0		etape:lfi fonds-de-concours:inclus
 p250-t669	31	7	0		action:p155-39 etape:execution
-p255-t254	*	*			budget:budget-general exercice:2025 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p255-t254	*	*			budget:budget-general exercice:2025 programme:p155 unite:euro
 p255-t254	*	2			grandeur:ae titre:t2
 p255-t254	*	3			grandeur:ae titre:hors-t2
 p255-t254	*	4			grandeur:ae

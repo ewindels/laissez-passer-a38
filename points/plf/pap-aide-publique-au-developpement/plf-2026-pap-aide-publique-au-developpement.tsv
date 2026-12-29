@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p010-t239	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
+*	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
 p010-t239	*	2			grandeur:ae
 p010-t239	*	5			grandeur:cp
 p010-t239	0	*			etape:lfi exercice:2025 maquette:2026 programme:p110
@@ -89,7 +89,7 @@ p010-t239	31	2	5124297470
 p010-t239	31	5	4372603793		
 p010-t239	32	2	4426081560		
 p010-t239	32	5	3669036500		
-p024-t267	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t267	*	*			grandeur:ae programme:p110
 p024-t267	*	2			titre:t3
 p024-t267	*	3			titre:t6
 p024-t267	*	4			titre:t7
@@ -133,7 +133,7 @@ p024-t267	7	2	8430000
 p024-t267	7	3	1054305000		
 p024-t267	7	4	289700000		
 p024-t267	7	5	1352435000		
-p024-t443	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p024-t443	*	*			grandeur:cp programme:p110
 p024-t443	*	2			titre:t3
 p024-t443	*	3			titre:t6
 p024-t443	*	4			titre:t7
@@ -177,7 +177,7 @@ p024-t443	7	2	8430000
 p024-t443	7	3	890897412		
 p024-t443	7	4	389780112		
 p024-t443	7	5	1289107524		
-p027-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:aide-publique-au-developpement programme:p110 unite:euro
+p027-t254	*	*			etape:plf exercice:2026 programme:p110
 p027-t254	*	1			grandeur:ae titre:t2
 p027-t254	*	2			grandeur:ae titre:hors-t2
 p027-t254	*	3			grandeur:ae
@@ -211,17 +211,17 @@ p027-t254	3	3	1352435000
 p027-t254	3	4	0		
 p027-t254	3	5	1289107524		
 p027-t254	3	6	1289107524		
-p055-t267	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t267	*	*			grandeur:ae programme:p365 titre:t7
 p055-t267	0	2	145000000		action:p365-01 etape:lfi exercice:2025 maquette:2026
 p055-t267	1	2	100000000		action:p365-01 etape:plf exercice:2026
 p055-t267	2	2	145000000		etape:lfi exercice:2025 maquette:2026
 p055-t267	3	2	100000000		etape:plf exercice:2026
-p055-t398	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	*	*			grandeur:cp programme:p365 titre:t7
 p055-t398	0	2	145000000		action:p365-01 etape:lfi exercice:2025 maquette:2026
 p055-t398	1	2	100000000		action:p365-01 etape:plf exercice:2026
 p055-t398	2	2	145000000		etape:lfi exercice:2025 maquette:2026
 p055-t398	3	2	100000000		etape:plf exercice:2026
-p056-t461	*	*			budget:budget-general etape:plf exercice:2026 mission:aide-publique-au-developpement programme:p365 unite:euro
+p056-t461	*	*			etape:plf exercice:2026 programme:p365
 p056-t461	*	1			grandeur:ae titre:t2
 p056-t461	*	2			grandeur:ae titre:hors-t2
 p056-t461	*	3			grandeur:ae
@@ -241,7 +241,7 @@ p056-t461	1	3	100000000
 p056-t461	1	4	0		
 p056-t461	1	5	100000000		
 p056-t461	1	6	100000000		
-p071-t267	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t267	*	*			grandeur:ae programme:p209
 p071-t267	*	2			titre:t3
 p071-t267	*	3			titre:t6
 p071-t267	0	*			action:p209-02 etape:lfi exercice:2025 maquette:2026
@@ -300,7 +300,7 @@ p071-t267	12	4	1748068051
 p071-t267	13	2	3496972		
 p071-t267	13	3	1126463884		
 p071-t267	13	4	1129960856		
-p071-t507	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p071-t507	*	*			grandeur:cp programme:p209
 p071-t507	*	2			titre:t3
 p071-t507	*	3			titre:t6
 p071-t507	0	*			action:p209-02 etape:lfi exercice:2025 maquette:2026
@@ -359,7 +359,7 @@ p071-t507	12	4	1976928976
 p071-t507	13	2	11107659		
 p071-t507	13	3	1530821317		
 p071-t507	13	4	1541928976		
-p073-t241	*	*			budget:budget-general etape:plf exercice:2026 mission:aide-publique-au-developpement programme:p209 unite:euro
+p073-t241	*	*			etape:plf exercice:2026 programme:p209
 p073-t241	*	1			grandeur:ae titre:t2
 p073-t241	*	2			grandeur:ae titre:hors-t2
 p073-t241	*	3			grandeur:ae
@@ -414,17 +414,17 @@ p073-t241	6	3	1129960856
 p073-t241	6	4	0		
 p073-t241	6	5	1541928976		
 p073-t241	6	6	1541928976		
-p108-t267	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t267	*	*			grandeur:ae programme:p370 titre:t6
 p108-t267	0	2	32000000		action:p370-01 etape:lfi exercice:2025 maquette:2026
 p108-t267	1	2	0		action:p370-01 etape:plf exercice:2026
 p108-t267	2	2	32000000		etape:lfi exercice:2025 maquette:2026
 p108-t267	3	2	0		etape:plf exercice:2026
-p108-t398	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p370 titre:t6 unite:euro
+p108-t398	*	*			grandeur:cp programme:p370 titre:t6
 p108-t398	0	2	0		action:p370-01 etape:lfi exercice:2025 maquette:2026
 p108-t398	1	2	0		action:p370-01 etape:plf exercice:2026
 p108-t398	2	2	0		etape:lfi exercice:2025 maquette:2026
 p108-t398	3	2	0		etape:plf exercice:2026
-p110-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:aide-publique-au-developpement programme:p370 unite:euro
+p110-t254	*	*			etape:plf exercice:2026 programme:p370
 p110-t254	*	1			grandeur:ae titre:t2
 p110-t254	*	2			grandeur:ae titre:hors-t2
 p110-t254	*	3			grandeur:ae
@@ -451,17 +451,17 @@ p110-t254	2	3	0
 p110-t254	2	4	0		
 p110-t254	2	5	0		
 p110-t254	2	6	0		
-p117-t267	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p117-t267	*	*			grandeur:ae programme:p384 titre:t6
 p117-t267	0	2	738000000		action:p384-01 etape:lfi exercice:2025 maquette:2026
 p117-t267	1	2	1843685704		action:p384-01 etape:plf exercice:2026
 p117-t267	2	2	738000000		etape:lfi exercice:2025 maquette:2026
 p117-t267	3	2	1843685704		etape:plf exercice:2026
-p117-t398	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p384 titre:t6 unite:euro
+p117-t398	*	*			grandeur:cp programme:p384 titre:t6
 p117-t398	0	2	738000000		action:p384-01 etape:lfi exercice:2025 maquette:2026
 p117-t398	1	2	738000000		action:p384-01 etape:plf exercice:2026
 p117-t398	2	2	738000000		etape:lfi exercice:2025 maquette:2026
 p117-t398	3	2	738000000		etape:plf exercice:2026
-p119-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:aide-publique-au-developpement programme:p384 unite:euro
+p119-t254	*	*			etape:plf exercice:2026 programme:p384
 p119-t254	*	1			grandeur:ae titre:t2
 p119-t254	*	2			grandeur:ae titre:hors-t2
 p119-t254	*	3			grandeur:ae

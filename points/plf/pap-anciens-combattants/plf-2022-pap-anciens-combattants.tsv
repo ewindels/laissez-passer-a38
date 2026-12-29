@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t249	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
+*	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
 p011-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p011-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p011-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -63,12 +63,11 @@ p011-t249	12	1	2085769051
 p011-t249	12	2	2016583269		
 p011-t249	12	4	2089348081		
 p011-t249	12	5	2016228259		
-p013-t249	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
 p013-t249	10	1	2085769051		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	10	2	2016583269		etape:plf exercice:2022 grandeur:ae
 p013-t249	10	4	2089348081		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p013-t249	10	5	2016228259		etape:plf exercice:2022 grandeur:cp
-p026-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p026-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p169
 p026-t262	*	1			titre:t3
 p026-t262	*	2			titre:t6
 p026-t262	*	3			titre:t7
@@ -166,7 +165,7 @@ p026-t262	18	1	105727932
 p026-t262	18	2	1810290701		
 p026-t262	18	3	7800000		
 p026-t262	18	4	1923818633		
-p027-t164	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p027-t164	*	*			etape:plf exercice:2022 grandeur:cp programme:p169
 p027-t164	*	1			titre:t3
 p027-t164	*	2			titre:t6
 p027-t164	*	3			titre:t7
@@ -264,7 +263,7 @@ p027-t164	18	1	105712922
 p027-t164	18	2	1810290701		
 p027-t164	18	3	7460000		
 p027-t164	18	4	1923463623		
-p028-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p028-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p169
 p028-t263	*	1			titre:t3
 p028-t263	*	2			titre:t6
 p028-t263	*	3			titre:t7
@@ -352,7 +351,7 @@ p028-t263	20	1	101940003
 p028-t263	20	2	1890690836		
 p028-t263	20	3	0		
 p028-t263	20	4	1992630839		
-p029-t164	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p029-t164	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p169
 p029-t164	*	1			titre:t3
 p029-t164	*	2			titre:t6
 p029-t164	*	3			titre:t7
@@ -440,7 +439,7 @@ p029-t164	20	1	101819033
 p029-t164	20	2	1890690836		
 p029-t164	20	3	3700000		
 p029-t164	20	4	1996209869		
-p033-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p033-t286	*	*			etape:plf exercice:2022 programme:p169
 p033-t286	*	1			grandeur:ae titre:t2
 p033-t286	*	2			grandeur:ae titre:hors-t2
 p033-t286	*	3			grandeur:ae
@@ -579,7 +578,7 @@ p033-t286	18	3	1923818633
 p033-t286	18	4	0		
 p033-t286	18	5	1923463623		
 p033-t286	18	6	1923463623		
-p073-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p073-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p158
 p073-t262	*	1			titre:t2
 p073-t262	*	2			titre:t3
 p073-t262	*	3			titre:t6
@@ -597,7 +596,7 @@ p073-t262	2	1	1435840
 p073-t262	2	2	534493		
 p073-t262	2	3	90794303		
 p073-t262	2	4	92764636		
-p073-t413	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p073-t413	*	*			etape:plf exercice:2022 grandeur:cp programme:p158
 p073-t413	*	1			titre:t2
 p073-t413	*	2			titre:t3
 p073-t413	*	3			titre:t6
@@ -615,7 +614,7 @@ p073-t413	2	1	1435840
 p073-t413	2	2	534493		
 p073-t413	2	3	90794303		
 p073-t413	2	4	92764636		
-p074-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p074-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p158
 p074-t263	*	1			titre:t2
 p074-t263	*	2			titre:t3
 p074-t263	*	3			titre:t6
@@ -633,7 +632,7 @@ p074-t263	2	1	1478567
 p074-t263	2	2	496003		
 p074-t263	2	3	91163642		
 p074-t263	2	4	93138212		
-p074-t414	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p074-t414	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p158
 p074-t414	*	1			titre:t2
 p074-t414	*	2			titre:t3
 p074-t414	*	3			titre:t6
@@ -651,7 +650,7 @@ p074-t414	2	1	1478567
 p074-t414	2	2	496003		
 p074-t414	2	3	91163642		
 p074-t414	2	4	93138212		
-p077-t288	*	*			budget:budget-general etape:plf exercice:2022 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p077-t288	*	*			etape:plf exercice:2022 programme:p158
 p077-t288	*	1			grandeur:ae titre:t2
 p077-t288	*	2			grandeur:ae titre:hors-t2
 p077-t288	*	3			grandeur:ae

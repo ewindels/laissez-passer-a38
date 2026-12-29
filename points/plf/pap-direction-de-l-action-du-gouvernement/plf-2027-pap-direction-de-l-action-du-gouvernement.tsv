@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t169	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
+*	*	*			mission:direction-de-l-action-du-gouvernement
+p015-t169	*	*			budget:budget-general unite:euro
 p015-t169	*	2			grandeur:ae
 p015-t169	*	5			grandeur:cp
 p015-t169	0	*			etape:lfi exercice:2026 maquette:2027 programme:p129
@@ -170,7 +171,7 @@ p015-t169	57	2	1020763341
 p015-t169	57	5	1052475340		
 p015-t169	58	2	952703564		
 p015-t169	58	5	966444369		
-p041-t267	*	*			budget:budget-general grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p041-t267	*	*			budget:budget-general grandeur:ae programme:p129 unite:euro
 p041-t267	*	2			titre:t2
 p041-t267	*	3			titre:t3
 p041-t267	*	4			titre:t5
@@ -355,7 +356,7 @@ p041-t267	29	3	419152699
 p041-t267	29	4	34950196		
 p041-t267	29	5	50865428		
 p041-t267	29	6	814256761		
-p041-t705	*	*			budget:budget-general grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p041-t705	*	*			budget:budget-general grandeur:cp programme:p129 unite:euro
 p041-t705	*	2			titre:t2
 p041-t705	*	3			titre:t3
 p041-t705	*	4			titre:t5
@@ -540,7 +541,7 @@ p041-t705	29	3	432342163
 p041-t705	29	4	33979643		
 p041-t705	29	5	50946428		
 p041-t705	29	6	826556672		
-p046-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p046-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p129 unite:euro
 p046-t254	*	1			grandeur:ae titre:t2
 p046-t254	*	2			grandeur:ae titre:hors-t2
 p046-t254	*	3			grandeur:ae
@@ -651,14 +652,14 @@ p046-t254	14	3	814256761
 p046-t254	14	4	309288438		
 p046-t254	14	5	517268234		
 p046-t254	14	6	826556672		
-p114-t178	*	*			indicateur:delai-moyen-de-notification-par-l-arcom-des-mesures-de-blocage-de-sites-sportifs-et-culturels mission:direction-de-l-action-du-gouvernement point-de-vue:usager programme:p308 publication:plf unite:jour
+p114-t178	*	*			indicateur:delai-moyen-de-notification-par-l-arcom-des-mesures-de-blocage-de-sites-sportifs-et-culturels point-de-vue:usager programme:p308 publication:plf unite:jour
 p114-t178	0	2	7		edition:2027 exercice:2024 statut:realisation
 p114-t178	0	3	7		edition:2027 exercice:2025 statut:realisation
 p114-t178	0	4	6		edition:2026 exercice:2026 statut:objectif
 p114-t178	0	5	5.5		edition:2027 exercice:2027 statut:objectif
 p114-t178	0	6	5.5		edition:2027 exercice:2028 statut:objectif
 p114-t178	0	7	5.5		edition:2027 exercice:2029 statut:objectif
-p128-t267	*	*			budget:budget-general grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t267	*	*			budget:budget-general grandeur:ae programme:p308 unite:euro
 p128-t267	*	2			titre:t2
 p128-t267	*	3			titre:t3
 p128-t267	*	4			titre:t5
@@ -843,7 +844,7 @@ p128-t267	29	3	17698065
 p128-t267	29	4	20000		
 p128-t267	29	5	50066570		
 p128-t267	29	6	138446803		
-p128-t689	*	*			budget:budget-general grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t689	*	*			budget:budget-general grandeur:cp programme:p308 unite:euro
 p128-t689	*	2			titre:t2
 p128-t689	*	3			titre:t3
 p128-t689	*	4			titre:t5
@@ -1028,7 +1029,7 @@ p128-t689	29	3	19138959
 p128-t689	29	4	20000		
 p128-t689	29	5	50066570		
 p128-t689	29	6	139887697		
-p132-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p132-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p308 unite:euro
 p132-t254	*	1			grandeur:ae titre:t2
 p132-t254	*	2			grandeur:ae titre:hors-t2
 p132-t254	*	3			grandeur:ae

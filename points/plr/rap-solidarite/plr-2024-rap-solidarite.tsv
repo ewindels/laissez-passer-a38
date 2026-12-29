@@ -1,17 +1,18 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t455	*	*			edition:2024 indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen publication:plr unite:pourcentage
+*	*	*			mission:solidarite-insertion-et-egalite-des-chances
+p011-t455	*	*			edition:2024 indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite point-de-vue:citoyen publication:plr unite:pourcentage
 p011-t455	2	2	22		exercice:2022 statut:realisation
 p011-t455	2	3	20		exercice:2023 statut:realisation
 p011-t455	2	4	21.9		exercice:2024 statut:objectif
 p011-t455	2	5	21.04		exercice:2024 statut:realisation
 p011-t455	2	7	21.7		exercice:2025 statut:objectif
-p024-t443	*	*			edition:2024 indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 publication:plr unite:pourcentage
+p024-t443	*	*			edition:2024 indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 publication:plr unite:pourcentage
 p024-t443	0	2	5.8		exercice:2022 statut:realisation
 p024-t443	0	3	6.6		exercice:2023 statut:realisation
 p024-t443	0	4	6.8		exercice:2024 statut:objectif
 p024-t443	0	5	6.1		exercice:2024 statut:realisation
 p024-t443	0	7	6.8		exercice:2025 statut:objectif
-p036-t254	*	*			budget:budget-general exercice:2024 mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p036-t254	*	*			budget:budget-general exercice:2024 programme:p304 unite:euro
 p036-t254	*	2			grandeur:ae titre:t2
 p036-t254	*	3			grandeur:ae titre:hors-t2
 p036-t254	*	4			grandeur:ae
@@ -140,13 +141,13 @@ p036-t254	25	4	14312789219
 p036-t254	25	5	1686221		
 p036-t254	25	6	14321578713		
 p036-t254	25	7	14323264934		
-p083-t366	*	*			edition:2024 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plr
+p083-t366	*	*			edition:2024 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans point-de-vue:usager programme:p157 publication:plr
 p083-t366	0	2	2.5		exercice:2022 statut:realisation
 p083-t366	0	3	2		exercice:2023 statut:realisation
 p083-t366	0	4	1.5		exercice:2024 statut:objectif
 p083-t366	0	5	2		exercice:2024 statut:realisation
 p083-t366	0	7	2		exercice:2025 statut:objectif
-p088-t265	*	*			edition:2024 indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p157 publication:plr unite:pourcentage
+p088-t265	*	*			edition:2024 indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite point-de-vue:citoyen programme:p157 publication:plr unite:pourcentage
 p088-t265	2	2	22		exercice:2022 statut:realisation
 p088-t265	2	3	20		exercice:2023 statut:realisation
 p088-t265	2	4	21.9		exercice:2024 statut:objectif

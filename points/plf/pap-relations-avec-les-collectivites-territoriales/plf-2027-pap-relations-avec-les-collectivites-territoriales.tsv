@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p017-t193	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
+*	*	*			budget:budget-general mission:relations-avec-les-collectivites-territoriales unite:euro
 p017-t193	*	2			grandeur:ae
 p017-t193	*	5			grandeur:cp
 p017-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p119
@@ -76,7 +76,7 @@ p017-t193	24	2	3788407721
 p017-t193	24	5	3959044081		
 p017-t193	25	2	4121875856		
 p017-t193	25	5	3991242039		
-p027-t267	*	*			budget:budget-general grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p027-t267	*	*			grandeur:ae programme:p119 titre:t6
 p027-t267	0	2	1649618394		action:p119-01 etape:lfi exercice:2026 maquette:2027
 p027-t267	1	2	1899448468		action:p119-01 etape:plf exercice:2027
 p027-t267	2	2	191073209		action:p119-02 etape:lfi exercice:2026 maquette:2027
@@ -93,7 +93,7 @@ p027-t267	12	2	0		action:p119-09 etape:lfi exercice:2026 maquette:2027
 p027-t267	13	2	0		action:p119-09 etape:plf exercice:2027
 p027-t267	14	2	3477649981		etape:lfi exercice:2026 maquette:2027
 p027-t267	15	2	3722284595		etape:plf exercice:2027
-p027-t528	*	*			budget:budget-general grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p119 titre:t6 unite:euro
+p027-t528	*	*			grandeur:cp programme:p119 titre:t6
 p027-t528	0	2	1764266272		action:p119-01 etape:lfi exercice:2026 maquette:2027
 p027-t528	1	2	1727017671		action:p119-01 etape:plf exercice:2027
 p027-t528	2	2	191073209		action:p119-02 etape:lfi exercice:2026 maquette:2027
@@ -110,7 +110,7 @@ p027-t528	12	2	94975666		action:p119-09 etape:lfi exercice:2026 maquette:2027
 p027-t528	13	2	60264169		action:p119-09 etape:plf exercice:2027
 p027-t528	14	2	3642120563		etape:lfi exercice:2026 maquette:2027
 p027-t528	15	2	3602082392		etape:plf exercice:2027
-p030-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:relations-avec-les-collectivites-territoriales programme:p119 unite:euro
+p030-t254	*	*			etape:plf exercice:2027 programme:p119
 p030-t254	*	1			grandeur:ae titre:t2
 p030-t254	*	2			grandeur:ae titre:hors-t2
 p030-t254	*	3			grandeur:ae
@@ -172,7 +172,7 @@ p030-t254	7	3	3722284595
 p030-t254	7	4	0		
 p030-t254	7	5	3602082392		
 p030-t254	7	6	3602082392		
-p047-t267	*	*			budget:budget-general grandeur:ae mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p047-t267	*	*			grandeur:ae programme:p122
 p047-t267	*	2			titre:t3
 p047-t267	*	3			titre:t5
 p047-t267	*	4			titre:t6
@@ -216,7 +216,7 @@ p047-t267	7	2	750751
 p047-t267	7	3	10138423		
 p047-t267	7	4	388702087		
 p047-t267	7	5	399591261		
-p047-t441	*	*			budget:budget-general grandeur:cp mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p047-t441	*	*			grandeur:cp programme:p122
 p047-t441	*	2			titre:t3
 p047-t441	*	3			titre:t5
 p047-t441	*	4			titre:t6
@@ -260,7 +260,7 @@ p047-t441	7	2	749751
 p047-t441	7	3	10544673		
 p047-t441	7	4	377865223		
 p047-t441	7	5	389159647		
-p050-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:relations-avec-les-collectivites-territoriales programme:p122 unite:euro
+p050-t254	*	*			etape:plf exercice:2027 programme:p122
 p050-t254	*	1			grandeur:ae titre:t2
 p050-t254	*	2			grandeur:ae titre:hors-t2
 p050-t254	*	3			grandeur:ae

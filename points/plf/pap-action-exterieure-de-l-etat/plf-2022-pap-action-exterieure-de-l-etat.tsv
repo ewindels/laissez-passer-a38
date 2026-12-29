@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -103,12 +103,11 @@ p013-t249	19	1	2924995234
 p013-t249	19	2	2974205217		
 p013-t249	19	4	2926810966		
 p013-t249	19	5	2977120190		
-p015-t249	*	*			budget:budget-general mission:action-exterieure-de-l-etat unite:euro
 p015-t249	16	1	2924995234		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	16	2	2974205217		etape:plf exercice:2022 grandeur:ae
 p015-t249	16	4	2926810966		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	16	5	2977120190		etape:plf exercice:2022 grandeur:cp
-p039-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p039-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p105
 p039-t262	*	1			titre:t2
 p039-t262	*	2			titre:t3
 p039-t262	*	3			titre:t5
@@ -154,7 +153,7 @@ p039-t262	6	2	325167628
 p039-t262	6	3	82391017		
 p039-t262	6	4	738195380		
 p039-t262	6	5	1869197952		
-p039-t443	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p039-t443	*	*			etape:plf exercice:2022 grandeur:cp programme:p105
 p039-t443	*	1			titre:t2
 p039-t443	*	2			titre:t3
 p039-t443	*	3			titre:t5
@@ -200,7 +199,7 @@ p039-t443	6	2	331669399
 p039-t443	6	3	78679219		
 p039-t443	6	4	738195380		
 p039-t443	6	5	1871987925		
-p040-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p040-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p105
 p040-t263	*	1			titre:t2
 p040-t263	*	2			titre:t3
 p040-t263	*	3			titre:t5
@@ -246,7 +245,7 @@ p040-t263	6	2	320769521
 p040-t263	6	3	79861486		
 p040-t263	6	4	749727023		
 p040-t263	6	5	1837529077		
-p040-t444	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p040-t444	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p105
 p040-t444	*	1			titre:t2
 p040-t444	*	2			titre:t3
 p040-t444	*	3			titre:t5
@@ -292,7 +291,7 @@ p040-t444	6	2	320284253
 p040-t444	6	3	79861486		
 p040-t444	6	4	751727023		
 p040-t444	6	5	1839043809		
-p042-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p042-t286	*	*			etape:plf exercice:2022 programme:p105
 p042-t286	*	1			grandeur:ae titre:t2
 p042-t286	*	2			grandeur:ae titre:hors-t2
 p042-t286	*	3			grandeur:ae
@@ -347,7 +346,7 @@ p042-t286	6	3	1869197952
 p042-t286	6	4	723443927		
 p042-t286	6	5	1148543998		
 p042-t286	6	6	1871987925		
-p113-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p113-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p185
 p113-t262	*	1			titre:t2
 p113-t262	*	2			titre:t3
 p113-t262	*	3			titre:t6
@@ -390,7 +389,7 @@ p113-t262	7	1	70678650
 p113-t262	7	2	522766296		
 p113-t262	7	3	137407858		
 p113-t262	7	4	730852804		
-p113-t465	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p113-t465	*	*			etape:plf exercice:2022 grandeur:cp programme:p185
 p113-t465	*	1			titre:t2
 p113-t465	*	2			titre:t3
 p113-t465	*	3			titre:t6
@@ -433,7 +432,7 @@ p113-t465	7	1	70678650
 p113-t465	7	2	522766296		
 p113-t465	7	3	137407858		
 p113-t465	7	4	730852804		
-p114-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p114-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p185
 p114-t263	*	1			titre:t2
 p114-t263	*	2			titre:t3
 p114-t263	*	3			titre:t6
@@ -476,7 +475,7 @@ p114-t263	7	1	73044639
 p114-t263	7	2	519299296		
 p114-t263	7	3	123114358		
 p114-t263	7	4	715458293		
-p114-t465	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p114-t465	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p185
 p114-t465	*	1			titre:t2
 p114-t465	*	2			titre:t3
 p114-t465	*	3			titre:t6
@@ -519,7 +518,7 @@ p114-t465	7	1	73044639
 p114-t465	7	2	519299296		
 p114-t465	7	3	123114358		
 p114-t465	7	4	715458293		
-p116-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:action-exterieure-de-l-etat programme:p185 unite:euro
+p116-t286	*	*			etape:plf exercice:2022 programme:p185
 p116-t286	*	1			grandeur:ae titre:t2
 p116-t286	*	2			grandeur:ae titre:hors-t2
 p116-t286	*	3			grandeur:ae
@@ -581,7 +580,7 @@ p116-t286	7	3	730852804
 p116-t286	7	4	70678650		
 p116-t286	7	5	660174154		
 p116-t286	7	6	730852804		
-p171-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p171-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p151
 p171-t262	*	1			titre:t2
 p171-t262	*	2			titre:t3
 p171-t262	*	3			titre:t6
@@ -604,7 +603,7 @@ p171-t262	3	1	232042058
 p171-t262	3	2	25308010		
 p171-t262	3	3	116804393		
 p171-t262	3	4	374154461		
-p171-t411	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p171-t411	*	*			etape:plf exercice:2022 grandeur:cp programme:p151
 p171-t411	*	1			titre:t2
 p171-t411	*	2			titre:t3
 p171-t411	*	3			titre:t6
@@ -627,7 +626,7 @@ p171-t411	3	1	232042058
 p171-t411	3	2	25433010		
 p171-t411	3	3	116804393		
 p171-t411	3	4	374279461		
-p172-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p172-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p151
 p172-t263	*	1			titre:t2
 p172-t263	*	2			titre:t3
 p172-t263	*	3			titre:t6
@@ -650,7 +649,7 @@ p172-t263	3	1	236786471
 p172-t263	3	2	9867000		
 p172-t263	3	3	125354393		
 p172-t263	3	4	372007864		
-p172-t411	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p172-t411	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p151
 p172-t411	*	1			titre:t2
 p172-t411	*	2			titre:t3
 p172-t411	*	3			titre:t6
@@ -673,7 +672,7 @@ p172-t411	3	1	236786471
 p172-t411	3	2	10168000		
 p172-t411	3	3	125354393		
 p172-t411	3	4	372308864		
-p174-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:action-exterieure-de-l-etat programme:p151 unite:euro
+p174-t286	*	*			etape:plf exercice:2022 programme:p151
 p174-t286	*	1			grandeur:ae titre:t2
 p174-t286	*	2			grandeur:ae titre:hors-t2
 p174-t286	*	3			grandeur:ae

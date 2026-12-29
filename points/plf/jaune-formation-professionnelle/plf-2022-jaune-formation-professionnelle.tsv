@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p120-t113	*	*			periode:2019-2020 statut:realisation
+*	*	*			statut:realisation
+p120-t113	*	*			periode:2019-2020
 p120-t113	*	1			dispositif:cpf-avant-mon-compte-formation
 p120-t113	*	2			dispositif:mon-compte-formation
 p120-t113	*	3			dispositif:cpf-avant-mon-compte-formation situation:non-inscrits-a-france-travail
@@ -115,7 +116,7 @@ p120-t113	20	1	15.9
 p120-t113	20	2	6.7		
 p120-t113	20	3	15.8		
 p120-t113	20	4	6.1		
-p155-t134	*	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail statut:realisation
+p155-t134	*	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail
 p155-t134	*	1			exercice:2015 unite:nombre
 p155-t134	*	2			calcul:part exercice:2015 unite:pourcentage
 p155-t134	*	3			exercice:2016 unite:nombre

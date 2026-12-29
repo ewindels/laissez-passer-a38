@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p070-t126	*	*			administration:securite-sociale grandeur:cout unite:euro
+*	*	*			administration:securite-sociale grandeur:cout unite:euro
 p070-t126	*	1			exercice:2019 statut:realisation
 p070-t126	*	2			exercice:2022 statut:realisation
 p070-t126	*	3			edition:2024 exercice:2023 publication:plfss statut:prevision
@@ -24,7 +24,7 @@ p070-t126	3	1	7730000000	1000000000
 p070-t126	3	2	8770000000	1000000000	
 p070-t126	3	3	9320000000	1000000000	
 p070-t126	3	4	9690000000	1000000000	
-p075-t140	*	*			administration:securite-sociale categorie-exoneration:exonerations exercice:2022 grandeur:cout statut:realisation unite:euro
+p075-t140	*	*			categorie-exoneration:exonerations exercice:2022 statut:realisation
 p075-t140	0	1	16030000000	1000000	taille-d-entreprise:0-a-9-salaries
 p075-t140	1	1	18183000000	1000000	taille-d-entreprise:10-a-49-salaries
 p075-t140	2	1	14435000000	1000000	taille-d-entreprise:50-a-249-salaries

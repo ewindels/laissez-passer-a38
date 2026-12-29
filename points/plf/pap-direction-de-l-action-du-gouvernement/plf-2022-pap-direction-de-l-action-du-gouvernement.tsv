@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
+*	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -118,12 +118,11 @@ p013-t249	22	1	950812378
 p013-t249	22	2	849365754		
 p013-t249	22	4	857259400		
 p013-t249	22	5	959672407		
-p015-t249	*	*			budget:budget-general mission:direction-de-l-action-du-gouvernement unite:euro
 p015-t249	17	1	950812378		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	17	2	849365754		etape:plf exercice:2022 grandeur:ae
 p015-t249	17	4	857259400		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	17	5	959672407		etape:plf exercice:2022 grandeur:cp
-p043-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p129
 p043-t262	*	1			titre:t2
 p043-t262	*	2			titre:t3
 p043-t262	*	3			titre:t5
@@ -191,7 +190,7 @@ p043-t262	8	3	131896991
 p043-t262	8	4	47803372		
 p043-t262	8	5	2449089		
 p043-t262	8	6	708829810		
-p043-t522	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p043-t522	*	*			etape:plf exercice:2022 grandeur:cp programme:p129
 p043-t522	*	1			titre:t2
 p043-t522	*	2			titre:t3
 p043-t522	*	3			titre:t5
@@ -259,7 +258,7 @@ p043-t522	8	3	140963792
 p043-t522	8	4	47577265		
 p043-t522	8	5	2449089		
 p043-t522	8	6	739517098		
-p044-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p129
 p044-t263	*	1			titre:t2
 p044-t263	*	2			titre:t3
 p044-t263	*	3			titre:t5
@@ -327,7 +326,7 @@ p044-t263	8	3	148039738
 p044-t263	8	4	46721305		
 p044-t263	8	5	2549089		
 p044-t263	8	6	720882756		
-p044-t522	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p044-t522	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p129
 p044-t522	*	1			titre:t2
 p044-t522	*	2			titre:t3
 p044-t522	*	3			titre:t5
@@ -395,7 +394,7 @@ p044-t522	8	3	122699592
 p044-t522	8	4	46037746		
 p044-t522	8	5	2549089		
 p044-t522	8	6	707362462		
-p047-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:direction-de-l-action-du-gouvernement programme:p129 unite:euro
+p047-t286	*	*			etape:plf exercice:2022 programme:p129
 p047-t286	*	1			grandeur:ae titre:t2
 p047-t286	*	2			grandeur:ae titre:hors-t2
 p047-t286	*	3			grandeur:ae
@@ -464,7 +463,7 @@ p047-t286	8	3	708829810
 p047-t286	8	4	247827253		
 p047-t286	8	5	491689845		
 p047-t286	8	6	739517098		
-p125-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p125-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p308
 p125-t262	*	1			titre:t2
 p125-t262	*	2			titre:t3
 p125-t262	*	3			titre:t5
@@ -522,7 +521,7 @@ p125-t262	8	2	15870568
 p125-t262	8	3	820000		
 p125-t262	8	4	46682781		
 p125-t262	8	5	117134993		
-p125-t526	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p125-t526	*	*			etape:plf exercice:2022 grandeur:cp programme:p308
 p125-t526	*	1			titre:t2
 p125-t526	*	2			titre:t3
 p125-t526	*	3			titre:t5
@@ -580,7 +579,7 @@ p125-t526	8	2	16330378
 p125-t526	8	3	820000		
 p125-t526	8	4	46682781		
 p125-t526	8	5	117594803		
-p126-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p126-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p308
 p126-t263	*	1			titre:t2
 p126-t263	*	2			titre:t3
 p126-t263	*	3			titre:t5
@@ -638,7 +637,7 @@ p126-t263	8	2	15464543
 p126-t263	8	3	225240		
 p126-t263	8	4	37495829		
 p126-t263	8	5	103964871		
-p126-t527	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p126-t527	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p308
 p126-t527	*	1			titre:t2
 p126-t527	*	2			titre:t3
 p126-t527	*	3			titre:t5
@@ -696,7 +695,7 @@ p126-t527	8	2	14591414
 p126-t527	8	3	225240		
 p126-t527	8	4	37495829		
 p126-t527	8	5	103091742		
-p128-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:direction-de-l-action-du-gouvernement programme:p308 unite:euro
+p128-t286	*	*			etape:plf exercice:2022 programme:p308
 p128-t286	*	1			grandeur:ae titre:t2
 p128-t286	*	2			grandeur:ae titre:hors-t2
 p128-t286	*	3			grandeur:ae
@@ -765,7 +764,7 @@ p128-t286	8	3	117134993
 p128-t286	8	4	53761644		
 p128-t286	8	5	63833159		
 p128-t286	8	6	117594803		
-p160-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p160-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p359
 p160-t262	*	1			titre:t2
 p160-t262	*	2			titre:t3
 p160-t262	0	*			action:p359-01
@@ -783,7 +782,7 @@ p160-t262	2	3	4057443
 p160-t262	3	1	2294323		
 p160-t262	3	2	21106628		
 p160-t262	3	3	23400951		
-p160-t403	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p160-t403	*	*			etape:plf exercice:2022 grandeur:cp programme:p359
 p160-t403	*	1			titre:t2
 p160-t403	*	2			titre:t3
 p160-t403	0	*			action:p359-01
@@ -801,17 +800,17 @@ p160-t403	2	3	16365404
 p160-t403	3	1	2294323		
 p160-t403	3	2	100266183		
 p160-t403	3	3	102560506		
-p161-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:direction-de-l-action-du-gouvernement programme:p359 titre:t3 unite:euro
+p161-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p359 titre:t3
 p161-t263	0	1	47160906		action:p359-01
 p161-t263	1	1	56963073		action:p359-02
 p161-t263	2	1	21840772		action:p359-03
 p161-t263	3	1	125964751		
-p161-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:direction-de-l-action-du-gouvernement programme:p359 titre:t3 unite:euro
+p161-t403	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p359 titre:t3
 p161-t403	0	1	18206978		action:p359-01
 p161-t403	1	1	19065407		action:p359-02
 p161-t403	2	1	9532811		action:p359-03
 p161-t403	3	1	46805196		
-p163-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:direction-de-l-action-du-gouvernement programme:p359 unite:euro
+p163-t286	*	*			etape:plf exercice:2022 programme:p359
 p163-t286	*	1			grandeur:ae titre:t2
 p163-t286	*	2			grandeur:ae titre:hors-t2
 p163-t286	*	3			grandeur:ae

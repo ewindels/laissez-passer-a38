@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p132-t293	*	*			dispositif:compte-personnel-de-formation exercice:2023 statut:realisation
+*	*	*			statut:realisation
+p132-t293	*	*			dispositif:compte-personnel-de-formation exercice:2023
 p132-t293	*	2			situation:inscrits-a-france-travail
 p132-t293	*	3			situation:non-inscrits-a-france-travail
 p132-t293	0	*			grandeur:entrees-en-formation unite:nombre
@@ -52,7 +53,7 @@ p132-t293	14	2	1.5
 p132-t293	14	3	1.7		
 p132-t293	16	3	19		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
 p132-t293	17	3	81		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires unite:pourcentage
-p133-t577	*	*			calcul:moyenne dispositif:compte-personnel-de-formation statut:realisation
+p133-t577	*	*			calcul:moyenne dispositif:compte-personnel-de-formation
 p133-t577	*	1			exercice:2021 grandeur:montant unite:euro
 p133-t577	*	2			exercice:2021 grandeur:duree unite:heure
 p133-t577	*	3			exercice:2022 grandeur:montant unite:euro
@@ -73,7 +74,7 @@ p133-t577	1	3	1491
 p133-t577	1	4	53		
 p133-t577	1	5	1620		
 p133-t577	1	6	49		
-p188-t090	*	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail statut:realisation
+p188-t090	*	*			grandeur:entrees-en-formation situation:inscrits-a-france-travail
 p188-t090	*	1			exercice:2019 unite:nombre
 p188-t090	*	2			calcul:part exercice:2019 unite:pourcentage
 p188-t090	*	3			exercice:2020 unite:nombre

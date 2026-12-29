@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t244	*	*			budget:budget-general mission:ecologie-developpement-et-amenagement-durables unite:euro
+*	*	*			budget:budget-general mission:ecologie-developpement-et-amenagement-durables unite:euro
 p013-t244	*	2			etape:lfi exercice:2012 grandeur:ae maquette:2013
 p013-t244	*	3			etape:plf exercice:2013 grandeur:ae
 p013-t244	*	5			etape:lfi exercice:2012 grandeur:cp maquette:2013
@@ -276,12 +276,11 @@ p013-t244	57	2	1436066
 p013-t244	57	3	1497058		
 p013-t244	57	5	1436066		
 p013-t244	57	6	1497058		
-p016-t242	*	*			budget:budget-general mission:ecologie-developpement-et-amenagement-durables unite:euro
 p016-t242	34	1	8776705216		etape:lfi exercice:2012 grandeur:ae maquette:2013
 p016-t242	34	2	8384881198		etape:plf exercice:2013 grandeur:ae
 p016-t242	34	4	8703747586		etape:lfi exercice:2012 grandeur:cp maquette:2013
 p016-t242	34	5	8379088124		etape:plf exercice:2013 grandeur:cp
-p038-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p038-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p203
 p038-t254	*	2			titre:t3
 p038-t254	*	3			titre:t5
 p038-t254	*	4			titre:t6
@@ -313,7 +312,7 @@ p038-t254	7	2	451047583
 p038-t254	7	3	168313270		
 p038-t254	7	4	3430022305		
 p038-t254	7	5	4049383158		
-p038-t511	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p038-t511	*	*			etape:plf exercice:2013 grandeur:cp programme:p203
 p038-t511	*	2			titre:t3
 p038-t511	*	3			titre:t5
 p038-t511	*	4			titre:t6
@@ -345,7 +344,7 @@ p038-t511	7	2	451537583
 p038-t511	7	3	172574614		
 p038-t511	7	4	3449802305		
 p038-t511	7	5	4073914502		
-p039-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p039-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p203
 p039-t255	*	2			titre:t3
 p039-t255	*	3			titre:t5
 p039-t255	*	4			titre:t6
@@ -380,7 +379,7 @@ p039-t255	7	2	254359348
 p039-t255	7	3	160200360		
 p039-t255	7	4	3764941412		
 p039-t255	7	5	4179501120		
-p039-t512	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p039-t512	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p203
 p039-t512	*	2			titre:t3
 p039-t512	*	3			titre:t5
 p039-t512	*	4			titre:t6
@@ -415,7 +414,7 @@ p039-t512	7	2	254359348
 p039-t512	7	3	175424694		
 p039-t512	7	4	3778251412		
 p039-t512	7	5	4208035454		
-p043-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p203 unite:euro
+p043-t221	*	*			etape:plf exercice:2013 programme:p203
 p043-t221	*	3			grandeur:ae titre:hors-t2
 p043-t221	*	4			grandeur:ae
 p043-t221	*	6			grandeur:cp titre:hors-t2
@@ -454,7 +453,7 @@ p043-t221	7	3	4049383158
 p043-t221	7	4	4049383158		
 p043-t221	7	6	4073914502		
 p043-t221	7	7	4073914502		
-p101-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p101-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p205
 p101-t254	*	2			titre:t3
 p101-t254	*	3			titre:t5
 p101-t254	*	4			titre:t6
@@ -488,7 +487,7 @@ p101-t254	6	2	48666417
 p101-t254	6	3	13883533		
 p101-t254	6	4	132226000		
 p101-t254	6	5	194775950		
-p101-t450	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p101-t450	*	*			etape:plf exercice:2013 grandeur:cp programme:p205
 p101-t450	*	2			titre:t3
 p101-t450	*	3			titre:t5
 p101-t450	*	4			titre:t6
@@ -522,7 +521,7 @@ p101-t450	6	2	49127156
 p101-t450	6	3	12885010		
 p101-t450	6	4	132226000		
 p101-t450	6	5	194238166		
-p102-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p102-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p205
 p102-t255	*	2			titre:t3
 p102-t255	*	3			titre:t5
 p102-t255	*	4			titre:t6
@@ -556,7 +555,7 @@ p102-t255	6	2	56043392
 p102-t255	6	3	13707655		
 p102-t255	6	4	129595959		
 p102-t255	6	5	199347006		
-p102-t451	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p102-t451	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p205
 p102-t451	*	2			titre:t3
 p102-t451	*	3			titre:t5
 p102-t451	*	4			titre:t6
@@ -590,7 +589,7 @@ p102-t451	6	2	56043392
 p102-t451	6	3	15535326		
 p102-t451	6	4	131918959		
 p102-t451	6	5	203497677		
-p106-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p205 unite:euro
+p106-t221	*	*			etape:plf exercice:2013 programme:p205
 p106-t221	*	3			grandeur:ae titre:hors-t2
 p106-t221	*	4			grandeur:ae
 p106-t221	*	6			grandeur:cp titre:hors-t2
@@ -629,23 +628,23 @@ p106-t221	6	3	194775950
 p106-t221	6	4	194775950		
 p106-t221	6	6	194238166		
 p106-t221	6	7	194238166		
-p152-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
+p152-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p170 titre:t3
 p152-t254	0	2	191990800		action:p170-01
 p152-t254	1	2	23729200		action:p170-02
 p152-t254	2	2	215720000		
-p152-t400	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
+p152-t400	*	*			etape:plf exercice:2013 grandeur:cp programme:p170 titre:t3
 p152-t400	0	2	191990800		action:p170-01
 p152-t400	1	2	23729200		action:p170-02
 p152-t400	2	2	215720000		
-p153-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
+p153-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p170 titre:t3
 p153-t255	0	2	184052000		action:p170-01
 p153-t255	1	2	22748000		action:p170-02
 p153-t255	2	2	206800000		
-p153-t401	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p170 titre:t3 unite:euro
+p153-t401	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p170 titre:t3
 p153-t401	0	2	184052000		action:p170-01
 p153-t401	1	2	22748000		action:p170-02
 p153-t401	2	2	206800000		
-p155-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p170 unite:euro
+p155-t221	*	*			etape:plf exercice:2013 programme:p170
 p155-t221	*	3			grandeur:ae titre:hors-t2
 p155-t221	*	4			grandeur:ae
 p155-t221	*	6			grandeur:cp titre:hors-t2
@@ -664,7 +663,7 @@ p155-t221	2	3	215720000
 p155-t221	2	4	215720000		
 p155-t221	2	6	215720000		
 p155-t221	2	7	215720000		
-p180-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p180-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p113
 p180-t254	*	2			titre:t3
 p180-t254	*	3			titre:t5
 p180-t254	*	4			titre:t6
@@ -687,7 +686,7 @@ p180-t254	5	3	3370000
 p180-t254	5	4	92797370		
 p180-t254	5	5	2900000		
 p180-t254	5	6	280484714		
-p180-t448	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p180-t448	*	*			etape:plf exercice:2013 grandeur:cp programme:p113
 p180-t448	*	2			titre:t3
 p180-t448	*	3			titre:t5
 p180-t448	*	4			titre:t6
@@ -713,7 +712,7 @@ p180-t448	5	3	2970000
 p180-t448	5	4	92405437		
 p180-t448	5	5	2012333		
 p180-t448	5	6	279184631		
-p181-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p181-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p113
 p181-t255	*	2			titre:t3
 p181-t255	*	3			titre:t5
 p181-t255	*	4			titre:t6
@@ -731,7 +730,7 @@ p181-t255	4	2	195395023
 p181-t255	4	3	1776000		
 p181-t255	4	4	96123028		
 p181-t255	4	5	293294051		
-p181-t442	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p181-t442	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p113
 p181-t442	*	2			titre:t3
 p181-t442	*	3			titre:t5
 p181-t442	*	4			titre:t6
@@ -749,7 +748,7 @@ p181-t442	4	2	184377211
 p181-t442	4	3	1345000		
 p181-t442	4	4	94230705		
 p181-t442	4	5	279952916		
-p185-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p113 unite:euro
+p185-t221	*	*			etape:plf exercice:2013 programme:p113
 p185-t221	*	3			grandeur:ae titre:hors-t2
 p185-t221	*	4			grandeur:ae
 p185-t221	*	6			grandeur:cp titre:hors-t2
@@ -776,7 +775,7 @@ p185-t221	4	3	280484714
 p185-t221	4	4	280484714		
 p185-t221	4	6	279184631		
 p185-t221	4	7	279184631		
-p248-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p248-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p159
 p248-t254	*	2			titre:t3
 p248-t254	*	3			titre:t6
 p248-t254	0	*			action:p159-01
@@ -792,7 +791,7 @@ p248-t254	2	4	560000
 p248-t254	3	2	96225000		
 p248-t254	3	3	15000		
 p248-t254	3	4	96240000		
-p248-t421	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p248-t421	*	*			etape:plf exercice:2013 grandeur:cp programme:p159
 p248-t421	*	2			titre:t3
 p248-t421	*	3			titre:t6
 p248-t421	0	*			action:p159-01
@@ -808,7 +807,7 @@ p248-t421	2	4	560000
 p248-t421	3	2	96225000		
 p248-t421	3	3	15000		
 p248-t421	3	4	96240000		
-p249-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p249-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p159
 p249-t255	*	2			titre:t3
 p249-t255	*	3			titre:t6
 p249-t255	0	*			action:p159-01
@@ -824,7 +823,7 @@ p249-t255	2	4	598942
 p249-t255	3	2	96106958		
 p249-t255	3	3	25000		
 p249-t255	3	4	96131958		
-p249-t421	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p249-t421	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p159
 p249-t421	*	2			titre:t3
 p249-t421	*	3			titre:t6
 p249-t421	0	*			action:p159-01
@@ -840,7 +839,7 @@ p249-t421	2	4	598942
 p249-t421	3	2	96106958		
 p249-t421	3	3	25000		
 p249-t421	3	4	96131958		
-p251-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p159 unite:euro
+p251-t221	*	*			etape:plf exercice:2013 programme:p159
 p251-t221	*	3			grandeur:ae titre:hors-t2
 p251-t221	*	4			grandeur:ae
 p251-t221	*	6			grandeur:cp titre:hors-t2
@@ -864,7 +863,7 @@ p251-t221	3	3	96240000
 p251-t221	3	4	96240000		
 p251-t221	3	6	96240000		
 p251-t221	3	7	96240000		
-p281-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p281-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p181
 p281-t254	*	2			titre:t2
 p281-t254	*	3			titre:t3
 p281-t254	*	4			titre:t5
@@ -895,7 +894,7 @@ p281-t254	4	3	170784500
 p281-t254	4	4	12420000		
 p281-t254	4	5	147120000		
 p281-t254	4	6	370107350		
-p281-t458	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p281-t458	*	*			etape:plf exercice:2013 grandeur:cp programme:p181
 p281-t458	*	2			titre:t2
 p281-t458	*	3			titre:t3
 p281-t458	*	4			titre:t5
@@ -926,7 +925,7 @@ p281-t458	4	3	175939772
 p281-t458	4	4	12420000		
 p281-t458	4	5	56840565		
 p281-t458	4	6	284983187		
-p282-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p282-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p181
 p282-t255	*	2			titre:t2
 p282-t255	*	3			titre:t3
 p282-t255	*	4			titre:t5
@@ -956,7 +955,7 @@ p282-t255	4	3	198547958
 p282-t255	4	4	16827170		
 p282-t255	4	5	156165500		
 p282-t255	4	6	411086394		
-p282-t458	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p282-t458	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p181
 p282-t458	*	2			titre:t2
 p282-t458	*	3			titre:t3
 p282-t458	*	4			titre:t5
@@ -986,7 +985,7 @@ p282-t458	4	3	198047958
 p282-t458	4	4	16827170		
 p282-t458	4	5	51665500		
 p282-t458	4	6	306086394		
-p286-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p181 unite:euro
+p286-t221	*	*			etape:plf exercice:2013 programme:p181
 p286-t221	*	2			grandeur:ae titre:t2
 p286-t221	*	3			grandeur:ae titre:hors-t2
 p286-t221	*	4			grandeur:ae
@@ -1021,7 +1020,7 @@ p286-t221	4	4	370107350
 p286-t221	4	5	39782850		
 p286-t221	4	6	245200337		
 p286-t221	4	7	284983187		
-p356-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p356-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p174
 p356-t254	*	2			titre:t3
 p356-t254	*	3			titre:t6
 p356-t254	0	*			action:p174-01
@@ -1042,7 +1041,7 @@ p356-t254	3	4	1947446
 p356-t254	4	2	36812221		
 p356-t254	4	3	645088031		
 p356-t254	4	4	681900252		
-p356-t426	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p356-t426	*	*			etape:plf exercice:2013 grandeur:cp programme:p174
 p356-t426	*	2			titre:t3
 p356-t426	*	3			titre:t6
 p356-t426	0	*			action:p174-01
@@ -1063,7 +1062,7 @@ p356-t426	3	4	1947446
 p356-t426	4	2	37562221		
 p356-t426	4	3	650208844		
 p356-t426	4	4	687771065		
-p357-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p357-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p174
 p357-t255	*	2			titre:t3
 p357-t255	*	3			titre:t6
 p357-t255	*	4			titre:t7
@@ -1087,7 +1086,7 @@ p357-t255	4	2	32181259
 p357-t255	4	3	638414327		
 p357-t255	4	4	1268000		
 p357-t255	4	5	671863586		
-p357-t433	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p357-t433	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p174
 p357-t433	*	2			titre:t3
 p357-t433	*	3			titre:t6
 p357-t433	*	4			titre:t7
@@ -1111,7 +1110,7 @@ p357-t433	4	2	32931259
 p357-t433	4	3	645965827		
 p357-t433	4	4	1268000		
 p357-t433	4	5	680165086		
-p363-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p174 unite:euro
+p363-t221	*	*			etape:plf exercice:2013 programme:p174
 p363-t221	*	3			grandeur:ae titre:hors-t2
 p363-t221	*	4			grandeur:ae
 p363-t221	*	6			grandeur:cp titre:hors-t2
@@ -1140,7 +1139,7 @@ p363-t221	4	3	681900252
 p363-t221	4	4	681900252		
 p363-t221	4	6	687771065		
 p363-t221	4	7	687771065		
-p405-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:ae mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p405-t254	*	*			etape:plf exercice:2013 grandeur:ae programme:p217
 p405-t254	*	2			titre:t2
 p405-t254	*	3			titre:t3
 p405-t254	*	4			titre:t5
@@ -1213,7 +1212,7 @@ p405-t254	26	3	263432349
 p405-t254	26	4	20267471		
 p405-t254	26	5	17269917		
 p405-t254	26	6	2496269774		
-p407-t254	*	*			budget:budget-general etape:plf exercice:2013 grandeur:cp mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p407-t254	*	*			etape:plf exercice:2013 grandeur:cp programme:p217
 p407-t254	*	2			titre:t2
 p407-t254	*	3			titre:t3
 p407-t254	*	4			titre:t5
@@ -1286,7 +1285,7 @@ p407-t254	26	3	316722034
 p407-t254	26	4	17744585		
 p407-t254	26	5	17269917		
 p407-t254	26	6	2547036573		
-p409-t255	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:ae maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p409-t255	*	*			etape:lfi exercice:2012 grandeur:ae maquette:2013 programme:p217
 p409-t255	*	2			titre:t2
 p409-t255	*	3			titre:t3
 p409-t255	*	4			titre:t5
@@ -1361,7 +1360,7 @@ p409-t255	26	3	313511708
 p409-t255	26	4	14265816		
 p409-t255	26	5	18837740		
 p409-t255	26	6	2718681101		
-p411-t254	*	*			budget:budget-general etape:lfi exercice:2012 grandeur:cp maquette:2013 mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p411-t254	*	*			etape:lfi exercice:2012 grandeur:cp maquette:2013 programme:p217
 p411-t254	*	2			titre:t2
 p411-t254	*	3			titre:t3
 p411-t254	*	4			titre:t5
@@ -1436,7 +1435,7 @@ p411-t254	26	3	315863155
 p411-t254	26	4	15934316		
 p411-t254	26	5	19214793		
 p411-t254	26	6	2723078101		
-p415-t221	*	*			budget:budget-general etape:plf exercice:2013 mission:ecologie-developpement-et-amenagement-durables programme:p217 unite:euro
+p415-t221	*	*			etape:plf exercice:2013 programme:p217
 p415-t221	*	2			grandeur:ae titre:t2
 p415-t221	*	3			grandeur:ae titre:hors-t2
 p415-t221	*	4			grandeur:ae

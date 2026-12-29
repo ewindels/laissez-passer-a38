@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p010-t239	*	*			budget:budget-general mission:outre-mer unite:euro
+*	*	*			budget:budget-general mission:outre-mer unite:euro
 p010-t239	*	2			grandeur:ae
 p010-t239	*	5			grandeur:cp
 p010-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p138
@@ -92,7 +92,7 @@ p010-t239	28	2	3181076717
 p010-t239	28	5	2804463991		
 p010-t239	29	2	2782713740		
 p010-t239	29	5	2555056198		
-p019-t266	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p138 unite:euro
+p019-t266	*	*			grandeur:ae programme:p138
 p019-t266	*	2			titre:t2
 p019-t266	*	3			titre:t3
 p019-t266	*	4			titre:t5
@@ -157,7 +157,7 @@ p019-t266	9	3	54748073
 p019-t266	9	4	28260396		
 p019-t266	9	5	1676210056		
 p019-t266	9	6	1971896828		
-p019-t463	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p138 unite:euro
+p019-t463	*	*			grandeur:cp programme:p138
 p019-t463	*	2			titre:t2
 p019-t463	*	3			titre:t3
 p019-t463	*	4			titre:t5
@@ -222,7 +222,7 @@ p019-t463	9	3	53631902
 p019-t463	9	4	14421598		
 p019-t463	9	5	1668564647		
 p019-t463	9	6	1949296450		
-p024-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:outre-mer programme:p138 unite:euro
+p024-t254	*	*			etape:plf exercice:2025 programme:p138
 p024-t254	*	1			grandeur:ae titre:t2
 p024-t254	*	2			grandeur:ae titre:hors-t2
 p024-t254	*	3			grandeur:ae
@@ -263,7 +263,7 @@ p024-t254	4	3	1971896828
 p024-t254	4	4	212678303		
 p024-t254	4	5	1736618147		
 p024-t254	4	6	1949296450		
-p061-t266	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p123 unite:euro
+p061-t266	*	*			grandeur:ae programme:p123
 p061-t266	*	2			titre:t3
 p061-t266	*	3			titre:t6
 p061-t266	0	*			action:p123-01 etape:lfi exercice:2024 maquette:2025
@@ -338,7 +338,7 @@ p061-t266	16	4	1281623843
 p061-t266	17	2	3982101		
 p061-t266	17	3	806834811		
 p061-t266	17	4	810816912		
-p061-t550	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p123 unite:euro
+p061-t550	*	*			grandeur:cp programme:p123
 p061-t550	*	2			titre:t3
 p061-t550	*	3			titre:t6
 p061-t550	0	*			action:p123-01 etape:lfi exercice:2024 maquette:2025
@@ -413,7 +413,7 @@ p061-t550	16	4	919773972
 p061-t550	17	2	3982101		
 p061-t550	17	3	601777647		
 p061-t550	17	4	605759748		
-p072-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:outre-mer programme:p123 unite:euro
+p072-t254	*	*			etape:plf exercice:2025 programme:p123
 p072-t254	*	1			grandeur:ae titre:t2
 p072-t254	*	2			grandeur:ae titre:hors-t2
 p072-t254	*	3			grandeur:ae

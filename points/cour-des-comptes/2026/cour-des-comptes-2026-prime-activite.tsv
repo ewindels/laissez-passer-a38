@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p072-t151	*	*			exercice:2023 prestation:prime-d-activite statut:realisation
+*	*	*			statut:realisation
+p072-t151	*	*			exercice:2023 prestation:prime-d-activite
 p072-t151	*	2			calcul:part grandeur:beneficiaires repartition:composition-familiale unite:pourcentage
 p072-t151	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p072-t151	0	*			composition-familiale:seul-sans-enfant
@@ -29,7 +30,6 @@ p072-t151	7	2	6
 p072-t151	7	3	246.68		
 p072-t151	8	2	3		
 p072-t151	8	3	244.39		
-p115-t149	*	*			statut:realisation
 p115-t149	*	3			grandeur:part-du-pib unite:pourcentage
 p115-t149	*	4			grandeur:beneficiaires prestation:complement-de-revenu-des-travailleurs-modestes unite:allocataire
 p115-t149	*	5			calcul:moyenne grandeur:montant unite:euro

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p033-t367	*	*			edition:2023 exercice:2023 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
+*	*	*			exercice:2023 mission:enseignement-scolaire
+p033-t367	*	*			edition:2023 point-de-vue:citoyen programme:p140 publication:plr unite:pourcentage
 p033-t367	*	4			statut:objectif
 p033-t367	*	5			statut:realisation
 p033-t367	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
@@ -26,7 +27,7 @@ p033-t367	6	4	85
 p033-t367	6	5	62.2		
 p033-t367	7	4	90		
 p033-t367	7	5	76.8		
-p045-t254	*	*			budget:budget-general exercice:2023 mission:enseignement-scolaire programme:p140 unite:euro
+p045-t254	*	*			budget:budget-general programme:p140 unite:euro
 p045-t254	*	2			grandeur:ae titre:t2
 p045-t254	*	3			grandeur:ae titre:hors-t2
 p045-t254	*	4			grandeur:ae
@@ -139,7 +140,7 @@ p045-t254	17	4	25470011763
 p045-t254	17	5	25374268323		
 p045-t254	17	6	81440510		
 p045-t254	17	7	25455708833		
-p203-t254	*	*			budget:budget-general exercice:2023 mission:enseignement-scolaire programme:p139 unite:euro
+p203-t254	*	*			budget:budget-general programme:p139 unite:euro
 p203-t254	*	2			grandeur:ae titre:t2
 p203-t254	*	3			grandeur:ae titre:hors-t2
 p203-t254	*	4			grandeur:ae

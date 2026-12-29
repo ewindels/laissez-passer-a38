@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t239	*	*			budget:budget-general mission:sante unite:euro
+*	*	*			mission:sante
+p012-t239	*	*			budget:budget-general unite:euro
 p012-t239	*	2			grandeur:ae
 p012-t239	*	5			grandeur:cp
 p012-t239	0	*			etape:lfi exercice:2025 maquette:2026 programme:p204
@@ -86,13 +87,13 @@ p012-t239	26	2	1489799664
 p012-t239	26	5	1482029644		
 p012-t239	27	2	1668771256		
 p012-t239	27	5	1672101236		
-p021-t659	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans mission:sante point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
+p021-t659	*	*			indicateur:prevalence-du-tabagisme-quotidien-en-population-de-18-a-75-ans point-de-vue:citoyen programme:p204 publication:plf unite:pourcentage
 p021-t659	0	2	23.1		edition:2026 exercice:2023 statut:realisation
 p021-t659	0	4	22		edition:2025 exercice:2025 statut:objectif
 p021-t659	0	5	20		edition:2026 exercice:2026 statut:objectif
 p021-t659	0	6	20		edition:2026 exercice:2027 statut:objectif
 p021-t659	0	7	20		edition:2026 exercice:2028 statut:objectif
-p026-t267	*	*			budget:budget-general grandeur:ae mission:sante programme:p204 unite:euro
+p026-t267	*	*			budget:budget-general grandeur:ae programme:p204 unite:euro
 p026-t267	*	2			titre:t3
 p026-t267	*	3			titre:t2
 p026-t267	*	4			titre:t6
@@ -176,7 +177,7 @@ p026-t267	15	2	96325892
 p026-t267	15	3	700000		
 p026-t267	15	4	113445364		
 p026-t267	15	5	210471256		
-p026-t528	*	*			budget:budget-general grandeur:cp mission:sante programme:p204 unite:euro
+p026-t528	*	*			budget:budget-general grandeur:cp programme:p204 unite:euro
 p026-t528	*	2			titre:t3
 p026-t528	*	3			titre:t2
 p026-t528	*	4			titre:t6
@@ -260,7 +261,7 @@ p026-t528	15	2	96355872
 p026-t528	15	3	700000		
 p026-t528	15	4	116745364		
 p026-t528	15	5	213801236		
-p030-t254	*	*			budget:budget-general etape:plf exercice:2026 mission:sante programme:p204 unite:euro
+p030-t254	*	*			budget:budget-general etape:plf exercice:2026 programme:p204 unite:euro
 p030-t254	*	1			grandeur:ae titre:t2
 p030-t254	*	2			grandeur:ae titre:hors-t2
 p030-t254	*	3			grandeur:ae
@@ -329,21 +330,21 @@ p030-t254	8	3	210471256
 p030-t254	8	4	700000		
 p030-t254	8	5	213101236		
 p030-t254	8	6	213801236		
-p073-t267	*	*			budget:budget-general grandeur:ae mission:sante programme:p183 titre:t6 unite:euro
+p073-t267	*	*			budget:budget-general grandeur:ae programme:p183 titre:t6 unite:euro
 p073-t267	0	2	1208300000		action:p183-02 etape:lfi exercice:2025 maquette:2026
 p073-t267	1	2	1208300000		action:p183-02 etape:plf exercice:2026
 p073-t267	2	2	8000000		action:p183-03 etape:lfi exercice:2025 maquette:2026
 p073-t267	3	2	8000000		action:p183-03 etape:plf exercice:2026
 p073-t267	4	2	1216300000		etape:lfi exercice:2025 maquette:2026
 p073-t267	5	2	1216300000		etape:plf exercice:2026
-p073-t420	*	*			budget:budget-general grandeur:cp mission:sante programme:p183 titre:t6 unite:euro
+p073-t420	*	*			budget:budget-general grandeur:cp programme:p183 titre:t6 unite:euro
 p073-t420	0	2	1208300000		action:p183-02 etape:lfi exercice:2025 maquette:2026
 p073-t420	1	2	1208300000		action:p183-02 etape:plf exercice:2026
 p073-t420	2	2	8000000		action:p183-03 etape:lfi exercice:2025 maquette:2026
 p073-t420	3	2	8000000		action:p183-03 etape:plf exercice:2026
 p073-t420	4	2	1216300000		etape:lfi exercice:2025 maquette:2026
 p073-t420	5	2	1216300000		etape:plf exercice:2026
-p075-t564	*	*			budget:budget-general etape:plf exercice:2026 mission:sante programme:p183 unite:euro
+p075-t564	*	*			budget:budget-general etape:plf exercice:2026 programme:p183 unite:euro
 p075-t564	*	1			grandeur:ae titre:t2
 p075-t564	*	2			grandeur:ae titre:hors-t2
 p075-t564	*	3			grandeur:ae
@@ -370,17 +371,17 @@ p075-t564	2	3	1216300000
 p075-t564	2	4	0		
 p075-t564	2	5	1216300000		
 p075-t564	2	6	1216300000		
-p093-t267	*	*			budget:budget-general grandeur:ae mission:sante programme:p379 titre:t3 unite:euro
+p093-t267	*	*			budget:budget-general grandeur:ae programme:p379 titre:t3 unite:euro
 p093-t267	0	2	54000000		action:p379-02 etape:lfi exercice:2025 maquette:2026
 p093-t267	1	2	242000000		action:p379-02 etape:plf exercice:2026
 p093-t267	2	2	54000000		etape:lfi exercice:2025 maquette:2026
 p093-t267	3	2	242000000		etape:plf exercice:2026
-p093-t398	*	*			budget:budget-general grandeur:cp mission:sante programme:p379 titre:t3 unite:euro
+p093-t398	*	*			budget:budget-general grandeur:cp programme:p379 titre:t3 unite:euro
 p093-t398	0	2	54000000		action:p379-02 etape:lfi exercice:2025 maquette:2026
 p093-t398	1	2	242000000		action:p379-02 etape:plf exercice:2026
 p093-t398	2	2	54000000		etape:lfi exercice:2025 maquette:2026
 p093-t398	3	2	242000000		etape:plf exercice:2026
-p094-t461	*	*			budget:budget-general etape:plf exercice:2026 mission:sante programme:p379 unite:euro
+p094-t461	*	*			budget:budget-general etape:plf exercice:2026 programme:p379 unite:euro
 p094-t461	*	1			grandeur:ae titre:t2
 p094-t461	*	2			grandeur:ae titre:hors-t2
 p094-t461	*	3			grandeur:ae

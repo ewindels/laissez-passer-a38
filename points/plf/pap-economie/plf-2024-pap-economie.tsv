@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t250	*	*			budget:budget-general mission:economie unite:euro
+*	*	*			budget:budget-general mission:economie unite:euro
 p015-t250	*	2			grandeur:ae
 p015-t250	*	5			grandeur:cp
 p015-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p134
@@ -129,7 +129,7 @@ p015-t250	41	2	7552026759
 p015-t250	41	5	7918438562		
 p015-t250	42	2	4182876247		
 p015-t250	42	5	4293248047		
-p036-t265	*	*			budget:budget-general grandeur:ae mission:economie programme:p134 unite:euro
+p036-t265	*	*			grandeur:ae programme:p134
 p036-t265	*	2			titre:t2
 p036-t265	*	3			titre:t3
 p036-t265	*	4			titre:t5
@@ -247,7 +247,7 @@ p036-t265	15	4	3950000
 p036-t265	15	5	1976388770		
 p036-t265	15	6	24000		
 p036-t265	15	7	2946947565		
-p037-t136	*	*			budget:budget-general grandeur:cp mission:economie programme:p134 unite:euro
+p037-t136	*	*			grandeur:cp programme:p134
 p037-t136	*	2			titre:t2
 p037-t136	*	3			titre:t3
 p037-t136	*	4			titre:t5
@@ -365,7 +365,7 @@ p037-t136	15	4	3950000
 p037-t136	15	5	1944203770		
 p037-t136	15	6	24000		
 p037-t136	15	7	2656729661		
-p059-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:economie programme:p134 unite:euro
+p059-t261	*	*			etape:plf exercice:2024 programme:p134
 p059-t261	*	1			grandeur:ae titre:t2
 p059-t261	*	2			grandeur:ae titre:hors-t2
 p059-t261	*	3			grandeur:ae
@@ -434,7 +434,7 @@ p059-t261	8	3	2946947565
 p059-t261	8	4	413728612		
 p059-t261	8	5	2243001049		
 p059-t261	8	6	2656729661		
-p106-t265	*	*			budget:budget-general grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p106-t265	*	*			grandeur:ae programme:p343 titre:t6
 p106-t265	0	2	65822818		action:p343-01 etape:lfi exercice:2023 maquette:2024
 p106-t265	1	2	0		action:p343-01 etape:plf exercice:2024
 p106-t265	2	2	8290972		action:p343-02 etape:lfi exercice:2023 maquette:2024
@@ -443,7 +443,7 @@ p106-t265	4	2	0		action:p343-03 etape:lfi exercice:2023 maquette:2024
 p106-t265	5	2	41800000		action:p343-03 etape:plf exercice:2024
 p106-t265	6	2	74113790		etape:lfi exercice:2023 maquette:2024
 p106-t265	7	2	46435000		etape:plf exercice:2024
-p106-t444	*	*			budget:budget-general grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p106-t444	*	*			grandeur:cp programme:p343 titre:t6
 p106-t444	0	2	434500000		action:p343-01 etape:lfi exercice:2023 maquette:2024
 p106-t444	1	2	418035090		action:p343-01 etape:plf exercice:2024
 p106-t444	2	2	3233772		action:p343-02 etape:lfi exercice:2023 maquette:2024
@@ -452,7 +452,7 @@ p106-t444	4	2	0		action:p343-03 etape:lfi exercice:2023 maquette:2024
 p106-t444	5	2	41800000		action:p343-03 etape:plf exercice:2024
 p106-t444	6	2	437733772		etape:lfi exercice:2023 maquette:2024
 p106-t444	7	2	464470090		etape:plf exercice:2024
-p109-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:economie programme:p343 unite:euro
+p109-t261	*	*			etape:plf exercice:2024 programme:p343
 p109-t261	*	1			grandeur:ae titre:t2
 p109-t261	*	2			grandeur:ae titre:hors-t2
 p109-t261	*	3			grandeur:ae
@@ -486,7 +486,7 @@ p109-t261	3	3	46435000
 p109-t261	3	4	0		
 p109-t261	3	5	464470090		
 p109-t261	3	6	464470090		
-p124-t265	*	*			budget:budget-general grandeur:ae mission:economie programme:p220 unite:euro
+p124-t265	*	*			grandeur:ae programme:p220
 p124-t265	*	2			titre:t2
 p124-t265	*	3			titre:t3
 p124-t265	*	4			titre:t6
@@ -540,7 +540,7 @@ p124-t265	9	2	395926581
 p124-t265	9	3	67870044		
 p124-t265	9	4	21963684		
 p124-t265	9	5	485760309		
-p124-t465	*	*			budget:budget-general grandeur:cp mission:economie programme:p220 unite:euro
+p124-t465	*	*			grandeur:cp programme:p220
 p124-t465	*	2			titre:t2
 p124-t465	*	3			titre:t3
 p124-t465	*	4			titre:t6
@@ -594,7 +594,7 @@ p124-t465	9	2	395926581
 p124-t465	9	3	55681658		
 p124-t465	9	4	21863684		
 p124-t465	9	5	473471923		
-p127-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:economie programme:p220 unite:euro
+p127-t261	*	*			etape:plf exercice:2024 programme:p220
 p127-t261	*	1			grandeur:ae titre:t2
 p127-t261	*	2			grandeur:ae titre:hors-t2
 p127-t261	*	3			grandeur:ae
@@ -635,7 +635,7 @@ p127-t261	4	3	485760309
 p127-t261	4	4	395926581		
 p127-t261	4	5	77545342		
 p127-t261	4	6	473471923		
-p154-t265	*	*			budget:budget-general grandeur:ae mission:economie programme:p305 unite:euro
+p154-t265	*	*			grandeur:ae programme:p305
 p154-t265	*	2			titre:t2
 p154-t265	*	3			titre:t3
 p154-t265	*	4			titre:t6
@@ -679,7 +679,7 @@ p154-t265	7	2	150273373
 p154-t265	7	3	518020000		
 p154-t265	7	4	35440000		
 p154-t265	7	5	703733373		
-p154-t452	*	*			budget:budget-general grandeur:cp mission:economie programme:p305 unite:euro
+p154-t452	*	*			grandeur:cp programme:p305
 p154-t452	*	2			titre:t2
 p154-t452	*	3			titre:t3
 p154-t452	*	4			titre:t6
@@ -723,7 +723,7 @@ p154-t452	7	2	150273373
 p154-t452	7	3	519123000		
 p154-t452	7	4	29180000		
 p154-t452	7	5	698576373		
-p158-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:economie programme:p305 unite:euro
+p158-t261	*	*			etape:plf exercice:2024 programme:p305
 p158-t261	*	1			grandeur:ae titre:t2
 p158-t261	*	2			grandeur:ae titre:hors-t2
 p158-t261	*	3			grandeur:ae
@@ -757,7 +757,7 @@ p158-t261	3	3	703733373
 p158-t261	3	4	150273373		
 p158-t261	3	5	548303000		
 p158-t261	3	6	698576373		
-p184-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:economie programme:p367 unite:euro
+p184-t261	*	*			etape:plf exercice:2024 programme:p367
 p184-t261	*	1			grandeur:ae titre:t2
 p184-t261	*	2			grandeur:ae titre:hors-t2
 p184-t261	*	3			grandeur:ae

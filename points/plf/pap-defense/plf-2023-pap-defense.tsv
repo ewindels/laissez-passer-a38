@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p034-t263	*	*			budget:budget-general grandeur:ae mission:defense programme:p144 unite:euro
+*	*	*			budget:budget-general mission:defense unite:euro
+p034-t263	*	*			grandeur:ae programme:p144
 p034-t263	*	2			titre:t3
 p034-t263	*	3			titre:t5
 p034-t263	*	4			titre:t6
@@ -124,7 +125,7 @@ p034-t263	20	3	292282485
 p034-t263	20	4	110688057		
 p034-t263	20	5	0		
 p034-t263	20	6	1989843904		
-p034-t578	*	*			budget:budget-general grandeur:cp mission:defense programme:p144 unite:euro
+p034-t578	*	*			grandeur:cp programme:p144
 p034-t578	*	2			titre:t3
 p034-t578	*	3			titre:t5
 p034-t578	*	4			titre:t6
@@ -249,7 +250,7 @@ p034-t578	20	3	270029613
 p034-t578	20	4	110688057		
 p034-t578	20	5	0		
 p034-t578	20	6	1906207690		
-p038-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:defense programme:p144 unite:euro
+p038-t258	*	*			etape:plf exercice:2023 programme:p144
 p038-t258	*	1			grandeur:ae titre:t2
 p038-t258	*	2			grandeur:ae titre:hors-t2
 p038-t258	*	3			grandeur:ae
@@ -325,7 +326,7 @@ p038-t258	9	3	1989843904
 p038-t258	9	4	0		
 p038-t258	9	5	1906207690		
 p038-t258	9	6	1906207690		
-p104-t263	*	*			budget:budget-general grandeur:ae mission:defense programme:p178 unite:euro
+p104-t263	*	*			grandeur:ae programme:p178
 p104-t263	*	2			titre:t3
 p104-t263	*	3			titre:t5
 p104-t263	*	4			titre:t6
@@ -762,7 +763,7 @@ p104-t263	71	3	2291875274
 p104-t263	71	4	392487675		
 p104-t263	71	5	0		
 p104-t263	71	6	12528733323		
-p105-t507	*	*			budget:budget-general grandeur:cp mission:defense programme:p178 unite:euro
+p105-t507	*	*			grandeur:cp programme:p178
 p105-t507	*	2			titre:t3
 p105-t507	*	3			titre:t5
 p105-t507	*	4			titre:t6
@@ -1199,7 +1200,7 @@ p105-t507	71	3	1649765894
 p105-t507	71	4	269222967		
 p105-t507	71	5	0		
 p105-t507	71	6	12032208253		
-p110-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:defense programme:p178 unite:euro
+p110-t258	*	*			etape:plf exercice:2023 programme:p178
 p110-t258	*	1			grandeur:ae titre:t2
 p110-t258	*	2			grandeur:ae titre:hors-t2
 p110-t258	*	3			grandeur:ae
@@ -1464,7 +1465,7 @@ p110-t258	36	3	12528733323
 p110-t258	36	4	0		
 p110-t258	36	5	12032208253		
 p110-t258	36	6	12032208253		
-p193-t263	*	*			budget:budget-general grandeur:ae mission:defense programme:p212 unite:euro
+p193-t263	*	*			grandeur:ae programme:p212
 p193-t263	*	2			titre:t2
 p193-t263	*	3			titre:t3
 p193-t263	*	4			titre:t5
@@ -2436,7 +2437,7 @@ p193-t263	144	4	689105759
 p193-t263	144	5	17848673		
 p193-t263	144	6	0		
 p193-t263	144	7	23898037127		
-p196-t375	*	*			budget:budget-general grandeur:cp mission:defense programme:p212 unite:euro
+p196-t375	*	*			grandeur:cp programme:p212
 p196-t375	*	2			titre:t2
 p196-t375	*	3			titre:t3
 p196-t375	*	4			titre:t5
@@ -3408,7 +3409,7 @@ p196-t375	140	4	573719282
 p196-t375	140	5	17537958		
 p196-t375	140	6	0		
 p196-t375	140	7	23773911734		
-p204-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:defense programme:p212 unite:euro
+p204-t258	*	*			etape:plf exercice:2023 programme:p212
 p204-t258	*	1			grandeur:ae titre:t2
 p204-t258	*	2			grandeur:ae titre:hors-t2
 p204-t258	*	3			grandeur:ae
@@ -3946,7 +3947,7 @@ p204-t258	75	3	23898037127
 p204-t258	75	4	22416354127		
 p204-t258	75	5	1357557607		
 p204-t258	75	6	23773911734		
-p288-t263	*	*			budget:budget-general grandeur:ae mission:defense programme:p146 unite:euro
+p288-t263	*	*			grandeur:ae programme:p146
 p288-t263	*	2			titre:t3
 p288-t263	*	3			titre:t5
 p288-t263	*	4			titre:t6
@@ -4770,7 +4771,7 @@ p288-t263	163	2	7584374357
 p288-t263	163	3	15944694801		
 p288-t263	163	4	59759502		
 p288-t263	163	5	23588828660		
-p291-t136	*	*			budget:budget-general grandeur:cp mission:defense programme:p146 unite:euro
+p291-t136	*	*			grandeur:cp programme:p146
 p291-t136	*	2			titre:t3
 p291-t136	*	3			titre:t5
 p291-t136	*	4			titre:t6
@@ -5594,7 +5595,7 @@ p291-t136	163	2	4092921995
 p291-t136	163	3	11273625422		
 p291-t136	163	4	37588329		
 p291-t136	163	5	15404135746		
-p295-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:defense programme:p146 unite:euro
+p295-t258	*	*			etape:plf exercice:2023 programme:p146
 p295-t258	*	1			grandeur:ae titre:t2
 p295-t258	*	2			grandeur:ae titre:hors-t2
 p295-t258	*	3			grandeur:ae

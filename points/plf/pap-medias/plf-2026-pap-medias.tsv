@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t225	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
+*	*	*			budget:budget-general mission:medias-livre-et-industries-culturelles unite:euro
 p012-t225	*	2			grandeur:ae
 p012-t225	*	5			grandeur:cp
 p012-t225	0	*			etape:lfi exercice:2025 maquette:2026 programme:p180
@@ -62,7 +62,7 @@ p012-t225	18	2	728133079
 p012-t225	18	5	720002959		
 p012-t225	19	2	707730023		
 p012-t225	19	5	690182793		
-p025-t251	*	*			budget:budget-general grandeur:ae mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p025-t251	*	*			grandeur:ae programme:p180
 p025-t251	*	2			titre:t3
 p025-t251	*	3			titre:t6
 p025-t251	0	*			action:p180-01 etape:lfi exercice:2025 maquette:2026
@@ -113,7 +113,7 @@ p025-t251	10	4	370148320
 p025-t251	11	2	23322179		
 p025-t251	11	3	324407532		
 p025-t251	11	4	347729711		
-p025-t456	*	*			budget:budget-general grandeur:cp mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p025-t456	*	*			grandeur:cp programme:p180
 p025-t456	*	2			titre:t3
 p025-t456	*	3			titre:t6
 p025-t456	0	*			action:p180-01 etape:lfi exercice:2025 maquette:2026
@@ -164,7 +164,7 @@ p025-t456	10	4	369165408
 p025-t456	11	2	23322179		
 p025-t456	11	3	323424620		
 p025-t456	11	4	346746799		
-p029-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:medias-livre-et-industries-culturelles programme:p180 unite:euro
+p029-t238	*	*			etape:plf exercice:2026 programme:p180
 p029-t238	*	1			grandeur:ae titre:t2
 p029-t238	*	2			grandeur:ae titre:hors-t2
 p029-t238	*	3			grandeur:ae
@@ -212,7 +212,7 @@ p029-t238	5	3	347729711
 p029-t238	5	4	0		
 p029-t238	5	5	346746799		
 p029-t238	5	6	346746799		
-p053-t251	*	*			budget:budget-general grandeur:ae mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p053-t251	*	*			grandeur:ae programme:p334
 p053-t251	*	2			titre:t3
 p053-t251	*	3			titre:t5
 p053-t251	*	4			titre:t6
@@ -246,7 +246,7 @@ p053-t251	5	2	276490020
 p053-t251	5	3	64877273		
 p053-t251	5	4	18633019		
 p053-t251	5	5	360000312		
-p053-t395	*	*			budget:budget-general grandeur:cp mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p053-t395	*	*			grandeur:cp programme:p334
 p053-t395	*	2			titre:t3
 p053-t395	*	3			titre:t5
 p053-t395	*	4			titre:t6
@@ -280,7 +280,7 @@ p053-t395	5	2	276490020
 p053-t395	5	3	47542955		
 p053-t395	5	4	19403019		
 p053-t395	5	5	343435994		
-p058-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:medias-livre-et-industries-culturelles programme:p334 unite:euro
+p058-t238	*	*			etape:plf exercice:2026 programme:p334
 p058-t238	*	1			grandeur:ae titre:t2
 p058-t238	*	2			grandeur:ae titre:hors-t2
 p058-t238	*	3			grandeur:ae

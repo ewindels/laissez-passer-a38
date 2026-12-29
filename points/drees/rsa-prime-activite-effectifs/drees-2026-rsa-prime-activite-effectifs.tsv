@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p002-t005	*	*			grandeur:beneficiaires statut:realisation territoire:france-metropolitaine unite:allocataire
+*	*	*			statut:realisation
+p002-t005	*	*			grandeur:beneficiaires territoire:france-metropolitaine unite:allocataire
 p002-t005	*	1			exercice:2009
 p002-t005	*	2			exercice:2010
 p002-t005	*	3			exercice:2011
@@ -167,7 +168,7 @@ p002-t005	16	16	206300
 p002-t005	16	17	204800		
 p002-t005	16	18	208400		
 p002-t005	16	19	209000		
-p002-t034	*	*			grandeur:beneficiaires statut:realisation unite:allocataire
+p002-t034	*	*			grandeur:beneficiaires unite:allocataire
 p002-t034	*	1			exercice:2011
 p002-t034	*	2			exercice:2012
 p002-t034	*	3			exercice:2013
@@ -322,7 +323,7 @@ p002-t034	16	14	219800
 p002-t034	16	15	218400		
 p002-t034	16	16	221900		
 p002-t034	16	17	222600		
-p003-t005	*	*			grandeur:beneficiaires statut:realisation territoire:france-metropolitaine unite:adulte
+p003-t005	*	*			grandeur:beneficiaires territoire:france-metropolitaine unite:adulte
 p003-t005	*	1			exercice:2009
 p003-t005	*	2			exercice:2010
 p003-t005	*	3			exercice:2011
@@ -383,7 +384,7 @@ p003-t005	3	16	5744500
 p003-t005	3	17	5553700		
 p003-t005	3	18	5698800		
 p003-t005	3	19	5583400		
-p003-t021	*	*			grandeur:beneficiaires statut:realisation unite:adulte
+p003-t021	*	*			grandeur:beneficiaires unite:adulte
 p003-t021	*	1			exercice:2011
 p003-t021	*	2			exercice:2012
 p003-t021	*	3			exercice:2013
@@ -438,7 +439,7 @@ p003-t021	3	14	5951000
 p003-t021	3	15	5759900		
 p003-t021	3	16	5908900		
 p003-t021	3	17	5790300		
-p004-t005	*	*			grandeur:personnes-couvertes statut:realisation territoire:france-metropolitaine unite:personne
+p004-t005	*	*			grandeur:personnes-couvertes territoire:france-metropolitaine unite:personne
 p004-t005	*	1			exercice:2009
 p004-t005	*	2			exercice:2010
 p004-t005	*	3			exercice:2011
@@ -606,7 +607,7 @@ p004-t005	16	16	539400
 p004-t005	16	17	538600		
 p004-t005	16	18	550700		
 p004-t005	16	19	551300		
-p004-t035	*	*			grandeur:personnes-couvertes statut:realisation unite:personne
+p004-t035	*	*			grandeur:personnes-couvertes unite:personne
 p004-t035	*	1			exercice:2011
 p004-t035	*	2			exercice:2012
 p004-t035	*	3			exercice:2013

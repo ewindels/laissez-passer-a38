@@ -1,12 +1,13 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p059-t529	*	*			calcul:moyenne-mensuelle exercice:2024 grandeur:montant statut:realisation unite:euro
+*	*	*			statut:realisation
+p059-t529	*	*			calcul:moyenne-mensuelle exercice:2024 grandeur:montant unite:euro
 p059-t529	0	1	120		prestation:minimum-contributif regime:regime-general
 p059-t529	0	2	50		prestation:minimum-contributif regime:msa
 p059-t529	0	3	180		prestation:minimum-garanti regime:sre
 p059-t529	0	4	280		prestation:minimum-garanti regime:cnracl
 p059-t529	0	5	110		prestation:pension-majoree-de-reference regime:msa
 p059-t529	0	6	140		prestation:complement-differentiel-rco regime:msa
-p060-t296	*	*			grandeur:nouveaux-beneficiaires statut:realisation unite:retraite
+p060-t296	*	*			grandeur:nouveaux-beneficiaires unite:retraite
 p060-t296	*	1			exercice:2012
 p060-t296	*	2			exercice:2013
 p060-t296	*	3			exercice:2015
@@ -79,7 +80,7 @@ p060-t296	5	7	5900
 p060-t296	5	8	5700		
 p060-t296	5	9	5100		
 p060-t296	5	10	4000		
-p060-t435	*	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites statut:realisation unite:pourcentage
+p060-t435	*	*			grandeur:part-de-beneficiaires-parmi-les-nouveaux-retraites unite:pourcentage
 p060-t435	*	1			exercice:2012
 p060-t435	*	2			exercice:2013
 p060-t435	*	3			exercice:2015
@@ -152,7 +153,6 @@ p060-t435	5	7	21
 p060-t435	5	8	19		
 p060-t435	5	9	17		
 p060-t435	5	10	14		
-p060-t669	*	*			statut:realisation
 p060-t669	*	1			exercice:2012 grandeur:beneficiaires unite:retraite
 p060-t669	*	2			exercice:2013 grandeur:beneficiaires unite:retraite
 p060-t669	*	3			exercice:2015 grandeur:beneficiaires unite:retraite
@@ -226,7 +226,7 @@ p060-t669	5	8	241000
 p060-t669	5	9	235600		
 p060-t669	5	10	226300		
 p060-t669	5	11	22		
-p061-t372	*	*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general statut:realisation
+p061-t372	*	*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general
 p061-t372	*	1			exercice:2012
 p061-t372	*	2			exercice:2013
 p061-t372	*	3			exercice:2014
@@ -282,6 +282,6 @@ p061-t372	2	10	122800
 p061-t372	2	11	126800		
 p061-t372	2	12	125400		
 p061-t372	2	13	87500		
-p063-t317	*	*			exercice:2025 prestation:majoration-exceptionnelle-de-pension regime:regime-general statut:realisation
+p063-t317	*	*			exercice:2025 prestation:majoration-exceptionnelle-de-pension regime:regime-general
 p063-t317	2	1	1279428		grandeur:beneficiaires unite:retraite
 p063-t317	2	4	53.02		calcul:moyenne-mensuelle grandeur:montant unite:euro

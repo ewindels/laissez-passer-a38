@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t249	*	*			budget:comptes-speciaux mission:participations-financieres-de-l-etat unite:euro
+*	*	*			budget:comptes-speciaux mission:participations-financieres-de-l-etat unite:euro
 p015-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p015-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -48,34 +48,33 @@ p015-t249	8	1	14521200000
 p015-t249	8	2	8932050000		
 p015-t249	8	4	14521200000		
 p015-t249	8	5	8932050000		
-p016-t249	*	*			budget:comptes-speciaux mission:participations-financieres-de-l-etat unite:euro
 p016-t249	4	1	14521200000		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p016-t249	4	2	8932050000		etape:plf exercice:2022 grandeur:ae
 p016-t249	4	4	14521200000		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p016-t249	4	5	8932050000		etape:plf exercice:2022 grandeur:cp
-p027-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p027-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p731 titre:t7
 p027-t262	0	1	5175000000		action:p731-01
 p027-t262	1	1	1562000000		action:p731-03
 p027-t262	2	1	310000000		action:p731-04
 p027-t262	3	1	0		action:p731-05
 p027-t262	4	1	0		action:p731-06
 p027-t262	5	1	7047000000		
-p027-t449	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p027-t449	*	*			etape:plf exercice:2022 grandeur:cp programme:p731 titre:t7
 p027-t449	0	1	5175000000		action:p731-01
 p027-t449	1	1	1562000000		action:p731-03
 p027-t449	2	1	310000000		action:p731-04
 p027-t449	3	1	0		action:p731-05
 p027-t449	4	1	0		action:p731-06
 p027-t449	5	1	7047000000		
-p028-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p028-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p731 titre:t7
 p028-t263	0	1	14161200000		action:p731-01
 p028-t263	1	1	260000000		action:p731-04
 p028-t263	2	1	14421200000		
-p028-t401	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:participations-financieres-de-l-etat programme:p731 titre:t7 unite:euro
+p028-t401	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p731 titre:t7
 p028-t401	0	1	14161200000		action:p731-01
 p028-t401	1	1	260000000		action:p731-04
 p028-t401	2	1	14421200000		
-p030-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:participations-financieres-de-l-etat programme:p731 unite:euro
+p030-t286	*	*			etape:plf exercice:2022 programme:p731
 p030-t286	*	1			grandeur:ae titre:t2
 p030-t286	*	2			grandeur:ae titre:hors-t2
 p030-t286	*	3			grandeur:ae
@@ -123,19 +122,19 @@ p030-t286	5	3	7047000000
 p030-t286	5	4	0		
 p030-t286	5	5	7047000000		
 p030-t286	5	6	7047000000		
-p045-t262	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:ae mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p045-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p732 titre:t7
 p045-t262	0	1	1885050000		action:p732-01
 p045-t262	1	1	1885050000		
-p045-t379	*	*			budget:comptes-speciaux etape:plf exercice:2022 grandeur:cp mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p045-t379	*	*			etape:plf exercice:2022 grandeur:cp programme:p732 titre:t7
 p045-t379	0	1	1885050000		action:p732-01
 p045-t379	1	1	1885050000		
-p046-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p046-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p732 titre:t7
 p046-t263	0	1	100000000		action:p732-01
 p046-t263	1	1	100000000		
-p046-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:participations-financieres-de-l-etat programme:p732 titre:t7 unite:euro
+p046-t380	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p732 titre:t7
 p046-t380	0	1	100000000		action:p732-01
 p046-t380	1	1	100000000		
-p048-t286	*	*			budget:comptes-speciaux etape:plf exercice:2022 mission:participations-financieres-de-l-etat programme:p732 unite:euro
+p048-t286	*	*			etape:plf exercice:2022 programme:p732
 p048-t286	*	1			grandeur:ae titre:t2
 p048-t286	*	2			grandeur:ae titre:hors-t2
 p048-t286	*	3			grandeur:ae

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p134-t577	*	*			statut:realisation
+*	*	*			statut:realisation
 p134-t577	*	1			exercice:2015
 p134-t577	*	2			exercice:2016
 p134-t577	*	3			exercice:2017
@@ -35,7 +35,7 @@ p134-t577	2	5	3.5
 p134-t577	2	6	3.4		
 p134-t577	2	7	3.3		
 p134-t577	2	8	3.3		
-p220-t203	*	*			exercice:2025 grandeur:montant-du statut:realisation unite:euro
+p220-t203	*	*			exercice:2025 grandeur:montant-du unite:euro
 p220-t203	*	1			dispositif:franchises-medicales
 p220-t203	*	2			dispositif:participations-forfaitaires
 p220-t203	5	*			soin:consultations-externes-et-aux-urgences
@@ -49,7 +49,6 @@ p220-t203	5	2	81000000	1000000
 p220-t203	6	2	338000000	1000000	soin:consultations-de-medecins-generalistes
 p220-t203	7	2	321000000	1000000	soin:consultations-de-medecins-specialistes
 p220-t203	8	2	475000000	1000000	soin:analyses-biologiques
-p220-t428	*	*			statut:realisation
 p220-t428	*	1			exercice:2009
 p220-t428	*	2			exercice:2025
 p220-t428	0	*			dispositif:participations-forfaitaires grandeur:montant-du unite:euro
@@ -61,7 +60,7 @@ p220-t428	1	1	877000000	1000000
 p220-t428	1	2	1281000000	1000000	
 p220-t428	2	1	1		
 p220-t428	2	2	1		
-p221-t199	*	*			administration:assurance-maladie-du-regime-general grandeur:taux-de-recouvrement statut:realisation unite:pourcentage
+p221-t199	*	*			administration:assurance-maladie-du-regime-general grandeur:taux-de-recouvrement unite:pourcentage
 p221-t199	*	1			exercice:2010
 p221-t199	*	2			exercice:2011
 p221-t199	*	3			exercice:2012
@@ -129,7 +128,7 @@ p221-t199	2	13	84.9
 p221-t199	2	14	82.3		
 p221-t199	2	15	78.7		
 p221-t199	2	16	61.2		
-p221-t285	*	*			administration:assurance-maladie-du-regime-general statut:realisation unite:euro
+p221-t285	*	*			administration:assurance-maladie-du-regime-general unite:euro
 p221-t285	*	1			exercice:2010
 p221-t285	*	2			exercice:2011
 p221-t285	*	3			exercice:2012

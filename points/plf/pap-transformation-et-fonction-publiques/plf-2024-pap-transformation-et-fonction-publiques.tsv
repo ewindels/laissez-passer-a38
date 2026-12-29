@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p023-t265	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+*	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+p023-t265	*	*			grandeur:ae programme:p348
 p023-t265	*	2			titre:t3
 p023-t265	*	3			titre:t5
 p023-t265	0	*			action:p348-11 etape:lfi exercice:2023 maquette:2024
@@ -42,7 +43,7 @@ p023-t265	8	4	165909037
 p023-t265	9	2	13000000		
 p023-t265	9	3	641843385		
 p023-t265	9	4	654843385		
-p023-t465	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t465	*	*			grandeur:cp programme:p348
 p023-t465	*	2			titre:t3
 p023-t465	*	3			titre:t5
 p023-t465	0	*			action:p348-11 etape:lfi exercice:2023 maquette:2024
@@ -85,7 +86,7 @@ p023-t465	8	4	552715210
 p023-t465	9	2	12000000		
 p023-t465	9	3	515867705		
 p023-t465	9	4	527867705		
-p025-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p025-t261	*	*			etape:plf exercice:2024 programme:p348
 p025-t261	*	1			grandeur:ae titre:t2
 p025-t261	*	2			grandeur:ae titre:hors-t2
 p025-t261	*	3			grandeur:ae
@@ -126,7 +127,7 @@ p025-t261	4	3	654843385
 p025-t261	4	4	0		
 p025-t261	4	5	527867705		
 p025-t261	4	6	527867705		
-p043-t265	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p043-t265	*	*			grandeur:ae programme:p349
 p043-t265	*	2			titre:t2
 p043-t265	*	3			titre:t3
 p043-t265	*	4			titre:t5
@@ -191,7 +192,7 @@ p043-t265	9	3	71975531
 p043-t265	9	4	31364686		
 p043-t265	9	5	40623143		
 p043-t265	9	6	145463360		
-p043-t465	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p043-t465	*	*			grandeur:cp programme:p349
 p043-t465	*	2			titre:t2
 p043-t465	*	3			titre:t3
 p043-t465	*	4			titre:t5
@@ -256,7 +257,7 @@ p043-t465	9	3	83447993
 p043-t465	9	4	32533311		
 p043-t465	9	5	45342929		
 p043-t465	9	6	162824233		
-p046-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p046-t261	*	*			etape:plf exercice:2024 programme:p349
 p046-t261	*	1			grandeur:ae titre:t2
 p046-t261	*	2			grandeur:ae titre:hors-t2
 p046-t261	*	3			grandeur:ae
@@ -290,7 +291,7 @@ p046-t261	3	3	145463360
 p046-t261	3	4	1500000		
 p046-t261	3	5	161324233		
 p046-t261	3	6	162824233		
-p064-t265	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p064-t265	*	*			grandeur:ae programme:p352
 p064-t265	*	2			titre:t2
 p064-t265	*	3			titre:t3
 p064-t265	0	*			action:p352-01 etape:lfi exercice:2023 maquette:2024
@@ -317,7 +318,7 @@ p064-t265	4	4	10600000
 p064-t265	5	2	3000000		
 p064-t265	5	3	71100000		
 p064-t265	5	4	74100000		
-p064-t422	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p064-t422	*	*			grandeur:cp programme:p352
 p064-t422	*	2			titre:t2
 p064-t422	*	3			titre:t3
 p064-t422	0	*			action:p352-01 etape:lfi exercice:2023 maquette:2024
@@ -344,7 +345,7 @@ p064-t422	4	4	10600000
 p064-t422	5	2	3000000		
 p064-t422	5	3	71100000		
 p064-t422	5	4	74100000		
-p066-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p066-t261	*	*			etape:plf exercice:2024 programme:p352
 p066-t261	*	1			grandeur:ae titre:t2
 p066-t261	*	2			grandeur:ae titre:hors-t2
 p066-t261	*	3			grandeur:ae
@@ -371,7 +372,7 @@ p066-t261	2	3	74100000
 p066-t261	2	4	3000000		
 p066-t261	2	5	71100000		
 p066-t261	2	6	74100000		
-p084-t265	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t265	*	*			grandeur:ae programme:p148
 p084-t265	*	2			titre:t2
 p084-t265	*	3			titre:t3
 p084-t265	*	4			titre:t5
@@ -424,7 +425,7 @@ p084-t265	7	3	200947274
 p084-t265	7	4	28942950		
 p084-t265	7	5	45595605		
 p084-t265	7	6	275775829		
-p084-t444	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t444	*	*			grandeur:cp programme:p148
 p084-t444	*	2			titre:t2
 p084-t444	*	3			titre:t3
 p084-t444	*	4			titre:t5
@@ -477,7 +478,7 @@ p084-t444	7	3	201224111
 p084-t444	7	4	35454323		
 p084-t444	7	5	45595561		
 p084-t444	7	6	282563995		
-p087-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p087-t261	*	*			etape:plf exercice:2024 programme:p148
 p087-t261	*	1			grandeur:ae titre:t2
 p087-t261	*	2			grandeur:ae titre:hors-t2
 p087-t261	*	3			grandeur:ae
@@ -511,7 +512,7 @@ p087-t261	3	3	275775829
 p087-t261	3	4	290000		
 p087-t261	3	5	282273995		
 p087-t261	3	6	282563995		
-p111-t265	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p111-t265	*	*			grandeur:ae programme:p368 titre:t2
 p111-t265	0	2	33731563		action:p368-01 etape:lfi exercice:2023 maquette:2024
 p111-t265	1	2	33074400		action:p368-01 etape:plf exercice:2024
 p111-t265	2	2	10404239		action:p368-02 etape:lfi exercice:2023 maquette:2024
@@ -520,7 +521,7 @@ p111-t265	4	2	260300		action:p368-03 etape:lfi exercice:2023 maquette:2024
 p111-t265	5	2	0		action:p368-03 etape:plf exercice:2024
 p111-t265	6	2	44396102		etape:lfi exercice:2023 maquette:2024
 p111-t265	7	2	48365748		etape:plf exercice:2024
-p111-t444	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p111-t444	*	*			grandeur:cp programme:p368 titre:t2
 p111-t444	0	2	33731563		action:p368-01 etape:lfi exercice:2023 maquette:2024
 p111-t444	1	2	33074400		action:p368-01 etape:plf exercice:2024
 p111-t444	2	2	10404239		action:p368-02 etape:lfi exercice:2023 maquette:2024
@@ -529,7 +530,7 @@ p111-t444	4	2	260300		action:p368-03 etape:lfi exercice:2023 maquette:2024
 p111-t444	5	2	0		action:p368-03 etape:plf exercice:2024
 p111-t444	6	2	44396102		etape:lfi exercice:2023 maquette:2024
 p111-t444	7	2	48365748		etape:plf exercice:2024
-p113-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p113-t261	*	*			etape:plf exercice:2024 programme:p368
 p113-t261	*	1			grandeur:ae titre:t2
 p113-t261	*	2			grandeur:ae titre:hors-t2
 p113-t261	*	3			grandeur:ae

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p017-t225	*	*			budget:budget-general mission:culture unite:euro
+*	*	*			mission:culture
+p017-t225	*	*			budget:budget-general unite:euro
 p017-t225	*	2			grandeur:ae
 p017-t225	*	5			grandeur:cp
 p017-t225	0	*			etape:lfi exercice:2025 maquette:2026 programme:p175
@@ -122,7 +123,7 @@ p017-t225	38	2	4028739645
 p017-t225	38	5	3918028319		
 p017-t225	39	2	3736487969		
 p017-t225	39	5	3747857177		
-p033-t251	*	*			budget:budget-general grandeur:ae mission:culture programme:p175 unite:euro
+p033-t251	*	*			budget:budget-general grandeur:ae programme:p175 unite:euro
 p033-t251	*	2			titre:t3
 p033-t251	*	3			titre:t5
 p033-t251	*	4			titre:t6
@@ -211,7 +212,7 @@ p033-t251	13	3	227401355
 p033-t251	13	4	246545662		
 p033-t251	13	5	1654440		
 p033-t251	13	6	1047381960		
-p033-t478	*	*			budget:budget-general grandeur:cp mission:culture programme:p175 unite:euro
+p033-t478	*	*			budget:budget-general grandeur:cp programme:p175 unite:euro
 p033-t478	*	2			titre:t3
 p033-t478	*	3			titre:t5
 p033-t478	*	4			titre:t6
@@ -300,7 +301,7 @@ p033-t478	13	3	305986808
 p033-t478	13	4	266024215		
 p033-t478	13	5	1648516		
 p033-t478	13	6	1145372429		
-p039-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture programme:p175 unite:euro
+p039-t238	*	*			budget:budget-general etape:plf exercice:2026 programme:p175 unite:euro
 p039-t238	*	1			grandeur:ae titre:t2
 p039-t238	*	2			grandeur:ae titre:hors-t2
 p039-t238	*	3			grandeur:ae
@@ -355,7 +356,7 @@ p039-t238	6	3	1047381960
 p039-t238	6	4	0		
 p039-t238	6	5	1145372429		
 p039-t238	6	6	1145372429		
-p119-t251	*	*			budget:budget-general grandeur:ae mission:culture programme:p131 unite:euro
+p119-t251	*	*			budget:budget-general grandeur:ae programme:p131 unite:euro
 p119-t251	*	2			titre:t3
 p119-t251	*	3			titre:t5
 p119-t251	*	4			titre:t6
@@ -399,7 +400,7 @@ p119-t251	7	2	342333444
 p119-t251	7	3	135607690		
 p119-t251	7	4	602371677		
 p119-t251	7	5	1080312811		
-p119-t415	*	*			budget:budget-general grandeur:cp mission:culture programme:p131 unite:euro
+p119-t415	*	*			budget:budget-general grandeur:cp programme:p131 unite:euro
 p119-t415	*	2			titre:t3
 p119-t415	*	3			titre:t5
 p119-t415	*	4			titre:t6
@@ -443,7 +444,7 @@ p119-t415	7	2	342333444
 p119-t415	7	3	69094583		
 p119-t415	7	4	598471673		
 p119-t415	7	5	1009899700		
-p126-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture programme:p131 unite:euro
+p126-t238	*	*			budget:budget-general etape:plf exercice:2026 programme:p131 unite:euro
 p126-t238	*	1			grandeur:ae titre:t2
 p126-t238	*	2			grandeur:ae titre:hors-t2
 p126-t238	*	3			grandeur:ae
@@ -477,14 +478,14 @@ p126-t238	3	3	1080312811
 p126-t238	3	4	0		
 p126-t238	3	5	1009899700		
 p126-t238	3	6	1009899700		
-p182-t204	*	*			indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte mission:culture point-de-vue:usager programme:p361 publication:plf unite:pourcentage
+p182-t204	*	*			indicateur:part-des-jeunes-de-18-ans-eligibles-au-pass-culture-ayant-initie-un-compte point-de-vue:usager programme:p361 publication:plf unite:pourcentage
 p182-t204	0	2	79		edition:2026 exercice:2023 statut:realisation
 p182-t204	0	3	84		edition:2026 exercice:2024 statut:realisation
 p182-t204	0	4	78		edition:2025 exercice:2025 statut:objectif
 p182-t204	0	5	85		edition:2026 exercice:2026 statut:objectif
 p182-t204	0	6	87		edition:2026 exercice:2027 statut:objectif
 p182-t204	0	7	89		edition:2026 exercice:2028 statut:objectif
-p186-t251	*	*			budget:budget-general grandeur:ae mission:culture programme:p361 unite:euro
+p186-t251	*	*			budget:budget-general grandeur:ae programme:p361 unite:euro
 p186-t251	*	2			titre:t3
 p186-t251	*	3			titre:t5
 p186-t251	*	4			titre:t6
@@ -538,7 +539,7 @@ p186-t251	9	2	268429134
 p186-t251	9	3	68553043		
 p186-t251	9	4	400660812		
 p186-t251	9	5	737642989		
-p186-t436	*	*			budget:budget-general grandeur:cp mission:culture programme:p361 unite:euro
+p186-t436	*	*			budget:budget-general grandeur:cp programme:p361 unite:euro
 p186-t436	*	2			titre:t3
 p186-t436	*	3			titre:t5
 p186-t436	*	4			titre:t6
@@ -592,7 +593,7 @@ p186-t436	9	2	267867156
 p186-t436	9	3	58306694		
 p186-t436	9	4	396400814		
 p186-t436	9	5	722574664		
-p189-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture programme:p361 unite:euro
+p189-t238	*	*			budget:budget-general etape:plf exercice:2026 programme:p361 unite:euro
 p189-t238	*	1			grandeur:ae titre:t2
 p189-t238	*	2			grandeur:ae titre:hors-t2
 p189-t238	*	3			grandeur:ae
@@ -633,7 +634,7 @@ p189-t238	4	3	737642989
 p189-t238	4	4	0		
 p189-t238	4	5	722574664		
 p189-t238	4	6	722574664		
-p220-t188	*	*			budget:budget-general dispositif:pass-culture mission:culture programme:p361 unite:euro
+p220-t188	*	*			budget:budget-general dispositif:pass-culture programme:p361 unite:euro
 p220-t188	*	1			etape:lfi exercice:2025 grandeur:ae maquette:2026
 p220-t188	*	2			etape:lfi exercice:2025 grandeur:cp maquette:2026
 p220-t188	*	3			etape:plf exercice:2026 grandeur:ae
@@ -647,8 +648,8 @@ p220-t188	45	1	0
 p220-t188	45	2	0		
 p220-t188	45	3	127500000		
 p220-t188	45	4	127500000		
-p221-t384	12	9	176		budget:budget-general dispositif:pass-culture etape:plf exercice:2026 grandeur:effectifs mission:culture programme:p361 unite:etpt
-p257-t251	*	*			budget:budget-general grandeur:ae mission:culture programme:p224 unite:euro
+p221-t384	12	9	176		budget:budget-general dispositif:pass-culture etape:plf exercice:2026 grandeur:effectifs programme:p361 unite:etpt
+p257-t251	*	*			budget:budget-general grandeur:ae programme:p224 unite:euro
 p257-t251	*	2			titre:t2
 p257-t251	*	3			titre:t3
 p257-t251	*	4			titre:t5
@@ -689,7 +690,7 @@ p257-t251	5	3	83869111
 p257-t251	5	4	13108445		
 p257-t251	5	5	10540068		
 p257-t251	5	6	871150209		
-p257-t395	*	*			budget:budget-general grandeur:cp mission:culture programme:p224 unite:euro
+p257-t395	*	*			budget:budget-general grandeur:cp programme:p224 unite:euro
 p257-t395	*	2			titre:t2
 p257-t395	*	3			titre:t3
 p257-t395	*	4			titre:t5
@@ -730,7 +731,7 @@ p257-t395	5	3	81992666
 p257-t395	5	4	13851152		
 p257-t395	5	5	10533981		
 p257-t395	5	6	870010384		
-p260-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:culture programme:p224 unite:euro
+p260-t238	*	*			budget:budget-general etape:plf exercice:2026 programme:p224 unite:euro
 p260-t238	*	1			grandeur:ae titre:t2
 p260-t238	*	2			grandeur:ae titre:hors-t2
 p260-t238	*	3			grandeur:ae

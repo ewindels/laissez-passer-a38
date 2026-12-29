@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p006-t004	*	*			unite:euro
+*	*	*			unite:euro
 p006-t004	*	2			etape:execution exercice:2021
 p006-t004	*	3			etape:lfi exercice:2022
 p006-t004	*	4			exercice:2022
@@ -360,7 +360,7 @@ p006-t004	62	3	395000000	1000000
 p006-t004	62	4	515000000	1000000	
 p006-t004	62	5	515000000	1000000	
 p006-t004	62	10	400000000	1000000	
-p008-t004	*	*			budget:budget-general grandeur:remboursements-et-degrevements unite:euro
+p008-t004	*	*			budget:budget-general grandeur:remboursements-et-degrevements
 p008-t004	*	2			etape:execution exercice:2021
 p008-t004	*	3			etape:lfi exercice:2022
 p008-t004	*	4			exercice:2022

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p004-t440	*	*			edition:2025 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
+*	*	*			edition:2025 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
 p004-t440	*	1			exercice:2023 unite:logement
 p004-t440	*	2			calcul:part exercice:2023 unite:pourcentage
 p004-t440	*	3			exercice:2024 unite:logement
@@ -104,7 +104,7 @@ p004-t440	13	3	601000	1000
 p004-t440	13	4	20.4		
 p004-t440	13	5	523000	1000	
 p004-t440	13	6	18.4		
-p006-t476	*	*			edition:2025 exercice:2025 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine usage-du-logement:residence-principale
+p006-t476	*	*			exercice:2025 usage-du-logement:residence-principale
 p006-t476	*	1			unite:logement
 p006-t476	*	2			calcul:part unite:pourcentage
 p006-t476	*	3			scenario:dpe-avec-le-coefficient-de-l-electricite-a-1-9 unite:logement

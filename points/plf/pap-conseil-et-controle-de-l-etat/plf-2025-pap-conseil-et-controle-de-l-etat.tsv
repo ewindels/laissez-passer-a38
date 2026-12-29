@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t239	*	*			budget:budget-general mission:conseil-et-controle-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:conseil-et-controle-de-l-etat unite:euro
 p012-t239	*	2			grandeur:ae
 p012-t239	*	5			grandeur:cp
 p012-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p165
@@ -131,7 +131,7 @@ p012-t239	41	2	818520324
 p012-t239	41	5	883557109		
 p012-t239	42	2	816742637		
 p012-t239	42	5	899725973		
-p027-t266	*	*			budget:budget-general grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p027-t266	*	*			grandeur:ae programme:p165
 p027-t266	*	2			titre:t2
 p027-t266	*	3			titre:t3
 p027-t266	*	4			titre:t5
@@ -225,7 +225,7 @@ p027-t266	17	2	458302398
 p027-t266	17	3	52615633		
 p027-t266	17	4	5322770		
 p027-t266	17	5	516240801		
-p027-t550	*	*			budget:budget-general grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p027-t550	*	*			grandeur:cp programme:p165
 p027-t550	*	2			titre:t2
 p027-t550	*	3			titre:t3
 p027-t550	*	4			titre:t5
@@ -319,7 +319,7 @@ p027-t550	17	2	458302398
 p027-t550	17	3	80254977		
 p027-t550	17	4	65423437		
 p027-t550	17	5	603980812		
-p030-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p030-t254	*	*			etape:plf exercice:2025 programme:p165
 p030-t254	*	1			grandeur:ae titre:t2
 p030-t254	*	2			grandeur:ae titre:hors-t2
 p030-t254	*	3			grandeur:ae
@@ -388,7 +388,7 @@ p030-t254	8	3	516240801
 p030-t254	8	4	458302398		
 p030-t254	8	5	145678414		
 p030-t254	8	6	603980812		
-p058-t266	*	*			budget:budget-general grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p058-t266	*	*			grandeur:ae programme:p126
 p058-t266	*	2			titre:t2
 p058-t266	*	3			titre:t3
 p058-t266	0	*			action:p126-04 etape:lfi exercice:2024 maquette:2025
@@ -415,7 +415,7 @@ p058-t266	4	4	44907172
 p058-t266	5	2	27777882		
 p058-t266	5	3	7077507		
 p058-t266	5	4	34855389		
-p058-t420	*	*			budget:budget-general grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p058-t420	*	*			grandeur:cp programme:p126
 p058-t420	*	2			titre:t2
 p058-t420	*	3			titre:t3
 p058-t420	0	*			action:p126-04 etape:lfi exercice:2024 maquette:2025
@@ -442,7 +442,7 @@ p058-t420	4	4	44907172
 p058-t420	5	2	27777882		
 p058-t420	5	3	7077507		
 p058-t420	5	4	34855389		
-p060-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p060-t254	*	*			etape:plf exercice:2025 programme:p126
 p060-t254	*	1			grandeur:ae titre:t2
 p060-t254	*	2			grandeur:ae titre:hors-t2
 p060-t254	*	3			grandeur:ae
@@ -469,7 +469,7 @@ p060-t254	2	3	34855389
 p060-t254	2	4	27777882		
 p060-t254	2	5	7077507		
 p060-t254	2	6	34855389		
-p078-t266	*	*			budget:budget-general grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p078-t266	*	*			grandeur:ae programme:p164
 p078-t266	*	2			titre:t2
 p078-t266	*	3			titre:t3
 p078-t266	*	4			titre:t5
@@ -582,7 +582,7 @@ p078-t266	17	3	30452808
 p078-t266	17	4	375000		
 p078-t266	17	5	73900		
 p078-t266	17	6	265646447		
-p078-t558	*	*			budget:budget-general grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p078-t558	*	*			grandeur:cp programme:p164
 p078-t558	*	2			titre:t2
 p078-t558	*	3			titre:t3
 p078-t558	*	4			titre:t5
@@ -695,7 +695,7 @@ p078-t558	17	3	25696133
 p078-t558	17	4	375000		
 p078-t558	17	5	73900		
 p078-t558	17	6	260889772		
-p081-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p081-t254	*	*			etape:plf exercice:2025 programme:p164
 p081-t254	*	1			grandeur:ae titre:t2
 p081-t254	*	2			grandeur:ae titre:hors-t2
 p081-t254	*	3			grandeur:ae

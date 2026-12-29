@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t193	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+*	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
 p014-t193	*	2			grandeur:ae
 p014-t193	*	5			grandeur:cp
 p014-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p219
@@ -78,7 +78,7 @@ p014-t193	24	2	1609483738
 p014-t193	24	5	1258895900		
 p014-t193	25	2	1183987268		
 p014-t193	25	5	1251045491		
-p035-t266	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p035-t266	*	*			grandeur:ae programme:p219
 p035-t266	*	2			titre:t2
 p035-t266	*	3			titre:t3
 p035-t266	*	4			titre:t5
@@ -143,7 +143,7 @@ p035-t266	9	3	75855170
 p035-t266	9	4	4783275		
 p035-t266	9	5	273699243		
 p035-t266	9	6	484448932		
-p035-t463	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p035-t463	*	*			grandeur:cp programme:p219
 p035-t463	*	2			titre:t2
 p035-t463	*	3			titre:t3
 p035-t463	*	4			titre:t5
@@ -208,7 +208,7 @@ p035-t463	9	3	75905170
 p035-t463	9	4	8958865		
 p035-t463	9	5	285831876		
 p035-t463	9	6	500807155		
-p041-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p041-t254	*	*			etape:plf exercice:2027 programme:p219
 p041-t254	*	1			grandeur:ae titre:t2
 p041-t254	*	2			grandeur:ae titre:hors-t2
 p041-t254	*	3			grandeur:ae
@@ -249,7 +249,7 @@ p041-t254	4	3	484448932
 p041-t254	4	4	130111244		
 p041-t254	4	5	370695911		
 p041-t254	4	6	500807155		
-p085-t266	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p085-t266	*	*			grandeur:ae programme:p163
 p085-t266	*	2			titre:t3
 p085-t266	*	3			titre:t6
 p085-t266	0	*			action:p163-01 etape:lfi exercice:2026 maquette:2027
@@ -284,7 +284,7 @@ p085-t266	6	4	647014895
 p085-t266	7	2	41112539		
 p085-t266	7	3	596825797		
 p085-t266	7	4	637938336		
-p085-t441	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p085-t441	*	*			grandeur:cp programme:p163
 p085-t441	*	2			titre:t3
 p085-t441	*	3			titre:t6
 p085-t441	0	*			action:p163-01 etape:lfi exercice:2026 maquette:2027
@@ -319,7 +319,7 @@ p085-t441	6	4	647014895
 p085-t441	7	2	41112539		
 p085-t441	7	3	596825797		
 p085-t441	7	4	637938336		
-p090-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p090-t254	*	*			etape:plf exercice:2027 programme:p163
 p090-t254	*	1			grandeur:ae titre:t2
 p090-t254	*	2			grandeur:ae titre:hors-t2
 p090-t254	*	3			grandeur:ae
@@ -360,7 +360,7 @@ p090-t254	4	3	637938336
 p090-t254	4	4	0		
 p090-t254	4	5	637938336		
 p090-t254	4	6	637938336		
-p116-t266	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p116-t266	*	*			grandeur:ae programme:p385
 p116-t266	*	2			titre:t3
 p116-t266	*	3			titre:t5
 p116-t266	*	4			titre:t6
@@ -394,7 +394,7 @@ p116-t266	5	2	16000000
 p116-t266	5	3	33626728		
 p116-t266	5	4	11973272		
 p116-t266	5	5	61600000		
-p116-t420	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p116-t420	*	*			grandeur:cp programme:p385
 p116-t420	*	2			titre:t3
 p116-t420	*	3			titre:t5
 p116-t420	*	4			titre:t6
@@ -428,7 +428,7 @@ p116-t420	5	2	16000000
 p116-t420	5	3	33626728		
 p116-t420	5	4	62673272		
 p116-t420	5	5	112300000		
-p119-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:sport-jeunesse-et-vie-associative programme:p385 unite:euro
+p119-t254	*	*			etape:plf exercice:2027 programme:p385
 p119-t254	*	1			grandeur:ae titre:t2
 p119-t254	*	2			grandeur:ae titre:hors-t2
 p119-t254	*	3			grandeur:ae

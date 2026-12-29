@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p161-t328	*	*			administration:robss grandeur:cout unite:euro
+*	*	*			administration:robss grandeur:cout unite:euro
 p161-t328	*	1			exercice:2011 statut:realisation
 p161-t328	*	2			edition:2013 exercice:2012 publication:plfss scenario:tendanciel statut:prevision
 p161-t328	*	3			edition:2013 exercice:2013 publication:plfss scenario:tendanciel statut:prevision
@@ -23,7 +23,6 @@ p161-t328	3	3	6473000000	1000000
 p161-t328	4	1	39802000000	1000000	
 p161-t328	4	2	38291000000	1000000	
 p161-t328	4	3	34078000000	1000000	
-p169-t213	*	*			administration:robss grandeur:cout unite:euro
 p169-t213	*	1			exercice:2009 statut:realisation
 p169-t213	*	2			exercice:2010 statut:realisation
 p169-t213	*	3			exercice:2011 statut:realisation

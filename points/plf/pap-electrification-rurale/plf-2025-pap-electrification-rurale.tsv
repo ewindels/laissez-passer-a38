@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t239	*	*			budget:comptes-speciaux mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
+*	*	*			budget:comptes-speciaux mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
 p013-t239	*	2			grandeur:ae
 p013-t239	*	5			grandeur:cp
 p013-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p793
@@ -92,7 +92,7 @@ p013-t239	28	2	360000000
 p013-t239	28	5	360000000		
 p013-t239	29	2	360000000		
 p013-t239	29	5	360000000		
-p021-t266	*	*			budget:comptes-speciaux grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p021-t266	*	*			grandeur:ae programme:p793
 p021-t266	*	2			titre:t3
 p021-t266	*	3			titre:t6
 p021-t266	0	*			action:p793-03 etape:lfi exercice:2024 maquette:2025
@@ -159,7 +159,7 @@ p021-t266	14	4	357000000
 p021-t266	15	2	700000		
 p021-t266	15	3	356300000		
 p021-t266	15	4	357000000		
-p021-t528	*	*			budget:comptes-speciaux grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p021-t528	*	*			grandeur:cp programme:p793
 p021-t528	*	2			titre:t3
 p021-t528	*	3			titre:t6
 p021-t528	0	*			action:p793-03 etape:lfi exercice:2024 maquette:2025
@@ -226,7 +226,7 @@ p021-t528	14	4	357000000
 p021-t528	15	2	700000		
 p021-t528	15	3	356300000		
 p021-t528	15	4	357000000		
-p023-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p793 unite:euro
+p023-t254	*	*			etape:plf exercice:2025 programme:p793
 p023-t254	*	1			grandeur:ae titre:t2
 p023-t254	*	2			grandeur:ae titre:hors-t2
 p023-t254	*	3			grandeur:ae
@@ -302,7 +302,7 @@ p023-t254	9	3	357000000
 p023-t254	9	4	0		
 p023-t254	9	5	357000000		
 p023-t254	9	6	357000000		
-p033-t266	*	*			budget:comptes-speciaux grandeur:ae mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p033-t266	*	*			grandeur:ae programme:p794 titre:t6
 p033-t266	0	2	500000		action:p794-02 etape:lfi exercice:2024 maquette:2025
 p033-t266	1	2	300000		action:p794-02 etape:plf exercice:2025
 p033-t266	2	2	500000		action:p794-03 etape:lfi exercice:2024 maquette:2025
@@ -315,7 +315,7 @@ p033-t266	8	2	500000		action:p794-08 etape:lfi exercice:2024 maquette:2025
 p033-t266	9	2	100000		action:p794-08 etape:plf exercice:2025
 p033-t266	10	2	3000000		etape:lfi exercice:2024 maquette:2025
 p033-t266	11	2	3000000		etape:plf exercice:2025
-p033-t485	*	*			budget:comptes-speciaux grandeur:cp mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 titre:t6 unite:euro
+p033-t485	*	*			grandeur:cp programme:p794 titre:t6
 p033-t485	0	2	500000		action:p794-02 etape:lfi exercice:2024 maquette:2025
 p033-t485	1	2	300000		action:p794-02 etape:plf exercice:2025
 p033-t485	2	2	500000		action:p794-03 etape:lfi exercice:2024 maquette:2025
@@ -328,7 +328,7 @@ p033-t485	8	2	500000		action:p794-08 etape:lfi exercice:2024 maquette:2025
 p033-t485	9	2	100000		action:p794-08 etape:plf exercice:2025
 p033-t485	10	2	3000000		etape:lfi exercice:2024 maquette:2025
 p033-t485	11	2	3000000		etape:plf exercice:2025
-p035-t254	*	*			budget:comptes-speciaux etape:plf exercice:2025 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
+p035-t254	*	*			etape:plf exercice:2025 programme:p794
 p035-t254	*	1			grandeur:ae titre:t2
 p035-t254	*	2			grandeur:ae titre:hors-t2
 p035-t254	*	3			grandeur:ae

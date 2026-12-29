@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t243	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
+*	*	*			budget:comptes-speciaux mission:developpement-agricole-et-rural unite:euro
 p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -34,7 +34,7 @@ p011-t243	5	1	300000
 p011-t243	5	2	300000		
 p011-t243	5	4	300000		
 p011-t243	5	5	300000		
-p017-t255	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:developpement-agricole-et-rural programme:p775 unite:euro
+p017-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p775
 p017-t255	*	1			titre:t3
 p017-t255	*	2			titre:t6
 p017-t255	0	*			action:p775-01
@@ -46,7 +46,7 @@ p017-t255	1	3	100000
 p017-t255	2	1	100000		
 p017-t255	2	2	64900000		
 p017-t255	2	3	65000000		
-p017-t388	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:developpement-agricole-et-rural programme:p775 unite:euro
+p017-t388	*	*			etape:plf exercice:2019 grandeur:cp programme:p775
 p017-t388	*	1			titre:t3
 p017-t388	*	2			titre:t6
 p017-t388	0	*			action:p775-01
@@ -58,7 +58,7 @@ p017-t388	1	3	100000
 p017-t388	2	1	100000		
 p017-t388	2	2	64900000		
 p017-t388	2	3	65000000		
-p018-t255	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p018-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p775
 p018-t255	*	1			titre:t3
 p018-t255	*	2			titre:t6
 p018-t255	0	*			action:p775-01
@@ -70,7 +70,7 @@ p018-t255	1	3	100000
 p018-t255	2	1	100000		
 p018-t255	2	2	64900000		
 p018-t255	2	3	65000000		
-p018-t387	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p018-t387	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p775
 p018-t387	*	1			titre:t3
 p018-t387	*	2			titre:t6
 p018-t387	0	*			action:p775-01
@@ -82,7 +82,7 @@ p018-t387	1	3	100000
 p018-t387	2	1	100000		
 p018-t387	2	2	64900000		
 p018-t387	2	3	65000000		
-p020-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:developpement-agricole-et-rural programme:p775 unite:euro
+p020-t224	*	*			etape:plf exercice:2019 programme:p775
 p020-t224	*	2			grandeur:ae titre:hors-t2
 p020-t224	*	3			grandeur:ae
 p020-t224	*	5			grandeur:cp titre:hors-t2
@@ -101,7 +101,7 @@ p020-t224	2	2	65000000
 p020-t224	2	3	65000000		
 p020-t224	2	5	65000000		
 p020-t224	2	6	65000000		
-p032-t255	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:developpement-agricole-et-rural programme:p776 unite:euro
+p032-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p776
 p032-t255	*	1			titre:t3
 p032-t255	*	2			titre:t6
 p032-t255	0	*			action:p776-01
@@ -113,7 +113,7 @@ p032-t255	1	3	300000
 p032-t255	2	1	300000		
 p032-t255	2	2	70700000		
 p032-t255	2	3	71000000		
-p032-t388	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:developpement-agricole-et-rural programme:p776 unite:euro
+p032-t388	*	*			etape:plf exercice:2019 grandeur:cp programme:p776
 p032-t388	*	1			titre:t3
 p032-t388	*	2			titre:t6
 p032-t388	0	*			action:p776-01
@@ -125,7 +125,7 @@ p032-t388	1	3	300000
 p032-t388	2	1	300000		
 p032-t388	2	2	70700000		
 p032-t388	2	3	71000000		
-p033-t255	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p033-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p776
 p033-t255	*	1			titre:t3
 p033-t255	*	2			titre:t6
 p033-t255	0	*			action:p776-01
@@ -137,7 +137,7 @@ p033-t255	1	3	300000
 p033-t255	2	1	300000		
 p033-t255	2	2	70700000		
 p033-t255	2	3	71000000		
-p033-t387	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p033-t387	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p776
 p033-t387	*	1			titre:t3
 p033-t387	*	2			titre:t6
 p033-t387	0	*			action:p776-01
@@ -149,7 +149,7 @@ p033-t387	1	3	300000
 p033-t387	2	1	300000		
 p033-t387	2	2	70700000		
 p033-t387	2	3	71000000		
-p035-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:developpement-agricole-et-rural programme:p776 unite:euro
+p035-t224	*	*			etape:plf exercice:2019 programme:p776
 p035-t224	*	2			grandeur:ae titre:hors-t2
 p035-t224	*	3			grandeur:ae
 p035-t224	*	5			grandeur:cp titre:hors-t2

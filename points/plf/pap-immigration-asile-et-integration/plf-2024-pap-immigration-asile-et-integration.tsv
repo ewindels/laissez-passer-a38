@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p016-t250	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
+*	*	*			budget:budget-general mission:immigration-asile-et-integration unite:euro
 p016-t250	*	2			grandeur:ae
 p016-t250	*	5			grandeur:cp
 p016-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p303
@@ -71,7 +71,7 @@ p016-t250	22	2	2674824290
 p016-t250	22	5	2009102104		
 p016-t250	23	2	1764338061		
 p016-t250	23	5	2156002672		
-p031-t265	*	*			budget:budget-general grandeur:ae mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t265	*	*			grandeur:ae programme:p303
 p031-t265	*	2			titre:t3
 p031-t265	*	3			titre:t5
 p031-t265	*	4			titre:t6
@@ -125,7 +125,7 @@ p031-t265	9	2	254973115
 p031-t265	9	3	187285666		
 p031-t265	9	4	890867915		
 p031-t265	9	5	1333126696		
-p031-t465	*	*			budget:budget-general grandeur:cp mission:immigration-asile-et-integration programme:p303 unite:euro
+p031-t465	*	*			grandeur:cp programme:p303
 p031-t465	*	2			titre:t3
 p031-t465	*	3			titre:t5
 p031-t465	*	4			titre:t6
@@ -179,7 +179,7 @@ p031-t465	9	2	262426460
 p031-t465	9	3	139977780		
 p031-t465	9	4	1322439510		
 p031-t465	9	5	1724843750		
-p034-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:immigration-asile-et-integration programme:p303 unite:euro
+p034-t261	*	*			etape:plf exercice:2024 programme:p303
 p034-t261	*	1			grandeur:ae titre:t2
 p034-t261	*	2			grandeur:ae titre:hors-t2
 p034-t261	*	3			grandeur:ae
@@ -220,7 +220,7 @@ p034-t261	4	3	1333126696
 p034-t261	4	4	0		
 p034-t261	4	5	1724843750		
 p034-t261	4	6	1724843750		
-p072-t265	*	*			budget:budget-general grandeur:ae mission:immigration-asile-et-integration programme:p104 unite:euro
+p072-t265	*	*			grandeur:ae programme:p104
 p072-t265	*	2			titre:t3
 p072-t265	*	3			titre:t5
 p072-t265	*	4			titre:t6
@@ -284,7 +284,7 @@ p072-t265	11	2	320811177
 p072-t265	11	3	10000000		
 p072-t265	11	4	100400188		
 p072-t265	11	5	431211365		
-p072-t487	*	*			budget:budget-general grandeur:cp mission:immigration-asile-et-integration programme:p104 unite:euro
+p072-t487	*	*			grandeur:cp programme:p104
 p072-t487	*	2			titre:t3
 p072-t487	*	3			titre:t5
 p072-t487	*	4			titre:t6
@@ -348,7 +348,7 @@ p072-t487	11	2	320758734
 p072-t487	11	3	10000000		
 p072-t487	11	4	100400188		
 p072-t487	11	5	431158922		
-p075-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:immigration-asile-et-integration programme:p104 unite:euro
+p075-t261	*	*			etape:plf exercice:2024 programme:p104
 p075-t261	*	1			grandeur:ae titre:t2
 p075-t261	*	2			grandeur:ae titre:hors-t2
 p075-t261	*	3			grandeur:ae

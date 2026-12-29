@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:conseil-et-controle-de-l-etat unite:euro
+*	*	*			budget:budget-general mission:conseil-et-controle-de-l-etat unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -118,12 +118,11 @@ p013-t249	22	1	740083001
 p013-t249	22	2	713608266		
 p013-t249	22	4	718332692		
 p013-t249	22	5	753851216		
-p015-t249	*	*			budget:budget-general mission:conseil-et-controle-de-l-etat unite:euro
 p015-t249	20	1	740083001		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	20	2	713608266		etape:plf exercice:2022 grandeur:ae
 p015-t249	20	4	718332692		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	20	5	753851216		etape:plf exercice:2022 grandeur:cp
-p028-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p028-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p165
 p028-t262	*	1			titre:t2
 p028-t262	*	2			titre:t3
 p028-t262	*	3			titre:t5
@@ -166,7 +165,7 @@ p028-t262	7	1	377851687
 p028-t262	7	2	55389566		
 p028-t262	7	3	8657475		
 p028-t262	7	4	441898728		
-p028-t465	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p028-t465	*	*			etape:plf exercice:2022 grandeur:cp programme:p165
 p028-t465	*	1			titre:t2
 p028-t465	*	2			titre:t3
 p028-t465	*	3			titre:t5
@@ -209,7 +208,7 @@ p028-t465	7	1	377851687
 p028-t465	7	2	71448449		
 p028-t465	7	3	31932250		
 p028-t465	7	4	481232386		
-p029-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p165
 p029-t263	*	1			titre:t2
 p029-t263	*	2			titre:t3
 p029-t263	*	3			titre:t5
@@ -252,7 +251,7 @@ p029-t263	7	1	367311709
 p029-t263	7	2	95841365		
 p029-t263	7	3	6292750		
 p029-t263	7	4	469445824		
-p029-t465	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p029-t465	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p165
 p029-t465	*	1			titre:t2
 p029-t465	*	2			titre:t3
 p029-t465	*	3			titre:t5
@@ -295,7 +294,7 @@ p029-t465	7	1	367311709
 p029-t465	7	2	71012295		
 p029-t465	7	3	13381750		
 p029-t465	7	4	451705754		
-p031-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+p031-t286	*	*			etape:plf exercice:2022 programme:p165
 p031-t286	*	1			grandeur:ae titre:t2
 p031-t286	*	2			grandeur:ae titre:hors-t2
 p031-t286	*	3			grandeur:ae
@@ -357,7 +356,7 @@ p031-t286	7	3	441898728
 p031-t286	7	4	377851687		
 p031-t286	7	5	103380699		
 p031-t286	7	6	481232386		
-p055-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p126
 p055-t262	*	1			titre:t2
 p055-t262	*	2			titre:t3
 p055-t262	*	3			titre:t5
@@ -380,7 +379,7 @@ p055-t262	3	1	35518337
 p055-t262	3	2	9060375		
 p055-t262	3	3	0		
 p055-t262	3	4	44578712		
-p055-t403	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p055-t403	*	*			etape:plf exercice:2022 grandeur:cp programme:p126
 p055-t403	*	1			titre:t2
 p055-t403	*	2			titre:t3
 p055-t403	*	3			titre:t5
@@ -403,7 +402,7 @@ p055-t403	3	1	35518337
 p055-t403	3	2	9060375		
 p055-t403	3	3	0		
 p055-t403	3	4	44578712		
-p056-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p056-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p126
 p056-t263	*	1			titre:t2
 p056-t263	*	2			titre:t3
 p056-t263	*	3			titre:t5
@@ -426,7 +425,7 @@ p056-t263	3	1	36233319
 p056-t263	3	2	8205644		
 p056-t263	3	3	0		
 p056-t263	3	4	44438963		
-p056-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p056-t403	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p126
 p056-t403	*	1			titre:t2
 p056-t403	*	2			titre:t3
 p056-t403	*	3			titre:t5
@@ -449,7 +448,7 @@ p056-t403	3	1	36233319
 p056-t403	3	2	8205644		
 p056-t403	3	3	0		
 p056-t403	3	4	44438963		
-p058-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:conseil-et-controle-de-l-etat programme:p126 unite:euro
+p058-t286	*	*			etape:plf exercice:2022 programme:p126
 p058-t286	*	1			grandeur:ae titre:t2
 p058-t286	*	2			grandeur:ae titre:hors-t2
 p058-t286	*	3			grandeur:ae
@@ -483,7 +482,7 @@ p058-t286	3	3	44578712
 p058-t286	3	4	35518337		
 p058-t286	3	5	9060375		
 p058-t286	3	6	44578712		
-p078-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p078-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p164
 p078-t262	*	1			titre:t2
 p078-t262	*	2			titre:t3
 p078-t262	*	3			titre:t5
@@ -535,7 +534,7 @@ p078-t262	7	2	23002069
 p078-t262	7	3	2075000		
 p078-t262	7	4	49700		
 p078-t262	7	5	225778472		
-p078-t481	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p078-t481	*	*			etape:plf exercice:2022 grandeur:cp programme:p164
 p078-t481	*	1			titre:t2
 p078-t481	*	2			titre:t3
 p078-t481	*	3			titre:t5
@@ -587,7 +586,7 @@ p078-t481	7	2	24233295
 p078-t481	7	3	1753066		
 p078-t481	7	4	49700		
 p078-t481	7	5	226687764		
-p079-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p164
 p079-t263	*	1			titre:t2
 p079-t263	*	2			titre:t3
 p079-t263	*	3			titre:t5
@@ -639,7 +638,7 @@ p079-t263	7	2	21604900
 p079-t263	7	3	7215000		
 p079-t263	7	4	46400		
 p079-t263	7	5	225095136		
-p079-t481	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p079-t481	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p164
 p079-t481	*	1			titre:t2
 p079-t481	*	2			titre:t3
 p079-t481	*	3			titre:t5
@@ -691,7 +690,7 @@ p079-t481	7	2	23898591
 p079-t481	7	3	911070		
 p079-t481	7	4	46400		
 p079-t481	7	5	221084897		
-p081-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p081-t286	*	*			etape:plf exercice:2022 programme:p164
 p081-t286	*	1			grandeur:ae titre:t2
 p081-t286	*	2			grandeur:ae titre:hors-t2
 p081-t286	*	3			grandeur:ae
@@ -753,7 +752,7 @@ p081-t286	7	3	225778472
 p081-t286	7	4	200651703		
 p081-t286	7	5	26036061		
 p081-t286	7	6	226687764		
-p106-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:conseil-et-controle-de-l-etat programme:p340 unite:euro
+p106-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p340
 p106-t262	*	1			titre:t2
 p106-t262	*	2			titre:t3
 p106-t262	*	3			titre:t6
@@ -766,7 +765,7 @@ p106-t262	1	1	1302215
 p106-t262	1	2	45139		
 p106-t262	1	3	5000		
 p106-t262	1	4	1352354		
-p106-t376	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:conseil-et-controle-de-l-etat programme:p340 unite:euro
+p106-t376	*	*			etape:plf exercice:2022 grandeur:cp programme:p340
 p106-t376	*	1			titre:t2
 p106-t376	*	2			titre:t3
 p106-t376	*	3			titre:t6
@@ -779,7 +778,7 @@ p106-t376	1	1	1302215
 p106-t376	1	2	45139		
 p106-t376	1	3	5000		
 p106-t376	1	4	1352354		
-p107-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:conseil-et-controle-de-l-etat programme:p340 unite:euro
+p107-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p340
 p107-t263	*	1			titre:t2
 p107-t263	*	2			titre:t3
 p107-t263	0	*			action:p340-01
@@ -789,7 +788,7 @@ p107-t263	0	3	1103078
 p107-t263	1	1	1052939		
 p107-t263	1	2	50139		
 p107-t263	1	3	1103078		
-p107-t376	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:conseil-et-controle-de-l-etat programme:p340 unite:euro
+p107-t376	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p340
 p107-t376	*	1			titre:t2
 p107-t376	*	2			titre:t3
 p107-t376	0	*			action:p340-01
@@ -799,7 +798,7 @@ p107-t376	0	3	1103078
 p107-t376	1	1	1052939		
 p107-t376	1	2	50139		
 p107-t376	1	3	1103078		
-p109-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:conseil-et-controle-de-l-etat programme:p340 unite:euro
+p109-t286	*	*			etape:plf exercice:2022 programme:p340
 p109-t286	*	1			grandeur:ae titre:t2
 p109-t286	*	2			grandeur:ae titre:hors-t2
 p109-t286	*	3			grandeur:ae

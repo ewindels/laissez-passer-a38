@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p036-t263	*	*			budget:budget-general grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+*	*	*			mission:travail-et-emploi
+p036-t263	*	*			budget:budget-general grandeur:ae programme:p102 unite:euro
 p036-t263	*	2			titre:t3
 p036-t263	*	3			titre:t6
 p036-t263	*	4			titre:t5
@@ -100,7 +101,7 @@ p036-t263	16	3	6211287877
 p036-t263	16	4	19051322		
 p036-t263	16	5	0		
 p036-t263	16	6	7630406970		
-p036-t535	*	*			budget:budget-general grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p036-t535	*	*			budget:budget-general grandeur:cp programme:p102 unite:euro
 p036-t535	*	2			titre:t3
 p036-t535	*	3			titre:t6
 p036-t535	*	4			titre:t5
@@ -201,7 +202,7 @@ p036-t535	16	3	6004219094
 p036-t535	16	4	28789322		
 p036-t535	16	5	0		
 p036-t535	16	6	7433076187		
-p040-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:travail-et-emploi programme:p102 unite:euro
+p040-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p102 unite:euro
 p040-t258	*	1			grandeur:ae titre:t2
 p040-t258	*	2			grandeur:ae titre:hors-t2
 p040-t258	*	3			grandeur:ae
@@ -270,7 +271,7 @@ p040-t258	8	3	7630406970
 p040-t258	8	4	0		
 p040-t258	8	5	7433076187		
 p040-t258	8	6	7433076187		
-p094-t194	*	*			mission:travail-et-emploi point-de-vue:citoyen programme:p103 publication:plf
+p094-t194	*	*			point-de-vue:citoyen programme:p103 publication:plf
 p094-t194	*	2			edition:2023 exercice:2020 statut:realisation
 p094-t194	*	3			edition:2023 exercice:2021 statut:realisation
 p094-t194	*	4			edition:2022 exercice:2022 statut:objectif
@@ -291,7 +292,7 @@ p094-t194	1	4	61
 p094-t194	1	5	51		
 p094-t194	1	6	54		
 p094-t194	1	7	57		
-p102-t263	*	*			budget:budget-general grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p102-t263	*	*			budget:budget-general grandeur:ae programme:p103 unite:euro
 p102-t263	*	2			titre:t3
 p102-t263	*	3			titre:t6
 p102-t263	0	*			action:p103-01 etape:lfi exercice:2022 maquette:2023
@@ -382,7 +383,7 @@ p102-t263	20	4	6964658199
 p102-t263	21	2	1798326125		
 p102-t263	21	3	10099865805		
 p102-t263	21	4	11898191930		
-p102-t592	*	*			budget:budget-general grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p102-t592	*	*			budget:budget-general grandeur:cp programme:p103 unite:euro
 p102-t592	*	2			titre:t3
 p102-t592	*	3			titre:t6
 p102-t592	0	*			action:p103-01 etape:lfi exercice:2022 maquette:2023
@@ -473,7 +474,7 @@ p102-t592	20	4	6084924756
 p102-t592	21	2	1798326125		
 p102-t592	21	3	10854034148		
 p102-t592	21	4	12652360273		
-p107-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:travail-et-emploi programme:p103 unite:euro
+p107-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p103 unite:euro
 p107-t258	*	1			grandeur:ae titre:t2
 p107-t258	*	2			grandeur:ae titre:hors-t2
 p107-t258	*	3			grandeur:ae
@@ -570,7 +571,7 @@ p107-t258	12	3	11898191930
 p107-t258	12	4	0		
 p107-t258	12	5	12652360273		
 p107-t258	12	6	12652360273		
-p161-t263	*	*			budget:budget-general grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p161-t263	*	*			budget:budget-general grandeur:ae programme:p111 unite:euro
 p161-t263	*	2			titre:t3
 p161-t263	*	3			titre:t6
 p161-t263	0	*			action:p111-01 etape:lfi exercice:2022 maquette:2023
@@ -613,7 +614,7 @@ p161-t263	8	4	57397043
 p161-t263	9	2	32103648		
 p161-t263	9	3	41644192		
 p161-t263	9	4	73747840		
-p161-t462	*	*			budget:budget-general grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p161-t462	*	*			budget:budget-general grandeur:cp programme:p111 unite:euro
 p161-t462	*	2			titre:t3
 p161-t462	*	3			titre:t6
 p161-t462	0	*			action:p111-01 etape:lfi exercice:2022 maquette:2023
@@ -656,7 +657,7 @@ p161-t462	8	4	92425496
 p161-t462	9	2	34362101		
 p161-t462	9	3	76094192		
 p161-t462	9	4	110456293		
-p165-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:travail-et-emploi programme:p111 unite:euro
+p165-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p111 unite:euro
 p165-t258	*	1			grandeur:ae titre:t2
 p165-t258	*	2			grandeur:ae titre:hors-t2
 p165-t258	*	3			grandeur:ae
@@ -704,7 +705,7 @@ p165-t258	5	3	73747840
 p165-t258	5	4	0		
 p165-t258	5	5	110456293		
 p165-t258	5	6	110456293		
-p192-t263	*	*			budget:budget-general grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p192-t263	*	*			budget:budget-general grandeur:ae programme:p155 unite:euro
 p192-t263	*	2			titre:t3
 p192-t263	*	3			titre:t6
 p192-t263	*	4			titre:t2
@@ -865,7 +866,7 @@ p192-t263	25	3	193306
 p192-t263	25	4	582957628		
 p192-t263	25	5	1249507		
 p192-t263	25	6	686610253		
-p192-t659	*	*			budget:budget-general grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p192-t659	*	*			budget:budget-general grandeur:cp programme:p155 unite:euro
 p192-t659	*	2			titre:t3
 p192-t659	*	3			titre:t6
 p192-t659	*	4			titre:t2
@@ -1026,7 +1027,7 @@ p192-t659	25	3	193280
 p192-t659	25	4	582957628		
 p192-t659	25	5	1103440		
 p192-t659	25	6	681074041		
-p196-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:travail-et-emploi programme:p155 unite:euro
+p196-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p155 unite:euro
 p196-t258	*	1			grandeur:ae titre:t2
 p196-t258	*	2			grandeur:ae titre:hors-t2
 p196-t258	*	3			grandeur:ae

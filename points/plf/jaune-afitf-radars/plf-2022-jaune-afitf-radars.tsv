@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t580	*	*			exercice:2020 grandeur:recette statut:realisation
+*	*	*			exercice:2020 grandeur:recette statut:realisation
 p007-t580	*	1			unite:euro
 p007-t580	*	2			calcul:part unite:pourcentage
 p007-t580	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
@@ -17,7 +17,7 @@ p007-t580	3	1	683000000	1000000
 p007-t580	3	2	49.2		
 p007-t580	4	1	1386000000	1000000	
 p007-t580	4	2	100		
-p011-t569	*	*			dispositif:amendes-de-la-police-de-circulation exercice:2020 grandeur:recette statut:realisation
+p011-t569	*	*			dispositif:amendes-de-la-police-de-circulation
 p011-t569	*	1			unite:euro
 p011-t569	*	2			calcul:part unite:pourcentage
 p011-t569	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire

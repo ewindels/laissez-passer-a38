@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t193	*	*			budget:budget-general mission:outre-mer unite:euro
+*	*	*			budget:budget-general mission:outre-mer unite:euro
 p012-t193	*	2			grandeur:ae
 p012-t193	*	5			grandeur:cp
 p012-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p138
@@ -134,7 +134,7 @@ p012-t193	45	2	3632355510
 p012-t193	45	5	3357543843		
 p012-t193	46	2	3622447012		
 p012-t193	46	5	3739788972		
-p024-t267	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p138 unite:euro
+p024-t267	*	*			grandeur:ae programme:p138
 p024-t267	*	2			titre:t2
 p024-t267	*	3			titre:t3
 p024-t267	*	4			titre:t5
@@ -199,7 +199,7 @@ p024-t267	9	3	62589142
 p024-t267	9	4	29032897		
 p024-t267	9	5	1982297499		
 p024-t267	9	6	2284077387		
-p024-t463	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p138 unite:euro
+p024-t463	*	*			grandeur:cp programme:p138
 p024-t463	*	2			titre:t2
 p024-t463	*	3			titre:t3
 p024-t463	*	4			titre:t5
@@ -264,7 +264,7 @@ p024-t463	9	3	61410187
 p024-t463	9	4	14001368		
 p024-t463	9	5	1979172208		
 p024-t463	9	6	2264741612		
-p030-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:outre-mer programme:p138 unite:euro
+p030-t254	*	*			etape:plf exercice:2027 programme:p138
 p030-t254	*	1			grandeur:ae titre:t2
 p030-t254	*	2			grandeur:ae titre:hors-t2
 p030-t254	*	3			grandeur:ae
@@ -305,7 +305,7 @@ p030-t254	4	3	2284077387
 p030-t254	4	4	210157849		
 p030-t254	4	5	2054583763		
 p030-t254	4	6	2264741612		
-p066-t267	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p123 unite:euro
+p066-t267	*	*			grandeur:ae programme:p123
 p066-t267	*	2			titre:t3
 p066-t267	*	3			titre:t5
 p066-t267	*	4			titre:t6
@@ -399,7 +399,7 @@ p066-t267	17	2	3398708
 p066-t267	17	3	0		
 p066-t267	17	4	1004299114		
 p066-t267	17	5	1007697822		
-p066-t550	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p123 unite:euro
+p066-t550	*	*			grandeur:cp programme:p123
 p066-t550	*	2			titre:t3
 p066-t550	*	3			titre:t5
 p066-t550	*	4			titre:t6
@@ -493,7 +493,7 @@ p066-t550	17	2	4491822
 p066-t550	17	3	2040000		
 p066-t550	17	4	1185216757		
 p066-t550	17	5	1191748579		
-p078-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:outre-mer programme:p123 unite:euro
+p078-t254	*	*			etape:plf exercice:2027 programme:p123
 p078-t254	*	1			grandeur:ae titre:t2
 p078-t254	*	2			grandeur:ae titre:hors-t2
 p078-t254	*	3			grandeur:ae
@@ -562,7 +562,7 @@ p078-t254	8	3	1007697822
 p078-t254	8	4	0		
 p078-t254	8	5	1191748579		
 p078-t254	8	6	1191748579		
-p117-t267	*	*			budget:budget-general grandeur:ae mission:outre-mer programme:p162 unite:euro
+p117-t267	*	*			grandeur:ae programme:p162
 p117-t267	*	2			titre:t3
 p117-t267	*	3			titre:t5
 p117-t267	*	4			titre:t6
@@ -656,7 +656,7 @@ p117-t267	17	2	1542064
 p117-t267	17	3	206577730		
 p117-t267	17	4	122552009		
 p117-t267	17	5	330671803		
-p117-t550	*	*			budget:budget-general grandeur:cp mission:outre-mer programme:p162 unite:euro
+p117-t550	*	*			grandeur:cp programme:p162
 p117-t550	*	2			titre:t3
 p117-t550	*	3			titre:t5
 p117-t550	*	4			titre:t6
@@ -750,7 +750,7 @@ p117-t550	17	2	1843062
 p117-t550	17	3	107536273		
 p117-t550	17	4	173919446		
 p117-t550	17	5	283298781		
-p120-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:outre-mer programme:p162 unite:euro
+p120-t254	*	*			etape:plf exercice:2027 programme:p162
 p120-t254	*	1			grandeur:ae titre:t2
 p120-t254	*	2			grandeur:ae titre:hors-t2
 p120-t254	*	3			grandeur:ae

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p010-t250	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
+*	*	*			budget:budget-general mission:anciens-combattants-memoire-et-liens-avec-la-nation unite:euro
 p010-t250	*	2			grandeur:ae
 p010-t250	*	5			grandeur:cp
 p010-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p169
@@ -143,7 +143,7 @@ p010-t250	45	2	1924164355
 p010-t250	45	5	1930871498		
 p010-t250	46	2	1914297459		
 p010-t250	46	5	1923457459		
-p026-t265	*	*			budget:budget-general grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p026-t265	*	*			grandeur:ae programme:p169
 p026-t265	*	2			titre:t3
 p026-t265	*	3			titre:t5
 p026-t265	*	4			titre:t6
@@ -337,7 +337,7 @@ p026-t265	37	2	131245794
 p026-t265	37	3	220000		
 p026-t265	37	4	1694690830		
 p026-t265	37	5	1826156624		
-p027-t179	*	*			budget:budget-general grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p027-t179	*	*			grandeur:cp programme:p169
 p027-t179	*	2			titre:t3
 p027-t179	*	3			titre:t5
 p027-t179	*	4			titre:t6
@@ -531,7 +531,7 @@ p027-t179	37	2	131245794
 p027-t179	37	3	9380000		
 p027-t179	37	4	1694690830		
 p027-t179	37	5	1835316624		
-p031-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p031-t261	*	*			etape:plf exercice:2024 programme:p169
 p031-t261	*	1			grandeur:ae titre:t2
 p031-t261	*	2			grandeur:ae titre:hors-t2
 p031-t261	*	3			grandeur:ae
@@ -670,7 +670,7 @@ p031-t261	18	3	1826156624
 p031-t261	18	4	0		
 p031-t261	18	5	1835316624		
 p031-t261	18	6	1835316624		
-p071-t265	*	*			budget:budget-general grandeur:ae mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p071-t265	*	*			grandeur:ae programme:p158
 p071-t265	*	2			titre:t2
 p071-t265	*	3			titre:t3
 p071-t265	*	4			titre:t6
@@ -724,7 +724,7 @@ p071-t265	9	2	1467031
 p071-t265	9	3	474078		
 p071-t265	9	4	86199726		
 p071-t265	9	5	88140835		
-p071-t473	*	*			budget:budget-general grandeur:cp mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p071-t473	*	*			grandeur:cp programme:p158
 p071-t473	*	2			titre:t2
 p071-t473	*	3			titre:t3
 p071-t473	*	4			titre:t6
@@ -778,7 +778,7 @@ p071-t473	9	2	1467031
 p071-t473	9	3	474078		
 p071-t473	9	4	86199726		
 p071-t473	9	5	88140835		
-p074-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:anciens-combattants-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p074-t261	*	*			etape:plf exercice:2024 programme:p158
 p074-t261	*	1			grandeur:ae titre:t2
 p074-t261	*	2			grandeur:ae titre:hors-t2
 p074-t261	*	3			grandeur:ae

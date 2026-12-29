@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t200	*	*			unite:euro
+*	*	*			unite:euro
 p015-t200	*	1			etape:execution exercice:2017
 p015-t200	*	2			etape:lfi exercice:2018
 p015-t200	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -140,7 +140,6 @@ p015-t200	26	2	3582000000	1000000
 p015-t200	26	8	5337000000	1000000	
 p015-t200	27	2	243161000000	1000000	
 p015-t200	27	8	234762000000	1000000	
-p017-t188	*	*			unite:euro
 p017-t188	*	1			etape:execution exercice:2017
 p017-t188	*	2			etape:lfi exercice:2018
 p017-t188	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -160,7 +159,7 @@ p017-t188	2	1	4601948000	1000
 p017-t188	2	2	5746000000	1000	
 p017-t188	2	3	5819000000	1000	
 p017-t188	2	8	16481000000	1000	
-p021-t203	*	*			impot:impot-sur-le-revenu unite:euro
+p021-t203	*	*			impot:impot-sur-le-revenu
 p021-t203	*	1			etape:execution exercice:2017
 p021-t203	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p021-t203	*	4			etape:plf exercice:2019
@@ -196,7 +195,6 @@ p021-t203	6	4	-16500000000	1000000000
 p021-t203	7	1	73000000000	1000000000	
 p021-t203	7	2	73100000000	1000000000	
 p021-t203	7	4	70500000000	1000000000	
-p027-t188	*	*			unite:euro
 p027-t188	*	1			etape:execution exercice:2017
 p027-t188	*	2			etape:lfi exercice:2018
 p027-t188	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -216,7 +214,6 @@ p027-t188	2	1	29058297000	1000
 p027-t188	2	2	32457000000	1000	
 p027-t188	2	3	35706463000	1000	
 p027-t188	2	8	33976191000	1000	
-p030-t500	*	*			unite:euro
 p030-t500	*	1			etape:execution exercice:2017
 p030-t500	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p030-t500	*	3			etape:plf exercice:2019
@@ -268,7 +265,6 @@ p030-t500	10	3	-1400000000	1000000000
 p030-t500	11	1	35700000000	1000000000	
 p030-t500	11	2	25700000000	1000000000	
 p030-t500	11	3	31500000000	1000000000	
-p036-t188	*	*			unite:euro
 p036-t188	*	1			etape:execution exercice:2017
 p036-t188	*	2			etape:lfi exercice:2018
 p036-t188	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -288,7 +284,7 @@ p036-t188	2	1	182210000	1000
 p036-t188	2	2	179789000	1000	
 p036-t188	2	3	203622000	1000	
 p036-t188	2	8	203622000	1000	
-p037-t201	*	*			ligne-recette:1501 unite:euro
+p037-t201	*	*			ligne-recette:1501
 p037-t201	*	1			etape:execution exercice:2017
 p037-t201	*	2			etape:lfi exercice:2018
 p037-t201	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -301,7 +297,6 @@ p037-t201	1	1	11114092000	1000
 p037-t201	1	2	13566097000	1000	
 p037-t201	1	3	13298000000	1000	
 p037-t201	1	8	17036284000	1000	
-p038-t626	*	*			unite:euro
 p038-t626	*	1			etape:execution exercice:2017
 p038-t626	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p038-t626	*	3			etape:plf exercice:2019
@@ -325,7 +320,6 @@ p038-t626	3	3	-1200000000	1000000000
 p038-t626	4	1	11100000000	1000000000	
 p038-t626	4	2	13300000000	1000000000	
 p038-t626	4	3	17000000000	1000000000	
-p040-t188	*	*			unite:euro
 p040-t188	*	1			etape:execution exercice:2017
 p040-t188	*	2			etape:lfi exercice:2018
 p040-t188	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -345,7 +339,7 @@ p040-t188	2	1	53332048000	1000
 p040-t188	2	2	53617725000	1000	
 p040-t188	2	3	54433993000	1000	
 p040-t188	2	8	55938837000	1000	
-p042-t526	*	*			impot:taxe-sur-la-valeur-ajoutee unite:euro
+p042-t526	*	*			impot:taxe-sur-la-valeur-ajoutee
 p042-t526	*	1			etape:execution exercice:2017
 p042-t526	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p042-t526	*	3			etape:plf exercice:2019
@@ -372,7 +366,6 @@ p042-t526	4	3	186300000000	1000000000
 p042-t526	5	1	-53300000000	1000000000	
 p042-t526	5	2	-54400000000	1000000000	
 p042-t526	5	3	-55900000000	1000000000	
-p044-t188	*	*			unite:euro
 p044-t188	*	1			etape:execution exercice:2017
 p044-t188	*	2			etape:lfi exercice:2018
 p044-t188	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -387,7 +380,6 @@ p044-t188	1	1	3222251000	1000
 p044-t188	1	2	3067756000	1000	
 p044-t188	1	3	3327000000	1000	
 p044-t188	1	8	3415000000	1000	
-p045-t188	*	*			unite:euro
 p045-t188	*	1			etape:execution exercice:2017
 p045-t188	*	2			etape:lfi exercice:2018
 p045-t188	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -503,7 +495,6 @@ p045-t188	22	1	2809193000	1000
 p045-t188	22	2	847880000	1000	
 p045-t188	22	3	1079000000	1000	
 p045-t188	22	8	1094570000	1000	
-p053-t358	*	*			unite:euro
 p053-t358	*	1			etape:execution exercice:2017
 p053-t358	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p053-t358	*	3			etape:plf exercice:2019
@@ -527,7 +518,6 @@ p053-t358	3	3	823000000	1000000
 p053-t358	4	1	2809000000	1000000	
 p053-t358	4	2	1079000000	1000000	
 p053-t358	4	3	1095000000	1000000	
-p054-t201	*	*			unite:euro
 p054-t201	*	1			etape:execution exercice:2017
 p054-t201	*	2			etape:lfi exercice:2018
 p054-t201	*	3			edition:2019 exercice:2018 publication:plf statut:prevision
@@ -757,7 +747,7 @@ p054-t201	44	1	295453000	1000
 p054-t201	44	2	398554000	1000	
 p054-t201	44	3	315000000	1000	
 p054-t201	44	8	500000000	1000	
-p056-t537	*	*			ligne-recette:1705 unite:euro
+p056-t537	*	*			ligne-recette:1705
 p056-t537	*	1			etape:execution exercice:2017
 p056-t537	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p056-t537	*	3			etape:plf exercice:2019
@@ -776,7 +766,7 @@ p056-t537	2	3	0	1000000
 p056-t537	3	1	2273000000	1000000	
 p056-t537	3	2	2573000000	1000000	
 p056-t537	3	3	2350000000	1000000	
-p057-t312	*	*			ligne-recette:1706 unite:euro
+p057-t312	*	*			ligne-recette:1706
 p057-t312	*	1			etape:execution exercice:2017
 p057-t312	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p057-t312	*	3			etape:plf exercice:2019
@@ -795,7 +785,6 @@ p057-t312	2	3	0	1000000
 p057-t312	3	1	10557000000	1000000	
 p057-t312	3	2	13347000000	1000000	
 p057-t312	3	3	11960000000	1000000	
-p060-t420	*	*			unite:euro
 p060-t420	*	1			etape:execution exercice:2017
 p060-t420	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p060-t420	*	3			etape:plf exercice:2019
@@ -819,7 +808,7 @@ p060-t420	3	3	25000000	1000000
 p060-t420	4	1	9523000000	1000000	
 p060-t420	4	2	9947000000	1000000	
 p060-t420	4	3	10762000000	1000000	
-p066-t675	*	*			grandeur:recette impot:taxe-sur-les-transactions-financieres unite:euro
+p066-t675	*	*			grandeur:recette impot:taxe-sur-les-transactions-financieres
 p066-t675	*	1			etape:execution exercice:2017
 p066-t675	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p066-t675	*	3			etape:plf exercice:2019
@@ -838,7 +827,7 @@ p066-t675	2	3	528000000	1000000
 p066-t675	3	1	1459000000	1000000	
 p066-t675	3	2	1600000000	1000000	
 p066-t675	3	3	1650000000	1000000	
-p072-t591	*	*			grandeur:recette unite:euro
+p072-t591	*	*			grandeur:recette
 p072-t591	*	1			etape:execution exercice:2017
 p072-t591	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p072-t591	*	3			etape:plf exercice:2019

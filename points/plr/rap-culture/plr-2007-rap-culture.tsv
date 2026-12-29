@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t391	*	*			budget:budget-general exercice:2007 mission:culture unite:euro
+*	*	*			budget:budget-general mission:culture unite:euro
+p007-t391	*	*			exercice:2007
 p007-t391	*	3			grandeur:ae
 p007-t391	*	4			grandeur:cp
 p007-t391	16	*			etape:execution
@@ -7,7 +8,6 @@ p007-t391	16	3	2747974252
 p007-t391	16	4	2774874459		
 p007-t391	17	3	3100182958		
 p007-t391	17	4	2857352273		
-p008-t226	*	*			budget:budget-general mission:culture unite:euro
 p008-t226	*	2			exercice:2006 grandeur:ae maquette:2007
 p008-t226	*	3			exercice:2007 grandeur:ae
 p008-t226	*	4			exercice:2006 grandeur:cp maquette:2007
@@ -232,7 +232,7 @@ p008-t226	43	2	367376257
 p008-t226	43	3	343830895		
 p008-t226	43	4	363802970		
 p008-t226	43	5	345468946		
-p018-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:culture programme:p175 unite:euro
+p018-t254	*	*			exercice:2007 grandeur:ae programme:p175
 p018-t254	*	3			titre:t2
 p018-t254	*	4			titre:t3
 p018-t254	*	5			titre:t5
@@ -346,7 +346,7 @@ p018-t254	20	4	619440828
 p018-t254	20	5	212053850		
 p018-t254	20	6	179216978		
 p018-t254	20	7	1154961576		
-p019-t254	*	*			budget:budget-general exercice:2007 grandeur:cp mission:culture programme:p175 unite:euro
+p019-t254	*	*			exercice:2007 grandeur:cp programme:p175
 p019-t254	*	3			titre:t2
 p019-t254	*	4			titre:t3
 p019-t254	*	5			titre:t5
@@ -460,7 +460,7 @@ p019-t254	20	4	639655338
 p019-t254	20	5	211647062		
 p019-t254	20	6	158301112		
 p019-t254	20	7	1153853432		
-p020-t255	*	*			budget:budget-general exercice:2006 grandeur:ae maquette:2007 mission:culture programme:p175 unite:euro
+p020-t255	*	*			exercice:2006 grandeur:ae maquette:2007 programme:p175
 p020-t255	*	3			titre:t2
 p020-t255	*	4			titre:t3
 p020-t255	*	5			titre:t5
@@ -576,7 +576,7 @@ p020-t255	17	4	512568087
 p020-t255	17	5	236956579		
 p020-t255	17	6	168016919		
 p020-t255	17	8	1100394215		
-p021-t254	*	*			budget:budget-general exercice:2006 grandeur:cp maquette:2007 mission:culture programme:p175 unite:euro
+p021-t254	*	*			exercice:2006 grandeur:cp maquette:2007 programme:p175
 p021-t254	*	3			titre:t2
 p021-t254	*	4			titre:t3
 p021-t254	*	5			titre:t5
@@ -691,7 +691,7 @@ p021-t254	17	4	494373316
 p021-t254	17	5	181307094		
 p021-t254	17	6	165546422		
 p021-t254	17	8	1024079462		
-p041-t221	*	*			budget:budget-general exercice:2007 mission:culture programme:p175 unite:euro
+p041-t221	*	*			exercice:2007 programme:p175
 p041-t221	*	3			grandeur:ae titre:t2
 p041-t221	*	4			grandeur:ae titre:hors-t2
 p041-t221	*	5			grandeur:ae
@@ -820,7 +820,7 @@ p041-t221	19	5	1154961576
 p041-t221	19	6	144249920		
 p041-t221	19	7	1009603512		
 p041-t221	19	8	1153853432		
-p094-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:culture programme:p131 unite:euro
+p094-t254	*	*			exercice:2007 grandeur:ae programme:p131
 p094-t254	*	3			titre:t2
 p094-t254	*	4			titre:t3
 p094-t254	*	5			titre:t5
@@ -885,7 +885,7 @@ p094-t254	12	4	314482546
 p094-t254	12	5	6557334		
 p094-t254	12	6	412343585		
 p094-t254	12	7	788954147		
-p094-t518	*	*			budget:budget-general exercice:2007 grandeur:cp mission:culture programme:p131 unite:euro
+p094-t518	*	*			exercice:2007 grandeur:cp programme:p131
 p094-t518	*	3			titre:t2
 p094-t518	*	4			titre:t3
 p094-t518	*	5			titre:t5
@@ -950,7 +950,7 @@ p094-t518	12	4	311788943
 p094-t518	12	5	10110584		
 p094-t518	12	6	417317284		
 p094-t518	12	7	794787493		
-p095-t255	*	*			budget:budget-general exercice:2006 grandeur:ae maquette:2007 mission:culture programme:p131 unite:euro
+p095-t255	*	*			exercice:2006 grandeur:ae maquette:2007 programme:p131
 p095-t255	*	3			titre:t2
 p095-t255	*	4			titre:t3
 p095-t255	*	5			titre:t5
@@ -1015,7 +1015,7 @@ p095-t255	9	4	313071948
 p095-t255	9	5	17881100		
 p095-t255	9	6	408590773		
 p095-t255	9	8	788658553		
-p095-t481	*	*			budget:budget-general exercice:2006 grandeur:cp maquette:2007 mission:culture programme:p131 unite:euro
+p095-t481	*	*			exercice:2006 grandeur:cp maquette:2007 programme:p131
 p095-t481	*	3			titre:t2
 p095-t481	*	4			titre:t3
 p095-t481	*	5			titre:t5
@@ -1080,7 +1080,7 @@ p095-t481	9	4	318753219
 p095-t481	9	5	8070883		
 p095-t481	9	6	411414099		
 p095-t481	9	8	787352933		
-p115-t221	*	*			budget:budget-general exercice:2007 mission:culture programme:p131 unite:euro
+p115-t221	*	*			exercice:2007 programme:p131
 p115-t221	*	3			grandeur:ae titre:t2
 p115-t221	*	4			grandeur:ae titre:hors-t2
 p115-t221	*	5			grandeur:ae
@@ -1157,7 +1157,7 @@ p115-t221	11	5	788954147
 p115-t221	11	6	55570682		
 p115-t221	11	7	739216811		
 p115-t221	11	8	794787493		
-p162-t254	*	*			budget:budget-general exercice:2007 grandeur:ae mission:culture programme:p224 unite:euro
+p162-t254	*	*			exercice:2007 grandeur:ae programme:p224
 p162-t254	*	3			titre:t2
 p162-t254	*	4			titre:t3
 p162-t254	*	5			titre:t5
@@ -1251,7 +1251,7 @@ p162-t254	18	4	229948101
 p162-t254	18	5	20596596		
 p162-t254	18	6	201398312		
 p162-t254	18	7	804058529		
-p163-t254	*	*			budget:budget-general exercice:2007 grandeur:cp mission:culture programme:p224 unite:euro
+p163-t254	*	*			exercice:2007 grandeur:cp programme:p224
 p163-t254	*	3			titre:t2
 p163-t254	*	4			titre:t3
 p163-t254	*	5			titre:t5
@@ -1344,7 +1344,7 @@ p163-t254	18	4	227422074
 p163-t254	18	5	34712374		
 p163-t254	18	6	211983566		
 p163-t254	18	7	826233534		
-p164-t255	*	*			budget:budget-general exercice:2006 grandeur:ae maquette:2007 mission:culture programme:p224 unite:euro
+p164-t255	*	*			exercice:2006 grandeur:ae maquette:2007 programme:p224
 p164-t255	*	3			titre:t2
 p164-t255	*	4			titre:t3
 p164-t255	*	5			titre:t5
@@ -1440,7 +1440,7 @@ p164-t255	15	4	213625743
 p164-t255	15	5	67814819		
 p164-t255	15	6	185186786		
 p164-t255	15	8	847681504		
-p165-t254	*	*			budget:budget-general exercice:2006 grandeur:cp maquette:2007 mission:culture programme:p224 unite:euro
+p165-t254	*	*			exercice:2006 grandeur:cp maquette:2007 programme:p224
 p165-t254	*	3			titre:t2
 p165-t254	*	4			titre:t3
 p165-t254	*	5			titre:t5
@@ -1535,7 +1535,7 @@ p165-t254	15	4	208502522
 p165-t254	15	5	43118445		
 p165-t254	15	6	188780499		
 p165-t254	15	8	821455622		
-p181-t221	*	*			budget:budget-general exercice:2007 mission:culture programme:p224 unite:euro
+p181-t221	*	*			exercice:2007 programme:p224
 p181-t221	*	3			grandeur:ae titre:t2
 p181-t221	*	4			grandeur:ae titre:hors-t2
 p181-t221	*	5			grandeur:ae

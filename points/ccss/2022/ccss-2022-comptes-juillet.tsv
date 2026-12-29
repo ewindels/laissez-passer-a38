@@ -1,3 +1,4 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p171-t496	4	1	967000000	1000000	exercice:2019 financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif statut:realisation unite:euro
-p187-t341	7	3	889000000	1000000	exercice:2019 financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif regime:regime-general statut:realisation unite:euro
+*	*	*			exercice:2019 financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif statut:realisation unite:euro
+p171-t496	4	1	967000000	1000000	
+p187-t341	7	3	889000000	1000000	regime:regime-general

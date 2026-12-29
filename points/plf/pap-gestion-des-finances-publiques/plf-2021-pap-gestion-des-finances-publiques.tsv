@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p019-t249	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
+*	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
 p019-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p019-t249	*	2			etape:plf exercice:2021 grandeur:ae
 p019-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -123,12 +123,11 @@ p019-t249	23	1	10288393952
 p019-t249	23	2	10174152279		
 p019-t249	23	4	10234011483		
 p019-t249	23	5	10102232628		
-p021-t249	*	*			budget:budget-general mission:gestion-des-finances-publiques unite:euro
 p021-t249	19	1	10288393952		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p021-t249	19	2	10174152279		etape:plf exercice:2021 grandeur:ae
 p021-t249	19	4	10234011483		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p021-t249	19	5	10102232628		etape:plf exercice:2021 grandeur:cp
-p045-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:gestion-des-finances-publiques programme:p156 unite:euro
+p045-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p156
 p045-t262	*	1			titre:t2
 p045-t262	*	2			titre:t3
 p045-t262	*	3			titre:t5
@@ -192,7 +191,7 @@ p045-t262	9	2	900651868
 p045-t262	9	3	62333811		
 p045-t262	9	4	320000		
 p045-t262	9	5	7651750481		
-p045-t500	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:gestion-des-finances-publiques programme:p156 unite:euro
+p045-t500	*	*			etape:plf exercice:2021 grandeur:cp programme:p156
 p045-t500	*	1			titre:t2
 p045-t500	*	2			titre:t3
 p045-t500	*	3			titre:t5
@@ -256,7 +255,7 @@ p045-t500	9	2	833456123
 p045-t500	9	3	69034248		
 p045-t500	9	4	320000		
 p045-t500	9	5	7591255173		
-p046-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:gestion-des-finances-publiques programme:p156 unite:euro
+p046-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p156
 p046-t263	*	1			titre:t2
 p046-t263	*	2			titre:t3
 p046-t263	*	3			titre:t5
@@ -314,7 +313,7 @@ p046-t263	8	2	895308300
 p046-t263	8	3	75380000		
 p046-t263	8	4	320000		
 p046-t263	8	5	7772996933		
-p046-t487	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:gestion-des-finances-publiques programme:p156 unite:euro
+p046-t487	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p156
 p046-t487	*	1			titre:t2
 p046-t487	*	2			titre:t3
 p046-t487	*	3			titre:t5
@@ -372,7 +371,7 @@ p046-t487	8	2	831303223
 p046-t487	8	3	64025000		
 p046-t487	8	4	320000		
 p046-t487	8	5	7697636856		
-p049-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:gestion-des-finances-publiques programme:p156 unite:euro
+p049-t286	*	*			etape:plf exercice:2021 programme:p156
 p049-t286	*	1			grandeur:ae titre:t2
 p049-t286	*	2			grandeur:ae titre:hors-t2
 p049-t286	*	3			grandeur:ae
@@ -448,7 +447,7 @@ p049-t286	9	3	7651750481
 p049-t286	9	4	6688444802		
 p049-t286	9	5	902810371		
 p049-t286	9	6	7591255173		
-p103-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:gestion-des-finances-publiques programme:p218 unite:euro
+p103-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p218
 p103-t262	*	1			titre:t2
 p103-t262	*	2			titre:t3
 p103-t262	*	3			titre:t5
@@ -495,7 +494,7 @@ p103-t262	5	3	74841257
 p103-t262	5	4	411000		
 p103-t262	5	5	330000		
 p103-t262	5	6	946200387		
-p103-t465	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:gestion-des-finances-publiques programme:p218 unite:euro
+p103-t465	*	*			etape:plf exercice:2021 grandeur:cp programme:p218
 p103-t465	*	1			titre:t2
 p103-t465	*	2			titre:t3
 p103-t465	*	3			titre:t5
@@ -542,7 +541,7 @@ p103-t465	5	3	68318622
 p103-t465	5	4	411000		
 p103-t465	5	5	330000		
 p103-t465	5	6	942455906		
-p104-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:gestion-des-finances-publiques programme:p218 unite:euro
+p104-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p218
 p104-t263	*	1			titre:t2
 p104-t263	*	2			titre:t3
 p104-t263	*	3			titre:t5
@@ -589,7 +588,7 @@ p104-t263	5	3	90870769
 p104-t263	5	4	456904		
 p104-t263	5	5	327323		
 p104-t263	5	6	929601035		
-p104-t466	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:gestion-des-finances-publiques programme:p218 unite:euro
+p104-t466	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p218
 p104-t466	*	1			titre:t2
 p104-t466	*	2			titre:t3
 p104-t466	*	3			titre:t5
@@ -636,7 +635,7 @@ p104-t466	5	3	75986876
 p104-t466	5	4	433532		
 p104-t466	5	5	327323		
 p104-t466	5	6	947570802		
-p106-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:gestion-des-finances-publiques programme:p218 unite:euro
+p106-t286	*	*			etape:plf exercice:2021 programme:p218
 p106-t286	*	1			grandeur:ae titre:t2
 p106-t286	*	2			grandeur:ae titre:hors-t2
 p106-t286	*	3			grandeur:ae
@@ -684,7 +683,7 @@ p106-t286	5	3	946200387
 p106-t286	5	4	517353856		
 p106-t286	5	5	425102050		
 p106-t286	5	6	942455906		
-p153-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:gestion-des-finances-publiques programme:p302 unite:euro
+p153-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p302
 p153-t262	*	1			titre:t2
 p153-t262	*	2			titre:t3
 p153-t262	*	3			titre:t5
@@ -730,7 +729,7 @@ p153-t262	6	2	169114999
 p153-t262	6	3	50439721		
 p153-t262	6	4	94608000		
 p153-t262	6	5	1576201411		
-p153-t499	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:gestion-des-finances-publiques programme:p302 unite:euro
+p153-t499	*	*			etape:plf exercice:2021 grandeur:cp programme:p302
 p153-t499	*	1			titre:t2
 p153-t499	*	2			titre:t3
 p153-t499	*	3			titre:t5
@@ -776,7 +775,7 @@ p153-t499	6	2	166177715
 p153-t499	6	3	45697143		
 p153-t499	6	4	94608000		
 p153-t499	6	5	1568521549		
-p154-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:gestion-des-finances-publiques programme:p302 unite:euro
+p154-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p302
 p154-t263	*	1			titre:t2
 p154-t263	*	2			titre:t3
 p154-t263	*	3			titre:t5
@@ -822,7 +821,7 @@ p154-t263	6	2	167272726
 p154-t263	6	3	47209857		
 p154-t263	6	4	100908000		
 p154-t263	6	5	1585795984		
-p154-t500	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:gestion-des-finances-publiques programme:p302 unite:euro
+p154-t500	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p302
 p154-t500	*	1			titre:t2
 p154-t500	*	2			titre:t3
 p154-t500	*	3			titre:t5
@@ -868,7 +867,7 @@ p154-t500	6	2	170964024
 p154-t500	6	3	46526400		
 p154-t500	6	4	100908000		
 p154-t500	6	5	1588803825		
-p157-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:gestion-des-finances-publiques programme:p302 unite:euro
+p157-t286	*	*			etape:plf exercice:2021 programme:p302
 p157-t286	*	1			grandeur:ae titre:t2
 p157-t286	*	2			grandeur:ae titre:hors-t2
 p157-t286	*	3			grandeur:ae

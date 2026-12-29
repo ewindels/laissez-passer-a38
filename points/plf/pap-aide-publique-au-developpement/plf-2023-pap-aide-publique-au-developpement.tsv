@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t250	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
+*	*	*			budget:budget-general mission:aide-publique-au-developpement unite:euro
 p011-t250	*	2			grandeur:ae
 p011-t250	*	5			grandeur:cp
 p011-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p110
@@ -74,7 +74,7 @@ p011-t250	22	2	6621523021
 p011-t250	22	5	5104952446		
 p011-t250	23	2	8041706700		
 p011-t250	23	5	5923925612		
-p025-t263	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p110 unite:euro
+p025-t263	*	*			grandeur:ae programme:p110
 p025-t263	*	2			titre:t7
 p025-t263	*	3			titre:t3
 p025-t263	*	4			titre:t6
@@ -118,7 +118,7 @@ p025-t263	7	2	680000000
 p025-t263	7	3	8930000		
 p025-t263	7	4	3147965132		
 p025-t263	7	5	3836895132		
-p025-t441	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p110 unite:euro
+p025-t441	*	*			grandeur:cp programme:p110
 p025-t441	*	2			titre:t7
 p025-t441	*	3			titre:t3
 p025-t441	*	4			titre:t6
@@ -162,7 +162,7 @@ p025-t441	7	2	1264540815
 p025-t441	7	3	10355000		
 p025-t441	7	4	1063014420		
 p025-t441	7	5	2337910235		
-p028-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:aide-publique-au-developpement programme:p110 unite:euro
+p028-t258	*	*			etape:plf exercice:2023 programme:p110
 p028-t258	*	1			grandeur:ae titre:t2
 p028-t258	*	2			grandeur:ae titre:hors-t2
 p028-t258	*	3			grandeur:ae
@@ -196,17 +196,17 @@ p028-t258	3	3	3836895132
 p028-t258	3	4	0		
 p028-t258	3	5	2337910235		
 p028-t258	3	6	2337910235		
-p055-t263	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t263	*	*			grandeur:ae programme:p365 titre:t7
 p055-t263	0	2	190000000		action:p365-01 etape:lfi exercice:2022 maquette:2023
 p055-t263	1	2	150000000		action:p365-01 etape:plf exercice:2023
 p055-t263	2	2	190000000		etape:lfi exercice:2022 maquette:2023
 p055-t263	3	2	150000000		etape:plf exercice:2023
-p055-t398	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p365 titre:t7 unite:euro
+p055-t398	*	*			grandeur:cp programme:p365 titre:t7
 p055-t398	0	2	190000000		action:p365-01 etape:lfi exercice:2022 maquette:2023
 p055-t398	1	2	150000000		action:p365-01 etape:plf exercice:2023
 p055-t398	2	2	190000000		etape:lfi exercice:2022 maquette:2023
 p055-t398	3	2	150000000		etape:plf exercice:2023
-p057-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:aide-publique-au-developpement programme:p365 unite:euro
+p057-t258	*	*			etape:plf exercice:2023 programme:p365
 p057-t258	*	1			grandeur:ae titre:t2
 p057-t258	*	2			grandeur:ae titre:hors-t2
 p057-t258	*	3			grandeur:ae
@@ -226,7 +226,7 @@ p057-t258	1	3	150000000
 p057-t258	1	4	0		
 p057-t258	1	5	150000000		
 p057-t258	1	6	150000000		
-p083-t263	*	*			budget:budget-general grandeur:ae mission:aide-publique-au-developpement programme:p209 unite:euro
+p083-t263	*	*			grandeur:ae programme:p209
 p083-t263	*	2			titre:t2
 p083-t263	*	3			titre:t3
 p083-t263	*	4			titre:t6
@@ -280,7 +280,7 @@ p083-t263	9	2	161428965
 p083-t263	9	3	717133		
 p083-t263	9	4	3892665470		
 p083-t263	9	5	4054811568		
-p083-t462	*	*			budget:budget-general grandeur:cp mission:aide-publique-au-developpement programme:p209 unite:euro
+p083-t462	*	*			grandeur:cp programme:p209
 p083-t462	*	2			titre:t2
 p083-t462	*	3			titre:t3
 p083-t462	*	4			titre:t6
@@ -334,7 +334,7 @@ p083-t462	9	2	161428965
 p083-t462	9	3	6416176		
 p083-t462	9	4	3268170236		
 p083-t462	9	5	3436015377		
-p086-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:aide-publique-au-developpement programme:p209 unite:euro
+p086-t258	*	*			etape:plf exercice:2023 programme:p209
 p086-t258	*	1			grandeur:ae titre:t2
 p086-t258	*	2			grandeur:ae titre:hors-t2
 p086-t258	*	3			grandeur:ae
@@ -375,7 +375,7 @@ p086-t258	4	3	4054811568
 p086-t258	4	4	161428965		
 p086-t258	4	5	3274586412		
 p086-t258	4	6	3436015377		
-p143-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:aide-publique-au-developpement programme:p370 unite:euro
+p143-t258	*	*			etape:plf exercice:2023 programme:p370
 p143-t258	*	1			grandeur:ae titre:t2
 p143-t258	*	2			grandeur:ae titre:hors-t2
 p143-t258	*	3			grandeur:ae

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
+*	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -118,12 +118,11 @@ p013-t249	22	1	3025437128
 p013-t249	22	2	3030895193		
 p013-t249	22	4	3039256128		
 p013-t249	22	5	3006913717		
-p015-t249	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
 p015-t249	18	1	3025437128		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	18	2	3030895193		etape:plf exercice:2022 grandeur:ae
 p015-t249	18	4	3039256128		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	18	5	3006913717		etape:plf exercice:2022 grandeur:cp
-p037-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p037-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p149
 p037-t262	*	1			titre:t3
 p037-t262	*	2			titre:t5
 p037-t262	*	3			titre:t6
@@ -181,7 +180,7 @@ p037-t262	8	2	8873282
 p037-t262	8	3	1044870020		
 p037-t262	8	4	40366360		
 p037-t262	8	5	1775025947		
-p037-t530	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p037-t530	*	*			etape:plf exercice:2022 grandeur:cp programme:p149
 p037-t530	*	1			titre:t3
 p037-t530	*	2			titre:t5
 p037-t530	*	3			titre:t6
@@ -239,7 +238,7 @@ p037-t530	8	2	9980419
 p037-t530	8	3	1033350334		
 p037-t530	8	4	40366360		
 p037-t530	8	5	1764622967		
-p038-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p038-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p149
 p038-t263	*	1			titre:t3
 p038-t263	*	2			titre:t5
 p038-t263	*	3			titre:t6
@@ -297,7 +296,7 @@ p038-t263	8	2	5704328
 p038-t263	8	3	1095571206		
 p038-t263	8	4	33603260		
 p038-t263	8	5	1792630790		
-p038-t530	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p038-t530	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p149
 p038-t530	*	1			titre:t3
 p038-t530	*	2			titre:t5
 p038-t530	*	3			titre:t6
@@ -355,7 +354,7 @@ p038-t530	8	2	6795426
 p038-t530	8	3	1112815787		
 p038-t530	8	4	33603260		
 p038-t530	8	5	1810976038		
-p046-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p046-t286	*	*			etape:plf exercice:2022 programme:p149
 p046-t286	*	1			grandeur:ae titre:t2
 p046-t286	*	2			grandeur:ae titre:hors-t2
 p046-t286	*	3			grandeur:ae
@@ -424,7 +423,7 @@ p046-t286	8	3	1775025947
 p046-t286	8	4	0		
 p046-t286	8	5	1764622967		
 p046-t286	8	6	1764622967		
-p110-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p110-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p206
 p110-t262	*	1			titre:t2
 p110-t262	*	2			titre:t3
 p110-t262	*	3			titre:t5
@@ -485,7 +484,7 @@ p110-t262	7	3	3940000
 p110-t262	7	4	98525598		
 p110-t262	7	5	2372000		
 p110-t262	7	6	614259581		
-p110-t508	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p110-t508	*	*			etape:plf exercice:2022 grandeur:cp programme:p206
 p110-t508	*	1			titre:t2
 p110-t508	*	2			titre:t3
 p110-t508	*	3			titre:t5
@@ -546,7 +545,7 @@ p110-t508	7	3	3341000
 p110-t508	7	4	96588215		
 p110-t508	7	5	2372000		
 p110-t508	7	6	611383631		
-p111-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p111-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p206
 p111-t263	*	1			titre:t2
 p111-t263	*	2			titre:t3
 p111-t263	*	3			titre:t5
@@ -607,7 +606,7 @@ p111-t263	7	3	2670000
 p111-t263	7	4	96076854		
 p111-t263	7	5	2150000		
 p111-t263	7	6	599936366		
-p111-t509	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p111-t509	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p206
 p111-t509	*	1			titre:t2
 p111-t509	*	2			titre:t3
 p111-t509	*	3			titre:t5
@@ -668,7 +667,7 @@ p111-t509	7	3	2670000
 p111-t509	7	4	94574939		
 p111-t509	7	5	1862500		
 p111-t509	7	6	598745416		
-p113-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p113-t286	*	*			etape:plf exercice:2022 programme:p206
 p113-t286	*	1			grandeur:ae titre:t2
 p113-t286	*	2			grandeur:ae titre:hors-t2
 p113-t286	*	3			grandeur:ae
@@ -730,7 +729,7 @@ p113-t286	7	3	614259581
 p113-t286	7	4	343157504		
 p113-t286	7	5	268226127		
 p113-t286	7	6	611383631		
-p167-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p167-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p215
 p167-t262	*	1			titre:t2
 p167-t262	*	2			titre:t3
 p167-t262	*	3			titre:t5
@@ -764,7 +763,7 @@ p167-t262	4	2	59118975
 p167-t262	4	3	26369437		
 p167-t262	4	4	1800000		
 p167-t262	4	5	641609665		
-p167-t464	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p167-t464	*	*			etape:plf exercice:2022 grandeur:cp programme:p215
 p167-t464	*	1			titre:t2
 p167-t464	*	2			titre:t3
 p167-t464	*	3			titre:t5
@@ -798,7 +797,7 @@ p167-t464	4	2	51183853
 p167-t464	4	3	23002013		
 p167-t464	4	4	2400000		
 p167-t464	4	5	630907119		
-p168-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p168-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p215
 p168-t263	*	1			titre:t2
 p168-t263	*	2			titre:t3
 p168-t263	*	3			titre:t5
@@ -832,7 +831,7 @@ p168-t263	4	2	60393260
 p168-t263	4	3	22219360		
 p168-t263	4	4	1550000		
 p168-t263	4	5	632869972		
-p168-t465	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p168-t465	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p215
 p168-t465	*	1			titre:t2
 p168-t465	*	2			titre:t3
 p168-t465	*	3			titre:t5
@@ -866,7 +865,7 @@ p168-t465	4	2	66204690
 p168-t465	4	3	13072632		
 p168-t465	4	4	1550000		
 p168-t465	4	5	629534674		
-p170-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p170-t286	*	*			etape:plf exercice:2022 programme:p215
 p170-t286	*	1			grandeur:ae titre:t2
 p170-t286	*	2			grandeur:ae titre:hors-t2
 p170-t286	*	3			grandeur:ae

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p015-t407	*	*			budget:budget-general exercice:2010 mission:travail-et-emploi unite:euro
+*	*	*			budget:budget-general mission:travail-et-emploi unite:euro
+p015-t407	*	*			exercice:2010
 p015-t407	*	3			grandeur:ae
 p015-t407	*	4			grandeur:cp
 p015-t407	25	*			etape:execution
@@ -7,7 +8,6 @@ p015-t407	25	3	14746914264
 p015-t407	25	4	14685816958		
 p015-t407	26	3	15046364068		
 p015-t407	26	4	14827476991		
-p017-t230	*	*			budget:budget-general mission:travail-et-emploi unite:euro
 p017-t230	*	2			exercice:2009 grandeur:ae maquette:2010
 p017-t230	*	3			exercice:2010 grandeur:ae
 p017-t230	*	4			exercice:2009 grandeur:cp maquette:2010
@@ -198,7 +198,7 @@ p017-t230	37	3	500000000
 p017-t230	37	5	500000000		
 p017-t230	39	3	250000000		
 p017-t230	39	5	250000000		
-p024-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:travail-et-emploi programme:p102 unite:euro
+p024-t254	*	*			exercice:2010 grandeur:ae programme:p102
 p024-t254	*	3			titre:t3
 p024-t254	*	4			titre:t6
 p024-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -264,7 +264,7 @@ p024-t254	12	6	5858685500
 p024-t254	16	3	1660799995		
 p024-t254	16	4	5791629284		
 p024-t254	16	5	7452429279		
-p025-t254	*	*			budget:budget-general exercice:2010 grandeur:cp mission:travail-et-emploi programme:p102 unite:euro
+p025-t254	*	*			exercice:2010 grandeur:cp programme:p102
 p025-t254	*	3			titre:t3
 p025-t254	*	4			titre:t6
 p025-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -330,7 +330,7 @@ p025-t254	12	6	5903445500
 p025-t254	16	3	1652644722		
 p025-t254	16	4	5801952185		
 p025-t254	16	5	7454596907		
-p026-t255	*	*			budget:budget-general exercice:2009 grandeur:ae maquette:2010 mission:travail-et-emploi programme:p102 unite:euro
+p026-t255	*	*			exercice:2009 grandeur:ae maquette:2010 programme:p102
 p026-t255	*	3			titre:t3
 p026-t255	*	4			titre:t6
 p026-t255	*	5			etape:lfi
@@ -396,7 +396,7 @@ p026-t255	12	6	5977104824		etape:lfi fonds-de-concours:inclus
 p026-t255	13	3	1500572660		
 p026-t255	13	4	4752482948		
 p026-t255	13	6	6253055608		
-p026-t524	*	*			budget:budget-general exercice:2009 grandeur:cp maquette:2010 mission:travail-et-emploi programme:p102 unite:euro
+p026-t524	*	*			exercice:2009 grandeur:cp maquette:2010 programme:p102
 p026-t524	*	3			titre:t3
 p026-t524	*	4			titre:t6
 p026-t524	*	5			etape:lfi
@@ -462,7 +462,7 @@ p026-t524	12	6	6030646184		etape:lfi fonds-de-concours:inclus
 p026-t524	13	3	1417914580		
 p026-t524	13	4	4764149323		
 p026-t524	13	6	6182063903		
-p049-t221	*	*			budget:budget-general exercice:2010 mission:travail-et-emploi programme:p102 unite:euro
+p049-t221	*	*			exercice:2010 programme:p102
 p049-t221	*	4			grandeur:ae titre:hors-t2
 p049-t221	*	5			grandeur:ae
 p049-t221	*	7			grandeur:cp titre:hors-t2
@@ -537,7 +537,7 @@ p049-t221	15	4	7452429279
 p049-t221	15	5	7452429279		
 p049-t221	15	7	7454596907		
 p049-t221	15	8	7454596907		
-p110-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:travail-et-emploi programme:p103 unite:euro
+p110-t254	*	*			exercice:2010 grandeur:ae programme:p103
 p110-t254	*	3			titre:t3
 p110-t254	*	4			titre:t6
 p110-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -624,7 +624,7 @@ p110-t254	18	6	4668511006
 p110-t254	22	3	-1621735		
 p110-t254	22	4	5947683225		
 p110-t254	22	5	5946061490		
-p111-t254	*	*			budget:budget-general exercice:2010 grandeur:cp mission:travail-et-emploi programme:p103 unite:euro
+p111-t254	*	*			exercice:2010 grandeur:cp programme:p103
 p111-t254	*	3			titre:t3
 p111-t254	*	4			titre:t6
 p111-t254	*	6			etape:lfi fonds-de-concours:inclus
@@ -711,7 +711,7 @@ p111-t254	18	6	4668511006
 p111-t254	22	3	29699162		
 p111-t254	22	4	5815662180		
 p111-t254	22	5	5845361342		
-p112-t255	*	*			budget:budget-general exercice:2009 grandeur:ae maquette:2010 mission:travail-et-emploi programme:p103 unite:euro
+p112-t255	*	*			exercice:2009 grandeur:ae maquette:2010 programme:p103
 p112-t255	*	3			titre:t3
 p112-t255	*	4			titre:t6
 p112-t255	*	5			etape:lfi
@@ -800,7 +800,7 @@ p112-t255	18	6	5254989914		etape:lfi fonds-de-concours:inclus
 p112-t255	19	3	10075038		
 p112-t255	19	4	6618597059		
 p112-t255	19	6	6628672097		
-p113-t254	*	*			budget:budget-general exercice:2009 grandeur:cp maquette:2010 mission:travail-et-emploi programme:p103 unite:euro
+p113-t254	*	*			exercice:2009 grandeur:cp maquette:2010 programme:p103
 p113-t254	*	3			titre:t3
 p113-t254	*	4			titre:t6
 p113-t254	*	5			etape:lfi
@@ -889,7 +889,7 @@ p113-t254	18	6	5263189914		etape:lfi fonds-de-concours:inclus
 p113-t254	19	3	41856600		
 p113-t254	19	4	6555326759		
 p113-t254	19	6	6597183359		
-p139-t221	*	*			budget:budget-general exercice:2010 mission:travail-et-emploi programme:p103 unite:euro
+p139-t221	*	*			exercice:2010 programme:p103
 p139-t221	*	4			grandeur:ae titre:hors-t2
 p139-t221	*	5			grandeur:ae
 p139-t221	*	7			grandeur:cp titre:hors-t2
@@ -994,7 +994,7 @@ p139-t221	21	4	5946061490
 p139-t221	21	5	5946061490		
 p139-t221	21	7	5845361342		
 p139-t221	21	8	5845361342		
-p190-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:travail-et-emploi programme:p111 unite:euro
+p190-t254	*	*			exercice:2010 grandeur:ae programme:p111
 p190-t254	*	3			titre:t2
 p190-t254	*	4			titre:t3
 p190-t254	*	5			etape:execution titre:t5
@@ -1040,7 +1040,7 @@ p190-t254	11	4	22661325		etape:execution
 p190-t254	11	5	614111		
 p190-t254	11	6	20233801		etape:execution
 p190-t254	11	7	43509265		etape:execution
-p190-t502	*	*			budget:budget-general exercice:2010 grandeur:cp mission:travail-et-emploi programme:p111 unite:euro
+p190-t502	*	*			exercice:2010 grandeur:cp programme:p111
 p190-t502	*	3			titre:t2
 p190-t502	*	4			titre:t3
 p190-t502	*	5			etape:execution titre:t5
@@ -1086,7 +1086,7 @@ p190-t502	11	4	25443801		etape:execution
 p190-t502	11	5	656298		
 p190-t502	11	6	44323924		etape:execution
 p190-t502	11	7	70424051		etape:execution
-p191-t255	*	*			budget:budget-general exercice:2009 grandeur:ae maquette:2010 mission:travail-et-emploi programme:p111 unite:euro
+p191-t255	*	*			exercice:2009 grandeur:ae maquette:2010 programme:p111
 p191-t255	*	3			titre:t2
 p191-t255	*	4			titre:t3
 p191-t255	*	5			etape:execution titre:t5
@@ -1132,7 +1132,7 @@ p191-t255	7	4	30178795		etape:execution
 p191-t255	7	5	320381		
 p191-t255	7	6	18022967		etape:execution
 p191-t255	7	8	49367701		etape:execution
-p191-t441	*	*			budget:budget-general exercice:2009 grandeur:cp maquette:2010 mission:travail-et-emploi programme:p111 unite:euro
+p191-t441	*	*			exercice:2009 grandeur:cp maquette:2010 programme:p111
 p191-t441	*	3			titre:t2
 p191-t441	*	4			titre:t3
 p191-t441	*	5			etape:execution titre:t5
@@ -1177,7 +1177,7 @@ p191-t441	7	4	36732552		etape:execution
 p191-t441	7	5	0		
 p191-t441	7	6	46879724		etape:execution
 p191-t441	7	8	84457834		etape:execution
-p207-t221	*	*			budget:budget-general exercice:2010 mission:travail-et-emploi programme:p111 unite:euro
+p207-t221	*	*			exercice:2010 programme:p111
 p207-t221	*	3			grandeur:ae titre:t2
 p207-t221	*	4			grandeur:ae titre:hors-t2
 p207-t221	*	5			grandeur:ae
@@ -1232,7 +1232,7 @@ p207-t221	10	5	43509265
 p207-t221	10	6	28		
 p207-t221	10	7	70424023		
 p207-t221	10	8	70424051		
-p226-t254	*	*			budget:budget-general exercice:2010 grandeur:ae mission:travail-et-emploi programme:p155 unite:euro
+p226-t254	*	*			exercice:2010 grandeur:ae programme:p155
 p226-t254	*	3			titre:t2
 p226-t254	*	4			titre:t3
 p226-t254	*	5			titre:t5
@@ -1301,7 +1301,7 @@ p226-t254	16	4	196316551
 p226-t254	16	5	4078206		
 p226-t254	16	6	15806375		
 p226-t254	16	7	804914230		
-p227-t254	*	*			budget:budget-general exercice:2010 grandeur:cp mission:travail-et-emploi programme:p155 unite:euro
+p227-t254	*	*			exercice:2010 grandeur:cp programme:p155
 p227-t254	*	3			titre:t2
 p227-t254	*	4			titre:t3
 p227-t254	*	5			titre:t5
@@ -1370,7 +1370,7 @@ p227-t254	16	4	199130194
 p227-t254	16	5	8359790		
 p227-t254	16	6	19231576		
 p227-t254	16	7	815434658		
-p228-t255	*	*			budget:budget-general exercice:2009 grandeur:ae maquette:2010 mission:travail-et-emploi programme:p155 unite:euro
+p228-t255	*	*			exercice:2009 grandeur:ae maquette:2010 programme:p155
 p228-t255	*	3			titre:t2
 p228-t255	*	4			titre:t3
 p228-t255	*	5			titre:t5
@@ -1437,7 +1437,7 @@ p228-t255	13	4	187495943
 p228-t255	13	5	14050365		
 p228-t255	13	6	14605742		
 p228-t255	13	8	791347719		
-p228-t530	*	*			budget:budget-general exercice:2009 grandeur:cp maquette:2010 mission:travail-et-emploi programme:p155 unite:euro
+p228-t530	*	*			exercice:2009 grandeur:cp maquette:2010 programme:p155
 p228-t530	*	3			titre:t2
 p228-t530	*	4			titre:t3
 p228-t530	*	5			titre:t5
@@ -1504,7 +1504,7 @@ p228-t530	13	4	180125384
 p228-t530	13	5	14784078		
 p228-t530	13	6	16888556		
 p228-t530	13	8	786993687		
-p242-t221	*	*			budget:budget-general exercice:2010 mission:travail-et-emploi programme:p155 unite:euro
+p242-t221	*	*			exercice:2010 programme:p155
 p242-t221	*	3			grandeur:ae titre:t2
 p242-t221	*	4			grandeur:ae titre:hors-t2
 p242-t221	*	5			grandeur:ae
@@ -1603,7 +1603,7 @@ p242-t221	15	5	804914230
 p242-t221	15	6	588713098		
 p242-t221	15	7	226721560		
 p242-t221	15	8	815434658		
-p277-t254	*	*			budget:budget-general etape:execution exercice:2010 grandeur:ae mission:travail-et-emploi programme:p330 unite:euro
+p277-t254	*	*			etape:execution exercice:2010 grandeur:ae programme:p330
 p277-t254	*	2			titre:t3
 p277-t254	*	3			titre:t7
 p277-t254	0	*			action:p330-01
@@ -1617,7 +1617,7 @@ p277-t254	1	4	250000000
 p277-t254	6	2	7500000		
 p277-t254	6	3	492500000		
 p277-t254	6	4	500000000		
-p277-t462	*	*			budget:budget-general etape:execution exercice:2010 grandeur:cp mission:travail-et-emploi programme:p330 unite:euro
+p277-t462	*	*			etape:execution exercice:2010 grandeur:cp programme:p330
 p277-t462	*	2			titre:t3
 p277-t462	*	3			titre:t7
 p277-t462	0	*			action:p330-01
@@ -1631,7 +1631,7 @@ p277-t462	1	4	250000000
 p277-t462	6	2	7500000		
 p277-t462	6	3	492500000		
 p277-t462	6	4	500000000		
-p283-t221	*	*			budget:budget-general etape:execution exercice:2010 mission:travail-et-emploi programme:p330 unite:euro
+p283-t221	*	*			etape:execution exercice:2010 programme:p330
 p283-t221	*	3			grandeur:ae titre:hors-t2
 p283-t221	*	4			grandeur:ae
 p283-t221	*	6			grandeur:cp titre:hors-t2

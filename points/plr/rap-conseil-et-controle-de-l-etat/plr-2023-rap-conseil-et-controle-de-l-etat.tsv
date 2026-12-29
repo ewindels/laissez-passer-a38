@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p030-t254	*	*			budget:budget-general exercice:2023 mission:conseil-et-controle-de-l-etat programme:p165 unite:euro
+*	*	*			budget:budget-general exercice:2023 mission:conseil-et-controle-de-l-etat unite:euro
+p030-t254	*	*			programme:p165
 p030-t254	*	2			grandeur:ae titre:t2
 p030-t254	*	3			grandeur:ae titre:hors-t2
 p030-t254	*	4			grandeur:ae
@@ -99,7 +100,7 @@ p030-t254	17	4	516171753
 p030-t254	17	5	400801444		
 p030-t254	17	6	100491110		
 p030-t254	17	7	501292554		
-p089-t254	*	*			budget:budget-general exercice:2023 mission:conseil-et-controle-de-l-etat programme:p164 unite:euro
+p089-t254	*	*			programme:p164
 p089-t254	*	2			grandeur:ae titre:t2
 p089-t254	*	3			grandeur:ae titre:hors-t2
 p089-t254	*	4			grandeur:ae

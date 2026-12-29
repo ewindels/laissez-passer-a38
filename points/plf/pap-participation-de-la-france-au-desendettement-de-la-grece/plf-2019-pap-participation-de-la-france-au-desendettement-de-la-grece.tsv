@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t243	*	*			budget:comptes-speciaux mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
+*	*	*			budget:comptes-speciaux mission:participation-de-la-france-au-desendettement-de-la-grece unite:euro
 p011-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p011-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p011-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -29,23 +29,23 @@ p011-t243	4	1	0
 p011-t243	4	2	0		
 p011-t243	4	4	0		
 p011-t243	4	5	0		
-p015-t260	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p015-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p795 titre:t6
 p015-t260	0	1	0		action:p795-01
 p015-t260	1	1	118000000		action:p795-02
 p015-t260	2	1	118000000		
-p015-t448	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p015-t448	*	*			etape:plf exercice:2019 grandeur:cp programme:p795 titre:t6
 p015-t448	0	1	7700000		action:p795-01
 p015-t448	1	1	118000000		action:p795-02
 p015-t448	2	1	125700000		
-p016-t259	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p016-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p795 titre:t6
 p016-t259	0	1	0		action:p795-01
 p016-t259	1	1	148000000		action:p795-02
 p016-t259	2	1	148000000		
-p016-t448	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 titre:t6 unite:euro
+p016-t448	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p795 titre:t6
 p016-t448	0	1	19300000		action:p795-01
 p016-t448	1	1	148000000		action:p795-02
 p016-t448	2	1	167300000		
-p018-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p795 unite:euro
+p018-t224	*	*			etape:plf exercice:2019 programme:p795
 p018-t224	*	2			grandeur:ae titre:hors-t2
 p018-t224	*	3			grandeur:ae
 p018-t224	*	5			grandeur:cp titre:hors-t2
@@ -64,19 +64,19 @@ p018-t224	2	2	118000000
 p018-t224	2	3	118000000		
 p018-t224	2	5	125700000		
 p018-t224	2	6	125700000		
-p025-t260	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:ae mission:participation-de-la-france-au-desendettement-de-la-grece programme:p796 titre:t7 unite:euro
+p025-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p796 titre:t7
 p025-t260	0	1	0		action:p796-01
 p025-t260	1	1	0		
-p025-t394	*	*			budget:comptes-speciaux etape:plf exercice:2019 grandeur:cp mission:participation-de-la-france-au-desendettement-de-la-grece programme:p796 titre:t7 unite:euro
+p025-t394	*	*			etape:plf exercice:2019 grandeur:cp programme:p796 titre:t7
 p025-t394	0	1	0		action:p796-01
 p025-t394	1	1	0		
-p026-t259	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p796 titre:t7 unite:euro
+p026-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p796 titre:t7
 p026-t259	0	1	0		action:p796-01
 p026-t259	1	1	0		
-p026-t394	*	*			budget:comptes-speciaux etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p796 titre:t7 unite:euro
+p026-t394	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p796 titre:t7
 p026-t394	0	1	0		action:p796-01
 p026-t394	1	1	0		
-p028-t224	*	*			budget:comptes-speciaux etape:plf exercice:2019 mission:participation-de-la-france-au-desendettement-de-la-grece programme:p796 unite:euro
+p028-t224	*	*			etape:plf exercice:2019 programme:p796
 p028-t224	*	2			grandeur:ae titre:hors-t2
 p028-t224	*	3			grandeur:ae
 p028-t224	*	5			grandeur:cp titre:hors-t2

@@ -1,10 +1,11 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t378	*	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen publication:plf statut:objectif unite:pourcentage
+*	*	*			mission:solidarite-insertion-et-egalite-des-chances
+p013-t378	*	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite point-de-vue:citoyen publication:plf statut:objectif unite:pourcentage
 p013-t378	2	4	10.2		edition:2022 exercice:2022
 p013-t378	2	5	10.4		edition:2023 exercice:2023
 p013-t378	2	6	10.6		edition:2023 exercice:2024
 p013-t378	2	7	10.8		edition:2023 exercice:2025
-p014-t250	*	*			budget:budget-general mission:solidarite-insertion-et-egalite-des-chances unite:euro
+p014-t250	*	*			budget:budget-general unite:euro
 p014-t250	*	2			grandeur:ae
 p014-t250	*	5			grandeur:cp
 p014-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p304
@@ -197,14 +198,14 @@ p014-t250	62	2	28007064996
 p014-t250	62	5	27646440540		
 p014-t250	63	2	29843946576		
 p014-t250	63	5	29943157896		
-p029-t754	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
+p029-t754	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
 p029-t754	0	2	6		edition:2023 exercice:2020 statut:realisation
 p029-t754	0	3	6.3		edition:2023 exercice:2021 statut:realisation
 p029-t754	0	4	7		edition:2022 exercice:2022 statut:objectif
 p029-t754	0	5	7		edition:2023 exercice:2023 statut:objectif
 p029-t754	0	6	7.5		edition:2023 exercice:2024 statut:objectif
 p029-t754	0	7	8		edition:2023 exercice:2025 statut:objectif
-p032-t238	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p032-t238	*	*			budget:budget-general grandeur:ae programme:p304 unite:euro
 p032-t238	*	2			titre:t2
 p032-t238	*	3			titre:t3
 p032-t238	*	4			titre:t6
@@ -308,7 +309,7 @@ p032-t238	19	2	1700000
 p032-t238	19	3	8967453		
 p032-t238	19	4	14459078249		
 p032-t238	19	5	14469745702		
-p032-t545	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p032-t545	*	*			budget:budget-general grandeur:cp programme:p304 unite:euro
 p032-t545	*	2			titre:t2
 p032-t545	*	3			titre:t3
 p032-t545	*	4			titre:t6
@@ -412,7 +413,7 @@ p032-t545	19	2	1700000
 p032-t545	19	3	8967453		
 p032-t545	19	4	14459078249		
 p032-t545	19	5	14469745702		
-p037-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:solidarite-insertion-et-egalite-des-chances programme:p304 unite:euro
+p037-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p304 unite:euro
 p037-t258	*	1			grandeur:ae titre:t2
 p037-t258	*	2			grandeur:ae titre:hors-t2
 p037-t258	*	3			grandeur:ae
@@ -495,19 +496,19 @@ p037-t258	10	3	14469745702
 p037-t258	10	4	1700000		
 p037-t258	10	5	14468045702		
 p037-t258	10	6	14469745702		
-p070-t207	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157 publication:plf
+p070-t207	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans point-de-vue:usager programme:p157 publication:plf
 p070-t207	0	2	3		edition:2023 exercice:2020 statut:realisation
 p070-t207	0	3	1.7		edition:2023 exercice:2021 statut:realisation
 p070-t207	0	4	2		edition:2022 exercice:2022 statut:objectif
 p070-t207	0	5	1.5		edition:2023 exercice:2023 statut:objectif
 p070-t207	0	6	1.5		edition:2023 exercice:2024 statut:objectif
 p070-t207	0	7	1.5		edition:2023 exercice:2025 statut:objectif
-p074-t583	*	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p157 publication:plf statut:objectif unite:pourcentage
+p074-t583	*	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite point-de-vue:citoyen programme:p157 publication:plf statut:objectif unite:pourcentage
 p074-t583	2	4	10.2		edition:2022 exercice:2022
 p074-t583	2	5	10.4		edition:2023 exercice:2023
 p074-t583	2	6	10.6		edition:2023 exercice:2024
 p074-t583	2	7	10.8		edition:2023 exercice:2025
-p076-t263	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
+p076-t263	*	*			budget:budget-general grandeur:ae programme:p157 unite:euro
 p076-t263	*	2			titre:t3
 p076-t263	*	3			titre:t6
 p076-t263	0	*			action:p157-12 etape:lfi exercice:2022 maquette:2023
@@ -534,7 +535,7 @@ p076-t263	4	4	13237188020
 p076-t263	5	2	977394		
 p076-t263	5	3	14081188257		
 p076-t263	5	4	14082165651		
-p076-t419	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
+p076-t419	*	*			budget:budget-general grandeur:cp programme:p157 unite:euro
 p076-t419	*	2			titre:t3
 p076-t419	*	3			titre:t6
 p076-t419	0	*			action:p157-12 etape:lfi exercice:2022 maquette:2023
@@ -561,7 +562,7 @@ p076-t419	4	4	13238484470
 p076-t419	5	2	977394		
 p076-t419	5	3	14082484707		
 p076-t419	5	4	14083462101		
-p082-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:solidarite-insertion-et-egalite-des-chances programme:p157 unite:euro
+p082-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p157 unite:euro
 p082-t258	*	1			grandeur:ae titre:t2
 p082-t258	*	2			grandeur:ae titre:hors-t2
 p082-t258	*	3			grandeur:ae
@@ -588,7 +589,7 @@ p082-t258	2	3	14082165651
 p082-t258	2	4	0		
 p082-t258	2	5	14083462101		
 p082-t258	2	6	14083462101		
-p107-t263	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
+p107-t263	*	*			budget:budget-general grandeur:ae programme:p137 unite:euro
 p107-t263	*	2			titre:t3
 p107-t263	*	3			titre:t6
 p107-t263	0	*			action:p137-23 etape:lfi exercice:2022 maquette:2023
@@ -623,7 +624,7 @@ p107-t263	6	4	47388581
 p107-t263	7	2	1534357		
 p107-t263	7	3	52938474		
 p107-t263	7	4	54472831		
-p107-t441	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
+p107-t441	*	*			budget:budget-general grandeur:cp programme:p137 unite:euro
 p107-t441	*	2			titre:t3
 p107-t441	*	3			titre:t6
 p107-t441	0	*			action:p137-23 etape:lfi exercice:2022 maquette:2023
@@ -658,7 +659,7 @@ p107-t441	6	4	50609403
 p107-t441	7	2	1534357		
 p107-t441	7	3	56159296		
 p107-t441	7	4	57693653		
-p110-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:solidarite-insertion-et-egalite-des-chances programme:p137 unite:euro
+p110-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p137 unite:euro
 p110-t258	*	1			grandeur:ae titre:t2
 p110-t258	*	2			grandeur:ae titre:hors-t2
 p110-t258	*	3			grandeur:ae
@@ -692,7 +693,7 @@ p110-t258	3	3	54472831
 p110-t258	3	4	0		
 p110-t258	3	5	57693653		
 p110-t258	3	6	57693653		
-p131-t263	*	*			budget:budget-general grandeur:ae mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p131-t263	*	*			budget:budget-general grandeur:ae programme:p124 unite:euro
 p131-t263	*	2			titre:t2
 p131-t263	*	3			titre:t3
 p131-t263	*	4			titre:t6
@@ -865,7 +866,7 @@ p131-t263	27	3	792270157
 p131-t263	27	4	6462000		
 p131-t263	27	5	22145250		
 p131-t263	27	6	1237562392		
-p132-t136	*	*			budget:budget-general grandeur:cp mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p132-t136	*	*			budget:budget-general grandeur:cp programme:p124 unite:euro
 p132-t136	*	2			titre:t2
 p132-t136	*	3			titre:t3
 p132-t136	*	4			titre:t6
@@ -1038,7 +1039,7 @@ p132-t136	27	3	804681371
 p132-t136	27	4	67599000		
 p132-t136	27	5	43291084		
 p132-t136	27	6	1332256440		
-p135-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:solidarite-insertion-et-egalite-des-chances programme:p124 unite:euro
+p135-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p124 unite:euro
 p135-t258	*	1			grandeur:ae titre:t2
 p135-t258	*	2			grandeur:ae titre:hors-t2
 p135-t258	*	3			grandeur:ae

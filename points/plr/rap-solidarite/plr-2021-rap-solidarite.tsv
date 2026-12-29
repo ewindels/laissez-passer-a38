@@ -1,12 +1,13 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p029-t584	*	*			edition:2021 indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources mission:solidarite-insertion-et-egalite-des-chances point-de-vue:citoyen programme:p304 unite:pourcentage
+*	*	*			edition:2021 mission:solidarite-insertion-et-egalite-des-chances
+p029-t584	*	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
 p029-t584	0	2	5.5		exercice:2019 publication:plr statut:realisation
 p029-t584	0	3	6		exercice:2020 publication:plr statut:realisation
 p029-t584	0	4	6		exercice:2021 publication:plf statut:prevision
 p029-t584	0	5	7		exercice:2021 publication:plr statut:prevision
 p029-t584	0	6	6.3		exercice:2021 publication:plr statut:realisation
 p029-t584	0	7	7		exercice:2023 publication:plf statut:objectif
-p081-t334	*	*			edition:2021 indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans mission:solidarite-insertion-et-egalite-des-chances point-de-vue:usager programme:p157
+p081-t334	*	*			indicateur:ecart-type-des-taux-departementaux-des-premiers-accords-d-aah-pour-mille-habitants-de-20-a-62-ans point-de-vue:usager programme:p157
 p081-t334	0	2	1.5		exercice:2019 publication:plr statut:realisation
 p081-t334	0	3	3		exercice:2020 publication:plr statut:realisation
 p081-t334	0	4	1.5		exercice:2021 publication:plf statut:prevision

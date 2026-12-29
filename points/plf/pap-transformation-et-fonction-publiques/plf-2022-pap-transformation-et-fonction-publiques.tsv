@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t249	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+*	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
 p013-t249	*	1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p013-t249	*	2			etape:plf exercice:2022 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -103,32 +103,31 @@ p013-t249	20	1	323423571
 p013-t249	20	2	441002269		
 p013-t249	20	4	691476698		
 p013-t249	20	5	788427145		
-p015-t249	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
 p015-t249	21	1	323423571		etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	21	2	441002269		etape:plf exercice:2022 grandeur:ae
 p015-t249	21	4	691476698		etape:lfi exercice:2021 grandeur:cp maquette:2022
 p015-t249	21	5	788427145		etape:plf exercice:2022 grandeur:cp
-p024-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p024-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p348 titre:t5
 p024-t262	0	1	0		action:p348-11
 p024-t262	1	1	0		action:p348-12
 p024-t262	2	1	0		action:p348-13
 p024-t262	3	1	0		
-p024-t403	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p024-t403	*	*			etape:plf exercice:2022 grandeur:cp programme:p348 titre:t5
 p024-t403	0	1	9842145		action:p348-11
 p024-t403	1	1	139732597		action:p348-12
 p024-t403	2	1	116855696		action:p348-13
 p024-t403	3	1	266430438		
-p025-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p025-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p348 titre:t5
 p025-t263	0	1	0		action:p348-11
 p025-t263	1	1	0		action:p348-12
 p025-t263	2	1	0		action:p348-13
 p025-t263	3	1	0		
-p025-t403	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p025-t403	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p348 titre:t5
 p025-t403	0	1	48641466		action:p348-11
 p025-t403	1	1	105779272		action:p348-12
 p025-t403	2	1	112009700		action:p348-13
 p025-t403	3	1	266430438		
-p027-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p027-t286	*	*			etape:plf exercice:2022 programme:p348
 p027-t286	*	1			grandeur:ae titre:t2
 p027-t286	*	2			grandeur:ae titre:hors-t2
 p027-t286	*	3			grandeur:ae
@@ -162,7 +161,7 @@ p027-t286	3	3	0
 p027-t286	3	4	0		
 p027-t286	3	5	266430438		
 p027-t286	3	6	266430438		
-p041-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p041-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p349
 p041-t262	*	1			titre:t2
 p041-t262	*	2			titre:t3
 p041-t262	*	3			titre:t5
@@ -184,7 +183,7 @@ p041-t262	2	2	58525000
 p041-t262	2	3	29775000		
 p041-t262	2	4	4100000		
 p041-t262	2	5	95900000		
-p041-t405	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p041-t405	*	*			etape:plf exercice:2022 grandeur:cp programme:p349
 p041-t405	*	1			titre:t2
 p041-t405	*	2			titre:t3
 p041-t405	*	3			titre:t5
@@ -206,7 +205,7 @@ p041-t405	2	2	111771214
 p041-t405	2	3	60835291		
 p041-t405	2	4	8537184		
 p041-t405	2	5	184643689		
-p042-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p349
 p042-t263	*	1			titre:t2
 p042-t263	*	2			titre:t3
 p042-t263	*	3			titre:t5
@@ -222,7 +221,7 @@ p042-t263	1	2	26100000
 p042-t263	1	3	5300000		
 p042-t263	1	4	3600000		
 p042-t263	1	5	40000000		
-p042-t384	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t384	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p349
 p042-t384	*	1			titre:t2
 p042-t384	*	2			titre:t3
 p042-t384	*	3			titre:t5
@@ -238,7 +237,7 @@ p042-t384	1	2	83021592
 p042-t384	1	3	49960039		
 p042-t384	1	4	10762058		
 p042-t384	1	5	148743689		
-p044-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p044-t286	*	*			etape:plf exercice:2022 programme:p349
 p044-t286	*	1			grandeur:ae titre:t2
 p044-t286	*	2			grandeur:ae titre:hors-t2
 p044-t286	*	3			grandeur:ae
@@ -265,7 +264,7 @@ p044-t286	2	3	95900000
 p044-t286	2	4	3500000		
 p044-t286	2	5	181143689		
 p044-t286	2	6	184643689		
-p060-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p060-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p352
 p060-t262	*	1			titre:t2
 p060-t262	*	2			titre:t3
 p060-t262	0	*			action:p352-01
@@ -279,7 +278,7 @@ p060-t262	1	3	3300000
 p060-t262	2	1	3000000		
 p060-t262	2	2	7600000		
 p060-t262	2	3	10600000		
-p060-t389	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p060-t389	*	*			etape:plf exercice:2022 grandeur:cp programme:p352
 p060-t389	*	1			titre:t2
 p060-t389	*	2			titre:t3
 p060-t389	0	*			action:p352-01
@@ -293,7 +292,7 @@ p060-t389	1	3	3300000
 p060-t389	2	1	3000000		
 p060-t389	2	2	9100000		
 p060-t389	2	3	12100000		
-p061-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p061-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p352
 p061-t263	*	1			titre:t2
 p061-t263	*	2			titre:t3
 p061-t263	0	*			action:p352-01
@@ -307,7 +306,7 @@ p061-t263	1	3	3300000
 p061-t263	2	1	3000000		
 p061-t263	2	2	7600000		
 p061-t263	2	3	10600000		
-p061-t390	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p061-t390	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p352
 p061-t390	*	1			titre:t2
 p061-t390	*	2			titre:t3
 p061-t390	0	*			action:p352-01
@@ -321,7 +320,7 @@ p061-t390	1	3	3300000
 p061-t390	2	1	3000000		
 p061-t390	2	2	7600000		
 p061-t390	2	3	10600000		
-p063-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p063-t286	*	*			etape:plf exercice:2022 programme:p352
 p063-t286	*	1			grandeur:ae titre:t2
 p063-t286	*	2			grandeur:ae titre:hors-t2
 p063-t286	*	3			grandeur:ae
@@ -348,7 +347,7 @@ p063-t286	2	3	10600000
 p063-t286	2	4	3000000		
 p063-t286	2	5	9100000		
 p063-t286	2	6	12100000		
-p083-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p083-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p148
 p083-t262	*	1			titre:t2
 p083-t262	*	2			titre:t3
 p083-t262	*	3			titre:t5
@@ -382,7 +381,7 @@ p083-t262	4	2	228927494
 p083-t262	4	3	30643251		
 p083-t262	4	4	25716765		
 p083-t262	4	5	297577510		
-p083-t432	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p083-t432	*	*			etape:plf exercice:2022 grandeur:cp programme:p148
 p083-t432	*	1			titre:t2
 p083-t432	*	2			titre:t3
 p083-t432	*	3			titre:t5
@@ -416,7 +415,7 @@ p083-t432	4	2	228808783
 p083-t432	4	3	24288160		
 p083-t432	4	4	22941316		
 p083-t432	4	5	288328259		
-p084-t263	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t263	*	*			etape:lfi exercice:2021 grandeur:ae maquette:2022 programme:p148
 p084-t263	*	1			titre:t2
 p084-t263	*	2			titre:t3
 p084-t263	*	3			titre:t5
@@ -450,7 +449,7 @@ p084-t263	4	2	215094026
 p084-t263	4	3	12675198		
 p084-t263	4	4	11764347		
 p084-t263	4	5	272823571		
-p084-t433	*	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t433	*	*			etape:lfi exercice:2021 grandeur:cp maquette:2022 programme:p148
 p084-t433	*	1			titre:t2
 p084-t433	*	2			titre:t3
 p084-t433	*	3			titre:t5
@@ -484,7 +483,7 @@ p084-t433	4	2	214903962
 p084-t433	4	3	6525262		
 p084-t433	4	4	10983347		
 p084-t433	4	5	265702571		
-p086-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p086-t286	*	*			etape:plf exercice:2022 programme:p148
 p086-t286	*	1			grandeur:ae titre:t2
 p086-t286	*	2			grandeur:ae titre:hors-t2
 p086-t286	*	3			grandeur:ae
@@ -525,15 +524,15 @@ p086-t286	4	3	297577510
 p086-t286	4	4	12290000		
 p086-t286	4	5	276038259		
 p086-t286	4	6	288328259		
-p113-t262	*	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p113-t262	*	*			etape:plf exercice:2022 grandeur:ae programme:p368 titre:t2
 p113-t262	0	1	28528198		action:p368-01
 p113-t262	1	1	8396561		action:p368-02
 p113-t262	2	1	36924759		
-p113-t397	*	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p113-t397	*	*			etape:plf exercice:2022 grandeur:cp programme:p368 titre:t2
 p113-t397	0	1	28528198		action:p368-01
 p113-t397	1	1	8396561		action:p368-02
 p113-t397	2	1	36924759		
-p116-t286	*	*			budget:budget-general etape:plf exercice:2022 mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p116-t286	*	*			etape:plf exercice:2022 programme:p368
 p116-t286	*	1			grandeur:ae titre:t2
 p116-t286	*	2			grandeur:ae titre:hors-t2
 p116-t286	*	3			grandeur:ae

@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t239	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+*	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
 p011-t239	*	2			grandeur:ae
 p011-t239	*	5			grandeur:cp
 p011-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p348
@@ -110,7 +110,7 @@ p011-t239	38	2	1253548322
 p011-t239	38	5	1095721681		
 p011-t239	39	2	1081446081		
 p011-t239	39	5	800578998		
-p021-t266	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t266	*	*			grandeur:ae programme:p348
 p021-t266	*	2			titre:t3
 p021-t266	*	3			titre:t5
 p021-t266	0	*			action:p348-11 etape:lfi exercice:2024 maquette:2025
@@ -153,7 +153,7 @@ p021-t266	8	4	709843385
 p021-t266	9	2	21000000		
 p021-t266	9	3	653956624		
 p021-t266	9	4	674956624		
-p021-t463	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p021-t463	*	*			grandeur:cp programme:p348
 p021-t463	*	2			titre:t3
 p021-t463	*	3			titre:t5
 p021-t463	0	*			action:p348-11 etape:lfi exercice:2024 maquette:2025
@@ -196,7 +196,7 @@ p021-t463	8	4	527867705
 p021-t463	9	2	21500000		
 p021-t463	9	3	338800105		
 p021-t463	9	4	360300105		
-p023-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p023-t254	*	*			etape:plf exercice:2025 programme:p348
 p023-t254	*	1			grandeur:ae titre:t2
 p023-t254	*	2			grandeur:ae titre:hors-t2
 p023-t254	*	3			grandeur:ae
@@ -237,7 +237,7 @@ p023-t254	4	3	674956624
 p023-t254	4	4	0		
 p023-t254	4	5	360300105		
 p023-t254	4	6	360300105		
-p040-t266	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t266	*	*			grandeur:ae programme:p349
 p040-t266	*	2			titre:t2
 p040-t266	*	3			titre:t3
 p040-t266	*	4			titre:t5
@@ -290,7 +290,7 @@ p040-t266	7	3	52054754
 p040-t266	7	4	6274052		
 p040-t266	7	5	17650000		
 p040-t266	7	6	77478806		
-p040-t441	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t441	*	*			grandeur:cp programme:p349
 p040-t441	*	2			titre:t2
 p040-t441	*	3			titre:t3
 p040-t441	*	4			titre:t5
@@ -343,7 +343,7 @@ p040-t441	7	3	56246860
 p040-t441	7	4	21173216		
 p040-t441	7	5	30650000		
 p040-t441	7	6	109570076		
-p042-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p042-t254	*	*			etape:plf exercice:2025 programme:p349
 p042-t254	*	1			grandeur:ae titre:t2
 p042-t254	*	2			grandeur:ae titre:hors-t2
 p042-t254	*	3			grandeur:ae
@@ -377,7 +377,7 @@ p042-t254	3	3	77478806
 p042-t254	3	4	1500000		
 p042-t254	3	5	108070076		
 p042-t254	3	6	109570076		
-p064-t266	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t266	*	*			grandeur:ae programme:p148
 p064-t266	*	2			titre:t2
 p064-t266	*	3			titre:t3
 p064-t266	*	4			titre:t5
@@ -430,7 +430,7 @@ p064-t266	7	3	217263442
 p064-t266	7	4	10222950		
 p064-t266	7	5	47305605		
 p064-t266	7	6	275081997		
-p064-t441	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p064-t441	*	*			grandeur:cp programme:p148
 p064-t441	*	2			titre:t2
 p064-t441	*	3			titre:t3
 p064-t441	*	4			titre:t5
@@ -483,7 +483,7 @@ p064-t441	7	3	217450279
 p064-t441	7	4	11734323		
 p064-t441	7	5	47305561		
 p064-t441	7	6	276780163		
-p066-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p066-t254	*	*			etape:plf exercice:2025 programme:p148
 p066-t254	*	1			grandeur:ae titre:t2
 p066-t254	*	2			grandeur:ae titre:hors-t2
 p066-t254	*	3			grandeur:ae
@@ -517,21 +517,21 @@ p066-t254	3	3	275081997
 p066-t254	3	4	290000		
 p066-t254	3	5	276490163		
 p066-t254	3	6	276780163		
-p090-t266	*	*			budget:budget-general grandeur:ae mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t266	*	*			grandeur:ae programme:p368 titre:t2
 p090-t266	0	2	33074400		action:p368-01 etape:lfi exercice:2024 maquette:2025
 p090-t266	1	2	36809426		action:p368-01 etape:plf exercice:2025
 p090-t266	2	2	15291348		action:p368-02 etape:lfi exercice:2024 maquette:2025
 p090-t266	3	2	17119228		action:p368-02 etape:plf exercice:2025
 p090-t266	4	2	48365748		etape:lfi exercice:2024 maquette:2025
 p090-t266	5	2	53928654		etape:plf exercice:2025
-p090-t420	*	*			budget:budget-general grandeur:cp mission:transformation-et-fonction-publiques programme:p368 titre:t2 unite:euro
+p090-t420	*	*			grandeur:cp programme:p368 titre:t2
 p090-t420	0	2	33074400		action:p368-01 etape:lfi exercice:2024 maquette:2025
 p090-t420	1	2	36809426		action:p368-01 etape:plf exercice:2025
 p090-t420	2	2	15291348		action:p368-02 etape:lfi exercice:2024 maquette:2025
 p090-t420	3	2	17119228		action:p368-02 etape:plf exercice:2025
 p090-t420	4	2	48365748		etape:lfi exercice:2024 maquette:2025
 p090-t420	5	2	53928654		etape:plf exercice:2025
-p092-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:transformation-et-fonction-publiques programme:p368 unite:euro
+p092-t254	*	*			etape:plf exercice:2025 programme:p368
 p092-t254	*	1			grandeur:ae titre:t2
 p092-t254	*	2			grandeur:ae titre:hors-t2
 p092-t254	*	3			grandeur:ae

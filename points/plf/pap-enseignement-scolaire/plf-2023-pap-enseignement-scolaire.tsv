@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p030-t250	*	*			budget:budget-general mission:enseignement-scolaire unite:euro
+*	*	*			mission:enseignement-scolaire
+p030-t250	*	*			budget:budget-general unite:euro
 p030-t250	*	2			grandeur:ae
 p030-t250	*	5			grandeur:cp
 p030-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p140
@@ -374,7 +375,7 @@ p030-t250	122	2	77756863491
 p030-t250	122	5	77791319907		
 p030-t250	123	2	82470687404		
 p030-t250	123	5	82317076350		
-p048-t680	*	*			edition:2023 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p048-t680	*	*			edition:2023 point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
 p048-t680	*	2			exercice:2020 statut:realisation
 p048-t680	*	5			exercice:2023 statut:objectif
 p048-t680	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce2-domaine-1-du-socle-langue-francaise-total
@@ -401,7 +402,7 @@ p048-t680	6	2	52.4
 p048-t680	6	5	85		
 p048-t680	7	2	73.1		
 p048-t680	7	5	90		
-p057-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p140 unite:euro
+p057-t263	*	*			budget:budget-general grandeur:ae programme:p140 unite:euro
 p057-t263	*	2			titre:t2
 p057-t263	*	3			titre:t3
 p057-t263	*	4			titre:t6
@@ -485,7 +486,7 @@ p057-t263	15	2	25612011936
 p057-t263	15	3	47125787		
 p057-t263	15	4	8024410		
 p057-t263	15	5	25667162133		
-p057-t527	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p140 unite:euro
+p057-t527	*	*			budget:budget-general grandeur:cp programme:p140 unite:euro
 p057-t527	*	2			titre:t2
 p057-t527	*	3			titre:t3
 p057-t527	*	4			titre:t6
@@ -569,7 +570,7 @@ p057-t527	15	2	25612011936
 p057-t527	15	3	47125787		
 p057-t527	15	4	8024410		
 p057-t527	15	5	25667162133		
-p059-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:enseignement-scolaire programme:p140 unite:euro
+p059-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p140 unite:euro
 p059-t258	*	1			grandeur:ae titre:t2
 p059-t258	*	2			grandeur:ae titre:hors-t2
 p059-t258	*	3			grandeur:ae
@@ -631,7 +632,7 @@ p059-t258	7	3	25667162133
 p059-t258	7	4	25612011936		
 p059-t258	7	5	55150197		
 p059-t258	7	6	25667162133		
-p129-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p141 unite:euro
+p129-t263	*	*			budget:budget-general grandeur:ae programme:p141 unite:euro
 p129-t263	*	2			titre:t2
 p129-t263	*	3			titre:t3
 p129-t263	*	4			titre:t6
@@ -775,7 +776,7 @@ p129-t263	27	2	36331554794
 p129-t263	27	3	64505878		
 p129-t263	27	4	59860698		
 p129-t263	27	5	36455921370		
-p130-t192	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p141 unite:euro
+p130-t192	*	*			budget:budget-general grandeur:cp programme:p141 unite:euro
 p130-t192	*	2			titre:t2
 p130-t192	*	3			titre:t3
 p130-t192	*	4			titre:t6
@@ -919,7 +920,7 @@ p130-t192	27	2	36331554794
 p130-t192	27	3	64505878		
 p130-t192	27	4	59860698		
 p130-t192	27	5	36455921370		
-p133-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:enseignement-scolaire programme:p141 unite:euro
+p133-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p141 unite:euro
 p133-t258	*	1			grandeur:ae titre:t2
 p133-t258	*	2			grandeur:ae titre:hors-t2
 p133-t258	*	3			grandeur:ae
@@ -1023,7 +1024,7 @@ p133-t258	13	3	36455921370
 p133-t258	13	4	36331554794		
 p133-t258	13	5	124366576		
 p133-t258	13	6	36455921370		
-p206-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p230 unite:euro
+p206-t263	*	*			budget:budget-general grandeur:ae programme:p230 unite:euro
 p206-t263	*	2			titre:t2
 p206-t263	*	3			titre:t3
 p206-t263	*	4			titre:t6
@@ -1107,7 +1108,7 @@ p206-t263	15	2	3623893121
 p206-t263	15	3	55704269		
 p206-t263	15	4	3694178030		
 p206-t263	15	5	7373775420		
-p206-t527	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p230 unite:euro
+p206-t527	*	*			budget:budget-general grandeur:cp programme:p230 unite:euro
 p206-t527	*	2			titre:t2
 p206-t527	*	3			titre:t3
 p206-t527	*	4			titre:t6
@@ -1191,7 +1192,7 @@ p206-t527	15	2	3623893121
 p206-t527	15	3	55704269		
 p206-t527	15	4	3694178030		
 p206-t527	15	5	7373775420		
-p209-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:enseignement-scolaire programme:p230 unite:euro
+p209-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p230 unite:euro
 p209-t258	*	1			grandeur:ae titre:t2
 p209-t258	*	2			grandeur:ae titre:hors-t2
 p209-t258	*	3			grandeur:ae
@@ -1253,7 +1254,7 @@ p209-t258	7	3	7373775420
 p209-t258	7	4	3623893121		
 p209-t258	7	5	3749882299		
 p209-t258	7	6	7373775420		
-p271-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p139 unite:euro
+p271-t263	*	*			budget:budget-general grandeur:ae programme:p139 unite:euro
 p271-t263	*	2			titre:t2
 p271-t263	*	3			titre:t3
 p271-t263	*	4			titre:t6
@@ -1387,7 +1388,7 @@ p271-t263	25	2	7636573060
 p271-t263	25	3	3445515		
 p271-t263	25	4	828095112		
 p271-t263	25	5	8468113687		
-p272-t164	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p139 unite:euro
+p272-t164	*	*			budget:budget-general grandeur:cp programme:p139 unite:euro
 p272-t164	*	2			titre:t2
 p272-t164	*	3			titre:t3
 p272-t164	*	4			titre:t6
@@ -1521,7 +1522,7 @@ p272-t164	25	2	7636573060
 p272-t164	25	3	3445515		
 p272-t164	25	4	828095112		
 p272-t164	25	5	8468113687		
-p274-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:enseignement-scolaire programme:p139 unite:euro
+p274-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p139 unite:euro
 p274-t258	*	1			grandeur:ae titre:t2
 p274-t258	*	2			grandeur:ae titre:hors-t2
 p274-t258	*	3			grandeur:ae
@@ -1618,7 +1619,7 @@ p274-t258	12	3	8468113687
 p274-t258	12	4	7636573060		
 p274-t258	12	5	831540627		
 p274-t258	12	6	8468113687		
-p338-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p214 unite:euro
+p338-t263	*	*			budget:budget-general grandeur:ae programme:p214 unite:euro
 p338-t263	*	2			titre:t2
 p338-t263	*	3			titre:t3
 p338-t263	*	4			titre:t6
@@ -1767,7 +1768,7 @@ p338-t263	23	3	728700339
 p338-t263	23	4	8315535		
 p338-t263	23	5	264638818		
 p338-t263	23	6	2910862155		
-p339-t178	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p214 unite:euro
+p339-t178	*	*			budget:budget-general grandeur:cp programme:p214 unite:euro
 p339-t178	*	2			titre:t2
 p339-t178	*	3			titre:t3
 p339-t178	*	4			titre:t6
@@ -1916,7 +1917,7 @@ p339-t178	23	3	673943235
 p339-t178	23	4	14215535		
 p339-t178	23	5	159801336		
 p339-t178	23	6	2757167569		
-p342-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:enseignement-scolaire programme:p214 unite:euro
+p342-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p214 unite:euro
 p342-t258	*	1			grandeur:ae titre:t2
 p342-t258	*	2			grandeur:ae titre:hors-t2
 p342-t258	*	3			grandeur:ae
@@ -2006,7 +2007,7 @@ p342-t258	11	3	2910862155
 p342-t258	11	4	1909207463		
 p342-t258	11	5	847960106		
 p342-t258	11	6	2757167569		
-p412-t263	*	*			budget:budget-general grandeur:ae mission:enseignement-scolaire programme:p143 unite:euro
+p412-t263	*	*			budget:budget-general grandeur:ae programme:p143 unite:euro
 p412-t263	*	2			titre:t2
 p412-t263	*	3			titre:t3
 p412-t263	*	4			titre:t6
@@ -2083,7 +2084,7 @@ p412-t263	11	3	17417205
 p412-t263	11	4	506059033		
 p412-t263	11	5	2021500		
 p412-t263	11	6	1594852639		
-p412-t484	*	*			budget:budget-general grandeur:cp mission:enseignement-scolaire programme:p143 unite:euro
+p412-t484	*	*			budget:budget-general grandeur:cp programme:p143 unite:euro
 p412-t484	*	2			titre:t2
 p412-t484	*	3			titre:t3
 p412-t484	*	4			titre:t6
@@ -2160,7 +2161,7 @@ p412-t484	11	3	17417205
 p412-t484	11	4	506142565		
 p412-t484	11	5	2021500		
 p412-t484	11	6	1594936171		
-p416-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:enseignement-scolaire programme:p143 unite:euro
+p416-t258	*	*			budget:budget-general etape:plf exercice:2023 programme:p143 unite:euro
 p416-t258	*	1			grandeur:ae titre:t2
 p416-t258	*	2			grandeur:ae titre:hors-t2
 p416-t258	*	3			grandeur:ae

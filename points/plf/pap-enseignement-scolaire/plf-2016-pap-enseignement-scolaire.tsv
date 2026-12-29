@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t628	*	*			mission:enseignement-scolaire point-de-vue:citoyen publication:plf unite:pourcentage
+*	*	*			mission:enseignement-scolaire point-de-vue:citoyen publication:plf unite:pourcentage
 p013-t628	*	2			edition:2016 exercice:2013 statut:realisation
 p013-t628	*	4			edition:2015 exercice:2015 statut:prevision
 p013-t628	*	5			edition:2016 exercice:2015 statut:prevision
@@ -35,7 +35,7 @@ p013-t628	6	5	57
 p013-t628	7	2	74.2		
 p013-t628	7	4	77		
 p013-t628	7	5	77		
-p039-t471	*	*			edition:2016 mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p039-t471	*	*			edition:2016 programme:p140
 p039-t471	*	3			exercice:2014 statut:realisation
 p039-t471	*	7			exercice:2017 statut:objectif
 p039-t471	0	*			indicateur:proportion-d-eleves-ayant-la-maitrise-attendue-en-fin-de-ce1-competence-1-du-socle-langue-francaise-total
@@ -62,7 +62,7 @@ p039-t471	6	3	73.3
 p039-t471	6	7	76		
 p039-t471	7	3	84.2		
 p039-t471	7	7	86		
-p040-t488	*	*			mission:enseignement-scolaire point-de-vue:citoyen programme:p140 publication:plf unite:pourcentage
+p040-t488	*	*			programme:p140
 p040-t488	*	2			edition:2016 exercice:2013 statut:realisation
 p040-t488	*	4			edition:2015 exercice:2015 statut:prevision
 p040-t488	*	5			edition:2016 exercice:2015 statut:prevision

@@ -1,12 +1,13 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p019-t292	*	*			administration:antai grandeur:effectifs statut:realisation unite:etpt
+*	*	*			statut:realisation
+p019-t292	*	*			administration:antai grandeur:effectifs unite:etpt
 p019-t292	0	1	56		exercice:2020
 p019-t292	0	2	58		exercice:2021
 p019-t292	0	3	63		exercice:2022
 p019-t292	0	4	70		exercice:2023
 p019-t292	0	5	77		exercice:2024
 p019-t292	0	6	78		exercice:2025
-p020-t136	*	*			administration:antai grandeur:depense statut:realisation unite:euro
+p020-t136	*	*			administration:antai grandeur:depense unite:euro
 p020-t136	*	1			exercice:2020
 p020-t136	*	2			exercice:2021
 p020-t136	*	3			exercice:2022
@@ -40,7 +41,7 @@ p020-t136	3	3	123600000	1000000
 p020-t136	3	4	148600000	1000000	
 p020-t136	3	5	148400000	1000000	
 p020-t136	3	6	170900000	1000000	
-p038-t136	*	*			calcul:evolution grandeur:poursuites periode:2017-2023 statut:realisation unite:pourcentage
+p038-t136	*	*			calcul:evolution grandeur:poursuites periode:2017-2023 unite:pourcentage
 p038-t136	*	2			dispositif:hors-amende-forfaitaire-delictuelle
 p038-t136	0	*			infraction:usage-de-stupefiants
 p038-t136	1	*			infraction:vente-a-la-sauvette
@@ -57,7 +58,7 @@ p038-t136	3	1	-11
 p038-t136	3	2	-29		
 p038-t136	4	1	54		
 p038-t136	4	2	-44		
-p041-t258	*	*			statut:realisation unite:euro
+p041-t258	*	*			unite:euro
 p041-t258	*	1			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
 p041-t258	*	2			calcul:moyenne grandeur:amende-prononcee
 p041-t258	*	3			grandeur:amende-encourue
@@ -96,7 +97,7 @@ p041-t258	7	2	200
 p041-t258	7	3	3750		
 p041-t258	8	1	500		
 p041-t258	8	3	15000		
-p099-t177	*	*			exercice:2026 statut:realisation unite:euro
+p099-t177	*	*			exercice:2026 unite:euro
 p099-t177	*	2			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-minoree
 p099-t177	*	3			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
 p099-t177	*	4			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-majoree

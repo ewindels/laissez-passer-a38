@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p002-t025	*	*			dispositif:compte-personnel-de-formation edition:2024 grandeur:entrees-en-formation publication:rapport statut:realisation
+*	*	*			edition:2024 publication:rapport statut:realisation
+p002-t025	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p002-t025	0	1	942931		exercice:2020 unite:nombre
 p002-t025	0	2	1981006		exercice:2021 unite:nombre
 p002-t025	0	3	1846885		exercice:2022 unite:nombre
@@ -9,7 +10,7 @@ p002-t025	0	6	110		calcul:evolution-annuelle exercice:2021 unite:pourcentage
 p002-t025	0	7	-7		calcul:evolution-annuelle exercice:2022 unite:pourcentage
 p002-t025	0	8	-28		calcul:evolution-annuelle exercice:2023 unite:pourcentage
 p002-t025	0	9	4		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p003-t002	*	*			dispositif:compte-personnel-de-formation edition:2024 publication:rapport statut:realisation
+p003-t002	*	*			dispositif:compte-personnel-de-formation
 p003-t002	*	1			exercice:2023 grandeur:dossiers unite:nombre
 p003-t002	*	2			exercice:2024 grandeur:dossiers unite:nombre
 p003-t002	*	3			exercice:2024 formation:hors-permis-moto grandeur:dossiers unite:nombre
@@ -206,7 +207,7 @@ p003-t002	16	7	1387482
 p003-t002	16	8	1255566		
 p003-t002	16	9	4		
 p003-t002	16	10	-6		
-p004-t002	*	*			dispositif:compte-personnel-de-formation edition:2024 exercice:2024 publication:rapport statut:realisation
+p004-t002	*	*			dispositif:compte-personnel-de-formation exercice:2024
 p004-t002	*	1			grandeur:dossiers unite:nombre
 p004-t002	*	2			formation:permis-moto grandeur:dossiers unite:nombre
 p004-t002	*	3			calcul:part formation:permis-moto grandeur:dossiers repartition:mois unite:pourcentage
@@ -340,7 +341,7 @@ p004-t002	13	5	1387482
 p004-t002	13	6	131916		
 p004-t002	13	7	100		
 p004-t002	13	8	10		
-p005-t027	*	*			dispositif:compte-personnel-de-formation edition:2024 grandeur:entrees-en-formation publication:rapport statut:realisation unite:nombre
+p005-t027	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:nombre
 p005-t027	*	1			exercice:2023
 p005-t027	*	2			exercice:2024
 p005-t027	*	3			exercice:2024 formation:hors-permis-moto
@@ -409,7 +410,7 @@ p005-t027	12	1	1331777
 p005-t027	12	2	1387482		
 p005-t027	12	3	1255566		
 p005-t027	12	4	131916		
-p006-t025	*	*			dispositif:compte-personnel-de-formation edition:2024 formation:hors-permis-moto publication:rapport statut:realisation
+p006-t025	*	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
 p006-t025	*	1			exercice:2023 grandeur:dossiers unite:nombre
 p006-t025	*	2			exercice:2024 grandeur:dossiers unite:nombre
 p006-t025	*	3			calcul:evolution-annuelle exercice:2024 grandeur:dossiers unite:pourcentage
@@ -506,7 +507,7 @@ p006-t025	12	3	-6
 p006-t025	12	4	1331777		
 p006-t025	12	5	1255566		
 p006-t025	12	6	-6		
-p007-t025	*	*			dispositif:compte-personnel-de-formation edition:2024 formation:hors-permis-moto publication:rapport statut:realisation
+p007-t025	*	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
 p007-t025	*	1			exercice:2023 grandeur:dossiers situation:inscrits-a-france-travail unite:nombre
 p007-t025	*	2			exercice:2023 grandeur:dossiers situation:non-inscrits-a-france-travail unite:nombre
 p007-t025	*	3			exercice:2023 grandeur:dossiers unite:nombre
@@ -881,7 +882,7 @@ p007-t025	14	21	-6
 p007-t025	14	22	8		
 p007-t025	14	23	-12		
 p007-t025	14	24	-6		
-p008-t002	*	*			dispositif:compte-personnel-de-formation edition:2024 grandeur:entrees-en-formation publication:rapport statut:realisation
+p008-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p008-t002	*	1			calcul:part exercice:2023 unite:pourcentage
 p008-t002	*	2			calcul:part exercice:2024 unite:pourcentage
 p008-t002	*	3			calcul:evolution-annuelle exercice:2024 unite:pourcentage validation-du-dossier:avant-le-2-mai
@@ -1038,7 +1039,7 @@ p008-t002	21	3	37.8
 p008-t002	21	4	-18.9		
 p008-t002	21	5	4.2		
 p008-t002	21	6	1387482		
-p009-t002	*	*			dispositif:compte-personnel-de-formation edition:2024 grandeur:entrees-en-formation publication:rapport statut:realisation unite:pourcentage
+p009-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:pourcentage
 p009-t002	*	1			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
 p009-t002	*	2			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
 p009-t002	*	3			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail
@@ -1468,7 +1469,7 @@ p009-t002	21	15	14
 p009-t002	21	16	40		
 p009-t002	21	17	-28		
 p009-t002	21	18	0		
-p010-t002	*	*			dispositif:compte-personnel-de-formation edition:2024 grandeur:beneficiaires publication:rapport statut:realisation
+p010-t002	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
 p010-t002	*	1			exercice:2021 unite:personne
 p010-t002	*	2			exercice:2022 unite:personne
 p010-t002	*	3			exercice:2023 unite:personne
@@ -1530,7 +1531,7 @@ p010-t002	5	5	100
 p010-t002	5	6	100		
 p010-t002	5	7	100		
 p010-t002	5	8	100		
-p010-t014	*	*			dispositif:compte-personnel-de-formation edition:2024 exercice:2024 grandeur:beneficiaires publication:rapport statut:realisation
+p010-t014	*	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
 p010-t014	*	1			unite:personne
 p010-t014	*	2			calcul:part unite:pourcentage
 p010-t014	1	*			situation:sans-formation-anterieure
@@ -1550,7 +1551,7 @@ p010-t014	4	1	124497
 p010-t014	4	2	10		
 p010-t014	5	1	66077		
 p010-t014	5	2	5		
-p011-t023	*	*			edition:2024 publication:rapport statut:realisation unite:personne
+p011-t023	*	*			unite:personne
 p011-t023	*	3			sexe:femmes
 p011-t023	*	4			sexe:hommes
 p011-t023	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
@@ -1585,7 +1586,7 @@ p011-t023	6	5	1116520
 p011-t023	7	3	15248725		
 p011-t023	7	4	16024885		
 p011-t023	7	5	31273610		
-p011-t032	*	*			calcul:part edition:2024 publication:rapport statut:realisation unite:pourcentage
+p011-t032	*	*			calcul:part unite:pourcentage
 p011-t032	*	3			sexe:femmes
 p011-t032	*	4			sexe:hommes
 p011-t032	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
@@ -1620,7 +1621,7 @@ p011-t032	6	5	100
 p011-t032	7	3	49		
 p011-t032	7	4	51		
 p011-t032	7	5	100		
-p011-t041	*	*			calcul:evolution-annuelle edition:2024 publication:rapport statut:realisation unite:pourcentage
+p011-t041	*	*			calcul:evolution-annuelle unite:pourcentage
 p011-t041	*	3			sexe:femmes
 p011-t041	*	4			sexe:hommes
 p011-t041	0	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
@@ -1639,7 +1640,7 @@ p011-t041	2	5	6
 p011-t041	3	3	1		
 p011-t041	3	4	2		
 p011-t041	3	5	1		
-p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation edition:2024 exercice:2024 grandeur:entrees-en-formation publication:rapport statut:realisation unite:pourcentage
+p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation exercice:2024 grandeur:entrees-en-formation unite:pourcentage
 p012-t002	*	1			repartition:sexe sexe:femmes
 p012-t002	*	2			repartition:sexe sexe:hommes
 p012-t002	*	3			age:moins-de-30 repartition:age
@@ -2037,7 +2038,7 @@ p012-t002	17	17	2
 p012-t002	17	18	36		
 p012-t002	17	19	64		
 p012-t002	17	20	100		
-p013-t005	*	*			dispositif:compte-personnel-de-formation edition:2024 grandeur:beneficiaires publication:rapport statut:realisation unite:pourcentage
+p013-t005	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires unite:pourcentage
 p013-t005	*	1			calcul:part exercice:2022
 p013-t005	*	2			calcul:part exercice:2023
 p013-t005	*	3			calcul:part exercice:2024
@@ -2204,7 +2205,7 @@ p013-t005	23	4	100
 p013-t005	23	5	-28		
 p013-t005	23	6	6		
 p013-t005	23	7	-4		
-p014-t027	*	*			edition:2024 publication:rapport statut:realisation unite:personne
+p014-t027	*	*			unite:personne
 p014-t027	*	3			age:moins-de-30
 p014-t027	*	4			age:30-39
 p014-t027	*	5			age:40-49
@@ -2252,7 +2253,7 @@ p014-t027	5	5	7471456
 p014-t027	5	6	7489253		
 p014-t027	5	7	2537731		
 p014-t027	5	8	31273610		
-p014-t034	*	*			calcul:part edition:2024 publication:rapport statut:realisation unite:pourcentage
+p014-t034	*	*			calcul:part unite:pourcentage
 p014-t034	*	3			age:moins-de-30
 p014-t034	*	4			age:30-39
 p014-t034	*	5			age:40-49
@@ -2300,7 +2301,7 @@ p014-t034	5	5	24
 p014-t034	5	6	24		
 p014-t034	5	7	7		
 p014-t034	5	8	100		
-p014-t041	*	*			calcul:evolution-annuelle edition:2024 publication:rapport statut:realisation unite:pourcentage
+p014-t041	*	*			calcul:evolution-annuelle unite:pourcentage
 p014-t041	*	3			age:moins-de-30
 p014-t041	*	4			age:30-39
 p014-t041	*	5			age:40-49
@@ -2334,7 +2335,7 @@ p014-t041	3	5	0
 p014-t041	3	6	1		
 p014-t041	3	7	9		
 p014-t041	3	8	1		
-p015-t026	*	*			edition:2024 publication:rapport statut:realisation unite:personne
+p015-t026	*	*			unite:personne
 p015-t026	*	3			diplome:inferieur-au-baccalaureat
 p015-t026	*	4			diplome:sans-niveau-specifique
 p015-t026	*	5			diplome:niveau-3
@@ -2410,7 +2411,7 @@ p015-t026	5	9	4183229
 p015-t026	5	10	5521309		
 p015-t026	5	11	145510		
 p015-t026	5	12	31273610		
-p015-t033	*	*			calcul:part edition:2024 publication:rapport statut:realisation unite:pourcentage
+p015-t033	*	*			calcul:part unite:pourcentage
 p015-t033	*	3			diplome:inferieur-au-baccalaureat
 p015-t033	*	4			diplome:sans-niveau-specifique
 p015-t033	*	5			diplome:niveau-3
@@ -2486,7 +2487,7 @@ p015-t033	5	9	13
 p015-t033	5	10	18		
 p015-t033	5	11	0		
 p015-t033	5	12	100		
-p015-t040	*	*			calcul:evolution-annuelle edition:2024 publication:rapport statut:realisation unite:pourcentage
+p015-t040	*	*			calcul:evolution-annuelle unite:pourcentage
 p015-t040	*	3			diplome:inferieur-au-baccalaureat
 p015-t040	*	4			diplome:sans-niveau-specifique
 p015-t040	*	5			diplome:niveau-3
@@ -2540,7 +2541,7 @@ p015-t040	3	9	2
 p015-t040	3	10	5		
 p015-t040	3	11	71		
 p015-t040	3	12	1		
-p016-t002	*	*			dispositif:participation-forfaitaire-au-cpf edition:2024 exercice:2024 grandeur:part-des-entrees-avec-cofinancement publication:rapport statut:realisation unite:pourcentage
+p016-t002	*	*			dispositif:participation-forfaitaire-au-cpf exercice:2024 grandeur:part-des-entrees-avec-cofinancement unite:pourcentage
 p016-t002	0	1	0		situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
 p016-t002	0	2	0		situation:non-inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
 p016-t002	0	3	0		validation-du-dossier:avant-le-2-mai

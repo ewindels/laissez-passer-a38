@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t193	*	*			budget:budget-general mission:monde-combattant-memoire-et-liens-avec-la-nation unite:euro
+*	*	*			budget:budget-general mission:monde-combattant-memoire-et-liens-avec-la-nation unite:euro
 p012-t193	*	2			grandeur:ae
 p012-t193	*	5			grandeur:cp
 p012-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p169
@@ -158,7 +158,7 @@ p012-t193	50	2	1722607274
 p012-t193	50	5	1729987774		
 p012-t193	51	2	1602537055		
 p012-t193	51	5	1602537055		
-p030-t267	*	*			budget:budget-general grandeur:ae mission:monde-combattant-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p030-t267	*	*			grandeur:ae programme:p169
 p030-t267	*	2			titre:t3
 p030-t267	*	3			titre:t6
 p030-t267	*	4			titre:t5
@@ -362,7 +362,7 @@ p030-t267	39	2	133827194
 p030-t267	39	3	1387535151		
 p030-t267	39	4	7130000		
 p030-t267	39	5	1528492345		
-p031-t136	*	*			budget:budget-general grandeur:cp mission:monde-combattant-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p031-t136	*	*			grandeur:cp programme:p169
 p031-t136	*	2			titre:t3
 p031-t136	*	3			titre:t6
 p031-t136	*	4			titre:t5
@@ -566,7 +566,7 @@ p031-t136	39	2	133827194
 p031-t136	39	3	1387535151		
 p031-t136	39	4	7130000		
 p031-t136	39	5	1528492345		
-p036-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:monde-combattant-memoire-et-liens-avec-la-nation programme:p169 unite:euro
+p036-t254	*	*			etape:plf exercice:2027 programme:p169
 p036-t254	*	1			grandeur:ae titre:t2
 p036-t254	*	2			grandeur:ae titre:hors-t2
 p036-t254	*	3			grandeur:ae
@@ -712,7 +712,7 @@ p036-t254	19	3	1528492345
 p036-t254	19	4	0		
 p036-t254	19	5	1528492345		
 p036-t254	19	6	1528492345		
-p079-t267	*	*			budget:budget-general grandeur:ae mission:monde-combattant-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p079-t267	*	*			grandeur:ae programme:p158
 p079-t267	*	2			titre:t2
 p079-t267	*	3			titre:t3
 p079-t267	*	4			titre:t6
@@ -766,7 +766,7 @@ p079-t267	10	2	1594473
 p079-t267	10	3	464141		
 p079-t267	10	4	71986096		
 p079-t267	10	5	74044710		
-p079-t471	*	*			budget:budget-general grandeur:cp mission:monde-combattant-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p079-t471	*	*			grandeur:cp programme:p158
 p079-t471	*	2			titre:t2
 p079-t471	*	3			titre:t3
 p079-t471	*	4			titre:t6
@@ -820,7 +820,7 @@ p079-t471	10	2	1594473
 p079-t471	10	3	464141		
 p079-t471	10	4	71986096		
 p079-t471	10	5	74044710		
-p083-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:monde-combattant-memoire-et-liens-avec-la-nation programme:p158 unite:euro
+p083-t254	*	*			etape:plf exercice:2027 programme:p158
 p083-t254	*	1			grandeur:ae titre:t2
 p083-t254	*	2			grandeur:ae titre:hors-t2
 p083-t254	*	3			grandeur:ae

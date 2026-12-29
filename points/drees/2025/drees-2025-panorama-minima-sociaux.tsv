@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t079	*	*			statut:realisation
+*	*	*			statut:realisation
 p013-t079	*	1			exercice:2023 grandeur:beneficiaires unite:allocataire
 p013-t079	*	2			exercice:2024 grandeur:beneficiaires unite:allocataire
 p013-t079	*	6			exercice:2023 grandeur:depense unite:euro
@@ -68,7 +68,7 @@ p013-t079	17	1	4683700	1000
 p013-t079	17	2	4812900	1000	
 p013-t079	17	6	10545000000	1000000	
 p013-t079	17	8	186		
-p072-t078	*	*			exercice:2023 grandeur:beneficiaires statut:realisation unite:allocataire
+p072-t078	*	*			exercice:2023 grandeur:beneficiaires unite:allocataire
 p072-t078	0	1	1849700		prestation:rsa
 p072-t078	1	1	1352800		prestation:allocation-adultes-handicapes
 p072-t078	3	1	723000		prestation:minimum-vieillesse
@@ -82,7 +82,7 @@ p072-t078	11	1	100		prestation:aide-a-la-vie-familiale-et-sociale
 p072-t078	12	1	10		prestation:allocation-equivalent-retraite
 p072-t078	13	1	4359200		prestation:minima-sociaux-allocations
 p072-t078	14	1	4196600		prestation:minima-sociaux
-p078-t332	*	*			age:16-et-plus exercice:2023 statut:realisation unite:pourcentage
+p078-t332	*	*			age:16-et-plus exercice:2023 unite:pourcentage
 p078-t332	*	1			prestation:rsa situation:non-majore
 p078-t332	*	2			prestation:rsa situation:majore
 p078-t332	*	3			prestation:rsa
@@ -109,7 +109,7 @@ p078-t332	1	5	9
 p078-t332	1	6	8		
 p078-t332	1	7	37		
 p078-t332	1	8	20		
-p080-t189	*	*			exercice:2023 statut:realisation
+p080-t189	*	*			exercice:2023
 p080-t189	*	1			grandeur:beneficiaires unite:allocataire
 p080-t189	*	3			grandeur:depense unite:euro
 p080-t189	*	6			calcul:moyenne-mensuelle grandeur:montant unite:euro
@@ -153,14 +153,14 @@ p080-t189	9	3	1000000	1000000
 p080-t189	10	1	10		
 p080-t189	10	3	0	1000000	
 p080-t189	11	3	31625000000	1000000	prestation:minima-sociaux
-p185-t245	*	*			age:16-58 exercice:2023 grandeur:taux-de-sortie statut:realisation unite:pourcentage
+p185-t245	*	*			age:16-58 exercice:2023 grandeur:taux-de-sortie unite:pourcentage
 p185-t245	8	2	26.6		prestation:rsa situation:non-majore
 p185-t245	8	3	22.6		prestation:rsa situation:majore
 p185-t245	8	4	26.1		prestation:rsa
 p185-t245	8	5	29.8		prestation:allocation-de-solidarite-specifique
 p185-t245	8	6	4.5		prestation:allocation-adultes-handicapes
 p185-t245	8	7	19.4		prestation:minima-sociaux-d-insertion
-p186-t505	*	*			exercice:2023 grandeur:taux-de-sortie statut:realisation unite:pourcentage
+p186-t505	*	*			exercice:2023 grandeur:taux-de-sortie unite:pourcentage
 p186-t505	*	1			prestation:rsa situation:non-majore
 p186-t505	*	2			prestation:rsa situation:majore
 p186-t505	*	3			prestation:rsa
@@ -195,7 +195,7 @@ p186-t505	2	5	32
 p186-t505	2	6	12		
 p186-t505	2	7	18		
 p186-t505	2	8	24		
-p188-t261	*	*			age:16-58 exercice:2021 statut:realisation unite:pourcentage
+p188-t261	*	*			age:16-58 exercice:2021 unite:pourcentage
 p188-t261	*	1			prestation:rsa situation:non-majore
 p188-t261	*	2			prestation:rsa situation:majore
 p188-t261	*	3			prestation:rsa
@@ -237,7 +237,7 @@ p188-t261	5	3	53
 p188-t261	5	4	53		
 p188-t261	5	5	28		
 p188-t261	5	6	51		
-p308-t095	*	*			age:16-58 grandeur:taux-de-sortie statut:realisation unite:pourcentage
+p308-t095	*	*			age:16-58 grandeur:taux-de-sortie unite:pourcentage
 p308-t095	*	1			prestation:rsa serie:donnees-semi-definitives
 p308-t095	*	2			prestation:allocation-de-solidarite-specifique serie:donnees-semi-definitives
 p308-t095	*	3			prestation:allocation-adultes-handicapes serie:donnees-semi-definitives
@@ -264,7 +264,7 @@ p308-t095	1	5	22.8
 p308-t095	1	6	25.6		
 p308-t095	1	7	4.4		
 p308-t095	1	8	17.7		
-p308-t270	*	*			age:16-64 grandeur:taux-d-entree statut:realisation unite:pourcentage
+p308-t270	*	*			age:16-64 grandeur:taux-d-entree unite:pourcentage
 p308-t270	*	1			prestation:rsa serie:donnees-semi-definitives
 p308-t270	*	2			prestation:allocation-de-solidarite-specifique serie:donnees-semi-definitives
 p308-t270	*	3			prestation:allocation-adultes-handicapes serie:donnees-semi-definitives

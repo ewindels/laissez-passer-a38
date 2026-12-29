@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t152	*	*			administration:arcom grandeur:depense-hors-amortissements-et-provisions statut:realisation unite:euro
+*	*	*			administration:arcom statut:realisation unite:euro
+p007-t152	*	*			grandeur:depense-hors-amortissements-et-provisions
 p007-t152	*	1			exercice:2022
 p007-t152	*	2			exercice:2023
 p007-t152	*	3			exercice:2024
@@ -58,7 +59,7 @@ p007-t152	10	1	48910000	1000000
 p007-t152	10	2	47920000	1000000	
 p007-t152	10	3	53130000	1000000	
 p007-t152	10	4	52570000	1000000	
-p031-t150	*	*			administration:arcom grandeur:depense-hors-amortissements-et-provisions statut:realisation unite:euro
+p031-t150	*	*			grandeur:depense-hors-amortissements-et-provisions
 p031-t150	*	1			exercice:2022
 p031-t150	*	2			exercice:2023
 p031-t150	*	3			exercice:2024
@@ -117,7 +118,6 @@ p031-t150	10	1	48910000	1000000
 p031-t150	10	2	47920000	1000000	
 p031-t150	10	3	53130000	1000000	
 p031-t150	10	4	52570000	1000000	
-p036-t257	*	*			administration:arcom statut:realisation unite:euro
 p036-t257	*	1			exercice:2022
 p036-t257	*	2			exercice:2023
 p036-t257	*	3			exercice:2024

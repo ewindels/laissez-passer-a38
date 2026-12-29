@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p028-t442	*	*			administration:robss grandeur:cout unite:euro
+*	*	*			grandeur:cout unite:euro
+p028-t442	*	*			administration:robss
 p028-t442	*	1			etape:execution exercice:2021
 p028-t442	*	2			edition:2023 exercice:2022 publication:plfss scenario:tendanciel statut:prevision
 p028-t442	*	4			edition:2023 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
@@ -19,7 +20,7 @@ p028-t442	2	4	6347000000	1000000
 p028-t442	3	1	2267000000	1000000	
 p028-t442	3	2	2567000000	1000000	
 p028-t442	3	4	2694000000	1000000	
-p053-t076	*	*			administration:robss grandeur:cout unite:euro
+p053-t076	*	*			administration:robss
 p053-t076	*	2			etape:execution exercice:2021
 p053-t076	*	3			edition:2023 exercice:2022 publication:plfss scenario:tendanciel statut:prevision
 p053-t076	*	5			edition:2023 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
@@ -195,7 +196,7 @@ p053-t076	58	5	1000000	1000000
 p053-t076	60	2	0	1000000	
 p053-t076	60	3	0	1000000	
 p053-t076	60	5	0	1000000	
-p054-t090	*	*			administration:robss grandeur:cout unite:euro
+p054-t090	*	*			administration:robss
 p054-t090	*	2			etape:execution exercice:2021
 p054-t090	*	3			edition:2023 exercice:2022 publication:plfss scenario:tendanciel statut:prevision
 p054-t090	*	5			edition:2023 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
@@ -227,7 +228,7 @@ p054-t090	5	5	43000000	1000000
 p054-t090	6	2	36000000	1000000	
 p054-t090	6	3	36000000	1000000	
 p054-t090	6	5	37000000	1000000	
-p060-t114	*	*			administration:asso-hors-robss grandeur:cout unite:euro
+p060-t114	*	*			administration:asso-hors-robss
 p060-t114	*	2			etape:execution exercice:2021
 p060-t114	*	3			edition:2023 exercice:2022 publication:plfss scenario:tendanciel statut:prevision
 p060-t114	*	5			edition:2023 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
@@ -283,7 +284,7 @@ p060-t114	18	5	0	1000000
 p060-t114	19	2	0	1000000	
 p060-t114	19	3	0	1000000	
 p060-t114	19	5	0	1000000	
-p061-t125	*	*			edition:2023 exercice:2023 grandeur:cout publication:plfss scenario:tendanciel statut:prevision unite:euro
+p061-t125	*	*			edition:2023 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
 p061-t125	*	2			administration:securite-sociale
 p061-t125	*	3			administration:robss
 p061-t125	0	*			categorie-exoneration:allegements-generaux

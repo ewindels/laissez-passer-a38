@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p008-t441	*	*			budget:budget-general unite:euro
+*	*	*			unite:euro
+p008-t441	*	*			budget:budget-general
 p008-t441	*	1			etape:execution exercice:2019
 p008-t441	*	2			etape:lfi exercice:2020
 p008-t441	*	3			exercice:2020
@@ -53,7 +54,6 @@ p008-t441	7	2	307400000000	1000000000
 p008-t441	7	3	242600000000	1000000000	
 p008-t441	7	4	263100000000.00003	1000000000	
 p008-t441	7	6	296100000000	1000000000	
-p014-t198	*	*			unite:euro
 p014-t198	*	1			etape:execution exercice:2019
 p014-t198	*	2			exercice:2020
 p014-t198	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -220,7 +220,6 @@ p014-t198	64	1	233288000000	1000000
 p014-t198	64	3	197478000000	1000000	
 p014-t198	64	8	231684000000	1000000	
 p014-t198	65	2	182547000000	1000000	budget:budget-general etape:lfi-lfr grandeur:recette-nette
-p016-t201	*	*			unite:euro
 p016-t201	*	1			etape:execution exercice:2019
 p016-t201	*	2			exercice:2020
 p016-t201	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -243,7 +242,7 @@ p016-t201	5	1	16210421000	1000
 p016-t201	5	2	19051000000	1000	etape:lfi
 p016-t201	5	3	22588046000	1000	
 p016-t201	5	8	18900000000	1000	
-p020-t341	*	*			impot:impot-sur-le-revenu unite:euro
+p020-t341	*	*			impot:impot-sur-le-revenu
 p020-t341	*	1			etape:execution exercice:2019
 p020-t341	*	2			edition:2021 exercice:2020 publication:plf statut:prevision
 p020-t341	*	3			etape:plf exercice:2021
@@ -298,7 +297,6 @@ p020-t341	11	3	18900000000	1000000000
 p020-t341	12	1	71700000000	1000000000	
 p020-t341	12	2	72700000000	1000000000	
 p020-t341	12	3	74900000000	1000000000	
-p023-t215	*	*			unite:euro
 p023-t215	*	1			etape:execution exercice:2019
 p023-t215	*	2			exercice:2020
 p023-t215	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -315,7 +313,6 @@ p023-t215	2	2	3381000000	1000	etape:lfi
 p023-t215	2	3	3245000000	1000	
 p023-t215	2	8	2944000000	1000	
 p023-t215	3	2	2878052000	1000	etape:lfi-lfr ligne-recette:1201
-p024-t201	*	*			unite:euro
 p024-t201	*	1			etape:execution exercice:2019
 p024-t201	*	2			exercice:2020
 p024-t201	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -337,7 +334,6 @@ p024-t201	4	1	35581222000	1000
 p024-t201	4	2	26250867000	1000	etape:lfi
 p024-t201	4	3	29665811000	1000	
 p024-t201	4	8	30488017000	1000	
-p031-t215	*	*			unite:euro
 p031-t215	*	1			etape:execution exercice:2019
 p031-t215	*	2			exercice:2020
 p031-t215	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -359,10 +355,9 @@ p031-t215	4	1	216462000	1000
 p031-t215	4	2	221000000	1000	etape:lfi
 p031-t215	4	3	195466000	1000	
 p031-t215	4	8	211689000	1000	
-p032-t215	*	*			etape:plf exercice:2021 unite:euro
+p032-t215	*	*			etape:plf exercice:2021
 p032-t215	0	8	60300000	1000	budget:budget-general grandeur:recette-brute impot:contribution-de-la-caisse-des-depots-et-consignations
 p032-t215	1	8	60300000	1000	ligne-recette:1303
-p033-t201	*	*			unite:euro
 p033-t201	*	1			etape:execution exercice:2019
 p033-t201	*	2			exercice:2020
 p033-t201	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -463,7 +458,6 @@ p033-t201	39	2	826246000	1000	etape:lfi
 p033-t201	39	3	705784000	1000	
 p033-t201	39	8	1130324000	1000	
 p033-t201	40	2	694058000	1000	etape:lfi-lfr ligne-recette:1499
-p043-t215	*	*			unite:euro
 p043-t215	*	1			etape:execution exercice:2019
 p043-t215	*	2			exercice:2020
 p043-t215	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -485,7 +479,6 @@ p043-t215	4	1	2041378000	1000
 p043-t215	4	2	1998000000	1000	etape:lfi
 p043-t215	4	3	2426184000	1000	
 p043-t215	4	8	2118184000	1000	
-p047-t201	*	*			unite:euro
 p047-t201	*	1			etape:execution exercice:2019
 p047-t201	*	2			exercice:2020
 p047-t201	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -507,7 +500,6 @@ p047-t201	4	1	59597677000	1000
 p047-t201	4	2	61111459000	1000	etape:lfi
 p047-t201	4	3	63764648000	1000	
 p047-t201	4	8	59001091000	1000	
-p051-t215	*	*			unite:euro
 p051-t215	*	1			etape:execution exercice:2019
 p051-t215	*	2			exercice:2020
 p051-t215	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
@@ -707,7 +699,7 @@ p051-t215	74	2	774500000	1000	etape:lfi
 p051-t215	74	3	440000000	1000	
 p051-t215	74	8	586597000	1000	
 p051-t215	75	2	580500000	1000	etape:lfi-lfr ligne-recette:1799
-p058-t408	*	*			grandeur:recette unite:euro
+p058-t408	*	*			grandeur:recette
 p058-t408	*	1			etape:execution exercice:2019
 p058-t408	*	2			edition:2021 exercice:2020 publication:plf statut:prevision
 p058-t408	*	3			etape:plf exercice:2021

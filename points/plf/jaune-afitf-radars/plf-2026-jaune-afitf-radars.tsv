@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p008-t373	*	*			exercice:2024 grandeur:recette statut:realisation
+*	*	*			exercice:2024 grandeur:recette statut:realisation
 p008-t373	*	1			unite:euro
 p008-t373	*	2			calcul:part unite:pourcentage
 p008-t373	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
@@ -17,7 +17,7 @@ p008-t373	3	1	1181000000	1000000
 p008-t373	3	2	57		
 p008-t373	4	1	2070000000	1000000	
 p008-t373	4	2	100		
-p012-t443	*	*			dispositif:amendes-de-la-police-de-circulation exercice:2024 grandeur:recette statut:realisation
+p012-t443	*	*			dispositif:amendes-de-la-police-de-circulation
 p012-t443	*	1			unite:euro
 p012-t443	*	2			calcul:part unite:pourcentage
 p012-t443	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire

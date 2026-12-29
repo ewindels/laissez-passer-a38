@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t249	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
+*	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
 p012-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p012-t249	*	2			etape:plf exercice:2021 grandeur:ae
 p012-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -83,32 +83,31 @@ p012-t249	15	1	549142794
 p012-t249	15	2	335087100		
 p012-t249	15	4	644755369		
 p012-t249	15	5	714197123		
-p014-t249	*	*			budget:budget-general mission:transformation-et-fonction-publiques unite:euro
 p014-t249	22	1	549142794		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t249	22	2	335087100		etape:plf exercice:2021 grandeur:ae
 p014-t249	22	4	644755369		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p014-t249	22	5	714197123		etape:plf exercice:2021 grandeur:cp
-p025-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p025-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p348 titre:t5
 p025-t262	0	1	0		action:p348-11
 p025-t262	1	1	0		action:p348-12
 p025-t262	2	1	0		action:p348-13
 p025-t262	3	1	0		
-p025-t411	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p025-t411	*	*			etape:plf exercice:2021 grandeur:cp programme:p348 titre:t5
 p025-t411	0	1	50300000		action:p348-11
 p025-t411	1	1	105779272		action:p348-12
 p025-t411	2	1	121408062		action:p348-13
 p025-t411	3	1	277487334		
-p026-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p026-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p348 titre:t5
 p026-t263	0	1	19000000		action:p348-11
 p026-t263	1	1	37000000		action:p348-12
 p026-t263	2	1	24000000		action:p348-13
 p026-t263	3	1	80000000		
-p026-t411	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:transformation-et-fonction-publiques programme:p348 titre:t5 unite:euro
+p026-t411	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p348 titre:t5
 p026-t411	0	1	57000000		action:p348-11
 p026-t411	1	1	72000000		action:p348-12
 p026-t411	2	1	39000000		action:p348-13
 p026-t411	3	1	168000000		
-p028-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:transformation-et-fonction-publiques programme:p348 unite:euro
+p028-t286	*	*			etape:plf exercice:2021 programme:p348
 p028-t286	*	1			grandeur:ae titre:t2
 p028-t286	*	2			grandeur:ae titre:hors-t2
 p028-t286	*	3			grandeur:ae
@@ -142,7 +141,7 @@ p028-t286	3	3	0
 p028-t286	3	4	0		
 p028-t286	3	5	277487334		
 p028-t286	3	6	277487334		
-p040-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p349
 p040-t262	*	1			titre:t2
 p040-t262	*	2			titre:t3
 p040-t262	*	3			titre:t5
@@ -158,7 +157,7 @@ p040-t262	1	2	26100000
 p040-t262	1	3	15300000		
 p040-t262	1	4	3600000		
 p040-t262	1	5	50000000		
-p040-t384	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p040-t384	*	*			etape:plf exercice:2021 grandeur:cp programme:p349
 p040-t384	*	1			titre:t2
 p040-t384	*	2			titre:t3
 p040-t384	*	3			titre:t5
@@ -174,7 +173,7 @@ p040-t384	1	2	83021592
 p040-t384	1	3	59960039		
 p040-t384	1	4	10762058		
 p040-t384	1	5	158743689		
-p041-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p041-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p349
 p041-t263	*	1			titre:t2
 p041-t263	*	2			titre:t3
 p041-t263	*	3			titre:t5
@@ -190,7 +189,7 @@ p041-t263	1	2	69350000
 p041-t263	1	3	69350000		
 p041-t263	1	4	51300000		
 p041-t263	1	5	200000000		
-p041-t384	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p041-t384	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p349
 p041-t384	*	1			titre:t2
 p041-t384	*	2			titre:t3
 p041-t384	*	3			titre:t5
@@ -206,7 +205,7 @@ p041-t384	1	2	71398590
 p041-t384	1	3	71398590		
 p041-t384	1	4	52815395		
 p041-t384	1	5	205612575		
-p043-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:transformation-et-fonction-publiques programme:p349 unite:euro
+p043-t286	*	*			etape:plf exercice:2021 programme:p349
 p043-t286	*	1			grandeur:ae titre:t2
 p043-t286	*	2			grandeur:ae titre:hors-t2
 p043-t286	*	3			grandeur:ae
@@ -226,7 +225,7 @@ p043-t286	1	3	50000000
 p043-t286	1	4	5000000		
 p043-t286	1	5	153743689		
 p043-t286	1	6	158743689		
-p053-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p351 unite:euro
+p053-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p351
 p053-t262	*	1			titre:t2
 p053-t262	*	2			titre:t3
 p053-t262	0	*			action:p351-01
@@ -236,7 +235,7 @@ p053-t262	0	3	50000000
 p053-t262	1	1	40000000		
 p053-t262	1	2	10000000		
 p053-t262	1	3	50000000		
-p053-t384	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p351 unite:euro
+p053-t384	*	*			etape:plf exercice:2021 grandeur:cp programme:p351
 p053-t384	*	1			titre:t2
 p053-t384	*	2			titre:t3
 p053-t384	0	*			action:p351-01
@@ -246,7 +245,7 @@ p053-t384	0	3	50000000
 p053-t384	1	1	40000000		
 p053-t384	1	2	10000000		
 p053-t384	1	3	50000000		
-p054-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:transformation-et-fonction-publiques programme:p351 unite:euro
+p054-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p351
 p054-t263	*	1			titre:t2
 p054-t263	*	2			titre:t3
 p054-t263	0	*			action:p351-01
@@ -256,7 +255,7 @@ p054-t263	0	3	50000000
 p054-t263	1	1	40000000		
 p054-t263	1	2	10000000		
 p054-t263	1	3	50000000		
-p054-t384	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:transformation-et-fonction-publiques programme:p351 unite:euro
+p054-t384	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p351
 p054-t384	*	1			titre:t2
 p054-t384	*	2			titre:t3
 p054-t384	0	*			action:p351-01
@@ -266,7 +265,7 @@ p054-t384	0	3	50000000
 p054-t384	1	1	40000000		
 p054-t384	1	2	10000000		
 p054-t384	1	3	50000000		
-p056-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:transformation-et-fonction-publiques programme:p351 unite:euro
+p056-t286	*	*			etape:plf exercice:2021 programme:p351
 p056-t286	*	1			grandeur:ae titre:t2
 p056-t286	*	2			grandeur:ae titre:hors-t2
 p056-t286	*	3			grandeur:ae
@@ -286,7 +285,7 @@ p056-t286	1	3	50000000
 p056-t286	1	4	40000000		
 p056-t286	1	5	10000000		
 p056-t286	1	6	50000000		
-p066-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p066-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p352
 p066-t262	*	1			titre:t2
 p066-t262	*	2			titre:t3
 p066-t262	0	*			action:p352-01
@@ -300,7 +299,7 @@ p066-t262	1	3	3300000
 p066-t262	2	1	3000000		
 p066-t262	2	2	7600000		
 p066-t262	2	3	10600000		
-p066-t405	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p066-t405	*	*			etape:plf exercice:2021 grandeur:cp programme:p352
 p066-t405	*	1			titre:t2
 p066-t405	*	2			titre:t3
 p066-t405	0	*			action:p352-01
@@ -314,7 +313,7 @@ p066-t405	1	3	3300000
 p066-t405	2	1	3000000		
 p066-t405	2	2	7600000		
 p066-t405	2	3	10600000		
-p067-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p067-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p352
 p067-t263	*	1			titre:t2
 p067-t263	*	2			titre:t3
 p067-t263	0	*			action:p352-01
@@ -324,7 +323,7 @@ p067-t263	0	3	9200000
 p067-t263	1	1	1500000		
 p067-t263	1	2	7700000		
 p067-t263	1	3	9200000		
-p067-t384	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p067-t384	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p352
 p067-t384	*	1			titre:t2
 p067-t384	*	2			titre:t3
 p067-t384	0	*			action:p352-01
@@ -334,7 +333,7 @@ p067-t384	0	3	11200000
 p067-t384	1	1	1500000		
 p067-t384	1	2	9700000		
 p067-t384	1	3	11200000		
-p069-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:transformation-et-fonction-publiques programme:p352 unite:euro
+p069-t286	*	*			etape:plf exercice:2021 programme:p352
 p069-t286	*	1			grandeur:ae titre:t2
 p069-t286	*	2			grandeur:ae titre:hors-t2
 p069-t286	*	3			grandeur:ae
@@ -361,7 +360,7 @@ p069-t286	2	3	10600000
 p069-t286	2	4	3000000		
 p069-t286	2	5	7600000		
 p069-t286	2	6	10600000		
-p081-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p081-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p148
 p081-t262	*	1			titre:t2
 p081-t262	*	2			titre:t3
 p081-t262	*	3			titre:t5
@@ -389,7 +388,7 @@ p081-t262	3	2	199757555
 p081-t262	3	3	12675198		
 p081-t262	3	4	11764347		
 p081-t262	3	5	224487100		
-p081-t411	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p081-t411	*	*			etape:plf exercice:2021 grandeur:cp programme:p148
 p081-t411	*	1			titre:t2
 p081-t411	*	2			titre:t3
 p081-t411	*	3			titre:t5
@@ -417,7 +416,7 @@ p081-t411	3	2	199567491
 p081-t411	3	3	6525262		
 p081-t411	3	4	10983347		
 p081-t411	3	5	217366100		
-p082-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p082-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p148
 p082-t263	*	1			titre:t2
 p082-t263	*	2			titre:t3
 p082-t263	*	3			titre:t5
@@ -445,7 +444,7 @@ p082-t263	3	2	196005288
 p082-t263	3	3	4663159		
 p082-t263	3	4	8984347		
 p082-t263	3	5	209942794		
-p082-t411	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p082-t411	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p148
 p082-t411	*	1			titre:t2
 p082-t411	*	2			titre:t3
 p082-t411	*	3			titre:t5
@@ -473,7 +472,7 @@ p082-t411	3	2	195785224
 p082-t411	3	3	4883223		
 p082-t411	3	4	8984347		
 p082-t411	3	5	209942794		
-p084-t272	*	*			budget:budget-general etape:plf exercice:2021 mission:transformation-et-fonction-publiques programme:p148 unite:euro
+p084-t272	*	*			etape:plf exercice:2021 programme:p148
 p084-t272	*	1			grandeur:ae titre:t2
 p084-t272	*	2			grandeur:ae titre:hors-t2
 p084-t272	*	3			grandeur:ae

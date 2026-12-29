@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p017-t193	*	*			budget:budget-general mission:travail-emploi-et-administration-des-ministeres-sociaux unite:euro
+*	*	*			mission:travail-emploi-et-administration-des-ministeres-sociaux
+p017-t193	*	*			budget:budget-general unite:euro
 p017-t193	*	2			grandeur:ae
 p017-t193	*	5			grandeur:cp
 p017-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p102
@@ -344,7 +345,7 @@ p017-t193	118	2	20026687591
 p017-t193	118	5	20820551935		
 p017-t193	119	2	19087173283		
 p017-t193	119	5	18851988905		
-p044-t266	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p044-t266	*	*			budget:budget-general grandeur:ae programme:p102 unite:euro
 p044-t266	*	2			titre:t3
 p044-t266	*	3			titre:t5
 p044-t266	*	4			titre:t6
@@ -488,7 +489,7 @@ p044-t266	27	2	1087969141
 p044-t266	27	3	18130923		
 p044-t266	27	4	5350623295		
 p044-t266	27	5	6456723359		
-p044-t659	*	*			budget:budget-general grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p044-t659	*	*			budget:budget-general grandeur:cp programme:p102 unite:euro
 p044-t659	*	2			titre:t3
 p044-t659	*	3			titre:t5
 p044-t659	*	4			titre:t6
@@ -632,7 +633,7 @@ p044-t659	27	2	1087969141
 p044-t659	27	3	34003939		
 p044-t659	27	4	5357174329		
 p044-t659	27	5	6479147409		
-p048-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p102 unite:euro
+p048-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p102 unite:euro
 p048-t254	*	1			grandeur:ae titre:t2
 p048-t254	*	2			grandeur:ae titre:hors-t2
 p048-t254	*	3			grandeur:ae
@@ -743,7 +744,7 @@ p048-t254	14	3	6456723359
 p048-t254	14	4	0		
 p048-t254	14	5	6479147409		
 p048-t254	14	6	6479147409		
-p096-t678	*	*			mission:travail-emploi-et-administration-des-ministeres-sociaux point-de-vue:citoyen programme:p103 publication:plf
+p096-t678	*	*			point-de-vue:citoyen programme:p103 publication:plf
 p096-t678	*	2			edition:2027 exercice:2024 statut:realisation
 p096-t678	*	3			edition:2027 exercice:2025 statut:realisation
 p096-t678	*	4			edition:2026 exercice:2026 statut:objectif
@@ -764,7 +765,7 @@ p096-t678	1	4	57
 p096-t678	1	5	42		
 p096-t678	1	6	42		
 p096-t678	1	7	42		
-p106-t266	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p106-t266	*	*			budget:budget-general grandeur:ae programme:p103 unite:euro
 p106-t266	*	2			titre:t3
 p106-t266	*	3			titre:t6
 p106-t266	0	*			action:p103-01 etape:lfi exercice:2026 maquette:2027
@@ -959,7 +960,7 @@ p106-t266	46	4	11210281802
 p106-t266	47	2	194698869		
 p106-t266	47	3	10342660404		
 p106-t266	47	4	10537359273		
-p107-t223	*	*			budget:budget-general grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p107-t223	*	*			budget:budget-general grandeur:cp programme:p103 unite:euro
 p107-t223	*	2			titre:t3
 p107-t223	*	3			titre:t6
 p107-t223	0	*			action:p103-01 etape:lfi exercice:2026 maquette:2027
@@ -1154,7 +1155,7 @@ p107-t223	46	4	11804336961
 p107-t223	47	2	194721054		
 p107-t223	47	3	10040113346		
 p107-t223	47	4	10234834400		
-p113-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p103 unite:euro
+p113-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p103 unite:euro
 p113-t254	*	1			grandeur:ae titre:t2
 p113-t254	*	2			grandeur:ae titre:hors-t2
 p113-t254	*	3			grandeur:ae
@@ -1335,7 +1336,7 @@ p113-t254	24	3	10537359273
 p113-t254	24	4	0		
 p113-t254	24	5	10234834400		
 p113-t254	24	6	10234834400		
-p176-t266	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p176-t266	*	*			budget:budget-general grandeur:ae programme:p111 unite:euro
 p176-t266	*	2			titre:t3
 p176-t266	*	3			titre:t6
 p176-t266	0	*			action:p111-01 etape:lfi exercice:2026 maquette:2027
@@ -1370,7 +1371,7 @@ p176-t266	6	4	40590807
 p176-t266	7	2	25996840		
 p176-t266	7	3	56666705		
 p176-t266	7	4	82663545		
-p176-t441	*	*			budget:budget-general grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p176-t441	*	*			budget:budget-general grandeur:cp programme:p111 unite:euro
 p176-t441	*	2			titre:t3
 p176-t441	*	3			titre:t6
 p176-t441	0	*			action:p111-01 etape:lfi exercice:2026 maquette:2027
@@ -1405,7 +1406,7 @@ p176-t441	6	4	76324840
 p176-t441	7	2	25473758		
 p176-t441	7	3	56666705		
 p176-t441	7	4	82140463		
-p180-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p111 unite:euro
+p180-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p111 unite:euro
 p180-t254	*	1			grandeur:ae titre:t2
 p180-t254	*	2			grandeur:ae titre:hors-t2
 p180-t254	*	3			grandeur:ae
@@ -1453,7 +1454,7 @@ p180-t254	5	3	82663545
 p180-t254	5	4	0		
 p180-t254	5	5	82140463		
 p180-t254	5	6	82140463		
-p207-t266	*	*			budget:budget-general grandeur:ae mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p207-t266	*	*			budget:budget-general grandeur:ae programme:p155 unite:euro
 p207-t266	*	2			titre:t2
 p207-t266	*	3			titre:t3
 p207-t266	*	4			titre:t5
@@ -1650,7 +1651,7 @@ p207-t266	31	3	905504397
 p207-t266	31	4	5931583		
 p207-t266	31	5	3273570		
 p207-t266	31	6	2010427106		
-p207-t727	*	*			budget:budget-general grandeur:cp mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p207-t727	*	*			budget:budget-general grandeur:cp programme:p155 unite:euro
 p207-t727	*	2			titre:t2
 p207-t727	*	3			titre:t3
 p207-t727	*	4			titre:t5
@@ -1847,7 +1848,7 @@ p207-t727	31	3	926046670
 p207-t727	31	4	30836470		
 p207-t727	31	5	3265937		
 p207-t727	31	6	2055866633		
-p211-t254	*	*			budget:budget-general etape:plf exercice:2027 mission:travail-emploi-et-administration-des-ministeres-sociaux programme:p155 unite:euro
+p211-t254	*	*			budget:budget-general etape:plf exercice:2027 programme:p155 unite:euro
 p211-t254	*	1			grandeur:ae titre:t2
 p211-t254	*	2			grandeur:ae titre:hors-t2
 p211-t254	*	3			grandeur:ae

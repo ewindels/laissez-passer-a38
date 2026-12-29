@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t109	*	*			administration:robss grandeur:cout unite:euro
+*	*	*			administration:robss grandeur:cout unite:euro
 p011-t109	*	2			etape:execution exercice:2016
 p011-t109	*	3			edition:2018 exercice:2017 publication:plfss scenario:tendanciel statut:prevision
 p011-t109	*	5			edition:2018 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
@@ -178,7 +178,6 @@ p011-t109	46	5	85000000	1000000
 p011-t109	47	2	3000000	1000000	
 p011-t109	47	3	2000000	1000000	
 p011-t109	47	5	2000000	1000000	
-p012-t098	*	*			administration:robss grandeur:cout unite:euro
 p012-t098	*	2			etape:execution exercice:2016
 p012-t098	*	3			edition:2018 exercice:2017 publication:plfss scenario:tendanciel statut:prevision
 p012-t098	*	5			edition:2018 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
@@ -220,6 +219,6 @@ p012-t098	12	5	34000000	1000000
 p012-t098	13	2	36000000	1000000	
 p012-t098	13	3	35000000	1000000	
 p012-t098	13	5	34000000	1000000	
-p058-t054	4	0	21848000000	1000000	administration:robss dispositif:reduction-generale etape:execution exercice:2016 grandeur:cout unite:euro
-p060-t198	4	0	6230000000	1000000000	administration:robss dispositif:baisse-taux-allocations-familiales etape:execution exercice:2016 grandeur:cout unite:euro
-p066-t243	4	0	497000000	1000000	administration:robss dispositif:deductions-heures-supplementaires etape:execution exercice:2016 grandeur:cout unite:euro
+p058-t054	4	0	21848000000	1000000	dispositif:reduction-generale etape:execution exercice:2016
+p060-t198	4	0	6230000000	1000000000	dispositif:baisse-taux-allocations-familiales etape:execution exercice:2016
+p066-t243	4	0	497000000	1000000	dispositif:deductions-heures-supplementaires etape:execution exercice:2016

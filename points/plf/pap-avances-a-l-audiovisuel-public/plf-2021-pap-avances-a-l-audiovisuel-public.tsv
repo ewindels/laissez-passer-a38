@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p014-t249	*	*			budget:comptes-speciaux mission:avances-a-l-audiovisuel-public unite:euro
+*	*	*			budget:comptes-speciaux mission:avances-a-l-audiovisuel-public unite:euro
 p014-t249	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p014-t249	*	2			etape:plf exercice:2021 grandeur:ae
 p014-t249	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -68,24 +68,23 @@ p014-t249	12	1	3789020769
 p014-t249	12	2	3719020269		
 p014-t249	12	4	3789020769		
 p014-t249	12	5	3719020269		
-p015-t249	*	*			budget:comptes-speciaux mission:avances-a-l-audiovisuel-public unite:euro
 p015-t249	12	1	3789020769		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p015-t249	12	2	3719020269		etape:plf exercice:2021 grandeur:ae
 p015-t249	12	4	3789020769		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p015-t249	12	5	3719020269		etape:plf exercice:2021 grandeur:cp
-p029-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p029-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p841 titre:t7
 p029-t262	0	1	2421053594		action:p841-01
 p029-t262	1	1	2421053594		
-p029-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p029-t379	*	*			etape:plf exercice:2021 grandeur:cp programme:p841 titre:t7
 p029-t379	0	1	2421053594		action:p841-01
 p029-t379	1	1	2421053594		
-p030-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p030-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p841 titre:t7
 p030-t263	0	1	2481865294		action:p841-01
 p030-t263	1	1	2481865294		
-p030-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:avances-a-l-audiovisuel-public programme:p841 titre:t7 unite:euro
+p030-t380	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p841 titre:t7
 p030-t380	0	1	2481865294		action:p841-01
 p030-t380	1	1	2481865294		
-p033-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:avances-a-l-audiovisuel-public programme:p841 unite:euro
+p033-t286	*	*			etape:plf exercice:2021 programme:p841
 p033-t286	*	1			grandeur:ae titre:t2
 p033-t286	*	2			grandeur:ae titre:hors-t2
 p033-t286	*	3			grandeur:ae
@@ -105,19 +104,19 @@ p033-t286	1	3	2421053594
 p033-t286	1	4	0		
 p033-t286	1	5	2421053594		
 p033-t286	1	6	2421053594		
-p043-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p043-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p842 titre:t7
 p043-t262	0	1	279047063		action:p842-01
 p043-t262	1	1	279047063		
-p043-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p043-t379	*	*			etape:plf exercice:2021 grandeur:cp programme:p842 titre:t7
 p043-t379	0	1	279047063		action:p842-01
 p043-t379	1	1	279047063		
-p044-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p044-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p842 titre:t7
 p044-t263	0	1	281109563		action:p842-01
 p044-t263	1	1	281109563		
-p044-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:avances-a-l-audiovisuel-public programme:p842 titre:t7 unite:euro
+p044-t380	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p842 titre:t7
 p044-t380	0	1	281109563		action:p842-01
 p044-t380	1	1	281109563		
-p046-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:avances-a-l-audiovisuel-public programme:p842 unite:euro
+p046-t286	*	*			etape:plf exercice:2021 programme:p842
 p046-t286	*	1			grandeur:ae titre:t2
 p046-t286	*	2			grandeur:ae titre:hors-t2
 p046-t286	*	3			grandeur:ae
@@ -137,19 +136,19 @@ p046-t286	1	3	279047063
 p046-t286	1	4	0		
 p046-t286	1	5	279047063		
 p046-t286	1	6	279047063		
-p059-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p059-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p843 titre:t7
 p059-t262	0	1	591434670		action:p843-01
 p059-t262	1	1	591434670		
-p059-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p059-t379	*	*			etape:plf exercice:2021 grandeur:cp programme:p843 titre:t7
 p059-t379	0	1	591434670		action:p843-01
 p059-t379	1	1	591434670		
-p060-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p060-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p843 titre:t7
 p060-t263	0	1	599602670		action:p843-01
 p060-t263	1	1	599602670		
-p060-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:avances-a-l-audiovisuel-public programme:p843 titre:t7 unite:euro
+p060-t380	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p843 titre:t7
 p060-t380	0	1	599602670		action:p843-01
 p060-t380	1	1	599602670		
-p062-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:avances-a-l-audiovisuel-public programme:p843 unite:euro
+p062-t286	*	*			etape:plf exercice:2021 programme:p843
 p062-t286	*	1			grandeur:ae titre:t2
 p062-t286	*	2			grandeur:ae titre:hors-t2
 p062-t286	*	3			grandeur:ae
@@ -169,19 +168,19 @@ p062-t286	1	3	591434670
 p062-t286	1	4	0		
 p062-t286	1	5	591434670		
 p062-t286	1	6	591434670		
-p080-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p080-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p844 titre:t7
 p080-t262	0	1	259997750		action:p844-01
 p080-t262	1	1	259997750		
-p080-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p080-t379	*	*			etape:plf exercice:2021 grandeur:cp programme:p844 titre:t7
 p080-t379	0	1	259997750		action:p844-01
 p080-t379	1	1	259997750		
-p081-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p081-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p844 titre:t7
 p081-t263	0	1	260508150		action:p844-01
 p081-t263	1	1	260508150		
-p081-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:avances-a-l-audiovisuel-public programme:p844 titre:t7 unite:euro
+p081-t380	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p844 titre:t7
 p081-t380	0	1	260508150		action:p844-01
 p081-t380	1	1	260508150		
-p083-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:avances-a-l-audiovisuel-public programme:p844 unite:euro
+p083-t286	*	*			etape:plf exercice:2021 programme:p844
 p083-t286	*	1			grandeur:ae titre:t2
 p083-t286	*	2			grandeur:ae titre:hors-t2
 p083-t286	*	3			grandeur:ae
@@ -201,19 +200,19 @@ p083-t286	1	3	259997750
 p083-t286	1	4	0		
 p083-t286	1	5	259997750		
 p083-t286	1	6	259997750		
-p097-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p097-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p845 titre:t7
 p097-t262	0	1	89738042		action:p845-01
 p097-t262	1	1	89738042		
-p097-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p097-t379	*	*			etape:plf exercice:2021 grandeur:cp programme:p845 titre:t7
 p097-t379	0	1	89738042		action:p845-01
 p097-t379	1	1	89738042		
-p098-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p098-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p845 titre:t7
 p098-t263	0	1	88185942		action:p845-01
 p098-t263	1	1	88185942		
-p098-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:avances-a-l-audiovisuel-public programme:p845 titre:t7 unite:euro
+p098-t380	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p845 titre:t7
 p098-t380	0	1	88185942		action:p845-01
 p098-t380	1	1	88185942		
-p100-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:avances-a-l-audiovisuel-public programme:p845 unite:euro
+p100-t286	*	*			etape:plf exercice:2021 programme:p845
 p100-t286	*	1			grandeur:ae titre:t2
 p100-t286	*	2			grandeur:ae titre:hors-t2
 p100-t286	*	3			grandeur:ae
@@ -233,19 +232,19 @@ p100-t286	1	3	89738042
 p100-t286	1	4	0		
 p100-t286	1	5	89738042		
 p100-t286	1	6	89738042		
-p114-t262	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:ae mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p114-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p847 titre:t7
 p114-t262	0	1	77749150		action:p847-01
 p114-t262	1	1	77749150		
-p114-t379	*	*			budget:comptes-speciaux etape:plf exercice:2021 grandeur:cp mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p114-t379	*	*			etape:plf exercice:2021 grandeur:cp programme:p847 titre:t7
 p114-t379	0	1	77749150		action:p847-01
 p114-t379	1	1	77749150		
-p115-t263	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p115-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p847 titre:t7
 p115-t263	0	1	77749150		action:p847-01
 p115-t263	1	1	77749150		
-p115-t380	*	*			budget:comptes-speciaux etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:avances-a-l-audiovisuel-public programme:p847 titre:t7 unite:euro
+p115-t380	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p847 titre:t7
 p115-t380	0	1	77749150		action:p847-01
 p115-t380	1	1	77749150		
-p117-t286	*	*			budget:comptes-speciaux etape:plf exercice:2021 mission:avances-a-l-audiovisuel-public programme:p847 unite:euro
+p117-t286	*	*			etape:plf exercice:2021 programme:p847
 p117-t286	*	1			grandeur:ae titre:t2
 p117-t286	*	2			grandeur:ae titre:hors-t2
 p117-t286	*	3			grandeur:ae

@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p024-t217	*	*			grandeur:duree-annuelle-du-travail statut:realisation unite:heure
+*	*	*			statut:realisation
+p024-t217	*	*			grandeur:duree-annuelle-du-travail unite:heure
 p024-t217	*	1			territoire:japon
 p024-t217	*	2			territoire:allemagne
 p024-t217	*	4			territoire:etats-unis
@@ -16,7 +17,7 @@ p024-t217	8	2	1620
 p024-t217	8	3	1543		
 p024-t217	8	4	1607		
 p024-t217	8	5	1528		
-p038-t224	*	*			exercice:2010 grandeur:duree-annuelle-du-travail statut:realisation unite:heure
+p038-t224	*	*			exercice:2010 grandeur:duree-annuelle-du-travail unite:heure
 p038-t224	*	1			methode:comptabilite-nationale
 p038-t224	*	2			methode:enquete-sur-les-forces-de-travail
 p038-t224	0	*			territoire:allemagne
@@ -42,7 +43,7 @@ p038-t224	6	1	1335
 p038-t224	6	2	1366		
 p038-t224	7	1	1736		
 p038-t224	7	2	1885		
-p109-t215	*	*			grandeur:cout statut:realisation unite:euro
+p109-t215	*	*			grandeur:cout unite:euro
 p109-t215	*	1			exercice:2003
 p109-t215	*	2			exercice:2004
 p109-t215	*	3			exercice:2005
@@ -131,7 +132,7 @@ p109-t215	7	8	12000000000	1000000000
 p109-t215	7	9	12400000000	1000000000	
 p109-t215	7	10	12700000000	1000000000	
 p109-t215	7	11	12800000000	1000000000	
-p109-t395	*	*			grandeur:cout statut:realisation unite:euro
+p109-t395	*	*			grandeur:cout unite:euro
 p109-t395	*	1			exercice:2003
 p109-t395	*	2			exercice:2004
 p109-t395	*	3			exercice:2005

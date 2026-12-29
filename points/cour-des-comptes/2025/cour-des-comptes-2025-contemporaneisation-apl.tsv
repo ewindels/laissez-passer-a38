@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p054-t108	*	*			administration:fnal grandeur:depense statut:realisation unite:euro
+*	*	*			grandeur:depense
+p054-t108	*	*			administration:fnal statut:realisation unite:euro
 p054-t108	*	1			exercice:2018
 p054-t108	*	2			exercice:2019
 p054-t108	*	3			exercice:2020
@@ -29,7 +30,7 @@ p054-t108	4	2	4131900000	1000000
 p054-t108	4	3	4066100000	1000000	
 p054-t108	4	4	3689100000	1000000	
 p054-t108	4	5	3441900000	1000000	
-p056-t399	*	*			administration:fnal etape:execution grandeur:depense unite:euro
+p056-t399	*	*			administration:fnal etape:execution unite:euro
 p056-t399	*	2			exercice:2019
 p056-t399	*	3			exercice:2020
 p056-t399	*	4			exercice:2021
@@ -49,7 +50,7 @@ p056-t399	2	2	4051000000	1000000
 p056-t399	2	3	3986000000	1000000	
 p056-t399	2	4	3617000000	1000000	
 p056-t399	2	5	3374000000	1000000	
-p060-t107	*	*			administration:cnaf edition:2025 grandeur:depense prestation:aides-personnelles-au-logement publication:rapport
+p060-t107	*	*			administration:cnaf edition:2025 prestation:aides-personnelles-au-logement publication:rapport
 p060-t107	*	1			unite:euro
 p060-t107	*	2			calcul:evolution-annuelle unite:pourcentage
 p060-t107	0	*			exercice:2022 statut:realisation

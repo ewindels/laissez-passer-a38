@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p130-t434	*	*			exercice:2021 statut:realisation temps-de-travail:temps-complet
+*	*	*			exercice:2021 statut:realisation
+p130-t434	*	*			temps-de-travail:temps-complet
 p130-t434	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants
 p130-t434	*	2			employeur:fonction-publique-territoriale
 p130-t434	*	3			employeur:fonction-publique-hospitaliere
@@ -29,7 +30,7 @@ p130-t434	3	2	32.3
 p130-t434	3	3	30.6		
 p130-t434	3	4	34.7		
 p130-t434	3	5	26.8		
-p133-t135	*	*			exercice:2021 statut:realisation temps-de-travail:temps-complet
+p133-t135	*	*			temps-de-travail:temps-complet
 p133-t135	*	1			employeur:fonction-publique-hors-enseignants sexe:hommes
 p133-t135	*	2			employeur:fonction-publique-hors-enseignants sexe:femmes
 p133-t135	*	3			employeur:fonction-publique-hors-enseignants
@@ -64,7 +65,7 @@ p133-t135	3	3	34.7
 p133-t135	3	4	26.9		
 p133-t135	3	5	26.7		
 p133-t135	3	6	26.8		
-p133-t310	*	*			exercice:2021 statut:realisation temps-de-travail:temps-complet
+p133-t310	*	*			temps-de-travail:temps-complet
 p133-t310	*	1			employeur:fonction-publique-de-l-etat-hors-enseignants sexe:hommes
 p133-t310	*	2			employeur:fonction-publique-de-l-etat-hors-enseignants sexe:femmes
 p133-t310	*	3			employeur:fonction-publique-territoriale sexe:hommes
@@ -99,7 +100,7 @@ p133-t310	3	3	31.4
 p133-t310	3	4	33		
 p133-t310	3	5	34.3		
 p133-t310	3	6	29.5		
-p134-t135	*	*			employeur:fonction-publique-hors-enseignants exercice:2021 statut:realisation temps-de-travail:temps-complet
+p134-t135	*	*			employeur:fonction-publique-hors-enseignants temps-de-travail:temps-complet
 p134-t135	*	1			categorie-sociale:cadres-et-professions-intellectuelles-superieures
 p134-t135	*	2			categorie-sociale:professions-intermediaires
 p134-t135	*	3			categorie-sociale:employes-et-ouvriers
@@ -123,7 +124,7 @@ p134-t135	3	1	37.7
 p134-t135	3	2	37.4		
 p134-t135	3	3	31.6		
 p134-t135	3	4	34.7		
-p134-t434	*	*			employeur:fonction-publique-hors-enseignants exercice:2021 statut:realisation
+p134-t434	*	*			employeur:fonction-publique-hors-enseignants
 p134-t434	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-complet unite:heure
 p134-t434	*	2			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
 p134-t434	*	3			calcul:moyenne grandeur:heures-supplementaires temps-de-travail:temps-complet unite:heure
@@ -177,7 +178,7 @@ p134-t434	7	2	36.6
 p134-t434	7	3	29.3		
 p134-t434	7	4	28.4		
 p134-t434	7	5	9		
-p135-t240	*	*			employeur:fonction-publique-hors-enseignants exercice:2021 statut:realisation temps-de-travail:temps-complet
+p135-t240	*	*			employeur:fonction-publique-hors-enseignants temps-de-travail:temps-complet
 p135-t240	*	1			age:moins-de-30
 p135-t240	*	2			age:30-49
 p135-t240	*	3			age:50-et-plus

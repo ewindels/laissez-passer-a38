@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t239	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
+*	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
 p011-t239	*	2			grandeur:ae
 p011-t239	*	5			grandeur:cp
 p011-t239	0	*			etape:lfi exercice:2024 maquette:2025 programme:p149
@@ -197,7 +197,7 @@ p011-t239	70	2	5337916271
 p011-t239	70	5	4746929504		
 p011-t239	71	2	4619627841		
 p011-t239	71	5	4435643789		
-p031-t266	*	*			budget:budget-general grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p031-t266	*	*			grandeur:ae programme:p149
 p031-t266	*	2			titre:t3
 p031-t266	*	3			titre:t5
 p031-t266	*	4			titre:t6
@@ -391,7 +391,7 @@ p031-t266	37	2	639217806
 p031-t266	37	3	64340590		
 p031-t266	37	4	1808391868		
 p031-t266	37	5	2511950264		
-p032-t136	*	*			budget:budget-general grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p032-t136	*	*			grandeur:cp programme:p149
 p032-t136	*	2			titre:t3
 p032-t136	*	3			titre:t5
 p032-t136	*	4			titre:t6
@@ -585,7 +585,7 @@ p032-t136	37	2	639217806
 p032-t136	37	3	67325258		
 p032-t136	37	4	1751929601		
 p032-t136	37	5	2458472665		
-p041-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p041-t254	*	*			etape:plf exercice:2025 programme:p149
 p041-t254	*	1			grandeur:ae titre:t2
 p041-t254	*	2			grandeur:ae titre:hors-t2
 p041-t254	*	3			grandeur:ae
@@ -731,7 +731,7 @@ p041-t254	19	3	2511950264
 p041-t254	19	4	0		
 p041-t254	19	5	2458472665		
 p041-t254	19	6	2458472665		
-p106-t266	*	*			budget:budget-general grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p106-t266	*	*			grandeur:ae programme:p206
 p106-t266	*	2			titre:t2
 p106-t266	*	3			titre:t3
 p106-t266	*	4			titre:t5
@@ -863,7 +863,7 @@ p106-t266	17	4	20500000
 p106-t266	17	5	292519067		
 p106-t266	17	6	0		
 p106-t266	17	7	926923512		
-p107-t136	*	*			budget:budget-general grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p107-t136	*	*			grandeur:cp programme:p206
 p107-t136	*	2			titre:t2
 p107-t136	*	3			titre:t3
 p107-t136	*	4			titre:t5
@@ -995,7 +995,7 @@ p107-t136	17	4	6860000
 p107-t136	17	5	235714287		
 p107-t136	17	6	0		
 p107-t136	17	7	860481527		
-p111-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p111-t254	*	*			etape:plf exercice:2025 programme:p206
 p111-t254	*	1			grandeur:ae titre:t2
 p111-t254	*	2			grandeur:ae titre:hors-t2
 p111-t254	*	3			grandeur:ae
@@ -1064,7 +1064,7 @@ p111-t254	8	3	926923512
 p111-t254	8	4	358779499		
 p111-t254	8	5	501702028		
 p111-t254	8	6	860481527		
-p164-t266	*	*			budget:budget-general grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p164-t266	*	*			grandeur:ae programme:p215
 p164-t266	*	2			titre:t2
 p164-t266	*	3			titre:t3
 p164-t266	*	4			titre:t5
@@ -1129,7 +1129,7 @@ p164-t266	9	3	66941155
 p164-t266	9	4	89562615		
 p164-t266	9	5	500000		
 p164-t266	9	6	732254065		
-p164-t495	*	*			budget:budget-general grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p164-t495	*	*			grandeur:cp programme:p215
 p164-t495	*	2			titre:t2
 p164-t495	*	3			titre:t3
 p164-t495	*	4			titre:t5
@@ -1194,7 +1194,7 @@ p164-t495	9	3	66924323
 p164-t495	9	4	25514979		
 p164-t495	9	5	500000		
 p164-t495	9	6	668189597		
-p168-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p168-t254	*	*			etape:plf exercice:2025 programme:p215
 p168-t254	*	1			grandeur:ae titre:t2
 p168-t254	*	2			grandeur:ae titre:hors-t2
 p168-t254	*	3			grandeur:ae
@@ -1235,17 +1235,17 @@ p168-t254	4	3	732254065
 p168-t254	4	4	575250295		
 p168-t254	4	5	92939302		
 p168-t254	4	6	668189597		
-p201-t266	*	*			budget:budget-general grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p201-t266	*	*			grandeur:ae programme:p381 titre:t6
 p201-t266	0	2	423000000		action:p381-01 etape:lfi exercice:2024 maquette:2025
 p201-t266	1	2	448500000		action:p381-01 etape:plf exercice:2025
 p201-t266	2	2	423000000		etape:lfi exercice:2024 maquette:2025
 p201-t266	3	2	448500000		etape:plf exercice:2025
-p201-t398	*	*			budget:budget-general grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 titre:t6 unite:euro
+p201-t398	*	*			grandeur:cp programme:p381 titre:t6
 p201-t398	0	2	423000000		action:p381-01 etape:lfi exercice:2024 maquette:2025
 p201-t398	1	2	448500000		action:p381-01 etape:plf exercice:2025
 p201-t398	2	2	423000000		etape:lfi exercice:2024 maquette:2025
 p201-t398	3	2	448500000		etape:plf exercice:2025
-p203-t254	*	*			budget:budget-general etape:plf exercice:2025 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p381 unite:euro
+p203-t254	*	*			etape:plf exercice:2025 programme:p381
 p203-t254	*	1			grandeur:ae titre:t2
 p203-t254	*	2			grandeur:ae titre:hors-t2
 p203-t254	*	3			grandeur:ae

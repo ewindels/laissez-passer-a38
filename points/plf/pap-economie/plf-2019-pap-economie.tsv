@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t256	*	*			budget:budget-general mission:economie unite:euro
+*	*	*			budget:budget-general mission:economie unite:euro
 p012-t256	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t256	*	2			etape:plf exercice:2019 grandeur:ae
 p012-t256	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -129,12 +129,11 @@ p012-t256	28	1	16659277
 p012-t256	28	2	16446732		
 p012-t256	28	4	16659277		
 p012-t256	28	5	16446732		
-p014-t225	*	*			budget:budget-general mission:economie unite:euro
 p014-t225	20	1	2127425025		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p014-t225	20	2	1760347342		etape:plf exercice:2019 grandeur:ae
 p014-t225	20	4	1865311565		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p014-t225	20	5	1943722723		etape:plf exercice:2019 grandeur:cp
-p025-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:economie programme:p134 unite:euro
+p025-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p134
 p025-t255	*	1			titre:t2
 p025-t255	*	2			titre:t3
 p025-t255	*	3			titre:t5
@@ -177,7 +176,7 @@ p025-t255	8	2	222738348
 p025-t255	8	3	500000		
 p025-t255	8	4	278747309		
 p025-t255	8	5	891421564		
-p026-t256	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:economie programme:p134 unite:euro
+p026-t256	*	*			etape:plf exercice:2019 grandeur:cp programme:p134
 p026-t256	*	1			titre:t2
 p026-t256	*	2			titre:t3
 p026-t256	*	3			titre:t5
@@ -220,7 +219,7 @@ p026-t256	8	2	226226346
 p026-t256	8	3	500000		
 p026-t256	8	4	289292568		
 p026-t256	8	5	905454821		
-p027-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:economie programme:p134 unite:euro
+p027-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p134
 p027-t255	*	1			titre:t2
 p027-t255	*	2			titre:t3
 p027-t255	*	3			titre:t5
@@ -283,7 +282,7 @@ p027-t255	13	2	272736798
 p027-t255	13	3	780000		
 p027-t255	13	4	353108058		
 p027-t255	13	5	1026555154		
-p027-t582	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:economie programme:p134 unite:euro
+p027-t582	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p134
 p027-t582	*	1			titre:t2
 p027-t582	*	2			titre:t3
 p027-t582	*	3			titre:t5
@@ -346,7 +345,7 @@ p027-t582	13	2	228998917
 p027-t582	13	3	780000		
 p027-t582	13	4	352315927		
 p027-t582	13	5	982025142		
-p039-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:economie programme:p134 unite:euro
+p039-t224	*	*			etape:plf exercice:2019 programme:p134
 p039-t224	*	1			grandeur:ae titre:t2
 p039-t224	*	2			grandeur:ae titre:hors-t2
 p039-t224	*	3			grandeur:ae
@@ -409,16 +408,16 @@ p039-t224	8	3	891421564
 p039-t224	8	4	389435907		
 p039-t224	8	5	516018914		
 p039-t224	8	6	905454821		
-p076-t260	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:economie programme:p343 titre:t6 unite:euro
+p076-t260	*	*			etape:plf exercice:2019 grandeur:ae programme:p343 titre:t6
 p076-t260	0	1	5000000		action:p343-01
 p076-t260	1	1	5000000		
-p076-t379	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:economie programme:p343 titre:t6 unite:euro
+p076-t379	*	*			etape:plf exercice:2019 grandeur:cp programme:p343 titre:t6
 p076-t379	0	1	175867510		action:p343-01
 p076-t379	1	1	175867510		
-p077-t259	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:economie programme:p343 titre:t6 unite:euro
+p077-t259	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p343 titre:t6
 p077-t259	0	1	208000000		action:p343-01
 p077-t259	1	1	208000000		
-p079-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:economie programme:p343 unite:euro
+p079-t224	*	*			etape:plf exercice:2019 programme:p343
 p079-t224	*	2			grandeur:ae titre:hors-t2
 p079-t224	*	3			grandeur:ae
 p079-t224	*	5			grandeur:cp titre:hors-t2
@@ -432,7 +431,7 @@ p079-t224	1	2	5000000
 p079-t224	1	3	5000000		
 p079-t224	1	5	175867510		
 p079-t224	1	6	175867510		
-p091-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:economie programme:p220 unite:euro
+p091-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p220
 p091-t255	*	1			titre:t2
 p091-t255	*	2			titre:t3
 p091-t255	*	3			titre:t5
@@ -468,7 +467,7 @@ p091-t255	6	2	43108885
 p091-t255	6	3	5603701		
 p091-t255	6	4	22888781		
 p091-t255	6	5	443169941		
-p091-t446	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:economie programme:p220 unite:euro
+p091-t446	*	*			etape:plf exercice:2019 grandeur:cp programme:p220
 p091-t446	*	1			titre:t2
 p091-t446	*	2			titre:t3
 p091-t446	*	3			titre:t5
@@ -504,7 +503,7 @@ p091-t446	6	2	41615685
 p091-t446	6	3	5571515		
 p091-t446	6	4	22888781		
 p091-t446	6	5	441644555		
-p092-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:economie programme:p220 unite:euro
+p092-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p220
 p092-t255	*	1			titre:t2
 p092-t255	*	2			titre:t3
 p092-t255	*	3			titre:t5
@@ -539,7 +538,7 @@ p092-t255	6	2	61117052
 p092-t255	6	3	6953370		
 p092-t255	6	4	20858781		
 p092-t255	6	5	463361285		
-p092-t446	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:economie programme:p220 unite:euro
+p092-t446	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p220
 p092-t446	*	1			titre:t2
 p092-t446	*	2			titre:t3
 p092-t446	*	3			titre:t5
@@ -574,7 +573,7 @@ p092-t446	6	2	51628473
 p092-t446	6	3	6998501		
 p092-t446	6	4	20858781		
 p092-t446	6	5	453917837		
-p094-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:economie programme:p220 unite:euro
+p094-t224	*	*			etape:plf exercice:2019 programme:p220
 p094-t224	*	1			grandeur:ae titre:t2
 p094-t224	*	2			grandeur:ae titre:hors-t2
 p094-t224	*	3			grandeur:ae
@@ -629,7 +628,7 @@ p094-t224	6	3	443169941
 p094-t224	6	4	371568574		
 p094-t224	6	5	70075981		
 p094-t224	6	6	441644555		
-p121-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:economie programme:p305 unite:euro
+p121-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p305
 p121-t255	*	1			titre:t2
 p121-t255	*	2			titre:t3
 p121-t255	*	3			titre:t6
@@ -649,7 +648,7 @@ p121-t255	3	1	153219031
 p121-t255	3	2	266336806		
 p121-t255	3	3	1200000		
 p121-t255	3	4	420755837		
-p121-t434	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:economie programme:p305 unite:euro
+p121-t434	*	*			etape:plf exercice:2019 grandeur:cp programme:p305
 p121-t434	*	1			titre:t2
 p121-t434	*	2			titre:t3
 p121-t434	*	3			titre:t6
@@ -669,7 +668,7 @@ p121-t434	3	1	153219031
 p121-t434	3	2	266336806		
 p121-t434	3	3	1200000		
 p121-t434	3	4	420755837		
-p122-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:economie programme:p305 unite:euro
+p122-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p305
 p122-t255	*	1			titre:t2
 p122-t255	*	2			titre:t3
 p122-t255	*	3			titre:t5
@@ -692,7 +691,7 @@ p122-t255	3	2	271067600
 p122-t255	3	3	1150000		
 p122-t255	3	4	1200000		
 p122-t255	3	5	429508586		
-p122-t432	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:economie programme:p305 unite:euro
+p122-t432	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p305
 p122-t432	*	1			titre:t2
 p122-t432	*	2			titre:t3
 p122-t432	*	3			titre:t5
@@ -715,7 +714,7 @@ p122-t432	3	2	270927600
 p122-t432	3	3	1150000		
 p122-t432	3	4	1200000		
 p122-t432	3	5	429368586		
-p125-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:economie programme:p305 unite:euro
+p125-t224	*	*			etape:plf exercice:2019 programme:p305
 p125-t224	*	1			grandeur:ae titre:t2
 p125-t224	*	2			grandeur:ae titre:hors-t2
 p125-t224	*	3			grandeur:ae

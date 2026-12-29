@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t225	*	*			budget:budget-general mission:investir-pour-la-france-de-2030 unite:euro
+*	*	*			budget:budget-general mission:investir-pour-la-france-de-2030 unite:euro
 p012-t225	*	2			etape:plf exercice:2026 grandeur:ae
 p012-t225	*	5			grandeur:cp
 p012-t225	47	*			programme:p425
@@ -61,7 +61,7 @@ p012-t225	53	5	85000000		action:p425-03 etape:plf exercice:2026 programme:p425
 p012-t225	54	5	5265285842		etape:lfi exercice:2025 maquette:2026
 p012-t225	55	2	450000000		
 p012-t225	55	5	5497829332		etape:plf exercice:2026
-p022-t251	*	*			budget:budget-general grandeur:ae mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p022-t251	*	*			grandeur:ae programme:p421 titre:t6
 p022-t251	0	2	0		action:p421-01 etape:lfi exercice:2025 maquette:2026
 p022-t251	1	2	0		action:p421-01 etape:plf exercice:2026
 p022-t251	2	2	0		action:p421-02 etape:lfi exercice:2025 maquette:2026
@@ -76,7 +76,7 @@ p022-t251	10	2	0		action:p421-07 etape:lfi exercice:2025 maquette:2026
 p022-t251	11	2	0		action:p421-07 etape:plf exercice:2026
 p022-t251	12	2	0		etape:lfi exercice:2025 maquette:2026
 p022-t251	13	2	0		etape:plf exercice:2026
-p022-t503	*	*			budget:budget-general grandeur:cp mission:investir-pour-la-france-de-2030 programme:p421 titre:t6 unite:euro
+p022-t503	*	*			grandeur:cp programme:p421 titre:t6
 p022-t503	0	2	25000000		action:p421-01 etape:lfi exercice:2025 maquette:2026
 p022-t503	1	2	20000000		action:p421-01 etape:plf exercice:2026
 p022-t503	2	2	40000000		action:p421-02 etape:lfi exercice:2025 maquette:2026
@@ -91,7 +91,7 @@ p022-t503	10	2	3909030		action:p421-07 etape:lfi exercice:2025 maquette:2026
 p022-t503	11	2	22700000		action:p421-07 etape:plf exercice:2026
 p022-t503	12	2	172909030		etape:lfi exercice:2025 maquette:2026
 p022-t503	13	2	200693126		etape:plf exercice:2026
-p024-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:investir-pour-la-france-de-2030 programme:p421 unite:euro
+p024-t238	*	*			etape:plf exercice:2026 programme:p421
 p024-t238	*	1			grandeur:ae titre:t2
 p024-t238	*	2			grandeur:ae titre:hors-t2
 p024-t238	*	3			grandeur:ae
@@ -153,7 +153,7 @@ p024-t238	7	3	0
 p024-t238	7	4	0		
 p024-t238	7	5	200693126		
 p024-t238	7	6	200693126		
-p042-t251	*	*			budget:budget-general grandeur:ae mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p042-t251	*	*			grandeur:ae programme:p422
 p042-t251	*	2			titre:t3
 p042-t251	*	3			titre:t6
 p042-t251	*	4			titre:t7
@@ -197,7 +197,7 @@ p042-t251	7	2	0
 p042-t251	7	3	0		
 p042-t251	7	4	0		
 p042-t251	7	5	0		
-p042-t435	*	*			budget:budget-general grandeur:cp mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p042-t435	*	*			grandeur:cp programme:p422
 p042-t435	*	2			titre:t3
 p042-t435	*	3			titre:t6
 p042-t435	*	4			titre:t7
@@ -241,7 +241,7 @@ p042-t435	7	2	0
 p042-t435	7	3	32161600		
 p042-t435	7	4	0		
 p042-t435	7	5	32161600		
-p045-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:investir-pour-la-france-de-2030 programme:p422 unite:euro
+p045-t238	*	*			etape:plf exercice:2026 programme:p422
 p045-t238	*	1			grandeur:ae titre:t2
 p045-t238	*	2			grandeur:ae titre:hors-t2
 p045-t238	*	3			grandeur:ae
@@ -289,7 +289,7 @@ p045-t238	5	3	0
 p045-t238	5	4	0		
 p045-t238	5	5	32161600		
 p045-t238	5	6	32161600		
-p061-t251	*	*			budget:budget-general grandeur:ae mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p061-t251	*	*			grandeur:ae programme:p423
 p061-t251	*	2			titre:t3
 p061-t251	*	3			titre:t6
 p061-t251	*	4			titre:t7
@@ -343,7 +343,7 @@ p061-t251	9	2	0
 p061-t251	9	3	0		
 p061-t251	9	4	0		
 p061-t251	9	5	0		
-p061-t458	*	*			budget:budget-general grandeur:cp mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p061-t458	*	*			grandeur:cp programme:p423
 p061-t458	*	2			titre:t3
 p061-t458	*	3			titre:t6
 p061-t458	*	4			titre:t7
@@ -397,7 +397,7 @@ p061-t458	9	2	100000000
 p061-t458	9	3	23160000		
 p061-t458	9	4	13500000		
 p061-t458	9	5	136660000		
-p064-t238	*	*			budget:budget-general etape:plf exercice:2026 mission:investir-pour-la-france-de-2030 programme:p423 unite:euro
+p064-t238	*	*			etape:plf exercice:2026 programme:p423
 p064-t238	*	1			grandeur:ae titre:t2
 p064-t238	*	2			grandeur:ae titre:hors-t2
 p064-t238	*	3			grandeur:ae
@@ -473,7 +473,7 @@ p064-t238	9	3	0
 p064-t238	9	4	0		
 p064-t238	9	5	136660000		
 p064-t238	9	6	136660000		
-p082-t251	*	*			budget:budget-general grandeur:ae mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p082-t251	*	*			grandeur:ae programme:p424
 p082-t251	*	2			titre:t3
 p082-t251	*	3			titre:t6
 p082-t251	0	*			action:p424-01 etape:lfi exercice:2025 maquette:2026
@@ -532,7 +532,7 @@ p082-t251	12	4	0
 p082-t251	13	2	0		
 p082-t251	13	3	0		
 p082-t251	13	4	0		
-p082-t503	*	*			budget:budget-general grandeur:cp mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p082-t503	*	*			grandeur:cp programme:p424
 p082-t503	*	2			titre:t3
 p082-t503	*	3			titre:t6
 p082-t503	0	*			action:p424-01 etape:lfi exercice:2025 maquette:2026
@@ -591,7 +591,7 @@ p082-t503	12	4	3957472275
 p082-t503	13	2	435563445		
 p082-t503	13	3	3318311564		
 p082-t503	13	4	3753875009		
-p084-t240	*	*			budget:budget-general etape:plf exercice:2026 mission:investir-pour-la-france-de-2030 programme:p424 unite:euro
+p084-t240	*	*			etape:plf exercice:2026 programme:p424
 p084-t240	*	1			grandeur:ae titre:t2
 p084-t240	*	2			grandeur:ae titre:hors-t2
 p084-t240	*	3			grandeur:ae
@@ -646,7 +646,7 @@ p084-t240	6	3	0
 p084-t240	6	4	0		
 p084-t240	6	5	3753875009		
 p084-t240	6	6	3753875009		
-p104-t251	*	*			budget:budget-general grandeur:ae mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p104-t251	*	*			grandeur:ae programme:p425
 p104-t251	*	2			titre:t3
 p104-t251	*	3			titre:t6
 p104-t251	0	*			action:p425-01 etape:lfi exercice:2025 maquette:2026
@@ -681,7 +681,7 @@ p104-t251	6	4	0
 p104-t251	7	2	0		
 p104-t251	7	3	450000000		
 p104-t251	7	4	450000000		
-p104-t432	*	*			budget:budget-general grandeur:cp mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p104-t432	*	*			grandeur:cp programme:p425
 p104-t432	*	2			titre:t3
 p104-t432	*	3			titre:t6
 p104-t432	0	*			action:p425-01 etape:lfi exercice:2025 maquette:2026
@@ -716,7 +716,7 @@ p104-t432	6	4	778634101
 p104-t432	7	2	85000000		
 p104-t432	7	3	1289439597		
 p104-t432	7	4	1374439597		
-p106-t240	*	*			budget:budget-general etape:plf exercice:2026 mission:investir-pour-la-france-de-2030 programme:p425 unite:euro
+p106-t240	*	*			etape:plf exercice:2026 programme:p425
 p106-t240	*	1			grandeur:ae titre:t2
 p106-t240	*	2			grandeur:ae titre:hors-t2
 p106-t240	*	3			grandeur:ae

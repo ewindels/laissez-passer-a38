@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p017-t250	*	*			budget:budget-general mission:justice unite:euro
+*	*	*			budget:budget-general mission:justice unite:euro
 p017-t250	*	2			grandeur:ae
 p017-t250	*	5			grandeur:cp
 p017-t250	0	*			etape:lfi exercice:2023 maquette:2024 programme:p166
@@ -194,7 +194,7 @@ p017-t250	62	2	12517893647
 p017-t250	62	5	11570303289		
 p017-t250	63	2	14235842974		
 p017-t250	63	5	12159946765		
-p050-t265	*	*			budget:budget-general grandeur:ae mission:justice programme:p166 unite:euro
+p050-t265	*	*			grandeur:ae programme:p166
 p050-t265	*	2			titre:t2
 p050-t265	*	3			titre:t3
 p050-t265	*	4			titre:t5
@@ -295,7 +295,7 @@ p050-t265	15	3	1307262078
 p050-t265	15	4	456307104		
 p050-t265	15	5	3720300		
 p050-t265	15	6	4753946619		
-p050-t530	*	*			budget:budget-general grandeur:cp mission:justice programme:p166 unite:euro
+p050-t530	*	*			grandeur:cp programme:p166
 p050-t530	*	2			titre:t2
 p050-t530	*	3			titre:t3
 p050-t530	*	4			titre:t5
@@ -396,7 +396,7 @@ p050-t530	15	3	1191742449
 p050-t530	15	4	361888359		
 p050-t530	15	5	3720300		
 p050-t530	15	6	4544008245		
-p053-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:justice programme:p166 unite:euro
+p053-t261	*	*			etape:plf exercice:2024 programme:p166
 p053-t261	*	1			grandeur:ae titre:t2
 p053-t261	*	2			grandeur:ae titre:hors-t2
 p053-t261	*	3			grandeur:ae
@@ -458,7 +458,7 @@ p053-t261	7	3	4753946619
 p053-t261	7	4	2986657137		
 p053-t261	7	5	1557351108		
 p053-t261	7	6	4544008245		
-p109-t265	*	*			budget:budget-general grandeur:ae mission:justice programme:p107 unite:euro
+p109-t265	*	*			grandeur:ae programme:p107
 p109-t265	*	2			titre:t2
 p109-t265	*	3			titre:t3
 p109-t265	*	4			titre:t5
@@ -511,7 +511,7 @@ p109-t265	7	3	2860632729
 p109-t265	7	4	712946000		
 p109-t265	7	5	15022630		
 p109-t265	7	6	6813981632		
-p109-t452	*	*			budget:budget-general grandeur:cp mission:justice programme:p107 unite:euro
+p109-t452	*	*			grandeur:cp programme:p107
 p109-t452	*	2			titre:t2
 p109-t452	*	3			titre:t3
 p109-t452	*	4			titre:t5
@@ -564,7 +564,7 @@ p109-t452	7	3	1243851312
 p109-t452	7	4	518696599		
 p109-t452	7	5	15022630		
 p109-t452	7	6	5002950814		
-p112-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:justice programme:p107 unite:euro
+p112-t261	*	*			etape:plf exercice:2024 programme:p107
 p112-t261	*	1			grandeur:ae titre:t2
 p112-t261	*	2			grandeur:ae titre:hors-t2
 p112-t261	*	3			grandeur:ae
@@ -598,7 +598,7 @@ p112-t261	3	3	6813981632
 p112-t261	3	4	3225380273		
 p112-t261	3	5	1777570541		
 p112-t261	3	6	5002950814		
-p168-t265	*	*			budget:budget-general grandeur:ae mission:justice programme:p182 unite:euro
+p168-t265	*	*			grandeur:ae programme:p182
 p168-t265	*	2			titre:t2
 p168-t265	*	3			titre:t3
 p168-t265	*	4			titre:t5
@@ -651,7 +651,7 @@ p168-t265	7	3	114540551
 p168-t265	7	4	53857242		
 p168-t265	7	5	322357199		
 p168-t265	7	6	1160761152		
-p168-t444	*	*			budget:budget-general grandeur:cp mission:justice programme:p182 unite:euro
+p168-t444	*	*			grandeur:cp programme:p182
 p168-t444	*	2			titre:t2
 p168-t444	*	3			titre:t3
 p168-t444	*	4			titre:t5
@@ -704,7 +704,7 @@ p168-t444	7	3	100323227
 p168-t444	7	4	33260754		
 p168-t444	7	5	322357199		
 p168-t444	7	6	1125947340		
-p171-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:justice programme:p182 unite:euro
+p171-t261	*	*			etape:plf exercice:2024 programme:p182
 p171-t261	*	1			grandeur:ae titre:t2
 p171-t261	*	2			grandeur:ae titre:hors-t2
 p171-t261	*	3			grandeur:ae
@@ -738,7 +738,7 @@ p171-t261	3	3	1160761152
 p171-t261	3	4	670006160		
 p171-t261	3	5	455941180		
 p171-t261	3	6	1125947340		
-p212-t265	*	*			budget:budget-general grandeur:ae mission:justice programme:p101 unite:euro
+p212-t265	*	*			grandeur:ae programme:p101
 p212-t265	*	2			titre:t3
 p212-t265	*	3			titre:t6
 p212-t265	0	*			action:p101-01 etape:lfi exercice:2023 maquette:2024
@@ -781,7 +781,7 @@ p212-t265	8	4	713982275
 p212-t265	9	2	12402585		
 p212-t265	9	3	721831712		
 p212-t265	9	4	734234297		
-p212-t465	*	*			budget:budget-general grandeur:cp mission:justice programme:p101 unite:euro
+p212-t465	*	*			grandeur:cp programme:p101
 p212-t465	*	2			titre:t3
 p212-t465	*	3			titre:t6
 p212-t465	0	*			action:p101-01 etape:lfi exercice:2023 maquette:2024
@@ -824,7 +824,7 @@ p212-t465	8	4	713982275
 p212-t465	9	2	12402585		
 p212-t465	9	3	721831712		
 p212-t465	9	4	734234297		
-p216-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:justice programme:p101 unite:euro
+p216-t261	*	*			etape:plf exercice:2024 programme:p101
 p216-t261	*	1			grandeur:ae titre:t2
 p216-t261	*	2			grandeur:ae titre:hors-t2
 p216-t261	*	3			grandeur:ae
@@ -872,7 +872,7 @@ p216-t261	5	3	734234297
 p216-t261	5	4	0		
 p216-t261	5	5	734234297		
 p216-t261	5	6	734234297		
-p243-t265	*	*			budget:budget-general grandeur:ae mission:justice programme:p310 unite:euro
+p243-t265	*	*			grandeur:ae programme:p310
 p243-t265	*	2			titre:t2
 p243-t265	*	3			titre:t3
 p243-t265	*	4			titre:t5
@@ -973,7 +973,7 @@ p243-t265	15	3	443302282
 p243-t265	15	4	77238429		
 p243-t265	15	5	2003000		
 p243-t265	15	6	768281245		
-p243-t530	*	*			budget:budget-general grandeur:cp mission:justice programme:p310 unite:euro
+p243-t530	*	*			grandeur:cp programme:p310
 p243-t530	*	2			titre:t2
 p243-t530	*	3			titre:t3
 p243-t530	*	4			titre:t5
@@ -1074,7 +1074,7 @@ p243-t530	15	3	415878045
 p243-t530	15	4	83466668		
 p243-t530	15	5	2003000		
 p243-t530	15	6	747085247		
-p246-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:justice programme:p310 unite:euro
+p246-t261	*	*			etape:plf exercice:2024 programme:p310
 p246-t261	*	1			grandeur:ae titre:t2
 p246-t261	*	2			grandeur:ae titre:hors-t2
 p246-t261	*	3			grandeur:ae
@@ -1136,7 +1136,7 @@ p246-t261	7	3	768281245
 p246-t261	7	4	245737534		
 p246-t261	7	5	501347713		
 p246-t261	7	6	747085247		
-p312-t265	*	*			budget:budget-general grandeur:ae mission:justice programme:p335 unite:euro
+p312-t265	*	*			grandeur:ae programme:p335
 p312-t265	*	2			titre:t2
 p312-t265	*	3			titre:t3
 p312-t265	0	*			action:p335-01 etape:lfi exercice:2023 maquette:2024
@@ -1155,7 +1155,7 @@ p312-t265	2	4	4082297
 p312-t265	3	2	3275506		
 p312-t265	3	3	1362523		
 p312-t265	3	4	4638029		
-p312-t401	*	*			budget:budget-general grandeur:cp mission:justice programme:p335 unite:euro
+p312-t401	*	*			grandeur:cp programme:p335
 p312-t401	*	2			titre:t2
 p312-t401	*	3			titre:t3
 p312-t401	0	*			action:p335-01 etape:lfi exercice:2023 maquette:2024
@@ -1174,7 +1174,7 @@ p312-t401	2	4	4974238
 p312-t401	3	2	3275506		
 p312-t401	3	3	2445316		
 p312-t401	3	4	5720822		
-p314-t261	*	*			budget:budget-general etape:plf exercice:2024 mission:justice programme:p335 unite:euro
+p314-t261	*	*			etape:plf exercice:2024 programme:p335
 p314-t261	*	1			grandeur:ae titre:t2
 p314-t261	*	2			grandeur:ae titre:hors-t2
 p314-t261	*	3			grandeur:ae

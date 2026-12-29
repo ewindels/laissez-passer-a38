@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p081-t251	*	*			avancement:engage dispositif:maprimerenov-par-geste statut:realisation
+*	*	*			avancement:engage statut:realisation
+p081-t251	*	*			dispositif:maprimerenov-par-geste
 p081-t251	*	2			grandeur:beneficiaires unite:logement
 p081-t251	*	3			grandeur:montant unite:euro
 p081-t251	*	4			calcul:moyenne grandeur:montant unite:euro
@@ -75,7 +76,6 @@ p081-t251	16	4	3622
 p081-t251	17	2	505126		
 p081-t251	17	3	1952100000	1000000	
 p081-t251	17	4	3864.5		
-p082-t104	*	*			avancement:engage statut:realisation
 p082-t104	*	2			grandeur:beneficiaires unite:logement
 p082-t104	*	3			grandeur:montant unite:euro
 p082-t104	*	4			calcul:moyenne grandeur:montant unite:euro

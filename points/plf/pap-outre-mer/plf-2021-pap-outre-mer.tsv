@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t239	*	*			budget:budget-general mission:outre-mer unite:euro
+*	*	*			budget:budget-general mission:outre-mer unite:euro
 p011-t239	*	1			etape:lfi exercice:2020 grandeur:ae maquette:2021
 p011-t239	*	2			etape:plf exercice:2021 grandeur:ae
 p011-t239	*	4			etape:lfi exercice:2020 grandeur:cp maquette:2021
@@ -78,12 +78,11 @@ p011-t239	14	1	2518882813
 p011-t239	14	2	2679945291		
 p011-t239	14	4	2372468247		
 p011-t239	14	5	2434994969		
-p012-t249	*	*			budget:budget-general mission:outre-mer unite:euro
 p012-t249	11	1	2518882813		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p012-t249	11	2	2679945291		etape:plf exercice:2021 grandeur:ae
 p012-t249	11	4	2372468247		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p012-t249	11	5	2434994969		etape:plf exercice:2021 grandeur:cp
-p023-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:outre-mer programme:p138 unite:euro
+p023-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p138
 p023-t262	*	1			titre:t2
 p023-t262	*	2			titre:t3
 p023-t262	*	3			titre:t5
@@ -123,7 +122,7 @@ p023-t262	4	3	16946000
 p023-t262	4	4	1625495705		
 p023-t262	4	5	0		
 p023-t262	4	6	1851168363		
-p023-t436	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:outre-mer programme:p138 unite:euro
+p023-t436	*	*			etape:plf exercice:2021 grandeur:cp programme:p138
 p023-t436	*	1			titre:t2
 p023-t436	*	2			titre:t3
 p023-t436	*	3			titre:t5
@@ -163,7 +162,7 @@ p023-t436	4	3	14107327
 p023-t436	4	4	1618886313		
 p023-t436	4	5	0		
 p023-t436	4	6	1841720298		
-p024-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:outre-mer programme:p138 unite:euro
+p024-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p138
 p024-t263	*	1			titre:t2
 p024-t263	*	2			titre:t3
 p024-t263	*	3			titre:t5
@@ -203,7 +202,7 @@ p024-t263	4	3	12186130
 p024-t263	4	4	1528375463		
 p024-t263	4	5	300000		
 p024-t263	4	6	1744314581		
-p024-t436	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:outre-mer programme:p138 unite:euro
+p024-t436	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p138
 p024-t436	*	1			titre:t2
 p024-t436	*	2			titre:t3
 p024-t436	*	3			titre:t5
@@ -243,7 +242,7 @@ p024-t436	4	3	15642589
 p024-t436	4	4	1527811726		
 p024-t436	4	5	688000		
 p024-t436	4	6	1747595303		
-p029-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:outre-mer programme:p138 unite:euro
+p029-t286	*	*			etape:plf exercice:2021 programme:p138
 p029-t286	*	1			grandeur:ae titre:t2
 p029-t286	*	2			grandeur:ae titre:hors-t2
 p029-t286	*	3			grandeur:ae
@@ -284,7 +283,7 @@ p029-t286	4	3	1851168363
 p029-t286	4	4	164272313		
 p029-t286	4	5	1677447985		
 p029-t286	4	6	1841720298		
-p068-t262	*	*			budget:budget-general etape:plf exercice:2021 grandeur:ae mission:outre-mer programme:p123 unite:euro
+p068-t262	*	*			etape:plf exercice:2021 grandeur:ae programme:p123
 p068-t262	*	1			titre:t3
 p068-t262	*	2			titre:t5
 p068-t262	*	3			titre:t6
@@ -332,7 +331,7 @@ p068-t262	8	1	1089101
 p068-t262	8	2	2421301		
 p068-t262	8	3	825266526		
 p068-t262	8	4	828776928		
-p068-t470	*	*			budget:budget-general etape:plf exercice:2021 grandeur:cp mission:outre-mer programme:p123 unite:euro
+p068-t470	*	*			etape:plf exercice:2021 grandeur:cp programme:p123
 p068-t470	*	1			titre:t3
 p068-t470	*	2			titre:t5
 p068-t470	*	3			titre:t6
@@ -380,7 +379,7 @@ p068-t470	8	1	1089101
 p068-t470	8	2	481378		
 p068-t470	8	3	591704192		
 p068-t470	8	4	593274671		
-p069-t263	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:ae maquette:2021 mission:outre-mer programme:p123 unite:euro
+p069-t263	*	*			etape:lfi exercice:2020 grandeur:ae maquette:2021 programme:p123
 p069-t263	*	1			titre:t3
 p069-t263	*	2			titre:t5
 p069-t263	*	3			titre:t6
@@ -428,7 +427,7 @@ p069-t263	8	1	1165101
 p069-t263	8	2	2640000		
 p069-t263	8	3	770763131		
 p069-t263	8	4	774568232		
-p069-t471	*	*			budget:budget-general etape:lfi exercice:2020 grandeur:cp maquette:2021 mission:outre-mer programme:p123 unite:euro
+p069-t471	*	*			etape:lfi exercice:2020 grandeur:cp maquette:2021 programme:p123
 p069-t471	*	1			titre:t3
 p069-t471	*	2			titre:t5
 p069-t471	*	3			titre:t6
@@ -476,7 +475,7 @@ p069-t471	8	1	1165101
 p069-t471	8	2	6390000		
 p069-t471	8	3	617317843		
 p069-t471	8	4	624872944		
-p077-t286	*	*			budget:budget-general etape:plf exercice:2021 mission:outre-mer programme:p123 unite:euro
+p077-t286	*	*			etape:plf exercice:2021 programme:p123
 p077-t286	*	1			grandeur:ae titre:t2
 p077-t286	*	2			grandeur:ae titre:hors-t2
 p077-t286	*	3			grandeur:ae

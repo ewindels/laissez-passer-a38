@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p022-t193	*	*			budget:budgets-annexes mission:publications-officielles-et-information-administrative unite:euro
+*	*	*			budget:budgets-annexes mission:publications-officielles-et-information-administrative unite:euro
 p022-t193	*	2			grandeur:ae
 p022-t193	*	5			grandeur:cp
 p022-t193	0	*			etape:lfi exercice:2026 maquette:2027 programme:p623
@@ -50,7 +50,7 @@ p022-t193	14	2	145694294
 p022-t193	14	5	147413671		
 p022-t193	15	2	153702723		
 p022-t193	15	5	147967504		
-p035-t267	*	*			budget:budgets-annexes grandeur:ae mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p035-t267	*	*			grandeur:ae programme:p623
 p035-t267	*	2			titre:t3
 p035-t267	*	3			titre:t5
 p035-t267	0	*			action:p623-01 etape:lfi exercice:2026 maquette:2027
@@ -77,7 +77,7 @@ p035-t267	4	4	42463468
 p035-t267	5	2	33410618		
 p035-t267	5	3	19643000		
 p035-t267	5	4	53053618		
-p035-t420	*	*			budget:budgets-annexes grandeur:cp mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p035-t420	*	*			grandeur:cp programme:p623
 p035-t420	*	2			titre:t3
 p035-t420	*	3			titre:t5
 p035-t420	0	*			action:p623-01 etape:lfi exercice:2026 maquette:2027
@@ -104,7 +104,7 @@ p035-t420	4	4	43728845
 p035-t420	5	2	32541399		
 p035-t420	5	3	14943000		
 p035-t420	5	4	47484399		
-p038-t254	*	*			budget:budgets-annexes etape:plf exercice:2027 mission:publications-officielles-et-information-administrative programme:p623 unite:euro
+p038-t254	*	*			etape:plf exercice:2027 programme:p623
 p038-t254	*	1			grandeur:ae titre:t2
 p038-t254	*	2			grandeur:ae titre:hors-t2
 p038-t254	*	3			grandeur:ae
@@ -131,7 +131,7 @@ p038-t254	2	3	53053618
 p038-t254	2	4	0		
 p038-t254	2	5	47484399		
 p038-t254	2	6	47484399		
-p063-t267	*	*			budget:budgets-annexes grandeur:ae mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p063-t267	*	*			grandeur:ae programme:p624
 p063-t267	*	2			titre:t2
 p063-t267	*	3			titre:t3
 p063-t267	*	4			titre:t5
@@ -184,7 +184,7 @@ p063-t267	7	3	23072575
 p063-t267	7	4	2800000		
 p063-t267	7	5	24900000		
 p063-t267	7	6	100649105		
-p063-t450	*	*			budget:budgets-annexes grandeur:cp mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p063-t450	*	*			grandeur:cp programme:p624
 p063-t450	*	2			titre:t2
 p063-t450	*	3			titre:t3
 p063-t450	*	4			titre:t5
@@ -237,7 +237,7 @@ p063-t450	7	3	22606575
 p063-t450	7	4	3100000		
 p063-t450	7	5	24900000		
 p063-t450	7	6	100483105		
-p066-t254	*	*			budget:budgets-annexes etape:plf exercice:2027 mission:publications-officielles-et-information-administrative programme:p624 unite:euro
+p066-t254	*	*			etape:plf exercice:2027 programme:p624
 p066-t254	*	1			grandeur:ae titre:t2
 p066-t254	*	2			grandeur:ae titre:hors-t2
 p066-t254	*	3			grandeur:ae

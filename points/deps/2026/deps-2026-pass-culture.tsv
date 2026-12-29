@@ -1,5 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p005-t100	*	*			dispositif:pass-culture-part-individuelle grandeur:taux-de-recours periode:2021-2025 statut:realisation unite:pourcentage
+*	*	*			dispositif:pass-culture-part-individuelle periode:2021-2025 statut:realisation unite:pourcentage
+p005-t100	*	*			grandeur:taux-de-recours
 p005-t100	*	1			generation:2003
 p005-t100	*	2			generation:2004
 p005-t100	*	3			generation:2005
@@ -22,7 +23,7 @@ p005-t100	3	1	0
 p005-t100	3	2	2		
 p005-t100	3	3	3		
 p005-t100	3	4	2		
-p007-t100	*	*			calcul:part dispositif:pass-culture-part-individuelle grandeur:depense periode:2021-2025 statut:realisation unite:pourcentage
+p007-t100	*	*			calcul:part grandeur:depense
 p007-t100	*	1			situation:credit-de-300-euros
 p007-t100	*	2			situation:credits-de-20-ou-30-euros
 p007-t100	0	*			produit:livres
@@ -68,7 +69,7 @@ p007-t100	9	3	1
 p007-t100	10	1	100		
 p007-t100	10	2	100		
 p007-t100	10	3	100		
-p008-t160	*	*			calcul:part dispositif:pass-culture-part-individuelle grandeur:depense periode:2021-2025 situation:credit-de-300-euros statut:realisation unite:pourcentage
+p008-t160	*	*			calcul:part grandeur:depense situation:credit-de-300-euros
 p008-t160	*	1			generation:2003
 p008-t160	*	2			generation:2004
 p008-t160	*	3			generation:2005
@@ -126,7 +127,7 @@ p008-t160	10	1	100
 p008-t160	10	2	100		
 p008-t160	10	3	100		
 p008-t160	10	4	100		
-p009-t091	*	*			dispositif:pass-culture-part-individuelle grandeur:taux-de-recours periode:2021-2025 situation:credit-de-300-euros statut:realisation unite:pourcentage
+p009-t091	*	*			grandeur:taux-de-recours situation:credit-de-300-euros
 p009-t091	*	1			sexe:femmes
 p009-t091	*	2			sexe:hommes
 p009-t091	0	*			generation:2003

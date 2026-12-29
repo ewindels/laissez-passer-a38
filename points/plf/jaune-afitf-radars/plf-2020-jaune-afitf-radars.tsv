@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p007-t147	*	*			exercice:2018 grandeur:recette statut:realisation
+*	*	*			exercice:2018 grandeur:recette statut:realisation
 p007-t147	*	1			unite:euro
 p007-t147	*	2			calcul:part unite:pourcentage
 p007-t147	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
@@ -17,7 +17,7 @@ p007-t147	3	1	886550000	1000000
 p007-t147	3	2	50.6		
 p007-t147	4	1	1750900000	1000000	
 p007-t147	4	2	100		
-p010-t576	*	*			dispositif:amendes-de-la-police-de-circulation exercice:2018 grandeur:recette statut:realisation
+p010-t576	*	*			dispositif:amendes-de-la-police-de-circulation
 p010-t576	*	1			unite:euro
 p010-t576	*	2			calcul:part unite:pourcentage
 p010-t576	0	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales

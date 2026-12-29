@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p012-t243	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
+*	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
 p012-t243	*	1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	*	2			etape:plf exercice:2019 grandeur:ae
 p012-t243	*	4			etape:lfi exercice:2018 grandeur:cp maquette:2019
@@ -114,12 +114,11 @@ p012-t243	21	1	69617025
 p012-t243	21	2	68517814		
 p012-t243	21	4	71660325		
 p012-t243	21	5	69879015		
-p013-t243	*	*			budget:budget-general mission:agriculture-alimentation-foret-et-affaires-rurales unite:euro
 p013-t243	17	1	3316818225		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p013-t243	17	2	2764769274		etape:plf exercice:2019 grandeur:ae
 p013-t243	17	4	3429163774		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p013-t243	17	5	2853815010		etape:plf exercice:2019 grandeur:cp
-p031-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p031-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p149
 p031-t255	*	1			titre:t3
 p031-t255	*	2			titre:t5
 p031-t255	*	3			titre:t6
@@ -162,7 +161,7 @@ p031-t255	8	2	6371265
 p031-t255	8	3	891602921		
 p031-t255	8	4	32061593		
 p031-t255	8	5	1608778387		
-p031-t526	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p031-t526	*	*			etape:plf exercice:2019 grandeur:cp programme:p149
 p031-t526	*	1			titre:t3
 p031-t526	*	2			titre:t5
 p031-t526	*	3			titre:t6
@@ -205,7 +204,7 @@ p031-t526	8	2	7674009
 p031-t526	8	3	972509079		
 p031-t526	8	4	32061593		
 p031-t526	8	5	1690999774		
-p032-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p032-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p149
 p032-t255	*	1			titre:t3
 p032-t255	*	2			titre:t5
 p032-t255	*	3			titre:t6
@@ -247,7 +246,7 @@ p032-t255	8	2	9526235
 p032-t255	8	3	1309601945		
 p032-t255	8	4	38801387		
 p032-t255	8	5	2113375174		
-p032-t526	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p032-t526	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p149
 p032-t526	*	1			titre:t3
 p032-t526	*	2			titre:t5
 p032-t526	*	3			titre:t6
@@ -289,7 +288,7 @@ p032-t526	8	2	10799686
 p032-t526	8	3	1416619663		
 p032-t526	8	4	38801387		
 p032-t526	8	5	2221675174		
-p039-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p149 unite:euro
+p039-t224	*	*			etape:plf exercice:2019 programme:p149
 p039-t224	*	2			grandeur:ae titre:hors-t2
 p039-t224	*	3			grandeur:ae
 p039-t224	*	5			grandeur:cp titre:hors-t2
@@ -338,7 +337,7 @@ p039-t224	8	2	1608778387
 p039-t224	8	3	1608778387		
 p039-t224	8	5	1690999774		
 p039-t224	8	6	1690999774		
-p096-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p096-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p206
 p096-t255	*	1			titre:t2
 p096-t255	*	2			titre:t3
 p096-t255	*	3			titre:t5
@@ -376,7 +375,7 @@ p096-t255	7	2	162734978
 p096-t255	7	3	6500000		
 p096-t255	7	4	59461000		
 p096-t255	7	5	537655584		
-p096-t484	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p096-t484	*	*			etape:plf exercice:2019 grandeur:cp programme:p206
 p096-t484	*	1			titre:t2
 p096-t484	*	2			titre:t3
 p096-t484	*	3			titre:t5
@@ -414,7 +413,7 @@ p096-t484	7	2	161892978
 p096-t484	7	3	6500000		
 p096-t484	7	4	59403000		
 p096-t484	7	5	536755584		
-p097-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p097-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p206
 p097-t255	*	1			titre:t2
 p097-t255	*	2			titre:t3
 p097-t255	*	3			titre:t5
@@ -452,7 +451,7 @@ p097-t255	7	2	170595000
 p097-t255	7	3	6500000		
 p097-t255	7	4	59225000		
 p097-t255	7	5	554137920		
-p097-t506	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p097-t506	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p206
 p097-t506	*	1			titre:t2
 p097-t506	*	2			titre:t3
 p097-t506	*	3			titre:t5
@@ -490,7 +489,7 @@ p097-t506	7	2	168938000
 p097-t506	7	3	6500000		
 p097-t506	7	4	58882000		
 p097-t506	7	5	552137920		
-p099-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p206 unite:euro
+p099-t224	*	*			etape:plf exercice:2019 programme:p206
 p099-t224	*	1			grandeur:ae titre:t2
 p099-t224	*	2			grandeur:ae titre:hors-t2
 p099-t224	*	3			grandeur:ae
@@ -540,7 +539,7 @@ p099-t224	7	3	537655584
 p099-t224	7	4	308959606		
 p099-t224	7	5	227795978		
 p099-t224	7	6	536755584		
-p140-t255	*	*			budget:budget-general etape:plf exercice:2019 grandeur:ae mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p140-t255	*	*			etape:plf exercice:2019 grandeur:ae programme:p215
 p140-t255	*	1			titre:t2
 p140-t255	*	2			titre:t3
 p140-t255	*	3			titre:t5
@@ -570,7 +569,7 @@ p140-t255	4	2	55629109
 p140-t255	4	3	5531951		
 p140-t255	4	4	1600000		
 p140-t255	4	5	618335303		
-p140-t461	*	*			budget:budget-general etape:plf exercice:2019 grandeur:cp mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p140-t461	*	*			etape:plf exercice:2019 grandeur:cp programme:p215
 p140-t461	*	1			titre:t2
 p140-t461	*	2			titre:t3
 p140-t461	*	3			titre:t5
@@ -600,7 +599,7 @@ p140-t461	4	2	62735355
 p140-t461	4	3	6150054		
 p140-t461	4	4	1600000		
 p140-t461	4	5	626059652		
-p141-t255	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:ae maquette:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p141-t255	*	*			etape:lfi exercice:2018 grandeur:ae maquette:2019 programme:p215
 p141-t255	*	1			titre:t2
 p141-t255	*	2			titre:t3
 p141-t255	*	3			titre:t5
@@ -630,7 +629,7 @@ p141-t255	4	2	71676183
 p141-t255	4	3	7524410		
 p141-t255	4	4	1600000		
 p141-t255	4	5	649305131		
-p141-t461	*	*			budget:budget-general etape:lfi exercice:2018 grandeur:cp maquette:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p141-t461	*	*			etape:lfi exercice:2018 grandeur:cp maquette:2019 programme:p215
 p141-t461	*	1			titre:t2
 p141-t461	*	2			titre:t3
 p141-t461	*	3			titre:t5
@@ -660,7 +659,7 @@ p141-t461	4	2	77586124
 p141-t461	4	3	7660018		
 p141-t461	4	4	1600000		
 p141-t461	4	5	655350680		
-p143-t224	*	*			budget:budget-general etape:plf exercice:2019 mission:agriculture-alimentation-foret-et-affaires-rurales programme:p215 unite:euro
+p143-t224	*	*			etape:plf exercice:2019 programme:p215
 p143-t224	*	1			grandeur:ae titre:t2
 p143-t224	*	2			grandeur:ae titre:hors-t2
 p143-t224	*	3			grandeur:ae

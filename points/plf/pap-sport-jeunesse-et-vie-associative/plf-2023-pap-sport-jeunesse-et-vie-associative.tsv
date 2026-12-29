@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p013-t250	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+*	*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
 p013-t250	*	2			grandeur:ae
 p013-t250	*	5			grandeur:cp
 p013-t250	0	*			etape:lfi exercice:2022 maquette:2023 programme:p219
@@ -93,7 +93,7 @@ p013-t250	30	2	1692266253
 p013-t250	30	5	1722119357		
 p013-t250	31	2	1509055860		
 p013-t250	31	5	1822192986		
-p033-t263	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p033-t263	*	*			grandeur:ae programme:p219
 p033-t263	*	2			titre:t2
 p033-t263	*	3			titre:t3
 p033-t263	*	4			titre:t5
@@ -169,7 +169,7 @@ p033-t263	9	4	0
 p033-t263	9	5	387496090		
 p033-t263	9	6	3700000		
 p033-t263	9	7	590625019		
-p033-t462	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p033-t462	*	*			grandeur:cp programme:p219
 p033-t462	*	2			titre:t2
 p033-t462	*	3			titre:t3
 p033-t462	*	4			titre:t5
@@ -245,7 +245,7 @@ p033-t462	9	4	2107493
 p033-t462	9	5	483353723		
 p033-t462	9	6	5372000		
 p033-t462	9	7	690262145		
-p038-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p038-t258	*	*			etape:plf exercice:2023 programme:p219
 p038-t258	*	1			grandeur:ae titre:t2
 p038-t258	*	2			grandeur:ae titre:hors-t2
 p038-t258	*	3			grandeur:ae
@@ -286,7 +286,7 @@ p038-t258	4	3	590625019
 p038-t258	4	4	128049392		
 p038-t258	4	5	562212753		
 p038-t258	4	6	690262145		
-p087-t263	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p087-t263	*	*			grandeur:ae programme:p163
 p087-t263	*	2			titre:t2
 p087-t263	*	3			titre:t3
 p087-t263	*	4			titre:t6
@@ -340,7 +340,7 @@ p087-t263	9	2	35952981
 p087-t263	9	3	626244117		
 p087-t263	9	4	174873743		
 p087-t263	9	5	837070841		
-p087-t462	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p087-t462	*	*			grandeur:cp programme:p163
 p087-t462	*	2			titre:t2
 p087-t462	*	3			titre:t3
 p087-t462	*	4			titre:t6
@@ -394,7 +394,7 @@ p087-t462	9	2	35952981
 p087-t462	9	3	626244117		
 p087-t462	9	4	174873743		
 p087-t462	9	5	837070841		
-p091-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p091-t258	*	*			etape:plf exercice:2023 programme:p163
 p091-t258	*	1			grandeur:ae titre:t2
 p091-t258	*	2			grandeur:ae titre:hors-t2
 p091-t258	*	3			grandeur:ae
@@ -435,7 +435,7 @@ p091-t258	4	3	837070841
 p091-t258	4	4	35952981		
 p091-t258	4	5	801117860		
 p091-t258	4	6	837070841		
-p119-t263	*	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p119-t263	*	*			grandeur:ae programme:p350
 p119-t263	*	2			titre:t3
 p119-t263	*	3			titre:t6
 p119-t263	0	*			action:p350-01 etape:lfi exercice:2022 maquette:2023
@@ -478,7 +478,7 @@ p119-t263	8	4	161092758
 p119-t263	9	2	18500000		
 p119-t263	9	3	62860000		
 p119-t263	9	4	81360000		
-p119-t462	*	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p119-t462	*	*			grandeur:cp programme:p350
 p119-t462	*	2			titre:t3
 p119-t462	*	3			titre:t6
 p119-t462	0	*			action:p350-01 etape:lfi exercice:2022 maquette:2023
@@ -521,7 +521,7 @@ p119-t462	8	4	295653000
 p119-t462	9	2	18500000		
 p119-t462	9	3	276360000		
 p119-t462	9	4	294860000		
-p121-t258	*	*			budget:budget-general etape:plf exercice:2023 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p121-t258	*	*			etape:plf exercice:2023 programme:p350
 p121-t258	*	1			grandeur:ae titre:t2
 p121-t258	*	2			grandeur:ae titre:hors-t2
 p121-t258	*	3			grandeur:ae
