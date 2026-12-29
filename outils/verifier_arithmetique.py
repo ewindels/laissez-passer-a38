@@ -4,7 +4,7 @@ Outil autonome et rapide (ne lit que les `.tsv`, pas les Markdown) conçu pour a
 d'extraction, de facteur d'échelle ou de taggage dès l'écriture d'une PR :
   - `somme-axe`        : somme des feuilles sur un axe vs ligne total (absence de l'axe) ;
   - `part-100`         : parts (`calcul:part`) qui dépassent 100 % ou ne somment pas à 100 % sur un axe complet ;
-  - `evolution-niveau` : cohérence entre `calcul:evolution-annuelle` / `variation` et les niveaux N-1 / N ;
+  - `evolution-niveau` : cohérence entre `calcul:evolution` / `variation` (avec `exercice`) et les niveaux N-1 / N ;
   - `saut-facteur`     : saut d'un facteur >= 100 entre deux exercices consécutifs d'une même série.
 
 Usage :
@@ -179,11 +179,11 @@ def _verifier_evolutions(tab, tpts):
     for p in tpts:
         t = p["tags"]
         calc = t.get("calcul")
-        if calc not in ("evolution-annuelle", "variation") or "exercice" not in t or "comparateur" in t:
+        if calc not in ("evolution", "variation") or "exercice" not in t or "comparateur" in t:
             continue
         ex = t["exercice"]
-        # Pour evolution-annuelle (unite:pourcentage), l'unité du niveau diffère : on cherche sans `unite` ni `calcul`.
-        if calc == "evolution-annuelle" and t.get("unite") == "pourcentage":
+        # Pour evolution (unite:pourcentage), l'unité du niveau diffère : on cherche sans `unite` ni `calcul`.
+        if calc == "evolution" and t.get("unite") == "pourcentage":
             base = {a: b for a, b in t.items() if a not in ("calcul", "exercice", "unite")}
             cands_n = [v for (c, e), v in niveaux.items() if e == ex and all(dict(c).get(a) == b for a, b in base.items()) and len(c) == len(base) + 1]
             cands_p = [v for (c, e), v in niveaux.items() if e == ex - 1 and all(dict(c).get(a) == b for a, b in base.items()) and len(c) == len(base) + 1]

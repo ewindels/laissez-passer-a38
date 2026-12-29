@@ -12,7 +12,7 @@ p012-t147	2	*			exercice:2010
 p012-t147	3	*			calcul:variation periode:2010-2024
 p012-t147	4	*			calcul:evolution periode:2010-2024
 p012-t147	5	*			calcul:variation periode:2023-2024
-p012-t147	6	*			calcul:evolution-annuelle exercice:2024
+p012-t147	6	*			calcul:evolution exercice:2024
 p012-t147	0	2	51058		unite:nombre
 p012-t147	0	3	180026		unite:nombre
 p012-t147	0	4	64535		unite:personne
@@ -65,7 +65,7 @@ p012-t285	2	*			exercice:2010
 p012-t285	3	*			calcul:variation periode:2010-2024
 p012-t285	4	*			calcul:evolution periode:2010-2024
 p012-t285	5	*			calcul:variation periode:2023-2024
-p012-t285	6	*			calcul:evolution-annuelle exercice:2024
+p012-t285	6	*			calcul:evolution exercice:2024
 p012-t285	0	2	3344		unite:nombre
 p012-t285	0	4	4300		unite:personne
 p012-t285	0	6	239		unite:personne
@@ -91,7 +91,7 @@ p014-t063	*	*			statut:realisation
 p014-t063	*	1			exercice:2024 grandeur:tues unite:personne
 p014-t063	*	2			exercice:2024
 p014-t063	*	3			calcul:variation grandeur:tues periode:2023-2024 unite:personne
-p014-t063	*	4			calcul:evolution-annuelle exercice:2024 grandeur:tues
+p014-t063	*	4			calcul:evolution exercice:2024 grandeur:tues
 p014-t063	*	5			calcul:evolution grandeur:tues periode:2019-2024
 p014-t063	*	6			calcul:evolution grandeur:tues periode:2010-2024
 p014-t063	*	7			calcul:evolution grandeur:tues periode:2000-2010 territoire:france-metropolitaine
@@ -469,7 +469,7 @@ p014-t063	56	7	-63.6
 p015-t065	*	*			edition:2024 grandeur:blesses methode:estimation-a-partir-des-baac-et-du-registre-du-rhone publication:rapport statut:realisation territoire:france-metropolitaine
 p015-t065	*	1			exercice:2024 unite:personne
 p015-t065	*	2			calcul:part exercice:2024
-p015-t065	*	3			calcul:evolution-annuelle exercice:2024
+p015-t065	*	3			calcul:evolution exercice:2024
 p015-t065	*	4			calcul:evolution periode:2019-2024
 p015-t065	*	5			calcul:evolution periode:2010-2024
 p015-t065	2	*			mode-de-deplacement:pieton
@@ -588,7 +588,7 @@ p015-t350	*	*			edition:2024 methode:estimation-a-partir-des-baac-et-du-registre
 p015-t350	*	1			exercice:2024 grandeur:blesses-mais-3-et-plus unite:personne
 p015-t350	*	2			calcul:part exercice:2024 grandeur:blesses-mais-3-et-plus
 p015-t350	*	3			exercice:2024 grandeur:part-de-mais-3-et-plus-parmi-les-blesses unite:pourcentage
-p015-t350	*	4			calcul:evolution-annuelle exercice:2024 grandeur:blesses-mais-3-et-plus
+p015-t350	*	4			calcul:evolution exercice:2024 grandeur:blesses-mais-3-et-plus
 p015-t350	*	5			calcul:evolution grandeur:blesses-mais-3-et-plus periode:2019-2024
 p015-t350	2	*			mode-de-deplacement:pieton
 p015-t350	3	*			mode-de-deplacement:velo
@@ -810,7 +810,7 @@ p018-t498	21	5	7.8
 p020-t417	*	*			edition:2024 exercice:2024 grandeur:blesses-avec-sequelles methode:estimation-a-partir-des-baac-et-du-registre-du-rhone publication:rapport statut:realisation
 p020-t417	*	1			unite:personne
 p020-t417	*	2			calcul:part
-p020-t417	*	3			calcul:evolution-annuelle
+p020-t417	*	3			calcul:evolution
 p020-t417	1	*			mode-de-deplacement:pieton
 p020-t417	2	*			mode-de-deplacement:velo
 p020-t417	3	*			mode-de-deplacement:edpm
@@ -1199,7 +1199,7 @@ p050-t128	0	0	567		exercice:2024 unite:personne
 p050-t128	0	1	551		exercice:2023 unite:personne
 p050-t128	0	2	566		exercice:2019 unite:personne
 p050-t128	0	3	0.2		calcul:evolution periode:2019-2024
-p050-t128	0	4	2.9		calcul:evolution-annuelle exercice:2024
+p050-t128	0	4	2.9		calcul:evolution exercice:2024
 p050-t163	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation
 p050-t163	*	1			periode:2019-2024
 p050-t163	*	2			periode:2010-2019
@@ -1248,7 +1248,7 @@ p052-t130	0	0	778		exercice:2024 unite:personne
 p052-t130	0	1	761		exercice:2023 unite:personne
 p052-t130	0	2	829		exercice:2019 unite:personne
 p052-t130	0	3	-6.2		calcul:evolution periode:2019-2024
-p052-t130	0	4	2.2		calcul:evolution-annuelle exercice:2024
+p052-t130	0	4	2.2		calcul:evolution exercice:2024
 p052-t167	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation
 p052-t167	*	1			periode:2019-2024
 p052-t167	*	2			periode:2010-2019
@@ -1297,7 +1297,7 @@ p054-t119	0	0	1848		exercice:2024 unite:personne
 p054-t119	0	1	1855		exercice:2023 unite:personne
 p054-t119	0	2	1849		exercice:2019 unite:personne
 p054-t119	0	3	-0.1		calcul:evolution periode:2019-2024
-p054-t119	0	4	-0.4		calcul:evolution-annuelle exercice:2024
+p054-t119	0	4	-0.4		calcul:evolution exercice:2024
 p054-t170	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation
 p054-t170	*	1			periode:2019-2024
 p054-t170	*	2			periode:2010-2019
@@ -3163,7 +3163,7 @@ p080-t139	*	1			exercice:2024 unite:personne
 p080-t139	*	2			exercice:2023 unite:personne
 p080-t139	*	3			exercice:2019 unite:personne
 p080-t139	*	4			calcul:evolution periode:2019-2024
-p080-t139	*	5			calcul:evolution-annuelle exercice:2024
+p080-t139	*	5			calcul:evolution exercice:2024
 p080-t139	0	*			age:0-13
 p080-t139	1	*			age:14-17
 p080-t139	0	1	46		
@@ -3218,7 +3218,7 @@ p082-t118	*	1			exercice:2024 unite:personne
 p082-t118	*	2			exercice:2023 unite:personne
 p082-t118	*	3			exercice:2019 unite:personne
 p082-t118	*	4			calcul:evolution periode:2019-2024
-p082-t118	*	5			calcul:evolution-annuelle exercice:2024
+p082-t118	*	5			calcul:evolution exercice:2024
 p082-t118	0	*			accident:impliquant-un-conducteur-novice
 p082-t118	1	*			usager:conducteurs-novices
 p082-t118	0	1	650		
@@ -3443,7 +3443,7 @@ p084-t189	0	1	529		exercice:2024 unite:personne
 p084-t189	0	2	497		exercice:2023 unite:personne
 p084-t189	0	3	549		exercice:2019 unite:personne
 p084-t189	0	4	-3.6		calcul:evolution periode:2019-2024
-p084-t189	0	5	6.4		calcul:evolution-annuelle exercice:2024
+p084-t189	0	5	6.4		calcul:evolution exercice:2024
 p084-t237	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p084-t237	*	1			periode:2019-2024
 p084-t237	*	2			periode:2010-2019
@@ -3460,7 +3460,7 @@ p086-t176	0	1	900		exercice:2024 unite:personne
 p086-t176	0	2	887		exercice:2023 unite:personne
 p086-t176	0	3	849		exercice:2019 unite:personne
 p086-t176	0	4	6		calcul:evolution periode:2019-2024
-p086-t176	0	5	1.5		calcul:evolution-annuelle exercice:2024
+p086-t176	0	5	1.5		calcul:evolution exercice:2024
 p086-t225	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p086-t225	*	1			periode:2019-2024
 p086-t225	*	2			periode:2010-2019
@@ -3981,7 +3981,7 @@ p096-t154	0	1	456		exercice:2024 unite:personne
 p096-t154	0	2	439		exercice:2023 unite:personne
 p096-t154	0	3	483		exercice:2019 unite:personne
 p096-t154	0	4	-5.6		calcul:evolution periode:2019-2024
-p096-t154	0	5	3.9		calcul:evolution-annuelle exercice:2024
+p096-t154	0	5	3.9		calcul:evolution exercice:2024
 p096-t205	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p096-t205	*	1			periode:2019-2024
 p096-t205	*	2			periode:2010-2019
@@ -3998,7 +3998,7 @@ p098-t209	0	1	224		exercice:2024 unite:personne
 p098-t209	0	2	221		exercice:2023 unite:personne
 p098-t209	0	3	187		exercice:2019 unite:personne
 p098-t209	0	4	19.8		calcul:evolution periode:2019-2024
-p098-t209	0	5	1.4		calcul:evolution-annuelle exercice:2024
+p098-t209	0	5	1.4		calcul:evolution exercice:2024
 p098-t264	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p098-t264	*	1			periode:2019-2024
 p098-t264	*	2			periode:2010-2019
@@ -4015,7 +4015,7 @@ p104-t151	*	1			exercice:2024 unite:personne
 p104-t151	*	2			exercice:2023 unite:personne
 p104-t151	*	3			exercice:2019 unite:personne
 p104-t151	*	4			calcul:evolution periode:2019-2024
-p104-t151	*	5			calcul:evolution-annuelle exercice:2024
+p104-t151	*	5			calcul:evolution exercice:2024
 p104-t151	0	*			mode-de-deplacement:deux-roues-motorise
 p104-t151	1	*			mode-de-deplacement:cyclomoteur
 p104-t151	2	*			mode-de-deplacement:motocyclette
@@ -4050,7 +4050,7 @@ p108-t195	*	1			exercice:2024 unite:personne
 p108-t195	*	2			exercice:2023 unite:personne
 p108-t195	*	3			exercice:2019 unite:personne
 p108-t195	*	4			calcul:evolution periode:2019-2024
-p108-t195	*	5			calcul:evolution-annuelle exercice:2024
+p108-t195	*	5			calcul:evolution exercice:2024
 p108-t195	0	*			accident:impliquant-un-vehicule-de-tourisme
 p108-t195	1	*			mode-de-deplacement:vehicule-de-tourisme
 p108-t195	0	1	2252		
@@ -4145,7 +4145,7 @@ p112-t137	*	1			exercice:2024 unite:personne
 p112-t137	*	2			exercice:2023 unite:personne
 p112-t137	*	3			exercice:2019 unite:personne
 p112-t137	*	4			calcul:evolution periode:2019-2024
-p112-t137	*	5			calcul:evolution-annuelle exercice:2024
+p112-t137	*	5			calcul:evolution exercice:2024
 p112-t137	0	*			accident:impliquant-un-vehicule-utilitaire
 p112-t137	1	*			mode-de-deplacement:vehicule-utilitaire
 p112-t137	0	1	338		
@@ -4174,7 +4174,7 @@ p114-t139	*	1			exercice:2024 unite:personne
 p114-t139	*	2			exercice:2023 unite:personne
 p114-t139	*	3			exercice:2019 unite:personne
 p114-t139	*	4			calcul:evolution periode:2019-2024
-p114-t139	*	5			calcul:evolution-annuelle exercice:2024
+p114-t139	*	5			calcul:evolution exercice:2024
 p114-t139	0	*			accident:impliquant-un-poids-lourd
 p114-t139	1	*			mode-de-deplacement:poids-lourd
 p114-t139	0	1	399		
@@ -4258,7 +4258,7 @@ p119-t120	0	1	123		unite:nombre
 p119-t120	0	2	110		unite:nombre
 p119-t120	0	3	115		unite:nombre
 p119-t120	0	4	1.7		calcul:evolution
-p119-t120	0	5	11.8		calcul:evolution-annuelle exercice:2024
+p119-t120	0	5	11.8		calcul:evolution exercice:2024
 p119-t120	1	1	8		
 p119-t120	1	2	5		
 p119-t120	1	3	3		
@@ -4268,7 +4268,7 @@ p119-t120	2	1	171		unite:personne
 p119-t120	2	2	125		unite:personne
 p119-t120	2	3	144		unite:personne
 p119-t120	2	4	4.4		calcul:evolution
-p119-t120	2	5	36.8		calcul:evolution-annuelle exercice:2024
+p119-t120	2	5	36.8		calcul:evolution exercice:2024
 p125-t096	*	*			exercice:2024 statut:realisation territoire:france-metropolitaine unite:kilometre-par-heure
 p125-t096	*	1			grandeur:vitesse-maximale-autorisee mode-de-deplacement:vehicule-de-tourisme
 p125-t096	*	2			grandeur:vitesse mode-de-deplacement:vehicule-de-tourisme moment:de-jour
@@ -4759,7 +4759,7 @@ p158-t119	*	*			grandeur:tues reseau-routier:autoroute statut:realisation territ
 p158-t119	0	0	239		exercice:2024 unite:personne
 p158-t119	0	1	269		exercice:2023 unite:personne
 p158-t119	0	2	256		exercice:2019 unite:personne
-p158-t119	0	3	-11		calcul:evolution-annuelle exercice:2024
+p158-t119	0	3	-11		calcul:evolution exercice:2024
 p158-t119	0	4	-9		calcul:evolution periode:2019-2024
 p158-t148	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p158-t148	*	1			periode:2019-2024
@@ -4927,7 +4927,7 @@ p160-t107	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute s
 p160-t107	0	0	1924		exercice:2024 unite:personne
 p160-t107	0	1	1877		exercice:2023 unite:personne
 p160-t107	0	2	1944		exercice:2019 unite:personne
-p160-t107	0	3	3		calcul:evolution-annuelle exercice:2024
+p160-t107	0	3	3		calcul:evolution exercice:2024
 p160-t107	0	4	-1		calcul:evolution periode:2019-2024
 p160-t136	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p160-t136	*	1			periode:2019-2024
@@ -5095,7 +5095,7 @@ p162-t137	*	*			grandeur:tues reseau-routier:agglomeration-hors-autoroute statut
 p162-t137	0	0	1030		exercice:2024 unite:personne
 p162-t137	0	1	1021		exercice:2023 unite:personne
 p162-t137	0	2	1037		exercice:2019 unite:personne
-p162-t137	0	3	1		calcul:evolution-annuelle exercice:2024
+p162-t137	0	3	1		calcul:evolution exercice:2024
 p162-t137	0	4	-1		calcul:evolution periode:2019-2024
 p162-t168	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p162-t168	*	1			periode:2019-2024
@@ -5273,7 +5273,7 @@ p190-t092	*	10			mois:octobre unite:personne
 p190-t092	*	11			mois:novembre unite:personne
 p190-t092	*	12			mois:decembre unite:personne
 p190-t092	*	13			unite:personne
-p190-t092	*	14			calcul:evolution-annuelle
+p190-t092	*	14			calcul:evolution
 p190-t092	0	*			exercice:1954 serie:avant-rupture
 p190-t092	1	*			exercice:1955 serie:avant-rupture
 p190-t092	2	*			exercice:1956 serie:avant-rupture
@@ -6405,7 +6405,7 @@ p191-t102	54	*			exercice:2021 unite:personne
 p191-t102	55	*			exercice:2022 unite:personne
 p191-t102	56	*			exercice:2023 unite:personne
 p191-t102	57	*			exercice:2024 unite:personne
-p191-t102	58	*			calcul:evolution-annuelle exercice:2024
+p191-t102	58	*			calcul:evolution exercice:2024
 p191-t102	0	2	1218		
 p191-t102	0	3	675		
 p191-t102	0	4	2426		
@@ -7059,7 +7059,7 @@ p192-t102	67	*			exercice:2021
 p192-t102	68	*			exercice:2022
 p192-t102	69	*			exercice:2023
 p192-t102	70	*			exercice:2024
-p192-t102	71	*			calcul:evolution-annuelle exercice:2024
+p192-t102	71	*			calcul:evolution exercice:2024
 p192-t102	0	1	1544		
 p192-t102	0	2	1322		
 p192-t102	0	4	648		
@@ -7803,7 +7803,7 @@ p193-t096	11	*			exercice:2021
 p193-t096	12	*			exercice:2022
 p193-t096	13	*			exercice:2023
 p193-t096	14	*			exercice:2024
-p193-t096	15	*			calcul:evolution-annuelle exercice:2024
+p193-t096	15	*			calcul:evolution exercice:2024
 p193-t096	0	1	28		unite:personne
 p193-t096	0	2	6		
 p193-t096	0	4	36		unite:personne
@@ -7972,7 +7972,7 @@ p193-t276	*	5			age:45-64
 p193-t276	*	6			age:65-74
 p193-t276	*	7			age:75-84
 p193-t276	*	8			age:85-et-plus unite:personne
-p193-t276	*	10			calcul:evolution-annuelle
+p193-t276	*	10			calcul:evolution
 p193-t276	0	*			exercice:2010
 p193-t276	1	*			exercice:2011
 p193-t276	2	*			exercice:2012
@@ -7988,7 +7988,7 @@ p193-t276	11	*			exercice:2021
 p193-t276	12	*			exercice:2022
 p193-t276	13	*			exercice:2023
 p193-t276	14	*			exercice:2024
-p193-t276	15	*			calcul:evolution-annuelle exercice:2024
+p193-t276	15	*			calcul:evolution exercice:2024
 p193-t276	0	1	5		
 p193-t276	0	2	17		
 p193-t276	0	3	53		unite:personne
@@ -8170,7 +8170,7 @@ p193-t472	11	*			exercice:2021
 p193-t472	12	*			exercice:2022
 p193-t472	13	*			exercice:2023
 p193-t472	14	*			exercice:2024
-p193-t472	15	*			calcul:evolution-annuelle exercice:2024
+p193-t472	15	*			calcul:evolution exercice:2024
 p193-t472	0	1	8		unite:personne
 p193-t472	0	2	4		
 p193-t472	0	4	10		unite:personne
@@ -8339,7 +8339,7 @@ p193-t642	*	5			age:45-64
 p193-t642	*	6			age:65-74 unite:personne
 p193-t642	*	7			age:75-84 unite:personne
 p193-t642	*	8			age:85-et-plus unite:personne
-p193-t642	*	10			calcul:evolution-annuelle
+p193-t642	*	10			calcul:evolution
 p193-t642	0	*			exercice:2010
 p193-t642	1	*			exercice:2011
 p193-t642	2	*			exercice:2012
@@ -8355,7 +8355,7 @@ p193-t642	11	*			exercice:2021
 p193-t642	12	*			exercice:2022
 p193-t642	13	*			exercice:2023
 p193-t642	14	*			exercice:2024
-p193-t642	15	*			calcul:evolution-annuelle exercice:2024
+p193-t642	15	*			calcul:evolution exercice:2024
 p193-t642	0	1	7		
 p193-t642	0	2	6		
 p193-t642	0	3	25		unite:personne

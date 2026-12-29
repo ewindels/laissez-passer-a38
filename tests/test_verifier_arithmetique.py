@@ -51,7 +51,7 @@ class TestVerifierArithmetique(unittest.TestCase):
         ok = self._pts([
             "t1\t0\t1\t100\t\texercice:2023 grandeur:depense statut:realisation unite:euro",
             "t1\t0\t2\t120\t\texercice:2024 grandeur:depense statut:realisation unite:euro",
-            "t1\t0\t3\t20\t\tcalcul:evolution-annuelle exercice:2024 grandeur:depense statut:realisation unite:pourcentage",
+            "t1\t0\t3\t20\t\tcalcul:evolution exercice:2024 grandeur:depense statut:realisation unite:pourcentage",
             "t1\t0\t4\t20\t\tcalcul:variation exercice:2024 grandeur:depense statut:realisation unite:euro",
         ])
         self.assertEqual(va.verifier_points(ok, self.vocs), [])
@@ -59,7 +59,7 @@ class TestVerifierArithmetique(unittest.TestCase):
         ko = self._pts([
             "t1\t0\t1\t100\t\texercice:2023 grandeur:depense statut:realisation unite:euro",
             "t1\t0\t2\t120\t\texercice:2024 grandeur:depense statut:realisation unite:euro",
-            "t1\t0\t3\t35\t\tcalcul:evolution-annuelle exercice:2024 grandeur:depense statut:realisation unite:pourcentage",
+            "t1\t0\t3\t35\t\tcalcul:evolution exercice:2024 grandeur:depense statut:realisation unite:pourcentage",
         ])
         anoms = va.verifier_points(ko, self.vocs)
         self.assertEqual([a["controle"] for a in anoms], ["evolution-niveau"])

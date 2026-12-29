@@ -7,11 +7,11 @@ p002-t020	0	3	1846520		exercice:2022 unite:nombre
 p002-t020	0	4	1331093		exercice:2023 unite:nombre
 p002-t020	0	5	1385036		exercice:2024 unite:nombre
 p002-t020	0	6	1226034		exercice:2025 unite:nombre
-p002-t020	0	7	110		calcul:evolution-annuelle exercice:2021
-p002-t020	0	8	-7		calcul:evolution-annuelle exercice:2022
-p002-t020	0	9	-28		calcul:evolution-annuelle exercice:2023
-p002-t020	0	10	4		calcul:evolution-annuelle exercice:2024
-p002-t020	0	11	-11		calcul:evolution-annuelle exercice:2025
+p002-t020	0	7	110		calcul:evolution exercice:2021
+p002-t020	0	8	-7		calcul:evolution exercice:2022
+p002-t020	0	9	-28		calcul:evolution exercice:2023
+p002-t020	0	10	4		calcul:evolution exercice:2024
+p002-t020	0	11	-11		calcul:evolution exercice:2025
 p002-t020	0	12	-8		calcul:evolution periode:2023-2025
 p003-t003	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p003-t003	*	1			exercice:2023 unite:nombre
@@ -20,8 +20,8 @@ p003-t003	*	3			exercice:2025 unite:nombre
 p003-t003	*	4			calcul:part exercice:2023 repartition:situation
 p003-t003	*	5			calcul:part exercice:2024 repartition:situation
 p003-t003	*	6			calcul:part exercice:2025 repartition:situation
-p003-t003	*	7			calcul:evolution-annuelle exercice:2024
-p003-t003	*	8			calcul:evolution-annuelle exercice:2025
+p003-t003	*	7			calcul:evolution exercice:2024
+p003-t003	*	8			calcul:evolution exercice:2025
 p003-t003	*	9			calcul:evolution periode:2023-2025
 p003-t003	0	*			situation:inscrits-a-france-travail
 p003-t003	1	*			situation:non-inscrits-a-france-travail
@@ -59,8 +59,8 @@ p004-t003	*	3			exercice:2025 unite:nombre
 p004-t003	*	4			calcul:part exercice:2023
 p004-t003	*	5			calcul:part exercice:2024
 p004-t003	*	6			calcul:part exercice:2025
-p004-t003	*	7			calcul:evolution-annuelle exercice:2024
-p004-t003	*	8			calcul:evolution-annuelle exercice:2025
+p004-t003	*	7			calcul:evolution exercice:2024
+p004-t003	*	8			calcul:evolution exercice:2025
 p004-t003	*	9			calcul:evolution periode:2023-2025
 p004-t003	*	10			calcul:contribution-evolution-annuelle exercice:2025
 p004-t003	0	*			formation:transports-manutention-magasinage
@@ -829,11 +829,11 @@ p006-t003	*	3			calcul:part exercice:2022 repartition:categorie-de-formation
 p006-t003	*	4			calcul:part exercice:2023 repartition:categorie-de-formation
 p006-t003	*	5			calcul:part exercice:2024 repartition:categorie-de-formation
 p006-t003	*	6			calcul:part exercice:2025 repartition:categorie-de-formation
-p006-t003	*	7			calcul:evolution-annuelle exercice:2021
-p006-t003	*	8			calcul:evolution-annuelle exercice:2022
-p006-t003	*	9			calcul:evolution-annuelle exercice:2023
-p006-t003	*	10			calcul:evolution-annuelle exercice:2024
-p006-t003	*	11			calcul:evolution-annuelle exercice:2025
+p006-t003	*	7			calcul:evolution exercice:2021
+p006-t003	*	8			calcul:evolution exercice:2022
+p006-t003	*	9			calcul:evolution exercice:2023
+p006-t003	*	10			calcul:evolution exercice:2024
+p006-t003	*	11			calcul:evolution exercice:2025
 p006-t003	0	*			formation:orientation-et-insertion
 p006-t003	1	*			formation:creation-d-entreprise
 p006-t003	2	*			formation:creation-d-entreprise-non-certifiantes
@@ -895,7 +895,7 @@ p007-t022	*	9			calcul:part exercice:2022 repartition:modalite-pedagogique
 p007-t022	*	10			calcul:part exercice:2023 repartition:modalite-pedagogique
 p007-t022	*	11			calcul:part exercice:2024 repartition:modalite-pedagogique
 p007-t022	*	12			calcul:part exercice:2025 repartition:modalite-pedagogique
-p007-t022	*	13			calcul:evolution-annuelle exercice:2025
+p007-t022	*	13			calcul:evolution exercice:2025
 p007-t022	0	*			modalite-pedagogique:presentiel
 p007-t022	1	*			modalite-pedagogique:mixte
 p007-t022	2	*			modalite-pedagogique:a-distance
@@ -1128,8 +1128,8 @@ p009-t002	*	3			exercice:2025 unite:personne
 p009-t002	*	4			calcul:part exercice:2023
 p009-t002	*	5			calcul:part exercice:2024
 p009-t002	*	6			calcul:part exercice:2025
-p009-t002	*	7			calcul:evolution-annuelle exercice:2024
-p009-t002	*	8			calcul:evolution-annuelle exercice:2025
+p009-t002	*	7			calcul:evolution exercice:2024
+p009-t002	*	8			calcul:evolution exercice:2025
 p009-t002	*	9			calcul:evolution periode:2023-2025
 p009-t002	0	*			situation:une-formation-dans-l-annee
 p009-t002	1	*			situation:deux-formations-dans-l-annee
@@ -1220,8 +1220,8 @@ p010-t005	*	3			exercice:2025 unite:personne
 p010-t005	*	4			calcul:part exercice:2023
 p010-t005	*	5			calcul:part exercice:2024
 p010-t005	*	6			calcul:part exercice:2025
-p010-t005	*	7			calcul:evolution-annuelle exercice:2024
-p010-t005	*	8			calcul:evolution-annuelle exercice:2025
+p010-t005	*	7			calcul:evolution exercice:2024
+p010-t005	*	8			calcul:evolution exercice:2025
 p010-t005	*	9			calcul:evolution periode:2023-2025
 p010-t005	1	*			sexe:femmes
 p010-t005	2	*			sexe:hommes
