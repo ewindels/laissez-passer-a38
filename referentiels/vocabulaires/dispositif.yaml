@@ -614,3 +614,9 @@ valeurs:
     nom: "Soutien à l'édition et au multimédia dans le spectacle vivant"
   carte-musique-jeunes:
     nom: "Carte musique Jeunes"
+  prelevement-sru:
+    nom: "Prélèvement SRU"
+    alias: ["Prélèvement au titre de l'article 55 de la loi SRU"]
+    # sur les ressources fiscales des communes qui n'ont pas assez de logements sociaux (article L. 302-7 du code de la
+    # construction et de l'habitation). `recette-brute` avant les dépenses déductibles, `recette-nette` après ; la part
+    # majorée des communes carencées est `poste:majoration`, le reste `poste:hors-majoration`

@@ -33,3 +33,12 @@ valeurs:
     nom: Exécution
     implique:
       statut: realisation
+  budget-initial:
+    nom: "Budget initial d'un opérateur"
+    # voté par son conseil d'administration avant l'exercice ; la loi de finances est `lfi`
+    implique:
+      statut: prevision
+  budget-rectificatif-1:
+    nom: "Budget rectificatif n° 1 d'un opérateur"
+    implique:
+      statut: prevision

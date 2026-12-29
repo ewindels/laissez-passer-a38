@@ -2481,7 +2481,7 @@ Le FNAP est alimenté par une contribution des bailleurs sociaux (versée par la
 <!-- entete-page: 118 COUR DES COMPTES -->
 
 <!-- tableau id=p118-t201 pages=118 -->
-- **Titre** : Évolution des recettes du FNAP (en M€)
+- **Titre** : Tableau n° 31 : Évolution des recettes du FNAP (en M€)
 
 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -2497,7 +2497,7 @@ La quasi-totalité des dépenses du FNAP sont des dépenses d’intervention76. 
 105 491 logements sociaux ont été agréés en 2019 hors ANRU, soit 85 % de l’objectif 2019 (2018 : 108 612 logements), dont 31 781 PLAI (2018 : 32 747), 45 009 PLUS (2018 : 48 776) et 28 701 PLS (2018 : 27 089). La baisse entre 2018 et 2019 peut s’expliquer, selon la DHUP, par la période pré-électorale et la concurrence avec les dossiers ANRU.
 
 <!-- tableau id=p118-t502 pages=118 -->
-- **Titre** : Budget du FNAP en 2018-2019 (en M€)
+- **Titre** : Tableau n° 32 : Budget du FNAP en 2018-2019 (en M€)
 
 |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 (prév.) |
 | --- | --- | --- | --- | --- |

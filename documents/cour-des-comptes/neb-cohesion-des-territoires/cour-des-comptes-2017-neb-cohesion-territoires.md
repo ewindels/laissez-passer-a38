@@ -1166,8 +1166,7 @@ Le budget 2017 voté par l’opérateur est le premier budget voté en année pl
 | Produit de prélèvement SRU | 0 | 2,17 | 4,31 |
 | Recettes exceptionnelles | 0 | 0 | 6,66 |
 | Recettes Action Logement | 0 | 0 | 50 |
-| Total des recettes perçues ou | 400,8 | 370,8 |  |
-| votées | 6 | 5 | 486,77 |
+| Total des recettes perçues ou votées | 400,86 | 370,85 | 486,77 |
 
 - **Source** : Cour des comptes, d’après les données d’exécution 2017 et le budget 2018 voté par l’opérateur.
 <!-- /tableau -->

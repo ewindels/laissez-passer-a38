@@ -1,6 +1,41 @@
 tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			statut:realisation
-p144-t223	*	*			grandeur:beneficiaires unite:allocataire
+p118-t201	*	*			administration:fonds-national-des-aides-a-la-pierre grandeur:recette unite:euro
+p118-t201	0	0	401100000	1000000	edition:2019 exercice:2016 publication:rapport statut:realisation
+p118-t201	0	1	372900000	1000000	edition:2019 exercice:2017 publication:rapport statut:realisation
+p118-t201	0	2	492600000	1000000	edition:2019 exercice:2018 publication:rapport statut:realisation
+p118-t201	0	3	462400000	1000000	etape:budget-initial exercice:2019
+p118-t201	0	4	453800000	1000000	edition:2019 exercice:2020 publication:rapport statut:prevision
+p118-t502	*	*			administration:fonds-national-des-aides-a-la-pierre unite:euro
+p118-t502	*	1			etape:lfi exercice:2018
+p118-t502	*	2			edition:2019 exercice:2018 publication:rapport statut:realisation
+p118-t502	*	3			etape:lfi exercice:2019
+p118-t502	*	4			edition:2019 exercice:2019 publication:rapport statut:prevision
+p118-t502	0	*			grandeur:recette
+p118-t502	1	*			grandeur:recette poste:taxes-affectees
+p118-t502	2	*			grandeur:depense
+p118-t502	3	*			grandeur:depense poste:fonctionnement
+p118-t502	4	*			grandeur:depense poste:intervention
+p118-t502	0	1	475000000	1000000	
+p118-t502	0	2	493000000	1000000	
+p118-t502	0	3	462000000	1000000	
+p118-t502	0	4	459000000	1000000	
+p118-t502	1	1	375000000	1000000	
+p118-t502	1	2	375000000	1000000	
+p118-t502	1	3	375000000	1000000	
+p118-t502	1	4	375000000	1000000	
+p118-t502	2	1	487000000	1000000	
+p118-t502	2	2	440000000	1000000	
+p118-t502	2	3	468000000	1000000	
+p118-t502	2	4	468000000	1000000	
+p118-t502	3	1	0	1000000	
+p118-t502	3	2	0	1000000	
+p118-t502	3	3	0	1000000	
+p118-t502	3	4	0	1000000	
+p118-t502	4	1	487000000	1000000	
+p118-t502	4	2	440000000	1000000	
+p118-t502	4	3	468000000	1000000	
+p118-t502	4	4	468000000	1000000	
+p144-t223	*	*			grandeur:beneficiaires statut:realisation unite:allocataire
 p144-t223	*	1			exercice:2009
 p144-t223	*	2			exercice:2010
 p144-t223	*	3			exercice:2011
@@ -55,7 +90,7 @@ p144-t223	3	7	6521000	1000
 p144-t223	3	8	6482000	1000	
 p144-t223	3	9	6517000	1000	
 p144-t223	3	10	6606000	1000	
-p144-t350	*	*			exercice:2018 grandeur:depense unite:euro
+p144-t350	*	*			exercice:2018 grandeur:depense statut:realisation unite:euro
 p144-t350	0	4	7639000000	1000000	prestation:aide-personnalisee-au-logement
 p144-t350	1	4	5104000000	1000000	prestation:allocation-de-logement-sociale
 p144-t350	2	4	4217000000	1000000	prestation:allocation-de-logement-familiale

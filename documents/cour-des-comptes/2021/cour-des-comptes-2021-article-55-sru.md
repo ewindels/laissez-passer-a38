@@ -907,41 +907,15 @@ Les critères d’exonération du prélèvement sont listés au 1er alinéa de l
 
 Chaque année, avant fin février, le préfet prend un arrêté de prélèvement à l’encontre de la commune prélevée. Cet arrêté définit le montant du prélèvement net (après dépenses déductibles) et éventuellement de la majoration nette du prélèvement, si la commune est carencée. En cas de prélèvement majoré, l’arrêté de prélèvement distingue le montant relevant du prélèvement de base et le montant relevant de la majoration.
 
-###### Graphique n° 4 : évolution des prélèvements nets totaux entre 2011 et 2019 (en M€)
+<!-- figure id=p045-t432 pages=45 -->
+- **Titre** : Graphique n° 4 : évolution des prélèvements nets totaux entre 2011 et 2019 (en M€)
 
-100
-
-<!-- tableau id=p045-t432 pages=45 -->
-|  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  | 90 | 88,7 |
-|  |  |  |  |  |  | 76,7 |  |  |
-|  |  |  | 51,5 | 51,1 | 51,1 |  |  |  |
-| 29,9 | 24,3 | 30,8 |  |  |  |  |  |  |
 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
-<!-- /tableau -->
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 29,9 | 24,3 | 30,8 | 51,5 | 51,1 | 51,1 | 76,7 | 90 | 88,7 |
 
-90
-
-80
-
-70
-
-60
-
-50
-
-40
-
-30
-
-20
-
-10
-
-0
-
-Source : Cour des comptes d’après des données transmises par la DHUP
+- **Source** : Cour des comptes d’après des données transmises par la DHUP
+<!-- /figure -->
 
 L’arrêté précise le bénéficiaire du prélèvement : à savoir, par ordre de priorité, l’EPCI, délégataire des aides à la pierre, l’établissement public foncier (EPF) local, l’EPF d’État ; en l’absence de bénéficiaires locaux, le fonds national des aides à la pierre (FNAP) pour les communes de métropole et le fonds régional d’aménagement foncier et urbain (Frafu) dans les DROM, ainsi que de la majoration - le bénéficiaire est alors forcément le Fnap.
 
@@ -1116,9 +1090,17 @@ Les difficultés techniques pour les services de l’État, tenant au mode de ca
 
 S’agissant précisément du prélèvement majoré, son montant brut, au niveau national, s’élevait en 2019 à 45 737 101 €, ce qui représente environ 29 % du prélèvement brut hors majoration (égal à 157 041 968 €). Mais si l’on compare le prélèvement net majoré au prélèvement net hors majoration, celui-ci représente environ 44 % du second (27 707 568 € par rapport à 60 953 215 €). Ainsi, il y a concentration du prélèvement net dans les communes carencées.
 
-###### Tableau n° 3 : montant et affectation des prélèvements en 2019
+<!-- tableau id=p054-t458 pages=54 -->
+- **Titre** : Tableau n° 3 : montant et affectation des prélèvements en 2019
 
-Source : DHUP
+|  | Prélèvement brut (hors majoration) | Majoration brute (impact carence) | Prélèvt brut total (avant plafonnement éventuel) | Prélèvt brut total (après plafonnement éventuel) | Prélèvement net (après déduction) | Prélèvt Fds National (après déduction - impact carence) | Affectation du prélèvement net › EPCI délégataire | Affectation du prélèvement net › EPF local (y compris l'office foncier de la Corse) | Affectation du prélèvement net › EPF Etat | Affectation du prélèvement net › FNAP FRAFU (DOM) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Métropole | 152 714 779 € | 45 702 137 € | 198 416 917 € | 190 701 914 € | 58 474 665 € | 27 672 605 € | 25 189 944 € | 3 841 759 € | 29 114 989 € | 327 974 € |
+| DOM | 4 327 189 € | 34 963 € | 4 362 153 € | 4 362 153 € | 2 478 550 € | 34 963 € | 0 € | 2 174 998 € | 0 € | 303 552 € |
+| Total France entière | 157 041 968 € | 45 737 101 € | 202 779 070 € | 195 064 067 € | 60 953 215 € | 27 707 568 € | 25 189 944 € | 6 016 757 € | 29 114 989 € | 631 526 € |
+
+- **Source** : DHUP
+<!-- /tableau -->
 
 Par ailleurs, les limites ou les améliorations nécessaires du dispositif de prélèvement, parfois évoquées par les observateurs, ne visent pas spécifiquement le prélèvement majoré. Elles ont une portée plus générale. L’élargissement progressif des dépenses déductibles conduirait à une diminution excessive du prélèvement net et réduirait l’effet de levier du
 

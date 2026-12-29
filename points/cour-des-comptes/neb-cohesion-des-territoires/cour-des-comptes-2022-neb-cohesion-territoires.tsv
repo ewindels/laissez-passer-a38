@@ -1,0 +1,76 @@
+tableau	rangee	colonne	valeur	facteur	tags
+*	*	*			administration:fonds-national-des-aides-a-la-pierre unite:euro
+p087-t375	*	*			grandeur:recette
+p087-t375	*	1			edition:2022 exercice:2021 publication:rapport statut:realisation
+p087-t375	*	2			etape:budget-initial exercice:2022
+p087-t375	*	3			etape:budget-rectificatif-1 exercice:2022
+p087-t375	0	*			poste:recettes-globalisees
+p087-t375	3	*			poste:versement-de-la-cglls
+p087-t375	4	*			poste:autres-financements-publics
+p087-t375	5	*			poste:recettes-propres
+p087-t375	6	*			poste:contribution-d-action-logement
+p087-t375	7	*			poste:recettes-propres-provenant-de-l-etat
+p087-t375	8	*			poste:recettes-flechees
+p087-t375	10	*			dispositif:prelevement-sru poste:majoration
+p087-t375	11	*			poste:recettes-propres-flechees
+p087-t375	0	1	476340000	1000000	
+p087-t375	0	2	489340000	1000000	
+p087-t375	0	3	627250000	1000000	
+p087-t375	1	1	0	1000000	poste:subvention-pour-charges-de-service-public
+p087-t375	2	1	8000000	1000000	poste:autres-financements-de-l-etat
+p087-t375	3	1	75000000	1000000	
+p087-t375	3	2	75000000	1000000	
+p087-t375	3	3	75000000	1000000	
+p087-t375	4	1	3240000	1000000	
+p087-t375	4	2	540000	1000000	
+p087-t375	4	3	880000	1000000	
+p087-t375	5	1	390100000	1000000	
+p087-t375	5	2	413800000	1000000	
+p087-t375	5	3	551370000	1000000	
+p087-t375	6	2	350000000	1000000	
+p087-t375	6	3	350000000	1000000	
+p087-t375	7	2	63800000	1000000	
+p087-t375	7	3	201370000	1000000	
+p087-t375	8	1	35590000	1000000	
+p087-t375	8	2	47550000	1000000	
+p087-t375	8	3	69560000	1000000	
+p087-t375	10	1	35590000	1000000	
+p087-t375	10	2	27000000	1000000	
+p087-t375	10	3	27000000	1000000	
+p087-t375	11	2	20550000	1000000	
+p087-t375	11	3	42560000	1000000	
+p087-t375	12	1	511930000	1000000	
+p087-t375	12	2	536890000	1000000	
+p087-t375	12	3	696810000	1000000	
+p088-t086	*	2			edition:2022 exercice:2021 publication:rapport statut:realisation
+p088-t086	*	3			etape:budget-initial exercice:2022
+p088-t086	*	4			etape:budget-rectificatif-1 exercice:2022
+p088-t086	2	*			grandeur:ae poste:fonctionnement
+p088-t086	3	*			grandeur:cp poste:fonctionnement
+p088-t086	4	*			grandeur:ae poste:intervention
+p088-t086	5	*			grandeur:cp poste:intervention
+p088-t086	8	*			grandeur:ae
+p088-t086	9	*			grandeur:cp
+p088-t086	2	2	5000	1000000	
+p088-t086	2	3	10000	1000000	
+p088-t086	2	4	10000	1000000	
+p088-t086	3	2	5000	1000000	
+p088-t086	3	3	10000	1000000	
+p088-t086	3	4	10000	1000000	
+p088-t086	4	2	565840000	1000000	
+p088-t086	4	3	545750000	1000000	
+p088-t086	4	4	537760000	1000000	
+p088-t086	5	2	565840000	1000000	
+p088-t086	5	3	545750000	1000000	
+p088-t086	5	4	537760000	1000000	
+p088-t086	8	2	565840000	1000000	
+p088-t086	8	3	545760000	1000000	
+p088-t086	8	4	537770000	1000000	
+p088-t086	9	2	565840000	1000000	
+p088-t086	9	3	545760000	1000000	
+p088-t086	9	4	537770000	1000000	
+p088-t322	*	*			grandeur:solde-budgetaire
+p088-t322	0	2	-53910000	1000000	edition:2022 exercice:2021 publication:rapport statut:realisation
+p088-t322	0	3	-8870000	1000000	etape:budget-initial exercice:2022
+p088-t322	0	4	159040000	1000000	etape:budget-rectificatif-1 exercice:2022
+p088-t410	0	1	116810000	1000000	edition:2022 exercice:2021 grandeur:tresorerie publication:rapport statut:realisation

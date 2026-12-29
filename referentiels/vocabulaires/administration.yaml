@@ -168,3 +168,18 @@ valeurs:
   hadopi:
     nom: "Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (Hadopi)"
     # de 2010 à 2021 ; ses missions passent à l'Arcom (`arcom`) au 1er janvier 2022, avec celles du CSA
+  fonds-national-des-aides-a-la-pierre:
+    nom: "Fonds national des aides à la pierre (Fnap)"
+    # depuis le 1er juillet 2016
+  fonds-regional-d-amenagement-foncier-et-urbain:
+    nom: "Fonds régional d'aménagement foncier et urbain (Frafu)"
+    # outre-mer
+  fonds-national-des-aides-a-la-pierre-et-fonds-regional-d-amenagement-foncier-et-urbain:
+    nom: "Fonds national des aides à la pierre (Fnap) et Fonds régional d'aménagement foncier et urbain (Frafu)"
+  etablissements-publics-de-cooperation-intercommunale-delegataires-des-aides-a-la-pierre:
+    nom: "Établissements publics de coopération intercommunale délégataires des aides à la pierre"
+  etablissements-publics-fonciers-locaux:
+    nom: "Établissements publics fonciers locaux"
+    # y compris l'office foncier de la Corse
+  etablissements-publics-fonciers-de-l-etat:
+    nom: "Établissements publics fonciers de l'État"

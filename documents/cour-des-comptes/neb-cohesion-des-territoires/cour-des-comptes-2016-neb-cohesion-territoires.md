@@ -897,25 +897,15 @@ Mis en place au 1er juillet 2016, le FNAP a adopté sa programmation 2016 le 7 s
 <!-- p. 49 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 49 -->
 
-###### Graphique n° 7 : Répartition des recettes du FNAP, en M€
+<!-- figure id=p049-f01 pages=49 -->
+- **Titre** : Graphique n° 7 : Répartition des recettes du FNAP, en M€
 
-4,50
+| Produit de la majoration des prélèvements SRU | Solde des anciens fonds | Contribution de l'Etat (versement du 26-11-2016) | Dotation CGLLS (fraction des cotisations bailleurs) |
+| --- | --- | --- | --- |
+| 4,50 | 26,99 | 100,00 | 270,00 |
 
-Produit de la majoration des prélèvements SRU
-
-26,99
-
-Solde des anciens fonds
-
-100,00
-
-Contribution de l'Etat (versement du 26-11-2016)
-
-270,00
-
-Dotation CGLLS (fraction des cotisations bailleurs)
-
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /figure -->
 
 La dotation de 270 M€ en provenance de la CGLLS constitue en 2016 la principale ressource du FNAP. Elle provient d’une fraction des cotisations principale et additionnelle recouvrées auprès des bailleurs sociaux. Son montant de 270 M€ a été fixé par l’article 36 de la LFI 2016. Pour rappel, la « fraction » de cotisations versée par la CGLLS au Fonds de Péréquation avait été fixée à 120 M€ en 2015. Afin de permettre à la CGLLS de payer ce montant de dotation, l’article 144 de la LFI 2016 avait déplafonné le taux de la cotisation principale de 1,5% à 2,5 % et avait fixé avec un plafond de taxation possible du supplément de loyer solidarité (SLS) de 100 %.
 

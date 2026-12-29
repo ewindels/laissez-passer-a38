@@ -2610,34 +2610,41 @@ Dans un récent référé, la Cour avait adressé deux recommandations « mobili
 <!-- tableau id=p127-t193 pages=127 -->
 - **Titre** : Tableau n° 30 : Budget du Fnap
 
-| Ressources (En M€) |  | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
+| Ressources (En M€) | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
+| --- | --- | --- | --- | --- |
+| Recettes globalisées | 448,61 | 472,77 | 447,54 | 476,20 |
+| › Subvention pour charges de service public | 0,00 | 0,00 | 0,00 | 0,00 |
+| › Autres financements de l’État | 0,00 | 0,00 | 20,00 | 8,00 |
+| › Versement CGLLS | 75,00 | 75,00 | 75,00 | 75,00 |
+| › Autres financements publics | 373,21 | 3,36 | 2,54 | 3,20 |
+| › Recettes propres (Action Logement,…) | 0,40 | 394,42 | 350,00 | 390,00 |
+| Recettes fléchées | 36,60 | 60,21 | 25,00 | 35,50 |
+| › Financements de l’État fléchés | 0,00 | 0,00 | 0,00 | 0,00 |
+| › Majoration SRU | 28,00 | 25,16 | 25,00 | 35,50 |
+| › Recettes propres fléchées | 8,60 | 35,05 | 0,00 | 0,00 |
+| Total des recettes | 485,21 | 532,98 | 472,54 | 511,70 |
+<!-- /tableau -->
+
+<!-- tableau id=p127-t334 pages=127 -->
+| Dépenses (En M€) | + | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- | --- | --- |
-| Recettes globalisées |  | 448,61 | 472,77 | 447,54 | 476,20 |
-| Subvention pour charges de service public |  | 0,00 | 0,00 | 0,00 | 0,00 |
-| Autres financements de l’État |  | 0,00 | 0,00 | 20,00 | 8,00 |
-| Versement CGLLS |  | 75,00 | 75,00 | 75,00 | 75,00 |
-| Autres financements publics |  | 373,21 | 3,36 | 2,54 350,00 | 3,20 |
-| Recettes propres (Action Logement,…) |  | 0,40 | 394,42 |  | 390,00 |
-| Recettes fléchées |  | 36,60 | 60,21 | 25,00 | 35,50 |
-| Financements de l’État fléchés |  | 0,00 | 0,00 | 0,00 | 0,00 |
-| Majoration SRU |  | 28,00 | 25,16 | 25,00 | 35,50 |
-| Recettes propres fléchées |  | 8,60 | 35,05 | 0,00 | 0,00 |
-| Total des recettes |  | 485,21 | 532,98 | 472,54 | 511,70 |
-| AE Dépenses (En M€) |  | Budget initial 2020 5,50 | Compte financier 2020 | Budget initial 2021 5,50 | Compte financier 2021 |
-| Actions annexes |  |  |  |  |  |
-| › | CP | 5,50 |  | 5,50 |  |
-| › Aides à la pierre (hors logements tres sociaux) | AE | 443,00 | 485,65 | 467,01 |  |
-| ›› | CP | 443,00 | 485,65 | 467,01 |  |
-| › Financement logement tres sociaux | AE | 36,60 |  | 53,86 |  |
-| ›› | CP | 36,60 |  | 53,86 |  |
-| › Support et aleas contentieux sur recettes | AE | 0,11 | 0,01 | 1,00 |  |
-| ›› | CP | 0,11 | 0,01 | 1,00 |  |
+| Actions annexes | AE | 5,50 |  | 5,50 |  |
+| Actions annexes | CP | 5,50 |  | 5,50 |  |
+| Aides à la pierre (hors logements tres sociaux) | AE | 443,00 | 485,65 | 467,01 |  |
+| Aides à la pierre (hors logements tres sociaux) | CP | 443,00 | 485,65 | 467,01 |  |
+| Financement logement tres sociaux | AE | 36,60 |  | 53,86 |  |
+| Financement logement tres sociaux | CP | 36,60 |  | 53,86 |  |
+| Support et aleas contentieux sur recettes | AE | 0,11 | 0,01 | 1,00 |  |
+| Support et aleas contentieux sur recettes | CP | 0,11 | 0,01 | 1,00 |  |
 | Total des dépenses | AE | 485,21 | 485,66 | 527,37 | 566,20 |
-|  | CP | 485,21 | 485,66 | 527,37 | 566,20 |
+| Total des dépenses | CP | 485,21 | 485,66 | 527,37 | 566,20 |
 | Solde budgétaire | CP | 0,00 | 47,33 | -54,83 | -54,50 |
-|  |  | 2018 | 2019 | 2020 | 2021 |
-| Trésorerie (En M€) |  |  |  |  |  |
-|  |  | 72,86 | 64,04 | 111,37 |  |
+<!-- /tableau -->
+
+<!-- tableau id=p127-t482 pages=127 -->
+|  | 2018 | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- |
+| Trésorerie (En M€) | 72,86 | 64,04 | 111,37 |  |
 
 - **Source** : Cour des comptes d’après les données provisoires de la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
 <!-- /tableau -->

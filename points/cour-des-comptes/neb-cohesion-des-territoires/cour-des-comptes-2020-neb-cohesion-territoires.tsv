@@ -1,0 +1,37 @@
+tableau	rangee	colonne	valeur	facteur	tags
+*	*	*			administration:fonds-national-des-aides-a-la-pierre unite:euro
+p094-t481	*	*			grandeur:recette
+p094-t481	0	0	401100000	1000000	edition:2020 exercice:2016 publication:rapport statut:realisation
+p094-t481	0	1	372900000	1000000	edition:2020 exercice:2017 publication:rapport statut:realisation
+p094-t481	0	2	492600000	1000000	edition:2020 exercice:2018 publication:rapport statut:realisation
+p094-t481	0	3	462400000	1000000	etape:budget-initial exercice:2019
+p094-t481	0	4	453800000	1000000	edition:2020 exercice:2020 publication:rapport statut:prevision
+p095-t453	*	1			etape:lfi exercice:2019
+p095-t453	*	2			edition:2020 exercice:2019 publication:rapport statut:realisation
+p095-t453	*	3			etape:lfi exercice:2020
+p095-t453	*	4			edition:2020 exercice:2020 publication:rapport statut:realisation
+p095-t453	0	*			grandeur:recette
+p095-t453	1	*			grandeur:recette poste:taxes-affectees
+p095-t453	2	*			grandeur:depense
+p095-t453	3	*			grandeur:depense poste:fonctionnement
+p095-t453	4	*			grandeur:depense poste:intervention
+p095-t453	0	1	462000000	1000000	
+p095-t453	0	2	458000000	1000000	
+p095-t453	0	3	485000000	1000000	
+p095-t453	0	4	532000000	1000000	
+p095-t453	1	1	375000000	1000000	
+p095-t453	1	2	375000000	1000000	
+p095-t453	1	3	375000000	1000000	
+p095-t453	1	4	375000000	1000000	
+p095-t453	2	1	462000000	1000000	
+p095-t453	2	2	458000000	1000000	
+p095-t453	2	3	485000000	1000000	
+p095-t453	2	4	486000000	1000000	
+p095-t453	3	1	0	1000000	
+p095-t453	3	2	0	1000000	
+p095-t453	3	3	0	1000000	
+p095-t453	3	4	0	1000000	
+p095-t453	4	1	462000000	1000000	
+p095-t453	4	2	458000000	1000000	
+p095-t453	4	3	485000000	1000000	
+p095-t453	4	4	486000000	1000000	
