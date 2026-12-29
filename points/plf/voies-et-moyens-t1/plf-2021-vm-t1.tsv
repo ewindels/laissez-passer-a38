@@ -226,7 +226,7 @@ p016-t201	*	3			edition:2021 exercice:2020 publication:plf statut:prevision
 p016-t201	*	8			etape:plf exercice:2021
 p016-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p016-t201	2	*			ligne-recette:1101
-p016-t201	5	*			budget:budget-general composante:autres grandeur:recette-brute
+p016-t201	5	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:autres
 p016-t201	0	1	71743305000	1000	
 p016-t201	0	2	75499000000	1000	etape:lfi
 p016-t201	0	3	72654603000	1000	
@@ -237,7 +237,7 @@ p016-t201	2	2	94550000000	1000	etape:lfi
 p016-t201	2	3	95242649000	1000	
 p016-t201	2	8	93836326000	1000	
 p016-t201	3	2	89440405000	1000	etape:lfi-lfr ligne-recette:1101
-p016-t201	4	1	193000	1000	budget:budget-general composante:remboursements-de-prime-pour-l-emploi grandeur:recette-brute
+p016-t201	4	1	193000	1000	budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
 p016-t201	5	1	16210421000	1000	
 p016-t201	5	2	19051000000	1000	etape:lfi
 p016-t201	5	3	22588046000	1000	
@@ -699,15 +699,14 @@ p051-t215	74	2	774500000	1000	etape:lfi
 p051-t215	74	3	440000000	1000	
 p051-t215	74	8	586597000	1000	
 p051-t215	75	2	580500000	1000	etape:lfi-lfr ligne-recette:1799
-p058-t408	*	*			grandeur:recette
 p058-t408	*	1			etape:execution exercice:2019
 p058-t408	*	2			edition:2021 exercice:2020 publication:plf statut:prevision
 p058-t408	*	3			etape:plf exercice:2021
-p058-t408	0	*			impot:accise-sur-l-electricite
-p058-t408	1	*			impot:accise-sur-les-gaz-naturels
-p058-t408	2	*			impot:accise-sur-les-charbons
-p058-t408	3	*			composante:autres-taxes impot:accise-sur-l-electricite
-p058-t408	4	*			composante:total-autres-taxes-interieures impot:accise-sur-l-electricite
+p058-t408	0	*			grandeur:recette impot:accise-sur-l-electricite
+p058-t408	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels
+p058-t408	2	*			grandeur:recette impot:accise-sur-les-charbons
+p058-t408	3	*			ligne-recette:1753 poste:autres
+p058-t408	4	*			ligne-recette:1753
 p058-t408	0	1	7837000000	1000000	
 p058-t408	0	2	7220000000	1000000	
 p058-t408	0	3	7754000000	1000000	

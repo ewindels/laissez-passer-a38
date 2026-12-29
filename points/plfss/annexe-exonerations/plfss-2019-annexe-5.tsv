@@ -1,51 +1,51 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p011-t054	*	*			administration:robss grandeur:cout unite:euro
+p011-t054	*	*			grandeur:cout unite:euro
 p011-t054	*	2			etape:execution exercice:2017
 p011-t054	*	3			edition:2019 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
 p011-t054	*	5			edition:2019 exercice:2019 publication:plfss scenario:tendanciel statut:prevision
-p011-t054	0	*			categorie-exoneration:allegements-generaux
-p011-t054	1	*			dispositif:reduction-generale
-p011-t054	3	*			composante:hors-champs-robss-unedic-agirc-arrco-cnsa-fnal
-p011-t054	4	*			dispositif:baisse-taux-allocations-familiales
-p011-t054	5	*			dispositif:baisse-taux-maladie-travailleurs-independants
-p011-t054	6	*			dispositif:baisse-taux-allocations-familiales-travailleurs-independants
-p011-t054	8	*			categorie-exoneration:exonerations-ciblees-compensees
-p011-t054	10	*			dispositif:deductions-heures-supplementaires
-p011-t054	11	*			dispositif:apprentissage
-p011-t054	12	*			composante:apprentissage-compense
-p011-t054	13	*			composante:loi-1979
-p011-t054	14	*			composante:loi-1987
-p011-t054	15	*			composante:loi-1992
-p011-t054	19	*			dispositif:contrat-de-professionnalisation
-p011-t054	20	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p011-t054	21	*			composante:part-regime-obligatoire-de-base-de-la-securite-sociale
-p011-t054	22	*			composante:part-hors-regime-obligatoire-de-base-de-la-securite-sociale
-p011-t054	23	*			dispositif:deduction-forfaitaire-service-a-la-personne
-p011-t054	24	*			dispositif:correspondants-locaux-de-presse
-p011-t054	25	*			dispositif:aide-a-domicile-particulier
-p011-t054	26	*			dispositif:aide-a-domicile-association-ou-entreprise
-p011-t054	27	*			dispositif:zfrr-zrr-employeurs
-p011-t054	28	*			dispositif:zfrr-zrr-organismes-d-interet-general
-p011-t054	29	*			dispositif:bassins-d-emploi-a-redynamiser
-p011-t054	30	*			dispositif:zones-de-restructuration-de-la-defense
-p011-t054	31	*			dispositif:structures-de-reinsertion
-p011-t054	32	*			dispositif:volontariat-pour-l-insertion
-p011-t054	33	*			dispositif:associations-intermediaires
-p011-t054	34	*			dispositif:ateliers-et-chantiers-d-insertion
-p011-t054	36	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
-p011-t054	39	*			dispositif:caedom
-p011-t054	40	*			dispositif:lodeom
-p011-t054	41	*			dispositif:travailleurs-independants-outre-mer
-p011-t054	42	*			dispositif:deduction-forfaitaire-particuliers-employeurs-dom
-p011-t054	44	*			dispositif:contribution-diffuseur-oeuvres-d-art
-p011-t054	46	*			dispositif:entreprises-maritimes
-p011-t054	47	*			dispositif:marins-salaries
-p011-t054	49	*			dispositif:porteurs-de-presse
-p011-t054	51	*			dispositif:jeunes-entreprises-innovantes
-p011-t054	52	*			dispositif:jeunes-entreprises-universitaires
-p011-t054	54	*			dispositif:zones-de-redynamisation-urbaine
-p011-t054	55	*			dispositif:zones-franches-urbaines
-p011-t054	57	*			dispositif:arbitres-sportifs
+p011-t054	0	*			administration:robss categorie-exoneration:allegements-generaux
+p011-t054	1	*			administration:robss dispositif:reduction-generale
+p011-t054	3	*			administration:asso-hors-robss dispositif:reduction-generale
+p011-t054	4	*			administration:robss dispositif:baisse-taux-allocations-familiales
+p011-t054	5	*			administration:robss dispositif:baisse-taux-maladie-travailleurs-independants
+p011-t054	6	*			administration:robss dispositif:baisse-taux-allocations-familiales-travailleurs-independants
+p011-t054	8	*			administration:robss categorie-exoneration:exonerations-ciblees-compensees
+p011-t054	10	*			administration:robss dispositif:deductions-heures-supplementaires
+p011-t054	11	*			administration:robss dispositif:apprentissage
+p011-t054	12	*			administration:robss dispositif:apprentissage-compense
+p011-t054	13	*			administration:robss dispositif:apprentissage-loi-1979
+p011-t054	14	*			administration:robss dispositif:apprentissage-loi-1987
+p011-t054	15	*			administration:robss dispositif:apprentissage-loi-1992
+p011-t054	19	*			administration:robss dispositif:contrat-de-professionnalisation
+p011-t054	20	*			administration:robss dispositif:aide-a-la-creation-ou-reprise-d-entreprise
+p011-t054	21	*			administration:robss dispositif:cumul-auto-entrepreneur-et-accre
+p011-t054	22	*			administration:asso-hors-robss dispositif:cumul-auto-entrepreneur-et-accre
+p011-t054	23	*			administration:robss dispositif:deduction-forfaitaire-service-a-la-personne
+p011-t054	24	*			administration:robss dispositif:correspondants-locaux-de-presse
+p011-t054	25	*			administration:robss dispositif:aide-a-domicile-particulier
+p011-t054	26	*			administration:robss dispositif:aide-a-domicile-association-ou-entreprise
+p011-t054	27	*			administration:robss dispositif:zfrr-zrr-employeurs
+p011-t054	28	*			administration:robss dispositif:zfrr-zrr-organismes-d-interet-general
+p011-t054	29	*			administration:robss dispositif:bassins-d-emploi-a-redynamiser
+p011-t054	30	*			administration:robss dispositif:zones-de-restructuration-de-la-defense
+p011-t054	31	*			administration:robss dispositif:structures-de-reinsertion
+p011-t054	32	*			administration:robss dispositif:volontariat-pour-l-insertion
+p011-t054	33	*			administration:robss dispositif:associations-intermediaires
+p011-t054	34	*			administration:robss dispositif:ateliers-et-chantiers-d-insertion
+p011-t054	36	*			administration:robss dispositif:travailleurs-occasionnels-demandeurs-d-emploi
+p011-t054	39	*			administration:robss dispositif:caedom
+p011-t054	40	*			administration:robss dispositif:lodeom
+p011-t054	41	*			administration:robss dispositif:travailleurs-independants-outre-mer
+p011-t054	42	*			administration:robss dispositif:deduction-forfaitaire-particuliers-employeurs-dom
+p011-t054	44	*			administration:robss dispositif:contribution-diffuseur-oeuvres-d-art
+p011-t054	46	*			administration:robss dispositif:entreprises-maritimes
+p011-t054	47	*			administration:robss dispositif:marins-salaries
+p011-t054	49	*			administration:robss dispositif:porteurs-de-presse
+p011-t054	51	*			administration:robss dispositif:jeunes-entreprises-innovantes
+p011-t054	52	*			administration:robss dispositif:jeunes-entreprises-universitaires
+p011-t054	54	*			administration:robss dispositif:zones-de-redynamisation-urbaine
+p011-t054	55	*			administration:robss dispositif:zones-franches-urbaines
+p011-t054	57	*			administration:robss dispositif:arbitres-sportifs
 p011-t054	0	2	30089000000	1000000	
 p011-t054	0	3	31623000000	1000000	
 p011-t054	0	5	56890000000	1000000	
@@ -64,7 +64,7 @@ p011-t054	5	5	32000000	1000000
 p011-t054	6	2	121000000	1000000	
 p011-t054	6	3	718000000	1000000	
 p011-t054	6	5	363000000	1000000	
-p011-t054	7	5	22177000000	1000000	dispositif:baisse-taux-maladie-6-points
+p011-t054	7	5	22177000000	1000000	administration:robss dispositif:baisse-taux-maladie-6-points
 p011-t054	8	2	6615400000	1000000	
 p011-t054	8	3	6147200000	1000000	
 p011-t054	8	5	5894500000	1000000	
@@ -81,9 +81,9 @@ p011-t054	14	2	387300000	1000000
 p011-t054	14	3	402700000	1000000	
 p011-t054	15	2	68900000	1000000	
 p011-t054	15	3	76600000	1000000	
-p011-t054	16	5	324400000	1000000	dispositif:apprentissage
-p011-t054	17	5	265000000	1000000	composante:exoneration-salariale-secteur-prive
-p011-t054	18	5	59400000	1000000	composante:exoneration-patronale-secteur-public
+p011-t054	16	5	324400000	1000000	administration:robss dispositif:apprentissage
+p011-t054	17	5	265000000	1000000	administration:robss dispositif:apprentissage-exoneration-salariale-secteur-prive
+p011-t054	18	5	59400000	1000000	administration:robss dispositif:apprentissage-exoneration-patronale-secteur-public
 p011-t054	19	2	12600000	1000000	
 p011-t054	19	3	17800000	1000000	
 p011-t054	20	2	318200000	1000000	
@@ -132,7 +132,7 @@ p011-t054	34	3	125000000	1000000
 p011-t054	34	5	19000000	1000000	
 p011-t054	36	2	404200000	1000000	
 p011-t054	36	3	409100000	1000000	
-p011-t054	37	2	615300000	1000000	dispositif:baisse-cotisation-maladie-exploitants-agricoles
+p011-t054	37	2	615300000	1000000	administration:robss dispositif:baisse-cotisation-maladie-exploitants-agricoles
 p011-t054	39	2	4700000	1000000	
 p011-t054	39	3	1300000	1000000	
 p011-t054	39	5	500000	1000000	

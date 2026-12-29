@@ -146,8 +146,8 @@ p019-t186	*	3			edition:2018 exercice:2017 publication:plf statut:prevision
 p019-t186	*	8			etape:plf exercice:2018
 p019-t186	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p019-t186	1	*			ligne-recette:1101
-p019-t186	2	*			budget:budget-general composante:remboursements-de-prime-pour-l-emploi grandeur:recette-brute
-p019-t186	3	*			budget:budget-general composante:autres grandeur:recette-brute
+p019-t186	2	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
+p019-t186	3	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:autres
 p019-t186	0	1	71750734000	1000	
 p019-t186	0	2	73352000000	1000	
 p019-t186	0	3	72556459000	1000	

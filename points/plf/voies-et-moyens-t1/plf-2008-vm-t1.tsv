@@ -9,19 +9,19 @@ p010-t114	2	*			budget:budget-general categorie-recette:autres-impots-directs-pa
 p010-t114	3	*			budget:budget-general grandeur:recette-brute impot:impot-sur-les-societes-et-csb
 p010-t114	4	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
 p010-t114	5	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
-p010-t114	6	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:recette-brute
+p010-t114	6	*			budget:budget-general grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p010-t114	7	*			ligne-recette:1601
 p010-t114	8	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
 p010-t114	9	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
 p010-t114	10	*			budget:budget-general grandeur:remboursements-et-degrevements
-p010-t114	11	*			budget:budget-general composante:restitutions-d-impot-sur-les-societes grandeur:remboursements-et-degrevements
-p010-t114	12	*			budget:budget-general composante:remboursements-de-tva grandeur:remboursements-et-degrevements
+p010-t114	11	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
+p010-t114	12	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
 p010-t114	13	*			budget:budget-general grandeur:remboursements-et-degrevements
 p010-t114	14	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
 p010-t114	15	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
 p010-t114	16	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
 p010-t114	17	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
-p010-t114	18	*			budget:budget-general composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes grandeur:recette
+p010-t114	18	*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
 p010-t114	19	*			budget:budget-general grandeur:recette-nette
 p010-t114	20	*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
 p010-t114	21	*			budget:budget-general grandeur:recette-nette

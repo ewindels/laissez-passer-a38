@@ -230,7 +230,7 @@ p016-t201	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p016-t201	*	8			etape:plf exercice:2022
 p016-t201	0	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p016-t201	2	*			ligne-recette:1101
-p016-t201	5	*			budget:budget-general composante:autres grandeur:recette-brute
+p016-t201	5	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:autres
 p016-t201	0	1	74008984000	1000	
 p016-t201	0	2	73254593000	1000	etape:lfi
 p016-t201	0	3	77044445000	1000	
@@ -241,7 +241,7 @@ p016-t201	2	2	92835139000	1000	etape:lfi
 p016-t201	2	3	96899445000	1000	
 p016-t201	2	8	102859372000	1000	
 p016-t201	3	2	95867453000	1000	etape:lfi-lfr ligne-recette:1101
-p016-t201	4	1	38000	1000	budget:budget-general composante:remboursements-de-prime-pour-l-emploi grandeur:recette-brute
+p016-t201	4	1	38000	1000	budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu poste:prime-pour-l-emploi
 p016-t201	5	1	23768055000	1000	
 p016-t201	5	2	19580546000	1000	etape:lfi
 p016-t201	5	3	19855000000	1000	
@@ -484,12 +484,12 @@ p044-t654	*	1			etape:execution exercice:2019
 p044-t654	*	2			etape:execution exercice:2020
 p044-t654	*	3			edition:2022 exercice:2021 publication:plf statut:prevision
 p044-t654	*	4			etape:plf exercice:2022
-p044-t654	0	*			composante:rebudgetisation-cas-tet grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p044-t654	0	*			ligne-recette:1499 poste:rebudgetisation-cas-transition-energetique
 p044-t654	1	*			grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
-p044-t654	2	*			composante:rendement-du-plafonnement-des-taxes-directes-affectees grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p044-t654	2	*			ligne-recette:1499 poste:plafonnement-des-taxes-directes-affectees
 p044-t654	3	*			grandeur:recette impot:taxe-de-risque-systemique
 p044-t654	4	*			grandeur:recette impot:contribution-additionnelle-sur-les-dividendes
-p044-t654	5	*			composante:autres grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p044-t654	5	*			ligne-recette:1499 poste:autres
 p044-t654	6	*			ligne-recette:1499
 p044-t654	0	1	0	1000000	
 p044-t654	0	2	0	1000000	
@@ -545,10 +545,10 @@ p048-t302	*	2			edition:2022 exercice:2021 publication:plf statut:prevision
 p048-t302	*	3			etape:plf exercice:2022
 p048-t302	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p048-t302	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
-p048-t302	2	*			composante:transfert-cas-transition-energetique grandeur:recette impot:accise-sur-les-produits-energetiques
+p048-t302	2	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:transfert-cas-transition-energetique
 p048-t302	3	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
 p048-t302	4	*			administration:ile-de-france-mobilites grandeur:recette impot:accise-sur-les-produits-energetiques
-p048-t302	5	*			composante:impacts-de-gestion grandeur:recette impot:accise-sur-les-produits-energetiques
+p048-t302	5	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:impacts-de-gestion
 p048-t302	6	*			ligne-recette:1501
 p048-t302	7	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
 p048-t302	8	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
@@ -796,15 +796,14 @@ p054-t215	71	2	576597000	1000	etape:lfi
 p054-t215	71	3	798511000	1000	
 p054-t215	71	8	979000000	1000	
 p054-t215	72	2	708511000	1000	etape:lfi-lfr ligne-recette:1799
-p061-t135	*	*			grandeur:recette
 p061-t135	*	1			etape:execution exercice:2020
 p061-t135	*	2			edition:2022 exercice:2021 publication:plf statut:prevision
 p061-t135	*	3			etape:plf exercice:2022
-p061-t135	0	*			impot:accise-sur-l-electricite
-p061-t135	1	*			impot:accise-sur-les-gaz-naturels
-p061-t135	2	*			impot:accise-sur-les-charbons
-p061-t135	3	*			composante:autres-taxes impot:accise-sur-l-electricite
-p061-t135	4	*			composante:total-autres-taxes-interieures impot:accise-sur-l-electricite
+p061-t135	0	*			grandeur:recette impot:accise-sur-l-electricite
+p061-t135	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels
+p061-t135	2	*			grandeur:recette impot:accise-sur-les-charbons
+p061-t135	3	*			ligne-recette:1753 poste:autres
+p061-t135	4	*			ligne-recette:1753
 p061-t135	0	1	7354000000	1000000	
 p061-t135	0	2	7645000000	1000000	
 p061-t135	0	3	7953000000	1000000	

@@ -117,7 +117,7 @@ p037-t170	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetique
 p037-t170	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
 p037-t170	2	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
 p037-t170	3	*			administration:ile-de-france-mobilites grandeur:recette impot:accise-sur-les-produits-energetiques
-p037-t170	4	*			composante:autres grandeur:recette impot:accise-sur-les-produits-energetiques
+p037-t170	4	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:autres
 p037-t170	5	*			ligne-recette:1501
 p037-t170	6	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
 p037-t170	7	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
@@ -182,7 +182,7 @@ p046-t119	*	2			edition:2023 exercice:2022 publication:plf statut:prevision
 p046-t119	*	3			etape:plf exercice:2023
 p046-t119	0	*			grandeur:recette impot:accise-sur-l-electricite
 p046-t119	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels
-p046-t119	2	*			composante:autres-taxes grandeur:recette impot:accise-sur-l-electricite
+p046-t119	2	*			ligne-recette:1753 poste:autres
 p046-t119	3	*			ligne-recette:1753
 p046-t119	4	*			grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite
 p046-t119	5	*			grandeur:recette-nette impot:accise-sur-l-electricite

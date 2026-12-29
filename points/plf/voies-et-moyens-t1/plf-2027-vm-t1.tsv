@@ -107,7 +107,7 @@ p035-t113	*	3			etape:plf exercice:2027
 p035-t113	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p035-t113	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
 p035-t113	2	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
-p035-t113	3	*			composante:fraction-zni--fraction-cspe--autres grandeur:recette impot:accise-sur-les-produits-energetiques
+p035-t113	3	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:fraction-zni-cspe-et-autres
 p035-t113	4	*			ligne-recette:1501
 p035-t113	5	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
 p035-t113	6	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
@@ -136,7 +136,7 @@ p036-t258	*	1			etape:execution exercice:2025
 p036-t258	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p036-t258	*	3			etape:plf exercice:2027
 p036-t258	0	*			grandeur:recette-brute impot:accise-sur-les-gaz-naturels
-p036-t258	1	*			composante:transferts-zni-et-cea grandeur:recette impot:accise-sur-les-gaz-naturels
+p036-t258	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels poste:transferts-zni-et-cea
 p036-t258	2	*			ligne-recette:1502
 p036-t258	3	*			grandeur:remboursements-et-degrevements impot:accise-sur-les-gaz-naturels
 p036-t258	4	*			grandeur:recette-nette impot:accise-sur-les-gaz-naturels
@@ -160,7 +160,7 @@ p037-t338	*	2			edition:2027 exercice:2026 publication:plf statut:prevision
 p037-t338	*	3			etape:plf exercice:2027
 p037-t338	0	*			grandeur:recette-brute impot:accise-sur-l-electricite
 p037-t338	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-l-electricite
-p037-t338	2	*			composante:autres-transferts-zni-cas-face-cea grandeur:recette impot:accise-sur-l-electricite
+p037-t338	2	*			grandeur:recette impot:accise-sur-l-electricite poste:autres-transferts-zni-cas-face-cea
 p037-t338	3	*			ligne-recette:1503
 p037-t338	4	*			grandeur:remboursements-et-degrevements impot:accise-sur-l-electricite
 p037-t338	5	*			budget:budget-general grandeur:recette-nette impot:accise-sur-l-electricite

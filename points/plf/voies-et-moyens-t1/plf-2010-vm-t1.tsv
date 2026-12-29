@@ -9,26 +9,26 @@ p017-t198	1	*			ligne-recette:1101
 p017-t198	2	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
 p017-t198	3	*			ligne-recette:1301
 p017-t198	4	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
-p017-t198	5	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:recette-brute
+p017-t198	5	*			budget:budget-general grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p017-t198	6	*			ligne-recette:1601
 p017-t198	7	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
 p017-t198	8	*			budget:budget-general grandeur:remboursements-et-degrevements
 p017-t198	9	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-le-revenu
 p017-t198	10	*			budget:budget-general grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
-p017-t198	11	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:remboursements-et-degrevements
+p017-t198	11	*			budget:budget-general grandeur:remboursements-et-degrevements impot:accise-sur-les-produits-energetiques
 p017-t198	12	*			budget:budget-general grandeur:remboursements-et-degrevements impot:taxe-sur-la-valeur-ajoutee
 p017-t198	13	*			budget:budget-general categorie-recette:autres-remboursements-d-impots-d-etat grandeur:remboursements-et-degrevements
 p017-t198	14	*			budget:budget-general categorie-recette:remboursements-d-impots-locaux grandeur:remboursements-et-degrevements
 p017-t198	15	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
 p017-t198	16	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p017-t198	17	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
-p017-t198	18	*			budget:budget-general composante:tipp grandeur:recette-nette
+p017-t198	18	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-produits-energetiques
 p017-t198	19	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
 p017-t198	20	*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
 p017-t198	21	*			budget:budget-general categorie-recette:recettes-non-fiscales grandeur:recette
 p017-t198	22	*			budget:budget-general categorie-recette:prelevements-sur-recettes grandeur:recette
 p017-t198	23	*			budget:budget-general categorie-recette:prelevements-sur-recettes-collectivites grandeur:recette
-p017-t198	24	*			budget:budget-general composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes grandeur:recette
+p017-t198	24	*			budget:budget-general categorie-recette:prelevement-sur-recettes-union-europeenne grandeur:recette
 p017-t198	25	*			budget:budget-general grandeur:recette-nette
 p017-t198	26	*			budget:budget-general categorie-recette:fonds-de-concours grandeur:recette
 p017-t198	27	*			budget:budget-general grandeur:recette-nette
@@ -278,7 +278,7 @@ p044-t198	*	1			etape:execution exercice:2008
 p044-t198	*	2			etape:lfi exercice:2009
 p044-t198	*	3			edition:2010 exercice:2009 publication:plf statut:prevision
 p044-t198	*	8			etape:plf exercice:2010
-p044-t198	0	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:recette-brute
+p044-t198	0	*			budget:budget-general grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p044-t198	1	*			ligne-recette:1501
 p044-t198	0	1	16099811000	1000	
 p044-t198	0	2	15251163000	1000	

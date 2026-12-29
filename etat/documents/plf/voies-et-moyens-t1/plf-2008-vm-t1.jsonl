@@ -14,10 +14,6 @@
 {"controle": "en-tete-repete", "tableau": "p080-t122"}
 {"controle": "en-tete-repete", "tableau": "p094-t114"}
 {"controle": "en-tete-repete", "tableau": "p098-t107"}
-{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:prelevements-sur-les-recettes-de-l-etat-au-profit-des-communautes-europeennes"}
-{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:remboursements-de-tva"}
-{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:restitutions-d-impot-sur-les-societes"}
-{"controle": "hors-vocabulaire", "tableau": "p010-t114", "tag": "composante:taxe-interieure-sur-les-produits-petroliers"}
 {"controle": "montant-en-double", "tableau": "p020-t122"}
 {"controle": "montant-en-double", "tableau": "p030-t122"}
 {"controle": "montant-en-double", "tableau": "p044-t122"}

@@ -1,8 +1,6 @@
 {"controle": "contradiction", "tableaux": ["plf-2026-vm-t1#p028-t129", "plf-2026-vm-t1-recettes-budget-general#p007-t004"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "folio-en-entete", "page": 4}
-{"controle": "hors-vocabulaire", "tableau": "p028-t129", "tag": "composante:autres"}
-{"controle": "hors-vocabulaire", "tableau": "p028-t129", "tag": "composante:fraction-zni--fraction-cspe"}
 {"controle": "saut-niveau-titre", "page": 12}
 {"controle": "saut-niveau-titre", "page": 17}
 {"controle": "saut-niveau-titre", "page": 18}

@@ -13,24 +13,6 @@
 {"controle": "en-tete-repete", "tableau": "p146-t118"}
 {"controle": "en-tete-repete", "tableau": "p153-t118"}
 {"controle": "folio-en-entete", "page": 6}
-{"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:autres"}
-{"controle": "hors-vocabulaire", "tableau": "p016-t201", "tag": "composante:remboursements-de-prime-pour-l-emploi"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t120", "tag": "composante:baisse-d-impot"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t120", "tag": "composante:decalage-pas"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t120", "tag": "composante:hors-stdr-et-hors-pas"}
-{"controle": "hors-vocabulaire", "tableau": "p021-t120", "tag": "composante:mesures-anterieures"}
-{"controle": "hors-vocabulaire", "tableau": "p040-t352", "tag": "composante:ecretemement-cci"}
-{"controle": "hors-vocabulaire", "tableau": "p040-t352", "tag": "composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses"}
-{"controle": "hors-vocabulaire", "tableau": "p043-t135", "tag": "composante:transfert-au-cas-transition-energetique"}
-{"controle": "hors-vocabulaire", "tableau": "p049-t433", "tag": "composante:donations-hors-stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p050-t281", "tag": "composante:successions-hors-stdr"}
-{"controle": "hors-vocabulaire", "tableau": "p054-t621", "tag": "composante:autres-taxes"}
-{"controle": "hors-vocabulaire", "tableau": "p054-t621", "tag": "composante:total-autres-taxes-interieures"}
-{"controle": "hors-vocabulaire", "tableau": "p089-t327", "tag": "composante:prets-a-des-etats-membres-de-l-union-europeenne"}
-{"controle": "hors-vocabulaire", "tableau": "p089-t327", "tag": "composante:prets-a-l-agence-francaise-de-developpement"}
-{"controle": "hors-vocabulaire", "tableau": "p089-t327", "tag": "composante:prets-pour-developper-le-commerce-exterieur"}
-{"controle": "hors-vocabulaire", "tableau": "p089-t327", "tag": "composante:prets-pour-la-consolidation-de-dettes-envers-la-france"}
-{"controle": "hors-vocabulaire", "tableau": "p089-t327", "tag": "composante:total"}
 {"controle": "montant-en-double", "tableau": "p136-t118"}
 {"controle": "montant-en-double", "tableau": "p137-t118"}
 {"controle": "montant-en-double", "tableau": "p151-t118"}

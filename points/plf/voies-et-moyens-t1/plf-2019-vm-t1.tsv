@@ -220,14 +220,14 @@ p030-t500	*	3			etape:plf exercice:2019
 p030-t500	0	*			grandeur:recette-brute impot:impot-sur-les-societes
 p030-t500	1	*			grandeur:recette impot:impot-sur-les-societes poste:acomptes
 p030-t500	2	*			grandeur:recette-brute impot:impot-sur-les-societes poste:solde
-p030-t500	3	*			composante:contribution-exceptionnelle grandeur:recette impot:impot-sur-les-societes
+p030-t500	3	*			grandeur:recette impot:impot-sur-les-societes poste:contribution-exceptionnelle
 p030-t500	4	*			grandeur:recette impot:impot-sur-les-societes poste:recouvrements-sur-titre
 p030-t500	5	*			grandeur:recette impot:contribution-sur-les-revenus-locatifs
-p030-t500	6	*			composante:penalites-et-autres grandeur:recette impot:impot-sur-les-societes
+p030-t500	6	*			grandeur:recette impot:impot-sur-les-societes poste:penalites-et-autres
 p030-t500	7	*			grandeur:remboursements-et-degrevements impot:impot-sur-les-societes
-p030-t500	8	*			composante:mecanique-de-l-impot grandeur:recette impot:impot-sur-les-societes
-p030-t500	9	*			composante:politiques-publiques grandeur:recette impot:impot-sur-les-societes
-p030-t500	10	*			composante:gestion-des-recouvrements grandeur:recette impot:impot-sur-les-societes
+p030-t500	8	*			grandeur:remboursements-et-degrevements impot:impot-sur-les-societes poste:mecanique-de-l-impot
+p030-t500	9	*			grandeur:remboursements-et-degrevements impot:impot-sur-les-societes poste:politiques-publiques
+p030-t500	10	*			grandeur:remboursements-et-degrevements impot:impot-sur-les-societes poste:gestion-des-recouvrements
 p030-t500	11	*			grandeur:recette-nette impot:impot-sur-les-societes
 p030-t500	0	1	64800000000	1000000000	
 p030-t500	0	2	61400000000	1000000000	
@@ -302,7 +302,7 @@ p038-t626	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p038-t626	*	3			etape:plf exercice:2019
 p038-t626	0	*			grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p038-t626	1	*			administration:collectivites-locales grandeur:recette impot:accise-sur-les-produits-energetiques
-p038-t626	2	*			composante:transfert-au-cas-transition-energetique grandeur:recette impot:accise-sur-les-produits-energetiques
+p038-t626	2	*			grandeur:recette impot:accise-sur-les-produits-energetiques poste:transfert-cas-transition-energetique
 p038-t626	3	*			administration:afitf grandeur:recette impot:accise-sur-les-produits-energetiques
 p038-t626	4	*			ligne-recette:1501
 p038-t626	0	1	30500000000	1000000000	
@@ -345,7 +345,7 @@ p042-t526	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p042-t526	*	3			etape:plf exercice:2019
 p042-t526	0	*			grandeur:recette-nette
 p042-t526	1	*			administration:securite-sociale grandeur:recette
-p042-t526	2	*			composante:transfert-aux-regions grandeur:recette
+p042-t526	2	*			administration:regions grandeur:recette
 p042-t526	3	*			budget:budget-general grandeur:recette-nette
 p042-t526	4	*			grandeur:recette-brute
 p042-t526	5	*			grandeur:remboursements-et-degrevements
@@ -501,7 +501,7 @@ p053-t358	*	3			etape:plf exercice:2019
 p053-t358	0	*			grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
 p053-t358	1	*			grandeur:recette impot:taxe-de-risque-systemique
 p053-t358	2	*			grandeur:recette impot:contribution-additionnelle-sur-les-dividendes
-p053-t358	3	*			composante:rendement-des-taxes-directes-plafonnees-et-recettes-diverses grandeur:recette impot:taxe-sur-les-operateurs-de-communications-electroniques
+p053-t358	3	*			ligne-recette:1499 poste:taxes-directes-plafonnees-et-recettes-diverses
 p053-t358	4	*			ligne-recette:1499
 p053-t358	0	1	98000000	1000000	
 p053-t358	0	2	180000000	1000000	
@@ -751,7 +751,7 @@ p056-t537	*	*			ligne-recette:1705
 p056-t537	*	1			etape:execution exercice:2017
 p056-t537	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p056-t537	*	3			etape:plf exercice:2019
-p056-t537	0	*			composante:donations-hors-stdr grandeur:recette
+p056-t537	0	*			grandeur:recette poste:hors-stdr
 p056-t537	1	*			grandeur:recette poste:retard-de-comptabilisation
 p056-t537	2	*			grandeur:recette poste:stdr
 p056-t537	0	1	2367000000	1000000	
@@ -770,7 +770,7 @@ p057-t312	*	*			ligne-recette:1706
 p057-t312	*	1			etape:execution exercice:2017
 p057-t312	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p057-t312	*	3			etape:plf exercice:2019
-p057-t312	0	*			composante:successions-hors-stdr grandeur:recette
+p057-t312	0	*			grandeur:recette poste:hors-stdr
 p057-t312	1	*			grandeur:recette poste:retard-de-comptabilisation
 p057-t312	2	*			grandeur:recette poste:stdr
 p057-t312	0	1	11710000000	1000000	
@@ -791,7 +791,7 @@ p060-t420	*	3			etape:plf exercice:2019
 p060-t420	0	*			grandeur:recette impot:accise-sur-l-electricite
 p060-t420	1	*			grandeur:recette impot:accise-sur-les-gaz-naturels
 p060-t420	2	*			grandeur:recette impot:accise-sur-les-charbons
-p060-t420	3	*			composante:autres grandeur:recette impot:accise-sur-l-electricite
+p060-t420	3	*			ligne-recette:1753 poste:autres
 p060-t420	4	*			ligne-recette:1753
 p060-t420	0	1	7861000000	1000000	
 p060-t420	0	2	7734000000	1000000	
@@ -813,8 +813,8 @@ p066-t675	*	1			etape:execution exercice:2017
 p066-t675	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p066-t675	*	3			etape:plf exercice:2019
 p066-t675	0	*			budget:budget-general
-p066-t675	1	*			composante:agence-francaise-pour-le-developpement-afd
-p066-t675	2	*			composante:fonds-de-solidarite-pour-le-developpement-fsd
+p066-t675	1	*			administration:agence-francaise-de-developpement
+p066-t675	2	*			administration:fonds-de-solidarite-pour-le-developpement
 p066-t675	0	1	661000000	1000000	
 p066-t675	0	2	802000000	1000000	
 p066-t675	0	3	1122000000	1000000	
@@ -827,16 +827,16 @@ p066-t675	2	3	528000000	1000000
 p066-t675	3	1	1459000000	1000000	
 p066-t675	3	2	1600000000	1000000	
 p066-t675	3	3	1650000000	1000000	
-p072-t591	*	*			grandeur:recette
+p072-t591	*	*			budget:budget-general grandeur:remboursements-et-degrevements programme:p200
 p072-t591	*	1			etape:execution exercice:2017
 p072-t591	*	2			edition:2019 exercice:2018 publication:plf statut:prevision
 p072-t591	*	3			etape:plf exercice:2019
-p072-t591	0	*			composante:contentieux-fiscaux-de-serie
-p072-t591	1	*			composante:de-ruyter
-p072-t591	2	*			composante:steria
-p072-t591	3	*			composante:3-dividendes
-p072-t591	4	*			composante:messer-cspe
-p072-t591	5	*			composante:total
+p072-t591	0	*			poste:contentieux-fiscaux-de-serie
+p072-t591	1	*			poste:contentieux-de-ruyter
+p072-t591	2	*			poste:contentieux-steria
+p072-t591	3	*			poste:contentieux-3-pour-cent-dividendes
+p072-t591	4	*			poste:contentieux-messer-cspe
+p072-t591	5	*			poste:contentieux-fiscaux
 p072-t591	0	1	760000000	1000000000	
 p072-t591	0	2	450000000	1000000000	
 p072-t591	0	3	600000000	1000000000	

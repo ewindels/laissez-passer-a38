@@ -184,7 +184,7 @@ p199-t118	2	*			dispositif:contrat-d-avenir
 p199-t118	3	*			dispositif:associations-intermediaires
 p199-t118	4	*			dispositif:aide-a-domicile-particulier
 p199-t118	5	*			dispositif:aide-a-domicile-association-ou-entreprise
-p199-t118	6	*			composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-demandeurs-d-emploi-agricoles-assurances-sociales-et-allocations-familiales-1
+p199-t118	6	*			dispositif:travailleurs-occasionnels-taux-reduits
 p199-t118	7	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p199-t118	8	*			dispositif:contrat-d-insertion-par-l-activite-dom
 p199-t118	9	*			dispositif:arbitres-sportifs

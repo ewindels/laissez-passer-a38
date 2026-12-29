@@ -46,7 +46,7 @@ p178-t168	43	*			dispositif:zfrr-zrr-organismes-d-interet-general
 p178-t168	44	*			dispositif:zones-franches-urbaines
 p178-t168	45	*			dispositif:bassins-d-emploi-a-redynamiser
 p178-t168	46	*			dispositif:caedom
-p178-t168	47	*			composante:entreprises-et-travailleurs-independants-implantes-dans-les-dom
+p178-t168	47	*			dispositif:entreprises-et-travailleurs-independants-outre-mer
 p178-t168	48	*			dispositif:contrat-de-retour-a-l-emploi-dom
 p178-t168	49	*			dispositif:zone-franche-de-corse
 p178-t168	51	*			categorie-exoneration:exonerations-ciblees-compensees
@@ -277,7 +277,7 @@ p179-t118	5	*			dispositif:contrat-de-transition-professionnelle
 p179-t118	6	*			dispositif:associations-intermediaires
 p179-t118	7	*			dispositif:aide-a-domicile-particulier
 p179-t118	8	*			dispositif:aide-a-domicile-association-ou-entreprise
-p179-t118	9	*			composante:taux-de-cotisations-reduits-pour-l-emploi-de-travailleurs-occasionnels-demandeurs-d-emploi-agricoles-assurances-sociales-et-allocations-familiales-1
+p179-t118	9	*			dispositif:travailleurs-occasionnels-taux-reduits
 p179-t118	10	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p179-t118	11	*			dispositif:arbitres-sportifs
 p179-t118	12	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
@@ -368,7 +368,7 @@ p179-t118	17	3	11000000	1000000
 p179-t118	17	5	4900000	1000000	
 p179-t118	17	7	1500000	1000000	
 p179-t118	17	9	314000	1000000	
-p179-t118	18	3	158000000	1000000	composante:prime-exceptionnelle-de-1000-euros-loi-du-8-fevrier-2008-pour-le-pouvoir-d-achat
+p179-t118	18	3	158000000	1000000	dispositif:bonus-exceptionnel-1000-euros
 p179-t118	19	2	3051000000	1000000	
 p179-t118	19	3	2929000000	1000000	
 p179-t118	19	5	2664000000	1000000	

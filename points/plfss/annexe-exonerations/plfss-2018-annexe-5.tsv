@@ -12,17 +12,17 @@ p011-t109	8	*			categorie-exoneration:exonerations-ciblees
 p011-t109	9	*			categorie-exoneration:exonerations-ciblees-compensees
 p011-t109	10	*			dispositif:deductions-heures-supplementaires
 p011-t109	11	*			dispositif:deductions-heures-supplementaires
-p011-t109	12	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-publics
+p011-t109	12	*			categorie-exoneration:exonerations-ciblees-compensees-publics
 p011-t109	13	*			dispositif:apprentissage
-p011-t109	14	*			composante:loi-1979
-p011-t109	15	*			composante:loi-1987
-p011-t109	16	*			composante:loi-1992
+p011-t109	14	*			dispositif:apprentissage-loi-1979
+p011-t109	15	*			dispositif:apprentissage-loi-1987
+p011-t109	16	*			dispositif:apprentissage-loi-1992
 p011-t109	17	*			dispositif:contrat-de-professionnalisation
 p011-t109	18	*			dispositif:structures-de-reinsertion
 p011-t109	19	*			dispositif:auto-entrepreneur
 p011-t109	20	*			dispositif:volontariat-pour-l-insertion
 p011-t109	21	*			dispositif:aide-a-la-creation-ou-reprise-d-entreprise
-p011-t109	22	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p011-t109	22	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-economiques
 p011-t109	23	*			dispositif:deduction-forfaitaire-service-a-la-personne
 p011-t109	24	*			dispositif:baisse-cotisation-maladie-exploitants-agricoles
 p011-t109	25	*			dispositif:travailleurs-occasionnels-demandeurs-d-emploi
@@ -38,7 +38,7 @@ p011-t109	34	*			dispositif:ateliers-et-chantiers-d-insertion-tous-employeurs
 p011-t109	35	*			dispositif:aide-a-domicile-particulier
 p011-t109	36	*			dispositif:aide-a-domicile-association-ou-entreprise
 p011-t109	37	*			dispositif:arbitres-sportifs
-p011-t109	38	*			categorie-exoneration:exonerations-ciblees-compensees composante:mesures-ciblees-sur-certains-secteurs-geographiques
+p011-t109	38	*			categorie-exoneration:exonerations-ciblees-compensees-secteurs-geographiques
 p011-t109	39	*			dispositif:zfrr-zrr-employeurs
 p011-t109	40	*			dispositif:zfrr-zrr-organismes-d-interet-general
 p011-t109	41	*			dispositif:zones-de-redynamisation-urbaine
@@ -62,7 +62,7 @@ p011-t109	3	3	898000000	1000000
 p011-t109	3	5	2574000000	1000000	
 p011-t109	4	3	150000000	1000000	
 p011-t109	4	5	831000000	1000000	
-p011-t109	5	5	14177000000	1000000	composante:mesure-de-pouvoir-d-achat-en-faveur-des-actifs
+p011-t109	5	5	14177000000	1000000	categorie-exoneration:mesures-pouvoir-d-achat-en-faveur-des-actifs
 p011-t109	6	5	9422000000	1000000	dispositif:prise-en-charge-cotisation-assurance-chomage
 p011-t109	7	5	4755000000	1000000	dispositif:baisse-cotisations-maladie-regime-general-2018
 p011-t109	8	2	7882000000	1000000	
@@ -182,12 +182,12 @@ p012-t098	*	2			etape:execution exercice:2016
 p012-t098	*	3			edition:2018 exercice:2017 publication:plfss scenario:tendanciel statut:prevision
 p012-t098	*	5			edition:2018 exercice:2018 publication:plfss scenario:tendanciel statut:prevision
 p012-t098	0	*			categorie-exoneration:exonerations-non-compensees
-p012-t098	1	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-publics
+p012-t098	1	*			categorie-exoneration:exonerations-ciblees-non-compensees-publics
 p012-t098	2	*			dispositif:apprentissage-part-vieillesse-non-compensee
 p012-t098	3	*			dispositif:stagiaires-en-milieu-professionnel
 p012-t098	4	*			dispositif:cui-cae-secteur-public
 p012-t098	5	*			dispositif:contrat-de-securisation-professionnelle
-p012-t098	12	*			categorie-exoneration:exonerations-non-compensees composante:mesures-ciblees-sur-certains-secteurs-economiques
+p012-t098	12	*			categorie-exoneration:exonerations-ciblees-non-compensees-secteurs-economiques
 p012-t098	13	*			dispositif:jeunes-chefs-d-exploitation-agricole
 p012-t098	0	2	3806000000	1000000	
 p012-t098	0	3	1413000000	1000000	

@@ -9,7 +9,7 @@ p014-t198	1	*			ligne-recette:1101
 p014-t198	2	*			budget:budget-general categorie-recette:autres-impots-directs-par-voie-de-roles grandeur:recette-brute
 p014-t198	3	*			ligne-recette:1301
 p014-t198	4	*			budget:budget-general categorie-recette:autres-impots-directs-et-taxes-assimilees grandeur:recette-brute
-p014-t198	5	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:recette-brute
+p014-t198	5	*			budget:budget-general grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p014-t198	6	*			ligne-recette:1601
 p014-t198	7	*			budget:budget-general categorie-recette:enregistrement-timbre-et-taxes-indirectes grandeur:recette-brute
 p014-t198	8	*			budget:budget-general grandeur:remboursements-et-degrevements
@@ -283,7 +283,7 @@ p040-t198	*	1			etape:execution exercice:2009
 p040-t198	*	2			etape:lfi exercice:2010
 p040-t198	*	3			edition:2011 exercice:2010 publication:plf statut:prevision
 p040-t198	*	8			etape:plf exercice:2011
-p040-t198	0	*			budget:budget-general composante:taxe-interieure-sur-les-produits-petroliers grandeur:recette-brute
+p040-t198	0	*			budget:budget-general grandeur:recette-brute impot:accise-sur-les-produits-energetiques
 p040-t198	1	*			ligne-recette:1501
 p040-t198	0	1	14902419000	1000	
 p040-t198	0	2	14498143000	1000	
