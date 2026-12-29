@@ -64,10 +64,10 @@ p158-t460	5	3	24
 p158-t460	5	4	24		
 p175-t095	*	*			exercice:2019 financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif regime:regime-general statut:realisation
 p175-t095	79	1	889000000	1000000	unite:euro
-p175-t095	79	2	-44.3		calcul:evolution-annuelle
+p175-t095	79	2	-44.3		calcul:evolution
 p187-t471	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
 p187-t471	11	1	967000000	1000000	exercice:2019 statut:realisation unite:euro
-p187-t471	11	2	-44.3		calcul:evolution-annuelle exercice:2019 statut:realisation
+p187-t471	11	2	-44.3		calcul:evolution exercice:2019 statut:realisation
 p187-t471	11	3	0	1000000	exercice:2020 statut:realisation unite:euro
 p187-t471	11	5	0	1000000	edition:2021 exercice:2021 publication:ccss statut:prevision unite:euro
 p187-t471	11	7	0	1000000	edition:2021 exercice:2022 publication:ccss statut:prevision unite:euro

@@ -2,27 +2,27 @@ tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
 p155-t077	*	*			regime:regime-general
 p155-t077	72	1	3400000000	1000000	exercice:2013 statut:realisation unite:euro
-p155-t077	72	2	0		calcul:evolution-annuelle exercice:2013 statut:realisation
+p155-t077	72	2	0		calcul:evolution exercice:2013 statut:realisation
 p155-t077	72	3	3400000000	1000000	exercice:2014 statut:realisation unite:euro
-p155-t077	72	4	0		calcul:evolution-annuelle exercice:2014 statut:realisation
+p155-t077	72	4	0		calcul:evolution exercice:2014 statut:realisation
 p155-t077	72	5	3400000000	1000000	edition:2015 exercice:2015 publication:ccss statut:prevision unite:euro
-p155-t077	72	6	0		calcul:evolution-annuelle edition:2015 exercice:2015 publication:ccss statut:prevision
+p155-t077	72	6	0		calcul:evolution edition:2015 exercice:2015 publication:ccss statut:prevision
 p155-t077	72	7	3070000000	1000000	edition:2015 exercice:2016 publication:ccss statut:prevision unite:euro
-p155-t077	72	8	-9.7		calcul:evolution-annuelle edition:2015 exercice:2016 publication:ccss statut:prevision
+p155-t077	72	8	-9.7		calcul:evolution edition:2015 exercice:2016 publication:ccss statut:prevision
 p163-t373	11	1	3900000000	1000000	exercice:2013 statut:realisation unite:euro
-p163-t373	11	2	0		calcul:evolution-annuelle exercice:2013 statut:realisation
+p163-t373	11	2	0		calcul:evolution exercice:2013 statut:realisation
 p163-t373	11	3	3900000000	1000000	exercice:2014 statut:realisation unite:euro
-p163-t373	11	4	0		calcul:evolution-annuelle exercice:2014 statut:realisation
+p163-t373	11	4	0		calcul:evolution exercice:2014 statut:realisation
 p163-t373	11	5	3900000000	1000000	edition:2015 exercice:2015 publication:ccss statut:prevision unite:euro
-p163-t373	11	6	0		calcul:evolution-annuelle edition:2015 exercice:2015 publication:ccss statut:prevision
+p163-t373	11	6	0		calcul:evolution edition:2015 exercice:2015 publication:ccss statut:prevision
 p163-t373	11	7	3490000000	1000000	edition:2015 exercice:2016 publication:ccss statut:prevision unite:euro
-p163-t373	11	8	-10.5		calcul:evolution-annuelle edition:2015 exercice:2016 publication:ccss statut:prevision
+p163-t373	11	8	-10.5		calcul:evolution edition:2015 exercice:2016 publication:ccss statut:prevision
 p191-t333	*	*			regime:msa
 p191-t333	44	1	400000000	1000000	exercice:2013 statut:realisation unite:euro
-p191-t333	44	2	0		calcul:evolution-annuelle exercice:2013 statut:realisation
+p191-t333	44	2	0		calcul:evolution exercice:2013 statut:realisation
 p191-t333	44	3	400000000	1000000	exercice:2014 statut:realisation unite:euro
-p191-t333	44	4	0		calcul:evolution-annuelle exercice:2014 statut:realisation
+p191-t333	44	4	0		calcul:evolution exercice:2014 statut:realisation
 p191-t333	44	5	400000000	1000000	edition:2015 exercice:2015 publication:ccss statut:prevision unite:euro
-p191-t333	44	6	0		calcul:evolution-annuelle edition:2015 exercice:2015 publication:ccss statut:prevision
+p191-t333	44	6	0		calcul:evolution edition:2015 exercice:2015 publication:ccss statut:prevision
 p191-t333	44	7	320000000	1000000	edition:2015 exercice:2016 publication:ccss statut:prevision unite:euro
-p191-t333	44	8	-20		calcul:evolution-annuelle edition:2015 exercice:2016 publication:ccss statut:prevision
+p191-t333	44	8	-20		calcul:evolution edition:2015 exercice:2016 publication:ccss statut:prevision

@@ -6,8 +6,8 @@ valeurs:
     nom: Part (en %)
     implique:
       unite: pourcentage
-  evolution-annuelle:
-    nom: Évolution annuelle (d'une année sur l'autre, en %)
+  evolution:
+    nom: Évolution (en %, sur l'année de `exercice` — ou glissement annuel avec `mois` — ou sur la `periode`)
     implique:
       unite: pourcentage
   evolution-mensuelle:
@@ -15,11 +15,7 @@ valeurs:
     implique:
       unite: pourcentage
   evolution-annuelle-moyenne:
-    nom: Évolution annuelle moyenne (sur la période, en %)
-    implique:
-      unite: pourcentage
-  evolution:
-    nom: Évolution (sur la période, en %)
+    nom: Évolution annuelle moyenne (TCAM sur la `periode`, en %)
     implique:
       unite: pourcentage
   variation:

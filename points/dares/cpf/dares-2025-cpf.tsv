@@ -4,8 +4,8 @@ p002-t074	*	*			grandeur:entrees-en-formation
 p002-t074	*	1			calcul:part exercice:2023
 p002-t074	*	2			calcul:part exercice:2024
 p002-t074	*	3			calcul:part exercice:2025
-p002-t074	*	4			calcul:evolution-annuelle exercice:2024
-p002-t074	*	5			calcul:evolution-annuelle exercice:2025
+p002-t074	*	4			calcul:evolution exercice:2024
+p002-t074	*	5			calcul:evolution exercice:2025
 p002-t074	0	*			formation:transports-manutention-magasinage
 p002-t074	1	*			formation:permis-b
 p002-t074	2	*			formation:permis-moto
@@ -134,8 +134,8 @@ p003-t074	*	*			grandeur:beneficiaires
 p003-t074	*	1			calcul:part exercice:2023
 p003-t074	*	2			calcul:part exercice:2024
 p003-t074	*	3			calcul:part exercice:2025
-p003-t074	*	4			calcul:evolution-annuelle exercice:2024
-p003-t074	*	5			calcul:evolution-annuelle exercice:2025
+p003-t074	*	4			calcul:evolution exercice:2024
+p003-t074	*	5			calcul:evolution exercice:2025
 p003-t074	1	*			sexe:femmes
 p003-t074	2	*			sexe:hommes
 p003-t074	4	*			age:moins-de-30

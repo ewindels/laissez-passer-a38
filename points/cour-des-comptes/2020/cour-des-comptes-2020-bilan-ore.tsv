@@ -215,23 +215,23 @@ p164-t220	30	*			grandeur:candidats territoire:zones-rurales unite:personne
 p164-t220	31	*			grandeur:candidats territoire:outre-mer unite:personne
 p164-t220	32	*			grandeur:candidats population:personnes-handicapees unite:personne
 p164-t220	33	*			grandeur:candidats unite:personne
-p164-t220	34	*			grandeur:taux-d-affectation population:nouveaux-entrants-dans-le-superieur unite:ratio
-p164-t220	35	*			grandeur:taux-d-affectation population:reorientes-du-superieur unite:ratio
-p164-t220	36	*			grandeur:taux-d-affectation population:candidats-en-reprise-d-etudes unite:ratio
-p164-t220	37	*			grandeur:taux-d-affectation population:candidats-en-annee-de-transition unite:ratio
-p164-t220	38	*			diplome:bacheliers-generaux-s grandeur:taux-d-affectation unite:ratio
-p164-t220	39	*			diplome:bacheliers-generaux-es grandeur:taux-d-affectation unite:ratio
-p164-t220	40	*			diplome:bacheliers-generaux-l grandeur:taux-d-affectation unite:ratio
-p164-t220	41	*			diplome:bacheliers-technologiques grandeur:taux-d-affectation unite:ratio
-p164-t220	42	*			diplome:bacheliers-professionnels grandeur:taux-d-affectation unite:ratio
-p164-t220	43	*			grandeur:taux-d-affectation population:boursiers-du-secondaire unite:ratio
-p164-t220	44	*			grandeur:taux-d-affectation population:boursiers-du-superieur unite:ratio
-p164-t220	45	*			grandeur:taux-d-affectation territoire:grandes-villes unite:ratio
-p164-t220	46	*			grandeur:taux-d-affectation territoire:villes-petites-a-intermediaires unite:ratio
-p164-t220	47	*			grandeur:taux-d-affectation territoire:zones-rurales unite:ratio
-p164-t220	48	*			grandeur:taux-d-affectation territoire:outre-mer unite:ratio
-p164-t220	49	*			grandeur:taux-d-affectation population:personnes-handicapees unite:ratio
-p164-t220	50	*			grandeur:taux-d-affectation unite:ratio
+p164-t220	34	*			grandeur:taux-d-affectation population:nouveaux-entrants-dans-le-superieur unite:pourcentage
+p164-t220	35	*			grandeur:taux-d-affectation population:reorientes-du-superieur unite:pourcentage
+p164-t220	36	*			grandeur:taux-d-affectation population:candidats-en-reprise-d-etudes unite:pourcentage
+p164-t220	37	*			grandeur:taux-d-affectation population:candidats-en-annee-de-transition unite:pourcentage
+p164-t220	38	*			diplome:bacheliers-generaux-s grandeur:taux-d-affectation unite:pourcentage
+p164-t220	39	*			diplome:bacheliers-generaux-es grandeur:taux-d-affectation unite:pourcentage
+p164-t220	40	*			diplome:bacheliers-generaux-l grandeur:taux-d-affectation unite:pourcentage
+p164-t220	41	*			diplome:bacheliers-technologiques grandeur:taux-d-affectation unite:pourcentage
+p164-t220	42	*			diplome:bacheliers-professionnels grandeur:taux-d-affectation unite:pourcentage
+p164-t220	43	*			grandeur:taux-d-affectation population:boursiers-du-secondaire unite:pourcentage
+p164-t220	44	*			grandeur:taux-d-affectation population:boursiers-du-superieur unite:pourcentage
+p164-t220	45	*			grandeur:taux-d-affectation territoire:grandes-villes unite:pourcentage
+p164-t220	46	*			grandeur:taux-d-affectation territoire:villes-petites-a-intermediaires unite:pourcentage
+p164-t220	47	*			grandeur:taux-d-affectation territoire:zones-rurales unite:pourcentage
+p164-t220	48	*			grandeur:taux-d-affectation territoire:outre-mer unite:pourcentage
+p164-t220	49	*			grandeur:taux-d-affectation population:personnes-handicapees unite:pourcentage
+p164-t220	50	*			grandeur:taux-d-affectation unite:pourcentage
 p164-t220	0	2	435584		
 p164-t220	0	3	464322		
 p164-t220	0	4	480622		
@@ -334,57 +334,57 @@ p164-t220	32	4	11407
 p164-t220	33	2	869637		
 p164-t220	33	3	918460		
 p164-t220	33	4	1012838		
-p164-t220	34	2	0.67		
-p164-t220	34	3	0.68		
-p164-t220	34	4	0.7		
-p164-t220	35	2	0.46		
-p164-t220	35	3	0.45		
-p164-t220	35	4	0.44		
-p164-t220	36	2	0.47		
-p164-t220	36	3	0.45		
-p164-t220	36	4	0.39		
-p164-t220	37	2	0.54		
-p164-t220	37	3	0.5		
-p164-t220	37	4	0.59		
-p164-t220	38	2	0.72		
-p164-t220	38	3	0.71		
-p164-t220	38	4	0.71		
-p164-t220	39	2	0.66		
-p164-t220	39	3	0.66		
-p164-t220	39	4	0.67		
-p164-t220	40	2	0.71		
-p164-t220	40	3	0.7		
-p164-t220	40	4	0.69		
-p164-t220	41	2	0.6		
-p164-t220	41	3	0.59		
-p164-t220	41	4	0.59		
-p164-t220	42	2	0.41		
-p164-t220	42	3	0.44		
-p164-t220	42	4	0.43		
-p164-t220	43	2	0.67		
-p164-t220	43	3	0.68		
-p164-t220	43	4	0.7		
-p164-t220	44	2	0.48		
-p164-t220	44	3	0.49		
-p164-t220	44	4	0.47		
-p164-t220	45	2	0.61		
-p164-t220	45	3	0.61		
-p164-t220	45	4	0.6		
-p164-t220	46	2	0.63		
-p164-t220	46	3	0.63		
-p164-t220	46	4	0.63		
-p164-t220	47	2	0.63		
-p164-t220	47	3	0.64		
-p164-t220	47	4	0.64		
-p164-t220	48	2	0.61		
-p164-t220	48	3	0.61		
-p164-t220	48	4	0.59		
-p164-t220	49	2	0.54		
-p164-t220	49	3	0.56		
-p164-t220	49	4	0.54		
-p164-t220	50	2	0.64		
-p164-t220	50	3	0.64		
-p164-t220	50	4	0.63		
+p164-t220	34	2	67	100	
+p164-t220	34	3	68	100	
+p164-t220	34	4	70	100	
+p164-t220	35	2	46	100	
+p164-t220	35	3	45	100	
+p164-t220	35	4	44	100	
+p164-t220	36	2	47	100	
+p164-t220	36	3	45	100	
+p164-t220	36	4	39	100	
+p164-t220	37	2	54	100	
+p164-t220	37	3	50	100	
+p164-t220	37	4	59	100	
+p164-t220	38	2	72	100	
+p164-t220	38	3	71	100	
+p164-t220	38	4	71	100	
+p164-t220	39	2	66	100	
+p164-t220	39	3	66	100	
+p164-t220	39	4	67	100	
+p164-t220	40	2	71	100	
+p164-t220	40	3	70	100	
+p164-t220	40	4	69	100	
+p164-t220	41	2	60	100	
+p164-t220	41	3	59	100	
+p164-t220	41	4	59	100	
+p164-t220	42	2	41	100	
+p164-t220	42	3	44	100	
+p164-t220	42	4	43	100	
+p164-t220	43	2	67	100	
+p164-t220	43	3	68	100	
+p164-t220	43	4	70	100	
+p164-t220	44	2	48	100	
+p164-t220	44	3	49	100	
+p164-t220	44	4	47	100	
+p164-t220	45	2	61	100	
+p164-t220	45	3	61	100	
+p164-t220	45	4	60	100	
+p164-t220	46	2	63	100	
+p164-t220	46	3	63	100	
+p164-t220	46	4	63	100	
+p164-t220	47	2	63	100	
+p164-t220	47	3	64	100	
+p164-t220	47	4	64	100	
+p164-t220	48	2	61	100	
+p164-t220	48	3	61	100	
+p164-t220	48	4	59	100	
+p164-t220	49	2	54	100	
+p164-t220	49	3	56	100	
+p164-t220	49	4	54	100	
+p164-t220	50	2	64	100	
+p164-t220	50	3	64	100	
+p164-t220	50	4	63	100	
 p171-t137	*	1			dispositif:admission-post-bac exercice:2017
 p171-t137	*	2			dispositif:parcoursup exercice:2018
 p171-t137	*	3			dispositif:parcoursup exercice:2019
