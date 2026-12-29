@@ -396,28 +396,12 @@ MaPrimeRénov’ a été lancée en janvier 2020 pour se substituer au CITE ains
 
 appartements). Ce dispositif a davantage bénéficié aux catégories de ressources modestes et très modestes qui représentent 67 % des bénéficiaires (contre 31 % des ménages aux ressources intermédiaires, et 2 % de ménages aux ressources supérieures). La transformation du CITE en MPR à partir de 2020 a permis de réorienter les financements vers les ménages les plus modestes et les travaux les plus efficaces. La majorité des dossiers sont des dossiers « mono-gestes », mais la part de dossiers multi-gestes a augmenté depuis le lancement de MaPrimeRénov’, et atteint 28 % en 2023. Les principaux travaux demandés en 2023 ont porté sur le système de chauffage et/ou d’eau chaude (66 %), notamment l’installation de pompe à chaleur air-eau (19 %) et de poêle à granulés (13 %). Concernant les travaux d’isolation, 7 % de l’ensemble des travaux ont concerné l’isolation thermique des murs par l’extérieur. En 2023, ce sont 505 126 logements qui ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 1,95Md€. La prime de transition énergétique intégrait aussi en 2023 le forfait « rénovation globale » à destination des ménages aux ressources intermédiaires et supérieures. En 2024, le forfait « Rénovation Globale » et l’aide MaPrimeRénov’ « Sérénité » ont été remplacés par l’aide MaPrimeRénov’ « Parcours Accompagné ». Seul le volet concernant les ménages aux ressources intermédiaires et supérieures du « Parcours Accompagné » est intégré dans la prime de transition énergétique gérée nationalement.
 
-## Crédits de l'Etat consacrés au financement de l'aide MaPrimeRénov' (prime de transition énergétique) (en M€)
-
-2500
-
-<!-- tableau id=p018-t369 pages=18 -->
-|  |  |  |
-| --- | --- | --- |
-| P174 | P362 | P135 |
-<!-- /tableau -->
-
-##### 2000
-
-1500
-
-1000
-
-500
-
-0
+<!-- figure id=p018-t369 pages=18 -->
+- **Titre** : Crédits de l'Etat consacrés au financement de l'aide MaPrimeRénov' (prime de transition énergétique) (en M€)
+<!-- /figure -->
 
 <!-- tableau id=p018-t571 pages=18 -->
-- **Titre** : 2020 2021 2022 2023 2024 (prev) 2025 (PLF)
+- **Titre** : Crédits de paiement versés par les programmes dans le cadre du financement de MaPrimeRénov’ (prime de transition énergétique)
 
 | En M€ | 2020 | 2021 | 2022 | 2023 | 2024 (LFI post décret d’annulation*) | 2025 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,8 +409,6 @@ appartements). Ce dispositif a davantage bénéficié aux catégories de ressour
 | P362 | / | 550 | 818 | 287 | / | 0 |
 | P135 | / | / | / | / | / | 1 378 |
 <!-- /tableau -->
-
-###### Crédits de paiement versés par les programmes dans le cadre du financement de MaPrimeRénov’ (prime de transition énergétique)
 
 NB : * décret n°2024-124 du 21 février 2024 portant annulation de crédits. A compte du 1er janvier 2025, les financements de la rénovation énergétique issus du programme 174 migrent vers le programme 135. L’ensemble de l’aide MaPrimeRénov’ sera donc entièrement financée via le programme 135.
 
@@ -448,46 +430,18 @@ En janvier 2021, l’aide MaPrimeRénov’ Copropriétés (anciennement Habiter 
 
 Enfin, il existe également une aide de l’Anah pour les travaux de rénovation énergétique à destination des propriétaires bailleurs sans conditions de ressources, uniquement pour les logements dont le montant du loyer est conventionné avec l’Anah (via le dispositif Loc’Avantages). Cette aide finance à hauteur de 25 % les travaux de rénovation globale permettant d’atteindre un gain énergétique d’au moins 35 % et au moins la classe D du DPE. En 2023, 3 784 logements ont fait l’objet d’une aide attribuée aux propriétaires bailleurs, représentant un montant total d’aide de 82.4 M€, en légère baisse par rapport à 2022 (4 161 logements pour 89M€).
 
-## Crédits de l'Etat consacrés à la rénovation énergétique (aide à la pierre) (M€)
-
-1000
-
-<!-- tableau id=p020-t242 pages=20 -->
-|  |  |
-| --- | --- |
-| P135 | P362 |
-<!-- /tableau -->
-
-900
-
-800
-
-700
-
-600
-
-500
-
-400
-
-300
-
-200
-
-100
-
-0
+<!-- figure id=p020-t242 pages=20 -->
+- **Titre** : Crédits de l'Etat consacrés à la rénovation énergétique (aide à la pierre) (M€)
+<!-- /figure -->
 
 <!-- tableau id=p020-t447 pages=20 -->
-- **Titre** : 2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
+- **Titre** : Crédits de paiement versés par les programmes dans le cadre du financement de l’Anah
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (LFI post décret d’annulation*) | 2025 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P135 | 83 | 88 | 67 | 203 | 122 | 288 | 513 | 869 |
 | P362 |  |  |  | 13 | 15 | 104 |  |  |
 <!-- /tableau -->
-
-###### Crédits de paiement versés par les programmes dans le cadre du financement de l’Anah
 
 N.B : * décret n°2024-124 du 21 février 2024 portant annulation de crédits. La contribution du P135 consacrée à la rénovation énergétique est estimée à 75% des ressources totales versées par l’Etat à l’Anah depuis ce programme. Les crédits du P362 correspondent au financement sur la période 2021 à 2023 de dossiers MPR Copropriétés.
 

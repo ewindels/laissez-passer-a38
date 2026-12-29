@@ -372,39 +372,13 @@ Les trois dispositifs existants (MaPrimeRénov’, MaPrimeRénov’ Sérénité,
 
 #### MaPrimeRénov'
 
-## Évolution des crédits de l'État consacrés au financement
+<!-- figure id=p014-t311 pages=14 -->
+- **Titre** : Évolution des crédits de l'État consacrés au financement des aides MaPrimeRénov' (en M€)
 
-# des aides MaPrimeRénov' (en M€)
-
-3 000
-
-<!-- tableau id=p014-t311 pages=14 -->
-|  |  |  |  |  |  |
+| 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | 2 472 |
-|  |  |  |  | 2 102 |  |
-|  |  |  | 1 260 |  |  |
-|  |  | 455 |  |  |  |
-| - | - |  |  |  |  |
-<!-- /tableau -->
-
-##### Millions
-
-2 500
-
-2 000
-
-1 500
-
-1 000
-
-500
-
-###### -
-
-2018 2019 2020 2021 2022 2023
-
-###### P174 P362
+| - | - | 455 | 1 260 | 2 102 | 2 472 |
+<!-- /figure -->
 
 MaPrimeRénov’ a été lancée en janvier 2020 pour se substituer au CITE ainsi qu’à l’aide Habiter Mieux Agilité. MaPrimeRénov’ est principalement axée sur les ménages aux ressources modestes et très modestes (plafonds de ressources des aides de l’Anah) qui étaient d’ailleurs les seuls publics éligibles en 2020, dès lors qu’ils étaient propriétaires du logement qu’ils occupent à titre de résidence principale. En 2021, le CITE est définitivement clôturé et MaPrimeRénov’ est désormais ouverte à tous les propriétaires occupants ainsi qu’à tous les propriétaires bailleurs. Le Gouvernement avait annoncé un objectif initial de 400 000 à 500 000 dossiers MaPrimeRénov’ déposés sur l’année 2021. A la fin de l’année 2021, 644 073 logements ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 2,06 Md€, pour partie issus du plan de relance. En 2022, 605 669 logements ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 2,33 Md€, également pour partie issus du plan de relance. Dans le cadre du plan de résilience économique et sociale, lancé par le Gouvernement en mars 2022 à la suite de la guerre en Ukraine, entre le 15 avril 2022 et le 31 mars 2023, une majoration exceptionnelle de
 

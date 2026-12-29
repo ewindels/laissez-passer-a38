@@ -4,12 +4,12 @@
 
 ## Points
 
-- 485601 points dans 973 documents ; 367959 valeurs distinctes, dont 86350 imprimées plus d'une fois.
+- 485774 points dans 976 documents ; 368098 valeurs distinctes, dont 86367 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-129753 anomalies dans 3614 documents : 129753 à examiner, 0 venant de la source (`errata` sans `correct`).
+129746 anomalies dans 3614 documents : 129746 à examiner, 0 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -28,12 +28,12 @@
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1160 | 0 | 548 |
 | `montant-illisible` | 673 | 0 | 199 |
-| `nombres-isoles` | 9169 | 0 | 1324 |
-| `note-en-double-page` | 427 | 0 | 282 |
+| `nombres-isoles` | 9167 | 0 | 1324 |
+| `note-en-double-page` | 426 | 0 | 282 |
 | `pied-de-tableau-hors-bloc` | 749 | 0 | 559 |
 | `plusieurs-montants` | 4936 | 0 | 1194 |
 | `rangee-coupee` | 990 | 0 | 511 |
-| `saut-niveau-titre` | 49499 | 0 | 3318 |
+| `saut-niveau-titre` | 49495 | 0 | 3318 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 191 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |

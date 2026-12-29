@@ -436,7 +436,16 @@ valeurs:
     # une action de l'initiative 2 du grand plan d'investissement
   maprimerenov:
     nom: "MaPrimeRénov'"
-    # tous les volets : par geste et rénovations d'ampleur
+    # tous les volets : par geste et rénovations d'ampleur. Le total des Jaunes y ajoute Loc'Avantages avec travaux et
+    # Ma Prime Logement Décent (« aides à la rénovation énergétique versées par l'Anah » depuis le PLF 2026)
+  maprimerenov-nationale:
+    nom: "MaPrimeRénov' nationale"
+    alias: ["prime de transition énergétique"]
+    # l'aide du guichet national (hors Sérénité, Copropriété et aides à la pierre). À partir de 2024 : par geste, et
+    # Parcours accompagné des ménages intermédiaires et supérieurs
+  aides-a-la-pierre-de-l-anah-pour-la-renovation-energetique:
+    nom: "Aides à la pierre de l'Anah pour la rénovation énergétique"
+    # les aides instruites localement : Sérénité, Copropriété, Loc'Avantages avec travaux
   maprimerenov-par-geste:
     nom: "MaPrimeRénov' par geste"
     # le volet que l'Anah appelle « MaPrimeRénov' » tout court jusqu'en 2023, forfait rénovation globale compris

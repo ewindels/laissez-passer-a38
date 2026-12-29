@@ -392,24 +392,12 @@ Le dispositif MPR pour les propriétaires bailleurs12 a été aligné sur les ba
 
 <!-- p. 19 -->
 
-### Evolution des crédits de l'Etat consacrés aux aides à la rénovation énergétique versés par l'Anah (en M€)
-
-2500
-
-2000
-
-1500
-
-1000
-
-500
-
-0
-
-2020 2021 2022 2023 2024 2025 2026 (prév) 2027 (PLF)
+<!-- figure id=p019-f01 pages=19 -->
+- **Titre** : Evolution des crédits de l'Etat consacrés aux aides à la rénovation énergétique versés par l'Anah (en M€)
+<!-- /figure -->
 
 <!-- tableau id=p019-t368 pages=19 -->
-- **Titre** : P174 P362 P135
+- **Titre** : Crédits de paiement versés par les programmes dans le cadre du financement des aides à la rénovation de l’Anah
 
 | En M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (prév) | 2027 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,8 +405,6 @@ Le dispositif MPR pour les propriétaires bailleurs12 a été aligné sur les ba
 | P362 | / | 563 | 833 | 391 | / | / | / | / |
 | P135 | 67 | 203 | 122 | 288 | 285 | 1 547 | 961* | 873* |
 <!-- /tableau -->
-
-Crédits de paiement versés par les programmes dans le cadre du financement des aides à la rénovation de l’Anah
 
 NB : Depuis le 1er janvier 2025, les financements de la rénovation énergétique issus du programme 174 ont été transférés vers le programme 135. L’ensemble du financement budgétaire de l’Etat en faveur de l’aide MaPrimeRénov’ est donc assuré par le programme 135.
 
