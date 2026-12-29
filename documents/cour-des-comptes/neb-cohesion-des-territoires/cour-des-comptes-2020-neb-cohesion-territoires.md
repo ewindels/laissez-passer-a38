@@ -25,6 +25,28 @@ errata:
     imprime: "8 487 500"
     correct: "8 497 500"
     motif: "coquille : le total (13 642 904) et les reports (6 968 259) supposent 8 497 500"
+  - page: 95
+    tableau: p095-t453
+    cellule: ["Dépenses", "LFI 2019"]
+    imprime: "462"
+    correct: "468"
+    motif: "montant des ressources recopié : le budget initial 2019 détaillé dans la note 2019 (p. 71) fait 467,71 M€ de dépenses (418,31 + 15 + 28,40 + 5,65 + 0,35), et son tableau n° 32 (p. 118) donne 468"
+  - page: 95
+    tableau: p095-t453
+    cellule: ["Dépenses", "Exéc. 2019"]
+    imprime: "458"
+    motif: "montant des ressources recopié : la trésorerie du Fnap passe de 72,86 à 64,04 M€ en 2019 (note 2021, p. 127), donc les dépenses dépassent les ressources d'environ 9 M€ ; la note 2019 (p. 118) prévoyait 468 ; montant exact non imprimé"
+  - page: 95
+    tableau: p095-t453
+    cellule: ["dont intervention (T6)", "LFI 2019"]
+    imprime: "462"
+    correct: "468"
+    motif: "montant des ressources recopié : le budget initial 2019 détaillé dans la note 2019 (p. 71) fait 467,71 M€ de dépenses (418,31 + 15 + 28,40 + 5,65 + 0,35), et son tableau n° 32 (p. 118) donne 468"
+  - page: 95
+    tableau: p095-t453
+    cellule: ["dont intervention (T6)", "Exéc. 2019"]
+    imprime: "458"
+    motif: "montant des ressources recopié : la trésorerie du Fnap passe de 72,86 à 64,04 M€ en 2019 (note 2021, p. 127), donc les dépenses dépassent les ressources d'environ 9 M€ ; la note 2019 (p. 118) prévoyait 468 ; montant exact non imprimé"
 ---
 
 <!-- p. 1 -->
