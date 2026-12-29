@@ -1,8 +1,12 @@
 cle: indicateur
 sens: un indicateur ou sous-indicateur de performance (PAP et RAP)
 absent: valeur qui n'est pas un indicateur de performance
-# Un id par indicateur (ou sous-indicateur) à périmètre constant ; les variantes de rédaction vont dans `motifs`.
-# Un changement de périmètre ouvre un nouvel id.
+# Un id par indicateur (ou sous-indicateur) officiel PAP/RAP à périmètre constant ; les variantes de rédaction
+# vont dans `motifs`. Un changement de périmètre ouvre un nouvel id.
+# Règle d'atomicité : un `indicateur` porte son propre périmètre (territoire, tranche d'âge, REP/REP+…) dans
+# son id. Il ne se combine jamais avec `grandeur`, `calcul` ni d'autres axes de périmètre (`territoire`, `age`,
+# `dispositif`, `sexe`…) — uniquement avec les axes de temps/statut, `unite`, `comparateur` et ses clés de
+# rattachement (`mission`, `programme`, `point-de-vue`).
 # Un motif se lit sur le libellé, puis sur le titre du tableau suivi du libellé (« en REP+ » ne dit rien sans son
 # titre). Le « + » s'y lit « plus ».
 valeurs:
