@@ -1,5 +1,5 @@
 cle: reseau-routier
-sens: "la partie du réseau routier sur laquelle porte la valeur"
+sens: "le milieu, la géométrie ou le régime de vitesse du réseau routier (la catégorie administrative pure va dans `categorie-de-route`)"
 absent: "tout le réseau routier"
 valeurs:
   routes-passees-a-80-km-h:
@@ -10,8 +10,6 @@ valeurs:
     # le « reste du réseau » du Cerema
   hors-agglomeration-hors-autoroute:
     nom: "Hors agglomération, hors autoroute"
-  routes-departementales:
-    nom: "Routes départementales"
   routes-departementales-principales:
     nom: "Routes départementales principales"
   routes-departementales-relevees-a-90-km-h:

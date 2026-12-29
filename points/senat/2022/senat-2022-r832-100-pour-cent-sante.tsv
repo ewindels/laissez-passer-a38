@@ -73,14 +73,14 @@ p058-t138	*	1			exercice:2018
 p058-t138	*	2			exercice:2019
 p058-t138	*	3			exercice:2020
 p058-t138	*	4			exercice:2021
-p058-t138	1	*			age:20-ou-moins
-p058-t138	2	*			age:plus-de-20
+p058-t138	1	*			age:moins-de-21
+p058-t138	2	*			age:21-et-plus
 p058-t138	3	*			couverture:beneficiaires-de-la-c2s
-p058-t138	4	*			age:20-ou-moins couverture:beneficiaires-de-la-c2s
-p058-t138	5	*			age:plus-de-20 couverture:beneficiaires-de-la-c2s
+p058-t138	4	*			age:moins-de-21 couverture:beneficiaires-de-la-c2s
+p058-t138	5	*			age:21-et-plus couverture:beneficiaires-de-la-c2s
 p058-t138	6	*			couverture:hors-c2s
-p058-t138	7	*			age:20-ou-moins couverture:hors-c2s
-p058-t138	8	*			age:plus-de-20 couverture:hors-c2s
+p058-t138	7	*			age:moins-de-21 couverture:hors-c2s
+p058-t138	8	*			age:21-et-plus couverture:hors-c2s
 p058-t138	0	1	444000	1000	
 p058-t138	0	2	447000	1000	
 p058-t138	0	3	448000	1000	
@@ -515,7 +515,7 @@ p102-t645	*	2			exercice:2020
 p102-t645	*	3			exercice:2021
 p102-t645	0	*			dispositif:reforme-du-100-pour-cent-sante-bases-de-remboursement financeur:securite-sociale grandeur:cout unite:euro
 p102-t645	1	*			calcul:moyenne dispositif:reforme-du-100-pour-cent-sante-bases-de-remboursement financeur:securite-sociale grandeur:montant unite:euro
-p102-t645	2	*			age:plus-de-20 grandeur:quantite unite:nombre
+p102-t645	2	*			age:21-et-plus grandeur:quantite unite:nombre
 p102-t645	0	1	49000000	1000000	
 p102-t645	0	2	74000000	1000000	
 p102-t645	0	3	177000000	1000000	

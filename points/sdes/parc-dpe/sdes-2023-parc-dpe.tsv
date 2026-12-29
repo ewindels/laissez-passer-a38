@@ -4,20 +4,20 @@ p004-t386	*	1			exercice:2022 unite:logement
 p004-t386	*	2			calcul:part exercice:2022 unite:pourcentage
 p004-t386	*	3			exercice:2023 unite:logement
 p004-t386	*	4			calcul:part exercice:2023 unite:pourcentage
-p004-t386	0	*			categorie-de-logement:residence-principale
-p004-t386	1	*			categorie-de-logement:residence-principale type-de-logement:appartement
-p004-t386	2	*			categorie-de-logement:residence-principale type-de-logement:maison
-p004-t386	3	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-prive
-p004-t386	4	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement
-p004-t386	5	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-prive type-de-logement:maison
-p004-t386	6	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-social
-p004-t386	7	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-social type-de-logement:appartement
-p004-t386	8	*			categorie-de-logement:residence-principale statut-d-occupation:locataire-du-parc-social type-de-logement:maison
-p004-t386	9	*			categorie-de-logement:residence-principale statut-d-occupation:proprietaire-occupant
-p004-t386	10	*			categorie-de-logement:residence-principale statut-d-occupation:proprietaire-occupant type-de-logement:appartement
-p004-t386	11	*			categorie-de-logement:residence-principale statut-d-occupation:proprietaire-occupant type-de-logement:maison
-p004-t386	12	*			categorie-de-logement:residence-secondaire
-p004-t386	13	*			categorie-de-logement:logement-vacant
+p004-t386	0	*			usage-du-logement:residence-principale
+p004-t386	1	*			type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	2	*			type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	3	*			statut-d-occupation:locataire-du-parc-prive usage-du-logement:residence-principale
+p004-t386	4	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	5	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	6	*			statut-d-occupation:locataire-du-parc-social usage-du-logement:residence-principale
+p004-t386	7	*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	8	*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	9	*			statut-d-occupation:proprietaire-occupant usage-du-logement:residence-principale
+p004-t386	10	*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement usage-du-logement:residence-principale
+p004-t386	11	*			statut-d-occupation:proprietaire-occupant type-de-logement:maison usage-du-logement:residence-principale
+p004-t386	12	*			usage-du-logement:residence-secondaire
+p004-t386	13	*			usage-du-logement:logement-vacant
 p004-t386	0	1	5129000	1000	
 p004-t386	0	2	17.1		
 p004-t386	0	3	4751000	1000	

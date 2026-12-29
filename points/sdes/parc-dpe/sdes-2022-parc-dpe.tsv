@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p020-t203	*	*			categorie-de-logement:residence-principale edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p020-t203	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine usage-du-logement:residence-principale
 p020-t203	*	1			performance-energetique:a
 p020-t203	*	2			performance-energetique:b
 p020-t203	*	3			performance-energetique:c
@@ -75,7 +75,7 @@ p020-t203	6	7	7.7
 p020-t203	6	8	100		
 p020-t203	6	9	19.6		
 p020-t203	6	10	1.9		
-p022-t122	*	*			categorie-de-logement:residence-principale edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine
+p022-t122	*	*			edition:2022 exercice:2022 grandeur:logements publication:rapport statut:realisation territoire:france-metropolitaine usage-du-logement:residence-principale
 p022-t122	*	1			performance-energetique:a
 p022-t122	*	2			performance-energetique:b
 p022-t122	*	3			performance-energetique:c
@@ -293,18 +293,18 @@ p025-t122	*	6			performance-energetique:f
 p025-t122	*	7			performance-energetique:g
 p025-t122	*	9			performance-energetique:passoire
 p025-t122	*	10			performance-energetique:tres-energivore
-p025-t122	1	*			categorie-de-logement:residence-secondaire unite:logement
-p025-t122	2	*			calcul:part categorie-de-logement:residence-secondaire unite:pourcentage
-p025-t122	3	*			categorie-de-logement:residence-secondaire type-de-logement:appartement unite:logement
-p025-t122	4	*			calcul:part categorie-de-logement:residence-secondaire type-de-logement:appartement unite:pourcentage
-p025-t122	5	*			categorie-de-logement:residence-secondaire type-de-logement:maison unite:logement
-p025-t122	6	*			calcul:part categorie-de-logement:residence-secondaire type-de-logement:maison unite:pourcentage
-p025-t122	8	*			categorie-de-logement:logement-vacant unite:logement
-p025-t122	9	*			calcul:part categorie-de-logement:logement-vacant unite:pourcentage
-p025-t122	10	*			categorie-de-logement:logement-vacant type-de-logement:appartement unite:logement
-p025-t122	11	*			calcul:part categorie-de-logement:logement-vacant type-de-logement:appartement unite:pourcentage
-p025-t122	12	*			categorie-de-logement:logement-vacant type-de-logement:maison unite:logement
-p025-t122	13	*			calcul:part categorie-de-logement:logement-vacant type-de-logement:maison unite:pourcentage
+p025-t122	1	*			unite:logement usage-du-logement:residence-secondaire
+p025-t122	2	*			calcul:part unite:pourcentage usage-du-logement:residence-secondaire
+p025-t122	3	*			type-de-logement:appartement unite:logement usage-du-logement:residence-secondaire
+p025-t122	4	*			calcul:part type-de-logement:appartement unite:pourcentage usage-du-logement:residence-secondaire
+p025-t122	5	*			type-de-logement:maison unite:logement usage-du-logement:residence-secondaire
+p025-t122	6	*			calcul:part type-de-logement:maison unite:pourcentage usage-du-logement:residence-secondaire
+p025-t122	8	*			unite:logement usage-du-logement:logement-vacant
+p025-t122	9	*			calcul:part unite:pourcentage usage-du-logement:logement-vacant
+p025-t122	10	*			type-de-logement:appartement unite:logement usage-du-logement:logement-vacant
+p025-t122	11	*			calcul:part type-de-logement:appartement unite:pourcentage usage-du-logement:logement-vacant
+p025-t122	12	*			type-de-logement:maison unite:logement usage-du-logement:logement-vacant
+p025-t122	13	*			calcul:part type-de-logement:maison unite:pourcentage usage-du-logement:logement-vacant
 p025-t122	1	1	22000	1000	
 p025-t122	1	2	62000	1000	
 p025-t122	1	3	506000	1000	

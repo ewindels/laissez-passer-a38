@@ -371,7 +371,7 @@ p027-t174	7	6	700
 p027-t174	7	7	1		
 p027-t174	7	8	-7		
 p031-t196	*	*			statut:realisation
-p031-t196	*	4			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales unite:kilometre
+p031-t196	*	4			categorie-de-route:route-departementale exercice:2022 grandeur:longueur-de-routes unite:kilometre
 p031-t196	*	5			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-principales unite:kilometre
 p031-t196	*	6			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-relevees-a-90-km-h unite:kilometre
 p031-t196	*	7			exercice:2019 grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute unite:personne
@@ -689,7 +689,7 @@ p031-t196	51	6	0
 p031-t196	51	7	10		
 p031-t196	51	8	6		
 p032-t071	*	*			statut:realisation
-p032-t071	*	4			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales unite:kilometre
+p032-t071	*	4			categorie-de-route:route-departementale exercice:2022 grandeur:longueur-de-routes unite:kilometre
 p032-t071	*	5			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-principales unite:kilometre
 p032-t071	*	6			exercice:2022 grandeur:longueur-de-routes reseau-routier:routes-departementales-relevees-a-90-km-h unite:kilometre
 p032-t071	*	7			exercice:2019 grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute unite:personne

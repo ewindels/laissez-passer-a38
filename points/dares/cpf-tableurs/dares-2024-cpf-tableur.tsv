@@ -1655,7 +1655,7 @@ p012-t002	*	12			diplome:niveau-6 repartition:diplome
 p012-t002	*	13			diplome:niveaux-7-et-8 repartition:diplome
 p012-t002	*	14			diplome:non-renseigne repartition:diplome
 p012-t002	*	15			repartition:territoire territoire:ile-de-france
-p012-t002	*	16			repartition:territoire territoire:autres-regions-metropolitaines
+p012-t002	*	16			repartition:territoire territoire:france-metropolitaine-hors-ile-de-france
 p012-t002	*	17			repartition:territoire territoire:dom-tom
 p012-t002	*	18			repartition:situation situation:inscrits-a-france-travail
 p012-t002	*	19			repartition:situation situation:non-inscrits-a-france-travail

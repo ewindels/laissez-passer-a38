@@ -50,8 +50,6 @@ valeurs:
     # où l'accessibilité potentielle localisée aux généralistes est inférieure à 2,5 consultations par an et par habitant
   ile-de-france:
     nom: Île-de-France
-  autres-regions-metropolitaines:
-    nom: Autres régions métropolitaines (hors Île-de-France)
   dom-tom:
     nom: DOM-TOM
   mayotte:
@@ -362,6 +360,8 @@ valeurs:
     nom: "Grande couronne"
   france-metropolitaine-hors-ile-de-france:
     nom: "France métropolitaine hors Île-de-France"
+    motifs:
+    - ^autres regions metropolitaines\b
   grands-centres-urbains:
     nom: "Grands centres urbains"
   communes-de-densite-intermediaire:
