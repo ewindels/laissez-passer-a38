@@ -4336,7 +4336,7 @@ p125-t564	1	4	23.2
 p125-t678	*	*			exercice:2024 statut:realisation territoire:france-metropolitaine
 p125-t678	0	0	3.09		grandeur:part-de-conducteurs-positifs-a-l-alcool unite:pourcentage
 p125-t678	0	1	27.06		grandeur:part-de-la-circulation-sur-des-routes-au-dessus-du-seuil-de-securite unite:pourcentage
-p125-t678	0	2	4.55		grandeur:note-moyenne-euro-ncap-du-parc unite:nombre
+p125-t678	0	2	4.55		calcul:moyenne grandeur:note-euro-ncap-du-parc unite:nombre
 p134-t341	*	*			grandeur:tues statut:realisation territoire:france-metropolitaine unite:personne
 p134-t341	*	1			exercice:2010
 p134-t341	*	2			exercice:2019

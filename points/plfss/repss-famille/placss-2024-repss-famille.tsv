@@ -4,11 +4,11 @@ p095-t434	0	*			population:foyers-eligibles
 p095-t434	1	*			population:foyers-recourants
 p095-t434	2	*			population:foyers-non-recourants
 p095-t434	3	*			unite:pourcentage
-p095-t434	0	1	1760000	1000	grandeur:nombre-de-foyers unite:foyer
+p095-t434	0	1	1760000	1000	grandeur:foyers unite:foyer
 p095-t434	0	2	2310000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p095-t434	1	1	1160000	1000	grandeur:nombre-de-foyers unite:foyer
+p095-t434	1	1	1160000	1000	grandeur:foyers unite:foyer
 p095-t434	1	2	1560000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
-p095-t434	2	1	600000	1000	grandeur:nombre-de-foyers unite:foyer
+p095-t434	2	1	600000	1000	grandeur:foyers unite:foyer
 p095-t434	2	2	750000000	1000000	grandeur:montant-des-droits-par-trimestre unite:euro
 p095-t434	3	1	34		grandeur:taux-de-non-recours
 p095-t434	3	2	32		grandeur:taux-de-non-recours-en-montant

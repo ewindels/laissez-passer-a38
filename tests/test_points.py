@@ -215,6 +215,15 @@ class TestPoints(unittest.TestCase):
         self.assertIn("repartition", self.verifier_tmp(
             points.ENTETE + "\n" + base + "exercice:2025 grandeur:dossiers repartition:mois unite:pourcentage\n"
         ))
+        self.assertIn("impose unite:pourcentage", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "calcul:part exercice:2025 grandeur:dossiers unite:nombre\n"
+        ))
+        self.assertIn("impose unite:point", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "calcul:contribution-evolution-annuelle exercice:2025 grandeur:recette unite:pourcentage\n"
+        ))
+        self.assertIn("ne se combine pas", self.verifier_tmp(
+            points.ENTETE + "\n" + base + "calcul:part exercice:2025 grandeur:taux-de-recours unite:pourcentage\n"
+        ))
 
 
 if __name__ == "__main__":

@@ -623,6 +623,19 @@ def compiler(doc_id, tsv_texte, md_texte, vocs):
         if "repartition" in tags and tags.get("calcul") != "part":
             erreurs.append(f"ligne {n} : repartition va toujours avec calcul:part")
             continue
+        calc = tags.get("calcul")
+        if calc in ("part", "evolution", "evolution-annuelle", "evolution-annuelle-moyenne", "evolution-mensuelle"):
+            if tags.get("unite") != "pourcentage":
+                erreurs.append(f"ligne {n} : calcul:{calc} impose unite:pourcentage (reçu {tags.get('unite')})")
+                continue
+        if calc == "contribution-evolution-annuelle" and tags.get("unite") != "point":
+            erreurs.append(f"ligne {n} : calcul:{calc} impose unite:point (reçu {tags.get('unite')})")
+            continue
+        if calc == "part" and (tags.get("grandeur") or "").startswith(("part-", "taux-")):
+            erreurs.append(
+                f"ligne {n} : calcul:part ne se combine pas avec une grandeur déjà exprimée en part ou taux ({tags['grandeur']})"
+            )
+            continue
         hors = _rattachement(tags, vocs)
         sens = {a: b for a, b in tags.items() if a not in hors}
         ratt = {a: tags[a] for a in sorted(hors)}

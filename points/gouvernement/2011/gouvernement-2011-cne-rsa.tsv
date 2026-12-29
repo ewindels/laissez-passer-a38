@@ -6,8 +6,8 @@ p052-t104	*	3			prestation:rsa-activite situation:sans-rsa-socle
 p052-t104	*	4			prestation:rsa-socle-ou-activite
 p052-t104	0	*			grandeur:taux-de-non-recours methode:estimation-par-enquete unite:pourcentage
 p052-t104	1	*			grandeur:beneficiaires unite:allocataire
-p052-t104	2	*			grandeur:nombre-de-foyers methode:estimation-par-enquete population:foyers-non-recourants unite:foyer
-p052-t104	3	*			grandeur:nombre-de-foyers methode:estimation-par-enquete population:foyers-eligibles unite:foyer
+p052-t104	2	*			grandeur:foyers methode:estimation-par-enquete population:foyers-non-recourants unite:foyer
+p052-t104	3	*			grandeur:foyers methode:estimation-par-enquete population:foyers-eligibles unite:foyer
 p052-t104	0	1	36		
 p052-t104	0	2	33		
 p052-t104	0	3	68		

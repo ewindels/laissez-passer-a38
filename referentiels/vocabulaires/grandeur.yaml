@@ -3,7 +3,8 @@ sens: la quantité de base que mesure la valeur (sans sa transformation statisti
 absent: la quantité est déjà portée par la clé indicateur
 # ae et cp sont des sigles officiels de la LOLF, comme plf et lfi.
 # Les parts, évolutions, variations et moyennes génériques vont dans `calcul` (+ `repartition` si besoin),
-# pas dans de nouvelles grandeurs composées. Seuls les ratios métier à dénominateur externe fixe
+# pas dans de nouvelles grandeurs composées (ne jamais encoder `moyen`/`moyenne` dans une grandeur, ni préfixer
+# un effectif par `nombre-de-`). Seuls les ratios métier à dénominateur externe fixe
 # (`taux-de-recours`, `part-du-pib`, `part-de-l-ondam`…) restent des grandeurs propres.
 valeurs:
   recette:
@@ -68,8 +69,9 @@ valeurs:
   montant-des-droits-par-mois:
     nom: Montant des droits par mois
     # versés ou non : la population dit lesquels
-  montant-mensuel-moyen-par-unite-de-consommation:
-    nom: Montant mensuel moyen par unité de consommation
+  montant-par-unite-de-consommation:
+    nom: Montant par unité de consommation
+    # combiné à `calcul:moyenne-mensuelle` pour un montant mensuel moyen par UC
   reste-a-charge:
     nom: Reste à charge moyen par personne (après assurance maladie obligatoire)
   consommation:
@@ -106,8 +108,8 @@ valeurs:
     # l'allocataire, son conjoint et les personnes à charge
   personnes-exemptees:
     nom: Personnes exemptées
-  nombre-de-foyers:
-    nom: Nombre de foyers
+  foyers:
+    nom: Foyers
   effectifs:
     nom: Effectifs
   population:
@@ -485,8 +487,9 @@ valeurs:
     nom: "Part de conducteurs positifs à l'alcool"
   part-de-la-circulation-sur-des-routes-au-dessus-du-seuil-de-securite:
     nom: "Part de la circulation sur des routes au-dessus du seuil de sécurité"
-  note-moyenne-euro-ncap-du-parc:
-    nom: "Note moyenne Euro NCAP du parc"
+  note-euro-ncap-du-parc:
+    nom: "Note Euro NCAP du parc"
+    # combiné à `calcul:moyenne` pour la note moyenne
   taux-d-usage-dans-l-annee:
     nom: "Taux d'usage dans l'année"
   part-de-vehicules-accidentes-avec-un-facteur-vehicule:
