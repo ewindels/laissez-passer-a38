@@ -16,9 +16,9 @@ p003-t003	*	*			dispositif:compte-personnel-de-formation edition:2025 grandeur:e
 p003-t003	*	1			exercice:2023 unite:nombre
 p003-t003	*	2			exercice:2024 unite:nombre
 p003-t003	*	3			exercice:2025 unite:nombre
-p003-t003	*	4			calcul:part exercice:2023 repartition:profil unite:pourcentage
-p003-t003	*	5			calcul:part exercice:2024 repartition:profil unite:pourcentage
-p003-t003	*	6			calcul:part exercice:2025 repartition:profil unite:pourcentage
+p003-t003	*	4			calcul:part exercice:2023 repartition:situation unite:pourcentage
+p003-t003	*	5			calcul:part exercice:2024 repartition:situation unite:pourcentage
+p003-t003	*	6			calcul:part exercice:2025 repartition:situation unite:pourcentage
 p003-t003	*	7			calcul:evolution-annuelle exercice:2024 unite:pourcentage
 p003-t003	*	8			calcul:evolution-annuelle exercice:2025 unite:pourcentage
 p003-t003	*	9			calcul:evolution periode:2023-2025 unite:pourcentage
@@ -290,33 +290,34 @@ p004-t003	20	7	4
 p004-t003	20	8	-11		
 p004-t003	20	9	-8		
 p004-t003	20	10	-11.5		
-p005-t002	*	*			calcul:part dispositif:compte-personnel-de-formation edition:2025 exercice:2025 grandeur:entrees-en-formation publication:rapport repartition:profil statut:realisation unite:pourcentage
-p005-t002	*	1			sexe:femmes
-p005-t002	*	2			sexe:hommes
-p005-t002	*	3			age:moins-de-30
-p005-t002	*	4			age:30-39
-p005-t002	*	5			age:40-49
-p005-t002	*	6			age:50-59
-p005-t002	*	7			age:60-et-plus
-p005-t002	*	8			diplome:sans-niveau-specifique
-p005-t002	*	9			diplome:niveau-3
-p005-t002	*	10			diplome:niveau-4
-p005-t002	*	11			diplome:niveau-5
-p005-t002	*	12			diplome:niveau-6
-p005-t002	*	13			diplome:niveaux-7-et-8
-p005-t002	*	14			categorie-sociale:agriculteurs-exploitants
-p005-t002	*	15			categorie-sociale:artisans-commercants-et-chefs-d-entreprise
-p005-t002	*	16			categorie-sociale:ouvriers
-p005-t002	*	17			categorie-sociale:employes
-p005-t002	*	18			categorie-sociale:professions-intermediaires
-p005-t002	*	19			categorie-sociale:cadres-et-professions-intellectuelles-superieures
-p005-t002	*	20			situation:inscrits-a-france-travail-sans-emploi
-p005-t002	*	21			situation:inscrits-a-france-travail-avec-emploi
-p005-t002	*	22			situation:inscrits-a-france-travail
-p005-t002	*	23			situation:non-inscrits-a-france-travail
-p005-t002	*	24			territoire:ile-de-france
-p005-t002	*	25			territoire:autres-regions-metropolitaines
-p005-t002	*	26			territoire:dom-tom
+p005-t002	*	*			calcul:part dispositif:compte-personnel-de-formation edition:2025 exercice:2025 grandeur:entrees-en-formation publication:rapport statut:realisation unite:pourcentage
+p005-t002	*	1			repartition:sexe sexe:femmes
+p005-t002	*	2			repartition:sexe sexe:hommes
+p005-t002	*	3			age:moins-de-30 repartition:age
+p005-t002	*	4			age:30-39 repartition:age
+p005-t002	*	5			age:40-49 repartition:age
+p005-t002	*	6			age:50-59 repartition:age
+p005-t002	*	7			age:60-et-plus repartition:age
+p005-t002	*	8			diplome:sans-niveau-specifique repartition:diplome
+p005-t002	*	9			diplome:niveau-3 repartition:diplome
+p005-t002	*	10			diplome:niveau-4 repartition:diplome
+p005-t002	*	11			diplome:niveau-5 repartition:diplome
+p005-t002	*	12			diplome:niveau-6 repartition:diplome
+p005-t002	*	13			diplome:niveaux-7-et-8 repartition:diplome
+p005-t002	*	14			categorie-sociale:agriculteurs-exploitants repartition:categorie-sociale
+p005-t002	*	15			categorie-sociale:artisans-commercants-et-chefs-d-entreprise repartition:categorie-sociale
+p005-t002	*	16			categorie-sociale:ouvriers repartition:categorie-sociale
+p005-t002	*	17			categorie-sociale:employes repartition:categorie-sociale
+p005-t002	*	18			categorie-sociale:professions-intermediaires repartition:categorie-sociale
+p005-t002	*	19			categorie-sociale:cadres-et-professions-intellectuelles-superieures repartition:categorie-sociale
+p005-t002	*	20			repartition:situation situation:inscrits-a-france-travail-sans-emploi
+p005-t002	*	21			repartition:situation situation:inscrits-a-france-travail-avec-emploi
+p005-t002	*	22			repartition:situation situation:inscrits-a-france-travail
+p005-t002	*	23			repartition:situation situation:non-inscrits-a-france-travail
+p005-t002	*	24			repartition:territoire territoire:ile-de-france
+p005-t002	*	25			repartition:territoire territoire:autres-regions-metropolitaines
+p005-t002	*	26			repartition:territoire territoire:dom-tom
+p005-t002	*	27			repartition:ensemble
 p005-t002	0	*			formation:transports-manutention-magasinage
 p005-t002	1	*			formation:permis-b
 p005-t002	2	*			formation:permis-moto

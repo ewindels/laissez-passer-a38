@@ -1639,26 +1639,27 @@ p011-t041	2	5	6
 p011-t041	3	3	1		
 p011-t041	3	4	2		
 p011-t041	3	5	1		
-p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation edition:2024 exercice:2024 grandeur:entrees-en-formation publication:rapport repartition:profil statut:realisation unite:pourcentage
-p012-t002	*	1			sexe:femmes
-p012-t002	*	2			sexe:hommes
-p012-t002	*	3			age:moins-de-30
-p012-t002	*	4			age:30-39
-p012-t002	*	5			age:40-49
-p012-t002	*	6			age:50-59
-p012-t002	*	7			age:60-et-plus
-p012-t002	*	8			diplome:sans-niveau-specifique
-p012-t002	*	9			diplome:niveau-3
-p012-t002	*	10			diplome:niveau-4
-p012-t002	*	11			diplome:niveau-5
-p012-t002	*	12			diplome:niveau-6
-p012-t002	*	13			diplome:niveaux-7-et-8
-p012-t002	*	14			diplome:non-renseigne
-p012-t002	*	15			territoire:ile-de-france
-p012-t002	*	16			territoire:autres-regions-metropolitaines
-p012-t002	*	17			territoire:dom-tom
-p012-t002	*	18			situation:inscrits-a-france-travail
-p012-t002	*	19			situation:non-inscrits-a-france-travail
+p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation edition:2024 exercice:2024 grandeur:entrees-en-formation publication:rapport statut:realisation unite:pourcentage
+p012-t002	*	1			repartition:sexe sexe:femmes
+p012-t002	*	2			repartition:sexe sexe:hommes
+p012-t002	*	3			age:moins-de-30 repartition:age
+p012-t002	*	4			age:30-39 repartition:age
+p012-t002	*	5			age:40-49 repartition:age
+p012-t002	*	6			age:50-59 repartition:age
+p012-t002	*	7			age:60-et-plus repartition:age
+p012-t002	*	8			diplome:sans-niveau-specifique repartition:diplome
+p012-t002	*	9			diplome:niveau-3 repartition:diplome
+p012-t002	*	10			diplome:niveau-4 repartition:diplome
+p012-t002	*	11			diplome:niveau-5 repartition:diplome
+p012-t002	*	12			diplome:niveau-6 repartition:diplome
+p012-t002	*	13			diplome:niveaux-7-et-8 repartition:diplome
+p012-t002	*	14			diplome:non-renseigne repartition:diplome
+p012-t002	*	15			repartition:territoire territoire:ile-de-france
+p012-t002	*	16			repartition:territoire territoire:autres-regions-metropolitaines
+p012-t002	*	17			repartition:territoire territoire:dom-tom
+p012-t002	*	18			repartition:situation situation:inscrits-a-france-travail
+p012-t002	*	19			repartition:situation situation:non-inscrits-a-france-travail
+p012-t002	*	20			repartition:ensemble
 p012-t002	0	*			formation:transports-manutention-magasinage
 p012-t002	1	*			formation:permis-b
 p012-t002	2	*			formation:permis-moto
