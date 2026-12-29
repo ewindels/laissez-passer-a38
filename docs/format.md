@@ -16,8 +16,7 @@
   - *Intouchable (contenu imprimé)* : les mots, l'orthographe (une erreur sûre de la source va dans `errata`,
     section 3.2, jamais dans le corps), les nombres et leurs formats (`1 234,5`, `n.d.`, `12 %`), les
     formulations exactes des titres, unités, sources et notes, la casse imprimée. La normalisation sémantique
-    (unités canoniques, facteurs, grandeurs, périmètres) est le rôle de `points/*.tsv`. Seule exception : le texte
-    barré des tableaux comparatifs (section 5.6).
+    (unités canoniques, facteurs, grandeurs, périmètres) est le rôle de `points/*.tsv`.
 - **Les balises HTML ne portent que des métadonnées techniques** (`id`, `pages` ou `feuille`/`plage`, `lignes`).
   Tout texte imprimé sur le PDF vit dans le corps Markdown de sa région, jamais dans un attribut HTML.
 - **Un seul lecteur**, `lire`, sert à la CI pour refuser un fichier et à tous les outils pour le lire. Un
@@ -348,10 +347,10 @@ guillemet).
 - Une cellule tient un seul montant. Deux montants lus comme un seul nombre se séparent.
 - Échappements : `\|` pour une barre, `\\` pour une barre oblique inverse, `\›` ou `\+` pour un libellé qui
   commencerait par ces signes, `<br>` pour un retour à la ligne dans la cellule.
-- **Texte barré d'un tableau comparatif** (article avant | article après modification) : il est retiré de la
-  colonne « après », qui donne ainsi le texte modifié. La colonne « avant » porte déjà l'ancien texte : on le
-  vérifie avant de retirer, et la *pull request* dit les écarts. Un article entièrement barré laisse une cellule
-  vide : il est supprimé.
+- **Tableau comparatif** (article avant | article après modification) : dans la colonne « après », le texte que la
+  page barre s'écrit `~~supprimé~~`, celui qu'elle met en gras de couleur s'écrit `**ajouté**`. Tout le texte
+  imprimé reste ; le texte modifié se lit en sautant ce qui est barré. Une marque ne passe pas un `<br>` : elle se
+  ferme avant et se rouvre après. Le gras d'un intitulé ne se marque pas, ni aucun gras ou barré ailleurs.
 - Toutes les rangées ont le nombre de cellules de l'en-tête.
 
 ### 5.7 Les figures et graphiques (`figure`)
@@ -472,8 +471,7 @@ les sources.
 
 | Perdu | Conséquence |
 | --- | --- |
-| Positions sur la page, retrait, gras | La structure ne se devine plus de la géométrie : les niveaux `›`, les lignes `+` et leurs termes la disent. |
-| Texte barré des tableaux comparatifs | La colonne « avant » donne l'ancien texte ; la colonne « après », le texte modifié seul (section 5.6). |
+| Positions sur la page, retrait, gras (sauf les ajouts d'un tableau comparatif, section 5.6) | La structure ne se devine plus de la géométrie : les niveaux `›`, les lignes `+` et leurs termes la disent. |
 | Identifiants des paragraphes | Un renvoi se fait à la page et au titre. |
 | Défauts d'extraction attachés aux cellules | Le fichier se corrige : une cellule = un montant. |
 | Plus de six niveaux de titre | Les niveaux en trop se fondent dans le sixième. |
