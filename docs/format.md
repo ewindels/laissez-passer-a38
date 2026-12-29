@@ -179,7 +179,7 @@ Les blocs se séparent par une ligne vide. Dans l'ordre du document :
 
 | Bloc | Écriture | Règle |
 | --- | --- | --- |
-| Page | `<!-- p. 12 -->` | Avant le premier bloc de chaque page. Numéro de page du PDF. |
+| Page | `<!-- p. 12 -->` | Avant le premier bloc de chaque page. Numéro de page du PDF. Une source sans pages (un tableur, section 6 ; le XML d'une décision de justice) n'en a pas : la décision se cite par ses numéros de point. |
 | Titre courant | `<!-- entete-page: Programme 178 -->` | Juste après le marqueur de page, **uniquement** s'il porte un contexte absent du flux (mission, programme de la page). Les morceaux imprimés à part s'écrivent dans l'ordre de lecture, séparés par ` \| `. Le chrome répétitif (numéro de page, titre du rapport, URL, pieds de page) est omis. Pas de `--` dans le texte. |
 | Titre | `## Texte` | De `#` à `######`. Réservé **exclusivement au plan logique** du document (ni page de couverture redondante avec l'en-tête YAML, ni titre de tableau, figure ou encadré). Le niveau est continu (pas de saut de `#` à `###`). Un titre imprimé sur deux lignes distinctes (« PROGRAMME 721 », puis son nom) fait deux titres de même niveau, pas un titre et son sous-titre ; de même dans le sommaire. Une source qui a plus de six niveaux de titre fond les niveaux en trop dans le sixième (section 9). |
 | Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Les artefacts purement mécaniques (césures de fin de ligne, lettrines) sont recollés. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
