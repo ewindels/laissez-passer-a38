@@ -46,7 +46,9 @@ Rapporteur général,
 
 Sénateur
 
-TOME II CONTRIBUTION DES RAPPORTEURS SPÉCIAUX
+TOME II
+
+CONTRIBUTION DES RAPPORTEURS SPÉCIAUX
 
 ## ANNEXE N° 8
 
@@ -68,7 +70,7 @@ Sénat : 726 (2025-2026)
 # SOMMAIRE
 
 <!-- sommaire -->
-- Pages LES PRINCIPALES OBSERVATIONS DES RAPPORTEURS SPÉCIAUX — p. 5
+- LES PRINCIPALES OBSERVATIONS DES RAPPORTEURS SPÉCIAUX — p. 5
 - I. L’EXÉCUTION DES CRÉDITS DE LA MISSION EN 2025 : UNE EXÉCUTION PROCHE DES PRÉVISIONS, MALGRÉ LES RÉGULATIONS BUDGÉTAIRES — p. 7
 - A. LES DÉPENSES DE LA MISSION DIMINUENT PAR RAPPORT À 2024 — p. 7
 - B. LA MISSION A CONNU DES ANNULATIONS DE CRÉDITS SIGNIFICATIVES EN GESTION — p. 11
@@ -81,9 +83,7 @@ Sénat : 726 (2025-2026)
 <!-- p. 5 -->
 <!-- entete-page: - 5 - -->
 
-# LES PRINCIPALES OBSERVATIONS
-
-# DES RAPPORTEURS SPÉCIAUX
+# LES PRINCIPALES OBSERVATIONS DES RAPPORTEURS SPÉCIAUX
 
 \1. Les dépenses de la mission « Culture » se sont élevées en 2025 à 3,86 milliards d’euros en autorisations d’engagement (AE) et à 3,87 milliards d’euros en crédits de paiement (CP).
 
@@ -100,9 +100,7 @@ Sénat : 726 (2025-2026)
 <!-- p. 7 -->
 <!-- entete-page: - 7 - -->
 
-## I. L’EXÉCUTION DES CRÉDITS DE LA MISSION EN 2025 : UNE
-
-EXÉCUTION PROCHE DES PRÉVISIONS, MALGRÉ LES RÉGULATIONS BUDGÉTAIRES
+## I. L’EXÉCUTION DES CRÉDITS DE LA MISSION EN 2025 : UNE EXÉCUTION PROCHE DES PRÉVISIONS, MALGRÉ LES RÉGULATIONS BUDGÉTAIRES
 
 La mission « Culture » du budget général recense les crédits dédiés à l’action du ministère de la culture en faveur du patrimoine, de la création artistique, de la démocratisation et de la transmission des savoirs.
 
@@ -118,7 +116,7 @@ Elle est composée de quatre programmes :
 
 La mission n’agrège pas l’ensemble des crédits affectés au ministère de la Culture. La mission « Médias, livre et industries culturelles » est ainsi spécifiquement dédiée au soutien aux industries culturelles.
 
-A. LES DÉPENSES DE LA MISSION DIMINUENT PAR RAPPORT À 2024
+### A. LES DÉPENSES DE LA MISSION DIMINUENT PAR RAPPORT À 2024
 
 Les dépenses de la mission « Culture » se sont élevées en 2025 à 3,86 milliards d’euros en autorisations d’engagement (AE) et à 3,87 milliards d’euros en crédits de paiement (CP). Elles diminuent donc nettement en AE par rapport à l’exécution 2024, qui avait atteint 4,12 milliards d’euros, mais demeurent quasiment stables en CP, l’exécution 2024 s’étant élevée à 3,86 milliards d’euros.
 
@@ -133,44 +131,62 @@ Les crédits ont ainsi été sous-consommés par rapport à la prévision en LFI
 - **Titre** : Exécution des crédits de la mission « Culture » par programme en 2025
 - **Unité** : (en millions d’euros et en %)
 
-| Programme | + | Crédits exécutés 2024 | LFI 2025 | Crédits exécutés 2025 | Évolution exécution 2024/2025 | Écart exécution 2025 / prévision LFI 2025 |
+| Programme |  | Crédits exécutés 2024 | LFI 2025 | Crédits exécutés 2025 | Évolution exécution 2024/2025 | Écart exécution 2025 / prévision LFI 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | P. 131 Création | AE | 948,17 | 1 072,64 | 979,07 | \+ 3,26 % | - 8,72 % |
-| › | CP | 973,94 | 1 043,77 | 983,47 | \+ 0,98 % | - 5,78 % |
-| › P. 175 Patrimoines | AE | 1 527,94 | 1 279,53 | 1 260,29 | - 17,52 % | - 1,50 % |
-| › | CP | 1 250,58 | 1 251,20 | 1 276,46 | \+ 2,07 % | \+ 2,02 % |
-| › P. 224 Soutien aux politiques du ministère de la culture | AE | 834,21 | 865,79 | 852,60 | \+ 2,20 % | - 1,52 % |
+|  | CP | 973,94 | 1 043,77 | 983,47 | \+ 0,98 % | - 5,78 % |
+| P. 175 Patrimoines | AE | 1 527,94 | 1 279,53 | 1 260,29 | - 17,52 % | - 1,50 % |
+|  | CP | 1 250,58 | 1 251,20 | 1 276,46 | \+ 2,07 % | \+ 2,02 % |
+| P. 224 Soutien aux politiques du ministère de la culture | AE | 834,21 | 865,79 | 852,60 | \+ 2,20 % | - 1,52 % |
 |  | CP | 833,22 | 863,15 | 851,66 | \+ 2,21 % | - 1,33 % |
-| › P. 361 Transmission des savoirs et démocratisation de la culture | AE | 806,99 | 810,78 | 772,25 | - 4,31 % | - 4,75 % |
+| P. 361 Transmission des savoirs et démocratisation de la culture | AE | 806,99 | 810,78 | 772,25 | - 4,31 % | - 4,75 % |
 |  | CP | 806,99 | 759,91 | 755,96 | - 6,32 % | - 0,52 % |
 | Total | AE | 4 117,32 | 4 028,74 | 3 864,21 | - 6,15 % | - 4,08 % |
-| › | CP | 3 864,73 | 3 918,03 | 3 867,55 | \+ 0,07 % | - 1,29 % |
+|  | CP | 3 864,73 | 3 918,03 | 3 867,55 | \+ 0,07 % | - 1,29 % |
 
 - **Source** : commission des finances du Sénat (d’après les documents budgétaires)
 <!-- /tableau -->
 
-Les prévisions en LFI pour l’année 2025 traduisaient un net ralentissement des engagements de la mission. La baisse des AE s’explique principalement par le recul des crédits du programme 175 « Patrimoines », qui avaient atteint un niveau exceptionnel en 2024 du fait du lancement de nouveaux grands chantiers patrimoniaux1.
+Les prévisions en LFI pour l’année 2025 traduisaient un net ralentissement des engagements de la mission. La baisse des AE s’explique principalement par le recul des crédits du programme 175 « Patrimoines », qui avaient atteint un niveau exceptionnel en 2024 du fait du lancement de nouveaux grands chantiers patrimoniaux[^1].
 
-Les dépenses de la mission demeurent dans l’ensemble à un niveau historiquement élevé. Avec 3,87 milliards d’euros de CP exécutés, l’exercice 2025 est très supérieur au niveau antérieur à la crise sanitaire2. Ces dépenses s’expliquent là aussi par la montée en puissance des grands chantiers patrimoniaux.
+Les dépenses de la mission demeurent dans l’ensemble à un niveau historiquement élevé. Avec 3,87 milliards d’euros de CP exécutés, l’exercice 2025 est très supérieur au niveau antérieur à la crise sanitaire[^2]. Ces dépenses s’expliquent là aussi par la montée en puissance des grands chantiers patrimoniaux.
 
-[^1]: 1 Il s’agit notamment de la rénovation du Centre Pompidou ainsi que de l’extension du site des Archives nationales à Pierrefitte-sur-Seine. 2 En exécution, la mission « Culture » représentait alors 2,947 milliards d’euros en CP et 3,121 milliards d’euros en AE, soit 920 millions d’euros de moins en CP et 744 millions d’euros de moins en AE.
+[^1]: Il s’agit notamment de la rénovation du Centre Pompidou ainsi que de l’extension du site des Archives nationales à Pierrefitte-sur-Seine.
+
+[^2]: En exécution, la mission « Culture » représentait alors 2,947 milliards d’euros en CP et 3,121 milliards d’euros en AE, soit 920 millions d’euros de moins en CP et 744 millions d’euros de moins en AE.
 
 <!-- p. 9 -->
 <!-- entete-page: - 9 - -->
 
-Évolution des crédits de la mission depuis 2022
+<!-- figure id=p009-f01 pages=9 -->
+- **Titre** : Évolution des crédits de la mission depuis 2022
+- **Unité** : (en millions d’euros)
 
-(en millions d’euros)
+|  | AE | CP |
+| --- | --- | --- |
+| 2022 | 3 631 | 3 611 |
+| 2023 | 3 856 | 3 866 |
+| 2024 | 4 117 | 3 865 |
+| 2025 | 3 864 | 3 868 |
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /figure -->
 
 Le poids du programme 175 « Patrimoines » est toujours croissant : il atteint 30 % de la mission en 2022, 31,4 % en 2023, 32,4 % en 2024 et à présent 33 % en 2025.
 
-Répartition par programme des crédits de la mission en 2025
+<!-- figure id=p009-f02 pages=9 -->
+- **Titre** : Répartition par programme des crédits de la mission en 2025
+- **Unité** : (en %)
 
-(en %)
+| Programme | Part |
+| --- | --- |
+| P. 131 Création | 25,43 % |
+| P. 175 Patrimoines | 33,00 % |
+| P. 224 Soutien aux politiques du ministère de la culture | 22,02 % |
+| P. 361 Transmission des savoirs et démocratisation de la culture | 19,55 % |
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /figure -->
 
 <!-- p. 10 -->
 <!-- entete-page: - 10 - -->
@@ -181,11 +197,23 @@ Le nombre d’équivalents temps plein travaillés (ETPT) s’établit à 9 002 
 
 Par ailleurs, le plafond d’emplois de la mission est systématiquement sous-exécuté. Le cumul des emplois ouverts mais non pourvus atteint 674 ETPT sur la période 2022-2025. Il conviendrait d’ajuster la prévision d’emplois en LFI afin d’améliorer la sincérité du plafond d’emplois voté par le Parlement.
 
-Évolution du plafond d’emplois de la mission
+<!-- figure id=p010-f01 pages=10 -->
+- **Titre** : Évolution du plafond d’emplois de la mission
+- **Unité** : (en ETPT)
 
-(en ETPT)
+|  | ETPT |
+| --- | --- |
+| LFI 2022 | 9 434 |
+| Exécution 2022 | 9 241 |
+| LFI 2023 | 9 121 |
+| Exécution 2023 | 8 959 |
+| LFI 2024 | 9 161 |
+| Exécution 2024 | 8 997 |
+| LFI 2025 | 9 157 |
+| Exécution 2025 | 9 002 |
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /figure -->
 
 S’agissant des rémunérations, l’exécution 2025 n’a pas permis de mettre pleinement en œuvre le plan de revalorisation attendu. Les mesures catégorielles consommées sur le titre 2 se sont élevées à 5,3 millions d’euros, auxquelles se sont ajoutés 3,9 millions d’euros transférés aux établissements du ministère pour les agents rémunérés directement sur leur budget. Au total, 9,2 millions d’euros ont été consommés sur une enveloppe de 15 millions d’euros hors CAS « Pensions », soit une sous-exécution de 5,8 millions d’euros, expliquée par le report de la réforme du cadre de gestion des contractuels hors enseignants.
 
@@ -196,7 +224,7 @@ Les revalorisations mises en œuvre en 2025 ont donc principalement concerné le
 
 En revanche, le schéma plus large de revalorisation des contractuels demeure repoussé : aucun financement supplémentaire n’est prévu en 2026, ce qui conduit à différer une nouvelle fois la réforme et à maintenir les écarts de rémunération entre le ministère de la Culture et les autres administrations.
 
-B. LA MISSION A CONNU DES ANNULATIONS DE CRÉDITS SIGNIFICATIVES EN GESTION
+### B. LA MISSION A CONNU DES ANNULATIONS DE CRÉDITS SIGNIFICATIVES EN GESTION
 
 Le décret d’annulation du 25 avril 2025 a annulé 99,9 millions d’euros en AE et 93,8 millions d’euros en CP sur la mission « Culture », soit environ 2,5 % des AE et 2,4 % des CP ouverts en loi de finances initiale. À la différence de 2024, l’effort n’a pas donné lieu à un redéploiement comparable du programme 361 vers les programmes 131 et 175 : il a principalement porté sur les réserves de précaution des programmes 131 « Création » et 175 « Patrimoines », ainsi que, dans une moindre mesure, sur le programme 224 « Soutien aux politiques du ministère de la culture ».
 
@@ -228,9 +256,7 @@ Au total, les annulations intervenues en cours de gestion sur la mission « Cult
 - **Source** : commission des finances du Sénat, d’après les documents budgétaires
 <!-- /tableau -->
 
-C. PRÈS D’1,1 MILLIARD D’EUROS DE DÉPENSES FISCALES SONT
-
-RATTACHÉS À TITRE PRINCIPAL À LA MISSION
+### C. PRÈS D’1,1 MILLIARD D’EUROS DE DÉPENSES FISCALES SONT RATTACHÉS À TITRE PRINCIPAL À LA MISSION
 
 Le soutien budgétaire aux politiques culturelles de la mission « Culture » est complété par un ensemble de dépenses fiscales rattachées aux programmes « Création » et « Patrimoines ». En 2025, 25 dépenses fiscales relèvent à titre principal de la mission, dont 12 du programme 131 « Création » et 13 du programme 175 « Patrimoines ». Leur montant actualisé s’élève à 1,11 milliard d’euros, dont 750 millions d’euros au titre du programme 131 et 362 millions d’euros au titre du programme 175.
 
@@ -239,11 +265,20 @@ Ce montant est en hausse par rapport à 2024 : les dépenses fiscales principale
 <!-- p. 13 -->
 <!-- entete-page: - 13 - -->
 
-Évolution de la dépense fiscale rattachée à titre principal à la mission « Culture »
+<!-- figure id=p013-f01 pages=13 -->
+- **Titre** : Évolution de la dépense fiscale rattachée à titre principal à la mission « Culture »
+- **Unité** : (en millions d’euros)
 
-(en millions d’euros)
+|  | 131 | 175 | Total |
+| --- | --- | --- | --- |
+| Exécution 2023 | 669 | 332 | 1 001 |
+| LFI 2024 | 692 | 292 | 984 |
+| Exécution 2024 | 709 | 320 | 1 029 |
+| LFI 2025 | 706 | 326 | 1 032 |
+| Exécution 2025 | 750 | 362 | 1 112 |
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /figure -->
 
 La dépense fiscale demeure très concentrée sur quelques dispositifs, en particulier les taux réduits de taxe sur la valeur ajoutée. Les deux principaux taux réduits de TVA rattachés au programme 131 représentent à eux seuls 540 millions d’euros en 2025 : 315 millions d’euros pour le taux de 5,5 % applicable aux droits d’entrée, et 225 millions d’euros pour le taux de 10 % applicable aux droits d’admission aux expositions, sites et installations à caractère culturel, ludique, éducatif et professionnel ainsi qu’aux loteries foraines.
 
@@ -254,13 +289,23 @@ En contrepoint, de nombreuses dépenses fiscales de la mission « Culture » ont
 <!-- p. 14 -->
 <!-- entete-page: - 14 - -->
 
-Répartition de la dépense fiscale rattachée à titre principal
+<!-- figure id=p014-f01 pages=14 -->
+- **Titre** : Répartition de la dépense fiscale rattachée à titre principal à la mission « Culture »
+- **Unité** : (en %)
 
-à la mission « Culture »
+| Dépense fiscale | Part |
+| --- | --- |
+| Crédit d’impôt Jeux vidéo | 5% |
+| Crédits d’impôt Cinéma | 26% |
+| Crédit d’impôt métier d’art | 6% |
+| Taux réduits de TVA sur les billets d’entrée de représentations artistiques | 36% |
+| TVA réduite sur les œuvres d’art | 5% |
+| Exonération de prélèvement sur l’assurance vie en cas de transmission de bien patrimonial | 7% |
+| Réduction d’IR pour les dons à la Fondation du patrimoine | 3% |
+| Autres dépenses fiscales | 11% |
 
-(en %)
-
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /figure -->
 
 Une partie importante des dispositifs fiscaux continuent par ailleurs de ne bénéficier qu’à un nombre très limité de redevables. Ainsi, la réduction d’impôt sur les sociétés au titre des versements effectués en faveur de l’achat de Trésors nationaux et autres biens culturels spécifiques ne bénéficiait, d’après les dernières données disponibles, qu’à 12 entreprises, pour un coût actualisé de 14 millions d’euros en 2025. Ce dispositif se distingue par une forte volatilité de son coût, qui s’élevait à seulement 1 million d’euros en 2024.
 
@@ -271,18 +316,16 @@ La déduction sur cinq ans du prix d’acquisition des œuvres originales d’ar
 <!-- p. 15 -->
 <!-- entete-page: - 15 - -->
 
-Enfin, le montant de 1,11 milliard d’euros ne rend pas compte de l’ensemble de l’effort fiscal bénéficiant aux politiques culturelles. D’une part, certaines dépenses fiscales ne sont rattachées qu’à titre subsidiaire au programme 131, pour un montant actualisé de 497 millions d’euros en 2025 ; en les ajoutant, le total atteindrait environ 1,61 milliard d’euros. D’autre part, les dispositifs relatifs aux dons et au mécénat culturel demeurent rattachés à la mission « Sport, jeunesse et vie associative » et non à la mission « Culture », ce que la Cour des comptes juge de nature à biaiser la présentation de l’effort fiscal réellement consenti en faveur de la culture1.
+Enfin, le montant de 1,11 milliard d’euros ne rend pas compte de l’ensemble de l’effort fiscal bénéficiant aux politiques culturelles. D’une part, certaines dépenses fiscales ne sont rattachées qu’à titre subsidiaire au programme 131, pour un montant actualisé de 497 millions d’euros en 2025 ; en les ajoutant, le total atteindrait environ 1,61 milliard d’euros. D’autre part, les dispositifs relatifs aux dons et au mécénat culturel demeurent rattachés à la mission « Sport, jeunesse et vie associative » et non à la mission « Culture », ce que la Cour des comptes juge de nature à biaiser la présentation de l’effort fiscal réellement consenti en faveur de la culture[^1].
 
-[^1]: 1 Cour des comptes, note d’exécution budgétaire pour l’année 2025, avril 2026, pages 65 et 66.
+[^1]: Cour des comptes, note d’exécution budgétaire pour l’année 2025, avril 2026, pages 65 et 66.
 
 <!-- p. 16 -->
 <!-- entete-page: - 16 - -->
 
 ## II. LES OBSERVATIONS DES RAPPORTEURS SPÉCIAUX
 
-A. LA POURSUITE D’UNE POLITIQUE DE GRANDS TRAVAUX PÈSE SUR
-
-L’EXÉCUTION DU PROGRAMME 175
+### A. LA POURSUITE D’UNE POLITIQUE DE GRANDS TRAVAUX PÈSE SUR L’EXÉCUTION DU PROGRAMME 175
 
 Le programme 175 « Patrimoines » a atteint en 2025 1,26 milliard d’euros en AE et 1,28 milliard d’euros en CP, auxquels s’ajoutent 362 millions d’euros de dépenses fiscales rattachées à titre principal. Après le niveau exceptionnel d’autorisations d’engagement constaté en 2024, l’exécution 2025 marque un recul des AE, mais les crédits de paiement continuent de progresser : ils s’établissent à 1 276 millions d’euros, contre 1 251 millions d’euros en 2024.
 
@@ -313,15 +356,23 @@ Pour les opérations relevant du programme 175, l’exécution en 2025 représen
 
 Sans remettre en cause la pertinence de ces opérations, leur accumulation rigidifie fortement la trajectoire du programme : le programme s’expose à un risque de demandes de crédits de paiement, dans les années futures, très supérieures à ses disponibilités budgétaires. Les restes à payer de la mission « Culture » atteignent ainsi 1,27 milliard d’euros fin 2025, dont 1,02 milliard d’euros pour le seul programme 175.
 
-Évolution des restes à payer sur le programme 175 en 2025
+<!-- figure id=p017-f01 pages=17 -->
+- **Titre** : Évolution des restes à payer sur le programme 175 en 2025
+- **Unité** : (en euros)
 
-(en euros)
+|  | Montant |
+| --- | --- |
+| Engagements non couverts en 2022 | 756 437 200 |
+| Engagements non couverts en 2023 | 757 981 528 |
+| Engagements non couverts en 2024 | 1 035 343 559 |
+| Montant maximal des CP nécessaires dès 2025 pour couvrir les engagements non couverts en 2024 | 714 196 020 |
+| Engagements non couverts en 2025 | 1 019 269 314 |
+| Montant maximal des CP nécessaires dès 2026 pour couvrir les engagements non couverts en 2025 | 741 291 914 |
 
-Source : commission des finances d’après les documents budgétaires
+- **Source** : commission des finances d’après les documents budgétaires
+<!-- /figure -->
 
-B. LA RÉFORME DU PASS CULTURE NE RÉPOND PAS AUX CRITIQUES
-
-QUI S’ACCUMULENT À L’ENCONTRE DU DISPOSITIF
+### B. LA RÉFORME DU PASS CULTURE NE RÉPOND PAS AUX CRITIQUES QUI S’ACCUMULENT À L’ENCONTRE DU DISPOSITIF
 
 En 2025, les crédits exécutés au titre du dispositif s’élèvent à 187,99 millions d’euros en AE et en CP, soit 24,9 % des crédits de paiement exécutés du programme 361. Au total, depuis sa mise en œuvre en 2019, le Pass Culture a bénéficié de près de 979 millions d’euros de crédits sur le programme 361.
 
@@ -330,11 +381,25 @@ En 2025, les crédits exécutés au titre du dispositif s’élèvent à 187,99 
 <!-- p. 18 -->
 <!-- entete-page: - 18 - -->
 
-Exécution des crédits du programme 361 dédiés au Pass Culture
+<!-- figure id=p018-f01 pages=18 -->
+- **Titre** : Exécution des crédits du programme 361 dédiés au Pass Culture
+- **Unité** : (en millions d’euros)
 
-(en millions d’euros)
+|  | Montant |
+| --- | --- |
+| 2019 | 12 |
+| 2020 | 25 |
+| 2021 | 94 |
+| 2022 | 200 |
+| Prévisions 2023 | 209 |
+| Exécution 2023 | 240 |
+| Prévisions 2024 | 211 |
+| Exécution 2024 | 220 |
+| Prévisions 2025 | 171 |
+| Exécution 2025 | 188 |
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /figure -->
 
 Le projet de loi de finances pour 2025 prévoyait initialement une dotation de 210,5 millions d’euros pour le financement de la part individuelle du dispositif. Cette dotation a finalement été ramenée à 170,5 millions d’euros, à la suite des mesures d’économie adoptées au Sénat.
 
@@ -362,20 +427,23 @@ Cet arrêté ne semble toutefois pas avoir été publié à ce stade. Les rappor
 - **Source** : commission des finances du Sénat
 <!-- /tableau -->
 
-Les rapporteurs spéciaux ont consacré une analyse développée au Pass Culture dans un rapport d’information de 20231. Ils soulignaient que des interrogations demeuraient sur un plan qualitatif. Ces analyses ont été reprises et développées par d’autres rapports rendus en 2024.
+Les rapporteurs spéciaux ont consacré une analyse développée au Pass Culture dans un rapport d’information de 2023[^1]. Ils soulignaient que des interrogations demeuraient sur un plan qualitatif. Ces analyses ont été reprises et développées par d’autres rapports rendus en 2024.
 
-La Cour des comptes a émis des critiques similaires dans son rapport de décembre 20242 : « ce réel succès en termes de couverture globale ne saurait toutefois occulter le fait que le Pass Culture n’a que partiellement réussi à toucher les jeunes les moins familiers des pratiques culturelles », entretenant ainsi un « effet d’aubaine » pour les jeunes disposant d’un « capital culturel plus élevé ». La Cour alertait notamment sur le coût du Pass Culture, dans un contexte financier dégradé. Elle indiquait ainsi que « des arbitrages doivent être pris pour mettre un terme à la croissance non maîtrisée des crédits budgétaires du Pass Culture ».
+La Cour des comptes a émis des critiques similaires dans son rapport de décembre 2024[^2] : « ce réel succès en termes de couverture globale ne saurait toutefois occulter le fait que le Pass Culture n’a que partiellement réussi à toucher les jeunes les moins familiers des pratiques culturelles », entretenant ainsi un « effet d’aubaine » pour les jeunes disposant d’un « capital culturel plus élevé ». La Cour alertait notamment sur le coût du Pass Culture, dans un contexte financier dégradé. Elle indiquait ainsi que « des arbitrages doivent être pris pour mettre un terme à la croissance non maîtrisée des crédits budgétaires du Pass Culture ».
 
 La Cour des comptes proposait plusieurs pistes, dont : la réduction du montant du crédit alloué aux jeunes âgés de 18 ans ; la mise sous condition de ressources ; le ciblage des bénéficiaires selon des critères sociaux (boursiers) ou territoriaux (quartiers de la politique de la ville, milieu rural). Avant la parution du rapport de la Cour des comptes, la commission des finances du Sénat avait déjà porté un amendement visant à recentrer le dispositif sur les boursiers. Cette réforme devait ramener le coût du dispositif (sur la base d’hypothèses de consommation et de taux de recours identiques à ceux des deux années précédentes) à 55 millions d’euros.
 
-[^1]: 1 Le Pass Culture face au défi de la diversification des pratiques culturelles, rapport d’information n° 866 (2022-2023), déposé le 11 juillet 2023. 2 Premier bilan du Pass Culture, Cour des comptes, 17 décembre 2024.
+[^1]: Le Pass Culture face au défi de la diversification des pratiques culturelles, rapport d’information n° 866 (2022-2023), déposé le 11 juillet 2023.
+
+[^2]: Premier bilan du Pass Culture, Cour des comptes, 17 décembre 2024.
 
 <!-- p. 20 -->
 <!-- entete-page: - 20 - -->
 
-De façon regrettable, la réforme mise en place par décret en février 20251 prend le contre-pied des propositions de réformes du Sénat et de la Cour. Loin d’axer davantage le dispositif sur les jeunes de 15 à 17 ans, comme le préconisaient l’ensemble des acteurs, elle concentre l’essentiel du dispositif sur les jeunes âgés de 18 ans et plus, sans condition de ressources.
+De façon regrettable, la réforme mise en place par décret en février 2025[^1] prend le contre-pied des propositions de réformes du Sénat et de la Cour. Loin d’axer davantage le dispositif sur les jeunes de 15 à 17 ans, comme le préconisaient l’ensemble des acteurs, elle concentre l’essentiel du dispositif sur les jeunes âgés de 18 ans et plus, sans condition de ressources.
 
-La part collective du Pass Culture
+<!-- encadre id=p020-e01 pages=20 -->
+- **Titre** : La part collective du Pass Culture
 
 Contrairement à la part individuelle du Pass Culture, inscrite sur la mission Culture, la part collective est inscrite sur la mission « Enseignement scolaire ».
 
@@ -388,5 +456,6 @@ La suspension des nouvelles réservations au titre de la part collective du Pass
 La part collective demeure néanmoins un outil largement mobilisé par les établissements scolaires : au cours de l’année scolaire 2024-2025, 96 % des établissements ont effectué au moins une activité d’éducation artistique et culturelle financée par le Pass Culture.
 
 Source : commission des finances
+<!-- /encadre -->
 
-[^1]: 1 Décret n° 2025-195 du 27 février 2025 relatif au « Pass Culture ».
+[^1]: Décret n° 2025-195 du 27 février 2025 relatif au « Pass Culture ».
