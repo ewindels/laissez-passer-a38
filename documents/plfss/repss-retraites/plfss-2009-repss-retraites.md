@@ -1496,9 +1496,9 @@ Finalité : le minimum contributif constitue un puissant mécanisme de solidarit
 
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 | 2008(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | Effectivité |
-| Effectifs portés au minimum contributif, en flux | 229 900 | 251 100 | 255 400 | 293 200 | 309 700 | 346 500 | du filet de sécurité |
-| Part des flux portés au minimum contributif | 44 % | 38 % | 40 % | 41 % | 41 % | 45 % |  |
+| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | Effectivité du filet de sécurité |
+| Effectifs portés au minimum contributif, en flux | 229 900 | 251 100 | 255 400 | 293 200 | 309 700 | 346 500 | Effectivité du filet de sécurité |
+| Part des flux portés au minimum contributif | 44 % | 38 % | 40 % | 41 % | 41 % | 45 % | Effectivité du filet de sécurité |
 
 *Montants du minimum et du minimum majoré, pour une carrière complète (hors pensions servies par les régimes complémentaires). Les montants sont exprimés en euros courants, en valeur au 1er janvier de l’année. Source : CNAV.
 <!-- /tableau -->

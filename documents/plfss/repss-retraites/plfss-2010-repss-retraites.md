@@ -1593,10 +1593,9 @@ Précisions sur le minimum contributif : le minimum contributif est le minimum d
 <!-- tableau id=p082-t641 pages=82 -->
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | 590,33 / 645,07 |  |
-| Effectifs portés au minimum |  |  |  |  |  |  |  | Effectivité du |
-| contributif, en flux | 229 900 | 251 100 | 255 400 | 293 200 | 309 700 | 326 580 | 312 088 | filet de sécurité |
-| Part des flux portés au minimum contributif | 44 % | 38 % | 40 % | 41 % | 41 % | 42 % | 45 % |  |
+| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | 590,33 / 645,07 | Effectivité du filet de sécurité |
+| Effectifs portés au minimum contributif, en flux | 229 900 | 251 100 | 255 400 | 293 200 | 309 700 | 326 580 | 312 088 | Effectivité du filet de sécurité |
+| Part des flux portés au minimum contributif | 44 % | 38 % | 40 % | 41 % | 41 % | 42 % | 45 % | Effectivité du filet de sécurité |
 
 *Montants du minimum et du minimum majoré, pour une carrière complète (hors pensions servies par les régimes complémentaires). Les montants sont exprimés en euros courants, en valeur au 1er janvier de l’année. Source : CNAV.
 <!-- /tableau -->

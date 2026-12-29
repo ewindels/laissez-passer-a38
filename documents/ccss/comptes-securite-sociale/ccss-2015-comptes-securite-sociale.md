@@ -7955,19 +7955,48 @@ Encadré 1 ● Le fonds de solidarité vieillesse (FSV) Le fonds de solidarité 
 <!-- tableau id=p163-t373 pages=163 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2013 % | 2 014 % | 2015 (p) % | 2016 (p) % |
-| CHARGES NETTES | 19 690 4,5 | 20 635 4,8 | 20 283 -1,7 | 20 156 -0,6 |
-| TRANSFERTS NETS | 19 540 4,5 | 20 487 4,8 | 20 127 -1,8 | 20 000 -0,6 |
-| › Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du service national Au titre du chômage Au titre de la maladie Au titre de la formation professionnelle et des apprentis Prises en charge de prestations Au titre du minimum vieillesse Majoration pour conjoint à charge Au titre du minimum contributif Prime exceptionnelle Transferts avec les régimes complémentaires (au titre du chômage) | 19 262 4,4 12 207 7,1 26 6,7 10 749 7,4 1 433 4,3 0 - 7 054 0,0 3 106 0,3 49 -10,0 3 900 0,0 0 - 278 16,2 | 20 195 4,8 12 908 5,7 28 10,3 11 364 5,7 1 516 5,8 0 - 7 287 3,3 3 111 0,2 44 -9,6 3 900 0,0 232 - 292 5,1 | 19 802 -1,9 12 707 -1,6 29 2,0 10 861 -4,4 1 571 3,6 246 - 7 095 -2,6 3 154 1,4 41 -7,1 3 900 0,0 0 --325 11,3 | 19 661 -0,7 12 956 2,0 29 2,0 11 031 1,6 1 645 4,7 251 2,0 6 705 -5,5 3 176 0,7 39 -4,9 3 490 -10,5 0 - 339 4,2 |
-| AUTRES CHARGES NETTES | 150 6,4 | 148 -1,5 | 156 5,2 | 157 0,6 |
-| › Frais d’assiette et de recouvrement (FAR) et dégrèvements Autres | 94 12,0 56 -1,9 | 91 -2,8 57 0,8 | 98 7,7 58 1,4 | 99 0,5 58 0,7 |
-| PRODUITS NETS | 16 835 14,5 | 17 158 1,9 | 16 466 -4,0 | 16 458 0,0 |
-| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 16 831 14,6 | 17 154 1,9 | 16 461 -4,0 | 16 453 0,0 |
-| › CSG et autres contributions CSG nette CSG Charges nettes liées au recouvrement sur la CSG + reprises sur provisions sur CSG - dotations aux provisions sur CSG - pertes sur créances irrécouvrables sur CSG Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social sur les revenus du capital Autres cotisations et contributions sociales diverses Impôts et taxes C.S.S.S. nette C.S.S.S. Contribution additionnelle à la CSSS Charges nettes liées au recouvrement sur la CSSS Redevance au titre de l'utilisation des fréquences (licence UMTS) Taxe sur les salaires | 12 687 11,6 10 598 5,3 10 662 5,0 -63 20 -8 -76 2 088 ++ 1 737 ++ 271 20,9 68 -48,3 13 4 144 24,7 1 980 49,8 977 ++ 1 059 1,7 -55 50 --2 114 4,7 | 12 173 -4,0 10 967 3,5 11 048 3,6 -81 0 -27 -55 1 207 -42,2 1 000 -42,4 194 -28,2 0 --12 4 981 20,2 2 453 23,9 1 498 ++ 1 020 -3,7 -65 37 -26,3 2 491 17,8 | 11 818 -2,9 10 622 -3,1 10 681 -3,3 -60 0 -5 -55 1 196 -0,9 990 -1,0 194 -0,2 0 --12 4 644 -6,8 808 --860 -42,6 0 ---52 37 -0,1 3 799 ++ | 12 001 1,5 10 811 1,8 10 870 1,8 -60 0 -5 -55 1 190 -0,5 992 0,2 186 -4,0 0 - 12 4 452 -4,1 568 -29,7 610 -29,1 0 - -42 37 0,0 3 848 1,3 |
-| › AUTRES PRODUITS NETS | 4 -- | 4 -3,2 | 5 17,0 | 5 0,0 |
-| › RÉSULTAT NET | -2 855 | -3 477 | -3 817 | -3 699 |
+|  | 2013 | 2013 % | 2014 | 2014 % | 2015 (p) | 2015 (p) % | 2016 (p) | 2016 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 19 690 | 4,5 | 20 635 | 4,8 | 20 283 | -1,7 | 20 156 | -0,6 |
+| TRANSFERTS NETS | 19 540 | 4,5 | 20 487 | 4,8 | 20 127 | -1,8 | 20 000 | -0,6 |
+| › Transferts des régimes de base avec les fonds | 19 262 | 4,4 | 20 195 | 4,8 | 19 802 | -1,9 | 19 661 | -0,7 |
+| ›› Prises en charge de cotisations | 12 207 | 7,1 | 12 908 | 5,7 | 12 707 | -1,6 | 12 956 | 2,0 |
+| ››› Au titre du service national | 26 | 6,7 | 28 | 10,3 | 29 | 2,0 | 29 | 2,0 |
+| ››› Au titre du chômage | 10 749 | 7,4 | 11 364 | 5,7 | 10 861 | -4,4 | 11 031 | 1,6 |
+| ››› Au titre de la maladie | 1 433 | 4,3 | 1 516 | 5,8 | 1 571 | 3,6 | 1 645 | 4,7 |
+| ››› Au titre de la formation professionnelle et des apprentis | 0 | - | 0 | - | 246 | - | 251 | 2,0 |
+| ›› Prises en charge de prestations | 7 054 | 0,0 | 7 287 | 3,3 | 7 095 | -2,6 | 6 705 | -5,5 |
+| ››› Au titre du minimum vieillesse | 3 106 | 0,3 | 3 111 | 0,2 | 3 154 | 1,4 | 3 176 | 0,7 |
+| ››› Majoration pour conjoint à charge | 49 | -10,0 | 44 | -9,6 | 41 | -7,1 | 39 | -4,9 |
+| ››› Au titre du minimum contributif | 3 900 | 0,0 | 3 900 | 0,0 | 3 900 | 0,0 | 3 490 | -10,5 |
+| ››› Prime exceptionnelle | 0 | - | 232 | - | 0 | -- | 0 | - |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 278 | 16,2 | 292 | 5,1 | 325 | 11,3 | 339 | 4,2 |
+| › AUTRES CHARGES NETTES | 150 | 6,4 | 148 | -1,5 | 156 | 5,2 | 157 | 0,6 |
+| ›› Frais d’assiette et de recouvrement (FAR) et dégrèvements | 94 | 12,0 | 91 | -2,8 | 98 | 7,7 | 99 | 0,5 |
+| ›› Autres | 56 | -1,9 | 57 | 0,8 | 58 | 1,4 | 58 | 0,7 |
+| PRODUITS NETS | 16 835 | 14,5 | 17 158 | 1,9 | 16 466 | -4,0 | 16 458 | 0,0 |
+| › CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 16 831 | 14,6 | 17 154 | 1,9 | 16 461 | -4,0 | 16 453 | 0,0 |
+| ›› CSG et autres contributions | 12 687 | 11,6 | 12 173 | -4,0 | 11 818 | -2,9 | 12 001 | 1,5 |
+| ››› CSG nette | 10 598 | 5,3 | 10 967 | 3,5 | 10 622 | -3,1 | 10 811 | 1,8 |
+| ›››› CSG | 10 662 | 5,0 | 11 048 | 3,6 | 10 681 | -3,3 | 10 870 | 1,8 |
+| ›››› Charges nettes liées au recouvrement sur la CSG | -63 |  | -81 |  | -60 |  | -60 |  |
+| ›››› \+ reprises sur provisions sur CSG | 20 |  | 0 |  | 0 |  | 0 |  |
+| ›››› - dotations aux provisions sur CSG | -8 |  | -27 |  | -5 |  | -5 |  |
+| ›››› - pertes sur créances irrécouvrables sur CSG | -76 |  | -55 |  | -55 |  | -55 |  |
+| ››› Contributions sociales diverses | 2 088 | \++ | 1 207 | -42,2 | 1 196 | -0,9 | 1 190 | -0,5 |
+| ›››› Forfait social | 1 737 | \++ | 1 000 | -42,4 | 990 | -1,0 | 992 | 0,2 |
+| ›››› Contributions sur avantages de retraite et de préretraite | 271 | 20,9 | 194 | -28,2 | 194 | -0,2 | 186 | -4,0 |
+| ›››› Prélèvement social sur les revenus du capital | 68 | -48,3 | 0 | -- | 0 | -- | 0 | - |
+| ›››› Autres cotisations et contributions sociales diverses | 13 |  | 12 |  | 12 |  | 12 |  |
+| ›› Impôts et taxes | 4 144 | 24,7 | 4 981 | 20,2 | 4 644 | -6,8 | 4 452 | -4,1 |
+| ››› C.S.S.S. nette | 1 980 | 49,8 | 2 453 | 23,9 | 808 | -- | 568 | -29,7 |
+| ›››› C.S.S.S. | 977 | \++ | 1 498 | \++ | 860 | -42,6 | 610 | -29,1 |
+| ›››› Contribution additionnelle à la CSSS | 1 059 | 1,7 | 1 020 | -3,7 | 0 | -- | 0 | - |
+| ›››› Charges nettes liées au recouvrement sur la CSSS | -55 |  | -65 |  | -52 |  | -42 |  |
+| ››› Redevance au titre de l'utilisation des fréquences (licence UMTS) | 50 | -- | 37 | -26,3 | 37 | -0,1 | 37 | 0,0 |
+| ››› Taxe sur les salaires | 2 114 | 4,7 | 2 491 | 17,8 | 3 799 | \++ | 3 848 | 1,3 |
+| › AUTRES PRODUITS NETS | 4 | -- | 4 | -3,2 | 5 | 17,0 | 5 | 0,0 |
+| RÉSULTAT NET | -2 855 |  | -3 477 |  | -3 817 |  | -3 699 |  |
 <!-- /tableau -->
 
 #### 4.5 • Les comptes du FSV

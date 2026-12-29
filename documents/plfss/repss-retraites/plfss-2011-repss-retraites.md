@@ -1344,10 +1344,9 @@ Objectif n° 2 : Garantir la solidarité entre retraités. Indicateur n° 2-3 : 
 <!-- tableau id=p064-t627 pages=64 -->
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | 590,33/64 5,07 | 595,64/ 650,87 |  |
-| Effectifs portés au minimum |  |  |  |  |  |  |  |  | Effectivité |
-| › contributif, en flux | 229 900 | 251 100 | 255 400 | 293 200 | 309 700 | 326 580 | 312 088 | 315 910 | du filet de sécurité |
-| Part des flux portés au minimum contributif | 44 % | 38 % | 40 % | 41 % | 41 % | 42 % | 45% | 44% |  |
+| Montant mensuel en euros * | 533,51 | 542,58 / 558,86 | 553,44 / 570,04 | 563,40 / 597,71 | 573,54 / 608,47 | 579,85 / 633,61 | 590,33/645,07 | 595,64/ 650,87 | Effectivité du filet de sécurité |
+| Effectifs portés au minimum contributif, en flux | 229 900 | 251 100 | 255 400 | 293 200 | 309 700 | 326 580 | 312 088 | 315 910 | Effectivité du filet de sécurité |
+| Part des flux portés au minimum contributif | 44 % | 38 % | 40 % | 41 % | 41 % | 42 % | 45% | 44% | Effectivité du filet de sécurité |
 
 - **Source** : CNAV. * Montants du minimum contributif et du minimum contributif majoré, pour une carrière complète (hors pensions servies par les régimes complémentaires). Les montants sont exprimés en euros courants, en valeur au 1er janvier de l’année jusqu’en 2008, et au 1er avril à partir de 2009.
 <!-- /tableau -->

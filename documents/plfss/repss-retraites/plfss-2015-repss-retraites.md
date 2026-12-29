@@ -1458,11 +1458,12 @@ Dans le tableau suivant sont présentés les effectifs de nouveaux retraités do
 <!-- tableau id=p042-t504 pages=42 -->
 - **Titre** : Montants et flux de bénéficiaires du minimum contributif
 
-| Montant mensuel en euros* | 2006 › 563,40 / 597,71 | 2007 › 573,54 / 608,47 | 2008 › 579,85/ 633,61 | 2009 › 590,33 / 645,07 | 2010 › 595,64 / 650,87 | 2011 › 608,15 / 664,54 | 2012 › 620,92 / 678,50 | 2013 › 628,99 / 687,32 |
+|  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Montant mensuel en euros* | 563,40 / 597,71 | 573,54 / 608,47 | 579,85/ 633,61 | 590,33 / 645,07 | 595,64 / 650,87 | 608,15 / 664,54 | 620,92 / 678,50 | 628,99 / 687,32 |
 | Nombre de bénéficiaires (flux) | 293 200 | 309 700 | 326 580 | 307 500 | 311 500 | 277 300 | 145 675 | 122 336 |
-| Hommes | 105 711 | 106 952 | 113 238 | 99 270 | 103 538 | 91 587 | 30 594 | 22 620 |
-| Femmes | 189 713 | 205 407 | 217 105 | 209 462 | 209 617 | 188 626 | 115 081 | 99 716 |
+| › Hommes | 105 711 | 106 952 | 113 238 | 99 270 | 103 538 | 91 587 | 30 594 | 22 620 |
+| › Femmes | 189 713 | 205 407 | 217 105 | 209 462 | 209 617 | 188 626 | 115 081 | 99 716 |
 | Part des flux portés au minimum contributif | 41% | 41% | 42% | 45% | 43% | 46% | 26% | 19% |
 
 - **Source** : CNAV constaté, situation fin 2013 (éch. 1/20e) * Montants du minimum contributif et du minimum contributif majoré, pour une carrière complète (hors pensions servies par les régimes complémentaires), avant écrêtement éventuel à partir de 2012. Les montants sont exprimés en euros courants, en valeur au 1er janvier de l’année jusqu’en 2008, et au 1er avril à partir de 2009.

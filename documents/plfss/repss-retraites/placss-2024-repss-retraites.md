@@ -1155,9 +1155,9 @@ depuis 2021, le CD-RCO permet d’atteindre 85% du SMIC net agricole (au lieu de
 ###### Tableau 2 ● Effectifs et montants de minima perçus par les bénéficiaires en 2023
 
 <!-- tableau id=p054-t491 pages=54 -->
-|  | Montants moyens 114 | Effectifs 4 686 419 | Part dans l'effectif total 32% |
+|  | Montants moyens | Effectifs | Part dans l'effectif total |
 | --- | --- | --- | --- |
-| Mico (RG) |  |  |  |
+| Mico (RG) | 114 | 4 686 419 | 32% |
 | Mico (MSA) | 47 | 960 396 | 56% |
 | Miga (SRE) | 170 | 157 720 | 10% |
 | Miga (CNRACL) | 236 | 504 041 | 36% |
@@ -1200,11 +1200,11 @@ les effets des réformes de 2010 (recul de l’âge légal) et de 2023 ainsi que
 |  | 2003 | 2005 | 2007 | 2011 | 2012 | 2013 | 2015 | 2017 | 2019 | 2020* | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mico (RG) |  |  | 41% | 46% | 30% | 27% | 27% | 22% | 22% | 17% | 18% | 16% | 15% |
-| › Mico (MSA) | 64% | 63% | 63% | 56% | 23% | 16% | 22% | 21% | 20% | 23% | 24% | 27% | 28% |
-| ›› Miga (SRE) |  |  |  |  |  |  | 6% | 5% | 5% | 4% | 5% | 4% | 4% |
-| ›› Miga (CNRACL) |  |  |  | 31% | 26% | 27% | 26% | 22% | 24% | 25% | 25% | 24% | 24% |
-| › PMR (MSA) |  |  |  | 14% | 12% | 12% | 17% | 15% | 8% | 11% | 16% | 20% | 19% |
-| › CD-RCO (MSA) |  |  |  |  |  |  | 14% | 18% | 14% | 17% | 21% | 19% | 17% |
+| Mico (MSA) | 64% | 63% | 63% | 56% | 23% | 16% | 22% | 21% | 20% | 23% | 24% | 27% | 28% |
+| Miga (SRE) |  |  |  |  |  |  | 6% | 5% | 5% | 4% | 5% | 4% | 4% |
+| Miga (CNRACL) |  |  |  | 31% | 26% | 27% | 26% | 22% | 24% | 25% | 25% | 24% | 24% |
+| PMR (MSA) |  |  |  | 14% | 12% | 12% | 17% | 15% | 8% | 11% | 16% | 20% | 19% |
+| CD-RCO (MSA) |  |  |  |  |  |  | 14% | 18% | 14% | 17% | 21% | 19% | 17% |
 
 - **Note** : Au régime général, à partir de 2020*, sont comptabilisés les retraités anciens travailleurs salariés et indépendants. Sources : Cnav constaté, situation fin 2023 (échantillon 1/20e), MSA, SRE, CNRACL. L’effectif total des bénéficiaires des minima de pension est beaucoup moins fluctuant que celui des nouveaux bénéficiaires. En effet, il est nettement moins sensible aux évolutions conjoncturelles, du fait du poids des flux passés. Ainsi, même la mesure d’écrêtement introduite en 2012 n’a que peu modifié le nombre total de bénéficiaires. Au RG, l’effectif de bénéficiaires du Mico, qui était plutôt en baisse depuis 2014 est reparti à la hausse en 2020 en
 <!-- /tableau -->
@@ -1322,9 +1322,7 @@ L’étude d’impact de la réforme de 2023 estime que les nouveaux bénéficia
 ###### Tableau 8 ● Montant et poids moyen du Mico dans la pension des bénéficiaires en 2023 (€ constants 2020)
 
 <!-- tableau id=p057-t356 pages=57 -->
-- **Titre** : Hommes Femmes Ensemble
-
-|  |  |  |  |
+|  | Hommes | Femmes | Ensemble |
 | --- | --- | --- | --- |
 | Montant moyen | 136 | 143 | 141 |
 | Poids moyen | 38% | 33% | 34% |

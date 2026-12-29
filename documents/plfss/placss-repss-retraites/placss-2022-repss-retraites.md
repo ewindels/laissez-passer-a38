@@ -18,7 +18,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 55
+    tableau: p055-t323
+    imprime: "Evolution de la part des bénéficiaires des minima de pension parmi les nouveaux retraités"
+    correct: "Evolution des effectifs de bénéficiaires des minima de pension"
+    motif: "titres des tableaux 4 et 5 intervertis : celui-ci donne des effectifs (3 409 400), que l'édition 2024 imprime sous le titre des effectifs"
+  - page: 55
+    tableau: p055-t507
+    imprime: "Evolution des effectifs de bénéficiaires des minima de pension"
+    correct: "Evolution de la part des bénéficiaires des minima de pension parmi les nouveaux retraités"
+    motif: "titres des tableaux 4 et 5 intervertis : celui-ci donne des parts (41%), que l'édition 2024 imprime sous le titre des parts"
 ---
 
 <!-- p. 1 -->
@@ -1203,11 +1213,11 @@ en baisse depuis 2014 est reparti à la hausse en 2020. A la MSA, les effectifs 
 |  | 2003 | 2005 | 2007 | 2009 | 2011 | 2012 | 2013 | 2015 | 2017 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mico (RG) |  |  | 41% | 45% | 46% | 28% | 26% | 26% | 20% | 20% | 14% | 15% |
-| › Mico (MSA) | 64% | 63% | 63% | 60% | 56% | 23% | 16% | 22% | 21% | 20% | 23% |  |
-| ›› Miga (SRE) |  |  |  |  |  |  |  | 6% | 5% | 5% | 4% | 5% |
-| ›› Miga (CNRACL) |  |  |  | 36% | 31% | 26% | 27% | 26% | 22% | 24% | 25% | 25% |
-| › PMR (MSA) |  |  |  | 16% | 14% | 12% | 12% | 17% | 15% | 8% | 11% |  |
-| › CD-RCO (MSA) |  |  |  |  |  |  |  | 14% | 18% | 14% | 17% |  |
+| Mico (MSA) | 64% | 63% | 63% | 60% | 56% | 23% | 16% | 22% | 21% | 20% | 23% |  |
+| Miga (SRE) |  |  |  |  |  |  |  | 6% | 5% | 5% | 4% | 5% |
+| Miga (CNRACL) |  |  |  | 36% | 31% | 26% | 27% | 26% | 22% | 24% | 25% | 25% |
+| PMR (MSA) |  |  |  | 16% | 14% | 12% | 12% | 17% | 15% | 8% | 11% |  |
+| CD-RCO (MSA) |  |  |  |  |  |  |  | 14% | 18% | 14% | 17% |  |
 
 - **Source** : Cnav, MSA, SRE, CNRACL.
 <!-- /tableau -->
@@ -1265,7 +1275,9 @@ Au RG, les femmes représentent 74 % du flux des pensionnés portés au minimum 
 <!-- /tableau -->
 
 <!-- tableau id=p057-t251 pages=57 -->
-| Tableau 8 ● Montant et poids moyen du | - Tableau 8<br>- Montant et poids moyen du › Hommes | - Tableau 8<br>- Montant et poids moyen du › Femmes | Mico dans la pension des bénéficiaires en 2021 (€ constants 2020) › Ensemble |
+- **Titre** : Tableau 8 ● Montant et poids moyen du Mico dans la pension des bénéficiaires en 2021 (€ constants 2020)
+
+|  | Hommes | Femmes | Ensemble |
 | --- | --- | --- | --- |
 | Montant moyen | 132 | 128 | 129 |
 | Poids moyen | 34% | 30% | 31% |

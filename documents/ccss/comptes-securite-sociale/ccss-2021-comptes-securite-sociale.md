@@ -6283,9 +6283,14 @@ Les montants mensuels faibles des salariés agricoles s’expliquent par l’imp
 <!-- tableau id=p156-t097 pages=156 -->
 - **Titre** : Tableau 2• Montants moyens mensuels et effectifs de bénéficiaires de minima dans les principaux régimes en 2020
 
-| Regime | Montant moyen Effectif |
-| --- | --- |
-| Mico (Cnav + SSI) Mico (MSA-Salariés) Miga (CNRACL) Miga (SRE) PMR (MSA-Exploitants) CD-RCO (MSA-Exploitants) | 110 € 4 900 000 40 € 1 120 000 230 € 490 000 130 € 170 000 70 € 150 000 50 € 220 000 |
+| Regime | Montant moyen | Effectif |
+| --- | --- | --- |
+| Mico (Cnav + SSI) | 110 € | 4 900 000 |
+| Mico (MSA-Salariés) | 40 € | 1 120 000 |
+| Miga (CNRACL) | 230 € | 490 000 |
+| Miga (SRE) | 130 € | 170 000 |
+| PMR (MSA-Exploitants) | 70 € | 150 000 |
+| CD-RCO (MSA-Exploitants) | 50 € | 220 000 |
 
 - **Source** : Cnav, MSA, CNRACL, SRE
 - **Note** : pour le Mico et la PMR, le montant moyen est recalculé à partir des effectifs et des masses servies. Le montant moyen du Mico pour la MSA est celui de 2019 ; montants arrondis à la dizaine d’euros, et effectifs à la dizaine de milliers. Les montants du CD-RCO sont présentés avant revalorisation de 2021.
@@ -6390,14 +6395,14 @@ Sources : Cnav, CNRACL, MSA, SRE
 #### 3.8 • Les minima de pension et leurs évolutions récentes
 
 <!-- tableau id=p158-t460 pages=158 -->
-|  | Regime | Hommes Femmes Ensemble |
-| --- | --- | --- |
-| St k | Cnav-Salariés (Mico) | 21% 47% 35% |
-| › oc | SRE (Miga) | 7% 14% 10% |
-| ›› 2020 | CNRACL (Miga) | 32% 41% 38% |
-| ›› Fl | Cnav-Salariés (Mico) | 11% 28% 20% |
-| ››› ux | SRE (Miga) | 4% 5% 5% |
-| ›› 2019 | CNRACL (Miga) | 24% 24% 24% |
+|  | Regime | Hommes | Femmes | Ensemble |
+| --- | --- | --- | --- | --- |
+| Stock 2020 | Cnav-Salariés (Mico) | 21% | 47% | 35% |
+| Stock 2020 | SRE (Miga) | 7% | 14% | 10% |
+| Stock 2020 | CNRACL (Miga) | 32% | 41% | 38% |
+| Flux 2019 | Cnav-Salariés (Mico) | 11% | 28% | 20% |
+| Flux 2019 | SRE (Miga) | 4% | 5% | 5% |
+| Flux 2019 | CNRACL (Miga) | 24% | 24% | 24% |
 
 - **Source** : Cnav, CNRACL, SRE
 - **Champ** : anciens salariés du privé (stock et flux) et indépendants (stock uniquement) ; CNRACL : anciens fonctionnaires FPT et FPH.
@@ -7474,19 +7479,42 @@ Encadré 1 ● Evolution du périmètre des dépenses du fonds et de la structur
 <!-- tableau id=p187-t471 pages=187 -->
 - **Titre** : en millions d’euros
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-|  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
-| CHARGES NETTES | 18 767 -1,1 | 19 126 1,9 | 19 581 2,4 | 19 424 -0,8 |
-| TRANSFERTS NETS | 18 615 -1,0 | 18 999 2,1 | 19 492 2,6 | 19 333 -0,8 |
-| › Transferts des régimes de base avec les fonds Prises en charge de cotisations Au titre du chômage Au titre de la maladie Au titre de la formation professionnelle Au titre du service national Au titre des périodes d'activité partielle Prises en charge de prestations Au titre du minimum vieillesse Au titre du minimum contributif Transferts avec les régimes complémentaires (au titre du chômage) | 18 293 -1,0 13 728 1,7 11 618 1,3 1 886 3,6 189 2,3 34 3,6 0 - 4 566 -8,2 3 599 11,3 967 -44,3 322 -5,2 | 18 710 2,3 14 764 7,6 12 188 4,9 2 100 11,3 191 1,1 31 -10,1 255 - 3 946 -13,6 3 946 9,7 0 --289 -10,3 | 19 191 2,6 15 220 3,1 12 830 5,3 2 062 -1,8 193 1,0 31 1,0 104 --3 971 0,6 3 971 0,6 0 - 301 4,4 | 19 035 -0,8 15 021 -1,3 12 658 -1,3 2 136 3,6 195 1,5 31 1,5 0 --4 014 1,1 4 014 1,1 0 - 297 -1,3 |
-| AUTRES CHARGES NETTES | 152 -2,5 | 128 -15,7 | 89 -30,4 | 91 2,6 |
-| › Frais d’assiette et de recouvrement (FAR) Autres | 62 -28,5 89 30,8 | 84 34,9 44 -- | 47 -43,7 42 -4,6 | 50 4,9 42 0,0 |
-| PRODUITS NETS | 17 214 0,0 | 16 666 -3,2 | 17 201 3,2 | 17 913 4,1 |
-| CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 17 211 0,2 | 16 666 -3,2 | 17 201 3,2 | 17 913 4,1 |
-| › CSG brute sur revenus d'activité sur revenus de remplacement sur revenus du capital sur les revenus du patrimoine sur les revenus des placements sur autres revenus, majorations et pénalités Contributions sociales diverses Forfait social Contributions sur avantages de retraite et de préretraite Prélèvement social et de solidarité sur les revenus du capital Impôts et taxes bruts C.S.S.S. Charges liées au non-recouvrement | 17 402 33,4 -4 --4 929 --12 476 -4,4 5 715 -4,6 6 761 -4,3 2 -36,8 9 ---1 46,0 -2 --12 ---2 ---2 ---198 | 16 863 -3,1 -2 -46,3 5 119 3,9 11 745 -5,9 5 697 -0,3 6 048 -10,5 1 -20,8 -16 --0 ---1 -37,1 -15 ---2 -7,8 -2 -7,8 -179 | 17 334 2,8 0 --7 847 ++ 9 487 -19,2 4 417 -22,5 5 070 -16,2 0 --0 --0 --0 --0 --0 --0 ---132 | 18 059 4,2 0 - 8 109 3,3 9 950 4,9 4 789 8,4 5 161 1,8 0 - 0 - 0 - 0 - 0 - 0 - 0 - -146 |
-| › AUTRES PRODUITS NETS | 2 -- | 0 -- | 0 0,0 | 0 0,0 |
-| › RÉSULTAT NET | -1 553 | -2 460 | -2 380 | -1 511 |
+|  | 2019 | 2019 % | 2020 | 2020 % | 2021 (p) | 2021 (p) % | 2022 (p) | 2022 (p) % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CHARGES NETTES | 18 767 | -1,1 | 19 126 | 1,9 | 19 581 | 2,4 | 19 424 | -0,8 |
+| TRANSFERTS NETS | 18 615 | -1,0 | 18 999 | 2,1 | 19 492 | 2,6 | 19 333 | -0,8 |
+| › Transferts des régimes de base avec les fonds | 18 293 | -1,0 | 18 710 | 2,3 | 19 191 | 2,6 | 19 035 | -0,8 |
+| ›› Prises en charge de cotisations | 13 728 | 1,7 | 14 764 | 7,6 | 15 220 | 3,1 | 15 021 | -1,3 |
+| ››› Au titre du chômage | 11 618 | 1,3 | 12 188 | 4,9 | 12 830 | 5,3 | 12 658 | -1,3 |
+| ››› Au titre de la maladie | 1 886 | 3,6 | 2 100 | 11,3 | 2 062 | -1,8 | 2 136 | 3,6 |
+| ››› Au titre de la formation professionnelle | 189 | 2,3 | 191 | 1,1 | 193 | 1,0 | 195 | 1,5 |
+| ››› Au titre du service national | 34 | 3,6 | 31 | -10,1 | 31 | 1,0 | 31 | 1,5 |
+| ››› Au titre des périodes d'activité partielle | 0 | - | 255 | - | 104 | -- | 0 | -- |
+| ›› Prises en charge de prestations | 4 566 | -8,2 | 3 946 | -13,6 | 3 971 | 0,6 | 4 014 | 1,1 |
+| ››› Au titre du minimum vieillesse | 3 599 | 11,3 | 3 946 | 9,7 | 3 971 | 0,6 | 4 014 | 1,1 |
+| ››› Au titre du minimum contributif | 967 | -44,3 | 0 | -- | 0 | - | 0 | - |
+| › Transferts avec les régimes complémentaires (au titre du chômage) | 322 | -5,2 | 289 | -10,3 | 301 | 4,4 | 297 | -1,3 |
+| › AUTRES CHARGES NETTES | 152 | -2,5 | 128 | -15,7 | 89 | -30,4 | 91 | 2,6 |
+| ›› Frais d’assiette et de recouvrement (FAR) | 62 | -28,5 | 84 | 34,9 | 47 | -43,7 | 50 | 4,9 |
+| ›› Autres | 89 | 30,8 | 44 | -- | 42 | -4,6 | 42 | 0,0 |
+| PRODUITS NETS | 17 214 | 0,0 | 16 666 | -3,2 | 17 201 | 3,2 | 17 913 | 4,1 |
+| › CONTRIBUTIONS, IMPÔTS ET TAXES NETS | 17 211 | 0,2 | 16 666 | -3,2 | 17 201 | 3,2 | 17 913 | 4,1 |
+| ›› CSG brute | 17 402 | 33,4 | 16 863 | -3,1 | 17 334 | 2,8 | 18 059 | 4,2 |
+| ››› sur revenus d'activité | -4 | -- | -2 | -46,3 | 0 | -- | 0 | - |
+| ››› sur revenus de remplacement | 4 929 | -- | 5 119 | 3,9 | 7 847 | \++ | 8 109 | 3,3 |
+| ››› sur revenus du capital | 12 476 | -4,4 | 11 745 | -5,9 | 9 487 | -19,2 | 9 950 | 4,9 |
+| ›››› sur les revenus du patrimoine | 5 715 | -4,6 | 5 697 | -0,3 | 4 417 | -22,5 | 4 789 | 8,4 |
+| ›››› sur les revenus des placements | 6 761 | -4,3 | 6 048 | -10,5 | 5 070 | -16,2 | 5 161 | 1,8 |
+| ››› sur autres revenus, majorations et pénalités | 2 | -36,8 | 1 | -20,8 | 0 | -- | 0 | - |
+| ›› Contributions sociales diverses | 9 | -- | -16 | -- | 0 | -- | 0 | - |
+| ››› Forfait social | -1 | 46,0 | 0 | -- | 0 | -- | 0 | - |
+| ››› Contributions sur avantages de retraite et de préretraite | -2 | -- | -1 | -37,1 | 0 | -- | 0 | - |
+| ››› Prélèvement social et de solidarité sur les revenus du capital | 12 | -- | -15 | -- | 0 | -- | 0 | - |
+| ›› Impôts et taxes bruts | -2 | -- | -2 | -7,8 | 0 | -- | 0 | - |
+| ››› C.S.S.S. | -2 | -- | -2 | -7,8 | 0 | -- | 0 | - |
+| ›› Charges liées au non-recouvrement | -198 |  | -179 |  | -132 |  | -146 |  |
+| › AUTRES PRODUITS NETS | 2 | -- | 0 | -- | 0 | 0,0 | 0 | 0,0 |
+| RÉSULTAT NET | -1 553 |  | -2 460 |  | -2 380 |  | -1 511 |  |
 <!-- /tableau -->
 
 #### 4.7 • Les comptes du FSV
