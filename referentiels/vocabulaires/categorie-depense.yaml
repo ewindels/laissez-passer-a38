@@ -27,14 +27,10 @@ valeurs:
       titre: t3
   interet-de-la-dette-financiere-negociable:
     nom: "Intérêt de la dette financière négociable"
-    alias:
-    - interets de la dette financiere negociable
     implique:
       titre: t4
   interet-de-la-dette-financiere-non-negociable:
     nom: "Intérêt de la dette financière non négociable"
-    alias:
-    - interets de la dette financiere non negociable
     implique:
       titre: t4
   charges-financieres-diverses:

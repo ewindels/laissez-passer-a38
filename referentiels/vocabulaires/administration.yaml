@@ -5,32 +5,22 @@ absent: toutes administrations (le produit total d'un impôt partagé)
 valeurs:
   etat:
     nom: État
-    alias:
-    - part de l etat
   collectivites-locales:
     nom: Collectivités locales
-    alias:
-    - transferts aux collectivites
   securite-sociale:
     nom: Sécurité sociale
-    alias:
-    - transferts a la securite sociale
   robss:
     nom: Régimes obligatoires de base de sécurité sociale (ROBSS)
   asso-hors-robss:
     nom: Administrations de sécurité sociale hors régimes obligatoires de base (Unédic, retraite complémentaire, FNAL…)
   afitf:
     nom: Agence de financement des infrastructures de transport de France (AFITF)
-    alias:
-    - afitf
   ile-de-france-mobilites:
     nom: Île-de-France Mobilités
     alias:
-    - stif
+    - STIF
   audiovisuel-public:
     nom: Audiovisuel public
-    alias:
-    - compensation cap
   france-competences:
     nom: France compétences
   assurance-maladie-du-regime-general:

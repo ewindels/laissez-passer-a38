@@ -361,7 +361,7 @@ valeurs:
   france-metropolitaine-hors-ile-de-france:
     nom: "France métropolitaine hors Île-de-France"
     alias:
-    - autres regions metropolitaines
+    - Autres régions métropolitaines
   grands-centres-urbains:
     nom: "Grands centres urbains"
   communes-de-densite-intermediaire:

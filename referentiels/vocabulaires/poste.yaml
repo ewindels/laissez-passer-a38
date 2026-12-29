@@ -8,8 +8,6 @@ valeurs:
     nom: Prélèvement à la source
   retenue-a-la-source:
     nom: Retenue à la source
-    alias:
-    - retenues a la source
   acomptes-contemporains:
     nom: Acomptes contemporains
   decalage-comptable:
@@ -22,26 +20,18 @@ valeurs:
     nom: Exercice précédent
   exercice-anterieur:
     nom: Exercice antérieur
-    alias:
-    - exercices anterieurs
   plus-values-immobilieres:
     nom: Plus-values immobilières
   pfo-pfu:
     nom: Prélèvement forfaitaire obligatoire et prélèvement forfaitaire unique (PFO/PFU)
-    alias:
-    - pfo pfu
   acomptes:
     nom: Acomptes
   solde:
     nom: Solde
   recouvrements-sur-titre:
     nom: Recouvrements sur titre
-    alias:
-    - recouvrements sur titres
   stdr:
     nom: Service de traitement des déclarations rectificatives (STDR)
-    alias:
-    - stdr
   retard-de-comptabilisation:
     nom: Retard de comptabilisation
   operations-exceptionnelles:
