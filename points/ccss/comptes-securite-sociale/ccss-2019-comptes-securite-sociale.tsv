@@ -2,17 +2,17 @@ tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
 p157-t093	75	1	3093000000	1000000	exercice:2016 regime:regime-general statut:realisation unite:euro
 p157-t093	75	2	2228000000	1000000	exercice:2017 regime:regime-general statut:realisation unite:euro
-p157-t093	75	3	-28		calcul:evolution-annuelle exercice:2017 regime:regime-general statut:realisation unite:pourcentage
+p157-t093	75	3	-28		calcul:evolution-annuelle exercice:2017 regime:regime-general statut:realisation
 p157-t093	75	4	2301000000	1000000	exercice:2017 regime:regime-general-et-independants statut:realisation unite:euro
 p157-t093	75	5	1594000000	1000000	exercice:2018 regime:regime-general statut:realisation unite:euro
-p157-t093	75	6	-30.7		calcul:evolution-annuelle exercice:2018 regime:regime-general statut:realisation unite:pourcentage
+p157-t093	75	6	-30.7		calcul:evolution-annuelle exercice:2018 regime:regime-general statut:realisation
 p157-t093	75	7	888000000	1000000	edition:2019 exercice:2019 publication:ccss regime:regime-general statut:prevision unite:euro
-p157-t093	75	8	-44.3		calcul:evolution-annuelle edition:2019 exercice:2019 publication:ccss regime:regime-general statut:prevision unite:pourcentage
+p157-t093	75	8	-44.3		calcul:evolution-annuelle edition:2019 exercice:2019 publication:ccss regime:regime-general statut:prevision
 p157-t093	75	9	0	1000000	edition:2019 exercice:2020 publication:ccss regime:regime-general statut:prevision unite:euro
 p165-t407	11	1	2514000000	1000000	exercice:2017 statut:realisation unite:euro
-p165-t407	11	2	-28		calcul:evolution-annuelle exercice:2017 statut:realisation unite:pourcentage
+p165-t407	11	2	-28		calcul:evolution-annuelle exercice:2017 statut:realisation
 p165-t407	11	3	1737000000	1000000	exercice:2018 statut:realisation unite:euro
-p165-t407	11	4	-30.9		calcul:evolution-annuelle exercice:2018 statut:realisation unite:pourcentage
+p165-t407	11	4	-30.9		calcul:evolution-annuelle exercice:2018 statut:realisation
 p165-t407	11	5	967000000	1000000	edition:2019 exercice:2019 publication:ccss statut:prevision unite:euro
-p165-t407	11	6	-44.3		calcul:evolution-annuelle edition:2019 exercice:2019 publication:ccss statut:prevision unite:pourcentage
+p165-t407	11	6	-44.3		calcul:evolution-annuelle edition:2019 exercice:2019 publication:ccss statut:prevision
 p165-t407	11	7	0	1000000	edition:2019 exercice:2020 publication:ccss statut:prevision unite:euro

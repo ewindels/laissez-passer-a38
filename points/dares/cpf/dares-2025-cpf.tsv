@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-*	*	*			dispositif:compte-personnel-de-formation statut:realisation unite:pourcentage
+*	*	*			dispositif:compte-personnel-de-formation statut:realisation
 p002-t074	*	*			grandeur:entrees-en-formation
 p002-t074	*	1			calcul:part exercice:2023
 p002-t074	*	2			calcul:part exercice:2024

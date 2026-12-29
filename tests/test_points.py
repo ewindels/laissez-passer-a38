@@ -265,6 +265,25 @@ class TestPoints(unittest.TestCase):
         )
         self.assertIn("ordre strict", self.verifier_tmp(mal_placee))
 
+    def test_elaguer_tags_deduits(self):
+        vocs = points.charger_vocabulaires()
+        pts = [
+            {"tableau": "p001-t001", "rangee": 0, "colonne": 1, "valeur": 100.0, "facteur": 1.0,
+             "tags": {"action": "p105-01", "etape": "lfi", "exercice": 2025, "grandeur": "ae",
+                      "programme": "p105", "sous-action": "p105-01-02", "statut": "prevision", "unite": "euro"}},
+            {"tableau": "p001-t001", "rangee": 1, "colonne": 1, "valeur": 50.0, "facteur": 1.0,
+             "tags": {"calcul": "part", "exercice": 2025, "grandeur": "ae", "unite": "pourcentage"}},
+        ]
+        tsv = points.ecrire(pts, vocs=vocs)
+        self.assertNotIn("programme:p105", tsv)
+        self.assertNotIn("action:p105-01 ", tsv)
+        self.assertNotIn("statut:prevision", tsv)
+        self.assertNotIn("unite:pourcentage", tsv)
+        relus, errs = points.lire(tsv)
+        self.assertEqual(errs, [])
+        for orig, relu in zip(pts, relus):
+            self.assertEqual(points.resoudre_tags(relu["tags"], vocs), points.resoudre_tags(orig["tags"], vocs))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,24 +2,24 @@ tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
 p203-t121	13	1	3500000000	1000000	exercice:2011 statut:realisation unite:euro
 p203-t121	13	3	3900000000	1000000	exercice:2012 statut:realisation unite:euro
-p203-t121	13	4	11.4		calcul:evolution-annuelle exercice:2012 statut:realisation unite:pourcentage
+p203-t121	13	4	11.4		calcul:evolution-annuelle exercice:2012 statut:realisation
 p203-t121	13	5	3900000000	1000000	edition:2013 exercice:2013 publication:ccss statut:prevision unite:euro
-p203-t121	13	6	0		calcul:evolution-annuelle edition:2013 exercice:2013 publication:ccss statut:prevision unite:pourcentage
+p203-t121	13	6	0		calcul:evolution-annuelle edition:2013 exercice:2013 publication:ccss statut:prevision
 p203-t121	13	7	3900000000	1000000	edition:2013 exercice:2014 publication:ccss statut:prevision unite:euro
-p203-t121	13	8	0		calcul:evolution-annuelle edition:2013 exercice:2014 publication:ccss statut:prevision unite:pourcentage
+p203-t121	13	8	0		calcul:evolution-annuelle edition:2013 exercice:2014 publication:ccss statut:prevision
 p225-t132	*	*			regime:regime-general
 p225-t132	74	1	3000000000	1000000	exercice:2011 statut:realisation unite:euro
 p225-t132	74	3	3400000000	1000000	exercice:2012 statut:realisation unite:euro
-p225-t132	74	4	13.3		calcul:evolution-annuelle exercice:2012 statut:realisation unite:pourcentage
+p225-t132	74	4	13.3		calcul:evolution-annuelle exercice:2012 statut:realisation
 p225-t132	74	5	3400000000	1000000	edition:2013 exercice:2013 publication:ccss statut:prevision unite:euro
-p225-t132	74	6	0		calcul:evolution-annuelle edition:2013 exercice:2013 publication:ccss statut:prevision unite:pourcentage
+p225-t132	74	6	0		calcul:evolution-annuelle edition:2013 exercice:2013 publication:ccss statut:prevision
 p225-t132	74	7	3400000000	1000000	edition:2013 exercice:2014 publication:ccss statut:prevision unite:euro
-p225-t132	74	8	0		calcul:evolution-annuelle edition:2013 exercice:2014 publication:ccss statut:prevision unite:pourcentage
+p225-t132	74	8	0		calcul:evolution-annuelle edition:2013 exercice:2014 publication:ccss statut:prevision
 p257-t118	*	*			regime:msa
 p257-t118	60	1	400000000	1000000	exercice:2011 statut:realisation unite:euro
 p257-t118	60	3	400000000	1000000	exercice:2012 statut:realisation unite:euro
-p257-t118	60	4	0		calcul:evolution-annuelle exercice:2012 statut:realisation unite:pourcentage
+p257-t118	60	4	0		calcul:evolution-annuelle exercice:2012 statut:realisation
 p257-t118	60	5	400000000	1000000	edition:2013 exercice:2013 publication:ccss statut:prevision unite:euro
-p257-t118	60	6	0		calcul:evolution-annuelle edition:2013 exercice:2013 publication:ccss statut:prevision unite:pourcentage
+p257-t118	60	6	0		calcul:evolution-annuelle edition:2013 exercice:2013 publication:ccss statut:prevision
 p257-t118	60	7	400000000	1000000	edition:2013 exercice:2014 publication:ccss statut:prevision unite:euro
-p257-t118	60	8	0		calcul:evolution-annuelle edition:2013 exercice:2014 publication:ccss statut:prevision unite:pourcentage
+p257-t118	60	8	0		calcul:evolution-annuelle edition:2013 exercice:2014 publication:ccss statut:prevision

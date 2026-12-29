@@ -7,7 +7,7 @@ p269-t117	*	3			exercice:2022 unite:nombre
 p269-t117	*	4			exercice:2023 unite:nombre
 p269-t117	*	5			exercice:2024 unite:nombre
 p269-t117	*	6			periode:2020-2024 unite:nombre
-p269-t117	*	7			calcul:part periode:2020-2024 unite:pourcentage
+p269-t117	*	7			calcul:part periode:2020-2024
 p269-t117	0	*			avancement:depose
 p269-t117	1	*			avancement:engage
 p269-t117	2	*			avancement:solde-demande
@@ -43,11 +43,11 @@ p269-t117	3	7	67
 p270-t099	6	3	779600000	1000	avancement:solde dispositif:maprimerenov-par-geste exercice:2024 grandeur:montant unite:euro
 p271-t133	*	*			avancement:solde dispositif:maprimerenov-par-geste exercice:2024 territoire:france-metropolitaine
 p271-t133	*	1			grandeur:beneficiaires unite:menage
-p271-t133	*	2			calcul:part grandeur:beneficiaires unite:pourcentage
+p271-t133	*	2			calcul:part grandeur:beneficiaires
 p271-t133	*	3			grandeur:montant-des-travaux unite:euro
-p271-t133	*	4			calcul:part grandeur:montant-des-travaux unite:pourcentage
+p271-t133	*	4			calcul:part grandeur:montant-des-travaux
 p271-t133	*	5			grandeur:montant unite:euro
-p271-t133	*	6			calcul:part grandeur:montant unite:pourcentage
+p271-t133	*	6			calcul:part grandeur:montant
 p271-t133	*	7			calcul:moyenne grandeur:montant-des-travaux unite:euro
 p271-t133	*	8			calcul:moyenne grandeur:montant unite:euro
 p271-t133	*	9			grandeur:taux-de-subvention unite:pourcentage
@@ -114,7 +114,7 @@ p272-t353	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-parti
 p272-t353	0	1	200000		grandeur:beneficiaires unite:vehicule
 p272-t353	1	1	1031000000	1000000	grandeur:depense unite:euro
 p273-t071	*	*			dispositif:bonus-ecologique exercice:2024 produit:voitures-particulieres
-p273-t071	*	1			calcul:part grandeur:beneficiaires unite:pourcentage
+p273-t071	*	1			calcul:part grandeur:beneficiaires
 p273-t071	*	2			calcul:moyenne grandeur:montant unite:euro
 p273-t071	0	*			situation:bonus-avec-majoration
 p273-t071	1	*			situation:bonus-sans-majoration

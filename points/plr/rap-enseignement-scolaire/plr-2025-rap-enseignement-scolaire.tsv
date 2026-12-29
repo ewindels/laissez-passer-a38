@@ -84,7 +84,7 @@ p032-t178	10	5	44.8
 p032-t178	11	2	61.1		
 p032-t178	11	3	62.3		
 p032-t178	11	5	62.3		
-p044-t254	*	*			budget:budget-general exercice:2025 programme:p140 unite:euro
+p044-t254	*	*			budget:budget-general exercice:2025 unite:euro
 p044-t254	*	2			grandeur:ae titre:t2
 p044-t254	*	3			grandeur:ae titre:hors-t2
 p044-t254	*	4			grandeur:ae
@@ -105,8 +105,8 @@ p044-t254	10	*			action:p140-06 etape:lfi
 p044-t254	11	*			action:p140-06 etape:execution
 p044-t254	12	*			action:p140-07 etape:lfi
 p044-t254	13	*			action:p140-07 etape:execution
-p044-t254	14	*			etape:lfi
-p044-t254	17	*			etape:execution
+p044-t254	14	*			etape:lfi programme:p140
+p044-t254	17	*			etape:execution programme:p140
 p044-t254	0	2	6646314492		
 p044-t254	0	3	758982		
 p044-t254	0	4	6647073474		fonds-de-concours:inclus
@@ -235,7 +235,7 @@ p196-t178	3	3	68.1
 p196-t178	3	4	68		
 p196-t178	3	5	69.7		
 p196-t178	3	7	69		
-p214-t254	*	*			budget:budget-general exercice:2025 programme:p139 unite:euro
+p214-t254	*	*			budget:budget-general exercice:2025 unite:euro
 p214-t254	*	2			grandeur:ae titre:t2
 p214-t254	*	3			grandeur:ae titre:hors-t2
 p214-t254	*	4			grandeur:ae
@@ -266,8 +266,8 @@ p214-t254	20	*			action:p139-11 etape:lfi
 p214-t254	21	*			action:p139-11 etape:execution
 p214-t254	22	*			action:p139-12 etape:lfi
 p214-t254	23	*			action:p139-12 etape:execution
-p214-t254	24	*			etape:lfi
-p214-t254	27	*			etape:execution
+p214-t254	24	*			etape:lfi programme:p139
+p214-t254	27	*			etape:execution programme:p139
 p214-t254	0	2	606607347		
 p214-t254	0	4	606607347		fonds-de-concours:inclus
 p214-t254	0	5	606607347		

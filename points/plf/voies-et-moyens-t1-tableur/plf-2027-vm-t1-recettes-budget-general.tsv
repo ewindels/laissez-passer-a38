@@ -7,29 +7,29 @@ p006-t002	*	9			etape:plf exercice:2027
 p006-t002	0	*			budget:budget-general categorie-recette:recettes-fiscales grandeur:recette-nette
 p006-t002	1	*			budget:budget-general grandeur:recette-nette impot:impot-sur-le-revenu
 p006-t002	2	*			ligne-recette:1101
-p006-t002	3	*			action:p200-11 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-05
-p006-t002	4	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-02
-p006-t002	5	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-08
-p006-t002	6	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-10
-p006-t002	7	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-01
-p006-t002	8	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-09
+p006-t002	3	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-11-05
+p006-t002	4	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-02
+p006-t002	5	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-08
+p006-t002	6	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-10
+p006-t002	7	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-01
+p006-t002	8	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-09
 p006-t002	9	*			budget:budget-general grandeur:recette-nette impot:impot-sur-les-societes
 p006-t002	10	*			ligne-recette:1301
-p006-t002	11	*			action:p200-11 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-01
-p006-t002	12	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-03
-p006-t002	13	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-02
+p006-t002	11	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-11-01
+p006-t002	12	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-03
+p006-t002	13	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-02
 p006-t002	14	*			budget:budget-general grandeur:recette-nette impot:accise-sur-les-energies
 p006-t002	15	*			ligne-recette:1501
 p006-t002	16	*			ligne-recette:1502
 p006-t002	17	*			ligne-recette:1503
 p006-t002	18	*			ligne-recette:1504
-p006-t002	19	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-04
-p006-t002	20	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-05
-p006-t002	21	*			action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-09
+p006-t002	19	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-04
+p006-t002	20	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-05
+p006-t002	21	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-09
 p006-t002	22	*			budget:budget-general grandeur:recette-nette impot:taxe-sur-la-valeur-ajoutee
 p006-t002	23	*			ligne-recette:1601
-p006-t002	24	*			action:p200-11 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-02
-p006-t002	25	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-04
+p006-t002	24	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-11-02
+p006-t002	25	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-04
 p006-t002	26	*			budget:budget-general categorie-recette:autres-recettes-fiscales grandeur:recette-nette
 p006-t002	27	*			ligne-recette:1201
 p006-t002	28	*			ligne-recette:1302
@@ -91,14 +91,14 @@ p006-t002	88	*			ligne-recette:1789
 p006-t002	90	*			ligne-recette:1796
 p006-t002	91	*			ligne-recette:1797
 p006-t002	93	*			ligne-recette:1799
-p006-t002	95	*			action:p200-11 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-04
-p006-t002	96	*			action:p200-11 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-06
-p006-t002	98	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-03
-p006-t002	99	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-05
-p006-t002	100	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-06
-p006-t002	101	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-07
-p006-t002	102	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-08
-p006-t002	103	*			action:p200-13 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-13-10
+p006-t002	95	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-11-04
+p006-t002	96	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-11-06
+p006-t002	98	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-03
+p006-t002	99	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-05
+p006-t002	100	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-06
+p006-t002	101	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-07
+p006-t002	102	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-08
+p006-t002	103	*			budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-13-10
 p006-t002	0	2	356395000000	1000000	
 p006-t002	0	3	363600000000	1000000	
 p006-t002	0	4	357679000000	1000000	
@@ -443,7 +443,7 @@ p006-t002	93	2	1079000000	1000000
 p006-t002	93	3	983000000	1000000	
 p006-t002	93	4	1098000000	1000000	
 p006-t002	93	9	1087000000	1000000	
-p006-t002	94	2	0	1000000	action:p200-11 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-11-03
+p006-t002	94	2	0	1000000	budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-11-03
 p006-t002	95	2	525000000	1000000	
 p006-t002	95	3	496000000	1000000	
 p006-t002	95	4	434000000	1000000	
@@ -452,7 +452,7 @@ p006-t002	96	2	519000000	1000000
 p006-t002	96	3	550000000	1000000	
 p006-t002	96	4	519000000	1000000	
 p006-t002	96	9	519000000	1000000	
-p006-t002	97	2	0	1000000	action:p200-12 budget:budget-general grandeur:remboursements-et-degrevements programme:p200 sous-action:p200-12-06
+p006-t002	97	2	0	1000000	budget:budget-general grandeur:remboursements-et-degrevements sous-action:p200-12-06
 p006-t002	98	2	1830000000	1000000	
 p006-t002	98	3	2949000000	1000000	
 p006-t002	98	4	2888000000	1000000	
@@ -476,36 +476,37 @@ p006-t002	102	9	310000000	1000000
 p006-t002	103	3	50000000	1000000	
 p006-t002	103	4	50000000	1000000	
 p006-t002	103	9	50000000	1000000	
-p008-t002	*	*			budget:budget-general grandeur:remboursements-et-degrevements programme:p200
+p008-t002	*	*			budget:budget-general grandeur:remboursements-et-degrevements
 p008-t002	*	2			etape:execution exercice:2025
 p008-t002	*	3			etape:lfi exercice:2026
 p008-t002	*	4			edition:2027 exercice:2026 publication:plf statut:prevision
 p008-t002	*	9			etape:plf exercice:2027
+p008-t002	0	*			programme:p200
 p008-t002	1	*			action:p200-11
-p008-t002	2	*			action:p200-11 sous-action:p200-11-01
-p008-t002	3	*			action:p200-11 sous-action:p200-11-02
-p008-t002	5	*			action:p200-11 sous-action:p200-11-04
-p008-t002	6	*			action:p200-11 sous-action:p200-11-05
-p008-t002	7	*			action:p200-11 sous-action:p200-11-06
+p008-t002	2	*			sous-action:p200-11-01
+p008-t002	3	*			sous-action:p200-11-02
+p008-t002	5	*			sous-action:p200-11-04
+p008-t002	6	*			sous-action:p200-11-05
+p008-t002	7	*			sous-action:p200-11-06
 p008-t002	8	*			action:p200-12
-p008-t002	9	*			action:p200-12 sous-action:p200-12-02
-p008-t002	10	*			action:p200-12 sous-action:p200-12-03
-p008-t002	11	*			action:p200-12 sous-action:p200-12-04
-p008-t002	12	*			action:p200-12 sous-action:p200-12-05
-p008-t002	14	*			action:p200-12 sous-action:p200-12-08
-p008-t002	15	*			action:p200-12 sous-action:p200-12-09
-p008-t002	16	*			action:p200-12 sous-action:p200-12-10
+p008-t002	9	*			sous-action:p200-12-02
+p008-t002	10	*			sous-action:p200-12-03
+p008-t002	11	*			sous-action:p200-12-04
+p008-t002	12	*			sous-action:p200-12-05
+p008-t002	14	*			sous-action:p200-12-08
+p008-t002	15	*			sous-action:p200-12-09
+p008-t002	16	*			sous-action:p200-12-10
 p008-t002	17	*			action:p200-13
-p008-t002	18	*			action:p200-13 sous-action:p200-13-01
-p008-t002	19	*			action:p200-13 sous-action:p200-13-02
-p008-t002	20	*			action:p200-13 sous-action:p200-13-03
-p008-t002	21	*			action:p200-13 sous-action:p200-13-04
-p008-t002	22	*			action:p200-13 sous-action:p200-13-05
-p008-t002	23	*			action:p200-13 sous-action:p200-13-06
-p008-t002	24	*			action:p200-13 sous-action:p200-13-07
-p008-t002	25	*			action:p200-13 sous-action:p200-13-08
-p008-t002	26	*			action:p200-13 sous-action:p200-13-09
-p008-t002	27	*			action:p200-13 sous-action:p200-13-10
+p008-t002	18	*			sous-action:p200-13-01
+p008-t002	19	*			sous-action:p200-13-02
+p008-t002	20	*			sous-action:p200-13-03
+p008-t002	21	*			sous-action:p200-13-04
+p008-t002	22	*			sous-action:p200-13-05
+p008-t002	23	*			sous-action:p200-13-06
+p008-t002	24	*			sous-action:p200-13-07
+p008-t002	25	*			sous-action:p200-13-08
+p008-t002	26	*			sous-action:p200-13-09
+p008-t002	27	*			sous-action:p200-13-10
 p008-t002	0	2	136844000000	1000000	
 p008-t002	0	3	141174000000	1000000	
 p008-t002	0	4	139787000000	1000000	
@@ -522,7 +523,7 @@ p008-t002	3	2	74032000000	1000000
 p008-t002	3	3	76929000000	1000000	
 p008-t002	3	4	75657000000	1000000	
 p008-t002	3	9	76830000000	1000000	
-p008-t002	4	2	0	1000000	action:p200-11 sous-action:p200-11-03
+p008-t002	4	2	0	1000000	sous-action:p200-11-03
 p008-t002	5	2	525000000	1000000	
 p008-t002	5	3	496000000	1000000	
 p008-t002	5	4	434000000	1000000	
@@ -555,7 +556,7 @@ p008-t002	12	2	106000000	1000000
 p008-t002	12	3	113000000	1000000	
 p008-t002	12	4	113000000	1000000	
 p008-t002	12	9	113000000	1000000	
-p008-t002	13	2	0	1000000	action:p200-12 sous-action:p200-12-06
+p008-t002	13	2	0	1000000	sous-action:p200-12-06
 p008-t002	14	2	5775000000	1000000	
 p008-t002	14	3	6248000000	1000000	
 p008-t002	14	4	5910000000	1000000	

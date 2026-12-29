@@ -4,17 +4,17 @@ p015-t260	*	*			exercice:2024
 p015-t260	*	2			situation:inscrits-a-france-travail
 p015-t260	*	3			situation:non-inscrits-a-france-travail
 p015-t260	0	*			grandeur:entrees-en-formation unite:nombre
-p015-t260	2	*			calcul:part grandeur:beneficiaires sexe:femmes unite:pourcentage
-p015-t260	3	*			calcul:part grandeur:beneficiaires sexe:hommes unite:pourcentage
-p015-t260	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires unite:pourcentage
-p015-t260	6	*			age:25-39 calcul:part grandeur:beneficiaires unite:pourcentage
-p015-t260	7	*			age:40-49 calcul:part grandeur:beneficiaires unite:pourcentage
-p015-t260	8	*			age:50-et-plus calcul:part grandeur:beneficiaires unite:pourcentage
-p015-t260	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires unite:pourcentage
-p015-t260	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires unite:pourcentage
-p015-t260	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires unite:pourcentage
-p015-t260	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires unite:pourcentage
-p015-t260	14	*			calcul:part diplome:non-renseigne grandeur:beneficiaires unite:pourcentage
+p015-t260	2	*			calcul:part grandeur:beneficiaires sexe:femmes
+p015-t260	3	*			calcul:part grandeur:beneficiaires sexe:hommes
+p015-t260	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires
+p015-t260	6	*			age:25-39 calcul:part grandeur:beneficiaires
+p015-t260	7	*			age:40-49 calcul:part grandeur:beneficiaires
+p015-t260	8	*			age:50-et-plus calcul:part grandeur:beneficiaires
+p015-t260	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires
+p015-t260	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires
+p015-t260	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires
+p015-t260	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
+p015-t260	14	*			calcul:part diplome:non-renseigne grandeur:beneficiaires
 p015-t260	0	1	1386900		
 p015-t260	0	2	472000		
 p015-t260	0	3	914900		

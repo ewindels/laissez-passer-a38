@@ -10,9 +10,9 @@ p012-t147	0	*			exercice:2024
 p012-t147	1	*			exercice:2023
 p012-t147	2	*			exercice:2010
 p012-t147	3	*			calcul:variation periode:2010-2024
-p012-t147	4	*			calcul:evolution periode:2010-2024 unite:pourcentage
+p012-t147	4	*			calcul:evolution periode:2010-2024
 p012-t147	5	*			calcul:variation periode:2023-2024
-p012-t147	6	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p012-t147	6	*			calcul:evolution-annuelle exercice:2024
 p012-t147	0	2	51058		unite:nombre
 p012-t147	0	3	180026		unite:nombre
 p012-t147	0	4	64535		unite:personne
@@ -63,9 +63,9 @@ p012-t285	0	*			exercice:2024
 p012-t285	1	*			exercice:2023
 p012-t285	2	*			exercice:2010
 p012-t285	3	*			calcul:variation periode:2010-2024
-p012-t285	4	*			calcul:evolution periode:2010-2024 unite:pourcentage
+p012-t285	4	*			calcul:evolution periode:2010-2024
 p012-t285	5	*			calcul:variation periode:2023-2024
-p012-t285	6	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p012-t285	6	*			calcul:evolution-annuelle exercice:2024
 p012-t285	0	2	3344		unite:nombre
 p012-t285	0	4	4300		unite:personne
 p012-t285	0	6	239		unite:personne
@@ -89,12 +89,12 @@ p012-t285	6	4	2.4
 p012-t285	6	6	3.5		
 p014-t063	*	*			statut:realisation
 p014-t063	*	1			exercice:2024 grandeur:tues unite:personne
-p014-t063	*	2			exercice:2024 unite:pourcentage
+p014-t063	*	2			exercice:2024
 p014-t063	*	3			calcul:variation grandeur:tues periode:2023-2024 unite:personne
-p014-t063	*	4			calcul:evolution-annuelle exercice:2024 grandeur:tues unite:pourcentage
-p014-t063	*	5			calcul:evolution grandeur:tues periode:2019-2024 unite:pourcentage
-p014-t063	*	6			calcul:evolution grandeur:tues periode:2010-2024 unite:pourcentage
-p014-t063	*	7			calcul:evolution grandeur:tues periode:2000-2010 territoire:france-metropolitaine unite:pourcentage
+p014-t063	*	4			calcul:evolution-annuelle exercice:2024 grandeur:tues
+p014-t063	*	5			calcul:evolution grandeur:tues periode:2019-2024
+p014-t063	*	6			calcul:evolution grandeur:tues periode:2010-2024
+p014-t063	*	7			calcul:evolution grandeur:tues periode:2000-2010 territoire:france-metropolitaine
 p014-t063	1	*			territoire:outre-mer
 p014-t063	5	*			mode-de-deplacement:pieton
 p014-t063	6	*			mode-de-deplacement:velo
@@ -460,7 +460,7 @@ p014-t063	55	4	6.6
 p014-t063	55	5	-14.6		
 p014-t063	55	6	-43.6		
 p014-t063	56	1	386		territoire:france-metropolitaine
-p014-t063	56	2	22.6		grandeur:part-des-non-ou-mal-ceintures-parmi-les-tues-soumis-a-l-obligation territoire:france-metropolitaine
+p014-t063	56	2	22.6		grandeur:part-des-non-ou-mal-ceintures-parmi-les-tues-soumis-a-l-obligation territoire:france-metropolitaine unite:pourcentage
 p014-t063	56	3	-1		territoire:france-metropolitaine
 p014-t063	56	4	-0.3		territoire:france-metropolitaine
 p014-t063	56	5	-4.5		territoire:france-metropolitaine
@@ -468,10 +468,10 @@ p014-t063	56	6	-28.5		territoire:france-metropolitaine
 p014-t063	56	7	-63.6		
 p015-t065	*	*			edition:2024 grandeur:blesses methode:estimation-a-partir-des-baac-et-du-registre-du-rhone publication:rapport statut:realisation territoire:france-metropolitaine
 p015-t065	*	1			exercice:2024 unite:personne
-p015-t065	*	2			calcul:part exercice:2024 unite:pourcentage
-p015-t065	*	3			calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p015-t065	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p015-t065	*	5			calcul:evolution periode:2010-2024 unite:pourcentage
+p015-t065	*	2			calcul:part exercice:2024
+p015-t065	*	3			calcul:evolution-annuelle exercice:2024
+p015-t065	*	4			calcul:evolution periode:2019-2024
+p015-t065	*	5			calcul:evolution periode:2010-2024
 p015-t065	2	*			mode-de-deplacement:pieton
 p015-t065	3	*			mode-de-deplacement:velo
 p015-t065	4	*			mode-de-deplacement:edpm
@@ -586,10 +586,10 @@ p015-t065	24	3	-8.8
 p015-t065	24	4	-10.1		
 p015-t350	*	*			edition:2024 methode:estimation-a-partir-des-baac-et-du-registre-du-rhone publication:rapport statut:realisation territoire:france-metropolitaine
 p015-t350	*	1			exercice:2024 grandeur:blesses-mais-3-et-plus unite:personne
-p015-t350	*	2			calcul:part exercice:2024 grandeur:blesses-mais-3-et-plus unite:pourcentage
+p015-t350	*	2			calcul:part exercice:2024 grandeur:blesses-mais-3-et-plus
 p015-t350	*	3			exercice:2024 grandeur:part-de-mais-3-et-plus-parmi-les-blesses unite:pourcentage
-p015-t350	*	4			calcul:evolution-annuelle exercice:2024 grandeur:blesses-mais-3-et-plus unite:pourcentage
-p015-t350	*	5			calcul:evolution grandeur:blesses-mais-3-et-plus periode:2019-2024 unite:pourcentage
+p015-t350	*	4			calcul:evolution-annuelle exercice:2024 grandeur:blesses-mais-3-et-plus
+p015-t350	*	5			calcul:evolution grandeur:blesses-mais-3-et-plus periode:2019-2024
 p015-t350	2	*			mode-de-deplacement:pieton
 p015-t350	3	*			mode-de-deplacement:velo
 p015-t350	4	*			mode-de-deplacement:edpm
@@ -809,8 +809,8 @@ p018-t498	21	4	140524
 p018-t498	21	5	7.8		
 p020-t417	*	*			edition:2024 exercice:2024 grandeur:blesses-avec-sequelles methode:estimation-a-partir-des-baac-et-du-registre-du-rhone publication:rapport statut:realisation
 p020-t417	*	1			unite:personne
-p020-t417	*	2			calcul:part unite:pourcentage
-p020-t417	*	3			calcul:evolution-annuelle unite:pourcentage
+p020-t417	*	2			calcul:part
+p020-t417	*	3			calcul:evolution-annuelle
 p020-t417	1	*			mode-de-deplacement:pieton
 p020-t417	2	*			mode-de-deplacement:velo
 p020-t417	3	*			mode-de-deplacement:edpm
@@ -992,17 +992,17 @@ p025-t396	*	4			territoire:italie
 p025-t396	*	5			territoire:pays-bas
 p025-t396	*	6			territoire:union-europeenne
 p025-t396	0	*			age:15-17 grandeur:tues unite:personne
-p025-t396	1	*			age:15-17 calcul:part grandeur:tues unite:pourcentage
-p025-t396	2	*			age:15-17 calcul:part grandeur:population unite:pourcentage
+p025-t396	1	*			age:15-17 calcul:part grandeur:tues
+p025-t396	2	*			age:15-17 calcul:part grandeur:population
 p025-t396	3	*			age:18-24 grandeur:tues unite:personne
-p025-t396	4	*			age:18-24 calcul:part grandeur:tues unite:pourcentage
-p025-t396	5	*			age:18-24 calcul:part grandeur:population unite:pourcentage
+p025-t396	4	*			age:18-24 calcul:part grandeur:tues
+p025-t396	5	*			age:18-24 calcul:part grandeur:population
 p025-t396	6	*			age:15-24 grandeur:tues unite:personne
-p025-t396	7	*			age:15-24 calcul:part grandeur:tues unite:pourcentage
-p025-t396	8	*			age:15-24 calcul:part grandeur:population unite:pourcentage
+p025-t396	7	*			age:15-24 calcul:part grandeur:tues
+p025-t396	8	*			age:15-24 calcul:part grandeur:population
 p025-t396	9	*			age:65-et-plus grandeur:tues unite:personne
-p025-t396	10	*			age:65-et-plus calcul:part grandeur:tues unite:pourcentage
-p025-t396	11	*			age:65-et-plus calcul:part grandeur:population unite:pourcentage
+p025-t396	10	*			age:65-et-plus calcul:part grandeur:tues
+p025-t396	11	*			age:65-et-plus calcul:part grandeur:population
 p025-t396	0	1	70		
 p025-t396	0	2	32		
 p025-t396	0	3	98		
@@ -1083,11 +1083,11 @@ p025-t586	*	4			territoire:italie
 p025-t586	*	5			territoire:pays-bas
 p025-t586	*	6			territoire:union-europeenne
 p025-t586	0	*			reseau-routier:hors-agglomeration-hors-autoroute unite:personne
-p025-t586	1	*			calcul:part reseau-routier:hors-agglomeration-hors-autoroute unite:pourcentage
+p025-t586	1	*			calcul:part reseau-routier:hors-agglomeration-hors-autoroute
 p025-t586	2	*			reseau-routier:agglomeration-hors-autoroute unite:personne
-p025-t586	3	*			calcul:part reseau-routier:agglomeration-hors-autoroute unite:pourcentage
+p025-t586	3	*			calcul:part reseau-routier:agglomeration-hors-autoroute
 p025-t586	4	*			reseau-routier:autoroute unite:personne
-p025-t586	5	*			calcul:part reseau-routier:autoroute unite:pourcentage
+p025-t586	5	*			calcul:part reseau-routier:autoroute
 p025-t586	0	1	1635		
 p025-t586	0	2	943		
 p025-t586	0	3	1877		
@@ -1132,13 +1132,13 @@ p025-t668	*	4			territoire:italie
 p025-t668	*	5			territoire:pays-bas
 p025-t668	*	6			territoire:union-europeenne
 p025-t668	0	*			mode-de-deplacement:vehicule-de-tourisme unite:personne
-p025-t668	1	*			calcul:part mode-de-deplacement:vehicule-de-tourisme unite:pourcentage
+p025-t668	1	*			calcul:part mode-de-deplacement:vehicule-de-tourisme
 p025-t668	2	*			mode-de-deplacement:deux-roues-motorise unite:personne
-p025-t668	3	*			calcul:part mode-de-deplacement:deux-roues-motorise unite:pourcentage
+p025-t668	3	*			calcul:part mode-de-deplacement:deux-roues-motorise
 p025-t668	4	*			mode-de-deplacement:velo unite:personne
-p025-t668	5	*			calcul:part mode-de-deplacement:velo unite:pourcentage
+p025-t668	5	*			calcul:part mode-de-deplacement:velo
 p025-t668	6	*			mode-de-deplacement:pieton unite:personne
-p025-t668	7	*			calcul:part mode-de-deplacement:pieton unite:pourcentage
+p025-t668	7	*			calcul:part mode-de-deplacement:pieton
 p025-t668	8	*			unite:personne
 p025-t668	0	1	1192		
 p025-t668	0	2	703		
@@ -1198,9 +1198,9 @@ p050-t128	*	*			grandeur:tues statut:realisation territoire:grands-centres-urbai
 p050-t128	0	0	567		exercice:2024 unite:personne
 p050-t128	0	1	551		exercice:2023 unite:personne
 p050-t128	0	2	566		exercice:2019 unite:personne
-p050-t128	0	3	0.2		calcul:evolution periode:2019-2024 unite:pourcentage
-p050-t128	0	4	2.9		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p050-t163	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation unite:pourcentage
+p050-t128	0	3	0.2		calcul:evolution periode:2019-2024
+p050-t128	0	4	2.9		calcul:evolution-annuelle exercice:2024
+p050-t163	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation
 p050-t163	*	1			periode:2019-2024
 p050-t163	*	2			periode:2010-2019
 p050-t163	0	*			territoire:grands-centres-urbains
@@ -1212,7 +1212,7 @@ p050-t163	1	1	-0.4
 p050-t163	1	2	-2.5		
 p050-t163	2	1	-0.3		
 p050-t163	2	2	-2.3		
-p050-t451	*	*			calcul:part exercice:2024 grandeur:tues statut:realisation territoire:grands-centres-urbains unite:pourcentage
+p050-t451	*	*			calcul:part exercice:2024 grandeur:tues statut:realisation territoire:grands-centres-urbains
 p050-t451	*	1			reseau-routier:agglomeration-hors-autoroute
 p050-t451	*	2			reseau-routier:hors-agglomeration-hors-autoroute
 p050-t451	*	3			reseau-routier:autoroute
@@ -1247,9 +1247,9 @@ p052-t130	*	*			grandeur:tues statut:realisation territoire:communes-de-densite-
 p052-t130	0	0	778		exercice:2024 unite:personne
 p052-t130	0	1	761		exercice:2023 unite:personne
 p052-t130	0	2	829		exercice:2019 unite:personne
-p052-t130	0	3	-6.2		calcul:evolution periode:2019-2024 unite:pourcentage
-p052-t130	0	4	2.2		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p052-t167	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation unite:pourcentage
+p052-t130	0	3	-6.2		calcul:evolution periode:2019-2024
+p052-t130	0	4	2.2		calcul:evolution-annuelle exercice:2024
+p052-t167	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation
 p052-t167	*	1			periode:2019-2024
 p052-t167	*	2			periode:2010-2019
 p052-t167	0	*			territoire:communes-de-densite-intermediaire
@@ -1261,7 +1261,7 @@ p052-t167	1	1	0
 p052-t167	1	2	-2.1		
 p052-t167	2	1	-0.3		
 p052-t167	2	2	-2.3		
-p052-t442	*	*			calcul:part exercice:2024 grandeur:tues statut:realisation territoire:communes-de-densite-intermediaire unite:pourcentage
+p052-t442	*	*			calcul:part exercice:2024 grandeur:tues statut:realisation territoire:communes-de-densite-intermediaire
 p052-t442	*	1			reseau-routier:agglomeration-hors-autoroute
 p052-t442	*	2			reseau-routier:hors-agglomeration-hors-autoroute
 p052-t442	*	3			reseau-routier:autoroute
@@ -1296,9 +1296,9 @@ p054-t119	*	*			grandeur:tues statut:realisation territoire:communes-rurales
 p054-t119	0	0	1848		exercice:2024 unite:personne
 p054-t119	0	1	1855		exercice:2023 unite:personne
 p054-t119	0	2	1849		exercice:2019 unite:personne
-p054-t119	0	3	-0.1		calcul:evolution periode:2019-2024 unite:pourcentage
-p054-t119	0	4	-0.4		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p054-t170	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation unite:pourcentage
+p054-t119	0	3	-0.1		calcul:evolution periode:2019-2024
+p054-t119	0	4	-0.4		calcul:evolution-annuelle exercice:2024
+p054-t170	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation
 p054-t170	*	1			periode:2019-2024
 p054-t170	*	2			periode:2010-2019
 p054-t170	0	*			territoire:communes-rurales
@@ -1310,7 +1310,7 @@ p054-t170	1	1	-0.7
 p054-t170	1	2	-2		
 p054-t170	2	1	-0.3		
 p054-t170	2	2	-2.3		
-p054-t457	*	*			calcul:part exercice:2024 grandeur:tues statut:realisation territoire:communes-rurales unite:pourcentage
+p054-t457	*	*			calcul:part exercice:2024 grandeur:tues statut:realisation territoire:communes-rurales
 p054-t457	*	1			reseau-routier:agglomeration-hors-autoroute
 p054-t457	*	2			reseau-routier:hors-agglomeration-hors-autoroute
 p054-t457	*	3			reseau-routier:autoroute
@@ -1405,15 +1405,15 @@ p056-t573	24	1	51058
 p056-t573	24	2	3193		
 p057-t294	*	*			exercice:2024 grandeur:tues statut:realisation territoire:france-metropolitaine
 p057-t294	*	1			gestionnaire-de-route:directions-interdepartementales-des-routes unite:personne
-p057-t294	*	2			calcul:part gestionnaire-de-route:directions-interdepartementales-des-routes unite:pourcentage
+p057-t294	*	2			calcul:part gestionnaire-de-route:directions-interdepartementales-des-routes
 p057-t294	*	3			gestionnaire-de-route:societes-concessionnaires-d-autoroutes unite:personne
-p057-t294	*	4			calcul:part gestionnaire-de-route:societes-concessionnaires-d-autoroutes unite:pourcentage
+p057-t294	*	4			calcul:part gestionnaire-de-route:societes-concessionnaires-d-autoroutes
 p057-t294	*	5			gestionnaire-de-route:departements unite:personne
-p057-t294	*	6			calcul:part gestionnaire-de-route:departements unite:pourcentage
+p057-t294	*	6			calcul:part gestionnaire-de-route:departements
 p057-t294	*	7			gestionnaire-de-route:metropoles unite:personne
-p057-t294	*	8			calcul:part gestionnaire-de-route:metropoles unite:pourcentage
+p057-t294	*	8			calcul:part gestionnaire-de-route:metropoles
 p057-t294	*	9			gestionnaire-de-route:communes-et-leurs-groupements unite:personne
-p057-t294	*	10			calcul:part gestionnaire-de-route:communes-et-leurs-groupements unite:pourcentage
+p057-t294	*	10			calcul:part gestionnaire-de-route:communes-et-leurs-groupements
 p057-t294	2	*			mode-de-deplacement:pieton
 p057-t294	3	*			mode-de-deplacement:velo
 p057-t294	4	*			mode-de-deplacement:edpm
@@ -1913,7 +1913,7 @@ p058-t748	1	7	1
 p058-t748	1	8	3		
 p058-t748	1	9	1		
 p058-t748	1	10	126		
-p059-t418	*	*			calcul:part exercice:2024 grandeur:accidents-corporels statut:realisation territoire:france-metropolitaine unite:pourcentage
+p059-t418	*	*			calcul:part exercice:2024 grandeur:accidents-corporels statut:realisation territoire:france-metropolitaine
 p059-t418	*	1			categorie-de-route:route-nationale-a-chaussees-separees reseau-routier:hors-agglomeration-hors-autoroute
 p059-t418	*	2			categorie-de-route:route-nationale-a-chaussee-unique reseau-routier:hors-agglomeration-hors-autoroute
 p059-t418	*	3			categorie-de-route:route-nationale reseau-routier:agglomerations-de-5000-habitants-ou-moins
@@ -2677,13 +2677,13 @@ p070-t175	29	2	65
 p070-t175	30	1	35		
 p070-t175	30	2	69		
 p074-t310	*	*			grandeur:population territoire:france-metropolitaine
-p074-t310	*	1			calcul:part exercice:2010 statut:realisation unite:pourcentage
+p074-t310	*	1			calcul:part exercice:2010 statut:realisation
 p074-t310	*	2			exercice:2010 statut:realisation unite:personne
-p074-t310	*	3			calcul:part exercice:2024 statut:realisation unite:pourcentage
+p074-t310	*	3			calcul:part exercice:2024 statut:realisation
 p074-t310	*	4			exercice:2024 statut:realisation unite:personne
-p074-t310	*	5			calcul:part edition:2024 exercice:2030 publication:rapport statut:prevision unite:pourcentage
+p074-t310	*	5			calcul:part edition:2024 exercice:2030 publication:rapport statut:prevision
 p074-t310	*	6			edition:2024 exercice:2030 publication:rapport statut:prevision unite:personne
-p074-t310	*	7			calcul:part edition:2024 exercice:2050 publication:rapport statut:prevision unite:pourcentage
+p074-t310	*	7			calcul:part edition:2024 exercice:2050 publication:rapport statut:prevision
 p074-t310	*	8			edition:2024 exercice:2050 publication:rapport statut:prevision unite:personne
 p074-t310	0	*			age:0-13
 p074-t310	1	*			age:14-17
@@ -3162,8 +3162,8 @@ p080-t139	*	*			grandeur:tues statut:realisation territoire:france-metropolitain
 p080-t139	*	1			exercice:2024 unite:personne
 p080-t139	*	2			exercice:2023 unite:personne
 p080-t139	*	3			exercice:2019 unite:personne
-p080-t139	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p080-t139	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p080-t139	*	4			calcul:evolution periode:2019-2024
+p080-t139	*	5			calcul:evolution-annuelle exercice:2024
 p080-t139	0	*			age:0-13
 p080-t139	1	*			age:14-17
 p080-t139	0	1	46		
@@ -3176,7 +3176,7 @@ p080-t139	1	2	116
 p080-t139	1	3	92		
 p080-t139	1	4	2.2		
 p080-t139	1	5	-19		
-p080-t183	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p080-t183	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p080-t183	*	1			periode:2019-2024
 p080-t183	*	2			periode:2010-2019
 p080-t183	0	*			age:0-17
@@ -3217,8 +3217,8 @@ p082-t118	*	*			grandeur:tues statut:realisation territoire:france-metropolitain
 p082-t118	*	1			exercice:2024 unite:personne
 p082-t118	*	2			exercice:2023 unite:personne
 p082-t118	*	3			exercice:2019 unite:personne
-p082-t118	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p082-t118	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p082-t118	*	4			calcul:evolution periode:2019-2024
+p082-t118	*	5			calcul:evolution-annuelle exercice:2024
 p082-t118	0	*			accident:impliquant-un-conducteur-novice
 p082-t118	1	*			usager:conducteurs-novices
 p082-t118	0	1	650		
@@ -3231,7 +3231,7 @@ p082-t118	1	2	268
 p082-t118	1	3	288		
 p082-t118	1	4	4.5		
 p082-t118	1	5	12.3		
-p082-t184	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p082-t184	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p082-t184	*	1			periode:2019-2024
 p082-t184	*	2			periode:2010-2019
 p082-t184	0	*			accident:impliquant-un-conducteur-novice
@@ -3325,8 +3325,8 @@ p082-t671	4	6	114
 p083-t087	*	*			exercice:2024 grandeur:conducteurs-impliques-dans-un-accident-mortel statut:realisation territoire:france-metropolitaine
 p083-t087	*	1			unite:personne usager:conducteurs-novices-presumes-responsables
 p083-t087	*	2			unite:personne usager:conducteurs-novices-non-responsables
-p083-t087	*	3			calcul:part unite:pourcentage usager:conducteurs-novices-presumes-responsables
-p083-t087	*	4			age:20-34 calcul:part unite:pourcentage usager:conducteurs-experimentes-presumes-responsables
+p083-t087	*	3			calcul:part usager:conducteurs-novices-presumes-responsables
+p083-t087	*	4			age:20-34 calcul:part usager:conducteurs-experimentes-presumes-responsables
 p083-t087	0	*			mode-de-deplacement:motocyclette
 p083-t087	1	*			mode-de-deplacement:vehicule-de-tourisme
 p083-t087	2	*			mode-de-deplacement:vehicule-utilitaire
@@ -3354,8 +3354,8 @@ p083-t087	4	4	70
 p083-t274	*	*			exercice:2024 grandeur:conducteurs-impliques-dans-un-accident-mortel statut:realisation territoire:france-metropolitaine
 p083-t274	*	1			accident:facteur-vitesse-identifie unite:personne usager:conducteurs-novices
 p083-t274	*	2			accident:facteur-vitesse-non-identifie unite:personne usager:conducteurs-novices
-p083-t274	*	3			accident:facteur-vitesse-identifie calcul:part unite:pourcentage usager:conducteurs-novices
-p083-t274	*	4			accident:facteur-vitesse-identifie age:20-34 calcul:part unite:pourcentage usager:conducteurs-experimentes
+p083-t274	*	3			accident:facteur-vitesse-identifie calcul:part usager:conducteurs-novices
+p083-t274	*	4			accident:facteur-vitesse-identifie age:20-34 calcul:part usager:conducteurs-experimentes
 p083-t274	0	*			mode-de-deplacement:motocyclette
 p083-t274	1	*			mode-de-deplacement:vehicule-de-tourisme
 p083-t274	2	*			mode-de-deplacement:vehicule-utilitaire
@@ -3383,8 +3383,8 @@ p083-t274	4	4	32
 p083-t463	*	*			exercice:2024 grandeur:conducteurs-impliques-dans-un-accident-mortel statut:realisation territoire:france-metropolitaine
 p083-t463	*	1			accident:alcoolemie-positive unite:personne usager:conducteurs-novices
 p083-t463	*	2			accident:alcoolemie-connue unite:personne usager:conducteurs-novices
-p083-t463	*	3			accident:alcoolemie-positive calcul:part unite:pourcentage usager:conducteurs-novices
-p083-t463	*	4			accident:alcoolemie-positive age:20-34 calcul:part unite:pourcentage usager:conducteurs-experimentes
+p083-t463	*	3			accident:alcoolemie-positive calcul:part usager:conducteurs-novices
+p083-t463	*	4			accident:alcoolemie-positive age:20-34 calcul:part usager:conducteurs-experimentes
 p083-t463	0	*			mode-de-deplacement:motocyclette
 p083-t463	1	*			mode-de-deplacement:vehicule-de-tourisme
 p083-t463	2	*			mode-de-deplacement:vehicule-utilitaire
@@ -3412,8 +3412,8 @@ p083-t463	4	4	26
 p083-t648	*	*			exercice:2024 grandeur:conducteurs-impliques-dans-un-accident-mortel statut:realisation territoire:france-metropolitaine
 p083-t648	*	1			accident:stupefiants-positifs unite:personne usager:conducteurs-novices
 p083-t648	*	2			accident:stupefiants-connus unite:personne usager:conducteurs-novices
-p083-t648	*	3			accident:stupefiants-positifs calcul:part unite:pourcentage usager:conducteurs-novices
-p083-t648	*	4			accident:stupefiants-positifs age:20-34 calcul:part unite:pourcentage usager:conducteurs-experimentes
+p083-t648	*	3			accident:stupefiants-positifs calcul:part usager:conducteurs-novices
+p083-t648	*	4			accident:stupefiants-positifs age:20-34 calcul:part usager:conducteurs-experimentes
 p083-t648	0	*			mode-de-deplacement:motocyclette
 p083-t648	1	*			mode-de-deplacement:vehicule-de-tourisme
 p083-t648	2	*			mode-de-deplacement:vehicule-utilitaire
@@ -3442,9 +3442,9 @@ p084-t189	*	*			age:18-24 grandeur:tues statut:realisation territoire:france-met
 p084-t189	0	1	529		exercice:2024 unite:personne
 p084-t189	0	2	497		exercice:2023 unite:personne
 p084-t189	0	3	549		exercice:2019 unite:personne
-p084-t189	0	4	-3.6		calcul:evolution periode:2019-2024 unite:pourcentage
-p084-t189	0	5	6.4		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p084-t237	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p084-t189	0	4	-3.6		calcul:evolution periode:2019-2024
+p084-t189	0	5	6.4		calcul:evolution-annuelle exercice:2024
+p084-t237	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p084-t237	*	1			periode:2019-2024
 p084-t237	*	2			periode:2010-2019
 p084-t237	0	*			age:18-24
@@ -3459,9 +3459,9 @@ p086-t176	*	*			age:65-et-plus grandeur:tues statut:realisation territoire:franc
 p086-t176	0	1	900		exercice:2024 unite:personne
 p086-t176	0	2	887		exercice:2023 unite:personne
 p086-t176	0	3	849		exercice:2019 unite:personne
-p086-t176	0	4	6		calcul:evolution periode:2019-2024 unite:pourcentage
-p086-t176	0	5	1.5		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p086-t225	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p086-t176	0	4	6		calcul:evolution periode:2019-2024
+p086-t176	0	5	1.5		calcul:evolution-annuelle exercice:2024
+p086-t225	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p086-t225	*	1			periode:2019-2024
 p086-t225	*	2			periode:2010-2019
 p086-t225	0	*			age:65-et-plus
@@ -3980,9 +3980,9 @@ p096-t154	*	*			grandeur:tues mode-de-deplacement:pieton statut:realisation terr
 p096-t154	0	1	456		exercice:2024 unite:personne
 p096-t154	0	2	439		exercice:2023 unite:personne
 p096-t154	0	3	483		exercice:2019 unite:personne
-p096-t154	0	4	-5.6		calcul:evolution periode:2019-2024 unite:pourcentage
-p096-t154	0	5	3.9		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p096-t205	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p096-t154	0	4	-5.6		calcul:evolution periode:2019-2024
+p096-t154	0	5	3.9		calcul:evolution-annuelle exercice:2024
+p096-t205	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p096-t205	*	1			periode:2019-2024
 p096-t205	*	2			periode:2010-2019
 p096-t205	0	*			mode-de-deplacement:pieton
@@ -3997,9 +3997,9 @@ p098-t209	*	*			grandeur:tues mode-de-deplacement:velo statut:realisation territ
 p098-t209	0	1	224		exercice:2024 unite:personne
 p098-t209	0	2	221		exercice:2023 unite:personne
 p098-t209	0	3	187		exercice:2019 unite:personne
-p098-t209	0	4	19.8		calcul:evolution periode:2019-2024 unite:pourcentage
-p098-t209	0	5	1.4		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p098-t264	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p098-t209	0	4	19.8		calcul:evolution periode:2019-2024
+p098-t209	0	5	1.4		calcul:evolution-annuelle exercice:2024
+p098-t264	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p098-t264	*	1			periode:2019-2024
 p098-t264	*	2			periode:2010-2019
 p098-t264	0	*			mode-de-deplacement:velo
@@ -4014,8 +4014,8 @@ p104-t151	*	*			grandeur:tues statut:realisation territoire:france-metropolitain
 p104-t151	*	1			exercice:2024 unite:personne
 p104-t151	*	2			exercice:2023 unite:personne
 p104-t151	*	3			exercice:2019 unite:personne
-p104-t151	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p104-t151	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p104-t151	*	4			calcul:evolution periode:2019-2024
+p104-t151	*	5			calcul:evolution-annuelle exercice:2024
 p104-t151	0	*			mode-de-deplacement:deux-roues-motorise
 p104-t151	1	*			mode-de-deplacement:cyclomoteur
 p104-t151	2	*			mode-de-deplacement:motocyclette
@@ -4034,7 +4034,7 @@ p104-t151	2	2	611
 p104-t151	2	3	615		
 p104-t151	2	4	-2.9		
 p104-t151	2	5	-2.3		
-p104-t230	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p104-t230	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p104-t230	*	1			periode:2019-2024
 p104-t230	*	2			periode:2010-2019
 p104-t230	0	*			mode-de-deplacement:deux-roues-motorise
@@ -4049,8 +4049,8 @@ p108-t195	*	*			grandeur:tues statut:realisation territoire:france-metropolitain
 p108-t195	*	1			exercice:2024 unite:personne
 p108-t195	*	2			exercice:2023 unite:personne
 p108-t195	*	3			exercice:2019 unite:personne
-p108-t195	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p108-t195	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p108-t195	*	4			calcul:evolution periode:2019-2024
+p108-t195	*	5			calcul:evolution-annuelle exercice:2024
 p108-t195	0	*			accident:impliquant-un-vehicule-de-tourisme
 p108-t195	1	*			mode-de-deplacement:vehicule-de-tourisme
 p108-t195	0	1	2252		
@@ -4063,7 +4063,7 @@ p108-t195	1	2	1512
 p108-t195	1	3	1622		
 p108-t195	1	4	-6.4		
 p108-t195	1	5	0.4		
-p108-t254	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p108-t254	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p108-t254	*	1			periode:2019-2024
 p108-t254	*	2			periode:2010-2019
 p108-t254	0	*			accident:impliquant-un-vehicule-de-tourisme
@@ -4144,8 +4144,8 @@ p112-t137	*	*			grandeur:tues statut:realisation territoire:france-metropolitain
 p112-t137	*	1			exercice:2024 unite:personne
 p112-t137	*	2			exercice:2023 unite:personne
 p112-t137	*	3			exercice:2019 unite:personne
-p112-t137	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p112-t137	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p112-t137	*	4			calcul:evolution periode:2019-2024
+p112-t137	*	5			calcul:evolution-annuelle exercice:2024
 p112-t137	0	*			accident:impliquant-un-vehicule-utilitaire
 p112-t137	1	*			mode-de-deplacement:vehicule-utilitaire
 p112-t137	0	1	338		
@@ -4158,7 +4158,7 @@ p112-t137	1	2	125
 p112-t137	1	3	98		
 p112-t137	1	4	22.4		
 p112-t137	1	5	-4		
-p112-t198	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p112-t198	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p112-t198	*	1			periode:2019-2024
 p112-t198	*	2			periode:2010-2019
 p112-t198	0	*			accident:impliquant-un-vehicule-utilitaire
@@ -4173,8 +4173,8 @@ p114-t139	*	*			grandeur:tues statut:realisation territoire:france-metropolitain
 p114-t139	*	1			exercice:2024 unite:personne
 p114-t139	*	2			exercice:2023 unite:personne
 p114-t139	*	3			exercice:2019 unite:personne
-p114-t139	*	4			calcul:evolution periode:2019-2024 unite:pourcentage
-p114-t139	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p114-t139	*	4			calcul:evolution periode:2019-2024
+p114-t139	*	5			calcul:evolution-annuelle exercice:2024
 p114-t139	0	*			accident:impliquant-un-poids-lourd
 p114-t139	1	*			mode-de-deplacement:poids-lourd
 p114-t139	0	1	399		
@@ -4187,7 +4187,7 @@ p114-t139	1	2	45
 p114-t139	1	3	36		
 p114-t139	1	4	-16.7		
 p114-t139	1	5	-33.3		
-p114-t200	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p114-t200	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p114-t200	*	1			periode:2019-2024
 p114-t200	*	2			periode:2010-2019
 p114-t200	0	*			accident:impliquant-un-poids-lourd
@@ -4219,7 +4219,7 @@ p116-t139	1	3	4
 p116-t139	1	4	252		
 p116-t139	1	5	105		
 p116-t139	1	6	170		
-p116-t186	*	*			calcul:evolution-annuelle-moyenne grandeur:blesses periode:2019-2024 statut:realisation territoire:france-metropolitaine unite:pourcentage
+p116-t186	*	*			calcul:evolution-annuelle-moyenne grandeur:blesses periode:2019-2024 statut:realisation territoire:france-metropolitaine
 p116-t186	0	1	7.2		accident:impliquant-un-autocar
 p116-t186	1	1	-1.7		
 p117-t150	*	*			statut:realisation territoire:france-metropolitaine unite:personne
@@ -4243,7 +4243,7 @@ p117-t150	1	3	0
 p117-t150	1	4	463		
 p117-t150	1	5	370		
 p117-t150	1	6	368		
-p117-t197	*	*			calcul:evolution-annuelle-moyenne grandeur:blesses periode:2019-2024 statut:realisation territoire:france-metropolitaine unite:pourcentage
+p117-t197	*	*			calcul:evolution-annuelle-moyenne grandeur:blesses periode:2019-2024 statut:realisation territoire:france-metropolitaine
 p117-t197	0	1	2.7		accident:impliquant-un-autobus
 p117-t197	1	1	-1.7		
 p119-t120	*	*			accident:impliquant-un-tramway statut:realisation territoire:france-metropolitaine
@@ -4257,8 +4257,8 @@ p119-t120	2	*			grandeur:blesses
 p119-t120	0	1	123		unite:nombre
 p119-t120	0	2	110		unite:nombre
 p119-t120	0	3	115		unite:nombre
-p119-t120	0	4	1.7		calcul:evolution unite:pourcentage
-p119-t120	0	5	11.8		calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p119-t120	0	4	1.7		calcul:evolution
+p119-t120	0	5	11.8		calcul:evolution-annuelle exercice:2024
 p119-t120	1	1	8		
 p119-t120	1	2	5		
 p119-t120	1	3	3		
@@ -4267,8 +4267,8 @@ p119-t120	1	5	3		calcul:variation periode:2023-2024
 p119-t120	2	1	171		unite:personne
 p119-t120	2	2	125		unite:personne
 p119-t120	2	3	144		unite:personne
-p119-t120	2	4	4.4		calcul:evolution unite:pourcentage
-p119-t120	2	5	36.8		calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p119-t120	2	4	4.4		calcul:evolution
+p119-t120	2	5	36.8		calcul:evolution-annuelle exercice:2024
 p125-t096	*	*			exercice:2024 statut:realisation territoire:france-metropolitaine unite:kilometre-par-heure
 p125-t096	*	1			grandeur:vitesse-maximale-autorisee mode-de-deplacement:vehicule-de-tourisme
 p125-t096	*	2			grandeur:vitesse mode-de-deplacement:vehicule-de-tourisme moment:de-jour
@@ -4376,7 +4376,7 @@ p134-t341	3	4	2944
 p134-t341	3	5	3267		
 p134-t341	3	6	3167		
 p134-t341	3	7	3193		
-p134-t460	*	*			accident:avec-stupefiants statut:realisation territoire:france-metropolitaine unite:pourcentage
+p134-t460	*	*			accident:avec-stupefiants statut:realisation territoire:france-metropolitaine
 p134-t460	*	1			exercice:2010
 p134-t460	*	2			exercice:2019
 p134-t460	*	3			exercice:2020
@@ -4384,7 +4384,7 @@ p134-t460	*	4			exercice:2021
 p134-t460	*	5			exercice:2022
 p134-t460	*	6			exercice:2023
 p134-t460	*	7			exercice:2024
-p134-t460	0	*			grandeur:part-des-tues-parmi-les-accidents-a-information-connue
+p134-t460	0	*			grandeur:part-des-tues-parmi-les-accidents-a-information-connue unite:pourcentage
 p134-t460	1	*			calcul:part grandeur:tues
 p134-t460	0	1	26		
 p134-t460	0	2	23		
@@ -4558,13 +4558,13 @@ p135-t576	13	8	0.2
 p135-t576	13	9	0.1		
 p137-t233	*	*			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:vehicule-de-tourisme periode:2020-2024 statut:realisation territoire:france-metropolitaine usager:presumes-responsables
 p137-t233	*	1			accident:facteur-malaise sexe:femmes unite:personne
-p137-t233	*	2			accident:facteur-malaise calcul:part sexe:femmes unite:pourcentage
+p137-t233	*	2			accident:facteur-malaise calcul:part sexe:femmes
 p137-t233	*	3			accident:facteur-malaise sexe:hommes unite:personne
-p137-t233	*	4			accident:facteur-malaise calcul:part sexe:hommes unite:pourcentage
+p137-t233	*	4			accident:facteur-malaise calcul:part sexe:hommes
 p137-t233	*	5			accident:facteur-somnolence-ou-fatigue sexe:femmes unite:personne
-p137-t233	*	6			accident:facteur-somnolence-ou-fatigue calcul:part sexe:femmes unite:pourcentage
+p137-t233	*	6			accident:facteur-somnolence-ou-fatigue calcul:part sexe:femmes
 p137-t233	*	7			accident:facteur-somnolence-ou-fatigue sexe:hommes unite:personne
-p137-t233	*	8			accident:facteur-somnolence-ou-fatigue calcul:part sexe:hommes unite:pourcentage
+p137-t233	*	8			accident:facteur-somnolence-ou-fatigue calcul:part sexe:hommes
 p137-t233	0	*			age:18-24
 p137-t233	1	*			age:25-44
 p137-t233	2	*			age:45-64
@@ -4703,9 +4703,9 @@ p150-t164	6	3	25
 p150-t164	6	5	24		
 p157-t278	*	*			exercice:2024 statut:realisation territoire:france-metropolitaine
 p157-t278	*	1			grandeur:tues unite:personne
-p157-t278	*	2			calcul:part grandeur:tues unite:pourcentage
+p157-t278	*	2			calcul:part grandeur:tues
 p157-t278	*	3			grandeur:blesses unite:personne
-p157-t278	*	4			calcul:part grandeur:blesses unite:pourcentage
+p157-t278	*	4			calcul:part grandeur:blesses
 p157-t278	*	5			grandeur:tues-pour-100-blesses unite:nombre
 p157-t278	0	*			accident:par-temps-normal
 p157-t278	1	*			accident:par-pluie-legere
@@ -4759,9 +4759,9 @@ p158-t119	*	*			grandeur:tues reseau-routier:autoroute statut:realisation territ
 p158-t119	0	0	239		exercice:2024 unite:personne
 p158-t119	0	1	269		exercice:2023 unite:personne
 p158-t119	0	2	256		exercice:2019 unite:personne
-p158-t119	0	3	-11		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p158-t119	0	4	-9		calcul:evolution periode:2019-2024 unite:pourcentage
-p158-t148	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p158-t119	0	3	-11		calcul:evolution-annuelle exercice:2024
+p158-t119	0	4	-9		calcul:evolution periode:2019-2024
+p158-t148	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p158-t148	*	1			periode:2019-2024
 p158-t148	*	2			periode:2010-2019
 p158-t148	0	*			reseau-routier:autoroute
@@ -4927,9 +4927,9 @@ p160-t107	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute s
 p160-t107	0	0	1924		exercice:2024 unite:personne
 p160-t107	0	1	1877		exercice:2023 unite:personne
 p160-t107	0	2	1944		exercice:2019 unite:personne
-p160-t107	0	3	3		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p160-t107	0	4	-1		calcul:evolution periode:2019-2024 unite:pourcentage
-p160-t136	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p160-t107	0	3	3		calcul:evolution-annuelle exercice:2024
+p160-t107	0	4	-1		calcul:evolution periode:2019-2024
+p160-t136	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p160-t136	*	1			periode:2019-2024
 p160-t136	*	2			periode:2010-2019
 p160-t136	0	*			reseau-routier:hors-agglomeration-hors-autoroute
@@ -5095,9 +5095,9 @@ p162-t137	*	*			grandeur:tues reseau-routier:agglomeration-hors-autoroute statut
 p162-t137	0	0	1030		exercice:2024 unite:personne
 p162-t137	0	1	1021		exercice:2023 unite:personne
 p162-t137	0	2	1037		exercice:2019 unite:personne
-p162-t137	0	3	1		calcul:evolution-annuelle exercice:2024 unite:pourcentage
-p162-t137	0	4	-1		calcul:evolution periode:2019-2024 unite:pourcentage
-p162-t168	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine unite:pourcentage
+p162-t137	0	3	1		calcul:evolution-annuelle exercice:2024
+p162-t137	0	4	-1		calcul:evolution periode:2019-2024
+p162-t168	*	*			calcul:evolution-annuelle-moyenne grandeur:tues statut:realisation territoire:france-metropolitaine
 p162-t168	*	1			periode:2019-2024
 p162-t168	*	2			periode:2010-2019
 p162-t168	0	*			reseau-routier:agglomeration-hors-autoroute
@@ -5273,7 +5273,7 @@ p190-t092	*	10			mois:octobre unite:personne
 p190-t092	*	11			mois:novembre unite:personne
 p190-t092	*	12			mois:decembre unite:personne
 p190-t092	*	13			unite:personne
-p190-t092	*	14			calcul:evolution-annuelle unite:pourcentage
+p190-t092	*	14			calcul:evolution-annuelle
 p190-t092	0	*			exercice:1954 serie:avant-rupture
 p190-t092	1	*			exercice:1955 serie:avant-rupture
 p190-t092	2	*			exercice:1956 serie:avant-rupture
@@ -6405,7 +6405,7 @@ p191-t102	54	*			exercice:2021 unite:personne
 p191-t102	55	*			exercice:2022 unite:personne
 p191-t102	56	*			exercice:2023 unite:personne
 p191-t102	57	*			exercice:2024 unite:personne
-p191-t102	58	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p191-t102	58	*			calcul:evolution-annuelle exercice:2024
 p191-t102	0	2	1218		
 p191-t102	0	3	675		
 p191-t102	0	4	2426		
@@ -7059,7 +7059,7 @@ p192-t102	67	*			exercice:2021
 p192-t102	68	*			exercice:2022
 p192-t102	69	*			exercice:2023
 p192-t102	70	*			exercice:2024
-p192-t102	71	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p192-t102	71	*			calcul:evolution-annuelle exercice:2024
 p192-t102	0	1	1544		
 p192-t102	0	2	1322		
 p192-t102	0	4	648		
@@ -7803,7 +7803,7 @@ p193-t096	11	*			exercice:2021
 p193-t096	12	*			exercice:2022
 p193-t096	13	*			exercice:2023
 p193-t096	14	*			exercice:2024
-p193-t096	15	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p193-t096	15	*			calcul:evolution-annuelle exercice:2024
 p193-t096	0	1	28		unite:personne
 p193-t096	0	2	6		
 p193-t096	0	4	36		unite:personne
@@ -7972,7 +7972,7 @@ p193-t276	*	5			age:45-64
 p193-t276	*	6			age:65-74
 p193-t276	*	7			age:75-84
 p193-t276	*	8			age:85-et-plus unite:personne
-p193-t276	*	10			calcul:evolution-annuelle unite:pourcentage
+p193-t276	*	10			calcul:evolution-annuelle
 p193-t276	0	*			exercice:2010
 p193-t276	1	*			exercice:2011
 p193-t276	2	*			exercice:2012
@@ -7988,7 +7988,7 @@ p193-t276	11	*			exercice:2021
 p193-t276	12	*			exercice:2022
 p193-t276	13	*			exercice:2023
 p193-t276	14	*			exercice:2024
-p193-t276	15	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p193-t276	15	*			calcul:evolution-annuelle exercice:2024
 p193-t276	0	1	5		
 p193-t276	0	2	17		
 p193-t276	0	3	53		unite:personne
@@ -8170,7 +8170,7 @@ p193-t472	11	*			exercice:2021
 p193-t472	12	*			exercice:2022
 p193-t472	13	*			exercice:2023
 p193-t472	14	*			exercice:2024
-p193-t472	15	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p193-t472	15	*			calcul:evolution-annuelle exercice:2024
 p193-t472	0	1	8		unite:personne
 p193-t472	0	2	4		
 p193-t472	0	4	10		unite:personne
@@ -8339,7 +8339,7 @@ p193-t642	*	5			age:45-64
 p193-t642	*	6			age:65-74 unite:personne
 p193-t642	*	7			age:75-84 unite:personne
 p193-t642	*	8			age:85-et-plus unite:personne
-p193-t642	*	10			calcul:evolution-annuelle unite:pourcentage
+p193-t642	*	10			calcul:evolution-annuelle
 p193-t642	0	*			exercice:2010
 p193-t642	1	*			exercice:2011
 p193-t642	2	*			exercice:2012
@@ -8355,7 +8355,7 @@ p193-t642	11	*			exercice:2021
 p193-t642	12	*			exercice:2022
 p193-t642	13	*			exercice:2023
 p193-t642	14	*			exercice:2024
-p193-t642	15	*			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p193-t642	15	*			calcul:evolution-annuelle exercice:2024
 p193-t642	0	1	7		
 p193-t642	0	2	6		
 p193-t642	0	3	25		unite:personne
@@ -11671,10 +11671,10 @@ p199-t443	22	12	1500
 p200-t514	*	*			exercice:2024 statut:realisation territoire:france-metropolitaine
 p200-t514	*	1			grandeur:conducteurs-impliques-dans-un-accident-mortel unite:personne usager:presumes-responsables
 p200-t514	*	2			grandeur:conducteurs-impliques-dans-un-accident-mortel unite:personne
-p200-t514	*	3			calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel unite:pourcentage usager:presumes-responsables
+p200-t514	*	3			calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel usager:presumes-responsables
 p200-t514	*	4			grandeur:conducteurs-impliques-dans-un-accident-corporel unite:personne usager:presumes-responsables
 p200-t514	*	5			grandeur:conducteurs-impliques-dans-un-accident-corporel unite:personne
-p200-t514	*	6			calcul:part grandeur:conducteurs-impliques-dans-un-accident-corporel unite:pourcentage usager:presumes-responsables
+p200-t514	*	6			calcul:part grandeur:conducteurs-impliques-dans-un-accident-corporel usager:presumes-responsables
 p200-t514	0	*			age:0-14
 p200-t514	1	*			age:15-19
 p200-t514	2	*			age:20-24
@@ -12305,21 +12305,21 @@ p201-t083	43	15	66963
 p201-t083	43	16	86686		
 p201-t637	*	*			exercice:2024 statut:realisation territoire:france-metropolitaine
 p201-t637	*	1			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:velo unite:personne
-p201-t637	*	2			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:velo unite:pourcentage
+p201-t637	*	2			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:velo
 p201-t637	*	3			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:cyclomoteur unite:personne
-p201-t637	*	4			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:cyclomoteur unite:pourcentage
+p201-t637	*	4			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:cyclomoteur
 p201-t637	*	5			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:motocyclette unite:personne
-p201-t637	*	6			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:motocyclette unite:pourcentage
+p201-t637	*	6			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:motocyclette
 p201-t637	*	7			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:vehicule-de-tourisme unite:personne
-p201-t637	*	8			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:vehicule-de-tourisme unite:pourcentage
+p201-t637	*	8			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:vehicule-de-tourisme
 p201-t637	*	9			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:poids-lourd unite:personne
-p201-t637	*	10			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:poids-lourd unite:pourcentage
+p201-t637	*	10			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:poids-lourd
 p201-t637	*	11			grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:autre-que-velo-cyclomoteur-motocyclette-vehicule-de-tourisme-et-poids-lourd unite:personne
-p201-t637	*	12			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:autre-que-velo-cyclomoteur-motocyclette-vehicule-de-tourisme-et-poids-lourd unite:pourcentage
+p201-t637	*	12			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel mode-de-deplacement:autre-que-velo-cyclomoteur-motocyclette-vehicule-de-tourisme-et-poids-lourd
 p201-t637	*	13			grandeur:conducteurs-impliques-dans-un-accident-mortel unite:personne
-p201-t637	*	14			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel unite:pourcentage
+p201-t637	*	14			accident:alcoolemie-positive calcul:part grandeur:conducteurs-impliques-dans-un-accident-mortel
 p201-t637	*	15			grandeur:usagers-impliques-dans-un-accident-mortel mode-de-deplacement:pieton unite:personne
-p201-t637	*	16			accident:alcoolemie-positive calcul:part grandeur:usagers-impliques-dans-un-accident-mortel mode-de-deplacement:pieton unite:pourcentage
+p201-t637	*	16			accident:alcoolemie-positive calcul:part grandeur:usagers-impliques-dans-un-accident-mortel mode-de-deplacement:pieton
 p201-t637	0	*			age:0-13
 p201-t637	1	*			age:14-17
 p201-t637	2	*			age:18-24

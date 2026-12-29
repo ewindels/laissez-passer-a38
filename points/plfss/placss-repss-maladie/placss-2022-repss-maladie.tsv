@@ -5,7 +5,7 @@ p130-t386	*	2			exercice:2016
 p130-t386	*	3			exercice:2017
 p130-t386	*	4			exercice:2018
 p130-t386	*	5			exercice:2019
-p130-t386	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses unite:pourcentage
+p130-t386	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses
 p130-t386	1	*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
 p130-t386	2	*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
 p130-t386	0	1	6.6		

@@ -1,10 +1,10 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p141-t254	*	*			budget:budget-general exercice:2025 mission:aide-publique-au-developpement programme:p370 unite:euro
-p141-t254	*	2			grandeur:ae titre:t2
+p141-t254	*	*			budget:budget-general exercice:2025 mission:aide-publique-au-developpement unite:euro
+p141-t254	*	2			grandeur:ae programme:p370 titre:t2
 p141-t254	*	3			grandeur:ae titre:hors-t2
 p141-t254	*	4			grandeur:ae
-p141-t254	*	5			grandeur:cp titre:t2
-p141-t254	*	6			grandeur:cp titre:hors-t2
+p141-t254	*	5			grandeur:cp programme:p370 titre:t2
+p141-t254	*	6			grandeur:cp programme:p370 titre:hors-t2
 p141-t254	*	7			grandeur:cp
 p141-t254	0	*			action:p370-01 etape:lfi
 p141-t254	1	*			action:p370-01 etape:execution
@@ -22,14 +22,14 @@ p141-t254	2	7	0
 p141-t254	3	4	0		
 p141-t254	3	7	0		
 p141-t254	4	2	0		
-p141-t254	4	3	32000000		
-p141-t254	4	4	32000000		
+p141-t254	4	3	32000000		programme:p370
+p141-t254	4	4	32000000		programme:p370
 p141-t254	4	5	0		
 p141-t254	4	6	0		
-p141-t254	4	7	0		
+p141-t254	4	7	0		programme:p370
 p141-t254	7	2	0		
-p141-t254	7	3	0		
-p141-t254	7	4	0		
+p141-t254	7	3	0		programme:p370
+p141-t254	7	4	0		programme:p370
 p141-t254	7	5	0		
 p141-t254	7	6	0		
-p141-t254	7	7	0		
+p141-t254	7	7	0		programme:p370

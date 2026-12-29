@@ -12,7 +12,7 @@ p027-t332	0	3	5.8		exercice:2022 statut:realisation
 p027-t332	0	4	7		exercice:2023 statut:objectif
 p027-t332	0	5	6.6		exercice:2023 statut:realisation
 p027-t332	0	7	6.8		exercice:2024 statut:objectif
-p039-t254	*	*			budget:budget-general exercice:2023 programme:p304 unite:euro
+p039-t254	*	*			budget:budget-general exercice:2023 unite:euro
 p039-t254	*	2			grandeur:ae titre:t2
 p039-t254	*	3			grandeur:ae titre:hors-t2
 p039-t254	*	4			grandeur:ae
@@ -39,8 +39,8 @@ p039-t254	16	*			action:p304-21 etape:lfi
 p039-t254	17	*			action:p304-21 etape:execution
 p039-t254	18	*			action:p304-22 etape:lfi fonds-de-concours:inclus
 p039-t254	19	*			action:p304-22 etape:execution
-p039-t254	20	*			etape:lfi
-p039-t254	23	*			etape:execution
+p039-t254	20	*			etape:lfi programme:p304
+p039-t254	23	*			etape:execution programme:p304
 p039-t254	0	3	12404164245		
 p039-t254	0	4	12404164245		fonds-de-concours:inclus
 p039-t254	0	6	12404164245		

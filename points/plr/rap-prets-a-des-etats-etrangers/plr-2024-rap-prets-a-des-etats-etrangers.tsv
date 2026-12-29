@@ -1,10 +1,10 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p053-t254	*	*			budget:comptes-speciaux exercice:2024 mission:prets-a-des-etats-etrangers programme:p854 unite:euro
-p053-t254	*	2			grandeur:ae titre:t2
-p053-t254	*	3			grandeur:ae titre:hors-t2
+p053-t254	*	*			budget:comptes-speciaux exercice:2024 mission:prets-a-des-etats-etrangers unite:euro
+p053-t254	*	2			grandeur:ae programme:p854 titre:t2
+p053-t254	*	3			grandeur:ae programme:p854 titre:hors-t2
 p053-t254	*	4			grandeur:ae
-p053-t254	*	5			grandeur:cp titre:t2
-p053-t254	*	6			grandeur:cp titre:hors-t2
+p053-t254	*	5			grandeur:cp programme:p854 titre:t2
+p053-t254	*	6			grandeur:cp programme:p854 titre:hors-t2
 p053-t254	*	7			grandeur:cp
 p053-t254	0	*			action:p854-01 etape:lfi fonds-de-concours:inclus
 p053-t254	1	*			action:p854-01 etape:execution
@@ -16,13 +16,13 @@ p053-t254	1	4	0
 p053-t254	1	7	0		
 p053-t254	2	2	0		
 p053-t254	2	3	0		
-p053-t254	2	4	0		
+p053-t254	2	4	0		programme:p854
 p053-t254	2	5	0		
 p053-t254	2	6	0		
-p053-t254	2	7	0		
+p053-t254	2	7	0		programme:p854
 p053-t254	5	2	0		
 p053-t254	5	3	0		
-p053-t254	5	4	0		
+p053-t254	5	4	0		programme:p854
 p053-t254	5	5	0		
 p053-t254	5	6	0		
-p053-t254	5	7	0		
+p053-t254	5	7	0		programme:p854

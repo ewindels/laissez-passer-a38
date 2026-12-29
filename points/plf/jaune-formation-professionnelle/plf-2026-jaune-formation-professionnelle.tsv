@@ -16,17 +16,17 @@ p154-t112	*	*			exercice:2024 statut:realisation
 p154-t112	*	2			situation:inscrits-a-france-travail
 p154-t112	*	3			situation:non-inscrits-a-france-travail
 p154-t112	0	*			grandeur:entrees-en-formation unite:nombre
-p154-t112	2	*			calcul:part grandeur:beneficiaires sexe:femmes unite:pourcentage
-p154-t112	3	*			calcul:part grandeur:beneficiaires sexe:hommes unite:pourcentage
-p154-t112	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires unite:pourcentage
-p154-t112	6	*			age:25-39 calcul:part grandeur:beneficiaires unite:pourcentage
-p154-t112	7	*			age:40-49 calcul:part grandeur:beneficiaires unite:pourcentage
-p154-t112	8	*			age:50-et-plus calcul:part grandeur:beneficiaires unite:pourcentage
-p154-t112	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires unite:pourcentage
-p154-t112	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires unite:pourcentage
-p154-t112	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires unite:pourcentage
-p154-t112	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires unite:pourcentage
-p154-t112	14	*			calcul:part diplome:non-renseigne grandeur:beneficiaires unite:pourcentage
+p154-t112	2	*			calcul:part grandeur:beneficiaires sexe:femmes
+p154-t112	3	*			calcul:part grandeur:beneficiaires sexe:hommes
+p154-t112	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires
+p154-t112	6	*			age:25-39 calcul:part grandeur:beneficiaires
+p154-t112	7	*			age:40-49 calcul:part grandeur:beneficiaires
+p154-t112	8	*			age:50-et-plus calcul:part grandeur:beneficiaires
+p154-t112	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome grandeur:beneficiaires
+p154-t112	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires
+p154-t112	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires
+p154-t112	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
+p154-t112	14	*			calcul:part diplome:non-renseigne grandeur:beneficiaires
 p154-t112	0	1	1386900		
 p154-t112	0	2	472000		
 p154-t112	0	3	914900		

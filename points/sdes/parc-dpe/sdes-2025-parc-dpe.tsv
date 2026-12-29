@@ -1,11 +1,11 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			edition:2025 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
 p004-t440	*	1			exercice:2023 unite:logement
-p004-t440	*	2			calcul:part exercice:2023 unite:pourcentage
+p004-t440	*	2			calcul:part exercice:2023
 p004-t440	*	3			exercice:2024 unite:logement
-p004-t440	*	4			calcul:part exercice:2024 unite:pourcentage
+p004-t440	*	4			calcul:part exercice:2024
 p004-t440	*	5			exercice:2025 unite:logement
-p004-t440	*	6			calcul:part exercice:2025 unite:pourcentage
+p004-t440	*	6			calcul:part exercice:2025
 p004-t440	0	*			usage-du-logement:residence-principale
 p004-t440	1	*			type-de-logement:appartement usage-du-logement:residence-principale
 p004-t440	2	*			type-de-logement:maison usage-du-logement:residence-principale
@@ -106,9 +106,9 @@ p004-t440	13	5	523000	1000
 p004-t440	13	6	18.4		
 p006-t476	*	*			exercice:2025 usage-du-logement:residence-principale
 p006-t476	*	1			unite:logement
-p006-t476	*	2			calcul:part unite:pourcentage
+p006-t476	*	2			calcul:part
 p006-t476	*	3			scenario:dpe-avec-le-coefficient-de-l-electricite-a-1-9 unite:logement
-p006-t476	*	4			calcul:part scenario:dpe-avec-le-coefficient-de-l-electricite-a-1-9 unite:pourcentage
+p006-t476	*	4			calcul:part scenario:dpe-avec-le-coefficient-de-l-electricite-a-1-9
 p006-t476	7	*			type-de-logement:appartement
 p006-t476	8	*			type-de-logement:maison
 p006-t476	10	*			statut-d-occupation:locataire-du-parc-prive

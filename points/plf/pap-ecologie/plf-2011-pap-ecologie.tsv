@@ -6,61 +6,61 @@ p015-t244	*	3			etape:plf exercice:2011 grandeur:ae
 p015-t244	*	5			etape:lfi exercice:2010 grandeur:cp maquette:2011
 p015-t244	*	6			etape:plf exercice:2011 grandeur:cp
 p015-t244	0	*			programme:p203
-p015-t244	2	*			action:p203-10 programme:p203
-p015-t244	3	*			action:p203-11 programme:p203
-p015-t244	4	*			action:p203-12 programme:p203
-p015-t244	5	*			action:p203-13 programme:p203
-p015-t244	6	*			action:p203-14 programme:p203
-p015-t244	7	*			action:p203-15 programme:p203
+p015-t244	2	*			action:p203-10
+p015-t244	3	*			action:p203-11
+p015-t244	4	*			action:p203-12
+p015-t244	5	*			action:p203-13
+p015-t244	6	*			action:p203-14
+p015-t244	7	*			action:p203-15
 p015-t244	8	*			programme:p207
-p015-t244	9	*			action:p207-01 programme:p207
-p015-t244	10	*			action:p207-02 programme:p207
-p015-t244	11	*			action:p207-03 programme:p207
+p015-t244	9	*			action:p207-01
+p015-t244	10	*			action:p207-02
+p015-t244	11	*			action:p207-03
 p015-t244	12	*			programme:p205
-p015-t244	13	*			action:p205-01 programme:p205
-p015-t244	14	*			action:p205-02 programme:p205
-p015-t244	15	*			action:p205-03 programme:p205
-p015-t244	16	*			action:p205-04 programme:p205
-p015-t244	17	*			action:p205-05 programme:p205
+p015-t244	13	*			action:p205-01
+p015-t244	14	*			action:p205-02
+p015-t244	15	*			action:p205-03
+p015-t244	16	*			action:p205-04
+p015-t244	17	*			action:p205-05
 p015-t244	18	*			programme:p170
-p015-t244	19	*			action:p170-01 programme:p170
-p015-t244	20	*			action:p170-02 programme:p170
+p015-t244	19	*			action:p170-01
+p015-t244	20	*			action:p170-02
 p015-t244	21	*			programme:p113
-p015-t244	22	*			action:p113-01 programme:p113
-p015-t244	24	*			action:p113-07 programme:p113
+p015-t244	22	*			action:p113-01
+p015-t244	24	*			action:p113-07
 p015-t244	25	*			programme:p159
-p015-t244	26	*			action:p159-01 programme:p159
-p015-t244	27	*			action:p159-02 programme:p159
-p015-t244	28	*			action:p159-03 programme:p159
+p015-t244	26	*			action:p159-01
+p015-t244	27	*			action:p159-02
+p015-t244	28	*			action:p159-03
 p015-t244	29	*			programme:p181
-p015-t244	30	*			action:p181-01 programme:p181
-p015-t244	31	*			action:p181-09 programme:p181
-p015-t244	32	*			action:p181-10 programme:p181
-p015-t244	33	*			action:p181-11 programme:p181
+p015-t244	30	*			action:p181-01
+p015-t244	31	*			action:p181-09
+p015-t244	32	*			action:p181-10
+p015-t244	33	*			action:p181-11
 p015-t244	34	*			programme:p174
-p015-t244	35	*			action:p174-01 programme:p174
-p015-t244	36	*			action:p174-04 programme:p174
-p015-t244	37	*			action:p174-05 programme:p174
+p015-t244	35	*			action:p174-01
+p015-t244	36	*			action:p174-04
+p015-t244	37	*			action:p174-05
 p015-t244	38	*			programme:p217
-p015-t244	39	*			action:p217-01 programme:p217
-p015-t244	40	*			action:p217-02 programme:p217
-p015-t244	41	*			action:p217-03 programme:p217
-p015-t244	42	*			action:p217-04 programme:p217
-p015-t244	43	*			action:p217-05 programme:p217
-p015-t244	44	*			action:p217-06 programme:p217
-p015-t244	45	*			action:p217-07 programme:p217
-p015-t244	46	*			action:p217-08 programme:p217
-p015-t244	47	*			action:p217-09 programme:p217
-p015-t244	48	*			action:p217-11 programme:p217
-p015-t244	49	*			action:p217-13 programme:p217
-p015-t244	50	*			action:p217-14 programme:p217
-p015-t244	51	*			action:p217-15 programme:p217
-p015-t244	52	*			action:p217-16 programme:p217
-p015-t244	54	*			action:p217-22 programme:p217
-p015-t244	55	*			action:p217-23 programme:p217
-p015-t244	56	*			action:p217-24 programme:p217
-p015-t244	57	*			action:p217-25 programme:p217
-p015-t244	58	*			action:p217-26 programme:p217
+p015-t244	39	*			action:p217-01
+p015-t244	40	*			action:p217-02
+p015-t244	41	*			action:p217-03
+p015-t244	42	*			action:p217-04
+p015-t244	43	*			action:p217-05
+p015-t244	44	*			action:p217-06
+p015-t244	45	*			action:p217-07
+p015-t244	46	*			action:p217-08
+p015-t244	47	*			action:p217-09
+p015-t244	48	*			action:p217-11
+p015-t244	49	*			action:p217-13
+p015-t244	50	*			action:p217-14
+p015-t244	51	*			action:p217-15
+p015-t244	52	*			action:p217-16
+p015-t244	54	*			action:p217-22
+p015-t244	55	*			action:p217-23
+p015-t244	56	*			action:p217-24
+p015-t244	57	*			action:p217-25
+p015-t244	58	*			action:p217-26
 p015-t244	0	2	4396660107		
 p015-t244	0	3	4308830095		
 p015-t244	0	5	4312954151		
@@ -288,7 +288,7 @@ p018-t242	37	1	10320759216		etape:lfi exercice:2010 grandeur:ae maquette:2011
 p018-t242	37	2	10037545729		etape:plf exercice:2011 grandeur:ae
 p018-t242	37	4	10143751037		etape:lfi exercice:2010 grandeur:cp maquette:2011
 p018-t242	37	5	9532597507		etape:plf exercice:2011 grandeur:cp
-p025-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p203 unite:euro
+p025-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p025-t254	*	2			titre:t3
 p025-t254	*	3			titre:t5
 p025-t254	*	4			titre:t6
@@ -298,6 +298,7 @@ p025-t254	3	*			action:p203-12
 p025-t254	4	*			action:p203-13
 p025-t254	5	*			action:p203-14
 p025-t254	6	*			action:p203-15
+p025-t254	7	*			programme:p203
 p025-t254	1	4	3461565892		
 p025-t254	1	5	3461565892		
 p025-t254	2	2	61557125		
@@ -320,7 +321,7 @@ p025-t254	7	2	259346642
 p025-t254	7	3	130252595		
 p025-t254	7	4	3919230858		
 p025-t254	7	5	4308830095		
-p025-t511	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p203 unite:euro
+p025-t511	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p025-t511	*	2			titre:t3
 p025-t511	*	3			titre:t5
 p025-t511	*	4			titre:t6
@@ -330,6 +331,7 @@ p025-t511	3	*			action:p203-12
 p025-t511	4	*			action:p203-13
 p025-t511	5	*			action:p203-14
 p025-t511	6	*			action:p203-15
+p025-t511	7	*			programme:p203
 p025-t511	1	4	3461565892		
 p025-t511	1	5	3461565892		
 p025-t511	2	2	62457125		
@@ -352,7 +354,7 @@ p025-t511	7	2	260246642
 p025-t511	7	3	141676231		
 p025-t511	7	4	3675580858		
 p025-t511	7	5	4077503731		
-p026-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p203 unite:euro
+p026-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p026-t255	*	2			titre:t3
 p026-t255	*	3			titre:t5
 p026-t255	*	4			titre:t6
@@ -362,6 +364,7 @@ p026-t255	3	*			action:p203-12
 p026-t255	4	*			action:p203-13
 p026-t255	5	*			action:p203-14
 p026-t255	6	*			action:p203-15
+p026-t255	7	*			programme:p203
 p026-t255	1	2	972738578		
 p026-t255	1	4	2633272204		
 p026-t255	1	5	3606010782		
@@ -385,7 +388,7 @@ p026-t255	7	2	1243705549
 p026-t255	7	3	246975538		
 p026-t255	7	4	2905979020		
 p026-t255	7	5	4396660107		
-p026-t512	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p203 unite:euro
+p026-t512	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p026-t512	*	2			titre:t3
 p026-t512	*	3			titre:t5
 p026-t512	*	4			titre:t6
@@ -395,6 +398,7 @@ p026-t512	3	*			action:p203-12
 p026-t512	4	*			action:p203-13
 p026-t512	5	*			action:p203-14
 p026-t512	6	*			action:p203-15
+p026-t512	7	*			programme:p203
 p026-t512	1	2	974365429		
 p026-t512	1	4	2637676206		
 p026-t512	1	5	3612041635		
@@ -418,7 +422,7 @@ p026-t512	7	2	1245795723
 p026-t512	7	3	219980289		
 p026-t512	7	4	2847178139		
 p026-t512	7	5	4312954151		
-p030-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p203 unite:euro
+p030-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p030-t236	*	2			grandeur:ae
 p030-t236	*	3			grandeur:cp
 p030-t236	0	*			action:p203-10
@@ -427,6 +431,7 @@ p030-t236	2	*			action:p203-12
 p030-t236	3	*			action:p203-13
 p030-t236	4	*			action:p203-14
 p030-t236	5	*			action:p203-15
+p030-t236	6	*			programme:p203
 p030-t236	0	2	3461565892		
 p030-t236	0	3	3461565892		
 p030-t236	1	2	139502126		
@@ -441,7 +446,7 @@ p030-t236	5	2	23364193
 p030-t236	5	3	23364193		
 p030-t236	6	2	4308830095		
 p030-t236	6	3	4077503731		
-p059-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p203 unite:euro
+p059-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p059-t221	*	3			grandeur:ae titre:hors-t2
 p059-t221	*	4			grandeur:ae
 p059-t221	*	6			grandeur:cp titre:hors-t2
@@ -452,6 +457,7 @@ p059-t221	3	*			action:p203-12
 p059-t221	4	*			action:p203-13
 p059-t221	5	*			action:p203-14
 p059-t221	6	*			action:p203-15
+p059-t221	7	*			programme:p203
 p059-t221	1	3	3461565892		
 p059-t221	1	4	3461565892		
 p059-t221	1	6	3461565892		
@@ -480,13 +486,14 @@ p059-t221	7	3	4308830095
 p059-t221	7	4	4308830095		
 p059-t221	7	6	4077503731		
 p059-t221	7	7	4077503731		
-p106-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p207 unite:euro
+p106-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p106-t254	*	2			titre:t3
 p106-t254	*	3			titre:t5
 p106-t254	*	4			titre:t6
 p106-t254	0	*			action:p207-01
 p106-t254	1	*			action:p207-02
 p106-t254	2	*			action:p207-03
+p106-t254	3	*			programme:p207
 p106-t254	0	2	3660000		
 p106-t254	0	4	600000		
 p106-t254	0	5	4260000		
@@ -501,13 +508,14 @@ p106-t254	3	2	42995000
 p106-t254	3	3	3000000		
 p106-t254	3	4	11665000		
 p106-t254	3	5	57660000		
-p106-t421	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p207 unite:euro
+p106-t421	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p106-t421	*	2			titre:t3
 p106-t421	*	3			titre:t5
 p106-t421	*	4			titre:t6
 p106-t421	0	*			action:p207-01
 p106-t421	1	*			action:p207-02
 p106-t421	2	*			action:p207-03
+p106-t421	3	*			programme:p207
 p106-t421	0	2	3660000		
 p106-t421	0	4	600000		
 p106-t421	0	5	4260000		
@@ -522,13 +530,14 @@ p106-t421	3	2	40995000
 p106-t421	3	3	5000000		
 p106-t421	3	4	11665000		
 p106-t421	3	5	57660000		
-p107-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p207 unite:euro
+p107-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p107-t255	*	2			titre:t3
 p107-t255	*	3			titre:t5
 p107-t255	*	4			titre:t6
 p107-t255	0	*			action:p207-01
 p107-t255	1	*			action:p207-02
 p107-t255	2	*			action:p207-03
+p107-t255	3	*			programme:p207
 p107-t255	0	2	4588480		
 p107-t255	0	4	990000		
 p107-t255	0	5	5578480		
@@ -543,13 +552,14 @@ p107-t255	3	2	41155480
 p107-t255	3	3	5000000		
 p107-t255	3	4	14285800		
 p107-t255	3	5	60441280		
-p107-t421	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p207 unite:euro
+p107-t421	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p107-t421	*	2			titre:t3
 p107-t421	*	3			titre:t5
 p107-t421	*	4			titre:t6
 p107-t421	0	*			action:p207-01
 p107-t421	1	*			action:p207-02
 p107-t421	2	*			action:p207-03
+p107-t421	3	*			programme:p207
 p107-t421	0	2	4683048		
 p107-t421	0	4	990000		
 p107-t421	0	5	5673048		
@@ -564,12 +574,13 @@ p107-t421	3	2	41250048
 p107-t421	3	3	5500000		
 p107-t421	3	4	14285800		
 p107-t421	3	5	61035848		
-p109-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p207 unite:euro
+p109-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p109-t236	*	2			grandeur:ae
 p109-t236	*	3			grandeur:cp
 p109-t236	0	*			action:p207-01
 p109-t236	1	*			action:p207-02
 p109-t236	2	*			action:p207-03
+p109-t236	3	*			programme:p207
 p109-t236	0	2	4260000		
 p109-t236	0	3	4260000		
 p109-t236	1	2	29100000		
@@ -606,7 +617,7 @@ p114-t463	2	4	3740
 p114-t463	2	5	3950		
 p114-t463	2	6	3530		
 p114-t463	2	7	3150		
-p118-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p207 unite:euro
+p118-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p118-t221	*	3			grandeur:ae titre:hors-t2
 p118-t221	*	4			grandeur:ae
 p118-t221	*	6			grandeur:cp titre:hors-t2
@@ -614,6 +625,7 @@ p118-t221	*	7			grandeur:cp
 p118-t221	0	*			action:p207-01
 p118-t221	1	*			action:p207-02
 p118-t221	2	*			action:p207-03
+p118-t221	3	*			programme:p207
 p118-t221	0	3	4260000		
 p118-t221	0	4	4260000		
 p118-t221	0	6	4260000		
@@ -630,7 +642,7 @@ p118-t221	3	3	57660000
 p118-t221	3	4	57660000		
 p118-t221	3	6	57660000		
 p118-t221	3	7	57660000		
-p140-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p205 unite:euro
+p140-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p140-t254	*	2			titre:t3
 p140-t254	*	3			titre:t5
 p140-t254	*	4			titre:t6
@@ -639,6 +651,7 @@ p140-t254	1	*			action:p205-02
 p140-t254	2	*			action:p205-03
 p140-t254	3	*			action:p205-04
 p140-t254	4	*			action:p205-05
+p140-t254	5	*			programme:p205
 p140-t254	0	2	11881000		
 p140-t254	0	3	7516400		
 p140-t254	0	4	3300000		
@@ -660,7 +673,7 @@ p140-t254	5	2	27774742
 p140-t254	5	3	12995300		
 p140-t254	5	4	88983472		
 p140-t254	5	5	129753514		
-p140-t430	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p205 unite:euro
+p140-t430	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p140-t430	*	2			titre:t3
 p140-t430	*	3			titre:t5
 p140-t430	*	4			titre:t6
@@ -669,6 +682,7 @@ p140-t430	1	*			action:p205-02
 p140-t430	2	*			action:p205-03
 p140-t430	3	*			action:p205-04
 p140-t430	4	*			action:p205-05
+p140-t430	5	*			programme:p205
 p140-t430	0	2	12380000		
 p140-t430	0	3	8826378		
 p140-t430	0	4	3300000		
@@ -690,7 +704,7 @@ p140-t430	5	2	28330742
 p140-t430	5	3	14473882		
 p140-t430	5	4	89338472		
 p140-t430	5	5	132143096		
-p141-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p205 unite:euro
+p141-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p141-t255	*	2			titre:t3
 p141-t255	*	3			titre:t5
 p141-t255	*	4			titre:t6
@@ -699,6 +713,7 @@ p141-t255	1	*			action:p205-02
 p141-t255	2	*			action:p205-03
 p141-t255	3	*			action:p205-04
 p141-t255	4	*			action:p205-05
+p141-t255	5	*			programme:p205
 p141-t255	0	2	11611006		
 p141-t255	0	3	9231962		
 p141-t255	0	4	2360000		
@@ -720,7 +735,7 @@ p141-t255	5	2	26065273
 p141-t255	5	3	13947776		
 p141-t255	5	4	92085397		
 p141-t255	5	5	132098446		
-p141-t430	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p205 unite:euro
+p141-t430	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p141-t430	*	2			titre:t3
 p141-t430	*	3			titre:t5
 p141-t430	*	4			titre:t6
@@ -729,6 +744,7 @@ p141-t430	1	*			action:p205-02
 p141-t430	2	*			action:p205-03
 p141-t430	3	*			action:p205-04
 p141-t430	4	*			action:p205-05
+p141-t430	5	*			programme:p205
 p141-t430	0	2	12483193		
 p141-t430	0	3	10329982		
 p141-t430	0	4	2360000		
@@ -750,7 +766,7 @@ p141-t430	5	2	27395147
 p141-t430	5	3	15236430		
 p141-t430	5	4	92161998		
 p141-t430	5	5	134793575		
-p144-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p205 unite:euro
+p144-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p144-t236	*	2			grandeur:ae
 p144-t236	*	3			grandeur:cp
 p144-t236	0	*			action:p205-01
@@ -758,6 +774,7 @@ p144-t236	1	*			action:p205-02
 p144-t236	2	*			action:p205-03
 p144-t236	3	*			action:p205-04
 p144-t236	4	*			action:p205-05
+p144-t236	5	*			programme:p205
 p144-t236	0	2	22697400		
 p144-t236	0	3	24506378		
 p144-t236	1	2	13600850		
@@ -770,7 +787,7 @@ p144-t236	4	2	6696642
 p144-t236	4	3	6695492		
 p144-t236	5	2	129753514		
 p144-t236	5	3	132143096		
-p158-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p205 unite:euro
+p158-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p158-t221	*	3			grandeur:ae titre:hors-t2
 p158-t221	*	4			grandeur:ae
 p158-t221	*	6			grandeur:cp titre:hors-t2
@@ -780,6 +797,7 @@ p158-t221	1	*			action:p205-02
 p158-t221	2	*			action:p205-03
 p158-t221	3	*			action:p205-04
 p158-t221	4	*			action:p205-05
+p158-t221	5	*			programme:p205
 p158-t221	0	3	22697400		
 p158-t221	0	4	22697400		
 p158-t221	0	6	24506378		
@@ -804,40 +822,42 @@ p158-t221	5	3	129753514
 p158-t221	5	4	129753514		
 p158-t221	5	6	132143096		
 p158-t221	5	7	132143096		
-p188-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p170 titre:t3 unite:euro
+p188-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae titre:t3 unite:euro
 p188-t254	0	2	176620500		action:p170-01
 p188-t254	1	2	21829500		action:p170-02
-p188-t254	2	2	198450000		
-p188-t400	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p170 titre:t3 unite:euro
+p188-t254	2	2	198450000		programme:p170
+p188-t400	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp titre:t3 unite:euro
 p188-t400	0	2	176620500		action:p170-01
 p188-t400	1	2	21829500		action:p170-02
-p188-t400	2	2	198450000		
-p189-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p170 titre:t3 unite:euro
+p188-t400	2	2	198450000		programme:p170
+p189-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 titre:t3 unite:euro
 p189-t255	0	2	168477000		action:p170-01
 p189-t255	1	2	20823000		action:p170-02
-p189-t255	2	2	189300000		
-p189-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p170 titre:t3 unite:euro
+p189-t255	2	2	189300000		programme:p170
+p189-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 titre:t3 unite:euro
 p189-t401	0	2	168477000		action:p170-01
 p189-t401	1	2	20823000		action:p170-02
-p189-t401	2	2	189300000		
-p191-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p170 unite:euro
+p189-t401	2	2	189300000		programme:p170
+p191-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p191-t236	*	2			grandeur:ae
 p191-t236	*	3			grandeur:cp
 p191-t236	0	*			action:p170-01
 p191-t236	1	*			action:p170-02
+p191-t236	2	*			programme:p170
 p191-t236	0	2	176620500		
 p191-t236	0	3	176620500		
 p191-t236	1	2	21829500		
 p191-t236	1	3	21829500		
 p191-t236	2	2	198450000		
 p191-t236	2	3	198450000		
-p202-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p170 unite:euro
+p202-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p202-t221	*	3			grandeur:ae titre:hors-t2
 p202-t221	*	4			grandeur:ae
 p202-t221	*	6			grandeur:cp titre:hors-t2
 p202-t221	*	7			grandeur:cp
 p202-t221	0	*			action:p170-01
 p202-t221	1	*			action:p170-02
+p202-t221	2	*			programme:p170
 p202-t221	0	3	176620500		
 p202-t221	0	4	176620500		
 p202-t221	0	6	176620500		
@@ -850,13 +870,14 @@ p202-t221	2	3	198450000
 p202-t221	2	4	198450000		
 p202-t221	2	6	198450000		
 p202-t221	2	7	198450000		
-p218-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p113 unite:euro
+p218-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p218-t254	*	2			titre:t3
 p218-t254	*	3			titre:t5
 p218-t254	*	4			titre:t6
 p218-t254	*	5			titre:t7
 p218-t254	0	*			action:p113-01
 p218-t254	2	*			action:p113-07
+p218-t254	3	*			programme:p113
 p218-t254	0	2	25923984		
 p218-t254	0	3	4000000		
 p218-t254	0	4	44439650		
@@ -871,13 +892,14 @@ p218-t254	3	3	5826000
 p218-t254	3	4	145164147		
 p218-t254	3	5	0		
 p218-t254	3	6	349962642		
-p218-t412	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p113 unite:euro
+p218-t412	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p218-t412	*	2			titre:t3
 p218-t412	*	3			titre:t5
 p218-t412	*	4			titre:t6
 p218-t412	*	5			titre:t7
 p218-t412	0	*			action:p113-01
 p218-t412	2	*			action:p113-07
+p218-t412	3	*			programme:p113
 p218-t412	0	2	25992516		
 p218-t412	0	3	4000000		
 p218-t412	0	4	41939650		
@@ -892,13 +914,14 @@ p218-t412	3	3	5462000
 p218-t412	3	4	138964118		
 p218-t412	3	5	1150000		
 p218-t412	3	6	345192300		
-p219-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p113 unite:euro
+p219-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p219-t255	*	2			titre:t3
 p219-t255	*	3			titre:t5
 p219-t255	*	4			titre:t6
 p219-t255	*	5			titre:t7
 p219-t255	0	*			action:p113-01
 p219-t255	2	*			action:p113-07
+p219-t255	3	*			programme:p113
 p219-t255	0	2	23304000		
 p219-t255	0	3	4000000		
 p219-t255	0	4	49437500		
@@ -913,13 +936,14 @@ p219-t255	3	3	8640013
 p219-t255	3	4	140220980		
 p219-t255	3	5	0		
 p219-t255	3	6	353024230		
-p219-t412	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p113 unite:euro
+p219-t412	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p219-t412	*	2			titre:t3
 p219-t412	*	3			titre:t5
 p219-t412	*	4			titre:t6
 p219-t412	*	5			titre:t7
 p219-t412	0	*			action:p113-01
 p219-t412	2	*			action:p113-07
+p219-t412	3	*			programme:p113
 p219-t412	0	2	23304000		
 p219-t412	0	3	7040000		
 p219-t412	0	4	43247500		
@@ -934,24 +958,26 @@ p219-t412	3	3	9711483
 p219-t412	3	4	133200980		
 p219-t412	3	5	1800000		
 p219-t412	3	6	346723095		
-p223-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p113 unite:euro
+p223-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p223-t236	*	2			grandeur:ae
 p223-t236	*	3			grandeur:cp
 p223-t236	0	*			action:p113-01
 p223-t236	1	*			action:p113-07
+p223-t236	2	*			programme:p113
 p223-t236	0	2	74363634		
 p223-t236	0	3	73082166		
 p223-t236	1	2	275599008		
 p223-t236	1	3	272110134		
 p223-t236	2	2	349962642		
 p223-t236	2	3	345192300		
-p244-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p113 unite:euro
+p244-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p244-t221	*	3			grandeur:ae titre:hors-t2
 p244-t221	*	4			grandeur:ae
 p244-t221	*	6			grandeur:cp titre:hors-t2
 p244-t221	*	7			grandeur:cp
 p244-t221	0	*			action:p113-01
 p244-t221	2	*			action:p113-07
+p244-t221	3	*			programme:p113
 p244-t221	0	3	74363634		
 p244-t221	0	4	74363634		
 p244-t221	0	6	73082166		
@@ -964,12 +990,13 @@ p244-t221	3	3	349962642
 p244-t221	3	4	349962642		
 p244-t221	3	6	345192300		
 p244-t221	3	7	345192300		
-p310-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p159 unite:euro
+p310-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p310-t254	*	2			titre:t3
 p310-t254	*	3			titre:t6
 p310-t254	0	*			action:p159-01
 p310-t254	1	*			action:p159-02
 p310-t254	2	*			action:p159-03
+p310-t254	4	*			programme:p159
 p310-t254	0	2	66755476		
 p310-t254	0	4	66755476		
 p310-t254	1	2	14653641		
@@ -980,12 +1007,13 @@ p310-t254	2	4	600000
 p310-t254	4	2	81984117		
 p310-t254	4	3	25000		
 p310-t254	4	4	82009117		
-p310-t429	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p159 unite:euro
+p310-t429	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p310-t429	*	2			titre:t3
 p310-t429	*	3			titre:t6
 p310-t429	0	*			action:p159-01
 p310-t429	1	*			action:p159-02
 p310-t429	2	*			action:p159-03
+p310-t429	4	*			programme:p159
 p310-t429	0	2	66755476		
 p310-t429	0	4	66755476		
 p310-t429	1	2	14653641		
@@ -996,11 +1024,12 @@ p310-t429	2	4	600000
 p310-t429	4	2	81984117		
 p310-t429	4	3	25000		
 p310-t429	4	4	82009117		
-p311-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p159 unite:euro
+p311-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p311-t255	*	2			titre:t3
 p311-t255	*	3			titre:t6
 p311-t255	0	*			action:p159-01
 p311-t255	1	*			action:p159-02
+p311-t255	2	*			programme:p159
 p311-t255	0	2	59025000		
 p311-t255	0	3	25000		
 p311-t255	0	4	59050000		
@@ -1009,11 +1038,12 @@ p311-t255	1	4	14600000
 p311-t255	2	2	73625000		
 p311-t255	2	3	25000		
 p311-t255	2	4	73650000		
-p311-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p159 unite:euro
+p311-t401	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p311-t401	*	2			titre:t3
 p311-t401	*	3			titre:t6
 p311-t401	0	*			action:p159-01
 p311-t401	1	*			action:p159-02
+p311-t401	2	*			programme:p159
 p311-t401	0	2	59025000		
 p311-t401	0	3	25000		
 p311-t401	0	4	59050000		
@@ -1022,12 +1052,13 @@ p311-t401	1	4	14600000
 p311-t401	2	2	73625000		
 p311-t401	2	3	25000		
 p311-t401	2	4	73650000		
-p313-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p159 unite:euro
+p313-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p313-t236	*	2			grandeur:ae
 p313-t236	*	3			grandeur:cp
 p313-t236	0	*			action:p159-01
 p313-t236	1	*			action:p159-02
 p313-t236	2	*			action:p159-03
+p313-t236	3	*			programme:p159
 p313-t236	0	2	66755476		
 p313-t236	0	3	66755476		
 p313-t236	1	2	14653641		
@@ -1036,7 +1067,7 @@ p313-t236	2	2	600000
 p313-t236	2	3	600000		
 p313-t236	3	2	82009117		
 p313-t236	3	3	82009117		
-p322-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p159 unite:euro
+p322-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p322-t221	*	3			grandeur:ae titre:hors-t2
 p322-t221	*	4			grandeur:ae
 p322-t221	*	6			grandeur:cp titre:hors-t2
@@ -1044,6 +1075,7 @@ p322-t221	*	7			grandeur:cp
 p322-t221	0	*			action:p159-01
 p322-t221	1	*			action:p159-02
 p322-t221	2	*			action:p159-03
+p322-t221	3	*			programme:p159
 p322-t221	0	3	66755476		
 p322-t221	0	4	66755476		
 p322-t221	0	6	66755476		
@@ -1060,7 +1092,7 @@ p322-t221	3	3	82009117
 p322-t221	3	4	82009117		
 p322-t221	3	6	82009117		
 p322-t221	3	7	82009117		
-p338-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p181 unite:euro
+p338-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p338-t254	*	2			titre:t2
 p338-t254	*	3			titre:t3
 p338-t254	*	4			titre:t5
@@ -1069,6 +1101,7 @@ p338-t254	0	*			action:p181-01
 p338-t254	1	*			action:p181-09
 p338-t254	2	*			action:p181-10
 p338-t254	3	*			action:p181-11
+p338-t254	4	*			programme:p181
 p338-t254	0	3	120080000		
 p338-t254	0	4	400000		
 p338-t254	0	5	94950000		
@@ -1090,7 +1123,7 @@ p338-t254	4	3	202854106
 p338-t254	4	4	16270000		
 p338-t254	4	5	115641000		
 p338-t254	4	6	373565106		
-p338-t458	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p181 unite:euro
+p338-t458	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p338-t458	*	2			titre:t2
 p338-t458	*	3			titre:t3
 p338-t458	*	4			titre:t5
@@ -1099,6 +1132,7 @@ p338-t458	0	*			action:p181-01
 p338-t458	1	*			action:p181-09
 p338-t458	2	*			action:p181-10
 p338-t458	3	*			action:p181-11
+p338-t458	4	*			programme:p181
 p338-t458	0	3	119980000		
 p338-t458	0	4	400000		
 p338-t458	0	5	25050000		
@@ -1120,7 +1154,7 @@ p338-t458	4	3	204154106
 p338-t458	4	4	14370000		
 p338-t458	4	5	46241000		
 p338-t458	4	6	303565106		
-p339-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p181 unite:euro
+p339-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p339-t255	*	2			titre:t2
 p339-t255	*	3			titre:t3
 p339-t255	*	4			titre:t5
@@ -1129,6 +1163,7 @@ p339-t255	0	*			action:p181-01
 p339-t255	1	*			action:p181-09
 p339-t255	2	*			action:p181-10
 p339-t255	3	*			action:p181-11
+p339-t255	4	*			programme:p181
 p339-t255	0	3	130519407		
 p339-t255	0	4	1400000		
 p339-t255	0	5	59485575		
@@ -1150,7 +1185,7 @@ p339-t255	4	3	212100223
 p339-t255	4	4	20500000		
 p339-t255	4	5	74834365		
 p339-t255	4	6	346497807		
-p339-t458	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p181 unite:euro
+p339-t458	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p339-t458	*	2			titre:t2
 p339-t458	*	3			titre:t3
 p339-t458	*	4			titre:t5
@@ -1159,6 +1194,7 @@ p339-t458	0	*			action:p181-01
 p339-t458	1	*			action:p181-09
 p339-t458	2	*			action:p181-10
 p339-t458	3	*			action:p181-11
+p339-t458	4	*			programme:p181
 p339-t458	0	3	128719407		
 p339-t458	0	4	1400000		
 p339-t458	0	5	16201817		
@@ -1180,13 +1216,14 @@ p339-t458	4	3	206636223
 p339-t458	4	4	18600000		
 p339-t458	4	5	42414607		
 p339-t458	4	6	306714049		
-p343-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p181 unite:euro
+p343-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p343-t236	*	2			grandeur:ae
 p343-t236	*	3			grandeur:cp
 p343-t236	0	*			action:p181-01
 p343-t236	1	*			action:p181-09
 p343-t236	2	*			action:p181-10
 p343-t236	3	*			action:p181-11
+p343-t236	4	*			programme:p181
 p343-t236	0	2	215430000		
 p343-t236	0	3	145430000		
 p343-t236	1	2	51895272		
@@ -1197,7 +1234,7 @@ p343-t236	3	2	44000000
 p343-t236	3	3	44000000		
 p343-t236	4	2	373565106		
 p343-t236	4	3	303565106		
-p363-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p181 unite:euro
+p363-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p363-t221	*	2			grandeur:ae titre:t2
 p363-t221	*	3			grandeur:ae titre:hors-t2
 p363-t221	*	4			grandeur:ae
@@ -1208,6 +1245,7 @@ p363-t221	0	*			action:p181-01
 p363-t221	1	*			action:p181-09
 p363-t221	2	*			action:p181-10
 p363-t221	3	*			action:p181-11
+p363-t221	4	*			programme:p181
 p363-t221	0	3	215430000		
 p363-t221	0	4	215430000		
 p363-t221	0	6	145430000		
@@ -1232,12 +1270,13 @@ p363-t221	4	4	373565106
 p363-t221	4	5	38800000		
 p363-t221	4	6	264765106		
 p363-t221	4	7	303565106		
-p416-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p174 unite:euro
+p416-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p416-t254	*	2			titre:t3
 p416-t254	*	3			titre:t6
 p416-t254	0	*			action:p174-01
 p416-t254	1	*			action:p174-04
 p416-t254	2	*			action:p174-05
+p416-t254	3	*			programme:p174
 p416-t254	0	2	4765000		
 p416-t254	0	3	1970790		
 p416-t254	0	4	6735790		
@@ -1249,12 +1288,13 @@ p416-t254	2	4	36872640
 p416-t254	3	2	57411640		
 p416-t254	3	3	684180790		
 p416-t254	3	4	741592430		
-p416-t413	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p174 unite:euro
+p416-t413	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p416-t413	*	2			titre:t3
 p416-t413	*	3			titre:t6
 p416-t413	0	*			action:p174-01
 p416-t413	1	*			action:p174-04
 p416-t413	2	*			action:p174-05
+p416-t413	3	*			programme:p174
 p416-t413	0	2	5215000		
 p416-t413	0	3	1585000		
 p416-t413	0	4	6800000		
@@ -1266,12 +1306,13 @@ p416-t413	2	4	36872640
 p416-t413	3	2	57861640		
 p416-t413	3	3	694311000		
 p416-t413	3	4	752172640		
-p417-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p174 unite:euro
+p417-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p417-t255	*	2			titre:t3
 p417-t255	*	3			titre:t6
 p417-t255	0	*			action:p174-01
 p417-t255	1	*			action:p174-04
 p417-t255	2	*			action:p174-05
+p417-t255	3	*			programme:p174
 p417-t255	0	2	119100000		
 p417-t255	0	3	1302200		
 p417-t255	0	4	120402200		
@@ -1284,12 +1325,13 @@ p417-t255	2	4	25831802
 p417-t255	3	2	158868802		
 p417-t255	3	3	733512109		
 p417-t255	3	4	892380911		
-p417-t413	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p174 unite:euro
+p417-t413	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p417-t413	*	2			titre:t3
 p417-t413	*	3			titre:t6
 p417-t413	0	*			action:p174-01
 p417-t413	1	*			action:p174-04
 p417-t413	2	*			action:p174-05
+p417-t413	3	*			programme:p174
 p417-t413	0	2	66840241		
 p417-t413	0	3	1302200		
 p417-t413	0	4	68142441		
@@ -1302,12 +1344,13 @@ p417-t413	2	4	25831561
 p417-t413	3	2	106608802		
 p417-t413	3	3	739098054		
 p417-t413	3	4	845706856		
-p423-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p174 unite:euro
+p423-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p423-t236	*	2			grandeur:ae
 p423-t236	*	3			grandeur:cp
 p423-t236	0	*			action:p174-01
 p423-t236	1	*			action:p174-04
 p423-t236	2	*			action:p174-05
+p423-t236	3	*			programme:p174
 p423-t236	0	2	6735790		
 p423-t236	0	3	6800000		
 p423-t236	1	2	697984000		
@@ -1316,7 +1359,7 @@ p423-t236	2	2	36872640
 p423-t236	2	3	36872640		
 p423-t236	3	2	741592430		
 p423-t236	3	3	752172640		
-p436-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p174 unite:euro
+p436-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p436-t221	*	3			grandeur:ae titre:hors-t2
 p436-t221	*	4			grandeur:ae
 p436-t221	*	6			grandeur:cp titre:hors-t2
@@ -1324,6 +1367,7 @@ p436-t221	*	7			grandeur:cp
 p436-t221	0	*			action:p174-01
 p436-t221	1	*			action:p174-04
 p436-t221	2	*			action:p174-05
+p436-t221	3	*			programme:p174
 p436-t221	0	3	6735790		
 p436-t221	0	4	6735790		
 p436-t221	0	6	6800000		
@@ -1340,7 +1384,7 @@ p436-t221	3	3	741592430
 p436-t221	3	4	741592430		
 p436-t221	3	6	752172640		
 p436-t221	3	7	752172640		
-p472-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae programme:p217 unite:euro
+p472-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:ae unite:euro
 p472-t254	*	2			titre:t2
 p472-t254	*	3			titre:t3
 p472-t254	*	4			titre:t5
@@ -1364,6 +1408,7 @@ p472-t254	20	*			action:p217-23
 p472-t254	23	*			action:p217-24
 p472-t254	24	*			action:p217-25
 p472-t254	25	*			action:p217-26
+p472-t254	26	*			programme:p217
 p472-t254	0	3	51114441		
 p472-t254	0	4	7521000		
 p472-t254	0	5	9638098		
@@ -1416,7 +1461,7 @@ p472-t254	26	3	537538914
 p472-t254	26	4	16555188		
 p472-t254	26	5	19994480		
 p472-t254	26	6	3795722825		
-p474-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp programme:p217 unite:euro
+p474-t254	*	*			budget:budget-general etape:plf exercice:2011 grandeur:cp unite:euro
 p474-t254	*	2			titre:t2
 p474-t254	*	3			titre:t3
 p474-t254	*	4			titre:t5
@@ -1440,6 +1485,7 @@ p474-t254	20	*			action:p217-23
 p474-t254	23	*			action:p217-24
 p474-t254	24	*			action:p217-25
 p474-t254	25	*			action:p217-26
+p474-t254	26	*			programme:p217
 p474-t254	0	3	51237339		
 p474-t254	0	4	7521000		
 p474-t254	0	5	9288098		
@@ -1492,7 +1538,7 @@ p474-t254	26	3	324827844
 p474-t254	26	4	18533500		
 p474-t254	26	5	18905930		
 p474-t254	26	6	3583901517		
-p476-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 programme:p217 unite:euro
+p476-t255	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:ae maquette:2011 unite:euro
 p476-t255	*	2			titre:t2
 p476-t255	*	3			titre:t3
 p476-t255	*	4			titre:t5
@@ -1516,6 +1562,7 @@ p476-t255	20	*			action:p217-23
 p476-t255	22	*			action:p217-24
 p476-t255	23	*			action:p217-25
 p476-t255	24	*			action:p217-26
+p476-t255	25	*			programme:p217
 p476-t255	0	3	63447776		
 p476-t255	0	4	1250000		
 p476-t255	0	5	9209182		
@@ -1570,7 +1617,7 @@ p476-t255	25	3	569948777
 p476-t255	25	4	3801909		
 p476-t255	25	5	19497453		
 p476-t255	25	6	3876706435		
-p478-t254	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 programme:p217 unite:euro
+p478-t254	*	*			budget:budget-general etape:lfi exercice:2010 grandeur:cp maquette:2011 unite:euro
 p478-t254	*	2			titre:t2
 p478-t254	*	3			titre:t3
 p478-t254	*	4			titre:t5
@@ -1594,6 +1641,7 @@ p478-t254	20	*			action:p217-23
 p478-t254	22	*			action:p217-24
 p478-t254	23	*			action:p217-25
 p478-t254	24	*			action:p217-26
+p478-t254	25	*			programme:p217
 p478-t254	0	3	63205291		
 p478-t254	0	4	1250000		
 p478-t254	0	5	9209182		
@@ -1648,7 +1696,7 @@ p478-t254	25	3	563867343
 p478-t254	25	4	6827792		
 p478-t254	25	5	18720032		
 p478-t254	25	6	3872873463		
-p482-t236	*	*			budget:budget-general etape:plf exercice:2011 programme:p217 unite:euro
+p482-t236	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p482-t236	*	2			grandeur:ae
 p482-t236	*	3			grandeur:cp
 p482-t236	0	*			action:p217-01
@@ -1670,6 +1718,7 @@ p482-t236	15	*			action:p217-23
 p482-t236	16	*			action:p217-24
 p482-t236	17	*			action:p217-25
 p482-t236	18	*			action:p217-26
+p482-t236	19	*			programme:p217
 p482-t236	0	2	68273539		
 p482-t236	0	3	68046437		
 p482-t236	1	2	5641293		
@@ -1710,7 +1759,7 @@ p482-t236	18	2	1437058
 p482-t236	18	3	1437058		
 p482-t236	19	2	3795722825		
 p482-t236	19	3	3583901517		
-p506-t221	*	*			budget:budget-general etape:plf exercice:2011 programme:p217 unite:euro
+p506-t221	*	*			budget:budget-general etape:plf exercice:2011 unite:euro
 p506-t221	*	2			grandeur:ae titre:t2
 p506-t221	*	3			grandeur:ae titre:hors-t2
 p506-t221	*	4			grandeur:ae
@@ -1736,6 +1785,7 @@ p506-t221	16	*			action:p217-23
 p506-t221	17	*			action:p217-24
 p506-t221	18	*			action:p217-25
 p506-t221	19	*			action:p217-26
+p506-t221	20	*			programme:p217
 p506-t221	0	3	68273539		
 p506-t221	0	4	68273539		
 p506-t221	0	6	68046437		

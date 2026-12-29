@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			exercice:2017 grandeur:recette statut:realisation
 p006-t673	*	1			unite:euro
-p006-t673	*	2			calcul:part unite:pourcentage
+p006-t673	*	2			calcul:part
 p006-t673	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
 p006-t673	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
 p006-t673	2	*			dispositif:controle-automatise
@@ -19,7 +19,7 @@ p006-t673	4	1	1978200000	1000000
 p006-t673	4	2	100		
 p010-t185	*	*			dispositif:amendes-de-la-police-de-circulation
 p010-t185	*	1			unite:euro
-p010-t185	*	2			calcul:part unite:pourcentage
+p010-t185	*	2			calcul:part
 p010-t185	0	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
 p010-t185	1	*			affectation:desendettement-de-l-etat
 p010-t185	2	*			administration:afitf affectation:infrastructures-de-transport

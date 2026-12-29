@@ -5,13 +5,13 @@ p011-t249	*	2			etape:plf exercice:2020 grandeur:ae
 p011-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p011-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p011-t249	0	*			programme:p851
-p011-t249	1	*			action:p851-01 programme:p851
+p011-t249	1	*			action:p851-01
 p011-t249	2	*			programme:p852
-p011-t249	3	*			action:p852-01 programme:p852
+p011-t249	3	*			action:p852-01
 p011-t249	4	*			programme:p853
-p011-t249	5	*			action:p853-01 programme:p853
+p011-t249	5	*			action:p853-01
 p011-t249	6	*			programme:p854
-p011-t249	7	*			action:p854-01 programme:p854
+p011-t249	7	*			action:p854-01
 p011-t249	0	1	1000000000		
 p011-t249	0	2	1000000000		
 p011-t249	0	4	480950000		
@@ -52,19 +52,19 @@ p013-t249	7	1	1245350000		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p013-t249	7	2	1250296650		etape:plf exercice:2020 grandeur:ae
 p013-t249	7	4	1114300000		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	7	5	1041669980		etape:plf exercice:2020 grandeur:cp
-p019-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p851 titre:t7
+p019-t262	*	*			etape:plf exercice:2020 grandeur:ae titre:t7
 p019-t262	0	1	1000000000		action:p851-01
-p019-t262	1	1	1000000000		
-p019-t403	*	*			etape:plf exercice:2020 grandeur:cp programme:p851 titre:t7
+p019-t262	1	1	1000000000		programme:p851
+p019-t403	*	*			etape:plf exercice:2020 grandeur:cp titre:t7
 p019-t403	0	1	367073330		action:p851-01
-p019-t403	1	1	367073330		
-p020-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p851 titre:t7
+p019-t403	1	1	367073330		programme:p851
+p020-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 titre:t7
 p020-t263	0	1	1000000000		action:p851-01
-p020-t263	1	1	1000000000		
-p020-t404	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p851 titre:t7
+p020-t263	1	1	1000000000		programme:p851
+p020-t404	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 titre:t7
 p020-t404	0	1	480950000		action:p851-01
-p020-t404	1	1	480950000		
-p022-t232	*	*			etape:plf exercice:2020 programme:p851
+p020-t404	1	1	480950000		programme:p851
+p022-t232	*	*			etape:plf exercice:2020
 p022-t232	*	1			grandeur:ae titre:t2
 p022-t232	*	2			grandeur:ae titre:hors-t2
 p022-t232	*	3			grandeur:ae
@@ -72,6 +72,7 @@ p022-t232	*	4			grandeur:cp titre:t2
 p022-t232	*	5			grandeur:cp titre:hors-t2
 p022-t232	*	6			grandeur:cp
 p022-t232	0	*			action:p851-01
+p022-t232	1	*			programme:p851
 p022-t232	0	1	0		
 p022-t232	0	2	1000000000		
 p022-t232	0	3	1000000000		
@@ -84,19 +85,19 @@ p022-t232	1	3	1000000000
 p022-t232	1	4	0		
 p022-t232	1	5	367073330		
 p022-t232	1	6	367073330		
-p031-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p852 titre:t7
+p031-t262	*	*			etape:plf exercice:2020 grandeur:ae titre:t7
 p031-t262	0	1	250296650		action:p852-01
-p031-t262	1	1	250296650		
-p031-t403	*	*			etape:plf exercice:2020 grandeur:cp programme:p852 titre:t7
+p031-t262	1	1	250296650		programme:p852
+p031-t403	*	*			etape:plf exercice:2020 grandeur:cp titre:t7
 p031-t403	0	1	250296650		action:p852-01
-p031-t403	1	1	250296650		
-p032-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p852 titre:t7
+p031-t403	1	1	250296650		programme:p852
+p032-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 titre:t7
 p032-t263	0	1	245350000		action:p852-01
-p032-t263	1	1	245350000		
-p032-t404	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p852 titre:t7
+p032-t263	1	1	245350000		programme:p852
+p032-t404	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 titre:t7
 p032-t404	0	1	245350000		action:p852-01
-p032-t404	1	1	245350000		
-p034-t232	*	*			etape:plf exercice:2020 programme:p852
+p032-t404	1	1	245350000		programme:p852
+p034-t232	*	*			etape:plf exercice:2020
 p034-t232	*	1			grandeur:ae titre:t2
 p034-t232	*	2			grandeur:ae titre:hors-t2
 p034-t232	*	3			grandeur:ae
@@ -104,6 +105,7 @@ p034-t232	*	4			grandeur:cp titre:t2
 p034-t232	*	5			grandeur:cp titre:hors-t2
 p034-t232	*	6			grandeur:cp
 p034-t232	0	*			action:p852-01
+p034-t232	1	*			programme:p852
 p034-t232	0	1	0		
 p034-t232	0	2	250296650		
 p034-t232	0	3	250296650		
@@ -116,19 +118,19 @@ p034-t232	1	3	250296650
 p034-t232	1	4	0		
 p034-t232	1	5	250296650		
 p034-t232	1	6	250296650		
-p039-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p853 titre:t7
+p039-t262	*	*			etape:plf exercice:2020 grandeur:ae titre:t7
 p039-t262	0	1	0		action:p853-01
-p039-t262	1	1	0		
-p039-t403	*	*			etape:plf exercice:2020 grandeur:cp programme:p853 titre:t7
+p039-t262	1	1	0		programme:p853
+p039-t403	*	*			etape:plf exercice:2020 grandeur:cp titre:t7
 p039-t403	0	1	424300000		action:p853-01
-p039-t403	1	1	424300000		
-p040-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p853 titre:t7
+p039-t403	1	1	424300000		programme:p853
+p040-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 titre:t7
 p040-t263	0	1	0		action:p853-01
-p040-t263	1	1	0		
-p040-t404	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p853 titre:t7
+p040-t263	1	1	0		programme:p853
+p040-t404	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 titre:t7
 p040-t404	0	1	388000000		action:p853-01
-p040-t404	1	1	388000000		
-p042-t232	*	*			etape:plf exercice:2020 programme:p853
+p040-t404	1	1	388000000		programme:p853
+p042-t232	*	*			etape:plf exercice:2020
 p042-t232	*	1			grandeur:ae titre:t2
 p042-t232	*	2			grandeur:ae titre:hors-t2
 p042-t232	*	3			grandeur:ae
@@ -136,6 +138,7 @@ p042-t232	*	4			grandeur:cp titre:t2
 p042-t232	*	5			grandeur:cp titre:hors-t2
 p042-t232	*	6			grandeur:cp
 p042-t232	0	*			action:p853-01
+p042-t232	1	*			programme:p853
 p042-t232	0	1	0		
 p042-t232	0	2	0		
 p042-t232	0	3	0		
@@ -148,9 +151,9 @@ p042-t232	1	3	0
 p042-t232	1	4	0		
 p042-t232	1	5	424300000		
 p042-t232	1	6	424300000		
-p047-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p854 titre:t7
+p047-t262	*	*			etape:plf exercice:2020 grandeur:ae titre:t7
 p047-t262	0	1	0		action:p854-01
-p047-t262	1	1	0		
-p047-t395	*	*			etape:plf exercice:2020 grandeur:cp programme:p854 titre:t7
+p047-t262	1	1	0		programme:p854
+p047-t395	*	*			etape:plf exercice:2020 grandeur:cp titre:t7
 p047-t395	0	1	0		action:p854-01
-p047-t395	1	1	0		
+p047-t395	1	1	0		programme:p854

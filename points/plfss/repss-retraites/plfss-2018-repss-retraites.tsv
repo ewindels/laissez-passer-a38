@@ -6,9 +6,9 @@ p053-t133	*	3			exercice:2014
 p053-t133	*	4			exercice:2015
 p053-t133	*	5			exercice:2016
 p053-t133	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
-p053-t133	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p053-t133	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes
 p053-t133	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
-p053-t133	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p053-t133	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes
 p053-t133	0	1	254509		
 p053-t133	0	2	289681		
 p053-t133	0	3	272551		

@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			statut:realisation
 p072-t151	*	*			exercice:2023 prestation:prime-d-activite
-p072-t151	*	2			calcul:part grandeur:beneficiaires repartition:composition-familiale unite:pourcentage
+p072-t151	*	2			calcul:part grandeur:beneficiaires repartition:composition-familiale
 p072-t151	*	3			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p072-t151	0	*			composition-familiale:seul-sans-enfant
 p072-t151	1	*			composition-familiale:seul-avec-un-enfant

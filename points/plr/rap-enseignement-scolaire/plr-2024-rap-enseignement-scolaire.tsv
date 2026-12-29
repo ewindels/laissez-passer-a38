@@ -27,7 +27,7 @@ p033-t380	6	3	62.2
 p033-t380	6	7	87		
 p033-t380	7	3	76.8		
 p033-t380	7	7	92		
-p046-t254	*	*			budget:budget-general exercice:2024 programme:p140 unite:euro
+p046-t254	*	*			budget:budget-general exercice:2024 unite:euro
 p046-t254	*	2			grandeur:ae titre:t2
 p046-t254	*	3			grandeur:ae titre:hors-t2
 p046-t254	*	4			grandeur:ae
@@ -48,8 +48,8 @@ p046-t254	10	*			action:p140-06 etape:lfi
 p046-t254	11	*			action:p140-06 etape:execution
 p046-t254	12	*			action:p140-07 etape:lfi
 p046-t254	13	*			action:p140-07 etape:execution
-p046-t254	14	*			etape:lfi
-p046-t254	17	*			etape:execution
+p046-t254	14	*			etape:lfi programme:p140
+p046-t254	17	*			etape:execution programme:p140
 p046-t254	0	2	6484182358		
 p046-t254	0	3	758982		
 p046-t254	0	4	6484941340		fonds-de-concours:inclus
@@ -142,7 +142,7 @@ p046-t254	17	4	26689144807
 p046-t254	17	5	26590427344		
 p046-t254	17	6	95117592		
 p046-t254	17	7	26685544935		
-p219-t254	*	*			budget:budget-general exercice:2024 programme:p139 unite:euro
+p219-t254	*	*			budget:budget-general exercice:2024 unite:euro
 p219-t254	*	2			grandeur:ae titre:t2
 p219-t254	*	3			grandeur:ae titre:hors-t2
 p219-t254	*	4			grandeur:ae
@@ -173,8 +173,8 @@ p219-t254	20	*			action:p139-11 etape:lfi
 p219-t254	21	*			action:p139-11 etape:execution
 p219-t254	22	*			action:p139-12 etape:lfi
 p219-t254	23	*			action:p139-12 etape:execution
-p219-t254	24	*			etape:lfi
-p219-t254	27	*			etape:execution
+p219-t254	24	*			etape:lfi programme:p139
+p219-t254	27	*			etape:execution programme:p139
 p219-t254	0	2	614630972		
 p219-t254	0	4	614630972		fonds-de-concours:inclus
 p219-t254	0	5	614630972		

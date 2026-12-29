@@ -1,6 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			budget:budget-general exercice:2023 mission:aide-publique-au-developpement unite:euro
-p089-t254	*	*			programme:p209
 p089-t254	*	2			grandeur:ae titre:t2
 p089-t254	*	3			grandeur:ae titre:hors-t2
 p089-t254	*	4			grandeur:ae
@@ -15,8 +14,8 @@ p089-t254	4	*			action:p209-07 etape:lfi
 p089-t254	5	*			action:p209-07 etape:execution
 p089-t254	6	*			action:p209-08 etape:lfi
 p089-t254	7	*			action:p209-08 etape:execution
-p089-t254	8	*			etape:lfi
-p089-t254	11	*			etape:execution
+p089-t254	8	*			etape:lfi programme:p209
+p089-t254	11	*			etape:execution programme:p209
 p089-t254	0	3	2166235905		
 p089-t254	0	4	2166235905		fonds-de-concours:inclus
 p089-t254	0	6	2075081092		
@@ -61,12 +60,11 @@ p089-t254	11	4	3721877957
 p089-t254	11	5	157397226		
 p089-t254	11	6	3017332851		
 p089-t254	11	7	3174730078		
-p157-t254	*	*			programme:p370
-p157-t254	*	2			grandeur:ae titre:t2
-p157-t254	*	3			grandeur:ae titre:hors-t2
+p157-t254	*	2			grandeur:ae programme:p370 titre:t2
+p157-t254	*	3			grandeur:ae programme:p370 titre:hors-t2
 p157-t254	*	4			grandeur:ae
-p157-t254	*	5			grandeur:cp titre:t2
-p157-t254	*	6			grandeur:cp titre:hors-t2
+p157-t254	*	5			grandeur:cp programme:p370 titre:t2
+p157-t254	*	6			grandeur:cp programme:p370 titre:hors-t2
 p157-t254	*	7			grandeur:cp
 p157-t254	0	*			action:p370-01 etape:lfi fonds-de-concours:inclus
 p157-t254	1	*			action:p370-01 etape:execution
@@ -84,13 +82,13 @@ p157-t254	3	4	0
 p157-t254	3	7	0		
 p157-t254	4	2	0		
 p157-t254	4	3	0		
-p157-t254	4	4	0		
+p157-t254	4	4	0		programme:p370
 p157-t254	4	5	0		
 p157-t254	4	6	0		
-p157-t254	4	7	0		
+p157-t254	4	7	0		programme:p370
 p157-t254	7	2	0		
 p157-t254	7	3	0		
-p157-t254	7	4	0		
+p157-t254	7	4	0		programme:p370
 p157-t254	7	5	0		
 p157-t254	7	6	0		
-p157-t254	7	7	0		
+p157-t254	7	7	0		programme:p370

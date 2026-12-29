@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p054-t137	*	*			calcul:part grandeur:volume soin:protheses-dentaires statut:realisation unite:pourcentage
+p054-t137	*	*			calcul:part grandeur:volume soin:protheses-dentaires statut:realisation
 p054-t137	*	1			exercice:2019
 p054-t137	*	2			exercice:2020
 p054-t137	*	3			exercice:2021
@@ -39,7 +39,7 @@ p054-t137	7	3	2
 p054-t137	8	1	59		
 p054-t137	8	2	30		
 p054-t137	8	3	26		
-p054-t494	*	*			calcul:part financeur:menages grandeur:depense soin:soins-et-protheses-dentaires statut:realisation unite:pourcentage
+p054-t494	*	*			calcul:part financeur:menages grandeur:depense soin:soins-et-protheses-dentaires statut:realisation
 p054-t494	0	0	26.4		exercice:2010
 p054-t494	0	1	26.3		exercice:2011
 p054-t494	0	2	25.6		exercice:2012
@@ -50,7 +50,7 @@ p054-t494	0	6	22.5		exercice:2016
 p054-t494	0	7	22		exercice:2017
 p054-t494	0	8	20.2		exercice:2018
 p054-t494	0	9	21.1		exercice:2019
-p056-t137	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante soin:audioprotheses statut:realisation unite:pourcentage
+p056-t137	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante soin:audioprotheses statut:realisation
 p056-t137	*	1			exercice:2019
 p056-t137	*	2			exercice:2020
 p056-t137	*	3			exercice:2021
@@ -117,7 +117,7 @@ p058-t138	8	1	416000	1000
 p058-t138	8	2	421000	1000	
 p058-t138	8	3	414000	1000	
 p058-t138	8	4	714000	1000	
-p060-t330	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante statut:realisation unite:pourcentage
+p060-t330	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante statut:realisation
 p060-t330	*	1			exercice:2020
 p060-t330	*	2			exercice:2021
 p060-t330	0	*			soin:montures
@@ -156,7 +156,7 @@ p060-t330	10	1	87
 p060-t330	10	2	89		
 p060-t330	11	1	4		
 p060-t330	11	2	4		
-p061-t231	*	*			calcul:part financeur:menages grandeur:depense soin:optique-medicale statut:realisation unite:pourcentage
+p061-t231	*	*			calcul:part financeur:menages grandeur:depense soin:optique-medicale statut:realisation
 p061-t231	0	0	35		exercice:2010
 p061-t231	0	1	33		exercice:2011
 p061-t231	0	2	30		exercice:2012
@@ -200,7 +200,7 @@ p066-t332	3	3	22
 p066-t332	3	4	10		
 p066-t332	3	5	41		
 p066-t332	3	6	34		
-p070-t151	*	*			calcul:part edition:2022 grandeur:volume panier:100-pour-cent-sante publication:rapport statut:prevision unite:pourcentage
+p070-t151	*	*			calcul:part edition:2022 grandeur:volume panier:100-pour-cent-sante publication:rapport statut:prevision
 p070-t151	*	1			exercice:2019
 p070-t151	*	2			exercice:2020
 p070-t151	*	3			exercice:2021
@@ -224,7 +224,7 @@ p070-t151	2	2	26
 p070-t151	2	3	26		
 p070-t151	2	4	26		
 p070-t151	2	5	26		
-p070-t213	*	*			calcul:part edition:2022 grandeur:volume periode:2019-2023 publication:rapport soin:protheses-dentaires statut:prevision unite:pourcentage
+p070-t213	*	*			calcul:part edition:2022 grandeur:volume periode:2019-2023 publication:rapport soin:protheses-dentaires statut:prevision
 p070-t213	0	1	46		panier:100-pour-cent-sante
 p070-t213	0	2	25		panier:tarifs-maitrises
 p070-t213	0	3	29		panier:tarifs-libres
@@ -364,7 +364,7 @@ p075-t151	4	1	269000000	1000000
 p075-t151	4	2	249000000	1000000	
 p075-t151	5	1	144000000	1000000	
 p075-t151	5	2	338000000	1000000	
-p077-t191	*	*			calcul:part exercice:2020 grandeur:depense statut:realisation unite:pourcentage
+p077-t191	*	*			calcul:part exercice:2020 grandeur:depense statut:realisation
 p077-t191	*	1			panier:100-pour-cent-sante soin:protheses-dentaires
 p077-t191	*	2			panier:100-pour-cent-sante soin:audioprotheses
 p077-t191	*	3			panier:100-pour-cent-sante soin:optique-medicale
@@ -444,7 +444,7 @@ p099-t161	4	1	3173626
 p099-t161	4	2	1667069		
 p099-t161	4	3	2792234		
 p099-t161	4	4	1535319		
-p101-t189	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante unite:pourcentage
+p101-t189	*	*			calcul:part grandeur:volume panier:100-pour-cent-sante
 p101-t189	*	2			exercice:2019
 p101-t189	*	3			exercice:2020
 p101-t189	*	4			exercice:2021

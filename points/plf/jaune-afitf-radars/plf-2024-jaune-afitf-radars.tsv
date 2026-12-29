@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			exercice:2022 grandeur:recette statut:realisation
 p008-t134	*	1			unite:euro
-p008-t134	*	2			calcul:part unite:pourcentage
+p008-t134	*	2			calcul:part
 p008-t134	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
 p008-t134	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
 p008-t134	2	*			dispositif:controle-automatise
@@ -19,7 +19,7 @@ p008-t134	4	1	1874000000	1000000
 p008-t134	4	2	100		
 p012-t134	*	*			dispositif:amendes-de-la-police-de-circulation
 p012-t134	*	1			unite:euro
-p012-t134	*	2			calcul:part unite:pourcentage
+p012-t134	*	2			calcul:part
 p012-t134	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
 p012-t134	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
 p012-t134	2	*			administration:afitf affectation:infrastructures-de-transport

@@ -1,9 +1,9 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p041-t254	*	*			budget:comptes-speciaux exercice:2023 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale programme:p794 unite:euro
-p041-t254	*	2			grandeur:ae titre:t2
+p041-t254	*	*			budget:comptes-speciaux exercice:2023 mission:financement-des-aides-aux-collectivites-pour-l-electrification-rurale unite:euro
+p041-t254	*	2			grandeur:ae programme:p794 titre:t2
 p041-t254	*	3			grandeur:ae titre:hors-t2
 p041-t254	*	4			grandeur:ae
-p041-t254	*	5			grandeur:cp titre:t2
+p041-t254	*	5			grandeur:cp programme:p794 titre:t2
 p041-t254	*	6			grandeur:cp titre:hors-t2
 p041-t254	*	7			grandeur:cp
 p041-t254	0	*			action:p794-02 etape:lfi
@@ -70,14 +70,14 @@ p041-t254	13	4	0
 p041-t254	13	6	88520		
 p041-t254	13	7	88520		
 p041-t254	14	2	0		
-p041-t254	14	3	8500000		
-p041-t254	14	4	8500000		
+p041-t254	14	3	8500000		programme:p794
+p041-t254	14	4	8500000		programme:p794
 p041-t254	14	5	0		
-p041-t254	14	6	8500000		
-p041-t254	14	7	8500000		
+p041-t254	14	6	8500000		programme:p794
+p041-t254	14	7	8500000		programme:p794
 p041-t254	17	2	0		
-p041-t254	17	3	6881984		
-p041-t254	17	4	6881984		
+p041-t254	17	3	6881984		programme:p794
+p041-t254	17	4	6881984		programme:p794
 p041-t254	17	5	0		
-p041-t254	17	6	4967453		
-p041-t254	17	7	4967453		
+p041-t254	17	6	4967453		programme:p794
+p041-t254	17	7	4967453		programme:p794

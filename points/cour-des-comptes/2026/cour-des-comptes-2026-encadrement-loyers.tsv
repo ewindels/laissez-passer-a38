@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p167-t149	*	*			calcul:part dispositif:encadrement-des-loyers grandeur:logements statut:realisation statut-d-occupation:locataire-du-parc-prive unite:pourcentage
+p167-t149	*	*			calcul:part dispositif:encadrement-des-loyers grandeur:logements statut:realisation statut-d-occupation:locataire-du-parc-prive
 p167-t149	*	1			situation:loyer-superieur-au-loyer-de-reference-majore
 p167-t149	*	2			situation:loyer-inferieur-au-loyer-de-reference-minore
 p167-t149	0	*			territoire:bordeaux

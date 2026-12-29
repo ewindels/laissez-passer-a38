@@ -14,42 +14,42 @@ p013-t230	*	4			exercice:2010 grandeur:cp maquette:2011
 p013-t230	*	5			exercice:2011 grandeur:cp
 p013-t230	0	*			etape:lfi fonds-de-concours:inclus programme:p102
 p013-t230	1	*			etape:execution programme:p102
-p013-t230	2	*			action:p102-01 etape:lfi fonds-de-concours:inclus programme:p102
-p013-t230	3	*			action:p102-01 etape:execution programme:p102
-p013-t230	4	*			action:p102-02 etape:lfi fonds-de-concours:inclus programme:p102
-p013-t230	5	*			action:p102-02 etape:execution programme:p102
+p013-t230	2	*			action:p102-01 etape:lfi fonds-de-concours:inclus
+p013-t230	3	*			action:p102-01 etape:execution
+p013-t230	4	*			action:p102-02 etape:lfi fonds-de-concours:inclus
+p013-t230	5	*			action:p102-02 etape:execution
 p013-t230	6	*			etape:lfi fonds-de-concours:inclus programme:p103
 p013-t230	7	*			etape:execution programme:p103
-p013-t230	8	*			action:p103-01 etape:lfi fonds-de-concours:inclus programme:p103
-p013-t230	9	*			action:p103-01 etape:execution programme:p103
-p013-t230	10	*			action:p103-02 etape:lfi fonds-de-concours:inclus programme:p103
-p013-t230	11	*			action:p103-02 etape:execution programme:p103
-p013-t230	12	*			action:p103-03 etape:lfi fonds-de-concours:inclus programme:p103
-p013-t230	13	*			action:p103-03 etape:execution programme:p103
+p013-t230	8	*			action:p103-01 etape:lfi fonds-de-concours:inclus
+p013-t230	9	*			action:p103-01 etape:execution
+p013-t230	10	*			action:p103-02 etape:lfi fonds-de-concours:inclus
+p013-t230	11	*			action:p103-02 etape:execution
+p013-t230	12	*			action:p103-03 etape:lfi fonds-de-concours:inclus
+p013-t230	13	*			action:p103-03 etape:execution
 p013-t230	14	*			etape:lfi fonds-de-concours:inclus programme:p111
 p013-t230	15	*			etape:execution programme:p111
-p013-t230	16	*			action:p111-01 etape:lfi fonds-de-concours:inclus programme:p111
-p013-t230	17	*			action:p111-01 etape:execution programme:p111
-p013-t230	18	*			action:p111-02 etape:lfi fonds-de-concours:inclus programme:p111
-p013-t230	19	*			action:p111-02 etape:execution programme:p111
-p013-t230	20	*			action:p111-03 etape:lfi fonds-de-concours:inclus programme:p111
-p013-t230	21	*			action:p111-03 etape:execution programme:p111
-p013-t230	23	*			action:p111-05 etape:lfi fonds-de-concours:inclus programme:p111
-p013-t230	24	*			action:p111-05 etape:execution programme:p111
+p013-t230	16	*			action:p111-01 etape:lfi fonds-de-concours:inclus
+p013-t230	17	*			action:p111-01 etape:execution
+p013-t230	18	*			action:p111-02 etape:lfi fonds-de-concours:inclus
+p013-t230	19	*			action:p111-02 etape:execution
+p013-t230	20	*			action:p111-03 etape:lfi fonds-de-concours:inclus
+p013-t230	21	*			action:p111-03 etape:execution
+p013-t230	23	*			action:p111-05 etape:lfi fonds-de-concours:inclus
+p013-t230	24	*			action:p111-05 etape:execution
 p013-t230	25	*			etape:lfi fonds-de-concours:inclus programme:p155
 p013-t230	26	*			etape:execution programme:p155
-p013-t230	27	*			action:p155-02 etape:lfi fonds-de-concours:inclus programme:p155
-p013-t230	28	*			action:p155-02 etape:execution programme:p155
-p013-t230	29	*			action:p155-03 etape:lfi fonds-de-concours:inclus programme:p155
-p013-t230	30	*			action:p155-03 etape:execution programme:p155
-p013-t230	31	*			action:p155-04 etape:lfi fonds-de-concours:inclus programme:p155
-p013-t230	32	*			action:p155-04 etape:execution programme:p155
-p013-t230	33	*			action:p155-05 etape:lfi fonds-de-concours:inclus programme:p155
-p013-t230	34	*			action:p155-05 etape:execution programme:p155
-p013-t230	35	*			action:p155-06 etape:lfi fonds-de-concours:inclus programme:p155
-p013-t230	36	*			action:p155-06 etape:execution programme:p155
-p013-t230	37	*			action:p155-07 etape:lfi fonds-de-concours:inclus programme:p155
-p013-t230	38	*			action:p155-07 etape:execution programme:p155
+p013-t230	27	*			action:p155-02 etape:lfi fonds-de-concours:inclus
+p013-t230	28	*			action:p155-02 etape:execution
+p013-t230	29	*			action:p155-03 etape:lfi fonds-de-concours:inclus
+p013-t230	30	*			action:p155-03 etape:execution
+p013-t230	31	*			action:p155-04 etape:lfi fonds-de-concours:inclus
+p013-t230	32	*			action:p155-04 etape:execution
+p013-t230	33	*			action:p155-05 etape:lfi fonds-de-concours:inclus
+p013-t230	34	*			action:p155-05 etape:execution
+p013-t230	35	*			action:p155-06 etape:lfi fonds-de-concours:inclus
+p013-t230	36	*			action:p155-06 etape:execution
+p013-t230	37	*			action:p155-07 etape:lfi fonds-de-concours:inclus
+p013-t230	38	*			action:p155-07 etape:execution
 p013-t230	0	2	5858685500		
 p013-t230	0	3	6889029885		
 p013-t230	0	4	5903445500		
@@ -198,23 +198,25 @@ p013-t230	38	2	9155583
 p013-t230	38	3	8602546		
 p013-t230	38	4	9640547		
 p013-t230	38	5	10098159		
-p020-t254	*	*			exercice:2011 grandeur:ae programme:p102
+p020-t254	*	*			exercice:2011 grandeur:ae
 p020-t254	*	3			titre:t3
 p020-t254	*	4			etape:execution titre:t5
 p020-t254	*	5			titre:t6
 p020-t254	*	7			etape:lfi fonds-de-concours:inclus
 p020-t254	0	*			action:p102-01
 p020-t254	1	*			action:p102-01 etape:execution
-p020-t254	2	*			action:p102-01 sous-action:p102-01-01
-p020-t254	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p020-t254	4	*			action:p102-01 sous-action:p102-01-02
-p020-t254	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p020-t254	2	*			sous-action:p102-01-01
+p020-t254	3	*			etape:execution sous-action:p102-01-01
+p020-t254	4	*			sous-action:p102-01-02
+p020-t254	5	*			etape:execution sous-action:p102-01-02
 p020-t254	6	*			action:p102-02
 p020-t254	7	*			action:p102-02
-p020-t254	8	*			action:p102-02 sous-action:p102-02-01
-p020-t254	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p020-t254	10	*			action:p102-02 sous-action:p102-02-02
-p020-t254	11	*			action:p102-02 sous-action:p102-02-02
+p020-t254	8	*			sous-action:p102-02-01
+p020-t254	9	*			etape:execution sous-action:p102-02-01
+p020-t254	10	*			sous-action:p102-02-02
+p020-t254	11	*			sous-action:p102-02-02
+p020-t254	12	*			programme:p102
+p020-t254	16	*			programme:p102
 p020-t254	0	3	1361570000		etape:lfi
 p020-t254	0	5	1761617750		etape:lfi
 p020-t254	0	6	3123187750		etape:lfi
@@ -267,23 +269,25 @@ p020-t254	16	3	1643771261		etape:execution
 p020-t254	16	4	-4586		
 p020-t254	16	5	5102941753		etape:execution
 p020-t254	16	6	6746708428		etape:execution
-p021-t254	*	*			exercice:2011 grandeur:cp programme:p102
+p021-t254	*	*			exercice:2011 grandeur:cp
 p021-t254	*	3			titre:t3
 p021-t254	*	4			etape:execution titre:t5
 p021-t254	*	5			titre:t6
 p021-t254	*	7			etape:lfi fonds-de-concours:inclus
 p021-t254	0	*			action:p102-01
 p021-t254	1	*			action:p102-01 etape:execution
-p021-t254	2	*			action:p102-01 sous-action:p102-01-01
-p021-t254	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p021-t254	4	*			action:p102-01 sous-action:p102-01-02
-p021-t254	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p021-t254	2	*			sous-action:p102-01-01
+p021-t254	3	*			etape:execution sous-action:p102-01-01
+p021-t254	4	*			sous-action:p102-01-02
+p021-t254	5	*			etape:execution sous-action:p102-01-02
 p021-t254	6	*			action:p102-02
 p021-t254	7	*			action:p102-02
-p021-t254	8	*			action:p102-02 sous-action:p102-02-01
-p021-t254	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p021-t254	10	*			action:p102-02 sous-action:p102-02-02
-p021-t254	11	*			action:p102-02 sous-action:p102-02-02
+p021-t254	8	*			sous-action:p102-02-01
+p021-t254	9	*			etape:execution sous-action:p102-02-01
+p021-t254	10	*			sous-action:p102-02-02
+p021-t254	11	*			sous-action:p102-02-02
+p021-t254	12	*			programme:p102
+p021-t254	16	*			programme:p102
 p021-t254	0	3	1361570000		etape:lfi
 p021-t254	0	5	1774693912		etape:lfi
 p021-t254	0	6	3136263912		etape:lfi
@@ -336,23 +340,24 @@ p021-t254	16	3	1625859779		etape:execution
 p021-t254	16	4	0		
 p021-t254	16	5	4695610684		etape:execution
 p021-t254	16	6	6321470463		etape:execution
-p022-t255	*	*			exercice:2010 grandeur:ae maquette:2011 programme:p102
+p022-t255	*	*			exercice:2010 grandeur:ae maquette:2011
 p022-t255	*	3			titre:t3
 p022-t255	*	4			titre:t6
 p022-t255	*	5			etape:lfi
 p022-t255	0	*			action:p102-01
 p022-t255	1	*			action:p102-01 etape:execution
-p022-t255	2	*			action:p102-01 sous-action:p102-01-01
-p022-t255	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p022-t255	4	*			action:p102-01 sous-action:p102-01-02
-p022-t255	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p022-t255	2	*			sous-action:p102-01-01
+p022-t255	3	*			etape:execution sous-action:p102-01-01
+p022-t255	4	*			sous-action:p102-01-02
+p022-t255	5	*			etape:execution sous-action:p102-01-02
 p022-t255	6	*			action:p102-02
 p022-t255	7	*			action:p102-02 etape:execution
-p022-t255	8	*			action:p102-02 sous-action:p102-02-01
-p022-t255	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p022-t255	10	*			action:p102-02 sous-action:p102-02-02
-p022-t255	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p022-t255	13	*			etape:execution
+p022-t255	8	*			sous-action:p102-02-01
+p022-t255	9	*			etape:execution sous-action:p102-02-01
+p022-t255	10	*			sous-action:p102-02-02
+p022-t255	11	*			etape:execution sous-action:p102-02-02
+p022-t255	12	*			programme:p102
+p022-t255	13	*			etape:execution programme:p102
 p022-t255	0	3	1450993191		etape:lfi
 p022-t255	0	4	1679190809		etape:lfi
 p022-t255	0	5	3130184000		
@@ -402,23 +407,24 @@ p022-t255	12	6	5858685500		etape:lfi fonds-de-concours:inclus
 p022-t255	13	3	1660799995		
 p022-t255	13	4	5791629284		
 p022-t255	13	6	7452429279		
-p022-t524	*	*			exercice:2010 grandeur:cp maquette:2011 programme:p102
+p022-t524	*	*			exercice:2010 grandeur:cp maquette:2011
 p022-t524	*	3			titre:t3
 p022-t524	*	4			titre:t6
 p022-t524	*	5			etape:lfi
 p022-t524	0	*			action:p102-01
 p022-t524	1	*			action:p102-01 etape:execution
-p022-t524	2	*			action:p102-01 sous-action:p102-01-01
-p022-t524	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p022-t524	4	*			action:p102-01 sous-action:p102-01-02
-p022-t524	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p022-t524	2	*			sous-action:p102-01-01
+p022-t524	3	*			etape:execution sous-action:p102-01-01
+p022-t524	4	*			sous-action:p102-01-02
+p022-t524	5	*			etape:execution sous-action:p102-01-02
 p022-t524	6	*			action:p102-02
 p022-t524	7	*			action:p102-02 etape:execution
-p022-t524	8	*			action:p102-02 sous-action:p102-02-01
-p022-t524	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p022-t524	10	*			action:p102-02 sous-action:p102-02-02
-p022-t524	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p022-t524	13	*			etape:execution
+p022-t524	8	*			sous-action:p102-02-01
+p022-t524	9	*			etape:execution sous-action:p102-02-01
+p022-t524	10	*			sous-action:p102-02-02
+p022-t524	11	*			etape:execution sous-action:p102-02-02
+p022-t524	12	*			programme:p102
+p022-t524	13	*			etape:execution programme:p102
 p022-t524	0	3	1450993191		etape:lfi
 p022-t524	0	4	1688870809		etape:lfi
 p022-t524	0	5	3139864000		
@@ -468,25 +474,25 @@ p022-t524	12	6	5903445500		etape:lfi fonds-de-concours:inclus
 p022-t524	13	3	1652644722		
 p022-t524	13	4	5801952185		
 p022-t524	13	6	7454596907		
-p045-t221	*	*			exercice:2011 programme:p102
+p045-t221	*	*			exercice:2011
 p045-t221	*	4			grandeur:ae titre:hors-t2
 p045-t221	*	5			grandeur:ae
 p045-t221	*	7			grandeur:cp titre:hors-t2
 p045-t221	*	8			grandeur:cp
 p045-t221	0	*			action:p102-01 etape:lfi
 p045-t221	1	*			action:p102-01 etape:execution
-p045-t221	2	*			action:p102-01 etape:lfi sous-action:p102-01-01
-p045-t221	3	*			action:p102-01 etape:execution sous-action:p102-01-01
-p045-t221	4	*			action:p102-01 etape:lfi sous-action:p102-01-02
-p045-t221	5	*			action:p102-01 etape:execution sous-action:p102-01-02
+p045-t221	2	*			etape:lfi sous-action:p102-01-01
+p045-t221	3	*			etape:execution sous-action:p102-01-01
+p045-t221	4	*			etape:lfi sous-action:p102-01-02
+p045-t221	5	*			etape:execution sous-action:p102-01-02
 p045-t221	6	*			action:p102-02 etape:lfi
 p045-t221	7	*			action:p102-02 etape:execution
-p045-t221	8	*			action:p102-02 etape:lfi sous-action:p102-02-01
-p045-t221	9	*			action:p102-02 etape:execution sous-action:p102-02-01
-p045-t221	10	*			action:p102-02 etape:lfi sous-action:p102-02-02
-p045-t221	11	*			action:p102-02 etape:execution sous-action:p102-02-02
-p045-t221	12	*			etape:lfi
-p045-t221	15	*			etape:execution
+p045-t221	8	*			etape:lfi sous-action:p102-02-01
+p045-t221	9	*			etape:execution sous-action:p102-02-01
+p045-t221	10	*			etape:lfi sous-action:p102-02-02
+p045-t221	11	*			etape:execution sous-action:p102-02-02
+p045-t221	12	*			etape:lfi programme:p102
+p045-t221	15	*			etape:execution programme:p102
 p045-t221	0	4	3123187750		
 p045-t221	0	5	3123187750		fonds-de-concours:inclus
 p045-t221	0	7	3136263912		
@@ -543,29 +549,31 @@ p045-t221	15	4	6746708428
 p045-t221	15	5	6746708428		
 p045-t221	15	7	6321470463		
 p045-t221	15	8	6321470463		
-p104-t254	*	*			exercice:2011 grandeur:ae programme:p103
+p104-t254	*	*			exercice:2011 grandeur:ae
 p104-t254	*	3			titre:t3
 p104-t254	*	4			etape:execution titre:t5
 p104-t254	*	5			titre:t6
 p104-t254	*	7			etape:lfi fonds-de-concours:inclus
 p104-t254	0	*			action:p103-01
 p104-t254	1	*			action:p103-01 etape:execution
-p104-t254	2	*			action:p103-01 sous-action:p103-01-01
-p104-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p104-t254	4	*			action:p103-01 sous-action:p103-01-02
-p104-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p104-t254	2	*			sous-action:p103-01-01
+p104-t254	3	*			etape:execution sous-action:p103-01-01
+p104-t254	4	*			sous-action:p103-01-02
+p104-t254	5	*			etape:execution sous-action:p103-01-02
 p104-t254	6	*			action:p103-02
 p104-t254	7	*			action:p103-02
-p104-t254	8	*			action:p103-02 sous-action:p103-02-03
-p104-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p104-t254	10	*			action:p103-02 sous-action:p103-02-04
-p104-t254	11	*			action:p103-02 sous-action:p103-02-04
+p104-t254	8	*			sous-action:p103-02-03
+p104-t254	9	*			etape:execution sous-action:p103-02-03
+p104-t254	10	*			sous-action:p103-02-04
+p104-t254	11	*			sous-action:p103-02-04
 p104-t254	12	*			action:p103-03
 p104-t254	13	*			action:p103-03 etape:execution
-p104-t254	14	*			action:p103-03 sous-action:p103-03-01
-p104-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p104-t254	16	*			action:p103-03 sous-action:p103-03-02
-p104-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
+p104-t254	14	*			sous-action:p103-03-01
+p104-t254	15	*			etape:execution sous-action:p103-03-01
+p104-t254	16	*			sous-action:p103-03-02
+p104-t254	17	*			etape:execution sous-action:p103-03-02
+p104-t254	18	*			programme:p103
+p104-t254	22	*			programme:p103
 p104-t254	0	3	1102160		etape:lfi
 p104-t254	0	5	448986137		etape:lfi
 p104-t254	0	6	450088297		etape:lfi
@@ -634,29 +642,31 @@ p104-t254	22	3	64386752		etape:execution
 p104-t254	22	4	-3108		
 p104-t254	22	5	4520165513		etape:execution
 p104-t254	22	6	4584549157		etape:execution
-p105-t254	*	*			exercice:2011 grandeur:cp programme:p103
+p105-t254	*	*			exercice:2011 grandeur:cp
 p105-t254	*	3			titre:t3
 p105-t254	*	4			etape:execution titre:t5
 p105-t254	*	5			titre:t6
 p105-t254	*	7			etape:lfi fonds-de-concours:inclus
 p105-t254	0	*			action:p103-01
 p105-t254	1	*			action:p103-01 etape:execution
-p105-t254	2	*			action:p103-01 sous-action:p103-01-01
-p105-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p105-t254	4	*			action:p103-01 sous-action:p103-01-02
-p105-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p105-t254	2	*			sous-action:p103-01-01
+p105-t254	3	*			etape:execution sous-action:p103-01-01
+p105-t254	4	*			sous-action:p103-01-02
+p105-t254	5	*			etape:execution sous-action:p103-01-02
 p105-t254	6	*			action:p103-02
 p105-t254	7	*			action:p103-02
-p105-t254	8	*			action:p103-02 sous-action:p103-02-03
-p105-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p105-t254	10	*			action:p103-02 sous-action:p103-02-04
-p105-t254	11	*			action:p103-02 sous-action:p103-02-04
+p105-t254	8	*			sous-action:p103-02-03
+p105-t254	9	*			etape:execution sous-action:p103-02-03
+p105-t254	10	*			sous-action:p103-02-04
+p105-t254	11	*			sous-action:p103-02-04
 p105-t254	12	*			action:p103-03
 p105-t254	13	*			action:p103-03 etape:execution
-p105-t254	14	*			action:p103-03 sous-action:p103-03-01
-p105-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p105-t254	16	*			action:p103-03 sous-action:p103-03-02
-p105-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
+p105-t254	14	*			sous-action:p103-03-01
+p105-t254	15	*			etape:execution sous-action:p103-03-01
+p105-t254	16	*			sous-action:p103-03-02
+p105-t254	17	*			etape:execution sous-action:p103-03-02
+p105-t254	18	*			programme:p103
+p105-t254	22	*			programme:p103
 p105-t254	0	3	1102160		etape:lfi
 p105-t254	0	5	500486137		etape:lfi
 p105-t254	0	6	501588297		etape:lfi
@@ -725,29 +735,30 @@ p105-t254	22	3	48354532		etape:execution
 p105-t254	22	4	0		
 p105-t254	22	5	4561234010		etape:execution
 p105-t254	22	6	4609588542		etape:execution
-p106-t255	*	*			exercice:2010 grandeur:ae maquette:2011 programme:p103
+p106-t255	*	*			exercice:2010 grandeur:ae maquette:2011
 p106-t255	*	3			titre:t3
 p106-t255	*	4			titre:t6
 p106-t255	*	5			etape:lfi
 p106-t255	0	*			action:p103-01
 p106-t255	1	*			action:p103-01 etape:execution
-p106-t255	2	*			action:p103-01 sous-action:p103-01-01
-p106-t255	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p106-t255	4	*			action:p103-01 sous-action:p103-01-02
-p106-t255	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p106-t255	2	*			sous-action:p103-01-01
+p106-t255	3	*			etape:execution sous-action:p103-01-01
+p106-t255	4	*			sous-action:p103-01-02
+p106-t255	5	*			etape:execution sous-action:p103-01-02
 p106-t255	6	*			action:p103-02
 p106-t255	7	*			action:p103-02 etape:execution
-p106-t255	8	*			action:p103-02 sous-action:p103-02-03
-p106-t255	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p106-t255	10	*			action:p103-02 sous-action:p103-02-04
-p106-t255	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p106-t255	8	*			sous-action:p103-02-03
+p106-t255	9	*			etape:execution sous-action:p103-02-03
+p106-t255	10	*			sous-action:p103-02-04
+p106-t255	11	*			etape:execution sous-action:p103-02-04
 p106-t255	12	*			action:p103-03
 p106-t255	13	*			action:p103-03 etape:execution
-p106-t255	14	*			action:p103-03 sous-action:p103-03-01
-p106-t255	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p106-t255	16	*			action:p103-03 sous-action:p103-03-02
-p106-t255	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p106-t255	19	*			etape:execution
+p106-t255	14	*			sous-action:p103-03-01
+p106-t255	15	*			etape:execution sous-action:p103-03-01
+p106-t255	16	*			sous-action:p103-03-02
+p106-t255	17	*			etape:execution sous-action:p103-03-02
+p106-t255	18	*			programme:p103
+p106-t255	19	*			etape:execution programme:p103
 p106-t255	0	3	1662512		etape:lfi
 p106-t255	0	4	344507488		etape:lfi
 p106-t255	0	5	346170000		
@@ -812,29 +823,30 @@ p106-t255	18	6	4668511006		etape:lfi fonds-de-concours:inclus
 p106-t255	19	3	-1621735		
 p106-t255	19	4	5947683225		
 p106-t255	19	6	5946061490		
-p107-t254	*	*			exercice:2010 grandeur:cp maquette:2011 programme:p103
+p107-t254	*	*			exercice:2010 grandeur:cp maquette:2011
 p107-t254	*	3			titre:t3
 p107-t254	*	4			titre:t6
 p107-t254	*	5			etape:lfi
 p107-t254	0	*			action:p103-01
 p107-t254	1	*			action:p103-01 etape:execution
-p107-t254	2	*			action:p103-01 sous-action:p103-01-01
-p107-t254	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p107-t254	4	*			action:p103-01 sous-action:p103-01-02
-p107-t254	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p107-t254	2	*			sous-action:p103-01-01
+p107-t254	3	*			etape:execution sous-action:p103-01-01
+p107-t254	4	*			sous-action:p103-01-02
+p107-t254	5	*			etape:execution sous-action:p103-01-02
 p107-t254	6	*			action:p103-02
 p107-t254	7	*			action:p103-02 etape:execution
-p107-t254	8	*			action:p103-02 sous-action:p103-02-03
-p107-t254	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p107-t254	10	*			action:p103-02 sous-action:p103-02-04
-p107-t254	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p107-t254	8	*			sous-action:p103-02-03
+p107-t254	9	*			etape:execution sous-action:p103-02-03
+p107-t254	10	*			sous-action:p103-02-04
+p107-t254	11	*			etape:execution sous-action:p103-02-04
 p107-t254	12	*			action:p103-03
 p107-t254	13	*			action:p103-03 etape:execution
-p107-t254	14	*			action:p103-03 sous-action:p103-03-01
-p107-t254	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p107-t254	16	*			action:p103-03 sous-action:p103-03-02
-p107-t254	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p107-t254	19	*			etape:execution
+p107-t254	14	*			sous-action:p103-03-01
+p107-t254	15	*			etape:execution sous-action:p103-03-01
+p107-t254	16	*			sous-action:p103-03-02
+p107-t254	17	*			etape:execution sous-action:p103-03-02
+p107-t254	18	*			programme:p103
+p107-t254	19	*			etape:execution programme:p103
 p107-t254	0	3	1662512		etape:lfi
 p107-t254	0	4	344507488		etape:lfi
 p107-t254	0	5	346170000		
@@ -899,31 +911,31 @@ p107-t254	18	6	4668511006		etape:lfi fonds-de-concours:inclus
 p107-t254	19	3	29699162		
 p107-t254	19	4	5815662180		
 p107-t254	19	6	5845361342		
-p129-t221	*	*			exercice:2011 programme:p103
+p129-t221	*	*			exercice:2011
 p129-t221	*	4			grandeur:ae titre:hors-t2
 p129-t221	*	5			grandeur:ae
 p129-t221	*	7			grandeur:cp titre:hors-t2
 p129-t221	*	8			grandeur:cp
 p129-t221	0	*			action:p103-01 etape:lfi
 p129-t221	1	*			action:p103-01 etape:execution
-p129-t221	2	*			action:p103-01 etape:lfi sous-action:p103-01-01
-p129-t221	3	*			action:p103-01 etape:execution sous-action:p103-01-01
-p129-t221	4	*			action:p103-01 etape:lfi sous-action:p103-01-02
-p129-t221	5	*			action:p103-01 etape:execution sous-action:p103-01-02
+p129-t221	2	*			etape:lfi sous-action:p103-01-01
+p129-t221	3	*			etape:execution sous-action:p103-01-01
+p129-t221	4	*			etape:lfi sous-action:p103-01-02
+p129-t221	5	*			etape:execution sous-action:p103-01-02
 p129-t221	6	*			action:p103-02 etape:lfi
 p129-t221	7	*			action:p103-02 etape:execution
-p129-t221	8	*			action:p103-02 etape:lfi sous-action:p103-02-03
-p129-t221	9	*			action:p103-02 etape:execution sous-action:p103-02-03
-p129-t221	10	*			action:p103-02 etape:lfi sous-action:p103-02-04
-p129-t221	11	*			action:p103-02 etape:execution sous-action:p103-02-04
+p129-t221	8	*			etape:lfi sous-action:p103-02-03
+p129-t221	9	*			etape:execution sous-action:p103-02-03
+p129-t221	10	*			etape:lfi sous-action:p103-02-04
+p129-t221	11	*			etape:execution sous-action:p103-02-04
 p129-t221	12	*			action:p103-03 etape:lfi
 p129-t221	13	*			action:p103-03 etape:execution
-p129-t221	14	*			action:p103-03 etape:lfi sous-action:p103-03-01
-p129-t221	15	*			action:p103-03 etape:execution sous-action:p103-03-01
-p129-t221	16	*			action:p103-03 etape:lfi sous-action:p103-03-02
-p129-t221	17	*			action:p103-03 etape:execution sous-action:p103-03-02
-p129-t221	18	*			etape:lfi
-p129-t221	21	*			etape:execution
+p129-t221	14	*			etape:lfi sous-action:p103-03-01
+p129-t221	15	*			etape:execution sous-action:p103-03-01
+p129-t221	16	*			etape:lfi sous-action:p103-03-02
+p129-t221	17	*			etape:execution sous-action:p103-03-02
+p129-t221	18	*			etape:lfi programme:p103
+p129-t221	21	*			etape:execution programme:p103
 p129-t221	0	4	450088297		
 p129-t221	0	5	474518297		fonds-de-concours:inclus
 p129-t221	0	7	501588297		
@@ -1004,7 +1016,7 @@ p129-t221	21	4	4584549157
 p129-t221	21	5	4584549157		
 p129-t221	21	7	4609588542		
 p129-t221	21	8	4609588542		
-p180-t254	*	*			exercice:2011 grandeur:ae programme:p111
+p180-t254	*	*			exercice:2011 grandeur:ae
 p180-t254	*	3			titre:t3
 p180-t254	*	4			etape:execution titre:t5
 p180-t254	*	5			titre:t6
@@ -1017,6 +1029,8 @@ p180-t254	4	*			action:p111-03
 p180-t254	5	*			action:p111-03
 p180-t254	7	*			action:p111-05
 p180-t254	8	*			action:p111-05 etape:execution
+p180-t254	9	*			programme:p111
+p180-t254	13	*			programme:p111
 p180-t254	0	3	21000000		etape:lfi
 p180-t254	0	5	7595493		etape:lfi
 p180-t254	0	6	28595493		etape:lfi
@@ -1052,7 +1066,7 @@ p180-t254	13	3	27630112		etape:execution
 p180-t254	13	4	760800		
 p180-t254	13	5	87011484		etape:execution
 p180-t254	13	6	115402396		etape:execution
-p180-t525	*	*			exercice:2011 grandeur:cp programme:p111
+p180-t525	*	*			exercice:2011 grandeur:cp
 p180-t525	*	3			titre:t3
 p180-t525	*	4			etape:execution titre:t5
 p180-t525	*	5			titre:t6
@@ -1065,6 +1079,8 @@ p180-t525	4	*			action:p111-03
 p180-t525	5	*			action:p111-03
 p180-t525	7	*			action:p111-05
 p180-t525	8	*			action:p111-05 etape:execution
+p180-t525	9	*			programme:p111
+p180-t525	13	*			programme:p111
 p180-t525	0	3	21000000		etape:lfi
 p180-t525	0	5	7332088		etape:lfi
 p180-t525	0	6	28332088		etape:lfi
@@ -1100,7 +1116,7 @@ p180-t525	13	3	23601011		etape:execution
 p180-t525	13	4	500979		
 p180-t525	13	5	42480962		etape:execution
 p180-t525	13	6	66582952		etape:execution
-p181-t255	*	*			exercice:2010 grandeur:ae maquette:2011 programme:p111
+p181-t255	*	*			exercice:2010 grandeur:ae maquette:2011
 p181-t255	*	3			titre:t2
 p181-t255	*	4			titre:t3
 p181-t255	*	5			etape:execution titre:t5
@@ -1112,6 +1128,8 @@ p181-t255	2	*			action:p111-02
 p181-t255	3	*			action:p111-02 etape:execution
 p181-t255	4	*			action:p111-03
 p181-t255	5	*			action:p111-03
+p181-t255	6	*			programme:p111
+p181-t255	7	*			programme:p111
 p181-t255	0	4	22210586		etape:lfi
 p181-t255	0	6	9920000		etape:lfi
 p181-t255	0	7	32130586		
@@ -1146,7 +1164,7 @@ p181-t255	7	4	22661325		etape:execution
 p181-t255	7	5	614111		
 p181-t255	7	6	20233801		etape:execution
 p181-t255	7	8	43509265		etape:execution
-p181-t441	*	*			exercice:2010 grandeur:cp maquette:2011 programme:p111
+p181-t441	*	*			exercice:2010 grandeur:cp maquette:2011
 p181-t441	*	3			titre:t2
 p181-t441	*	4			titre:t3
 p181-t441	*	5			etape:execution titre:t5
@@ -1158,6 +1176,8 @@ p181-t441	2	*			action:p111-02
 p181-t441	3	*			action:p111-02 etape:execution
 p181-t441	4	*			action:p111-03
 p181-t441	5	*			action:p111-03
+p181-t441	6	*			programme:p111
+p181-t441	7	*			programme:p111
 p181-t441	0	4	22210586		etape:lfi
 p181-t441	0	6	8200000		etape:lfi
 p181-t441	0	7	30410586		
@@ -1192,7 +1212,7 @@ p181-t441	7	4	25443801		etape:execution
 p181-t441	7	5	656298		
 p181-t441	7	6	44323924		etape:execution
 p181-t441	7	8	70424051		etape:execution
-p199-t221	*	*			exercice:2011 programme:p111
+p199-t221	*	*			exercice:2011
 p199-t221	*	4			grandeur:ae titre:hors-t2
 p199-t221	*	5			grandeur:ae
 p199-t221	*	7			grandeur:cp titre:hors-t2
@@ -1205,8 +1225,8 @@ p199-t221	4	*			action:p111-03 etape:lfi
 p199-t221	5	*			action:p111-03 etape:execution
 p199-t221	7	*			action:p111-05 etape:lfi
 p199-t221	8	*			action:p111-05 etape:execution
-p199-t221	9	*			etape:lfi
-p199-t221	12	*			etape:execution
+p199-t221	9	*			etape:lfi programme:p111
+p199-t221	12	*			etape:execution programme:p111
 p199-t221	0	4	28595493		
 p199-t221	0	5	28595493		fonds-de-concours:inclus
 p199-t221	0	7	28332088		
@@ -1247,7 +1267,7 @@ p199-t221	12	4	115402396
 p199-t221	12	5	115402396		
 p199-t221	12	7	66582952		
 p199-t221	12	8	66582952		
-p222-t254	*	*			exercice:2011 grandeur:ae programme:p155
+p222-t254	*	*			exercice:2011 grandeur:ae
 p222-t254	*	3			titre:t2
 p222-t254	*	4			titre:t3
 p222-t254	*	5			titre:t5
@@ -1264,7 +1284,8 @@ p222-t254	7	*			action:p155-05 etape:execution
 p222-t254	8	*			action:p155-06
 p222-t254	9	*			action:p155-06 etape:execution
 p222-t254	11	*			action:p155-07 etape:execution
-p222-t254	16	*			etape:execution
+p222-t254	12	*			programme:p155
+p222-t254	16	*			etape:execution programme:p155
 p222-t254	0	3	103392486		etape:lfi
 p222-t254	0	7	103392486		etape:lfi
 p222-t254	0	8	103392486		
@@ -1318,7 +1339,7 @@ p222-t254	16	4	240902879
 p222-t254	16	5	9930148		
 p222-t254	16	6	838080		
 p222-t254	16	7	838234266		
-p223-t254	*	*			exercice:2011 grandeur:cp programme:p155
+p223-t254	*	*			exercice:2011 grandeur:cp
 p223-t254	*	3			titre:t2
 p223-t254	*	4			titre:t3
 p223-t254	*	5			titre:t5
@@ -1335,7 +1356,8 @@ p223-t254	7	*			action:p155-05 etape:execution
 p223-t254	8	*			action:p155-06
 p223-t254	9	*			action:p155-06 etape:execution
 p223-t254	11	*			action:p155-07 etape:execution
-p223-t254	16	*			etape:execution
+p223-t254	12	*			programme:p155
+p223-t254	16	*			etape:execution programme:p155
 p223-t254	0	3	103392486		etape:lfi
 p223-t254	0	7	103392486		etape:lfi
 p223-t254	0	8	103392486		
@@ -1389,7 +1411,7 @@ p223-t254	16	4	152600469
 p223-t254	16	5	7887865		
 p223-t254	16	6	877412		
 p223-t254	16	7	747928905		
-p224-t255	*	*			exercice:2010 grandeur:ae maquette:2011 programme:p155
+p224-t255	*	*			exercice:2010 grandeur:ae maquette:2011
 p224-t255	*	3			titre:t2
 p224-t255	*	4			titre:t3
 p224-t255	*	5			titre:t5
@@ -1406,7 +1428,8 @@ p224-t255	7	*			action:p155-05 etape:execution
 p224-t255	8	*			action:p155-06
 p224-t255	9	*			action:p155-06 etape:execution
 p224-t255	11	*			action:p155-07 etape:execution
-p224-t255	13	*			etape:execution
+p224-t255	12	*			programme:p155
+p224-t255	13	*			etape:execution programme:p155
 p224-t255	0	3	103201768		etape:lfi
 p224-t255	0	6	3500		etape:lfi
 p224-t255	0	7	103205268		
@@ -1458,7 +1481,7 @@ p224-t255	13	4	196316551
 p224-t255	13	5	4078206		
 p224-t255	13	6	15806375		
 p224-t255	13	8	804914230		
-p225-t254	*	*			exercice:2010 grandeur:cp maquette:2011 programme:p155
+p225-t254	*	*			exercice:2010 grandeur:cp maquette:2011
 p225-t254	*	3			titre:t2
 p225-t254	*	4			titre:t3
 p225-t254	*	5			titre:t5
@@ -1475,7 +1498,8 @@ p225-t254	7	*			action:p155-05 etape:execution
 p225-t254	8	*			action:p155-06
 p225-t254	9	*			action:p155-06 etape:execution
 p225-t254	11	*			action:p155-07 etape:execution
-p225-t254	13	*			etape:execution
+p225-t254	12	*			programme:p155
+p225-t254	13	*			etape:execution programme:p155
 p225-t254	0	3	103201768		etape:lfi
 p225-t254	0	6	3500		etape:lfi
 p225-t254	0	7	103205268		
@@ -1527,7 +1551,7 @@ p225-t254	13	4	199130194
 p225-t254	13	5	8359790		
 p225-t254	13	6	19231576		
 p225-t254	13	8	815434658		
-p238-t221	*	*			exercice:2011 programme:p155
+p238-t221	*	*			exercice:2011
 p238-t221	*	3			grandeur:ae titre:t2
 p238-t221	*	4			grandeur:ae titre:hors-t2
 p238-t221	*	5			grandeur:ae
@@ -1546,8 +1570,8 @@ p238-t221	10	*			action:p155-06 etape:lfi
 p238-t221	11	*			action:p155-06 etape:execution
 p238-t221	12	*			action:p155-07 etape:lfi fonds-de-concours:inclus
 p238-t221	13	*			action:p155-07 etape:execution
-p238-t221	14	*			etape:lfi
-p238-t221	17	*			etape:execution
+p238-t221	14	*			etape:lfi programme:p155
+p238-t221	17	*			etape:execution programme:p155
 p238-t221	0	3	103392486		
 p238-t221	0	4	0		
 p238-t221	0	5	103392486		fonds-de-concours:inclus

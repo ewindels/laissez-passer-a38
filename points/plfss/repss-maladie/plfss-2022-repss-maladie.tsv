@@ -5,7 +5,7 @@ p115-t366	*	2			exercice:2016
 p115-t366	*	3			exercice:2017
 p115-t366	*	4			exercice:2018
 p115-t366	*	5			exercice:2019
-p115-t366	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses unite:pourcentage
+p115-t366	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses
 p115-t366	1	*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
 p115-t366	2	*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
 p115-t366	0	1	6.6		

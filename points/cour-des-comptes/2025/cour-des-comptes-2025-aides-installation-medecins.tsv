@@ -92,7 +92,7 @@ p028-t478	2	1	3487
 p028-t478	2	2	20026		
 p028-t478	2	3	11329		
 p028-t478	2	4	15371		
-p029-t647	*	*			calcul:part categorie-sociale:medecins-non-generalistes unite:pourcentage
+p029-t647	*	*			calcul:part categorie-sociale:medecins-non-generalistes
 p029-t647	*	1			grandeur:depense
 p029-t647	*	2			grandeur:beneficiaires
 p029-t647	0	*			dispositif:aides-demographiques-de-l-assurance-maladie
@@ -137,8 +137,8 @@ p038-t149	7	2	5600000	1000000
 p038-t520	*	*			population:20-pour-cent-les-plus-aides
 p038-t520	*	1			categorie-sociale:medecins-generalistes-liberaux
 p038-t520	*	2			categorie-sociale:medecins-non-generalistes
-p038-t520	*	3			calcul:part categorie-sociale:medecins-generalistes-liberaux unite:pourcentage
-p038-t520	*	4			calcul:part categorie-sociale:medecins-non-generalistes unite:pourcentage
+p038-t520	*	3			calcul:part categorie-sociale:medecins-generalistes-liberaux
+p038-t520	*	4			calcul:part categorie-sociale:medecins-non-generalistes
 p038-t520	0	*			dispositif:aides-demographiques-et-reductions-d-impot grandeur:beneficiaires
 p038-t520	1	*			dispositif:aides-demographiques-et-reductions-d-impot grandeur:depense
 p038-t520	2	*			dispositif:aides-demographiques-de-l-assurance-maladie grandeur:depense
@@ -187,10 +187,10 @@ p093-t217	0	4	2800000	1000000	dispositif:quatre-cents-medecins
 p093-t217	0	5	6800000	1000000	dispositif:aides-de-l-etat-a-l-installation
 p103-t490	*	1			grandeur:beneficiaires unite:entreprise
 p103-t490	*	2			categorie-sociale:medecins-liberaux grandeur:beneficiaires unite:personne
-p103-t490	*	3			calcul:part categorie-sociale:medecins-liberaux grandeur:beneficiaires unite:pourcentage
+p103-t490	*	3			calcul:part categorie-sociale:medecins-liberaux grandeur:beneficiaires
 p103-t490	*	4			grandeur:cout unite:euro
 p103-t490	*	5			categorie-sociale:medecins-liberaux grandeur:cout unite:euro
-p103-t490	*	6			calcul:part categorie-sociale:medecins-liberaux grandeur:depense unite:pourcentage
+p103-t490	*	6			calcul:part categorie-sociale:medecins-liberaux grandeur:depense
 p103-t490	0	*			dispositif:exoneration-fiscale-pdsa
 p103-t490	1	*			dispositif:exoneration-de-benefices-zrr
 p103-t490	2	*			dispositif:exoneration-de-benefices-zfu

@@ -62,7 +62,7 @@ p033-t210	1	5	32212988
 p033-t210	1	6	140000000		
 p048-t416	*	*			dispositif:pass-culture periode:2019-2024 statut:realisation
 p048-t416	11	1	708660000	1000000	grandeur:volume-d-affaires unite:euro
-p048-t416	11	2	100		calcul:part grandeur:volume-d-affaires unite:pourcentage
+p048-t416	11	2	100		calcul:part grandeur:volume-d-affaires
 p048-t416	11	3	-30530000	1000000	grandeur:contributions-des-offreurs unite:euro
 p048-t416	11	4	678130000	1000000	grandeur:remboursements-aux-offreurs unite:euro
 p069-t210	*	*			dispositif:pass-culture-part-collective periode:2023-2024 statut:realisation
@@ -185,7 +185,7 @@ p083-t300	2	*			age:18-et-plus grandeur:taux-d-activation unite:pourcentage
 p083-t300	3	*			age:moins-de-18 grandeur:taux-d-activation unite:pourcentage
 p083-t300	4	*			age:18-et-plus calcul:moyenne grandeur:depense unite:euro
 p083-t300	5	*			age:18-et-plus grandeur:score-de-diversification unite:point
-p083-t300	6	*			calcul:part grandeur:etablissements-participants unite:pourcentage
+p083-t300	6	*			calcul:part grandeur:etablissements-participants
 p083-t300	0	2	72		
 p083-t300	0	3	74		
 p083-t300	0	4	79		

@@ -6,21 +6,21 @@ p002-t025	0	2	1981006		exercice:2021 unite:nombre
 p002-t025	0	3	1846885		exercice:2022 unite:nombre
 p002-t025	0	4	1331777		exercice:2023 unite:nombre
 p002-t025	0	5	1387482		exercice:2024 unite:nombre
-p002-t025	0	6	110		calcul:evolution-annuelle exercice:2021 unite:pourcentage
-p002-t025	0	7	-7		calcul:evolution-annuelle exercice:2022 unite:pourcentage
-p002-t025	0	8	-28		calcul:evolution-annuelle exercice:2023 unite:pourcentage
-p002-t025	0	9	4		calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p002-t025	0	6	110		calcul:evolution-annuelle exercice:2021
+p002-t025	0	7	-7		calcul:evolution-annuelle exercice:2022
+p002-t025	0	8	-28		calcul:evolution-annuelle exercice:2023
+p002-t025	0	9	4		calcul:evolution-annuelle exercice:2024
 p003-t002	*	*			dispositif:compte-personnel-de-formation
 p003-t002	*	1			exercice:2023 grandeur:dossiers unite:nombre
 p003-t002	*	2			exercice:2024 grandeur:dossiers unite:nombre
 p003-t002	*	3			exercice:2024 formation:hors-permis-moto grandeur:dossiers unite:nombre
-p003-t002	*	4			calcul:evolution-annuelle exercice:2024 grandeur:dossiers unite:pourcentage
-p003-t002	*	5			calcul:evolution-annuelle exercice:2024 formation:hors-permis-moto grandeur:dossiers unite:pourcentage
+p003-t002	*	4			calcul:evolution-annuelle exercice:2024 grandeur:dossiers
+p003-t002	*	5			calcul:evolution-annuelle exercice:2024 formation:hors-permis-moto grandeur:dossiers
 p003-t002	*	6			exercice:2023 grandeur:entrees-en-formation unite:nombre
 p003-t002	*	7			exercice:2024 grandeur:entrees-en-formation unite:nombre
 p003-t002	*	8			exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation unite:nombre
-p003-t002	*	9			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation unite:pourcentage
-p003-t002	*	10			calcul:evolution-annuelle exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation unite:pourcentage
+p003-t002	*	9			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation
+p003-t002	*	10			calcul:evolution-annuelle exercice:2024 formation:hors-permis-moto grandeur:entrees-en-formation
 p003-t002	0	*			mois:janvier
 p003-t002	1	*			mois:fevrier
 p003-t002	2	*			mois:mars
@@ -210,12 +210,12 @@ p003-t002	16	10	-6
 p004-t002	*	*			dispositif:compte-personnel-de-formation exercice:2024
 p004-t002	*	1			grandeur:dossiers unite:nombre
 p004-t002	*	2			formation:permis-moto grandeur:dossiers unite:nombre
-p004-t002	*	3			calcul:part formation:permis-moto grandeur:dossiers repartition:mois unite:pourcentage
-p004-t002	*	4			calcul:part formation:permis-moto grandeur:dossiers unite:pourcentage
+p004-t002	*	3			calcul:part formation:permis-moto grandeur:dossiers repartition:mois
+p004-t002	*	4			calcul:part formation:permis-moto grandeur:dossiers
 p004-t002	*	5			grandeur:entrees-en-formation unite:nombre
 p004-t002	*	6			formation:permis-moto grandeur:entrees-en-formation unite:nombre
-p004-t002	*	7			calcul:part formation:permis-moto grandeur:entrees-en-formation repartition:mois unite:pourcentage
-p004-t002	*	8			calcul:part formation:permis-moto grandeur:entrees-en-formation unite:pourcentage
+p004-t002	*	7			calcul:part formation:permis-moto grandeur:entrees-en-formation repartition:mois
+p004-t002	*	8			calcul:part formation:permis-moto grandeur:entrees-en-formation
 p004-t002	0	*			mois:janvier
 p004-t002	1	*			mois:fevrier
 p004-t002	2	*			mois:mars
@@ -413,10 +413,10 @@ p005-t027	12	4	131916
 p006-t025	*	*			dispositif:compte-personnel-de-formation formation:hors-permis-moto
 p006-t025	*	1			exercice:2023 grandeur:dossiers unite:nombre
 p006-t025	*	2			exercice:2024 grandeur:dossiers unite:nombre
-p006-t025	*	3			calcul:evolution-annuelle exercice:2024 grandeur:dossiers unite:pourcentage
+p006-t025	*	3			calcul:evolution-annuelle exercice:2024 grandeur:dossiers
 p006-t025	*	4			exercice:2023 grandeur:entrees-en-formation unite:nombre
 p006-t025	*	5			exercice:2024 grandeur:entrees-en-formation unite:nombre
-p006-t025	*	6			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation unite:pourcentage
+p006-t025	*	6			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation
 p006-t025	0	*			mois:janvier
 p006-t025	1	*			mois:fevrier
 p006-t025	2	*			mois:mars
@@ -520,18 +520,18 @@ p007-t025	*	9			exercice:2023 grandeur:entrees-en-formation unite:nombre
 p007-t025	*	10			exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:nombre
 p007-t025	*	11			exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:nombre
 p007-t025	*	12			exercice:2024 grandeur:entrees-en-formation unite:nombre
-p007-t025	*	13			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail unite:pourcentage
-p007-t025	*	14			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail unite:pourcentage
-p007-t025	*	15			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers unite:pourcentage
-p007-t025	*	16			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:pourcentage
-p007-t025	*	17			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:pourcentage
-p007-t025	*	18			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation unite:pourcentage
-p007-t025	*	19			calcul:evolution-annuelle exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail unite:pourcentage
-p007-t025	*	20			calcul:evolution-annuelle exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail unite:pourcentage
-p007-t025	*	21			calcul:evolution-annuelle exercice:2024 grandeur:dossiers unite:pourcentage
-p007-t025	*	22			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail unite:pourcentage
-p007-t025	*	23			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail unite:pourcentage
-p007-t025	*	24			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation unite:pourcentage
+p007-t025	*	13			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail
+p007-t025	*	14			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail
+p007-t025	*	15			calcul:evolution-mensuelle exercice:2024 grandeur:dossiers
+p007-t025	*	16			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail
+p007-t025	*	17			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail
+p007-t025	*	18			calcul:evolution-mensuelle exercice:2024 grandeur:entrees-en-formation
+p007-t025	*	19			calcul:evolution-annuelle exercice:2024 grandeur:dossiers situation:inscrits-a-france-travail
+p007-t025	*	20			calcul:evolution-annuelle exercice:2024 grandeur:dossiers situation:non-inscrits-a-france-travail
+p007-t025	*	21			calcul:evolution-annuelle exercice:2024 grandeur:dossiers
+p007-t025	*	22			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation situation:inscrits-a-france-travail
+p007-t025	*	23			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation situation:non-inscrits-a-france-travail
+p007-t025	*	24			calcul:evolution-annuelle exercice:2024 grandeur:entrees-en-formation
 p007-t025	0	*			mois:janvier
 p007-t025	1	*			mois:fevrier
 p007-t025	2	*			mois:mars
@@ -883,11 +883,11 @@ p007-t025	14	22	8
 p007-t025	14	23	-12		
 p007-t025	14	24	-6		
 p008-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
-p008-t002	*	1			calcul:part exercice:2023 unite:pourcentage
-p008-t002	*	2			calcul:part exercice:2024 unite:pourcentage
-p008-t002	*	3			calcul:evolution-annuelle exercice:2024 unite:pourcentage validation-du-dossier:avant-le-2-mai
-p008-t002	*	4			calcul:evolution-annuelle exercice:2024 unite:pourcentage validation-du-dossier:a-partir-du-2-mai
-p008-t002	*	5			calcul:evolution-annuelle exercice:2024 unite:pourcentage
+p008-t002	*	1			calcul:part exercice:2023
+p008-t002	*	2			calcul:part exercice:2024
+p008-t002	*	3			calcul:evolution-annuelle exercice:2024 validation-du-dossier:avant-le-2-mai
+p008-t002	*	4			calcul:evolution-annuelle exercice:2024 validation-du-dossier:a-partir-du-2-mai
+p008-t002	*	5			calcul:evolution-annuelle exercice:2024
 p008-t002	*	6			exercice:2024 unite:nombre
 p008-t002	0	*			formation:transports-manutention-magasinage
 p008-t002	1	*			formation:permis-b
@@ -1039,7 +1039,7 @@ p008-t002	21	3	37.8
 p008-t002	21	4	-18.9		
 p008-t002	21	5	4.2		
 p008-t002	21	6	1387482		
-p009-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation unite:pourcentage
+p009-t002	*	*			dispositif:compte-personnel-de-formation grandeur:entrees-en-formation
 p009-t002	*	1			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:avant-le-2-mai
 p009-t002	*	2			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail validation-du-dossier:a-partir-du-2-mai
 p009-t002	*	3			calcul:part exercice:2023 repartition:formation situation:inscrits-a-france-travail
@@ -1474,10 +1474,10 @@ p010-t002	*	1			exercice:2021 unite:personne
 p010-t002	*	2			exercice:2022 unite:personne
 p010-t002	*	3			exercice:2023 unite:personne
 p010-t002	*	4			exercice:2024 unite:personne
-p010-t002	*	5			calcul:part exercice:2021 unite:pourcentage
-p010-t002	*	6			calcul:part exercice:2022 unite:pourcentage
-p010-t002	*	7			calcul:part exercice:2023 unite:pourcentage
-p010-t002	*	8			calcul:part exercice:2024 unite:pourcentage
+p010-t002	*	5			calcul:part exercice:2021
+p010-t002	*	6			calcul:part exercice:2022
+p010-t002	*	7			calcul:part exercice:2023
+p010-t002	*	8			calcul:part exercice:2024
 p010-t002	0	*			situation:une-formation-dans-l-annee
 p010-t002	1	*			situation:deux-formations-dans-l-annee
 p010-t002	2	*			situation:trois-formations-dans-l-annee
@@ -1533,7 +1533,7 @@ p010-t002	5	7	100
 p010-t002	5	8	100		
 p010-t014	*	*			dispositif:compte-personnel-de-formation exercice:2024 grandeur:beneficiaires
 p010-t014	*	1			unite:personne
-p010-t014	*	2			calcul:part unite:pourcentage
+p010-t014	*	2			calcul:part
 p010-t014	1	*			situation:sans-formation-anterieure
 p010-t014	2	*			situation:deja-formes-en-2023
 p010-t014	3	*			situation:deja-formes-en-2022
@@ -1586,7 +1586,7 @@ p011-t023	6	5	1116520
 p011-t023	7	3	15248725		
 p011-t023	7	4	16024885		
 p011-t023	7	5	31273610		
-p011-t032	*	*			calcul:part unite:pourcentage
+p011-t032	*	*			calcul:part
 p011-t032	*	3			sexe:femmes
 p011-t032	*	4			sexe:hommes
 p011-t032	0	*			dispositif:compte-personnel-de-formation exercice:2022 grandeur:beneficiaires
@@ -1621,7 +1621,7 @@ p011-t032	6	5	100
 p011-t032	7	3	49		
 p011-t032	7	4	51		
 p011-t032	7	5	100		
-p011-t041	*	*			calcul:evolution-annuelle unite:pourcentage
+p011-t041	*	*			calcul:evolution-annuelle
 p011-t041	*	3			sexe:femmes
 p011-t041	*	4			sexe:hommes
 p011-t041	0	*			dispositif:compte-personnel-de-formation exercice:2023 grandeur:beneficiaires
@@ -1640,7 +1640,7 @@ p011-t041	2	5	6
 p011-t041	3	3	1		
 p011-t041	3	4	2		
 p011-t041	3	5	1		
-p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation exercice:2024 grandeur:entrees-en-formation unite:pourcentage
+p012-t002	*	*			calcul:part dispositif:compte-personnel-de-formation exercice:2024 grandeur:entrees-en-formation
 p012-t002	*	1			repartition:sexe sexe:femmes
 p012-t002	*	2			repartition:sexe sexe:hommes
 p012-t002	*	3			age:moins-de-30 repartition:age
@@ -2038,7 +2038,7 @@ p012-t002	17	17	2
 p012-t002	17	18	36		
 p012-t002	17	19	64		
 p012-t002	17	20	100		
-p013-t005	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires unite:pourcentage
+p013-t005	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
 p013-t005	*	1			calcul:part exercice:2022
 p013-t005	*	2			calcul:part exercice:2023
 p013-t005	*	3			calcul:part exercice:2024
@@ -2253,7 +2253,7 @@ p014-t027	5	5	7471456
 p014-t027	5	6	7489253		
 p014-t027	5	7	2537731		
 p014-t027	5	8	31273610		
-p014-t034	*	*			calcul:part unite:pourcentage
+p014-t034	*	*			calcul:part
 p014-t034	*	3			age:moins-de-30
 p014-t034	*	4			age:30-39
 p014-t034	*	5			age:40-49
@@ -2301,7 +2301,7 @@ p014-t034	5	5	24
 p014-t034	5	6	24		
 p014-t034	5	7	7		
 p014-t034	5	8	100		
-p014-t041	*	*			calcul:evolution-annuelle unite:pourcentage
+p014-t041	*	*			calcul:evolution-annuelle
 p014-t041	*	3			age:moins-de-30
 p014-t041	*	4			age:30-39
 p014-t041	*	5			age:40-49
@@ -2411,7 +2411,7 @@ p015-t026	5	9	4183229
 p015-t026	5	10	5521309		
 p015-t026	5	11	145510		
 p015-t026	5	12	31273610		
-p015-t033	*	*			calcul:part unite:pourcentage
+p015-t033	*	*			calcul:part
 p015-t033	*	3			diplome:inferieur-au-baccalaureat
 p015-t033	*	4			diplome:sans-niveau-specifique
 p015-t033	*	5			diplome:niveau-3
@@ -2487,7 +2487,7 @@ p015-t033	5	9	13
 p015-t033	5	10	18		
 p015-t033	5	11	0		
 p015-t033	5	12	100		
-p015-t040	*	*			calcul:evolution-annuelle unite:pourcentage
+p015-t040	*	*			calcul:evolution-annuelle
 p015-t040	*	3			diplome:inferieur-au-baccalaureat
 p015-t040	*	4			diplome:sans-niveau-specifique
 p015-t040	*	5			diplome:niveau-3

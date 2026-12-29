@@ -12,7 +12,7 @@ p022-t453	*	9			mode-de-deplacement:autre
 p022-t453	0	*			exercice:2019
 p022-t453	1	*			exercice:2022
 p022-t453	2	*			calcul:variation periode:2019-2022
-p022-t453	3	*			calcul:evolution periode:2019-2022 unite:pourcentage
+p022-t453	3	*			calcul:evolution periode:2019-2022
 p022-t453	0	1	1944		unite:personne
 p022-t453	0	2	98		unite:personne
 p022-t453	0	3	94		unite:personne
@@ -51,13 +51,13 @@ p022-t453	3	9	27
 p023-t550	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute
 p023-t550	*	1			exercice:2019 territoire:departements-a-ruralite-dominante unite:personne
 p023-t550	*	2			exercice:2022 territoire:departements-a-ruralite-dominante unite:personne
-p023-t550	*	3			calcul:evolution periode:2019-2022 territoire:departements-a-ruralite-dominante unite:pourcentage
+p023-t550	*	3			calcul:evolution periode:2019-2022 territoire:departements-a-ruralite-dominante
 p023-t550	*	4			exercice:2019 territoire:departements-avec-poles-urbains unite:personne
 p023-t550	*	5			exercice:2022 territoire:departements-avec-poles-urbains unite:personne
-p023-t550	*	6			calcul:evolution periode:2019-2022 territoire:departements-avec-poles-urbains unite:pourcentage
+p023-t550	*	6			calcul:evolution periode:2019-2022 territoire:departements-avec-poles-urbains
 p023-t550	*	7			exercice:2019 territoire:departements-tres-urbains unite:personne
 p023-t550	*	8			exercice:2022 territoire:departements-tres-urbains unite:personne
-p023-t550	*	9			calcul:evolution periode:2019-2022 territoire:departements-tres-urbains unite:pourcentage
+p023-t550	*	9			calcul:evolution periode:2019-2022 territoire:departements-tres-urbains
 p023-t550	1	*			mode-de-deplacement:pieton
 p023-t550	2	*			mode-de-deplacement:velo
 p023-t550	3	*			mode-de-deplacement:edpm
@@ -137,7 +137,7 @@ p024-t553	*	9			mode-de-deplacement:autre
 p024-t553	0	*			exercice:2019
 p024-t553	1	*			exercice:2022
 p024-t553	2	*			calcul:variation periode:2019-2022
-p024-t553	3	*			calcul:evolution periode:2019-2022 unite:pourcentage
+p024-t553	3	*			calcul:evolution periode:2019-2022
 p024-t553	0	1	1181		unite:personne
 p024-t553	0	2	67		unite:personne
 p024-t553	0	3	59		unite:personne
@@ -185,7 +185,7 @@ p025-t072	*	9			mode-de-deplacement:autre
 p025-t072	0	*			exercice:2019
 p025-t072	1	*			exercice:2022
 p025-t072	2	*			calcul:variation periode:2019-2022
-p025-t072	3	*			calcul:evolution periode:2019-2022 unite:pourcentage
+p025-t072	3	*			calcul:evolution periode:2019-2022
 p025-t072	0	1	763		unite:personne
 p025-t072	0	2	31		unite:personne
 p025-t072	0	3	35		unite:personne
@@ -224,10 +224,10 @@ p025-t072	3	9	-35
 p026-t132	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute territoire:departements-a-ruralite-dominante
 p026-t132	*	1			dispositif:maintien-a-80-km-h exercice:2019 unite:personne
 p026-t132	*	2			dispositif:maintien-a-80-km-h exercice:2022 unite:personne
-p026-t132	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022 unite:pourcentage
+p026-t132	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022
 p026-t132	*	4			dispositif:relevement-a-90-km-h exercice:2019 unite:personne
 p026-t132	*	5			dispositif:relevement-a-90-km-h exercice:2022 unite:personne
-p026-t132	*	6			calcul:evolution dispositif:relevement-a-90-km-h periode:2019-2022 unite:pourcentage
+p026-t132	*	6			calcul:evolution dispositif:relevement-a-90-km-h periode:2019-2022
 p026-t132	*	7			dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
 p026-t132	*	8			calcul:variation dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
 p026-t132	1	*			mode-de-deplacement:pieton
@@ -299,10 +299,10 @@ p026-t132	7	8	5
 p027-t174	*	*			grandeur:tues reseau-routier:hors-agglomeration-hors-autoroute territoire:departements-avec-poles-urbains
 p027-t174	*	1			dispositif:maintien-a-80-km-h exercice:2019 unite:personne
 p027-t174	*	2			dispositif:maintien-a-80-km-h exercice:2022 unite:personne
-p027-t174	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022 unite:pourcentage
+p027-t174	*	3			calcul:evolution dispositif:maintien-a-80-km-h periode:2019-2022
 p027-t174	*	4			dispositif:relevement-a-90-km-h exercice:2019 unite:personne
 p027-t174	*	5			dispositif:relevement-a-90-km-h exercice:2022 unite:personne
-p027-t174	*	6			calcul:evolution dispositif:relevement-a-90-km-h periode:2019-2022 unite:pourcentage
+p027-t174	*	6			calcul:evolution dispositif:relevement-a-90-km-h periode:2019-2022
 p027-t174	*	7			dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
 p027-t174	*	8			calcul:variation dispositif:relevement-a-90-km-h exercice:2022 methode:estimation-contrefactuelle scenario:evolution-du-groupe-reste-a-80-km-h unite:personne
 p027-t174	1	*			mode-de-deplacement:pieton

@@ -14,17 +14,17 @@ p156-t089	*	*			dispositif:compte-personnel-de-formation grandeur:beneficiaires
 p156-t089	*	2			situation:inscrits-a-france-travail
 p156-t089	*	3			situation:non-inscrits-a-france-travail
 p156-t089	0	*			unite:personne
-p156-t089	2	*			calcul:part sexe:femmes unite:pourcentage
-p156-t089	3	*			calcul:part sexe:hommes unite:pourcentage
-p156-t089	5	*			age:moins-de-25 calcul:part unite:pourcentage
-p156-t089	6	*			age:25-39 calcul:part unite:pourcentage
-p156-t089	7	*			age:40-49 calcul:part unite:pourcentage
-p156-t089	8	*			age:50-et-plus calcul:part unite:pourcentage
-p156-t089	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome unite:pourcentage
-p156-t089	11	*			calcul:part diplome:niveau-3 unite:pourcentage
-p156-t089	12	*			calcul:part diplome:niveau-4 unite:pourcentage
-p156-t089	13	*			calcul:part diplome:bac-2-ou-superieur unite:pourcentage
-p156-t089	14	*			calcul:part diplome:non-renseigne unite:pourcentage
+p156-t089	2	*			calcul:part sexe:femmes
+p156-t089	3	*			calcul:part sexe:hommes
+p156-t089	5	*			age:moins-de-25 calcul:part
+p156-t089	6	*			age:25-39 calcul:part
+p156-t089	7	*			age:40-49 calcul:part
+p156-t089	8	*			age:50-et-plus calcul:part
+p156-t089	10	*			calcul:part diplome:prequalification-bepc-ou-sans-diplome
+p156-t089	11	*			calcul:part diplome:niveau-3
+p156-t089	12	*			calcul:part diplome:niveau-4
+p156-t089	13	*			calcul:part diplome:bac-2-ou-superieur
+p156-t089	14	*			calcul:part diplome:non-renseigne
 p156-t089	0	1	1126501		
 p156-t089	0	2	461938		
 p156-t089	0	3	664563		
