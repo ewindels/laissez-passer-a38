@@ -165,3 +165,6 @@ valeurs:
     nom: "Agences de l'eau"
   centre-national-du-cinema-et-de-l-image-animee:
     nom: "Centre national du cinéma et de l'image animée (CNC)"
+  hadopi:
+    nom: "Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (Hadopi)"
+    # de 2010 à 2021 ; ses missions passent à l'Arcom (`arcom`) au 1er janvier 2022, avec celles du CSA

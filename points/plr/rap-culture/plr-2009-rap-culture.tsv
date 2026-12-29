@@ -1154,6 +1154,174 @@ p139-t221	11	5	820704979
 p139-t221	11	6	57384049		
 p139-t221	11	7	764378214		
 p139-t221	11	8	821762263		
+p170-t177	*	*			action:p131-04 echelon-de-gestion:credits-centraux exercice:2009 titre:t6
+p170-t177	*	1			etape:lfi grandeur:ae
+p170-t177	*	2			etape:execution grandeur:ae
+p170-t177	*	3			etape:lfi grandeur:cp
+p170-t177	*	4			etape:execution grandeur:cp
+p170-t177	0	*			dispositif:industries-culturelles-dans-le-domaine-du-livre
+p170-t177	1	*			dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p170-t177	2	*			dispositif:financement-de-la-hadopi
+p170-t177	0	1	19810000	1000000	
+p170-t177	0	2	16660000	1000000	
+p170-t177	0	3	19810000	1000000	
+p170-t177	0	4	16660000	1000000	
+p170-t177	1	1	7580000	1000000	
+p170-t177	1	2	7380000	1000000	
+p170-t177	1	3	7580000	1000000	
+p170-t177	1	4	7300000	1000000	
+p170-t177	2	1	6700000	1000000	
+p170-t177	2	2	0	1000000	
+p170-t177	2	3	6700000	1000000	
+p170-t177	2	4	0	1000000	
+p170-t177	3	1	34090000	1000000	
+p170-t177	3	2	24040000	1000000	
+p170-t177	3	3	34090000	1000000	
+p170-t177	3	4	23960000	1000000	
+p170-t380	*	*			action:p131-04 echelon-de-gestion:credits-centraux exercice:2009 titre:t6
+p170-t380	*	1			etape:lfi grandeur:ae
+p170-t380	*	2			etape:execution grandeur:ae
+p170-t380	*	3			etape:lfi grandeur:cp
+p170-t380	*	4			etape:execution grandeur:cp
+p170-t380	0	*			dispositif:industries-culturelles-dans-le-domaine-du-livre
+p170-t380	1	*			dispositif:droit-de-pret-en-bibliotheque
+p170-t380	2	*			dispositif:centrale-de-l-edition
+p170-t380	3	*			dispositif:aide-sur-projets-du-syndicat-national-de-l-edition
+p170-t380	4	*			dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p170-t380	5	*			dispositif:soutien-au-theatre-prive
+p170-t380	6	*			dispositif:centre-de-ressources-irma
+p170-t380	7	*			dispositif:organismes-professionnels-et-syndicaux-du-spectacle-vivant
+p170-t380	8	*			dispositif:soutien-a-l-industrie-du-disque
+p170-t380	9	*			dispositif:soutien-a-l-edition-et-au-multimedia-dans-le-spectacle-vivant
+p170-t380	10	*			dispositif:financement-de-la-hadopi
+p170-t380	0	1	19810000	1000000	
+p170-t380	0	2	16660000	1000000	
+p170-t380	0	3	19810000	1000000	
+p170-t380	0	4	16660000	1000000	
+p170-t380	1	1	11370000	1000000	
+p170-t380	1	2	10340000	1000000	
+p170-t380	1	3	11370000	1000000	
+p170-t380	1	4	10340000	1000000	
+p170-t380	2	1	7500000	1000000	
+p170-t380	2	2	6270000	1000000	
+p170-t380	2	3	7500000	1000000	
+p170-t380	2	4	6270000	1000000	
+p170-t380	3	1	940000	1000000	
+p170-t380	3	2	50000	1000000	
+p170-t380	3	3	940000	1000000	
+p170-t380	3	4	50000	1000000	
+p170-t380	4	1	7580000	1000000	
+p170-t380	4	2	7380000	1000000	
+p170-t380	4	3	7580000	1000000	
+p170-t380	4	4	7300000	1000000	
+p170-t380	5	1	3620000	1000000	
+p170-t380	5	2	3840000	1000000	
+p170-t380	5	3	3620000	1000000	
+p170-t380	5	4	3840000	1000000	
+p170-t380	6	1	820000	1000000	
+p170-t380	6	2	910000	1000000	
+p170-t380	6	3	820000	1000000	
+p170-t380	6	4	830000	1000000	
+p170-t380	7	1	1280000	1000000	
+p170-t380	7	2	1090000	1000000	
+p170-t380	7	3	1280000	1000000	
+p170-t380	7	4	1090000	1000000	
+p170-t380	8	1	1560000	1000000	
+p170-t380	8	2	1440000	1000000	
+p170-t380	8	3	1560000	1000000	
+p170-t380	8	4	1440000	1000000	
+p170-t380	9	1	300000	1000000	
+p170-t380	9	2	100000	1000000	
+p170-t380	9	3	300000	1000000	
+p170-t380	9	4	100000	1000000	
+p170-t380	10	1	6700000	1000000	
+p170-t380	10	2	0	1000000	
+p170-t380	10	3	6700000	1000000	
+p170-t380	10	4	0	1000000	
+p170-t380	11	1	34090000	1000000	
+p170-t380	11	2	24040000	1000000	
+p170-t380	11	3	34090000	1000000	
+p170-t380	11	4	23960000	1000000	
+p171-t313	*	*			action:p131-04 exercice:2009
+p171-t313	*	1			etape:lfi grandeur:ae
+p171-t313	*	2			etape:execution grandeur:ae
+p171-t313	*	3			etape:lfi grandeur:cp
+p171-t313	*	4			etape:execution grandeur:cp
+p171-t313	0	*			dispositif:industries-culturelles-dans-le-domaine-du-livre titre:hors-t2
+p171-t313	1	*			categorie-depense:subventions-pour-charges-de-service-public dispositif:industries-culturelles-dans-le-domaine-du-livre
+p171-t313	2	*			categorie-depense:transferts-aux-menages dispositif:droit-de-pret-en-bibliotheque
+p171-t313	3	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-livre
+p171-t313	4	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-livre echelon-de-gestion:credits-centraux
+p171-t313	5	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-livre echelon-de-gestion:credits-deconcentres
+p171-t313	6	*			dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant titre:hors-t2
+p171-t313	7	*			categorie-depense:subventions-pour-charges-de-service-public dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p171-t313	8	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p171-t313	9	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant echelon-de-gestion:credits-centraux
+p171-t313	10	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant echelon-de-gestion:credits-deconcentres
+p171-t313	11	*			dispositif:financement-de-la-hadopi titre:hors-t2
+p171-t313	12	*			dispositif:industries-culturelles-dans-le-domaine-du-cinema titre:hors-t2
+p171-t313	13	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-cinema echelon-de-gestion:credits-deconcentres
+p171-t313	14	*			titre:hors-t2
+p171-t313	0	1	22810000	1000000	
+p171-t313	0	2	22880000	1000000	
+p171-t313	0	3	22810000	1000000	
+p171-t313	0	4	22980000	1000000	
+p171-t313	1	1	0	1000000	
+p171-t313	1	2	3330000	1000000	
+p171-t313	1	3	0	1000000	
+p171-t313	1	4	3330000	1000000	
+p171-t313	2	1	11370000	1000000	
+p171-t313	2	2	10340000	1000000	
+p171-t313	2	3	11370000	1000000	
+p171-t313	2	4	10340000	1000000	
+p171-t313	3	1	11440000	1000000	
+p171-t313	3	2	9210000	1000000	
+p171-t313	3	3	11440000	1000000	
+p171-t313	3	4	9310000	1000000	
+p171-t313	4	1	8440000	1000000	
+p171-t313	4	2	6320000	1000000	
+p171-t313	4	3	8440000	1000000	
+p171-t313	4	4	6320000	1000000	
+p171-t313	5	1	3000000	1000000	
+p171-t313	5	2	2890000	1000000	
+p171-t313	5	3	3000000	1000000	
+p171-t313	5	4	2990000	1000000	
+p171-t313	6	1	8190000	1000000	
+p171-t313	6	2	8110000	1000000	
+p171-t313	6	3	8190000	1000000	
+p171-t313	6	4	8030000	1000000	
+p171-t313	7	1	610000	1000000	
+p171-t313	7	2	620000	1000000	
+p171-t313	7	3	610000	1000000	
+p171-t313	7	4	620000	1000000	
+p171-t313	8	1	7580000	1000000	
+p171-t313	8	2	7490000	1000000	
+p171-t313	8	3	7580000	1000000	
+p171-t313	8	4	7410000	1000000	
+p171-t313	9	1	7580000	1000000	
+p171-t313	9	2	7380000	1000000	
+p171-t313	9	3	7580000	1000000	
+p171-t313	9	4	7300000	1000000	
+p171-t313	10	1	0	1000000	
+p171-t313	10	2	110000	1000000	
+p171-t313	10	3	0	1000000	
+p171-t313	10	4	110000	1000000	
+p171-t313	11	1	6700000	1000000	
+p171-t313	11	2	0	1000000	
+p171-t313	11	3	6700000	1000000	
+p171-t313	11	4	0	1000000	
+p171-t313	12	1	2500000	1000000	
+p171-t313	12	2	2470000	1000000	
+p171-t313	12	3	2500000	1000000	
+p171-t313	12	4	2610000	1000000	
+p171-t313	13	1	2500000	1000000	
+p171-t313	13	2	2470000	1000000	
+p171-t313	13	3	2500000	1000000	
+p171-t313	13	4	2610000	1000000	
+p171-t313	14	1	40200000	1000000	
+p171-t313	14	2	33460000	1000000	
+p171-t313	14	3	40200000	1000000	
+p171-t313	14	4	33620000	1000000	
 p196-t254	*	*			exercice:2009 grandeur:ae
 p196-t254	*	3			titre:t2
 p196-t254	*	4			titre:t3

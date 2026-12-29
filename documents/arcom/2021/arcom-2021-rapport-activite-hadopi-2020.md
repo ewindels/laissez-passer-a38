@@ -14,7 +14,36 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 51
+    tableau: p051-t495
+    cellule: ["Exécuté au 31/12/2020", "Dépenses de fonctionnement"]
+    imprime: "8 027 742 €"
+    correct: "8 027 792 €"
+    motif: "le compte de résultat (p. 51) imprime 8 027 792 €, somme de ses deux lignes : 4 284 888 + 3 742 904"
+  - page: 51
+    tableau: p051-t495
+    cellule: ["BP 2019", "Dépenses de fonctionnement"]
+    imprime: "9 150 000 €"
+    motif: "le compte de résultat (p. 51) imprime 8 950 000 € au budget primitif 2019 ; le taux d'exécution de 89,4 % est bien calculé sur 9 150 000"
+  - page: 51
+    tableau: p051-t495
+    cellule: ["Exécuté au 31/12/2019", "Dépenses de fonctionnement"]
+    imprime: "8 181 71 €"
+    correct: "8 181 711 €"
+    motif: "chiffre manquant : le compte de résultat (p. 51) imprime 8 181 711 €, et 89,4 % de 9 150 000 donne 8 180 100"
+  - page: 51
+    tableau: p051-t126
+    cellule: ["Total équilibré du compte de résultat prévisionnel (1)+(3)=(2)+(4)", "2020 › Exécuté"]
+    imprime: "8 485 898 €"
+    correct: "8 465 898 €"
+    motif: "8 027 792 + 438 105 = 8 465 897, et le même total dans le tableau des produits est 8 465 898 €"
+  - page: 51
+    tableau: p051-t316
+    cellule: ["Résultat prévisionnel : perte (4)=(1)-(2)", "2019 › Budget primitif"]
+    imprime: "562 112 €"
+    correct: "562 000 €"
+    motif: "8 950 000 - 8 388 000 = 562 000, que confirme le total équilibré de 8 950 000 €"
 ---
 
 <!-- p. 1 -->
@@ -5382,203 +5411,162 @@ La loi n° 2016-483 du 20 avril 2016 relative à la déontologie et aux droits e
 
 ### Les ressources financières
 
-###### TABLEAU RÉCAPITULATIF DE L’EXÉCUTION 2020
-
-###### Pour délibération du collège
-
-###### Tableau 1 : Compte de résultat abrégé
-
 ###### LE COMPTE FINANCIER 2020
-
-###### Les grands équilibres financiers
 
 Lors de l’exercice 2020, l’Hadopi a poursuivi la mise en œuvre dynamique de ses missions, impulsée depuis 2019 et a accompagné les réformes qui viendront transformer son fonctionnement avec l’extension de ses missions et sa fusion annoncée avec le Conseil supérieur de l’audiovisuel (CSA).
 
-Le montant des charges de personnel s’établit à 4,28 M€ contre 4,23 M€ en 2019 et 4,38 M€ en 2018. Les dépenses de personnel constituent, en 2020, 52 % du montant total des dépenses, contre 50 % en 2019 et 55 % en 2018.
-
-<!-- tableau id=p051-t126 pages=51 -->
-| Budget primitif | Budget primitif | Exécuté | Budget primitif | Exécuté |
-| --- | --- | --- | --- | --- |
-| Charges 2019 2020 |  |  |  |  |
-| › Personnel | 4 850 000 € | 4 231 120 € | 4 700 000 € | 4 284 888 € |
-| ›› Fonctionnement autre que les charges de personnel | 4 100 000 € | 3 950 592 € | 4 100 000 € | 3 742 904 € |
-| Total des charges (1) | 8 950 000 € | 8 181 711 € | 8 800 000 € | 8 027 792 € |
-| › Résultat prévisionnel : bénéfice (3)=(2)-(1) |  | 239 112 € |  | 438 105 € |
-| Total équilibré du compte de résultat prévisionnel (1)+(3)=(2)+(4) | 8 950 000 € | 8 420 823 € | 8 800 000 € | 8 485 898 € |
-<!-- /tableau -->
-
-Pour rappel, la prévision au budget primitif 2020 était de 4,70 M€ (pour un niveau prévisionnel d’ETPT fixé à 56), intégrant un net renforcement des missions de support de l’Autorité dans les domaines juri-diques, financiers, des systèmes d’information et de la communication.
-
-Cet exercice budgétaire a été marqué par la crise sanitaire qui a entraîné un ajustement de l’alloca-tion de certains des crédits ouverts en raison d’une diminution significative des frais liés à la mise en œuvre de la procédure de réponse graduée ainsi que de la construction d’une collaboration étroite avec le CSA dans le cadre de la mission de préfiguration de la fusion des deux autorités.
-
-Les dépenses de fonctionnement courant (hors dotation aux amortissements et aux provisions) enregistrent une baisse de 6,9 % par rapport à 2019 après une hausse de 13,6 % entre 2018 et 2019, passant ainsi de 3,77 M€ en 2019 à 3,51 M€ en 2020 et contre 3,32 M€ en 2018.
+Cet exercice budgétaire a été marqué par la crise sanitaire qui a entraîné un ajustement de l’allocation de certains des crédits ouverts en raison d’une diminution significative des frais liés à la mise en œuvre de la procédure de réponse graduée ainsi que de la construction d’une collaboration étroite avec le CSA dans le cadre de la mission de préfiguration de la fusion des deux autorités.
 
 ###### Exécution des recettes et des dépenses
 
-Les ressources de l’Hadopi proviennent pour l’es-sentiel de la subvention du ministère de la Culture (programme 334 « Livre et industries culturelles »). Côté recettes, le réalisé 2020 s’établit à un mon-tant total de 8,47 M€ dont 8,30 M€ de subvention du ministère de la Culture.
+Les ressources de l’Hadopi proviennent pour l’essentiel de la subvention du ministère de la Culture (programme 334 « Livre et industries culturelles »). Côté recettes, le réalisé 2020 s’établit à un montant total de 8,47 M€ dont 8,30 M€ de subvention du ministère de la Culture.
 
-<!-- tableau id=p051-t316 pages=51 -->
-| Budget primitif | Budget primitif | Exécuté | Budget primitif | Exécuté |
-| --- | --- | --- | --- | --- |
-| Produits 2019 2020 |  |  |  |  |
-| › Subventions de l’État | 8 388 000 € | 8 387 943 € | 8 388 000 € | 8 301 469 € |
-| ›› Autres ressources |  | 32 880 € |  | 164 429 € |
-| Total des produits (2) | 8 388 000 € | 8 420 823 € | 8 388 000 € | 8 465 898 € |
-| › Résultat prévisionnel : perte (4)=(1)-(2) | 562 112 € |  | 412 000 € |  |
-| Total équilibré du compte de résultat prévisionnel (1)+(3)=(2)+(4) | 8 950 000 € | 8 420 823 € | 8 800 000 € | 8 465 898 € |
-<!-- /tableau -->
+Le montant total des dépenses constatées pour l’exercice 2020 s’élève à 8,24 M€ contre 8,40 M€ en 2019, 7,98 M€ en 2018 et 7,76 M€ en 2017. L’évolution est donc de -1,9 % par rapport à l’exécuté 2019 et +3,3 % par rapport à 2018.
 
-Cette diminution en 2020 correspond principalement à la sous-exécution des crédits alloués à la mise en œuvre de la procédure de réponse graduée liée à la diminution du nombre de saisines de la Haute Autorité, à la baisse du taux d’identification des four-nisseurs d’accès internet et aux effets de la crise sanitaire. D’autres types de dépenses prévues au budget n’ont pas été effectuées ou ont été fortement diminuées comme les déplacements d’agents et les actions de sensibilisation très directement impactés par les mesures de confinement. À noter qu’ont été financés, sur l’exercice 2020, les premiers travaux de préfiguration de la fusion Hadopi/CSA pour moitié de leur coût réel sur le budget de l’Hadopi, l’autre moitié étant supportée sur le budget du CSA.
-
-Le montant total des dépenses constatées pour l’exercice 2020 s’élève à 8,24 M€ contre 8,40 M€ en 2019, 7,98 M€ en 2018 et 7,76 M€ en 2017. L’évo-lution est donc de -1,9 % par rapport à l’exécuté 2019 et +3,3 % par rapport à 2018.
-
-Le taux d’exécution des dépenses de fonctionne-ment au sens large (c’est-à-dire y compris celles relatives au personnel) continue de progresser comme l’indique le tableau ci-contre :
-
-###### Tableau 1 : Tableau de financement abrégé
+Le taux d’exécution des dépenses de fonctionnement au sens large (c’est-à-dire y compris celles relatives au personnel) continue de progresser comme l’indique le tableau ci-contre :
 
 <!-- tableau id=p051-t495 pages=51 -->
 |  | Dépenses de fonctionnement |
 | --- | --- |
 | BP 2020 | 8 800 000 € |
-| › Exécuté au 31/12/2020 | 8 027 742 € |
-| ›› Taux d’exécution | 91,2 % |
-| ›› BP 2019 | 9 150 000 € |
-| › Exécuté au 31/12/2019 | 8 181 71 € |
-| › Taux d’exécution | 89,4 % |
+| Exécuté au 31/12/2020 | 8 027 742 € |
+| Taux d’exécution | 91,2 % |
+| BP 2019 | 9 150 000 € |
+| Exécuté au 31/12/2019 | 8 181 71 € |
+| Taux d’exécution | 89,4 % |
 <!-- /tableau -->
 
-Quant aux dépenses d’investissement, elles restent à un niveau élevé, c’est-à-dire à 0,22 M€, identique à celui de 2019 mais très largement supé-rieur à celui de 2018 qui était de 0,08 M€.
+###### Les grands équilibres financiers
+
+Le montant des charges de personnel s’établit à 4,28 M€ contre 4,23 M€ en 2019 et 4,38 M€ en 2018. Les dépenses de personnel constituent, en 2020, 52 % du montant total des dépenses, contre 50 % en 2019 et 55 % en 2018.
+
+Pour rappel, la prévision au budget primitif 2020 était de 4,70 M€ (pour un niveau prévisionnel d’ETPT fixé à 56), intégrant un net renforcement des missions de support de l’Autorité dans les domaines juridiques, financiers, des systèmes d’information et de la communication.
+
+Les dépenses de fonctionnement courant (hors dotation aux amortissements et aux provisions) enregistrent une baisse de 6,9 % par rapport à 2019 après une hausse de 13,6 % entre 2018 et 2019, passant ainsi de 3,77 M€ en 2019 à 3,51 M€ en 2020 et contre 3,32 M€ en 2018.
+
+Cette diminution en 2020 correspond principalement à la sous-exécution des crédits alloués à la mise en œuvre de la procédure de réponse graduée liée à la diminution du nombre de saisines de la Haute Autorité, à la baisse du taux d’identification des fournisseurs d’accès internet et aux effets de la crise sanitaire. D’autres types de dépenses prévues au budget n’ont pas été effectuées ou ont été fortement diminuées comme les déplacements d’agents et les actions de sensibilisation très directement impactés par les mesures de confinement. À noter qu’ont été financés, sur l’exercice 2020, les premiers travaux de préfiguration de la fusion Hadopi/CSA pour moitié de leur coût réel sur le budget de l’Hadopi, l’autre moitié étant supportée sur le budget du CSA.
+
+Quant aux dépenses d’investissement, elles restent à un niveau élevé, c’est-à-dire à 0,22 M€, identique à celui de 2019 mais très largement supérieur à celui de 2018 qui était de 0,08 M€.
+
+<!-- figure id=p051-f01 pages=51 -->
+- **Titre** : Ventilation des dépenses par mission 2020/2019
+
+|  | 2019 | 2020 |
+| --- | --- | --- |
+| Offre légale & mesures techniques de protection | 12 % | 13,3 % |
+| Observation | 21 % | 24,4 % |
+| Réponse graduée | 67 % | 62,3 % |
+<!-- /figure -->
+
+###### TABLEAU RÉCAPITULATIF DE L’EXÉCUTION 2020
+
+Pour délibération du collège
+
+<!-- tableau id=p051-t126 pages=51 -->
+- **Titre** : Tableau 1 : Compte de résultat abrégé
+
+| Charges | 2019 › Budget primitif | 2019 › Exécuté | 2020 › Budget primitif | 2020 › Exécuté |
+| --- | --- | --- | --- | --- |
+| Personnel | 4 850 000 € | 4 231 120 € | 4 700 000 € | 4 284 888 € |
+| Fonctionnement autre que les charges de personnel | 4 100 000 € | 3 950 592 € | 4 100 000 € | 3 742 904 € |
+| Total des charges (1) | 8 950 000 € | 8 181 711 € | 8 800 000 € | 8 027 792 € |
+| Résultat prévisionnel : bénéfice (3)=(2)-(1) |  | 239 112 € |  | 438 105 € |
+| Total équilibré du compte de résultat prévisionnel (1)+(3)=(2)+(4) | 8 950 000 € | 8 420 823 € | 8 800 000 € | 8 485 898 € |
+<!-- /tableau -->
+
+<!-- tableau id=p051-t316 pages=51 -->
+| Produits | 2019 › Budget primitif | 2019 › Exécuté | 2020 › Budget primitif | 2020 › Exécuté |
+| --- | --- | --- | --- | --- |
+| Subventions de l’État | 8 388 000 € | 8 387 943 € | 8 388 000 € | 8 301 469 € |
+| Autres ressources |  | 32 880 € |  | 164 429 € |
+| Total des produits (2) | 8 388 000 € | 8 420 823 € | 8 388 000 € | 8 465 898 € |
+| Résultat prévisionnel : perte (4)=(1)-(2) | 562 112 € |  | 412 000 € |  |
+| Total équilibré du compte de résultat prévisionnel (1)+(3)=(2)+(4) | 8 950 000 € | 8 420 823 € | 8 800 000 € | 8 465 898 € |
+<!-- /tableau -->
 
 <!-- tableau id=p051-t516 pages=51 -->
-| Budget primitif | Budget primitif | Exécuté | Budget primitif | Exécuté |
+- **Titre** : Tableau 1 : Tableau de financement abrégé
+
+| Emplois | 2019 › Budget primitif | 2019 › Exécuté | 2020 › Budget primitif | 2020 › Exécuté |
 | --- | --- | --- | --- | --- |
-| Emplois 2019 2020 |  |  |  |  |
-| › Insuffisance d’autofinancement | 412 000 € |  | 262 000 € |  |
-| ›› Investissement | 300 000 € | 215 245 € | 300 000 € | 216 394 € |
+| Insuffisance d’autofinancement | 412 000 € |  | 262 000 € |  |
+| Investissement | 300 000 € | 215 245 € | 300 000 € | 216 394 € |
 | Total des emplois (5) | 712 000 € | 215 245 € | 562 000 € | 216 394 € |
-| › Apport du fonds de roulement (7)=(6)-(5) |  | 204 227 € |  | 398 323 € |
+| Apport du fonds de roulement (7)=(6)-(5) |  | 204 227 € |  | 398 323 € |
 <!-- /tableau -->
-
-###### Ventilation des dépenses par mission 2020/2019
-
-Offre légale
-
-12 %
-
-& mesures techniques de protection
-
-13,3 %
-
-21 %
-
-Observation
-
-24,4 %
-
-Réponse
-
-67 %
-
-graduée
-
-62,3 %
-
-2019 2020
-
-[^10]: 10 % 30 % 20 % 40 % 50 % 60 % 70 % 80 %
 
 <!-- p. 52 -->
 
-Ainsi, les crédits ouverts au titre de l’exercice 2021 s’élèveront à 9,05 M€. Ce niveau de dépenses en très léger recul par rapport au budget primitif 2020 (9,10 M€) s’équilibre avec la subvention prévue en loi de finances (stable par rapport à l’exécuté 2020) complétée d’un éventuel prélèvement du fonds de roulement (0,56 M€) en fin d’exercice.
-
-###### L’allocation des crédits par mission connaîtrait une évolution en 2021. Les crédits sont répartis selon trois missions principales :
-
 <!-- tableau id=p052-t057 pages=52 -->
-| Ressources | Budget primitif › 2019 | Exécuté › 2019 | Budget primitif › 2020 | Exécuté › 2020 |
+| Ressources | 2019 › Budget primitif | 2019 › Exécuté | 2020 › Budget primitif | 2020 › Exécuté |
 | --- | --- | --- | --- | --- |
 | Capacité d’autofinancement |  | 419 472 € |  | 614 717 € |
 | Autres ressources |  |  |  |  |
-| › Total des ressources (6) | 0 € | 419 472 € | 0 € | 614 717 € |
-| › Prélèvement sur fonds de roulement (8)=(5)-(6) | 712 000 € |  | 562 000 € |  |
-<!-- /tableau -->
-
-###### réponse graduée ;
-
-###### observation ;
-
-###### encouragement au développement de l’offre
-
-<!-- tableau id=p052-t172 pages=52 -->
-- **Titre** : légale et régulation des mesures techniques de protection.
-
-| Missions | Réponse graduée | Observation | Offre légale et régulation des MTP |
-| --- | --- | --- | --- |
-| Dépenses de personnel | 2 777 671 € | 1 017 740 € | 704 589 € |
-| › Dépenses de fonctionnement | 2 484 382 € | 1 235 855 € | 479 763 € |
-| ›› Dépenses d’investissement | 217 680 € | 61 294 € | 71 026 € |
-| ›› Dépenses de fonctionnement et d’investissement | 2 702 061 € | 1 297 149 € | 550 789 € |
-| Total | 5 479 732 € | 2 314 889 € | 1 255 378 € |
+| Total des ressources (6) | 0 € | 419 472 € | 0 € | 614 717 € |
+| Prélèvement sur fonds de roulement (8)=(5)-(6) | 712 000 € |  | 562 000 € |  |
 <!-- /tableau -->
 
 ###### Fonds de roulement
 
-L’enveloppe de masse salariale devrait se situer à hauteur de 4,5 M€ contre 4,7 M€ au budget primitif 2020. Afin de dimensionner au mieux cette enve-loppe pour 2021, l’estimation a été faite à partir du réalisé 2020 qui devrait se situer à 4,3 M€. Plusieurs éléments viennent expliquer la prévision 2021 :
-
-###### Le fonds de roulement de l’Hadopi au 31 décembre 2020 est de 5,7 M€.
+Le fonds de roulement de l’Hadopi au 31 décembre 2020 est de 5,7 M€.
 
 ###### LE BUDGET PRIMITIF 2021
 
-###### La construction du budget primitif 2021 a été sou-mise à un certain nombre d’aléas.
-
-###### l’impact en année pleine des recrutements 2020,
-
-###### à savoir les postes à la DAJ, le webmestre à la mission communication ;
+La construction du budget primitif 2021 a été soumise à un certain nombre d’aléas.
 
 L’examen du projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère du numérique, qui prévoyait notamment l’élargissement des missions de l’Hadopi ainsi que sa fusion avec le CSA au sein de l’ARCOM, avait été suspendu en mars 2020 avec la proclamation de l’état d’urgence sanitaire.
 
-###### le recrutement sur des postes non pourvus en
-
-2020 comme l’adjoint administratif à la DPD, l’ingénieur à la DEOL, le chef de projet systèmes d’information à la DAFSI, le juriste marchés publics et le juriste droit public et régulation numérique à la DAJ.
-
 Son passage devant le Conseil des ministres le 8 avril dernier, son examen au Sénat jusqu’à la mi-mai avant son passage à l’Assemblée nationale l’été prochain marquent le retour effectif du projet de loi souhaité par le Gouvernement.
 
-###### Le réalisé 2020 était de 47,5 ETPT et l’hypothèse retenue pour 2021 est de 54 ETPT.
-
-Concernant les dépenses de fonctionnement et d’investissement, il est proposé d’augmenter le niveau des dépenses d’investissement qui passe de 0,30 M€ à 0,35 M€ compte tenu d’un certain nombre de décalages d’exécution entre 2020 et 2021.
-
-L’allocation des ressources varie ainsi par rap-port à la prévision budgétaire 2020. La proportion de crédits alloués à la mise en œuvre de la réponse graduée diminue compte tenu, d’une part, de la
-
-###### diminution des crédits de fonctionnement et, d’autre part, du moindre poids de la direction de la DPD en terme d’ETPT par rapport aux autres directions.
-
-Cependant, et en tout état de cause, la mise en œuvre des missions légales actuelles de l’Hadopi devra se poursuivre en 2021 et il est apparu néces-saire d’en assurer le financement dans des condi-tions comparables à celles observées en 2020.
-
-Il est proposé également d’augmenter de 0,1 M€ les dépenses de fonctionnement compte tenu de la reprise progressive d’un certain nombre d’actions comme la sensibilisation, les déplacements ou la communication. S’ajoutent également des prévi-sions de dépenses au titre de la gestion de la crise sanitaire et des évolutions, le cas échéant, du site internet.
-
-###### BP 2020 BP 2021
+Cependant, et en tout état de cause, la mise en œuvre des missions légales actuelles de l’Hadopi devra se poursuivre en 2021 et il est apparu nécessaire d’en assurer le financement dans des conditions comparables à celles observées en 2020.
 
 Par ailleurs, l’Hadopi devra être en mesure de poursuivre la préfiguration de sa fusion avec le CSA et de prendre rapidement en charge, si besoin, de nouvelles missions.
 
-66 %
+L’exercice 2021 pourrait, enfin, comme l’exercice 2020, être affecté par la crise sanitaire.
 
-60 %
+Une attention toute particulière sera ainsi portée au calendrier d’exécution, et au dialogue budgétaire biannuel (juin et octobre) pour redéployer, le cas échéant, les crédits budgétaires non utilisés en cours d’année.
 
-###### L’exercice 2021 pourrait, enfin, comme l’exercice 2020, être affecté par la crise sanitaire.
+L’enveloppe de masse salariale devrait se situer à hauteur de 4,5 M€ contre 4,7 M€ au budget primitif 2020. Afin de dimensionner au mieux cette enveloppe pour 2021, l’estimation a été faite à partir du réalisé 2020 qui devrait se situer à 4,3 M€. Plusieurs éléments viennent expliquer la prévision 2021 :
 
-###### Réponse graduée
+- l’impact en année pleine des recrutements 2020, à savoir les postes à la DAJ, le webmestre à la mission communication ;
 
-20 %
+- le recrutement sur des postes non pourvus en 2020 comme l’adjoint administratif à la DPD, l’ingénieur à la DEOL, le chef de projet systèmes d’information à la DAFSI, le juriste marchés publics et le juriste droit public et régulation numérique à la DAJ.
 
-26 %
+Le réalisé 2020 était de 47,5 ETPT et l’hypothèse retenue pour 2021 est de 54 ETPT.
 
-###### Observation
+Concernant les dépenses de fonctionnement et d’investissement, il est proposé d’augmenter le niveau des dépenses d’investissement qui passe de 0,30 M€ à 0,35 M€ compte tenu d’un certain nombre de décalages d’exécution entre 2020 et 2021.
 
-Une attention toute particulière sera ainsi portée au calendrier d’exécution, et au dialogue budgé-taire biannuel (juin et octobre) pour redéployer, le cas échéant, les crédits budgétaires non utilisés en cours d’année.
+Il est proposé également d’augmenter de 0,1 M€ les dépenses de fonctionnement compte tenu de la reprise progressive d’un certain nombre d’actions comme la sensibilisation, les déplacements ou la communication. S’ajoutent également des prévisions de dépenses au titre de la gestion de la crise sanitaire et des évolutions, le cas échéant, du site internet.
 
-14 %
+Ainsi, les crédits ouverts au titre de l’exercice 2021 s’élèveront à 9,05 M€. Ce niveau de dépenses en très léger recul par rapport au budget primitif 2020 (9,10 M€) s’équilibre avec la subvention prévue en loi de finances (stable par rapport à l’exécuté 2020) complétée d’un éventuel prélèvement du fonds de roulement (0,56 M€) en fin d’exercice.
 
-14 %
+L’allocation des crédits par mission connaîtrait une évolution en 2021. Les crédits sont répartis selon trois missions principales :
 
-###### Offre légale et régulation des MTP
+- réponse graduée ;
+
+- observation ;
+
+- encouragement au développement de l’offre légale et régulation des mesures techniques de protection.
+
+<!-- tableau id=p052-t172 pages=52 -->
+| Missions | Réponse graduée | Observation | Offre légale et régulation des MTP |
+| --- | --- | --- | --- |
+| Dépenses de personnel | 2 777 671 € | 1 017 740 € | 704 589 € |
+| Dépenses de fonctionnement | 2 484 382 € | 1 235 855 € | 479 763 € |
+| Dépenses d’investissement | 217 680 € | 61 294 € | 71 026 € |
+| Dépenses de fonctionnement et d’investissement | 2 702 061 € | 1 297 149 € | 550 789 € |
+| Total | 5 479 732 € | 2 314 889 € | 1 255 378 € |
+<!-- /tableau -->
+
+L’allocation des ressources varie ainsi par rapport à la prévision budgétaire 2020. La proportion de crédits alloués à la mise en œuvre de la réponse graduée diminue compte tenu, d’une part, de la diminution des crédits de fonctionnement et, d’autre part, du moindre poids de la direction de la DPD en terme d’ETPT par rapport aux autres directions.
+
+<!-- figure id=p052-f01 pages=52 -->
+|  | BP 2020 | BP 2021 |
+| --- | --- | --- |
+| Réponse graduée | 66 % | 60 % |
+| Observation | 20 % | 26 % |
+| Offre légale et régulation des MTP | 14 % | 14 % |
+<!-- /figure -->
 
 <!-- p. 53 -->
 

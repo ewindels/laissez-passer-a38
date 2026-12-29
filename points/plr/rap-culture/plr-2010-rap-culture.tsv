@@ -1153,6 +1153,165 @@ p142-t221	11	5	843443509
 p142-t221	11	6	60179495		
 p142-t221	11	7	770022631		
 p142-t221	11	8	830202126		
+p172-t582	*	*			action:p131-04 echelon-de-gestion:credits-centraux exercice:2010 titre:t6
+p172-t582	*	1			etape:lfi grandeur:ae
+p172-t582	*	2			etape:execution grandeur:ae
+p172-t582	*	3			etape:lfi grandeur:cp
+p172-t582	*	4			etape:execution grandeur:cp
+p172-t582	0	*			dispositif:industries-culturelles-dans-le-domaine-du-livre
+p172-t582	1	*			dispositif:droit-de-pret-en-bibliotheque
+p172-t582	2	*			dispositif:centrale-de-l-edition
+p172-t582	3	*			dispositif:programme-plus
+p172-t582	4	*			dispositif:autres-depenses-dans-le-domaine-du-livre
+p172-t582	5	*			dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p172-t582	6	*			dispositif:soutien-au-theatre-prive
+p172-t582	7	*			dispositif:centre-de-ressources-irma
+p172-t582	8	*			dispositif:organismes-professionnels-et-syndicaux-du-spectacle-vivant
+p172-t582	9	*			dispositif:soutien-a-l-industrie-du-disque
+p172-t582	10	*			dispositif:soutien-a-l-edition-et-au-multimedia-dans-le-spectacle-vivant
+p172-t582	11	*			dispositif:financement-de-la-hadopi
+p172-t582	12	*			dispositif:carte-musique-jeunes
+p172-t582	0	1	14230000	1000000	
+p172-t582	0	2	16630000	1000000	
+p172-t582	0	3	14230000	1000000	
+p172-t582	0	4	16630000	1000000	
+p172-t582	1	1	11370000	1000000	
+p172-t582	1	2	10870000	1000000	
+p172-t582	1	3	11370000	1000000	
+p172-t582	1	4	10870000	1000000	
+p172-t582	2	1	2390000	1000000	
+p172-t582	2	2	5380000	1000000	
+p172-t582	2	3	2390000	1000000	
+p172-t582	2	4	5380000	1000000	
+p172-t582	3	1	470000	1000000	
+p172-t582	3	2	0	1000000	
+p172-t582	3	3	470000	1000000	
+p172-t582	3	4	0	1000000	
+p172-t582	4	1	0	1000000	
+p172-t582	4	2	380000	1000000	
+p172-t582	4	3	0	1000000	
+p172-t582	4	4	380000	1000000	
+p172-t582	5	1	7580000	1000000	
+p172-t582	5	2	6650000	1000000	
+p172-t582	5	3	7580000	1000000	
+p172-t582	5	4	6690000	1000000	
+p172-t582	6	1	3630000	1000000	
+p172-t582	6	2	3920000	1000000	
+p172-t582	6	3	3630000	1000000	
+p172-t582	6	4	3920000	1000000	
+p172-t582	7	1	830000	1000000	
+p172-t582	7	2	0	1000000	
+p172-t582	7	3	830000	1000000	
+p172-t582	7	4	50000	1000000	
+p172-t582	8	1	1330000	1000000	
+p172-t582	8	2	1250000	1000000	
+p172-t582	8	3	1330000	1000000	
+p172-t582	8	4	1250000	1000000	
+p172-t582	9	1	1500000	1000000	
+p172-t582	9	2	1420000	1000000	
+p172-t582	9	3	1500000	1000000	
+p172-t582	9	4	1420000	1000000	
+p172-t582	10	1	300000	1000000	
+p172-t582	10	2	60000	1000000	
+p172-t582	10	3	300000	1000000	
+p172-t582	10	4	60000	1000000	
+p172-t582	11	1	5310000	1000000	
+p172-t582	11	2	10060000	1000000	
+p172-t582	11	3	5310000	1000000	
+p172-t582	11	4	10060000	1000000	
+p172-t582	12	1	0	1000000	
+p172-t582	12	2	18870000	1000000	
+p172-t582	12	3	0	1000000	
+p172-t582	12	4	0	1000000	
+p172-t582	13	1	27120000	1000000	
+p172-t582	13	2	52200000	1000000	
+p172-t582	13	3	27120000	1000000	
+p172-t582	13	4	33380000	1000000	
+p174-t214	*	*			action:p131-04 exercice:2010
+p174-t214	*	1			etape:lfi grandeur:ae
+p174-t214	*	2			etape:execution grandeur:ae
+p174-t214	*	3			etape:lfi grandeur:cp
+p174-t214	*	4			etape:execution grandeur:cp
+p174-t214	0	*			dispositif:industries-culturelles-dans-le-domaine-du-livre titre:hors-t2
+p174-t214	1	*			categorie-depense:subventions-pour-charges-de-service-public dispositif:industries-culturelles-dans-le-domaine-du-livre
+p174-t214	2	*			categorie-depense:transferts-aux-menages dispositif:droit-de-pret-en-bibliotheque
+p174-t214	3	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-livre
+p174-t214	4	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-livre echelon-de-gestion:credits-centraux
+p174-t214	5	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-livre echelon-de-gestion:credits-deconcentres
+p174-t214	6	*			dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant titre:hors-t2
+p174-t214	7	*			categorie-depense:subventions-pour-charges-de-service-public dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p174-t214	8	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant
+p174-t214	9	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant echelon-de-gestion:credits-centraux
+p174-t214	10	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-spectacle-vivant echelon-de-gestion:credits-deconcentres
+p174-t214	11	*			dispositif:financement-de-la-hadopi titre:hors-t2
+p174-t214	12	*			dispositif:carte-musique-jeunes titre:hors-t2
+p174-t214	13	*			dispositif:industries-culturelles-dans-le-domaine-du-cinema titre:hors-t2
+p174-t214	14	*			categorie-depense:transferts-aux-autres-collectivites dispositif:industries-culturelles-dans-le-domaine-du-cinema echelon-de-gestion:credits-deconcentres
+p174-t214	15	*			titre:hors-t2
+p174-t214	0	1	20560000	1000000	
+p174-t214	0	2	22550000	1000000	
+p174-t214	0	3	20560000	1000000	
+p174-t214	0	4	22640000	1000000	
+p174-t214	1	1	3330000	1000000	
+p174-t214	1	2	2900000	1000000	
+p174-t214	1	3	3330000	1000000	
+p174-t214	1	4	2900000	1000000	
+p174-t214	2	1	11370000	1000000	
+p174-t214	2	2	10870000	1000000	
+p174-t214	2	3	11370000	1000000	
+p174-t214	2	4	10870000	1000000	
+p174-t214	3	1	5860000	1000000	
+p174-t214	3	2	8770000	1000000	
+p174-t214	3	3	5860000	1000000	
+p174-t214	3	4	8860000	1000000	
+p174-t214	4	1	2860000	1000000	
+p174-t214	4	2	5760000	1000000	
+p174-t214	4	3	2860000	1000000	
+p174-t214	4	4	5760000	1000000	
+p174-t214	5	1	3000000	1000000	
+p174-t214	5	2	3010000	1000000	
+p174-t214	5	3	3000000	1000000	
+p174-t214	5	4	3100000	1000000	
+p174-t214	6	1	8200000	1000000	
+p174-t214	6	2	7240000	1000000	
+p174-t214	6	3	8200000	1000000	
+p174-t214	6	4	7290000	1000000	
+p174-t214	7	1	620000	1000000	
+p174-t214	7	2	590000	1000000	
+p174-t214	7	3	620000	1000000	
+p174-t214	7	4	590000	1000000	
+p174-t214	8	1	7580000	1000000	
+p174-t214	8	2	6650000	1000000	
+p174-t214	8	3	7580000	1000000	
+p174-t214	8	4	6700000	1000000	
+p174-t214	9	1	7580000	1000000	
+p174-t214	9	2	6640000	1000000	
+p174-t214	9	3	7580000	1000000	
+p174-t214	9	4	6690000	1000000	
+p174-t214	10	1	0	1000000	
+p174-t214	10	2	10000	1000000	
+p174-t214	10	3	0	1000000	
+p174-t214	10	4	10000	1000000	
+p174-t214	11	1	5310000	1000000	
+p174-t214	11	2	10590000	1000000	
+p174-t214	11	3	5310000	1000000	
+p174-t214	11	4	10590000	1000000	
+p174-t214	12	1	0	1000000	
+p174-t214	12	2	18870000	1000000	
+p174-t214	12	3	0	1000000	
+p174-t214	12	4	0	1000000	
+p174-t214	13	1	2500000	1000000	
+p174-t214	13	2	2410000	1000000	
+p174-t214	13	3	2500000	1000000	
+p174-t214	13	4	2640000	1000000	
+p174-t214	14	1	2500000	1000000	
+p174-t214	14	2	2410000	1000000	
+p174-t214	14	3	2500000	1000000	
+p174-t214	14	4	2640000	1000000	
+p174-t214	15	1	36570000	1000000	
+p174-t214	15	2	61660000	1000000	
+p174-t214	15	3	36570000	1000000	
+p174-t214	15	4	43150000	1000000	
 p200-t254	*	*			exercice:2010 grandeur:ae
 p200-t254	*	3			titre:t2
 p200-t254	*	4			titre:t3

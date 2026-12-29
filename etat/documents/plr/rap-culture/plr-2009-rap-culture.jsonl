@@ -3,6 +3,7 @@
 {"controle": "chevron-seul", "tableau": "p123-t419"}
 {"controle": "chevron-seul", "tableau": "p155-t215"}
 {"controle": "chevron-seul", "tableau": "p203-t256"}
+{"controle": "contradiction", "source": true, "tableaux": ["plr-2009-rap-culture#p139-t221", "plr-2009-rap-culture#p171-t313"]}
 {"controle": "en-tete-repete", "tableau": "p051-t521"}
 {"controle": "en-tete-repete", "tableau": "p052-t538"}
 {"controle": "en-tete-repete", "tableau": "p067-t592"}
@@ -20,7 +21,6 @@
 {"controle": "en-tete-repete", "tableau": "p142-t525"}
 {"controle": "en-tete-repete", "tableau": "p164-t166"}
 {"controle": "en-tete-repete", "tableau": "p169-t197"}
-{"controle": "en-tete-repete", "tableau": "p170-t380"}
 {"controle": "en-tete-repete", "tableau": "p172-t640"}
 {"controle": "en-tete-repete", "tableau": "p174-t485"}
 {"controle": "en-tete-repete", "tableau": "p174-t658"}
