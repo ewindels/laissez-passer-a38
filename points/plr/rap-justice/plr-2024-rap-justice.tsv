@@ -1,10 +1,9 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			budget:budget-general exercice:2024 mission:justice unite:euro
-p237-t254	*	*			programme:p101
-p237-t254	*	2			grandeur:ae titre:t2
+p237-t254	*	2			grandeur:ae programme:p101 titre:t2
 p237-t254	*	3			grandeur:ae titre:hors-t2
 p237-t254	*	4			grandeur:ae
-p237-t254	*	5			grandeur:cp titre:t2
+p237-t254	*	5			grandeur:cp programme:p101 titre:t2
 p237-t254	*	6			grandeur:cp titre:hors-t2
 p237-t254	*	7			grandeur:cp
 p237-t254	0	*			action:p101-01 etape:lfi
@@ -56,18 +55,17 @@ p237-t254	8	7	0
 p237-t254	9	4	0		
 p237-t254	9	7	0		
 p237-t254	10	2	0		
-p237-t254	10	3	736234297		
-p237-t254	10	4	736234297		
+p237-t254	10	3	736234297		programme:p101
+p237-t254	10	4	736234297		programme:p101
 p237-t254	10	5	0		
-p237-t254	10	6	736234297		
-p237-t254	10	7	736234297		
+p237-t254	10	6	736234297		programme:p101
+p237-t254	10	7	736234297		programme:p101
 p237-t254	13	2	0		
-p237-t254	13	3	726827698		
-p237-t254	13	4	726827698		
+p237-t254	13	3	726827698		programme:p101
+p237-t254	13	4	726827698		programme:p101
 p237-t254	13	5	0		
-p237-t254	13	6	726970554		
-p237-t254	13	7	726970554		
-p282-t254	*	*			programme:p310
+p237-t254	13	6	726970554		programme:p101
+p237-t254	13	7	726970554		programme:p101
 p282-t254	*	2			grandeur:ae titre:t2
 p282-t254	*	3			grandeur:ae titre:hors-t2
 p282-t254	*	4			grandeur:ae
@@ -88,8 +86,8 @@ p282-t254	10	*			action:p310-09 etape:lfi
 p282-t254	11	*			action:p310-09 etape:execution
 p282-t254	12	*			action:p310-10 etape:lfi
 p282-t254	13	*			action:p310-10 etape:execution
-p282-t254	14	*			etape:lfi
-p282-t254	17	*			etape:execution
+p282-t254	14	*			etape:lfi programme:p310
+p282-t254	17	*			etape:execution programme:p310
 p282-t254	0	2	10237253		
 p282-t254	0	3	960000		
 p282-t254	0	4	11197253		fonds-de-concours:inclus

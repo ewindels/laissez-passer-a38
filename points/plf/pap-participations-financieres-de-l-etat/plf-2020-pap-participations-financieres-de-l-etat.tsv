@@ -5,13 +5,13 @@ p013-t249	*	2			etape:plf exercice:2020 grandeur:ae
 p013-t249	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p013-t249	*	5			etape:plf exercice:2020 grandeur:cp
 p013-t249	0	*			programme:p731
-p013-t249	1	*			action:p731-01 programme:p731
-p013-t249	2	*			action:p731-03 programme:p731
-p013-t249	3	*			action:p731-04 programme:p731
-p013-t249	4	*			action:p731-05 programme:p731
-p013-t249	5	*			action:p731-06 programme:p731
+p013-t249	1	*			action:p731-01
+p013-t249	2	*			action:p731-03
+p013-t249	3	*			action:p731-04
+p013-t249	4	*			action:p731-05
+p013-t249	5	*			action:p731-06
 p013-t249	6	*			programme:p732
-p013-t249	7	*			action:p732-01 programme:p732
+p013-t249	7	*			action:p732-01
 p013-t249	0	1	8000000000		
 p013-t249	0	2	10180000000		
 p013-t249	0	4	8000000000		
@@ -52,7 +52,7 @@ p014-t249	5	1	10000000000		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p014-t249	5	2	12180000000		etape:plf exercice:2020 grandeur:ae
 p014-t249	5	4	10000000000		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p014-t249	5	5	12180000000		etape:plf exercice:2020 grandeur:cp
-p025-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p731
+p025-t262	*	*			etape:plf exercice:2020 grandeur:ae
 p025-t262	*	1			titre:t3
 p025-t262	*	2			titre:t7
 p025-t262	0	*			action:p731-01
@@ -60,6 +60,7 @@ p025-t262	1	*			action:p731-03
 p025-t262	2	*			action:p731-04
 p025-t262	3	*			action:p731-05
 p025-t262	4	*			action:p731-06
+p025-t262	5	*			programme:p731
 p025-t262	0	1	0		
 p025-t262	0	2	9970000000		
 p025-t262	0	3	9970000000		
@@ -78,7 +79,7 @@ p025-t262	4	3	0
 p025-t262	5	1	200000000		
 p025-t262	5	2	9980000000		
 p025-t262	5	3	10180000000		
-p025-t497	*	*			etape:plf exercice:2020 grandeur:cp programme:p731
+p025-t497	*	*			etape:plf exercice:2020 grandeur:cp
 p025-t497	*	1			titre:t3
 p025-t497	*	2			titre:t7
 p025-t497	0	*			action:p731-01
@@ -86,6 +87,7 @@ p025-t497	1	*			action:p731-03
 p025-t497	2	*			action:p731-04
 p025-t497	3	*			action:p731-05
 p025-t497	4	*			action:p731-06
+p025-t497	5	*			programme:p731
 p025-t497	0	1	0		
 p025-t497	0	2	9970000000		
 p025-t497	0	3	9970000000		
@@ -104,12 +106,13 @@ p025-t497	4	3	0
 p025-t497	5	1	200000000		
 p025-t497	5	2	9980000000		
 p025-t497	5	3	10180000000		
-p026-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p731
+p026-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p026-t263	*	1			titre:t3
 p026-t263	*	2			titre:t7
 p026-t263	0	*			action:p731-01
 p026-t263	1	*			action:p731-04
 p026-t263	2	*			action:p731-05
+p026-t263	3	*			programme:p731
 p026-t263	0	1	0		
 p026-t263	0	2	7790000000		
 p026-t263	0	3	7790000000		
@@ -122,12 +125,13 @@ p026-t263	2	3	200000000
 p026-t263	3	1	200000000		
 p026-t263	3	2	7800000000		
 p026-t263	3	3	8000000000		
-p026-t455	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p731
+p026-t455	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p026-t455	*	1			titre:t3
 p026-t455	*	2			titre:t7
 p026-t455	0	*			action:p731-01
 p026-t455	1	*			action:p731-04
 p026-t455	2	*			action:p731-05
+p026-t455	3	*			programme:p731
 p026-t455	0	1	0		
 p026-t455	0	2	7790000000		
 p026-t455	0	3	7790000000		
@@ -140,7 +144,7 @@ p026-t455	2	3	200000000
 p026-t455	3	1	200000000		
 p026-t455	3	2	7800000000		
 p026-t455	3	3	8000000000		
-p028-t232	*	*			etape:plf exercice:2020 programme:p731
+p028-t232	*	*			etape:plf exercice:2020
 p028-t232	*	1			grandeur:ae titre:t2
 p028-t232	*	2			grandeur:ae titre:hors-t2
 p028-t232	*	3			grandeur:ae
@@ -152,6 +156,7 @@ p028-t232	1	*			action:p731-03
 p028-t232	2	*			action:p731-04
 p028-t232	3	*			action:p731-05
 p028-t232	4	*			action:p731-06
+p028-t232	5	*			programme:p731
 p028-t232	0	1	0		
 p028-t232	0	2	9970000000		
 p028-t232	0	3	9970000000		
@@ -188,19 +193,19 @@ p028-t232	5	3	10180000000
 p028-t232	5	4	0		
 p028-t232	5	5	10180000000		
 p028-t232	5	6	10180000000		
-p041-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p732 titre:t7
+p041-t262	*	*			etape:plf exercice:2020 grandeur:ae titre:t7
 p041-t262	0	1	2000000000		action:p732-01
-p041-t262	1	1	2000000000		
-p041-t387	*	*			etape:plf exercice:2020 grandeur:cp programme:p732 titre:t7
+p041-t262	1	1	2000000000		programme:p732
+p041-t387	*	*			etape:plf exercice:2020 grandeur:cp titre:t7
 p041-t387	0	1	2000000000		action:p732-01
-p041-t387	1	1	2000000000		
-p042-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p732 titre:t7
+p041-t387	1	1	2000000000		programme:p732
+p042-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 titre:t7
 p042-t263	0	1	2000000000		action:p732-01
-p042-t263	1	1	2000000000		
-p042-t388	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p732 titre:t7
+p042-t263	1	1	2000000000		programme:p732
+p042-t388	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 titre:t7
 p042-t388	0	1	2000000000		action:p732-01
-p042-t388	1	1	2000000000		
-p044-t232	*	*			etape:plf exercice:2020 programme:p732
+p042-t388	1	1	2000000000		programme:p732
+p044-t232	*	*			etape:plf exercice:2020
 p044-t232	*	1			grandeur:ae titre:t2
 p044-t232	*	2			grandeur:ae titre:hors-t2
 p044-t232	*	3			grandeur:ae
@@ -208,6 +213,7 @@ p044-t232	*	4			grandeur:cp titre:t2
 p044-t232	*	5			grandeur:cp titre:hors-t2
 p044-t232	*	6			grandeur:cp
 p044-t232	0	*			action:p732-01
+p044-t232	1	*			programme:p732
 p044-t232	0	1	0		
 p044-t232	0	2	2000000000		
 p044-t232	0	3	2000000000		

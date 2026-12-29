@@ -11,9 +11,9 @@ p052-t064	*	8			exercice:2019 regime:regime-general
 p052-t064	*	9			exercice:2019 regime:regime-general-et-independants
 p052-t064	*	10			exercice:2020 regime:regime-general
 p052-t064	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
-p052-t064	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p052-t064	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes
 p052-t064	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
-p052-t064	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p052-t064	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes
 p052-t064	0	1	254900		
 p052-t064	0	2	290200		
 p052-t064	0	3	275200		

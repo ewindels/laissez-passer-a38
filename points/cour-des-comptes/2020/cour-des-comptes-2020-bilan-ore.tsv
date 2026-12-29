@@ -390,13 +390,13 @@ p171-t137	*	2			dispositif:parcoursup exercice:2018
 p171-t137	*	3			dispositif:parcoursup exercice:2019
 p171-t137	0	*			grandeur:formations-a-tri-automatise unite:nombre
 p171-t137	1	*			grandeur:formations-proposees unite:nombre
-p171-t137	2	*			calcul:part grandeur:formations-a-tri-automatise unite:pourcentage
+p171-t137	2	*			calcul:part grandeur:formations-a-tri-automatise
 p171-t137	3	*			grandeur:candidatures-a-tri-automatise unite:nombre
 p171-t137	4	*			grandeur:candidatures-triees unite:nombre
-p171-t137	5	*			calcul:part grandeur:candidatures-a-tri-automatise unite:pourcentage
+p171-t137	5	*			calcul:part grandeur:candidatures-a-tri-automatise
 p171-t137	6	*			grandeur:candidats-a-tri-automatise unite:personne
 p171-t137	7	*			grandeur:candidats-tries unite:personne
-p171-t137	8	*			calcul:part grandeur:candidats-a-tri-automatise unite:pourcentage
+p171-t137	8	*			calcul:part grandeur:candidats-a-tri-automatise
 p171-t137	0	1	2787		
 p171-t137	0	2	4938		
 p171-t137	0	3	4962		
@@ -428,7 +428,7 @@ p177-t137	*	*			population:boursiers-du-secondaire
 p177-t137	*	1			dispositif:admission-post-bac exercice:2017
 p177-t137	*	2			dispositif:parcoursup exercice:2018
 p177-t137	*	3			dispositif:parcoursup exercice:2019
-p177-t137	*	4			calcul:evolution dispositif:parcoursup periode:2018-2019 unite:pourcentage
+p177-t137	*	4			calcul:evolution dispositif:parcoursup periode:2018-2019
 p177-t137	0	*			grandeur:propositions-d-admission
 p177-t137	1	*			grandeur:acceptations
 p177-t137	2	*			grandeur:candidats

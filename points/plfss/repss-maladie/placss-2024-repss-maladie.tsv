@@ -8,7 +8,7 @@ p133-t501	*	5			exercice:2019
 p133-t501	*	6			exercice:2021
 p133-t501	*	7			exercice:2022
 p133-t501	*	8			exercice:2023
-p133-t501	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses unite:pourcentage
+p133-t501	0	*			calcul:part grandeur:population territoire:territoires-de-vie-sante-sous-denses
 p133-t501	1	*			grandeur:accessibilite-potentielle-localisee territoire:territoires-de-vie-sante-sous-denses unite:consultation-par-an-et-par-habitant
 p133-t501	2	*			grandeur:accessibilite-potentielle-localisee unite:consultation-par-an-et-par-habitant
 p133-t501	0	1	6.6		

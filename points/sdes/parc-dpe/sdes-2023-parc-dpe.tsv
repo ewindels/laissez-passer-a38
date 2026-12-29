@@ -1,9 +1,9 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p004-t386	*	*			edition:2023 grandeur:logements performance-energetique:passoire publication:rapport statut:realisation territoire:france-metropolitaine
 p004-t386	*	1			exercice:2022 unite:logement
-p004-t386	*	2			calcul:part exercice:2022 unite:pourcentage
+p004-t386	*	2			calcul:part exercice:2022
 p004-t386	*	3			exercice:2023 unite:logement
-p004-t386	*	4			calcul:part exercice:2023 unite:pourcentage
+p004-t386	*	4			calcul:part exercice:2023
 p004-t386	0	*			usage-du-logement:residence-principale
 p004-t386	1	*			type-de-logement:appartement usage-du-logement:residence-principale
 p004-t386	2	*			type-de-logement:maison usage-du-logement:residence-principale

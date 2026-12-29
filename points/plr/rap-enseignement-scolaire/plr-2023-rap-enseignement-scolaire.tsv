@@ -27,7 +27,7 @@ p033-t367	6	4	85
 p033-t367	6	5	62.2		
 p033-t367	7	4	90		
 p033-t367	7	5	76.8		
-p045-t254	*	*			budget:budget-general programme:p140 unite:euro
+p045-t254	*	*			budget:budget-general unite:euro
 p045-t254	*	2			grandeur:ae titre:t2
 p045-t254	*	3			grandeur:ae titre:hors-t2
 p045-t254	*	4			grandeur:ae
@@ -48,8 +48,8 @@ p045-t254	10	*			action:p140-06 etape:lfi
 p045-t254	11	*			action:p140-06 etape:execution
 p045-t254	12	*			action:p140-07 etape:lfi
 p045-t254	13	*			action:p140-07 etape:execution
-p045-t254	14	*			etape:lfi
-p045-t254	17	*			etape:execution
+p045-t254	14	*			etape:lfi programme:p140
+p045-t254	17	*			etape:execution programme:p140
 p045-t254	0	2	6202726186		
 p045-t254	0	3	748217		
 p045-t254	0	4	6203474403		fonds-de-concours:inclus
@@ -140,7 +140,7 @@ p045-t254	17	4	25470011763
 p045-t254	17	5	25374268323		
 p045-t254	17	6	81440510		
 p045-t254	17	7	25455708833		
-p203-t254	*	*			budget:budget-general programme:p139 unite:euro
+p203-t254	*	*			budget:budget-general unite:euro
 p203-t254	*	2			grandeur:ae titre:t2
 p203-t254	*	3			grandeur:ae titre:hors-t2
 p203-t254	*	4			grandeur:ae
@@ -171,8 +171,8 @@ p203-t254	20	*			action:p139-11 etape:lfi
 p203-t254	21	*			action:p139-11 etape:execution
 p203-t254	22	*			action:p139-12 etape:lfi
 p203-t254	23	*			action:p139-12 etape:execution
-p203-t254	24	*			etape:lfi
-p203-t254	27	*			etape:execution
+p203-t254	24	*			etape:lfi programme:p139
+p203-t254	27	*			etape:execution programme:p139
 p203-t254	0	2	577076480		
 p203-t254	0	4	577076480		fonds-de-concours:inclus
 p203-t254	0	5	577076480		

@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p022-t168	*	*			exercice:2021 grandeur:patients-sans-medecin-traitant statut:realisation
 p022-t168	*	1			unite:personne
-p022-t168	*	2			calcul:part unite:pourcentage
+p022-t168	*	2			calcul:part
 p022-t168	1	*			sexe:hommes
 p022-t168	2	*			sexe:femmes
 p022-t168	3	*			population:patients-sans-ald

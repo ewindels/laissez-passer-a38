@@ -4,7 +4,7 @@ p165-t378	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-comple
 p165-t378	*	2			grandeur:duree-annuelle-du-travail temps-de-travail:temps-partiel unite:heure
 p165-t378	*	3			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
 p165-t378	*	4			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-partiel unite:heure
-p165-t378	*	5			calcul:part grandeur:effectifs temps-de-travail:temps-partiel unite:pourcentage
+p165-t378	*	5			calcul:part grandeur:effectifs temps-de-travail:temps-partiel
 p165-t378	0	*			employeur:fonction-publique-hors-enseignants
 p165-t378	1	*			employeur:fonction-publique-de-l-etat-hors-enseignants
 p165-t378	2	*			employeur:fonction-publique-territoriale

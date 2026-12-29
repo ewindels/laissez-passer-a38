@@ -5,16 +5,16 @@ p011-t213	*	2			etape:plf exercice:2020 grandeur:ae
 p011-t213	*	4			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p011-t213	*	5			etape:plf exercice:2020 grandeur:cp
 p011-t213	0	*			programme:p167
-p011-t213	1	*			action:p167-01 programme:p167
-p011-t213	2	*			action:p167-02 programme:p167
+p011-t213	1	*			action:p167-01
+p011-t213	2	*			action:p167-02
 p011-t213	3	*			programme:p169
-p011-t213	4	*			action:p169-01 programme:p169
-p011-t213	5	*			action:p169-02 programme:p169
-p011-t213	6	*			action:p169-03 programme:p169
-p011-t213	7	*			action:p169-07 programme:p169
+p011-t213	4	*			action:p169-01
+p011-t213	5	*			action:p169-02
+p011-t213	6	*			action:p169-03
+p011-t213	7	*			action:p169-07
 p011-t213	8	*			programme:p158
-p011-t213	9	*			action:p158-01 programme:p158
-p011-t213	10	*			action:p158-02 programme:p158
+p011-t213	9	*			action:p158-01
+p011-t213	10	*			action:p158-02
 p011-t213	0	1	33705789		
 p011-t213	0	2	29410670		
 p011-t213	0	4	33703065		
@@ -67,11 +67,12 @@ p012-t249	12	1	2334177691		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p012-t249	12	2	2146224700		etape:plf exercice:2020 grandeur:ae
 p012-t249	12	4	2301874967		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p012-t249	12	5	2159910122		etape:plf exercice:2020 grandeur:cp
-p022-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p167
+p022-t262	*	*			etape:plf exercice:2020 grandeur:ae
 p022-t262	*	1			titre:t3
 p022-t262	*	2			titre:t6
 p022-t262	0	*			action:p167-01
 p022-t262	1	*			action:p167-02
+p022-t262	2	*			programme:p167
 p022-t262	0	1	18460670		
 p022-t262	0	2	0		
 p022-t262	0	3	18460670		
@@ -81,11 +82,12 @@ p022-t262	1	3	10950000
 p022-t262	2	1	24890670		
 p022-t262	2	2	4520000		
 p022-t262	2	3	29410670		
-p022-t389	*	*			etape:plf exercice:2020 grandeur:cp programme:p167
+p022-t389	*	*			etape:plf exercice:2020 grandeur:cp
 p022-t389	*	1			titre:t3
 p022-t389	*	2			titre:t6
 p022-t389	0	*			action:p167-01
 p022-t389	1	*			action:p167-02
+p022-t389	2	*			programme:p167
 p022-t389	0	1	18446092		
 p022-t389	0	2	0		
 p022-t389	0	3	18446092		
@@ -95,11 +97,12 @@ p022-t389	1	3	10950000
 p022-t389	2	1	24876092		
 p022-t389	2	2	4520000		
 p022-t389	2	3	29396092		
-p023-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p167
+p023-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p023-t263	*	1			titre:t3
 p023-t263	*	2			titre:t6
 p023-t263	0	*			action:p167-01
 p023-t263	1	*			action:p167-02
+p023-t263	2	*			programme:p167
 p023-t263	0	1	17792623		
 p023-t263	0	2	0		
 p023-t263	0	3	17792623		
@@ -109,11 +112,12 @@ p023-t263	1	3	15913166
 p023-t263	2	1	26302623		
 p023-t263	2	2	7403166		
 p023-t263	2	3	33705789		
-p023-t390	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p167
+p023-t390	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p023-t390	*	1			titre:t3
 p023-t390	*	2			titre:t6
 p023-t390	0	*			action:p167-01
 p023-t390	1	*			action:p167-02
+p023-t390	2	*			programme:p167
 p023-t390	0	1	17789899		
 p023-t390	0	2	0		
 p023-t390	0	3	17789899		
@@ -123,7 +127,7 @@ p023-t390	1	3	15913166
 p023-t390	2	1	26299899		
 p023-t390	2	2	7403166		
 p023-t390	2	3	33703065		
-p025-t232	*	*			etape:plf exercice:2020 programme:p167
+p025-t232	*	*			etape:plf exercice:2020
 p025-t232	*	1			grandeur:ae titre:t2
 p025-t232	*	2			grandeur:ae titre:hors-t2
 p025-t232	*	3			grandeur:ae
@@ -132,6 +136,7 @@ p025-t232	*	5			grandeur:cp titre:hors-t2
 p025-t232	*	6			grandeur:cp
 p025-t232	0	*			action:p167-01
 p025-t232	1	*			action:p167-02
+p025-t232	2	*			programme:p167
 p025-t232	0	1	0		
 p025-t232	0	2	18460670		
 p025-t232	0	3	18460670		
@@ -150,27 +155,28 @@ p025-t232	2	3	29410670
 p025-t232	2	4	0		
 p025-t232	2	5	29396092		
 p025-t232	2	6	29396092		
-p045-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p169
+p045-t262	*	*			etape:plf exercice:2020 grandeur:ae
 p045-t262	*	1			titre:t3
 p045-t262	*	2			titre:t6
 p045-t262	*	3			titre:t7
 p045-t262	0	*			action:p169-01
-p045-t262	1	*			action:p169-01 sous-action:p169-01-10
-p045-t262	2	*			action:p169-01 sous-action:p169-01-11
+p045-t262	1	*			sous-action:p169-01-10
+p045-t262	2	*			sous-action:p169-01-11
 p045-t262	3	*			action:p169-02
-p045-t262	4	*			action:p169-02 sous-action:p169-02-21
-p045-t262	5	*			action:p169-02 sous-action:p169-02-22
-p045-t262	6	*			action:p169-02 sous-action:p169-02-23
+p045-t262	4	*			sous-action:p169-02-21
+p045-t262	5	*			sous-action:p169-02-22
+p045-t262	6	*			sous-action:p169-02-23
 p045-t262	7	*			action:p169-03
-p045-t262	8	*			action:p169-03 sous-action:p169-03-30
-p045-t262	9	*			action:p169-03 sous-action:p169-03-31
-p045-t262	10	*			action:p169-03 sous-action:p169-03-32
-p045-t262	11	*			action:p169-03 sous-action:p169-03-33
-p045-t262	12	*			action:p169-03 sous-action:p169-03-34
-p045-t262	13	*			action:p169-03 sous-action:p169-03-35
-p045-t262	14	*			action:p169-03 sous-action:p169-03-36
-p045-t262	15	*			action:p169-03 sous-action:p169-03-37
+p045-t262	8	*			sous-action:p169-03-30
+p045-t262	9	*			sous-action:p169-03-31
+p045-t262	10	*			sous-action:p169-03-32
+p045-t262	11	*			sous-action:p169-03-33
+p045-t262	12	*			sous-action:p169-03-34
+p045-t262	13	*			sous-action:p169-03-35
+p045-t262	14	*			sous-action:p169-03-36
+p045-t262	15	*			sous-action:p169-03-37
 p045-t262	16	*			action:p169-07
+p045-t262	17	*			programme:p169
 p045-t262	0	1	0		
 p045-t262	0	2	1571889714		
 p045-t262	0	3	0		
@@ -243,27 +249,28 @@ p045-t262	17	1	64631802
 p045-t262	17	2	1958645271		
 p045-t262	17	3	0		
 p045-t262	17	4	2023277073		
-p046-t136	*	*			etape:plf exercice:2020 grandeur:cp programme:p169
+p046-t136	*	*			etape:plf exercice:2020 grandeur:cp
 p046-t136	*	1			titre:t3
 p046-t136	*	2			titre:t6
 p046-t136	*	3			titre:t7
 p046-t136	0	*			action:p169-01
-p046-t136	1	*			action:p169-01 sous-action:p169-01-10
-p046-t136	2	*			action:p169-01 sous-action:p169-01-11
+p046-t136	1	*			sous-action:p169-01-10
+p046-t136	2	*			sous-action:p169-01-11
 p046-t136	3	*			action:p169-02
-p046-t136	4	*			action:p169-02 sous-action:p169-02-21
-p046-t136	5	*			action:p169-02 sous-action:p169-02-22
-p046-t136	6	*			action:p169-02 sous-action:p169-02-23
+p046-t136	4	*			sous-action:p169-02-21
+p046-t136	5	*			sous-action:p169-02-22
+p046-t136	6	*			sous-action:p169-02-23
 p046-t136	7	*			action:p169-03
-p046-t136	8	*			action:p169-03 sous-action:p169-03-30
-p046-t136	9	*			action:p169-03 sous-action:p169-03-31
-p046-t136	10	*			action:p169-03 sous-action:p169-03-32
-p046-t136	11	*			action:p169-03 sous-action:p169-03-33
-p046-t136	12	*			action:p169-03 sous-action:p169-03-34
-p046-t136	13	*			action:p169-03 sous-action:p169-03-35
-p046-t136	14	*			action:p169-03 sous-action:p169-03-36
-p046-t136	15	*			action:p169-03 sous-action:p169-03-37
+p046-t136	8	*			sous-action:p169-03-30
+p046-t136	9	*			sous-action:p169-03-31
+p046-t136	10	*			sous-action:p169-03-32
+p046-t136	11	*			sous-action:p169-03-33
+p046-t136	12	*			sous-action:p169-03-34
+p046-t136	13	*			sous-action:p169-03-35
+p046-t136	14	*			sous-action:p169-03-36
+p046-t136	15	*			sous-action:p169-03-37
 p046-t136	16	*			action:p169-07
+p046-t136	17	*			programme:p169
 p046-t136	0	1	0		
 p046-t136	0	2	1571889714		
 p046-t136	0	3	0		
@@ -336,23 +343,24 @@ p046-t136	17	1	64631802
 p046-t136	17	2	1958645271		
 p046-t136	17	3	13700000		
 p046-t136	17	4	2036977073		
-p047-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p169
+p047-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p047-t263	*	1			titre:t3
 p047-t263	*	2			titre:t6
 p047-t263	*	3			titre:t7
 p047-t263	0	*			action:p169-01
-p047-t263	1	*			action:p169-01 sous-action:p169-01-10
-p047-t263	2	*			action:p169-01 sous-action:p169-01-11
+p047-t263	1	*			sous-action:p169-01-10
+p047-t263	2	*			sous-action:p169-01-11
 p047-t263	3	*			action:p169-02
-p047-t263	6	*			action:p169-02 sous-action:p169-02-22
-p047-t263	7	*			action:p169-02 sous-action:p169-02-23
+p047-t263	6	*			sous-action:p169-02-22
+p047-t263	7	*			sous-action:p169-02-23
 p047-t263	8	*			action:p169-03
-p047-t263	9	*			action:p169-03 sous-action:p169-03-31
-p047-t263	10	*			action:p169-03 sous-action:p169-03-32
-p047-t263	11	*			action:p169-03 sous-action:p169-03-34
-p047-t263	12	*			action:p169-03 sous-action:p169-03-35
-p047-t263	15	*			action:p169-03 sous-action:p169-03-37
+p047-t263	9	*			sous-action:p169-03-31
+p047-t263	10	*			sous-action:p169-03-32
+p047-t263	11	*			sous-action:p169-03-34
+p047-t263	12	*			sous-action:p169-03-35
+p047-t263	15	*			sous-action:p169-03-37
 p047-t263	16	*			action:p169-07
+p047-t263	17	*			programme:p169
 p047-t263	0	1	0		
 p047-t263	0	2	1673800000		
 p047-t263	0	3	0		
@@ -409,23 +417,24 @@ p047-t263	17	1	76126311
 p047-t263	17	2	2083441015		
 p047-t263	17	3	35000000		
 p047-t263	17	4	2194567326		
-p048-t136	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p169
+p048-t136	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p048-t136	*	1			titre:t3
 p048-t136	*	2			titre:t6
 p048-t136	*	3			titre:t7
 p048-t136	0	*			action:p169-01
-p048-t136	1	*			action:p169-01 sous-action:p169-01-10
-p048-t136	2	*			action:p169-01 sous-action:p169-01-11
+p048-t136	1	*			sous-action:p169-01-10
+p048-t136	2	*			sous-action:p169-01-11
 p048-t136	3	*			action:p169-02
-p048-t136	6	*			action:p169-02 sous-action:p169-02-22
-p048-t136	7	*			action:p169-02 sous-action:p169-02-23
+p048-t136	6	*			sous-action:p169-02-22
+p048-t136	7	*			sous-action:p169-02-23
 p048-t136	8	*			action:p169-03
-p048-t136	9	*			action:p169-03 sous-action:p169-03-31
-p048-t136	10	*			action:p169-03 sous-action:p169-03-32
-p048-t136	11	*			action:p169-03 sous-action:p169-03-34
-p048-t136	12	*			action:p169-03 sous-action:p169-03-35
-p048-t136	15	*			action:p169-03 sous-action:p169-03-37
+p048-t136	9	*			sous-action:p169-03-31
+p048-t136	10	*			sous-action:p169-03-32
+p048-t136	11	*			sous-action:p169-03-34
+p048-t136	12	*			sous-action:p169-03-35
+p048-t136	15	*			sous-action:p169-03-37
 p048-t136	16	*			action:p169-07
+p048-t136	17	*			programme:p169
 p048-t136	0	1	0		
 p048-t136	0	2	1673800000		
 p048-t136	0	3	0		
@@ -482,7 +491,7 @@ p048-t136	17	1	76126311
 p048-t136	17	2	2083441015		
 p048-t136	17	3	2700000		
 p048-t136	17	4	2162267326		
-p052-t232	*	*			etape:plf exercice:2020 programme:p169
+p052-t232	*	*			etape:plf exercice:2020
 p052-t232	*	1			grandeur:ae titre:t2
 p052-t232	*	2			grandeur:ae titre:hors-t2
 p052-t232	*	3			grandeur:ae
@@ -490,22 +499,23 @@ p052-t232	*	4			grandeur:cp titre:t2
 p052-t232	*	5			grandeur:cp titre:hors-t2
 p052-t232	*	6			grandeur:cp
 p052-t232	0	*			action:p169-01
-p052-t232	1	*			action:p169-01 sous-action:p169-01-10
-p052-t232	2	*			action:p169-01 sous-action:p169-01-11
+p052-t232	1	*			sous-action:p169-01-10
+p052-t232	2	*			sous-action:p169-01-11
 p052-t232	3	*			action:p169-02
-p052-t232	4	*			action:p169-02 sous-action:p169-02-21
-p052-t232	5	*			action:p169-02 sous-action:p169-02-22
-p052-t232	6	*			action:p169-02 sous-action:p169-02-23
+p052-t232	4	*			sous-action:p169-02-21
+p052-t232	5	*			sous-action:p169-02-22
+p052-t232	6	*			sous-action:p169-02-23
 p052-t232	7	*			action:p169-03
-p052-t232	8	*			action:p169-03 sous-action:p169-03-30
-p052-t232	9	*			action:p169-03 sous-action:p169-03-31
-p052-t232	10	*			action:p169-03 sous-action:p169-03-32
-p052-t232	11	*			action:p169-03 sous-action:p169-03-33
-p052-t232	12	*			action:p169-03 sous-action:p169-03-34
-p052-t232	13	*			action:p169-03 sous-action:p169-03-35
-p052-t232	14	*			action:p169-03 sous-action:p169-03-36
-p052-t232	15	*			action:p169-03 sous-action:p169-03-37
+p052-t232	8	*			sous-action:p169-03-30
+p052-t232	9	*			sous-action:p169-03-31
+p052-t232	10	*			sous-action:p169-03-32
+p052-t232	11	*			sous-action:p169-03-33
+p052-t232	12	*			sous-action:p169-03-34
+p052-t232	13	*			sous-action:p169-03-35
+p052-t232	14	*			sous-action:p169-03-36
+p052-t232	15	*			sous-action:p169-03-37
 p052-t232	16	*			action:p169-07
+p052-t232	17	*			programme:p169
 p052-t232	0	1	0		
 p052-t232	0	2	1571889714		
 p052-t232	0	3	1571889714		
@@ -614,12 +624,13 @@ p052-t232	17	3	2023277073
 p052-t232	17	4	0		
 p052-t232	17	5	2036977073		
 p052-t232	17	6	2036977073		
-p085-t262	*	*			etape:plf exercice:2020 grandeur:ae programme:p158
+p085-t262	*	*			etape:plf exercice:2020 grandeur:ae
 p085-t262	*	1			titre:t2
 p085-t262	*	2			titre:t3
 p085-t262	*	3			titre:t6
 p085-t262	0	*			action:p158-01
 p085-t262	1	*			action:p158-02
+p085-t262	2	*			programme:p158
 p085-t262	0	1	1489024		
 p085-t262	0	2	446234		
 p085-t262	0	3	40547602		
@@ -632,12 +643,13 @@ p085-t262	2	1	1489024
 p085-t262	2	2	691561		
 p085-t262	2	3	91356372		
 p085-t262	2	4	93536957		
-p085-t437	*	*			etape:plf exercice:2020 grandeur:cp programme:p158
+p085-t437	*	*			etape:plf exercice:2020 grandeur:cp
 p085-t437	*	1			titre:t2
 p085-t437	*	2			titre:t3
 p085-t437	*	3			titre:t6
 p085-t437	0	*			action:p158-01
 p085-t437	1	*			action:p158-02
+p085-t437	2	*			programme:p158
 p085-t437	0	1	1489024		
 p085-t437	0	2	446234		
 p085-t437	0	3	40547602		
@@ -650,12 +662,13 @@ p085-t437	2	1	1489024
 p085-t437	2	2	691561		
 p085-t437	2	3	91356372		
 p085-t437	2	4	93536957		
-p086-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020 programme:p158
+p086-t263	*	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p086-t263	*	1			titre:t2
 p086-t263	*	2			titre:t3
 p086-t263	*	3			titre:t6
 p086-t263	0	*			action:p158-01
 p086-t263	1	*			action:p158-02
+p086-t263	2	*			programme:p158
 p086-t263	0	1	1534987		
 p086-t263	0	2	461956		
 p086-t263	0	3	51471662		
@@ -668,12 +681,13 @@ p086-t263	2	1	1534987
 p086-t263	2	2	728763		
 p086-t263	2	3	103640826		
 p086-t263	2	4	105904576		
-p086-t438	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020 programme:p158
+p086-t438	*	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
 p086-t438	*	1			titre:t2
 p086-t438	*	2			titre:t3
 p086-t438	*	3			titre:t6
 p086-t438	0	*			action:p158-01
 p086-t438	1	*			action:p158-02
+p086-t438	2	*			programme:p158
 p086-t438	0	1	1534987		
 p086-t438	0	2	461956		
 p086-t438	0	3	51471662		
@@ -686,7 +700,7 @@ p086-t438	2	1	1534987
 p086-t438	2	2	728763		
 p086-t438	2	3	103640826		
 p086-t438	2	4	105904576		
-p089-t222	*	*			etape:plf exercice:2020 programme:p158
+p089-t222	*	*			etape:plf exercice:2020
 p089-t222	*	1			grandeur:ae titre:t2
 p089-t222	*	2			grandeur:ae titre:hors-t2
 p089-t222	*	3			grandeur:ae
@@ -695,6 +709,7 @@ p089-t222	*	5			grandeur:cp titre:hors-t2
 p089-t222	*	6			grandeur:cp
 p089-t222	0	*			action:p158-01
 p089-t222	1	*			action:p158-02
+p089-t222	2	*			programme:p158
 p089-t222	0	1	1489024		
 p089-t222	0	2	40993836		
 p089-t222	0	3	42482860		

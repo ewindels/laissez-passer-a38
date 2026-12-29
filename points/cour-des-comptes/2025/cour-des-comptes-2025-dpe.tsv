@@ -42,11 +42,11 @@ p032-t208	8	5	8185000
 p032-t208	8	6	523000		
 p032-t208	8	7	225000		
 p087-t254	*	1			exercice:2022 unite:logement
-p087-t254	*	2			calcul:part exercice:2022 unite:pourcentage
+p087-t254	*	2			calcul:part exercice:2022
 p087-t254	*	3			exercice:2023 unite:logement
-p087-t254	*	4			calcul:part exercice:2023 unite:pourcentage
+p087-t254	*	4			calcul:part exercice:2023
 p087-t254	*	5			exercice:2024 unite:logement
-p087-t254	*	6			calcul:part exercice:2024 unite:pourcentage
+p087-t254	*	6			calcul:part exercice:2024
 p087-t254	0	*			performance-energetique:a
 p087-t254	1	*			performance-energetique:b
 p087-t254	2	*			performance-energetique:c

@@ -3,57 +3,57 @@ tableau	rangee	colonne	valeur	facteur	tags
 p014-t193	*	2			etape:lfi exercice:2026 grandeur:ae maquette:2027
 p014-t193	*	5			grandeur:cp
 p014-t193	42	*			programme:p425
-p014-t193	44	*			action:p425-01 programme:p425
+p014-t193	44	*			action:p425-01
 p014-t193	0	5	200693126		etape:lfi exercice:2026 maquette:2027 programme:p421
 p014-t193	1	5	81000000		etape:plf exercice:2027 programme:p421
-p014-t193	2	5	20000000		action:p421-01 etape:lfi exercice:2026 maquette:2027 programme:p421
-p014-t193	3	5	5000000		action:p421-01 etape:plf exercice:2027 programme:p421
-p014-t193	4	5	31000000		action:p421-02 etape:lfi exercice:2026 maquette:2027 programme:p421
-p014-t193	5	5	30000000		action:p421-02 etape:plf exercice:2027 programme:p421
-p014-t193	6	5	18993126		action:p421-03 etape:lfi exercice:2026 maquette:2027 programme:p421
-p014-t193	7	5	20000000		action:p421-03 etape:plf exercice:2027 programme:p421
-p014-t193	8	5	73000000		action:p421-04 etape:lfi exercice:2026 maquette:2027 programme:p421
-p014-t193	9	5	6000000		action:p421-04 etape:plf exercice:2027 programme:p421
-p014-t193	10	5	35000000		action:p421-05 etape:lfi exercice:2026 maquette:2027 programme:p421
-p014-t193	11	5	20000000		action:p421-05 etape:plf exercice:2027 programme:p421
-p014-t193	12	5	22700000		action:p421-07 etape:lfi exercice:2026 maquette:2027 programme:p421
+p014-t193	2	5	20000000		action:p421-01 etape:lfi exercice:2026 maquette:2027
+p014-t193	3	5	5000000		action:p421-01 etape:plf exercice:2027
+p014-t193	4	5	31000000		action:p421-02 etape:lfi exercice:2026 maquette:2027
+p014-t193	5	5	30000000		action:p421-02 etape:plf exercice:2027
+p014-t193	6	5	18993126		action:p421-03 etape:lfi exercice:2026 maquette:2027
+p014-t193	7	5	20000000		action:p421-03 etape:plf exercice:2027
+p014-t193	8	5	73000000		action:p421-04 etape:lfi exercice:2026 maquette:2027
+p014-t193	9	5	6000000		action:p421-04 etape:plf exercice:2027
+p014-t193	10	5	35000000		action:p421-05 etape:lfi exercice:2026 maquette:2027
+p014-t193	11	5	20000000		action:p421-05 etape:plf exercice:2027
+p014-t193	12	5	22700000		action:p421-07 etape:lfi exercice:2026 maquette:2027
 p014-t193	14	5	32161600		etape:lfi exercice:2026 maquette:2027 programme:p422
 p014-t193	15	5	25200000		etape:plf exercice:2027 programme:p422
-p014-t193	16	5	4809489		action:p422-03 etape:lfi exercice:2026 maquette:2027 programme:p422
-p014-t193	17	5	15017712		action:p422-03 etape:plf exercice:2027 programme:p422
-p014-t193	18	5	27352111		action:p422-05 etape:lfi exercice:2026 maquette:2027 programme:p422
-p014-t193	19	5	10182288		action:p422-05 etape:plf exercice:2027 programme:p422
+p014-t193	16	5	4809489		action:p422-03 etape:lfi exercice:2026 maquette:2027
+p014-t193	17	5	15017712		action:p422-03 etape:plf exercice:2027
+p014-t193	18	5	27352111		action:p422-05 etape:lfi exercice:2026 maquette:2027
+p014-t193	19	5	10182288		action:p422-05 etape:plf exercice:2027
 p014-t193	20	5	136660000		etape:lfi exercice:2026 maquette:2027 programme:p423
-p014-t193	22	5	27000000		action:p423-01 etape:lfi exercice:2026 maquette:2027 programme:p423
-p014-t193	24	5	9660000		action:p423-02 etape:lfi exercice:2026 maquette:2027 programme:p423
-p014-t193	26	5	100000000		action:p423-09 etape:lfi exercice:2026 maquette:2027 programme:p423
+p014-t193	22	5	27000000		action:p423-01 etape:lfi exercice:2026 maquette:2027
+p014-t193	24	5	9660000		action:p423-02 etape:lfi exercice:2026 maquette:2027
+p014-t193	26	5	100000000		action:p423-09 etape:lfi exercice:2026 maquette:2027
 p014-t193	28	5	2653875009		etape:lfi exercice:2026 maquette:2027 programme:p424
 p014-t193	29	5	3238670000		etape:plf exercice:2027 programme:p424
-p014-t193	30	5	240000000		action:p424-01 etape:lfi exercice:2026 maquette:2027 programme:p424
-p014-t193	31	5	430000000		action:p424-01 etape:plf exercice:2027 programme:p424
-p014-t193	32	5	221518000		action:p424-02 etape:lfi exercice:2026 maquette:2027 programme:p424
-p014-t193	33	5	250500000		action:p424-02 etape:plf exercice:2027 programme:p424
-p014-t193	34	5	553745985		action:p424-03 etape:lfi exercice:2026 maquette:2027 programme:p424
-p014-t193	35	5	514205962		action:p424-03 etape:plf exercice:2027 programme:p424
-p014-t193	36	5	858047579		action:p424-04 etape:lfi exercice:2026 maquette:2027 programme:p424
-p014-t193	37	5	1143888633		action:p424-04 etape:plf exercice:2027 programme:p424
-p014-t193	38	5	435563445		action:p424-05 etape:lfi exercice:2026 maquette:2027 programme:p424
-p014-t193	39	5	155075405		action:p424-05 etape:plf exercice:2027 programme:p424
-p014-t193	40	5	345000000		action:p424-06 etape:lfi exercice:2026 maquette:2027 programme:p424
-p014-t193	41	5	745000000		action:p424-06 etape:plf exercice:2027 programme:p424
+p014-t193	30	5	240000000		action:p424-01 etape:lfi exercice:2026 maquette:2027
+p014-t193	31	5	430000000		action:p424-01 etape:plf exercice:2027
+p014-t193	32	5	221518000		action:p424-02 etape:lfi exercice:2026 maquette:2027
+p014-t193	33	5	250500000		action:p424-02 etape:plf exercice:2027
+p014-t193	34	5	553745985		action:p424-03 etape:lfi exercice:2026 maquette:2027
+p014-t193	35	5	514205962		action:p424-03 etape:plf exercice:2027
+p014-t193	36	5	858047579		action:p424-04 etape:lfi exercice:2026 maquette:2027
+p014-t193	37	5	1143888633		action:p424-04 etape:plf exercice:2027
+p014-t193	38	5	435563445		action:p424-05 etape:lfi exercice:2026 maquette:2027
+p014-t193	39	5	155075405		action:p424-05 etape:plf exercice:2027
+p014-t193	40	5	345000000		action:p424-06 etape:lfi exercice:2026 maquette:2027
+p014-t193	41	5	745000000		action:p424-06 etape:plf exercice:2027
 p014-t193	42	2	450000000		
 p014-t193	42	5	1374439597		etape:lfi exercice:2026 maquette:2027
 p014-t193	43	5	655000000		etape:plf exercice:2027 programme:p425
 p014-t193	44	2	450000000		
 p014-t193	44	5	642172197		etape:lfi exercice:2026 maquette:2027
-p014-t193	45	5	370000000		action:p425-01 etape:plf exercice:2027 programme:p425
-p014-t193	46	5	647267400		action:p425-02 etape:lfi exercice:2026 maquette:2027 programme:p425
-p014-t193	47	5	285000000		action:p425-02 etape:plf exercice:2027 programme:p425
-p014-t193	48	5	85000000		action:p425-03 etape:lfi exercice:2026 maquette:2027 programme:p425
+p014-t193	45	5	370000000		action:p425-01 etape:plf exercice:2027
+p014-t193	46	5	647267400		action:p425-02 etape:lfi exercice:2026 maquette:2027
+p014-t193	47	5	285000000		action:p425-02 etape:plf exercice:2027
+p014-t193	48	5	85000000		action:p425-03 etape:lfi exercice:2026 maquette:2027
 p014-t193	50	2	450000000		
 p014-t193	50	5	4397829332		etape:lfi exercice:2026 maquette:2027
 p014-t193	51	5	3999870000		etape:plf exercice:2027
-p026-t267	*	*			grandeur:ae programme:p421 titre:t6
+p026-t267	*	*			grandeur:ae titre:t6
 p026-t267	0	2	0		action:p421-01 etape:lfi exercice:2026 maquette:2027
 p026-t267	1	2	0		action:p421-01 etape:plf exercice:2027
 p026-t267	2	2	0		action:p421-02 etape:lfi exercice:2026 maquette:2027
@@ -66,9 +66,9 @@ p026-t267	8	2	0		action:p421-05 etape:lfi exercice:2026 maquette:2027
 p026-t267	9	2	0		action:p421-05 etape:plf exercice:2027
 p026-t267	10	2	0		action:p421-07 etape:lfi exercice:2026 maquette:2027
 p026-t267	11	2	0		action:p421-07 etape:plf exercice:2027
-p026-t267	12	2	0		etape:lfi exercice:2026 maquette:2027
-p026-t267	13	2	0		etape:plf exercice:2027
-p026-t507	*	*			grandeur:cp programme:p421 titre:t6
+p026-t267	12	2	0		etape:lfi exercice:2026 maquette:2027 programme:p421
+p026-t267	13	2	0		etape:plf exercice:2027 programme:p421
+p026-t507	*	*			grandeur:cp titre:t6
 p026-t507	0	2	20000000		action:p421-01 etape:lfi exercice:2026 maquette:2027
 p026-t507	1	2	5000000		action:p421-01 etape:plf exercice:2027
 p026-t507	2	2	31000000		action:p421-02 etape:lfi exercice:2026 maquette:2027
@@ -81,9 +81,9 @@ p026-t507	8	2	35000000		action:p421-05 etape:lfi exercice:2026 maquette:2027
 p026-t507	9	2	20000000		action:p421-05 etape:plf exercice:2027
 p026-t507	10	2	22700000		action:p421-07 etape:lfi exercice:2026 maquette:2027
 p026-t507	11	2	0		action:p421-07 etape:plf exercice:2027
-p026-t507	12	2	200693126		etape:lfi exercice:2026 maquette:2027
-p026-t507	13	2	81000000		etape:plf exercice:2027
-p028-t254	*	*			etape:plf exercice:2027 programme:p421
+p026-t507	12	2	200693126		etape:lfi exercice:2026 maquette:2027 programme:p421
+p026-t507	13	2	81000000		etape:plf exercice:2027 programme:p421
+p028-t254	*	*			etape:plf exercice:2027
 p028-t254	*	1			grandeur:ae titre:t2
 p028-t254	*	2			grandeur:ae titre:hors-t2
 p028-t254	*	3			grandeur:ae
@@ -97,6 +97,7 @@ p028-t254	3	*			action:p421-04
 p028-t254	4	*			action:p421-05
 p028-t254	5	*			action:p421-06
 p028-t254	6	*			action:p421-07
+p028-t254	7	*			programme:p421
 p028-t254	0	1	0		
 p028-t254	0	2	0		
 p028-t254	0	3	0		
@@ -145,15 +146,15 @@ p028-t254	7	3	0
 p028-t254	7	4	0		
 p028-t254	7	5	81000000		
 p028-t254	7	6	81000000		
-p046-t267	*	*			grandeur:ae programme:p422
+p046-t267	*	*			grandeur:ae
 p046-t267	*	2			titre:t6
 p046-t267	*	3			titre:t7
 p046-t267	0	*			action:p422-03 etape:lfi exercice:2026 maquette:2027
 p046-t267	1	*			action:p422-03 etape:plf exercice:2027
 p046-t267	2	*			action:p422-05 etape:lfi exercice:2026 maquette:2027
 p046-t267	3	*			action:p422-05 etape:plf exercice:2027
-p046-t267	4	*			etape:lfi exercice:2026 maquette:2027
-p046-t267	5	*			etape:plf exercice:2027
+p046-t267	4	*			etape:lfi exercice:2026 maquette:2027 programme:p422
+p046-t267	5	*			etape:plf exercice:2027 programme:p422
 p046-t267	0	2	0		
 p046-t267	0	3	0		
 p046-t267	0	4	0		
@@ -172,15 +173,15 @@ p046-t267	4	4	0
 p046-t267	5	2	0		
 p046-t267	5	3	0		
 p046-t267	5	4	0		
-p046-t421	*	*			grandeur:cp programme:p422
+p046-t421	*	*			grandeur:cp
 p046-t421	*	2			titre:t6
 p046-t421	*	3			titre:t7
 p046-t421	0	*			action:p422-03 etape:lfi exercice:2026 maquette:2027
 p046-t421	1	*			action:p422-03 etape:plf exercice:2027
 p046-t421	2	*			action:p422-05 etape:lfi exercice:2026 maquette:2027
 p046-t421	3	*			action:p422-05 etape:plf exercice:2027
-p046-t421	4	*			etape:lfi exercice:2026 maquette:2027
-p046-t421	5	*			etape:plf exercice:2027
+p046-t421	4	*			etape:lfi exercice:2026 maquette:2027 programme:p422
+p046-t421	5	*			etape:plf exercice:2027 programme:p422
 p046-t421	0	2	4809489		
 p046-t421	0	3	0		
 p046-t421	0	4	4809489		
@@ -199,7 +200,7 @@ p046-t421	4	4	32161600
 p046-t421	5	2	17682288		
 p046-t421	5	3	7517712		
 p046-t421	5	4	25200000		
-p048-t254	*	*			etape:plf exercice:2027 programme:p422
+p048-t254	*	*			etape:plf exercice:2027
 p048-t254	*	1			grandeur:ae titre:t2
 p048-t254	*	2			grandeur:ae titre:hors-t2
 p048-t254	*	3			grandeur:ae
@@ -211,6 +212,7 @@ p048-t254	1	*			action:p422-02
 p048-t254	2	*			action:p422-03
 p048-t254	3	*			action:p422-04
 p048-t254	4	*			action:p422-05
+p048-t254	5	*			programme:p422
 p048-t254	0	1	0		
 p048-t254	0	2	0		
 p048-t254	0	3	0		
@@ -247,7 +249,7 @@ p048-t254	5	3	0
 p048-t254	5	4	0		
 p048-t254	5	5	25200000		
 p048-t254	5	6	25200000		
-p064-t267	*	*			grandeur:ae programme:p423
+p064-t267	*	*			grandeur:ae
 p064-t267	*	2			titre:t3
 p064-t267	*	3			titre:t6
 p064-t267	*	4			titre:t7
@@ -257,8 +259,8 @@ p064-t267	2	*			action:p423-02 etape:lfi exercice:2026 maquette:2027
 p064-t267	3	*			action:p423-02 etape:plf exercice:2027
 p064-t267	4	*			action:p423-09 etape:lfi exercice:2026 maquette:2027
 p064-t267	5	*			action:p423-09 etape:plf exercice:2027
-p064-t267	6	*			etape:lfi exercice:2026 maquette:2027
-p064-t267	7	*			etape:plf exercice:2027
+p064-t267	6	*			etape:lfi exercice:2026 maquette:2027 programme:p423
+p064-t267	7	*			etape:plf exercice:2027 programme:p423
 p064-t267	0	2	0		
 p064-t267	0	3	0		
 p064-t267	0	4	0		
@@ -291,7 +293,7 @@ p064-t267	7	2	0
 p064-t267	7	3	0		
 p064-t267	7	4	0		
 p064-t267	7	5	0		
-p064-t443	*	*			grandeur:cp programme:p423
+p064-t443	*	*			grandeur:cp
 p064-t443	*	2			titre:t3
 p064-t443	*	3			titre:t6
 p064-t443	*	4			titre:t7
@@ -301,8 +303,8 @@ p064-t443	2	*			action:p423-02 etape:lfi exercice:2026 maquette:2027
 p064-t443	3	*			action:p423-02 etape:plf exercice:2027
 p064-t443	4	*			action:p423-09 etape:lfi exercice:2026 maquette:2027
 p064-t443	5	*			action:p423-09 etape:plf exercice:2027
-p064-t443	6	*			etape:lfi exercice:2026 maquette:2027
-p064-t443	7	*			etape:plf exercice:2027
+p064-t443	6	*			etape:lfi exercice:2026 maquette:2027 programme:p423
+p064-t443	7	*			etape:plf exercice:2027 programme:p423
 p064-t443	0	2	0		
 p064-t443	0	3	13500000		
 p064-t443	0	4	13500000		
@@ -335,7 +337,7 @@ p064-t443	7	2	0
 p064-t443	7	3	0		
 p064-t443	7	4	0		
 p064-t443	7	5	0		
-p066-t254	*	*			etape:plf exercice:2027 programme:p423
+p066-t254	*	*			etape:plf exercice:2027
 p066-t254	*	1			grandeur:ae titre:t2
 p066-t254	*	2			grandeur:ae titre:hors-t2
 p066-t254	*	3			grandeur:ae
@@ -351,6 +353,7 @@ p066-t254	5	*			action:p423-06
 p066-t254	6	*			action:p423-07
 p066-t254	7	*			action:p423-08
 p066-t254	8	*			action:p423-09
+p066-t254	9	*			programme:p423
 p066-t254	0	1	0		
 p066-t254	0	2	0		
 p066-t254	0	3	0		
@@ -411,7 +414,7 @@ p066-t254	9	3	0
 p066-t254	9	4	0		
 p066-t254	9	5	0		
 p066-t254	9	6	0		
-p084-t267	*	*			grandeur:ae programme:p424
+p084-t267	*	*			grandeur:ae
 p084-t267	*	2			titre:t3
 p084-t267	*	3			titre:t6
 p084-t267	0	*			action:p424-01 etape:lfi exercice:2026 maquette:2027
@@ -426,8 +429,8 @@ p084-t267	8	*			action:p424-05 etape:lfi exercice:2026 maquette:2027
 p084-t267	9	*			action:p424-05 etape:plf exercice:2027
 p084-t267	10	*			action:p424-06 etape:lfi exercice:2026 maquette:2027
 p084-t267	11	*			action:p424-06 etape:plf exercice:2027
-p084-t267	12	*			etape:lfi exercice:2026 maquette:2027
-p084-t267	13	*			etape:plf exercice:2027
+p084-t267	12	*			etape:lfi exercice:2026 maquette:2027 programme:p424
+p084-t267	13	*			etape:plf exercice:2027 programme:p424
 p084-t267	0	2	0		
 p084-t267	0	3	0		
 p084-t267	0	4	0		
@@ -470,7 +473,7 @@ p084-t267	12	4	0
 p084-t267	13	2	0		
 p084-t267	13	3	0		
 p084-t267	13	4	0		
-p084-t507	*	*			grandeur:cp programme:p424
+p084-t507	*	*			grandeur:cp
 p084-t507	*	2			titre:t3
 p084-t507	*	3			titre:t6
 p084-t507	0	*			action:p424-01 etape:lfi exercice:2026 maquette:2027
@@ -485,8 +488,8 @@ p084-t507	8	*			action:p424-05 etape:lfi exercice:2026 maquette:2027
 p084-t507	9	*			action:p424-05 etape:plf exercice:2027
 p084-t507	10	*			action:p424-06 etape:lfi exercice:2026 maquette:2027
 p084-t507	11	*			action:p424-06 etape:plf exercice:2027
-p084-t507	12	*			etape:lfi exercice:2026 maquette:2027
-p084-t507	13	*			etape:plf exercice:2027
+p084-t507	12	*			etape:lfi exercice:2026 maquette:2027 programme:p424
+p084-t507	13	*			etape:plf exercice:2027 programme:p424
 p084-t507	0	2	0		
 p084-t507	0	3	240000000		
 p084-t507	0	4	240000000		
@@ -529,7 +532,7 @@ p084-t507	12	4	2653875009
 p084-t507	13	2	155075405		
 p084-t507	13	3	3083594595		
 p084-t507	13	4	3238670000		
-p086-t254	*	*			etape:plf exercice:2027 programme:p424
+p086-t254	*	*			etape:plf exercice:2027
 p086-t254	*	1			grandeur:ae titre:t2
 p086-t254	*	2			grandeur:ae titre:hors-t2
 p086-t254	*	3			grandeur:ae
@@ -542,6 +545,7 @@ p086-t254	2	*			action:p424-03
 p086-t254	3	*			action:p424-04
 p086-t254	4	*			action:p424-05
 p086-t254	5	*			action:p424-06
+p086-t254	6	*			programme:p424
 p086-t254	0	1	0		
 p086-t254	0	2	0		
 p086-t254	0	3	0		
@@ -584,7 +588,7 @@ p086-t254	6	3	0
 p086-t254	6	4	0		
 p086-t254	6	5	3238670000		
 p086-t254	6	6	3238670000		
-p107-t267	*	*			grandeur:ae programme:p425
+p107-t267	*	*			grandeur:ae
 p107-t267	*	2			titre:t3
 p107-t267	*	3			titre:t6
 p107-t267	0	*			action:p425-01 etape:lfi exercice:2026 maquette:2027
@@ -593,8 +597,8 @@ p107-t267	2	*			action:p425-02 etape:lfi exercice:2026 maquette:2027
 p107-t267	3	*			action:p425-02 etape:plf exercice:2027
 p107-t267	4	*			action:p425-03 etape:lfi exercice:2026 maquette:2027
 p107-t267	5	*			action:p425-03 etape:plf exercice:2027
-p107-t267	6	*			etape:lfi exercice:2026 maquette:2027
-p107-t267	7	*			etape:plf exercice:2027
+p107-t267	6	*			etape:lfi exercice:2026 maquette:2027 programme:p425
+p107-t267	7	*			etape:plf exercice:2027 programme:p425
 p107-t267	0	2	0		
 p107-t267	0	3	450000000		
 p107-t267	0	4	450000000		
@@ -619,7 +623,7 @@ p107-t267	6	4	450000000
 p107-t267	7	2	0		
 p107-t267	7	3	0		
 p107-t267	7	4	0		
-p107-t441	*	*			grandeur:cp programme:p425
+p107-t441	*	*			grandeur:cp
 p107-t441	*	2			titre:t3
 p107-t441	*	3			titre:t6
 p107-t441	0	*			action:p425-01 etape:lfi exercice:2026 maquette:2027
@@ -628,8 +632,8 @@ p107-t441	2	*			action:p425-02 etape:lfi exercice:2026 maquette:2027
 p107-t441	3	*			action:p425-02 etape:plf exercice:2027
 p107-t441	4	*			action:p425-03 etape:lfi exercice:2026 maquette:2027
 p107-t441	5	*			action:p425-03 etape:plf exercice:2027
-p107-t441	6	*			etape:lfi exercice:2026 maquette:2027
-p107-t441	7	*			etape:plf exercice:2027
+p107-t441	6	*			etape:lfi exercice:2026 maquette:2027 programme:p425
+p107-t441	7	*			etape:plf exercice:2027 programme:p425
 p107-t441	0	2	0		
 p107-t441	0	3	642172197		
 p107-t441	0	4	642172197		
@@ -654,7 +658,7 @@ p107-t441	6	4	1374439597
 p107-t441	7	2	0		
 p107-t441	7	3	655000000		
 p107-t441	7	4	655000000		
-p110-t254	*	*			etape:plf exercice:2027 programme:p425
+p110-t254	*	*			etape:plf exercice:2027
 p110-t254	*	1			grandeur:ae titre:t2
 p110-t254	*	2			grandeur:ae titre:hors-t2
 p110-t254	*	3			grandeur:ae
@@ -664,6 +668,7 @@ p110-t254	*	6			grandeur:cp
 p110-t254	0	*			action:p425-01
 p110-t254	1	*			action:p425-02
 p110-t254	2	*			action:p425-03
+p110-t254	3	*			programme:p425
 p110-t254	0	1	0		
 p110-t254	0	2	0		
 p110-t254	0	3	0		

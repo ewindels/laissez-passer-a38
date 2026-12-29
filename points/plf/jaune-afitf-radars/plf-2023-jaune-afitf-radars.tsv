@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			exercice:2021 grandeur:recette statut:realisation
 p008-t151	*	1			unite:euro
-p008-t151	*	2			calcul:part unite:pourcentage
+p008-t151	*	2			calcul:part
 p008-t151	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
 p008-t151	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
 p008-t151	2	*			dispositif:controle-automatise
@@ -19,7 +19,7 @@ p008-t151	4	1	1709000000	1000000
 p008-t151	4	2	100		
 p012-t120	*	*			dispositif:amendes-de-la-police-de-circulation
 p012-t120	*	1			unite:euro
-p012-t120	*	2			calcul:part unite:pourcentage
+p012-t120	*	2			calcul:part
 p012-t120	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
 p012-t120	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
 p012-t120	2	*			administration:afitf affectation:infrastructures-de-transport

@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			dispositif:pass-culture-part-individuelle grandeur:beneficiaires periode:2021-2023 statut:realisation
 p026-t352	*	1			unite:personne
-p026-t352	*	2			calcul:part unite:pourcentage
+p026-t352	*	2			calcul:part
 p026-t352	0	*			situation:parcours-18-ans
 p026-t352	1	*			situation:parcours-15-17-ans
 p026-t352	2	*			situation:parcours-15-17-puis-18-ans

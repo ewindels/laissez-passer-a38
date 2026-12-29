@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p041-t254	*	*			budget:budget-general exercice:2025 mission:action-exterieure-de-l-etat programme:p105 unite:euro
+p041-t254	*	*			budget:budget-general exercice:2025 mission:action-exterieure-de-l-etat unite:euro
 p041-t254	*	2			grandeur:ae titre:t2
 p041-t254	*	3			grandeur:ae titre:hors-t2
 p041-t254	*	4			grandeur:ae
@@ -28,8 +28,8 @@ p041-t254	18	*			action:p105-10 etape:lfi
 p041-t254	19	*			action:p105-10 etape:execution
 p041-t254	20	*			action:p105-11 etape:lfi fonds-de-concours:inclus
 p041-t254	21	*			action:p105-11 etape:execution
-p041-t254	22	*			etape:lfi
-p041-t254	25	*			etape:execution
+p041-t254	22	*			etape:lfi programme:p105
+p041-t254	25	*			etape:execution programme:p105
 p041-t254	0	2	81799787		
 p041-t254	0	3	52887594		
 p041-t254	0	4	134837381		fonds-de-concours:inclus

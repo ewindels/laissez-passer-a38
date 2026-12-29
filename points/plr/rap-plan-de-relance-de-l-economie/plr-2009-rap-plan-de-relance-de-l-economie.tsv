@@ -3,23 +3,23 @@ tableau	rangee	colonne	valeur	facteur	tags
 p011-t242	*	2			grandeur:ae
 p011-t242	*	4			grandeur:cp
 p011-t242	0	*			programme:p315
-p011-t242	1	*			action:p315-01 programme:p315
-p011-t242	2	*			action:p315-02 programme:p315
-p011-t242	4	*			action:p315-04 programme:p315
+p011-t242	1	*			action:p315-01
+p011-t242	2	*			action:p315-02
+p011-t242	4	*			action:p315-04
 p011-t242	5	*			programme:p316
-p011-t242	6	*			action:p316-01 programme:p316
-p011-t242	8	*			action:p316-03 programme:p316
-p011-t242	9	*			action:p316-04 programme:p316
-p011-t242	10	*			action:p316-05 programme:p316
-p011-t242	11	*			action:p316-06 programme:p316
-p011-t242	12	*			action:p316-07 programme:p316
+p011-t242	6	*			action:p316-01
+p011-t242	8	*			action:p316-03
+p011-t242	9	*			action:p316-04
+p011-t242	10	*			action:p316-05
+p011-t242	11	*			action:p316-06
+p011-t242	12	*			action:p316-07
 p011-t242	13	*			programme:p317
-p011-t242	15	*			action:p317-02 programme:p317
-p011-t242	16	*			action:p317-03 programme:p317
-p011-t242	17	*			action:p317-04 programme:p317
-p011-t242	18	*			action:p317-05 programme:p317
-p011-t242	19	*			action:p317-06 programme:p317
-p011-t242	20	*			action:p317-07 programme:p317
+p011-t242	15	*			action:p317-02
+p011-t242	16	*			action:p317-03
+p011-t242	17	*			action:p317-04
+p011-t242	18	*			action:p317-05
+p011-t242	19	*			action:p317-06
+p011-t242	20	*			action:p317-07
 p011-t242	0	2	1147790000		
 p011-t242	0	4	694424000		
 p011-t242	1	2	909000000		
@@ -56,30 +56,31 @@ p011-t242	19	2	463743300
 p011-t242	19	4	463264300		
 p011-t242	20	2	204000000		
 p011-t242	20	4	204000000		
-p018-t254	*	*			grandeur:ae programme:p315
+p018-t254	*	*			grandeur:ae
 p018-t254	*	2			titre:t3
 p018-t254	*	3			titre:t6
 p018-t254	0	*			action:p315-01
-p018-t254	1	*			action:p315-01 sous-action:p315-01-01
-p018-t254	2	*			action:p315-01 sous-action:p315-01-02
-p018-t254	3	*			action:p315-01 sous-action:p315-01-03
-p018-t254	4	*			action:p315-01 sous-action:p315-01-04
-p018-t254	5	*			action:p315-01 sous-action:p315-01-05
-p018-t254	6	*			action:p315-01 sous-action:p315-01-06
-p018-t254	9	*			action:p315-01 sous-action:p315-01-09
-p018-t254	11	*			action:p315-01 sous-action:p315-01-11
-p018-t254	12	*			action:p315-01 sous-action:p315-01-12
-p018-t254	14	*			action:p315-01 sous-action:p315-01-14
+p018-t254	1	*			sous-action:p315-01-01
+p018-t254	2	*			sous-action:p315-01-02
+p018-t254	3	*			sous-action:p315-01-03
+p018-t254	4	*			sous-action:p315-01-04
+p018-t254	5	*			sous-action:p315-01-05
+p018-t254	6	*			sous-action:p315-01-06
+p018-t254	9	*			sous-action:p315-01-09
+p018-t254	11	*			sous-action:p315-01-11
+p018-t254	12	*			sous-action:p315-01-12
+p018-t254	14	*			sous-action:p315-01-14
 p018-t254	15	*			action:p315-02
-p018-t254	16	*			action:p315-02 sous-action:p315-02-01
-p018-t254	17	*			action:p315-02 sous-action:p315-02-02
-p018-t254	19	*			action:p315-02 sous-action:p315-02-04
-p018-t254	20	*			action:p315-02 sous-action:p315-02-05
-p018-t254	21	*			action:p315-02 sous-action:p315-02-06
-p018-t254	22	*			action:p315-02 sous-action:p315-02-07
+p018-t254	16	*			sous-action:p315-02-01
+p018-t254	17	*			sous-action:p315-02-02
+p018-t254	19	*			sous-action:p315-02-04
+p018-t254	20	*			sous-action:p315-02-05
+p018-t254	21	*			sous-action:p315-02-06
+p018-t254	22	*			sous-action:p315-02-07
 p018-t254	27	*			action:p315-04
-p018-t254	29	*			action:p315-04 sous-action:p315-04-02
-p018-t254	31	*			action:p315-04 sous-action:p315-04-04
+p018-t254	29	*			sous-action:p315-04-02
+p018-t254	31	*			sous-action:p315-04-04
+p018-t254	36	*			programme:p315
 p018-t254	0	2	705000000		
 p018-t254	0	3	204000000		
 p018-t254	0	4	909000000		
@@ -130,30 +131,31 @@ p018-t254	31	4	20000000
 p018-t254	36	2	856334000		
 p018-t254	36	3	291456000		
 p018-t254	36	4	1147790000		
-p020-t254	*	*			grandeur:cp programme:p315
+p020-t254	*	*			grandeur:cp
 p020-t254	*	2			titre:t3
 p020-t254	*	3			titre:t6
 p020-t254	0	*			action:p315-01
-p020-t254	1	*			action:p315-01 sous-action:p315-01-01
-p020-t254	2	*			action:p315-01 sous-action:p315-01-02
-p020-t254	3	*			action:p315-01 sous-action:p315-01-03
-p020-t254	4	*			action:p315-01 sous-action:p315-01-04
-p020-t254	5	*			action:p315-01 sous-action:p315-01-05
-p020-t254	6	*			action:p315-01 sous-action:p315-01-06
-p020-t254	9	*			action:p315-01 sous-action:p315-01-09
-p020-t254	11	*			action:p315-01 sous-action:p315-01-11
-p020-t254	12	*			action:p315-01 sous-action:p315-01-12
-p020-t254	14	*			action:p315-01 sous-action:p315-01-14
+p020-t254	1	*			sous-action:p315-01-01
+p020-t254	2	*			sous-action:p315-01-02
+p020-t254	3	*			sous-action:p315-01-03
+p020-t254	4	*			sous-action:p315-01-04
+p020-t254	5	*			sous-action:p315-01-05
+p020-t254	6	*			sous-action:p315-01-06
+p020-t254	9	*			sous-action:p315-01-09
+p020-t254	11	*			sous-action:p315-01-11
+p020-t254	12	*			sous-action:p315-01-12
+p020-t254	14	*			sous-action:p315-01-14
 p020-t254	15	*			action:p315-02
-p020-t254	16	*			action:p315-02 sous-action:p315-02-01
-p020-t254	17	*			action:p315-02 sous-action:p315-02-02
-p020-t254	19	*			action:p315-02 sous-action:p315-02-04
-p020-t254	20	*			action:p315-02 sous-action:p315-02-05
-p020-t254	21	*			action:p315-02 sous-action:p315-02-06
-p020-t254	22	*			action:p315-02 sous-action:p315-02-07
+p020-t254	16	*			sous-action:p315-02-01
+p020-t254	17	*			sous-action:p315-02-02
+p020-t254	19	*			sous-action:p315-02-04
+p020-t254	20	*			sous-action:p315-02-05
+p020-t254	21	*			sous-action:p315-02-06
+p020-t254	22	*			sous-action:p315-02-07
 p020-t254	27	*			action:p315-04
-p020-t254	29	*			action:p315-04 sous-action:p315-04-02
-p020-t254	31	*			action:p315-04 sous-action:p315-04-04
+p020-t254	29	*			sous-action:p315-04-02
+p020-t254	31	*			sous-action:p315-04-04
+p020-t254	36	*			programme:p315
 p020-t254	0	2	374000000		
 p020-t254	0	3	122000000		
 p020-t254	0	4	496000000		
@@ -204,32 +206,32 @@ p020-t254	31	4	20000000
 p020-t254	36	2	488658000		
 p020-t254	36	3	205766000		
 p020-t254	36	4	694424000		
-p043-t221	*	*			programme:p315
 p043-t221	*	3			grandeur:ae titre:hors-t2
 p043-t221	*	4			grandeur:ae
 p043-t221	*	6			grandeur:cp titre:hors-t2
 p043-t221	*	7			grandeur:cp
 p043-t221	0	*			action:p315-01
-p043-t221	1	*			action:p315-01 sous-action:p315-01-01
-p043-t221	2	*			action:p315-01 sous-action:p315-01-02
-p043-t221	3	*			action:p315-01 sous-action:p315-01-03
-p043-t221	4	*			action:p315-01 sous-action:p315-01-04
-p043-t221	5	*			action:p315-01 sous-action:p315-01-05
-p043-t221	6	*			action:p315-01 sous-action:p315-01-06
-p043-t221	9	*			action:p315-01 sous-action:p315-01-09
-p043-t221	11	*			action:p315-01 sous-action:p315-01-11
-p043-t221	12	*			action:p315-01 sous-action:p315-01-12
-p043-t221	14	*			action:p315-01 sous-action:p315-01-14
+p043-t221	1	*			sous-action:p315-01-01
+p043-t221	2	*			sous-action:p315-01-02
+p043-t221	3	*			sous-action:p315-01-03
+p043-t221	4	*			sous-action:p315-01-04
+p043-t221	5	*			sous-action:p315-01-05
+p043-t221	6	*			sous-action:p315-01-06
+p043-t221	9	*			sous-action:p315-01-09
+p043-t221	11	*			sous-action:p315-01-11
+p043-t221	12	*			sous-action:p315-01-12
+p043-t221	14	*			sous-action:p315-01-14
 p043-t221	15	*			action:p315-02
-p043-t221	16	*			action:p315-02 sous-action:p315-02-01
-p043-t221	17	*			action:p315-02 sous-action:p315-02-02
-p043-t221	19	*			action:p315-02 sous-action:p315-02-04
-p043-t221	20	*			action:p315-02 sous-action:p315-02-05
-p043-t221	21	*			action:p315-02 sous-action:p315-02-06
-p043-t221	22	*			action:p315-02 sous-action:p315-02-07
+p043-t221	16	*			sous-action:p315-02-01
+p043-t221	17	*			sous-action:p315-02-02
+p043-t221	19	*			sous-action:p315-02-04
+p043-t221	20	*			sous-action:p315-02-05
+p043-t221	21	*			sous-action:p315-02-06
+p043-t221	22	*			sous-action:p315-02-07
 p043-t221	27	*			action:p315-04
-p043-t221	29	*			action:p315-04 sous-action:p315-04-02
-p043-t221	31	*			action:p315-04 sous-action:p315-04-04
+p043-t221	29	*			sous-action:p315-04-02
+p043-t221	31	*			sous-action:p315-04-04
+p043-t221	35	*			programme:p315
 p043-t221	0	3	909000000		
 p043-t221	0	4	909000000		
 p043-t221	0	6	496000000		
@@ -318,7 +320,7 @@ p043-t221	35	3	1147790000
 p043-t221	35	4	1147790000		
 p043-t221	35	6	694424000		
 p043-t221	35	7	694424000		
-p088-t254	*	*			grandeur:ae programme:p316
+p088-t254	*	*			grandeur:ae
 p088-t254	*	2			titre:t3
 p088-t254	*	3			titre:t6
 p088-t254	0	*			action:p316-01
@@ -327,6 +329,7 @@ p088-t254	3	*			action:p316-04
 p088-t254	4	*			action:p316-05
 p088-t254	5	*			action:p316-06
 p088-t254	6	*			action:p316-07
+p088-t254	11	*			programme:p316
 p088-t254	0	3	850000000		
 p088-t254	0	4	850000000		
 p088-t254	2	3	532000000		
@@ -344,7 +347,7 @@ p088-t254	6	4	300000000
 p088-t254	11	2	2943841781		
 p088-t254	11	3	2724160650		
 p088-t254	11	4	5668002431		
-p089-t254	*	*			grandeur:cp programme:p316
+p089-t254	*	*			grandeur:cp
 p089-t254	*	2			titre:t3
 p089-t254	*	3			titre:t6
 p089-t254	0	*			action:p316-01
@@ -353,6 +356,7 @@ p089-t254	3	*			action:p316-04
 p089-t254	4	*			action:p316-05
 p089-t254	5	*			action:p316-06
 p089-t254	6	*			action:p316-07
+p089-t254	11	*			programme:p316
 p089-t254	0	3	850000000		
 p089-t254	0	4	850000000		
 p089-t254	2	3	531895850		
@@ -370,7 +374,6 @@ p089-t254	6	4	276000000
 p089-t254	11	2	2943581667		
 p089-t254	11	3	2488577135		
 p089-t254	11	4	5432158802		
-p109-t221	*	*			programme:p316
 p109-t221	*	3			grandeur:ae titre:hors-t2
 p109-t221	*	4			grandeur:ae
 p109-t221	*	6			grandeur:cp titre:hors-t2
@@ -381,6 +384,7 @@ p109-t221	3	*			action:p316-04
 p109-t221	4	*			action:p316-05
 p109-t221	5	*			action:p316-06
 p109-t221	6	*			action:p316-07
+p109-t221	10	*			programme:p316
 p109-t221	0	3	850000000		
 p109-t221	0	4	850000000		
 p109-t221	0	6	850000000		
@@ -409,7 +413,7 @@ p109-t221	10	3	5668002431
 p109-t221	10	4	5668002431		
 p109-t221	10	6	5432158802		
 p109-t221	10	7	5432158802		
-p138-t254	*	*			grandeur:ae programme:p317
+p138-t254	*	*			grandeur:ae
 p138-t254	*	2			titre:t3
 p138-t254	*	3			titre:t6
 p138-t254	*	4			titre:t7
@@ -419,6 +423,7 @@ p138-t254	3	*			action:p317-04
 p138-t254	4	*			action:p317-05
 p138-t254	5	*			action:p317-06
 p138-t254	6	*			action:p317-07
+p138-t254	11	*			programme:p317
 p138-t254	1	3	350000000		
 p138-t254	1	5	350000000		
 p138-t254	2	3	200000000		
@@ -437,7 +442,7 @@ p138-t254	11	2	9000000
 p138-t254	11	3	2113743300		
 p138-t254	11	4	37000000		
 p138-t254	11	5	2159743300		
-p139-t254	*	*			grandeur:cp programme:p317
+p139-t254	*	*			grandeur:cp
 p139-t254	*	2			titre:t3
 p139-t254	*	3			titre:t6
 p139-t254	*	4			titre:t7
@@ -447,6 +452,7 @@ p139-t254	3	*			action:p317-04
 p139-t254	4	*			action:p317-05
 p139-t254	5	*			action:p317-06
 p139-t254	6	*			action:p317-07
+p139-t254	11	*			programme:p317
 p139-t254	1	3	200000000		
 p139-t254	1	5	200000000		
 p139-t254	2	3	133000000		
@@ -465,7 +471,6 @@ p139-t254	11	2	9000000
 p139-t254	11	3	1894030485		
 p139-t254	11	4	12000000		
 p139-t254	11	5	1915030485		
-p157-t221	*	*			programme:p317
 p157-t221	*	3			grandeur:ae titre:hors-t2
 p157-t221	*	4			grandeur:ae
 p157-t221	*	6			grandeur:cp titre:hors-t2
@@ -476,6 +481,7 @@ p157-t221	3	*			action:p317-04
 p157-t221	4	*			action:p317-05
 p157-t221	5	*			action:p317-06
 p157-t221	6	*			action:p317-07
+p157-t221	10	*			programme:p317
 p157-t221	1	3	350000000		
 p157-t221	1	4	350000000		
 p157-t221	1	6	200000000		

@@ -8,7 +8,7 @@ p016-t306	*	5			performance-energetique:e
 p016-t306	*	6			performance-energetique:f
 p016-t306	*	7			performance-energetique:g
 p016-t306	0	*			unite:logement
-p016-t306	1	*			calcul:part unite:pourcentage
+p016-t306	1	*			calcul:part
 p016-t306	0	1	534000	1000	
 p016-t306	0	2	1075000	1000	
 p016-t306	0	3	8052000	1000	

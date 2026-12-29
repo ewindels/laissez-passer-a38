@@ -152,9 +152,9 @@ p077-t381	*	3			exercice:2013 unite:personne
 p077-t381	*	4			exercice:2017 unite:personne
 p077-t381	*	5			exercice:2018 grandeur:tues unite:personne
 p077-t381	*	6			exercice:2019 grandeur:tues unite:personne
-p077-t381	*	7			calcul:evolution periode:2008-2019 unite:pourcentage
-p077-t381	*	8			calcul:evolution periode:2008-2013 unite:pourcentage
-p077-t381	*	9			calcul:evolution periode:2013-2019 unite:pourcentage
+p077-t381	*	7			calcul:evolution periode:2008-2019
+p077-t381	*	8			calcul:evolution periode:2008-2013
+p077-t381	*	9			calcul:evolution periode:2013-2019
 p077-t381	0	*			grandeur:blesses-hospitalises mode-de-deplacement:velo
 p077-t381	1	*			mode-de-deplacement:velo
 p077-t381	2	*			grandeur:blesses-hospitalises mode-de-deplacement:deux-roues-motorise
@@ -208,9 +208,9 @@ p078-t364	0	1	36179		exercice:2008 unite:personne
 p078-t364	0	2	30390		exercice:2010 unite:personne
 p078-t364	0	3	25732		exercice:2013 unite:personne
 p078-t364	0	4	29413		exercice:2017 unite:personne
-p078-t364	0	5	-18.7		calcul:evolution periode:2008-2017 unite:pourcentage
-p078-t364	0	6	-28.8		calcul:evolution periode:2008-2013 unite:pourcentage
-p078-t364	0	7	14.8		calcul:evolution periode:2013-2017 unite:pourcentage
+p078-t364	0	5	-18.7		calcul:evolution periode:2008-2017
+p078-t364	0	6	-28.8		calcul:evolution periode:2008-2013
+p078-t364	0	7	14.8		calcul:evolution periode:2013-2017
 p092-t495	*	*			dispositif:controle-automatise grandeur:taux-de-transformation-en-avis-de-contravention infraction:exces-de-vitesse unite:pourcentage
 p092-t495	0	1	68.5		exercice:2011
 p092-t495	0	2	76.5		exercice:2013

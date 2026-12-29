@@ -8,9 +8,9 @@ p050-t280	*	5			exercice:2016
 p050-t280	*	6			exercice:2017
 p050-t280	*	7			exercice:2018
 p050-t280	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
-p050-t280	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p050-t280	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes
 p050-t280	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
-p050-t280	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p050-t280	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes
 p050-t280	0	1	254800		
 p050-t280	0	2	290224		
 p050-t280	0	3	274956		

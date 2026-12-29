@@ -1,6 +1,6 @@
 tableau	rangee	colonne	valeur	facteur	tags
 p025-t654	*	*			statut:realisation
-p025-t654	*	1			calcul:part dispositif:passage-aux-35-heures grandeur:beneficiaires unite:pourcentage
+p025-t654	*	1			calcul:part dispositif:passage-aux-35-heures grandeur:beneficiaires
 p025-t654	*	2			dispositif:passage-aux-35-heures-avec-aide grandeur:beneficiaires unite:salarie
 p025-t654	*	3			dispositif:passage-aux-35-heures-avec-aide grandeur:emplois-crees unite:nombre
 p025-t654	*	4			dispositif:passage-aux-35-heures-sans-aide grandeur:beneficiaires unite:salarie

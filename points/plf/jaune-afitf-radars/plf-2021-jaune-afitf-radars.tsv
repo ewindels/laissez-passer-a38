@@ -1,7 +1,7 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			exercice:2019 grandeur:recette statut:realisation
 p007-t632	*	1			unite:euro
-p007-t632	*	2			calcul:part unite:pourcentage
+p007-t632	*	2			calcul:part
 p007-t632	0	*			dispositif:controle-automatise poste:amendes-forfaitaires
 p007-t632	1	*			dispositif:controle-automatise poste:amendes-forfaitaires-majorees
 p007-t632	2	*			dispositif:controle-automatise
@@ -19,7 +19,7 @@ p007-t632	4	1	1649000000	1000000
 p007-t632	4	2	100		
 p012-t139	*	*			dispositif:amendes-de-la-police-de-circulation
 p012-t139	*	1			unite:euro
-p012-t139	*	2			calcul:part unite:pourcentage
+p012-t139	*	2			calcul:part
 p012-t139	0	*			affectation:radars-et-fichier-national-du-permis-de-conduire
 p012-t139	1	*			administration:collectivites-locales affectation:equipements-des-collectivites-territoriales
 p012-t139	2	*			administration:afitf affectation:infrastructures-de-transport

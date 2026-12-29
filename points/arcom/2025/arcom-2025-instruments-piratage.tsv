@@ -57,9 +57,9 @@ p024-t594	*	*			grandeur:audience-illicite
 p024-t594	*	1			exercice:2018 unite:personne
 p024-t594	*	2			exercice:2021 unite:personne
 p024-t594	*	3			exercice:2025 mois:janvier-a-juillet unite:personne
-p024-t594	*	4			calcul:evolution periode:2018-2021 unite:pourcentage
-p024-t594	*	5			calcul:evolution periode:2021-2025 unite:pourcentage
-p024-t594	*	6			calcul:evolution periode:2018-2025 unite:pourcentage
+p024-t594	*	4			calcul:evolution periode:2018-2021
+p024-t594	*	5			calcul:evolution periode:2021-2025
+p024-t594	*	6			calcul:evolution periode:2018-2025
 p024-t594	1	*			mode-d-acces:streaming-ou-telechargement-direct
 p024-t594	2	*			mode-d-acces:pair-a-pair
 p024-t594	3	*			mode-d-acces:live-streaming
@@ -109,7 +109,7 @@ p041-t144	2	*			dispositif:lutte-contre-les-sites-miroirs
 p041-t144	3	*			dispositif:caracterisation-des-sites-illicites
 p041-t144	4	*			dispositif:evaluation-des-mesures-techniques-d-identification
 p041-t144	5	*			dispositif:lutte-contre-le-piratage
-p041-t144	7	*			calcul:part dispositif:lutte-contre-le-piratage unite:pourcentage
+p041-t144	7	*			calcul:part dispositif:lutte-contre-le-piratage
 p041-t144	0	1	9		unite:etp
 p041-t144	0	2	600000	1000	unite:euro
 p041-t144	0	4	1330000	1000	unite:euro

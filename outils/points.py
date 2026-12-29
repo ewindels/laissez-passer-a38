@@ -393,9 +393,36 @@ def _fmt_tags(tags):
     return " ".join(f"{k}:{v}" for k, v in sorted(tags.items()))
 
 
-def ecrire(points):
+def elaguer_tags_deduits(tags, vocs):
+    """Retire de `tags` les paires déjà déduites par la hiérarchie (`sous-action` -> `action` -> `programme`),
+    `implique` ou les règles de `ligne-recette` (en O(len(tags)), sans changer le résultat de `resoudre_tags`)."""
+    deduits = {}
+    sa = tags.get("sous-action")
+    if sa is not None and re.fullmatch(r"p\d{3}-\d{2}-\d{2}", str(sa)):
+        deduits["action"] = str(sa)[:7]
+        deduits["programme"] = str(sa)[:4]
+    act = tags.get("action")
+    if act is not None and re.fullmatch(r"p\d{3}-\d{2}", str(act)):
+        deduits["programme"] = str(act)[:4]
+    if "ligne-recette" in tags:
+        for rk, rv in _regles("ligne-recette", tags["ligne-recette"], vocs).items():
+            deduits[rk] = rv
+    # Propager `implique` à partir des clés non déduites (et des valeurs déduites)
+    sources = dict(tags)
+    sources.update(deduits)
+    for k, v in sources.items():
+        val = (vocs.get(k, {}).get("valeurs") or {}).get(v)
+        if val:
+            for ik, iv in (val.get("implique") or {}).items():
+                if ik != k:
+                    deduits[ik] = iv
+    return {k: v for k, v in tags.items() if deduits.get(k) != v}
+
+
+def ecrire(points, vocs=None):
     """Sérialise une liste de points (`tableau`, `rangee`, `colonne`, `valeur`, `facteur`, `tags`) en TSV
-    canonique factorisé par tableau, colonne et rangée (`docs/points.md`)."""
+    canonique factorisé par document, tableau, colonne et rangée (`docs/points.md`).
+    Si `vocs` est fourni, omet les tags déjà déduits par le vocabulaire (`elaguer_tags_deduits`)."""
     par_tab = collections.defaultdict(list)
     vus = set()
     for p in sorted(points, key=lambda x: (x["tableau"], x["rangee"], x["colonne"])):
@@ -403,6 +430,8 @@ def ecrire(points):
         if pos in vus:
             continue
         vus.add(pos)
+        if vocs is not None:
+            p = {**p, "tags": elaguer_tags_deduits(p["tags"], vocs)}
         par_tab[p["tableau"]].append(p)
 
     lignes = [ENTETE]

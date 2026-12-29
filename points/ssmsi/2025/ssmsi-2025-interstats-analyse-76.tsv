@@ -22,9 +22,9 @@ p003-t094	1	5	7
 p003-t094	1	6	10		
 p003-t293	*	*			grandeur:amendes
 p003-t293	*	2			periode:2019-2024 unite:nombre
-p003-t293	*	3			calcul:part periode:2019-2024 unite:pourcentage
+p003-t293	*	3			calcul:part periode:2019-2024
 p003-t293	*	4			exercice:2024 unite:nombre
-p003-t293	*	5			calcul:part exercice:2024 unite:pourcentage
+p003-t293	*	5			calcul:part exercice:2024
 p003-t293	0	*			infraction:conduite-sans-assurance
 p003-t293	1	*			infraction:defaut-de-permis
 p003-t293	2	*			infraction:depot-illegal-de-dechets

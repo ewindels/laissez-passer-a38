@@ -9,9 +9,9 @@ p048-t448	*	6			exercice:2017
 p048-t448	*	7			exercice:2018
 p048-t448	*	8			exercice:2019
 p048-t448	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
-p048-t448	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p048-t448	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes
 p048-t448	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
-p048-t448	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p048-t448	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes
 p048-t448	0	1	254900		
 p048-t448	0	2	290200		
 p048-t448	0	3	275000		

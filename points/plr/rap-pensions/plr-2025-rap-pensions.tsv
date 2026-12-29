@@ -1,6 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			budget:comptes-speciaux exercice:2025 mission:pensions unite:euro
-p058-t254	*	*			programme:p742
 p058-t254	*	2			grandeur:ae titre:t2
 p058-t254	*	3			grandeur:ae titre:hors-t2
 p058-t254	*	4			grandeur:ae
@@ -15,8 +14,8 @@ p058-t254	4	*			action:p742-04 etape:lfi
 p058-t254	5	*			action:p742-04 etape:execution
 p058-t254	6	*			action:p742-05 etape:lfi
 p058-t254	7	*			action:p742-05 etape:execution
-p058-t254	8	*			etape:lfi
-p058-t254	11	*			etape:execution
+p058-t254	8	*			etape:lfi programme:p742
+p058-t254	11	*			etape:execution programme:p742
 p058-t254	0	2	2046341742		
 p058-t254	0	4	2046341742		fonds-de-concours:inclus
 p058-t254	0	5	2046341742		
@@ -67,7 +66,6 @@ p058-t254	11	4	2104007217
 p058-t254	11	5	2097430504		
 p058-t254	11	6	6576713		
 p058-t254	11	7	2104007217		
-p072-t254	*	*			programme:p743
 p072-t254	*	2			grandeur:ae titre:t2
 p072-t254	*	3			grandeur:ae titre:hors-t2
 p072-t254	*	4			grandeur:ae
@@ -88,8 +86,8 @@ p072-t254	10	*			action:p743-06 etape:lfi
 p072-t254	11	*			action:p743-06 etape:execution
 p072-t254	12	*			action:p743-07 etape:lfi
 p072-t254	13	*			action:p743-07 etape:execution
-p072-t254	14	*			etape:lfi
-p072-t254	17	*			etape:execution
+p072-t254	14	*			etape:lfi programme:p743
+p072-t254	17	*			etape:execution programme:p743
 p072-t254	0	3	505813499		
 p072-t254	0	4	505813499		fonds-de-concours:inclus
 p072-t254	0	6	505813499		

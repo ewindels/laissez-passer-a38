@@ -3,7 +3,7 @@ tableau	rangee	colonne	valeur	facteur	tags
 p009-f01	*	*			dispositif:reponse-graduee
 p009-f01	*	1			edition:2026 periode:2010-2025 publication:rapport unite:nombre
 p009-f01	*	2			exercice:2025 unite:nombre
-p009-f01	*	3			calcul:evolution-annuelle exercice:2025 unite:pourcentage
+p009-f01	*	3			calcul:evolution-annuelle exercice:2025
 p009-f01	*	4			exercice:2025 grandeur:taux-de-passage-a-la-phase-suivante unite:pourcentage
 p009-f01	3	*			grandeur:transmissions-au-parquet
 p009-f01	0	1	12497835		grandeur:premiers-avertissements
@@ -32,7 +32,7 @@ p012-f01	*	1			exercice:2022 unite:nombre
 p012-f01	*	2			exercice:2023 unite:nombre
 p012-f01	*	3			exercice:2024 unite:nombre
 p012-f01	*	4			exercice:2025 unite:nombre
-p012-f01	*	5			calcul:evolution-annuelle exercice:2025 unite:pourcentage
+p012-f01	*	5			calcul:evolution-annuelle exercice:2025
 p012-f01	0	*			dispositif:lutte-contre-le-piratage-sportif
 p012-f01	1	*			dispositif:lutte-contre-les-sites-miroirs
 p012-f01	0	1	772		

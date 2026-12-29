@@ -1,6 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			budget:budget-general exercice:2024 mission:aide-publique-au-developpement unite:euro
-p092-t254	*	*			programme:p209
 p092-t254	*	2			grandeur:ae titre:t2
 p092-t254	*	3			grandeur:ae titre:hors-t2
 p092-t254	*	4			grandeur:ae
@@ -15,8 +14,8 @@ p092-t254	4	*			action:p209-07 etape:lfi
 p092-t254	5	*			action:p209-07 etape:execution
 p092-t254	6	*			action:p209-08 etape:lfi
 p092-t254	7	*			action:p209-08 etape:execution
-p092-t254	8	*			etape:lfi
-p092-t254	11	*			etape:execution
+p092-t254	8	*			etape:lfi programme:p209
+p092-t254	11	*			etape:execution programme:p209
 p092-t254	0	3	2191295264		
 p092-t254	0	4	2191295264		fonds-de-concours:inclus
 p092-t254	0	6	2184362511		
@@ -61,11 +60,10 @@ p092-t254	11	4	2745513316
 p092-t254	11	5	163395195		
 p092-t254	11	6	2633517711		
 p092-t254	11	7	2796912906		
-p166-t254	*	*			programme:p370
-p166-t254	*	2			grandeur:ae titre:t2
+p166-t254	*	2			grandeur:ae programme:p370 titre:t2
 p166-t254	*	3			grandeur:ae titre:hors-t2
 p166-t254	*	4			grandeur:ae
-p166-t254	*	5			grandeur:cp titre:t2
+p166-t254	*	5			grandeur:cp programme:p370 titre:t2
 p166-t254	*	6			grandeur:cp titre:hors-t2
 p166-t254	*	7			grandeur:cp
 p166-t254	0	*			action:p370-01 etape:lfi
@@ -85,14 +83,14 @@ p166-t254	2	7	0
 p166-t254	3	4	0		
 p166-t254	3	7	0		
 p166-t254	4	2	0		
-p166-t254	4	3	6100806		
-p166-t254	4	4	6100806		
+p166-t254	4	3	6100806		programme:p370
+p166-t254	4	4	6100806		programme:p370
 p166-t254	4	5	0		
-p166-t254	4	6	6100806		
-p166-t254	4	7	6100806		
+p166-t254	4	6	6100806		programme:p370
+p166-t254	4	7	6100806		programme:p370
 p166-t254	7	2	0		
-p166-t254	7	3	0		
-p166-t254	7	4	0		
+p166-t254	7	3	0		programme:p370
+p166-t254	7	4	0		programme:p370
 p166-t254	7	5	0		
-p166-t254	7	6	0		
-p166-t254	7	7	0		
+p166-t254	7	6	0		programme:p370
+p166-t254	7	7	0		programme:p370

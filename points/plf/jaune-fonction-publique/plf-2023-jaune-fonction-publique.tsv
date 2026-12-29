@@ -129,7 +129,7 @@ p134-t434	*	1			grandeur:duree-annuelle-du-travail temps-de-travail:temps-comple
 p134-t434	*	2			grandeur:duree-hebdomadaire-habituelle-du-travail temps-de-travail:temps-complet unite:heure
 p134-t434	*	3			calcul:moyenne grandeur:heures-supplementaires temps-de-travail:temps-complet unite:heure
 p134-t434	*	4			grandeur:jours-de-conges temps-de-travail:temps-complet unite:jour
-p134-t434	*	5			calcul:part grandeur:effectifs unite:pourcentage
+p134-t434	*	5			calcul:part grandeur:effectifs
 p134-t434	0	*			categorie-sociale:cadres-administratifs-et-techniques
 p134-t434	1	*			categorie-sociale:professions-intermediaires-de-la-sante-et-du-travail-social
 p134-t434	2	*			categorie-sociale:professions-intermediaires-de-l-administration-et-de-la-securite

@@ -41,7 +41,7 @@ p020-t136	3	3	123600000	1000000
 p020-t136	3	4	148600000	1000000	
 p020-t136	3	5	148400000	1000000	
 p020-t136	3	6	170900000	1000000	
-p038-t136	*	*			calcul:evolution grandeur:poursuites periode:2017-2023 unite:pourcentage
+p038-t136	*	*			calcul:evolution grandeur:poursuites periode:2017-2023
 p038-t136	*	2			dispositif:hors-amende-forfaitaire-delictuelle
 p038-t136	0	*			infraction:usage-de-stupefiants
 p038-t136	1	*			infraction:vente-a-la-sauvette

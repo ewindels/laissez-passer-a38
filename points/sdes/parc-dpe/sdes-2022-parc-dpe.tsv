@@ -11,11 +11,11 @@ p020-t203	*	7			performance-energetique:g
 p020-t203	*	9			performance-energetique:passoire
 p020-t203	*	10			performance-energetique:tres-energivore
 p020-t203	0	*			unite:logement
-p020-t203	1	*			calcul:part unite:pourcentage
+p020-t203	1	*			calcul:part
 p020-t203	3	*			type-de-logement:appartement unite:logement
-p020-t203	4	*			calcul:part type-de-logement:appartement unite:pourcentage
+p020-t203	4	*			calcul:part type-de-logement:appartement
 p020-t203	5	*			type-de-logement:maison unite:logement
-p020-t203	6	*			calcul:part type-de-logement:maison unite:pourcentage
+p020-t203	6	*			calcul:part type-de-logement:maison
 p020-t203	0	1	502000	1000	
 p020-t203	0	2	961000	1000	
 p020-t203	0	3	7039000	1000	
@@ -87,23 +87,23 @@ p022-t122	*	7			performance-energetique:g
 p022-t122	*	9			performance-energetique:passoire
 p022-t122	*	10			performance-energetique:tres-energivore
 p022-t122	1	*			statut-d-occupation:locataire-du-parc-prive unite:logement
-p022-t122	2	*			calcul:part statut-d-occupation:locataire-du-parc-prive unite:pourcentage
+p022-t122	2	*			calcul:part statut-d-occupation:locataire-du-parc-prive
 p022-t122	3	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement unite:logement
-p022-t122	4	*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement unite:pourcentage
+p022-t122	4	*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:appartement
 p022-t122	5	*			statut-d-occupation:locataire-du-parc-prive type-de-logement:maison unite:logement
-p022-t122	6	*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:maison unite:pourcentage
+p022-t122	6	*			calcul:part statut-d-occupation:locataire-du-parc-prive type-de-logement:maison
 p022-t122	8	*			statut-d-occupation:locataire-du-parc-social unite:logement
-p022-t122	9	*			calcul:part statut-d-occupation:locataire-du-parc-social unite:pourcentage
+p022-t122	9	*			calcul:part statut-d-occupation:locataire-du-parc-social
 p022-t122	10	*			statut-d-occupation:locataire-du-parc-social type-de-logement:appartement unite:logement
-p022-t122	11	*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:appartement unite:pourcentage
+p022-t122	11	*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:appartement
 p022-t122	12	*			statut-d-occupation:locataire-du-parc-social type-de-logement:maison unite:logement
-p022-t122	13	*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:maison unite:pourcentage
+p022-t122	13	*			calcul:part statut-d-occupation:locataire-du-parc-social type-de-logement:maison
 p022-t122	15	*			statut-d-occupation:proprietaire-occupant unite:logement
-p022-t122	16	*			calcul:part statut-d-occupation:proprietaire-occupant unite:pourcentage
+p022-t122	16	*			calcul:part statut-d-occupation:proprietaire-occupant
 p022-t122	17	*			statut-d-occupation:proprietaire-occupant type-de-logement:appartement unite:logement
-p022-t122	18	*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:appartement unite:pourcentage
+p022-t122	18	*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:appartement
 p022-t122	19	*			statut-d-occupation:proprietaire-occupant type-de-logement:maison unite:logement
-p022-t122	20	*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:maison unite:pourcentage
+p022-t122	20	*			calcul:part statut-d-occupation:proprietaire-occupant type-de-logement:maison
 p022-t122	1	1	83000	1000	
 p022-t122	1	2	196000	1000	
 p022-t122	1	3	1705000	1000	
@@ -294,17 +294,17 @@ p025-t122	*	7			performance-energetique:g
 p025-t122	*	9			performance-energetique:passoire
 p025-t122	*	10			performance-energetique:tres-energivore
 p025-t122	1	*			unite:logement usage-du-logement:residence-secondaire
-p025-t122	2	*			calcul:part unite:pourcentage usage-du-logement:residence-secondaire
+p025-t122	2	*			calcul:part usage-du-logement:residence-secondaire
 p025-t122	3	*			type-de-logement:appartement unite:logement usage-du-logement:residence-secondaire
-p025-t122	4	*			calcul:part type-de-logement:appartement unite:pourcentage usage-du-logement:residence-secondaire
+p025-t122	4	*			calcul:part type-de-logement:appartement usage-du-logement:residence-secondaire
 p025-t122	5	*			type-de-logement:maison unite:logement usage-du-logement:residence-secondaire
-p025-t122	6	*			calcul:part type-de-logement:maison unite:pourcentage usage-du-logement:residence-secondaire
+p025-t122	6	*			calcul:part type-de-logement:maison usage-du-logement:residence-secondaire
 p025-t122	8	*			unite:logement usage-du-logement:logement-vacant
-p025-t122	9	*			calcul:part unite:pourcentage usage-du-logement:logement-vacant
+p025-t122	9	*			calcul:part usage-du-logement:logement-vacant
 p025-t122	10	*			type-de-logement:appartement unite:logement usage-du-logement:logement-vacant
-p025-t122	11	*			calcul:part type-de-logement:appartement unite:pourcentage usage-du-logement:logement-vacant
+p025-t122	11	*			calcul:part type-de-logement:appartement usage-du-logement:logement-vacant
 p025-t122	12	*			type-de-logement:maison unite:logement usage-du-logement:logement-vacant
-p025-t122	13	*			calcul:part type-de-logement:maison unite:pourcentage usage-du-logement:logement-vacant
+p025-t122	13	*			calcul:part type-de-logement:maison usage-du-logement:logement-vacant
 p025-t122	1	1	22000	1000	
 p025-t122	1	2	62000	1000	
 p025-t122	1	3	506000	1000	

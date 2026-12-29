@@ -7,9 +7,9 @@ p052-t311	*	4			exercice:2015
 p052-t311	*	5			exercice:2016
 p052-t311	*	6			exercice:2017
 p052-t311	0	*			grandeur:nouveaux-beneficiaires-potentiels unite:retraite
-p052-t311	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes unite:pourcentage
+p052-t311	1	*			calcul:part grandeur:nouveaux-beneficiaires-potentiels sexe:femmes
 p052-t311	2	*			grandeur:part-de-nouveaux-beneficiaires-potentiels-servis unite:pourcentage
-p052-t311	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes unite:pourcentage
+p052-t311	3	*			calcul:part grandeur:nouveaux-beneficiaires sexe:femmes
 p052-t311	0	1	254703		
 p052-t311	0	2	290127		
 p052-t311	0	3	274704		

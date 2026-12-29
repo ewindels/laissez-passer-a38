@@ -1,6 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
 *	*	*			budget:budget-general exercice:2023 mission:conseil-et-controle-de-l-etat unite:euro
-p030-t254	*	*			programme:p165
 p030-t254	*	2			grandeur:ae titre:t2
 p030-t254	*	3			grandeur:ae titre:hors-t2
 p030-t254	*	4			grandeur:ae
@@ -21,8 +20,8 @@ p030-t254	10	*			action:p165-06 etape:lfi
 p030-t254	11	*			action:p165-06 etape:execution
 p030-t254	12	*			action:p165-07 etape:lfi
 p030-t254	13	*			action:p165-07 etape:execution
-p030-t254	14	*			etape:lfi
-p030-t254	17	*			etape:execution
+p030-t254	14	*			etape:lfi programme:p165
+p030-t254	17	*			etape:execution programme:p165
 p030-t254	0	2	31843245		
 p030-t254	0	4	31866112		fonds-de-concours:inclus
 p030-t254	0	5	31843245		
@@ -100,7 +99,6 @@ p030-t254	17	4	516171753
 p030-t254	17	5	400801444		
 p030-t254	17	6	100491110		
 p030-t254	17	7	501292554		
-p089-t254	*	*			programme:p164
 p089-t254	*	2			grandeur:ae titre:t2
 p089-t254	*	3			grandeur:ae titre:hors-t2
 p089-t254	*	4			grandeur:ae
@@ -123,8 +121,8 @@ p089-t254	12	*			action:p164-27 etape:lfi
 p089-t254	13	*			action:p164-27 etape:execution
 p089-t254	14	*			action:p164-28 etape:lfi
 p089-t254	15	*			action:p164-28 etape:execution
-p089-t254	16	*			etape:lfi
-p089-t254	19	*			etape:execution
+p089-t254	16	*			etape:lfi programme:p164
+p089-t254	19	*			etape:execution programme:p164
 p089-t254	0	2	48793718		
 p089-t254	0	3	430000		
 p089-t254	0	4	53686718		fonds-de-concours:inclus

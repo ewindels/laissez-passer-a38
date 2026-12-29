@@ -1,5 +1,5 @@
 tableau	rangee	colonne	valeur	facteur	tags
-p144-t254	*	*			budget:budget-general exercice:2024 mission:administration-generale-et-territoriale-de-l-etat programme:p216 unite:euro
+p144-t254	*	*			budget:budget-general exercice:2024 mission:administration-generale-et-territoriale-de-l-etat unite:euro
 p144-t254	*	2			grandeur:ae titre:t2
 p144-t254	*	3			grandeur:ae titre:hors-t2
 p144-t254	*	4			grandeur:ae
@@ -26,8 +26,8 @@ p144-t254	16	*			action:p216-10 etape:lfi
 p144-t254	17	*			action:p216-10 etape:execution
 p144-t254	18	*			action:p216-11 etape:lfi
 p144-t254	19	*			action:p216-11 etape:execution
-p144-t254	20	*			etape:lfi
-p144-t254	23	*			etape:execution
+p144-t254	20	*			etape:lfi programme:p216
+p144-t254	23	*			etape:execution programme:p216
 p144-t254	0	2	686879197		
 p144-t254	0	3	69101620		
 p144-t254	0	4	757005417		fonds-de-concours:inclus

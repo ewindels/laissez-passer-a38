@@ -52,7 +52,7 @@ p056-t399	2	4	3617000000	1000000
 p056-t399	2	5	3374000000	1000000	
 p060-t107	*	*			administration:cnaf edition:2025 prestation:aides-personnelles-au-logement publication:rapport
 p060-t107	*	1			unite:euro
-p060-t107	*	2			calcul:evolution-annuelle unite:pourcentage
+p060-t107	*	2			calcul:evolution-annuelle
 p060-t107	0	*			exercice:2022 statut:realisation
 p060-t107	1	*			exercice:2023 statut:prevision
 p060-t107	2	*			exercice:2024 statut:prevision

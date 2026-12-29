@@ -2,10 +2,10 @@ tableau	rangee	colonne	valeur	facteur	tags
 p052-t105	*	*			exercice:2021 statut:realisation
 p052-t105	*	1			dispositif:education-prioritaire-rep-plus grandeur:ecoles unite:nombre
 p052-t105	*	2			dispositif:education-prioritaire-rep-plus grandeur:eleves unite:personne
-p052-t105	*	3			calcul:part dispositif:education-prioritaire-rep-plus grandeur:eleves unite:pourcentage
+p052-t105	*	3			calcul:part dispositif:education-prioritaire-rep-plus grandeur:eleves
 p052-t105	*	4			dispositif:education-prioritaire-rep grandeur:ecoles unite:nombre
 p052-t105	*	5			dispositif:education-prioritaire-rep grandeur:eleves unite:personne
-p052-t105	*	6			calcul:part dispositif:education-prioritaire-rep grandeur:eleves unite:pourcentage
+p052-t105	*	6			calcul:part dispositif:education-prioritaire-rep grandeur:eleves
 p052-t105	0	*			territoire:academie-de-clermont-ferrand
 p052-t105	1	*			territoire:academie-de-grenoble
 p052-t105	2	*			territoire:academie-de-lyon

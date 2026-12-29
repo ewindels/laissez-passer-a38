@@ -3,16 +3,16 @@ p130-t448	*	*			dispositif:compte-personnel-de-formation exercice:2021 statut:re
 p130-t448	*	2			situation:non-inscrits-a-france-travail
 p130-t448	*	3			situation:inscrits-a-france-travail
 p130-t448	0	*			grandeur:entrees-en-formation unite:nombre
-p130-t448	2	*			calcul:part grandeur:beneficiaires sexe:femmes unite:pourcentage
-p130-t448	3	*			calcul:part grandeur:beneficiaires sexe:hommes unite:pourcentage
-p130-t448	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires unite:pourcentage
-p130-t448	6	*			age:25-39 calcul:part grandeur:beneficiaires unite:pourcentage
-p130-t448	7	*			age:40-49 calcul:part grandeur:beneficiaires unite:pourcentage
-p130-t448	8	*			age:50-et-plus calcul:part grandeur:beneficiaires unite:pourcentage
-p130-t448	10	*			calcul:part diplome:prequalification grandeur:beneficiaires unite:pourcentage
-p130-t448	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires unite:pourcentage
-p130-t448	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires unite:pourcentage
-p130-t448	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires unite:pourcentage
+p130-t448	2	*			calcul:part grandeur:beneficiaires sexe:femmes
+p130-t448	3	*			calcul:part grandeur:beneficiaires sexe:hommes
+p130-t448	5	*			age:moins-de-25 calcul:part grandeur:beneficiaires
+p130-t448	6	*			age:25-39 calcul:part grandeur:beneficiaires
+p130-t448	7	*			age:40-49 calcul:part grandeur:beneficiaires
+p130-t448	8	*			age:50-et-plus calcul:part grandeur:beneficiaires
+p130-t448	10	*			calcul:part diplome:prequalification grandeur:beneficiaires
+p130-t448	11	*			calcul:part diplome:niveau-3 grandeur:beneficiaires
+p130-t448	12	*			calcul:part diplome:niveau-4 grandeur:beneficiaires
+p130-t448	13	*			calcul:part diplome:bac-2-ou-superieur grandeur:beneficiaires
 p130-t448	0	1	2097271		
 p130-t448	0	2	1436046		
 p130-t448	0	3	661225		
@@ -46,5 +46,5 @@ p130-t448	12	3	24
 p130-t448	13	1	37		
 p130-t448	13	2	40		
 p130-t448	13	3	30		
-p130-t448	15	2	82		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires unite:pourcentage
-p130-t448	16	2	18		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires unite:pourcentage
+p130-t448	15	2	82		calcul:part categorie-sociale:non-cadres grandeur:beneficiaires
+p130-t448	16	2	18		calcul:part categorie-sociale:ingenieurs-et-cadres grandeur:beneficiaires
