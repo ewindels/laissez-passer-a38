@@ -1,0 +1,16 @@
+cle: gestionnaire-de-route
+sens: "le gestionnaire de la route sur laquelle porte la valeur"
+absent: "tous les gestionnaires"
+valeurs:
+  directions-interdepartementales-des-routes:
+    nom: "Directions interdépartementales des routes"
+  societes-concessionnaires-d-autoroutes:
+    nom: "Sociétés concessionnaires d'autoroutes"
+  etat-et-societes-concessionnaires:
+    nom: "État et sociétés concessionnaires"
+  departements:
+    nom: "Départements"
+  metropoles:
+    nom: "Métropoles"
+  communes-et-leurs-groupements:
+    nom: "Communes et leurs groupements"

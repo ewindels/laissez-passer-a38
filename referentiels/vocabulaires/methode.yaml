@@ -17,3 +17,8 @@ valeurs:
     nom: Enquête sur les forces de travail
   estimation-par-enquete:
     nom: "Estimation à partir d'une enquête"
+  estimation-a-partir-des-baac-et-du-registre-du-rhone:
+    nom: "Estimation à partir des BAAC et du registre du Rhône"
+  extrapolation-a-partir-des-cas-connus:
+    nom: "Extrapolation à partir des cas connus"
+    # la part mesurée là où l'information est renseignée, appliquée à tous les cas

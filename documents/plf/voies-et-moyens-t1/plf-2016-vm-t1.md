@@ -4734,57 +4734,22 @@ plafonds de taxes affectées de 2,5 Md€. Ces ressources financières seraient 
 
 (1,1 Md€ en 2015), dont le plafond est revu à la baisse dans le cadre du PLF pour 2016 à 0,7 Md€.
 
-L’impact du plafonnement des taxes et des contributions exceptionnelles sur la norme de dépense de l’État
-
-PLF 2016
-
-LFI 2015 (courant)
-
-Mesures de
-
-Mesures de
-
-Baisses de
-
-Hausses de
-
-(courant) [1] + [2] + [3] + [4]
-
-périmètre
-
-transfert
-
-plafond
-
-plafond
-
-En M€
-
-[1]
-
-[2]
-
-[3]
-
-[4]
-
-[5]
-
 <!-- tableau id=p140-t224 pages=140 -->
-- **Titre** : + [5]
+- **Titre** : L’impact du plafonnement des taxes et des contributions exceptionnelles sur la norme de dépense de l’État
+- **Unité** : En M€
 
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Taxes plafonnées 5 914 3 629 -116 -802 62 dont taxes plafonnées en 2015 5 914 -3 -116 -310 62 dont taxes nouvellement plafonnées 2 493 -68 dont réintégration TICPE AFITF 1 139 -424 |  |  | 8 687 |
-| 5 546 |  |  |  |
-| 2 426 |  |  |  |
-| 715 |  |  |  |
-| › Contributions exceptionnelles dont Agences de l'eau dont CGLLS dont ADEME dont CNC Total des taxes plafonnées incluses dans la norme | -425 -425 |  |  |
-| ›› |  | -175 | -175 |
-| › |  | -100 | -100 |
-| › |  | -90 | -90 |
-| › |  | -60 | -60 |
-| › | 5 914 3 629 -116 -1 227 62 8 262 |  |  |
+|  | LFI 2015 (courant) [1] | Mesures de périmètre [2] | Mesures de transfert [3] | Baisses de plafond [4] | Hausses de plafond [5] | PLF 2016 (courant) [1] + [2] + [3] + [4] + [5] |
+| --- | --- | --- | --- | --- | --- | --- |
+| Taxes plafonnées | 5 914 | 3 629 | -116 | -802 | 62 | 8 687 |
+| › dont taxes plafonnées en 2015 | 5 914 | -3 | -116 | -310 | 62 | 5 546 |
+| › dont taxes nouvellement plafonnées |  | 2 493 |  | -68 |  | 2 426 |
+| › dont réintégration TICPE AFITF |  | 1 139 |  | -424 |  | 715 |
+| Contributions exceptionnelles |  |  |  | -425 |  | -425 |
+| › dont Agences de l'eau |  |  |  | -175 |  | -175 |
+| › dont CGLLS |  |  |  | -100 |  | -100 |
+| › dont ADEME |  |  |  | -90 |  | -90 |
+| › dont CNC |  |  |  | -60 |  | -60 |
+| Total des taxes plafonnées incluses dans la norme | 5 914 | 3 629 | -116 | -1 227 | 62 | 8 262 |
 <!-- /tableau -->
 
 Ainsi, la contribution totale des ressources affectées au redressement des finances publiques s’élève à 1,2 Md€, incluant une baisse des plafonds de 0,3 Md€ à périmètre constant par rapport à celui de la LFI 2015, ce qui va bien au-delà de l’objectif de réduction de 0,1 Md€ prévu à l’article 15 de la loi de programmation des finances publiques (LPFP) pour les années 2014-2019.
@@ -4857,233 +4822,119 @@ LFR-II 2014 ;
 <!-- entete-page: 142 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2016 -->
 
 <!-- tableau id=p142-t143 pages=142 -->
-| En milliers d'euros | PLF 2016 - Exécution 2014 PLF 2016 - Prévision 2015 | PLF 2016 - Exécution 2014 PLF 2016 - Prévision 2015 | PLF 2016 - Exécution 2014 PLF 2016 - Prévision 2015 |
-| --- | --- | --- | --- |
-| Taxe Affectataire |  | Pl 2a 0fo 14nd Pr 2o 0d 14uit gR ée nav éue br as lu e edm ng e e 2n t t 1s r 0 4 | Prévision de Reversements Plafond 2015 produit 2015 prévisionnels révisée 2015 |
-| › Taxe sur l'édition des ouvrages de librairie CNL - Centre national du livre | 5 300 4 672 0 5 300 4 900 0 29 400 26 300 0 29 400 26 300 0 29 000 28 730 0 30 000 30 000 0 9 500 9 968 468 9 500 9 800 300 14 000 12 986 0 14 000 12 800 0 12 500 13 352 852 12 500 13 352 852 2 900 2 723 0 2 900 2 723 0 70 000 71 468 1 468 70 500 71 800 1 300 15 800 16 550 750 10 500 18 990 8 490 9 910 11 284 1 374 9 910 11 284 1 374 4 100 5 631 1 531 4 100 5 600 1 500 22 000 22 638 638 22 000 21 400 0 13 000 12 779 0 13 000 13 000 0 7 000 5 373 0 7 000 5 936 0 5 000 5 000 0 5 000 5 000 0 7 000 3 755 0 6 860 3 755 0 105 000 134 424 29 424 105 000 147 000 42 000 23 000 26 305 3 305 23 000 22 000 0 7 000 8 643 1 643 7 000 8 000 1 000 1 500 1 500 0 1 500 1 500 0 500 500 0 500 500 0 3 000 4 871 1 871 3 000 4 000 1 000 350 000 311 579 0 375 000 330 000 0 117 000 117 000 0 117 000 117 000 0 60 000 65 911 5 911 60 000 65 000 5 000 142 600 151 444 8 844 139 748 151 000 11 252 |  |  |
-| T da 'imxe p rs eu sr s l ie os n appareils de reproduction ou CNL - Centre national du livre |  |  |  |
-| Taxe sur les spectacles de variétés C vaN riV ét é- sC ee tn t dr ue jn aa zt zional de la chanson, des |  |  |  |
-| Taxe pour le développement des industries de Comité de développement et de promotion de l'habillement l'habillement - DEFI |  |  |  |
-| CTI de la filière Bois - Comité professionnel de T l'aa mxe e up bo lu er m le e nd té ave inlo sip qp ue em de en st d ine ds u i sn td riu es st r die us b d oe is d l t' eaé cmv he e nlo u op b lop le ge m im qe ue n en t t F ed Cte Bds u A i n b (d Fou i is ls iè t (r rCi ee O s cD efr lIa lF un A loç B sa ) ei ;s , e In bs s o td isite ,u t ameublement) |  |  |  |
-| Taxe pour le développement des industries du cuir, CTC - Comité professionnel de développement de la maroquinerie, de la ganterie et de la chaussureCuir, Chaussure, Maroquinerie |  |  |  |
-| Taxe pour le développement de l'industrie de la CTCPA - Centre technique de la conservation conservation des produits agricoles (CTCPA) des produits agricoles |  |  |  |
-| Taxe pour le développement des industries de la CTI de l'Industrie : CT des indus. mécaniques mécanique et de la construction métallique, des (CETIM), CT de l'industrie du décolletage matériels et consommables de soudage et produits (CTDEC), CTI de la construction métallique du décolletage, de construction métallique et des (CTICM), CT des indus. aérauliques et matériels aérauliques et thermiques thermiques (CETIAT), et Institut de Soudure |  |  |  |
-| Droit de sécurité E feP rrS ovF ia - i rE etablissement public de sécurité |  |  |  |
-| Majoration de 10% du montant maximum du droit FNPCA - Fonds national de promotion du fixe de la taxe pour frais de chambres de métiers commerce et de l'artisanat |  |  |  |
-| Taxe sur les produits de la mer FranceAgriMer |  |  |  |
-| Taxe sur les céréales FranceAgriMer |  |  |  |
-| Taxe pour le développement des industries de l'horlogerie, bijouterie, joaillerie, orfèvrerie et arts de Francéclat la table |  |  |  |
-| D d (IN'r oo Ari it g O is n )u er ole us d p 'uro nd eu ii nts d icb aé tn ioé nfic gia én ot g d ra'u pn he iq a up ep pe rl ola tt éio gn é e I qN uA aO lité - Institut national de l'origine et de la |  |  |  |
-| F p sérr éa cvc uut ri s io t én a u sd x oe cs a i r aP t l. er é Ll 1è 3v 7e -m 20e n àt s L 1s 3o 7c -ia 2u 2x d s uu Cr ole ds e j de eu x la I dN 'éP dE uS ca - t iI on ns t pit ou ut rn la at i so an na tl é de prévention et |  |  |  |
-| F l'ér la ec ct ti ro icn i td ée ( Cla S c Po Ent )r i vb eu rsti éo en aa uu Mse ér dvi ic ae te p uu r b dli ec ld 'ée n ergie Médiateur national de l'énergie |  |  |  |
-| T d réa e gx s ue é as jo ru iu sr r l ta d ed nsé dl éiv etr r pa a un n ic g se e re s 0t el 1e t dre ron io t u dv ee vll ie sm a e dn et de titre O l'inF tI éI g- rO atf if oic ne français de l'immigration et de l a io 2 1 |  |  |  |
-| Taxe due par les employeurs de main-d'oeuvre OFII - Office français de l'immigration et de étrangère permanente, temporaire, saisonnière l'intégration |  |  |  |
-| Taxe applicable aux demandes de validation d'une OFII - Office français de l'immigration et de attestation d'accueil l'intégration |  |  |  |
-| Contribution spéciale versée par les employeurs des OFII - Office français de l'immigration et de étrangers sans autorisation de travail l'intégration |  |  |  |
-| Contribution forfaitaire représentative des frais de OFII - Office français de l'immigration et de réacheminement l'intégration |  |  |  |
-| Droit de timbre sur les demandes de naturalisation, OFII - Office français de l'immigration et de de réintégration et d'acquisition de la nationalité l'intégration |  |  |  |
-| Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces SGP - Société du Grand Paris catégories de locaux perçue dans la région Ile-de-France |  |  |  |
-| T l'éa tx ae b ls isp sé ec mia ele n td p'é uq bu lii cp e Sm oe cn iét ta éu d p ur o Gfi rt a d ne d Paris SGP - Société du Grand Paris |  |  |  |
-| Imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré SGP - Société du Grand Paris par la RATP - IFER-STIF RATP |  |  |  |
-| T rea jx ee t ds 'eu ar ule os u t i atu ul ta ri ere ss o d u' vo ru av gr ea sg e hs y dd re a up lr ii qs ue e d s' eau, VNF - Voies navigables de France |  |  |  |
-| Sous-total des mesures de la LFI 2012 [1] |  | 2 736 906 2 856 733 216 415 | 2 756 414 2 902 338 206 926 |
+- **Unité** : En milliers d'euros
+
+| Taxe | Affectataire | PLF 2016 - Exécution 2014 › Plafond 2014 | PLF 2016 - Exécution 2014 › Produit 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Plafond 2015 | PLF 2016 - Prévision 2015 › Prévision de produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond 2016 | PLF 2016 - Prévision 2016 › Prévision de produit total 2016 | PLF 2016 - Prévision 2016 › Reversements prévisionnels 2016 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Taxe sur l'édition des ouvrages de librairie | CNL - Centre national du livre | 5 300 | 4 672 | 0 | 5 300 | 4 900 | 0 | 5 300 | 4 900 | 0 |
+| Taxe sur les appareils de reproduction ou d'impression | CNL - Centre national du livre | 29 400 | 26 300 | 0 | 29 400 | 26 300 | 0 | 29 400 | 26 300 | 0 |
+| Taxe sur les spectacles de variétés | CNV - Centre national de la chanson, des variétés et du jazz | 29 000 | 28 730 | 0 | 30 000 | 30 000 | 0 | 30 000 | 30 000 | 0 |
+| Taxe pour le développement des industries de l'habillement | Comité de développement et de promotion de l'habillement - DEFI | 9 500 | 9 968 | 468 | 9 500 | 9 800 | 300 | 9 310 | 9 634 | 324 |
+| Taxe pour le développement des industries de l'ameublement ainsi que des industries du bois | CTI de la filière Bois - Comité professionnel de développement des industries françaises de l'ameublement et du bois (CODIFAB); Institut technologique FCBA (Filière cellulose, bois, ameublement) | 14 000 | 12 986 | 0 | 14 000 | 12 800 | 0 | 13 300 | 12 640 | 0 |
+| Taxe pour le développement des industries du cuir, de la maroquinerie, de la ganterie et de la chaussure | CTC - Comité professionnel de développement Cuir, Chaussure, Maroquinerie | 12 500 | 13 352 | 852 | 12 500 | 13 352 | 852 | 12 250 | 13 352 | 1 102 |
+| Taxe pour le développement de l'industrie de la conservation des produits agricoles (CTCPA) | CTCPA - Centre technique de la conservation des produits agricoles | 2 900 | 2 723 | 0 | 2 900 | 2 723 | 0 | 2 900 | 2 723 | 0 |
+| Taxe pour le développement des industries de la mécanique et de la construction métallique, des matériels et consommables de soudage et produits du décolletage, de construction métallique et des matériels aérauliques et thermiques | CTI de l'Industrie : CT des indus. mécaniques (CETIM), CT de l'industrie du décolletage (CTDEC), CTI de la construction métallique (CTICM), CT des indus. aérauliques et thermiques (CETIAT), et Institut de Soudure | 70 000 | 71 468 | 1 468 | 70 500 | 71 800 | 1 300 | 70 256 | 72 130 | 1 874 |
+| Droit de sécurité | EPSF - Etablissement public de sécurité ferroviaire | 15 800 | 16 550 | 750 | 10 500 | 18 990 | 8 490 | 10 200 | 18 990 | 8 790 |
+| Majoration de 10% du montant maximum du droit fixe de la taxe pour frais de chambres de métiers | FNPCA - Fonds national de promotion du commerce et de l'artisanat | 9 910 | 11 284 | 1 374 | 9 910 | 11 284 | 1 374 | 9 910 | 11 284 | 1 374 |
+| Taxe sur les produits de la mer | FranceAgriMer | 4 100 | 5 631 | 1 531 | 4 100 | 5 600 | 1 500 | 3 977 | 5 600 | 1 623 |
+| Taxe sur les céréales | FranceAgriMer | 22 000 | 22 638 | 638 | 22 000 | 21 400 | 0 | 18 000 | 18 100 | 100 |
+| Taxe pour le développement des industries de l'horlogerie, bijouterie, joaillerie, orfèvrerie et arts de la table | Francéclat | 13 000 | 12 779 | 0 | 13 000 | 13 000 | 0 | 12 740 | 13 000 | 260 |
+| Droit sur les produits bénéficiant d'une appellation d'origine ou d'une indication géographique protégée (INAO) | INAO - Institut national de l'origine et de la qualité | 7 000 | 5 373 | 0 | 7 000 | 5 936 | 0 | 7 000 | 6 500 | 0 |
+| Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L137-22 du Code de la sécurité sociale | INPES - Institut national de prévention et d'éducation pour la santé | 5 000 | 5 000 | 0 | 5 000 | 5 000 | 0 | 5 000 | 5 000 | 0 |
+| Fraction de la contribution au service public de l'électricité (CSPE) versée au Médiateur de l'énergie | Médiateur national de l'énergie | 7 000 | 3 755 | 0 | 6 860 | 3 755 | 0 | 6 723 | 3 755 | 0 |
+| Taxe sur la délivrance et le renouvellement de titre de séjour des étrangers et droit de visa de régularisation depuis 2011 | OFII - Office français de l'immigration et de l'intégration | 105 000 | 134 424 | 29 424 | 105 000 | 147 000 | 42 000 | 105 000 | 147 000 | 42 000 |
+| Taxe due par les employeurs de main-d'oeuvre étrangère permanente, temporaire, saisonnière | OFII - Office français de l'immigration et de l'intégration | 23 000 | 26 305 | 3 305 | 23 000 | 22 000 | 0 | 23 000 | 22 000 | 0 |
+| Taxe applicable aux demandes de validation d'une attestation d'accueil | OFII - Office français de l'immigration et de l'intégration | 7 000 | 8 643 | 1 643 | 7 000 | 8 000 | 1 000 | 7 000 | 8 000 | 1 000 |
+| Contribution spéciale versée par les employeurs des étrangers sans autorisation de travail | OFII - Office français de l'immigration et de l'intégration | 1 500 | 1 500 | 0 | 1 500 | 1 500 | 0 | 1 500 | 1 500 | 0 |
+| Contribution forfaitaire représentative des frais de réacheminement | OFII - Office français de l'immigration et de l'intégration | 500 | 500 | 0 | 500 | 500 | 0 | 500 | 500 | 0 |
+| Droit de timbre sur les demandes de naturalisation, de réintégration et d'acquisition de la nationalité | OFII - Office français de l'immigration et de l'intégration | 3 000 | 4 871 | 1 871 | 3 000 | 4 000 | 1 000 | 3 000 | 4 000 | 1 000 |
+| Taxe annuelle sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région Ile-de-France | SGP - Société du Grand Paris | 350 000 | 311 579 | 0 | 375 000 | 330 000 | 0 | 350 000 | 350 000 | 0 |
+| Taxe spéciale d'équipement au profit de l'établissement public Société du Grand Paris | SGP - Société du Grand Paris | 117 000 | 117 000 | 0 | 117 000 | 117 000 | 0 | 117 000 | 117 000 | 0 |
+| Imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire et guidé géré par la RATP - IFER-STIF RATP | SGP - Société du Grand Paris | 60 000 | 65 911 | 5 911 | 60 000 | 65 000 | 5 000 | 65 000 | 65 000 | 0 |
+| Taxe sur les titulaires d'ouvrages de prise d'eau, rejet d'eau ou autres ouvrages hydrauliques | VNF - Voies navigables de France | 142 600 | 151 444 | 8 844 | 139 748 | 151 000 | 11 252 | 132 844 | 151 000 | 18 156 |
+| Sous-total des mesures de la LFI 2012 [1] |  | 2 736 906 | 2 856 733 | 216 415 | 2 756 414 | 2 902 338 | 206 926 | 2 660 413 | 2 940 234 | 290 893 |
 <!-- /tableau -->
-
-PLF 2016 - Prévision 2016
-
-Prévision de
-
-Reversements
-
-Plafond
-
-produit total
-
-prévisionnels
-
-2016
-
-2016
-
-2016
-
-5 300 4 900
-
-0
-
-29 400 26 300
-
-0
-
-30 000 30 000
-
-0
-
-9 310 9 634
-
-324
-
-13 300 12 640
-
-0
-
-12 250 13 352 1 102
-
-2 900 2 723
-
-0
-
-70 256 72 130 1 874
-
-10 200 18 990 8 790
-
-9 910 11 284 1 374
-
-3 977 5 600 1 623
-
-18 000 18 100
-
-100
-
-12 740 13 000
-
-260
-
-7 000 6 500
-
-0
-
-5 000 5 000
-
-0
-
-6 723 3 755
-
-0
-
-105 000 147 000 42 000
-
-23 000 22 000
-
-0
-
-0
-
-500 500 0
-
-0
-
-0
-
-0
-
-[^7]: 7 000 8 000 1 000
-
-[^1]: 1 500 1 500
-
-[^3]: 3 000 4 000 1 000
-
-[^350]: 350 000 350 000
-
-[^117]: 117 000 117 000
-
-[^65]: 65 000 65 000
-
-[^132]: 132 844 151 000 18 156
-
-[^2]: 2 660 413 2 940 234 290 893
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2016 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I 143 -->
 
 <!-- tableau id=p143-t157 pages=143 -->
-| En milliers d'euros Taxe Affectataire Mesures complémentaires de plafonnement de la LFI 2013 et de la LFR-III 2012 | + | PLF 2016 - Exécution 2014 Reversements Plafond Produit au budget 2014 2014 général en 2014 | PLF 2016 - Exécution 2014 Reversements Plafond Produit au budget 2014 2014 général en 2014 | PLF 2016 - Prévision 2015 Prévision de Reversements Plafond 2015 produit 2015 prévisionnels révisée 2015 | PLF 2016 - Prévision 2015 Prévision de Reversements Plafond 2015 produit 2015 prévisionnels révisée 2015 | PLF 2016 - Prévision 2016 Prévision de Reversements Plafond produit total prévisionnels 2016 2016 2016 | PLF 2016 - Prévision 2016 Prévision de Reversements Plafond produit total prévisionnels 2016 2016 2016 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Fraction ANFR de la taxe additionnelle à l'imposition forfaitaire des entreprises de réseaux des Stations Radio (TA-IFER Stations Radio) | ANFr - Agence nationale des fréquences | 6 000 | 2 484 0 | 6 000 2 484 | 0 | 3 000 | 2 484 0 |
-| Fraction ANSéS de la taxe additionnelle à l'imposition forfaitaire des entreprises de réseaux des Stations Radio (TA-IFER Stations Radio) | ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 2 000 | 2 000 0 | 2 000 2 000 | 0 | 2 000 | 2 000 0 |
-| Taxe sur la cession à titre onéreux des terrains nus ou des droits relatifs à des terrains nus rendus constructibles du fait de leur classement | ASP - Agence de services et de paiement | 12 000 | 10 827 0 | 12 000 10 827 | 0 | 12 000 | 10 827 0 |
-| Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour frais de chambres d'agriculture (TA-TFPNB) | Chambres départementales d'agriculture | 297 000 | 296 915 0 | 292 000 292 000 | 0 | 292 000 | 292 000 0 |
-| TA-CVAE - Taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises pour frais de chambres de commerce et d'industrie de région | Chambres de commerce et d'industrie de région (CCI-R) | 719 000 | 733 226 14 226 | 506 117 506 117 | 0 | 356 117 | 356 117 0 |
-| TA-CFE - fraction CCI-R de la Taxe additionnelle à la cotisation foncière des entreprises pour frais de chambres de commerce et d’industrie de région | Chambres de commerce et d'industrie de région (CCI-R) | 549 000 | 570 780 21 780 | 549 000 549 000 | 0 | 549 000 | 549 000 0 |
-| TA-CFE - fraction CRMA de la Taxe additionnelle à la cotisation foncière des entreprises pour frais de chambre régionale de métiers et d'artisanat | Chambres régionales des métiers et de l'artisanat (CRMA) | 245 000 | 247 327 2 327 | 244 009 248 000 | 3 991 | 243 018 | 248 000 4 982 |
-| Taxe affectée au Centre technique interprofessionnel des fruits et légumes | CTIFL - Centre technique interprofessionnel des 17 000 fruits et légumes |  | 17 371 371 | 4 500 8 000 | 3 500 |  |  |
-| FSD - Fonds de solidarité pour le Taxe sur les transactions financières - fraction développement géré par l'Agence française de affectée de la ressource Etat développement (AFD) |  | 100 000 | 131 000 31 000 | 140 000 263 000 | 123 000 | 160 000 | 268 000 108 000 |
-| Redevance d'archéologie préventive | INRAP, FNAP, Communes | 118 000 | 87 000 0 | 118 000 98 000 | 0 |  |  |
-| Redevances cynégétiques | ONCFS - Office national de la chasse et de la faune sauvage | 69 000 | 68 113 0 | 67 620 67 595 | 0 | 66 200 | 67 200 1 000 |
-| Taxe sur les plus-values immobilières (PVI) autres que terrains à bâtir | CGLLS - Caisse de garantie du logemnt locatif 120 000 social |  | 50 613 0 | 45 000 53 000 | 8 000 | 45 000 | 53 000 8 000 |
-| Sous-total des mesures de la LFI 2013 et de la LFR-III 2012 [2] |  | 2 254 000 | 2 217 657 69 704 | 1 986 246 2 100 023 | 138 491 | 1 728 335 | 1 848 628 121 982 |
+- **Titre** : Mesures complémentaires de plafonnement de la LFI 2013 et de la LFR-III 2012
+- **Unité** : En milliers d'euros
+
+| Taxe | Affectataire | PLF 2016 - Exécution 2014 › Plafond 2014 | PLF 2016 - Exécution 2014 › Produit 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Plafond 2015 | PLF 2016 - Prévision 2015 › Prévision de produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond 2016 | PLF 2016 - Prévision 2016 › Prévision de produit total 2016 | PLF 2016 - Prévision 2016 › Reversements prévisionnels 2016 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fraction ANFR de la taxe additionnelle à l'imposition forfaitaire des entreprises de réseaux des Stations Radio (TA-IFER Stations Radio) | ANFr - Agence nationale des fréquences | 6 000 | 2 484 | 0 | 6 000 | 2 484 | 0 | 3 000 | 2 484 | 0 |
+| Fraction ANSéS de la taxe additionnelle à l'imposition forfaitaire des entreprises de réseaux des Stations Radio (TA-IFER Stations Radio) | ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 2 000 | 2 000 | 0 | 2 000 | 2 000 | 0 | 2 000 | 2 000 | 0 |
+| Taxe sur la cession à titre onéreux des terrains nus ou des droits relatifs à des terrains nus rendus constructibles du fait de leur classement | ASP - Agence de services et de paiement | 12 000 | 10 827 | 0 | 12 000 | 10 827 | 0 | 12 000 | 10 827 | 0 |
+| Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour frais de chambres d'agriculture (TA-TFPNB) | Chambres départementales d'agriculture | 297 000 | 296 915 | 0 | 292 000 | 292 000 | 0 | 292 000 | 292 000 | 0 |
+| TA-CVAE - Taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises pour frais de chambres de commerce et d'industrie de région | Chambres de commerce et d'industrie de région (CCI-R) | 719 000 | 733 226 | 14 226 | 506 117 | 506 117 | 0 | 356 117 | 356 117 | 0 |
+| TA-CFE - fraction CCI-R de la Taxe additionnelle à la cotisation foncière des entreprises pour frais de chambres de commerce et d’industrie de région | Chambres de commerce et d'industrie de région (CCI-R) | 549 000 | 570 780 | 21 780 | 549 000 | 549 000 | 0 | 549 000 | 549 000 | 0 |
+| TA-CFE - fraction CRMA de la Taxe additionnelle à la cotisation foncière des entreprises pour frais de chambre régionale de métiers et d'artisanat | Chambres régionales des métiers et de l'artisanat (CRMA) | 245 000 | 247 327 | 2 327 | 244 009 | 248 000 | 3 991 | 243 018 | 248 000 | 4 982 |
+| Taxe affectée au Centre technique interprofessionnel des fruits et légumes | CTIFL - Centre technique interprofessionnel des fruits et légumes | 17 000 | 17 371 | 371 | 4 500 | 8 000 | 3 500 |  |  |  |
+| Taxe sur les transactions financières - fraction affectée de la ressource Etat | FSD - Fonds de solidarité pour le développement géré par l'Agence française de développement (AFD) | 100 000 | 131 000 | 31 000 | 140 000 | 263 000 | 123 000 | 160 000 | 268 000 | 108 000 |
+| Redevance d'archéologie préventive | INRAP, FNAP, Communes | 118 000 | 87 000 | 0 | 118 000 | 98 000 | 0 |  |  |  |
+| Redevances cynégétiques | ONCFS - Office national de la chasse et de la faune sauvage | 69 000 | 68 113 | 0 | 67 620 | 67 595 | 0 | 66 200 | 67 200 | 1 000 |
+| Taxe sur les plus-values immobilières (PVI) autres que terrains à bâtir | CGLLS - Caisse de garantie du logemnt locatif social | 120 000 | 50 613 | 0 | 45 000 | 53 000 | 8 000 | 45 000 | 53 000 | 8 000 |
+| Sous-total des mesures de la LFI 2013 et de la LFR-III 2012 [2] |  | 2 254 000 | 2 217 657 | 69 704 | 1 986 246 | 2 100 023 | 138 491 | 1 728 335 | 1 848 628 | 121 982 |
 <!-- /tableau -->
 
-Mesures complémentaires de plafonnement de la LFI 2014
+<!-- tableau id=p143-t455 pages=143 -->
+- **Titre** : Mesures complémentaires de plafonnement de la LFI 2014
+- **Unité** : En milliers d'euros
 
-Prélèvement complémentaire temporaire 2011-2015 "UEFA Euro 2016" sur les jeux exploités par la FdJ hors paris sportifs
-
-CNDS - Centre national pour le développement du sport 24 000 33 577 9 577 24 000 34 100 10 100 27 600 35 230 7 630
-
-FSD - Fonds de solidarité pour le développement géré par l'Agence française de développement (AFD)
-
-Taxe de solidarité sur les billets d'avion 0
-
-210 000 204 295 210 000 222 000 12 000 210 000 230 000 20 000
-
-Taxe sur les nuisances sonores aériennes 0 0 0
-
-Personnes publiques ou privées exploitant des aérodromes 49 000 43 456 48 000 47 000 47 000 47 000
-
-Droits et contributions pour frais de contrôle AMF - Autorité des marchés financiers 0
-
-ACPR - Autorité de contrôle prudentiel et de résolution 205 000 183 652 195 000 194 400 190 000 196 200 6 200
-
-Contributions pour frais de contrôle 0 0
-
-Sous-total des mesures de la LFI 2014 [3]
-
-[^95]: 95 000 87 319 74 000 96 675 22 675 94 000 98 860 4 860
-
-[^583]: 583 000 552 299 9 577 551 000 594 175 44 775 568 600 607 290 38 690
+| Taxe | Affectataire | PLF 2016 - Exécution 2014 › Plafond 2014 | PLF 2016 - Exécution 2014 › Produit 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Plafond 2015 | PLF 2016 - Prévision 2015 › Prévision de produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond 2016 | PLF 2016 - Prévision 2016 › Prévision de produit total 2016 | PLF 2016 - Prévision 2016 › Reversements prévisionnels 2016 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Prélèvement complémentaire temporaire 2011-2015 "UEFA Euro 2016" sur les jeux exploités par la FdJ hors paris sportifs | CNDS - Centre national pour le développement du sport | 24 000 | 33 577 | 9 577 | 24 000 | 34 100 | 10 100 | 27 600 | 35 230 | 7 630 |
+| Taxe de solidarité sur les billets d'avion | FSD - Fonds de solidarité pour le développement géré par l'Agence française de développement (AFD) | 210 000 | 204 295 | 0 | 210 000 | 222 000 | 12 000 | 210 000 | 230 000 | 20 000 |
+| Taxe sur les nuisances sonores aériennes | Personnes publiques ou privées exploitant des aérodromes | 49 000 | 43 456 | 0 | 48 000 | 47 000 | 0 | 47 000 | 47 000 | 0 |
+| Droits et contributions pour frais de contrôle | AMF - Autorité des marchés financiers | 95 000 | 87 319 | 0 | 74 000 | 96 675 | 22 675 | 94 000 | 98 860 | 4 860 |
+| Contributions pour frais de contrôle | ACPR - Autorité de contrôle prudentiel et de résolution | 205 000 | 183 652 | 0 | 195 000 | 194 400 | 0 | 190 000 | 196 200 | 6 200 |
+| Sous-total des mesures de la LFI 2014 [3] |  | 583 000 | 552 299 | 9 577 | 551 000 | 594 175 | 44 775 | 568 600 | 607 290 | 38 690 |
+<!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2016 -->
 
 <!-- tableau id=p144-t162 pages=144 -->
-| En milliers › Taxe | d'euros › Affectataire | PLF 2016 - Exécution 2014 › Plafond Produit 2014 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Prévision de Plafond 2015 produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond P pr ré ov di us ii to tn o td ae l R pe rév ve ir ss ie om nne en lt ss 2016 2016 2016 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Mesures complémentaires de plafonnement de la LFR-I et II 2014 et de la LFI 2015 |  |  |  |  |  |  |
-| › Droit de timbre pour la délivrance du permis de conduire en cas de perte ou de vol | ANTS - Agence nationale des titres sécurisés | 4 000 2 899 | 0 | 10 000 7 800 | 0 | 7 000 7 000 0 |
-| ›› Contribution visée au II de l'article 8 de l'ordonnance n° 2003-1213 du 18 décembre 2003 | Fonds d'assurance formation (FAF) des chefs d'entreprise inscrits au répertoire des métiers |  |  | 54 000 54 000 | 0 | 54 000 54 000 0 |
-| ›› Contribution des bailleurs sociaux | ANCOLS |  |  | 12 300 12 800 | 500 | 11 931 11 931 0 |
-| ›› Prélèvement sur la PEEC | ANCOLS |  |  | 7 000 7 000 | 0 | 6 790 6 790 0 |
-| › | Etablissement public foncier de Lorraine |  |  | 25 300 23 056 | 0 | 25 275 25 275 0 |
-| › | Etablissement public foncier de Normandie |  |  | 22 100 13 002 | 0 | 14 286 14 286 0 |
-| › | Etablissement public foncier de l'Ouest Rhône-Alpes |  |  | 30 600 28 026 | 0 | 30 600 30 600 0 |
-| › | Etablissement public foncier de Provence-Alpes-Côte d'Azur |  |  | 83 700 49 960 | 0 | 83 700 83 700 0 |
-| › | Etablissement public foncier de la région Ile-de-France |  |  | 125 200 108 571 | 0 | 192 747 192 747 0 |
-| › | Etablissement public foncier des Hauts-de-Seine |  |  | 27 100 16 121 | 0 |  |
-| ›› Taxe spéciales d’équipement | Etablissement public foncier des Yvelines |  |  | 23 700 20 994 | 0 |  |
-| › | Etablissement public foncier Nord-Pas-de-Calais |  |  | 80 200 80 200 | 0 | 80 200 80 200 0 |
-| › | Etablissement public foncier du Val d'Oise |  |  | 19 600 11 945 | 0 |  |
-| › | Etablissement public foncier de Poitou Charentes |  |  | 12 100 8 993 | 0 | 9 890 9 890 0 |
-| › | Etablissement public foncier de Languedoc Roussillon |  |  | 31 800 15 792 | 0 | 19 754 19 754 0 |
-| › | Etablissement public foncier de Bretagne |  |  | 21 700 19 725 | 0 | 21 648 21 648 0 |
-| › | Etablissement public foncier de Vendée |  |  | 7 700 7 700 | 0 | 7 700 7 700 0 |
-| ›› Certificats sanitaires et phytosanitaires | France Agrimer |  |  | 2 000 2 000 | 0 | 2 000 2 000 0 |
-| ›› Expadon | France Agrimer |  |  | 2 000 0 | 0 | 2 000 2 000 0 |
-| ›› Indemnité de défrichement | Agence de Services et de Paiement (ASP) |  |  | 18 000 18 000 | 0 | 10 000 10 000 0 |
-| ›› Taxe sur la vente des produits phytopharmaceutiques | Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSéS) |  |  | 4 200 4 000 | 0 | 4 200 4 200 0 |
-| ›› Taxe intérieure de consommation sur les produits énergétiques (TICPE) | AFITF - Agence de financement des infrastructures de transport de France |  |  | 1 139 000 1 139 000 | 0 | 715 000 715 000 0 |
-| ›› Sous-total des mesures de la LFR-I 2014 | et de la LFI 2015 [4] | 4 000 2 899 | 0 | 1 759 300 1 648 685 | 500 | 1 298 721 1 298 721 0 |
-| › | Agence pour la mise en valeur des espaces |  |  |  |  |  |
-| › Taxes spéciales d'équipement | urbains de la zone dite des " 50 pas géométriques " en Guadeloupe |  |  |  |  | 1 700 1 700 0 |
-| › | Agence pour la mise en valeur des espaces |  |  |  |  |  |
-| › Taxes spéciales d'équipement géométriques " en Martinique | urbains de la zone dite des " 50 pas |  |  |  |  | 1 700 1 700 0 |
-| ›› Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d'assurance | Fonds National de Gestion des Risques en Agriculture (FNGRA) |  |  |  |  | 60 000 60 000 0 |
-| ›› Contribution annuelle au profit de l'Institut de radioprotection et de sûreté nucléaire | IRSN - Institut de radioprotection et de sûreté nucléaire |  |  |  |  | 62 500 62 500 0 |
-| ›› Taxe affectée au financement de l'institut des corps gras | Institut des corps gras (ITERG) |  |  |  |  | 404 404 0 |
-| ›› Taxe affectée au financement du Centre Technique des industries de la fonderie | Centre technique des industries de la fonderie (CTIF) |  |  |  |  | 1 159 1 159 0 |
-| ›› Taxe affectée au financement d’un nouveau Centre Technique Industriel de la plasturgie et des composites | Centres techniques industriels de la plasturgie et des composites |  |  |  |  | 3 000 3 000 0 |
-| › Taxes affectées aux agences de l'eau | Agences de l'eau |  |  |  |  | 2 300 000 2 227 119 0 |
-| Sous-total des mesures du PLF 2016 [5] |  |  |  |  |  | 2 430 463 2 357 582 0 |
-| Total des mesures de plafonnement [1]+[2]+[3]+[4]+[5] |  | 5 577 906 5 629 587 | 295 696 | 7 052 960 7 245 221 | 390 692 | 8 686 532 9 052 454 451 565 |
+- **Titre** : Mesures complémentaires de plafonnement de la LFR-I et II 2014 et de la LFI 2015
+- **Unité** : En milliers d'euros
+
+| Taxe | Affectataire | PLF 2016 - Exécution 2014 › Plafond 2014 | PLF 2016 - Exécution 2014 › Produit 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Plafond 2015 | PLF 2016 - Prévision 2015 › Prévision de produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond 2016 | PLF 2016 - Prévision 2016 › Prévision de produit total 2016 | PLF 2016 - Prévision 2016 › Reversements prévisionnels 2016 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Droit de timbre pour la délivrance du permis de conduire en cas de perte ou de vol | ANTS - Agence nationale des titres sécurisés | 4 000 | 2 899 | 0 | 10 000 | 7 800 | 0 | 7 000 | 7 000 | 0 |
+| Contribution visée au II de l'article 8 de l'ordonnance n° 2003-1213 du 18 décembre 2003 | Fonds d'assurance formation (FAF) des chefs d'entreprise inscrits au répertoire des métiers |  |  |  | 54 000 | 54 000 | 0 | 54 000 | 54 000 | 0 |
+| Contribution des bailleurs sociaux | ANCOLS |  |  |  | 12 300 | 12 800 | 500 | 11 931 | 11 931 | 0 |
+| Prélèvement sur la PEEC | ANCOLS |  |  |  | 7 000 | 7 000 | 0 | 6 790 | 6 790 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de Lorraine |  |  |  | 25 300 | 23 056 | 0 | 25 275 | 25 275 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de Normandie |  |  |  | 22 100 | 13 002 | 0 | 14 286 | 14 286 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de l'Ouest Rhône-Alpes |  |  |  | 30 600 | 28 026 | 0 | 30 600 | 30 600 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de Provence-Alpes-Côte d'Azur |  |  |  | 83 700 | 49 960 | 0 | 83 700 | 83 700 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de la région Ile-de-France |  |  |  | 125 200 | 108 571 | 0 | 192 747 | 192 747 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier des Hauts-de-Seine |  |  |  | 27 100 | 16 121 | 0 |  |  |  |
+| Taxe spéciales d’équipement | Etablissement public foncier des Yvelines |  |  |  | 23 700 | 20 994 | 0 |  |  |  |
+| Taxe spéciales d’équipement | Etablissement public foncier Nord-Pas-de-Calais |  |  |  | 80 200 | 80 200 | 0 | 80 200 | 80 200 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier du Val d'Oise |  |  |  | 19 600 | 11 945 | 0 |  |  |  |
+| Taxe spéciales d’équipement | Etablissement public foncier de Poitou Charentes |  |  |  | 12 100 | 8 993 | 0 | 9 890 | 9 890 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de Languedoc Roussillon |  |  |  | 31 800 | 15 792 | 0 | 19 754 | 19 754 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de Bretagne |  |  |  | 21 700 | 19 725 | 0 | 21 648 | 21 648 | 0 |
+| Taxe spéciales d’équipement | Etablissement public foncier de Vendée |  |  |  | 7 700 | 7 700 | 0 | 7 700 | 7 700 | 0 |
+| Certificats sanitaires et phytosanitaires | France Agrimer |  |  |  | 2 000 | 2 000 | 0 | 2 000 | 2 000 | 0 |
+| Expadon | France Agrimer |  |  |  | 2 000 | 0 | 0 | 2 000 | 2 000 | 0 |
+| Indemnité de défrichement | Agence de Services et de Paiement (ASP) |  |  |  | 18 000 | 18 000 | 0 | 10 000 | 10 000 | 0 |
+| Taxe sur la vente des produits phytopharmaceutiques | Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSéS) |  |  |  | 4 200 | 4 000 | 0 | 4 200 | 4 200 | 0 |
+| Taxe intérieure de consommation sur les produits énergétiques (TICPE) | AFITF - Agence de financement des infrastructures de transport de France |  |  |  | 1 139 000 | 1 139 000 | 0 | 715 000 | 715 000 | 0 |
+| Sous-total des mesures de la LFR-I 2014 et de la LFI 2015 [4] |  | 4 000 | 2 899 | 0 | 1 759 300 | 1 648 685 | 500 | 1 298 721 | 1 298 721 | 0 |
+| Taxes spéciales d'équipement | Agence pour la mise en valeur des espaces urbains de la zone dite des " 50 pas géométriques " en Guadeloupe |  |  |  |  |  |  | 1 700 | 1 700 | 0 |
+| Taxes spéciales d'équipement | Agence pour la mise en valeur des espaces urbains de la zone dite des " 50 pas géométriques " en Martinique |  |  |  |  |  |  | 1 700 | 1 700 | 0 |
+| Contributions additionnelles aux primes ou cotisations afférentes à certaines conventions d'assurance | Fonds National de Gestion des Risques en Agriculture (FNGRA) |  |  |  |  |  |  | 60 000 | 60 000 | 0 |
+| Contribution annuelle au profit de l'Institut de radioprotection et de sûreté nucléaire | IRSN - Institut de radioprotection et de sûreté nucléaire |  |  |  |  |  |  | 62 500 | 62 500 | 0 |
+| Taxe affectée au financement de l'institut des corps gras | Institut des corps gras (ITERG) |  |  |  |  |  |  | 404 | 404 | 0 |
+| Taxe affectée au financement du Centre Technique des industries de la fonderie | Centre technique des industries de la fonderie (CTIF) |  |  |  |  |  |  | 1 159 | 1 159 | 0 |
+| Taxe affectée au financement d’un nouveau Centre Technique Industriel de la plasturgie et des composites | Centres techniques industriels de la plasturgie et des composites |  |  |  |  |  |  | 3 000 | 3 000 | 0 |
+| Taxes affectées aux agences de l'eau | Agences de l'eau |  |  |  |  |  |  | 2 300 000 | 2 227 119 | 0 |
+| Sous-total des mesures du PLF 2016 [5] |  |  |  |  |  |  |  | 2 430 463 | 2 357 582 | 0 |
+| Total des mesures de plafonnement [1]+[2]+[3]+[4]+[5] |  | 5 577 906 | 5 629 587 | 295 696 | 7 052 960 | 7 245 221 | 390 692 | 8 686 532 | 9 052 454 | 451 565 |
 <!-- /tableau -->
 
 <!-- p. 145 -->
@@ -5092,9 +4943,7 @@ Sous-total des mesures de la LFI 2014 [3]
 ##### TABLEAU RÉCAPITULATIF
 
 <!-- tableau id=p145-t133 pages=145 -->
-(Recettes nettes en millions d’euros)
-
-TABLEAU RÉCAPITULATIF
+- **Unité** : Recettes nettes en millions d’euros
 
 | Description | Exécution 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -5137,7 +4986,7 @@ L’organisation du classement par catégorie du Secteur local et en différents
 ### ORGANISMES D'ADMINISTRATION CENTRALE
 
 <!-- tableau id=p146-t186 pages=146-156 -->
-- **Titre** : (Recettes nettes en millions d’euros)
+- **Unité** : Recettes nettes en millions d’euros
 
 | Description | Exécution 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |

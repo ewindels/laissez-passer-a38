@@ -1,0 +1,47 @@
+cle: usager
+sens: "la place ou la responsabilité de l'usager de la route que compte la valeur"
+absent: "tous les usagers"
+# Le véhicule de l'usager est dans `mode-de-deplacement`.
+valeurs:
+  conducteurs:
+    nom: "Conducteurs"
+  passagers:
+    nom: "Passagers"
+  presumes-responsables:
+    nom: "Présumés responsables"
+  non-responsables:
+    nom: "Non responsables"
+  non-ou-mal-ceintures:
+    nom: "Non ou mal ceinturés"
+  occupants-a-l-avant:
+    nom: "Occupants à l'avant"
+  occupants-a-l-arriere:
+    nom: "Occupants à l'arrière"
+  conducteurs-novices:
+    nom: "Conducteurs novices"
+  conducteurs-novices-presumes-responsables:
+    nom: "Conducteurs novices présumés responsables"
+  conducteurs-novices-non-responsables:
+    nom: "Conducteurs novices non responsables"
+  conducteurs-experimentes:
+    nom: "Conducteurs expérimentés"
+  conducteurs-experimentes-presumes-responsables:
+    nom: "Conducteurs expérimentés présumés responsables"
+  conducteurs-en-fuite:
+    nom: "Conducteurs en fuite"
+  conducteurs-novices-au-trimestre-1-du-permis:
+    nom: "Conducteurs novices au trimestre 1 du permis"
+  conducteurs-novices-au-trimestre-2-du-permis:
+    nom: "Conducteurs novices au trimestre 2 du permis"
+  conducteurs-novices-au-trimestre-3-du-permis:
+    nom: "Conducteurs novices au trimestre 3 du permis"
+  conducteurs-novices-au-trimestre-4-du-permis:
+    nom: "Conducteurs novices au trimestre 4 du permis"
+  conducteurs-novices-au-trimestre-5-du-permis:
+    nom: "Conducteurs novices au trimestre 5 du permis"
+  conducteurs-novices-au-trimestre-6-du-permis:
+    nom: "Conducteurs novices au trimestre 6 du permis"
+  conducteurs-novices-au-trimestre-7-du-permis:
+    nom: "Conducteurs novices au trimestre 7 du permis"
+  conducteurs-novices-au-trimestre-8-du-permis:
+    nom: "Conducteurs novices au trimestre 8 du permis"

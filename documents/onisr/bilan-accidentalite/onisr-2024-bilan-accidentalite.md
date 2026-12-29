@@ -15,7 +15,60 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 20
+    tableau: p020-t417
+    cellule: [Hommes, "Nombre estimés en 2024"]
+    imprime: "5 900"
+    correct: "16 100"
+    motif: "hommes et femmes inversés : le texte de la page dit que les hommes représentent 73 % des blessés avec séquelles"
+  - page: 20
+    tableau: p020-t417
+    cellule: [Hommes, "Part en 2024"]
+    imprime: "27%"
+    correct: "73%"
+    motif: "hommes et femmes inversés : le texte de la page dit que les hommes représentent 73 % des blessés avec séquelles"
+  - page: 20
+    tableau: p020-t417
+    cellule: [Femmes, "Nombre estimés en 2024"]
+    imprime: "16 100"
+    correct: "5 900"
+    motif: "hommes et femmes inversés : le texte de la page dit que les hommes représentent 73 % des blessés avec séquelles"
+  - page: 20
+    tableau: p020-t417
+    cellule: [Femmes, "Part en 2024"]
+    imprime: "73%"
+    correct: "27%"
+    motif: "hommes et femmes inversés : le texte de la page dit que les hommes représentent 73 % des blessés avec séquelles"
+  - page: 25
+    tableau: p025-t668
+    imprime: "Total 2022"
+    correct: "Total 2023"
+    motif: "le total est celui de 2023 : 3 167 tués en France métropolitaine, chiffre de 2023 dans tout le document"
+  - page: 76
+    tableau: p076-t669
+    cellule: [Autres, "Sans tiers"]
+    imprime: "40"
+    correct: "41"
+    motif: "la colonne fait 1 103 pour un total imprimé de 1 104 ; les modes « Autre » comptent 73 tués p. 192, dont 11 femmes p. 78, donc 62 hommes"
+  - page: 76
+    tableau: p076-t669
+    cellule: [Autres, "Total"]
+    imprime: "61"
+    correct: "62"
+    motif: "la colonne fait 2 464 pour un total imprimé de 2 465 ; les modes « Autre » comptent 73 tués p. 192, dont 11 femmes p. 78, donc 62 hommes"
+  - page: 95
+    tableau: p095-t185
+    cellule: [Autres, "Sans tiers"]
+    imprime: "46"
+    correct: "47"
+    motif: "la colonne fait 1 303 pour un total imprimé de 1 304 ; les modes « Autre » comptent 73 tués p. 192"
+  - page: 95
+    tableau: p095-t185
+    cellule: [Autres, "Total"]
+    imprime: "72"
+    correct: "73"
+    motif: "la colonne fait 3 192 pour un total imprimé de 3 193 ; les modes « Autre » comptent 73 tués p. 192"
 ---
 
 <!-- p. 1 -->
@@ -539,24 +592,29 @@ En France métropolitaine, 3 193 personnes sont décédées sur les routes (2 46
 <!-- tableau id=p012-t147 pages=12 -->
 - **Titre** : Bilan de l'accidentalité en France métropolitaine
 
-|  |  | Accidents corporels › BAAC | Accidents corporels › Estimés | Blessés (toutes gravités) ( › BAAC | Blessés (toutes gravités) ( › Estimés | Blessés graves MAIS3+) › Estimés | Tués à 30 jours |
+|  |  | Accidents corporels › BAAC | Accidents corporels › Estimés | Blessés (toutes gravités) › BAAC | Blessés (toutes gravités) › Estimés | Blessés graves (MAIS3+) › Estimés | Tués à 30 jours |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024 |  | 51 058 | 180 026 | 64 535 | 235 610 | 15 924 | 3 193 |
 | 2023 |  | 51 641 | 181 170 | 64 674 | 234 836 | 15 936 | 3 167 |
 | 2010 |  | 67 288 | 228 823 | 84 461 | 296 806 | 19 193 | 3 992 |
-| Evolution | nb | - 16 230 - | - 48 797 | - 19 926 | - 61 196 | - 3 269 | - 799 |
-| 2024 / 2010 | % | - 24,1% | - 21,3% | - 23,6% | - 20,6% | - 17,0% | - 20,0% |
-| › Evolution | nb | - 583 | - 1 144 | - 139 | \+ 774 | - 12 | \+ 26 |
-| 2024 / 2023 | % | - 1,1% | - 0,6% | - 0,2% | \+ 0,3% | - 0,1% | \+ 0,8% |
-| ' |  |  |  |  |  |  |  |
+| Evolution 2024 / 2010 | nb | - 16 230 | - 48 797 | - 19 926 | - 61 196 | - 3 269 | - 799 |
+| Evolution 2024 / 2010 | % | - 24,1% | - 21,3% | - 23,6% | - 20,6% | - 17,0% | - 20,0% |
+| Evolution 2024 / 2023 | nb | - 583 | - 1 144 | - 139 | \+ 774 | - 12 | \+ 26 |
+| Evolution 2024 / 2023 | % | - 1,1% | - 0,6% | - 0,2% | \+ 0,3% | - 0,1% | \+ 0,8% |
 <!-- /tableau -->
 
 <!-- tableau id=p012-t285 pages=12 -->
 - **Titre** : Bilan de l'accidentalité Outre-mer
 
-| 2024 2023 2010 Evolution 2024 / 2010 Evolution | nb % nb | Accidents corporels BAAC Estimés 3 344 ND 3 181 ND 2 853 ND + 491 ND + 17,2% ND + 163 ND | Blessés (toutes gravités) BAAC Estimés 4 300 ND 4 200 ND 3 706 ND + 594 ND + 16,0% ND + 100 ND | Tués à 30 jours 239 231 281 - 42 - 14,9% + 8 |
-| --- | --- | --- | --- | --- |
-| 2024 / 2023 | % | \+ 5,1% ND | \+ 2,4% ND | \+ 3,5% |
+|  |  | Accidents corporels › BAAC | Accidents corporels › Estimés | Blessés (toutes gravités) › BAAC | Blessés (toutes gravités) › Estimés | Tués à 30 jours |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2024 |  | 3 344 | ND | 4 300 | ND | 239 |
+| 2023 |  | 3 181 | ND | 4 200 | ND | 231 |
+| 2010 |  | 2 853 | ND | 3 706 | ND | 281 |
+| Evolution 2024 / 2010 | nb | \+ 491 | ND | \+ 594 | ND | - 42 |
+| Evolution 2024 / 2010 | % | \+ 17,2% | ND | \+ 16,0% | ND | - 14,9% |
+| Evolution 2024 / 2023 | nb | \+ 163 | ND | \+ 100 | ND | \+ 8 |
+| Evolution 2024 / 2023 | % | \+ 5,1% | ND | \+ 2,4% | ND | \+ 3,5% |
 <!-- /tableau -->
 
 ###### Nombre de personnes tuées par million d'habitants et par milliard de kilomètres parcourus par les véhicules (Md veh.km) en France métropolitaine
@@ -811,7 +869,8 @@ En 2024, 3 193 personnes sont décédées sur la route. On estime à 16 000 le n
 | › Transports en commun | 7 | 0,2% | \+ 2 | NS | NS | NS | - 80,0% |
 | › Voiturettes | 34 | 1,1% | \+ 11 | \+ 47,8% | \+ 100,0% | \+ 13,3% | \+ 7,1% |
 | › Quads et tracteurs agricoles | 31 | 1,0% | - 9 | - 22,5% | 63,2% | \+ 82,4% | ND |
-| › Autres Selon l'âge : | 8 | 0,3% | - 17 | - 68,0% | - 57,9% | - 72,4% | - 23,7% |
+| › Autres | 8 | 0,3% | - 17 | - 68,0% | - 57,9% | - 72,4% | - 23,7% |
+| Selon l'âge : |  |  |  |  |  |  |  |
 | › 0-13 ans | 46 | 1,4% | - 3 | - 6,1% | - 24,6% | - 58,6% | - 69,8% |
 | › 14-17 ans | 94 | 2,9% | - 22 | - 19,0% | \+ 2,2% | - 47,8% | - 49,2% |
 | › 18-24 ans | 529 | 16,6% | \+ 32 | \+ 6,4% | - 3,6% | - 36,3% | - 52,4% |
@@ -821,7 +880,8 @@ En 2024, 3 193 personnes sont décédées sur la route. On estime à 16 000 le n
 | › 55-64 ans | 393 | 12,3% | - 2 | - 0,5% | - 4,6% | \+ 12,0% | - 40,3% |
 | › 65-74 ans | 365 | 11,4% | - 5 | - 1,4% | \+ 15,1% | \+ 38,3% | - 58,2% |
 | › 75-84 ans | 346 | 10,8% | \+ 8 | \+ 2,4% | \+ 9,1% | - 5,5% | ND |
-| › 85 ans et plus Selon le sexe : | 189 | 5,9% | \+ 10 | \+ 5,6% | - 12,1% | \+ 40,0% | ND |
+| › 85 ans et plus | 189 | 5,9% | \+ 10 | \+ 5,6% | - 12,1% | \+ 40,0% | ND |
+| Selon le sexe : |  |  |  |  |  |  |  |
 | › Hommes | 2 465 | 77,2% | \+ 8 | \+ 0,3% | - 1,8% | - 18,9% | - 51,0% |
 | › Femmes | 728 | 22,8% | \+ 18 | \+ 2,5% | - 1,0% | - 23,6% | - 51,7% |
 | Type de route : |  |  |  |  |  |  |  |
@@ -832,18 +892,19 @@ En 2024, 3 193 personnes sont décédées sur la route. On estime à 16 000 le n
 | › Conducteurs | 2 314 | 72,5% | \+ 29 | \+ 1,3% | \+ 0,5% | - 18,4% | - 49,0% |
 | › Passagers | 423 | 13,2% | - 20 | - 4,5% | - 7,8% | - 37,1% | - 62,0% |
 | › Usagers responsables | 2 019 | 63,2% | \+ 28 | \+ 1,4% | \+ 3,9% | - 3,3% | ND |
-| › Usagers non-responsables Dans un accident impliquant : | 1 174 | 36,8% | - 2 | - 0,2% | - 9,6% | - 38,2% | ND |
+| › Usagers non-responsables | 1 174 | 36,8% | - 2 | - 0,2% | - 9,6% | - 38,2% | ND |
+| Dans un accident impliquant : |  |  |  |  |  |  |  |
 | › un conducteur de 14-17 ans | 89 | 2,8% | \+ 9 | \+ 11,3% | \+ 27,1% | - 35,0% | - 53,2% |
 | › un conducteur de 18-24 ans | 803 | 25,1% | \+ 46 | \+ 6,1% | \+ 2,9% | - 32,3% | ND |
 | › un conducteur novice | 650 | 20,4% | \+ 61 | \+ 10,4% | \+ 8,3% | - 33,2% | - 51,7% |
-| › un conducteur de 75 ans ou plus un véhicule seul sans piéton | 453 | 14,2% | \+ 36 | \+ 8,6% | \+ 14,7% | \+ 22,1% | - 28,8% |
-| + | 1 304 | 40,8% | - 35 | - 2,6% | \+ 0,6% | - 15,2% | - 46,7% |
+| › un conducteur de 75 ans ou plus | 453 | 14,2% | \+ 36 | \+ 8,6% | \+ 14,7% | \+ 22,1% | - 28,8% |
+| › un véhicule seul sans piéton | 1 304 | 40,8% | - 35 | - 2,6% | \+ 0,6% | - 15,2% | - 46,7% |
 | › un véhicule de tourisme | 2 252 | 70,5% | \+ 38 | \+ 1,7% | - 5,0% | - 25,2% | - 56,5% |
 | › un véhicule utilitaire ou poids lourd | 706 | 22,1% | \+ 14 | \+ 2,0% | \+ 7,3% | - 24,2% | - 30,0% |
 | › un conducteur en fuite | 131 | 4,1% | - 1 | - 0,8% | 0,0% | ND | ND |
 | › un conducteur sans permis valide | 233 | 7,3% | - 27 | - 10,4% | - 5,7% | \+ 2,6% | ND |
 | › un véhicule sans assurance | 216 | 6,8% | 0 | 0,0% | \+ 6,9% | \+ 8,5% | ND |
-| Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est rense |  |  |  |  | ignée : |  |  |
+| Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée : |  |  |  |  |  |  |  |
 | › usager en déplacement lié au travail | 549 | 17,2% | - 6 | - 1,0% | \+ 7,4% | - 30,7% | - 50,7% |
 | › avec alcool > 0,5g/l ou positif aux stupéfiants | 1 243 | 38,9% | - 8 | - 0,7% | - 13,8% | - 45,3% | ND |
 | › avec taux d'alcool supérieur 0,5g/l | 922 | 28,9% | - 23 | - 2,4% | - 12,4% | - 30,1% | - 47,5% |
@@ -940,8 +1001,12 @@ Source : tués : données BAAC ; blessés MAIS3+ et séquelles 1 an après l’a
 | › Autoroutes | 19 890 | 8,4% | - 6,7% | - 18,2% | ND |
 | › Routes hors agglomération | 92 303 | 39,2% | \+ 18,0% | \+ 19,2% | ND |
 | › Agglomération | 123 418 | 52,4% | - 8,8% | - 10,1% | ND |
+<!-- /tableau -->
+
+<!-- tableau id=p015-t350 pages=15 -->
 |  | Nombre de blessés graves (MAIS3+) en 2024 | Part dans le total de blessés MAIS3+ en 2024 | Part des blessés graves MAIS3+ parmi les blessés MAIS1+ en 2024 | Evolution du nombre de blessés MAIS3+ 2024/2023 | Evolution du nombre de blessés MAIS3+ 2024/2019 |
-| › France métropolitaine | 15 924 | 100% | 6,8% | - 0,1% | - 2,0% |
+| --- | --- | --- | --- | --- | --- |
+| France métropolitaine | 15 924 | 100% | 6,8% | - 0,1% | - 2,0% |
 | Mode de déplacement : |  |  |  |  |  |
 | › Piétons | 1 977 | 12,4% | 11,8% | - 1,5% | - 14,6% |
 | › Cyclistes | 2 577 | 16,2% | 6,4% | \+ 1,3% | \+ 11,4% |
@@ -1455,27 +1520,27 @@ Au niveau national, 66 % des blessés MAIS3+ se-raient des usagers vulnérables 
 |  |  |  | MAIS 3+ | MAIS 1-2 | % MAIS 3+ / Total MAIS |
 | --- | --- | --- | --- | --- | --- |
 | Type d’usager | Marche | Avec tiers | 1 977 | 14 786 | 11,8% |
-| › | Vélo | Avec tiers | 945 | 10 662 | 8,1% |
-| ›› |  | Sans tiers | 1 632 | 27 261 | 5,6% |
-| › | EDPm | Avec tiers | 319 | 5 825 | 5,2% |
-| ›› |  | Sans tiers | 513 | 14 409 | 3,4% |
-| › | 2RM | Avec tiers | 2 888 | 19 349 | 13,0% |
-| ›› |  | Sans tiers | 2 183 | 27 133 | 7,4% |
-| › | Voiture | Avec tiers | 2 555 | 59 734 | 4,1% |
-| ›› |  | Sans tiers | 2 263 | 33 328 | 6,4% |
-| › | Autre | Avec tiers | 278 | 4 139 | 6,3% |
-| ›› |  | Sans tiers | 371 | 3 061 | 10,8% |
+| Type d’usager | Vélo | Avec tiers | 945 | 10 662 | 8,1% |
+| Type d’usager | Vélo | Sans tiers | 1 632 | 27 261 | 5,6% |
+| Type d’usager | EDPm | Avec tiers | 319 | 5 825 | 5,2% |
+| Type d’usager | EDPm | Sans tiers | 513 | 14 409 | 3,4% |
+| Type d’usager | 2RM | Avec tiers | 2 888 | 19 349 | 13,0% |
+| Type d’usager | 2RM | Sans tiers | 2 183 | 27 133 | 7,4% |
+| Type d’usager | Voiture | Avec tiers | 2 555 | 59 734 | 4,1% |
+| Type d’usager | Voiture | Sans tiers | 2 263 | 33 328 | 6,4% |
+| Type d’usager | Autre | Avec tiers | 278 | 4 139 | 6,3% |
+| Type d’usager | Autre | Sans tiers | 371 | 3 061 | 10,8% |
 | Âge |  | 0-13 | 726 | 13 546 | 5,1% |
-| › |  | 14-17 | 1 585 | 22 252 | 6,6% |
-| › |  | 18-24 | 2 790 | 50 461 | 5,2% |
-| › |  | 25-34 | 2 443 | 43 087 | 5,4% |
-| › |  | 35-44 | 1 908 | 29 640 | 6,0% |
-| › |  | 45-54 | 1 956 | 25 156 | 7,2% |
-| › |  | 55-64 | 1 781 | 17 865 | 9,1% |
-| › |  | 65-74 | 1 416 | 9 960 | 12,4% |
-| › |  | 75 + | 1 318 | 7 721 | 14,6% |
+| Âge |  | 14-17 | 1 585 | 22 252 | 6,6% |
+| Âge |  | 18-24 | 2 790 | 50 461 | 5,2% |
+| Âge |  | 25-34 | 2 443 | 43 087 | 5,4% |
+| Âge |  | 35-44 | 1 908 | 29 640 | 6,0% |
+| Âge |  | 45-54 | 1 956 | 25 156 | 7,2% |
+| Âge |  | 55-64 | 1 781 | 17 865 | 9,1% |
+| Âge |  | 65-74 | 1 416 | 9 960 | 12,4% |
+| Âge |  | 75 + | 1 318 | 7 721 | 14,6% |
 | Sexe |  | Femmes | 3 964 | 79 163 | 4,8% |
-| › |  | Hommes | 11 960 | 140 524 | 7,8% |
+| Sexe |  | Hommes | 11 960 | 140 524 | 7,8% |
 <!-- /tableau -->
 
 Chez les cyclistes, la majorité des blessés légers (72 %) et des blessés graves (63 %) sont victimes d’accidents sans tiers impliqué, contre uniquement 37 % des tués. La tendance est similaire pour les usagers d’EDPm, avec 71 % des blessés légers et 62 % des blessés graves, contre 40 % des tués. Pour les 2RM, cette proportion est moins marquée : 58 % des blessés légers et 43 % des blessés graves, contre 38 % des tués. À l’inverse, chez les automobilistes, les accidents sans tiers sont plus fréquents chez les tués (52 %) que chez les blessés légers (36 %) ou graves (47 %).
@@ -1609,7 +1674,8 @@ Source : Registre du Rhône (2017-2021, victimes non décédées, part des victi
 | › EDPm | 2 600 | 12% | \+ 20,8% |
 | › Occupants de 2RM | 8 100 | 36% | - 5,7% |
 | › Occupants de VT | 3 400 | 15% | \+ 0,5% |
-| › Autres Classe d'âge : | 900 | 4% | \+ 13,8% |
+| › Autres | 900 | 4% | \+ 13,8% |
+| Classe d'âge : |  |  |  |
 | › 0-13 ans | 1 100 | 5% | \+ 0,0% |
 | › 14-17 ans | 2 100 | 10% | \+ 2,2% |
 | › 18-24 ans | 4 200 | 19% | - 0,3% |
@@ -2049,7 +2115,7 @@ En ce qui concerne la population des seniors (65 ans et plus), la situation en F
 #### Analyse comparative (UE27)
 
 <!-- tableau id=p025-t073 pages=25 -->
-|  |  |  |  |  |  |  |
+|  | Allemagne | Espagne | France | Italie | Pays-Bas | UE27 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Population (millions hab ; au 01/01/2022) | 83,1 | 48,1 | 66,0 | 59,0 | 17,8 | 447,7 |
 | Superficie (milliers de km ²) | 353,3 | 502,7 | 551,7* | 297,8 | 34,1 | 4 470,6 |
@@ -2062,10 +2128,8 @@ En ce qui concerne la population des seniors (65 ans et plus), la situation en F
 | VMA autoroute | 130 conseillé | 120 | 110-130 | 110-130 | 100-130 | / |
 
 - **Source** : Commission européenne, EU Transports in Figures - Statistical pocketbook 2024, 2024. France : données France métropolitaine
-
-*Données IGN
-
-**Estimation ONISR
+- **Note** : * Données IGN
+- **Note** : ** Estimation ONISR
 <!-- /tableau -->
 
 Depuis 2000, la mortalité routière en France se situe dans la moyenne européenne. En 2024 cependant, le nombre de tués par million d’habitants en France (indicateur retenu pour les comparaisons) est de 48 contre 45 pour l’UE 27. La même année, on compte 33 personnes tuées par million d’habitants en Allemagne, 36 en Espagne, 51 en Italie et 38 aux
@@ -2075,7 +2139,7 @@ La France présente des spécificités territoriales qui rendent les comparaison
 <!-- tableau id=p025-t306 pages=25 -->
 - **Titre** : Mortalité par million d’habitants
 
-|  |  |  |  |  |  |  |
+|  | Allemagne | Espagne | France | Italie | Pays-Bas | UE27 |
 | --- | --- | --- | --- | --- | --- | --- |
 | En 2000 | 91 | 142 | 133 | 117 | 68 | 113 |
 | En 2010 | 45 | 53 | 64 | 70 | 39 | 68 |
@@ -2090,7 +2154,7 @@ La France présente des spécificités territoriales qui rendent les comparaison
 <!-- tableau id=p025-t396 pages=25 -->
 - **Titre** : Mortalité routière par âge
 
-|  |  |  |  |  |  |  |
+|  | Allemagne | Espagne | France | Italie | Pays-Bas | UE27 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Tués 15-17 ans | 70 | 32 | 98 | 51 | 19 | 461 |
 | Tués 15-17 ans / Total | 2,5% | 1,8% | 3,1% | 1,7% | 3,1% | 2,3% |
@@ -2113,7 +2177,7 @@ En 2023, la part des usagers de deux-roues motori-sés dans la mortalité en Fra
 <!-- tableau id=p025-t586 pages=25 -->
 - **Titre** : Mortalité routière par réseau
 
-|  |  |  |  |  |  |  |
+|  | Allemagne | Espagne | France | Italie | Pays-Bas | UE27 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Routes hors agglo | 1 635 | 943 | 1 877 | 1 471 | 261 | 10 543 |
 | Routes hors agglo / total | 57,6% | 52,2% | 59,3% | 48,4% | 42,9% | 51,7% |
@@ -2130,7 +2194,7 @@ Le nombre de tués à vélo en France est en nette aug-mentation depuis plusieur
 <!-- tableau id=p025-t668 pages=25 -->
 - **Titre** : Mortalité routière par catégorie d’usagers
 
-|  |  |  |  |  |  |  |
+|  | Allemagne | Espagne | France | Italie | Pays-Bas | UE27 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Automobilistes | 1 192 | 703 | 1 512 | 1 332 | 200 | 8 831 |
 | Tués automobilistes / Total | 42% | 39% | 48% | 44% | 33% | 43% |
@@ -3426,15 +3490,19 @@ CA : Communauté d’Agglomération - CU : Communauté Urbaine - SMAU : Syndicat
 <!-- tableau id=p050-t128 pages=50 -->
 - **Titre** : Evolution de la mortalité depuis 2019
 
-| 2024 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
-| --- | --- | --- | --- |
-| 567 551 | 566 | \+ 0,2% | \+ 2,9% |
-| › Evolution moyenne annuelle* |  | 2019 à 2024 | 2010 à 2019 |
-| ›› Tués grands centres urbains |  | 0,0 % | - 0,9 % |
-| ››› Tués hors grands centres | urbains | - 0,4 % | - 2,5 % |
-| ›› Tués France métropolitaine |  | - 0,3 % | - 2,3 % |
+| 2024 | 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
+| --- | --- | --- | --- | --- |
+| 567 | 551 | 566 | \+ 0,2% | \+ 2,9% |
+<!-- /tableau -->
 
-*Lecture : entre 2010 et 2019, le nombre de personnes tuées dans les grands centres urbains a baissé en moyenne de 0,9 % par an.
+<!-- tableau id=p050-t163 pages=50 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués grands centres urbains | 0,0 % | - 0,9 % |
+| Tués hors grands centres urbains | - 0,4 % | - 2,5 % |
+| Tués France métropolitaine | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre de personnes tuées dans les grands centres urbains a baissé en moyenne de 0,9 % par an.
 <!-- /tableau -->
 
 ###### Nombre de personnes tuées dans les grands centres urbains selon l’âge et le mode
@@ -3445,12 +3513,12 @@ CA : Communauté d’Agglomération - CU : Communauté Urbaine - SMAU : Syndicat
 |  | En agglo | Hors agglo | Autoroute | Tous milieux |
 | --- | --- | --- | --- | --- |
 | Autoroute | / | / | 12% | 11% |
-| › RN | 1% | 3% | / | 4% |
-| › RD | 14% | 7% | / | 21% |
-| › Voie communale | 51% | 2% | / | 53% |
-| › Route métropolitaine | 5% | 2% | / | 7% |
-| › Autre | 3% | 1% | / | 3% |
-| › Tous réseaux | 74% | 14% | 12% | 100% |
+| RN | 1% | 3% | / | 4% |
+| RD | 14% | 7% | / | 21% |
+| Voie communale | 51% | 2% | / | 53% |
+| Route métropolitaine | 5% | 2% | / | 7% |
+| Autre | 3% | 1% | / | 3% |
+| Tous réseaux | 74% | 14% | 12% | 100% |
 <!-- /tableau -->
 
 *Lecture : en 2024, dans les grands centres urbains, 16 % des per-sonnes tuées l’ont été sur route départementale en agglomération.
@@ -3540,15 +3608,19 @@ En 2024, les communes de plus de 50 000 habitants concentrent les deux tiers des
 <!-- tableau id=p052-t130 pages=52 -->
 - **Titre** : Evolution de la mortalité dans les communes de den-sité intermédiaire depuis 2019
 
-| 2024 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
-| --- | --- | --- | --- |
-| 778 761 | 829 | - 6,2% | \+ 2,2% |
-| › Evolution moyenne annuelle* |  | 2019 à 2024 | 2010 à 2019 |
-| ›› Tués communes intermédiaires |  | - 1,3% | - 2,7% |
-| ›› Tués hors communes intermédiaires |  | \+ 0,0% | - 2,1% |
-| › Tués France métropolitaine |  | - 0,3% | - 2,3% |
+| 2024 | 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
+| --- | --- | --- | --- | --- |
+| 778 | 761 | 829 | - 6,2% | \+ 2,2% |
+<!-- /tableau -->
 
-*Lecture : entre 2010 et 2019, le nombre de personnes tuées a baissé en moyenne de - 2,7% par an dans les communes de densité intermé-diaire.
+<!-- tableau id=p052-t167 pages=52 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués communes intermédiaires | - 1,3% | - 2,7% |
+| Tués hors communes intermédiaires | \+ 0,0% | - 2,1% |
+| Tués France métropolitaine | - 0,3% | - 2,3% |
+
+- **Lecture** : entre 2010 et 2019, le nombre de personnes tuées a baissé en moyenne de - 2,7% par an dans les communes de densité intermé-diaire.
 <!-- /tableau -->
 
 ###### Nombre de personnes tuées dans les communes de densité intermédiaire selon l’âge et le mode
@@ -3572,12 +3644,12 @@ En 2024, les communes de plus de 50 000 habitants concentrent les deux tiers des
 |  | En agglo | Hors agglo | Autoroute | Tous milieux |
 | --- | --- | --- | --- | --- |
 | Autoroute | / | / | 10 % | 10 % |
-| › RN | 1 % | 5 % | / | 5 % |
-| › RD | 17 % | 37 % | / | 54 % |
-| › Voie communale | 21 % | 4 % | / | 25 % |
-| › Route métropolitaine | 1 % | 2 % | / | 4 % |
-| › Autre | 1 % | 0 % | / | 1 % |
-| › Tous réseaux | 41 % | 49 % | 10 % | 100 % |
+| RN | 1 % | 5 % | / | 5 % |
+| RD | 17 % | 37 % | / | 54 % |
+| Voie communale | 21 % | 4 % | / | 25 % |
+| Route métropolitaine | 1 % | 2 % | / | 4 % |
+| Autre | 1 % | 0 % | / | 1 % |
+| Tous réseaux | 41 % | 49 % | 10 % | 100 % |
 <!-- /tableau -->
 
 <!-- tableau id=p052-t607 pages=52 -->
@@ -3693,15 +3765,19 @@ Parmi les 79 personnes tuées sur autoroute, 43 % avaient entre 25 et 44 ans et 
 <!-- tableau id=p054-t119 pages=54 -->
 - **Titre** : Évolution de la mortalité dans les communes rurales depuis 2019
 
-| 2024 2023 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
-| --- | --- | --- |
-| 1 848 1 855 1 849 | - 0,1% | - 0,4% |
-| › Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
-| ›› Tués communes rurales | - 0,0% | - 2,5% |
-| ››› Tués hors communes rurales | - 0,7% | - 2,0% |
-| ›› Tués France métropolitaine | - 0,3% | - 2,3% |
+| 2024 | 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
+| --- | --- | --- | --- | --- |
+| 1 848 | 1 855 | 1 849 | - 0,1% | - 0,4% |
+<!-- /tableau -->
 
-*Lecture : entre 2010 et 2019, le nombre de personnes tuées a baissé en moyenne de - 2,5 % par an dans les communes rurales.
+<!-- tableau id=p054-t170 pages=54 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués communes rurales | - 0,0% | - 2,5% |
+| Tués hors communes rurales | - 0,7% | - 2,0% |
+| Tués France métropolitaine | - 0,3% | - 2,3% |
+
+- **Lecture** : entre 2010 et 2019, le nombre de personnes tuées a baissé en moyenne de - 2,5 % par an dans les communes rurales.
 <!-- /tableau -->
 
 ###### Nombre de personnes tuées dans les communes rurales selon l’âge et le mode
@@ -3734,12 +3810,12 @@ Lecture : en 2024, dans les communes rurales, parmi les 1848 per-sonnes tuées, 
 |  | En agglo | Hors agglo | Autoroute | Tous milieux |
 | --- | --- | --- | --- | --- |
 | Autoroute | / | / | 5 % | 5 % |
-| › RN | / | 6 % | / | 6 % |
-| › RD | 11 % | 65 % | / | 76 % |
-| › Voie communale | 4 % | 7 % | / | 11 % |
-| ›› Route métropolitaine | / | 1 % | / | 1 % |
-| ›› Autre | / | 1 % | / | 1 % |
-| › Tous réseaux | 16 % | 79 % | 5 % | 100 % |
+| RN | / | 6 % | / | 6 % |
+| RD | 11 % | 65 % | / | 76 % |
+| Voie communale | 4 % | 7 % | / | 11 % |
+| Route métropolitaine | / | 1 % | / | 1 % |
+| Autre | / | 1 % | / | 1 % |
+| Tous réseaux | 16 % | 79 % | 5 % | 100 % |
 
 - **Lecture** : en 2024, dans les communes rurales, 11 % des personnes tuées l’ont été sur route départementale en agglomération.
 <!-- /tableau -->
@@ -3983,67 +4059,34 @@ Le linéaire de routes sur le territoire des métropoles urbaines correspond aux
 
 ### Indicateurs des gestionnaires de réseaux routiers
 
-Métropoles de droit commun, MAMP³, Métropole
-
-Directions inter-départementales
-
-Sociétés concessionnaires d'autoroutes (SCA)
-
-Départements¹
-
-Communes, CU⁴, CA⁵, CC⁶, EPT⁷
-
-Gestionnaires
-
-CEA² Collectivité de Corse
-
-des routes (DIR)
-
-et Ville de Paris
-
-de Lyon
-
-T : Tués en 2024 P : part dans mortalité routière en 2024 T P T P T P T P T P
-
-267 126 1 965 270 494
-
-Selon le mode de déplacement Piétons 42 16% 17 13% 183 9% 70 26% 118 24%
-
-Cyclistes 3 1% 0 0% 132 7% 21 8% 62 13%
-
-Engins de déplacement personnel motorisés 1 0% 1 1% 14 1% 12 4% 14 3%
-
-Cyclomotoristes 9 3% 0 0% 81 4% 11 4% 18 4%
-
-Motocyclistes 55 21% 14 11% 388 20% 62 23% 66 13%
-
-Automobilistes 134 50% 75 59% 1 037 53% 86 32% 169 34%
-
-Occupants de véhicules utilitaires 15 6% 11 9% 69 4% 6 2% 19 4%
-
-Occupants de poids lourds 4 2% 7 6% 16 1% 0 0% 3 0% Transports en commun 3 1% 1 1% 3 0% 0 0% 0 0%
-
-Voiturettes 0 0% 0 0% 25 1% 2 1% 5 1%
-
-Quads et tracteurs agricoles 0 0% 0 0% 13 1% 0 0% 11 3%
-
-Autres 1 0% 0 0% 10 0% 0 0% 9 2%
-
 <!-- tableau id=p057-t294 pages=57 -->
-- **Titre** : Selon l'âge
-
-|  |  |  |  |  |  |  |  |  |  |  |
+|  | Directions inter-départementales des routes (DIR) › T | Directions inter-départementales des routes (DIR) › P | Sociétés concessionnaires d'autoroutes (SCA) › T | Sociétés concessionnaires d'autoroutes (SCA) › P | Départements¹ CEA² Collectivité de Corse › T | Départements¹ CEA² Collectivité de Corse › P | Métropoles de droit commun, MAMP³, Métropole de Lyon › T | Métropoles de droit commun, MAMP³, Métropole de Lyon › P | Communes, CU⁴, CA⁵, CC⁶, EPT⁷ et Ville de Paris › T | Communes, CU⁴, CA⁵, CC⁶, EPT⁷ et Ville de Paris › P |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0-13 ans | 5 | 2% | 2 | 2% | 26 | 1% | 3 | 1% | 7 | 1% |
-| 14-17 ans | 2 | 1% | 3 | 2% | 64 | 3% | 7 | 3% | 17 | 4% |
-| 18-24 ans | 49 | 18% | 17 | 14% | 331 | 17% | 48 | 18% | 67 | 14% |
-| 25-34 ans | 59 | 22% | 24 | 19% | 269 | 14% | 31 | 11% | 50 | 10% |
-| 35-44 ans | 41 | 15% | 25 | 20% | 239 | 12% | 41 | 15% | 46 | 9% |
-| 45-54 ans | 38 | 14% | 14 | 11% | 245 | 13% | 31 | 11% | 54 | 11% |
-| 55-64 ans | 31 | 12% | 17 | 14% | 257 | 13% | 24 | 9% | 63 | 13% |
-| 65-74 ans | 19 | 7% | 8 | 6% | 241 | 12% | 21 | 8% | 68 | 14% |
-| 75-84 ans | 13 | 5% | 11 | 8% | 195 | 10% | 37 | 14% | 76 | 15% |
-| 85 ans et plus | 10 | 4% | 5 | 4% | 98 | 5% | 27 | 10% | 46 | 9% |
+| Tués en 2024 | 267 |  | 126 |  | 1 965 |  | 270 |  | 494 |  |
+| Selon le mode de déplacement |  |  |  |  |  |  |  |  |  |  |
+| › Piétons | 42 | 16% | 17 | 13% | 183 | 9% | 70 | 26% | 118 | 24% |
+| › Cyclistes | 3 | 1% | 0 | 0% | 132 | 7% | 21 | 8% | 62 | 13% |
+| › Engins de déplacement personnel motorisés | 1 | 0% | 1 | 1% | 14 | 1% | 12 | 4% | 14 | 3% |
+| › Cyclomotoristes | 9 | 3% | 0 | 0% | 81 | 4% | 11 | 4% | 18 | 4% |
+| › Motocyclistes | 55 | 21% | 14 | 11% | 388 | 20% | 62 | 23% | 66 | 13% |
+| › Automobilistes | 134 | 50% | 75 | 59% | 1 037 | 53% | 86 | 32% | 169 | 34% |
+| › Occupants de véhicules utilitaires | 15 | 6% | 11 | 9% | 69 | 4% | 6 | 2% | 19 | 4% |
+| › Occupants de poids lourds | 4 | 2% | 7 | 6% | 16 | 1% | 0 | 0% | 3 | 0% |
+| › Transports en commun | 3 | 1% | 1 | 1% | 3 | 0% | 0 | 0% | 0 | 0% |
+| › Voiturettes | 0 | 0% | 0 | 0% | 25 | 1% | 2 | 1% | 5 | 1% |
+| › Quads et tracteurs agricoles | 0 | 0% | 0 | 0% | 13 | 1% | 0 | 0% | 11 | 3% |
+| › Autres | 1 | 0% | 0 | 0% | 10 | 0% | 0 | 0% | 9 | 2% |
+| Selon l'âge |  |  |  |  |  |  |  |  |  |  |
+| › 0-13 ans | 5 | 2% | 2 | 2% | 26 | 1% | 3 | 1% | 7 | 1% |
+| › 14-17 ans | 2 | 1% | 3 | 2% | 64 | 3% | 7 | 3% | 17 | 4% |
+| › 18-24 ans | 49 | 18% | 17 | 14% | 331 | 17% | 48 | 18% | 67 | 14% |
+| › 25-34 ans | 59 | 22% | 24 | 19% | 269 | 14% | 31 | 11% | 50 | 10% |
+| › 35-44 ans | 41 | 15% | 25 | 20% | 239 | 12% | 41 | 15% | 46 | 9% |
+| › 45-54 ans | 38 | 14% | 14 | 11% | 245 | 13% | 31 | 11% | 54 | 11% |
+| › 55-64 ans | 31 | 12% | 17 | 14% | 257 | 13% | 24 | 9% | 63 | 13% |
+| › 65-74 ans | 19 | 7% | 8 | 6% | 241 | 12% | 21 | 8% | 68 | 14% |
+| › 75-84 ans | 13 | 5% | 11 | 8% | 195 | 10% | 37 | 14% | 76 | 15% |
+| › 85 ans et plus | 10 | 4% | 5 | 4% | 98 | 5% | 27 | 10% | 46 | 9% |
 | Type de route |  |  |  |  |  |  |  |  |  |  |
 | › Autoroutes | 105 | 39% | 125 | 99% | 7 | 0% | 0 | 0% | 0 | 0% |
 | › Routes hors agglomération | 149 | 56% | 1 | 1% | 1533 | 78% | 92 | 34% | 135 | 27% |
@@ -4071,6 +4114,7 @@ Autres 1 0% 0 0% 10 0% 0 0% 9 2%
 | › de VU ou de PL | 93 | 35% | 50 | 40% | 420 | 21% | 38 | 14% | 91 | 18% |
 
 - **Note** : * Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée. Pour la ceinture, les pourcentages se rapportent aux usagers des véhicules soumis à l'obligation de ceinture.
+- **Note** : T : Tués en 2024 ; P : part dans mortalité routière en 2024
 <!-- /tableau -->
 
 En 2024, 71 tués l’ont été dans un accident sur un réseau avec un gestionnaire non décrit ici (parking commerciaux, port, …).
@@ -4147,7 +4191,8 @@ VCA Autres axes
 <!-- tableau id=p058-t748 pages=58 -->
 | Tués | Marche | Vélo EDPm | Cyclo | Moto | VT | VU | PL | TC (pass.) | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| VCA Autres | 44 15 | 1 4 | 7 2 | 49 20 | 135 74 | 20 6 | 10 1 | 1 3 | 0 1 | 267 126 |
+| VCA | 44 | 1 | 7 | 49 | 135 | 20 | 10 | 1 | 0 | 267 |
+| Autres | 15 | 4 | 2 | 20 | 74 | 6 | 1 | 3 | 1 | 126 |
 <!-- /tableau -->
 
 Intégré au réseau routier d’importance européenne (RRIE), le RRNM est composé d’autoroutes et de routes aux profils variés. Ce réseau est marqué en 2024 par le transfert de plusieurs tronçons gérés par l’État à des CTCD³ et à la Métropole de Dijon.
@@ -4200,25 +4245,27 @@ dans l’aire d’attraction d’une ville », Insee Focus, 211. https://www.ins
 <!-- tableau id=p059-t418 pages=59 -->
 - **Titre** : Indicateurs typologiques des accidents du réseau routier national de la France métropolitaine en 2024
 
-| Part des accidents… | Part des accidents… | Part des accidents… | RN hors agglomération › RCS | RN hors agglomération › RCU | RN en agglomération › ≤ 5000 hab. | RN en agglomération › > 5000 hab. | Autoroutes |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| … à un seul véhicule (sans piéton) |  |  | 32 % | 25 % | 24 % | 6 % | 25 % |
-| › … à 2 véhicules (sans piéton) |  |  | 48 % | 58 % | 50 % | 60 % | 52 % |
-| › … à 3 véhicules ou plus (sans piéton) |  |  | 17 % | 14 % | 12 % | 14 % | 22 % |
-| ›› … piéton |  |  | 3 % | 3 % | 14 % | 21 % | 2 % |
-| › |  | … vélo | < 1 % | 4 % | 2 % | 6 % | < 1 % |
-| ›› … avec au moins un… … 2RM léger |  |  | 4 % | 3 % | 5 % | 8 % | 5 % |
-| ›› |  | … 2RM lourd | 19 % | 18 % | 12 % | 13 % | 23 % |
-| › … poids lourd |  |  | 11 % | 14 % | 17 % | 10 % | 14 % |
-| ›› … « collision frontale » |  |  | 3 % | 25 % | 24 % | 9 % | 2 % |
-| ››› … de type… | … « par le côté » |  | 16 % | 22 % | 17 % | 35 % | 17 % |
-| ›› … « autres collisions » (ni frontales, ni par le côté) |  |  | 72 % | 44 % | 50 % | 53 % | 73 % |
-| ›› … en intersection* |  |  | 11 % | 24 % | 24 % | 45 % | 5 % |
-| ›› … avec un virage** |  |  | 22 % | 30 % | 19 % | 13 % | 17 % |
-| ›› … avec état de la chaussée non sec** |  |  | 31 % | 26 % | 26 % | 21 % | 26 % |
-| ›› … de nuit |  |  | 42 % | 34 % | 55 % | 37 % | 40 % |
-| ›› … avec profil non plat** |  |  | 21 % | 25 % | 24 % | 14 % | 18 % |
-| › … avec un obstacle dur heurté par l’un des véhicules décrits |  |  | 35 % | 28 % | 33 % | 15 % | 32 % |
+| Part des accidents… | RN hors agglomération › RCS | RN hors agglomération › RCU | RN en agglomération › ≤ 5000 hab. | RN en agglomération › > 5000 hab. | Autoroutes |
+| --- | --- | --- | --- | --- | --- |
+| … à un seul véhicule (sans piéton) | 32 % | 25 % | 24 % | 6 % | 25 % |
+| … à 2 véhicules (sans piéton) | 48 % | 58 % | 50 % | 60 % | 52 % |
+| … à 3 véhicules ou plus (sans piéton) | 17 % | 14 % | 12 % | 14 % | 22 % |
+| … avec au moins un… |  |  |  |  |  |
+| › … piéton | 3 % | 3 % | 14 % | 21 % | 2 % |
+| › … vélo | < 1 % | 4 % | 2 % | 6 % | < 1 % |
+| › … 2RM léger | 4 % | 3 % | 5 % | 8 % | 5 % |
+| › … 2RM lourd | 19 % | 18 % | 12 % | 13 % | 23 % |
+| › … poids lourd | 11 % | 14 % | 17 % | 10 % | 14 % |
+| … de type… |  |  |  |  |  |
+| › … « collision frontale » | 3 % | 25 % | 24 % | 9 % | 2 % |
+| › … « par le côté » | 16 % | 22 % | 17 % | 35 % | 17 % |
+| › … « autres collisions » (ni frontales, ni par le côté) | 72 % | 44 % | 50 % | 53 % | 73 % |
+| … en intersection* | 11 % | 24 % | 24 % | 45 % | 5 % |
+| … avec un virage** | 22 % | 30 % | 19 % | 13 % | 17 % |
+| … avec état de la chaussée non sec** | 31 % | 26 % | 26 % | 21 % | 26 % |
+| … de nuit | 42 % | 34 % | 55 % | 37 % | 40 % |
+| … avec profil non plat** | 21 % | 25 % | 24 % | 14 % | 18 % |
+| … avec un obstacle dur heurté par l’un des véhicules décrits | 35 % | 28 % | 33 % | 15 % | 32 % |
 <!-- /tableau -->
 
 RCS : routes à chaussées séparées RCU : routes à chaussée unique 2RM légers : cyclomoteurs, motos légères (motos et scooters de moins de 125 cm³) 2RM lourds : motos lourdes (motos > 125 cm³ et scooters > 125 cm³, side-cars) * : le passage à niveau n’est pas comptabilisé comme étant en intersection ** : dans l’un des lieux décrits
@@ -4327,63 +4374,108 @@ dans l’aire d’attraction d’une ville », Insee Focus, 211. https://www.ins
 <!-- tableau id=p061-t086 pages=61 -->
 - **Titre** : Indicateurs de sécurité routière sur le réseau routier géré par les départements
 
-|  |  | 2024 › Acc1 | 2024 › Tués1 | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont | Lin. (km)2 |  | 2024 › Acc1 | 2024 › Tués1 | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont | Lin. (km)2 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  | EDPm) |  |  |  |  |  | EDPm) |  |
-| 1 | Ain | 311 | 33 | 11 | 14 | 4 453 | 50 Manche | 266 | 29 | 18 | 15 | 7 995 |
-| 2 | Aisne | 131 | 25 | 12 | 8 | 5 426 | 51 Marne | 152 | 16 | 6 | 8 | 4 190 |
-| 3 | Allier | 160 | 16 | 7 | 3 | 5 283 | 52 Haute-Marne | 72 | 16 | 3 | 4 | 3 895 |
-| 4 | Alpes-de-Haute-Pce | 106 | 7 | 2 | 2 | 2 506 | 53 Mayenne | 76 | 12 | 3 | 6 | 3 675 |
-| 5 | Hautes-Alpes | 77 | 7 | 0 | 4 | 1 926 | 54 Meurthe-et-Moselle | 191 | 17 | 9 | 9 | 3 215 |
-| 6 | Alpes-Maritimes | 248 | 11 | 5 | 8 | 1 713 | 55 Meuse | 77 | 14 | 1 | 2 | 3 529 |
-| 7 | Ardèche | 227 | 20 | 4 | 10 | 3 791 | 56 Morbihan | 215 | 31 | 16 | 15 | 4 174 |
-| 8 | Ardennes | 66 | 10 | 8 | 1 | 3 376 | 57 Moselle | 156 | 20 | 10 | 8 | 4 301 |
-| 9 | Ariège | 75 | 9 | 2 | 2 | 2 671 | 58 Nièvre | 77 | 16 | 7 | 4 | 4 362 |
-| 10 | Aube | 76 | 25 | 3 | 4 | 4 483 | 59 Nord | 268 | 24 | 24 | 20 | 4 828 |
-| 11 | Aude | 188 | 37 | 14 | 6 | 4 300 |  |  |  |  |  |  |
-| 12 | Aveyron | 157 | 19 | 4 | 7 | 5 911 | 60 Oise | 252 | 26 | 11 | 5 | 4 259 |
-| 13 | Bouches-du-Rhône | 457 | 56 | 19 | 12 | 3 001 | 61 Orne | 184 | 22 | 11 | 8 | 5 856 |
-| 14 | Calvados | 301 | 17 | 16 | 8 | 5 736 | 62 Pas-de-Calais | 345 | 26 | 22 | 11 | 6 199 |
-| 15 | Cantal | 87 | 8 | 0 | 2 | 3 975 | 63 Puy-de-Dôme | 286 | 24 | 10 | 4 | 6 961 |
-| 16 | Charente | 92 | 13 | 1 | 8 | 5 145 | 64 Pyrénées-Atlantiques | 318 | 19 | 7 | 13 | 4 446 |
-| 17 | Charente-Maritime | 208 | 33 | 15 | 19 | 6 076 | 65 Hautes-Pyrénées | 149 | 9 | 6 | 12 | 2 985 |
-| 18 | Cher | 90 | 17 | 3 | 5 | 4 604 | 66 Pyrénées-Orientales | 159 | 20 | 12 | 7 | 2 152 |
-| 19 | Corrèze | 109 | 13 | 3 | 5 | 4 754 | 67 Bas-Rhin | 129 | 27 | 9 | 10 |  |
-|  | 2A Corse-du-Sud | 182 | 19 | 4 | 6 |  |  |  |  |  |  | 6 410 |
-|  |  |  |  |  |  | 5 043 | 68 Haut-Rhin | 251 | 20 | 7 | 10 |  |
-|  | 2B Haute-Corse | 221 | 21 | 5 | 3 |  | 69 Rhône | 227 | 19 | 7 | 4 | 2 873 |
-| 21 | Côte-d'Or | 109 | 11 | 4 | 5 | 5 671 | 70 Haute-Saône | 64 | 5 | 1 | 9 | 3 427 |
-| 22 | Côtes-d'Armor | 201 | 25 | 8 | 16 | 4 621 | 71 Saône-et-Loire | 258 | 28 | 14 | 15 | 5 486 |
-| 23 | Creuse | 42 | 4 | 1 | 1 | 4 395 | 72 Sarthe | 149 | 17 | 8 | 4 | 4 275 |
-| 24 | Dordogne | 129 | 25 | 5 | 3 | 4 982 | 73 Savoie | 185 | 21 | 7 | 16 | 3 121 |
-| 25 | Doubs | 167 | 23 | 10 | 10 | 3 684 | 74 Haute-Savoie | 275 | 34 | 7 | 23 | 2 986 |
-| 26 | Drôme | 146 | 32 | 6 | 11 | 4 209 | 75 Paris | - | - | - | - | 1 625 |
-| 27 | Eure | 163 | 20 | 9 | 4 | 4 318 | 76 Seine-Maritime | 239 | 36 | 9 | 9 | 5 789 |
-| 28 | Eure-et-Loir | 134 | 30 | 8 | 5 | 7 434 | 77 Seine-et-Marne | 494 | 45 | 19 | 12 | 4 309 |
-| 29 | Finistère | 324 | 20 | 10 | 13 | 3 503 | 78 Yvelines | 218 | 20 | 14 | 10 | 1 577 |
-| 30 | Gard | 270 | 48 | 10 | 11 | 4 743 | 79 Deux-Sèvres | 112 | 24 | 5 | 5 | 4 072 |
-| 31 | Haute-Garonne | 189 | 29 | 14 | 10 | 6 148 | 80 Somme | 171 | 33 | 8 | 10 | 4 512 |
-| 32 | Gers | 92 | 15 | 2 | 5 | 3 558 | 81 Tarn | 144 | 25 | 8 | 9 | 4 154 |
-| 33 | Gironde | 225 | 38 | 15 | 16 | 6 371 | 82 Tarn-et-Garonne | 112 | 14 | 10 | 2 | 2 550 |
-| 34 | Hérault | 226 | 29 | 13 | 10 | 4 688 | 83 Var | 454 | 47 | 19 | 13 | 2 960 |
-| 35 | Ille-et-Vilaine | 141 | 28 | 15 | 6 | 4 634 |  |  |  |  |  |  |
-| 36 | Indre | 88 | 11 | 5 | 3 | 4 982 | 84 Vaucluse | 255 | 31 | 7 | 14 | 2 319 |
-| 37 | Indre-et-Loire | 129 | 17 | 8 | 0 | 3 647 | 85 Vendée | 225 | 33 | 15 | 10 | 4 672 |
-| 38 | Isère | 294 | 38 | 19 | 12 | 4 658 | 86 Vienne | 146 | 27 | 3 | 10 | 4 774 |
-| 39 | Jura | 103 | 17 | 4 | 1 | 3 536 | 87 Haute-Vienne | 106 | 10 | 1 | 8 | 3 998 |
-| 40 | Landes | 146 | 25 | 11 | 6 | 4 289 | 88 Vosges | 117 | 20 | 10 | 4 | 3 238 |
-| 41 | Loir-et-Cher | 78 | 15 | 5 | 5 | 3 424 | 89 Yonne | 120 | 19 | 7 | 4 | 5 071 |
-| 42 | Loire | 172 | 15 | 5 | 4 | 3 232 | 90 Territoire de Belfort | 43 | 1 | 1 | 1 | 547 |
-| 43 | Haute-Loire | 115 | 8 | 4 | 8 | 3 417 | 91 Essonne | 469 | 11 | 19 | 5 | 1 490 |
-| 44 | Loire-Atlantique | 192 | 26 | 7 | 6 | 4 291 | 92 Hauts-de-Seine | 1 321 | 14 | 27 | 10 | 331 |
-| 45 | Loiret | 182 | 24 | 12 | 2 | 3 613 | 93 Seine-Saint-Denis | 1 106 | 14 | 21 | 6 | 344 |
-| 46 | Lot | 95 | 16 | 2 | 4 | 4 017 | 94 Val-de-Marne | 887 | 9 | 13 | 9 | 407 |
-| 47 | Lot-et-Garonne | 158 | 18 | 8 | 9 | 2 952 | 95 Val-d'Oise | 331 | 18 | 21 | 4 | 1 080 |
-| 48 | Lozère | 45 | 1 | 0 | 3 | 2 262 |  |  |  |  |  |  |
-| 49 | Maine-et-Loire | 219 | 31 | 15 | 10 | 4 755 | 1 Chiffres obtenus sur le | réseau | routier géré par le département hors |  |  |  |
-<!-- /tableau -->
+|  |  | 2024 › Acc¹ | 2024 › Tués¹ | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont EDPm) | Lin. (km)² |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Ain | 311 | 33 | 11 | 14 | 4 453 |
+| 2 | Aisne | 131 | 25 | 12 | 8 | 5 426 |
+| 3 | Allier | 160 | 16 | 7 | 3 | 5 283 |
+| 4 | Alpes-de-Haute-Pce | 106 | 7 | 2 | 2 | 2 506 |
+| 5 | Hautes-Alpes | 77 | 7 | 0 | 4 | 1 926 |
+| 6 | Alpes-Maritimes | 248 | 11 | 5 | 8 | 1 713 |
+| 7 | Ardèche | 227 | 20 | 4 | 10 | 3 791 |
+| 8 | Ardennes | 66 | 10 | 8 | 1 | 3 376 |
+| 9 | Ariège | 75 | 9 | 2 | 2 | 2 671 |
+| 10 | Aube | 76 | 25 | 3 | 4 | 4 483 |
+| 11 | Aude | 188 | 37 | 14 | 6 | 4 300 |
+| 12 | Aveyron | 157 | 19 | 4 | 7 | 5 911 |
+| 13 | Bouches-du-Rhône | 457 | 56 | 19 | 12 | 3 001 |
+| 14 | Calvados | 301 | 17 | 16 | 8 | 5 736 |
+| 15 | Cantal | 87 | 8 | 0 | 2 | 3 975 |
+| 16 | Charente | 92 | 13 | 1 | 8 | 5 145 |
+| 17 | Charente-Maritime | 208 | 33 | 15 | 19 | 6 076 |
+| 18 | Cher | 90 | 17 | 3 | 5 | 4 604 |
+| 19 | Corrèze | 109 | 13 | 3 | 5 | 4 754 |
+| 2A | Corse-du-Sud | 182 | 19 | 4 | 6 | 5 043 |
+| 2B | Haute-Corse | 221 | 21 | 5 | 3 | 5 043 |
+| 21 | Côte-d'Or | 109 | 11 | 4 | 5 | 5 671 |
+| 22 | Côtes-d'Armor | 201 | 25 | 8 | 16 | 4 621 |
+| 23 | Creuse | 42 | 4 | 1 | 1 | 4 395 |
+| 24 | Dordogne | 129 | 25 | 5 | 3 | 4 982 |
+| 25 | Doubs | 167 | 23 | 10 | 10 | 3 684 |
+| 26 | Drôme | 146 | 32 | 6 | 11 | 4 209 |
+| 27 | Eure | 163 | 20 | 9 | 4 | 4 318 |
+| 28 | Eure-et-Loir | 134 | 30 | 8 | 5 | 7 434 |
+| 29 | Finistère | 324 | 20 | 10 | 13 | 3 503 |
+| 30 | Gard | 270 | 48 | 10 | 11 | 4 743 |
+| 31 | Haute-Garonne | 189 | 29 | 14 | 10 | 6 148 |
+| 32 | Gers | 92 | 15 | 2 | 5 | 3 558 |
+| 33 | Gironde | 225 | 38 | 15 | 16 | 6 371 |
+| 34 | Hérault | 226 | 29 | 13 | 10 | 4 688 |
+| 35 | Ille-et-Vilaine | 141 | 28 | 15 | 6 | 4 634 |
+| 36 | Indre | 88 | 11 | 5 | 3 | 4 982 |
+| 37 | Indre-et-Loire | 129 | 17 | 8 | 0 | 3 647 |
+| 38 | Isère | 294 | 38 | 19 | 12 | 4 658 |
+| 39 | Jura | 103 | 17 | 4 | 1 | 3 536 |
+| 40 | Landes | 146 | 25 | 11 | 6 | 4 289 |
+| 41 | Loir-et-Cher | 78 | 15 | 5 | 5 | 3 424 |
+| 42 | Loire | 172 | 15 | 5 | 4 | 3 232 |
+| 43 | Haute-Loire | 115 | 8 | 4 | 8 | 3 417 |
+| 44 | Loire-Atlantique | 192 | 26 | 7 | 6 | 4 291 |
+| 45 | Loiret | 182 | 24 | 12 | 2 | 3 613 |
+| 46 | Lot | 95 | 16 | 2 | 4 | 4 017 |
+| 47 | Lot-et-Garonne | 158 | 18 | 8 | 9 | 2 952 |
+| 48 | Lozère | 45 | 1 | 0 | 3 | 2 262 |
+| 49 | Maine-et-Loire | 219 | 31 | 15 | 10 | 4 755 |
+| 50 | Manche | 266 | 29 | 18 | 15 | 7 995 |
+| 51 | Marne | 152 | 16 | 6 | 8 | 4 190 |
+| 52 | Haute-Marne | 72 | 16 | 3 | 4 | 3 895 |
+| 53 | Mayenne | 76 | 12 | 3 | 6 | 3 675 |
+| 54 | Meurthe-et-Moselle | 191 | 17 | 9 | 9 | 3 215 |
+| 55 | Meuse | 77 | 14 | 1 | 2 | 3 529 |
+| 56 | Morbihan | 215 | 31 | 16 | 15 | 4 174 |
+| 57 | Moselle | 156 | 20 | 10 | 8 | 4 301 |
+| 58 | Nièvre | 77 | 16 | 7 | 4 | 4 362 |
+| 59 | Nord | 268 | 24 | 24 | 20 | 4 828 |
+| 60 | Oise | 252 | 26 | 11 | 5 | 4 259 |
+| 61 | Orne | 184 | 22 | 11 | 8 | 5 856 |
+| 62 | Pas-de-Calais | 345 | 26 | 22 | 11 | 6 199 |
+| 63 | Puy-de-Dôme | 286 | 24 | 10 | 4 | 6 961 |
+| 64 | Pyrénées-Atlantiques | 318 | 19 | 7 | 13 | 4 446 |
+| 65 | Hautes-Pyrénées | 149 | 9 | 6 | 12 | 2 985 |
+| 66 | Pyrénées-Orientales | 159 | 20 | 12 | 7 | 2 152 |
+| 67 | Bas-Rhin | 129 | 27 | 9 | 10 | 6 410 |
+| 68 | Haut-Rhin | 251 | 20 | 7 | 10 | 6 410 |
+| 69 | Rhône | 227 | 19 | 7 | 4 | 2 873 |
+| 70 | Haute-Saône | 64 | 5 | 1 | 9 | 3 427 |
+| 71 | Saône-et-Loire | 258 | 28 | 14 | 15 | 5 486 |
+| 72 | Sarthe | 149 | 17 | 8 | 4 | 4 275 |
+| 73 | Savoie | 185 | 21 | 7 | 16 | 3 121 |
+| 74 | Haute-Savoie | 275 | 34 | 7 | 23 | 2 986 |
+| 75 | Paris | - | - | - | - | 1 625 |
+| 76 | Seine-Maritime | 239 | 36 | 9 | 9 | 5 789 |
+| 77 | Seine-et-Marne | 494 | 45 | 19 | 12 | 4 309 |
+| 78 | Yvelines | 218 | 20 | 14 | 10 | 1 577 |
+| 79 | Deux-Sèvres | 112 | 24 | 5 | 5 | 4 072 |
+| 80 | Somme | 171 | 33 | 8 | 10 | 4 512 |
+| 81 | Tarn | 144 | 25 | 8 | 9 | 4 154 |
+| 82 | Tarn-et-Garonne | 112 | 14 | 10 | 2 | 2 550 |
+| 83 | Var | 454 | 47 | 19 | 13 | 2 960 |
+| 84 | Vaucluse | 255 | 31 | 7 | 14 | 2 319 |
+| 85 | Vendée | 225 | 33 | 15 | 10 | 4 672 |
+| 86 | Vienne | 146 | 27 | 3 | 10 | 4 774 |
+| 87 | Haute-Vienne | 106 | 10 | 1 | 8 | 3 998 |
+| 88 | Vosges | 117 | 20 | 10 | 4 | 3 238 |
+| 89 | Yonne | 120 | 19 | 7 | 4 | 5 071 |
+| 90 | Territoire de Belfort | 43 | 1 | 1 | 1 | 547 |
+| 91 | Essonne | 469 | 11 | 19 | 5 | 1 490 |
+| 92 | Hauts-de-Seine | 1 321 | 14 | 27 | 10 | 331 |
+| 93 | Seine-Saint-Denis | 1 106 | 14 | 21 | 6 | 344 |
+| 94 | Val-de-Marne | 887 | 9 | 13 | 9 | 407 |
+| 95 | Val-d'Oise | 331 | 18 | 21 | 4 | 1 080 |
 
-du territoire des métropoles et hors Paris. 2 Linéaire au 1er janvier 2020. Les routes départementales sur le périmètre des métropoles non transférées sont incluses dans le linéaire total.
+- **Note** : ¹ Chiffres obtenus sur le réseau routier géré par le département hors du territoire des métropoles et hors Paris.
+- **Note** : ² Linéaire au 1er janvier 2020. Les routes départementales sur le périmètre des métropoles non transférées sont incluses dans le linéaire total.
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 60 -->
@@ -5581,34 +5673,44 @@ En Outre-mer, 24 % des usagers de 2RM tués ne por-taient pas de casque, contre 
 
 ### Observatoire des vitesses et comportements en Outre-mer
 
-En 2024, l’observatoire des vitesses et des comportements mis en œuvre par l’ONISR a élargi son champ d’observation à 6 territoires d’Outre-mer, afin de mieux comprendre leurs dynamiques de circulation. Taux de dépassement de la VMA par les véhicules de tourisme, selon le type de réseau et la période
+En 2024, l’observatoire des vitesses et des comportements mis en œuvre par l’ONISR a élargi son champ d’observation à 6 territoires d’Outre-mer, afin de mieux comprendre leurs dynamiques de circulation.
 
 <!-- tableau id=p070-t175 pages=70 -->
-- **Titre** : Guadeloupe
+- **Titre** : Taux de dépassement de la VMA par les véhicules de tourisme, selon le type de réseau et la période
 
-| VMA | Jour | Jour |  | Nuit | Nuit |
-| --- | --- | --- | --- | --- | --- |
-| Artères en centre-ville Routes en traversée de |  |  |  |  |  |
-| › d'agglomération petite agglomération (VMA 50) (VMA 50) Entrées-sorties Routes bidirectionnelles d'agglomération (VMA 70-80) (VMA 50-70) | 23% 70% | 66% 4% | 28% 65% |  | 67% 23% |
-| › Martinique VMA | Jour |  |  | Nuit |  |
-| Artères en centre-ville Routes en traversée de |  |  |  |  |  |
-| › d'agglomération petite agglomération (VMA 30-50) (VMA 30-50) Entrées-sorties Routes bidirectionnelles d'agglomération (VMA 50-80) (VMA 50-70) | 40% 27% | 45% 12% | 68% 31% |  | 66% 9% |
-| Guyane |  |  |  |  |  |
-| › VMA Artères en centre-ville Routes en traversée de | Jour |  |  | Nuit |  |
-| ›› d'agglomération (VMA 50-70) petite agglomération (VMA 50) | 1% | 57% | 17% |  | 54% |
-| › Entrées-sorties d'agglomération (VMA 50-70) Routes bidirectionnelles (VMA 80) | 46% | 17% | 19% |  | 32% |
-| La Réunion |  |  |  |  |  |
-| › VMA | Jour |  |  | Nuit | 38% |
-| ›› Artères en centre-ville d'agglomération Routes en traversée de petite agglomération | 27% | 5% | 79% |  |  |
-| ›› (VMA 30-50) (VMA 50) |  |  |  |  |  |
-| › Entrées-sorties d'agglomération (VMA 50-70-90) Routes bidirectionnelles (VMA 70-80-90) | 22% | 38% | 39% |  | 46% |
-| ›› Routes à 2 x 2 voies (VMA 90-110) | 34% |  |  | 39% |  |
-| ›› Mayotte VMA | Jour |  |  | Nuit |  |
-| ›› Artères en centre-ville Routes en traversée de d'agglomération petite agglomération (VMA 30-50) (VMA 30-50) | 23% | 28% | 30% |  | 44% |
-| › Entrées-sorties Routes bidirectionnelles d'agglomération (VMA 50-70) (VMA 50) | 31% | 19% | 55% |  | 43% |
-| › Polynésie française VMA | Jour |  |  | Nuit |  |
-| Artères en centre-ville Routes en traversée de |  |  |  |  |  |
-| › d'agglomération petite agglomération (VMA 50-60) (VMA 30-40) Entrées-sorties Routes bidirectionnelles d'agglomération (VMA 40-50) (VMA 40-60) | 58% 27% | 80% 35% | 70% 65% |  | 90% 69% |
+|  | Jour | Nuit |
+| --- | --- | --- |
+| Guadeloupe |  |  |
+| › Artères en centre-ville d'agglomération (VMA 50) | 23% | 28% |
+| › Routes en traversée de petite agglomération (VMA 50) | 66% | 67% |
+| › Entrées-sorties d'agglomération (VMA 50-70) | 70% | 65% |
+| › Routes bidirectionnelles (VMA 70-80) | 4% | 23% |
+| Martinique |  |  |
+| › Artères en centre-ville d'agglomération (VMA 30-50) | 40% | 68% |
+| › Routes en traversée de petite agglomération (VMA 30-50) | 45% | 66% |
+| › Entrées-sorties d'agglomération (VMA 50-70) | 27% | 31% |
+| › Routes bidirectionnelles (VMA 50-80) | 12% | 9% |
+| Guyane |  |  |
+| › Artères en centre-ville d'agglomération (VMA 50-70) | 1% | 17% |
+| › Routes en traversée de petite agglomération (VMA 50) | 57% | 54% |
+| › Entrées-sorties d'agglomération (VMA 50-70) | 46% | 19% |
+| › Routes bidirectionnelles (VMA 80) | 17% | 32% |
+| La Réunion |  |  |
+| › Artères en centre-ville d'agglomération (VMA 30-50) | 27% | 79% |
+| › Routes en traversée de petite agglomération (VMA 50) | 5% | 38% |
+| › Entrées-sorties d'agglomération (VMA 50-70-90) | 22% | 39% |
+| › Routes bidirectionnelles (VMA 70-80-90) | 38% | 46% |
+| › Routes à 2 x 2 voies (VMA 90-110) | 34% | 39% |
+| Mayotte |  |  |
+| › Artères en centre-ville d'agglomération (VMA 30-50) | 23% | 30% |
+| › Routes en traversée de petite agglomération (VMA 30-50) | 28% | 44% |
+| › Entrées-sorties d'agglomération (VMA 50) | 31% | 55% |
+| › Routes bidirectionnelles (VMA 50-70) | 19% | 43% |
+| Polynésie française |  |  |
+| › Artères en centre-ville d'agglomération (VMA 50-60) | 58% | 70% |
+| › Routes en traversée de petite agglomération (VMA 30-40) | 80% | 90% |
+| › Entrées-sorties d'agglomération (VMA 40-60) | 27% | 65% |
+| › Routes bidirectionnelles (VMA 40-50) | 35% | 69% |
 <!-- /tableau -->
 
 La mesure 35 du Comité interministériel de sé-curité routière de juillet 2023 prévoit d’améliorer la connaissance des comportements (axe « Agir pour une meilleure sécurité routière dans les Outre-mer »). Les observations de vitesses et de comportements réalisés en 2024 sur 6 territoires s’inscrivent dans ce cadre, avec des recueils de données vitesses par radars et des observations par des enquêteurs sur 10 points de mesure (20 points de mesure à La Réunion). En Polynésie fran-çaise, la réglementation relève des autorités locales, avec un code de la route spécifique, inspiré du code appliqué en France métropolitaine, à l’inverse des DROM régis par l’identité législative. Les données recueillies offrent une photographie utile mais non représentative de chacun des territoires. Dans ces conditions, les disparités entre territoires doivent être interprétées avec prudence.
@@ -5827,20 +5929,19 @@ en milliers
 Source : Insee - population par âge et sexe, au 1er janvier, projection de la population 2007-2060 scénario central Population en part et en millions par tranche d’âges en 2010, 2024, 2030 et 2050, en France métropolitaine
 
 <!-- tableau id=p074-t310 pages=74 -->
-|  | 2010 2024 | 2030 2050 |
-| --- | --- | --- |
-|  | % M % M | % M % M |
-| › 0-13 ans | 17% 10,8 15% 10 | ,3 16% 10,9 16% 11,3 |
-| ›› 14-17 ans | 5% 3,1 5% 3 | ,3 5% 3,2 4% 3,3 |
-| ››› 18-24 ans | 9% 5,5 8% 5 | ,5 8% 5,7 8% 5,6 |
-| ››› 25-34 ans | 12% 7,7 12% 7 | ,7 12% 8,0 11% 8,3 |
-| ››› 35-44 ans | 14% 8,7 13% 8 | ,4 12% 8,3 12% 8,6 |
-| ››› 45-54 ans | 14% 8,5 13% 8 | ,4 12% 8,0 11% 8,3 |
-| ›› 55-64 ans | 13% 7,9 13% 8 | ,4 12% 8,3 11% 8,1 |
-| ›› 65-74 ans | 8% 5,0 11% 7 | ,4 11% 7,6 10% 7,4 |
-| ››› 75-84 ans | 6% 4,0 7% 4 | ,7 9% 6,0 9% 6,8 |
-| ›› 85 ans et + | 2% 1,6 3% 2 | ,2 4% 2,5 7% 4,8 |
-| › Total | 62,8 66 | ,2 68,5 72,3 |
+|  | 2010 › % | 2010 › M | 2024 › % | 2024 › M | 2030 › % | 2030 › M | 2050 › % | 2050 › M |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0-13 ans | 17% | 10,8 | 15% | 10,3 | 16% | 10,9 | 16% | 11,3 |
+| 14-17 ans | 5% | 3,1 | 5% | 3,3 | 5% | 3,2 | 4% | 3,3 |
+| 18-24 ans | 9% | 5,5 | 8% | 5,5 | 8% | 5,7 | 8% | 5,6 |
+| 25-34 ans | 12% | 7,7 | 12% | 7,7 | 12% | 8,0 | 11% | 8,3 |
+| 35-44 ans | 14% | 8,7 | 13% | 8,4 | 12% | 8,3 | 12% | 8,6 |
+| 45-54 ans | 14% | 8,5 | 13% | 8,4 | 12% | 8,0 | 11% | 8,3 |
+| 55-64 ans | 13% | 7,9 | 13% | 8,4 | 12% | 8,3 | 11% | 8,1 |
+| 65-74 ans | 8% | 5,0 | 11% | 7,4 | 11% | 7,6 | 10% | 7,4 |
+| 75-84 ans | 6% | 4,0 | 7% | 4,7 | 9% | 6,0 | 9% | 6,8 |
+| 85 ans et + | 2% | 1,6 | 3% | 2,2 | 4% | 2,5 | 7% | 4,8 |
+| Total |  | 62,8 |  | 66,2 |  | 68,5 |  | 72,3 |
 
 - **Source** : Insee - population, au 1er janvier, projection de la population 2007-2060 scénario central, traitement ONISR
 <!-- /tableau -->
@@ -5951,7 +6052,7 @@ Hommes Femmes
 <!-- tableau id=p075-t310 pages=75 -->
 - **Titre** : Nombre de personnes tuées ou blessées par million d’habitants, et nombre de personnes tuées pour 100 blessés, selon la classe d’âge
 
-| 2024 | Nombre de victimes par million d'habitants › Tués | Nombre de victimes par million d'habitants › MAIS | Nombre de victimes par million d'habitants › 3+ MAIS1-2 | Nb de tués pour 100 MAIS3+ | Nb de MAIS3+ pour 100 MAIS1-2 |
+| 2024 | Nombre de victimes par million d'habitants › Tués | Nombre de victimes par million d'habitants › MAIS3+ | Nombre de victimes par million d'habitants › MAIS1-2 | Nb de tués pour 100 MAIS3+ | Nb de MAIS3+ pour 100 MAIS1-2 |
 | --- | --- | --- | --- | --- | --- |
 | 0-13 ans | 4 | 71 | 1 317 | 6 | 5 |
 | 14-17 ans | 28 | 476 | 6 683 | 6 | 7 |
@@ -6260,44 +6361,23 @@ Promenade / loisirs Domicile/travail ou école Utilisation professionnelle Cours
 
 ###### Hommes tués selon le mode de déplacement et l’antagoniste principal de l’accident en 2024
 
-Dans une collision avec
-
-Tués
-
-0,5 1,5 2,5 3,5 4,5 5,5 6,5 7,5 8,5 9,5 10,5
-
-Sans tiers
-
-Total Autres
-
 <!-- tableau id=p076-t669 pages=76 -->
-- **Titre** : ∅
+| Tués | Dans une collision avec › Piéton | Dans une collision avec › Vélo | Dans une collision avec › EDPm | Dans une collision avec › Cyclomoteur | Dans une collision avec › Motocyclette | Dans une collision avec › VT | Dans une collision avec › VU | Dans une collision avec › PL | Dans une collision avec › TC | Dans une collision avec › Autres | Sans tiers | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Piéton | 0 | 0 | 3 | 1 | 5 | 168 | 36 | 39 | 8 | 19 | 0 | 279 |
+| Vélo | 1 | 3 | 0 | 1 | 5 | 69 | 15 | 18 | 1 | 2 | 79 | 194 |
+| EDPm | 0 | 0 | 0 | 0 | 0 | 17 | 2 | 3 | 1 | 0 | 16 | 39 |
+| Cyclomoteur | 0 | 0 | 0 | 0 | 0 | 63 | 9 | 6 | 2 | 7 | 30 | 117 |
+| Motocyclette | 1 | 2 | 0 | 0 | 9 | 230 | 36 | 29 | 3 | 19 | 229 | 558 |
+| VT | 1 | 1 | 0 | 0 | 0 | 248 | 49 | 125 | 14 | 14 | 629 | 1081 |
+| VU | 0 | 0 | 0 | 0 | 0 | 15 | 6 | 23 | 3 | 0 | 58 | 105 |
+| PL | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 6 | 0 | 0 | 20 | 28 |
+| TC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 |
+| Autres | 0 | 0 | 0 | 0 | 1 | 9 | 6 | 5 | 0 | 0 | 40 | 61 |
+| Total | 3 | 6 | 3 | 2 | 20 | 821 | 159 | 254 | 32 | 61 | 1104 | 2465 |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 0 |  | 3 |  | 1 |  | 5 |  | 168 |  | 36 |  | 39 |  | 8 |  | 19 | 0 279 |
-|  | 1 |  | 3 |  | 0 |  | 1 |  | 5 |  | 69 |  | 15 |  | 18 |  | 1 |  | 2 | 79 194 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 17 |  | 2 |  | 3 |  | 1 |  | 0 | 16 39 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 63 |  | 9 |  | 6 |  | 2 |  | 7 | 30 117 |
-|  | 1 |  | 2 |  | 0 |  | 0 |  | 9 |  | 230 |  | 36 |  | 29 |  | 3 |  | 19 | 229 558 |
-|  | 1 |  | 1 |  | 0 |  | 0 |  | 0 |  | 248 |  | 49 |  | 125 |  | 14 |  | 14 | 629 1081 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 15 |  | 6 |  | 23 |  | 3 |  | 0 | 58 105 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 2 |  | 0 |  | 6 |  | 0 |  | 0 | 20 28 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 2 2 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 9 |  | 6 |  | 5 |  | 0 |  | 0 | 40 61 |
-| 0 |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 11 12 |
-|  | 3 |  | 6 |  | 3 |  | 2 |  | 20 |  | 821 |  | 159 |  | 254 |  | 32 |  | 61 | 1104 2465 |
+- **Lecture** : 168 hommes piétons ont été tués dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 <!-- /tableau -->
-
-Autres
-
--1,5 -0,5
-
-0 12
-
-Total
-
-Lecture : 168 hommes piétons ont été tués dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 
 <!-- p. 77 -->
 <!-- entete-page: 75 -->
@@ -6585,44 +6665,23 @@ En 2024, 431 femmes non présumées responsables sont décédées sur la route, 
 
 ###### Femmes tuées selon le mode de déplacement et l’antagoniste principal de l’accident en 2024
 
-Dans une collision avec
-
-Tués
-
-0,5 1,5 2,5 3,5 4,5 5,5 6,5 7,5 8,5 9,5 10,5
-
-Sans tiers
-
-∅
-
 <!-- tableau id=p078-t663 pages=78 -->
-- **Titre** : Total Autres
+| Tués | Dans une collision avec › Piéton | Dans une collision avec › Vélo | Dans une collision avec › EDPm | Dans une collision avec › Cyclomoteur | Dans une collision avec › Motocyclette | Dans une collision avec › VT | Dans une collision avec › VU | Dans une collision avec › PL | Dans une collision avec › TC | Dans une collision avec › Autres | Sans tiers | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Piéton | 0 | 3 | 3 | 3 | 4 | 92 | 23 | 28 | 9 | 12 | 0 | 177 |
+| Vélo | 0 | 1 | 0 | 0 | 0 | 11 | 2 | 10 | 0 | 2 | 4 | 30 |
+| EDPm | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 2 | 0 | 0 | 2 | 6 |
+| Cyclomoteur | 0 | 0 | 0 | 0 | 0 | 4 | 1 | 0 | 0 | 0 | 1 | 6 |
+| Motocyclette | 0 | 0 | 0 | 0 | 1 | 17 | 1 | 4 | 0 | 2 | 14 | 39 |
+| VT | 0 | 0 | 0 | 0 | 1 | 163 | 31 | 71 | 5 | 5 | 161 | 437 |
+| VU | 0 | 0 | 0 | 0 | 0 | 5 | 1 | 3 | 0 | 0 | 6 | 15 |
+| PL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 2 |
+| TC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Autres | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 2 | 0 | 0 | 6 | 11 |
+| Total | 0 | 4 | 3 | 3 | 6 | 296 | 60 | 121 | 14 | 21 | 200 | 728 |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 3 |  | 3 |  | 3 |  | 4 |  | 92 |  | 23 |  | 28 |  | 9 |  | 12 |  | 0 |  | 177 |  |
-|  | 0 |  | 1 |  | 0 |  | 0 |  | 0 |  | 11 |  | 2 |  | 10 |  | 0 |  | 2 |  | 4 |  | 30 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 2 |  | 0 |  | 2 |  | 0 |  | 0 |  | 2 |  | 6 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 4 |  | 1 |  | 0 |  | 0 |  | 0 |  | 1 |  | 6 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 17 |  | 1 |  | 4 |  | 0 |  | 2 |  | 14 |  | 39 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 163 |  | 31 |  | 71 |  | 5 |  | 5 |  | 161 |  | 437 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 5 |  | 1 |  | 3 |  | 0 |  | 0 |  | 6 |  | 15 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 0 |  | 0 |  | 1 |  | 2 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 5 |  | 5 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 2 |  | 1 |  | 2 |  | 0 |  | 0 |  | 6 |  | 11 |  |
-| 0 |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 |  | 12 |
-|  | 0 |  | 4 |  | 3 |  | 3 |  | 6 |  | 296 |  | 60 |  | 121 |  | 14 |  | 21 |  | 200 |  | 728 |  |
+- **Lecture** : 92 femmes piétonnes ont été tués dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 <!-- /tableau -->
-
-Autres
-
--1,5 -0,5
-
-0 12
-
-Total
-
-Lecture : 92 femmes piétonnes ont été tués dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 
 <!-- p. 79 -->
 <!-- entete-page: 77 -->
@@ -6722,16 +6781,20 @@ conductrice VT passagère VT
 <!-- tableau id=p080-t139 pages=80 -->
 - **Titre** : Evolution de la mortalité des 0-17 ans
 
-| 2024 2023 | 2019 | 2019-2024 | 2023-2024 |
-| --- | --- | --- | --- |
-| 0-13 ans 46 49 | 61 | - 24,6 % | - 6,1 % |
-| 14-17 ans 94 116 | 92 | \+ 2,2 % | - 19,0 % |
-| Évolution annuelle moyenne* |  | 2019 à 2024 | 2010 à 2019 |
-| › Tués 0-17 ans |  | - 1,8 % | - 6,9 % |
-| Tués 18 ans et + |  | - 0,2 % | - 2,0 % |
-| Tous tués |  | - 0,3 % | - 2,3 % |
+|  | 2024 | 2023 | 2019 | 2019-2024 | 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| 0-13 ans | 46 | 49 | 61 | - 24,6 % | - 6,1 % |
+| 14-17 ans | 94 | 116 | 92 | \+ 2,2 % | - 19,0 % |
+<!-- /tableau -->
 
-*Lecture : entre 2010 et 2019, le nombre de 0-17 ans tués a baissé en moyenne de - 6,9 % par an.
+<!-- tableau id=p080-t183 pages=80 -->
+| Évolution annuelle moyenne* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués 0-17 ans | - 1,8 % | - 6,9 % |
+| Tués 18 ans et + | - 0,2 % | - 2,0 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre de 0-17 ans tués a baissé en moyenne de - 6,9 % par an.
 <!-- /tableau -->
 
 ###### Nombre moyen d’enfants et d’adolescents tués par million d’habitants selon l'âge et le sexe
@@ -6779,14 +6842,14 @@ Autres
 11%
 
 <!-- tableau id=p080-t570 pages=80 -->
-- **Titre** : 0%
-
 |  | Piéton | Vélo | EDPm | Cyclo | Moto | VT | Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0-13 ans 14-17 ans | 14 4 | 3 2 | 2 3 | 0 40 | 0 10 | 25 26 | 2 9 | 46 94 |
-<!-- /tableau -->
+| 0-13 ans | 14 | 3 | 2 | 0 | 0 | 25 | 2 | 46 |
+| 14-17 ans | 4 | 2 | 3 | 40 | 10 | 26 | 9 | 94 |
 
-0-13 ans : un enfant est décédé en voiturette et un en quad > 50cc 14-17 ans : 3 sont décédés en voiturette, 2 en tracteur agricole, 2 en bus/car, 2 en véhicule utilitaire
+- **Note** : 0-13 ans : un enfant est décédé en voiturette et un en quad > 50cc
+- **Note** : 14-17 ans : 3 sont décédés en voiturette, 2 en tracteur agricole, 2 en bus/car, 2 en véhicule utilitaire
+<!-- /tableau -->
 
 ###### Nombre d’enfants et d’adolescents tués selon l’âge et le mode de déplacement
 
@@ -6998,21 +7061,21 @@ Sur la même période, le pourcentage de tués lors d’un trajet domicile-trava
 En 2024, un conducteur novice est impliqué dans 21 % des accidents corporels enregistrés dans le fichier BAAC. 650 personnes ont été tuées dans un accident impliquant un conducteur novice dont 65 dans un accident avec un novice de 17-18 ans ayant eu le permis à 17 ans (2 % de la mortalité routière). Parmi ces 650 personnes tuées, 301 sont des con-ducteurs novices et 349 d'autres usagers.
 
 <!-- tableau id=p082-t118 pages=82 -->
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| 2 | Tués |  |  | Évolutions |  | 21 % de fichier BA |
-|  | 024 2023 | 2019 |  | 2019-2024 | 2023-2024 |  |
-| Dans acc. impliquant un novice | 650 589 | 600 |  | \+ 8,3 % | \+ 10,4 % | accident dans un |
-| Novices | 301 268 | 288 |  | \+ 4,5 % | \+ 12,3 % | eu le per |
-| Evolutionmoyenneannuelle* |  |  | 2019à2024 |  | 2010à2019 | Parmi ce ducteurs L'évolutio conducte mentatio |
-| Tués dans accidents impliquant un conducteur novice |  |  | 1,6 % |  | - 5,2 % |  |
-| Tués hors accidents impliquant un conducteur novice |  |  | - 0,8 % |  | - 1,5 % |  |
-| Tous tués |  |  | - 0,3 % |  | - 2,3 % |  |
-
-*Lecture : entre 2010 et 2019, le nombre de tués dans un accident impli- nuelle de
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Évolutions › 2019-2024 | Évolutions › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| Dans acc. impliquant un novice | 650 | 589 | 600 | \+ 8,3 % | \+ 10,4 % |
+| Novices | 301 | 268 | 288 | \+ 4,5 % | \+ 12,3 % |
 <!-- /tableau -->
 
-quant un conducteur novice a diminué en moyenne de - 5,2 % par an.
+<!-- tableau id=p082-t184 pages=82 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués dans accidents impliquant un conducteur novice | 1,6 % | - 5,2 % |
+| Tués hors accidents impliquant un conducteur novice | - 0,8 % | - 1,5 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre de tués dans un accident impliquant un conducteur novice a diminué en moyenne de - 5,2 % par an.
+<!-- /tableau -->
 
 ###### Evolution du nombre de personnes tuées dans un accident impliquant un conducteur novice
 
@@ -7035,7 +7098,9 @@ Conducteurs novices tués Tués dans un accident impliquant un conducteur novice
 
 | Trimestres de permis | 1er | 2è | 3e | 4e | 5e | 6e | 7e | 8e | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Femmes Hommes Ensemble | 16 80 96 | 19 80 99 | 17 70 87 | 7 64 71 | 13 65 78 | 7 62 69 | 9 55 64 | 7 47 54 | 95 523 618 |
+| Femmes | 16 | 19 | 17 | 7 | 13 | 7 | 9 | 7 | 95 |
+| Hommes | 80 | 80 | 70 | 64 | 65 | 62 | 55 | 47 | 523 |
+| Ensemble | 96 | 99 | 87 | 71 | 78 | 69 | 64 | 54 | 618 |
 <!-- /tableau -->
 
 L'évolution des tués dans un accident impliquant un conducteur novice entre 2019 et 2024, est en aug-mentation de +8,3 %, soit une évolution moyenne an-nuelle de +1,6 %. Pendant la même période on ob-serve une baisse des tués dans les accidents n’impli-quant pas un conducteur novice, avec une moyenne annuelle de - 0,3 %.
@@ -7061,12 +7126,15 @@ L'évolution des tués dans un accident impliquant un conducteur novice entre 20
 <!-- tableau id=p082-t671 pages=82 -->
 - **Titre** : Nombre de conducteurs tués selon le mode et l’âge, pour les novices et les expérimentés
 
-|  | Conducteurs novices tués | Conducteurs novices tués | Conducteurs novices tués | Conducteurs expérimentés tués | Conducteurs expérimentés tués | Conducteurs expérimentés tués |
+|  | Conducteurs novices tués › 16-24 ans* | Conducteurs novices tués › 25-29 ans | Conducteurs novices tués › 30-34 ans | Conducteurs expérimentés tués › 18-24 ans | Conducteurs expérimentés tués › 25-29 ans | Conducteurs expérimentés tués › 30-34 ans |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | 16-24 ans* | 25-29 ans | 30-34 ans | 18-24 ans | 25-29 ans | 30-34 ans |
-| › Motocyclettes Véhicules de tourisme Véhicules utilitaires Poids lourds + TC Total | 57(31%) 123(67%) 3(2%) 0(0%) 183(100%) | 14(45%) 16(52%) 1(3%) 0(0%) 31(100%) | 8(32%) 16(64%) 1(4%) 0(0%) 25(100%) | 49(31%) 104(66%) 5(3%) 0(0%) 158(100%) | 44(34%) 79(61%) 6(5%) 0(0%) 129(100%) | 39(34%) 67(59%) 6(5%) 2(2%) 114(100%) |
+| Motocyclettes | 57(31%) | 14(45%) | 8(32%) | 49(31%) | 44(34%) | 39(34%) |
+| Véhicules de tourisme | 123(67%) | 16(52%) | 16(64%) | 104(66%) | 79(61%) | 67(59%) |
+| Véhicules utilitaires | 3(2%) | 1(3%) | 1(4%) | 5(3%) | 6(5%) | 6(5%) |
+| Poids lourds + TC | 0(0%) | 0(0%) | 0(0%) | 0(0%) | 0(0%) | 2(2%) |
+| Total | 183(100%) | 31(100%) | 25(100%) | 158(100%) | 129(100%) | 114(100%) |
 
-*Permis A1 à 16 ans, Permis B à 17 ans
+- **Note** : * Permis A1 à 16 ans, Permis B à 17 ans
 <!-- /tableau -->
 
 [^1]: 1 Les catégories considérées sont les motocyclettes, les VT, VU, PL, TC, quads lourds et engins spéciaux, car ces véhicules nécessitent obligatoirement l'obtention d'un permis pour les utiliser sur une voie ouverte à la circulation publique.
@@ -7082,14 +7150,14 @@ L'évolution des tués dans un accident impliquant un conducteur novice entre 20
 | Motocyclettes | 88 | 32 | 73% | 80% |
 | Véhicules de tourisme | 294 | 82 | 78% | 70% |
 | Véhicules utilitaires | 27 | 8 | 77% | 73% |
-| \+ TC + autres Poids lourds | 31 | 56 | 36% | 41% |
+| Poids lourds + TC + autres | 31 | 56 | 36% | 41% |
 | TOTAL | 440 | 178 | 71% | 70% |
 <!-- /tableau -->
 
 <!-- tableau id=p083-t274 pages=83 -->
 - **Titre** : Nombre de conducteurs novices selon le facteur de vitesse excessive dans les accidents mortels
 
-|  | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs expérimentés 20-34 ans Part facteur vitesse |
+|  | Conducteurs novices › Facteur vitesse identifié | Conducteurs novices › Facteur vitesse non identifié | Conducteurs novices › Part facteur vitesse | Conducteurs expérimentés 20-34 ans › Part facteur vitesse |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 52 | 68 | 43% | 55% |
 | Véhicules de tourisme | 156 | 220 | 41% | 31% |
@@ -7097,8 +7165,6 @@ L'évolution des tués dans un accident impliquant un conducteur novice entre 20
 | Poids lourds + TC + autres | 2 | 85 | 2% | 7% |
 | TOTAL | 219 | 399 | 35% | 32% |
 <!-- /tableau -->
-
-###### Nombre de conducteurs novices selon leur alcoolémie dans les accidents mortels
 
 #### Professions et catégories socio-professionnelles (PCS)
 
@@ -7129,28 +7195,30 @@ Dans les accidents mortels, une vitesse excessive est identifiée chez 35 % des 
 En 2024, l’alcool est présent chez 20 % des con-ducteurs novices impliqués dans un accident mor-tel, soit une part inférieure à celle des conducteurs expérimentés âgés de 20 à 34 ans (26 %) ; les stu-péfiants sont aussi un facteur pour les conducteurs novices (14 %), inférieur au taux des conducteurs expérimentés âgés de 20 à 34 ans (18 %).
 
 <!-- tableau id=p083-t463 pages=83 -->
-| Conducteurs novices selon l'alcoolémie positive |  | Conducteurs novices selon l'alcoolémie › connue | Conducteurs novices selon l'alcoolémie › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
+- **Titre** : Nombre de conducteurs novices selon leur alcoolémie dans les accidents mortels
+
+|  | Conducteurs novices selon l'alcoolémie › positive | Conducteurs novices selon l'alcoolémie › connue | Conducteurs novices selon l'alcoolémie › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 15 | 93 | 16% | 34% |
 | Véhicules de tourisme | 81 | 330 | 25% | 29% |
 | Véhicules utilitaires | 12 | 32 | 38% | 15% |
-| \+ TC + autres Poids lourds | 0 | 86 | 0% | 5% |
+| Poids lourds + TC + autres | 0 | 86 | 0% | 5% |
 | TOTAL | 108 | 541 | 20% | 26% |
 <!-- /tableau -->
-
-###### Nombre de conducteurs novices selon la présence de stupéfiants dans les accidents mortels
 
 La proportion de conducteurs d’automobiles novices positifs à l’alcool est inférieure à celles des conduc-teurs expérimentés de 20-34 ans (resp. 25 % et 29 %). Concernant les motos, les parts de conduc-teurs novices positifs à alcool ou aux stupéfiants sont deux fois inférieures à celles des conducteurs expéri-mentés âgés de 20-34 ans.
 
 La part des conducteurs novices contrôlés positifs aux stupéfiants impliqués dans un accident mortel varie en fonction de l'âge : 17 % chez les 20-24 ans, 25 % chez les 25-29 ans avec un légère à 23 % chez
 
 <!-- tableau id=p083-t648 pages=83 -->
-| Conducteurs novices selon le contrôle stupéfiant positive |  | Conducteurs novices selon le contrôle stupéfiant › connue | Conducteurs novices selon le contrôle stupéfiant › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
+- **Titre** : Nombre de conducteurs novices selon la présence de stupéfiants dans les accidents mortels
+
+|  | Conducteurs novices selon le contrôle stupéfiant › positive | Conducteurs novices selon le contrôle stupéfiant › connue | Conducteurs novices selon le contrôle stupéfiant › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 11 | 90 | 12% | 31% |
 | Véhicules de tourisme | 54 | 316 | 17% | 18% |
 | Véhicules utilitaires | 4 | 32 | 13% | 10% |
-| \+ TC + autres Poids lourds | 3 | 83 | 4% | 4% |
+| Poids lourds + TC + autres | 3 | 83 | 4% | 4% |
 | TOTAL | 72 | 521 | 14% | 18% |
 <!-- /tableau -->
 
@@ -7165,22 +7233,33 @@ En 2024, les conditions météo ou la luminosité n’in-duisent pas de différe
 
 Les jeunes adultes sont majoritairement tués la nuit et en fin de semaine. Leur mortalité par million d’habitants (97) est deux fois supérieure à celle de l’ensemble de la population.
 
-<!-- tableau id=p084-t189 pages=84 -->
-- **Titre** : Les jeunes adultes représentent 20 % des présumés responsables d’accidents mortels, 17 % des tués, 19 % des blessés qui garderont des séquelles, pour 8 % de la population française.
+###### Les jeunes adultes représentent 20 % des présumés responsables d’accidents mortels, 17 % des tués, 19 % des blessés qui garderont des séquelles, pour 8 % de la population française.
 
-| Tués › 2024 2023 | 2019 |  | Evolution › 2019-2024 | Evolution | Evolution › 2023-2024 |
+<!-- tableau id=p084-t189 pages=84 -->
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
-| Jeunes Adultes 529 497 | 549 |  | - 3,6 % |  | \+ 6,4 % |
-| Evolution moyenne annuelle* |  |  | 2019 à 2024 |  | 2010 à 2019 |
-| › Tués jeunes adultes |  |  | - 0,7 % |  | - 4,5 % |
-| Tués non jeunes adultes |  |  | - 0,2 % |  | - 1,8 % |
-| › Tous tués ecture : entre 2010 et 2019, minué en moyenne de - 4,5 % | le nombre par an. |  | - 0,3 % |  | - 2,3 % |
-| Nombre de jeunes adultes tués selon le situation vis-à-vis du véhicule |  |  |  | sexe et la |  |
-| Piétons 8 24 |  |  |  |  |  |
-| Passagers 33 80 |  |  |  |  |  |
-| › Conducteurs 47 |  |  |  |  | 337 |
-| › 0 100 Femme |  | 200 300 Homme |  |  | 400 |
+| Jeunes Adultes | 529 | 497 | 549 | - 3,6 % | \+ 6,4 % |
 <!-- /tableau -->
+
+<!-- tableau id=p084-t237 pages=84 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués jeunes adultes | - 0,7 % | - 4,5 % |
+| Tués non jeunes adultes | - 0,2 % | - 1,8 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre de jeunes adultes tués a diminué en moyenne de - 4,5 % par an.
+<!-- /tableau -->
+
+<!-- figure id=p084-f01 pages=84 -->
+- **Titre** : Nombre de jeunes adultes tués selon le sexe et la situation vis-à-vis du véhicule
+
+|  | Femme | Homme |
+| --- | --- | --- |
+| Piétons | 8 | 24 |
+| Passagers | 33 | 80 |
+| Conducteurs | 47 | 337 |
+<!-- /figure -->
 
 ###### Répartition des jeunes adultes tués selon le milieu routier
 
@@ -7434,18 +7513,22 @@ Accidents sans tiers Accidents avec tiers
 
 Les seniors sont tués principalement en journée, plus souvent en agglomération que les jeunes. Avec l’âge, la gravité des accidents augmente, comme la part des piétons dans la mortalité.
 
+###### Les 85 ans et plus représentent 4 % des présu-més responsables d’accidents mortels et 6 % des tués (respectivement 8 % et 11 % pour les 75-84 ans, ainsi que 9 % et 11 % pour les 65-74 ans).
+
 <!-- tableau id=p086-t176 pages=86 -->
-- **Titre** : Les 85 ans et plus représentent 4 % des présu-més responsables d’accidents mortels et 6 % des tués (respectivement 8 % et 11 % pour les 75-84 ans, ainsi que 9 % et 11 % pour les 65-74 ans).
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| Seniors | 900 | 887 | 849 | \+ 6,0 % | \+ 1,5 % |
+<!-- /tableau -->
 
-| Tués › 2024 2023 | 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
-| --- | --- | --- | --- |
-| Seniors 900 887 | 849 | \+ 6,0 % | \+ 1,5 % |
-| Evolution moyenne annuelle* |  | 2019 à 2024 | 2019 à 2024 2010 à 2019 |
-| Tués séniors de plus de 65 ans |  | \+ 1,2 % | \+ 1,2 % |
-| Tués de moins de 65 ans |  | - 0,9 % | - 3,3 % |
-| Tous tués |  | - 0,3 % | - 2,3 % |
+<!-- tableau id=p086-t225 pages=86 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués séniors de plus de 65 ans | \+ 1,2 % | \+ 1,2 % |
+| Tués de moins de 65 ans | - 0,9 % | - 3,3 % |
+| Tous tués | - 0,3 % | - 2,3 % |
 
-*Lecture : entre 2010 et 2019, le nombre de seniors tués a augmenté en moyenne de + 1,2 % par an.
+- **Lecture** : entre 2010 et 2019, le nombre de seniors tués a augmenté en moyenne de + 1,2 % par an.
 <!-- /tableau -->
 
 ###### Évolution du nombre de seniors tués selon le milieu routier
@@ -8044,18 +8127,18 @@ Les principaux facteurs observés pour les présumés responsables d’accidents
 
 ### Les accidents liés au travail
 
-<!-- tableau id=p090-t130 pages=90 -->
-- **Titre** : En 2024, 42 % des décès se produisent dans un accident dont au moins un usager circule au cours d’un trajet lié au travail et dans lequel le motif de trajet est connu pour tous les protago-nistes.
+###### En 2024, 42 % des décès se produisent dans un accident dont au moins un usager circule au cours d’un trajet lié au travail et dans lequel le motif de trajet est connu pour tous les protago-nistes.
 
-| Tués 2024 202 › Dans un accident Impliquant une personne en trajet lié au travail | Tués 2024 202 › 1 349 1 3 | 3 2019 › 84 1 446 |
-| --- | --- | --- |
-| dont en trajet lié au travail | 549 5 | 55 511 |
-| dont en trajet domicile-travail | 407 3 | 73 371 |
-| dont en trajet professionnel | 142 1 | 82 140 |
-| Déplacements liés au travail et p |  |  |
+<!-- tableau id=p090-t130 pages=90 -->
+| Tués | 2024 | 2023 | 2019 |
+| --- | --- | --- | --- |
+| Dans un accident Impliquant une personne en trajet lié au travail | 1 349 | 1 384 | 1 446 |
+| dont en trajet lié au travail | 549 | 555 | 511 |
+| dont en trajet domicile-travail | 407 | 373 | 371 |
+| dont en trajet professionnel | 142 | 182 | 140 |
 <!-- /tableau -->
 
-###### type de trajet, selon le mode
+###### Déplacements liés au travail et personnes tuées par type de trajet, selon le mode
 
 2%
 
@@ -8706,11 +8789,14 @@ En 2024, 46 millions de véhicules (hors 2RM) sont immatriculés en France, dont
 <!-- tableau id=p094-t638 pages=94 -->
 |  |  | 1990 | 1995 | 2000 | 2005 | 2010 | 2014 | 2019 | 2020 | 2021 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| al ier nation | Autoroutes, dont : |  |  |  | 133,0 | 143,3 | 146,2 | 159,9 | 129,0 | 153,7 | 167,2 | 164,5 |
-|  | Autoroutes concédées Autoroutes interurbaines Autoroutes et voies rapides urbaines | 42,5 | 54,0 | 65,8 | 77,3 21,1 34,6 | 84,1 23,4 35,8 | 87,3 23,7 35,3 | 97,0 26,3 36,6 | 75,8 21,2 32,0 | 91,5 24,5 37,7 | 100,8 25,6 40,7 | 97,1 25,7 41,6 |
-| › out seau r | Routes nationales, dont : |  |  |  | 45,7 | 48,1 | 49,2 | 51,4 | 41,0 | 48,1 | 50,5 | 50,5 |
-|  | RN interurbaines à caractéristiques autoroutières Autres routes nationales | 18,9 | 20,2 | 22,1 | 22,2 23,4 | 24,8 23,3 | 26,4 22,8 | 29,2 22,2 | 23,6 17,3 | 28,3 19,8 | 30,0 20,5 | 29,8 20,7 |
-| › Ré | Ensemble du réseau national | 105,6 | 131,2 | 161,2 | 178,7 | 191,4 | 195,4 | 211,3 | 169,9 | 201,8 | 217,7 | 215,0 |
+| Réseau routier national | Autoroutes, dont : |  |  |  | 133,0 | 143,3 | 146,2 | 159,9 | 129,0 | 153,7 | 167,2 | 164,5 |
+| Réseau routier national | Autoroutes concédées | 42,5 | 54,0 | 65,8 | 77,3 | 84,1 | 87,3 | 97,0 | 75,8 | 91,5 | 100,8 | 97,1 |
+| Réseau routier national | Autoroutes interurbaines |  |  |  | 21,1 | 23,4 | 23,7 | 26,3 | 21,2 | 24,5 | 25,6 | 25,7 |
+| Réseau routier national | Autoroutes et voies rapides urbaines |  |  |  | 34,6 | 35,8 | 35,3 | 36,6 | 32,0 | 37,7 | 40,7 | 41,6 |
+| Réseau routier national | Routes nationales, dont : |  |  |  | 45,7 | 48,1 | 49,2 | 51,4 | 41,0 | 48,1 | 50,5 | 50,5 |
+| Réseau routier national | RN interurbaines à caractéristiques autoroutières |  |  |  | 22,2 | 24,8 | 26,4 | 29,2 | 23,6 | 28,3 | 30,0 | 29,8 |
+| Réseau routier national | Autres routes nationales | 18,9 | 20,2 | 22,1 | 23,4 | 23,3 | 22,8 | 22,2 | 17,3 | 19,8 | 20,5 | 20,7 |
+| Réseau routier national | Ensemble du réseau national | 105,6 | 131,2 | 161,2 | 178,7 | 191,4 | 195,4 | 211,3 | 169,9 | 201,8 | 217,7 | 215,0 |
 |  | Autres routes (4) | 319,7 | 342,9 | 366,5 | 389,3 | 396,1 | 403,6 | 420,9 | 349,8 | 370,9 | 389,0 | 392,9 |
 |  | Ensemble | 425,3 | 474,1 | 527,7 | 568,0 | 587,5 | 599,1 | 632,2 | 519,8 | 572,7 | 606,7 | 607,9 |
 
@@ -8728,56 +8814,33 @@ En 2024, 61 % des personnes tuées l’ont été dans un accident sans tiers imp
 
 ###### Tués selon leur mode de déplacement et l’antagoniste principal de l’accident en 2024
 
-Sans
-
-Dans une collision avec
-
-tiers
-
-∅
-
-Tués
-
-Total Autres
-
-0,5 1,5 2,5 3,5 4,5 5,5 6,5 7,5 8,5 9,5 10,5
-
 <!-- tableau id=p095-t185 pages=95 -->
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 3 |  | 6 |  | 4 |  | 9 | 260 | 59 |  | 67 |  | 17 |  | 31 | 0 456 |
-|  | 1 |  | 4 |  | 0 |  | 1 |  | 5 | 80 | 17 |  | 28 |  | 1 |  | 4 | 83 224 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 19 | 2 |  | 5 |  | 1 |  | 0 | 18 45 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 67 | 10 |  | 6 |  | 2 |  | 7 | 31 123 |
-|  | 1 |  | 2 |  | 0 |  | 0 |  | 10 | 247 | 37 |  | 33 |  | 3 |  | 21 | 243 597 |
-|  | 1 |  | 1 |  | 0 |  | 0 |  | 1 | 411 | 80 |  | 196 |  | 19 |  | 19 | 790 1518 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 20 | 7 |  | 26 |  | 3 |  | 0 | 64 120 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 2 | 0 |  | 7 |  | 0 |  | 0 | 21 30 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 | 0 | 0 |  | 0 |  | 0 |  | 0 | 7 7 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 1 | 11 | 7 |  | 7 |  | 0 |  | 0 | 46 72 |
-| 0 |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 6 |  | 7 |  | 8 |  | 9 |  | 10 11 12 |
-|  | 3 |  | 10 |  | 6 |  | 5 |  | 26 | 1117 | 219 |  | 375 |  | 46 |  | 82 | 1304 3193 |
+| Tués | Dans une collision avec › Piéton | Dans une collision avec › Vélo | Dans une collision avec › EDPm | Dans une collision avec › Cyclomoteur | Dans une collision avec › Motocyclette | Dans une collision avec › VT | Dans une collision avec › VU | Dans une collision avec › PL | Dans une collision avec › TC | Dans une collision avec › Autres | Sans tiers | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Piéton | 0 | 3 | 6 | 4 | 9 | 260 | 59 | 67 | 17 | 31 | 0 | 456 |
+| Vélo | 1 | 4 | 0 | 1 | 5 | 80 | 17 | 28 | 1 | 4 | 83 | 224 |
+| EDPm | 0 | 0 | 0 | 0 | 0 | 19 | 2 | 5 | 1 | 0 | 18 | 45 |
+| Cyclomoteur | 0 | 0 | 0 | 0 | 0 | 67 | 10 | 6 | 2 | 7 | 31 | 123 |
+| Motocyclette | 1 | 2 | 0 | 0 | 10 | 247 | 37 | 33 | 3 | 21 | 243 | 597 |
+| VT | 1 | 1 | 0 | 0 | 1 | 411 | 80 | 196 | 19 | 19 | 790 | 1518 |
+| VU | 0 | 0 | 0 | 0 | 0 | 20 | 7 | 26 | 3 | 0 | 64 | 120 |
+| PL | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 7 | 0 | 0 | 21 | 30 |
+| TC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 7 |
+| Autres | 0 | 0 | 0 | 0 | 1 | 11 | 7 | 7 | 0 | 0 | 46 | 72 |
+| Total | 3 | 10 | 6 | 5 | 26 | 1117 | 219 | 375 | 46 | 82 | 1304 | 3193 |
+
+- **Lecture** : 260 piétons ont été tuées dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 <!-- /tableau -->
 
-Autres
-
--1,5 -0,5
-
-12
-
-Total
-
-Lecture : 260 piétons ont été tuées dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT. Présumés responsables d’accidents mortels
+#### Présumés responsables d’accidents mortels
 
 ###### Parmi les présumés responsables d’accidents mortels, 83 % sont des hommes. Plus de la moitié des conducteurs présumés responsables sont des conducteurs de VT. Les trois quarts des présumés responsables conducteurs de VT sont des hommes, dont près de la moitié ont entre 18 et 34 ans.
 
 <!-- tableau id=p095-t417 pages=95 -->
 - **Titre** : Nombre de présumés responsables d’accidents mortels (vivants ou décédés) selon le mode, le genre et l’âge
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Piéton › H | Piéton › F | vélo › H | vélo › F | EDPm › H | EDPm › F | 2RM › H | 2RM › F | 2RM › NC | VT › H | VT › F | VT › NC | VU › H | VU › F | VU › NC | PL › H | PL › F | TC › H | TC › F | Autres › H | Autres › F | NC › H | NC › F | NC › NC | Sous total › H | Sous total › F | Sous total › NC | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Piéton |  | vélo |  | EDPm |  | 2RM |  |  | VT |  |  | VU |  |  | PL |  | TC |  | Autres |  | NC |  |  | Sous total |  |  | Total |
-|  | H | F | H | F | H | F | H | F | NC | H | F | NC | H | F | NC | H | F | H | F | H | F | H | F | NC | H | F | NC |  |
 | 0-13 ans | 2 | 2 |  |  | 1 | 1 | 0 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 3 | 3 |  | 6 |
 | 14-17 ans | 3 |  | 1 |  | 3 | 1 | 29 | 2 |  | 12 | 3 |  | 4 |  |  |  |  |  |  | 7 |  |  |  |  | 59 | 6 |  | 65 |
 | 18-24 ans | 17 | 4 | 7 |  | 8 | 1 | 117 | 1 |  | 345 | 74 |  | 28 | 1 |  | 13 | 1 |  |  | 6 | 1 | 2 |  |  | 543 | 83 |  | 626 |
@@ -8788,11 +8851,13 @@ Lecture : 260 piétons ont été tuées dans un accident où l’antagoniste pri
 | 65-74 ans | 7 | 8 | 36 | 2 | 1 |  | 28 | 0 |  | 122 | 41 |  | 14 |  |  | 3 |  | 1 |  | 8 | 1 |  |  |  | 220 | 52 |  | 272 |
 | 75-84 ans | 16 | 7 | 28 | 3 |  |  | 4 | 0 |  | 134 | 63 |  | 5 | 1 |  |  |  | 1 |  | 7 | 2 |  |  |  | 195 | 76 |  | 271 |
 | 85 ans et + | 4 | 5 | 4 |  |  |  | 1 | 0 |  | 80 | 19 |  | 1 |  |  |  |  |  |  | 1 |  |  |  |  | 91 | 24 |  | 115 |
-| NC |  |  |  |  |  |  |  | 0 | 1 | 5 |  | 3 |  |  | 7 |  |  |  |  |  |  |  |  | 6 | 0 | 0 | 31 | 31 |
-| Total | 119 | 38 | 122 | 11 | 30 | 7 | 522 | 13 | 1 | 5 1 392 | 404 | 3 | 209 | 17 | 7 | 135 | 2 | 19 | 2 | 75 | 11 | 2 |  | 6 | 2 625 | 505 | 31 | 3 161 |
+| NC |  |  |  |  |  |  |  | 0 | 15 |  |  | 3 |  |  | 7 |  |  |  |  |  |  |  |  | 6 | 0 | 0 | 31 | 31 |
+| Total | 119 | 38 | 122 | 11 | 30 | 7 | 522 | 13 | 15 | 1 392 | 404 | 3 | 209 | 17 | 7 | 135 | 2 | 19 | 2 | 75 | 11 | 2 |  | 6 | 2 625 | 505 | 31 | 3 161 |
+
+- **Note** : H : hommes, F : femmes, NC : non connu (conducteurs en fuite non retrouvé)
 <!-- /tableau -->
 
-H : hommes, F : femmes, NC : non connu (conducteurs en fuite non retrouvé) Personnes tuées non présumées responsables
+#### Personnes tuées non présumées responsables
 
 Parmi les 3 193 personnes décédées en 2024, 63 % étaient présumées responsables de leur accident, 4 % étaient victimes non responsables mais le PR n’a pas survécu, et 32 % étaient victimes non responsables alors que leur PR a survécu à l’accident. Les personnes tuées non présumées responsables comptent 302 des piétons (26 %), 344 conducteurs de véhicules* (29 %) et 418 passagers de véhicules* (34 %).
 
@@ -8823,19 +8888,22 @@ Parmi les 3 193 personnes décédées en 2024, 63 % étaient présumées respons
 
 ###### Il y a autant d’hommes que de femmes parmi les piétons tués seniors.
 
-<!-- tableau id=p096-t154 pages=96 -->
-- **Titre** : Hors agglomération, la moitié des piétons tués sont des hommes âgés de 18 à 54 ans, la nuit.
+###### Hors agglomération, la moitié des piétons tués sont des hommes âgés de 18 à 54 ans, la nuit.
 
+<!-- tableau id=p096-t154 pages=96 -->
 |  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
 | Piétons | 456 | 439 | 483 | - 5,6 % | \+ 3,9 % |
-| Evolution moyenne annuelle* |  |  |  |  |  |
-|  |  |  |  | 2019 à 2024 | 2010 à 2019 |
-| › Tués piétons |  |  |  | - 1,1 % | \+ 0,0 % |
-| Tués non piétons |  |  |  | - 0,2 % | - 2,6 % |
-| Tous tués |  |  |  | - 0,3 % | - 2,3 % |
+<!-- /tableau -->
 
-*Lecture : entre 2019 et 2024, le nombre de tués piétons a diminué en moyenne de -1,1 % par an.
+<!-- tableau id=p096-t205 pages=96 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués piétons | - 1,1 % | \+ 0,0 % |
+| Tués non piétons | - 0,2 % | - 2,6 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2019 et 2024, le nombre de tués piétons a diminué en moyenne de -1,1 % par an.
 <!-- /tableau -->
 
 Les engins de déplacement personnel sans moteur (EDPsm) regroupent les trottinettes non électriques, les rollers, les skateboards… Au sens du code de la route, ils sont assimilés à des piétons et donc considérés comme tels dans cette fiche et l’ensemble du bilan. En 2024, 2 utilisateurs d’EDPsm sont décédés. Les utilisateurs d’EDPsm représentent 3 % des blessés piétons enregistrés dans le BAAC.
@@ -9117,15 +9185,19 @@ La mortalité cycliste augmente, en particulier en agglomération (+ 14 %). La m
 En 2024, 32 usagers de Vélo à Assistance Electrique (VAE) sont décédés (14 % des tués à vélo), soit 3 tués de plus qu’en 2023. Deux tiers des tués en VAE le sont en agglomération. La tranche d’âge la plus représentée est celle des seniors de 65-74 ans avec 10 tués.
 
 <!-- tableau id=p098-t209 pages=98 -->
-| 2024 | Tués › 2023 | 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
-| --- | --- | --- | --- | --- |
-| Cyclistes 224 | 221 | 187 | \+ 19,8 % | \+ 1,4 % |
-| Evolution moyenne annuelle* |  |  | 2019 à 2024 | 2010 à 2019 |
-| › Tués cyclistes |  |  | \+ 3,7 % | \+ 2,7 % |
-| Tués non cyclistes |  |  | - 0,6 % | - 2,5 % |
-| Tous tués |  |  | - 0,3 % | - 2,3 % |
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| Cyclistes | 224 | 221 | 187 | \+ 19,8 % | \+ 1,4 % |
+<!-- /tableau -->
 
-*Lecture : entre 2010 et 2019, le nombre de cyclistes tués a augmenté en moyenne de + 2,7 % par an.
+<!-- tableau id=p098-t264 pages=98 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués cyclistes | \+ 3,7 % | \+ 2,7 % |
+| Tués non cyclistes | - 0,6 % | - 2,5 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre de cyclistes tués a augmenté en moyenne de + 2,7 % par an.
 <!-- /tableau -->
 
 ###### Évolution du nombre de cyclistes tués par an selon le milieu routier
@@ -9995,20 +10067,24 @@ L’âge moyen des conducteurs de 2RM augmente depuis 2010 (+ 4 ans). En 2023, i
 
 ###### Les usagers de 2RM représentent 23 % de la mortalité routière, 32 % des blessés graves MAIS3+. Les hommes représentent 94 % des tués en 2RM.
 
+###### Dans 46 % des cas, le décès intervient dans une collision sans tiers.
+
 <!-- tableau id=p104-t151 pages=104 -->
-- **Titre** : Dans 46 % des cas, le décès intervient dans une collision sans tiers.
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| 2RM | 720 | 706 | 749 | - 3,9 % | \+ 2,0 % |
+| Cyclo | 123 | 95 | 134 | - 8,2 % | \+ 29,5 % |
+| Moto | 597 | 611 | 615 | - 2,9 % | - 2,3 % |
+<!-- /tableau -->
 
-|  | Tués › 2024 2023 | 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
-| --- | --- | --- | --- | --- |
-| 2RM | 720 706 | 749 | - 3,9 % | \+ 2,0 % |
-| Cyclo | 123 95 | 134 | - 8,2 % | \+ 29,5 % |
-| Moto | 597 611 | 615 | - 2,9 % | - 2,3 % |
-|  | Evolution moyenne annuelle* |  | 2019 à 2024 | 2010 à 2019 |
-|  | Tués 2RM |  | - 0,8 % | - 2,6 % |
-|  | Tués non 2RM |  | - 0,2 % | - 2,2 % |
-|  | Tous tués |  | - 0,3 % | - 2,3 % |
+<!-- tableau id=p104-t230 pages=104 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués 2RM | - 0,8 % | - 2,6 % |
+| Tués non 2RM | - 0,2 % | - 2,2 % |
+| Tous tués | - 0,3 % | - 2,3 % |
 
-*Lecture : entre 2010 et 2019, le nombre d’usagers de 2RM tués a diminué en moyenne de -2,6 % par an.
+- **Lecture** : entre 2010 et 2019, le nombre d’usagers de 2RM tués a diminué en moyenne de -2,6 % par an.
 <!-- /tableau -->
 
 ###### Évolution depuis 2010 du nombre d’usagers de 2RM tués par an selon le type d’engin
@@ -10505,19 +10581,23 @@ La possession du permis de conduire est quasi-généralisée à partir de 25 ans
 
 En 2024, 2 252 personnes ont été tuées dans un accident impliquant un VT. La moitié des occupants de véhicules de tourisme tués décèdent dans un accident sans tiers. Cette proportion atteint 69 % sur les routes hors agglomération.
 
-<!-- tableau id=p108-t195 pages=108 -->
-- **Titre** : Chez les hommes, les facteurs vitesse et alcool sont les plus fréquents pour les conducteurs de VT présumés responsables dans les accidents mortels.
+###### Chez les hommes, les facteurs vitesse et alcool sont les plus fréquents pour les conducteurs de VT présumés responsables dans les accidents mortels.
 
-|  | 2024 | Tués › 2023 | 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
+<!-- tableau id=p108-t195 pages=108 -->
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
 | Dans acc VT | 2 252 | 2 214 | 2 371 | - 5,0 % | \+ 1,7 % |
 | dont dans le VT | 1 518 | 1 512 | 1 622 | - 6,4 % | \+ 0,4 % |
-| Evolution moyenne annuelle* |  |  |  | 2019 à 2024 | 2019 à 2024 2010 à 2019 |
-| Tués dans acc VT |  |  |  | - 1,0 % | - 2,6 % |
-| dont tués dans le VT |  |  |  | - 1,3 % | - 2,9 % |
-| Tous tués |  |  |  | - 0,3 % | - 2,3 % |
+<!-- /tableau -->
 
-*Lecture : entre 2010 et 2019, le nombre d’usagers de VT tués a diminué en moyenne de -2,9 % par an.
+<!-- tableau id=p108-t254 pages=108 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués dans acc VT | - 1,0 % | - 2,6 % |
+| dont tués dans le VT | - 1,3 % | - 2,9 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre d’usagers de VT tués a diminué en moyenne de -2,9 % par an.
 <!-- /tableau -->
 
 ###### Évolution du nombre d’occupants de VT tués par an selon le milieu routier (base 100 en 2010)
@@ -10799,8 +10879,10 @@ En 2019, les voiturettes ont été mal identifiées dans le fichier BAAC et ont 
 | Petite couronne | 18 | 0 |
 | Grande couronne | 6 | 0 |
 | France métropolitaine hors Ile-de-France | 92 | 9 |
-| France métropolitaine Répartition des 32 usagers tués impliquant un taxi selon déplacement(2022-2024) | 245 10 dans les accidents le mode de |  |
+| France métropolitaine | 245 | 10 |
 <!-- /tableau -->
+
+###### Répartition des 32 usagers tués dans les accidents impliquant un taxi selon le mode de déplacement (2022-2024)
 
 #### Les voiturettes
 
@@ -10834,7 +10916,7 @@ Bien que non obligatoire pour les conducteurs de taxis en service (article R412-
 <!-- tableau id=p111-t076 pages=111 -->
 - **Titre** : Évolution des accidents impliquant un tracteur
 
-|  | 2024 | 2023 | 2019 | Evolution 2019-2024 2023-2024 | Evolution 2019-2024 2023-2024 |
+|  | 2024 | 2023 | 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
 | Accidents avec tracteur | 267 | 249 | 243 | \+ 24 | \+ 18 |
 | Tués dans acc. tracteur | 50 | 55 | 55 | 0 | - 5 |
@@ -10919,17 +11001,20 @@ Les deux tiers des conducteurs d’ambulances impliqués sont âgés de 18 à 44
 En 2024, 338 personnes sont tuées dans un accident impliquant un véhicule utilitaire (VU), soit une diminution de - 5,8 % par rapport à 2023. C’est 11 % de la mortalité routière. Parmi ces tués, 120 occupent un VU et 218 se déplacent autrement. La mortalité dans les accidents impliquant un VU est globalement stable depuis 2021. La part de blessés en VU parmi l’ensemble des blessés est estimée à moins de 3 % (estimation du Registre du Rhône).
 
 <!-- tableau id=p112-t137 pages=112 -->
-|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 | stable depu l’ensemble |
-| --- | --- | --- | --- | --- | --- | --- |
-| Dans acc VU | 338 | 359 | 300 | \+ 12,7 % | - 5,8 % | (estimation |
-| dont dans le VU | 120 | 125 | 98 | \+ 22,4 % | - 4,0 % | Comparée |
-|  |  |  |  |  |  | PL (399 pe plus faible ( Exposit |
-| Evolution moyenne annuelle* |  |  |  | 2019 à 2024 | 2010 à 2019 |  |
-| Tués dans acc VU |  |  |  | \+ 2,4 % | - 3,6 % |  |
-| dont tués dans le VU |  |  |  | \+ 4,1 % | - 4,3 % |  |
-| Tous tués |  |  |  | - 0,3 % | - 2,3 % |  |
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| Dans acc VU | 338 | 359 | 300 | \+ 12,7 % | - 5,8 % |
+| dont dans le VU | 120 | 125 | 98 | \+ 22,4 % | - 4,0 % |
+<!-- /tableau -->
 
-- **Note** : * Lecture : entre 2010 et 2019, le nombre d’usagers de VU tués a diminué en moyenne de - 4,3 % par an.
+<!-- tableau id=p112-t198 pages=112 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués dans acc VU | \+ 2,4 % | - 3,6 % |
+| dont tués dans le VU | \+ 4,1 % | - 4,3 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre d’usagers de VU tués a diminué en moyenne de - 4,3 % par an.
 <!-- /tableau -->
 
 ###### Évolution du nombre de personnes tuées dans un accident impliquant un VU selon le milieu routier
@@ -11157,19 +11242,21 @@ Les facteurs d’accidents mortels liés aux conducteurs de VU varient selon le 
 ###### En 2024, 399 personnes ont été tuées dans un acci-dent avec un poids lourd (12 % de la mortalité rou-tière) ; 369 d’entre elles n’étaient pas usagers du PL.
 
 <!-- tableau id=p114-t139 pages=114 -->
-|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 | En 2024, 3 dent avec |
-| --- | --- | --- | --- | --- | --- | --- |
-| Dans acc PL | 399 | 387 | 390 | \+ 2,3 % | tière) ; 369 + 3,1 % |  |
-| dont dans le PL | 30 | 45 | 36 | - 16,7 % | - 33,3 % | Après une |
-| - 3,9 % - 6,4 % - 2,3 % |  |  |  |  |  |  |
-| Evolution moyenne annuelle* |  |  |  | 2019 à 2024 |  |  |
-| Tués acc PL |  |  |  | \+ 0,5 % |  |  |
-| dont tués dans le PL |  |  |  | - 3,6 % |  |  |
-| Tous tués |  |  |  | - 0,3 % |  |  |
-| * Lecture : entre 2010 et 2019, le nombre de tués dans un accident |  |  |  |  |  | Expositi |
+|  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| Dans acc PL | 399 | 387 | 390 | \+ 2,3 % | \+ 3,1 % |
+| dont dans le PL | 30 | 45 | 36 | - 16,7 % | - 33,3 % |
 <!-- /tableau -->
 
-impliquant un PL a diminué en moyenne de - 3,9 % par an.
+<!-- tableau id=p114-t200 pages=114 -->
+| Evolution moyenne annuelle* | 2019 à 2024 | 2010 à 2019 |
+| --- | --- | --- |
+| Tués acc PL | \+ 0,5 % | - 3,9 % |
+| dont tués dans le PL | - 3,6 % | - 6,4 % |
+| Tous tués | - 0,3 % | - 2,3 % |
+
+- **Lecture** : entre 2010 et 2019, le nombre de tués dans un accident impliquant un PL a diminué en moyenne de - 3,9 % par an.
+<!-- /tableau -->
 
 ###### Évolution de la circulation routière par type de véhicule (milliards de veh.km)
 
@@ -11417,18 +11504,24 @@ Pour l’ensemble des accidents mortels, la vitesse ex-cessive ou inadaptée et 
 
 ### Les accidents impliquant un autocar
 
+###### Dans les accidents impliquant un autocar, 2 personnes tuées sur 5 sont des usagers vulnérables.
+
 <!-- tableau id=p116-t139 pages=116 -->
-- **Titre** : Dans les accidents impliquant un autocar, 2 personnes tuées sur 5 sont des usagers vulnérables. Évolution de la mortalité dans les accidents impliquant un autocar
+- **Titre** : Évolution de la mortalité dans les accidents impliquant un autocar
 
-|  | 2024 | Tués** 2023 | Blessés BAAC** 2019 2024 2023 2019 | Blessés BAAC** 2019 2024 2023 2019 | Blessés BAAC** 2019 2024 2023 2019 |
-| --- | --- | --- | --- | --- | --- |
-| Dans un accident d'autocar | 36 | 31 | 30 469 | 324 | 331 |
-| Dans l'autocar | 6 | 1 | 4 252 | 105 | 170 |
-| Evolution moyenne annuelle* |  |  | 2019 à 2024 |  |  |
-| Blessés dans acc. d'autocar |  |  | \+ 7,2 % |  |  |
-| Tous blessés |  |  | - 1,7 % |  |  |
+|  | Tués** › 2024 | Tués** › 2023 | Tués** › 2019 | Blessés BAAC** › 2024 | Blessés BAAC** › 2023 | Blessés BAAC** › 2019 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dans un accident d'autocar | 36 | 31 | 30 | 469 | 324 | 331 |
+| Dans l'autocar | 6 | 1 | 4 | 252 | 105 | 170 |
+<!-- /tableau -->
 
-- **Note** : * Lecture : entre 2019 et 2024, le nombre de blessés dans un accident impliquant un autocar a augmenté en moyenne de + 7,2 % par an.
+<!-- tableau id=p116-t186 pages=116 -->
+| Evolution moyenne annuelle* | 2019 à 2024 |
+| --- | --- |
+| Blessés dans acc. d'autocar | \+ 7,2 % |
+| Tous blessés | - 1,7 % |
+
+- **Lecture** : entre 2019 et 2024, le nombre de blessés dans un accident impliquant un autocar a augmenté en moyenne de + 7,2 % par an.
 <!-- /tableau -->
 
 ###### Evolution du nombre de personnes tuées dans un accident d’autocar depuis 2019**
@@ -11512,17 +11605,24 @@ Les accidents corporels d’autocar surviennent princi-palement du lundi au vend
 
 ### Les accidents impliquant un autobus
 
-Entre 2020 et 2024**, dans les accidents d’autobus, 71 % des tués sont des usagers vulnérables et 8 % sont des occupants de l’autobus. Évolution de la mortalité dans les accidents impliquant un autobus
+Entre 2020 et 2024**, dans les accidents d’autobus, 71 % des tués sont des usagers vulnérables et 8 % sont des occupants de l’autobus.
 
 <!-- tableau id=p117-t150 pages=117 -->
-|  | 2024 | Tués** › 2023 | Blessés BAAC** › 2019 2024 | Blessés BAAC** › 2023 | Blessés BAAC** › 2019 |
-| --- | --- | --- | --- | --- | --- |
-| Dans un accident d'autobus Dans l'autobus | 17 1 | 26 4 | 28 1033 0 463 | 834 370 | 905 368 |
-| Evolution moyenne annuelle* |  |  | 2019 à 2024 |  |  |
-| Blessés dans acc. |  |  | \+ 2,7 % |  |  |
-| Tous blessés |  |  | - 1,7 % |  |  |
+- **Titre** : Évolution de la mortalité dans les accidents impliquant un autobus
 
-- **Note** : * Lecture : entre 2019 et 2024, le nombre de blessés dans un accident d'autobus a augmenté en moyenne de + 2,7 % par an.
+|  | Tués** › 2024 | Tués** › 2023 | Tués** › 2019 | Blessés BAAC** › 2024 | Blessés BAAC** › 2023 | Blessés BAAC** › 2019 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dans un accident d'autobus | 17 | 26 | 28 | 1033 | 834 | 905 |
+| Dans l'autobus | 1 | 4 | 0 | 463 | 370 | 368 |
+<!-- /tableau -->
+
+<!-- tableau id=p117-t197 pages=117 -->
+| Evolution moyenne annuelle* | 2019 à 2024 |
+| --- | --- |
+| Blessés dans acc. | \+ 2,7 % |
+| Tous blessés | - 1,7 % |
+
+- **Lecture** : entre 2019 et 2024, le nombre de blessés dans un accident d'autobus a augmenté en moyenne de + 2,7 % par an.
 <!-- /tableau -->
 
 ###### Evolution du nombre de personnes tuées dans un accident d’autobus depuis 2019**
@@ -11695,15 +11795,12 @@ Certains accidents, propres au ferroviaire, ne sont pas recensés dans le fichie
 
 ###### 40 % des victimes (tuées ou blessées) dans un accident impliquant un tramway sont des piétons ou des cyclistes.
 
-2023 2019 Evolution 2024
-
 <!-- tableau id=p119-t120 pages=119 -->
-- **Titre** : 2019-2024 2023-2024
-
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| Accidents impliquant un tramway Tués dans acc avec tramway | 123 8 | 110 115 5 3 | \+ 1,7 % + 5 | \+ 11,8 % + 3 |
-| Blessés BAAC dans acc avec tramway | 171 | 125 144 | \+ 4,4 % | \+36,8% |
+|  | 2024 | 2023 | 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
+| --- | --- | --- | --- | --- | --- |
+| Accidents impliquant un tramway | 123 | 110 | 115 | \+ 1,7 % | \+ 11,8 % |
+| Tués dans acc avec tramway | 8 | 5 | 3 | \+ 5 | \+ 3 |
+| Blessés BAAC dans acc avec tramway | 171 | 125 | 144 | \+ 4,4 % | \+36,8% |
 <!-- /tableau -->
 
 ###### Évolution du nombre de km parcourus, de voyages, et de victimes (base 100 en 2010)
@@ -12285,26 +12382,30 @@ En France, l’étude FLAM sur les facteurs déclenchants des accidents mortels 
 
 ### Les indicateurs clés de performance
 
-###### Vitesses moyennes pratiquées par les véhicules selon le réseau, le type et la période, France métropolitaine, 2024
-
 Les KPIs (Key Performance Indicators) sont des indi-cateurs chiffrés permettant d’évaluer de façon objec-tive la performance d’un système de sécurité routière à l’échelle d’un territoire. Ils font partie intégrante de l'approche « Système sûr » de la sécurité routière. Dans le cadre du projet Trendline porté par la Com-mission européenne et coordonné par l’institut SWOV pour la période 2022-2025, 3 KPIs parmi les 8 sui-vants sont demandés à chacun des 25 pays euro-péens participants1 : − vitesse ; − ceinture de sécurité ; − équipement de protection pour les deux-roues ; − alcool ; − distraction (utilisation du téléphone en conduite) ; − sécurité du véhicule ; − qualité de l’infrastructure ; − délai de prise en charge post-accident.
 
 <!-- tableau id=p125-t096 pages=125 -->
-|  | VT | VT | VT | PL | PL | PL |
-| --- | --- | --- | --- | --- | --- | --- |
-| Réseau | VMA (km/h) | Jour | Nuit | VMA (km/h) | Jour | Nuit |
-| › Autoroutes de liaison Routes à 2 ou 3 voies hors agglomération Artères en centre-ville d'agglomération moyenne | 130 80-90 50 | 114,0 77,7 43,7 | 114,7 80,6 48,4 | 90 80 50 | 81,8 74,0 41,3 | 82,9 77,7 50,8 |
+- **Titre** : Vitesses moyennes pratiquées par les véhicules selon le réseau, le type et la période, France métropolitaine, 2024
 
-- **Source** : Observatoire des vitesses - Résultats de l’année 2024, ONISR, 2025. Part des occupants de véhicules avec la ceinture de sécurité attachée selon le mode, le réseau, l’âge, la place dans le véhicule, France métropolitaine, 2024
+| Réseau | VT › VMA (km/h) | VT › Jour | VT › Nuit | PL › VMA (km/h) | PL › Jour | PL › Nuit |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autoroutes de liaison | 130 | 114,0 | 114,7 | 90 | 81,8 | 82,9 |
+| Routes à 2 ou 3 voies hors agglomération | 80-90 | 77,7 | 80,6 | 80 | 74,0 | 77,7 |
+| Artères en centre-ville d'agglomération moyenne | 50 | 43,7 | 48,4 | 50 | 41,3 | 50,8 |
+
+- **Source** : Observatoire des vitesses - Résultats de l’année 2024, ONISR, 2025.
 <!-- /tableau -->
 
 <!-- tableau id=p125-t292 pages=125 -->
-| Réseau | VT › Avant | VT › Arrière › Adultes | VT › Arrière › Enfants | VU (avant) | Ces K mains ture (1 |
-| --- | --- | --- | --- | --- | --- |
-| Autoroutes de liaison | 98,6 % | 91,6 % | 96,5 % | 93,5 % | équiva FLAM |
-| › Routes à 2 ou 3 voies hors agglomération | 98,4 % |  |  | 96,6 % | ( systém en cha |
-| › Grandes agglomérations | 97,8 % | 84,8 % | 96,9 % | 90,3 % | enviro |
-| Le re Source : Observatoire des comportements - Résultats de l’année 2024 ONISR 2025 |  |  |  |  |  |
+- **Titre** : Part des occupants de véhicules avec la ceinture de sécurité attachée selon le mode, le réseau, l’âge, la place dans le véhicule, France métropolitaine, 2024
+
+| Réseau | VT › Avant | VT › Arrière › Adultes | VT › Arrière › Enfants | VU (avant) |
+| --- | --- | --- | --- | --- |
+| Autoroutes de liaison | 98,6 % | 91,6 % | 96,5 % | 93,5 % |
+| Routes à 2 ou 3 voies hors agglomération | 98,4 % |  |  | 96,6 % |
+| Grandes agglomérations | 97,8 % | 84,8 % | 96,9 % | 90,3 % |
+
+- **Source** : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025.
 <!-- /tableau -->
 
 <!-- tableau id=p125-t466 pages=125 -->
@@ -12313,26 +12414,32 @@ Les KPIs (Key Performance Indicators) sont des indi-cateurs chiffrés permettant
 | Réseau | 2RM | Cyclistes |
 | --- | --- | --- |
 | Routes à 2 ou 3 voies hors agglomération | 95,9 % |  |
-| › Grandes agglomérations | 100,0 % | 46,3 % |
+| Grandes agglomérations | 100,0 % | 46,3 % |
+
+- **Source** : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025.
 <!-- /tableau -->
 
 <!-- tableau id=p125-t564 pages=125 -->
-- **Titre** : Source : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025. Part des conducteurs utilisant un téléphone selon le mode et le réseau, France métropolitaine, 2024
+- **Titre** : Part des conducteurs utilisant un téléphone selon le mode et le réseau, France métropolitaine, 2024
 
 | Réseau | Cyclistes | VT | VU | PL |
 | --- | --- | --- | --- | --- |
 | Routes à 2 ou 3 voies hors agglomération |  | 8,3% | 16,4% | 12,2% |
-| › Grandes agglomérations* | 19,2% | 9,5% | 20,4% | 23,2% |
+| Grandes agglomérations* | 19,2% | 9,5% | 20,4% | 23,2% |
 
-*Oreillettes et kits main-libre compris Source : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025. Résultats 2024 des indicateurs « Alcool », « Infrastructure » et « Sécurité du véhicule »
+- **Note** : * Oreillettes et kits main-libre compris
+- **Source** : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025.
 <!-- /tableau -->
 
 <!-- tableau id=p125-t678 pages=125 -->
+- **Titre** : Résultats 2024 des indicateurs « Alcool », « Infrastructure » et « Sécurité du véhicule »
+
 | Alcool › % de conducteurs positifs | Infrastructure › % de véh.km au-dessus du seuil de sécurité | Véhicule* › Note moyenne EuroNCAP |
 | --- | --- | --- |
 | 3,09% | 27,06% | 4,55 |
 
-*Parc roulant 2011-2024 Sources : ONISR, Bilan des infractions de l’année 2024, 2025 ; SDES, Bilan des transports, 2025; UTAC
+- **Note** : * Parc roulant 2011-2024
+- **Source** : ONISR, Bilan des infractions de l’année 2024, 2025 ; SDES, Bilan des transports, 2025; UTAC
 <!-- /tableau -->
 
 Ces KPI soulignent la prédominance des facteurs hu-mains (5 KPIs) et la présence des facteurs infrastruc-ture (1 KPI) et véhicule (1 KPI) dans des proportions équivalentes à celles retrouvées dans les accidents (FLAM, 2015). Le dernier KPI complète l’approche systémique de la sécurité routière en ajoutant la prise en charge des victimes au triptyque usager-véhicule-environnement. Le recueil des indicateurs
@@ -12768,8 +12875,10 @@ Dans les accidents mortels où le PR est une femme d’au moins 55 ans, le facte
 <!-- tableau id=p130-t075 pages=130 -->
 - **Titre** : Les sanctions pour dépassement de la VMA en 2024
 
-| Dépassement de la VMA › Entre 1 et 19 km/h | Perte de points › 0 pour excès entre 1 et 4 km/h 1 pour excès entre 5 et 19 km/h | Amende › Si VMA ≤ à 50km/h ou en agglo. : 135 €, ou 90 € si payée dans les 15 jours › Si VMA > à 50km/h , hors agglo. : 68 €, ou 45 € si payée dans les 15 jours |
+| Dépassement de la VMA | Perte de points | Amende |
 | --- | --- | --- |
+| Entre 1 et 19 km/h | 0 pour excès entre 1 et 4 km/h | Si VMA ≤ à 50km/h ou en agglo. : 135 €, ou 90 € si payée dans les 15 jours |
+| Entre 1 et 19 km/h | 1 pour excès entre 5 et 19 km/h | Si VMA > à 50km/h , hors agglo. : 68 €, ou 45 € si payée dans les 15 jours |
 | De 20 à 29 km/h | 2 | 135 €, ou 90 € si payée dans les 15 jours |
 | De 30 à 39 km/h | 3* | 135 €, ou 90 € si payée dans les 15 jours |
 | De 40 à 49 km/h | 4* |  |
@@ -13266,17 +13375,17 @@ parmi les accidents où l'information stupéfiants est connue parmi l'ensemble d
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | avec stupéfiants | 522 | 494 | 391 | 436 | 478 | 402 | 436 |
 | sans stupéfiants | 1 494 | 1 697 | 1 469 | 1 687 | 1 847 | 1 772 | 1 794 |
-| stupéfiants connue Total info. | 2 016 | 2 191 | 1 860 | 2 123 | 2 325 | 2 174 | 2 230 |
-| Ensemble de la |  |  |  |  |  |  |  |
-| › mortalité | 3 992 | 3 244 | 2 541 | 2 944 | 3 267 | 3 167 | 3 193 |
+| Total info. stupéfiants connue | 2 016 | 2 191 | 1 860 | 2 123 | 2 325 | 2 174 | 2 230 |
+| Ensemble de la mortalité | 3 992 | 3 244 | 2 541 | 2 944 | 3 267 | 3 167 | 3 193 |
 <!-- /tableau -->
 
 <!-- tableau id=p134-t460 pages=134 -->
 - **Titre** : Part de la mortalité dans les accidents avec stupéfiants…
 
-|  | 2010 | 2019 | 2020 | 2021 2022 | 2023 2024 |
-| --- | --- | --- | --- | --- | --- |
-| parmi les accidents où l'information stupéfiants est connue parmi l'ensemble des accidents mortels | 26 % 13 % | 23 % 15 % | 21 % 15 % | 21 % 21 % 15 % 15 % | 18 % 20 % 13 % 14 % |
+|  | 2010 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| parmi les accidents où l'information stupéfiants est connue | 26 % | 23 % | 21 % | 21 % | 21 % | 18 % | 20 % |
+| parmi l'ensemble des accidents mortels | 13 % | 15 % | 15 % | 15 % | 15 % | 13 % | 14 % |
 
 - **Lecture** : en 2024, 2 230 personnes ont été tuées dans un accident où l’information sur la consommation de stupéfiants était connue. Parmi elles, 436 l’ont été dans un accident avec présence de stupé-fiants. 436/2230 = 20 %. Parmi l’ensemble des 3 193 personnes tuées en 2024, les 436 qui l’ont été dans un accident avec présence de stupéfiants en représentent : 436/3193 = 14 %.
 <!-- /tableau -->
@@ -13372,31 +13481,36 @@ Lundi Mardi Mercredi Jeudi Vendredi Samedi Dimanche
 
 |  | Jours ouvrés | Week-end | Ensemble |
 | --- | --- | --- | --- |
-| Jour Nuit Ensemble | 13 % 24 % 17 % | 16 % 31 % 24 % | 14 % 27 % 19 % |
+| Jour | 13 % | 16 % | 14 % |
+| Nuit | 24 % | 31 % | 27 % |
+| Ensemble | 17 % | 24 % | 19 % |
+
+- **Lecture** : le week-end, la nuit, dans 31 % des accidents mortels, au moins un conducteur est contrôlé positif aux stupéfiants.
 <!-- /tableau -->
 
 <!-- tableau id=p135-t576 pages=135 -->
-- **Titre** : Exemple de lecture : le week-end, la nuit, dans 31 % des accidents mortels, au moins un conducteur est contrôlé positif aux stupéfiants. Usage de drogues parmi les 18-64 ans (en %)
+- **Titre** : Usage de drogues parmi les 18-64 ans (en %)
 
-| Consommation ces | 12 derniers mois | 2017 › 18-64 ans | 18-64 ans | H | F | 2023 › 18-24 ans | 2023 › 25-34 ans | 35-44 ans | 45-54 ans | 55-64 ans |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Cannabis | 11,0 | 10,8 | 14,5 | 7,2 | 22,9 | 16,0 | 10,8 | 6,2 | 3,3 |
-|  | Autres drogues illicites | 2,3 | 3,9 | 5,2 | 2,6 | 6,6 | 7,3 | 4,9 | 1,7 | 0,6 |
-| › | Cocaïne | 1,6 | 2,7 | 3,9 | 1,6 | 3,0 | 5,4 | 4,0 | 1,2 | 0,5 |
-| › | MDMA (ecstasy) | 1,0 | 1,8 | 2,4 | 1,3 | 3,9 | 3,8 | 1,9 | 0,6 | 0,0 |
-| › | Champignons halluci. | 0,3 | 0,9 | 1,4 | 0,5 | 2,4 | 1,6 | 1,0 | 0,2 | 0,0 |
-| › | LSD | 0,4 | 0,6 | 1,0 | 0,3 | 1,8 | 1,4 | 0,4 | 0,2 | 0,0 |
-| › | Amphétamines | 0,3 | 0,6 | 0,6 | 0,5 | 1,2 | 1,1 | 0,7 | 0,0 | 0,1 |
-| › | Héroïne | 0,2 | 0,3 | 0,4 | 0,2 | 0,4 | 0,0 | 0,9 | 0,0 | 0,1 |
-| › | Crack | 0,2 | 0,3 | 0,5 | 0,2 | 0,3 | 0,2 | 1,0 | 0,1 | 0,0 |
-|  | Kétamine |  | 0,6 | 0,8 | 0,4 | 1,5 | 1,3 | 0,3 | 0,1 | 0,2 |
-| 3MMC |  |  | 0,3 | 0,4 | 0,1 | 0,5 | 0,7 | 0,1 | 0,1 | 0,0 |
-|  | GHB/GBL |  | 0,1 | 0,2 | 0,0 | 0,3 | 0,2 | 0,0 | 0,0 | 0,1 |
-| Poppers |  | 1,5 | 3,8 | 4,6 | 3,1 | 13,7 | 6,1 | 2,0 | 0,9 | 0,3 |
-| Protoxyde d'azote |  |  | 0,8 | 1,2 | 0,5 | 3,1 | 1,3 | 0,3 | 0,2 | 0,1 |
+| Consommation ces 12 derniers mois | 2017 › 18-64 ans | 2023 › 18-64 ans | 2023 › H | 2023 › F | 2023 › 18-24 ans | 2023 › 25-34 ans | 2023 › 35-44 ans | 2023 › 45-54 ans | 2023 › 55-64 ans |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Cannabis | 11,0 | 10,8 | 14,5 | 7,2 | 22,9 | 16,0 | 10,8 | 6,2 | 3,3 |
+| Autres drogues illicites | 2,3 | 3,9 | 5,2 | 2,6 | 6,6 | 7,3 | 4,9 | 1,7 | 0,6 |
+| Cocaïne | 1,6 | 2,7 | 3,9 | 1,6 | 3,0 | 5,4 | 4,0 | 1,2 | 0,5 |
+| MDMA (ecstasy) | 1,0 | 1,8 | 2,4 | 1,3 | 3,9 | 3,8 | 1,9 | 0,6 | 0,0 |
+| Champignons halluci. | 0,3 | 0,9 | 1,4 | 0,5 | 2,4 | 1,6 | 1,0 | 0,2 | 0,0 |
+| LSD | 0,4 | 0,6 | 1,0 | 0,3 | 1,8 | 1,4 | 0,4 | 0,2 | 0,0 |
+| Amphétamines | 0,3 | 0,6 | 0,6 | 0,5 | 1,2 | 1,1 | 0,7 | 0,0 | 0,1 |
+| Héroïne | 0,2 | 0,3 | 0,4 | 0,2 | 0,4 | 0,0 | 0,9 | 0,0 | 0,1 |
+| Crack | 0,2 | 0,3 | 0,5 | 0,2 | 0,3 | 0,2 | 1,0 | 0,1 | 0,0 |
+| Kétamine |  | 0,6 | 0,8 | 0,4 | 1,5 | 1,3 | 0,3 | 0,1 | 0,2 |
+| 3MMC |  | 0,3 | 0,4 | 0,1 | 0,5 | 0,7 | 0,1 | 0,1 | 0,0 |
+| GHB/GBL |  | 0,1 | 0,2 | 0,0 | 0,3 | 0,2 | 0,0 | 0,0 | 0,1 |
+| Poppers | 1,5 | 3,8 | 4,6 | 3,1 | 13,7 | 6,1 | 2,0 | 0,9 | 0,3 |
+| Protoxyde d'azote |  | 0,8 | 1,2 | 0,5 | 3,1 | 1,3 | 0,3 | 0,2 | 0,1 |
+
+- **Note** : Rouge, bleu : signalent respectivement une hausse ou une baisse statistiquement significative entre 2017 et 2023.
+- **Source** : Tendances Les niveaux d’usage des drogues illicites en France en 2023, OFDT 2024
 <!-- /tableau -->
-
-Rouge, bleu : signalent respectivement une hausse ou une baisse statistiquement significative entre 2017 et 2023. Source : Tendances Les niveaux d’usage des drogues illicites en France en 2023, OFDT 2024
 
 #### Conducteurs positifs à au moins un produit stupéfiant
 
@@ -13561,14 +13675,16 @@ Certains cas sont simples (soudaineté des symptômes incapacitants, solutions a
 Le questionnaire FACE (Formule pour Apprécier la Consommation d'alcool en Entretien), recommandé par la Haute Autorité de Santé, permet aux professionnels de santé de premier secours d'identifier les consommations d'alcool à risque ou la dépendance chez un patient, afin de proposer une intervention brève adaptée. Le questionnaire CAST (Cannabis) joue le même rôle de repérage précoce pour la consommation problématique de cannabis.
 
 <!-- tableau id=p137-t233 pages=137 -->
-- **Titre** : Présumés responsables d’accidents mortels conduc-teurs de VT avec le facteur « malaise » ou « somno-lence / fatigue », selon l’âge et le genre, en 2020-2024
+- **Titre** : Présumés responsables d’accidents mortels conducteurs de VT avec le facteur « malaise » ou « somnolence / fatigue », selon l’âge et le genre, en 2020-2024
 
-| Classe d'âge | Facteur F % | Facteur F % | Malaise H % | Malaise H % | Facteur somnol./fatigue F % H | Facteur somnol./fatigue F % H | % |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 18-24 ans | 5 | 1% | 4 | 0% | 22 | 5% 96 | 6% |
-| 25-44 ans 45-64 ans 65-74 ans | 14 46 50 | 2% 11% 22% | 38 225 239 | 2% 18% 37% | 33 26 16 | 6% 118 6% 56 7% 21 | 5% 5% 3% |
-| 75 ans et + | 82 | 25% | 299 | 34% | 14 | 4% 27 | 3% |
-| Ensemble | 197 | 10% | 805 | 12% | 111 | 6% 318 | 5% |
+| Classe d'âge | Facteur Malaise › F › Nb | Facteur Malaise › F › % | Facteur Malaise › H › Nb | Facteur Malaise › H › % | Facteur somnol./fatigue › F › Nb | Facteur somnol./fatigue › F › % | Facteur somnol./fatigue › H › Nb | Facteur somnol./fatigue › H › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 18-24 ans | 5 | 1% | 4 | 0% | 22 | 5% | 96 | 6% |
+| 25-44 ans | 14 | 2% | 38 | 2% | 33 | 6% | 118 | 5% |
+| 45-64 ans | 46 | 11% | 225 | 18% | 26 | 6% | 56 | 5% |
+| 65-74 ans | 50 | 22% | 239 | 37% | 16 | 7% | 21 | 3% |
+| 75 ans et + | 82 | 25% | 299 | 34% | 14 | 4% | 27 | 3% |
+| Ensemble | 197 | 10% | 805 | 12% | 111 | 6% | 318 | 5% |
 <!-- /tableau -->
 
 ###### Part des facteurs « malaise » ou « somnolence-fatigue » selon le sexe des présumés responsables (PR) d’accidents mortels, par milieu, en 2020-2024
@@ -13794,8 +13910,6 @@ En 2024, 27 % des piétons qui traversent la chaussée utilisent un distracteur,
 | › Tous usagers | 22 % | 32 % | 30 % |
 <!-- /tableau -->
 
-###### Part des conducteurs de VT tués sans ceinture parmi ceux dont le port est connu, selon le sexe, l’alcoolisation et l’âge
-
 #### Port de la ceinture de sécurité en France
 
 L’arrêté du 28 juin 1973 a rendu obligatoire, hors ag-glomération, le port de la ceinture de sécurité pour les occupants placés à l’avant des voitures particulières mises en service au 1er avril 1970. Cette mesure est étendue à l’ensemble du réseau routier à partir de 1979. Fin 1991, le port de la ceinture est généralisé à l’ensemble des passagers, en incluant l’utilisation de système de retenue pour les enfants. En 2002, le dé-faut de port de ceinture par l’un des usagers du véhi-cule est sanctionné par une amende de 4ème classe et par un retrait de trois points sur le permis du conduc-teur. En 2003, l’usage de la ceinture devient obliga-toire dans les autocars et poids lourds.
@@ -13803,29 +13917,32 @@ L’arrêté du 28 juin 1973 a rendu obligatoire, hors ag-glomération, le port 
 #### Non-port de la ceinture
 
 <!-- tableau id=p139-t262 pages=139 -->
+- **Titre** : Part des conducteurs de VT tués sans ceinture parmi ceux dont le port est connu, selon le sexe, l’alcoolisation et l’âge
+
 | 2022 - 2024 |  | Avec alcool | Sans alcool |
 | --- | --- | --- | --- |
 | 18-24 ans | Femmes | 19 % | 8 % |
-| › | Hommes | 27 % | 14 % |
+| 18-24 ans | Hommes | 27 % | 14 % |
 | 25-34 ans | Femmes | 22 % | 7 % |
-| › | Hommes | 39 % | 21 % |
+| 25-34 ans | Hommes | 39 % | 21 % |
 | 35-64 ans | Femmes | 33 % | 10 % |
-| › | Hommes | 43 % | 13 % |
+| 35-64 ans | Hommes | 43 % | 13 % |
 | 65 et plus | Femmes | 17 % | 6 % |
-|  | Hommes | 41 % | 14 % |
-<!-- /tableau -->
+| 65 et plus | Hommes | 41 % | 14 % |
 
-Italique : effectifs faibles
+- **Note** : Italique : effectifs faibles
+<!-- /tableau -->
 
 <!-- tableau id=p139-t441 pages=139 -->
 - **Titre** : Part des conducteurs de VT tués sans ceinture parmi ceux dont le port est connu, selon le sexe et l’âge (2022-2024)
 
-|  |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| 18-24 ans |  |  | 23 % | 8 % |
-| 25-34 ans |  | 33 % |  | 11 % |
-| 35-64 ans |  |  | 24 % | 13 % |
-| 65 ans et + Total | Hommes |  | 16 % 23 % Femmes | 9 % 11 % |
+|  | Hommes | Femmes |
+| --- | --- | --- |
+| 18-24 ans | 23 % | 8 % |
+| 25-34 ans | 33 % | 11 % |
+| 35-64 ans | 24 % | 13 % |
+| 65 ans et + | 16 % | 9 % |
+| Total | 23 % | 11 % |
 <!-- /tableau -->
 
 ###### Part des tués ne portant pas la ceinture de sécurité par mode selon le milieu (2022-2024)
@@ -15027,12 +15144,12 @@ La part des conducteurs de VT et de VU non assurés positifs à l’alcool est d
 | Famille de départements | EDPm | VT | PL | TC | Tous Véh. |
 | --- | --- | --- | --- | --- | --- |
 | De montagne | 26 % | 14 % | 37 % | 37 % | 15 % |
-| › Ruraux à faible densité de pop. | 19 % | 13 % | 10 % | 10 % | 13 % |
-| › Méditerranéens | 26 % | 16 % | 26 % | 26 % | 16 % |
-| › Monopolarisés | 23 % | 14 % | 18 % | 18 % | 14 % |
-| › Multipolarisés | 15 % | 14 % | 14 % | 14 % | 15 % |
-| › A très forte densité de pop. | 20 % | 18 % | 24 % | 24 % | 19 % |
-| › Paris et petite couronne | 30 % | 24 % | 25 % | 25 % | 24 % |
+| Ruraux à faible densité de pop. | 19 % | 13 % | 10 % | 10 % | 13 % |
+| Méditerranéens | 26 % | 16 % | 26 % | 26 % | 16 % |
+| Monopolarisés | 23 % | 14 % | 18 % | 18 % | 14 % |
+| Multipolarisés | 15 % | 14 % | 14 % | 14 % | 15 % |
+| A très forte densité de pop. | 20 % | 18 % | 24 % | 24 % | 19 % |
+| Paris et petite couronne | 30 % | 24 % | 25 % | 25 % | 24 % |
 <!-- /tableau -->
 
 ###### Défaillances les plus relevées lors des contrôles techniques effectués en 2024 sur les 89,7 % de VT présentant au moins une défaillance
@@ -15797,18 +15914,18 @@ Lors d’intempéries, une augmentation du risque lié à la baisse de la visibi
 Le nombre de déplacements quotidiens est peu in-fluencé par la météo, hors conditions extrêmes. Les déplacements à vélo ou moto diminuent par temps de pluie, mais sont surtout sensibles au vent fort.
 
 <!-- tableau id=p157-t278 pages=157 -->
-|  | Tués › Nb | Tués › % | Blessés BAAC › Nb | Blessés BAAC › % | T/100 B | pluie, ma La lui |
-| --- | --- | --- | --- | --- | --- | --- |
-| Normale | 2 333 | 77 % | 49 880 | 79 % | p 5 |  |
-| Pluie légère | 291 | 10 % | 7219 | 11 % | 4 | La pluie e |
-| Pluie forte | 76 | 2 % | 1 477 | 2 % | 5 Partemp |  |
-| Neige - grêle | 11 |  | 234 |  | 5 | armété |
-| Brouillard - fumée | 56 |  | 515 |  | p 11 |  |
-| Vent fort - tempête | 17 | 11% | 202 | 8% | 9 | Pour les |
-| Temps éblouissant | 73 |  | 1 098 |  | 7 la météo |  |
-| Temps couvert | 141 |  | 2568 |  | 5 | litéparm |
-| Autre | 25 |  | 314 |  | 8 male son |  |
-| Total | 3 022 | 100 % | 63 506 | 100 % | 5 luie De |  |
+|  | Tués › Nb | Tués › % | Blessés BAAC › Nb | Blessés BAAC › % | T/100 B |
+| --- | --- | --- | --- | --- | --- |
+| Normale | 2 333 | 77 % | 49 880 | 79 % | 5 |
+| Pluie légère | 291 | 10 % | 7219 | 11 % | 4 |
+| Pluie forte | 76 | 2 % | 1 477 | 2 % | 5 |
+| Neige - grêle | 11 | 11 % | 234 | 8 % | 5 |
+| Brouillard - fumée | 56 | 11 % | 515 | 8 % | 11 |
+| Vent fort - tempête | 17 | 11 % | 202 | 8 % | 9 |
+| Temps éblouissant | 73 | 11 % | 1 098 | 8 % | 7 |
+| Temps couvert | 141 | 11 % | 2568 | 8 % | 5 |
+| Autre | 25 | 11 % | 314 | 8 % | 8 |
+| Total | 3 022 | 100 % | 63 506 | 100 % | 5 |
 <!-- /tableau -->
 
 <!-- tableau id=p157-t447 pages=157 -->
@@ -15862,17 +15979,21 @@ Parmi les jeunes de 18 à 24 ans, une majorité dé-cède de nuit (63 %), notamm
 
 ### Les facteurs d’accidents sur les autoroutes
 
-<!-- tableau id=p158-t119 pages=158 -->
-- **Titre** : Sur autoroute, une personne tuée sur deux est un occupant de véhicule de tourisme. Une personne tuée sur quatre est un passager et 29 % des décès intervient dans un accident sans tiers.
+###### Sur autoroute, une personne tuée sur deux est un occupant de véhicule de tourisme. Une personne tuée sur quatre est un passager et 29 % des décès intervient dans un accident sans tiers.
 
+<!-- tableau id=p158-t119 pages=158 -->
 | 2024 | 2023 | 2019 | Évolution 2024-2023 | Évolution 2024-2019 |
 | --- | --- | --- | --- | --- |
 | 239 | 269 | 256 | - 11% | - 9% |
-| Evolution moyenne annuelle* 2019 et 2024 2010 et 2019 |  |  |  |  |
-| Tués sur autoroute - 1,9% + 0,3% |  |  |  |  |
-| Ensemble Tués - 0,3% - 2,3% |  |  |  |  |
+<!-- /tableau -->
 
-- **Note** : * Lecture : entre 2019 et 2024, le nombre de tués sur autoroute a baissé en moyenne de - 1,9 % par an.
+<!-- tableau id=p158-t148 pages=158 -->
+| Evolution moyenne annuelle* | 2019 et 2024 | 2010 et 2019 |
+| --- | --- | --- |
+| Tués sur autoroute | - 1,9% | \+ 0,3% |
+| Ensemble Tués | - 0,3% | - 2,3% |
+
+- **Lecture** : entre 2019 et 2024, le nombre de tués sur autoroute a baissé en moyenne de - 1,9 % par an.
 <!-- /tableau -->
 
 ###### Répartition des tués et des blessés graves selon le mode de déplacement
@@ -15931,66 +16052,23 @@ En 2024, sur autoroute, 42 conducteurs à contresens sont impliqués dans un acc
 
 ###### Personnes tuées sur autoroute selon leur mode de déplacement et l’antagoniste principal de l’accident en 2024
 
-Dans une collision avec
-
-Tués
-
-10,5
-
-Sans tiers
-
-Total Autres
-
 <!-- tableau id=p158-t617 pages=158 -->
-- **Titre** : ∅
+| Tués | Dans une collision avec › Piéton | Dans une collision avec › Vélo | Dans une collision avec › EDPm | Dans une collision avec › Cyclomoteur | Dans une collision avec › Motocyclette | Dans une collision avec › VT | Dans une collision avec › VU | Dans une collision avec › PL | Dans une collision avec › TC | Dans une collision avec › Autres | Sans tiers | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Piéton | 0 | 0 | 0 | 0 | 0 | 22 | 3 | 14 | 2 | 0 | 0 | 41 |
+| Vélo | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| EDPm | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+| Cyclomoteur | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 4 |
+| Motocyclette | 0 | 0 | 0 | 0 | 0 | 16 | 2 | 6 | 0 | 0 | 21 | 45 |
+| VT | 0 | 0 | 0 | 0 | 0 | 48 | 5 | 30 | 2 | 0 | 35 | 120 |
+| VU | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 9 | 0 | 0 | 4 | 16 |
+| PL | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 9 | 11 |
+| TC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
+| Autres | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | 0 | 0 | 0 | 0 | 0 | 92 | 11 | 62 | 4 | 0 | 70 | 239 |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 22 |  | 3 |  | 14 |  | 2 |  | 0 |  | 0 |  | 41 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 0 |  | 0 |  | 0 |  | 1 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 3 |  | 0 |  | 1 |  | 0 |  | 0 |  | 0 |  | 4 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 16 |  | 2 |  | 6 |  | 0 |  | 0 |  | 21 |  | 45 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 48 |  | 5 |  | 30 |  | 2 |  | 0 |  | 35 |  | 120 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 2 |  | 1 |  | 9 |  | 0 |  | 0 |  | 4 |  | 16 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 0 |  | 1 |  | 0 |  | 0 |  | 9 |  | 11 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 1 |  |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  |
-| 0 |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 |  | 12 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 92 |  | 11 |  | 62 |  | 4 |  | 0 |  | 70 |  | 239 |  |
+- **Lecture** : 22 piétons ont été tués sur autoroute dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 <!-- /tableau -->
-
-9,5
-
-8,5
-
-7,5
-
-6,5
-
-5,5
-
-4,5
-
-3,5
-
-2,5
-
-1,5
-
-Autres
-
-0,5
-
-0 12
-
--0,5
-
-Total
-
--1,5
-
-Lecture : 22 piétons ont été tués sur autoroute dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 
 <!-- p. 159 -->
 <!-- entete-page: 157 -->
@@ -16137,17 +16215,21 @@ Le facteur « vitesse excessive ou inadaptée » est relevé chez 14 % des jeune
 
 ### Les facteurs d’accidents sur les routes hors agglomération
 
+###### En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomération et 43 % des décès sur ces routes le sont sans tiers impliqué.
+
 <!-- tableau id=p160-t107 pages=160 -->
-- **Titre** : En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomération et 43 % des décès sur ces routes le sont sans tiers impliqué.
+| 2024 | 2023 | 2019 | Évolution 2024-2023 | Évolution 2024-2019 |
+| --- | --- | --- | --- | --- |
+| 1 924 | 1 877 | 1 944 | \+ 3% | - 1% |
+<!-- /tableau -->
 
-| 2024 2023 2019 Évolution 2024-2023 | 2024 2023 2019 Évolution 2024-2023 | Évolution 2024-2019 |
+<!-- tableau id=p160-t136 pages=160 -->
+| Evolution moyenne annuelle* | 2019 et 2024 | 2010 et 2019 |
 | --- | --- | --- |
-| 1 924 1 877 1 944 + 3% |  | - 1% |
-| › Evolution moyenne annuelle* | 2019 et 2024 | 2010 et 2019 |
-| ›› Tués hors agglomération | - 0,2% | - 3,2% |
-| ›› Ensemble Tués | - 0,3% | - 2,3% |
+| Tués hors agglomération | - 0,2% | - 3,2% |
+| Ensemble Tués | - 0,3% | - 2,3% |
 
-- **Note** : * Lecture : entre 2010 et 2019, le nombre de tués hors agglomération a diminué en moyenne de - 3.2 % par an.
+- **Lecture** : entre 2010 et 2019, le nombre de tués hors agglomération a diminué en moyenne de - 3.2 % par an.
 <!-- /tableau -->
 
 Cette fiche concerne les routes hors aggloméra-tions au sens de l’article R110-2 du code de la route, c’est à dire hors des zones délimitées par les panneaux d’entrée (EB10) et de sortie (EB20) d’agglomération. Les autoroutes sont exclues.
@@ -16210,66 +16292,23 @@ Par ailleurs, 94 piétons sont décédés hors agglomé-ration (93 en 2023) : 64
 
 ###### Personnes tuées hors agglomération selon le mode de déplacement et l’antagoniste principal de l’accident en 2024
 
-Dans une collision avec
-
-Tués
-
-10,5
-
-Sans tiers
-
-Total Autres
-
 <!-- tableau id=p160-t615 pages=160 -->
-- **Titre** : ∅
+| Tués | Dans une collision avec › Piéton | Dans une collision avec › Vélo | Dans une collision avec › EDPm | Dans une collision avec › Cyclomoteur | Dans une collision avec › Motocyclette | Dans une collision avec › VT | Dans une collision avec › VU | Dans une collision avec › PL | Dans une collision avec › TC | Dans une collision avec › Autres | Sans tiers | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Piéton | 0 | 0 | 0 | 0 | 0 | 60 | 17 | 10 | 1 | 6 | 0 | 94 |
+| Vélo | 1 | 3 | 0 | 0 | 3 | 41 | 14 | 6 | 0 | 1 | 47 | 116 |
+| EDPm | 0 | 0 | 0 | 0 | 0 | 8 | 2 | 1 | 0 | 0 | 2 | 13 |
+| Cyclomoteur | 0 | 0 | 0 | 0 | 0 | 42 | 7 | 1 | 0 | 4 | 13 | 67 |
+| Motocyclette | 0 | 1 | 0 | 0 | 7 | 166 | 27 | 16 | 2 | 19 | 135 | 373 |
+| VT | 0 | 1 | 0 | 0 | 1 | 308 | 69 | 158 | 9 | 12 | 549 | 1107 |
+| VU | 0 | 0 | 0 | 0 | 0 | 16 | 5 | 16 | 2 | 0 | 43 | 82 |
+| PL | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 6 | 0 | 0 | 8 | 15 |
+| TC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
+| Autres | 0 | 0 | 0 | 0 | 0 | 8 | 5 | 7 | 0 | 0 | 32 | 52 |
+| Total | 1 | 5 | 0 | 0 | 11 | 650 | 146 | 221 | 14 | 42 | 834 | 1924 |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 60 |  | 17 |  | 10 |  | 1 |  | 6 |  | 0 | 94 |
-|  | 1 |  | 3 |  | 0 |  | 0 |  | 3 |  | 41 |  | 14 |  | 6 |  | 0 |  | 1 |  | 47 | 116 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 8 |  | 2 |  | 1 |  | 0 |  | 0 |  | 2 | 13 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 42 |  | 7 |  | 1 |  | 0 |  | 4 |  | 13 | 67 |
-|  | 0 |  | 1 |  | 0 |  | 0 |  | 7 |  | 166 |  | 27 |  | 16 |  | 2 |  | 19 |  | 135 | 373 |
-|  | 0 |  | 1 |  | 0 |  | 0 |  | 1 |  | 308 |  | 69 |  | 158 |  | 9 |  | 12 |  | 549 | 1107 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 16 |  | 5 |  | 16 |  | 2 |  | 0 |  | 43 | 82 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 0 |  | 6 |  | 0 |  | 0 |  | 8 | 15 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 5 | 5 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 8 |  | 5 |  | 7 |  | 0 |  | 0 |  | 32 | 52 |
-| 0 |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 12 |
-|  | 1 |  | 5 |  | 0 |  | 0 |  | 11 |  | 650 |  | 146 |  | 221 |  | 14 |  | 42 |  | 834 | 1924 |
+- **Lecture** : 60 piétons ont été tués hors agglomération dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 <!-- /tableau -->
-
-9,5
-
-8,5
-
-7,5
-
-6,5
-
-5,5
-
-4,5
-
-3,5
-
-2,5
-
-1,5
-
-Autres
-
-0,5
-
--0,5
-
-0 12
-
-Total
-
--1,5
-
-Lecture : 60 piétons ont été tués hors agglomération dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT.
 
 <!-- p. 161 -->
 <!-- entete-page: 159 -->
@@ -16435,17 +16474,21 @@ Hors agglomération, les facteurs humains sont pré-sents dans 90 % des accident
 
 ###### Les accidents en agglomération contribuent pour 32 % des tués, 46 % des blessés graves MAIS3+ et 53 % des blessés légers ou modérés.
 
+###### En agglomération, 67 % des tués et 83 % des blessés graves sont des usagers vulnérables.
+
 <!-- tableau id=p162-t137 pages=162 -->
-- **Titre** : En agglomération, 67 % des tués et 83 % des blessés graves sont des usagers vulnérables.
+| 2024 | 2023 | 2019 | Évolution 2024-2023 | Évolution 2024-2019 |
+| --- | --- | --- | --- | --- |
+| 1 030 | 1 021 | 1 037 | \+ 1% | - 1% |
+<!-- /tableau -->
 
-| 2024 2023 2019 Évolution 2024-2023 |  | Évolution 2024-2019 |
+<!-- tableau id=p162-t168 pages=162 -->
+| Evolution moyenne annuelle* | 2019 et 2024 | 2010 et 2019 |
 | --- | --- | --- |
-| 1 030 1 021 1 037 + 1% |  | - 1% |
-| › Evolution moyenne annuelle* | 2019 et 2024 | 2010 et 2019 |
-| ›› Tués en agglomération | - 0,1% | - 1,0% |
-| ›› Ensemble Tués | - 0,3% | - 2,3% |
+| Tués en agglomération | - 0,1% | - 1,0% |
+| Ensemble Tués | - 0,3% | - 2,3% |
 
-- **Note** : * Lecture : de 2019 à 2024, le nombre de victimes tuées en agglomé-ration a baissé en moyenne de -0,1 % par an.
+- **Lecture** : de 2019 à 2024, le nombre de victimes tuées en agglomé-ration a baissé en moyenne de -0,1 % par an.
 <!-- /tableau -->
 
 ###### Répartition des tués et des blessés graves selon le mode de déplacement
@@ -16506,64 +16549,23 @@ Toujours en 2024, 50 % des personnes tuées en agglomération dans un véhicule 
 
 ###### Personnes tuées en agglomération selon leur mode de déplacement et l’antagoniste principal de l’accident en 2024
 
-Dans une collision avec
-
-Tués
-
-10,5
-
-Sans tiers ∅
-
 <!-- tableau id=p162-t629 pages=162 -->
-- **Titre** : Total Autres
+| Tués | Dans une collision avec › Piéton | Dans une collision avec › Vélo | Dans une collision avec › EDPm | Dans une collision avec › Cyclomoteur | Dans une collision avec › Motocyclette | Dans une collision avec › VT | Dans une collision avec › VU | Dans une collision avec › PL | Dans une collision avec › TC | Dans une collision avec › Autres | Sans tiers | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Piéton | 0 | 3 | 6 | 4 | 9 | 178 | 39 | 43 | 14 | 25 | 0 | 321 |
+| Vélo | 0 | 1 | 0 | 1 | 2 | 39 | 3 | 22 | 1 | 3 | 36 | 108 |
+| EDPm | 0 | 0 | 0 | 0 | 0 | 11 | 0 | 3 | 1 | 0 | 16 | 31 |
+| Cyclomoteur | 0 | 0 | 0 | 0 | 0 | 22 | 3 | 4 | 2 | 3 | 18 | 52 |
+| Motocyclette | 1 | 1 | 0 | 0 | 3 | 65 | 8 | 11 | 1 | 2 | 87 | 179 |
+| VT | 1 | 0 | 0 | 0 | 0 | 55 | 6 | 8 | 8 | 7 | 206 | 291 |
+| VU | 0 | 0 | 0 | 0 | 0 | 2 | 1 | 1 | 1 | 0 | 17 | 22 |
+| PL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 4 |
+| TC | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
+| Autres | 0 | 0 | 0 | 0 | 1 | 3 | 2 | 0 | 0 | 0 | 15 | 21 |
+| Total | 2 | 5 | 6 | 5 | 15 | 375 | 62 | 92 | 28 | 40 | 400 | 1030 |
 
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | 0 |  | 3 |  | 6 |  | 4 |  | 9 |  | 178 |  | 39 |  | 43 |  | 14 |  | 25 |  | 0 | 321 |
-|  | 0 |  | 1 |  | 0 |  | 1 |  | 2 |  | 39 |  | 3 |  | 22 |  | 1 |  | 3 |  | 36 | 108 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 11 |  | 0 |  | 3 |  | 1 |  | 0 |  | 16 | 31 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 22 |  | 3 |  | 4 |  | 2 |  | 3 |  | 18 | 52 |
-|  | 1 |  | 1 |  | 0 |  | 0 |  | 3 |  | 65 |  | 8 |  | 11 |  | 1 |  | 2 |  | 87 | 179 |
-|  | 1 |  | 0 |  | 0 |  | 0 |  | 0 |  | 55 |  | 6 |  | 8 |  | 8 |  | 7 |  | 206 | 291 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 2 |  | 1 |  | 1 |  | 1 |  | 0 |  | 17 | 22 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 4 | 4 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 1 | 1 |
-|  | 0 |  | 0 |  | 0 |  | 0 |  | 1 |  | 3 |  | 2 |  | 0 |  | 0 |  | 0 |  | 15 | 21 |
-| 0 |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 12 |
-|  | 2 |  | 5 |  | 6 |  | 5 |  | 15 |  | 375 |  | 62 |  | 92 |  | 28 |  | 40 |  | 400 | 1030 |
+- **Lecture** : 178 piétons ont été tués sur les voies en agglomération dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT
 <!-- /tableau -->
-
-9,5
-
-8,5
-
-7,5
-
-6,5
-
-5,5
-
-4,5
-
-3,5
-
-2,5
-
-1,5
-
-Autres
-
-0,5
-
--0,5
-
-0 12
-
-Total
-
--1,5
-
-Lecture : 178 piétons ont été tués sur les voies en agglomération dans un accident où l’antagoniste principal (véhicule le plus lourd de l’accident) était un VT
 
 <!-- p. 163 -->
 <!-- entete-page: 161 -->
@@ -17513,7 +17515,7 @@ Source des tableaux : Delhomme, P., & Villieux, A. (2008). Colère au volant, co
 <!-- tableau id=p175-t391 pages=175 -->
 |  | Nombre | Part | Intensité de la colère* | Durée de la colère** |
 | --- | --- | --- | --- | --- |
-| cause d'un autre usager Progression gênée à | 54 | 27,5% | 3 | 2,8 |
+| Progression gênée à cause d'un autre usager | 54 | 27,5% | 3 | 2,8 |
 | Conduite illégale | 48 | 24,5% | 3,33 | 3,31 |
 | Discourtoisie | 35 | 17,9% | 3,14 | 2,94 |
 | Conduite agressive | 31 | 15,8% | 3,19 | 3,35 |
@@ -18354,7 +18356,44 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 | Pays | En agglomération | Routes hors agglomérations | Autoroutes |
 | --- | --- | --- | --- |
-| Allemagne Argentine Australie Autriche Belgique Bosnie Herzégovine Canada Chili Colombie Corée du Sud Costa Rica Danemark Espagne Etats Unis Finlande France Grèce Hongrie Irlande Islande Israël Italie Japon Lettonie Luxembourg Maroc Mexique Norvège Nouvelle-Zélande Pays Bas Pologne Portugal République tchèque Royaume-Uni Serbie Slovénie Suède Suisse | 50 km/h 40 – 60 km/h Buenos Aires : 20 – 70 km/h 50 km/h (par défaut) 60-80 (artères principales) 40 km/h ou moins si nombreux piétons 50 km/h 30 – 50 km/h 50 km/h 40 – 70 km/h 50 km/h (ou moins selon la voie) 30 km/h près des écoles 50 km/h 50 km/h 40 km/h (sauf présence d'un panneau 50 km/h) 50 km/h (sections à 30, 40 ou 60 km/h) 20 (rues à chaussée unique avec trottoir), 30 km/h (rues avec 1 voie dans chaque direction) ou 50 km/h (rue à 2 voies ou plus dans chaque direction) Défini par chaque Etat 30 à 60 km/h 50 par défaut, 30 (dans certaines zones urbaines / rues), 70 (exceptionnellement sous certains conditions) 50 km/h 50 km/h (sections à 30, 40, 60 ou 70 km/h) <=60 km/h (60 km/h sur artères principales, 30 km/h en agglomération) 50 km/h 30 ou 50 50 km/h 40, 50 ou 60 km/h 50 km/h 50 km/h 60 km/h (30 km/h en zone résidentielle) 10 – 80 km/h (20 km/h près des écoles) 50 km/h (30 km/h rues résidentielles) 50 km/h (la VMA peut être inférieure ou supérieure sur certains axes) 30 – 50 km/h 50 km/h 50 km/h 50 km/h 30 mph (48 km/h) 20mph au Pays de Galles 50 km/h 50 km/h 30, 40 ou 50 km/h 50 km/h | 100 km/h 110 km/h 100 ou 110 km/h 100 km/h 70 – 90 km/h 80 ou 100 km/h 80 – 90 km/h 90 km/h (cars en milieu rural, PL, transports scolaires) 100 km/h (VT et cars en interurbain) 90 km/h 60 – 80 km/h 40 - 100 km/h (60km/h s'il n'y a pas de panneau) 80 km/h (sections à 60, 70 ou 90km/h) 90 km/h Défini par chaque Etat 80 ou 100 km/h 80 km/h (90 km/h sur créneaux de dépassements) ; 70 km/h ou 90 km/h selon décision locale 110 km/h sur 2x2 voies 90 km/h 90 km/h 80 km/h ou 100 km/h 90 km/h routes bitumées 80 km/h routes de graviers 80, 90 km/h 70 – 90 km/h (110 km/h sur certaines 2x2 voies) 50 ou 60 km/h 90 km/h (80 km/h sur route de graviers) 90 km/h 70, 80, 90, 100 km/h selon le type de véhicule 60-110 km/h (60 sur réseau secondaire) 80 km/h (70 sur routes à haut risque et 90 sur routes avec un très faible traffic) 100 km/h (la VMA peut être inférieure sur certains axes spécifiques) 60 – 80 km/h 90, 100 (120 km/h sur voie rapide) 90 km/h 90 km/h 60 ou 70 mph (96 ou 113km/h) 80 ou 100 km/h 90 km/h 60, 70, 80, 90 ou 100 km/h 80 km/h | Pas de limite, mais 130 km/h recommandé 120 – 130 km/h 100 km/h par défaut, mais souvent porté à 110 km/h (voire 130 km/h dans le Territoire du Nord) 130 km/h 120 km/h 130 km/h 100 – 110 km/h 120 km/h par défaut, varie jusqu'à 100 km/h sur certaines sections 120 km/h 110 km/h (100 km/h en zone urbaine), pas d'autoroutes 110 ou 130 km/h 120 km/h 55 – 80 mph (88 – 129 km/h) Défini par chaque Etat 100 ou 120 km/h 130 km/h (110 km/h par temps de pluie ou pour les conducteurs novices) 130 km/h 130 km/h (110 km/h sur routes express) 120 km/h pas d'autoroutes 100, 110, 120 km/h 130 km/h ; 110 km/h par temps de pluie ; 100 km/h pour conducteurs novices ; jusqu'à 150 km/h si contraintes remplies 100 km/h 120 km/h ( 110 km/h en hiver) 130 km/h (110 km/h par temps de pluie) 120 km/h maximum, varie selon le type de véhicule 110 km/h (95 pour les bus, 80 pour le transport de marchandises sur routes et aurotourtes sous jurisdiction fédérale) 90,100 ou 110 km/h 100 km/h (110 km/h sur certaines sections) 100 km/h entre 6h et 19, 100, 120 ou 130 km/h entre 19h et 6h 140 km/h (120 sur voie rapide) 120 km/h 130 km/h 70 mph (113 km/h) 130 km/h 130 km/h (110 km/h sur routes express) 110 km/h ou 120 km/h 120 km/h (100 km/h sur routes express) |
+| Allemagne | 50 km/h | 100 km/h | Pas de limite, mais 130 km/h recommandé |
+| Argentine | 40 – 60 km/h Buenos Aires : 20 – 70 km/h | 110 km/h | 120 – 130 km/h |
+| Australie | 50 km/h (par défaut) 60-80 (artères principales) 40 km/h ou moins si nombreux piétons | 100 ou 110 km/h | 100 km/h par défaut, mais souvent porté à 110 km/h (voire 130 km/h dans le Territoire du Nord) |
+| Autriche | 50 km/h | 100 km/h | 130 km/h |
+| Belgique | 30 – 50 km/h | 70 – 90 km/h | 120 km/h |
+| Bosnie Herzégovine | 50 km/h | 80 ou 100 km/h | 130 km/h |
+| Canada | 40 – 70 km/h | 80 – 90 km/h | 100 – 110 km/h |
+| Chili | 50 km/h (ou moins selon la voie) 30 km/h près des écoles | 90 km/h (cars en milieu rural, PL, transports scolaires) 100 km/h (VT et cars en interurbain) | 120 km/h par défaut, varie jusqu'à 100 km/h sur certaines sections |
+| Colombie | 50 km/h | 90 km/h | 120 km/h |
+| Corée du Sud | 50 km/h | 60 – 80 km/h | 110 km/h (100 km/h en zone urbaine), |
+| Costa Rica | 40 km/h (sauf présence d'un panneau 50 km/h) | 40 - 100 km/h (60km/h s'il n'y a pas de panneau) | pas d'autoroutes |
+| Danemark | 50 km/h (sections à 30, 40 ou 60 km/h) | 80 km/h (sections à 60, 70 ou 90km/h) | 110 ou 130 km/h |
+| Espagne | 20 (rues à chaussée unique avec trottoir), 30 km/h (rues avec 1 voie dans chaque direction) ou 50 km/h (rue à 2 voies ou plus dans chaque direction) | 90 km/h | 120 km/h |
+| Etats Unis | Défini par chaque Etat | Défini par chaque Etat | 55 – 80 mph (88 – 129 km/h) Défini par chaque Etat |
+| Finlande | 30 à 60 km/h | 80 ou 100 km/h | 100 ou 120 km/h |
+| France | 50 par défaut, 30 (dans certaines zones urbaines / rues), 70 (exceptionnellement sous certains conditions) | 80 km/h (90 km/h sur créneaux de dépassements) ; 70 km/h ou 90 km/h selon décision locale 110 km/h sur 2x2 voies | 130 km/h (110 km/h par temps de pluie ou pour les conducteurs novices) |
+| Grèce | 50 km/h | 90 km/h | 130 km/h |
+| Hongrie | 50 km/h (sections à 30, 40, 60 ou 70 km/h) | 90 km/h | 130 km/h (110 km/h sur routes express) |
+| Irlande | <=60 km/h (60 km/h sur artères principales, 30 km/h en agglomération) | 80 km/h ou 100 km/h | 120 km/h |
+| Islande | 50 km/h | 90 km/h routes bitumées 80 km/h routes de graviers | pas d'autoroutes |
+| Israël | 30 ou 50 | 80, 90 km/h | 100, 110, 120 km/h |
+| Italie | 50 km/h | 70 – 90 km/h (110 km/h sur certaines 2x2 voies) | 130 km/h ; 110 km/h par temps de pluie ; 100 km/h pour conducteurs novices ; jusqu'à 150 km/h si contraintes remplies |
+| Japon | 40, 50 ou 60 km/h | 50 ou 60 km/h | 100 km/h |
+| Lettonie | 50 km/h | 90 km/h (80 km/h sur route de graviers) | 120 km/h ( 110 km/h en hiver) |
+| Luxembourg | 50 km/h | 90 km/h | 130 km/h (110 km/h par temps de pluie) |
+| Maroc | 60 km/h (30 km/h en zone résidentielle) | 70, 80, 90, 100 km/h selon le type de véhicule | 120 km/h maximum, varie selon le type de véhicule |
+| Mexique | 10 – 80 km/h (20 km/h près des écoles) | 60-110 km/h (60 sur réseau secondaire) | 110 km/h (95 pour les bus, 80 pour le transport de marchandises sur routes et aurotourtes sous jurisdiction fédérale) |
+| Norvège | 50 km/h (30 km/h rues résidentielles) | 80 km/h (70 sur routes à haut risque et 90 sur routes avec un très faible traffic) | 90,100 ou 110 km/h |
+| Nouvelle-Zélande | 50 km/h (la VMA peut être inférieure ou supérieure sur certains axes) | 100 km/h (la VMA peut être inférieure sur certains axes spécifiques) | 100 km/h (110 km/h sur certaines sections) |
+| Pays Bas | 30 – 50 km/h | 60 – 80 km/h | 100 km/h entre 6h et 19, 100, 120 ou 130 km/h entre 19h et 6h |
+| Pologne | 50 km/h | 90, 100 (120 km/h sur voie rapide) | 140 km/h (120 sur voie rapide) |
+| Portugal | 50 km/h | 90 km/h | 120 km/h |
+| République tchèque | 50 km/h | 90 km/h | 130 km/h |
+| Royaume-Uni | 30 mph (48 km/h) 20mph au Pays de Galles | 60 ou 70 mph (96 ou 113km/h) | 70 mph (113 km/h) |
+| Serbie | 50 km/h | 80 ou 100 km/h | 130 km/h |
+| Slovénie | 50 km/h | 90 km/h | 130 km/h (110 km/h sur routes express) |
+| Suède | 30, 40 ou 50 km/h | 60, 70, 80, 90 ou 100 km/h | 110 km/h ou 120 km/h |
+| Suisse | 50 km/h | 80 km/h | 120 km/h (100 km/h sur routes express) |
 
 - **Source** : IRTAD, Road Safety Annual Report, 2024.
 <!-- /tableau -->
@@ -18368,44 +18407,44 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 | Pays | Seuil d'alcoolémie - Général | Seuil d'alcoolémie - Conducteurs novices et conducteurs professionnels |
 | --- | --- | --- |
 | Allemagne | 0,5 g/l Conducteurs avec alcoolémie entre 0,3 et 0,5 g/l peuvent avoir un retrait de permis si leur capacité de conduire est réduite | 0,0 g/l pour conducteurs de moins de 21 ans, conducteurs novices, conducteurs professionnels transportant des passagers ou des matières dangereuses |
-| › Argentine | 0,0 g/l | n.a. |
-| ›› Australie | 0,5 g/l | 0,0 g/l pour conducteurs novices 0,2 g/l pour conducteurs professionnels |
-| ›› Autriche | 0,5 g/l | 0,1 g/l pour cyclomotoristes de moins de 20 ans conducteurs novices (moins de 3 ans) conducteurs de bus (>9 places) et poids lourds (>7.5 tonnes) |
-| ›› Belgique | 0,5 g/l | 0,2 g/l pour conducteurs professionnels (depuis janvier 2015) |
-| ›› Bosnie | 0,3 g/l | 0,0 g/l pour conducteurs professionnels et TC, apprentis conducteurs et instructeurs, moins de 21 ans, novices ou moins de 3 ans d'expérience |
-| ›› Canada | 0,8 g/l | 0,4 g/l ou 0,5 g/l dans la plupart des provinces 0,0 g/l pour moins de 21 ans et les novices dans la plupart des provinces |
-| ›› Chili | 0,3 g/l | n.a. |
-| ›› Colombie | 0,2 g/l | n.a. |
-| ›› Corée du Sud | 0,3 g/l | n.a. |
-| ›› Costa Rica | 0,5 g/l | 0,2 g/l pour les conducteurs novices |
-| ›› Danemark | 0,5 g/l | n.a. |
-| ›› Espagne | 0,5 g/l | 0,3 g/l pour conducteurs novices et conducteurs professionnels, 0,0 g/l pour les conducteurs < 18 ans |
-| ›› États-Unis | 0,8 g/l (sauf un état à 0,5g/l) | 0,4 g/l pour conducteurs professionnels 0,0 à 0,2 g/l pour conducteurs < 21 ans |
-| ›› Finlande | 0,5 g/l | n.a. |
-| ›› France | 0,5 g/l | 0,2 g/l pour conducteurs de bus et car et pour les conducteurs novices |
-| ›› Grèce | 0,5 g/l | 0,2 g/l pour conducteurs professionnels, 2RM, conducteurs novices |
-| ›› Hongrie | 0,0 g/l | n.a. |
-| ›› Irlande | 0,5 g/l | 0,2 g/l pour aprentis conducteurs,conducteurs professionnels ou novices |
-| ›› Islande | 0,5 g/l | n.a. |
-| ›› Israel | 0,5 g/l | 0,1 g/l pour les jeunes <24 ans, conducteurs professionnels ou novices |
-| ›› Italie | 0,5 g/l | 0,0 g/l pour les jeunes <21 ans, les conducteurs professionnels ou novices |
-| ›› Japon | 0,3 g/l | n.a. |
-| ›› Lettonie | 0.5 g/l | 0.2 pour les aprentis conducteurs, les conducteurs professionnels ou novices |
-| ›› Lituanie | 0,4 g/l | 0,0 g/l pour conducteurs novices, professionnels, et 2RM |
-| ›› Luxembourg | 0,5 g/l | 0,2 g/l pour conducteurs novices et conducteurs professionnels |
-| ›› Maroc | 0,2 g/l | n.a. |
-| ›› Mexique | 0,5 g/l | 0,0 g/l pour conducteurs professionnels 0,2 g/l pour conducteurs de motocyles |
-| ›› Norvège | 0,2 g/l | n.a. |
-| ›› Nouvelle-Zélande | 0,5 g/l | 0,0 g/l pour conducteurs de moins de 20 ans |
-| ›› Pays-Bas | 0,5 g/l (y compris pour les cyclistes) | 0,2 g/l pour conducteurs novices (5 premières années) |
-| ›› Pologne | 0,2 g/l | n.a. |
-| ›› Portugal | 0,5 g/l | 0,2 g/l pour conducteurs novices (3 premières années) et conducteurs professionnels (depuis 01 janvier 2014) |
-| ›› République Tchèque | 0,0 g/l | n.a. |
-| ›› Royaume-Uni | 0,8 g/l (sauf Ecosse) et 0,5g/l en Ecosse | n.a. |
-| ›› Serbie | 0,2 g/l | 0,0 g/l pour conducteurs novices et conducteurs professionnels et 2RM |
-| ›› Slovenie | 0,5 g/l | 0,0 g/l pour novices (3 premières années) et conducteurs professionnels |
-| ›› Suède | 0,2 g/l | n.a. |
-| ›› Suisse | 0,5 g/l | 0,0 g/l pour novices (3 premières années) et conducteurs professionnels |
+| Argentine | 0,0 g/l | n.a. |
+| Australie | 0,5 g/l | 0,0 g/l pour conducteurs novices 0,2 g/l pour conducteurs professionnels |
+| Autriche | 0,5 g/l | 0,1 g/l pour cyclomotoristes de moins de 20 ans conducteurs novices (moins de 3 ans) conducteurs de bus (>9 places) et poids lourds (>7.5 tonnes) |
+| Belgique | 0,5 g/l | 0,2 g/l pour conducteurs professionnels (depuis janvier 2015) |
+| Bosnie | 0,3 g/l | 0,0 g/l pour conducteurs professionnels et TC, apprentis conducteurs et instructeurs, moins de 21 ans, novices ou moins de 3 ans d'expérience |
+| Canada | 0,8 g/l | 0,4 g/l ou 0,5 g/l dans la plupart des provinces 0,0 g/l pour moins de 21 ans et les novices dans la plupart des provinces |
+| Chili | 0,3 g/l | n.a. |
+| Colombie | 0,2 g/l | n.a. |
+| Corée du Sud | 0,3 g/l | n.a. |
+| Costa Rica | 0,5 g/l | 0,2 g/l pour les conducteurs novices |
+| Danemark | 0,5 g/l | n.a. |
+| Espagne | 0,5 g/l | 0,3 g/l pour conducteurs novices et conducteurs professionnels, 0,0 g/l pour les conducteurs < 18 ans |
+| États-Unis | 0,8 g/l (sauf un état à 0,5g/l) | 0,4 g/l pour conducteurs professionnels 0,0 à 0,2 g/l pour conducteurs < 21 ans |
+| Finlande | 0,5 g/l | n.a. |
+| France | 0,5 g/l | 0,2 g/l pour conducteurs de bus et car et pour les conducteurs novices |
+| Grèce | 0,5 g/l | 0,2 g/l pour conducteurs professionnels, 2RM, conducteurs novices |
+| Hongrie | 0,0 g/l | n.a. |
+| Irlande | 0,5 g/l | 0,2 g/l pour aprentis conducteurs,conducteurs professionnels ou novices |
+| Islande | 0,5 g/l | n.a. |
+| Israel | 0,5 g/l | 0,1 g/l pour les jeunes <24 ans, conducteurs professionnels ou novices |
+| Italie | 0,5 g/l | 0,0 g/l pour les jeunes <21 ans, les conducteurs professionnels ou novices |
+| Japon | 0,3 g/l | n.a. |
+| Lettonie | 0.5 g/l | 0.2 pour les aprentis conducteurs, les conducteurs professionnels ou novices |
+| Lituanie | 0,4 g/l | 0,0 g/l pour conducteurs novices, professionnels, et 2RM |
+| Luxembourg | 0,5 g/l | 0,2 g/l pour conducteurs novices et conducteurs professionnels |
+| Maroc | 0,2 g/l | n.a. |
+| Mexique | 0,5 g/l | 0,0 g/l pour conducteurs professionnels 0,2 g/l pour conducteurs de motocyles |
+| Norvège | 0,2 g/l | n.a. |
+| Nouvelle-Zélande | 0,5 g/l | 0,0 g/l pour conducteurs de moins de 20 ans |
+| Pays-Bas | 0,5 g/l (y compris pour les cyclistes) | 0,2 g/l pour conducteurs novices (5 premières années) |
+| Pologne | 0,2 g/l | n.a. |
+| Portugal | 0,5 g/l | 0,2 g/l pour conducteurs novices (3 premières années) et conducteurs professionnels (depuis 01 janvier 2014) |
+| République Tchèque | 0,0 g/l | n.a. |
+| Royaume-Uni | 0,8 g/l (sauf Ecosse) et 0,5g/l en Ecosse | n.a. |
+| Serbie | 0,2 g/l | 0,0 g/l pour conducteurs novices et conducteurs professionnels et 2RM |
+| Slovenie | 0,5 g/l | 0,0 g/l pour novices (3 premières années) et conducteurs professionnels |
+| Suède | 0,2 g/l | n.a. |
+| Suisse | 0,5 g/l | 0,0 g/l pour novices (3 premières années) et conducteurs professionnels |
 
 - **Source** : IRTAD, Road Safety Annual Report, 2024.
 <!-- /tableau -->
@@ -18465,44 +18504,48 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 <!-- tableau id=p189-t085 pages=189 -->
 - **Titre** : Port d’un casque de protection
 
-| Pays › Allemagne › Argentine › Australie | Deux-roues motorisés › Législation sur le port du casque › Oui | Deux-roues motorisés › Taux de port en circulation (2023) › 99% (conducteurs et passagers) › 69% (conducteur),42% (premier passager), 21% (passagers supplémentaires) (en agglo) › 99% conducteurs (données 2018) | Cyclistes › Législation sur le port du casque › Non › Oui | Cyclistes › Taux de port en circulation (2023) › 40% (en agglo y/c cyclistes sportifs, 34% en les excluant › 8% (données 2018) › --- |
+| Pays | Deux-roues motorisés › Législation sur le port du casque | Deux-roues motorisés › Taux de port en circulation (2023) | Cyclistes › Législation sur le port du casque | Cyclistes › Taux de port en circulation (2023) |
 | --- | --- | --- | --- | --- |
+| Allemagne | Oui | 99% (conducteurs et passagers) | Non | 40% (en agglo y/c cyclistes sportifs, 34% en les excluant |
+| Argentine | Oui | 69% (conducteur),42% (premier passager), 21% (passagers supplémentaires) (en agglo) | Oui | 8% (données 2018) |
+| Australie | Oui | 99% conducteurs (données 2018) | Oui | --- |
 | Autriche | Oui | 99,8% | Oui pour les enfants jusqu’à 12 ans | 40% ; 86% (enfants) |
-| › Belgique | Oui | 99.7% (données 2022) | Non | 25% (données 2022) |
-| ›› Bosnie Herzégovine | Oui | --- | Oui | --- |
-| ››› Canada | Oui | --- | Dans certaines juridictions | --- |
-| ›››› Chili | Oui | 95% (conducteurs), 87% (passagers) (données 2021) | Oui en agglomération | 67,3% (données 2019) |
-| ›››› Colombie | Oui | 79,2% (conducteurs), 527% (passagers) (en agglomération) | Oui pour les enfants jusqu'à 18 ans | 22,4% (en agglomération)(données 2022) |
-| ›››› Corée du Sud | Oui | 94% (données 2022) | Non | 94% (données 2022) |
-| ›››› Costa Rica | Oui | 97% (conducteurs), 90% (passagers) (données 2020) | Non | --- |
-| ›››› Danemark | Oui | 96,6% (cyclos en agglomération) 100% (motos) | Non | 51% en agglomération 60 % (vélo electrique en agglo) 81% (des enfants sur le trajet pour aller à l'école) 64.5 % (cyclo en agglo) |
-| ›››› Espagne | Oui | 99,4% (conducteurs), 96,2% (passagers), 99,3 % en agglomération, 100% en zone rurale) | Oui, hors agglomération pour tous. Obligatoire pour les enfants < 6 ans en agglomération | 33% en agglomération, 90% hors agglomération |
-| ›››› Etats-Unis | Pas de loi nationale. Oui tous 2RM pour 18 Etats, Oui certains 2RM pour 29, Non pour 3 | 65% | Oui pour certains âges dans 21 Etats et le District of Columbia | --- |
-| ›››› Finlande | Oui | 99,7% (données 2019) | Non | 55% |
-| ›››› France* | Oui (motos 1961 hors agglo et 1973 en agglo, cyclos 1976 hors agglo 1980 en agglo) | 98,4% hors agglo 99,7% en agglo | Oui, pour les enfants < 12 ans depuis le 22/03/2017 | Grandes agglos: 50% jours ouvrés, 44% le WE |
-| ›››› Grèce | Oui depuis 1977 | 80,3% conducteurs 65,5% passagers | Non | --- |
-| ›››› Hongrie | Oui (motos en 1965, cyclos en 1997 hors agglo et 1998 en agglo) | 100% (conducteurs et passagers de motocyclistes), 96% conducteurs et passagers de cyclomoteurs | Non | 18% (Budapest), 4,5% hors agglo, (données 2019) |
-| ›››› Irlande | Oui depuis 1978 | 98% | Non | 49% |
-| ›››› Islande | Oui | n.a. | Oui, pour les enfants jusqu’à 14 ans | 84% |
-| ›››› Israël | Oui | n.a. | Oui, pour les enfants jusqu’à 18 ans, et pour tous hors agglomération | 21% (données 2015) |
-| ›››› Italie | Oui depuis 2000 pour tous (1986 pour motocyclistes et cyclo de moins de 18 ans) | 96,5% | Non | --- |
-| ›››› Japon | Oui | 100% (données 2021) | Oui, depuis 2023 | 17% (données 2024) |
-| ›››› Lettonie | Oui | 100% (données 2021) | Oui, pour les enfants jusqu'à 16 ans | 18% (données 2021) |
-| ›››› Luxembourg | Oui, depuis 1976 | Estimé à 100% (données 2021) | Non | 11% (donnée 2017) |
-| ›››› Maroc | Oui, depuis 1976 | 57% conducteurs, 31% passagers | Non | 3% vélos conventionnels, 8% VAE |
-| ›››› Mexique | Oui | 89% conducteur, 82% passager (données 2021)) | Oui sur route fédérale depuis 2012 |  |
-| ››››› Norvège | Oui | Près de 100% (données 2021) | Non | 66,4% (tous âges), 62,7% (>12 ans), 78,3% (<12 ans) (données 2024) |
-| ››››› Nouvelle-Zélande | Oui (1956 à vitesse>30mph, 1973 sinon) | Près de 100% (données 2021) | Oui depuis 1994 | 94% (données 2015) |
-| ››››› Pays-Bas | Oui (1972 motos, 1975 cyclos) Non pour les mofas (vitesse max. 25 km/h) jusqu'en 2022, oui depuis le 01/01/2023 | Cyclomotoristes : 99% | Non | 94% (données 2015) |
-| ››››› Pologne | Oui, depuis 1997 | Près de 100% | Non | 25% |
-| ››››› Portugal | Oui | 100% | Non | 48% en agglomération |
-| ››››› République tchèque | Oui | Près de 100% (données 2023) | Oui, pour les enfants jusqu’à 18 ans | 48%, 89% (pour les enfants) |
-| ››››› Royaume-Uni | Oui, motocyclistes depuis 1973, cyclomotoristes depuis 1977 | --- | Non | --- |
-| ››››› Serbie | Oui | Cyclo : 69-71%, Moto : 88-80% (conducteurs-passagers) | Non | 6% |
-| ››››› Slovénie | Oui | Motocyclistes : 99,8% conducteurs, 99,2% passagers Cyclomoteurs : 67% conducteurs, 96% passagers | Oui pour les enfants jusqu’à 18 ans | Moins de 14 ans : 90%, 14 à 18 ans : 44% 18 à 60 ans : 45%, Plus de 60 ans : 36% |
-| ››››› Suède | Oui | 98% (cyclos) (données 2021) | Oui pour les enfants jusqu'à 15 ans (depuis 2015) | 46% (tous), 64% (enfants), 42% (adultes) |
-| ›››› Suisse | Oui, motocyclistes depuis | Près de 100% (motocyclistes), 97% | Non pour les vélos « ordinaires » Oui pour les vélos électriques > 25 | 47% (cyclistes), 64% (vélos élec.<25 km/h), 96% |
-| ›››› Source: IRTAD, R | 1981,cyclomotoristes depuis 1990 oad Safety Annual Report, 2024. / *ON | cyclomotoristes ISR, Observatoire des comport | ekmm/ehnts de l’année 2024 (Franc | e( >m25é ktrmo/hp)olitaine), 2025 |
+| Belgique | Oui | 99.7% (données 2022) | Non | 25% (données 2022) |
+| Bosnie Herzégovine | Oui | --- | Oui | --- |
+| Canada | Oui | --- | Dans certaines juridictions | --- |
+| Chili | Oui | 95% (conducteurs), 87% (passagers) (données 2021) | Oui en agglomération | 67,3% (données 2019) |
+| Colombie | Oui | 79,2% (conducteurs), 527% (passagers) (en agglomération) | Oui pour les enfants jusqu'à 18 ans | 22,4% (en agglomération)(données 2022) |
+| Corée du Sud | Oui | 94% (données 2022) | Non | 94% (données 2022) |
+| Costa Rica | Oui | 97% (conducteurs), 90% (passagers) (données 2020) | Non | --- |
+| Danemark | Oui | 96,6% (cyclos en agglomération) 100% (motos) | Non | 51% en agglomération 60 % (vélo electrique en agglo) 81% (des enfants sur le trajet pour aller à l'école) 64.5 % (cyclo en agglo) |
+| Espagne | Oui | 99,4% (conducteurs), 96,2% (passagers), 99,3 % en agglomération, 100% en zone rurale) | Oui, hors agglomération pour tous. Obligatoire pour les enfants < 6 ans en agglomération | 33% en agglomération, 90% hors agglomération |
+| Etats-Unis | Pas de loi nationale. Oui tous 2RM pour 18 Etats, Oui certains 2RM pour 29, Non pour 3 | 65% | Oui pour certains âges dans 21 Etats et le District of Columbia | --- |
+| Finlande | Oui | 99,7% (données 2019) | Non | 55% |
+| France* | Oui (motos 1961 hors agglo et 1973 en agglo, cyclos 1976 hors agglo 1980 en agglo) | 98,4% hors agglo 99,7% en agglo | Oui, pour les enfants < 12 ans depuis le 22/03/2017 | Grandes agglos: 50% jours ouvrés, 44% le WE |
+| Grèce | Oui depuis 1977 | 80,3% conducteurs 65,5% passagers | Non | --- |
+| Hongrie | Oui (motos en 1965, cyclos en 1997 hors agglo et 1998 en agglo) | 100% (conducteurs et passagers de motocyclistes), 96% conducteurs et passagers de cyclomoteurs | Non | 18% (Budapest), 4,5% hors agglo, (données 2019) |
+| Irlande | Oui depuis 1978 | 98% | Non | 49% |
+| Islande | Oui | n.a. | Oui, pour les enfants jusqu’à 14 ans | 84% |
+| Israël | Oui | n.a. | Oui, pour les enfants jusqu’à 18 ans, et pour tous hors agglomération | 21% (données 2015) |
+| Italie | Oui depuis 2000 pour tous (1986 pour motocyclistes et cyclo de moins de 18 ans) | 96,5% | Non | --- |
+| Japon | Oui | 100% (données 2021) | Oui, depuis 2023 | 17% (données 2024) |
+| Lettonie | Oui | 100% (données 2021) | Oui, pour les enfants jusqu'à 16 ans | 18% (données 2021) |
+| Luxembourg | Oui, depuis 1976 | Estimé à 100% (données 2021) | Non | 11% (donnée 2017) |
+| Maroc | Oui, depuis 1976 | 57% conducteurs, 31% passagers | Non | 3% vélos conventionnels, 8% VAE |
+| Mexique | Oui | 89% conducteur, 82% passager (données 2021)) | Oui sur route fédérale depuis 2012 |  |
+| Norvège | Oui | Près de 100% (données 2021) | Non | 66,4% (tous âges), 62,7% (>12 ans), 78,3% (<12 ans) (données 2024) |
+| Nouvelle-Zélande | Oui (1956 à vitesse>30mph, 1973 sinon) | Près de 100% (données 2021) | Oui depuis 1994 | 94% (données 2015) |
+| Pays-Bas | Oui (1972 motos, 1975 cyclos) Non pour les mofas (vitesse max. 25 km/h) jusqu'en 2022, oui depuis le 01/01/2023 | Cyclomotoristes : 99% | Non | 94% (données 2015) |
+| Pologne | Oui, depuis 1997 | Près de 100% | Non | 25% |
+| Portugal | Oui | 100% | Non | 48% en agglomération |
+| République tchèque | Oui | Près de 100% (données 2023) | Oui, pour les enfants jusqu’à 18 ans | 48%, 89% (pour les enfants) |
+| Royaume-Uni | Oui, motocyclistes depuis 1973, cyclomotoristes depuis 1977 | --- | Non | --- |
+| Serbie | Oui | Cyclo : 69-71%, Moto : 88-80% (conducteurs-passagers) | Non | 6% |
+| Slovénie | Oui | Motocyclistes : 99,8% conducteurs, 99,2% passagers Cyclomoteurs : 67% conducteurs, 96% passagers | Oui pour les enfants jusqu’à 18 ans | Moins de 14 ans : 90%, 14 à 18 ans : 44% 18 à 60 ans : 45%, Plus de 60 ans : 36% |
+| Suède | Oui | 98% (cyclos) (données 2021) | Oui pour les enfants jusqu'à 15 ans (depuis 2015) | 46% (tous), 64% (enfants), 42% (adultes) |
+| Suisse | Oui, motocyclistes depuis 1981,cyclomotoristes depuis 1990 | Près de 100% (motocyclistes), 97% cyclomotoristes | Non pour les vélos « ordinaires » Oui pour les vélos électriques > 25 km/h | 47% (cyclistes), 64% (vélos élec.<25 km/h), 96% (>25 km/h) |
+
+- **Source** : IRTAD, Road Safety Annual Report, 2024. / *ONISR, Observatoire des comportements de l’année 2024 (France métropolitaine), 2025
 <!-- /tableau -->
 
 <!-- p. 190 -->
@@ -18513,79 +18556,83 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 <!-- tableau id=p190-t092 pages=190 -->
 - **Titre** : Personnes tuées en France métropolitaine (1954-2024, données brutes)
 
-| Année | Janv. | Févr | Mars | Avr | Mai | Juin | Juil | Août | Sept | Oct | Nov | Déc | Total | Évol. en % |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1954 | 516 | 407 | 560 | 606 | 601 | 712 | 775 | 874 | 705 | 736 | 649 | 398 | 7 539 | - | up |
-| 1955 | 557 | 386 | 447 | 580 | 689 | 667 | 755 | 832 | 850 | 791 | 749 | 755 | 8 058 | \+6,9 | co s |
-| 1956 | 606 | 308 | 630 | 641 | 690 | 740 | 945 | 886 | 871 | 751 | 644 | 571 | 8 283 | \+2,8 | le rè |
-| 1957 | 486 | 455 | 618 | 638 | 638 | 765 | 870 | 896 | 862 | 805 | 756 | 728 | 8 517 | \+2,8 | ur ap |
-| 1958 | 553 | 461 | 508 | 572 | 668 | 698 | 804 | 843 | 784 | 772 | 738 | 725 | 8 126 | -4,6 | s s rs t |
-| 1959 | 526 | 485 | 597 | 555 | 603 | 709 | 865 | 880 | 816 | 821 | 787 | 765 | 8 409 | \+3,5 | ée jou en |
-| 1960 | 535 | 501 | 523 | 603 | 643 | 693 | 779 | 807 | 773 | 850 | 802 | 786 | 8 295 | -1,4 | éd 3 cid |
-| 1961 | 621 | 539 | 660 | 646 | 664 | 773 | 900 | 886 | 894 | 906 | 771 | 880 | 9 140 | \+10,2 | éc les ac |
-| 1962 | 722 | 569 | 570 | 738 | 697 | 858 | 970 | 1 110 | 1 018 | 938 | 843 | 895 | 9 928 | \+8,6 | s d ns l' |
-| 1963 | 520 | 496 | 628 | 699 | 706 | 902 | 1 072 | 1 028 | 1 015 | 1 058 | 1 044 | 859 | 10 027 | \+1,0 | ne da |
-| 1964 | 646 | 618 | 725 | 793 | 934 | 918 | 1 193 | 1 170 | 1 068 | 1 074 | 1 040 | 926 | 11 105 | \+10,8 | on u |
-| 1965 | 834 | 646 | 760 | 863 | 951 | 1 036 | 1 210 | 1 187 | 1 137 | 1 205 | 1 109 | 1 212 | 12 150 | \+9,4 | ers o |
-| 1966 | 804 | 814 | 801 | 928 | 961 | 1 062 | 1 218 | 1 055 | 1 026 | 1 268 | 1 036 | 1 185 | 12 158 | \+0,1 | P |
-| 1967 | 911 | 871 | 940 | 936 | 1 101 | 1 096 | 1 403 | 1 370 | 1 214 | 1 380 | 1 192 | 1 171 | 13 585 | - |  |
-| 1968 | 901 | 851 | 926 | 1 033 | 1 067 | 1 402 | 1 494 | 1 386 | 1 327 | 1 344 | 1 265 | 1 278 | 14 274 | \+5,1 |  |
-| 1969 | 981 | 757 | 958 | 1 050 | 1 231 | 1 316 | 1 490 | 1 523 | 1 366 | 1 398 | 1 502 | 1 102 | 14 674 | \+2,8 |  |
-| 1970 | 1 117 | 930 | 1 017 | 915 | 1 152 | 1 273 | 1 550 | 1 540 | 1 315 | 1 426 | 1 498 | 1 303 | 15 036 | \+2,5 |  |
-| 1971 | 950 | 945 | 1 001 | 1 201 | 1 369 | 1 338 | 1 745 | 1 587 | 1 466 | 1 628 | 1 426 | 1 405 | 16 061 | \+6,8 |  |
-| 1972 | 1 256 | 1 066 | 1 249 | 1 198 | 1 366 | 1 371 | 1 647 | 1 438 | 1 483 | 1 615 | 1 403 | 1 453 | 16 545 | \+3,0 |  |
-| 1973 | 1 224 | 1 003 | 1 111 | 1 354 | 1 305 | 1 303 | 1 369 | 1 386 | 1 518 | 1 372 | 1 363 | 1 161 | 15 469 | -6,5 | ent |
-| 1974 | 955 | 757 | 935 | 958 | 1 034 | 1 215 | 1 326 | 1 286 | 1 253 | 1 150 | 1 151 | 1 307 | 13 327 | -13,8 | id |
-| 1975 | 1 009 | 791 | 985 | 871 | 996 | 1 162 | 1 390 | 1 275 | 1 142 | 1 187 | 1 103 | 1 085 | 12 996 | -2,5 | acc |
-| 1976 | 995 | 845 | 912 | 954 | 1 161 | 1 308 | 1 503 | 1 341 | 1 170 | 1 247 | 1 100 | 1 041 | 13 577 | \+4,5 | s l' |
-| 1977 | 936 | 800 | 917 | 918 | 1 096 | 1 045 | 1 370 | 1 098 | 1 084 | 1 321 | 1 175 | 1 201 | 12 961 | -4,5 | rè |
-| 1978 | 1 013 | 717 | 917 | 865 | 925 | 1 134 | 1 175 | 966 | 1 002 | 1 144 | 1 037 | 1 061 | 11 956 | -7,8 | ap |
-| 1979 | 784 | 805 | 905 | 964 | 1 024 | 1 079 | 1 290 | 1 124 | 930 | 1 107 | 1 117 | 1 068 | 12 197 | \+2,0 | rs |
-| 1980 | 891 | 774 | 884 | 900 | 1 036 | 1 109 | 1 183 | 1 326 | 1 103 | 1 180 | 1 090 | 1 038 | 12 514 | \+2,6 | jou |
-| 1981 | 862 | 703 | 849 | 823 | 968 | 971 | 1 205 | 1 250 | 1 020 | 1 227 | 1 030 | 1 045 | 11 953 | -4,5 | 6 |
-| 1982 | 836 | 751 | 849 | 892 | 1 048 | 1 040 | 1 373 | 1 003 | 979 | 1 120 | 996 | 1 143 | 12 030 | \+0,6 | les |
-| 1983 | 890 | 665 | 778 | 853 | 895 | 1 009 | 1 302 | 1 052 | 1 095 | 1 092 | 1 008 | 1 036 | 11 675 | -3,0 | ns |
-| 1984 | 924 | 742 | 820 | 806 | 881 | 1 008 | 1 154 | 971 | 1 016 | 1 059 | 1 061 | 1 083 | 11 525 | -1,3 | da |
-| 1985 | 600 | 611 | 721 | 706 | 871 | 991 | 1 092 | 1 102 | 953 | 993 | 905 | 902 | 10 447 | -9,4 | u |
-| 1986 | 826 | 576 | 737 | 743 | 870 | 985 | 1 056 | 1 140 | 938 | 1 116 | 960 | 1 012 | 10 959 | \+4,9 | p o |
-| 1987 | 654 | 588 | 728 | 713 | 761 | 847 | 949 | 938 | 902 | 885 | 944 | 946 | 9 855 | -10,1 | ou |
-| 1988 | 854 | 747 | 769 | 808 | 911 | 910 | 1 088 | 908 | 857 | 944 | 843 | 909 | 10 548 | \+7,0 | e c |
-| 1989 | 807 | 681 | 787 | 772 | 800 | 859 | 1 044 | 914 | 940 | 966 | 982 | 976 | 10 528 | -0,2 | r l |
-| 1990 | 881 | 729 | 762 | 824 | 789 | 912 | 997 | 942 | 881 | 944 | 889 | 739 | 10 289 | -2,3 | su |
-| 1991 | 737 | 572 | 683 | 678 | 762 | 835 | 966 | 1 006 | 895 | 828 | 839 | 816 | 9 617 | -6,5 | es |
-| 1992 | 732 | 650 | 671 | 729 | 762 | 776 | 876 | 790 | 765 | 788 | 791 | 753 | 9 083 | -5,6 | dé |
-| 1993 | 725 | 546 | 668 | 656 | 768 | 816 | 980 | 881 | 783 | 755 | 707 | 767 | 9 052 | -0,3 | cé |
-| 1994 | 682 | 573 | 555 | 622 | 710 | 707 | 811 | 768 | 740 | 784 | 753 | 828 | 8 533 | -5,7 | dé |
-| 1995 | 686 | 571 | 652 | 657 | 662 | 745 | 843 | 749 | 663 | 752 | 702 | 730 | 8 412 | -1,4 | es |
-| 1996 | 626 | 535 | 615 | 562 | 623 | 732 | 742 | 760 | 702 | 738 | 755 | 690 | 8 080 | -3,9 | nn |
-| 1997 | 482 | 483 | 634 | 610 | 680 | 703 | 725 | 785 | 713 | 765 | 735 | 674 | 7 989 | -1,1 | rso |
-| 1998 | 659 | 555 | 611 | 641 | 688 | 684 | 843 | 765 | 698 | 795 | 749 | 749 | 8 437 | \+5,6 | Pe |
-| 1999 | 668 | 523 | 556 | 601 | 666 | 668 | 762 | 750 | 725 | 691 | 665 | 754 | 8 029 | -4,8 |  |
-| 2000 | 593 | 590 | 563 | 663 | 595 | 645 | 717 | 616 | 637 | 699 | 604 | 721 | 7 643 | -4,8 |  |
-| 2001 | 596 | 518 | 596 | 580 | 553 | 704 | 753 | 644 | 677 | 698 | 645 | 756 | 7 720 | \+1,0 |  |
-| 2002 | 592 | 568 | 603 | 576 | 612 | 631 | 661 | 634 | 601 | 666 | 572 | 526 | 7 242 | -6,2 |  |
-| 2003 | 393 | 363 | 449 | 413 | 519 | 551 | 570 | 560 | 517 | 510 | 419 | 467 | 5 731 | -20,9 |  |
-| 2004 | 404 | 331 | 349 | 368 | 468 | 441 | 529 | 504 | 493 | 505 | 401 | 439 | 5 232 | -8,7 |  |
-| 2005 | 405 | 345 | 396 | 370 | 450 | 480 | 608 | 478 | 441 | 472 | 413 | 460 | 5 318 | \+1,6 |  |
-| 2006 | 346 | 266 | 314 | 369 | 382 | 392 | 471 | 420 | 425 | 439 | 405 | 480 | 4 709 | -11,5 | nt |
-| 2007 | 395 | 286 | 318 | 411 | 346 | 385 | 478 | 399 | 428 | 368 | 396 | 410 | 4 620 | -1,9 | up de |
-| 2008 | 327 | 292 | 362 | 312 | 399 | 306 | 416 | 392 | 334 | 440 | 333 | 362 | 4 275 | -7,5 | co cci |
-| 2009 | 288 | 299 | 294 | 327 | 386 | 403 | 396 | 412 | 384 | 429 | 349 | 306 | 4 273 | -0,0 | le l'a |
-| 2010 | 273 | 254 | 300 | 296 | 336 | 329 | 453 | 383 | 357 | 377 | 339 | 295 | 3 992 | -6,6 | ur ès |
-| 2011 | 324 | 269 | 301 | 360 | 322 | 336 | 354 | 370 | 347 | 351 | 296 | 333 | 3 963 | -0,7 | s s pr |
-| 2012 | 297 | 204 | 276 | 277 | 321 | 322 | 366 | 339 | 341 | 299 | 292 | 319 | 3 653 | -7,8 | ée a |
-| 2013 | 243 | 221 | 200 | 236 | 224 | 293 | 344 | 322 | 312 | 308 | 252 | 313 | 3 268 | -10,5 | éd urs |
-| 2014 | 235 | 225 | 261 | 254 | 260 | 311 | 302 | 306 | 317 | 347 | 280 | 286 | 3 384 | \+3,5 | éc jo |
-| 2015 | 262 | 235 | 219 | 258 | 267 | 299 | 353 | 332 | 257 | 378 | 296 | 305 | 3 461 | \+2,3 | s d 30 |
-| 2016 | 236 | 263 | 255 | 243 | 294 | 285 | 356 | 301 | 334 | 315 | 258 | 337 | 3 477 | \+0,5 | ne es |
-| 2017 | 255 | 204 | 267 | 281 | 297 | 324 | 343 | 297 | 297 | 319 | 272 | 292 | 3 448 | -0,8 | on s l |
-| 2018 | 229 | 218 | 235 | 284 | 268 | 290 | 328 | 246 | 322 | 274 | 268 | 286 | 3 248 | -5,8 | ers an |
-| 2019 | 239 | 254 | 255 | 235 | 243 | 292 | 328 | 290 | 310 | 257 | 257 | 284 | 3 244 | -0,1 | P u d |
-| 2020 | 263 | 218 | 152 | 102 | 207 | 211 | 293 | 242 | 266 | 203 | 173 | 211 | 2 541 | -21,7 | o |
-| 2021 | 179 | 178 | 189 | 202 | 216 | 289 | 316 | 273 | 276 | 298 | 230 | 298 | 2 944 | \+15,9 |  |
-| 2022 | 258 | 215 | 226 | 253 | 289 | 295 | 338 | 303 | 267 | 297 | 242 | 284 | 3 267 | \+11,0 |  |
-| 2023 | 229 | 218 | 196 | 223 | 241 | 286 | 306 | 285 | 296 | 309 | 288 | 290 | 3 167 | -3,1 |  |
-| 2024 | 246 | 226 | 256 | 236 | 242 | 293 | 275 | 290 | 266 | 318 | 266 | 279 | 3 193 | \+0,8 |  |
+| Année | Janv. | Févr | Mars | Avr | Mai | Juin | Juil | Août | Sept | Oct | Nov | Déc | Total | Évol. en % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1954 | 516 | 407 | 560 | 606 | 601 | 712 | 775 | 874 | 705 | 736 | 649 | 398 | 7 539 | - |
+| 1955 | 557 | 386 | 447 | 580 | 689 | 667 | 755 | 832 | 850 | 791 | 749 | 755 | 8 058 | \+6,9 |
+| 1956 | 606 | 308 | 630 | 641 | 690 | 740 | 945 | 886 | 871 | 751 | 644 | 571 | 8 283 | \+2,8 |
+| 1957 | 486 | 455 | 618 | 638 | 638 | 765 | 870 | 896 | 862 | 805 | 756 | 728 | 8 517 | \+2,8 |
+| 1958 | 553 | 461 | 508 | 572 | 668 | 698 | 804 | 843 | 784 | 772 | 738 | 725 | 8 126 | -4,6 |
+| 1959 | 526 | 485 | 597 | 555 | 603 | 709 | 865 | 880 | 816 | 821 | 787 | 765 | 8 409 | \+3,5 |
+| 1960 | 535 | 501 | 523 | 603 | 643 | 693 | 779 | 807 | 773 | 850 | 802 | 786 | 8 295 | -1,4 |
+| 1961 | 621 | 539 | 660 | 646 | 664 | 773 | 900 | 886 | 894 | 906 | 771 | 880 | 9 140 | \+10,2 |
+| 1962 | 722 | 569 | 570 | 738 | 697 | 858 | 970 | 1 110 | 1 018 | 938 | 843 | 895 | 9 928 | \+8,6 |
+| 1963 | 520 | 496 | 628 | 699 | 706 | 902 | 1 072 | 1 028 | 1 015 | 1 058 | 1 044 | 859 | 10 027 | \+1,0 |
+| 1964 | 646 | 618 | 725 | 793 | 934 | 918 | 1 193 | 1 170 | 1 068 | 1 074 | 1 040 | 926 | 11 105 | \+10,8 |
+| 1965 | 834 | 646 | 760 | 863 | 951 | 1 036 | 1 210 | 1 187 | 1 137 | 1 205 | 1 109 | 1 212 | 12 150 | \+9,4 |
+| 1966 | 804 | 814 | 801 | 928 | 961 | 1 062 | 1 218 | 1 055 | 1 026 | 1 268 | 1 036 | 1 185 | 12 158 | \+0,1 |
+| 1967 | 911 | 871 | 940 | 936 | 1 101 | 1 096 | 1 403 | 1 370 | 1 214 | 1 380 | 1 192 | 1 171 | 13 585 | - |
+| 1968 | 901 | 851 | 926 | 1 033 | 1 067 | 1 402 | 1 494 | 1 386 | 1 327 | 1 344 | 1 265 | 1 278 | 14 274 | \+5,1 |
+| 1969 | 981 | 757 | 958 | 1 050 | 1 231 | 1 316 | 1 490 | 1 523 | 1 366 | 1 398 | 1 502 | 1 102 | 14 674 | \+2,8 |
+| 1970 | 1 117 | 930 | 1 017 | 915 | 1 152 | 1 273 | 1 550 | 1 540 | 1 315 | 1 426 | 1 498 | 1 303 | 15 036 | \+2,5 |
+| 1971 | 950 | 945 | 1 001 | 1 201 | 1 369 | 1 338 | 1 745 | 1 587 | 1 466 | 1 628 | 1 426 | 1 405 | 16 061 | \+6,8 |
+| 1972 | 1 256 | 1 066 | 1 249 | 1 198 | 1 366 | 1 371 | 1 647 | 1 438 | 1 483 | 1 615 | 1 403 | 1 453 | 16 545 | \+3,0 |
+| 1973 | 1 224 | 1 003 | 1 111 | 1 354 | 1 305 | 1 303 | 1 369 | 1 386 | 1 518 | 1 372 | 1 363 | 1 161 | 15 469 | -6,5 |
+| 1974 | 955 | 757 | 935 | 958 | 1 034 | 1 215 | 1 326 | 1 286 | 1 253 | 1 150 | 1 151 | 1 307 | 13 327 | -13,8 |
+| 1975 | 1 009 | 791 | 985 | 871 | 996 | 1 162 | 1 390 | 1 275 | 1 142 | 1 187 | 1 103 | 1 085 | 12 996 | -2,5 |
+| 1976 | 995 | 845 | 912 | 954 | 1 161 | 1 308 | 1 503 | 1 341 | 1 170 | 1 247 | 1 100 | 1 041 | 13 577 | \+4,5 |
+| 1977 | 936 | 800 | 917 | 918 | 1 096 | 1 045 | 1 370 | 1 098 | 1 084 | 1 321 | 1 175 | 1 201 | 12 961 | -4,5 |
+| 1978 | 1 013 | 717 | 917 | 865 | 925 | 1 134 | 1 175 | 966 | 1 002 | 1 144 | 1 037 | 1 061 | 11 956 | -7,8 |
+| 1979 | 784 | 805 | 905 | 964 | 1 024 | 1 079 | 1 290 | 1 124 | 930 | 1 107 | 1 117 | 1 068 | 12 197 | \+2,0 |
+| 1980 | 891 | 774 | 884 | 900 | 1 036 | 1 109 | 1 183 | 1 326 | 1 103 | 1 180 | 1 090 | 1 038 | 12 514 | \+2,6 |
+| 1981 | 862 | 703 | 849 | 823 | 968 | 971 | 1 205 | 1 250 | 1 020 | 1 227 | 1 030 | 1 045 | 11 953 | -4,5 |
+| 1982 | 836 | 751 | 849 | 892 | 1 048 | 1 040 | 1 373 | 1 003 | 979 | 1 120 | 996 | 1 143 | 12 030 | \+0,6 |
+| 1983 | 890 | 665 | 778 | 853 | 895 | 1 009 | 1 302 | 1 052 | 1 095 | 1 092 | 1 008 | 1 036 | 11 675 | -3,0 |
+| 1984 | 924 | 742 | 820 | 806 | 881 | 1 008 | 1 154 | 971 | 1 016 | 1 059 | 1 061 | 1 083 | 11 525 | -1,3 |
+| 1985 | 600 | 611 | 721 | 706 | 871 | 991 | 1 092 | 1 102 | 953 | 993 | 905 | 902 | 10 447 | -9,4 |
+| 1986 | 826 | 576 | 737 | 743 | 870 | 985 | 1 056 | 1 140 | 938 | 1 116 | 960 | 1 012 | 10 959 | \+4,9 |
+| 1987 | 654 | 588 | 728 | 713 | 761 | 847 | 949 | 938 | 902 | 885 | 944 | 946 | 9 855 | -10,1 |
+| 1988 | 854 | 747 | 769 | 808 | 911 | 910 | 1 088 | 908 | 857 | 944 | 843 | 909 | 10 548 | \+7,0 |
+| 1989 | 807 | 681 | 787 | 772 | 800 | 859 | 1 044 | 914 | 940 | 966 | 982 | 976 | 10 528 | -0,2 |
+| 1990 | 881 | 729 | 762 | 824 | 789 | 912 | 997 | 942 | 881 | 944 | 889 | 739 | 10 289 | -2,3 |
+| 1991 | 737 | 572 | 683 | 678 | 762 | 835 | 966 | 1 006 | 895 | 828 | 839 | 816 | 9 617 | -6,5 |
+| 1992 | 732 | 650 | 671 | 729 | 762 | 776 | 876 | 790 | 765 | 788 | 791 | 753 | 9 083 | -5,6 |
+| 1993 | 725 | 546 | 668 | 656 | 768 | 816 | 980 | 881 | 783 | 755 | 707 | 767 | 9 052 | -0,3 |
+| 1994 | 682 | 573 | 555 | 622 | 710 | 707 | 811 | 768 | 740 | 784 | 753 | 828 | 8 533 | -5,7 |
+| 1995 | 686 | 571 | 652 | 657 | 662 | 745 | 843 | 749 | 663 | 752 | 702 | 730 | 8 412 | -1,4 |
+| 1996 | 626 | 535 | 615 | 562 | 623 | 732 | 742 | 760 | 702 | 738 | 755 | 690 | 8 080 | -3,9 |
+| 1997 | 482 | 483 | 634 | 610 | 680 | 703 | 725 | 785 | 713 | 765 | 735 | 674 | 7 989 | -1,1 |
+| 1998 | 659 | 555 | 611 | 641 | 688 | 684 | 843 | 765 | 698 | 795 | 749 | 749 | 8 437 | \+5,6 |
+| 1999 | 668 | 523 | 556 | 601 | 666 | 668 | 762 | 750 | 725 | 691 | 665 | 754 | 8 029 | -4,8 |
+| 2000 | 593 | 590 | 563 | 663 | 595 | 645 | 717 | 616 | 637 | 699 | 604 | 721 | 7 643 | -4,8 |
+| 2001 | 596 | 518 | 596 | 580 | 553 | 704 | 753 | 644 | 677 | 698 | 645 | 756 | 7 720 | \+1,0 |
+| 2002 | 592 | 568 | 603 | 576 | 612 | 631 | 661 | 634 | 601 | 666 | 572 | 526 | 7 242 | -6,2 |
+| 2003 | 393 | 363 | 449 | 413 | 519 | 551 | 570 | 560 | 517 | 510 | 419 | 467 | 5 731 | -20,9 |
+| 2004 | 404 | 331 | 349 | 368 | 468 | 441 | 529 | 504 | 493 | 505 | 401 | 439 | 5 232 | -8,7 |
+| 2005 | 405 | 345 | 396 | 370 | 450 | 480 | 608 | 478 | 441 | 472 | 413 | 460 | 5 318 | \+1,6 |
+| 2006 | 346 | 266 | 314 | 369 | 382 | 392 | 471 | 420 | 425 | 439 | 405 | 480 | 4 709 | -11,5 |
+| 2007 | 395 | 286 | 318 | 411 | 346 | 385 | 478 | 399 | 428 | 368 | 396 | 410 | 4 620 | -1,9 |
+| 2008 | 327 | 292 | 362 | 312 | 399 | 306 | 416 | 392 | 334 | 440 | 333 | 362 | 4 275 | -7,5 |
+| 2009 | 288 | 299 | 294 | 327 | 386 | 403 | 396 | 412 | 384 | 429 | 349 | 306 | 4 273 | -0,0 |
+| 2010 | 273 | 254 | 300 | 296 | 336 | 329 | 453 | 383 | 357 | 377 | 339 | 295 | 3 992 | -6,6 |
+| 2011 | 324 | 269 | 301 | 360 | 322 | 336 | 354 | 370 | 347 | 351 | 296 | 333 | 3 963 | -0,7 |
+| 2012 | 297 | 204 | 276 | 277 | 321 | 322 | 366 | 339 | 341 | 299 | 292 | 319 | 3 653 | -7,8 |
+| 2013 | 243 | 221 | 200 | 236 | 224 | 293 | 344 | 322 | 312 | 308 | 252 | 313 | 3 268 | -10,5 |
+| 2014 | 235 | 225 | 261 | 254 | 260 | 311 | 302 | 306 | 317 | 347 | 280 | 286 | 3 384 | \+3,5 |
+| 2015 | 262 | 235 | 219 | 258 | 267 | 299 | 353 | 332 | 257 | 378 | 296 | 305 | 3 461 | \+2,3 |
+| 2016 | 236 | 263 | 255 | 243 | 294 | 285 | 356 | 301 | 334 | 315 | 258 | 337 | 3 477 | \+0,5 |
+| 2017 | 255 | 204 | 267 | 281 | 297 | 324 | 343 | 297 | 297 | 319 | 272 | 292 | 3 448 | -0,8 |
+| 2018 | 229 | 218 | 235 | 284 | 268 | 290 | 328 | 246 | 322 | 274 | 268 | 286 | 3 248 | -5,8 |
+| 2019 | 239 | 254 | 255 | 235 | 243 | 292 | 328 | 290 | 310 | 257 | 257 | 284 | 3 244 | -0,1 |
+| 2020 | 263 | 218 | 152 | 102 | 207 | 211 | 293 | 242 | 266 | 203 | 173 | 211 | 2 541 | -21,7 |
+| 2021 | 179 | 178 | 189 | 202 | 216 | 289 | 316 | 273 | 276 | 298 | 230 | 298 | 2 944 | \+15,9 |
+| 2022 | 258 | 215 | 226 | 253 | 289 | 295 | 338 | 303 | 267 | 297 | 242 | 284 | 3 267 | \+11,0 |
+| 2023 | 229 | 218 | 196 | 223 | 241 | 286 | 306 | 285 | 296 | 309 | 288 | 290 | 3 167 | -3,1 |
+| 2024 | 246 | 226 | 256 | 236 | 242 | 293 | 275 | 290 | 266 | 318 | 266 | 279 | 3 193 | \+0,8 |
+
+- **Note** : 1954 à 1966 : Personnes décédées sur le coup ou dans les 3 jours après l'accident
+- **Note** : 1967 à 2004 : Personnes décédées sur le coup ou dans les 6 jours après l'accident
+- **Note** : depuis 2005 : Personnes décédées sur le coup ou dans les 30 jours après l'accident
 <!-- /tableau -->
 
 [^1]: 1 Source : Fichier national des accidents corporels enregistrés par les Forces de l’Ordre, ONISR et archives du Cerema Nord-Picardie
@@ -18596,67 +18643,70 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 <!-- tableau id=p191-t102 pages=191 -->
 - **Titre** : Personnes tuées par classe d’âge, France métropolitaine (1967-2024, données brutes)
 
-| Année | Age ind | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1967 |  | 1 218 | 675 | 2 426 | 3 568 | 3 499 | 1 394 | 668 | 134 | 13 582 |  |
-| › 1968 |  | 1 115 | 809 | 2 518 | 3 860 | 3 677 | 1 490 | 665 | 134 | 14 268 |  |
-| › 1969 |  | 1 095 | 853 | 2 796 | 3 876 | 3 690 | 1 530 | 716 | 108 | 14 664 |  |
-| › 1970 |  | 1 153 | 865 | 2 877 | 3 823 | 3 841 | 1 586 | 765 | 126 | 15 036 |  |
-| › 1971 | 54 | 1 205 | 956 | 3 346 | 4 109 | 3 871 | 1 612 | 768 | 140 | 16 061 |  |
-| › 1972 | 42 | 1 138 | 1 025 | 3 640 | 4 378 | 3 759 | 1 633 | 796 | 134 | 16 545 |  |
-| › 1973 | 47 | 1 124 | 980 | 3 446 | 4 072 | 3 394 | 1 490 | 783 | 133 | 15 469 |  |
-| › 1974 | 24 | 905 | 934 | 2 906 | 3 495 | 2 905 | 1 330 | 698 | 130 | 13 327 |  |
-| › 1975 | 24 | 889 | 857 | 2 964 | 3 246 | 2 888 | 1 322 | 686 | 120 | 12 996 |  |
-| › 1976 | 34 | 824 | 972 | 3 147 | 3 427 | 2 884 | 1 399 | 758 | 132 | 13 577 | ent |
-| › 1977 | 114 | 838 | 848 | 3 089 | 3 331 | 2 685 | 1 241 | 641 | 174 | 12 961 | cid |
-| › 1978 | 135 | 761 | 796 | 2 858 | 2 930 | 2 473 | 1 211 | 647 | 145 | 11 956 | l'ac |
-| › 1979 | 96 | 778 | 801 | 3 084 | 3 162 | 2 381 | 1 117 | 650 | 128 | 12 197 | rès |
-| › 1980 | 109 | 770 | 865 | 3 154 | 3 222 | 2 446 | 1 115 | 699 | 134 | 12 514 | ap |
-| › 1981 | 84 | 701 | 694 | 3 014 | 3 260 | 2 384 | 1 002 | 684 | 130 | 11 953 | ours |
-| › 1982 | 63 | 683 | 687 | 3 008 | 3 336 | 2 437 | 908 | 744 | 164 | 12 030 | 6 j |
-| › 1983 | 60 | 642 | 589 | 2 932 | 3 373 | 2 403 | 857 | 675 | 144 | 11 675 | les |
-| › 1984 | 61 | 616 | 561 | 2 852 | 3 459 | 2 355 | 764 | 725 | 132 | 11 525 | ans |
-| › 1985 | 45 | 555 | 547 | 2 494 | 3 211 | 2 055 | 717 | 726 | 97 | 10 447 | u d |
-| › 1986 | 34 | 561 | 536 | 2 723 | 3 375 | 2 104 | 791 | 727 | 108 | 10 959 | up o |
-| › 1987 | 41 | 508 | 484 | 2 337 | 3 085 | 1 888 | 719 | 666 | 127 | 9 855 | co |
-| › 1988 | 33 | 495 | 488 | 2 551 | 3 302 | 1 886 | 817 | 797 | 179 | 10 548 | r le |
-| › 1989 | 30 | 477 | 504 | 2 536 | 3 460 | 1 897 | 704 | 756 | 164 | 10 528 | s su |
-| › 1990 | 26 | 448 | 486 | 2 520 | 3 466 | 1 840 | 694 | 658 | 151 | 10 289 | ée |
-| › 1991 | 24 | 439 | 393 | 2 377 | 3 337 | 1 620 | 658 | 610 | 159 | 9 617 | céd |
-| › 1992 | 20 | 373 | 345 | 2 315 | 3 030 | 1 626 | 721 | 511 | 142 | 9 083 | s dé |
-| › 1993 | 10 | 372 | 410 | 2 173 | 3 001 | 1 636 | 714 | 565 | 171 | 9 052 | nne |
-| › 1994 | 11 | 369 | 377 | 1 971 | 2 743 | 1 564 | 804 | 494 | 200 | 8 533 | rso |
-| › 1995 | 8 | 356 | 429 | 1 857 | 2 794 | 1 562 | 743 | 471 | 192 | 8 412 | Pe |
-| › 1996 | 9 | 331 | 421 | 1 666 | 2 685 | 1 502 | 751 | 505 | 210 | 8 080 |  |
-| › 1997 | 11 | 322 | 447 | 1 673 | 2 668 | 1 461 | 703 | 525 | 179 | 7 989 |  |
-| › 1998 | 8 | 313 | 377 | 1 825 | 2 902 | 1 512 | 722 | 536 | 242 | 8 437 |  |
-| › 1999 | 52 | 290 | 420 | 1 746 | 2 667 | 1 490 | 636 | 530 | 198 | 8 029 |  |
-| › 2000 | 133 | 280 | 394 | 1 633 | 2 522 | 1 411 | 590 | 508 | 172 | 7 643 |  |
-| › 2001 | 82 | 240 | 395 | 1 726 | 2 579 | 1 410 | 603 | 523 | 162 | 7 720 |  |
-| › 2002 | 85 | 215 | 324 | 1 562 | 2 435 | 1 356 | 601 | 538 | 126 | 7 242 |  |
-| › 2003 | 82 | 172 | 296 | 1 218 | 1 858 | 1 065 | 460 | 467 | 113 | 5 731 |  |
-| › 2004 | 13 | 147 | 248 | 1 227 | 1 718 | 981 | 369 | 434 | 95 | 5 232 |  |
-| › 2005 | 20 | 112 | 291 | 1 222 | 1 645 | 1 034 | 384 | 490 | 120 | 5 318 |  |
-| › 2006 | 65 | 106 | 250 | 1 037 | 1 404 | 946 | 343 | 431 | 127 | 4 709 |  |
-| › 2007 | 8 | 139 | 225 | 981 | 1 491 | 892 | 356 | 392 | 136 | 4 620 |  |
-| › 2008 |  | 104 | 193 | 958 | 1 342 | 867 | 282 | 388 | 141 | 4 275 |  |
-| › 2009 |  | 98 | 213 | 901 | 1 366 | 899 | 288 | 353 | 155 | 4 273 |  |
-| › 2010 | 1 | 111 | 180 | 831 | 1 249 | 856 | 264 | 366 | 134 | 3 992 | ent |
-| › 2011 | 1 | 105 | 167 | 813 | 1 272 | 847 | 280 | 330 | 148 | 3 963 | oup cid |
-| › 2012 |  | 99 | 147 | 753 | 1 082 | 827 | 264 | 341 | 140 | 3 653 | le c l'ac |
-| › 2013 |  | 91 | 108 | 636 | 1 005 | 740 | 254 | 293 | 141 | 3 268 | sur rès |
-| › 2014 | 1 | 97 | 131 | 582 | 1 041 | 761 | 283 | 310 | 178 | 3 384 | es ap |
-| › 2015 |  | 85 | 141 | 619 | 1 024 | 761 | 312 | 319 | 200 | 3 461 | édé urs |
-| › 2016 |  | 96 | 108 | 597 | 994 | 796 | 320 | 366 | 200 | 3 477 | déc 0 jo |
-| › 2017 |  | 93 | 112 | 562 | 1 008 | 804 | 342 | 343 | 184 | 3 448 | nes s 3 |
-| › 2018 |  | 76 | 116 | 503 | 921 | 790 | 332 | 301 | 209 | 3 248 | on s le |
-| › 2019 |  | 61 | 92 | 549 | 899 | 794 | 317 | 317 | 215 | 3 244 | Pers dan |
-| › 2020 |  | 62 | 89 | 449 | 679 | 619 | 291 | 229 | 123 | 2 541 | ou |
-| › 2021 |  | 85 | 101 | 505 | 764 | 719 | 321 | 274 | 175 | 2 944 |  |
-| › 2022 |  | 59 | 98 | 549 | 886 | 793 | 386 | 316 | 180 | 3 267 |  |
-| › 2023 |  | 49 | 116 | 497 | 830 | 788 | 370 | 338 | 179 | 3 167 |  |
-| › 2024 |  | 46 | 94 | 529 | 841 | 783 | 365 | 346 | 189 | 3 193 |  |
-| › Var 2024/2023 |  | -6,1% | -19,0% | \+6,4% | \+1,3% | -0,6% | -1,4% | \+2,4% | \+5,6% | \+0,8% |  |
+| Année | Age ind | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1967 |  | 1 218 | 675 | 2 426 | 3 568 | 3 499 | 1 394 | 668 | 134 | 13 582 |
+| 1968 |  | 1 115 | 809 | 2 518 | 3 860 | 3 677 | 1 490 | 665 | 134 | 14 268 |
+| 1969 |  | 1 095 | 853 | 2 796 | 3 876 | 3 690 | 1 530 | 716 | 108 | 14 664 |
+| 1970 |  | 1 153 | 865 | 2 877 | 3 823 | 3 841 | 1 586 | 765 | 126 | 15 036 |
+| 1971 | 54 | 1 205 | 956 | 3 346 | 4 109 | 3 871 | 1 612 | 768 | 140 | 16 061 |
+| 1972 | 42 | 1 138 | 1 025 | 3 640 | 4 378 | 3 759 | 1 633 | 796 | 134 | 16 545 |
+| 1973 | 47 | 1 124 | 980 | 3 446 | 4 072 | 3 394 | 1 490 | 783 | 133 | 15 469 |
+| 1974 | 24 | 905 | 934 | 2 906 | 3 495 | 2 905 | 1 330 | 698 | 130 | 13 327 |
+| 1975 | 24 | 889 | 857 | 2 964 | 3 246 | 2 888 | 1 322 | 686 | 120 | 12 996 |
+| 1976 | 34 | 824 | 972 | 3 147 | 3 427 | 2 884 | 1 399 | 758 | 132 | 13 577 |
+| 1977 | 114 | 838 | 848 | 3 089 | 3 331 | 2 685 | 1 241 | 641 | 174 | 12 961 |
+| 1978 | 135 | 761 | 796 | 2 858 | 2 930 | 2 473 | 1 211 | 647 | 145 | 11 956 |
+| 1979 | 96 | 778 | 801 | 3 084 | 3 162 | 2 381 | 1 117 | 650 | 128 | 12 197 |
+| 1980 | 109 | 770 | 865 | 3 154 | 3 222 | 2 446 | 1 115 | 699 | 134 | 12 514 |
+| 1981 | 84 | 701 | 694 | 3 014 | 3 260 | 2 384 | 1 002 | 684 | 130 | 11 953 |
+| 1982 | 63 | 683 | 687 | 3 008 | 3 336 | 2 437 | 908 | 744 | 164 | 12 030 |
+| 1983 | 60 | 642 | 589 | 2 932 | 3 373 | 2 403 | 857 | 675 | 144 | 11 675 |
+| 1984 | 61 | 616 | 561 | 2 852 | 3 459 | 2 355 | 764 | 725 | 132 | 11 525 |
+| 1985 | 45 | 555 | 547 | 2 494 | 3 211 | 2 055 | 717 | 726 | 97 | 10 447 |
+| 1986 | 34 | 561 | 536 | 2 723 | 3 375 | 2 104 | 791 | 727 | 108 | 10 959 |
+| 1987 | 41 | 508 | 484 | 2 337 | 3 085 | 1 888 | 719 | 666 | 127 | 9 855 |
+| 1988 | 33 | 495 | 488 | 2 551 | 3 302 | 1 886 | 817 | 797 | 179 | 10 548 |
+| 1989 | 30 | 477 | 504 | 2 536 | 3 460 | 1 897 | 704 | 756 | 164 | 10 528 |
+| 1990 | 26 | 448 | 486 | 2 520 | 3 466 | 1 840 | 694 | 658 | 151 | 10 289 |
+| 1991 | 24 | 439 | 393 | 2 377 | 3 337 | 1 620 | 658 | 610 | 159 | 9 617 |
+| 1992 | 20 | 373 | 345 | 2 315 | 3 030 | 1 626 | 721 | 511 | 142 | 9 083 |
+| 1993 | 10 | 372 | 410 | 2 173 | 3 001 | 1 636 | 714 | 565 | 171 | 9 052 |
+| 1994 | 11 | 369 | 377 | 1 971 | 2 743 | 1 564 | 804 | 494 | 200 | 8 533 |
+| 1995 | 8 | 356 | 429 | 1 857 | 2 794 | 1 562 | 743 | 471 | 192 | 8 412 |
+| 1996 | 9 | 331 | 421 | 1 666 | 2 685 | 1 502 | 751 | 505 | 210 | 8 080 |
+| 1997 | 11 | 322 | 447 | 1 673 | 2 668 | 1 461 | 703 | 525 | 179 | 7 989 |
+| 1998 | 8 | 313 | 377 | 1 825 | 2 902 | 1 512 | 722 | 536 | 242 | 8 437 |
+| 1999 | 52 | 290 | 420 | 1 746 | 2 667 | 1 490 | 636 | 530 | 198 | 8 029 |
+| 2000 | 133 | 280 | 394 | 1 633 | 2 522 | 1 411 | 590 | 508 | 172 | 7 643 |
+| 2001 | 82 | 240 | 395 | 1 726 | 2 579 | 1 410 | 603 | 523 | 162 | 7 720 |
+| 2002 | 85 | 215 | 324 | 1 562 | 2 435 | 1 356 | 601 | 538 | 126 | 7 242 |
+| 2003 | 82 | 172 | 296 | 1 218 | 1 858 | 1 065 | 460 | 467 | 113 | 5 731 |
+| 2004 | 13 | 147 | 248 | 1 227 | 1 718 | 981 | 369 | 434 | 95 | 5 232 |
+| 2005 | 20 | 112 | 291 | 1 222 | 1 645 | 1 034 | 384 | 490 | 120 | 5 318 |
+| 2006 | 65 | 106 | 250 | 1 037 | 1 404 | 946 | 343 | 431 | 127 | 4 709 |
+| 2007 | 8 | 139 | 225 | 981 | 1 491 | 892 | 356 | 392 | 136 | 4 620 |
+| 2008 |  | 104 | 193 | 958 | 1 342 | 867 | 282 | 388 | 141 | 4 275 |
+| 2009 |  | 98 | 213 | 901 | 1 366 | 899 | 288 | 353 | 155 | 4 273 |
+| 2010 | 1 | 111 | 180 | 831 | 1 249 | 856 | 264 | 366 | 134 | 3 992 |
+| 2011 | 1 | 105 | 167 | 813 | 1 272 | 847 | 280 | 330 | 148 | 3 963 |
+| 2012 |  | 99 | 147 | 753 | 1 082 | 827 | 264 | 341 | 140 | 3 653 |
+| 2013 |  | 91 | 108 | 636 | 1 005 | 740 | 254 | 293 | 141 | 3 268 |
+| 2014 | 1 | 97 | 131 | 582 | 1 041 | 761 | 283 | 310 | 178 | 3 384 |
+| 2015 |  | 85 | 141 | 619 | 1 024 | 761 | 312 | 319 | 200 | 3 461 |
+| 2016 |  | 96 | 108 | 597 | 994 | 796 | 320 | 366 | 200 | 3 477 |
+| 2017 |  | 93 | 112 | 562 | 1 008 | 804 | 342 | 343 | 184 | 3 448 |
+| 2018 |  | 76 | 116 | 503 | 921 | 790 | 332 | 301 | 209 | 3 248 |
+| 2019 |  | 61 | 92 | 549 | 899 | 794 | 317 | 317 | 215 | 3 244 |
+| 2020 |  | 62 | 89 | 449 | 679 | 619 | 291 | 229 | 123 | 2 541 |
+| 2021 |  | 85 | 101 | 505 | 764 | 719 | 321 | 274 | 175 | 2 944 |
+| 2022 |  | 59 | 98 | 549 | 886 | 793 | 386 | 316 | 180 | 3 267 |
+| 2023 |  | 49 | 116 | 497 | 830 | 788 | 370 | 338 | 179 | 3 167 |
+| 2024 |  | 46 | 94 | 529 | 841 | 783 | 365 | 346 | 189 | 3 193 |
+| Var 2024/2023 |  | -6,1% | -19,0% | \+6,4% | \+1,3% | -0,6% | -1,4% | \+2,4% | \+5,6% | \+0,8% |
+
+- **Note** : 1967 à 2004 : Personnes décédées sur le coup ou dans les 6 jours après l'accident
+- **Note** : depuis 2005 : Personnes décédées sur le coup ou dans les 30 jours après l'accident
 <!-- /tableau -->
 
 <!-- p. 192 -->
@@ -18665,82 +18715,85 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 <!-- tableau id=p192-t102 pages=192 -->
 - **Titre** : Personnes tuées selon le mode de déplacement, France métropolitaine (1954-2024, données brutes)
 
-| Année | Marche | Vélo | EDPm* | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |  |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1954 | 1 544 | 1 322 |  | 648 | 1 888 | 1 970 | ND | ND | ND | 167 | 7 539 | p |
-| › 1955 | 1 790 | 1 363 |  | 862 | 1 970 | 1 951 | ND | ND | ND | 122 | 8 058 | ou |
-| › 1956 | 1 768 | 1 165 |  | 1 143 | 1 932 | 2 168 | ND | ND | ND | 107 | 8 283 | e c rès |
-| › 1957 | 1 829 | 1 046 |  | 1 384 | 1 982 | 1 772 | 176 | 161 | 23 | 144 | 8 517 | ur l ap |
-| › 1958 | 1 802 | 827 |  | 1 444 | 1 542 | 2 072 | 156 | 122 | 28 | 133 | 8 126 | s rs t |
-| › 1959 | 1 892 | 856 |  | 1 601 | 1 291 | 2 302 | 178 | 140 | 16 | 133 | 8 409 | ées jou en |
-| › 1960 | 1 889 | 848 |  | 1 625 | 1 004 | 2 540 | 118 | 110 | 27 | 134 | 8 295 | éd 3 cid |
-| › 1961 | 2 088 | 905 |  | 1 887 | 770 | 3 011 | 185 | 172 | 8 | 114 | 9 140 | éc les 'ac |
-| › 1962 | 2 372 | 853 |  | 2 020 | 574 | 3 567 | 217 | 162 | 25 | 138 | 9 928 | s d ns l |
-| › 1963 | 2 272 | 819 |  | 1 978 | 389 | 4 081 | 224 | 135 | 15 | 114 | 10 027 | ne da |
-| › 1964 | 2 577 | 843 |  | 2 259 | 279 | 4 604 | 238 | 133 | 52 | 120 | 11 105 | son ou |
-| › 1965 | 2 874 | 828 |  | 2 362 | 254 | 5 329 | 211 | 150 | 11 | 131 | 12 150 | er |
-| › 1966 | 2 748 | 753 |  | 2 387 | 190 | 5 538 | 244 | 169 | 18 | 111 | 12 158 | P |
-| › 1967 | 3 120 | 838 |  | 2 497 | 184 | 6 438 | 200 | 175 | 7 | 126 | 13 585 |  |
-| › 1968 | 3 062 | 822 |  | 2 602 | 188 | 7 046 | 202 | 207 | 24 | 121 | 14 274 |  |
-| › 1969 | 3 117 | 820 |  | 2 598 | 236 | 7 285 | 233 | 232 | 16 | 127 | 14 664 |  |
-| › 1970 | 3 202 | 795 |  | 2 638 | 306 | 7 523 | 189 | 226 | 28 | 129 | 15 036 |  |
-| › 1971 | 3 341 | 738 |  | 2 666 | 549 | 8 100 | 246 | 253 | 52 | 116 | 16 061 |  |
-| › 1972 | 3 180 | 728 |  | 2 647 | 700 | 8 627 | 242 | 274 | 32 | 115 | 16 545 |  |
-| › 1973 | 2 914 | 665 |  | 2 526 | 739 | 7 916 | 224 | 260 | 72 | 153 | 15 469 | t |
-| › 1974 | 2 690 | 574 |  | 2 319 | 721 | 6 373 | 243 | 269 | 17 | 121 | 13 327 | en |
-| › 1975 | 2 517 | 565 |  | 2 131 | 698 | 6 431 | 275 | 201 | 47 | 131 | 12 996 | cid |
-| › 1976 | 2 463 | 643 |  | 2 079 | 770 | 7 014 | 235 | 251 | 7 | 115 | 13 577 | l'ac |
-| › 1977 | 2 371 | 577 |  | 1 735 | 842 | 6 780 | 277 | 229 | 26 | 124 | 12 961 | ès |
-| › 1978 | 2 125 | 571 |  | 1 618 | 782 | 6 233 | 260 | 214 | 35 | 118 | 11 956 | pr |
-| › 1979 | 2 092 | 589 |  | 1 381 | 970 | 6 547 | 263 | 202 | 38 | 115 | 12 197 | s a |
-| › 1980 | 2 201 | 659 |  | 1 273 | 1 057 | 6 701 | 267 | 209 | 34 | 113 | 12 514 | our |
-| › 1981 | 1 952 | 555 |  | 1 058 | 813 | 6 970 | 234 | 215 | 25 | 131 | 11 953 | 6 j |
-| › 1982 | 1 910 | 501 |  | 1 113 | 807 | 7 111 | 214 | 183 | 64 | 127 | 12 030 | es |
-| › 1983 | 1 879 | 536 |  | 955 | 846 | 6 956 | 152 | 198 | 27 | 126 | 11 675 | s l |
-| › 1984 | 1 760 | 465 |  | 864 | 820 | 7 121 | 193 | 159 | 18 | 125 | 11 525 | dan |
-| › 1985 | 1 557 | 426 |  | 797 | 810 | 6 419 | 161 | 148 | 15 | 114 | 10 447 | u |
-| › 1986 | 1 639 | 438 |  | 714 | 790 | 6 867 | 171 | 207 | 14 | 119 | 10 959 | p o |
-| › 1987 | 1 479 | 419 |  | 675 | 793 | 6 002 | 174 | 177 | 9 | 127 | 9 855 | ou |
-| › 1988 | 1 592 | 401 |  | 717 | 862 | 6 439 | 216 | 192 | 19 | 110 | 10 548 | e c |
-| › 1989 | 1 472 | 407 |  | 688 | 930 | 6 514 | 217 | 180 | 15 | 105 | 10 528 | ur l |
-| › 1990 | 1 407 | 401 |  | 657 | 946 | 6 295 | 238 | 194 | 32 | 119 | 10 289 | s s |
-| › 1991 | 1 327 | 364 |  | 504 | 980 | 5 992 | 188 | 154 | 29 | 79 | 9 617 | ée |
-| › 1992 | 1 165 | 348 |  | 504 | 945 | 5 725 | 187 | 123 | 6 | 80 | 9 083 | éd |
-| › 1993 | 1 131 | 329 |  | 490 | 861 | 5 835 | 159 | 136 | 23 | 88 | 9 052 | éc |
-| › 1994 | 1 126 | 321 |  | 472 | 816 | 5 423 | 154 | 122 | 18 | 81 | 8 533 | s d |
-| › 1995 | 1 027 | 374 |  | 471 | 780 | 5 389 | 126 | 128 | 41 | 76 | 8 412 | ne |
-| › 1996 | 987 | 300 |  | 478 | 741 | 5 240 | 139 | 113 | 8 | 74 | 8 080 | son |
-| › 1997 | 929 | 329 |  | 471 | 831 | 5 069 | 122 | 110 | 34 | 94 | 7 989 | er |
-| › 1998 | 988 | 301 |  | 418 | 901 | 5 491 | 143 | 108 | 13 | 74 | 8 437 | P |
-| › 1999 | 882 | 307 |  | 466 | 901 | 5 161 | 136 | 104 | 8 | 64 | 8 029 |  |
-| › 2000 | 793 | 255 |  | 431 | 886 | 5 006 | 75 | 116 | 19 | 62 | 7 643 |  |
-| › 2001 | 778 | 242 |  | 426 | 1 011 | 4 998 | 75 | 135 | 13 | 42 | 7 720 |  |
-| › 2002 | 819 | 211 |  | 366 | 973 | 4 602 | 76 | 125 | 10 | 60 | 7 242 |  |
-| › 2003 | 592 | 190 |  | 372 | 813 | 3 481 | 75 | 107 | 44 | 57 | 5 731 |  |
-| › 2004 | 550 | 167 |  | 321 | 814 | 3 186 | 58 | 80 | 20 | 36 | 5 232 |  |
-| › 2005 | 635 | 180 |  | 356 | 881 | 3 065 | 56 | 90 | 14 | 41 | 5 318 |  |
-| › 2006 | 535 | 181 |  | 317 | 769 | 2 626 | 120 | 87 | 6 | 68 | 4 709 |  |
-| › 2007 | 561 | 142 |  | 325 | 830 | 2 464 | 131 | 68 | 35 | 64 | 4 620 |  |
-| › 2008 | 548 | 148 |  | 291 | 795 | 2 205 | 135 | 76 | 19 | 58 | 4 275 | t |
-| › 2009 | 496 | 162 |  | 299 | 888 | 2 160 | 145 | 54 | 5 | 64 | 4 273 | p en |
-| › 2010 | 485 | 147 |  | 248 | 704 | 2 117 | 146 | 65 | 4 | 76 | 3 992 | ou cid |
-| › 2011 | 519 | 141 |  | 220 | 760 | 2 062 | 134 | 67 | 0 | 60 | 3 963 | e c 'ac |
-| › 2012 | 489 | 164 |  | 179 | 664 | 1 882 | 145 | 56 | 6 | 68 | 3 653 | ur l s l |
-| › 2013 | 465 | 147 |  | 159 | 631 | 1 612 | 133 | 57 | 7 | 57 | 3 268 | s prè |
-| › 2014 | 499 | 159 |  | 165 | 625 | 1 663 | 143 | 56 | 9 | 65 | 3 384 | ées a |
-| › 2015 | 468 | 149 |  | 155 | 614 | 1 796 | 120 | 56 | 43 | 60 | 3 461 | éd urs |
-| › 2016 | 559 | 162 |  | 121 | 613 | 1 760 | 130 | 55 | 12 | 65 | 3 477 | éc jo |
-| › 2017 | 484 | 173 |  | 117 | 669 | 1 767 | 99 | 51 | 14 | 74 | 3 448 | s d 30 |
-| › 2018 | 470 | 175 |  | 133 | 627 | 1 637 | 92 | 44 | 3 | 67 | 3 248 | ne les |
-| › 2019 | 483 | 187 | 10 | 134 | 615 | 1 622 | 98 | 36 | 4 | 55 | 3 244 | son ns |
-| › 2020 | 391 | 178 | 7 | 100 | 479 | 1 243 | 59 | 33 | 3 | 48 | 2 541 | er da |
-| › 2021 | 414 | 227 | 24 | 96 | 572 | 1 414 | 103 | 44 | 4 | 46 | 2 944 | P ou |
-| › 2022 | 488 | 245 | 35 | 124 | 594 | 1 565 | 104 | 48 | 1 | 63 | 3 267 |  |
-| › 2023 | 439 | 221 | 44 | 95 | 611 | 1 512 | 125 | 45 | 5 | 70 | 3 167 |  |
-| › 2024 | 456 | 224 | 45 | 123 | 597 | 1 518 | 120 | 30 | 7 | 73 | 3 193 |  |
-| › Var 2024/2023 | \+3,9% | \+1,4% | \+2,3% | \+29,5% | -2,3% | \+0,4% | -4,0% | -33,3% | - | \+4,3% | \+0,8% |  |
+| Année | Marche | Vélo | EDPm* | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1954 | 1 544 | 1 322 |  | 648 | 1 888 | 1 970 | ND | ND | ND | 167 | 7 539 |
+| 1955 | 1 790 | 1 363 |  | 862 | 1 970 | 1 951 | ND | ND | ND | 122 | 8 058 |
+| 1956 | 1 768 | 1 165 |  | 1 143 | 1 932 | 2 168 | ND | ND | ND | 107 | 8 283 |
+| 1957 | 1 829 | 1 046 |  | 1 384 | 1 982 | 1 772 | 176 | 161 | 23 | 144 | 8 517 |
+| 1958 | 1 802 | 827 |  | 1 444 | 1 542 | 2 072 | 156 | 122 | 28 | 133 | 8 126 |
+| 1959 | 1 892 | 856 |  | 1 601 | 1 291 | 2 302 | 178 | 140 | 16 | 133 | 8 409 |
+| 1960 | 1 889 | 848 |  | 1 625 | 1 004 | 2 540 | 118 | 110 | 27 | 134 | 8 295 |
+| 1961 | 2 088 | 905 |  | 1 887 | 770 | 3 011 | 185 | 172 | 8 | 114 | 9 140 |
+| 1962 | 2 372 | 853 |  | 2 020 | 574 | 3 567 | 217 | 162 | 25 | 138 | 9 928 |
+| 1963 | 2 272 | 819 |  | 1 978 | 389 | 4 081 | 224 | 135 | 15 | 114 | 10 027 |
+| 1964 | 2 577 | 843 |  | 2 259 | 279 | 4 604 | 238 | 133 | 52 | 120 | 11 105 |
+| 1965 | 2 874 | 828 |  | 2 362 | 254 | 5 329 | 211 | 150 | 11 | 131 | 12 150 |
+| 1966 | 2 748 | 753 |  | 2 387 | 190 | 5 538 | 244 | 169 | 18 | 111 | 12 158 |
+| 1967 | 3 120 | 838 |  | 2 497 | 184 | 6 438 | 200 | 175 | 7 | 126 | 13 585 |
+| 1968 | 3 062 | 822 |  | 2 602 | 188 | 7 046 | 202 | 207 | 24 | 121 | 14 274 |
+| 1969 | 3 117 | 820 |  | 2 598 | 236 | 7 285 | 233 | 232 | 16 | 127 | 14 664 |
+| 1970 | 3 202 | 795 |  | 2 638 | 306 | 7 523 | 189 | 226 | 28 | 129 | 15 036 |
+| 1971 | 3 341 | 738 |  | 2 666 | 549 | 8 100 | 246 | 253 | 52 | 116 | 16 061 |
+| 1972 | 3 180 | 728 |  | 2 647 | 700 | 8 627 | 242 | 274 | 32 | 115 | 16 545 |
+| 1973 | 2 914 | 665 |  | 2 526 | 739 | 7 916 | 224 | 260 | 72 | 153 | 15 469 |
+| 1974 | 2 690 | 574 |  | 2 319 | 721 | 6 373 | 243 | 269 | 17 | 121 | 13 327 |
+| 1975 | 2 517 | 565 |  | 2 131 | 698 | 6 431 | 275 | 201 | 47 | 131 | 12 996 |
+| 1976 | 2 463 | 643 |  | 2 079 | 770 | 7 014 | 235 | 251 | 7 | 115 | 13 577 |
+| 1977 | 2 371 | 577 |  | 1 735 | 842 | 6 780 | 277 | 229 | 26 | 124 | 12 961 |
+| 1978 | 2 125 | 571 |  | 1 618 | 782 | 6 233 | 260 | 214 | 35 | 118 | 11 956 |
+| 1979 | 2 092 | 589 |  | 1 381 | 970 | 6 547 | 263 | 202 | 38 | 115 | 12 197 |
+| 1980 | 2 201 | 659 |  | 1 273 | 1 057 | 6 701 | 267 | 209 | 34 | 113 | 12 514 |
+| 1981 | 1 952 | 555 |  | 1 058 | 813 | 6 970 | 234 | 215 | 25 | 131 | 11 953 |
+| 1982 | 1 910 | 501 |  | 1 113 | 807 | 7 111 | 214 | 183 | 64 | 127 | 12 030 |
+| 1983 | 1 879 | 536 |  | 955 | 846 | 6 956 | 152 | 198 | 27 | 126 | 11 675 |
+| 1984 | 1 760 | 465 |  | 864 | 820 | 7 121 | 193 | 159 | 18 | 125 | 11 525 |
+| 1985 | 1 557 | 426 |  | 797 | 810 | 6 419 | 161 | 148 | 15 | 114 | 10 447 |
+| 1986 | 1 639 | 438 |  | 714 | 790 | 6 867 | 171 | 207 | 14 | 119 | 10 959 |
+| 1987 | 1 479 | 419 |  | 675 | 793 | 6 002 | 174 | 177 | 9 | 127 | 9 855 |
+| 1988 | 1 592 | 401 |  | 717 | 862 | 6 439 | 216 | 192 | 19 | 110 | 10 548 |
+| 1989 | 1 472 | 407 |  | 688 | 930 | 6 514 | 217 | 180 | 15 | 105 | 10 528 |
+| 1990 | 1 407 | 401 |  | 657 | 946 | 6 295 | 238 | 194 | 32 | 119 | 10 289 |
+| 1991 | 1 327 | 364 |  | 504 | 980 | 5 992 | 188 | 154 | 29 | 79 | 9 617 |
+| 1992 | 1 165 | 348 |  | 504 | 945 | 5 725 | 187 | 123 | 6 | 80 | 9 083 |
+| 1993 | 1 131 | 329 |  | 490 | 861 | 5 835 | 159 | 136 | 23 | 88 | 9 052 |
+| 1994 | 1 126 | 321 |  | 472 | 816 | 5 423 | 154 | 122 | 18 | 81 | 8 533 |
+| 1995 | 1 027 | 374 |  | 471 | 780 | 5 389 | 126 | 128 | 41 | 76 | 8 412 |
+| 1996 | 987 | 300 |  | 478 | 741 | 5 240 | 139 | 113 | 8 | 74 | 8 080 |
+| 1997 | 929 | 329 |  | 471 | 831 | 5 069 | 122 | 110 | 34 | 94 | 7 989 |
+| 1998 | 988 | 301 |  | 418 | 901 | 5 491 | 143 | 108 | 13 | 74 | 8 437 |
+| 1999 | 882 | 307 |  | 466 | 901 | 5 161 | 136 | 104 | 8 | 64 | 8 029 |
+| 2000 | 793 | 255 |  | 431 | 886 | 5 006 | 75 | 116 | 19 | 62 | 7 643 |
+| 2001 | 778 | 242 |  | 426 | 1 011 | 4 998 | 75 | 135 | 13 | 42 | 7 720 |
+| 2002 | 819 | 211 |  | 366 | 973 | 4 602 | 76 | 125 | 10 | 60 | 7 242 |
+| 2003 | 592 | 190 |  | 372 | 813 | 3 481 | 75 | 107 | 44 | 57 | 5 731 |
+| 2004 | 550 | 167 |  | 321 | 814 | 3 186 | 58 | 80 | 20 | 36 | 5 232 |
+| 2005 | 635 | 180 |  | 356 | 881 | 3 065 | 56 | 90 | 14 | 41 | 5 318 |
+| 2006 | 535 | 181 |  | 317 | 769 | 2 626 | 120 | 87 | 6 | 68 | 4 709 |
+| 2007 | 561 | 142 |  | 325 | 830 | 2 464 | 131 | 68 | 35 | 64 | 4 620 |
+| 2008 | 548 | 148 |  | 291 | 795 | 2 205 | 135 | 76 | 19 | 58 | 4 275 |
+| 2009 | 496 | 162 |  | 299 | 888 | 2 160 | 145 | 54 | 5 | 64 | 4 273 |
+| 2010 | 485 | 147 |  | 248 | 704 | 2 117 | 146 | 65 | 4 | 76 | 3 992 |
+| 2011 | 519 | 141 |  | 220 | 760 | 2 062 | 134 | 67 | 0 | 60 | 3 963 |
+| 2012 | 489 | 164 |  | 179 | 664 | 1 882 | 145 | 56 | 6 | 68 | 3 653 |
+| 2013 | 465 | 147 |  | 159 | 631 | 1 612 | 133 | 57 | 7 | 57 | 3 268 |
+| 2014 | 499 | 159 |  | 165 | 625 | 1 663 | 143 | 56 | 9 | 65 | 3 384 |
+| 2015 | 468 | 149 |  | 155 | 614 | 1 796 | 120 | 56 | 43 | 60 | 3 461 |
+| 2016 | 559 | 162 |  | 121 | 613 | 1 760 | 130 | 55 | 12 | 65 | 3 477 |
+| 2017 | 484 | 173 |  | 117 | 669 | 1 767 | 99 | 51 | 14 | 74 | 3 448 |
+| 2018 | 470 | 175 |  | 133 | 627 | 1 637 | 92 | 44 | 3 | 67 | 3 248 |
+| 2019 | 483 | 187 | 10 | 134 | 615 | 1 622 | 98 | 36 | 4 | 55 | 3 244 |
+| 2020 | 391 | 178 | 7 | 100 | 479 | 1 243 | 59 | 33 | 3 | 48 | 2 541 |
+| 2021 | 414 | 227 | 24 | 96 | 572 | 1 414 | 103 | 44 | 4 | 46 | 2 944 |
+| 2022 | 488 | 245 | 35 | 124 | 594 | 1 565 | 104 | 48 | 1 | 63 | 3 267 |
+| 2023 | 439 | 221 | 44 | 95 | 611 | 1 512 | 125 | 45 | 5 | 70 | 3 167 |
+| 2024 | 456 | 224 | 45 | 123 | 597 | 1 518 | 120 | 30 | 7 | 73 | 3 193 |
+| Var 2024/2023 | \+3,9% | \+1,4% | \+2,3% | \+29,5% | -2,3% | \+0,4% | -4,0% | -33,3% | - | \+4,3% | \+0,8% |
 
 - **Note** : * Depuis l'année 2019, le fichier BAAC distingue les Engins de Déplacement Personnel motorisés
+- **Note** : 1954 à 1966 : Personnes décédées sur le coup ou dans les 3 jours après l'accident
+- **Note** : 1967 à 2004 : Personnes décédées sur le coup ou dans les 6 jours après l'accident
+- **Note** : depuis 2005 : Personnes décédées sur le coup ou dans les 30 jours après l'accident
 <!-- /tableau -->
 
 <!-- p. 193 -->
@@ -18754,21 +18807,21 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 | Année | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 28 | 6 |  | 36 | 46 | 50 | 11 | 0 | 0 | 3 | 180 |
-| › 2011 | 34 | 8 |  | 34 | 33 | 37 | 1 | 0 | 0 | 1 | 148 |
-| › 2012 | 47 | 17 |  | 18 | 45 | 50 | 4 | 3 | 2 | 3 | 189 |
-| › 2013 | 40 | 14 |  | 18 | 32 | 43 | 8 | 1 | 1 | 2 | 159 |
-| › 2014 | 44 | 4 |  | 27 | 39 | 51 | 6 | 1 | 0 | 1 | 173 |
-| › 2015 | 37 | 10 |  | 22 | 39 | 42 | 3 | 0 | 0 | 2 | 155 |
-| › 2016 | 42 | 12 |  | 31 | 35 | 53 | 3 | 1 | 1 | 0 | 178 |
-| › 2017 | 35 | 8 |  | 20 | 33 | 54 | 0 | 0 | 0 | 2 | 152 |
-| › 2018 | 38 | 8 |  | 17 | 37 | 35 | 4 | 1 | 0 | 4 | 144 |
-| › 2019 | 43 | 9 |  | 18 | 32 | 51 | 7 | 0 | 0 | 2 | 162 |
-| › 2020 | 30 | 5 |  | 25 | 43 | 50 | 5 | 3 | 0 | 4 | 165 |
-| › 2021 | 37 | 10 | 1 | 25 | 47 | 54 | 6 | 0 | 0 | 3 | 183 |
-| › 2022 | 32 | 11 | 0 | 17 | 52 | 53 | 5 | 0 | 0 | 2 | 172 |
-| › 2023 | 29 | 11 | 1 | 13 | 30 | 46 | 2 | 2 | 0 | 1 | 135 |
-| › 2024 | 34 | 8 | 1 | 15 | 39 | 56 | 3 | 2 | 1 | 1 | 160 |
-| › Var 2024/2023 | 17,2% | NS | - | 15,4% | 30,0% | 21,7% | NS | NS | - | NS | 18,5% |
+| 2011 | 34 | 8 |  | 34 | 33 | 37 | 1 | 0 | 0 | 1 | 148 |
+| 2012 | 47 | 17 |  | 18 | 45 | 50 | 4 | 3 | 2 | 3 | 189 |
+| 2013 | 40 | 14 |  | 18 | 32 | 43 | 8 | 1 | 1 | 2 | 159 |
+| 2014 | 44 | 4 |  | 27 | 39 | 51 | 6 | 1 | 0 | 1 | 173 |
+| 2015 | 37 | 10 |  | 22 | 39 | 42 | 3 | 0 | 0 | 2 | 155 |
+| 2016 | 42 | 12 |  | 31 | 35 | 53 | 3 | 1 | 1 | 0 | 178 |
+| 2017 | 35 | 8 |  | 20 | 33 | 54 | 0 | 0 | 0 | 2 | 152 |
+| 2018 | 38 | 8 |  | 17 | 37 | 35 | 4 | 1 | 0 | 4 | 144 |
+| 2019 | 43 | 9 |  | 18 | 32 | 51 | 7 | 0 | 0 | 2 | 162 |
+| 2020 | 30 | 5 |  | 25 | 43 | 50 | 5 | 3 | 0 | 4 | 165 |
+| 2021 | 37 | 10 | 1 | 25 | 47 | 54 | 6 | 0 | 0 | 3 | 183 |
+| 2022 | 32 | 11 | 0 | 17 | 52 | 53 | 5 | 0 | 0 | 2 | 172 |
+| 2023 | 29 | 11 | 1 | 13 | 30 | 46 | 2 | 2 | 0 | 1 | 135 |
+| 2024 | 34 | 8 | 1 | 15 | 39 | 56 | 3 | 2 | 1 | 1 | 160 |
+| Var 2024/2023 | 17,2% | NS | - | 15,4% | 30,0% | 21,7% | NS | NS | - | NS | 18,5% |
 <!-- /tableau -->
 
 <!-- tableau id=p193-t276 pages=193 -->
@@ -18777,21 +18830,21 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 | Année | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total | Évol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 5 | 17 | 53 | 61 | 31 | 8 | 2 | 3 | 180 | - |
-| › 2011 | 6 | 9 | 37 | 53 | 30 | 11 | 1 | 1 | 148 | \+21,6 |
-| ›› 2012 | 6 | 6 | 33 | 79 | 42 | 11 | 10 | 2 | 189 | \+27,7 |
-| ›› 2013 | 4 | 4 | 46 | 47 | 39 | 10 | 8 | 1 | 159 | -15,9 |
-| ››› 2014 | 3 | 5 | 39 | 77 | 34 | 9 | 4 | 2 | 173 | \+8,8 |
-| ››› 2015 | 7 | 9 | 38 | 53 | 36 | 5 | 4 | 3 | 155 | -10,4 |
-| ››› 2016 | 7 | 14 | 36 | 67 | 35 | 11 | 6 | 2 | 178 | \+14,8 |
-| ››› 2017 | 7 | 12 | 25 | 59 | 32 | 13 | 3 | 1 | 152 | \+17,1 |
-| ››› 2018 | 9 | 3 | 28 | 62 | 32 | 7 | 2 | 1 | 144 | -5,3 |
-| ››› 2019 | 8 | 4 | 32 | 54 | 42 | 10 | 11 | 1 | 162 | \+12,5 |
-| ››› 2020 | 4 | 6 | 34 | 59 | 43 | 8 | 9 | 2 | 165 | \+1,9 |
-| ››› 2021 | 4 | 11 | 36 | 70 | 32 | 17 | 11 | 2 | 183 | \+10,9 |
-| ››› 2022 | 6 | 4 | 37 | 62 | 40 | 11 | 10 | 2 | 172 | -6,0 |
-| ››› 2023 | 6 | 3 | 9 | 59 | 34 | 10 | 12 | 2 | 135 | -21,5 |
-| ››› 2024 | 4 | 0 | 26 | 62 | 45 | 14 | 6 | 3 | 160 | \+18,5 |
-| ›› Var 2024/2023 | NS | NS | \+188,9% | \+5,1% | \+32,4% | \+40,0% | -50,0% | NS | \+18,5% |  |
+| 2011 | 6 | 9 | 37 | 53 | 30 | 11 | 1 | 1 | 148 | \+21,6 |
+| 2012 | 6 | 6 | 33 | 79 | 42 | 11 | 10 | 2 | 189 | \+27,7 |
+| 2013 | 4 | 4 | 46 | 47 | 39 | 10 | 8 | 1 | 159 | -15,9 |
+| 2014 | 3 | 5 | 39 | 77 | 34 | 9 | 4 | 2 | 173 | \+8,8 |
+| 2015 | 7 | 9 | 38 | 53 | 36 | 5 | 4 | 3 | 155 | -10,4 |
+| 2016 | 7 | 14 | 36 | 67 | 35 | 11 | 6 | 2 | 178 | \+14,8 |
+| 2017 | 7 | 12 | 25 | 59 | 32 | 13 | 3 | 1 | 152 | \+17,1 |
+| 2018 | 9 | 3 | 28 | 62 | 32 | 7 | 2 | 1 | 144 | -5,3 |
+| 2019 | 8 | 4 | 32 | 54 | 42 | 10 | 11 | 1 | 162 | \+12,5 |
+| 2020 | 4 | 6 | 34 | 59 | 43 | 8 | 9 | 2 | 165 | \+1,9 |
+| 2021 | 4 | 11 | 36 | 70 | 32 | 17 | 11 | 2 | 183 | \+10,9 |
+| 2022 | 6 | 4 | 37 | 62 | 40 | 11 | 10 | 2 | 172 | -6,0 |
+| 2023 | 6 | 3 | 9 | 59 | 34 | 10 | 12 | 2 | 135 | -21,5 |
+| 2024 | 4 | 0 | 26 | 62 | 45 | 14 | 6 | 3 | 160 | \+18,5 |
+| Var 2024/2023 | NS | NS | \+188,9% | \+5,1% | \+32,4% | \+40,0% | -50,0% | NS | \+18,5% |  |
 <!-- /tableau -->
 
 #### Accidentalité dans les Outre-mer hors DROM*
@@ -18802,21 +18855,21 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 | Année | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 8 | 4 |  | 10 | 14 | 55 | 7 | 1 | 0 | 1 | 100 |
-| › 2011 | 12 | 4 |  | 8 | 10 | 42 | 6 | 2 | 0 | 1 | 85 |
-| › 2012 | 21 | 2 |  | 9 | 7 | 42 | 9 | 2 | 1 | 1 | 94 |
-| › 2013 | 12 | 1 |  | 8 | 9 | 28 | 8 | 1 | 1 | 0 | 68 |
-| › 2014 | 6 | 2 |  | 7 | 14 | 41 | 16 | 2 | 0 | 1 | 89 |
-| › 2015 | 13 | 3 |  | 4 | 5 | 33 | 12 | 0 | 0 | 1 | 71 |
-| › 2016 | 8 | 3 |  | 6 | 15 | 42 | 6 | 0 | 0 | 3 | 83 |
-| › 2017 | 11 | 3 |  | 6 | 15 | 42 | 6 | 1 | 0 | 0 | 84 |
-| › 2018 | 11 | 2 |  | 11 | 16 | 40 | 15 | 0 | 0 | 1 | 96 |
-| › 2019 | 10 | 5 |  | 8 | 13 | 44 | 9 | 2 | 0 | 1 | 92 |
-| › 2020 | 6 | 4 |  | 9 | 10 | 36 | 7 | 0 | 0 | 2 | 74 |
-| › 2021 | 11 | 4 |  | 11 | 15 | 35 | 16 | 0 | 0 | 0 | 92 |
-| › 2022 | 17 | 2 | 1 | 11 | 19 | 48 | 12 | 0 | 0 | 1 | 111 |
-| › 2023 | 10 | 4 | 0 | 9 | 20 | 38 | 11 | 0 | 3 | 1 | 96 |
-| › 2024 | 11 | 1 | 0 | 14 | 15 | 30 | 7 | 0 | 0 | 1 | 79 |
-| › Var 2024/2023 | 10,0% | NS | NS | 55,6% | -25,0% | -21,1% | -36,4% | - | - | NS | -17,7% |
+| 2011 | 12 | 4 |  | 8 | 10 | 42 | 6 | 2 | 0 | 1 | 85 |
+| 2012 | 21 | 2 |  | 9 | 7 | 42 | 9 | 2 | 1 | 1 | 94 |
+| 2013 | 12 | 1 |  | 8 | 9 | 28 | 8 | 1 | 1 | 0 | 68 |
+| 2014 | 6 | 2 |  | 7 | 14 | 41 | 16 | 2 | 0 | 1 | 89 |
+| 2015 | 13 | 3 |  | 4 | 5 | 33 | 12 | 0 | 0 | 1 | 71 |
+| 2016 | 8 | 3 |  | 6 | 15 | 42 | 6 | 0 | 0 | 3 | 83 |
+| 2017 | 11 | 3 |  | 6 | 15 | 42 | 6 | 1 | 0 | 0 | 84 |
+| 2018 | 11 | 2 |  | 11 | 16 | 40 | 15 | 0 | 0 | 1 | 96 |
+| 2019 | 10 | 5 |  | 8 | 13 | 44 | 9 | 2 | 0 | 1 | 92 |
+| 2020 | 6 | 4 |  | 9 | 10 | 36 | 7 | 0 | 0 | 2 | 74 |
+| 2021 | 11 | 4 |  | 11 | 15 | 35 | 16 | 0 | 0 | 0 | 92 |
+| 2022 | 17 | 2 | 1 | 11 | 19 | 48 | 12 | 0 | 0 | 1 | 111 |
+| 2023 | 10 | 4 | 0 | 9 | 20 | 38 | 11 | 0 | 3 | 1 | 96 |
+| 2024 | 11 | 1 | 0 | 14 | 15 | 30 | 7 | 0 | 0 | 1 | 79 |
+| Var 2024/2023 | 10,0% | NS | NS | 55,6% | -25,0% | -21,1% | -36,4% | - | - | NS | -17,7% |
 <!-- /tableau -->
 
 <!-- tableau id=p193-t642 pages=193 -->
@@ -18825,21 +18878,21 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 | Année | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total | Évol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 7 | 6 | 25 | 41 | 18 | 2 | 0 | 1 | 100 | - |
-| › 2011 | 3 | 3 | 31 | 31 | 13 | 2 | 1 | 1 | 85 | -15,0 |
-| ›› 2012 | 4 | 4 | 29 | 38 | 13 | 4 | 2 | 0 | 94 | \+10,6 |
-| ››› 2013 | 6 | 1 | 17 | 27 | 11 | 4 | 2 | 0 | 68 | -27,7 |
-| ››› 2014 | 3 | 8 | 22 | 37 | 15 | 2 | 1 | 1 | 89 | \+30,9 |
-| ››› 2015 | 2 | 5 | 21 | 29 | 11 | 3 | 0 | 0 | 71 | -20,2 |
-| ››› 2016 | 2 | 6 | 16 | 40 | 16 | 2 | 1 | 0 | 83 | \+16,9 |
-| ››› 2017 | 3 | 2 | 19 | 32 | 18 | 8 | 2 | 0 | 84 | \+1,2 |
-| ››› 2018 | 3 | 5 | 23 | 46 | 14 | 3 | 0 | 2 | 96 | \+14,3 |
-| ››› 2019 | 5 | 6 | 17 | 32 | 26 | 4 | 1 | 1 | 92 | -8,0 |
-| ››› 2020 | 7 | 4 | 16 | 26 | 18 | 1 | 2 | 0 | 74 | -19,6 |
-| ››› 2021 | 7 | 4 | 22 | 34 | 17 | 4 | 3 | 1 | 92 | \+24,3 |
-| ››› 2022 | 6 | 4 | 21 | 53 | 18 | 6 | 3 | 0 | 111 | \+20,7 |
-| ››› 2023 | 2 | 3 | 25 | 29 | 23 | 8 | 5 | 1 | 96 | -13,5 |
-| ››› 2024 | 4 | 5 | 21 | 26 | 14 | 6 | 3 | 0 | 79 | -17,7 |
-| ›› Var 2024/2023 | NS | NS | -16,0% | -10,3% | -39,1% | NS | NS | - | -17,7% |  |
+| 2011 | 3 | 3 | 31 | 31 | 13 | 2 | 1 | 1 | 85 | -15,0 |
+| 2012 | 4 | 4 | 29 | 38 | 13 | 4 | 2 | 0 | 94 | \+10,6 |
+| 2013 | 6 | 1 | 17 | 27 | 11 | 4 | 2 | 0 | 68 | -27,7 |
+| 2014 | 3 | 8 | 22 | 37 | 15 | 2 | 1 | 1 | 89 | \+30,9 |
+| 2015 | 2 | 5 | 21 | 29 | 11 | 3 | 0 | 0 | 71 | -20,2 |
+| 2016 | 2 | 6 | 16 | 40 | 16 | 2 | 1 | 0 | 83 | \+16,9 |
+| 2017 | 3 | 2 | 19 | 32 | 18 | 8 | 2 | 0 | 84 | \+1,2 |
+| 2018 | 3 | 5 | 23 | 46 | 14 | 3 | 0 | 2 | 96 | \+14,3 |
+| 2019 | 5 | 6 | 17 | 32 | 26 | 4 | 1 | 1 | 92 | -8,0 |
+| 2020 | 7 | 4 | 16 | 26 | 18 | 1 | 2 | 0 | 74 | -19,6 |
+| 2021 | 7 | 4 | 22 | 34 | 17 | 4 | 3 | 1 | 92 | \+24,3 |
+| 2022 | 6 | 4 | 21 | 53 | 18 | 6 | 3 | 0 | 111 | \+20,7 |
+| 2023 | 2 | 3 | 25 | 29 | 23 | 8 | 5 | 1 | 96 | -13,5 |
+| 2024 | 4 | 5 | 21 | 26 | 14 | 6 | 3 | 0 | 79 | -17,7 |
+| Var 2024/2023 | NS | NS | -16,0% | -10,3% | -39,1% | NS | NS | - | -17,7% |  |
 <!-- /tableau -->
 
 * Saint-Pierre-et-Miquelon depuis 2016, Saint-Barthélemy, Saint-Martin, Wallis-et-Futuna, Polynésie Française et Nouvelle-Calédonie– données hors périmètre de la labellisation par l’Autorité de la Statistique Publique
@@ -18901,17 +18954,21 @@ Les données de blessés présentées dans ces  tableaux proviennent initialemen
 | 2022p | 94 | 677 | 14 287 | 7 847 | 32 039 | 711 | 14 570 | 3 616 | 14 279 | 32 162 | 15 447 | 44 025 | 34 423 | 1 214 | 2 843 | 2 644 | 20 372 | 70 381 | 130 125 |
 | 2023p | 91 | 751 | 14 221 | 7 434 | 31 134 | 648 | 16 189 | 4 049 | 14 571 | 30 707 | 15 046 | 44 343 | 33 297 | 1 042 | 2 879 | 2 497 | 20 228 | 70 627 | 128 045 |
 | 2024p | 85 | 715 | 13 986 | 7 337 | 30 586 | 902 | 19 332 | 4 105 | 13 694 | 28 682 | 15 161 | 43 920 | 33 981 | 1 262 | 3 244 | 2 693 | 20 613 | 69 812 | 129 261 |
-| MAIS3+ | Marche |  |  | Vélo |  | EDPm |  | 2RM |  |  | Voiture |  |  | Autre |  |  | Total |  |  |
-|  | A | HAHA | EAHA | HAHA | EAHA | HAHA | EAHA | A | HAHA | EAHA | A | HAHA | EAHA | A | HAHA | EAHA | A | HAHA | EAHA |
-| › 2017p | 99 | 316 | 2 031 | 1 001 | 1 257 |  |  | 333 | 2 832 | 2 966 | 625 | 3 763 | 1 124 | 86 | 326 | 127 | 1 143 | 8 238 | 7 506 |
-| › 2018p | 86 | 300 | 1 867 | 950 | 1 352 | 1 | 19 | 373 | 2 734 | 2 737 | 563 | 3 459 | 1 098 | 124 | 321 | 120 | 1 146 | 7 766 | 7 193 |
-| › 2019p | 118 | 275 | 1 922 | 897 | 1 417 | 11 | 147 | 304 | 2 600 | 2 838 | 614 | 3 455 | 1 103 | 108 | 308 | 131 | 1 144 | 7 545 | 7 558 |
-| › 2020p | 67 | 231 | 1 421 | 962 | 1 352 | 32 | 179 | 279 | 2 197 | 2 275 | 434 | 2 588 | 876 | 77 | 243 | 123 | 857 | 6 254 | 6 226 |
-| › 2021p | 82 | 228 | 1 657 | 1 163 | 1 546 | 23 | 390 | 356 | 2 760 | 2 538 | 552 | 3 020 | 1 098 | 90 | 323 | 119 | 1 080 | 7 516 | 7 348 |
-| › 2022p | 125 | 290 | 1 581 | 1 078 | 1 549 | 118 | 485 | 256 | 2 683 | 2 407 | 596 | 3 125 | 1 086 | 102 | 360 | 114 | 1 079 | 7 655 | 7 222 |
-| › 2023p | 94 | 259 | 1 653 | 1 055 | 1 488 | 109 | 562 | 334 | 2 684 | 2 349 | 558 | 3 161 | 1 072 | 95 | 354 | 108 | 1 081 | 7 622 | 7 233 |
-| › 2024p | 97 | 248 | 1 632 | 1 007 | 1 570 | 170 | 662 | 360 | 2 520 | 2 190 | 522 | 3 223 | 1 072 | 95 | 408 | 146 | 1 074 | 7 578 | 7 272 |
-| A : Autoroute ; HAHA : Routes hors agglomération (hors autoroute) ; EAHA : voies en agglomération (hors autoroute) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+<!-- /tableau -->
+
+<!-- tableau id=p194-t660 pages=194 -->
+| MAIS3+ | Marche › A | Marche › HAHA | Marche › EAHA | Vélo › HAHA | Vélo › EAHA | EDPm › HAHA | EDPm › EAHA | 2RM › A | 2RM › HAHA | 2RM › EAHA | Voiture › A | Voiture › HAHA | Voiture › EAHA | Autre › A | Autre › HAHA | Autre › EAHA | Total › A | Total › HAHA | Total › EAHA |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2017p | 99 | 316 | 2 031 | 1 001 | 1 257 |  |  | 333 | 2 832 | 2 966 | 625 | 3 763 | 1 124 | 86 | 326 | 127 | 1 143 | 8 238 | 7 506 |
+| 2018p | 86 | 300 | 1 867 | 950 | 1 352 | 1 | 19 | 373 | 2 734 | 2 737 | 563 | 3 459 | 1 098 | 124 | 321 | 120 | 1 146 | 7 766 | 7 193 |
+| 2019p | 118 | 275 | 1 922 | 897 | 1 417 | 11 | 147 | 304 | 2 600 | 2 838 | 614 | 3 455 | 1 103 | 108 | 308 | 131 | 1 144 | 7 545 | 7 558 |
+| 2020p | 67 | 231 | 1 421 | 962 | 1 352 | 32 | 179 | 279 | 2 197 | 2 275 | 434 | 2 588 | 876 | 77 | 243 | 123 | 857 | 6 254 | 6 226 |
+| 2021p | 82 | 228 | 1 657 | 1 163 | 1 546 | 23 | 390 | 356 | 2 760 | 2 538 | 552 | 3 020 | 1 098 | 90 | 323 | 119 | 1 080 | 7 516 | 7 348 |
+| 2022p | 125 | 290 | 1 581 | 1 078 | 1 549 | 118 | 485 | 256 | 2 683 | 2 407 | 596 | 3 125 | 1 086 | 102 | 360 | 114 | 1 079 | 7 655 | 7 222 |
+| 2023p | 94 | 259 | 1 653 | 1 055 | 1 488 | 109 | 562 | 334 | 2 684 | 2 349 | 558 | 3 161 | 1 072 | 95 | 354 | 108 | 1 081 | 7 622 | 7 233 |
+| 2024p | 97 | 248 | 1 632 | 1 007 | 1 570 | 170 | 662 | 360 | 2 520 | 2 190 | 522 | 3 223 | 1 072 | 95 | 408 | 146 | 1 074 | 7 578 | 7 272 |
+
+- **Note** : A : Autoroute ; HAHA : Routes hors agglomération (hors autoroute) ; EAHA : voies en agglomération (hors autoroute)
 <!-- /tableau -->
 
 [^1]: 1 Les valeurs sont ici présentées telles que calculées, mais il convient de les arrondir lors de leur utilisation. 2 https://www.onisr.securite-routiere.gouv.fr/etudes-recherches/victimes/blessures/methode-de-redressement-du-nombre-de-blesses-de-la-route
@@ -18922,41 +18979,43 @@ Les données de blessés présentées dans ces  tableaux proviennent initialemen
 <!-- tableau id=p195-t084 pages=195 -->
 - **Titre** : Les blessés selon la présence d’une personne impliquée extérieure (tiers)
 
-| MAIS12 | Piéton | Vélo | Vélo | EDPm | EDPm | 2RM | 2RM | VT | VT | Autre | Autre | Total | Total |
+| MAIS1-2 | Piéton › Avec t | Vélo › Avec t | Vélo › Sans t | EDPm › Avec t | EDPm › Sans t | 2RM › Avec t | 2RM › Sans t | VT › Avec t | VT › Sans t | Autre › Avec t | Autre › Sans t | Total › Avec Tiers | Total › Sans tiers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| - | Avec t | Avec t | Sans t | Avec t | Sans t | Avec t | Sans t | Avec t | Sans t | Avec t | Sans t | Avec Tiers | Sans tiers |
-| › 2010 | 22 514 | 9 405 | 28 233 |  |  | 36 676 | 48 863 | 79 859 | 44 087 | 3 952 | 4 024 | 152 405 | 125 208 |
-| › 2011 | 22 036 | 10 097 | 29 653 |  |  | 34 982 | 45 989 | 73 377 | 42 450 | 3 853 | 3 142 | 144 345 | 121 233 |
-| › 2012 | 21 010 | 9 214 | 21 504 |  |  | 30 956 | 40 252 | 70 655 | 38 615 | 3 783 | 3 495 | 135 619 | 103 866 |
-| › 2013 | 20 189 | 9 026 | 21 697 |  |  | 27 405 | 35 682 | 66 210 | 35 498 | 3 744 | 2 915 | 126 573 | 95 792 |
-| › 2014 | 20 735 | 9 444 | 26 361 |  |  | 28 452 | 37 458 | 69 646 | 35 781 | 3 595 | 2 543 | 131 873 | 102 144 |
-| › 2015 | 19 518 | 9 233 | 22 705 |  |  | 26 660 | 35 223 | 66 915 | 36 976 | 3 589 | 2 591 | 125 914 | 97 495 |
-| › 2016 | 19 336 | 9 302 | 25 031 |  |  | 25 777 | 34 003 | 73 750 | 39 212 | 3 703 | 2 584 | 131 868 | 100 830 |
-| › 2017p | 19 001 | 9 401 | 24 144 |  |  | 25 327 | 34 430 | 71 188 | 38 963 | 3 590 | 2 628 | 128 507 | 100 165 |
-| › 2018p | 17 655 | 9 583 | 24 574 | 133 | 327 | 24 491 | 33 043 | 65 323 | 35 945 | 4 117 | 2 850 | 121 302 | 96 739 |
-| › 2019p | 17 705 | 9 965 | 25 447 | 1 239 | 3 022 | 23 938 | 32 294 | 65 859 | 36 330 | 4 188 | 2 810 | 122 894 | 99 903 |
-| › 2020p | 12 842 | 10 135 | 25 852 | 1 687 | 4 099 | 19 126 | 26 210 | 50 841 | 27 831 | 3 223 | 2 239 | 97 854 | 86 230 |
-| › 2021p | 15 184 | 11 647 | 29 792 | 3 142 | 7 701 | 22 802 | 31 352 | 62 425 | 33 810 | 3 588 | 2 598 | 118 789 | 105 253 |
-| › 2022p | 15 059 | 11 218 | 28 668 | 4 415 | 10 866 | 20 962 | 29 094 | 60 327 | 33 569 | 3 879 | 2 822 | 115 859 | 105 019 |
-| › 2023p | 15 064 | 10 858 | 27 710 | 4 864 | 11 973 | 20 526 | 28 801 | 59 514 | 33 172 | 3 711 | 2 707 | 114 537 | 104 363 |
-| › 2024p | 14 786 | 10 662 | 27 261 | 5 825 | 14 409 | 19 349 | 27 133 | 59 734 | 33 328 | 4 139 | 3 061 | 114 495 | 105 192 |
-| MAIS3 | Piéton | Vélo |  | EDPm |  | 2RM |  | VT |  | Autre |  | Total |  |
-| \+ | Avec t | Avec t | Sans t | Avec t | Sans t | Avec t | Sans t | Avec t | Sans t | Avec t | Sans t | Avec Tiers | Sans tiers |
-| › 2010 | 2 738 | 712 | 1 418 |  |  | 4 546 | 3 243 | 3 061 | 2 794 | 276 | 406 | 11 333 | 7 860 |
-| › 2011 | 2 748 | 758 | 1 504 |  |  | 4 366 | 3 077 | 2 876 | 2 773 | 248 | 332 | 10 996 | 7 686 |
-| › 2012 | 2 529 | 723 | 1 105 |  |  | 3 849 | 2 689 | 2 749 | 2 466 | 256 | 398 | 10 106 | 6 658 |
-| › 2013 | 2 520 | 718 | 1 146 |  |  | 3 490 | 2 435 | 2 618 | 2 264 | 268 | 383 | 9 614 | 6 227 |
-| › 2014 | 2 603 | 737 | 1 370 |  |  | 3 597 | 2 541 | 2 746 | 2 321 | 263 | 317 | 9 947 | 6 549 |
-| › 2015 | 2 602 | 784 | 1 311 |  |  | 3 526 | 2 482 | 2 663 | 2 417 | 250 | 319 | 9 825 | 6 529 |
-| › 2016 | 2 565 | 762 | 1 404 |  |  | 3 514 | 2 499 | 2 972 | 2 509 | 238 | 308 | 10 052 | 6 720 |
-| › 2017p | 2 446 | 825 | 1 433 |  |  | 3 537 | 2 594 | 2 933 | 2 579 | 232 | 308 | 9 973 | 6 914 |
-| › 2018p | 2 253 | 842 | 1 460 | 8 | 13 | 3 381 | 2 462 | 2 721 | 2 399 | 246 | 319 | 9 451 | 6 653 |
-| › 2019p | 2 315 | 850 | 1 464 | 62 | 96 | 3 323 | 2 419 | 2 749 | 2 424 | 239 | 307 | 9 537 | 6 710 |
-| › 2020p | 1 720 | 851 | 1 463 | 83 | 128 | 2 729 | 2 022 | 2 075 | 1 823 | 192 | 250 | 7 651 | 5 686 |
-| › 2021p | 1 967 | 994 | 1 715 | 161 | 252 | 3 244 | 2 409 | 2 492 | 2 179 | 229 | 303 | 9 086 | 6 858 |
-| › 2022p | 1 996 | 964 | 1 663 | 233 | 370 | 3 057 | 2 289 | 2 550 | 2 257 | 247 | 328 | 9 048 | 6 908 |
-| › 2023p | 2 006 | 934 | 1 609 | 259 | 412 | 3 055 | 2 312 | 2 540 | 2 251 | 239 | 318 | 9 034 | 6 902 |
-| › 2024p | 1 977 | 945 | 1 632 | 319 | 513 | 2 888 | 2 183 | 2 555 | 2 263 | 278 | 371 | 8 961 | 6 963 |
+| 2010 | 22 514 | 9 405 | 28 233 |  |  | 36 676 | 48 863 | 79 859 | 44 087 | 3 952 | 4 024 | 152 405 | 125 208 |
+| 2011 | 22 036 | 10 097 | 29 653 |  |  | 34 982 | 45 989 | 73 377 | 42 450 | 3 853 | 3 142 | 144 345 | 121 233 |
+| 2012 | 21 010 | 9 214 | 21 504 |  |  | 30 956 | 40 252 | 70 655 | 38 615 | 3 783 | 3 495 | 135 619 | 103 866 |
+| 2013 | 20 189 | 9 026 | 21 697 |  |  | 27 405 | 35 682 | 66 210 | 35 498 | 3 744 | 2 915 | 126 573 | 95 792 |
+| 2014 | 20 735 | 9 444 | 26 361 |  |  | 28 452 | 37 458 | 69 646 | 35 781 | 3 595 | 2 543 | 131 873 | 102 144 |
+| 2015 | 19 518 | 9 233 | 22 705 |  |  | 26 660 | 35 223 | 66 915 | 36 976 | 3 589 | 2 591 | 125 914 | 97 495 |
+| 2016 | 19 336 | 9 302 | 25 031 |  |  | 25 777 | 34 003 | 73 750 | 39 212 | 3 703 | 2 584 | 131 868 | 100 830 |
+| 2017p | 19 001 | 9 401 | 24 144 |  |  | 25 327 | 34 430 | 71 188 | 38 963 | 3 590 | 2 628 | 128 507 | 100 165 |
+| 2018p | 17 655 | 9 583 | 24 574 | 133 | 327 | 24 491 | 33 043 | 65 323 | 35 945 | 4 117 | 2 850 | 121 302 | 96 739 |
+| 2019p | 17 705 | 9 965 | 25 447 | 1 239 | 3 022 | 23 938 | 32 294 | 65 859 | 36 330 | 4 188 | 2 810 | 122 894 | 99 903 |
+| 2020p | 12 842 | 10 135 | 25 852 | 1 687 | 4 099 | 19 126 | 26 210 | 50 841 | 27 831 | 3 223 | 2 239 | 97 854 | 86 230 |
+| 2021p | 15 184 | 11 647 | 29 792 | 3 142 | 7 701 | 22 802 | 31 352 | 62 425 | 33 810 | 3 588 | 2 598 | 118 789 | 105 253 |
+| 2022p | 15 059 | 11 218 | 28 668 | 4 415 | 10 866 | 20 962 | 29 094 | 60 327 | 33 569 | 3 879 | 2 822 | 115 859 | 105 019 |
+| 2023p | 15 064 | 10 858 | 27 710 | 4 864 | 11 973 | 20 526 | 28 801 | 59 514 | 33 172 | 3 711 | 2 707 | 114 537 | 104 363 |
+| 2024p | 14 786 | 10 662 | 27 261 | 5 825 | 14 409 | 19 349 | 27 133 | 59 734 | 33 328 | 4 139 | 3 061 | 114 495 | 105 192 |
+<!-- /tableau -->
+
+<!-- tableau id=p195-t290 pages=195 -->
+| MAIS3+ | Piéton › Avec t | Vélo › Avec t | Vélo › Sans t | EDPm › Avec t | EDPm › Sans t | 2RM › Avec t | 2RM › Sans t | VT › Avec t | VT › Sans t | Autre › Avec t | Autre › Sans t | Total › Avec Tiers | Total › Sans tiers |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2010 | 2 738 | 712 | 1 418 |  |  | 4 546 | 3 243 | 3 061 | 2 794 | 276 | 406 | 11 333 | 7 860 |
+| 2011 | 2 748 | 758 | 1 504 |  |  | 4 366 | 3 077 | 2 876 | 2 773 | 248 | 332 | 10 996 | 7 686 |
+| 2012 | 2 529 | 723 | 1 105 |  |  | 3 849 | 2 689 | 2 749 | 2 466 | 256 | 398 | 10 106 | 6 658 |
+| 2013 | 2 520 | 718 | 1 146 |  |  | 3 490 | 2 435 | 2 618 | 2 264 | 268 | 383 | 9 614 | 6 227 |
+| 2014 | 2 603 | 737 | 1 370 |  |  | 3 597 | 2 541 | 2 746 | 2 321 | 263 | 317 | 9 947 | 6 549 |
+| 2015 | 2 602 | 784 | 1 311 |  |  | 3 526 | 2 482 | 2 663 | 2 417 | 250 | 319 | 9 825 | 6 529 |
+| 2016 | 2 565 | 762 | 1 404 |  |  | 3 514 | 2 499 | 2 972 | 2 509 | 238 | 308 | 10 052 | 6 720 |
+| 2017p | 2 446 | 825 | 1 433 |  |  | 3 537 | 2 594 | 2 933 | 2 579 | 232 | 308 | 9 973 | 6 914 |
+| 2018p | 2 253 | 842 | 1 460 | 8 | 13 | 3 381 | 2 462 | 2 721 | 2 399 | 246 | 319 | 9 451 | 6 653 |
+| 2019p | 2 315 | 850 | 1 464 | 62 | 96 | 3 323 | 2 419 | 2 749 | 2 424 | 239 | 307 | 9 537 | 6 710 |
+| 2020p | 1 720 | 851 | 1 463 | 83 | 128 | 2 729 | 2 022 | 2 075 | 1 823 | 192 | 250 | 7 651 | 5 686 |
+| 2021p | 1 967 | 994 | 1 715 | 161 | 252 | 3 244 | 2 409 | 2 492 | 2 179 | 229 | 303 | 9 086 | 6 858 |
+| 2022p | 1 996 | 964 | 1 663 | 233 | 370 | 3 057 | 2 289 | 2 550 | 2 257 | 247 | 328 | 9 048 | 6 908 |
+| 2023p | 2 006 | 934 | 1 609 | 259 | 412 | 3 055 | 2 312 | 2 540 | 2 251 | 239 | 318 | 9 034 | 6 902 |
+| 2024p | 1 977 | 945 | 1 632 | 319 | 513 | 2 888 | 2 183 | 2 555 | 2 263 | 278 | 371 | 8 961 | 6 963 |
 <!-- /tableau -->
 
 <!-- tableau id=p195-t492 pages=195 -->
@@ -18972,18 +19031,23 @@ Les données de blessés présentées dans ces  tableaux proviennent initialemen
 | 2022p | 4 925 | 9 566 | 5 516 | 15 605 | 18 246 | 32 028 | 15 876 | 29 066 | 10 686 | 18 673 | 9 582 | 16 288 | 7 076 | 11 369 | 4 092 | 5 475 | 3 395 | 3 414 | 79 394 | 141 484 |
 | 2023p | 4 656 | 8 758 | 5 452 | 15 872 | 18 377 | 32 322 | 15 333 | 27 867 | 10 804 | 18 985 | 9 486 | 16 062 | 7 072 | 11 089 | 4 142 | 5 548 | 3 489 | 3 584 | 78 812 | 140 088 |
 | 2024p | 4 669 | 8 877 | 5 891 | 16 362 | 18 120 | 32 341 | 15 391 | 27 695 | 10 708 | 18 933 | 9 452 | 15 704 | 6 951 | 10 914 | 4 192 | 5 768 | 3 790 | 3 930 | 79 163 | 140 524 |
-| MAIS3+ | 00-13 |  | 14-17 |  | 18-24 |  | 25-34 |  | 35-44 |  | 45-54 |  | 55-64 |  | 65-74 |  | 75+ |  | Total |  |
-| › 2017p | 259 | 627 | 283 | 1 339 | 638 | 2 203 | 565 | 2 125 | 464 | 1 657 | 535 | 1 706 | 499 | 1 301 | 494 | 869 | 604 | 720 | 4 340 | 12 546 |
-| › 2018p | 235 | 557 | 265 | 1 241 | 597 | 2 120 | 539 | 2 057 | 436 | 1 554 | 506 | 1 635 | 484 | 1 311 | 477 | 874 | 548 | 667 | 4 088 | 12 016 |
-| › 2019p | 232 | 557 | 261 | 1 239 | 634 | 2 172 | 541 | 2 074 | 433 | 1 525 | 513 | 1 650 | 487 | 1 304 | 485 | 882 | 564 | 694 | 4 151 | 12 097 |
-| › 2020p | 168 | 456 | 207 | 1 028 | 506 | 1 809 | 446 | 1 760 | 351 | 1 271 | 402 | 1 332 | 393 | 1 147 | 370 | 733 | 422 | 537 | 3 266 | 10 071 |
-| › 2021p | 218 | 592 | 272 | 1 365 | 633 | 2 256 | 527 | 2 053 | 411 | 1 514 | 459 | 1 532 | 429 | 1 275 | 446 | 886 | 464 | 612 | 3 859 | 12 085 |
-| › 2022p | 217 | 576 | 265 | 1 316 | 616 | 2 123 | 523 | 2 023 | 417 | 1 492 | 468 | 1 547 | 473 | 1 384 | 454 | 899 | 511 | 651 | 3 943 | 12 013 |
-| › 2023p | 207 | 535 | 261 | 1 330 | 624 | 2 164 | 508 | 1 949 | 419 | 1 511 | 467 | 1 537 | 469 | 1 339 | 465 | 920 | 531 | 701 | 3 950 | 11 986 |
-| › 2024p | 203 | 524 | 271 | 1 314 | 614 | 2 177 | 512 | 1 931 | 416 | 1 492 | 466 | 1 490 | 460 | 1 321 | 456 | 960 | 567 | 751 | 3 964 | 11 960 |
 <!-- /tableau -->
 
-F : Femme, H : Homme Lecture : il est estimé que près de 2 000 hommes âgés de 25 à 34 ans ont été blessés gravement (MAIS3+) en 2024.
+<!-- tableau id=p195-t640 pages=195 -->
+| MAIS3+ | 00-13 › F | 00-13 › H | 14-17 › F | 14-17 › H | 18-24 › F | 18-24 › H | 25-34 › F | 25-34 › H | 35-44 › F | 35-44 › H | 45-54 › F | 45-54 › H | 55-64 › F | 55-64 › H | 65-74 › F | 65-74 › H | 75+ › F | 75+ › H | Total › F | Total › H |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2017p | 259 | 627 | 283 | 1 339 | 638 | 2 203 | 565 | 2 125 | 464 | 1 657 | 535 | 1 706 | 499 | 1 301 | 494 | 869 | 604 | 720 | 4 340 | 12 546 |
+| 2018p | 235 | 557 | 265 | 1 241 | 597 | 2 120 | 539 | 2 057 | 436 | 1 554 | 506 | 1 635 | 484 | 1 311 | 477 | 874 | 548 | 667 | 4 088 | 12 016 |
+| 2019p | 232 | 557 | 261 | 1 239 | 634 | 2 172 | 541 | 2 074 | 433 | 1 525 | 513 | 1 650 | 487 | 1 304 | 485 | 882 | 564 | 694 | 4 151 | 12 097 |
+| 2020p | 168 | 456 | 207 | 1 028 | 506 | 1 809 | 446 | 1 760 | 351 | 1 271 | 402 | 1 332 | 393 | 1 147 | 370 | 733 | 422 | 537 | 3 266 | 10 071 |
+| 2021p | 218 | 592 | 272 | 1 365 | 633 | 2 256 | 527 | 2 053 | 411 | 1 514 | 459 | 1 532 | 429 | 1 275 | 446 | 886 | 464 | 612 | 3 859 | 12 085 |
+| 2022p | 217 | 576 | 265 | 1 316 | 616 | 2 123 | 523 | 2 023 | 417 | 1 492 | 468 | 1 547 | 473 | 1 384 | 454 | 899 | 511 | 651 | 3 943 | 12 013 |
+| 2023p | 207 | 535 | 261 | 1 330 | 624 | 2 164 | 508 | 1 949 | 419 | 1 511 | 467 | 1 537 | 469 | 1 339 | 465 | 920 | 531 | 701 | 3 950 | 11 986 |
+| 2024p | 203 | 524 | 271 | 1 314 | 614 | 2 177 | 512 | 1 931 | 416 | 1 492 | 466 | 1 490 | 460 | 1 321 | 456 | 960 | 567 | 751 | 3 964 | 11 960 |
+
+- **Note** : F : Femme, H : Homme
+- **Lecture** : il est estimé que près de 2 000 hommes âgés de 25 à 34 ans ont été blessés gravement (MAIS3+) en 2024.
+<!-- /tableau -->
 
 <!-- p. 196 -->
 <!-- entete-page: 194 -->
@@ -19067,58 +19131,58 @@ GN : Gendarmerie nationale ; SP : Sécurité Publique ; CRS : Compagnies Républ
 
 |  |  | France métropolitaine › Tués | France métropolitaine › Blessés | DROM › Tués | DROM › Blessés | COM-NC * › Tués | COM-NC * › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Marche à pied | 454 | 8 154 | 33 | 364 | 11 | 63 |
-| › Marche | EDP sans moteur | 2 | 237 | 1 | 7 | 0 | 0 |
-|  | Ensemble | 456 | 8 391 | 34 | 371 | 11 | 63 |
-|  | Conducteurs | 192 | 4 243 | 8 | 161 | 1 | 17 |
-| › Bicyclettes (vélo mécanique ou musculaire) | Passagers | 0 | 37 | 0 | 5 | 0 | 1 |
-|  | Ensemble | 192 | 4 280 | 8 | 166 | 1 | 18 |
-|  | Conducteurs | 31 | 661 | 0 | 12 | 0 | 0 |
-| › Vélo à Assistance Electrique (VAE) | Passagers | 1 | 11 | 0 | 0 | 0 | 0 |
-|  | Ensemble | 32 | 672 | 0 | 12 | 0 | 0 |
-|  | Conducteurs | 45 | 2 361 | 1 | 134 | 0 | 3 |
-| › Engins de Déplacement Personnel motorisés (EDPm) | Passagers | 0 | 101 | 0 | 21 | 0 | 0 |
-|  | Ensemble | 45 | 2 462 | 1 | 155 | 0 | 3 |
-|  | Conducteurs | 115 | 3 883 | 14 | 486 | 12 | 108 |
-| › Cyclos y compris scooters <=50 cm3 | Passagers | 8 | 382 | 1 | 127 | 2 | 23 |
-|  | Ensemble | 123 | 4 265 | 15 | 613 | 14 | 131 |
-|  | Conducteurs | 570 | 10 041 | 36 | 584 | 15 | 131 |
-| › Motos y compris scooters >50 cm3 | Passagers | 27 | 972 | 3 | 88 | 0 | 20 |
-|  | Ensemble | 597 | 11 013 | 39 | 672 | 15 | 151 |
-|  | Conducteurs | 1 178 | 19 123 | 37 | 970 | 18 | 74 |
-| › Véhicules de tourisme | Passagers | 340 | 9 863 | 19 | 530 | 12 | 110 |
-|  | Ensemble | 1 518 | 28 986 | 56 | 1 500 | 30 | 184 |
-|  | Conducteurs | 94 | 1 760 | 3 | 55 | 3 | 23 |
-| › Véhicules utilitaires | Passagers | 26 | 731 | 0 | 34 | 4 | 37 |
-|  | Ensemble | 120 | 2 491 | 3 | 89 | 7 | 60 |
-|  | Conducteurs | 15 | 280 | 2 | 9 | 0 | 1 |
-| › Camions + tracteurs routiers seuls | Passagers | 2 | 40 | 0 | 3 | 0 | 0 |
-|  | Ensemble | 17 | 320 | 2 | 12 | 0 | 1 |
-|  | Conducteurs | 10 | 96 | 0 | 0 | 0 | 0 |
-| › Tracteurs routiers avec semi-remorque | Passagers | 3 | 6 | 0 | 0 | 0 | 0 |
-|  | Ensemble | 13 | 102 | 0 | 0 | 0 | 0 |
-| › | Conducteurs | 0 | 95 | 0 | 3 | 0 | 0 |
-| ›› Autobus | Passagers | 1 | 368 | 0 | 20 | 0 | 0 |
-|  | Ensemble | 1 | 463 | 0 | 23 | 0 | 0 |
-| › | Conducteurs | 2 | 40 | 1 | 0 | 0 | 0 |
-| ›› Autocars | Passagers | 4 | 212 | 0 | 5 | 0 | 0 |
-|  | Ensemble | 6 | 252 | 1 | 5 | 0 | 0 |
-| › | Conducteurs | 10 | 53 | 0 | 0 | 0 | 0 |
-| ›› Tracteurs agricoles | Passagers | 2 | 14 | 0 | 0 | 0 | 0 |
-|  | Ensemble | 12 | 67 | 0 | 0 | 0 | 0 |
-| › | Conducteurs | 31 | 244 | 0 | 7 | 0 | 0 |
-| ›› Voiturettes | Passagers | 3 | 94 | 0 | 6 | 0 | 0 |
-|  | Ensemble | 34 | 338 | 0 | 13 | 0 | 0 |
-|  | Conducteurs | 16 | 126 | 1 | 8 | 0 | 5 |
-| › Quads (lourds ou légers) | Passagers | 3 | 38 | 0 | 2 | 1 | 2 |
-|  | Ensemble | 19 | 164 | 1 | 10 | 1 | 7 |
-|  | Conducteurs | 5 | 178 | 0 | 26 | 0 | 9 |
-| › Autres (engins spéciaux, tramway...) | Passagers | 3 | 91 | 0 | 5 | 0 | 1 |
-|  | Ensemble | 8 | 269 | 0 | 31 | 0 | 10 |
-|  | Piétons | 456 | 8 391 | 34 | 371 | 11 | 63 |
-|  | Conducteurs | 2 314 | 43 184 | 103 | 2 455 | 49 | 371 |
+| Marche | Marche à pied | 454 | 8 154 | 33 | 364 | 11 | 63 |
+| Marche | EDP sans moteur | 2 | 237 | 1 | 7 | 0 | 0 |
+| Marche | Ensemble | 456 | 8 391 | 34 | 371 | 11 | 63 |
+| Bicyclettes (vélo mécanique ou musculaire) | Conducteurs | 192 | 4 243 | 8 | 161 | 1 | 17 |
+| Bicyclettes (vélo mécanique ou musculaire) | Passagers | 0 | 37 | 0 | 5 | 0 | 1 |
+| Bicyclettes (vélo mécanique ou musculaire) | Ensemble | 192 | 4 280 | 8 | 166 | 1 | 18 |
+| Vélo à Assistance Electrique (VAE) | Conducteurs | 31 | 661 | 0 | 12 | 0 | 0 |
+| Vélo à Assistance Electrique (VAE) | Passagers | 1 | 11 | 0 | 0 | 0 | 0 |
+| Vélo à Assistance Electrique (VAE) | Ensemble | 32 | 672 | 0 | 12 | 0 | 0 |
+| Engins de Déplacement Personnel motorisés (EDPm) | Conducteurs | 45 | 2 361 | 1 | 134 | 0 | 3 |
+| Engins de Déplacement Personnel motorisés (EDPm) | Passagers | 0 | 101 | 0 | 21 | 0 | 0 |
+| Engins de Déplacement Personnel motorisés (EDPm) | Ensemble | 45 | 2 462 | 1 | 155 | 0 | 3 |
+| Cyclos y compris scooters <=50 cm3 | Conducteurs | 115 | 3 883 | 14 | 486 | 12 | 108 |
+| Cyclos y compris scooters <=50 cm3 | Passagers | 8 | 382 | 1 | 127 | 2 | 23 |
+| Cyclos y compris scooters <=50 cm3 | Ensemble | 123 | 4 265 | 15 | 613 | 14 | 131 |
+| Motos y compris scooters >50 cm3 | Conducteurs | 570 | 10 041 | 36 | 584 | 15 | 131 |
+| Motos y compris scooters >50 cm3 | Passagers | 27 | 972 | 3 | 88 | 0 | 20 |
+| Motos y compris scooters >50 cm3 | Ensemble | 597 | 11 013 | 39 | 672 | 15 | 151 |
+| Véhicules de tourisme | Conducteurs | 1 178 | 19 123 | 37 | 970 | 18 | 74 |
+| Véhicules de tourisme | Passagers | 340 | 9 863 | 19 | 530 | 12 | 110 |
+| Véhicules de tourisme | Ensemble | 1 518 | 28 986 | 56 | 1 500 | 30 | 184 |
+| Véhicules utilitaires | Conducteurs | 94 | 1 760 | 3 | 55 | 3 | 23 |
+| Véhicules utilitaires | Passagers | 26 | 731 | 0 | 34 | 4 | 37 |
+| Véhicules utilitaires | Ensemble | 120 | 2 491 | 3 | 89 | 7 | 60 |
+| Camions + tracteurs routiers seuls | Conducteurs | 15 | 280 | 2 | 9 | 0 | 1 |
+| Camions + tracteurs routiers seuls | Passagers | 2 | 40 | 0 | 3 | 0 | 0 |
+| Camions + tracteurs routiers seuls | Ensemble | 17 | 320 | 2 | 12 | 0 | 1 |
+| Tracteurs routiers avec semi-remorque | Conducteurs | 10 | 96 | 0 | 0 | 0 | 0 |
+| Tracteurs routiers avec semi-remorque | Passagers | 3 | 6 | 0 | 0 | 0 | 0 |
+| Tracteurs routiers avec semi-remorque | Ensemble | 13 | 102 | 0 | 0 | 0 | 0 |
+| Autobus | Conducteurs | 0 | 95 | 0 | 3 | 0 | 0 |
+| Autobus | Passagers | 1 | 368 | 0 | 20 | 0 | 0 |
+| Autobus | Ensemble | 1 | 463 | 0 | 23 | 0 | 0 |
+| Autocars | Conducteurs | 2 | 40 | 1 | 0 | 0 | 0 |
+| Autocars | Passagers | 4 | 212 | 0 | 5 | 0 | 0 |
+| Autocars | Ensemble | 6 | 252 | 1 | 5 | 0 | 0 |
+| Tracteurs agricoles | Conducteurs | 10 | 53 | 0 | 0 | 0 | 0 |
+| Tracteurs agricoles | Passagers | 2 | 14 | 0 | 0 | 0 | 0 |
+| Tracteurs agricoles | Ensemble | 12 | 67 | 0 | 0 | 0 | 0 |
+| Voiturettes | Conducteurs | 31 | 244 | 0 | 7 | 0 | 0 |
+| Voiturettes | Passagers | 3 | 94 | 0 | 6 | 0 | 0 |
+| Voiturettes | Ensemble | 34 | 338 | 0 | 13 | 0 | 0 |
+| Quads (lourds ou légers) | Conducteurs | 16 | 126 | 1 | 8 | 0 | 5 |
+| Quads (lourds ou légers) | Passagers | 3 | 38 | 0 | 2 | 1 | 2 |
+| Quads (lourds ou légers) | Ensemble | 19 | 164 | 1 | 10 | 1 | 7 |
+| Autres (engins spéciaux, tramway...) | Conducteurs | 5 | 178 | 0 | 26 | 0 | 9 |
+| Autres (engins spéciaux, tramway...) | Passagers | 3 | 91 | 0 | 5 | 0 | 1 |
+| Autres (engins spéciaux, tramway...) | Ensemble | 8 | 269 | 0 | 31 | 0 | 10 |
+| Total | Piétons | 456 | 8 391 | 34 | 371 | 11 | 63 |
+| Total | Conducteurs | 2 314 | 43 184 | 103 | 2 455 | 49 | 371 |
 | Total | Passagers | 423 | 12 960 | 23 | 846 | 19 | 194 |
-|  | Ensemble | 3 193 | 64 535 | 160 | 3 672 | 79 | 628 |
+| Total | Ensemble | 3 193 | 64 535 | 160 | 3 672 | 79 | 628 |
 <!-- /tableau -->
 
 L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents corporels enregistrés par les forces de l’ordre et donc présents dans le fichier BAAC correspond à peu près à un quart des accidents corporels ayant réellement eu lieu. Le fichier BAAC sert de base d’études des accidents et, croisé avec le registre des victimes des accidents de la route dans le département du Rhône, il permet de produire des estimations du nombre des blessés en France métropolitaine, mais il n’est pas possible de les décliner par département ou territoire (voir pages 16-18, 180, et 192-193). * Données non labellisées. Source : ONISR, fichier national des accidents corporels de la circulation enregistrés par les forces de l’ordre, BAAC 2024.
@@ -19129,36 +19193,37 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 <!-- tableau id=p198-t090 pages=198 -->
 - **Titre** : Victimes selon l'âge et le sexe
 
-|  | France métropolitaine › Hommes › Tués Blessés | France métropolitaine › Femmes › Tués | France métropolitaine › Femmes › Blessés | Hommes › Tués | DROM › Hommes › Blessés | DROM › Femmes › Tués | Femmes › Blessés | Hommes › Tués | COM-NC * › Hommes › Blessés | COM-NC * › Femmes › Tués | Femmes › Blessés |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0-4 ans | 13 571 | 5 | 393 | 1 | 44 | 1 | 25 | 1 | 5 | 0 | 10 |
-| 5-9 ans | 4 715 | 7 | 514 | 1 | 67 | 1 | 56 | 1 | 4 | 1 | 7 |
-| 10-14 ans | 11 1 376 | 11 | 897 | 0 | 82 | 0 | 62 | 2 | 13 | 0 | 3 |
-| 15-17 ans 18-19 ans | 77 2 781 134 2 544 | 12 31 | 1 166 1 228 | 0 9 | 127 137 | 0 2 | 62 69 | 2 5 | 42 28 | 2 0 | 12 13 |
-| 20-24 ans | 307 6 258 | 57 | 3 015 | 14 | 369 | 1 | 174 | 13 | 71 | 3 | 24 |
-| 25-29 ans | 212 4 623 | 35 | 2 220 | 18 | 276 | 1 | 141 | 8 | 67 | 4 | 25 |
-| 30-34 ans | 157 3 783 | 37 | 1 703 | 16 | 269 | 3 | 132 | 4 | 55 | 1 | 15 |
-| 35-39 ans | 185 3 296 | 39 | 1 484 | 14 | 189 | 2 | 121 | 3 | 42 | 0 | 13 |
-| 40-44 ans | 152 2 970 | 24 | 1 375 | 6 | 175 | 2 | 98 | 6 | 24 | 0 | 8 |
-| 45-49 ans | 144 2 601 | 30 | 1 305 | 10 | 150 | 0 | 74 | 4 | 31 | 0 | 14 |
-| 50-54 ans | 172 2 772 | 44 | 1 393 | 7 | 133 | 5 | 72 | 1 | 22 | 0 | 8 |
-| 55-59 ans | 181 2 259 | 34 | 1 255 | 12 | 111 | 2 | 58 | 4 | 14 | 1 | 5 |
-| 60-64 ans | 136 1 703 | 42 | 999 | 8 | 99 | 1 | 58 | 3 | 12 | 1 | 8 |
-| 65-69 ans | 138 1 170 | 57 | 889 | 8 | 57 | 1 | 34 | 2 | 8 | 0 | 3 |
-| 70-74 ans | 113 997 | 57 | 785 | 4 | 46 | 1 | 31 | 2 | 8 | 2 | 4 |
-| 75-79 ans | 114 801 | 63 | 749 | 2 | 27 | 0 | 14 | 1 | 1 | 0 | 3 |
-| 80-84 ans | 101 537 | 68 | 482 | 3 | 8 | 1 | 10 | 1 | 4 | 1 | 1 |
-| 85-89 ans | 79 355 | 51 | 300 | 1 | 5 | 0 | 5 | 0 | 1 | 0 | 0 |
-| 90-94 ans | 28 113 | 19 | 121 | 0 | 2 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 95 ans et + | 7 16 | 5 | 15 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › Âge indét. | 0 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total | 2 465 42 247 | 728 | 22 288 | 135 | 2 375 | 25 | 1 297 | 63 | 452 | 16 | 176 |
+|  | France métropolitaine › Hommes › Tués | France métropolitaine › Hommes › Blessés | France métropolitaine › Femmes › Tués | France métropolitaine › Femmes › Blessés | DROM › Hommes › Tués | DROM › Hommes › Blessés | DROM › Femmes › Tués | DROM › Femmes › Blessés | COM-NC * › Hommes › Tués | COM-NC * › Hommes › Blessés | COM-NC * › Femmes › Tués | COM-NC * › Femmes › Blessés |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0-4 ans | 13 | 571 | 5 | 393 | 1 | 44 | 1 | 25 | 1 | 5 | 0 | 10 |
+| 5-9 ans | 4 | 715 | 7 | 514 | 1 | 67 | 1 | 56 | 1 | 4 | 1 | 7 |
+| 10-14 ans | 11 | 1 376 | 11 | 897 | 0 | 82 | 0 | 62 | 2 | 13 | 0 | 3 |
+| 15-17 ans | 77 | 2 781 | 12 | 1 166 | 0 | 127 | 0 | 62 | 2 | 42 | 2 | 12 |
+| 18-19 ans | 134 | 2 544 | 31 | 1 228 | 9 | 137 | 2 | 69 | 5 | 28 | 0 | 13 |
+| 20-24 ans | 307 | 6 258 | 57 | 3 015 | 14 | 369 | 1 | 174 | 13 | 71 | 3 | 24 |
+| 25-29 ans | 212 | 4 623 | 35 | 2 220 | 18 | 276 | 1 | 141 | 8 | 67 | 4 | 25 |
+| 30-34 ans | 157 | 3 783 | 37 | 1 703 | 16 | 269 | 3 | 132 | 4 | 55 | 1 | 15 |
+| 35-39 ans | 185 | 3 296 | 39 | 1 484 | 14 | 189 | 2 | 121 | 3 | 42 | 0 | 13 |
+| 40-44 ans | 152 | 2 970 | 24 | 1 375 | 6 | 175 | 2 | 98 | 6 | 24 | 0 | 8 |
+| 45-49 ans | 144 | 2 601 | 30 | 1 305 | 10 | 150 | 0 | 74 | 4 | 31 | 0 | 14 |
+| 50-54 ans | 172 | 2 772 | 44 | 1 393 | 7 | 133 | 5 | 72 | 1 | 22 | 0 | 8 |
+| 55-59 ans | 181 | 2 259 | 34 | 1 255 | 12 | 111 | 2 | 58 | 4 | 14 | 1 | 5 |
+| 60-64 ans | 136 | 1 703 | 42 | 999 | 8 | 99 | 1 | 58 | 3 | 12 | 1 | 8 |
+| 65-69 ans | 138 | 1 170 | 57 | 889 | 8 | 57 | 1 | 34 | 2 | 8 | 0 | 3 |
+| 70-74 ans | 113 | 997 | 57 | 785 | 4 | 46 | 1 | 31 | 2 | 8 | 2 | 4 |
+| 75-79 ans | 114 | 801 | 63 | 749 | 2 | 27 | 0 | 14 | 1 | 1 | 0 | 3 |
+| 80-84 ans | 101 | 537 | 68 | 482 | 3 | 8 | 1 | 10 | 1 | 4 | 1 | 1 |
+| 85-89 ans | 79 | 355 | 51 | 300 | 1 | 5 | 0 | 5 | 0 | 1 | 0 | 0 |
+| 90-94 ans | 28 | 113 | 19 | 121 | 0 | 2 | 1 | 1 | 0 | 0 | 0 | 0 |
+| 95 ans et + | 7 | 16 | 5 | 15 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Âge indét. | 0 | 6 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | 2 465 | 42 247 | 728 | 22 288 | 135 | 2 375 | 25 | 1 297 | 63 | 452 | 16 | 176 |
 <!-- /tableau -->
 
 <!-- tableau id=p198-t432 pages=198 -->
 - **Titre** : Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 
-|  | Tous › France métropolitaine › Tués | modes de France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
+|  | Tous modes de déplacement › France métropolitaine › Tués | Tous modes de déplacement › France métropolitaine › Blessés | Tous modes de déplacement › DROM › Tués | Tous modes de déplacement › DROM › Blessés | Dont marche › Marche à pied › France métropolitaine › Tués | Dont marche › Marche à pied › France métropolitaine › Blessés | Dont marche › Marche à pied › DROM › Tués | Dont marche › Marche à pied › DROM › Blessés | Dont marche › EDP sans moteur › France métropolitaine › Tués | Dont marche › EDP sans moteur › France métropolitaine › Blessés | Dont marche › EDP sans moteur › DROM › Tués | Dont marche › EDP sans moteur › DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-4 ans | 18 | 964 | 2 | 69 | 4 | 300 | 2 | 14 | 0 | 7 | 0 | 1 |
 | 5-9 ans | 11 | 1 229 | 2 | 123 | 3 | 440 | 2 | 34 | 1 | 18 | 0 | 2 |
@@ -19181,7 +19246,7 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 | 85-89 ans | 130 | 655 | 1 | 10 | 42 | 267 | 1 | 3 | 0 | 0 | 0 | 0 |
 | 90-94 ans | 47 | 234 | 1 | 3 | 16 | 100 | 0 | 0 | 0 | 1 | 0 | 0 |
 | 95 ans et + | 12 | 31 | 1 | 1 | 9 | 20 | 1 | 1 | 0 | 0 | 0 | 0 |
-| › Âge indét. | 0 | 6 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Âge indét. | 0 | 6 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total | 3 193 | 64 535 | 160 | 3 672 | 454 | 8 154 | 33 | 364 | 2 | 237 | 1 | 7 |
 <!-- /tableau -->
 
@@ -19193,7 +19258,7 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 <!-- tableau id=p199-t090 pages=199 -->
 - **Titre** : Victimes en bicyclette, VAE ou EDPm (hors COM-NC)
 
-|  | France métropolitaine › Tués | Bicyclette › France métropolitaine › Blessés | Bicyclette › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | VAE › France métropolitaine › Blessés | VAE › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | EDP motorisé › France métropolitaine › Blessés | EDP motorisé › DROM › Tués | DROM › Blessés |
+|  | Bicyclette › France métropolitaine › Tués | Bicyclette › France métropolitaine › Blessés | Bicyclette › DROM › Tués | Bicyclette › DROM › Blessés | VAE › France métropolitaine › Tués | VAE › France métropolitaine › Blessés | VAE › DROM › Tués | VAE › DROM › Blessés | EDP motorisé › France métropolitaine › Tués | EDP motorisé › France métropolitaine › Blessés | EDP motorisé › DROM › Tués | EDP motorisé › DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-4 ans | 0 | 24 | 0 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 1 |
 | 5-9 ans | 0 | 64 | 0 | 5 | 0 | 1 | 0 | 0 | 1 | 20 | 0 | 8 |
@@ -19216,14 +19281,14 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 | 85-89 ans | 4 | 38 | 0 | 1 | 1 | 3 | 0 | 0 | 0 | 2 | 0 | 0 |
 | 90-94 ans | 0 | 5 | 0 | 0 | 1 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 95 ans et + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| › Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total | 192 | 4 280 | 8 | 166 | 32 | 672 | 0 | 12 | 45 | 2 462 | 1 | 155 |
 <!-- /tableau -->
 
 <!-- tableau id=p199-t443 pages=199 -->
 - **Titre** : Victimes en deux-roues motorisé ou véhicule de tourisme (hors COM-NC)
 
-|  | France métropolitaine › Tués | Cyclomoteur › France métropolitaine › Blessés | Cyclomoteur › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | Motocyclette › France métropolitaine › Blessés | Motocyclette › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | Véhicule de tourisme › France métropolitaine › Blessés | Véhicule de tourisme › DROM › Tués | DROM › Blessés |
+|  | Cyclomoteur › France métropolitaine › Tués | Cyclomoteur › France métropolitaine › Blessés | Cyclomoteur › DROM › Tués | Cyclomoteur › DROM › Blessés | Motocyclette › France métropolitaine › Tués | Motocyclette › France métropolitaine › Blessés | Motocyclette › DROM › Tués | Motocyclette › DROM › Blessés | Véhicule de tourisme › France métropolitaine › Tués | Véhicule de tourisme › France métropolitaine › Blessés | Véhicule de tourisme › DROM › Tués | Véhicule de tourisme › DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-4 ans | 0 | 0 | 0 | 9 | 0 | 3 | 0 | 3 | 13 | 584 | 0 | 40 |
 | 5-9 ans | 0 | 7 | 0 | 16 | 0 | 16 | 0 | 6 | 5 | 604 | 0 | 50 |
@@ -19246,7 +19311,7 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 | 85-89 ans | 1 | 1 | 0 | 1 | 0 | 3 | 0 | 0 | 77 | 324 | 0 | 5 |
 | 90-94 ans | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 30 | 115 | 1 | 3 |
 | 95 ans et + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 11 | 0 | 0 |
-| › Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 1 |
+| Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 1 |
 | Total | 123 | 4 265 | 15 | 613 | 597 | 11 013 | 39 | 672 | 1 518 | 28 986 | 56 | 1 500 |
 
 - **Source** : ONISR, fichier national des accidents corporels de la circulation enregistrés par les forces de l’ordre, BAAC 2024.
@@ -19332,53 +19397,52 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 <!-- tableau id=p201-t083 pages=201 -->
 - **Titre** : Nombre de piétons et de véhicules impliqués, par milieu et type d’accident
 
-|  |  | En agglomération › EDP SM seul avec ou sans piéton | En agglomération › Un véhic. seul | En agglomération › Un véhic. seul et un piéton | En agglomération › Au moins 2 véhic. | Hors agglomération › EDP SM seul avec ou sans piéton | Hors agglomération › Un véhic. seul | Hors agglomération › Un véhic. seul et un piéton | Hors agglomération › Au moins 2 véhic. | Autoroutes › Un véhic. seul | Autoroutes › Un véhic. seul et un piéton | Autoroutes › Au moins 2 véhic. | Ensemble réseaux › EDP SM seul avec ou sans piéton | Ensemble réseaux › Un véhic. seul | Ensemble réseaux › Un véhic. seul et un piéton | Ensemble réseaux › Au moins 2 véhic. | Ensemble réseaux › Total piétons et véhic. |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PIÉTONS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Piéton à pied | 5 | - | 8 100 | 211 | 0 | - | 451 | 53 | - | 61 | 33 | 5 | - | 8 612 | 297 | 8 914 |
-| › | EDP sans moteur | 45 | - | 200 | 1 | 2 | - | 5 | 0 | - | 0 | 0 | 47 | - | 205 | 1 | 253 |
-| › | Tous piétons | 50 | - | 8 300 | 212 | 2 | - | 456 | 53 | - | 61 | 33 | 52 | - | 8 817 | 298 | 9 167 |
-| VÉLOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Bicyclettes | - | 388 | 274 | 3 333 | - | 153 | 6 | 697 | 0 | 0 | 1 | - | 541 | 280 | 4 031 | 4 852 |
-| › | VAE | - | 98 | 60 | 526 | - | 22 | 3 | 58 | 0 | 0 | 0 | - | 120 | 63 | 584 | 767 |
-| EDP MOTORISÉS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | EDP motorisés | - | 352 | 236 | 2 016 | - | 26 | 3 | 70 | 0 | 0 | 5 | - | 378 | 239 | 2 091 | 2 708 |
-| CYCLOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Cyclos sauf scooters | - | 341 | 69 | 1 525 | - | 221 | 2 | 450 | 3 | 0 | 6 | - | 565 | 71 | 1 981 | 2 617 |
-| › | Scooters ≤ 50 cm³ | - | 295 | 150 | 1 201 | - | 43 | 1 | 97 | 2 | 0 | 8 | - | 340 | 151 | 1 306 | 1 797 |
-| › | 3 roues ≤ 50 cm³ | - | 7 | 2 | 9 | - | 0 | 0 | 1 | 0 | 0 | 0 | - | 7 | 2 | 10 | 19 |
-| MOTOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Motos ≤ 125 cm³ sauf scooters | - | 162 | 70 | 808 | - | 122 | 1 | 186 | 28 | 0 | 91 | - | 312 | 71 | 1 085 | 1 468 |
-| › | Scooters > 50 et ≤ 125 cm³ | - | 146 | 105 | 984 | - | 51 | 2 | 113 | 28 | 0 | 102 | - | 225 | 107 | 1 199 | 1 531 |
-| › | 3 roues > 50 et ≤ 125 cm³ | - | 2 | 2 | 7 | - | 0 | 0 | 0 | 0 | 0 | 4 | - | 2 | 2 | 11 | 15 |
-| › | Motos > 125 cm³ sauf scooters | - | 552 | 206 | 2 923 | - | 997 | 7 | 1 656 | 194 | 1 | 801 | - | 1 743 | 214 | 5 380 | 7 337 |
-| › | Scooters > 125 cm³ | - | 50 | 57 | 427 | - | 21 | 1 | 73 | 20 | 1 | 67 | - | 91 | 59 | 567 | 717 |
-| › | 3 roues > 125 cm³ | - | 47 | 36 | 298 | - | 21 | 1 | 55 | 20 | 0 | 78 | - | 88 | 37 | 431 | 556 |
-| VÉHICULES DE TOURISME |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Véhicules de tourisme | - | 2 127 | 5 097 | 21 484 | - | 3 169 | 299 | 11 730 | 814 | 34 | 5 975 | - | 6 110 | 5 430 | 39 189 | 50 729 |
-| VÉHICULES UTILITAIRES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Véhicules utilitaires | - | 140 | 811 | 2 769 | - | 252 | 53 | 1 569 | 67 | 6 | 982 | - | 459 | 870 | 5 320 | 6 649 |
-| POIDS LOURDS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | PL 3,5 t < PTAC ≤ 7,5 t | - | 8 | 41 | 158 | - | 10 | 2 | 97 | 5 | 0 | 42 | - | 23 | 43 | 297 | 363 |
-| › | PL > 7,5 t | - | 6 | 53 | 221 | - | 20 | 4 | 195 | 5 | 1 | 115 | - | 31 | 58 | 531 | 620 |
-| › | PL avec remorques | - | 3 | 30 | 145 | - | 25 | 6 | 366 | 31 | 9 | 307 | - | 59 | 45 | 818 | 922 |
-| › | Tracteurs routiers | - | 0 | 0 | 5 | - | 3 | 1 | 8 | 0 | 0 | 9 | - | 3 | 1 | 22 | 26 |
-| › | Tracteurs avec semi-remorque | - | 2 | 12 | 65 | - | 15 | 5 | 158 | 29 | 5 | 201 | - | 46 | 22 | 424 | 492 |
-| TRANSPORTS EN COMMUN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Autobus | - | 20 | 181 | 417 | - | 7 | 1 | 34 | 2 | 0 | 15 | - | 29 | 182 | 466 | 677 |
-| › | Autocars | - | 4 | 35 | 77 | - | 13 | 3 | 67 | 1 | 0 | 25 | - | 18 | 38 | 169 | 225 |
-| AUTRES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | Tracteurs agricoles | - | 13 | 7 | 35 | - | 38 | 6 | 170 | 0 | 0 | 0 | - | 51 | 13 | 205 | 269 |
-| › | Voiturettes | - | 57 | 57 | 196 | - | 38 | 2 | 98 | 1 | 0 | 3 | - | 96 | 59 | 297 | 452 |
-| › | Quads ≤ 50 cm³ | - | 4 | 0 | 2 | - | 0 | 0 | 5 | 0 | 0 | 0 | - | 4 | 0 | 7 | 11 |
-| › | Quads > 50 cm³ | - | 41 | 0 | 18 | - | 72 | 0 | 20 | 0 | 0 | 0 | - | 113 | 0 | 38 | 151 |
-| › | Engins spéciaux | - | 4 | 4 | 15 | - | 4 | 0 | 13 | 0 | 0 | 4 | - | 8 | 4 | 32 | 44 |
-| › | Trains | - | 0 | 12 | 12 | - | 0 | 1 | 6 | 0 | 0 | 0 | - | 0 | 13 | 18 | 31 |
-| › | Tramw ays | - | 0 | 55 | 67 | - | 0 | 0 | 2 | 0 | 0 | 0 | - | 0 | 55 | 69 | 124 |
-| › | Autres | - | 17 | 19 | 145 | - | 7 | 2 | 62 | 2 | 0 | 15 | - | 26 | 21 | 222 | 269 |
-| › | Indéterminés | - | 5 | 70 | 108 | - | 0 | 9 | 34 | 0 | 1 | 21 | - | 5 | 80 | 163 | 248 |
-| › | Tous véhicules | - | 4 891 | 7 751 | 39 996 | - | 5 350 | 421 | 18 090 | 1 252 | 58 | 8 877 | - | 11 493 | 8 230 | 66 963 | 86 686 |
-| ’ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | En agglomération › EDP SM seul avec ou sans piéton | En agglomération › Un véhic. seul | En agglomération › Un véhic. seul et un piéton | En agglomération › Au moins 2 véhic. | Hors agglomération › EDP SM seul avec ou sans piéton | Hors agglomération › Un véhic. seul | Hors agglomération › Un véhic. seul et un piéton | Hors agglomération › Au moins 2 véhic. | Autoroutes › Un véhic. seul | Autoroutes › Un véhic. seul et un piéton | Autoroutes › Au moins 2 véhic. | Ensemble réseaux › EDP SM seul avec ou sans piéton | Ensemble réseaux › Un véhic. seul | Ensemble réseaux › Un véhic. seul et un piéton | Ensemble réseaux › Au moins 2 véhic. | Ensemble réseaux › Total piétons et véhic. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| PIÉTONS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Piéton à pied | 5 | - | 8 100 | 211 | 0 | - | 451 | 53 | - | 61 | 33 | 5 | - | 8 612 | 297 | 8 914 |
+| › EDP sans moteur | 45 | - | 200 | 1 | 2 | - | 5 | 0 | - | 0 | 0 | 47 | - | 205 | 1 | 253 |
+| › Tous piétons | 50 | - | 8 300 | 212 | 2 | - | 456 | 53 | - | 61 | 33 | 52 | - | 8 817 | 298 | 9 167 |
+| VÉLOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Bicyclettes | - | 388 | 274 | 3 333 | - | 153 | 6 | 697 | 0 | 0 | 1 | - | 541 | 280 | 4 031 | 4 852 |
+| › VAE | - | 98 | 60 | 526 | - | 22 | 3 | 58 | 0 | 0 | 0 | - | 120 | 63 | 584 | 767 |
+| EDP MOTORISÉS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › EDP motorisés | - | 352 | 236 | 2 016 | - | 26 | 3 | 70 | 0 | 0 | 5 | - | 378 | 239 | 2 091 | 2 708 |
+| CYCLOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Cyclos sauf scooters | - | 341 | 69 | 1 525 | - | 221 | 2 | 450 | 3 | 0 | 6 | - | 565 | 71 | 1 981 | 2 617 |
+| › Scooters ≤ 50 cm³ | - | 295 | 150 | 1 201 | - | 43 | 1 | 97 | 2 | 0 | 8 | - | 340 | 151 | 1 306 | 1 797 |
+| › 3 roues ≤ 50 cm³ | - | 7 | 2 | 9 | - | 0 | 0 | 1 | 0 | 0 | 0 | - | 7 | 2 | 10 | 19 |
+| MOTOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Motos ≤ 125 cm³ sauf scooters | - | 162 | 70 | 808 | - | 122 | 1 | 186 | 28 | 0 | 91 | - | 312 | 71 | 1 085 | 1 468 |
+| › Scooters > 50 et ≤ 125 cm³ | - | 146 | 105 | 984 | - | 51 | 2 | 113 | 28 | 0 | 102 | - | 225 | 107 | 1 199 | 1 531 |
+| › 3 roues > 50 et ≤ 125 cm³ | - | 2 | 2 | 7 | - | 0 | 0 | 0 | 0 | 0 | 4 | - | 2 | 2 | 11 | 15 |
+| › Motos > 125 cm³ sauf scooters | - | 552 | 206 | 2 923 | - | 997 | 7 | 1 656 | 194 | 1 | 801 | - | 1 743 | 214 | 5 380 | 7 337 |
+| › Scooters > 125 cm³ | - | 50 | 57 | 427 | - | 21 | 1 | 73 | 20 | 1 | 67 | - | 91 | 59 | 567 | 717 |
+| › 3 roues > 125 cm³ | - | 47 | 36 | 298 | - | 21 | 1 | 55 | 20 | 0 | 78 | - | 88 | 37 | 431 | 556 |
+| VÉHICULES DE TOURISME |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Véhicules de tourisme | - | 2 127 | 5 097 | 21 484 | - | 3 169 | 299 | 11 730 | 814 | 34 | 5 975 | - | 6 110 | 5 430 | 39 189 | 50 729 |
+| VÉHICULES UTILITAIRES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Véhicules utilitaires | - | 140 | 811 | 2 769 | - | 252 | 53 | 1 569 | 67 | 6 | 982 | - | 459 | 870 | 5 320 | 6 649 |
+| POIDS LOURDS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › PL 3,5 t < PTAC ≤ 7,5 t | - | 8 | 41 | 158 | - | 10 | 2 | 97 | 5 | 0 | 42 | - | 23 | 43 | 297 | 363 |
+| › PL > 7,5 t | - | 6 | 53 | 221 | - | 20 | 4 | 195 | 5 | 1 | 115 | - | 31 | 58 | 531 | 620 |
+| › PL avec remorques | - | 3 | 30 | 145 | - | 25 | 6 | 366 | 31 | 9 | 307 | - | 59 | 45 | 818 | 922 |
+| › Tracteurs routiers | - | 0 | 0 | 5 | - | 3 | 1 | 8 | 0 | 0 | 9 | - | 3 | 1 | 22 | 26 |
+| › Tracteurs avec semi-remorque | - | 2 | 12 | 65 | - | 15 | 5 | 158 | 29 | 5 | 201 | - | 46 | 22 | 424 | 492 |
+| TRANSPORTS EN COMMUN |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Autobus | - | 20 | 181 | 417 | - | 7 | 1 | 34 | 2 | 0 | 15 | - | 29 | 182 | 466 | 677 |
+| › Autocars | - | 4 | 35 | 77 | - | 13 | 3 | 67 | 1 | 0 | 25 | - | 18 | 38 | 169 | 225 |
+| AUTRES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| › Tracteurs agricoles | - | 13 | 7 | 35 | - | 38 | 6 | 170 | 0 | 0 | 0 | - | 51 | 13 | 205 | 269 |
+| › Voiturettes | - | 57 | 57 | 196 | - | 38 | 2 | 98 | 1 | 0 | 3 | - | 96 | 59 | 297 | 452 |
+| › Quads ≤ 50 cm³ | - | 4 | 0 | 2 | - | 0 | 0 | 5 | 0 | 0 | 0 | - | 4 | 0 | 7 | 11 |
+| › Quads > 50 cm³ | - | 41 | 0 | 18 | - | 72 | 0 | 20 | 0 | 0 | 0 | - | 113 | 0 | 38 | 151 |
+| › Engins spéciaux | - | 4 | 4 | 15 | - | 4 | 0 | 13 | 0 | 0 | 4 | - | 8 | 4 | 32 | 44 |
+| › Trains | - | 0 | 12 | 12 | - | 0 | 1 | 6 | 0 | 0 | 0 | - | 0 | 13 | 18 | 31 |
+| › Tramways | - | 0 | 55 | 67 | - | 0 | 0 | 2 | 0 | 0 | 0 | - | 0 | 55 | 69 | 124 |
+| › Autres | - | 17 | 19 | 145 | - | 7 | 2 | 62 | 2 | 0 | 15 | - | 26 | 21 | 222 | 269 |
+| › Indéterminés | - | 5 | 70 | 108 | - | 0 | 9 | 34 | 0 | 1 | 21 | - | 5 | 80 | 163 | 248 |
+| › Tous véhicules | - | 4 891 | 7 751 | 39 996 | - | 5 350 | 421 | 18 090 | 1 252 | 58 | 8 877 | - | 11 493 | 8 230 | 66 963 | 86 686 |
 <!-- /tableau -->
 
 <!-- tableau id=p201-t637 pages=201 -->

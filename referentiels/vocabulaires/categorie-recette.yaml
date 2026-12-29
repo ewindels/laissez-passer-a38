@@ -54,3 +54,23 @@ valeurs:
     # reste du programme 200 : son périmètre dépend des impôts que l'édition détaille
     motifs:
     - ^autres remboursements et degrevements (d )?impots d etat\b
+  taxes-affectees-plafonnees-lfi-2012:
+    nom: "Taxes affectées plafonnées, LFI 2012"
+  taxes-affectees-plafonnees-lfi-2013-et-lfr-iii-2012:
+    nom: "Taxes affectées plafonnées, LFI 2013 et LFR III 2012"
+  taxes-affectees-plafonnees-lfi-2014:
+    nom: "Taxes affectées plafonnées, LFI 2014"
+  taxes-affectees-plafonnees-lfr-i-et-ii-2014-et-lfi-2015:
+    nom: "Taxes affectées plafonnées, LFR I et II 2014 et LFI 2015"
+  taxes-affectees-plafonnees-plf-2016:
+    nom: "Taxes affectées plafonnées, PLF 2016"
+  taxes-affectees-plafonnees:
+    nom: "Taxes affectées plafonnées"
+  taxes-affectees-plafonnees-deja-plafonnees-en-2015:
+    nom: "Taxes affectées plafonnées, déjà plafonnées en 2015"
+  taxes-affectees-plafonnees-nouvellement-plafonnees:
+    nom: "Taxes affectées plafonnées, nouvellement plafonnées"
+  contributions-exceptionnelles-des-affectataires:
+    nom: "Contributions exceptionnelles des affectataires"
+  taxes-affectees-plafonnees-incluses-dans-la-norme-de-depense:
+    nom: "Taxes affectées plafonnées incluses dans la norme de dépense"

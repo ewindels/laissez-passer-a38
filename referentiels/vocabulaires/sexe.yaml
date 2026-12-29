@@ -6,3 +6,5 @@ valeurs:
     nom: Femmes
   hommes:
     nom: Hommes
+  sexe-indetermine:
+    nom: "Sexe indéterminé"

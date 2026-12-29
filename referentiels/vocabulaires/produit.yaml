@@ -42,3 +42,31 @@ valeurs:
     nom: "Autres biens culturels"
   spectacle-et-musique-live:
     nom: "Spectacle et musique live"
+  cannabis:
+    nom: "Cannabis"
+  autres-drogues-illicites:
+    nom: "Autres drogues illicites"
+  cocaine:
+    nom: "Cocaïne"
+  mdma:
+    nom: "MDMA"
+  champignons-hallucinogenes:
+    nom: "Champignons hallucinogènes"
+  lsd:
+    nom: "LSD"
+  amphetamines:
+    nom: "Amphétamines"
+  heroine:
+    nom: "Héroïne"
+  crack:
+    nom: "Crack"
+  ketamine:
+    nom: "Kétamine"
+  3-mmc:
+    nom: "3-MMC"
+  ghb-ou-gbl:
+    nom: "GHB ou GBL"
+  poppers:
+    nom: "Poppers"
+  protoxyde-d-azote:
+    nom: "Protoxyde d'azote"
