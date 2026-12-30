@@ -528,3 +528,4 @@ valeurs:
     alias: ['ENAF', 'Espaces NAF']
     # la création ou l'extension effective d'espaces urbanisés (loi Climat et résilience, art. 194), pas l'artificialisation
     # nette ; `exercice:2011` va du 1er janvier 2011 au 1er janvier 2012. Recalculée en entier à chaque édition.
+    # l'objectif de la loi (- 50 %) compare la décennie 2021-2030 à la décennie 2011-2020
