@@ -3,6 +3,7 @@
 {"controle": "contradiction", "tableaux": ["cpo-2015-tva-rp6#p154-t118", "cpo-2023-tva-rp2#p016-t110", "plf-2016-vm-t1#p016-t199", "plf-2016-vm-t1#p045-t186"]}
 {"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p013-t520", "cpo-2023-tva-rp2#p016-t110", "plf-2019-vm-t1#p015-t200", "plf-2019-vm-t1#p040-t188", "plf-2019-vm-t1#p042-t526"]}
 {"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p016-t110", "plf-2020-vm-t1#p014-t198", "plf-2020-vm-t1#p044-t201"]}
+{"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p016-t110", "plf-2023-vm-t1-recettes-budget-general#p007-t004"]}
 {"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p037-t352", "plf-2019-vm-t1#p042-t526"]}
 {"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p037-t352", "plf-2023-vm-t1#p040-t366"]}
 {"controle": "couverture-en-titres", "page": 1}

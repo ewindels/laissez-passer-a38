@@ -101,6 +101,18 @@ p016-t114	11:3	-23500000000	1000000000
 p016-t114	12:1	89000000000	1000000000	
 p016-t114	12:2	90700000000	1000000000	
 p016-t114	12:3	94100000000	1000000000	
+p017	de rôles » se sont élevées à [2 289 M€] en 2022	2289000000	1000000	etape:execution exercice:2022 ligne-recette:1201
+p022	des sociétés » se sont élevées à [1 778 M€] en 2022	1778000000	1000000	etape:execution exercice:2022 ligne-recette:1302
+p023	*			etape:execution exercice:2022
+p023	Les recettes se sont élevées à [2 353 M€] en 2022	2353000000	1000000	ligne-recette:1406
+p023	Les recettes se sont élevées à [4 033 M€] en 2022	4033000000	1000000	ligne-recette:1402
+p025	*			etape:execution exercice:2022
+p025	Les recettes se sont élevées à [13 219 M€] en 2022	13219000000	1000000	ligne-recette:1427
+p025	Les recettes se sont élevées à [2 933 M€] en 2022	2933000000	1000000	ligne-recette:1431
+p025	Les recettes se sont élevées à [621 M€] en 2022	621000000	1000000	ligne-recette:1430
+p026	*			etape:execution exercice:2022
+p026	Les recettes se sont élevées à [1 319 M€] en 2022	1319000000	1000000	ligne-recette:1499
+p026	à 2021. Les recettes atteignent [128 M€] en 2022	128000000	1000000	ligne-recette:1497
 p031-t134	*:1			etape:execution exercice:2022
 p031-t134	*:2			edition:2024 exercice:2023 publication:plf statut:prevision
 p031-t134	*:3			etape:plf exercice:2024
@@ -165,6 +177,10 @@ p034-t456	5:3	-4000000000	1000000000
 p034-t456	6:1	100800000000	1000000000	
 p034-t456	6:2	96300000000	1000000000	
 p034-t456	6:3	100400000000	1000000000	
+p035	*			etape:execution exercice:2022
+p035	entre vifs (donations - ligne 1705) : [3 357 M€] en 2022	3357000000	1000000	ligne-recette:1705
+p035	par décès (successions - ligne 1706) : [15 253 M€] en 2022	15253000000	1000000	ligne-recette:1706
+p036	Les recettes se sont élevées à [1 056 M€] en 2022	1056000000	1000000	etape:execution exercice:2022 ligne-recette:1756
 p036-t552	*:1			etape:execution exercice:2022
 p036-t552	*:2			edition:2024 exercice:2023 publication:plf statut:prevision
 p036-t552	*:3			etape:plf exercice:2024
@@ -192,3 +208,12 @@ p036-t552	4:3	100000000	1000000
 p036-t552	5:1	4538000000	1000000	
 p036-t552	5:2	1430000000	1000000	
 p036-t552	5:3	2059000000	1000000	
+p037	*			etape:execution exercice:2022
+p037	(hors paris sportifs) (ligne 1785) : [2 830 M€] en 2022	2830000000	1000000	ligne-recette:1785
+p037	des paris hippiques (ligne 1787) : [417 M€] en 2022	417000000	1000000	ligne-recette:1787
+p037	jeux dans les casinos (ligne 1786) : [861 M€] en 2022	861000000	1000000	ligne-recette:1786
+p037	jeux de cercle en ligne (ligne 1789) : [106 M€] en 2022	106000000	1000000	ligne-recette:1789
+p037	sur les paris sportifs (ligne 1788) : [802 M€] en 2022	802000000	1000000	ligne-recette:1788
+p038	*			etape:execution exercice:2022
+p038	Les recettes se sont élevées à [1 361 M€] en 2022	1361000000	1000000	ligne-recette:1797
+p038	Les recettes se sont élevées à [836 M€] en 2022	836000000	1000000	ligne-recette:1799
