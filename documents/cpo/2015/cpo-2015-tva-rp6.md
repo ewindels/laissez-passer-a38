@@ -3688,19 +3688,19 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 |  | En Md€ courants à périmètre courant | 1967 | 1968 | 1969 | 1970 | 1971 | 1972 | 1973 | 1974 | 1975 | 1976 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | Prévision de recette brute | 6,33 | 8,21 | 10,53 | 10,95 | 12,11 | 13,45 | 15,72 | 17,16 | 21,44 | 23,66 |
-|  | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
-|  | Prévision de recette nette |  |  |  |  |  |  |  |  |  |  |
-|  | Total des recettes fiscales brutes du BG | 16,48 | 17,70 | 21,05 | 23,54 | 25,77 | 28,51 | 32,17 | 36,29 | 44,34 | 51,00 |
-|  | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA brute dans recettes fiscales brutes | 38,4% | 46,4% | 50,0% | 46,5% | 47,0% | 47,2% | 48,9% | 47,3% | 48,4% | 46,4% |
-| › LR | Recette brute |  |  |  |  | 12,45 | 14,44 | 15,64 | 18,70 | 20,83 | 24,90 |
-|  | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
-|  | Recette nette |  |  |  |  |  |  |  |  |  |  |
-|  | Total des recettes fiscales brutes du BG |  |  |  |  | 25,96 | 29,68 | 33,59 | 40,80 | 43,73 | 53,08 |
-|  | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA brute dans recettes fiscales brutes |  |  |  |  | 48,0% | 48,7% | 46,6% | 45,8% | 47,6% | 46,9% |
+| LFI | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
+| LFI | Prévision de recette nette |  |  |  |  |  |  |  |  |  |  |
+| LFI | Total des recettes fiscales brutes du BG | 16,48 | 17,70 | 21,05 | 23,54 | 25,77 | 28,51 | 32,17 | 36,29 | 44,34 | 51,00 |
+| LFI | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  |  |  |
+| LFI | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
+| LFI | Part de la TVA brute dans recettes fiscales brutes | 38,4% | 46,4% | 50,0% | 46,5% | 47,0% | 47,2% | 48,9% | 47,3% | 48,4% | 46,4% |
+| LR | Recette brute |  |  |  |  | 12,45 | 14,44 | 15,64 | 18,70 | 20,83 | 24,90 |
+| LR | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
+| LR | Recette nette |  |  |  |  |  |  |  |  |  |  |
+| LR | Total des recettes fiscales brutes du BG |  |  |  |  | 25,96 | 29,68 | 33,59 | 40,80 | 43,73 | 53,08 |
+| LR | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  |  |  |
+| LR | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
+| LR | Part de la TVA brute dans recettes fiscales brutes |  |  |  |  | 48,0% | 48,7% | 46,6% | 45,8% | 47,6% | 46,9% |
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -3710,19 +3710,19 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 |  | En Md€ courants à périmètre courant | 1977 | 1978 | 1979 | 1980 | 1981 | 1982 | 1983 | 1984 | 1985 | 1986 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | Prévision de recette brute | 27,10 | 30,32 | 33,78 | 38,57 | 45,60 | 53,11 | 58,80 | 63,39 | 67,78 | 71,79 |
-|  | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
-|  | Prévision de recette nette |  |  |  |  |  |  |  |  |  |  |
-|  | Total des recettes fiscales brutes du BG | 58,43 | 67,30 | 76,78 | 86,55 | 102,32 | 121,60 | 135,84 | 144,83 | 153,84 | 161,95 |
-|  | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA brute dans recettes fiscales brutes | 46,4% | 45,1% | 44,0% | 44,6% | 44,6% | 43,7% | 43,3% | 43,8% | 44,1% | 44,3% |
-| › LR | Recette brute | 25,91 | 29,55 | 34,70 | 39,90 | 45,60 | 53,31 | 58,78 | 63,53 | 69,03 | 72,49 |
-|  | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
-|  | Recette nette |  |  |  |  |  |  |  |  |  |  |
-|  | Total des recettes fiscales brutes du BG | 58,66 | 66,58 | 77,64 | 91,02 | 104,56 | 121,90 | 132,35 | 142,73 | 154,67 | 166,45 |
-|  | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  | 139,55 |  |
-|  | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
-|  | Part de la TVA brute dans recettes fiscales brutes | 44,2% | 44,4% | 44,7% | 43,8% | 43,6% | 43,7% | 44,4% | 44,5% | 44,6% | 43,5% |
+| LFI | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
+| LFI | Prévision de recette nette |  |  |  |  |  |  |  |  |  |  |
+| LFI | Total des recettes fiscales brutes du BG | 58,43 | 67,30 | 76,78 | 86,55 | 102,32 | 121,60 | 135,84 | 144,83 | 153,84 | 161,95 |
+| LFI | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  |  |  |
+| LFI | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
+| LFI | Part de la TVA brute dans recettes fiscales brutes | 46,4% | 45,1% | 44,0% | 44,6% | 44,6% | 43,7% | 43,3% | 43,8% | 44,1% | 44,3% |
+| LR | Recette brute | 25,91 | 29,55 | 34,70 | 39,90 | 45,60 | 53,31 | 58,78 | 63,53 | 69,03 | 72,49 |
+| LR | Remboursements et dégrèvements |  |  |  |  |  |  |  |  |  |  |
+| LR | Recette nette |  |  |  |  |  |  |  |  |  |  |
+| LR | Total des recettes fiscales brutes du BG | 58,66 | 66,58 | 77,64 | 91,02 | 104,56 | 121,90 | 132,35 | 142,73 | 154,67 | 166,45 |
+| LR | Total des recettes fiscales nettes du BG |  |  |  |  |  |  |  |  | 139,55 |  |
+| LR | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  |  |  |  |  |  |
+| LR | Part de la TVA brute dans recettes fiscales brutes | 44,2% | 44,4% | 44,7% | 43,8% | 43,6% | 43,7% | 44,4% | 44,5% | 44,6% | 43,5% |
 <!-- /tableau -->
 
 <!-- p. 152 -->
@@ -3732,19 +3732,19 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 |  | En Md€ courants à périmètre courant | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | Prévision de recette brute | 75,99 | 79,71 | 85,99 | 93,33 | 102,14 | 108,11 | 107,34 | 98,85 | 102,63 | 116,11 |
-|  | Remboursements et dégrèvements |  |  |  |  |  | 22,10 | 22,64 | 19,21 | 17,99 | 19,36 |
-|  | Prévision de recette nette |  |  |  |  |  | 86,01 | 84,70 | 79,64 | 84,64 | 96,75 |
-|  | Total des recettes fiscales brutes du BG | 170,80 | 179,83 | 195,10 | 210,56 | 228,51 | 237,90 | 237,80 | 222,21 | 232,68 | 250,35 |
-|  | Total des recettes fiscales nettes du BG |  |  |  |  |  | 203,64 | 201,40 | 191,23 | 199,08 | 213,60 |
-|  | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  | 42,2% | 42,1% | 41,6% | 42,5% | 45,3% |
-|  | Part de la TVA brute dans recettes fiscales brutes | 44,5% | 44,3% | 44,1% | 44,3% | 44,7% | 45,4% | 45,1% | 44,5% | 44,1% | 46,4% |
-| › LR | Recette brute | 77,68 | 84,28 | 90,69 | 95,34 | 97,86 | 99,75 | 94,87 | 98,41 | 102,02 | 111,02 |
-|  | Remboursements et dégrèvements |  |  |  |  | 20,33 | 20,55 | 17,88 | 16,01 | 16,10 | 19,47 |
-|  | Recette nette |  |  |  |  | 77,54 | 79,20 | 76,99 | 82,40 | 85,92 | 91,55 |
-|  | Total des recettes fiscales brutes du BG | 177,15 | 188,76 | 201,45 | 212,67 | 221,49 | 221,62 | 217,94 | 223,37 | 232,31 | 246,98 |
-|  | Total des recettes fiscales nettes du BG |  |  |  |  | 187,25 | 184,86 | 184,33 | 191,23 | 198,40 | 207,27 |
-|  | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  | 41,4% | 42,8% | 41,8% | 43,1% | 43,3% | 44,2% |
-|  | Part de la TVA brute dans recettes fiscales brutes | 43,9% | 44,7% | 45,0% | 44,8% | 44,2% | 45,0% | 43,5% | 44,1% | 43,9% | 45,0% |
+| LFI | Remboursements et dégrèvements |  |  |  |  |  | 22,10 | 22,64 | 19,21 | 17,99 | 19,36 |
+| LFI | Prévision de recette nette |  |  |  |  |  | 86,01 | 84,70 | 79,64 | 84,64 | 96,75 |
+| LFI | Total des recettes fiscales brutes du BG | 170,80 | 179,83 | 195,10 | 210,56 | 228,51 | 237,90 | 237,80 | 222,21 | 232,68 | 250,35 |
+| LFI | Total des recettes fiscales nettes du BG |  |  |  |  |  | 203,64 | 201,40 | 191,23 | 199,08 | 213,60 |
+| LFI | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  |  | 42,2% | 42,1% | 41,6% | 42,5% | 45,3% |
+| LFI | Part de la TVA brute dans recettes fiscales brutes | 44,5% | 44,3% | 44,1% | 44,3% | 44,7% | 45,4% | 45,1% | 44,5% | 44,1% | 46,4% |
+| LR | Recette brute | 77,68 | 84,28 | 90,69 | 95,34 | 97,86 | 99,75 | 94,87 | 98,41 | 102,02 | 111,02 |
+| LR | Remboursements et dégrèvements |  |  |  |  | 20,33 | 20,55 | 17,88 | 16,01 | 16,10 | 19,47 |
+| LR | Recette nette |  |  |  |  | 77,54 | 79,20 | 76,99 | 82,40 | 85,92 | 91,55 |
+| LR | Total des recettes fiscales brutes du BG | 177,15 | 188,76 | 201,45 | 212,67 | 221,49 | 221,62 | 217,94 | 223,37 | 232,31 | 246,98 |
+| LR | Total des recettes fiscales nettes du BG |  |  |  |  | 187,25 | 184,86 | 184,33 | 191,23 | 198,40 | 207,27 |
+| LR | Part de la TVA nette dans recettes fiscales nettes |  |  |  |  | 41,4% | 42,8% | 41,8% | 43,1% | 43,3% | 44,2% |
+| LR | Part de la TVA brute dans recettes fiscales brutes | 43,9% | 44,7% | 45,0% | 44,8% | 44,2% | 45,0% | 43,5% | 44,1% | 43,9% | 45,0% |
 <!-- /tableau -->
 
 <!-- p. 153 -->
@@ -3754,19 +3754,19 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 |  | En Md€ courants à périmètre courant | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | Prévision de recette brute | 115,48 | 118,53 | 126,54 | 130,84 | 137,47 | 143,56 | 144,72 | 152,23 | 163,93 | 162,66 |
-|  | Remboursements et dégrèvements | 18,64 | 21,42 | 23,93 | 26,98 | 28,51 | 32,31 | 33,00 | 33,75 | 36,70 | 36,94 |
-|  | Prévision de recette nette | 96,84 | 97,10 | 102,61 | 103,86 | 108,97 | 111,25 | 111,72 | 118,49 | 127,23 | 125,73 |
-|  | Total des recettes fiscales brutes du BG | 250,72 | 263,34 | 280,75 | 286,98 | 304,84 | 313,08 | 311,31 | 320,70 | 340,29 | 326,27 |
-|  | Total des recettes fiscales nettes du BG | 212,71 | 220,77 | 232,33 | 235,78 | 248,82 | 250,37 | 248,75 | 256,49 | 271,77 | 257,73 |
-|  | Part de la TVA nette dans recettes fiscales nettes | 45,5% | 44,0% | 44,2% | 44,0% | 43,8% | 44,4% | 44,9% | 46,2% | 46,8% | 48,8% |
-|  | Part de la TVA brute dans recettes fiscales brutes | 46,1% | 45,0% | 45,1% | 45,6% | 45,1% | 45,9% | 46,5% | 47,5% | 48,2% | 49,9% |
-| › LR | Recette brute | 115,14 | 123,10 | 128,28 | 133,30 | 136,50 | 138,50 | 142,10 | 155,60 | 162,50 | 166,27 |
-|  | Remboursements et dégrèvements | 19,70 | 25,25 | 25,98 | 28,50 | 31,34 | 31,00 | 33,09 | 34,60 | 35,90 | 39,18 |
-|  | Recette nette | 95,45 | 97,86 | 102,29 | 104,80 | 105,16 | 107,50 | 109,01 | 121,00 | 126,60 | 127,09 |
-|  | Total des recettes fiscales brutes du BG | 256,45 | 269,72 | 288,83 | 296,20 | 305,55 | 301,50 | 305,90 | 330,10 | 341,00 | 340,13 |
-|  | Total des recettes fiscales nettes du BG | 215,96 | 221,40 | 238,67 | 240,00 | 244,80 | 240,22 | 239,80 | 265,70 | 271,60 | 267,89 |
-|  | Part de la TVA nette dans recettes fiscales nettes | 44,2% | 44,2% | 42,9% | 43,7% | 43,0% | 44,7% | 45,5% | 45,5% | 46,6% | 47,4% |
-|  | Part de la TVA brute dans recettes fiscales brutes | 44,9% | 45,6% | 44,4% | 45,0% | 44,7% | 45,9% | 46,5% | 47,1% | 47,7% | 48,9% |
+| LFI | Remboursements et dégrèvements | 18,64 | 21,42 | 23,93 | 26,98 | 28,51 | 32,31 | 33,00 | 33,75 | 36,70 | 36,94 |
+| LFI | Prévision de recette nette | 96,84 | 97,10 | 102,61 | 103,86 | 108,97 | 111,25 | 111,72 | 118,49 | 127,23 | 125,73 |
+| LFI | Total des recettes fiscales brutes du BG | 250,72 | 263,34 | 280,75 | 286,98 | 304,84 | 313,08 | 311,31 | 320,70 | 340,29 | 326,27 |
+| LFI | Total des recettes fiscales nettes du BG | 212,71 | 220,77 | 232,33 | 235,78 | 248,82 | 250,37 | 248,75 | 256,49 | 271,77 | 257,73 |
+| LFI | Part de la TVA nette dans recettes fiscales nettes | 45,5% | 44,0% | 44,2% | 44,0% | 43,8% | 44,4% | 44,9% | 46,2% | 46,8% | 48,8% |
+| LFI | Part de la TVA brute dans recettes fiscales brutes | 46,1% | 45,0% | 45,1% | 45,6% | 45,1% | 45,9% | 46,5% | 47,5% | 48,2% | 49,9% |
+| LR | Recette brute | 115,14 | 123,10 | 128,28 | 133,30 | 136,50 | 138,50 | 142,10 | 155,60 | 162,50 | 166,27 |
+| LR | Remboursements et dégrèvements | 19,70 | 25,25 | 25,98 | 28,50 | 31,34 | 31,00 | 33,09 | 34,60 | 35,90 | 39,18 |
+| LR | Recette nette | 95,45 | 97,86 | 102,29 | 104,80 | 105,16 | 107,50 | 109,01 | 121,00 | 126,60 | 127,09 |
+| LR | Total des recettes fiscales brutes du BG | 256,45 | 269,72 | 288,83 | 296,20 | 305,55 | 301,50 | 305,90 | 330,10 | 341,00 | 340,13 |
+| LR | Total des recettes fiscales nettes du BG | 215,96 | 221,40 | 238,67 | 240,00 | 244,80 | 240,22 | 239,80 | 265,70 | 271,60 | 267,89 |
+| LR | Part de la TVA nette dans recettes fiscales nettes | 44,2% | 44,2% | 42,9% | 43,7% | 43,0% | 44,7% | 45,5% | 45,5% | 46,6% | 47,4% |
+| LR | Part de la TVA brute dans recettes fiscales brutes | 44,9% | 45,6% | 44,4% | 45,0% | 44,7% | 45,9% | 46,5% | 47,1% | 47,7% | 48,9% |
 <!-- /tableau -->
 
 <!-- p. 154 -->
@@ -3776,19 +3776,19 @@ Le taux réduit de 12 % s’applique à la nourriture et aux services liés au t
 |  | En Md€ courants à périmètre courant | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | Prévision de recette brute | 174,79 | 179,38 | 186,31 | 170,99 | 175,30 | 187,32 | 195,74 | 191,55 | 193,28 |
-|  | Remboursements et dégrèvements | 41,30 | 44,40 | 53,60 | 45,56 | 44,44 | 49,49 | 54,50 | 52,08 | 50,66 |
-|  | Prévision de recette nette | 133,49 | 134,98 | 132,72 | 125,43 | 130,86 | 137,83 | 141,24 | 139,47 | 142,62 |
-|  | Total des recettes fiscales brutes du BG | 342,19 | 360,12 | 361,35 | 346,27 | 337,03 | 360,38 | 394,78 | 376,78 | 378,57 |
-|  | Total des recettes fiscales nettes du BG | 265,73 | 276,90 | 259,38 | 252,06 | 254,88 | 274,95 | 298,62 | 279,04 | 279,09 |
-|  | Part de la TVA nette dans recettes fiscales nettes | 50,2% | 48,7% | 51,2% | 49,8% | 51,3% | 50,1% | 47,3% | 50,0% | 51,1% |
-|  | Part de la TVA brute dans recettes fiscales brutes | 51,1% | 49,8% | 51,6% | 49,4% | 52,0% | 52,0% | 49,6% | 50,8% | 51,1% |
-| › LR | Recette brute | 173,92 | 178,11 | 168,11 | 170,72 | 178,75 | 184,67 | 185,49 | 187,93 |  |
-|  | Remboursements et dégrèvements | 42,41 | 48,26 | 49,67 | 43,43 | 46,87 | 51,26 | 49,23 | 49,58 |  |
-|  | Recette nette | 131,51 | 129,85 | 118,45 | 127,29 | 131,88 | 133,40 | 136,26 | 138,35 |  |
-|  | Total des recettes fiscales brutes du BG | 353,26 | 357,31 | 325,92 | 343,48 | 339,41 | 359,00 | 370,22 | 370,46 |  |
-|  | Total des recettes fiscales nettes du BG | 272,26 | 265,13 | 214,25 | 253,59 | 255,02 | 268,44 | 284,01 | 274,33 |  |
-|  | Part de la TVA nette dans recettes fiscales nettes | 48,3% | 49,0% | 55,3% | 50,2% | 51,7% | 49,7% | 48,0% | 50,4% |  |
-|  | Part de la TVA brute dans recettes fiscales brutes | 49,2% | 49,8% | 51,6% | 49,7% | 52,7% | 51,4% | 50,1% | 50,7% |  |
+| LFI | Remboursements et dégrèvements | 41,30 | 44,40 | 53,60 | 45,56 | 44,44 | 49,49 | 54,50 | 52,08 | 50,66 |
+| LFI | Prévision de recette nette | 133,49 | 134,98 | 132,72 | 125,43 | 130,86 | 137,83 | 141,24 | 139,47 | 142,62 |
+| LFI | Total des recettes fiscales brutes du BG | 342,19 | 360,12 | 361,35 | 346,27 | 337,03 | 360,38 | 394,78 | 376,78 | 378,57 |
+| LFI | Total des recettes fiscales nettes du BG | 265,73 | 276,90 | 259,38 | 252,06 | 254,88 | 274,95 | 298,62 | 279,04 | 279,09 |
+| LFI | Part de la TVA nette dans recettes fiscales nettes | 50,2% | 48,7% | 51,2% | 49,8% | 51,3% | 50,1% | 47,3% | 50,0% | 51,1% |
+| LFI | Part de la TVA brute dans recettes fiscales brutes | 51,1% | 49,8% | 51,6% | 49,4% | 52,0% | 52,0% | 49,6% | 50,8% | 51,1% |
+| LR | Recette brute | 173,92 | 178,11 | 168,11 | 170,72 | 178,75 | 184,67 | 185,49 | 187,93 |  |
+| LR | Remboursements et dégrèvements | 42,41 | 48,26 | 49,67 | 43,43 | 46,87 | 51,26 | 49,23 | 49,58 |  |
+| LR | Recette nette | 131,51 | 129,85 | 118,45 | 127,29 | 131,88 | 133,40 | 136,26 | 138,35 |  |
+| LR | Total des recettes fiscales brutes du BG | 353,26 | 357,31 | 325,92 | 343,48 | 339,41 | 359,00 | 370,22 | 370,46 |  |
+| LR | Total des recettes fiscales nettes du BG | 272,26 | 265,13 | 214,25 | 253,59 | 255,02 | 268,44 | 284,01 | 274,33 |  |
+| LR | Part de la TVA nette dans recettes fiscales nettes | 48,3% | 49,0% | 55,3% | 50,2% | 51,7% | 49,7% | 48,0% | 50,4% |  |
+| LR | Part de la TVA brute dans recettes fiscales brutes | 49,2% | 49,8% | 51,6% | 49,7% | 52,7% | 51,4% | 50,1% | 50,7% |  |
 <!-- /tableau -->
 
 <!-- p. 155 -->

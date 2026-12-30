@@ -439,19 +439,19 @@ La prévision de la TVA brute, qui cumule les deux prévisions, synthétise les 
 <!-- tableau id=p016-t110 pages=16 -->
 - **Titre** : Tableau 6 : Recettes de TVA budgétaire État prévues et exécutées
 
-| TVA | + | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
+| TVA |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA nette | Loi de finances initiale (LFI) (en Md€) | 143,0 | 144,6 | 149,3 | 154,6 | 129,2 | 126,0 | 85,5 |
-| › | Loi de finances rectificative (LFR) (en Md€) | 143,3 | 144,4 | 151,4 | 157,0 | 129,2 | 112,0 | 92,0 |
-| › | Exécution | 141,8 | 144,4 | 152,4 | 156,7 | 129,0 | 113,8 | 95,5 |
-| › | Écart LFI-Exécution | - 0,9 % | - 0,1 % | 2,1 % | 1,4 % | - 0,2 % | - 9,7 % | 11,7 % |
-| › | Écart LFR-Exécution | - 1,1 % | 0,0 % | 0,7 % | - 0,2 % | - 0,2 % | 1,6 % | 3,8 % |
-| › Remboursements et dégrèvements | LFI (en Md€) | 50,7 | 51,2 | 54,6 | 53,6 | 55,9 | 61,1 | 60,0 |
-|  | Exécution (en Md€) | 51,7 | 52,3 | 53,3 | 54,9 | 59,6 | 62,8 | 63,0 |
-|  | Écart LFI-Exécution | 2,1 % | 2,1 % | - 2,4 % | 2,4 % | 6,5 % | 2,8 % | 5,1 % |
-| › TVA brute | LFI (en Md€) | 193,7 | 195,8 | 203,9 | 208,2 | 185,1 | 187,1 | 145,5 |
-| › | Exécution (en Md€) | 193,5 | 196,7 | 205,7 | 211,6 | 188,6 | 176,6 | 158,5 |
-| › | Écart LFI-Exécution | - 0,1 % | 0,4 % | 0,9 % | 1,6 % | 1,9 % | - 5,6 % | 9,0 % |
+| TVA nette | Loi de finances rectificative (LFR) (en Md€) | 143,3 | 144,4 | 151,4 | 157,0 | 129,2 | 112,0 | 92,0 |
+| TVA nette | Exécution | 141,8 | 144,4 | 152,4 | 156,7 | 129,0 | 113,8 | 95,5 |
+| TVA nette | Écart LFI-Exécution | - 0,9 % | - 0,1 % | 2,1 % | 1,4 % | - 0,2 % | - 9,7 % | 11,7 % |
+| TVA nette | Écart LFR-Exécution | - 1,1 % | 0,0 % | 0,7 % | - 0,2 % | - 0,2 % | 1,6 % | 3,8 % |
+| Remboursements et dégrèvements | LFI (en Md€) | 50,7 | 51,2 | 54,6 | 53,6 | 55,9 | 61,1 | 60,0 |
+| Remboursements et dégrèvements | Exécution (en Md€) | 51,7 | 52,3 | 53,3 | 54,9 | 59,6 | 62,8 | 63,0 |
+| Remboursements et dégrèvements | Écart LFI-Exécution | 2,1 % | 2,1 % | - 2,4 % | 2,4 % | 6,5 % | 2,8 % | 5,1 % |
+| TVA brute | LFI (en Md€) | 193,7 | 195,8 | 203,9 | 208,2 | 185,1 | 187,1 | 145,5 |
+| TVA brute | Exécution (en Md€) | 193,5 | 196,7 | 205,7 | 211,6 | 188,6 | 176,6 | 158,5 |
+| TVA brute | Écart LFI-Exécution | - 0,1 % | 0,4 % | 0,9 % | 1,6 % | 1,9 % | - 5,6 % | 9,0 % |
 
 - **Source** : Mission, d’après les lois de règlement et les rapports annuels de performance du programme 200.
 <!-- /tableau -->
@@ -1286,30 +1286,20 @@ Le niveau du plafond de franchise en base est parmi les plus élevés d’Europe
 
 Malgré un rendement dynamique (cf. partie 1.1.4), la part de la TVA dans les recettes fiscales nettes de l’État est passée depuis 2015 de 51 à 32 % (cf. graphique 9). La recette brute de TVA a en effet diminué de 18 % sur la période et la recette nette de 33 % (cf. graphique 10). Le poids des remboursements et dégrèvements dans la TVA brute étant resté stable (cf. tableau 4), ce différentiel entre le dynamisme de la recette et la baisse de TVA nette perçue par l’État s’explique par les transferts à d’autres entités ou affectations.
 
-Graphique 9 : Répartition des recettes fiscales nettes de l’État de 2015 à 2021
+<!-- figure id=p036-t336 pages=36 -->
+- **Titre** : Graphique 9 : Répartition des recettes fiscales nettes de l’État de 2015 à 2021
+- **Unité** : Part dans les recettes fiscales nettes
 
-0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+|  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Impôt sur le revenu | 25 % | 25 % | 25 % | 25 % | 25 % | 29 % | 27 % |
+| Impôt sur les sociétés | 12 % | 11 % | 12 % | 9 % | 12 % | 14 % | 16 % |
+| TICPE | 5 % | 6 % | 4 % | 5 % | 5 % | 3 % | 6 % |
+| TVA | 51 % | 51 % | 52 % | 53 % | 46 % | 44 % | 32 % |
+| Autres recettes fiscales | 8 % | 8 % | 8 % | 8 % | 12 % | 10 % | 19 % |
 
-<!-- tableau id=p036-t336 pages=36 -->
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| 8 % | 8 % | 8 % | 8 % | 12 % | 10 % | 19 % |
-| 51 % | 51 % | 52 % | 53 % | 46 % | 44 % | 32 % |
-| › |  |  |  |  | 3 % | 6 % |
-| 5 % 12 % | 6 % 11 % | 4 % 12 % | 5 % | 5 % 12 % | 14 % | 16 % |
-| › |  |  | 9 % |  |  |  |
-| 25 % | 25 % | 25 % | 25 % | 25 % | 29 % | 27 % |
-<!-- /tableau -->
-
-Part dans les recettes fiscales
-
-nettes
-
-2015 2016 2017 2018 2019 2020 2021
-
-Impôt sur le revenu Impôt sur les sociétés TICPE TVA Autres recettes fiscales
-
-Source : Mission, d’après les lois de règlement. Légende : TICPE = taxe intérieure de consommation sur les produits énergétiques.
+- **Source** : Mission, d’après les lois de règlement. Légende : TICPE = taxe intérieure de consommation sur les produits énergétiques.
+<!-- /figure -->
 
 Graphique 10 : Exécution de la TVA en comptabilité budgétaire
 
@@ -1339,50 +1329,18 @@ Par ailleurs, l’une des contributions au financement de l’Union européenne 
 
 L’ensemble de ces affectations et assimilés est détaillé en partie 2 du rapport.
 
-Graphique 11 : Exécution de la TVA nette en comptabilité budgétaire par poste d’affectation
+<!-- figure id=p037-t352 pages=37 -->
+- **Titre** : Graphique 11 : Exécution de la TVA nette en comptabilité budgétaire par poste d’affectation de 2015 à 2021 (en Md€)
 
-de 2015 à 2021 (en Md€)
+|  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| État | 142 | 144 | 152 | 157 | 129 | 114 | 96 |
+| Sécurité sociale | 11 | 12 | 11 | 10 | 42 | 45 | 54 |
+| Régions |  |  |  | 4 | 4 | 4 | 14 |
+| Départements/EPCI |  |  |  |  |  |  | 23 |
 
-200
-
-<!-- tableau id=p037-t352 pages=37 -->
-|  |  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  | 23 |
-|  |  |  | 4 10 | 4 | 4 |  |
-| 11 | 12 | 11 |  | 42 |  | 14 |
-| + |  |  |  |  | 45 | 54 |
-| 142 | 144 | 152 | 157 | 129 |  |  |
-| + |  |  |  |  | 114 | 96 |
-<!-- /tableau -->
-
-180
-
-160
-
-140
-
-120
-
-Md€
-
-100
-
-80
-
-60
-
-40
-
-20
-
-0
-
-2015 2016 2017 2018 2019 2020 2021
-
-État Sécurité sociale Régions Départements/EPCI
-
-Source : Mission, d’après les documents annexes aux lois de finances et les données fournies par la direction du budget. Légende : EPCI = établissement public de coopération intercommunale.
+- **Source** : Mission, d’après les documents annexes aux lois de finances et les données fournies par la direction du budget. Légende : EPCI = établissement public de coopération intercommunale.
+<!-- /figure -->
 
 ### 2.2. Les affectations de TVA en dehors du budget de l’État poursuivent des objectifs différents selon les objets financés
 
