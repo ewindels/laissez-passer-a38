@@ -1,5 +1,485 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:ecologie-developpement-et-mobilite-durables
+p022-t250	*			budget:budget-general unite:euro
+p022-t250	*:2			grandeur:ae
+p022-t250	*:5			grandeur:cp
+p022-t250	0:*			etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	1:*			etape:plf exercice:2024 programme:p203
+p022-t250	4:*			action:p203-04 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	5:*			action:p203-04 etape:plf exercice:2024 programme:p203
+p022-t250	6:*			action:p203-41 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	7:*			action:p203-41 etape:plf exercice:2024 programme:p203
+p022-t250	8:*			action:p203-42 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	9:*			action:p203-42 etape:plf exercice:2024 programme:p203
+p022-t250	10:*			action:p203-43 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	11:*			action:p203-43 etape:plf exercice:2024 programme:p203
+p022-t250	12:*			action:p203-44 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	13:*			action:p203-44 etape:plf exercice:2024 programme:p203
+p022-t250	14:*			action:p203-45 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	15:*			action:p203-45 etape:plf exercice:2024 programme:p203
+p022-t250	16:*			action:p203-47 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	17:*			action:p203-47 etape:plf exercice:2024 programme:p203
+p022-t250	18:*			action:p203-50 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	19:*			action:p203-50 etape:plf exercice:2024 programme:p203
+p022-t250	22:*			action:p203-52 etape:lfi exercice:2023 maquette:2024 programme:p203
+p022-t250	23:*			action:p203-52 etape:plf exercice:2024 programme:p203
+p022-t250	24:*			etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	25:*			etape:plf exercice:2024 programme:p205
+p022-t250	26:*			action:p205-01 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	27:*			action:p205-01 etape:plf exercice:2024 programme:p205
+p022-t250	28:*			action:p205-02 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	29:*			action:p205-02 etape:plf exercice:2024 programme:p205
+p022-t250	30:*			action:p205-03 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	31:*			action:p205-03 etape:plf exercice:2024 programme:p205
+p022-t250	32:*			action:p205-04 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	33:*			action:p205-04 etape:plf exercice:2024 programme:p205
+p022-t250	34:*			action:p205-05 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	35:*			action:p205-05 etape:plf exercice:2024 programme:p205
+p022-t250	36:*			action:p205-07 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	37:*			action:p205-07 etape:plf exercice:2024 programme:p205
+p022-t250	38:*			action:p205-08 etape:lfi exercice:2023 maquette:2024 programme:p205
+p022-t250	39:*			action:p205-08 etape:plf exercice:2024 programme:p205
+p022-t250	40:*			etape:lfi exercice:2023 maquette:2024 programme:p113
+p022-t250	41:*			etape:plf exercice:2024 programme:p113
+p022-t250	42:*			action:p113-01 etape:lfi exercice:2023 maquette:2024 programme:p113
+p022-t250	43:*			action:p113-01 etape:plf exercice:2024 programme:p113
+p022-t250	44:*			action:p113-02 etape:lfi exercice:2023 maquette:2024 programme:p113
+p022-t250	45:*			action:p113-02 etape:plf exercice:2024 programme:p113
+p022-t250	46:*			action:p113-07 etape:lfi exercice:2023 maquette:2024 programme:p113
+p022-t250	47:*			action:p113-07 etape:plf exercice:2024 programme:p113
+p022-t250	48:*			etape:lfi exercice:2023 maquette:2024 programme:p159
+p022-t250	49:*			etape:plf exercice:2024 programme:p159
+p022-t250	50:*			action:p159-10 etape:lfi exercice:2023 maquette:2024 programme:p159
+p022-t250	51:*			action:p159-10 etape:plf exercice:2024 programme:p159
+p022-t250	52:*			action:p159-11 etape:lfi exercice:2023 maquette:2024 programme:p159
+p022-t250	53:*			action:p159-11 etape:plf exercice:2024 programme:p159
+p022-t250	54:*			action:p159-12 etape:lfi exercice:2023 maquette:2024 programme:p159
+p022-t250	55:*			action:p159-12 etape:plf exercice:2024 programme:p159
+p022-t250	56:*			action:p159-13 etape:lfi exercice:2023 maquette:2024 programme:p159
+p022-t250	57:*			action:p159-13 etape:plf exercice:2024 programme:p159
+p022-t250	58:*			etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	59:*			etape:plf exercice:2024 programme:p181
+p022-t250	60:*			action:p181-01 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	61:*			action:p181-01 etape:plf exercice:2024 programme:p181
+p022-t250	62:*			action:p181-09 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	63:*			action:p181-09 etape:plf exercice:2024 programme:p181
+p022-t250	64:*			action:p181-10 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	65:*			action:p181-10 etape:plf exercice:2024 programme:p181
+p022-t250	66:*			action:p181-11 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	67:*			action:p181-11 etape:plf exercice:2024 programme:p181
+p022-t250	68:*			action:p181-12 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	69:*			action:p181-12 etape:plf exercice:2024 programme:p181
+p022-t250	70:*			action:p181-13 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	71:*			action:p181-13 etape:plf exercice:2024 programme:p181
+p022-t250	72:*			action:p181-14 etape:lfi exercice:2023 maquette:2024 programme:p181
+p022-t250	73:*			action:p181-14 etape:plf exercice:2024 programme:p181
+p022-t250	74:*			etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	75:*			etape:plf exercice:2024 programme:p174
+p022-t250	76:*			action:p174-01 etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	77:*			action:p174-01 etape:plf exercice:2024 programme:p174
+p022-t250	78:*			action:p174-02 etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	79:*			action:p174-02 etape:plf exercice:2024 programme:p174
+p022-t250	80:*			action:p174-03 etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	81:*			action:p174-03 etape:plf exercice:2024 programme:p174
+p022-t250	82:*			action:p174-04 etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	83:*			action:p174-04 etape:plf exercice:2024 programme:p174
+p022-t250	84:*			action:p174-05 etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	85:*			action:p174-05 etape:plf exercice:2024 programme:p174
+p022-t250	86:*			action:p174-06 etape:lfi exercice:2023 maquette:2024 programme:p174
+p022-t250	87:*			action:p174-06 etape:plf exercice:2024 programme:p174
+p022-t250	88:*			etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	89:*			etape:plf exercice:2024 programme:p345
+p022-t250	90:*			action:p345-10 etape:plf exercice:2024 programme:p345
+p022-t250	91:*			action:p345-10 etape:plf exercice:2024 programme:p345 sous-action:p345-10-01
+p022-t250	92:*			action:p345-11 etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	93:*			action:p345-11 etape:plf exercice:2024 programme:p345
+p022-t250	94:*			action:p345-11 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-11-01
+p022-t250	95:*			action:p345-11 etape:plf exercice:2024 programme:p345 sous-action:p345-11-01
+p022-t250	96:*			action:p345-11 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-11-02
+p022-t250	97:*			action:p345-11 etape:plf exercice:2024 programme:p345 sous-action:p345-11-02
+p022-t250	98:*			action:p345-12 etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	99:*			action:p345-12 etape:plf exercice:2024 programme:p345
+p022-t250	100:*			action:p345-12 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-12-01
+p022-t250	101:*			action:p345-12 etape:plf exercice:2024 programme:p345 sous-action:p345-12-01
+p022-t250	102:*			action:p345-13 etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	103:*			action:p345-13 etape:plf exercice:2024 programme:p345
+p022-t250	104:*			action:p345-13 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-13-01
+p022-t250	105:*			action:p345-13 etape:plf exercice:2024 programme:p345 sous-action:p345-13-01
+p022-t250	106:*			action:p345-14 etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	107:*			action:p345-14 etape:plf exercice:2024 programme:p345
+p022-t250	109:*			action:p345-14 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-14-01
+p022-t250	110:*			action:p345-14 etape:plf exercice:2024 programme:p345 sous-action:p345-14-01
+p022-t250	111:*			action:p345-14 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-14-02
+p022-t250	112:*			action:p345-14 etape:plf exercice:2024 programme:p345 sous-action:p345-14-02
+p022-t250	113:*			action:p345-14 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-14-03
+p022-t250	114:*			action:p345-14 etape:plf exercice:2024 programme:p345 sous-action:p345-14-03
+p022-t250	115:*			action:p345-15 etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	116:*			action:p345-15 etape:plf exercice:2024 programme:p345
+p022-t250	117:*			action:p345-15 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-15-01
+p022-t250	119:*			action:p345-15 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-15-02
+p022-t250	120:*			action:p345-15 etape:plf exercice:2024 programme:p345 sous-action:p345-15-02
+p022-t250	121:*			action:p345-17 etape:lfi exercice:2023 maquette:2024 programme:p345
+p022-t250	122:*			action:p345-17 etape:plf exercice:2024 programme:p345
+p022-t250	123:*			action:p345-17 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-17-01
+p022-t250	124:*			action:p345-17 etape:plf exercice:2024 programme:p345 sous-action:p345-17-01
+p022-t250	125:*			action:p345-17 etape:lfi exercice:2023 maquette:2024 programme:p345 sous-action:p345-17-02
+p022-t250	126:*			action:p345-17 etape:plf exercice:2024 programme:p345 sous-action:p345-17-02
+p022-t250	127:*			action:p345-18 etape:plf exercice:2024 programme:p345
+p022-t250	128:*			action:p345-18 etape:plf exercice:2024 programme:p345 sous-action:p345-18-01
+p022-t250	129:*			etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	130:*			etape:plf exercice:2024 programme:p217
+p022-t250	131:*			action:p217-07 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	132:*			action:p217-07 etape:plf exercice:2024 programme:p217
+p022-t250	133:*			action:p217-08 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	134:*			action:p217-08 etape:plf exercice:2024 programme:p217
+p022-t250	135:*			action:p217-11 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	136:*			action:p217-11 etape:plf exercice:2024 programme:p217
+p022-t250	137:*			action:p217-13 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	138:*			action:p217-13 etape:plf exercice:2024 programme:p217
+p022-t250	139:*			action:p217-15 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	140:*			action:p217-15 etape:plf exercice:2024 programme:p217
+p022-t250	141:*			action:p217-16 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	142:*			action:p217-16 etape:plf exercice:2024 programme:p217
+p022-t250	143:*			action:p217-22 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	144:*			action:p217-22 etape:plf exercice:2024 programme:p217
+p022-t250	145:*			action:p217-23 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	146:*			action:p217-23 etape:plf exercice:2024 programme:p217
+p022-t250	147:*			action:p217-25 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	148:*			action:p217-25 etape:plf exercice:2024 programme:p217
+p022-t250	149:*			action:p217-26 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	150:*			action:p217-26 etape:plf exercice:2024 programme:p217
+p022-t250	151:*			action:p217-27 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	152:*			action:p217-27 etape:plf exercice:2024 programme:p217
+p022-t250	153:*			action:p217-28 etape:lfi exercice:2023 maquette:2024 programme:p217
+p022-t250	154:*			action:p217-28 etape:plf exercice:2024 programme:p217
+p022-t250	155:*			etape:lfi exercice:2023 maquette:2024 programme:p380
+p022-t250	156:*			etape:plf exercice:2024 programme:p380
+p022-t250	157:*			action:p380-01 etape:lfi exercice:2023 maquette:2024 programme:p380
+p022-t250	158:*			action:p380-01 etape:plf exercice:2024 programme:p380
+p022-t250	159:*			action:p380-02 etape:lfi exercice:2023 maquette:2024 programme:p380
+p022-t250	160:*			action:p380-02 etape:plf exercice:2024 programme:p380
+p022-t250	161:*			action:p380-03 etape:lfi exercice:2023 maquette:2024 programme:p380
+p022-t250	162:*			action:p380-03 etape:plf exercice:2024 programme:p380
+p022-t250	163:*			etape:lfi exercice:2023 maquette:2024
+p022-t250	164:*			etape:plf exercice:2024
+p022-t250	0:2	4140845046		
+p022-t250	0:5	4372626282		
+p022-t250	1:2	4349509150		
+p022-t250	1:5	4386472428		
+p022-t250	4:2	310387544		
+p022-t250	4:5	299587544		
+p022-t250	5:2	288489915		
+p022-t250	5:5	299139915		
+p022-t250	6:2	2708374508		
+p022-t250	6:5	2704924508		
+p022-t250	7:2	2965235840		
+p022-t250	7:5	2966385840		
+p022-t250	8:2	253673883		
+p022-t250	8:5	253673883		
+p022-t250	9:2	255173879		
+p022-t250	9:5	255173879		
+p022-t250	10:2	94376798		
+p022-t250	10:5	94376798		
+p022-t250	11:2	92494963		
+p022-t250	11:5	92494963		
+p022-t250	12:2	372700000		
+p022-t250	12:5	606524236		
+p022-t250	13:2	336155345		
+p022-t250	13:5	365979581		
+p022-t250	14:2	132109111		
+p022-t250	14:5	136109111		
+p022-t250	15:2	135905743		
+p022-t250	15:5	135905743		
+p022-t250	16:2	46929076		
+p022-t250	16:5	46929076		
+p022-t250	17:2	57420592		
+p022-t250	17:5	57420592		
+p022-t250	18:2	158185730		
+p022-t250	18:5	158185730		
+p022-t250	19:2	167252783		
+p022-t250	19:5	167252783		
+p022-t250	22:2	64108396		
+p022-t250	22:5	72315396		
+p022-t250	23:2	51380090		
+p022-t250	23:5	46719132		
+p022-t250	24:2	246868104		
+p022-t250	24:5	240870203		
+p022-t250	25:2	300833004		
+p022-t250	25:5	274535103		
+p022-t250	26:2	32409645		
+p022-t250	26:5	30278849		
+p022-t250	27:2	40814365		
+p022-t250	27:5	36183569		
+p022-t250	28:2	38460041		
+p022-t250	28:5	34658259		
+p022-t250	29:2	34760041		
+p022-t250	29:5	36458259		
+p022-t250	30:2	86423496		
+p022-t250	30:5	86423496		
+p022-t250	31:2	105283676		
+p022-t250	31:5	105283676		
+p022-t250	32:2	12586933		
+p022-t250	32:5	11918409		
+p022-t250	33:2	38786933		
+p022-t250	33:5	18118409		
+p022-t250	34:2	8829292		
+p022-t250	34:5	9422924		
+p022-t250	35:2	11019292		
+p022-t250	35:5	11612924		
+p022-t250	36:2	50297188		
+p022-t250	36:5	50306757		
+p022-t250	37:2	50507188		
+p022-t250	37:5	47216757		
+p022-t250	38:2	17861509		
+p022-t250	38:5	17861509		
+p022-t250	39:2	19661509		
+p022-t250	39:5	19661509		
+p022-t250	40:2	274491700		
+p022-t250	40:5	274509468		
+p022-t250	41:2	577954847		
+p022-t250	41:5	511972615		
+p022-t250	42:2	5723384		
+p022-t250	42:5	5900309		
+p022-t250	43:2	10135017		
+p022-t250	43:5	9344928		
+p022-t250	44:2	11181600		
+p022-t250	44:5	9905435		
+p022-t250	45:2	9586933		
+p022-t250	45:5	9585853		
+p022-t250	46:2	257586716		
+p022-t250	46:5	258703724		
+p022-t250	47:2	558232897		
+p022-t250	47:5	493041834		
+p022-t250	48:2	499754720		
+p022-t250	48:5	499754720		
+p022-t250	49:2	516429593		
+p022-t250	49:5	516429593		
+p022-t250	50:2	17703180		
+p022-t250	50:5	17703180		
+p022-t250	51:2	18958266		
+p022-t250	51:5	18958266		
+p022-t250	52:2	194065764		
+p022-t250	52:5	194065764		
+p022-t250	53:2	197919252		
+p022-t250	53:5	197919252		
+p022-t250	54:2	88914556		
+p022-t250	54:5	88914556		
+p022-t250	55:2	92292685		
+p022-t250	55:5	92292685		
+p022-t250	56:2	199071220		
+p022-t250	56:5	199071220		
+p022-t250	57:2	207259390		
+p022-t250	57:5	207259390		
+p022-t250	58:2	1141512356		
+p022-t250	58:5	1143150567		
+p022-t250	59:2	1326595490		
+p022-t250	59:5	1328233701		
+p022-t250	60:2	60772005		
+p022-t250	60:5	62710216		
+p022-t250	61:2	60372005		
+p022-t250	61:5	62310216		
+p022-t250	62:2	66923089		
+p022-t250	62:5	71623089		
+p022-t250	63:2	70290056		
+p022-t250	63:5	74990056		
+p022-t250	64:2	37499037		
+p022-t250	64:5	37499037		
+p022-t250	65:2	37799037		
+p022-t250	65:5	37799037		
+p022-t250	66:2	41252108		
+p022-t250	66:5	41252108		
+p022-t250	67:2	42068275		
+p022-t250	67:5	42068275		
+p022-t250	68:2	700000000		
+p022-t250	68:5	700000000		
+p022-t250	69:2	879000000		
+p022-t250	69:5	879000000		
+p022-t250	70:2	30066117		
+p022-t250	70:5	30066117		
+p022-t250	71:2	32066117		
+p022-t250	71:5	32066117		
+p022-t250	72:2	205000000		
+p022-t250	72:5	200000000		
+p022-t250	73:2	205000000		
+p022-t250	73:5	200000000		
+p022-t250	74:2	5792914104		
+p022-t250	74:5	5563760390		
+p022-t250	75:2	5630177062		
+p022-t250	75:5	4888154925		
+p022-t250	76:2	117324229		
+p022-t250	76:5	141379319		
+p022-t250	77:2	197324229		
+p022-t250	77:5	192674229		
+p022-t250	78:2	4049047498		
+p022-t250	78:5	3795494265		
+p022-t250	79:2	3595947498		
+p022-t250	79:5	2860230932		
+p022-t250	80:2	1296572041		
+p022-t250	80:5	1296572041		
+p022-t250	81:2	1499999999		
+p022-t250	81:5	1499999999		
+p022-t250	82:2	270254000		
+p022-t250	82:5	270254000		
+p022-t250	83:2	270189000		
+p022-t250	83:5	270189000		
+p022-t250	84:2	58365571		
+p022-t250	84:5	58710000		
+p022-t250	85:2	65365571		
+p022-t250	85:5	63710000		
+p022-t250	86:2	1350765		
+p022-t250	86:5	1350765		
+p022-t250	87:2	1350765		
+p022-t250	87:5	1350765		
+p022-t250	88:2	21000000000		
+p022-t250	88:5	21000000000		
+p022-t250	89:2	6155000000		
+p022-t250	89:5	5500000000		
+p022-t250	90:2	34349736875509600		
+p022-t250	90:5	34349736875509600		
+p022-t250	91:2	34349736875509600		
+p022-t250	91:5	34349736875509600		
+p022-t250	92:2	2478057855		
+p022-t250	92:5	2478057855		
+p022-t250	93:2	2236439679		
+p022-t250	93:5	2236439679		
+p022-t250	94:2	748150974		
+p022-t250	94:5	748150974		
+p022-t250	95:2	1054139679		
+p022-t250	95:5	1054139679		
+p022-t250	96:2	1729906881		
+p022-t250	96:5	1729906881		
+p022-t250	97:2	1182300000		
+p022-t250	97:5	1182300000		
+p022-t250	98:2	376749591		
+p022-t250	98:5	376749591		
+p022-t250	99:2	100463808		
+p022-t250	99:5	100463808		
+p022-t250	100:2	376749591		
+p022-t250	100:5	376749591		
+p022-t250	101:2	100463808		
+p022-t250	101:5	100463808		
+p022-t250	102:2	72000000		
+p022-t250	102:5	72000000		
+p022-t250	103:2	63000000		
+p022-t250	103:5	63000000		
+p022-t250	104:2	72000000		
+p022-t250	104:5	72000000		
+p022-t250	105:2	63000000		
+p022-t250	105:5	63000000		
+p022-t250	106:2	43928130		
+p022-t250	106:5	43928130		
+p022-t250	107:2	44923343		
+p022-t250	107:5	44923343		
+p022-t250	109:2	29199004		
+p022-t250	109:5	29199004		
+p022-t250	110:2	26723343		
+p022-t250	110:5	26723343		
+p022-t250	111:2	7116500		
+p022-t250	111:5	7116500		
+p022-t250	112:2	11700000		
+p022-t250	112:5	11700000		
+p022-t250	113:2	7612626		
+p022-t250	113:5	7612626		
+p022-t250	114:2	6500000		
+p022-t250	114:5	6500000		
+p022-t250	115:2	73274265		
+p022-t250	115:5	73274265		
+p022-t250	116:2	404922		
+p022-t250	116:5	404922		
+p022-t250	117:2	72364658		
+p022-t250	117:5	72364658		
+p022-t250	119:2	909607		
+p022-t250	119:5	909607		
+p022-t250	120:2	404922		
+p022-t250	120:5	404922		
+p022-t250	121:2	17921640423		
+p022-t250	121:5	17921640423		
+p022-t250	122:2	2154258647		
+p022-t250	122:5	2154258647		
+p022-t250	123:2	8879488915		
+p022-t250	123:5	8879488915		
+p022-t250	124:2	1854258647		
+p022-t250	124:5	1854258647		
+p022-t250	125:2	9042151508		
+p022-t250	125:5	9042151508		
+p022-t250	126:2	300000000		
+p022-t250	126:5	300000000		
+p022-t250	127:2	680000000		
+p022-t250	127:5	25000000		
+p022-t250	128:2	680000000		
+p022-t250	128:5	25000000		
+p022-t250	129:2	2978265740		
+p022-t250	129:5	2995412869		
+p022-t250	130:2	3107950160		
+p022-t250	130:5	3100067951		
+p022-t250	131:2	828694885		
+p022-t250	131:5	843281344		
+p022-t250	132:2	904560457		
+p022-t250	132:5	894117578		
+p022-t250	133:2	589028029		
+p022-t250	133:5	589028029		
+p022-t250	134:2	591826782		
+p022-t250	134:5	591826782		
+p022-t250	135:2	204591360		
+p022-t250	135:5	204591360		
+p022-t250	136:2	222714416		
+p022-t250	136:5	222714416		
+p022-t250	137:2	264595249		
+p022-t250	137:5	264595249		
+p022-t250	138:2	266205446		
+p022-t250	138:5	266205446		
+p022-t250	139:2	671574822		
+p022-t250	139:5	671574822		
+p022-t250	140:2	677073578		
+p022-t250	140:5	677073578		
+p022-t250	141:2	265898066		
+p022-t250	141:5	265898066		
+p022-t250	142:2	279606389		
+p022-t250	142:5	279606389		
+p022-t250	143:2	10321500		
+p022-t250	143:5	10321500		
+p022-t250	144:2	14560191		
+p022-t250	144:5	14560191		
+p022-t250	145:2	65706954		
+p022-t250	145:5	65706954		
+p022-t250	146:2	70243597		
+p022-t250	146:5	70243597		
+p022-t250	147:2	4066571		
+p022-t250	147:5	4066571		
+p022-t250	148:2	4067149		
+p022-t250	148:5	4067149		
+p022-t250	149:2	2010885		
+p022-t250	149:5	2010885		
+p022-t250	150:2	2010886		
+p022-t250	150:5	2010886		
+p022-t250	151:2	20074021		
+p022-t250	151:5	22634691		
+p022-t250	152:2	21596096		
+p022-t250	152:5	24156766		
+p022-t250	153:2	51703398		
+p022-t250	153:5	51703398		
+p022-t250	154:2	53485173		
+p022-t250	154:5	53485173		
+p022-t250	155:2	2000000000		
+p022-t250	155:5	500000000		
+p022-t250	156:2	2500000000		
+p022-t250	156:5	1125000000		
+p022-t250	157:2	681666667		
+p022-t250	157:5	170416667		
+p022-t250	158:2	1210000000		
+p022-t250	158:5	489526749		
+p022-t250	159:2	611666667		
+p022-t250	159:5	152916667		
+p022-t250	160:2	425000000		
+p022-t250	160:5	199032922		
+p022-t250	161:2	706666666		
+p022-t250	161:5	176666666		
+p022-t250	162:2	865000000		
+p022-t250	162:5	436440329		
+p022-t250	163:2	38074651770		
+p022-t250	163:5	36590084499		
+p022-t250	164:2	24464449306		
+p022-t250	164:5	21630866316		
 p056-t265	*			budget:budget-general grandeur:ae unite:euro
 p056-t265	*:2			titre:t3
 p056-t265	*:3			titre:t5
@@ -316,6 +796,10 @@ p063-t261	12:3	4349509150
 p063-t261	12:4	0		
 p063-t261	12:5	4386472428		
 p063-t261	12:6	4386472428		
+p072-t212	*			budget:budget-general grandeur:restes-a-payer programme:p203 unite:euro
+p072-t212	0:0	7066500228		edition:2022 exercice:2022 publication:plr statut:realisation
+p072-t212	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p072-t212	0:4	8146468668		edition:2024 exercice:2023 publication:plf statut:prevision
 p136-t265	*			budget:budget-general grandeur:ae unite:euro
 p136-t265	*:2			titre:t3
 p136-t265	*:3			titre:t5
@@ -832,6 +1316,10 @@ p253-t261	4:3	516429593
 p253-t261	4:4	0		
 p253-t261	4:5	516429593		
 p253-t261	4:6	516429593		
+p258-t214	*			budget:budget-general grandeur:restes-a-payer programme:p159 unite:euro
+p258-t214	0:0	5514184		edition:2022 exercice:2022 publication:plr statut:realisation
+p258-t214	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p258-t214	0:4	4031366		edition:2024 exercice:2023 publication:plf statut:prevision
 p296-t265	*			budget:budget-general grandeur:ae unite:euro
 p296-t265	*:2			titre:t2
 p296-t265	*:3			titre:t3
@@ -1097,6 +1585,10 @@ p301-t261	7:3	1326595490
 p301-t261	7:4	57036316		
 p301-t261	7:5	1271197385		
 p301-t261	7:6	1328233701		
+p312-t212	*			budget:budget-general grandeur:restes-a-payer programme:p181 unite:euro
+p312-t212	0:0	802316770		edition:2022 exercice:2022 publication:plr statut:realisation
+p312-t212	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p312-t212	0:4	750180480		edition:2024 exercice:2023 publication:plf statut:prevision
 p372-t236	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p174 publication:plf
 p372-t236	0:2	108.6		edition:2024 exercice:2021 statut:realisation
 p372-t236	0:3	102.7		edition:2024 exercice:2022 statut:realisation
@@ -1297,6 +1789,10 @@ p393-t261	6:3	5630177062
 p393-t261	6:4	0		
 p393-t261	6:5	4888154925		
 p393-t261	6:6	4888154925		
+p395-t195	*			budget:budget-general grandeur:restes-a-payer programme:p174 unite:euro
+p395-t195	0:0	2603932881		edition:2022 exercice:2022 publication:plr statut:realisation
+p395-t195	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p395-t195	0:4	2058741830		edition:2024 exercice:2023 publication:plf statut:prevision
 p434-t265	*			budget:budget-general grandeur:ae titre:t6 unite:euro
 p434-t265	0:2	34349736		action:p345-10 etape:lfi exercice:2023 maquette:2024
 p434-t265	1:2	875509601		action:p345-10 etape:plf exercice:2024
@@ -2032,6 +2528,20 @@ p468-t261	14:3	3107950160
 p468-t261	14:4	2835517595		
 p468-t261	14:5	264550356		
 p468-t261	14:6	3100067951		
+p479-t263	*			budget:budget-general grandeur:restes-a-payer programme:p217 unite:euro
+p479-t263	0:0	565335037		edition:2022 exercice:2022 publication:plr statut:realisation
+p479-t263	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p479-t263	0:4	514295722		edition:2024 exercice:2023 publication:plf statut:prevision
+p513-t757	*			indicateur:surface-de-friches-recyclees point-de-vue:citoyen programme:p380 publication:plf unite:hectare
+p513-t757	0:3	1000		edition:2024 exercice:2022 statut:realisation
+p513-t757	0:4	1000		edition:2023 exercice:2023 statut:objectif
+p513-t757	0:5	1200		edition:2024 exercice:2024 statut:objectif
+p513-t757	0:6	1200		edition:2024 exercice:2025 statut:objectif
+p513-t757	0:7	1200		edition:2024 exercice:2026 statut:objectif
+p514-t578	*			edition:2024 indicateur:surface-de-friches-recyclees-par-million-d-euros-depense point-de-vue:citoyen programme:p380 publication:plf statut:objectif
+p514-t578	0:5	4.5		exercice:2024
+p514-t578	0:6	4.5		exercice:2025
+p514-t578	0:7	4.5		exercice:2026
 p516-t265	*			budget:budget-general grandeur:ae unite:euro
 p516-t265	*:2			titre:t3
 p516-t265	*:3			titre:t6
@@ -2137,3 +2647,7 @@ p518-t261	3:3	2500000000
 p518-t261	3:4	0		
 p518-t261	3:5	1125000000		
 p518-t261	3:6	1125000000		
+p519-t275	*			budget:budget-general grandeur:restes-a-payer programme:p380 unite:euro
+p519-t275	0:0	0		edition:2022 exercice:2022 publication:plr statut:realisation
+p519-t275	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
+p519-t275	0:4	1500000000		edition:2024 exercice:2023 publication:plf statut:prevision

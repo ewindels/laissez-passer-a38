@@ -220,3 +220,12 @@ valeurs:
     nom: "Taux de transformation des messages d'infraction de vitesse en avis de contravention, immatriculations étrangères"
   taux-de-transformation-des-infractions-relevees-par-verbalisation-electronique-en-avis-de-contravention:
     nom: "Taux de transformation des infractions relevées par verbalisation électronique en avis de contravention"
+  surface-de-friches-recyclees:
+    nom: Surface de friches recyclées
+    # les projets financés dans l'année par le fonds vert (P380), estimés à l'engagement ; jusqu'au RAP 2024, le
+    # libellé dit « grâce au fonds friches », pour la même mesure
+  surface-de-friches-recyclees-par-million-d-euros-depense:
+    nom: Surface de friches recyclées par million d'euros dépensé
+    # la source imprime « Nb » et dit l'unité dans le libellé (ha/M€)
+    implique:
+      unite: hectare-par-million-d-euros

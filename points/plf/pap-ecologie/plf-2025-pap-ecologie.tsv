@@ -1084,6 +1084,10 @@ p111-t254	7:3	245125721
 p111-t254	7:4	0		
 p111-t254	7:5	260671777		
 p111-t254	7:6	260671777		
+p114-t198	*			budget:budget-general grandeur:restes-a-payer programme:p205 unite:euro
+p114-t198	0:0	96404008		edition:2023 exercice:2023 publication:plr statut:realisation
+p114-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p114-t198	0:4	129390638		edition:2025 exercice:2024 publication:plf statut:prevision
 p151-t266	*			budget:budget-general grandeur:ae unite:euro
 p151-t266	*:2			titre:t3
 p151-t266	*:3			titre:t6
@@ -1207,6 +1211,10 @@ p156-t254	3:3	441266254
 p156-t254	3:4	0		
 p156-t254	3:5	445589709		
 p156-t254	3:6	445589709		
+p162-t198	*			budget:budget-general grandeur:restes-a-payer programme:p113 unite:euro
+p162-t198	0:0	80305276		edition:2023 exercice:2023 publication:plr statut:realisation
+p162-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p162-t198	0:4	143333389		edition:2025 exercice:2024 publication:plf statut:prevision
 p203-t266	*			budget:budget-general grandeur:ae unite:euro
 p203-t266	*:2			titre:t3
 p203-t266	*:3			titre:t6
@@ -1335,6 +1343,10 @@ p205-t254	4:3	519344473
 p205-t254	4:4	0		
 p205-t254	4:5	519344473		
 p205-t254	4:6	519344473		
+p210-t198	*			budget:budget-general grandeur:restes-a-payer programme:p159 unite:euro
+p210-t198	0:0	5931969		edition:2023 exercice:2023 publication:plr statut:realisation
+p210-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p210-t198	0:4	5218969		edition:2025 exercice:2024 publication:plf statut:prevision
 p243-t266	*			budget:budget-general grandeur:ae unite:euro
 p243-t266	*:2			titre:t3
 p243-t266	*:3			titre:t6
@@ -1593,6 +1605,10 @@ p248-t254	6:3	1311727135
 p248-t254	6:4	0		
 p248-t254	6:5	1308665346		
 p248-t254	6:6	1308665346		
+p256-t198	*			budget:budget-general grandeur:restes-a-payer programme:p181 unite:euro
+p256-t198	0:0	800286237		edition:2023 exercice:2023 publication:plr statut:realisation
+p256-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p256-t198	0:4	755895501		edition:2025 exercice:2024 publication:plf statut:prevision
 p305-t636	*			indicateur:emissions-moyennes-de-co2-des-vehicules-neufs point-de-vue:citoyen programme:p174 publication:plf
 p305-t636	0:2	102.7		edition:2025 exercice:2022 statut:realisation
 p305-t636	0:3	96.6		edition:2025 exercice:2023 statut:realisation
@@ -1793,6 +1809,10 @@ p322-t254	6:3	2393423297
 p322-t254	6:4	0		
 p322-t254	6:5	2108014491		
 p322-t254	6:6	2108014491		
+p324-t198	*			budget:budget-general grandeur:restes-a-payer programme:p174 unite:euro
+p324-t198	0:0	2481524043		edition:2023 exercice:2023 publication:plr statut:realisation
+p324-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p324-t198	0:4	698817911		edition:2025 exercice:2024 publication:plf statut:prevision
 p361-t266	*			budget:budget-general grandeur:ae titre:t6 unite:euro
 p361-t266	0:2	0		action:p345-09 etape:lfi exercice:2024 maquette:2025
 p361-t266	1:2	4235590756		action:p345-09 etape:plf exercice:2025
@@ -2120,6 +2140,10 @@ p364-t254	29:3	7331000000
 p364-t254	29:4	0		
 p364-t254	29:5	6663500000		
 p364-t254	29:6	6663500000		
+p369-t198	*			budget:budget-general grandeur:restes-a-payer programme:p345 unite:euro
+p369-t198	0:0	266837		edition:2023 exercice:2023 publication:plr statut:realisation
+p369-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p369-t198	0:4	0		edition:2025 exercice:2024 publication:plf statut:prevision
 p391-t266	*			budget:budget-general grandeur:ae unite:euro
 p391-t266	*:2			titre:t3
 p391-t266	*:3			titre:t6
@@ -2554,6 +2578,14 @@ p395-t254	14:3	3226365690
 p395-t254	14:4	2939683384		
 p395-t254	14:5	275626494		
 p395-t254	14:6	3215309878		
+p441-t702	*			indicateur:surface-de-friches-recyclees point-de-vue:citoyen programme:p380 publication:plf unite:hectare
+p441-t702	0:2	1000		edition:2025 exercice:2022 statut:realisation
+p441-t702	0:3	1170		edition:2025 exercice:2023 statut:realisation
+p441-t702	0:4	1200		edition:2024 exercice:2024 statut:objectif
+p441-t702	0:5	600		edition:2025 exercice:2025 statut:objectif
+p442-t434	*			indicateur:surface-de-friches-recyclees-par-million-d-euros-depense point-de-vue:citoyen programme:p380 publication:plf statut:objectif
+p442-t434	0:4	4.5		edition:2024 exercice:2024
+p442-t434	0:5	3.3		edition:2025 exercice:2025
 p444-t266	*			budget:budget-general grandeur:ae unite:euro
 p444-t266	*:2			titre:t3
 p444-t266	*:3			titre:t6
@@ -2659,6 +2691,10 @@ p446-t254	3:3	1000000000
 p446-t254	3:4	0		
 p446-t254	3:5	1142916832		
 p446-t254	3:6	1142916832		
+p447-t296	*			budget:budget-general grandeur:restes-a-payer programme:p380 unite:euro
+p447-t296	0:0	1697763551		edition:2023 exercice:2023 publication:plr statut:realisation
+p447-t296	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p447-t296	0:4	2591938185		edition:2025 exercice:2024 publication:plf statut:prevision
 p468-t266	*			budget:budget-general grandeur:ae unite:euro
 p468-t266	*:2			titre:t3
 p468-t266	*:3			titre:t6
@@ -2769,3 +2805,7 @@ p471-t254	2:3	360494224
 p471-t254	2:4	226472116		
 p471-t254	2:5	138722108		
 p471-t254	2:6	365194224		
+p477-t296	*			budget:budget-general grandeur:restes-a-payer programme:p235 unite:euro
+p477-t296	0:0	0		edition:2023 exercice:2023 publication:plr statut:realisation
+p477-t296	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p477-t296	0:4	0		edition:2025 exercice:2024 publication:plf statut:prevision

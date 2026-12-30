@@ -4519,6 +4519,14 @@ p539-t254	31:4	3028327039
 p539-t254	31:5	2829145217		
 p539-t254	31:6	252752344		
 p539-t254	31:7	3081897561		
+p598-t251	*			edition:2024 indicateur:surface-de-friches-recyclees point-de-vue:citoyen programme:p380 publication:plr unite:hectare
+p598-t251	0:2	1000		exercice:2022 statut:realisation
+p598-t251	0:3	1170		exercice:2023 statut:realisation
+p598-t251	0:4	1200		exercice:2024 statut:objectif
+p598-t251	0:5	1170		exercice:2024 statut:realisation
+p599-t284	*			edition:2024 exercice:2024 indicateur:surface-de-friches-recyclees-par-million-d-euros-depense point-de-vue:citoyen programme:p380 publication:plr
+p599-t284	0:4	3.3		statut:objectif
+p599-t284	0:5	3.2		statut:realisation
 p600-t244	*			budget:budget-general exercice:2024 grandeur:ae unite:euro
 p600-t244	*:2			titre:t3
 p600-t244	*:3			titre:t6

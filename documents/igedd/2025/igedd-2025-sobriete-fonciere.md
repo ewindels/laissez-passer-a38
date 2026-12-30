@@ -14,7 +14,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 148
+    imprime: "programme budgétaire 180 « Fonds vert »"
+    correct: "programme budgétaire 380 « Fonds vert »"
+    motif: "numéro de programme faux : le tableau 2 de la même page et la source du tableau 7 (p. 133) donnent P380"
+  - page: 148
+    imprime: "ouvertes sur le programme 180"
+    correct: "ouvertes sur le programme 380"
+    motif: "numéro de programme faux : le tableau 2 de la même page et la source du tableau 7 (p. 133) donnent P380"
 ---
 
 <!-- p. 1 -->
@@ -4069,10 +4077,9 @@ Au sein d’un échantillon de treize opérations en renouvellement urbain sur d
 
 L’intervention de l’État repose sur la mesure « recyclage foncier » du fonds vert, anciennement nommée « fonds friches ». Les crédits alloués à ce volet s’élèvent à 323 M€ d’autorisations d’engagement (AE) en 2024 et à 202 M€ d’AE en 2025 (cf. tableau 7).
 
-Tableau 7 : Évolution des crédits- autorisations d’engagement (AE) et crédits de paiement (CP) -
-
 <!-- tableau id=p133-t309 pages=133 -->
-- **Titre** : affectés au recyclage des friches sur la période 2021-2025 (en M€)
+- **Titre** : Tableau 7 : Évolution des crédits - autorisations d’engagement (AE) et crédits de paiement (CP) - affectés au recyclage des friches sur la période 2021-2025
+- **Unité** : (en M€)
 
 | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Exécution 2023 › AE | Exécution 2023 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Programmation 2025 › AE | Programmation 2025 › CP | Évolution 2021-2025 › AE | Évolution 2021-2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4569,18 +4576,11 @@ Entre 2024 et 2025, l’enveloppe globale du fonds vert a été divisée par 2,3
 - **Titre** : Tableau 2 : Evolution des crédits affectés au recyclage des friches sur la période 2021-2025
 - **Unité** : (en M€)
 
-| Programme | Exécution › 2021 › AE | Exécution › 2021 › CP | Exécution › 2022 › AE | Exécution › 2022 › CP | Exécution › 2023 › AE | Exécution › 2023 › CP | Exécution › 2024 › AE | Exécution › 2024 › CP | Program-mation 2025 › AE | Program-mation 2025 › CP | Evolution › 2021-2025 › AE | Evolution › 2021-2025 › CP |
+| Programme | Exécution › 2021 › AE | Exécution › 2021 › CP | Exécution › 2022 › AE | Exécution › 2022 › CP | Exécution › 2023 › AE | Exécution › 2023 › CP | Exécution › 2024 › AE | Exécution › 2024 › CP | Programmation 2025 › AE | Programmation 2025 › CP | Evolution › 2021-2025 › AE | Evolution › 2021-2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| P362 - Plan de |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | 301 | 73 | 379 | 138 | -2 | 91 | -6 | 154 | 0 | 168 |  |  |
-| relance |  |  |  |  |  |  |  |  |  |  |  |  |
-| - |  |  |  |  |  |  |  |  |  |  |  |  |
-| › P380 - Fonds |  |  |  |  |  |  |  |  |  |  |  |  |
-| › | 0 | 0 | 0 | 0 | 368 | 56 | 329 | 102 | 202 | 0 |  |  |
-| › vert |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |  |  |  | -33 % | \+130 |
-| Total | 301 | 73 | 379 | 138 | 367 | 147 | 323 | 256 | 202 | 168 |  |  |
-|  |  |  |  |  |  |  |  |  |  |  |  | % |
+| P362 - Plan de relance | 301 | 73 | 379 | 138 | -2 | 91 | -6 | 154 | 0 | 168 | - | - |
+| P380 - Fonds vert | 0 | 0 | 0 | 0 | 368 | 56 | 329 | 102 | 202 | 0 | - | - |
+| Total | 301 | 73 | 379 | 138 | 367 | 147 | 323 | 256 | 202 | 168 | -33 % | \+130 % |
 
 - **Source** : Direction du budget.
 <!-- /tableau -->

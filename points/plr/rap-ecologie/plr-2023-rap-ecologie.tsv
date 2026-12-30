@@ -4596,6 +4596,11 @@ p580-t254	5:3	905411106
 p580-t254	5:4	0		
 p580-t254	5:5	905411106		
 p580-t254	5:6	905411106		
+p589-t238	*			edition:2023 indicateur:surface-de-friches-recyclees point-de-vue:citoyen programme:p380 publication:plr unite:hectare
+p589-t238	0:3	1000		exercice:2022 statut:realisation
+p589-t238	0:4	1000		exercice:2023 statut:objectif
+p589-t238	0:5	1170		exercice:2023 statut:realisation
+p589-t238	0:7	1200		exercice:2024 statut:objectif
 p590-t244	*			budget:budget-general exercice:2023 grandeur:ae unite:euro
 p590-t244	*:2			etape:execution titre:t3
 p590-t244	*:4			titre:t6

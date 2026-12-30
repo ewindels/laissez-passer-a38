@@ -4519,6 +4519,17 @@ p517-t254	31:4	3093651401
 p517-t254	31:5	2872051192		
 p517-t254	31:6	247753432		
 p517-t254	31:7	3119804624		
+p578-t251	*			edition:2025 indicateur:surface-de-friches-recyclees point-de-vue:citoyen programme:p380 publication:plr unite:hectare
+p578-t251	0:2	1170		exercice:2023 statut:realisation
+p578-t251	0:3	1170		exercice:2024 statut:realisation
+p578-t251	0:4	600		exercice:2025 statut:objectif
+p578-t251	0:5	667		exercice:2025 statut:realisation
+p578-t251	0:7	540		exercice:2026 statut:objectif
+p579-t268	*			edition:2025 indicateur:surface-de-friches-recyclees-par-million-d-euros-depense point-de-vue:citoyen programme:p380 publication:plr
+p579-t268	0:3	3.2		exercice:2024 statut:realisation
+p579-t268	0:4	3.3		exercice:2025 statut:objectif
+p579-t268	0:5	3.5		exercice:2025 statut:realisation
+p579-t268	0:7	3.5		exercice:2026 statut:objectif
 p580-t244	*			budget:budget-general exercice:2025 grandeur:ae unite:euro
 p580-t244	*:2			titre:t3
 p580-t244	*:4			titre:t6

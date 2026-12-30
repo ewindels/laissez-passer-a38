@@ -858,6 +858,10 @@ p060-t258	12:3	3840845046
 p060-t258	12:4	0		
 p060-t258	12:5	4072626282		
 p060-t258	12:6	4072626282		
+p069-t194	*			budget:budget-general grandeur:restes-a-payer programme:p203 unite:euro
+p069-t194	0:0	4935447336		edition:2021 exercice:2021 publication:plr statut:realisation
+p069-t194	0:1	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p069-t194	0:4	8316827163		edition:2023 exercice:2022 publication:plf statut:prevision
 p122-t263	*			budget:budget-general grandeur:ae unite:euro
 p122-t263	*:2			titre:t3
 p122-t263	*:3			titre:t5
@@ -1123,6 +1127,10 @@ p127-t258	7:3	246868104
 p127-t258	7:4	0		
 p127-t258	7:5	240870203		
 p127-t258	7:6	240870203		
+p129-t274	*			budget:budget-general grandeur:restes-a-payer programme:p205 unite:euro
+p129-t274	0:0	21063538		edition:2021 exercice:2021 publication:plr statut:realisation
+p129-t274	0:1	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p129-t274	0:4	25826877		edition:2023 exercice:2022 publication:plf statut:prevision
 p170-t263	*			budget:budget-general grandeur:ae unite:euro
 p170-t263	*:2			titre:t3
 p170-t263	*:3			titre:t5
@@ -1264,6 +1272,10 @@ p175-t258	3:3	274491700
 p175-t258	3:4	0		
 p175-t258	3:5	274509468		
 p175-t258	3:6	274509468		
+p180-t194	*			budget:budget-general grandeur:restes-a-payer programme:p113 unite:euro
+p180-t194	0:0	87579373		edition:2021 exercice:2021 publication:plr statut:realisation
+p180-t194	0:1	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p180-t194	0:4	93765260		edition:2023 exercice:2022 publication:plf statut:prevision
 p241-t263	*			budget:budget-general grandeur:ae unite:euro
 p241-t263	*:2			titre:t3
 p241-t263	*:3			titre:t6
@@ -1392,6 +1404,10 @@ p243-t258	4:3	497754720
 p243-t258	4:4	0		
 p243-t258	4:5	497754720		
 p243-t258	4:6	497754720		
+p248-t214	*			budget:budget-general grandeur:restes-a-payer programme:p159 unite:euro
+p248-t214	0:0	5043399		edition:2021 exercice:2021 publication:plr statut:realisation
+p248-t214	0:1	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p248-t214	0:4	5546664		edition:2023 exercice:2022 publication:plf statut:prevision
 p285-t263	*			budget:budget-general grandeur:ae unite:euro
 p285-t263	*:2			titre:t2
 p285-t263	*:3			titre:t3
@@ -1845,6 +1861,10 @@ p368-t258	6:3	5089714104
 p368-t258	6:4	0		
 p368-t258	6:5	4860560390		
 p368-t258	6:6	4860560390		
+p370-t214	*			budget:budget-general grandeur:restes-a-payer programme:p174 unite:euro
+p370-t214	0:0	637523109		edition:2021 exercice:2021 publication:plr statut:realisation
+p370-t214	0:1	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p370-t214	0:4	1230857465		edition:2023 exercice:2022 publication:plf statut:prevision
 p406-t263	*			budget:budget-general grandeur:ae titre:t6 unite:euro
 p406-t263	0:2	4738296249		action:p345-09 etape:lfi exercice:2022 maquette:2023
 p406-t263	1:2	0		action:p345-09 etape:plf exercice:2023
@@ -2633,6 +2653,14 @@ p483-t258	1:3	900000000
 p483-t258	1:4	0		
 p483-t258	1:5	900000000		
 p483-t258	1:6	900000000		
+p484-t274	*			budget:budget-general grandeur:restes-a-payer programme:p355 unite:euro
+p484-t274	0:0	0		edition:2021 exercice:2021 publication:plr statut:realisation
+p484-t274	0:2	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p484-t274	0:5	0		edition:2023 exercice:2022 publication:plf statut:prevision
+p491-t621	*			edition:2023 indicateur:surface-de-friches-recyclees point-de-vue:citoyen programme:p380 publication:plf statut:objectif unite:hectare
+p491-t621	0:5	1000		exercice:2023
+p491-t621	0:6	1000		exercice:2024
+p491-t621	0:7	1000		exercice:2025
 p493-t263	*			budget:budget-general grandeur:ae titre:t6 unite:euro
 p493-t263	0:2	0		action:p380-01 etape:lfi exercice:2022 maquette:2023
 p493-t263	1:2	505000000		action:p380-01 etape:plf exercice:2023
@@ -2686,3 +2714,7 @@ p495-t258	3:3	1500000000
 p495-t258	3:4	0		
 p495-t258	3:5	375000000		
 p495-t258	3:6	375000000		
+p496-t274	*			budget:budget-general grandeur:restes-a-payer programme:p380 unite:euro
+p496-t274	0:0	0		edition:2021 exercice:2021 publication:plr statut:realisation
+p496-t274	0:2	0		edition:2023 exercice:2021 publication:plf statut:realisation
+p496-t274	0:5	0		edition:2023 exercice:2022 publication:plf statut:prevision
