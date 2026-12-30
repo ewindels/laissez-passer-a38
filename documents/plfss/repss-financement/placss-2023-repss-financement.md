@@ -18,7 +18,18 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 63
+    tableau: p063-t335
+    cellule: ["CNAF", "2015"]
+    imprime: "259"
+    correct: "284"
+    motif: "total incohérent : -243 - 45 - 15 + 259 = -44 pour un total de -19 ; les REPSS des PLFSS 2018, 2019 et 2020 donnent 284, qui fait le total"
+  - page: 63
+    tableau: p063-t335
+    cellule: ["Total régime général", "2020"]
+    imprime: "-380"
+    motif: "total incohérent : somme des quatre branches 121 et non -380 ; « Total tous régimes » (-373) suppose -380. Une ligne au moins est fausse, ou manque"
 ---
 
 <!-- p. 1 -->
@@ -1622,9 +1633,13 @@ Résultats La dette courante des organismes de sécurité sociale évolue en fon
 <!-- tableau id=p076-t177 pages=76 -->
 - **Titre** : Tableau 1 ● Dette « courante » des organismes de sécurité sociale (non reprise par la CADES)
 
-| Situation au 31 décembre, en Md€ › Solde cumulé du régime général net des reprises de dette Solde cumulé du FSV net des reprises de dette Solde cumulé du régime de la CNRACL net des reprises de dette Solde cumulé du régime des exploitants agricoles* net des reprises de dette | Reprises de dette en 2015 › 6,2 3,8 0,0 | 2015 › -28,9 -3,7 0,3 -3,3 | Reprises de dette en 2016 › 19,8 3,8 0,0 | 2016 › -13,2 -3,6 0,3 -3,6 | 2017 › -15,4 -6,6 0,1 -3,8 | 2018 › -14,8 -8,3 -0,5 -3,7 | 2019 › -16,3 -9,9 0,0 -3,6 | Reprise de dette en 2020 › 10,2 6,2 3,6 | 2020 › -36,6 -6,2 0,0 0,0 | Reprise de dette en 2021 › 26,5 7,2 0,0 | 2021 › -35,8 -0,5 -1,2 0,0 | Reprise de dette en 2022 › 35,0 0,0 1,2 0,0 | 2022 › -24,6 0,0 -1,8 0,0 | Reprise de dette en 2023 › 24,2 0,0 0,0 | 2023 › -10,3 1,1 -2,5 0,6 | Objectif › Solde positif ou nul |
+| Situation au 31 décembre, en Md€ | Reprises de dette en 2015 | 2015 | Reprises de dette en 2016 | 2016 | 2017 | 2018 | 2019 | Reprise de dette en 2020 | 2020 | Reprise de dette en 2021 | 2021 | Reprise de dette en 2022 | 2022 | Reprise de dette en 2023 | 2023 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Total | 10,0 | -35,9 | 23,6 | -20,3 | -25,7 | -26,8 | -29,8 | 20,0 | -42,8 | 33,7 | -37,5 | 36,2 | -26,4 | 24,2 | -11,1 |  |
+| Solde cumulé du régime général net des reprises de dette | 6,2 | -28,9 | 19,8 | -13,2 | -15,4 | -14,8 | -16,3 | 10,2 | -36,6 | 26,5 | -35,8 | 35,0 | -24,6 | 24,2 | -10,3 | Solde positif ou nul |
+| Solde cumulé du FSV net des reprises de dette | 3,8 | -3,7 | 3,8 | -3,6 | -6,6 | -8,3 | -9,9 | 6,2 | -6,2 | 7,2 | -0,5 | 0,0 | 0,0 | 0,0 | 1,1 | |
+| Solde cumulé du régime de la CNRACL net des reprises de dette | | 0,3 | | 0,3 | 0,1 | -0,5 | 0,0 | | 0,0 | | -1,2 | 1,2 | -1,8 | | -2,5 | |
+| Solde cumulé du régime des exploitants agricoles* net des reprises de dette | 0,0 | -3,3 | 0,0 | -3,6 | -3,8 | -3,7 | -3,6 | 3,6 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,6 | |
+| Total | 10,0 | -35,9 | 23,6 | -20,3 | -25,7 | -26,8 | -29,8 | 20,0 | -42,8 | 33,7 | -37,5 | 36,2 | -26,4 | 24,2 | -11,1 | |
 
 - **Source** : DSS Note : * La LFSS pour 2009 a intégré financièrement la branche maladie du régime des exploitants agricoles au régime général. Les soldes repris dans le tableau ci-dessus ne concernent que la branche vieillesse. Le périmètre de la reprise des dettes du régime général votée en LFSS pour 2011 a été élargi par la LFSS pour 2014 et le dernier exercice repris a été ramené de 2018 à 2017. L’élargissement du périmètre a conduit au transfert à la CADES des déficits des branches maladie et famille des exercices 2012 à 2017 dans les limites de 10 Md€ par an et de 62 Md€ sur la période prévue en LFSS pour 2011, sans remettre en cause la priorité accordée aux déficits de la branche vieillesse en cas de dépassement des plafonds. En conséquence, la CADES a repris en 2014, en sus des déficits 2013 de la CNAV et du FSV, la majeure partie du déficit 2012 de la branche maladie. Toujours en conformité avec ce nouveau schéma de reprise de dette, la CADES a repris en 2015, après régularisation des montants transférés en 2014, les déficits de la branche vieillesse 2014 de la CNAV et du FSV, le reliquat du déficit de la branche maladie pour 2012 et le déficit de la branche famille pour 2012 ainsi qu’une partie des déficits de la branche maladie pour 2013. La LFSS pour 2016 a supprimé le plafond annuel de reprise de dette de 10 Md€, ramené la date du dernier déficit repris à 2015 et ainsi permis la saturation immédiate de l’enveloppe de 62 Md€ prévue par la LFSS pour 2011. Ce nouveau schéma de reprise, dont l’objectif était de profiter du niveau historiquement bas des taux sur les marchés obligataires, a abouti à un transfert anticipé de 23,6 Md€ de déficits du régime général et du FSV à la CADES dès 2016. Afin de prendre en compte les effets de la crise sanitaire sur les finances sociales, les lois organique et ordinaire du 7 août 2020 relatives à la dette sociale et à l’autonomie ont organisé de nouveaux transferts de dette à la CADES, à hauteur de 136 Md€. En 2020, la CADES a ainsi repris 20 Md€ de déficits cumulés au 31 décembre 2019 dont 10,2 Md€ au titre des déficits de la branche maladie, 6,2 Md€ au titre des déficits de la CNAV et du FSV et 3,6 Md€ au titre des déficits de la CCMSA. Il est également prévu de reprendre les déficits cumulés des exercices 2020 à 2023 à hauteur de 92 Md€. Après les reprises de dette effectuées en 2023, la dette « courante » du régime général, du FSV et de la branche vieillesse du régime des exploitants agricoles a diminué par rapport à 2022 pour atteindre -10,3 Md€, uniquement constitué par celui du régime général.
 <!-- /tableau -->
@@ -1654,9 +1669,14 @@ Ces versements devaient permettre l’amortissement par la caisse des déficits 
 <!-- tableau id=p078-t078 pages=78 -->
 - **Titre** : Tableau 1 ● Taux de couverture du passif et performance du FRR
 
-| Ratio de couverture (actif net / passif) Marge de couverture du passif (en Md€ courants) Cumul des versements à la CADES (Md€ courants) Valeur de marché du portefeuille au 31/12 (Md€ courants) Performance de placement de l'année Performance moyenne annualisée du FRR* | 2010 - 37 4,2% 3,0% | 2011 137% - 2,1 35,1 0,4% 2,8% | 2012 135% - 4,2 35,4 10,5% 3,5% | 2013 144% - 6,3 36,3 5,0% 3,7% | 2014 149% 12,2 8,4 37,2 8,7% 4,2% | 2015 156% 13,1 10,5 36,3 3,1% 4,1% | 2016 166% 14,2 12,6 36,0 5,0% 4,2% | 2017 183% 16,5 14,7 36,4 7,1% 4,4% | 2018 185% 15,1 16,8 32,6 -5,2% 3,7% | 2019 210% 17,6 18,9 33,7 9,7% 4,1% | 2020 120% 4,3 21 26,3 1,0% 3,9% | 2021 134% 6,7 23,1 26,0 7,0% 4,1% | 2022 143% 6,4 25,2 21,3 -10,0% 3,3% | 2023 156% 7,7 27,3 21,2 9,7% 3,6% | Objectif Entre 4,2 Md€ et 8,1 Md€ depuis juin 2022 |
+| | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | La plus élevée possible |
+| Ratio de couverture (actif net / passif) | | 137% | 135% | 144% | 149% | 156% | 166% | 183% | 185% | 210% | 120% | 134% | 143% | 156% | |
+| Marge de couverture du passif (en Md€ courants) | - | - | - | - | 12,2 | 13,1 | 14,2 | 16,5 | 15,1 | 17,6 | 4,3 | 6,7 | 6,4 | 7,7 | Entre 4,2 Md€ et 8,1 Md€ depuis juin 2022 |
+| Cumul des versements à la CADES (Md€ courants) | | 2,1 | 4,2 | 6,3 | 8,4 | 10,5 | 12,6 | 14,7 | 16,8 | 18,9 | 21 | 23,1 | 25,2 | 27,3 | |
+| Valeur de marché du portefeuille au 31/12 (Md€ courants) | 37 | 35,1 | 35,4 | 36,3 | 37,2 | 36,3 | 36,0 | 36,4 | 32,6 | 33,7 | 26,3 | 26,0 | 21,3 | 21,2 | |
+| Performance de placement de l'année | 4,2% | 0,4% | 10,5% | 5,0% | 8,7% | 3,1% | 5,0% | 7,1% | -5,2% | 9,7% | 1,0% | 7,0% | -10,0% | 9,7% | |
+| Performance moyenne annualisée du FRR* | 3,0% | 2,8% | 3,5% | 3,7% | 4,2% | 4,1% | 4,2% | 4,4% | 3,7% | 4,1% | 3,9% | 4,1% | 3,3% | 3,6% | La plus élevée possible |
 
 - **Source** : FRR/DSS * Les mandats ont commencé à être activés à partir du 28 juin 2004 En 2014, le choix de substituer le critère de la marge de couverture du passif à celui du ratio de financement s’explique par les hausses mécaniques du ratio de financement à chaque versement au profit la CADES. En effet, ce ratio, qui est le rapport entre l’actif net du FRR et les versements restant à assurer en direction de la CADES, évolue à la hausse à chaque paiement inscrit au passif, même dans de mauvais scénarios de performance. Ainsi, le ratio de financement de 160 % a été atteint dès 2016. Cet indicateur avait donc perdu toute sa pertinence pour apprécier l’adéquation entre la politique de placement du Fonds au regard des deux objectifs assignés : sécuriser ses engagements vis-à-vis de la CNAV et de la CADES d’une part, optimiser le rendement de ses placements d’autre part. Pour remédier à cette difficulté, les seuils sont désormais exprimés en marge de couverture du passif avec une borne basse fixée entre 4,2 Md€ et une borne haute fixée à 8,1 Md€ depuis 2022. La limite haute de 8,1 Md€ correspond à des scénarios de marché très positifs, situation dans laquelle il conviendrait de convoquer le Comité stratégie investissement (CSI)1 afin de cristalliser les gains et de modifier en conséquence l’allocation stratégique d’actifs. Les bornes à la baisse comme à la hausse sont redéfinies chaque fois que l’allocation stratégique est revue par le conseil de surveillance. Au 31 décembre 2023, la marge de couverture du passif s’établit à 7,7 Md€. Construction de l’indicateur L’indicateur retenu décrit, année après année :
 <!-- /tableau -->
@@ -1789,7 +1809,9 @@ Le coût net des exemptions d’assiette dont l’évaluation est possible (Cf. 
 <!-- entete-page: Objectif n°3 : Concilier le financement de la Sécurité sociale et la politique de l’emploi 2 • Objectifs / Résultats -->
 
 <!-- tableau id=p087-t060 pages=87 -->
-| Tableau 2 ● Montant des exemptions de cotisations sociales rapporté à la masse salariale › En Md€ › MESURES D'EXEMPTION D'ASSIETTE | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › Contributions › CSG/CRDS C. spé FS | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2021 › Assiette exemptée | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2021 › Cotisations équivalentes › Brutes | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2021 › Cotisations équivalentes › Nettes | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2022 (p) › Assiette exemptée | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2022 (p) › Cotisations équivalentes › Brutes | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2022 (p) › Cotisations équivalentes › Nettes | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2023 (p) › Assiette exemptée | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2023 (p) › Cotisations équivalentes › Brutes | - Tableau 2<br>- Montant des exemptions de cotisations sociales rapporté à la masse salariale › 2023 (p) › Cotisations équivalentes › Nettes |
+- **Titre** : Tableau 2 ● Montant des exemptions de cotisations sociales rapporté à la masse salariale
+
+| En Md€ › MESURES D'EXEMPTION D'ASSIETTE | Contributions › CSG/CRDS FS C. spé | 2021 › Assiette exemptée | 2021 › Cotisations équivalentes › Brutes | 2021 › Cotisations équivalentes › Nettes | 2022 (p) › Assiette exemptée | 2022 (p) › Cotisations équivalentes › Brutes | 2022 (p) › Cotisations équivalentes › Nettes | 2023 (p) › Assiette exemptée | 2023 (p) › Cotisations équivalentes › Brutes | 2023 (p) › Cotisations équivalentes › Nettes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | I. Participation financière et actionnariat salarié |  | 21,1 | 4,0 | 3,0 | 26,9 | 4,8 | 3,4 | 27,9 | 5,0 | 3,6 |
 | Participation aux résultats de l'entreprise | x x | 7,0 | 1,1 | 0,7 | 9,8 | 1,4 | 0,8 | 9,9 | 1,5 | 0,9 |
@@ -1856,11 +1878,15 @@ Finalité Cet indicateur permet de déterminer le niveau effectif des prélèvem
 <!-- tableau id=p089-t312 pages=89 -->
 - **Titre** : Tableau 1 ● Décomposition des taux de prélèvement effectifs employeur en 2023 et 2024
 
-| Taux de prélèvement effectif global dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC-ARRCO / CEG Autres | Salarié rémunéré au Smic › 2023 › < 11 salariés › 3,09% 1,69% 1,40% 0,00% 0,00% 1,40% | Salarié rémunéré au Smic › 2023 › 11 à 49 salariés › 6,49% 1,69% 4,80% 0,00% 0,00% 4,80% | Salarié rémunéré au Smic › 2023 › >= 50 salariés › 6,94% 1,69% 5,25% 0,00% 0,00% 5,25% | Salarié rémunéré au Smic › 2024 › < 11 salariés › 3,11% 1,66% 1,45% 0,00% 0,00% 1,40% | Salarié rémunéré au Smic › 2024 › 11 à 49 salariés › 6,51% 1,66% 4,80% 0,00% 0,00% 4,85% | Salarié rémunéré au Smic › 2024 › >= 50 salariés › 6,96% 1,66% 5,25% 0,00% 0,00% 5,30% | Salarié rémunéré au plafond de la sécurité sociale › 2023 › < 11 salariés › 35,00% 23,44% 11,56% 4,05% 6,01% 1,50% | Salarié rémunéré au plafond de la sécurité sociale › 2023 › 11 à 49 salariés › 38,40% 23,44% 14,96% 4,05% 6,01% 4,90% | Salarié rémunéré au plafond de la sécurité sociale › 2023 › > =50 salariés › 39,25% 23,44% 15,81% 4,05% 6,01% 5,75% | Salarié rémunéré au plafond de la sécurité sociale › 2024 › < 11 salariés › 35,05% 23,44% 11,61% 4,05% 6,01% 1,55% | Salarié rémunéré au plafond de la sécurité sociale › 2024 › 11 à 49 salariés › 38,45% 23,44% 15,01% 4,05% 6,01% 4,95% | Salarié rémunéré au plafond de la sécurité sociale › 2024 › > =50 salariés › 39,30% 23,44% 15,86% 4,05% 6,01% 5,80% | Objectif › Limitation du |
+| | Salarié rémunéré au Smic › 2023 › < 11 salariés | Salarié rémunéré au Smic › 2023 › 11 à 49 salariés | Salarié rémunéré au Smic › 2023 › >= 50 salariés | Salarié rémunéré au Smic › 2024 › < 11 salariés | Salarié rémunéré au Smic › 2024 › 11 à 49 salariés | Salarié rémunéré au Smic › 2024 › >= 50 salariés | Salarié rémunéré au plafond de la sécurité sociale › 2023 › < 11 salariés | Salarié rémunéré au plafond de la sécurité sociale › 2023 › 11 à 49 salariés | Salarié rémunéré au plafond de la sécurité sociale › 2023 › > =50 salariés | Salarié rémunéré au plafond de la sécurité sociale › 2024 › < 11 salariés | Salarié rémunéré au plafond de la sécurité sociale › 2024 › 11 à 49 salariés | Salarié rémunéré au plafond de la sécurité sociale › 2024 › > =50 salariés | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  |  |  |  |  |  |  |  |  |  | poids réel des prélèvements à la charge de l’employeur sur le salaire |
-| Part du régime général de la Sécurité |  |  |  |  |  |  |  |  |  |  |  |  | brut |
-| › sociale dans les prélèvements sociaux, en% | 54,69% | 26,04% | 24,35% | 53,38% | 25,50% | 23,85% | 66,97% | 61,04% | 59,72% | 66,88% | 60,96% | 59,64% |  |
+| Taux de prélèvement effectif global | 3,09% | 6,49% | 6,94% | 3,11% | 6,51% | 6,96% | 35,00% | 38,40% | 39,25% | 35,05% | 38,45% | 39,30% | Limitation du poids réel des prélèvements à la charge de l’employeur sur le salaire brut |
+| › dont régime général de sécurité sociale | 1,69% | 1,69% | 1,69% | 1,66% | 1,66% | 1,66% | 23,44% | 23,44% | 23,44% | 23,44% | 23,44% | 23,44% | |
+| › dont autres cotisations | 1,40% | 4,80% | 5,25% | 1,45% | 4,80% | 5,25% | 11,56% | 14,96% | 15,81% | 11,61% | 15,01% | 15,86% | |
+| ›› UNEDIC | 0,00% | 0,00% | 0,00% | 0,00% | 0,00% | 0,00% | 4,05% | 4,05% | 4,05% | 4,05% | 4,05% | 4,05% | |
+| ›› AGIRC-ARRCO / CEG | 0,00% | 0,00% | 0,00% | 0,00% | 0,00% | 0,00% | 6,01% | 6,01% | 6,01% | 6,01% | 6,01% | 6,01% | |
+| ›› Autres | 1,40% | 4,80% | 5,25% | 1,40% | 4,85% | 5,30% | 1,50% | 4,90% | 5,75% | 1,55% | 4,95% | 5,80% | |
+| Part du régime général de la Sécurité sociale dans les prélèvements sociaux, en% | 54,69% | 26,04% | 24,35% | 53,38% | 25,50% | 23,85% | 66,97% | 61,04% | 59,72% | 66,88% | 60,96% | 59,64% | |
 
 - **Source** : DSS.
 <!-- /tableau -->
