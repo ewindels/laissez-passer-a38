@@ -316,25 +316,12 @@ Le produit de la TVA budgétaire nette des remboursements et dégrèvements a au
 
 <!-- p. 13 -->
 
-Graphique 2 : Exécution de la TVA en comptabilité budgétaire de 2015 à 2021
+<!-- figure id=p013-f01 pages=13 -->
+- **Titre** : Graphique 2 : Exécution de la TVA en comptabilité budgétaire de 2015 à 2021
+- **Unité** : Md€
 
-250
-
-225
-
-Md€
-
-200
-
-175
-
-150
-
-2015 2016 2017 2018 2019 2020 2021
-
-TVA nette TVA nette base 2015 TVA brute TVA brute base 2015
-
-Source : Mission, d’après les documents annexes aux lois de finances et les données fournies par la direction du budget.
+- **Source** : Mission, d’après les documents annexes aux lois de finances et les données fournies par la direction du budget.
+<!-- /figure -->
 
 Les remboursements et dégrèvements exécutés ne sont plus détaillés dans les lois de règlement depuis 2016. Par conséquent il n’est pas possible de reconstituer la TVA brute5 à partir de ce seul document.
 
@@ -386,41 +373,16 @@ En dehors des mesures de transfert, analysées en partie 2, et des mesures nouve
 - **Source** : Mission, d’après les lois de règlement.
 <!-- /tableau -->
 
-Graphique 3 : Décomposition de l’évolution de la recette de TVA budgétaire nette de l’État
+<!-- figure id=p014-f01 pages=14 -->
+- **Titre** : Graphique 3 : Décomposition de l’évolution de la recette de TVA budgétaire nette de l’État de 2018 à 2021
+- **Unité** : Md€
 
-de 2018 à 2021
+|  | 2018 | 2019 | 2020 | 2021 |
+| --- | --- | --- | --- | --- |
+| Évolution | 4,3 | - 27,7 | - 15,2 | - 18,3 |
 
-20
-
-4,3
-
-10
-
-0
-
-Md€
-
--10
-
-- 18,3
-
--20
-
-- 15,2
-
--30
-
-- 27,7
-
--40
-
-2018 2019 2020 2021
-
-Évolution spontanée Mesures nouvelles et antérieures
-
-Mesures de périmètre et de transfert Évolution
-
-Source : Mission, d’après les lois de règlement.
+- **Source** : Mission, d’après les lois de règlement.
+<!-- /figure -->
 
 ### 1.2. En dehors de la période de la crise sanitaire, la prévisibilité du rendement de la TVA est bonne
 
@@ -1301,17 +1263,12 @@ Malgré un rendement dynamique (cf. partie 1.1.4), la part de la TVA dans les re
 - **Source** : Mission, d’après les lois de règlement. Légende : TICPE = taxe intérieure de consommation sur les produits énergétiques.
 <!-- /figure -->
 
-Graphique 10 : Exécution de la TVA en comptabilité budgétaire
+<!-- figure id=p036-f01 pages=36 -->
+- **Titre** : Graphique 10 : Exécution de la TVA en comptabilité budgétaire
+- **Unité** : Md€
 
-80 100 120 140 160 180 200 220 240 260
-
-Md€
-
-2015 2016 2017 2018 2019 2020 2021
-
-TVA brute TVA nette TVA brute État TVA nette État
-
-Source : Mission, d’après les données de la direction du budget.
+- **Source** : Mission, d’après les données de la direction du budget.
+<!-- /figure -->
 
 <!-- p. 37 -->
 
