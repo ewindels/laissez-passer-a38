@@ -1,0 +1,157 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:prime-de-partage-de-la-valeur exercice:2022 statut:realisation
+p002-t004	*:1			grandeur:montant-verse unite:euro
+p002-t004	*:2			calcul:part grandeur:montant-verse
+p002-t004	*:3			grandeur:beneficiaires unite:etablissement
+p002-t004	0:*			employeur:secteur-prive-champ-des-ete
+p002-t004	1:*			employeur:secteur-prive-hors-champ-des-ete
+p002-t004	2:*			employeur:secteur-public
+p002-t004	0:1	4397130325		
+p002-t004	0:2	99.3		
+p002-t004	0:3	461215		
+p002-t004	1:1	8069120		
+p002-t004	1:2	0.2		
+p002-t004	1:3	1371		
+p002-t004	2:1	24629717		
+p002-t004	2:2	0.6		
+p002-t004	2:3	1282		
+p002-t004	3:1	4429829162		
+p002-t004	3:2	100		
+p002-t004	3:3	463868		
+p002-t011	*			employeur:secteur-prive-champ-des-ete
+p002-t011	0:1	4397130325		grandeur:montant-verse unite:euro
+p002-t011	0:2	461215		grandeur:beneficiaires unite:etablissement
+p002-t011	0:3	21.5		calcul:part grandeur:beneficiaires population:etablissements
+p002-t011	0:4	5479233		grandeur:beneficiaires unite:salarie
+p002-t011	0:5	4323720354		grandeur:montant-verse-connu-par-salarie unite:euro
+p002-t011	0:6	789		calcul:moyenne grandeur:montant unite:euro
+p002-t011	0:7	98.3		grandeur:taux-de-couverture-des-donnees-individuelles unite:pourcentage
+p003-t003	*			employeur:secteur-prive-champ-des-ete
+p003-t003	*:1			grandeur:montant-verse unite:euro
+p003-t003	*:2			grandeur:beneficiaires unite:etablissement
+p003-t003	*:3			calcul:part grandeur:beneficiaires population:etablissements
+p003-t003	*:4			grandeur:beneficiaires unite:salarie
+p003-t003	*:5			grandeur:montant-verse-connu-par-salarie unite:euro
+p003-t003	*:6			calcul:moyenne grandeur:montant unite:euro
+p003-t003	0:*			taille-d-entreprise:0-a-9-salaries
+p003-t003	1:*			taille-d-entreprise:10-a-19-salaries
+p003-t003	2:*			taille-d-entreprise:20-a-49-salaries
+p003-t003	3:*			taille-d-entreprise:50-a-99-salaries
+p003-t003	4:*			taille-d-entreprise:100-a-249-salaries
+p003-t003	5:*			taille-d-entreprise:250-a-499-salaries
+p003-t003	6:*			taille-d-entreprise:500-a-1999-salaries
+p003-t003	7:*			taille-d-entreprise:2000-salaries-ou-plus
+p003-t003	0:1	1038234594		
+p003-t003	0:2	296293		
+p003-t003	0:3	18.3		
+p003-t003	0:4	988576		
+p003-t003	0:5	1027727680		
+p003-t003	0:6	1040		
+p003-t003	1:1	378428285		
+p003-t003	1:2	37120		
+p003-t003	1:3	27.9		
+p003-t003	1:4	428635		
+p003-t003	1:5	375022023		
+p003-t003	1:6	875		
+p003-t003	2:1	484698869		
+p003-t003	2:2	31318		
+p003-t003	2:3	28.6		
+p003-t003	2:4	611498		
+p003-t003	2:5	475671974		
+p003-t003	2:6	778		
+p003-t003	3:1	255375706		
+p003-t003	3:2	13718		
+p003-t003	3:3	29.5		
+p003-t003	3:4	379556		
+p003-t003	3:5	252124809		
+p003-t003	3:6	664		
+p003-t003	4:1	381250512		
+p003-t003	4:2	15920		
+p003-t003	4:3	29.9		
+p003-t003	4:4	570846		
+p003-t003	4:5	373583469		
+p003-t003	4:6	654		
+p003-t003	5:1	311250308		
+p003-t003	5:2	12908		
+p003-t003	5:3	36.2		
+p003-t003	5:4	437295		
+p003-t003	5:5	305296971		
+p003-t003	5:6	698		
+p003-t003	6:1	573668114		
+p003-t003	6:2	23731		
+p003-t003	6:3	35.2		
+p003-t003	6:4	782566		
+p003-t003	6:5	567695469		
+p003-t003	6:6	725		
+p003-t003	7:1	974223936		
+p003-t003	7:2	30207		
+p003-t003	7:3	38.9		
+p003-t003	7:4	1280261		
+p003-t003	7:5	946597958		
+p003-t003	7:6	739		
+p003-t003	8:1	4397130325		
+p003-t003	8:2	461215		
+p003-t003	8:3	21.5		
+p003-t003	8:4	5479233		
+p003-t003	8:5	4323720354		
+p003-t003	8:6	789		
+p007-t008	*			employeur:secteur-prive-champ-des-ete
+p007-t008	*:1			grandeur:montant-verse-connu-par-salarie unite:euro
+p007-t008	*:2			grandeur:beneficiaires unite:salarie
+p007-t008	*:3			calcul:moyenne grandeur:montant unite:euro
+p007-t008	*:5			grandeur:montant-verse-connu-par-salarie unite:euro
+p007-t008	*:6			grandeur:beneficiaires unite:salarie
+p007-t008	*:7			calcul:moyenne grandeur:montant unite:euro
+p007-t008	3:*			age:30-34
+p007-t008	4:*			age:35-39
+p007-t008	5:*			age:40-44
+p007-t008	6:*			age:45-49
+p007-t008	7:*			age:50-54
+p007-t008	8:*			age:55-59
+p007-t008	9:*			age:60-64
+p007-t008	10:*			age:65-et-plus
+p007-t008	0:1	1842396181		sexe:femmes
+p007-t008	0:2	2350477		sexe:femmes
+p007-t008	0:3	784		sexe:femmes
+p007-t008	0:5	42397255		age:moins-de-20
+p007-t008	0:6	121847		age:moins-de-20
+p007-t008	0:7	348		age:moins-de-20
+p007-t008	1:1	2481324173		sexe:hommes
+p007-t008	1:2	3128756		sexe:hommes
+p007-t008	1:3	793		sexe:hommes
+p007-t008	1:5	270104355		age:20-24
+p007-t008	1:6	496926		age:20-24
+p007-t008	1:7	544		age:20-24
+p007-t008	2:1	4323720354		
+p007-t008	2:2	5479233		
+p007-t008	2:3	789		
+p007-t008	2:5	481486399		age:25-29
+p007-t008	2:6	641808		age:25-29
+p007-t008	2:7	750		age:25-29
+p007-t008	3:5	561560501		
+p007-t008	3:6	689655		
+p007-t008	3:7	814		
+p007-t008	4:5	578149149		
+p007-t008	4:6	689054		
+p007-t008	4:7	839		
+p007-t008	5:5	589879489		
+p007-t008	5:6	690817		
+p007-t008	5:7	854		
+p007-t008	6:5	548921342		
+p007-t008	6:6	649122		
+p007-t008	6:7	846		
+p007-t008	7:5	551460985		
+p007-t008	7:6	660386		
+p007-t008	7:7	835		
+p007-t008	8:5	485431972		
+p007-t008	8:6	583558		
+p007-t008	8:7	832		
+p007-t008	9:5	179635551		
+p007-t008	9:6	213951		
+p007-t008	9:7	840		
+p007-t008	10:5	34693355		
+p007-t008	10:6	42109		
+p007-t008	10:7	824		
+p007-t008	11:5	4323720354		
+p007-t008	11:6	5479233		
+p007-t008	11:7	789		

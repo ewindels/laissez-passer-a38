@@ -31,3 +31,7 @@ valeurs:
   entreprises-de-plus-de-250-millions-d-euros-de-chiffre-d-affaires:
     nom: Entreprises de plus de 250 millions d'euros de chiffre d'affaires
     # le taux normal de l'impôt sur les sociétés a baissé plus tard pour elles (2019 à 2021)
+  500-a-1999-salaries:
+    nom: "500 à 1999 salariés"
+  2000-salaries-ou-plus:
+    nom: "2000 salariés ou plus"

@@ -1,0 +1,251 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p003-t005	*			dispositif:prime-de-partage-de-la-valeur exercice:2023
+p003-t005	*:1			grandeur:montant-verse unite:euro
+p003-t005	*:2			calcul:part grandeur:montant-verse
+p003-t005	*:3			grandeur:beneficiaires unite:etablissement
+p003-t005	0:*			employeur:secteur-prive-champ-des-ete
+p003-t005	1:*			employeur:secteur-prive-hors-champ-des-ete
+p003-t005	2:*			employeur:secteur-public
+p003-t005	0:1	5271999008		
+p003-t005	0:2	99		
+p003-t005	0:3	519292		
+p003-t005	1:1	15795564		
+p003-t005	1:2	0.3		
+p003-t005	1:3	1902		
+p003-t005	2:1	36211899		
+p003-t005	2:2	0.7		
+p003-t005	2:3	1315		
+p003-t005	3:1	5324006471		
+p003-t005	3:2	100		
+p003-t005	3:3	522509		
+p003-t012	*			employeur:secteur-prive-champ-des-ete
+p003-t012	*:1			grandeur:montant-verse unite:euro
+p003-t012	*:2			grandeur:beneficiaires unite:etablissement
+p003-t012	*:3			calcul:part grandeur:beneficiaires population:etablissements
+p003-t012	*:4			grandeur:beneficiaires unite:salarie
+p003-t012	*:5			grandeur:montant-verse-connu-par-salarie unite:euro
+p003-t012	*:6			calcul:moyenne grandeur:montant unite:euro
+p003-t012	*:7			grandeur:taux-de-couverture-des-donnees-individuelles unite:pourcentage
+p003-t012	*:8			grandeur:etablissements-actifs unite:nombre
+p003-t012	0:*			exercice:2022
+p003-t012	1:*			exercice:2023
+p003-t012	0:1	5403928660		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:2	553121		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:3	25.8		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:4	6764366		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:5	5271051029		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:6	779		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:7	97.5		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p003-t012	0:8	2140789		
+p003-t012	1:1	5271999008		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:2	519292		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:3	24		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:4	5888839		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:5	5213574384		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:6	885		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:7	98.9		dispositif:prime-de-partage-de-la-valeur
+p003-t012	1:8	2167207		
+p004-t001	*:2			grandeur:montant-verse unite:euro
+p004-t001	*:3			grandeur:beneficiaires unite:etablissement
+p004-t001	*:4			grandeur:beneficiaires unite:salarie
+p004-t001	*:5			grandeur:montant-verse-connu-par-salarie unite:euro
+p004-t001	*:6			calcul:moyenne grandeur:montant unite:euro
+p004-t001	*:7			grandeur:taux-de-couverture-des-donnees-individuelles unite:pourcentage
+p004-t001	*:8			grandeur:etablissements-actifs unite:nombre
+p004-t001	*:9			calcul:part grandeur:beneficiaires population:etablissements
+p004-t001	0:*			employeur:secteur-prive-champ-des-ete exercice:2022
+p004-t001	1:*			employeur:secteur-prive-hors-champ-des-ete exercice:2022
+p004-t001	2:*			employeur:secteur-public exercice:2022
+p004-t001	3:*			employeur:secteur-prive-champ-des-ete exercice:2023
+p004-t001	4:*			employeur:secteur-prive-hors-champ-des-ete exercice:2023
+p004-t001	5:*			employeur:secteur-public exercice:2023
+p004-t001	0:2	5403928660		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	0:3	553121		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	0:4	6764366		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	0:5	5271051029		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	0:6	779		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	0:7	98		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	0:8	2140789		
+p004-t001	0:9	26		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:2	11983279		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:3	1993		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:4	18472		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:5	11792800		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:6	638		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:7	98		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	1:8	19226		
+p004-t001	1:9	10		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:2	25820792		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:3	1528		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:4	67357		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:5	25418273		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:6	377		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:7	98		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	2:8	66892		
+p004-t001	2:9	2		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p004-t001	3:2	5271999008		dispositif:prime-de-partage-de-la-valeur
+p004-t001	3:3	519292		dispositif:prime-de-partage-de-la-valeur
+p004-t001	3:4	5888839		dispositif:prime-de-partage-de-la-valeur
+p004-t001	3:5	5213574384		dispositif:prime-de-partage-de-la-valeur
+p004-t001	3:6	885		dispositif:prime-de-partage-de-la-valeur
+p004-t001	3:7	99		dispositif:prime-de-partage-de-la-valeur
+p004-t001	3:8	2167207		
+p004-t001	3:9	24		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:2	15795564		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:3	1902		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:4	17125		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:5	14527848		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:6	848		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:7	92		dispositif:prime-de-partage-de-la-valeur
+p004-t001	4:8	19942		
+p004-t001	4:9	10		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:2	36211899		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:3	1315		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:4	76681		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:5	36057085		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:6	470		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:7	100		dispositif:prime-de-partage-de-la-valeur
+p004-t001	5:8	66743		
+p004-t001	5:9	2		dispositif:prime-de-partage-de-la-valeur
+p009-t004	*			employeur:secteur-prive-champ-des-ete exercice:2023
+p009-t004	*:1			dispositif:prime-de-partage-de-la-valeur grandeur:montant-verse unite:euro
+p009-t004	*:2			dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires unite:etablissement
+p009-t004	*:3			calcul:part dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires population:etablissements
+p009-t004	*:4			dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires unite:salarie
+p009-t004	*:5			dispositif:prime-de-partage-de-la-valeur grandeur:montant-verse-connu-par-salarie unite:euro
+p009-t004	*:6			calcul:moyenne dispositif:prime-de-partage-de-la-valeur grandeur:montant unite:euro
+p009-t004	*:10			grandeur:etablissements-actifs unite:nombre
+p009-t004	0:*			taille-d-entreprise:0-a-9-salaries
+p009-t004	1:*			taille-d-entreprise:10-a-19-salaries
+p009-t004	2:*			taille-d-entreprise:20-a-49-salaries
+p009-t004	3:*			taille-d-entreprise:50-a-99-salaries
+p009-t004	4:*			taille-d-entreprise:100-a-249-salaries
+p009-t004	5:*			taille-d-entreprise:250-a-499-salaries
+p009-t004	6:*			taille-d-entreprise:500-a-1999-salaries
+p009-t004	7:*			taille-d-entreprise:2000-salaries-ou-plus
+p009-t004	0:1	1261207037		
+p009-t004	0:2	334744		
+p009-t004	0:3	20.6		
+p009-t004	0:4	1091313		
+p009-t004	0:5	1244834429		
+p009-t004	0:6	1141		
+p009-t004	0:10	1628326		
+p009-t004	1:1	508278065		
+p009-t004	1:2	44516		
+p009-t004	1:3	32.8		
+p009-t004	1:4	511703		
+p009-t004	1:5	503675017		
+p009-t004	1:6	984		
+p009-t004	1:10	135885		
+p009-t004	2:1	654711709		
+p009-t004	2:2	37342		
+p009-t004	2:3	32.8		
+p009-t004	2:4	730996		
+p009-t004	2:5	647408083		
+p009-t004	2:6	886		
+p009-t004	2:10	113875		
+p009-t004	3:1	348938533		
+p009-t004	3:2	15935		
+p009-t004	3:3	32.7		
+p009-t004	3:4	447393		
+p009-t004	3:5	344933550		
+p009-t004	3:6	771		
+p009-t004	3:10	48775		
+p009-t004	4:1	473006650		
+p009-t004	4:2	17786		
+p009-t004	4:3	31.6		
+p009-t004	4:4	629415		
+p009-t004	4:5	464612180		
+p009-t004	4:6	738		
+p009-t004	4:10	56372		
+p009-t004	5:1	365676530		
+p009-t004	5:2	12927		
+p009-t004	5:3	35.8		
+p009-t004	5:4	488611		
+p009-t004	5:5	359954911		
+p009-t004	5:6	737		
+p009-t004	5:10	36130		
+p009-t004	6:1	642408930		
+p009-t004	6:2	23434		
+p009-t004	6:3	34		
+p009-t004	6:4	805200		
+p009-t004	6:5	635604072		
+p009-t004	6:6	789		
+p009-t004	6:10	68884		
+p009-t004	7:1	1017771554		
+p009-t004	7:2	32608		
+p009-t004	7:3	41.3		
+p009-t004	7:4	1184208		
+p009-t004	7:5	1012552142		
+p009-t004	7:6	855		
+p009-t004	7:10	78960		
+p009-t004	8:1	5271999008		
+p009-t004	8:2	519292		
+p009-t004	8:3	24		
+p009-t004	8:4	5888839		
+p009-t004	8:5	5213574384		
+p009-t004	8:6	885		
+p009-t004	8:10	2167207		
+p011-t003	*			dispositif:prime-de-partage-de-la-valeur employeur:secteur-prive-champ-des-ete exercice:2023
+p011-t003	*:1			grandeur:montant-verse-connu-par-salarie
+p011-t003	*:2			grandeur:beneficiaires
+p011-t003	*:3			calcul:moyenne grandeur:montant unite:euro
+p011-t003	*:5			grandeur:montant-verse-connu-par-salarie unite:euro
+p011-t003	*:6			grandeur:beneficiaires unite:salarie
+p011-t003	*:7			calcul:moyenne grandeur:montant unite:euro
+p011-t003	6:*			age:30-34
+p011-t003	7:*			age:35-39
+p011-t003	10:*			age:50-54
+p011-t003	11:*			age:55-59
+p011-t003	12:*			age:60-64
+p011-t003	13:*			age:65-et-plus
+p011-t003	3:1	2277261331		sexe:femmes unite:euro
+p011-t003	3:2	2646282		sexe:femmes unite:salarie
+p011-t003	3:3	861		sexe:femmes
+p011-t003	3:5	46713145		age:moins-de-20
+p011-t003	3:6	117765		age:moins-de-20
+p011-t003	3:7	397		age:moins-de-20
+p011-t003	4:1	2936313053		sexe:hommes unite:euro
+p011-t003	4:2	3242557		sexe:hommes unite:salarie
+p011-t003	4:3	906		sexe:hommes
+p011-t003	4:5	321543383		age:20-24
+p011-t003	4:6	524200		age:20-24
+p011-t003	4:7	613		age:20-24
+p011-t003	5:1	5213574384		unite:euro
+p011-t003	5:2	5888839		unite:salarie
+p011-t003	5:3	885		
+p011-t003	5:5	591420278		age:25-29
+p011-t003	5:6	707387		age:25-29
+p011-t003	5:7	836		age:25-29
+p011-t003	6:5	681224779		
+p011-t003	6:6	743091		
+p011-t003	6:7	917		
+p011-t003	7:5	717495920		
+p011-t003	7:6	752363		
+p011-t003	7:7	954		
+p011-t003	8:1	44		calcul:part sexe:femmes
+p011-t003	8:2	45		calcul:part sexe:femmes
+p011-t003	8:5	707408797		age:40-44
+p011-t003	8:6	739974		age:40-44
+p011-t003	8:7	956		age:40-44
+p011-t003	9:1	56		calcul:part sexe:hommes
+p011-t003	9:2	55		calcul:part sexe:hommes
+p011-t003	9:5	633878262		age:45-49
+p011-t003	9:6	671707		age:45-49
+p011-t003	9:7	944		age:45-49
+p011-t003	10:5	651329252		
+p011-t003	10:6	697851		
+p011-t003	10:7	933		
+p011-t003	11:5	569947933		
+p011-t003	11:6	612889		
+p011-t003	11:7	930		
+p011-t003	12:5	244478150		
+p011-t003	12:6	265654		
+p011-t003	12:7	920		
+p011-t003	13:5	48134482		
+p011-t003	13:6	55958		
+p011-t003	13:7	860		
+p011-t003	14:5	5213574384		
+p011-t003	14:6	5888839		
+p011-t003	14:7	885		

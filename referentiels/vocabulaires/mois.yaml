@@ -45,3 +45,7 @@ valeurs:
     nom: "D'octobre à décembre"
   janvier-a-juillet:
     nom: "De janvier à juillet"
+  avril-a-juin:
+    nom: "D'avril à juin"
+  juillet-a-septembre:
+    nom: "De juillet à septembre"

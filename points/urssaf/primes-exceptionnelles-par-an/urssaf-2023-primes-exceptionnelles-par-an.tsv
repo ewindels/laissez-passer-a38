@@ -1,0 +1,86 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			employeur:secteur-prive-champ-des-ete statut:realisation
+p001-t001	*:1			grandeur:montant-verse unite:euro
+p001-t001	*:2			dispositif:prime-exceptionnelle-covid-19 grandeur:montant-verse unite:euro
+p001-t001	*:3			grandeur:montant-verse unite:euro
+p001-t001	*:4			grandeur:beneficiaires unite:etablissement
+p001-t001	*:5			dispositif:prime-exceptionnelle-covid-19 grandeur:beneficiaires unite:etablissement
+p001-t001	*:6			grandeur:beneficiaires unite:etablissement
+p001-t001	*:7			grandeur:etablissements-actifs unite:nombre
+p001-t001	*:8			calcul:part grandeur:beneficiaires population:etablissements
+p001-t001	*:9			grandeur:beneficiaires unite:salarie
+p001-t001	*:10			dispositif:prime-exceptionnelle-covid-19 grandeur:beneficiaires unite:salarie
+p001-t001	*:11			grandeur:beneficiaires unite:salarie
+p001-t001	*:12			grandeur:montant-verse-connu-par-salarie unite:euro
+p001-t001	*:13			dispositif:prime-exceptionnelle-covid-19 grandeur:montant-verse-connu-par-salarie unite:euro
+p001-t001	*:14			grandeur:montant-verse-connu-par-salarie unite:euro
+p001-t001	*:15			calcul:moyenne grandeur:montant unite:euro
+p001-t001	*:16			calcul:moyenne dispositif:prime-exceptionnelle-covid-19 grandeur:montant unite:euro
+p001-t001	*:17			calcul:moyenne grandeur:montant unite:euro
+p001-t001	*:18			grandeur:taux-de-couverture-des-donnees-individuelles unite:pourcentage
+p001-t001	0:*			exercice:2022
+p001-t001	1:*			exercice:2021
+p001-t001	2:*			exercice:2020
+p001-t001	3:*			exercice:2019
+p001-t001	0:1	5399625504.3		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:3	5399625504.3		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:4	553698		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:6	553698		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:7	2149505		
+p001-t001	0:8	25.759326		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:9	6769325		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:11	6769325		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:12	5274194762.1		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:14	5274194762.1		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:15	779.131562		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:17	779.131562		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	0:18	97.677047		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur
+p001-t001	1:1	1930575764.6		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	1:2	12157399.06		
+p001-t001	1:3	1942733163.6		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	1:4	364704		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	1:5	1593		
+p001-t001	1:6	365813		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	1:7	2079669		
+p001-t001	1:8	17.589963		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	1:9	3371781		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	1:10	16812		
+p001-t001	1:11	3386844		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	1:12	1837760901		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	1:13	11329237.93		
+p001-t001	1:14	1849090139		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	1:15	545.041597		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	1:16	673.878059		
+p001-t001	1:17	545.962595		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	1:18	95.179831		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:1	3201592949.5		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	2:2	521738179.45		
+p001-t001	2:3	3723331129		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:4	415280		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	2:5	20496		
+p001-t001	2:6	428331		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:7	1995264		
+p001-t001	2:8	21.467385		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:9	5188917		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	2:10	555361		
+p001-t001	2:11	5545368		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:12	3082071460.6		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	2:13	493959472.85		
+p001-t001	2:14	3576030933.4		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:15	593.97201		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	2:16	889.438532		
+p001-t001	2:17	644.868101		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	2:18	96.04386		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:1	2259475811.5		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	3:3	2259475811.5		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:4	412659		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	3:6	412659		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:7	1780943		
+p001-t001	3:8	23.170815		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:9	4898489		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	3:11	4898489		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:12	1970176682.1		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	3:14	1970176682.1		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:15	402.2009		dispositif:prime-exceptionnelle-de-pouvoir-d-achat
+p001-t001	3:17	402.2009		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19
+p001-t001	3:18	87.196184		dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19

@@ -1,4 +1,12 @@
 lieu	position	valeur	facteur	tags
-p157-t206	*			exercice:2022 grandeur:montant-verse statut:realisation unite:euro
+*	*			statut:realisation
+p156	*			dispositif:prime-de-partage-de-la-valeur exercice:2022
+p156	distribuée à [5,5] millions de salariés	5500000	1000000	grandeur:beneficiaires unite:salarie
+p156	s’est élevée à [5,3 Md€] en 2022 et a été distribuée	5300000000	1000000000	grandeur:montant-verse unite:euro
+p157-t206	*			exercice:2022 grandeur:montant-verse unite:euro
 p157-t206	5:1	5300000000	1000000000	dispositif:prime-de-partage-de-la-valeur
 p157-t206	9:1	14900000000	1000000000	dispositif:heures-supplementaires
+p168	*			grandeur:montant-verse unite:euro
+p168	en 2021, [5,3 Md€] en 2022 et en 2023)	5300000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur exercice:2022
+p168	les plus volatils ([1,9 Md€] en 2021	1900000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat exercice:2021
+p169	l’exemption de la prime de partage de la valeur ([1,1 Md€])	1100000000	1000000000	administration:securite-sociale dispositif:prime-de-partage-de-la-valeur exercice:2022 grandeur:cout unite:euro

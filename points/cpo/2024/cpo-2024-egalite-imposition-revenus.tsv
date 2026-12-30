@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p072	*			dispositif:prime-de-partage-de-la-valeur edition:2024 grandeur:recettes-supplementaires-en-cas-de-suppression publication:rapport statut:prevision unite:euro
+p072	recettes fiscales supplémentaires entre [220] et 330 M€	220000000	1000000	scenario:estimation-basse
+p072	supplémentaires entre 220 et [330 M€]	330000000	1000000	scenario:estimation-haute
