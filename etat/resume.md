@@ -4,35 +4,35 @@
 
 ## Points
 
-- 574236 points dans 1057 documents ; 419728 valeurs distinctes, dont 110137 imprimées plus d'une fois.
+- 575062 points dans 1069 documents ; 420477 valeurs distinctes, dont 110172 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-129770 anomalies dans 3618 documents : 129768 à examiner, 2 venant de la source (`errata` sans `correct`).
+129876 anomalies dans 3622 documents : 129874 à examiner, 2 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
 | `cascade-de-niveaux` | 492 | 0 | 265 |
-| `cellules-indiscernables` | 55 | 0 | 27 |
-| `chevron-seul` | 15870 | 0 | 2150 |
-| `contradiction` | 124 | 2 | 115 |
-| `couverture-en-titres` | 2676 | 0 | 2676 |
+| `cellules-indiscernables` | 58 | 0 | 30 |
+| `chevron-seul` | 15880 | 0 | 2152 |
+| `contradiction` | 132 | 2 | 126 |
+| `couverture-en-titres` | 2678 | 0 | 2678 |
 | `donnee-en-tete` | 221 | 0 | 36 |
-| `en-tete-repete` | 25925 | 0 | 2375 |
+| `en-tete-repete` | 25929 | 0 | 2377 |
 | `folio-en-entete` | 2997 | 0 | 2997 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
-| `montant-en-double` | 1156 | 0 | 548 |
+| `montant-en-double` | 1157 | 0 | 549 |
 | `montant-illisible` | 673 | 0 | 199 |
-| `nombres-isoles` | 9246 | 0 | 1327 |
-| `note-en-double-page` | 429 | 0 | 283 |
-| `pied-de-tableau-hors-bloc` | 750 | 0 | 560 |
-| `plusieurs-montants` | 4944 | 0 | 1195 |
-| `rangee-coupee` | 989 | 0 | 510 |
-| `saut-niveau-titre` | 49536 | 0 | 3321 |
+| `nombres-isoles` | 9268 | 0 | 1330 |
+| `note-en-double-page` | 430 | 0 | 284 |
+| `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
+| `plusieurs-montants` | 4947 | 0 | 1197 |
+| `rangee-coupee` | 990 | 0 | 511 |
+| `saut-niveau-titre` | 49586 | 0 | 3323 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |

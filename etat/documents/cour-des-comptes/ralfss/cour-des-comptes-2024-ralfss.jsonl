@@ -1,6 +1,9 @@
 {"controle": "chevron-seul", "tableau": "p264-t295"}
 {"controle": "chevron-seul", "tableau": "p310-t473"}
 {"controle": "chevron-seul", "tableau": "p412-t210"}
+{"controle": "contradiction", "tableaux": ["assemblee-nationale-2022-ei-19#p027-t206", "assemblee-nationale-2022-r144#p019-t096", "cour-des-comptes-2024-ralfss#p168", "gouvernement-2023-ei-partage-valeur#p069-t071", "placss-2023-repss-financement#p087", "senat-2023-r25-partage-valeur#p049-t226"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2024-ralfss#p156", "cour-des-comptes-2024-ralfss#p157-t206", "urssaf-2023-ppv-fin-decembre-2022#p002-t004"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2024-ralfss#p156", "insee-2023-ndc-mars-eclairage-ppv#p002-t520"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p040-t198"}
 {"controle": "en-tete-repete", "tableau": "p043-t172"}
