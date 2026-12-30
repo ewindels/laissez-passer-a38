@@ -440,9 +440,30 @@ Illustration 1 : Urbanisation « en stock » (pourcentage de surfaces urbanisée
 
 ### 2.2 Evolution temporelle
 
-Illustration 2 : Consommation annuelle d’espaces NAF au niveau national.
+<!-- figure id=p014-f01 pages=14 -->
+- **Titre** : Illustration 2 : Consommation annuelle d’espaces NAF au niveau national
+- **Unité** : en ha
 
-Source : Fichiers fonciers 2009-2023
+|  | Consommation annuelle NAF |
+| --- | --- |
+| 2009-2010 | 30931 |
+| 2010-2011 | 30932 |
+| 2011-2012 | 31002 |
+| 2012-2013 | 28535 |
+| 2013-2014 | 26520 |
+| 2014-2015 | 23653 |
+| 2015-2016 | 21046 |
+| 2016-2017 | 22385 |
+| 2017-2018 | 22061 |
+| 2018-2019 | 22015 |
+| 2019-2020 | 19491 |
+| 2020-2021 | 20551 |
+| 2021-2022 | 21011 |
+| 2022-2023 | 20276 |
+
+- **Champ** : France dont DOM
+- **Source** : Fichiers fonciers 2009-2023
+<!-- /figure -->
 
 Depuis la période 2009-2012, on constate au niveau national une baisse du rythme de consommation d’espaces. Cette baisse est conséquente, puisque la consommation d'espaces 2009-2010 est égale à 1,5 fois le rythme 2015-2016.
 
@@ -450,9 +471,30 @@ Sur la période 2009-2023, le rythme moyen de consommation d’espaces est donc 
 
 <!-- p. 15 -->
 
-Illustration 3 : Consommation annuelle cumulée d’espaces NAF au niveau national.
+<!-- figure id=p015-f01 pages=15 -->
+- **Titre** : Illustration 3 : Consommation annuelle cumulée d’espaces NAF au niveau national
+- **Unité** : en ha
 
-Source : Fichiers fonciers 2009-2023
+|  | Consommation annuelle cumulée NAF |
+| --- | --- |
+| 2009-2010 | 30931 |
+| 2009-2011 | 61863 |
+| 2009-2012 | 92864 |
+| 2009-2013 | 121399 |
+| 2009-2014 | 147919 |
+| 2009-2015 | 171572 |
+| 2009-2016 | 192618 |
+| 2009-2017 | 215002 |
+| 2009-2018 | 237064 |
+| 2009-2019 | 259079 |
+| 2009-2020 | 278570 |
+| 2009-2021 | 299122 |
+| 2009-2022 | 320133 |
+| 2009-2023 | 340409 |
+
+- **Champ** : France dont DOM
+- **Source** : Fichiers fonciers 2009-2023
+<!-- /figure -->
 
 La diminution globale de la période reste à toutefois consolider et à poursuivre dans le temps, conformément à la trajectoire nationale fixée par la loi Climat et Résilience.
 
@@ -468,9 +510,29 @@ Au niveau national, entre 2022 et 2023, la consommation d'espaces est destinée 
 
 variations annuelles importantes. Ces variations sont notamment dues à la mise en service de grandes infrastructures telles que les LGV.
 
-Illustration 4 : Consommation annuelle d’espaces NAF au niveau national répartie selon la destination.
+<!-- figure id=p016-f01 pages=16 -->
+- **Titre** : Illustration 4 : Consommation annuelle d’espaces NAF au niveau national répartie selon la destination
+- **Unité** : nombre d'hectare
 
-Source : Fichiers fonciers 2009-2023
+|  | habitat | activité | mixte | route | ferroviaire | non renseigné |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2009-2010 | 19563 | 7057 | 687 | 2279 |  | 1287 |
+| 2010-2011 | 19565 | 7058 | 687 | 2280 |  | 1286 |
+| 2011-2012 | 19498 | 7070 | 606 | 2093 |  | 1314 |
+| 2012-2013 | 18333 | 5887 | 551 | 2084 |  | 1528 |
+| 2013-2014 | 16800 | 5659 |  | 1956 |  | 1548 |
+| 2014-2015 | 15042 | 5283 |  | 1559 |  | 1260 |
+| 2015-2016 | 13004 | 5068 |  | 1343 |  | 1090 |
+| 2016-2017 | 14028 | 5397 |  | 1431 |  | 1019 |
+| 2017-2018 | 13796 | 5160 |  | 1375 | 539 | 758 |
+| 2018-2019 | 13835 | 5525 |  | 1427 |  | 833 |
+| 2019-2020 | 12175 | 5078 |  | 1159 |  | 676 |
+| 2020-2021 | 13453 | 4660 |  | 1333 |  | 693 |
+| 2021-2022 | 13615 | 4981 |  | 1072 |  | 777 |
+| 2022-2023 | 13318 | 4962 |  | 946 |  | 637 |
+
+- **Source** : Fichiers fonciers 2009-2023
+<!-- /figure -->
 
 Au niveau national, la consommation d’espace pour l’habitat reste largement majoritaire. La consommation d’espaces pour l’activité, même si elle est loin d’être négligeable (un peu moins de 5 000 ha), n’est pas le premier facteur.
 
@@ -486,9 +548,29 @@ Entre 2009 et 2023, on remarque toutefois que, malgré la tendance baissière co
 
 Ainsi, la hausse de ces 3 dernières années a été portée par l’habitat. Il est cependant encore trop tôt pour tirer des conclusions sur le long terme : cette hausse relative de la part de l’habitat reste encore modérée, et peut n’être qu’une évolution conjoncturelle. A l’inverse, la baisse de la part des routes, certes modeste, peut être annonciatrice d’un mouvement de fond. Il sera cependant nécessaire de surveiller cet indicateur dans les prochaines années.
 
-Illustration 5 : Répartition en % entre les différentes destinations au niveau national.
+<!-- figure id=p017-f01 pages=17 -->
+- **Titre** : Illustration 5 : Répartition en % entre les différentes destinations au niveau national
+- **Unité** : pourcentage
 
-Source : Fichiers fonciers 2009-2023
+|  | habitat | activité | mixte | route | ferroviaire | non renseigné |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2009-2010 | 63 % | 23 % |  | 7 % |  | 4 % |
+| 2010-2011 | 63 % | 23 % |  | 7 % |  | 4 % |
+| 2011-2012 | 63 % | 23 % |  | 7 % |  | 4 % |
+| 2012-2013 | 64 % | 21 % |  | 7 % |  | 5 % |
+| 2013-2014 | 63 % | 21 % |  | 7 % |  | 6 % |
+| 2014-2015 | 64 % | 22 % |  | 7 % |  | 5 % |
+| 2015-2016 | 62 % | 24 % |  | 6 % |  | 5 % |
+| 2016-2017 | 63 % | 24 % |  | 6 % |  | 5 % |
+| 2017-2018 | 63 % | 23 % |  | 6 % |  | 3 % |
+| 2018-2019 | 63 % | 25 % |  | 6 % |  | 4 % |
+| 2019-2020 | 62 % | 26 % |  | 6 % |  | 3 % |
+| 2020-2021 | 65 % | 23 % |  | 6 % |  | 3 % |
+| 2021-2022 | 65 % | 24 % |  | 5 % |  | 4 % |
+| 2022-2023 | 66 % | 24 % |  | 5 % |  | 3 % |
+
+- **Source** : Fichiers fonciers 2009-2023
+<!-- /figure -->
 
 <!-- p. 18 -->
 

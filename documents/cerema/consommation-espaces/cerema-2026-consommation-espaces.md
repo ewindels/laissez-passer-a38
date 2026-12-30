@@ -192,7 +192,31 @@ Ces traitements présentent toutefois une limitation méthodologique pour la der
 
 ## 2.1 Une baisse du rythme de consommation d’ENAF depuis 2021
 
-Figure 1 :  Consommation d’ENAF annuelle d’espaces NAF au niveau national. Source : Fichiers fonciers au 1er janvier 2025
+<!-- figure id=p008-f01 pages=8 -->
+- **Titre** : Figure 1 : Consommation d’ENAF annuelle d’espaces NAF au niveau national
+- **Unité** : en hectares
+
+|  | Consommation ENAF annuelle |
+| --- | --- |
+| 2011 | 29 470 |
+| 2012 | 27 619 |
+| 2013 | 25 173 |
+| 2014 | 22 632 |
+| 2015 | 20 511 |
+| 2016 | 20 977 |
+| 2017 | 21 172 |
+| 2018 | 20 877 |
+| 2019 | 18 754 |
+| 2020 | 19 549 |
+| 2021 | 20 130 |
+| 2022 | 19 336 |
+| 2023 | 18 073 |
+| 2024 | 15 119 |
+
+- **Champ** : Hexagone et Drom
+- **Note** : Trait entre 2020 et 2021 : « période de référence de la loi Climat et résilience » avant, « première décennie d'application de la loi Climat et résilience » après.
+- **Source** : Fichiers fonciers au 1er janvier 2025
+<!-- /figure -->
 
 Depuis 2011, on constate au niveau national une baisse du rythme de consommation d’ENAF. En se basant sur d’autres sources (Corinne Land Cover, Terruti-Lucas et Fichiers fonciers agrégés 2006-2008), la période précédente 2000-2009 avait pour sa part été marquée par une forte hausse.
 
@@ -212,7 +236,17 @@ Comme lors de chaque mise à jour annuelle, les données de l'année la plus ré
 
 Lorsqu’un terrain est consommé, il l’est pour un usage spécifique (par exemple, habitat, activité ou mixte). On parle ainsi de destination de la consommation d’ENAF. Selon la méthode appliquée par le Cerema pour traiter les fichiers fonciers, les nouveaux espaces urbanisés même sans bâti (parkings, parcs…) sont toujours assignés à l’usage de l’espace le plus proche5. Il est à noter que les chiffres des infrastructures peuvent être sous-évalués, la méthode ne prenant en compte que les infrastructures situées sur des espaces cadastrés.
 
-Figure 2 : part des destinations de la consommation d’ENAF entre 2011 et 2025 – sources : Fichiers fonciers au 1er janvier 2025
+<!-- figure id=p009-f01 pages=9 -->
+- **Titre** : Figure 2 : part des destinations de la consommation d’ENAF entre 2011 et 2025
+- **Unité** : en %
+
+|  | habitat | activité | mixte | route | fer | inconnu |
+| --- | --- | --- | --- | --- | --- | --- |
+| première décennie d'application 2021-2025 | 65% | 24% | 2% | 5% | 0% | 3% |
+| période de référence 2011-2021 | 65% | 22% | 2% | 7% | 1% | 4% |
+
+- **Source** : Fichiers fonciers au 1er janvier 2025
+<!-- /figure -->
 
 Au niveau national, entre 2011 et 2021, la consommation d’ENAF est destinée à 65% à usage d’habitat, 22% à usage d’activité, 4% à usage inconnu, 7% à usage d'infrastructure.
 
@@ -224,7 +258,30 @@ On constate une légère baisse de la part de la consommation d’ENAF issue des
 
 <!-- p. 10 -->
 
-Figure 3 : Consommation d’ENAF annuelle par destination, en hectare. Source : Fichiers fonciers au 1er janvier 2025
+<!-- figure id=p010-f01 pages=10 -->
+- **Titre** : Figure 3 : Consommation d’ENAF annuelle par destination
+- **Unité** : en hectare
+
+|  | habitat | activité | mixte | route | fer | inconnu |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2011 | 19 085 | 6 410 |  | 1 988 |  | 1 158 |
+| 2012 | 18 160 | 5 506 |  | 2 056 |  | 1 370 |
+| 2013 | 16 364 | 5 300 |  | 1 919 |  | 1 210 |
+| 2014 | 14 650 | 4 950 |  | 1 520 |  | 1 154 |
+| 2015 | 13 109 | 4 645 |  | 1 374 |  | 1 021 |
+| 2016 | 13 451 | 4 908 |  | 1 401 |  | 785 |
+| 2017 | 13 346 | 4 865 |  | 1 557 |  | 657 |
+| 2018 | 13 473 | 4 941 |  | 1 406 |  | 673 |
+| 2019 | 11 847 | 4 758 |  | 1 166 |  | 605 |
+| 2020 | 12 938 | 4 283 |  | 1 319 |  | 616 |
+| 2021 | 12 917 | 4 800 |  | 1 228 |  | 636 |
+| 2022 | 12 724 | 4 631 |  | 1 020 |  | 562 |
+| 2023 | 11 903 | 4 381 |  | 842 |  | 580 |
+| 2024 | 9 682 | 3 906 |  | 704 |  | 509 |
+
+- **Note** : Trait entre 2020 et 2021 : « période de référence de la loi Climat et résilience » avant, « première décennie d'application de la loi Climat et résilience » après.
+- **Source** : Fichiers fonciers au 1er janvier 2025
+<!-- /figure -->
 
 Au niveau national, la consommation d’ENAF pour l’habitat reste largement majoritaire en 2024, avec 9682 hectares. La consommation d’ENAF pour l’activité représente 3 906 ha soit près du quart de la consommation d’ENAF totale. Enfin, les consommations d’ENAF d’espaces mixtes restent très faibles, ne représentant que 2% de la consommation d’ENAF totale en 2024.
 
@@ -738,10 +795,8 @@ Malgré une baisse sur la période 2021-2025, la consommation d’ENAF moyenne a
 
 # 5 TABLES DES ILLUSTRATIONS
 
-##### Figure 1 : Consommation d’ENAF annuelle d’espaces NAF au niveau national. Source : Fichiers
-
 <!-- sommaire -->
-- fonciers au 1er janvier 2025 — p. 8
+- Figure 1 : Consommation d’ENAF annuelle d’espaces NAF au niveau national. Source : Fichiers fonciers au 1er janvier 2025 — p. 8
 - Figure 2 : part des destinations de la consommation d’ENAF entre 2011 et 2025 – sources : Fichiers fonciers au 1er janvier 2025 — p. 9
 - Figure 3 : Consommation d’ENAF annuelle par destination, en hectare. Source : Fichiers fonciers au 1er janvier 2025 — p. 10
 - Figure 4 : m2 de surface de plancher mises en chantier entre 2011 et 2023 – source : SDES/ base de données SITADEL 2025 en date réelle pour les autorisations d'urbanisme de logements et de locaux non-résidentiels — p. 11

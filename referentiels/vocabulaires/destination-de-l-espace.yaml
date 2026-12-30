@@ -1,0 +1,19 @@
+cle: destination-de-l-espace
+sens: "l'usage pour lequel un espace naturel, agricole ou forestier est consommé"
+absent: "toutes les destinations"
+# Les postes du Cerema (fichiers fonciers). Un espace sans bâti (parking, parc) suit l'usage de l'espace le plus proche.
+valeurs:
+  habitat:
+    nom: Habitat
+  activite:
+    nom: Activité
+  usage-mixte:
+    nom: "Usage mixte"
+  route:
+    nom: Route
+  ferroviaire:
+    nom: Ferroviaire
+    alias: ['Fer']
+  inconnue:
+    nom: Inconnue
+    alias: ['Non renseigné']

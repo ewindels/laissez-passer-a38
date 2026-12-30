@@ -156,37 +156,15 @@ La densité peut être optimisée, pour faciliter l’accessibi-lité aux servic
 
 Pour accompagner les territoires à s’engager en faveur de la sobriété foncière, plusieurs aides sont déployées, que ce soit à travers le renforcement de l’ingénierie territoriale, l’encouragement à la contractualisation ou la mobilisation de leviers fiscaux ou budgétaires, en particulier le « fonds vert » doté de 2Md€ dès 2023, avec une mesure relative au recyclage des friches (300 M€) et une mesure relative à la renaturation des villes et villages (100M€/an).
 
-###### Trajectoire nationale de sobriété foncière Réduction de moitié de la consommation d’espaces naturels, agricoles et forestiers (ha) d’ici à 2031 par rapport à la consommation constatée entre 2011 et 2021
+<!-- figure id=p006-f01 pages=6 -->
+- **Titre** : Trajectoire nationale de sobriété foncière – Réduction de moitié de la consommation d’espaces naturels, agricoles et forestiers (ha) d’ici à 2031 par rapport à la consommation constatée entre 2011 et 2021
+- **Unité** : hectares
 
-35 000
+- **Note** : Consommation observée, 1er janvier 2011 - 1er janvier 2021 (période de référence) ; consommation projetée, 1er janvier 2021 - 1er janvier 2031 (- 50 % par rapport à la période de référence).
+- **Source** : CEREMA / observatoire national de l'artificialisation, fichiers fonciers au 1er janvier 2021 (pour les années 2011 à 2020) et au 1er janvier 2022 (pour l'année 2021).
+<!-- /figure -->
 
-<!-- tableau id=p006-t359 pages=6 -->
-|  |
-| --- |
-| Consommation observée Consommation projetée 1er janvier 2011 - 1er janvier 2021 1er janvier 2021 - 1er janvier 2031 |
-| (période de référence) (- 50 % par rapport à la période de référence) |
-| 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 |
-<!-- /tableau -->
-
-30 000
-
-25 000
-
-20 000
-
-###### hectares
-
-15 000
-
-10 000
-
-5 000
-
-0
-
-###### Source: CEREMA / observatoire national de l'artificialisation, fichiers fonciers au 1er janvier 2021 (pour les années 2011 à 2020) et au 1er janvier 2022 (pour l'année 2021).
-
-###### Les fascicules visent à accompagner les acteurs concernés dans la mise en oeuvre de la réforme. Ils seront mis à jour régulièrement. Ils sont complémentaires des ressources documentaires en ligne sur le portail national de l’artificialisation4.
+Les fascicules visent à accompagner les acteurs concernés dans la mise en oeuvre de la réforme. Ils seront mis à jour régulièrement. Ils sont complémentaires des ressources documentaires en ligne sur le portail national de l’artificialisation4.
 
 \3. Témoignages de plusieurs acteurs engagés dans la construction d’un nouveau modèle d’aménagement durable : https://artificialisation. developpement-durable.gouv.fr/zero-artificialisation-nette-retours-dexperiences-en-video 4. Voir en particulier : https://artificialisation.developpement-durable.gouv.fr/bibliographie/guide-pratique-limiter-artificialisation-sols-sobriete-fonciere.
 
