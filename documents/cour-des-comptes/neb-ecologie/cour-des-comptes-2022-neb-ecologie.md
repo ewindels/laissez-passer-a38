@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 44
+    tableau: p044-t215
+    cellule: [Total, "Exécuté 2022 › AE"]
+    imprime: "3 026,3"
+    motif: "total incohérent : 828,1 + 1 800 + 230 + 230 = 3 088,1, et le taux d'exécution imprimé (97,8 %) ne donne ni l'un ni l'autre"
 ---
 
 <!-- p. 1 -->
