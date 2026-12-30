@@ -1,6 +1,6 @@
 cle: poste
-sens: un poste du produit d'un impôt ou d'une amende (par mode de recouvrement ou par assiette), ou du budget d'un organisme
-absent: tout le produit, ou tout le budget
+sens: un poste du produit d'un impôt ou d'une amende (par mode de recouvrement ou par assiette), du budget d'un organisme, ou des crédits d'un dispositif
+absent: tout le produit, tout le budget ou tous les crédits
 # Ancien slug « composante », hors vocabulaire. Les transferts à une administration vont dans
 # administration, pas ici.
 valeurs:
@@ -16,8 +16,10 @@ valeurs:
     nom: Hors prélèvement à la source
   exercice-courant:
     nom: Exercice courant
+    # pour le chèque énergie, les chèques de la campagne de l'année
   exercice-precedent:
     nom: Exercice précédent
+    # pour le chèque énergie, les chèques de la campagne de l'année d'avant
   exercice-anterieur:
     nom: Exercice antérieur
   plus-values-immobilieres:
@@ -180,3 +182,8 @@ valeurs:
     nom: "Contentieux contribution de 3 % sur les dividendes"
   contentieux-messer-cspe:
     nom: "Contentieux Messer (CSPE)"
+  frais-de-gestion:
+    nom: "Frais de gestion"
+  compensation-des-pertes-de-recettes:
+    nom: "Compensation des pertes de recettes"
+    # ce que les tarifs sociaux font perdre aux fournisseurs, hors frais de gestion

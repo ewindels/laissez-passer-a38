@@ -1799,6 +1799,9 @@ p395-t195	*			budget:budget-general grandeur:restes-a-payer programme:p174 unite
 p395-t195	0:0	2603932881		edition:2022 exercice:2022 publication:plr statut:realisation
 p395-t195	0:1	0		edition:2024 exercice:2022 publication:plf statut:realisation
 p395-t195	0:4	2058741830		edition:2024 exercice:2023 publication:plf statut:prevision
+p400	*			budget:budget-general dispositif:cheque-energie etape:plf exercice:2024 programme:p174 unite:euro
+p400	899 M€ en AE et [795 M€] en CP	795000000	1000000	grandeur:cp
+p400	Chèque énergie : [899 M€] en AE	899000000	1000000	grandeur:ae
 p434-t265	*			budget:budget-general grandeur:ae titre:t6 unite:euro
 p434-t265	0:2	34349736		action:p345-10 etape:lfi exercice:2023 maquette:2024
 p434-t265	1:2	875509601		action:p345-10 etape:plf exercice:2024

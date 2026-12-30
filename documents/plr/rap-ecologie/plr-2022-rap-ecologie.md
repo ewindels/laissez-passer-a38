@@ -18,7 +18,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 449
+    tableau: p449-t222
+    cellule: ["Crédits de paiement correspondants", "Campagne exceptionnelle 2021"]
+    imprime: "867,6 M€"
+    correct: "124,7 M€"
+    motif: "colonnes interverties : le texte de la page donne 124,7 M€ pour la campagne exceptionnelle de 2021, et la Cour des comptes (note d'exécution 2022, tableau n° 15) 867,6 M€ pour celle de 2022"
+  - page: 449
+    tableau: p449-t222
+    cellule: ["Crédits de paiement correspondants", "Campagne exceptionnelle 2022"]
+    imprime: "124,7 M€"
+    correct: "867,6 M€"
+    motif: "colonnes interverties : le texte de la page donne 867,6 M€ pour la campagne exceptionnelle de 2022, comme la Cour des comptes (note d'exécution 2022, tableau n° 15)"
 ---
 
 <!-- p. 1 -->

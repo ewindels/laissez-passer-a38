@@ -1,0 +1,19 @@
+lieu	position	valeur	facteur	tags
+*	*			budget:budget-general dispositif:cheque-energie mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
+p046-t149	*			etape:execution
+p046-t149	6:2	840000000	1000000	exercice:2024 grandeur:ae
+p046-t149	6:4	675000000	1000000	exercice:2025 grandeur:ae
+p046-t149	6:6	776000000	1000000	exercice:2024 grandeur:cp
+p046-t149	6:8	542000000	1000000	exercice:2025 grandeur:cp
+p054-t189	*			exercice:2025
+p054-t189	*:1			etape:plf
+p054-t189	*:2			etape:lfi
+p054-t189	*:4			etape:execution
+p054-t189	6:*			grandeur:ae
+p054-t189	12:*			grandeur:cp
+p054-t189	6:1	900000000	1000000	
+p054-t189	6:2	900000000	1000000	
+p054-t189	6:4	677200000	1000000	
+p054-t189	12:1	615000000	1000000	
+p054-t189	12:2	465000000	1000000	
+p054-t189	12:4	542400000	1000000	

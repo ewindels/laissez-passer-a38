@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:ecologie-developpement-et-mobilite-durables unite:euro
+*	*			mission:ecologie-developpement-et-mobilite-durables
+p012-t243	*			budget:budget-general unite:euro
 p012-t243	*:1			etape:lfi exercice:2016 grandeur:ae maquette:2017
 p012-t243	*:2			etape:plf exercice:2017 grandeur:ae
 p012-t243	*:4			etape:lfi exercice:2016 grandeur:cp maquette:2017
@@ -291,11 +292,12 @@ p012-t243	60:4	1679145
 p012-t243	60:5	1700000		
 p012-t243	61:2	20605323		
 p012-t243	61:5	20605323		
+p015-t243	*			budget:budget-general unite:euro
 p015-t243	35:1	9182345778		etape:lfi exercice:2016 grandeur:ae maquette:2017
 p015-t243	35:2	9615650977		etape:plf exercice:2017 grandeur:ae
 p015-t243	35:4	9163961272		etape:lfi exercice:2016 grandeur:cp maquette:2017
 p015-t243	35:5	9673186890		etape:plf exercice:2017 grandeur:cp
-p048-t255	*			etape:plf exercice:2017 grandeur:ae
+p048-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p048-t255	*:1			titre:t3
 p048-t255	*:2			titre:t5
 p048-t255	*:3			titre:t6
@@ -328,7 +330,7 @@ p048-t255	7:1	454981523
 p048-t255	7:2	127542252		
 p048-t255	7:3	2577487539		
 p048-t255	7:4	3160011314		
-p048-t509	*			etape:plf exercice:2017 grandeur:cp
+p048-t509	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p048-t509	*:1			titre:t3
 p048-t509	*:2			titre:t5
 p048-t509	*:3			titre:t6
@@ -361,7 +363,7 @@ p048-t509	7:1	457555158
 p048-t509	7:2	139974170		
 p048-t509	7:3	2584077539		
 p048-t509	7:4	3181606867		
-p049-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p049-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p049-t255	*:1			titre:t3
 p049-t255	*:2			titre:t5
 p049-t255	*:3			titre:t6
@@ -398,7 +400,7 @@ p049-t255	7:1	436336005
 p049-t255	7:2	163927029		
 p049-t255	7:3	2582171025		
 p049-t255	7:4	3182434059		
-p049-t508	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p049-t508	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p049-t508	*:1			titre:t3
 p049-t508	*:2			titre:t5
 p049-t508	*:3			titre:t6
@@ -435,7 +437,7 @@ p049-t508	7:1	430765928
 p049-t508	7:2	165894029		
 p049-t508	7:3	2585340325		
 p049-t508	7:4	3182000282		
-p053-t224	*			etape:plf exercice:2017
+p053-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p053-t224	*:2			grandeur:ae titre:hors-t2
 p053-t224	*:3			grandeur:ae
 p053-t224	*:5			grandeur:cp titre:hors-t2
@@ -475,7 +477,7 @@ p053-t224	7:2	3160011314
 p053-t224	7:3	3160011314		
 p053-t224	7:5	3181606867		
 p053-t224	7:6	3181606867		
-p121-t255	*			etape:plf exercice:2017 grandeur:ae
+p121-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p121-t255	*:1			titre:t3
 p121-t255	*:2			titre:t5
 p121-t255	*:3			titre:t6
@@ -509,7 +511,7 @@ p121-t255	6:1	54711000
 p121-t255	6:2	10271000		
 p121-t255	6:3	138398000		
 p121-t255	6:4	203380000		
-p121-t448	*			etape:plf exercice:2017 grandeur:cp
+p121-t448	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p121-t448	*:1			titre:t3
 p121-t448	*:2			titre:t5
 p121-t448	*:3			titre:t6
@@ -543,7 +545,7 @@ p121-t448	6:1	54641000
 p121-t448	6:2	6961000		
 p121-t448	6:3	138398000		
 p121-t448	6:4	200000000		
-p122-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p122-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p122-t255	*:1			titre:t3
 p122-t255	*:2			titre:t5
 p122-t255	*:3			titre:t6
@@ -578,7 +580,7 @@ p122-t255	6:1	53778611
 p122-t255	6:2	11138763		
 p122-t255	6:3	121096730		
 p122-t255	6:4	186014104		
-p122-t447	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p122-t447	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p122-t447	*:1			titre:t3
 p122-t447	*:2			titre:t5
 p122-t447	*:3			titre:t6
@@ -613,7 +615,7 @@ p122-t447	6:1	52267673
 p122-t447	6:2	10100228		
 p122-t447	6:3	121096730		
 p122-t447	6:4	183464631		
-p126-t224	*			etape:plf exercice:2017
+p126-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p126-t224	*:2			grandeur:ae titre:hors-t2
 p126-t224	*:3			grandeur:ae
 p126-t224	*:5			grandeur:cp titre:hors-t2
@@ -653,7 +655,7 @@ p126-t224	6:2	203380000
 p126-t224	6:3	203380000		
 p126-t224	6:5	200000000		
 p126-t224	6:6	200000000		
-p168-t255	*			etape:plf exercice:2017 grandeur:ae
+p168-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p168-t255	*:1			titre:t3
 p168-t255	*:2			titre:t5
 p168-t255	*:3			titre:t6
@@ -677,7 +679,7 @@ p168-t255	3:2	3068342
 p168-t255	3:3	108547581		
 p168-t255	3:4	1000000		
 p168-t255	3:5	279774579		
-p168-t407	*			etape:plf exercice:2017 grandeur:cp
+p168-t407	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p168-t407	*:1			titre:t3
 p168-t407	*:2			titre:t5
 p168-t407	*:3			titre:t6
@@ -701,7 +703,7 @@ p168-t407	3:2	3026254
 p168-t407	3:3	108497372		
 p168-t407	3:4	1000000		
 p168-t407	3:5	279774579		
-p169-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p169-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p169-t255	*:1			titre:t3
 p169-t255	*:2			titre:t5
 p169-t255	*:3			titre:t6
@@ -726,7 +728,7 @@ p169-t255	3:2	3026255
 p169-t255	3:3	94373541		
 p169-t255	3:4	1000000		
 p169-t255	3:5	275895797		
-p169-t407	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p169-t407	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p169-t407	*:1			titre:t3
 p169-t407	*:2			titre:t5
 p169-t407	*:3			titre:t6
@@ -751,7 +753,7 @@ p169-t407	3:2	3026255
 p169-t407	3:3	94371591		
 p169-t407	3:4	1000000		
 p169-t407	3:5	275895797		
-p173-t224	*			etape:plf exercice:2017
+p173-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p173-t224	*:2			grandeur:ae titre:hors-t2
 p173-t224	*:3			grandeur:ae
 p173-t224	*:5			grandeur:cp titre:hors-t2
@@ -776,7 +778,7 @@ p173-t224	3:2	279774579
 p173-t224	3:3	279774579		
 p173-t224	3:5	279774579		
 p173-t224	3:6	279774579		
-p248-t255	*			etape:plf exercice:2017 grandeur:ae
+p248-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p248-t255	*:1			titre:t3
 p248-t255	*:2			titre:t6
 p248-t255	0:*			action:p159-11
@@ -793,7 +795,7 @@ p248-t255	2:3	195241019
 p248-t255	3:1	502657712		
 p248-t255	3:2	15000		
 p248-t255	3:3	502672712		
-p248-t416	*			etape:plf exercice:2017 grandeur:cp
+p248-t416	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p248-t416	*:1			titre:t3
 p248-t416	*:2			titre:t6
 p248-t416	0:*			action:p159-11
@@ -810,7 +812,7 @@ p248-t416	2:3	195241019
 p248-t416	3:1	502727712		
 p248-t416	3:2	15000		
 p248-t416	3:3	502742712		
-p249-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p249-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p249-t255	*:1			titre:t3
 p249-t255	*:2			titre:t6
 p249-t255	1:*			action:p159-12
@@ -824,7 +826,7 @@ p249-t255	2:3	198241019
 p249-t255	3:1	293330794		
 p249-t255	3:2	16000		
 p249-t255	3:3	293346794		
-p249-t416	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p249-t416	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p249-t416	*:1			titre:t3
 p249-t416	*:2			titre:t6
 p249-t416	1:*			action:p159-12
@@ -838,7 +840,7 @@ p249-t416	2:3	198241019
 p249-t416	3:1	293330794		
 p249-t416	3:2	16000		
 p249-t416	3:3	293346794		
-p251-t224	*			etape:plf exercice:2017
+p251-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p251-t224	*:2			grandeur:ae titre:hors-t2
 p251-t224	*:3			grandeur:ae
 p251-t224	*:5			grandeur:cp titre:hors-t2
@@ -863,7 +865,7 @@ p251-t224	3:2	502672712
 p251-t224	3:3	502672712		
 p251-t224	3:5	502742712		
 p251-t224	3:6	502742712		
-p295-t255	*			etape:plf exercice:2017 grandeur:ae
+p295-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p295-t255	*:1			titre:t2
 p295-t255	*:2			titre:t3
 p295-t255	*:3			titre:t5
@@ -895,7 +897,7 @@ p295-t255	4:2	120002222
 p295-t255	4:3	4970000		
 p295-t255	4:4	70304000		
 p295-t255	4:5	240200595		
-p295-t453	*			etape:plf exercice:2017 grandeur:cp
+p295-t453	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p295-t453	*:1			titre:t2
 p295-t453	*:2			titre:t3
 p295-t453	*:3			titre:t5
@@ -927,7 +929,7 @@ p295-t453	4:2	123250724
 p295-t453	4:3	4970000		
 p295-t453	4:4	56474000		
 p295-t453	4:5	229619097		
-p296-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p296-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p296-t255	*:1			titre:t2
 p296-t255	*:2			titre:t3
 p296-t255	*:3			titre:t5
@@ -959,7 +961,7 @@ p296-t255	4:2	119897346
 p296-t255	4:3	3970000		
 p296-t255	4:4	116769195		
 p296-t255	4:5	282567603		
-p296-t453	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p296-t453	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p296-t453	*:1			titre:t2
 p296-t453	*:2			titre:t3
 p296-t453	*:3			titre:t5
@@ -991,7 +993,7 @@ p296-t453	4:2	122912618
 p296-t453	4:3	3970000		
 p296-t453	4:4	52369287		
 p296-t453	4:5	221182967		
-p299-t224	*			etape:plf exercice:2017
+p299-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p299-t224	*:1			grandeur:ae titre:t2
 p299-t224	*:2			grandeur:ae titre:hors-t2
 p299-t224	*:3			grandeur:ae
@@ -1027,7 +1029,7 @@ p299-t224	4:3	240200595
 p299-t224	4:4	44924373		
 p299-t224	4:5	184694724		
 p299-t224	4:6	229619097		
-p367-t255	*			etape:plf exercice:2017 grandeur:ae
+p367-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p367-t255	*:1			titre:t3
 p367-t255	*:2			titre:t6
 p367-t255	0:*			action:p174-01
@@ -1049,7 +1051,7 @@ p367-t255	3:3	1115563
 p367-t255	4:1	21570785		
 p367-t255	4:2	434700500		
 p367-t255	4:3	456271285		
-p367-t421	*			etape:plf exercice:2017 grandeur:cp
+p367-t421	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p367-t421	*:1			titre:t3
 p367-t421	*:2			titre:t6
 p367-t421	0:*			action:p174-01
@@ -1071,7 +1073,7 @@ p367-t421	3:3	1115563
 p367-t421	4:1	21570785		
 p367-t421	4:2	435400500		
 p367-t421	4:3	456971285		
-p368-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p368-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p368-t255	*:1			titre:t3
 p368-t255	*:2			titre:t6
 p368-t255	0:*			action:p174-01
@@ -1094,7 +1096,7 @@ p368-t255	3:3	1151842
 p368-t255	4:1	22528640		
 p368-t255	4:2	484702471		
 p368-t255	4:3	507231111		
-p368-t420	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p368-t420	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p368-t420	*:1			titre:t3
 p368-t420	*:2			titre:t6
 p368-t420	0:*			action:p174-01
@@ -1117,7 +1119,7 @@ p368-t420	3:3	1151842
 p368-t420	4:1	22539817		
 p368-t420	4:2	487045780		
 p368-t420	4:3	509585597		
-p374-t224	*			etape:plf exercice:2017
+p374-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p374-t224	*:2			grandeur:ae titre:hors-t2
 p374-t224	*:3			grandeur:ae
 p374-t224	*:5			grandeur:cp titre:hors-t2
@@ -1147,7 +1149,13 @@ p374-t224	4:2	456271285
 p374-t224	4:3	456271285		
 p374-t224	4:5	456971285		
 p374-t224	4:6	456971285		
-p403-t255	*			etape:plf exercice:2017 grandeur:ae
+p402-t358	*			edition:2017 indicateur:nombre-de-menages-beneficiaires-d-une-aide-aux-factures-d-energie point-de-vue:citoyen programme:p345 publication:plf unite:menage
+p402-t358	0:2	2500000		exercice:2014 statut:realisation
+p402-t358	0:3	3240000		exercice:2015 statut:realisation
+p402-t358	0:5	3460000		exercice:2016 statut:prevision
+p402-t358	0:6	3520000		exercice:2017 statut:prevision
+p402-t358	0:7	3520000		exercice:2017 statut:objectif
+p403-t255	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p403-t255	*:1			titre:t3
 p403-t255	*:2			titre:t6
 p403-t255	0:*			action:p345-01
@@ -1169,7 +1177,7 @@ p403-t255	4:3	5330000
 p403-t255	5:1	5330000		
 p403-t255	5:2	2542670000		
 p403-t255	5:3	2548000000		
-p403-t441	*			etape:plf exercice:2017 grandeur:cp
+p403-t441	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p403-t441	*:1			titre:t3
 p403-t441	*:2			titre:t6
 p403-t441	0:*			action:p345-01
@@ -1191,7 +1199,7 @@ p403-t441	4:3	5330000
 p403-t441	5:1	5330000		
 p403-t441	5:2	2542670000		
 p403-t441	5:3	2548000000		
-p404-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p404-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p404-t255	*:1			titre:t3
 p404-t255	*:2			titre:t6
 p404-t255	0:*			action:p345-01
@@ -1216,7 +1224,7 @@ p404-t255	5:3	5700000
 p404-t255	6:1	5700000		
 p404-t255	6:2	2043900000		
 p404-t255	6:3	2049600000		
-p404-t454	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p404-t454	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p404-t454	*:1			titre:t3
 p404-t454	*:2			titre:t6
 p404-t454	0:*			action:p345-01
@@ -1241,7 +1249,7 @@ p404-t454	5:3	5700000
 p404-t454	6:1	5700000		
 p404-t454	6:2	2043900000		
 p404-t454	6:3	2049600000		
-p406-t224	*			etape:plf exercice:2017
+p406-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p406-t224	*:2			grandeur:ae titre:hors-t2
 p406-t224	*:3			grandeur:ae
 p406-t224	*:5			grandeur:cp titre:hors-t2
@@ -1276,7 +1284,8 @@ p406-t224	5:2	2548000000
 p406-t224	5:3	2548000000		
 p406-t224	5:5	2548000000		
 p406-t224	5:6	2548000000		
-p428-t232	*			etape:plf exercice:2017 grandeur:ae
+p411	Chèque énergie : [56,7 M€]	56700000	1000000	budget:budget-general dispositif:cheque-energie etape:plf exercice:2017 grandeur:cp programme:p345 unite:euro
+p428-t232	*			budget:budget-general etape:plf exercice:2017 grandeur:ae unite:euro
 p428-t232	*:1			titre:t2
 p428-t232	*:2			titre:t3
 p428-t232	*:3			titre:t5
@@ -1350,7 +1359,7 @@ p428-t232	20:2	200618732
 p428-t232	20:3	5139380		
 p428-t232	20:4	16257487		
 p428-t232	20:5	2225340492		
-p429-t230	*			etape:plf exercice:2017 grandeur:cp
+p429-t230	*			budget:budget-general etape:plf exercice:2017 grandeur:cp unite:euro
 p429-t230	*:1			titre:t2
 p429-t230	*:2			titre:t3
 p429-t230	*:3			titre:t5
@@ -1424,7 +1433,7 @@ p429-t230	20:2	250449221
 p429-t230	20:3	4440749		
 p429-t230	20:4	16257487		
 p429-t230	20:5	2274472350		
-p430-t255	*			etape:lfi exercice:2016 grandeur:ae maquette:2017
+p430-t255	*			budget:budget-general etape:lfi exercice:2016 grandeur:ae maquette:2017 unite:euro
 p430-t255	*:1			titre:t2
 p430-t255	*:2			titre:t3
 p430-t255	*:3			titre:t5
@@ -1496,7 +1505,7 @@ p430-t255	19:2	438169168
 p430-t255	19:3	6855289		
 p430-t255	19:4	16685688		
 p430-t255	19:5	2405256310		
-p431-t252	*			etape:lfi exercice:2016 grandeur:cp maquette:2017
+p431-t252	*			budget:budget-general etape:lfi exercice:2016 grandeur:cp maquette:2017 unite:euro
 p431-t252	*:1			titre:t2
 p431-t252	*:2			titre:t3
 p431-t252	*:3			titre:t5
@@ -1568,7 +1577,7 @@ p431-t252	19:2	482778867
 p431-t252	19:3	5874484		
 p431-t252	19:4	16685688		
 p431-t252	19:5	2448885204		
-p434-t224	*			etape:plf exercice:2017
+p434-t224	*			budget:budget-general etape:plf exercice:2017 unite:euro
 p434-t224	*:1			grandeur:ae titre:t2
 p434-t224	*:2			grandeur:ae titre:hors-t2
 p434-t224	*:3			grandeur:ae

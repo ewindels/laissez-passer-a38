@@ -1,0 +1,61 @@
+lieu	position	valeur	facteur	tags
+p082-t199	*			unite:euro
+p082-t199	*:1			budget:budget-general etape:execution exercice:2016 grandeur:cp mission:ecologie-developpement-et-mobilite-durables programme:p345
+p082-t199	*:2			budget:budget-general etape:lfi exercice:2017 grandeur:cp mission:ecologie-developpement-et-mobilite-durables programme:p345
+p082-t199	*:3			edition:2016 exercice:2017 grandeur:charges-de-service-public-de-l-energie publication:rapport statut:prevision
+p082-t199	*:4			budget:budget-general etape:execution exercice:2017 grandeur:ae mission:ecologie-developpement-et-mobilite-durables programme:p345
+p082-t199	*:5			budget:budget-general etape:execution exercice:2017 grandeur:cp mission:ecologie-developpement-et-mobilite-durables programme:p345
+p082-t199	*:6			budget:budget-general etape:lfi exercice:2018 grandeur:cp mission:ecologie-developpement-et-mobilite-durables programme:p345
+p082-t199	*:7			edition:2017 exercice:2018 grandeur:charges-de-service-public-de-l-energie publication:rapport statut:prevision
+p082-t199	0:*			dispositif:dispositifs-sociaux-de-l-energie
+p082-t199	1:*			dispositif:tarif-de-premiere-necessite
+p082-t199	2:*			dispositif:contribution-des-fournisseurs-au-fonds-de-solidarite-pour-le-logement
+p082-t199	3:*			dispositif:tarif-special-de-solidarite
+p082-t199	4:*			dispositif:affichage-deporte-de-la-consommation-d-energie
+p082-t199	5:*			dispositif:cheque-energie
+p082-t199	6:*			dispositif:cheque-energie poste:frais-de-gestion
+p082-t199	0:1	308800000	1000000	
+p082-t199	0:2	440200000	1000000	
+p082-t199	0:3	440200000	1000000	
+p082-t199	0:4	446300000	1000000	
+p082-t199	0:5	446300000	1000000	
+p082-t199	0:6	172500000	1000000	
+p082-t199	0:7	173800000	1000000	
+p082-t199	1:1	212700000	1000000	
+p082-t199	1:2	294400000	1000000	
+p082-t199	1:3	294400000	1000000	
+p082-t199	1:4	298000000	1000000	
+p082-t199	1:5	298000000	1000000	
+p082-t199	1:6	93800000	1000000	
+p082-t199	1:7	106200000	1000000	
+p082-t199	2:1	21100000	1000000	
+p082-t199	2:2	28600000	1000000	
+p082-t199	2:3	28600000	1000000	
+p082-t199	2:4	28300000	1000000	
+p082-t199	2:5	28300000	1000000	
+p082-t199	2:6	29700000	1000000	
+p082-t199	2:7	29700000	1000000	
+p082-t199	3:1	74900000	1000000	
+p082-t199	3:2	108700000	1000000	
+p082-t199	3:3	108700000	1000000	
+p082-t199	3:4	111600000	1000000	
+p082-t199	3:5	111600000	1000000	
+p082-t199	3:6	48900000	1000000	
+p082-t199	3:7	37800000	1000000	
+p082-t199	4:1	0	1000000	
+p082-t199	4:2	8500000	1000000	
+p082-t199	4:3	8500000	1000000	
+p082-t199	4:4	8400000	1000000	
+p082-t199	4:5	8400000	1000000	
+p082-t199	4:6	100000	1000000	
+p082-t199	4:7	100000	1000000	
+p082-t199	5:1	21700000	1000000	
+p082-t199	5:2	56700000	1000000	
+p082-t199	5:4	25600000	1000000	
+p082-t199	5:5	24500000	1000000	
+p082-t199	5:6	581100000	1000000	
+p082-t199	6:1	2700000	1000000	
+p082-t199	6:2	2000000	1000000	
+p082-t199	6:4	3000000	1000000	
+p082-t199	6:5	1900000	1000000	
+p082-t199	6:6	13000000	1000000	

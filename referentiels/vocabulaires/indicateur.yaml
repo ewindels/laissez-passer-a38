@@ -229,3 +229,7 @@ valeurs:
     # la source imprime « Nb » et dit l'unité dans le libellé (ha/M€)
     implique:
       unite: hectare-par-million-d-euros
+  nombre-de-menages-beneficiaires-d-une-aide-aux-factures-d-energie:
+    nom: Nombre de ménages bénéficiaires d'une aide aux factures d'énergie
+    # indicateur 1.1 du programme 345 jusqu'en 2018 : « Nombre de ménages bénéficiaires » des tarifs sociaux ou du chèque
+    # énergie

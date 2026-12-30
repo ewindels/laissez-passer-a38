@@ -1,5 +1,8 @@
 lieu	position	valeur	facteur	tags
 *	*			statut:realisation
+p266	*			dispositif:cheque-energie-campagne-annuelle exercice:2024 situation:attribution-automatique
+p266	En 2024, [5,5] millions de ménages ont reçu automatiquement	5500000	1000000	grandeur:beneficiaires unite:menage
+p266	pour un montant de chèques émis de [821 M€]	821000000	1000000	grandeur:montant-des-cheques-emis unite:euro
 p269-t117	*			dispositif:maprimerenov-par-geste grandeur:dossiers territoire:france-metropolitaine
 p269-t117	*:1			exercice:2020 unite:nombre
 p269-t117	*:2			exercice:2021 unite:nombre

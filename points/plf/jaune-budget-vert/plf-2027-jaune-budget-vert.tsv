@@ -1,5 +1,13 @@
 lieu	position	valeur	facteur	tags
-p302-t490	*			dispositif:composante-carbone edition:2027 grandeur:recette-nette impot:accise-sur-les-energies publication:plf statut:realisation unite:euro
+*	*			statut:realisation
+p266	*			dispositif:cheque-energie-campagne-annuelle exercice:2025
+p266	En 2025, [3,8] millions de ménages ont reçu automatiquement	3800000	1000000	grandeur:beneficiaires situation:attribution-automatique unite:menage
+p266	pour un montant total de chèques émis de [635 M€]	635000000	1000000	grandeur:montant-des-cheques-emis unite:euro
+p267	*			dispositif:cheque-energie-campagne-annuelle edition:2027 exercice:2026 publication:plf
+p267	En 2026, [4,46] millions de ménages ont reçu automatiquement	4460000	1000000	grandeur:beneficiaires situation:attribution-automatique unite:menage
+p267	pour un montant de chèques émis de [18 M€]	18000000	1000000	grandeur:montant-des-cheques-emis situation:attribution-sur-demande unite:euro
+p267	pour un montant de chèques émis de [682 M€]	682000000	1000000	grandeur:montant-des-cheques-emis situation:attribution-automatique unite:euro
+p302-t490	*			dispositif:composante-carbone edition:2027 grandeur:recette-nette impot:accise-sur-les-energies publication:plf unite:euro
 p302-t490	0:1	1300000000	1000000000	exercice:2014
 p302-t490	0:2	2600000000	1000000000	exercice:2015
 p302-t490	0:3	4100000000	1000000000	exercice:2016

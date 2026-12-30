@@ -647,3 +647,42 @@ valeurs:
     - Fonds de recyclage des friches
     # l'aide de l'État au recyclage des friches : le « fonds friches » du plan de relance (P362) en 2021 et 2022, puis
     # la mesure « recyclage foncier » du fonds vert (P380) depuis 2023
+  cheque-energie:
+    nom: Chèque énergie
+    # tous les chèques : la campagne annuelle, les chèques exceptionnels (2021, 2022, fioul, bois) et l'aide spécifique
+    # aux résidences sociales. Expérimenté dans quatre départements en 2016 et 2017, généralisé en 2018
+  cheque-energie-campagne-annuelle:
+    nom: Chèque énergie, campagne annuelle
+    alias:
+    - Chèque énergie classique
+    - Chèque énergie standard
+    # les chèques envoyés aux ménages chaque année, hors chèques exceptionnels et hors aide spécifique
+  cheque-energie-exceptionnel:
+    nom: Chèque énergie exceptionnel
+    # les chèques de décembre 2021 et de décembre 2022, hors chèques fioul et bois
+  cheque-fioul:
+    nom: Chèque fioul
+  cheque-bois:
+    nom: Chèque bois
+  dispositifs-sociaux-de-l-energie:
+    nom: Dispositifs sociaux de l'électricité et du gaz
+    # hors chèque énergie : les tarifs sociaux (jusqu'en 2017), la contribution des fournisseurs au fonds de solidarité
+    # pour le logement, l'affichage déporté et les réductions sur les services, que l'État compense aux fournisseurs
+  tarifs-sociaux-de-l-energie:
+    nom: Tarifs sociaux de l'électricité et du gaz
+    # le tarif de première nécessité et le tarif spécial de solidarité ensemble, remplacés par le chèque énergie en 2018
+  tarif-de-premiere-necessite:
+    nom: Tarif de première nécessité (électricité)
+    alias: ['TPN']
+  tarif-special-de-solidarite:
+    nom: Tarif spécial de solidarité (gaz)
+    alias: ['TSS']
+  contribution-des-fournisseurs-au-fonds-de-solidarite-pour-le-logement:
+    nom: Contribution des fournisseurs au fonds de solidarité pour le logement
+    alias: ['FSL']
+    # la part que l'État compense aux fournisseurs d'énergie, pas les aides du fonds
+  affichage-deporte-de-la-consommation-d-energie:
+    nom: Affichage déporté de la consommation d'énergie
+  autres-dispositifs-sociaux-de-l-energie:
+    nom: Autres dispositifs sociaux de l'électricité et du gaz
+    # hors contribution au fonds de solidarité pour le logement et hors affichage déporté
