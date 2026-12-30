@@ -1,6 +1,7 @@
 lieu	position	valeur	facteur	tags
-*	*			financeur:fonds-de-solidarite-vieillesse grandeur:depense prestation:minimum-contributif
-p153-t077	*			regime:regime-general
+*	*			grandeur:depense prestation:minimum-contributif
+p130	qui s’établissaient à environ [7 Md€] en 2015	7000000000	1000000000	exercice:2015 statut:realisation unite:euro
+p153-t077	*			financeur:fonds-de-solidarite-vieillesse regime:regime-general
 p153-t077	76:1	3400000000	1000000	exercice:2014 statut:realisation unite:euro
 p153-t077	76:2	0		calcul:evolution exercice:2014 statut:realisation
 p153-t077	76:3	3400000000	1000000	exercice:2015 statut:realisation unite:euro
@@ -9,6 +10,7 @@ p153-t077	76:5	3077000000	1000000	edition:2016 exercice:2016 publication:ccss st
 p153-t077	76:6	-9.5		calcul:evolution edition:2016 exercice:2016 publication:ccss statut:prevision
 p153-t077	76:7	3079000000	1000000	edition:2016 exercice:2017 publication:ccss statut:prevision unite:euro
 p153-t077	76:8	0.1		calcul:evolution edition:2016 exercice:2017 publication:ccss statut:prevision
+p161-t362	*			financeur:fonds-de-solidarite-vieillesse
 p161-t362	12:1	3900000000	1000000	exercice:2014 statut:realisation unite:euro
 p161-t362	12:2	0		calcul:evolution exercice:2014 statut:realisation
 p161-t362	12:3	3900000000	1000000	exercice:2015 statut:realisation unite:euro
@@ -17,7 +19,7 @@ p161-t362	12:5	3477000000	1000000	edition:2016 exercice:2016 publication:ccss st
 p161-t362	12:6	-10.9		calcul:evolution edition:2016 exercice:2016 publication:ccss statut:prevision
 p161-t362	12:7	3479000000	1000000	edition:2016 exercice:2017 publication:ccss statut:prevision unite:euro
 p161-t362	12:8	0.1		calcul:evolution edition:2016 exercice:2017 publication:ccss statut:prevision
-p203-t078	*			regime:independants
+p203-t078	*			financeur:fonds-de-solidarite-vieillesse regime:independants
 p203-t078	42:1	100000000	1000000	exercice:2014 statut:realisation unite:euro
 p203-t078	42:2	0		calcul:evolution exercice:2014 statut:realisation
 p203-t078	42:3	100000000	1000000	exercice:2015 statut:realisation unite:euro

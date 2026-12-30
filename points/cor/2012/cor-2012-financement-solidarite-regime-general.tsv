@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+*	*			prestation:minimum-contributif regime:regime-general
+p004	minimum contributif peut être aisément identifié ([5 Mds€] en 2009)	5000000000	1000000000	exercice:2009 grandeur:depense statut:realisation unite:euro
+p005-t112	5:1	3000000000	1000000000	exercice:2011 financeur:fonds-de-solidarite-vieillesse grandeur:depense statut:realisation unite:euro
+p005-t112	6:1	2600000000	1000000000	edition:2012 exercice:2011 financeur:caisse-nationale-d-assurance-vieillesse grandeur:cout methode:estimation-contrefactuelle publication:rapport statut:realisation unite:euro

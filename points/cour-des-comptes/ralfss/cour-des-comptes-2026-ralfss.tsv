@@ -59,7 +59,7 @@ p301-t208	*:1			grandeur:beneficiaires unite:retraite
 p301-t208	*:2			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p301-t208	*:3			grandeur:depense unite:euro
 p301-t208	0:*			prestation:minimum-contributif regime:regime-general
-p301-t208	1:*			prestation:minimum-contributif regime:msa
+p301-t208	1:*			prestation:minimum-contributif regime:msa-salaries
 p301-t208	2:*			prestation:minimum-garanti regime:sre
 p301-t208	3:*			prestation:minimum-garanti regime:cnracl
 p301-t208	4:*			prestation:pension-majoree-de-reference regime:msa

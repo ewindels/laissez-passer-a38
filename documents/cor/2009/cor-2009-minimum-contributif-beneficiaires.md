@@ -50,7 +50,7 @@ Rédacteur : J.Couhin et I.Bridenne
 
 # DIFFUSION : Secrétariat général du Conseil d’orientation des retraites
 
-[^110]: 110 AVENUE DE FLANDRE 75951 PARIS CEDEX 19 TEL 08.21.10.75.00
+110 AVENUE DE FLANDRE 75951 PARIS CEDEX 19 TEL 08.21.10.75.00
 
 <!-- p. 4 -->
 
@@ -111,17 +111,20 @@ Au 31 décembre 2008, près de 4,4 millions de prestataires du régime général
 - **Note** : * Droits directs contributifs : pensions normales, pour inaptitude au travail et pour ex-invalides. Source : « Les principaux chiffres du régime général au 31 décembre 2008 », CNAV (Champ : métropole et DOM). Parmi la population de prestataires au 31 décembre 2008, une femme sur deux voit sa pension de droit propre portée au minimum contributif et les bénéficiaires du minimum contributif sont majoritairement des femmes (70 % des cas)4. Les hommes bénéficiaires du minimum contributif sont en grande majorité des polypensionnés. Leur passage au régime général se caractérise par une courte durée d’assurance validée au sein du régime général et de faibles rémunérations, ce qui explique le bénéfice du minimum contributif.
 <!-- /tableau -->
 
-Tableau 3 - Répartition des retraités sur le stock 2007 selon le genre et le fait d’être polypensionné Source : Echantillon 2006 au 1/20e avec mise à jour du flux de prestataires 2007. Le minimum contributif a été mis en place en 1983. L’ensemble du stock de retraités n’en a donc pas bénéficié. La part de bénéficiaires croît d’année en année avec la montée en charge du dispositif : près de 20 % en 1990, 33 % en 2000 et  38 % en 2008. La part de bénéficiaires du minimum contributif au sein du flux de nouveaux retraités donne un ordre de grandeur de la couverture du minimum contributif au terme de la montée en charge du dispositif.
+Le minimum contributif a été mis en place en 1983. L’ensemble du stock de retraités n’en a donc pas bénéficié. La part de bénéficiaires croît d’année en année avec la montée en charge du dispositif : près de 20 % en 1990, 33 % en 2000 et  38 % en 2008. La part de bénéficiaires du minimum contributif au sein du flux de nouveaux retraités donne un ordre de grandeur de la couverture du minimum contributif au terme de la montée en charge du dispositif.
 
 <!-- tableau id=p006-t406 pages=6 -->
+- **Titre** : Tableau 3 - Répartition des retraités sur le stock 2007 selon le genre et le fait d’être polypensionné
 |  | Ensemble | monopensionnés | polypensionnés |
 | --- | --- | --- | --- |
 | Parmi le stock 2007 | 100 % | 59 % | 41 % |
 | › Hommes | 100 % | 51 % | 49 % |
-| ›› Femmes | 100 % | 67 % | 33 % |
-| › Parmi les bénéficiaires du minimum contributif | 100 % | 49 % | 51 % |
-| ›› Hommes | 100 % | 28 % | 72 % |
+| › Femmes | 100 % | 67 % | 33 % |
+| Parmi les bénéficiaires du minimum contributif | 100 % | 49 % | 51 % |
+| › Hommes | 100 % | 28 % | 72 % |
 | › Femmes | 100 % | 61 % | 39 % |
+
+- **Source** : Echantillon 2006 au 1/20e avec mise à jour du flux de prestataires 2007.
 <!-- /tableau -->
 
 [^4]: 4 Les retraités de droit direct du régime général sont composés de 51% de femmes et de 49% d’hommes.
@@ -134,26 +137,25 @@ Tableau 3 - Répartition des retraités sur le stock 2007 selon le genre et le f
 
 Sur le flux 2008 de nouveaux retraités de droit direct du régime général, 42 % des nouvelles pensions attribuées sont portées au minimum contributif. Si l’on exclut les pensions liquidées au titre de la retraite anticipée, cette proportion est de 45,6 % du flux de nouvelles attributions de droits directs contributifs.
 
-Tableau 4 – La part des bénéficiaires du minimum contributif
-
 <!-- tableau id=p007-t234 pages=7 -->
-- **Titre** : parmi les nouveaux retraités de l’année 2008
+- **Titre** : Tableau 4 – La part des bénéficiaires du minimum contributif parmi les nouveaux retraités de l’année 2008
 
 | En 2008 | Hommes | Femmes | Hommes et Femmes |
 | --- | --- | --- | --- |
 | Proportion par rapport à l’ensemble des bénéficiaires de droits directs contributifs* y compris les départs avant 60 ans | 29,0 % | 56,9 % | 42,2 % |
-| › Proportion par rapport à l’ensemble des bénéficiaires de droits directs contributifs* départs avant 60 ans exclus | 31,9 % | 58,7 % | 45,6 % |
+| Proportion par rapport à l’ensemble des bénéficiaires de droits directs contributifs* départs avant 60 ans exclus | 31,9 % | 58,7 % | 45,6 % |
 
 - **Note** : * Droits directs contributifs : pensions normales, pour inaptitude au travail et pour ex-invalides Source : « Les principaux chiffres du régime général au 31 décembre 2008 », CNAV (Champ : métropole et DOM) 57 % des femmes retraitées du flux 2008 sont bénéficiaires du minimum contributif. Comme cela a été constaté pour le stock, les bénéficiaires du minimum contributif parmi le flux 2008 sont plus souvent polypensionnés (57 % des cas, en particulier 74 % parmi les hommes).
 <!-- /tableau -->
 
-Tableau 5 – Répartition des retraités du flux 2008 selon le genre Source : « Les principaux chiffres du régime général au 31 décembre 2008 », CNAV (Champ : métropole et DOM)
-
 <!-- tableau id=p007-t456 pages=7 -->
+- **Titre** : Tableau 5 – Répartition des retraités du flux 2008 selon le genre
 |  | Ensemble | Hommes | Femmes |
 | --- | --- | --- | --- |
 | Parmi le flux 2008 | 100 % | 53 % | 47 % |
-| › Parmi les bénéficiaires du minimum contributif | 100 % | 36 % | 64 % |
+| Parmi les bénéficiaires du minimum contributif | 100 % | 36 % | 64 % |
+
+- **Source** : « Les principaux chiffres du régime général au 31 décembre 2008 », CNAV (Champ : métropole et DOM)
 <!-- /tableau -->
 
 <!-- tableau id=p007-t557 pages=7 -->
@@ -164,7 +166,7 @@ Tableau 5 – Répartition des retraités du flux 2008 selon le genre Source : �
 | Parmi le flux 2007 | 100 % | 54 % | 46 % |
 | › Hommes | 100 % | 48 % | 52 % |
 | › femmes | 100 % | 60 % | 40 % |
-| › Parmi les bénéficiaires du minimum contributif | 100 % | 43 % | 57 % |
+| Parmi les bénéficiaires du minimum contributif | 100 % | 43 % | 57 % |
 | › Hommes | 100 % | 26 % | 74 % |
 | › femmes | 100 % | 52 % | 48 % |
 
@@ -407,98 +409,33 @@ Source : Table de projection au1/20e retenue pour les projections CCSS de septem
 
 <!-- p. 14 -->
 
-ANNEXE  1   - Formule du minimum contributif AVANT REFORME 2003
+# ANNEXE 1 - Formule du minimum contributif
 
-⎞ ⎜⎜ ⎝
+## AVANT REFORME 2003
 
-⎛
+MICO = minimum entier non majoré x MIN (1 ; durée validée au RG / durée de proratisation)
 
-RG au validée durée , 1
-
-MICO = minimum entier non majoré x MIN ⎟⎟ ⎠
-
-ion proratisat de durée
+## APRES REFORME 2003
 
 <!-- tableau id=p014-t199 pages=14 -->
-- **Titre** : APRES REFORME 2003
+- **Titre** : Formule de calcul appliquée à partir du 1er septembre 2005
 
-|  |
-| --- |
-| Formule de calcul appliquée à partir du 1er septembre 2005 |
-| Monopensionnés et polypensionnés avec durée TR Polypensionnés avec durée TR > 160 trimestres <= 160 trimestres (durée taux plein) (durée taux plein) |
-| MICO = MICO = minimum entier non majoré minimum entier non majoré ⎛ ⎞ ⎛ ⎞ durée validée au RG durée validée au RG ⎜⎜ ⎟⎟ ⎜⎜ ⎟⎟ 1 , x MIN x durée de proratisat ion durée validée tous régimes ⎝ ⎠ ⎝ ⎠ + majoration + majoration ⎛ ⎞ durée cot isée au RG ⎜⎜ ⎟⎟ 1 , x MIN ⎛ ⎞ durée validée au RG durée de proratisat ion ⎝ ⎠ ⎜⎜ ⎟⎟ x durée validée tous régimes ⎝ ⎠ ⎛ ⎞ durée cot isée tous régimes ⎜⎜ ⎟⎟ 1 , x MIN durée de proratisat ion ⎝ ⎠ |
+| Monopensionnés et polypensionnés avec durée TR <= 160 trimestres (durée taux plein) | Polypensionnés avec durée TR > 160 trimestres (durée taux plein) |
+| --- | --- |
+| MICO = minimum entier non majoré x MIN (1 ; durée validée au RG / durée de proratisation) + majoration x MIN (1 ; durée cotisée au RG / durée de proratisation) | MICO = minimum entier non majoré x (durée validée au RG / durée validée tous régimes) + majoration x (durée validée au RG / durée validée tous régimes) x MIN (1 ; durée cotisée tous régimes / durée de proratisation)<br>NB : lorsque durée cotisée TR >= durée de proratisation, le dernier ratio vaut 1. |
 <!-- /tableau -->
+
+RG = Régime général, TR = Tous régimes
+
+## A PARTIR DU 1er AVRIL 2009
 
 <!-- tableau id=p014-t506 pages=14 -->
-- **Titre** : NB : lorsque durée cotisée TR >= durée de proratisation, le dernier ratio vaut 1. RG = Régime général, TR = Tous régimes A PARTIR DU 1er AVRIL 2009
+- **Titre** : Formule de calcul appliquée à partir du 1er avril 2009
 
-|  |
-| --- |
-| Formule de calcul appliquée à partir du 1er avril 2009 |
-| Monopensionnés et polypensionnés avec durée TR Polypensionnés avec durée TR > 160 trimestres <= 160 trimestres (durée taux plein) (durée taux plein) |
+| Monopensionnés et polypensionnés avec durée TR <= 160 trimestres (durée taux plein) | Polypensionnés avec durée TR > 160 trimestres (durée taux plein) |
+| --- | --- |
+| MICO = minimum entier non majoré x MIN (1 ; durée validée au RG / durée de proratisation) + majoration x MIN (1 ; durée cotisée au RG / durée de proratisation) x (durée cotisée tous régimes >= 120) | MICO = minimum entier non majoré x (durée validée au RG / durée validée tous régimes) + majoration x (durée validée au RG / durée validée tous régimes) x MIN (1 ; durée cotisée tous régimes / durée de proratisation) x (durée cotisée tous régimes >= 120)<br>NB : lorsque durée cotisée TR >= durée de proratisation, le dernier ratio vaut 1. |
 <!-- /tableau -->
-
-MICO = minimum entier non majoré
-
-MICO = minimum entier non majoré
-
-⎞ ⎜⎜ ⎝
-
-⎛
-
-RG au validée durée , 1
-
-⎞ ⎜⎜ ⎝
-
-⎛
-
-RG au validée durée
-
-x MIN ⎟⎟ ⎠
-
-x ⎟⎟ ⎠
-
-ion proratisat de durée
-
-régimes tous validée durée
-
-+ majoration
-
-+ majoration
-
-⎞ ⎜⎜ ⎝
-
-⎛
-
-RG au isée durée cot , 1
-
-⎞ ⎜⎜ ⎝
-
-⎛
-
-RG au validée durée
-
-x MIN ⎟⎟ ⎠
-
-x ⎟⎟ ⎠
-
-ion proratisat de durée
-
-régimes tous validée durée
-
-x (durée cotisée tous régimes >= 120)
-
-⎞ ⎜⎜ ⎝
-
-⎛
-
-régimes tous isée durée cot , 1
-
-x MIN ⎟⎟ ⎠
-
-ion proratisat de durée
-
-x (durée cotisée tous régimes >= 120) NB : lorsque durée cotisée TR >= durée de proratisation, le dernier ratio vaut 1.
 
 <!-- p. 15 -->
 
@@ -510,21 +447,21 @@ x (durée cotisée tous régimes >= 120) NB : lorsque durée cotisée TR >= dur�
 |  | Durée validée au RG au titre du minimum contributif | Durée cotisée au RG au titre du minimum contributif |
 | --- | --- | --- |
 | Périodes de cotisations à l’assurance vieillesse obligatoire | X | X |
-| › Cotisations arriérées | X | X |
-| › Périodes reconnues équivalentes | Non | Non |
-| ›› Périodes assimilées | X | Non |
-| ›› Majoration d’assurance enfant | X | Non |
-| ›› Majoration de durée d'assurance + 65 ans | X | Non |
-| ››› Assurance volontaire vieillesse | X | X |
-| ››› Rachats de cotisations | X | X |
-| ››› Validation gratuite (loi du 26 décembre 1964) | X | X |
-| ››› Versement pour la retraite au titre du taux de liquidation et de la proratisation | X | X |
-| › Versement pour la retraite au titre du taux uniquement | Non | Non |
-| ›› AVPF | X | Non |
-| ››› Congé formation | X | X |
-| ››› Périodes validées par présomption | X | X |
-| ››› Stagiaires de la formation professionnelle | X | X |
-| › Périodes cotisées autres régimes obligatoires | Non | Non |
+| Cotisations arriérées | X | X |
+| Périodes reconnues équivalentes | Non | Non |
+| Périodes assimilées | X | Non |
+| Majoration d’assurance enfant | X | Non |
+| Majoration de durée d'assurance + 65 ans | X | Non |
+| Assurance volontaire vieillesse | X | X |
+| Rachats de cotisations | X | X |
+| Validation gratuite (loi du 26 décembre 1964) | X | X |
+| Versement pour la retraite au titre du taux de liquidation et de la proratisation | X | X |
+| Versement pour la retraite au titre du taux uniquement | Non | Non |
+| AVPF | X | Non |
+| Congé formation | X | X |
+| Périodes validées par présomption | X | X |
+| Stagiaires de la formation professionnelle | X | X |
+| Périodes cotisées autres régimes obligatoires | Non | Non |
 
 - **Source** : Circulaire CNAV n° 2005-30 du 4 juillet 2005
 <!-- /tableau -->

@@ -15,7 +15,7 @@ p225-t132	74:5	3400000000	1000000	edition:2013 exercice:2013 publication:ccss st
 p225-t132	74:6	0		calcul:evolution edition:2013 exercice:2013 publication:ccss statut:prevision
 p225-t132	74:7	3400000000	1000000	edition:2013 exercice:2014 publication:ccss statut:prevision unite:euro
 p225-t132	74:8	0		calcul:evolution edition:2013 exercice:2014 publication:ccss statut:prevision
-p257-t118	*			regime:msa
+p257-t118	*			regime:msa-salaries
 p257-t118	60:1	400000000	1000000	exercice:2011 statut:realisation unite:euro
 p257-t118	60:3	400000000	1000000	exercice:2012 statut:realisation unite:euro
 p257-t118	60:4	0		calcul:evolution exercice:2012 statut:realisation

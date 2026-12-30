@@ -1,0 +1,17 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2006 prestation:minimum-contributif statut:realisation
+p373	au titre des MICO à [4,7 Md€] (hors RSI)	4700000000	1000000000	grandeur:depense regime:regime-general-et-salaries-agricoles unite:euro
+p373	peut être estimé à près de [4,4 millions] de personnes	4400000	1000000	grandeur:beneficiaires unite:retraite
+p373-t336	*:1			grandeur:beneficiaires unite:retraite
+p373-t336	*:2			grandeur:beneficiaires situation:monopensionne unite:retraite
+p373-t336	*:3			grandeur:depense unite:euro
+p373-t336	0:*			regime:regime-general
+p373-t336	1:*			regime:independants
+p373-t336	2:*			regime:msa-salaries
+p373-t336	0:1	3940000	1000	
+p373-t336	0:2	2033000	1000	
+p373-t336	0:3	4100000000	1000000000	
+p373-t336	1:1	384000	1000	
+p373-t336	2:1	1233000	1000	
+p373-t336	2:2	128000	1000	
+p373-t336	2:3	600000000	1000000000	

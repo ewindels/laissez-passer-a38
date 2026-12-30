@@ -48,22 +48,22 @@ Différents mécanismes de solidarité (hors réversion) existent au sein du ré
 <!-- tableau id=p005-t112 pages=5 -->
 - **Titre** : Tableau 1 : Financement des dispositifs de solidarité du régime général par financeur
 
-| Dispositifs › AVPF enfants, handicapés, congé soutien familial | Financeur et montants 2011** › CNAF (+ CNSA) Prise en charge de cotisations : 4,4 Mds€ | Synthèse › CNAF 8,1 Mds€ |
+| Dispositifs | Financeur et montants 2011** | Synthèse |
 | --- | --- | --- |
-| Majorations de pension | CNAF via FSV Prise en charge de prestations : 3,7 Mds€ | 28 % |
-| › PA maladie, maternité, invalidité, AT-MP | FSV Prise en charge de cotisations : 1,2 Md€ |  |
-| ›› PA « chômage »* (indemnisé et non indemnisé) | FSV Prise en charge de cotisations : 9,0 Mds€ | FSV |
-| › PA service national ou actif, |  | 13,3 Mds€ |
-| ›› volontariat civil, anciens combattants Afrique du Nord | FSV (~0) | 45 % |
-| ›› Minimum contributif | FSV montant forfaitaire : 3 Mds€ |  |
-|  | CNAV estimation : 2,6 Mds€ |  |
-| › MDA | CNAV estimation : 5,3 Mds€ | CNAV 7,9 Mds€ + (?) |
-| ›› PA congés de conversion, prisonniers, déportés, etc. | CNAV (?) | 27 % |
-| ›› Périodes reconnues équivalentes | CNAV (?) |  |
-| ›› PA volontariat associatif | Etat (?) |  |
-| › Stagiaires de la formation professionnelle | Etat (?) | Etat (?) |
-| ›› Sportifs de haut niveau | Etat (?) |  |
-| ›› PA préretraites amiante CAATA | FCAATA (~0) |  |
+| AVPF enfants, handicapés, congé soutien familial | CNAF (+ CNSA) Prise en charge de cotisations : 4,4 Mds€ | CNAF 8,1 Mds€ 28 % |
+| Majorations de pension | CNAF via FSV Prise en charge de prestations : 3,7 Mds€ | CNAF 8,1 Mds€ 28 % |
+| PA maladie, maternité, invalidité, AT-MP | FSV Prise en charge de cotisations : 1,2 Md€ | FSV 13,3 Mds€ 45 % |
+| PA « chômage »* (indemnisé et non indemnisé) | FSV Prise en charge de cotisations : 9,0 Mds€ | FSV 13,3 Mds€ 45 % |
+| PA service national ou actif, volontariat civil, anciens combattants Afrique du Nord | FSV (~0) | FSV 13,3 Mds€ 45 % |
+| Minimum contributif | FSV montant forfaitaire : 3 Mds€ | FSV 13,3 Mds€ 45 % |
+| Minimum contributif | CNAV estimation : 2,6 Mds€ | CNAV 7,9 Mds€ + (?) 27 % |
+| MDA | CNAV estimation : 5,3 Mds€ | CNAV 7,9 Mds€ + (?) 27 % |
+| PA congés de conversion, prisonniers, déportés, etc. | CNAV (?) | CNAV 7,9 Mds€ + (?) 27 % |
+| Périodes reconnues équivalentes | CNAV (?) | CNAV 7,9 Mds€ + (?) 27 % |
+| PA volontariat associatif | Etat (?) | Etat (?) |
+| Stagiaires de la formation professionnelle | Etat (?) | Etat (?) |
+| Sportifs de haut niveau | Etat (?) | Etat (?) |
+| PA préretraites amiante CAATA | FCAATA (~0) |  |
 | TOTAL | 29,3 Mds€ | 29,3 Mds€ |
 
 - **Note** : * PA = « périodes assimilées ». Sont inclus dans cette catégorie PA « chômage » (au sens large) les dispositifs suivants : allocation de retour à l’emploi (ARE), ex-allocation d’insertion (AI), allocation temporaire d’attente (ATA), allocation de solidarité spécifique (ASS), congé de reclassement, convention de reclassement personnalisé (CRP), chômeurs en formation (AREF), préretraites Etat (AS-FNE), CATS, allocation équivalent retraite (AER). ** Source : Rapport de la Commission des comptes de la Sécurité sociale d’octobre 2012 pour les montants non estimés.
@@ -80,20 +80,18 @@ Différents mécanismes de solidarité (hors réversion) existent au sein du ré
 <!-- tableau id=p007-t113 pages=7 -->
 - **Titre** : Tableau 2 : Structure du financement des dispositifs de solidarité par type de recettes
 
-| CNAF 8,1 Mds€ 28 % |  | Cotisations : 5,3 Mds€ | Cotisations 12,0 Mds€ 41 % |
+| Financeur | Recette | Montant | Part |
 | --- | --- | --- | --- |
-|  |  | 66 % |  |
-|  |  | CSG : 1,5 Md€ |  |
-|  |  | 18 % |  |
-|  |  | Autres ITAF* : 1,3 Md€ |  |
-|  |  | 16 % |  |
-| › FSV 13,3 Mds€ 45 % |  | CSG : 9,1 Mds€ |  |
-| › |  | 69 % |  |
-| ›› |  | Autres ITAF : 4,2 Mds€ | CSG 10,6 Mds€ 36 % |
-| › |  | 31 % |  |
-| ›› CNAV 7,9 Mds€ 27 % |  | Cotisations : 6,7 Mds€ |  |
-| › |  | 85 % |  |
-| ›› | Autres ITAF* : 1,2 Md€ 15 % |  | Autres ITAF 6,7 Mds€ 23 % |
+| CNAF 8,1 Mds€ 28 % | Cotisations | 5,3 Mds€ | 66 % |
+| CNAF 8,1 Mds€ 28 % | CSG | 1,5 Md€ | 18 % |
+| CNAF 8,1 Mds€ 28 % | Autres ITAF* | 1,3 Md€ | 16 % |
+| FSV 13,3 Mds€ 45 % | CSG | 9,1 Mds€ | 69 % |
+| FSV 13,3 Mds€ 45 % | Autres ITAF | 4,2 Mds€ | 31 % |
+| CNAV 7,9 Mds€ 27 % | Cotisations | 6,7 Mds€ | 85 % |
+| CNAV 7,9 Mds€ 27 % | Autres ITAF* | 1,2 Md€ | 15 % |
+| Ensemble | Cotisations | 12,0 Mds€ | 41 % |
+| Ensemble | CSG | 10,6 Mds€ | 36 % |
+| Ensemble | Autres ITAF | 6,7 Mds€ | 23 % |
 
 - **Note** : * y compris cotisations prises en charge par l’Etat.
 <!-- /tableau -->
@@ -103,16 +101,13 @@ Différents mécanismes de solidarité (hors réversion) existent au sein du ré
 <!-- tableau id=p007-t596 pages=7 -->
 - **Titre** : Tableau 3 : Structure du financement des dispositifs de solidarité par type de recettes, hors cotisations sociales
 
-| CNAF 8,1 Mds€ 28 % | CNAF 8,1 Mds€ 28 % |  | CSG : 4,3 Mds€ | CSG 13,4 Mds€ 46 % |
-| --- | --- | --- | --- | --- |
-|  |  |  | 53 % |  |
-|  |  |  | Autres ITAF : 3,8 Mds€ |  |
-| › |  |  | 47 % |  |
-| › FSV 13,3 Mds€ 45 % |  |  | CSG : 9,1 Mds€ |  |
-| ›› |  |  | 69 % |  |
-| › |  |  | Autres ITAF : 4,2 Mds€ | Autres ITAF 15,9 Mds€ 54 % |
-| ›› |  |  | 31 % |  |
-| › | CNAV | Autres ITAF : 7,9 Mds€ 100 % |  |  |
-|  | 7,9 Mds€ |  |  |  |
-|  | 27 % |  |  |  |
+| Financeur | Recette | Montant | Part |
+| --- | --- | --- | --- |
+| CNAF 8,1 Mds€ 28 % | CSG | 4,3 Mds€ | 53 % |
+| CNAF 8,1 Mds€ 28 % | Autres ITAF | 3,8 Mds€ | 47 % |
+| FSV 13,3 Mds€ 45 % | CSG | 9,1 Mds€ | 69 % |
+| FSV 13,3 Mds€ 45 % | Autres ITAF | 4,2 Mds€ | 31 % |
+| CNAV 7,9 Mds€ 27 % | Autres ITAF | 7,9 Mds€ | 100 % |
+| Ensemble | CSG | 13,4 Mds€ | 46 % |
+| Ensemble | Autres ITAF | 15,9 Mds€ | 54 % |
 <!-- /tableau -->

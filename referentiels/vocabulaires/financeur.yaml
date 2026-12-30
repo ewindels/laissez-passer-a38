@@ -32,3 +32,6 @@ valeurs:
     # de 2011 à 2015, puis un taux fixé par décret, en baisse jusqu'à la fin de la prise en charge en 2020
   autre-financeur:
     nom: "Autre financeur"
+  caisse-nationale-d-assurance-vieillesse:
+    nom: "Caisse nationale d'assurance vieillesse (Cnav)"
+    # pour un dispositif de solidarité, la part que la caisse finance elle-même, sans le FSV

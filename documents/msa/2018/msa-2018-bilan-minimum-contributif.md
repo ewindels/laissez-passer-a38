@@ -46,9 +46,7 @@ La nouvelle réforme affecte majoritairement les hommes ayant eu des carrières 
 
 Au 31 décembre 2015, 2,2 millions de personnes perçoivent une pension de droit propre au régime des salariés agricoles. Parmi ces pensionnés, 1,4 million, soit 65 %, perçoivent, en complément du droit propre, le minimum contributif (MICO) (graphique 1). Entre 2005 et 2015, la proportion des pensionnés bénéficiant du MICO est stable et concerne deux pensionnés sur trois. Cette apparente stabilité masque toutefois une rupture de tendance en 2012 en lien avec la réforme portant sur les conditions d’attribution du MICO1. Entre 2005 et 2011, la part du MICO progresse de 65 % à 70 % des pensions, puis baisse de 2013 à 2015 pour atteindre à 64 %. Symétriquement, le nombre de pensionnés sans MICO progresse depuis 2012 et concerne en 2015 un pensionné sur trois ; une proportion proche de celle de 2005.
 
-# Graphique 1 NOMBRE DE PENSIONNES DE DROIT DIRECT DANS LE REGIME DES SALARIES AGRICOLES
-
-AVEC OU SANS LE MINIMUM CONTRIBUTIF AU 31 DECEMBRE ENTRE 2005 ET 2015
+# Graphique 1 NOMBRE DE PENSIONNES DE DROIT DIRECT DANS LE REGIME DES SALARIES AGRICOLES AVEC OU SANS LE MINIMUM CONTRIBUTIF AU 31 DECEMBRE ENTRE 2005 ET 2015
 
 Les bénéficiaires du MICO sont majoritairement des hommes, reflétant la structure par sexe du régime des retraités anciens salariés agricoles (1,42 million d’hommes contre 0,79 million de femmes en 2015). La proportion de bénéficiaires du MICO en 2015 (64 %) est identique pour les deux sexes depuis 2014. Cette dynamique a deux sources : une augmentation de la part de femmes bénéficiant du MICO entre 2005 et 2011 conjuguée à une baisse de la part des bénéficiaires hommes depuis l’introduction de la réforme du MICO en 2012. Depuis la mise en place de la réforme 2012 modifiant les conditions d’attribution du MICO, la proportion de nouveaux bénéficiaires du MICO au sein du régime des salariés agricoles a rejoint celle des autres régimes servant un minimum de pension (graphique 2). La réforme a impacté de manière plus marginale les autres régimes alignés.
 
@@ -57,43 +55,9 @@ Avant la mise en place de la réforme de 2012, le régime des salariés agricole
 1 Les conditions d’éligibilité au minimum contributif et la réforme intervenue en 2012 sont présentées à l’encadré 1, page 11 2 http://www.statistiques-recherches.cnav.fr/le-minimum-contributif.html
 
 <!-- p. 3 -->
-<!-- entete-page: PART DES NOUVEAUX RETRAITES AVEC UN MINIMUM DE PENSION PAR REGIME DE RETRAITE3 Graphique 2 -->
+# Graphique 2 PART DES NOUVEAUX RETRAITES AVEC UN MINIMUM DE PENSION PAR REGIME DE RETRAITE3
 
-80%
-
-70%
-
-60%
-
-MSA salariés
-
-CNAV
-
-50%
-
-RSI commerçants
-
-40%
-
-RSI artisans
-
-Fonction publique d'État civile
-
-30%
-
-Fonction publique d'État militaire
-
-CNRACL
-
-20%
-
-Tous régimes (primo-liquidants)
-
-10%
-
-0%
-
-2008 2009 2010 2011 2012 2013 2014 2015
+MSA salariés ; CNAV ; RSI commerçants ; RSI artisans ; Fonction publique d’État civile ; Fonction publique d’État militaire ; CNRACL ; Tous régimes (primo-liquidants)
 
 Sources : DREES
 
@@ -104,7 +68,7 @@ En 2015, les bénéficiaires du MICO reçoivent globalement 645 millions d’eur
 3 Les données 2015 ne sont pas définitives du fait du temps nécessaire aux régimes de retraite pour vérifier l’éligibilité au MICO. La baisse du taux d’attribution pour cette année est donc temporaire.
 
 <!-- p. 4 -->
-<!-- entete-page: MONTANT TOTAL ET MONTANT MOYEN DE LA PRESTATION MICO DU REGIME DES SALARIES AGRICOLES Graphique 3 -->
+# Graphique 3 MONTANT TOTAL ET MONTANT MOYEN DE LA PRESTATION MICO DU REGIME DES SALARIES AGRICOLES
 
 Le montant total servi en 2015 aux hommes est de 401 millions d’euros (62 % du montant total, graphique 4) contre 243 millions d’euros pour les femmes (38 %). La part du montant servi aux femmes progresse régulièrement en gagnant 5 points entre 2005 et 2015. Cette progression reflète la croissance des effectifs féminins au sein du régime ainsi que la baisse du nombre d’attributions aux hommes depuis 2012.
 
@@ -125,7 +89,7 @@ Afin de connaître plus précisément le motif d’attribution ou non dans le ca
 4 Les individus ayant pris leur retraite en 2015 et dont le paiement du MICO démarre entre le 1er janvier et le 30 juin 2016 sont inclus parmi les nouveaux bénéficiaires du MICO. 5 Les analyses suivantes portent sur les pensionnés de l’année 2014 présents dans le régime au 31 décembre 2015 afin de neutraliser la baisse transitoire des attributions du MICO pour les nouveaux pensionnés due au temps nécessaire pour vérifier l’éligibilité au nouveau dispositif MICO. 6 40 / (40+11+1) = 77 % et 21 / (21 + 13 +2) = 58 %
 
 <!-- p. 6 -->
-<!-- entete-page: STATUT D’ATTRIBUTION DU MICO AU 31 DECEMBRE 2015 POUR LES BENEFICIAIRES AYANT PRIS LEUR RETRAITE EN 2014 Graphique 6 -->
+# Graphique 6 STATUT D’ATTRIBUTION DU MICO AU 31 DECEMBRE 2015 POUR LES BENEFICIAIRES AYANT PRIS LEUR RETRAITE EN 2014
 
 Enfin, les pensionnés ne percevant pas le MICO pour non liquidation de leurs droits (condition de subsidiarité) ont plus souvent acquis des droits dans un régime étranger au cours de leur carrière (tableau 1). Ainsi, pour les personnes ayant pris leur retraite en 2014, ceux ayant acquis des droits à l’étranger ne représentent que 6 % des pensionnés alors qu’ils représentent 30 % des pensionnés ne remplissant pas la condition de subsidiarité.
 
@@ -142,7 +106,7 @@ Enfin, les pensionnés ne percevant pas le MICO pour non liquidation de leurs dr
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: Pour les pensionnés ayant pris leur retraite en 2014, une division par deux des montants servis au régime des salariés agricoles suite à la réforme du MICO de 2012 -->
+# Pour les pensionnés ayant pris leur retraite en 2014, une division par deux des montants servis au régime des salariés agricoles suite à la réforme du MICO de 2012
 
 Les bénéficiaires ayant pris leur retraite en 2015 reçoivent 10 millions d’euros annualisés au titre du MICO, partagé à moitié entre hommes et femmes (graphique 7a). Ce montant est stable depuis l’instauration de la réforme 2012. Conséquemment à la baisse des attributions, ce montant est en forte baisse par rapport aux attributions antérieures à 2012 : celui-ci était presque cinq fois plus élevé en 2008 pour les hommes et trois fois plus élevé pour les femmes.
 
@@ -157,7 +121,7 @@ Pour les personnes ayant pris leur retraite en 2014 et toujours vivantes fin 201
 7 Les pensionnés du régime des salariés agricoles ayant pris leur retraite en 2014 perçoivent 17,9 millions d’euros au titre du régime des salariés agricoles et 56,3 millions d’euros de l’ensemble des régimes alignés (tableau 2). Le régime agricole sert donc 17,9 / 56,3 = 32 % du montant total du MICO servi sur l'ensemble des régimes alignés.
 
 <!-- p. 8 -->
-<!-- entete-page: IMPACT DE L’APPLICATION DE LA REFORME 2012 POUR LES PENSIONNES AYANT PRIS LEUR RETRAITE EN 2014 Tableau 2 -->
+# Tableau 2 IMPACT DE L’APPLICATION DE LA REFORME 2012 POUR LES PENSIONNES AYANT PRIS LEUR RETRAITE EN 2014
 
 <!-- tableau id=p008-t066 pages=8 -->
 | Pensionnés du régime agricole ayant pris leur retraite en 2014 |  | Droit propre annualisé (millions €) › Ancien calcul | MICO annualisé (millions €) › Ancien calcul | MICO annualisé (millions €) › Nouveau calcul | Différence entre l'ancien et le nouveau calcul › absolue (M€) | Différence entre l'ancien et le nouveau calcul › relative (%) |
@@ -186,9 +150,7 @@ Cette forte baisse des attributions concentrée sur les MICO de petits montants 
 - Avoir eu, dans le régime des salariés agricoles, des salaires peu élevés et non représentatifs des autres revenus perçus dans la carrière.
 
 <!-- p. 9 -->
-<!-- entete-page: Le nombre élevé de bénéficiaires du MICO dans le régime des salariés agricoles est largement attribuable à la forte présence de saisonniers dans celui-ci. En effet, les faibles salaires sont d’une part associés à une probabilité plus élevée d’obtenir le MICO tandis que le faible nombre de trimestres est associé à un montant du MICO peu élevé. En outre, ces pensionnés partis à la retraite avant 2012 perçoivent souvent le MICO seulement au régime des salariés agricoles puisqu’ils peuvent avoir un montant de pension supérieur au seuil du MICO dans -->
-
-les autres régimes alignés.
+Le nombre élevé de bénéficiaires du MICO dans le régime des salariés agricoles est largement attribuable à la forte présence de saisonniers dans celui-ci. En effet, les faibles salaires sont d’une part associés à une probabilité plus élevée d’obtenir le MICO tandis que le faible nombre de trimestres est associé à un montant du MICO peu élevé. En outre, ces pensionnés partis à la retraite avant 2012 perçoivent souvent le MICO seulement au régime des salariés agricoles puisqu’ils peuvent avoir un montant de pension supérieur au seuil du MICO dans les autres régimes alignés.
 
 Pour la majorité des pensionnés le nombre de trimestres validés au sein du régime est faible (graphique 9) : 3 pensionnés sur 4 ont moins de 40 trimestres validés (10 ans) au régime agricole. Les pensionnés ayant l’ensemble de leur carrière au régime agricole (plus de 150 trimestres) représentent entre 5 à 10 % des nouveaux pensionnés chaque année. Les pensionnés avec une carrière intermédiaire (entre 40 et 150 trimestres) sont rares. Corrélativement, les pensionnés du régime sont en très grande majorité polypensionnés (plus de 95 % des pensionnés en 2015) et présents dans au moins un autre régime aligné (90 % des pensionnés en 2015, en progression depuis 2005).
 
@@ -198,10 +160,8 @@ Pour la majorité des pensionnés le nombre de trimestres validés au sein du r�
 
 Pour les individus partis à la retraite en 2014 et toujours vivants fin 2015, la baisse du montant du droit propre consécutif à l’application de la réforme de 2012 est de 7 % (tableau 3). Ce taux n’est toutefois pas représentatif car la distribution des baisses relatives est fortement asymétrique (graphique 10). La majorité des pensionnés concernés par la réforme de 2012 voit leur pension de droit propre baisser d’un taux inférieur à 2 % lorsqu’on considère l’ensemble de leurs pensions. La réforme touchant majoritairement des individus ayant un montant de retraite supérieur au seuil du MICO, le MICO théorique ne représente qu’une faible part de leur pension totale.
 
-# Tableau 3 IMPACT MEDIAN DE L’APPLICATION DE LA REFORME 2012 SUR LA PENSION MOYENNE POUR LES PENSIONNES AYANT PRIS
-
 <!-- tableau id=p009-t640 pages=9 -->
-- **Titre** : LEUR RETRAITE EN 2014
+- **Titre** : Tableau 3 IMPACT MEDIAN DE L’APPLICATION DE LA REFORME 2012 SUR LA PENSION MOYENNE POUR LES PENSIONNES AYANT PRIS LEUR RETRAITE EN 2014
 
 | Pensionnés du régime agricole ayant pris leur retraite en 2014 avec un MICO partiellement/totalement écrêté | Baisse médiane (€) |  | Baisse médiane relative (%) |
 | --- | --- | --- | --- |
@@ -215,28 +175,26 @@ Pour les individus partis à la retraite en 2014 et toujours vivants fin 2015, l
 - **Source** : MSA
 <!-- /tableau -->
 
-8 Seuls les pensionnés ayant eu une carrière au régime général sont inclus dans le graphique pension d’un faible montant.
+8 Seuls les pensionnés ayant eu une carrière au régime général sont inclus dans le graphique
 
 <!-- p. 10 -->
-<!-- entete-page: Au niveau du régime des salariés agricoles, la moitié des pensionnés perdent plus de 12 € par mois (tableau 3). Parmi ces perdants, la majorité ne remplit pas la condition de ressources (graphique 10). La baisse du MICO est toutefois surestimée car celle-ci devrait mécaniquement baisser quand les pensionnés remplissant la condition de subsidiarité recevront le MICO. En proportion, le montant de la pension au régime agricole baisse de 60 % après réforme, ce qui montre encore une fois que la réforme touche de manière plus importante les individus ayant une -->
+Au niveau du régime des salariés agricoles, la moitié des pensionnés perdent plus de 12 € par mois (tableau 3). Parmi ces perdants, la majorité ne remplit pas la condition de ressources (graphique 10). La baisse du MICO est toutefois surestimée car celle-ci devrait mécaniquement baisser quand les pensionnés remplissant la condition de subsidiarité recevront le MICO. En proportion, le montant de la pension au régime agricole baisse de 60 % après réforme, ce qui montre encore une fois que la réforme touche de manière plus importante les individus ayant une pension d’un faible montant.
 
 Les résultats diffèrent lorsque l’on considère l’ensemble des pensions de droit propre. Si la majorité des pensionnés ne percevant plus le MICO pour raison de ressources voient leur pension de droit propre baisser de moins de 5 %, les pensionnés ne remplissant pas la condition de subsidiarité peuvent voir leur pension de droit propre baisser de plus de 10 %. On retrouve parmi ces perdants une majorité de femmes.
 
-# Graphique 10 DISTRIBUTION DE L’IMPACT DE L’APPLICATION DE LA REFORME 2012 SUR LA PENSION MOYENNE
-
-POUR LES PENSIONNES AYANT PRIS LEUR RETRAITE EN 2014
+# Graphique 10 DISTRIBUTION DE L’IMPACT DE L’APPLICATION DE LA REFORME 2012 SUR LA PENSION MOYENNE POUR LES PENSIONNES AYANT PRIS LEUR RETRAITE EN 2014
 
 # Encadré 1 : Evolution de la prestation du MICO (source : DREES)
 
 La loi du 31 mai 1983 a institué le minimum contributif dans les régimes alignés, afin de garantir un minimum de pension aux personnes qui ont cotisé durant leur carrière sur la base de salaires très modestes. Le minimum contributif se distingue du minimum vieillesse qui est servi sans contrepartie de cotisations et uniquement sur des critères de niveau de ressources. Seuls les assurés qui partent à la retraite au taux plein (en raison de la durée validée, de l’âge ou en référence à d’autres situations) sont éligibles au MICO. Si la condition de durée d’assurance est remplie, le minimum est versé entier, sinon il est proratisé.
 
-# La réforme des retraites de 2003 a introduit une majoration du minimum contributif au titre des périodes cotisées.
+La réforme des retraites de 2003 a introduit une majoration du minimum contributif au titre des périodes cotisées.
 
 Depuis  le  1er avril  2009,  cette  majoration  est  attribuée  si  l’assuré  réunit  au  moins  120 trimestres. De plus, depuis cette date, le montant du minimum contributif est calculé avant l’application d’une éventuelle surcote pour les périodes cotisées au-delà de la durée légale. Celle-ci était auparavant « absorbée » par le MICO si celui-ci dépassait le montant de pension de droit propre avec surcote (Couhin, Bridenne 2009).
 
 La loi n° 2008-1330 du 17 décembre 2008 de financement de la Sécurité sociale pour 2009 (article 80 II et III) a introduit deux nouvelles conditions en application depuis le 1er janvier 2012 : le minimum contributif n’est plus servi qu’aux assurés qui ont liquidé l’ensemble de leurs droits à la retraite (condition de subsidiarité) et dont le montant de pension totale n’excède pas un seuil fixé par décret (condition de ressources). Cette réforme vise à mieux cibler les bénéficiaires avec une carrière complète et un faible montant de pension. Depuis le 1er janvier 2017, le seuil est 1145,93 €9.
 
-# 9 http://www.legislation.cnav.fr/Pages/bareme.aspx?Nom=retraite_personnelle_minimum_plafond_retraite_bar
+[^9]: 9 http://www.legislation.cnav.fr/Pages/bareme.aspx?Nom=retraite_personnelle_minimum_plafond_retraite_bar
 
 <!-- p. 11 -->
 
@@ -244,43 +202,19 @@ La loi n° 2008-1330 du 17 décembre 2008 de financement de la Sécurité social
 
 Le calcul du MICO théorique dépend uniquement des trimestres validés et cotisés. Le MICO théorique ne pouvant dépasser le montant du MICO non proratisé, son calcul diffère si le pensionné est polypensionné et a validé un nombre de trimestres supérieur à la durée d’assurance nécessaire pour obtenir le taux plein. Cas 1 : Personne monopensionnée OU durée d'assurance ≤ durée requise pour le taux plein de la pension
 
-𝑀𝐼𝐶𝑂𝑇𝐻𝐸𝑂= 𝑀𝐼𝐶𝑂𝐵𝐴𝑆𝐸× min (1, 𝑇𝑣𝑎𝑙𝑆𝐴
-
-) + (𝑀𝐼𝐶𝑂𝑀𝐴𝐽−𝑀𝐼𝐶𝑂𝐵𝐴𝑆𝐸) × min (1, 𝑇𝑐𝑜𝑡𝑆𝐴
-
-𝑇𝑝𝑟𝑜𝑟𝑎𝑡 ) × 𝟏(𝑇𝑐𝑜𝑡𝑇𝑅≥120)
-
-𝑇𝑝𝑟𝑜𝑟𝑎𝑡
+MICO_THEO = MICO_BASE × min (1 ; Tval_SA / T_prorat) + (MICO_MAJ − MICO_BASE) × min (1 ; Tcot_SA / T_prorat) × 1(Tcot_TR ≥ 120)
 
 Cas 2 : Personne polypensionnée ET durée d'assurance > durée requise pour le taux plein de la pension
 
-𝑀𝐼𝐶𝑂𝑇𝐻𝐸𝑂= 𝑀𝐼𝐶𝑂𝐵𝐴𝑆𝐸× min (1, 𝑇𝑣𝑎𝑙𝑆𝐴
+MICO_THEO = MICO_BASE × min (1 ; Tval_SA / Tval_TR) + (MICO_MAJ − MICO_BASE) × Tval_SA / Tval_TR × min (1 ; Tcot_TR / T_prorat) × 1(Tcot_TR ≥ 120)
 
-) + (𝑀𝐼𝐶𝑂𝑀𝐴𝐽−𝑀𝐼𝐶𝑂𝐵𝐴𝑆𝐸) × 𝑇𝑣𝑎𝑙𝑆𝐴
+avec MICO_BASE et MICO_MAJ le montant du MICO de base et MICO majoré non proratisé, Tval et Tcot les trimestres validés et cotisés et T_prorat la durée nécessaire pour obtenir le taux plein. Les acronymes SA et TR correspondent respectivement au régime des salariés agricoles et à l’ensemble des régimes. Le MICO à servir avant application de la réforme de 2012 correspond au différentiel entre la pension de base et le MICO théorique
 
-× min (1, 𝑇𝑐𝑜𝑡𝑇𝑅
+MICO_A_SERVIR= max (0, MICO_THEO−Pension_base_SA) Avec Pension_base_SA la pension calculée avant application de la surcote. La condition de ressources introduit une condition supplémentaire :
 
-) × 𝟏(𝑇𝑐𝑜𝑡𝑇𝑅≥120)
+∑ (j = 1 à m) (Pension_base_j + MICO_A_SERVIR + Autres_j) ≤ MICO_SEUIL
 
-𝑇𝑣𝑎𝑙𝑇𝑅
-
-𝑇𝑣𝑎𝑙𝑇𝑅
-
-𝑇𝑝𝑟𝑜𝑟𝑎𝑡
-
-avec 𝑀𝐼𝐶𝑂𝐵𝐴𝑆𝐸 et 𝑀𝐼𝐶𝑂𝑀𝐴𝐽 le montant du MICO de base et MICO majoré non proratisé, 𝑇𝑣𝑎𝑙 et 𝑇𝑐𝑜𝑡 les trimestres validés et cotisés et 𝑇𝑝𝑟𝑜𝑟𝑎𝑡 la durée nécessaire pour obtenir le taux plein. Les acronymes SA et TR correspondent respectivement au régime des salariés agricoles et à l’ensemble des régimes. Le MICO à servir avant application de la réforme de 2012 correspond au différentiel entre la pension de base et le MICO théorique
-
-𝑀𝐼𝐶𝑂𝐴_𝑆𝐸𝑅𝑉𝐼𝑅= max (0, 𝑀𝐼𝐶𝑂𝑇𝐻𝐸𝑂−𝑃𝑒𝑛𝑠𝑖𝑜𝑛_𝑏𝑎𝑠𝑒𝑆𝐴) Avec 𝑃𝑒𝑛𝑠𝑖𝑜𝑛_𝑏𝑎𝑠𝑒𝑆𝐴 la pension calculée avant application de la surcote. La condition de ressources introduit une condition supplémentaire :
-
-𝑚
-
-≤𝑀𝐼𝐶𝑂_𝑆𝐸𝑈𝐼𝐿
-
-∑(𝑃𝑒𝑛𝑠𝑖𝑜𝑛_𝑏𝑎𝑠𝑒𝑗+ 𝑀𝐼𝐶𝑂𝐴_𝑆𝐸𝑅𝑉𝐼𝑅+ 𝐴𝑢𝑡𝑟𝑒𝑠𝑗)
-
-𝑗=1
-
-Avec m l’ensemble des régimes dans lesquels le pensionné a un droit à la retraite, 𝑀𝐼𝐶𝑂_𝑆𝐸𝑈𝐼𝐿 le seuil de ressources au-delà duquel le MICO n’est plus servi et  𝐴𝑢𝑡𝑟𝑒𝑠𝑗 les autres prestations. Ne sont pas inclus dans 𝐴𝑢𝑡𝑟𝑒𝑠𝑗 les éléments suivants : Surcote Majoration Tierce Personne Réversion Majoration des petites retraites agricoles Prestations invalidité VFU ASPA ou allocation supplémentaire du FSV Si le montant total des pensions des ressources est supérieur au seuil, le MICO est écrêté à concurrence. Les pensionnés ne percevant plus le MICO après réforme à cause de la condition de ressources ont un MICO à servir égal à zéro.
+Avec m l’ensemble des régimes dans lesquels le pensionné a un droit à la retraite, MICO_SEUIL le seuil de ressources au-delà duquel le MICO n’est plus servi et  Autres_j les autres prestations. Ne sont pas inclus dans Autres_j les éléments suivants : Surcote Majoration Tierce Personne Réversion Majoration des petites retraites agricoles Prestations invalidité VFU ASPA ou allocation supplémentaire du FSV Si le montant total des pensions des ressources est supérieur au seuil, le MICO est écrêté à concurrence. Les pensionnés ne percevant plus le MICO après réforme à cause de la condition de ressources ont un MICO à servir égal à zéro.
 
 Sigles cités : Aspa : Allocation de solidarité aux personnes âgées Cnav : Caisse nationale d’assurance vieillesse EIRR : Echanges inter-régimes de retraite FSV : Fond de solidarité vieillesse MICO : Minimum contributif RG : Régime général RSI : Régime social des indépendants SA : Salariés agricoles SIVA : Système d’information vieillesse agricole Smic : Salaire minimum interprofessionnel de croissance. VFU : Versement forfaiture unique.
 

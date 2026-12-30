@@ -1,0 +1,7 @@
+lieu	position	valeur	facteur	tags
+*	*			grandeur:depense prestation:minimum-contributif regime:msa-salaries statut:realisation unite:euro
+p001	en 2011 à [10 millions d’euros] en 2015	10000000	1000000	exercice:2015 population:nouveaux-retraites
+p001	passant de [24 millions d’euros] en 2011	24000000	1000000	exercice:2011 population:nouveaux-retraites
+p001	pour un montant total de [645 millions d’euros]	645000000	1000000	exercice:2015
+p004	aux hommes est de [401 millions d’euros]	401000000	1000000	exercice:2015 sexe:hommes
+p004	contre [243 millions d’euros] pour les femmes	243000000	1000000	exercice:2015 sexe:femmes

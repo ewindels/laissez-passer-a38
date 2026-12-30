@@ -55,3 +55,5 @@ valeurs:
     nom: "Les 10 % les plus aidés"
   20-pour-cent-les-plus-aides:
     nom: "Les 20 % les plus aidés"
+  nouveaux-retraites:
+    nom: "Nouveaux retraités (pensions prenant effet dans l'année)"

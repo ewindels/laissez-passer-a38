@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2016 prestation:minimum-contributif statut:realisation
+p003	Au 31/12/2016 : [5 millions] de retraités du régime général	5000000		grandeur:beneficiaires regime:regime-general unite:retraite
+p003	l’ensemble des régimes alignés d’environ [7 milliards d’euros]	7000000000	1000000000	grandeur:depense unite:euro

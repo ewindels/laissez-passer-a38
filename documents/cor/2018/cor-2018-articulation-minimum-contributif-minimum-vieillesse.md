@@ -21,9 +21,7 @@ errata: []
 
 <!-- p. 1 -->
 
-# L’articulation entre le minimum contributif et le minimum vieillesse
-
-# au régime général
+# L’articulation entre le minimum contributif et le minimum vieillesse au régime général
 
 ## Séance plénière du COR 24/05/2018
 
@@ -33,23 +31,23 @@ errata: []
 
 Partie 1. Le Minimum vieillesse et le Minimum contributif, deux logiques différentes …
 
-❑… en termes d’ampleur
+- … en termes d’ampleur
 
-❑… en termes de redistribution
+- … en termes de redistribution
 
-❑… en termes d’attribution
+- … en termes d’attribution
 
-❑… en termes de niveau de vie
+- … en termes de niveau de vie
 
-❑… mais les modifications législatives ont fait évoluer la frontière entre les
+- … mais les modifications législatives ont fait évoluer la frontière entre les deux dispositifs
 
-deux dispositifs Partie 2. Articulation entre les deux dispositifs au sein des générations 1944-1950
+Partie 2. Articulation entre les deux dispositifs au sein des générations 1944-1950
 
-❑Les trajectoires professionnelles
+- Les trajectoires professionnelles
 
-❑Conséquence en termes d’acquisition de droits à la retraite
+- Conséquence en termes d’acquisition de droits à la retraite
 
-❑Conditions de départ à la retraite
+- Conditions de départ à la retraite
 
 <!-- p. 3 -->
 <!-- entete-page: Partie 1. Deux logiques différentes -->
@@ -58,13 +56,16 @@ deux dispositifs Partie 2. Articulation entre les deux dispositifs au sein des g
 
 ## Minimum vieillesse
 
-- Au 31/12/2016 : Environ 600 000 allocataires du minimum vieillesse (tous régimes confondus) ❑Masse financière d’environ 3 milliards d’euros en 2016
+- Au 31/12/2016 : Environ 600 000 allocataires du minimum vieillesse (tous régimes confondus)
+- Masse financière d’environ 3 milliards d’euros en 2016
 
 ## Minimum contributif
 
 - Au 31/12/2016 : 5 millions de retraités du régime général soit 37% de l’ensemble des droits directs contributifs
 
-❑Masse financière pour l’ensemble des régimes alignés d’environ 7 milliards d’euros Source : Rapport d’activité 2016 du FSV et CNAV
+- Masse financière pour l’ensemble des régimes alignés d’environ 7 milliards d’euros
+
+Source : Rapport d’activité 2016 du FSV et CNAV
 
 <!-- p. 4 -->
 <!-- entete-page: Partie 1. Deux logiques différentes -->
@@ -102,15 +103,18 @@ deux dispositifs Partie 2. Articulation entre les deux dispositifs au sein des g
 
 # … en termes de niveau de vie
 
-Le niveau de vie peut être appréhendé à partir du taux de CSG ❑Minimum vieillesse
+Le niveau de vie peut être appréhendé à partir du taux de CSG
+- Minimum vieillesse
 
-❑Tous les allocataires sont exonérés de CSG ❑Minimum contributif Parmi les nouveaux bénéficiaires entre 2012 et 2014,
+- Tous les allocataires sont exonérés de CSG
+- Minimum contributif Parmi les nouveaux bénéficiaires entre 2012 et 2014,
 
-❑Entre 70% et 80% des hommes sont exonérés de CSG ❑Environ 1 femme sur 2 est assujettie au taux normal (et plus souvent
+- Entre 70% et 80% des hommes sont exonérés de CSG
+- Environ 1 femme sur 2 est assujettie au taux normal (et plus souvent en couple) 30% sont exonérées de CSG (et plus souvent seules)
 
-en couple) 30% sont exonérées de CSG (et plus souvent seules)
-
-o pas nécessairement pauvre o revenus du patrimoine o retraite du conjoint
+- pas nécessairement pauvre
+- revenus du patrimoine
+- retraite du conjoint
 
 <!-- p. 7 -->
 <!-- entete-page: Partie 1. Deux logiques différentes -->
@@ -120,14 +124,16 @@ o pas nécessairement pauvre o revenus du patrimoine o retraite du conjoint
 - Au 1er janvier 2012, le MICO devient tous régimes (LFSS 2009) 2 nouvelles conditions :
 
 - une condition de subsidiarité
-- une condition de plafond de pension tous régimes : 1 160€/mois au 01/01/2018 (revalorisé comme le Smic) o condition de ressources pour le bénéficiaire du MICO o logique toujours individuelle ❑ Le financement
+- une condition de plafond de pension tous régimes : 1 160€/mois au 01/01/2018 (revalorisé comme le Smic)
+- condition de ressources pour le bénéficiaire du MICO
+- logique toujours individuelle
+- Le financement
 
-❑Minimum vieillesse : prestation non contributive financée depuis 1994 par le FSV dont les ressources dépendent de l’Etat ❑Minimum contributif : financé jusqu’en 2010 intégralement par les régimes concernés sur la base des cotisations Depuis la LFSS 2011, son financement est partagé entre régimes et FSV Mais avec la LFSS 2017, le financement revient progressivement aux régimes
+- Minimum vieillesse : prestation non contributive financée depuis 1994 par le FSV dont les ressources dépendent de l’Etat
+- Minimum contributif : financé jusqu’en 2010 intégralement par les régimes concernés sur la base des cotisations Depuis la LFSS 2011, son financement est partagé entre régimes et FSV Mais avec la LFSS 2017, le financement revient progressivement aux régimes
 
 <!-- p. 8 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au -->
-
-# sein des générations 1944-1950
+<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 - L’étude porte sur les générations 1944 à 1950 Source : Cnav, base exhaustive des prestataires du régime général percevant une allocation du minimum vieillesse au 31/12/2016 et échantillon Cnav 2016 et EIRR statistique. Champ : Retraités du régime général titulaires d’un droit propre des générations 1944 à 1950 percevant l’ASV ou l’ASPA au 31/12/2016. Restriction aux retraités ayant un droit propre dans la base exhaustive 2016 et dans l’EIRR. Bénéficiaires d’un MICO calculé et versé parmi les générations 1944 à 1950 ayant liquidé leur pension au régime général au 31/12/2015. Restriction aux retraités ayant un droit propre dans l’échantillon Cnav 2016 et dans l’EIRR.
 
@@ -138,9 +144,7 @@ o pas nécessairement pauvre o revenus du patrimoine o retraite du conjoint
 - Parmi les allocataires du minimum vieillesse qui ont un droit propre : plus de 80% de bénéficiaires du MICO
 
 <!-- p. 9 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au -->
-
-# sein des générations 1944-1950
+<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 - Quelle carrière pour les allocataires du MV par rapport aux bénéficiaires du MICO ?
 
@@ -155,9 +159,7 @@ o pas nécessairement pauvre o revenus du patrimoine o retraite du conjoint
 - Allocataires du MV non bénéficiaires du MICO
 
 <!-- p. 10 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au -->
-
-# sein des générations 1944-1950
+<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 Femme bénéficiaire du MICO
 
@@ -172,9 +174,7 @@ NON bénéficiaire du MICO
 Bénéficiaire du MICO
 
 <!-- p. 11 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au -->
-
-# sein des générations 1944-1950
+<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 <!-- tableau id=p011-t132 pages=11 -->
 - **Titre** : Traduction en termes d’acquisition de droits à la retraite
@@ -190,9 +190,7 @@ Bénéficiaire du MICO
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au -->
-
-# sein des générations 1944-1950
+<!-- entete-page: Partie 2. Articulation entre les 2 dispositifs au sein des générations 1944-1950 -->
 
 - Les carrières des allocataires du MV sont assez proches
 
