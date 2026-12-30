@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+p087	*			statut:realisation unite:euro
+p087	(après [5,3 Md€] en 2022	5300000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur exercice:2022 grandeur:montant-verse
+p087	atteignent quant à elles [5,2 Md€] en 2023	5200000000	1000000000	dispositif:prime-de-partage-de-la-valeur exercice:2023 grandeur:montant-verse
+p087	en 2022 et [2,5 Md€] en 2021)	2500000000	1000000000	dispositif:prime-exceptionnelle-de-pouvoir-d-achat exercice:2021 grandeur:montant-verse
+p087	perte nette de cotisations estimée à [1,9]Md€	1900000000	1000000000	administration:securite-sociale dispositif:prime-de-partage-de-la-valeur exercice:2023 grandeur:cout

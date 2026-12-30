@@ -296,6 +296,15 @@ valeurs:
     # la PPV la remplace en juillet 2022
   prime-de-partage-de-la-valeur:
     nom: "Prime de partage de la valeur (PPV)"
+  prime-exceptionnelle-de-pouvoir-d-achat-et-prime-de-partage-de-la-valeur:
+    nom: "Prime exceptionnelle de pouvoir d'achat et prime de partage de la valeur"
+    # quand la source ne les sépare pas : 2022, où la première finit en mars et la seconde commence en juillet
+  prime-exceptionnelle-covid-19:
+    nom: "Prime exceptionnelle Covid-19"
+    # créée en avril 2020 pour les agents publics, puis le secteur sanitaire et médico-social privé
+  prime-exceptionnelle-de-pouvoir-d-achat-et-prime-exceptionnelle-covid-19:
+    nom: "Prime exceptionnelle de pouvoir d'achat et prime exceptionnelle Covid-19"
+    # le total « primes exceptionnelles » de l'Urssaf et des rapports d'évaluation (2019 à 2021)
   prime-de-partage-des-profits:
     nom: "Prime de partage des profits (LFRSS pour 2011, exemption d'assiette)"
   quotient-familial:

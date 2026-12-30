@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p090	*			dispositif:prime-de-partage-de-la-valeur exercice:2025 statut:realisation unite:euro
+p090	atteignaient quant à elles [3,4 Md€] en 2025	3400000000	1000000000	grandeur:montant-verse
+p090	perte nette de cotisations estimée à [0,9 Md€]	900000000	1000000000	administration:securite-sociale grandeur:cout

@@ -51,6 +51,8 @@ valeurs:
     nom: "Salariés"
   entreprises:
     nom: "Entreprises"
+  etablissements:
+    nom: "Établissements"
   10-pour-cent-les-plus-aides:
     nom: "Les 10 % les plus aidés"
   20-pour-cent-les-plus-aides:

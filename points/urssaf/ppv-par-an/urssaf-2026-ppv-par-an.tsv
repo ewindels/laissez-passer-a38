@@ -1,0 +1,37 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			exercice:2025 statut:realisation
+p001-t001	*:2			dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires unite:etablissement
+p001-t001	*:3			grandeur:etablissements-actifs unite:nombre
+p001-t001	*:4			calcul:part dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires population:etablissements
+p001-t001	*:5			dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires unite:salarie
+p001-t001	*:6			dispositif:prime-de-partage-de-la-valeur grandeur:montant-verse unite:euro
+p001-t001	*:7			calcul:moyenne dispositif:prime-de-partage-de-la-valeur grandeur:montant unite:euro
+p001-t001	*:8			dispositif:prime-de-partage-de-la-valeur grandeur:montant-verse-connu-par-salarie unite:euro
+p001-t001	*:9			dispositif:prime-de-partage-de-la-valeur grandeur:taux-de-couverture-des-donnees-individuelles unite:pourcentage
+p001-t001	0:*			employeur:secteur-prive-hors-champ-des-ete
+p001-t001	1:*			employeur:secteur-prive-champ-des-ete
+p001-t001	2:*			employeur:secteur-public
+p001-t001	0:2	1507		
+p001-t001	0:3	20013		
+p001-t001	0:4	7.530105		
+p001-t001	0:5	17829		
+p001-t001	0:6	14179924.51		
+p001-t001	0:7	760.693217		
+p001-t001	0:8	13562399.37		
+p001-t001	0:9	95.645075		
+p001-t001	1:2	421834		
+p001-t001	1:3	2154160		
+p001-t001	1:4	19.582297		
+p001-t001	1:5	3863032		
+p001-t001	1:6	3423283907.1		
+p001-t001	1:7	871.975669		
+p001-t001	1:8	3368469914.3		
+p001-t001	1:9	98.398789		
+p001-t001	2:2	1339		
+p001-t001	2:3	66021		
+p001-t001	2:4	2.028143		
+p001-t001	2:5	71724		
+p001-t001	2:6	45716965.77		
+p001-t001	2:7	635.064759		
+p001-t001	2:8	45549384.75		
+p001-t001	2:9	99.633438		

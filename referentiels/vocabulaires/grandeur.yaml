@@ -568,3 +568,14 @@ valeurs:
     # la part des inscrits qui ne sont pas venus
   encadrants:
     nom: Encadrants
+  montant-verse-connu-par-salarie:
+    nom: Montant versé connu par salarié
+    # la part du montant versé que les employeurs déclarent salarié par salarié (données individuelles des DSN)
+  taux-de-couverture-des-donnees-individuelles:
+    nom: Taux de couverture des données individuelles
+    # le montant connu par salarié, rapporté au montant versé
+  etablissements-actifs:
+    nom: Établissements actifs
+  recettes-supplementaires-en-cas-de-suppression:
+    nom: Recettes supplémentaires en cas de suppression
+    # ce que rapporterait la fin de l'avantage, estimé par la source

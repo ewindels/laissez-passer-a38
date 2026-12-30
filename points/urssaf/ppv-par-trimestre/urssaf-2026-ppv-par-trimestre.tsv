@@ -1,0 +1,469 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			statut:realisation
+p001-t001	*:4			dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires unite:etablissement
+p001-t001	*:5			grandeur:etablissements-actifs unite:nombre
+p001-t001	*:6			calcul:part dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires population:etablissements
+p001-t001	*:7			dispositif:prime-de-partage-de-la-valeur grandeur:beneficiaires unite:salarie
+p001-t001	*:8			dispositif:prime-de-partage-de-la-valeur grandeur:montant-verse unite:euro
+p001-t001	*:9			calcul:moyenne dispositif:prime-de-partage-de-la-valeur grandeur:montant unite:euro
+p001-t001	*:10			dispositif:prime-de-partage-de-la-valeur grandeur:montant-verse-connu-par-salarie unite:euro
+p001-t001	*:11			dispositif:prime-de-partage-de-la-valeur grandeur:taux-de-couverture-des-donnees-individuelles unite:pourcentage
+p001-t001	0:*			employeur:secteur-prive-champ-des-ete exercice:2026 mois:juillet-a-septembre
+p001-t001	1:*			employeur:secteur-prive-hors-champ-des-ete exercice:2026 mois:juillet-a-septembre
+p001-t001	2:*			employeur:secteur-public exercice:2026 mois:juillet-a-septembre
+p001-t001	3:*			employeur:secteur-public exercice:2026 mois:avril-a-juin
+p001-t001	4:*			employeur:secteur-prive-champ-des-ete exercice:2026 mois:avril-a-juin
+p001-t001	5:*			employeur:secteur-prive-hors-champ-des-ete exercice:2026 mois:avril-a-juin
+p001-t001	6:*			employeur:secteur-prive-champ-des-ete exercice:2026 mois:janvier-a-mars
+p001-t001	7:*			employeur:secteur-public exercice:2026 mois:janvier-a-mars
+p001-t001	8:*			employeur:secteur-prive-hors-champ-des-ete exercice:2026 mois:janvier-a-mars
+p001-t001	9:*			employeur:secteur-prive-champ-des-ete exercice:2025 mois:octobre-a-decembre
+p001-t001	10:*			employeur:secteur-public exercice:2025 mois:octobre-a-decembre
+p001-t001	11:*			employeur:secteur-prive-hors-champ-des-ete exercice:2025 mois:octobre-a-decembre
+p001-t001	12:*			employeur:secteur-public exercice:2025 mois:juillet-a-septembre
+p001-t001	13:*			employeur:secteur-prive-champ-des-ete exercice:2025 mois:juillet-a-septembre
+p001-t001	14:*			employeur:secteur-prive-hors-champ-des-ete exercice:2025 mois:juillet-a-septembre
+p001-t001	15:*			employeur:secteur-prive-champ-des-ete exercice:2025 mois:avril-a-juin
+p001-t001	16:*			employeur:secteur-prive-hors-champ-des-ete exercice:2025 mois:avril-a-juin
+p001-t001	17:*			employeur:secteur-public exercice:2025 mois:avril-a-juin
+p001-t001	18:*			employeur:secteur-prive-champ-des-ete exercice:2025 mois:janvier-a-mars
+p001-t001	19:*			employeur:secteur-public exercice:2025 mois:janvier-a-mars
+p001-t001	20:*			employeur:secteur-prive-hors-champ-des-ete exercice:2025 mois:janvier-a-mars
+p001-t001	21:*			employeur:secteur-prive-hors-champ-des-ete exercice:2024 mois:octobre-a-decembre
+p001-t001	22:*			employeur:secteur-prive-champ-des-ete exercice:2024 mois:octobre-a-decembre
+p001-t001	23:*			employeur:secteur-public exercice:2024 mois:octobre-a-decembre
+p001-t001	24:*			employeur:secteur-prive-hors-champ-des-ete exercice:2024 mois:juillet-a-septembre
+p001-t001	25:*			employeur:secteur-prive-champ-des-ete exercice:2024 mois:juillet-a-septembre
+p001-t001	26:*			employeur:secteur-public exercice:2024 mois:juillet-a-septembre
+p001-t001	27:*			employeur:secteur-public exercice:2024 mois:avril-a-juin
+p001-t001	28:*			employeur:secteur-prive-champ-des-ete exercice:2024 mois:avril-a-juin
+p001-t001	29:*			employeur:secteur-prive-hors-champ-des-ete exercice:2024 mois:avril-a-juin
+p001-t001	30:*			employeur:secteur-public exercice:2024 mois:janvier-a-mars
+p001-t001	31:*			employeur:secteur-prive-champ-des-ete exercice:2024 mois:janvier-a-mars
+p001-t001	32:*			employeur:secteur-prive-hors-champ-des-ete exercice:2024 mois:janvier-a-mars
+p001-t001	33:*			employeur:secteur-prive-champ-des-ete exercice:2023 mois:octobre-a-decembre
+p001-t001	34:*			employeur:secteur-public exercice:2023 mois:octobre-a-decembre
+p001-t001	35:*			employeur:secteur-prive-hors-champ-des-ete exercice:2023 mois:octobre-a-decembre
+p001-t001	36:*			employeur:secteur-public exercice:2023 mois:juillet-a-septembre
+p001-t001	37:*			employeur:secteur-prive-champ-des-ete exercice:2023 mois:juillet-a-septembre
+p001-t001	38:*			employeur:secteur-prive-hors-champ-des-ete exercice:2023 mois:juillet-a-septembre
+p001-t001	39:*			employeur:secteur-prive-champ-des-ete exercice:2023 mois:avril-a-juin
+p001-t001	40:*			employeur:secteur-prive-hors-champ-des-ete exercice:2023 mois:avril-a-juin
+p001-t001	41:*			employeur:secteur-public exercice:2023 mois:avril-a-juin
+p001-t001	42:*			employeur:secteur-prive-hors-champ-des-ete exercice:2023 mois:janvier-a-mars
+p001-t001	43:*			employeur:secteur-prive-champ-des-ete exercice:2023 mois:janvier-a-mars
+p001-t001	44:*			employeur:secteur-public exercice:2023 mois:janvier-a-mars
+p001-t001	45:*			employeur:secteur-public exercice:2022 mois:octobre-a-decembre
+p001-t001	46:*			employeur:secteur-prive-champ-des-ete exercice:2022 mois:octobre-a-decembre
+p001-t001	47:*			employeur:secteur-prive-hors-champ-des-ete exercice:2022 mois:octobre-a-decembre
+p001-t001	48:*			employeur:secteur-public exercice:2022 mois:juillet-a-septembre
+p001-t001	49:*			employeur:secteur-prive-hors-champ-des-ete exercice:2022 mois:juillet-a-septembre
+p001-t001	50:*			employeur:secteur-prive-champ-des-ete exercice:2022 mois:juillet-a-septembre
+p001-t001	0:4	92300		
+p001-t001	0:5	1956725		
+p001-t001	0:6	4.717066		
+p001-t001	0:7	754614		
+p001-t001	0:8	544770592.61		
+p001-t001	0:9	717.22808		
+p001-t001	0:10	541230350.22		
+p001-t001	0:11	99.350141		
+p001-t001	1:4	198		
+p001-t001	1:5	14840		
+p001-t001	1:6	1.334232		
+p001-t001	1:7	902		
+p001-t001	1:8	631099.14		
+p001-t001	1:9	698.816818		
+p001-t001	1:10	630332.77		
+p001-t001	1:11	99.878566		
+p001-t001	2:4	25		
+p001-t001	2:5	64307		
+p001-t001	2:6	0.038876		
+p001-t001	2:7	631		
+p001-t001	2:8	125476.7		
+p001-t001	2:9	177.550365		
+p001-t001	2:10	112034.28		
+p001-t001	2:11	89.286919		
+p001-t001	3:4	29		
+p001-t001	3:5	64314		
+p001-t001	3:6	0.045091		
+p001-t001	3:7	617		
+p001-t001	3:8	1669169.08		
+p001-t001	3:9	2563.753728		
+p001-t001	3:10	1581836.05		
+p001-t001	3:11	94.767874		
+p001-t001	4:4	85943		
+p001-t001	4:5	1954849		
+p001-t001	4:6	4.396401		
+p001-t001	4:7	961606		
+p001-t001	4:8	695018755.15		
+p001-t001	4:9	716.095602		
+p001-t001	4:10	688601827.13		
+p001-t001	4:11	99.076726		
+p001-t001	5:4	226		
+p001-t001	5:5	14769		
+p001-t001	5:6	1.530232		
+p001-t001	5:7	1016		
+p001-t001	5:8	822338.64		
+p001-t001	5:9	766.607913		
+p001-t001	5:10	778873.64		
+p001-t001	5:11	94.714465		
+p001-t001	6:4	68627		
+p001-t001	6:5	1937357		
+p001-t001	6:6	3.5423		
+p001-t001	6:7	834495		
+p001-t001	6:8	556903846.4		
+p001-t001	6:9	660.720432		
+p001-t001	6:10	551367896.64		
+p001-t001	6:11	99.005942		
+p001-t001	7:4	395		
+p001-t001	7:5	64400		
+p001-t001	7:6	0.613354		
+p001-t001	7:7	1186		
+p001-t001	7:8	323010.13		
+p001-t001	7:9	237.848162		
+p001-t001	7:10	282087.92		
+p001-t001	7:11	87.330982		
+p001-t001	8:4	243		
+p001-t001	8:5	14792		
+p001-t001	8:6	1.64278		
+p001-t001	8:7	828		
+p001-t001	8:8	865338.36		
+p001-t001	8:9	1001.780628		
+p001-t001	8:10	829474.36		
+p001-t001	8:11	95.855494		
+p001-t001	9:4	291322		
+p001-t001	9:5	1949762		
+p001-t001	9:6	14.941413		
+p001-t001	9:7	2375466		
+p001-t001	9:8	1760966460.6		
+p001-t001	9:9	735.066875		
+p001-t001	9:10	1746126370.3		
+p001-t001	9:11	99.157276		
+p001-t001	10:4	1246		
+p001-t001	10:5	65246		
+p001-t001	10:6	1.909696		
+p001-t001	10:7	66431		
+p001-t001	10:8	41959538.1		
+p001-t001	10:9	631.075868		
+p001-t001	10:10	41923000.97		
+p001-t001	10:11	99.912923		
+p001-t001	11:4	785		
+p001-t001	11:5	15014		
+p001-t001	11:6	5.228453		
+p001-t001	11:7	4019		
+p001-t001	11:8	3126648.11		
+p001-t001	11:9	746.725175		
+p001-t001	11:10	3001088.48		
+p001-t001	11:11	95.98421		
+p001-t001	12:4	27		
+p001-t001	12:5	65435		
+p001-t001	12:6	0.041262		
+p001-t001	12:7	510		
+p001-t001	12:8	241464.83		
+p001-t001	12:9	289.160196		
+p001-t001	12:10	147471.7		
+p001-t001	12:11	61.07378		
+p001-t001	13:4	94161		
+p001-t001	13:5	1960413		
+p001-t001	13:6	4.803121		
+p001-t001	13:7	619349		
+p001-t001	13:8	469428133.68		
+p001-t001	13:9	749.647313		
+p001-t001	13:10	464293313.65		
+p001-t001	13:11	98.906154		
+p001-t001	14:4	222		
+p001-t001	14:5	15067		
+p001-t001	14:6	1.473419		
+p001-t001	14:7	889		
+p001-t001	14:8	624224.07		
+p001-t001	14:9	690.99991		
+p001-t001	14:10	614298.92		
+p001-t001	14:11	98.410002		
+p001-t001	15:4	86121		
+p001-t001	15:5	1952189		
+p001-t001	15:6	4.411509		
+p001-t001	15:7	855145		
+p001-t001	15:8	617428783.35		
+p001-t001	15:9	712.725051		
+p001-t001	15:10	609483263.58		
+p001-t001	15:11	98.713128		
+p001-t001	16:4	256		
+p001-t001	16:5	14998		
+p001-t001	16:6	1.706894		
+p001-t001	16:7	1138		
+p001-t001	16:8	823449.16		
+p001-t001	16:9	702.198928		
+p001-t001	16:10	799102.38		
+p001-t001	16:11	97.043317		
+p001-t001	17:4	33		
+p001-t001	17:5	65478		
+p001-t001	17:6	0.050399		
+p001-t001	17:7	575		
+p001-t001	17:8	247717.94		
+p001-t001	17:9	418.392643		
+p001-t001	17:10	240575.77		
+p001-t001	17:11	97.116814		
+p001-t001	18:4	66832		
+p001-t001	18:5	1936653		
+p001-t001	18:6	3.450902		
+p001-t001	18:7	623521		
+p001-t001	18:8	582494794.89		
+p001-t001	18:9	890.16356		
+p001-t001	18:10	555035672.89		
+p001-t001	18:11	95.285946		
+p001-t001	19:4	92		
+p001-t001	19:5	65429		
+p001-t001	19:6	0.14061		
+p001-t001	19:7	4702		
+p001-t001	19:8	3283379.46		
+p001-t001	19:9	692.672878		
+p001-t001	19:10	3256947.87		
+p001-t001	19:11	99.194988		
+p001-t001	20:4	369		
+p001-t001	20:5	15032		
+p001-t001	20:6	2.454763		
+p001-t001	20:7	7184		
+p001-t001	20:8	2748203.16		
+p001-t001	20:9	311.745365		
+p001-t001	20:10	2239578.7		
+p001-t001	20:11	81.492472		
+p001-t001	21:4	1024		
+p001-t001	21:5	15398		
+p001-t001	21:6	6.650214		
+p001-t001	21:7	4784		
+p001-t001	21:8	3593961.26		
+p001-t001	21:9	734.042644		
+p001-t001	21:10	3511660.01		
+p001-t001	21:11	97.710013		
+p001-t001	22:4	307897		
+p001-t001	22:5	1946903		
+p001-t001	22:6	15.814707		
+p001-t001	22:7	2302314		
+p001-t001	22:8	1875706832.9		
+p001-t001	22:9	802.636801		
+p001-t001	22:10	1847921943.7		
+p001-t001	22:11	98.518698		
+p001-t001	23:4	1052		
+p001-t001	23:5	65595		
+p001-t001	23:6	1.603781		
+p001-t001	23:7	58558		
+p001-t001	23:8	36545981.59		
+p001-t001	23:9	623.750757		
+p001-t001	23:10	36525596.8		
+p001-t001	23:11	99.944222		
+p001-t001	24:4	311		
+p001-t001	24:5	15393		
+p001-t001	24:6	2.020399		
+p001-t001	24:7	1383		
+p001-t001	24:8	832481.75		
+p001-t001	24:9	589.441641		
+p001-t001	24:10	815197.79		
+p001-t001	24:11	97.923803		
+p001-t001	25:4	103754		
+p001-t001	25:5	1958128		
+p001-t001	25:6	5.298632		
+p001-t001	25:7	674540		
+p001-t001	25:8	521911938.43		
+p001-t001	25:9	760.062773		
+p001-t001	25:10	512692742.6		
+p001-t001	25:11	98.233573		
+p001-t001	26:4	37		
+p001-t001	26:5	65663		
+p001-t001	26:6	0.056348		
+p001-t001	26:7	968		
+p001-t001	26:8	380775.33		
+p001-t001	26:9	313.367159		
+p001-t001	26:10	303339.41		
+p001-t001	26:11	79.663619		
+p001-t001	27:4	362		
+p001-t001	27:5	65642		
+p001-t001	27:6	0.551476		
+p001-t001	27:7	1609		
+p001-t001	27:8	921639.95		
+p001-t001	27:9	433.814649		
+p001-t001	27:10	698007.77		
+p001-t001	27:11	75.735407		
+p001-t001	28:4	86443		
+p001-t001	28:5	1950291		
+p001-t001	28:6	4.432313		
+p001-t001	28:7	780248		
+p001-t001	28:8	557540751.09		
+p001-t001	28:9	703.843062		
+p001-t001	28:10	549172141.29		
+p001-t001	28:11	98.499014		
+p001-t001	29:4	318		
+p001-t001	29:5	15198		
+p001-t001	29:6	2.092381		
+p001-t001	29:7	1099		
+p001-t001	29:8	807263.96		
+p001-t001	29:9	720.231274		
+p001-t001	29:10	791534.17		
+p001-t001	29:11	98.051469		
+p001-t001	30:4	297		
+p001-t001	30:5	65665		
+p001-t001	30:6	0.452296		
+p001-t001	30:7	1208		
+p001-t001	30:8	707583.13		
+p001-t001	30:9	371.736474		
+p001-t001	30:10	449057.66		
+p001-t001	30:11	63.46359		
+p001-t001	31:4	70379		
+p001-t001	31:5	1937650		
+p001-t001	31:6	3.632183		
+p001-t001	31:7	659500		
+p001-t001	31:8	499681056.42		
+p001-t001	31:9	744.954931		
+p001-t001	31:10	491297776.76		
+p001-t001	31:11	98.322274		
+p001-t001	32:4	462		
+p001-t001	32:5	15132		
+p001-t001	32:6	3.053132		
+p001-t001	32:7	5446		
+p001-t001	32:8	3190335.74		
+p001-t001	32:9	583.012852		
+p001-t001	32:10	3175087.99		
+p001-t001	32:11	99.522064		
+p001-t001	33:4	349790		
+p001-t001	33:5	1948715		
+p001-t001	33:6	17.949777		
+p001-t001	33:7	3338562		
+p001-t001	33:8	2670926344.5		
+p001-t001	33:9	791.713367		
+p001-t001	33:10	2643184162		
+p001-t001	33:11	98.961327		
+p001-t001	34:4	1209		
+p001-t001	34:5	65941		
+p001-t001	34:6	1.833457		
+p001-t001	34:7	73319		
+p001-t001	34:8	34573493.81		
+p001-t001	34:9	468.451735		
+p001-t001	34:10	34346412.75		
+p001-t001	34:11	99.343193		
+p001-t001	35:4	1314		
+p001-t001	35:5	15100		
+p001-t001	35:6	8.701987		
+p001-t001	35:7	5863		
+p001-t001	35:8	5034813.61		
+p001-t001	35:9	724.528835		
+p001-t001	35:10	4247912.56		
+p001-t001	35:11	84.370801		
+p001-t001	36:4	46		
+p001-t001	36:5	65986		
+p001-t001	36:6	0.069712		
+p001-t001	36:7	539		
+p001-t001	36:8	219999.58		
+p001-t001	36:9	322.927774		
+p001-t001	36:10	174058.07		
+p001-t001	36:11	79.117456		
+p001-t001	37:4	102637		
+p001-t001	37:5	1960757		
+p001-t001	37:6	5.23456		
+p001-t001	37:7	890186		
+p001-t001	37:8	618350569.7		
+p001-t001	37:9	684.024951		
+p001-t001	37:10	608909435.06		
+p001-t001	37:11	98.473174		
+p001-t001	38:4	427		
+p001-t001	38:5	15130		
+p001-t001	38:6	2.822208		
+p001-t001	38:7	5755		
+p001-t001	38:8	3250018.36		
+p001-t001	38:9	562.119785		
+p001-t001	38:10	3234999.36		
+p001-t001	38:11	99.53788		
+p001-t001	39:4	96529		
+p001-t001	39:5	1953097		
+p001-t001	39:6	4.942356		
+p001-t001	39:7	1066715		
+p001-t001	39:8	760608928.89		
+p001-t001	39:9	702.322629		
+p001-t001	39:10	749178083.6		
+p001-t001	39:11	98.497146		
+p001-t001	40:4	536		
+p001-t001	40:5	14872		
+p001-t001	40:6	3.604088		
+p001-t001	40:7	3573		
+p001-t001	40:8	1869291.02		
+p001-t001	40:9	511.957744		
+p001-t001	40:10	1829225.02		
+p001-t001	40:11	97.856621		
+p001-t001	41:4	45		
+p001-t001	41:5	65986		
+p001-t001	41:6	0.068196		
+p001-t001	41:7	1362		
+p001-t001	41:8	549916.09		
+p001-t001	41:9	307.147709		
+p001-t001	41:10	418335.18		
+p001-t001	41:11	76.072548		
+p001-t001	42:4	807		
+p001-t001	42:5	14771		
+p001-t001	42:6	5.463408		
+p001-t001	42:7	5524		
+p001-t001	42:8	3206877.58		
+p001-t001	42:9	568.379556		
+p001-t001	42:10	3139728.67		
+p001-t001	42:11	97.906097		
+p001-t001	43:4	122035		
+p001-t001	43:5	1937260		
+p001-t001	43:6	6.299361		
+p001-t001	43:7	1656364		
+p001-t001	43:8	1223775909.4		
+p001-t001	43:9	731.521863		
+p001-t001	43:10	1211666478.4		
+p001-t001	43:11	99.010486		
+p001-t001	44:4	635		
+p001-t001	44:5	65897		
+p001-t001	44:6	0.963625		
+p001-t001	44:7	1943		
+p001-t001	44:8	659668.25		
+p001-t001	44:9	295.111292		
+p001-t001	44:10	573401.24		
+p001-t001	44:11	86.922668		
+p001-t001	45:4	1245		
+p001-t001	45:5	65977		
+p001-t001	45:6	1.887021		
+p001-t001	45:7	64034		
+p001-t001	45:8	23509397.73		
+p001-t001	45:9	364.739413		
+p001-t001	45:10	23355723.58		
+p001-t001	45:11	99.346329		
+p001-t001	46:4	415613		
+p001-t001	46:5	1945883		
+p001-t001	46:6	21.358581		
+p001-t001	46:7	4739661		
+p001-t001	46:8	3745604891.3		
+p001-t001	46:9	774.723654		
+p001-t001	46:10	3671927489.9		
+p001-t001	46:11	98.032964		
+p001-t001	47:4	1774		
+p001-t001	47:5	14932		
+p001-t001	47:6	11.880525		
+p001-t001	47:7	14987		
+p001-t001	47:8	8620155.7281		
+p001-t001	47:9	564.867839		
+p001-t001	47:10	8465674.308		
+p001-t001	47:11	98.207905		
+p001-t001	48:4	69		
+p001-t001	48:5	65978		
+p001-t001	48:6	0.10458		
+p001-t001	48:7	1044		
+p001-t001	48:8	709068.40061		
+p001-t001	48:9	652.132213		
+p001-t001	48:10	680826.03058		
+p001-t001	48:11	96.016975		
+p001-t001	49:4	419		
+p001-t001	49:5	14775		
+p001-t001	49:6	2.835871		
+p001-t001	49:7	2710		
+p001-t001	49:8	1877366.4698		
+p001-t001	49:9	683.01848		
+p001-t001	49:10	1850980.0798		
+p001-t001	49:11	98.5945		
+p001-t001	50:4	104171		
+p001-t001	50:5	1952644		
+p001-t001	50:6	5.334869		
+p001-t001	50:7	1062333		
+p001-t001	50:8	762809270.52		
+p001-t001	50:9	708.032921		
+p001-t001	50:10	752166737.12		
+p001-t001	50:11	98.604824		

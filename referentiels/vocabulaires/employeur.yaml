@@ -12,3 +12,10 @@ valeurs:
     nom: Fonction publique hospitalière
   secteur-prive:
     nom: Secteur privé
+  secteur-prive-champ-des-ete:
+    nom: Secteur privé, champ des estimations trimestrielles d'emploi (ETE)
+    # champ de l'Urssaf : hors agriculture et particuliers employeurs
+  secteur-prive-hors-champ-des-ete:
+    nom: Secteur privé, hors du champ des estimations trimestrielles d'emploi (ETE)
+  secteur-public:
+    nom: Secteur public
