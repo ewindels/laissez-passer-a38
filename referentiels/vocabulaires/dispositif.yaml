@@ -640,3 +640,10 @@ valeurs:
     nom: "Apprentissage, exonération salariale secteur privé"
   apprentissage-exoneration-patronale-secteur-public:
     nom: "Apprentissage, exonération patronale secteur public"
+  recyclage-foncier:
+    nom: Recyclage foncier
+    alias:
+    - Fonds friches
+    - Fonds de recyclage des friches
+    # l'aide de l'État au recyclage des friches : le « fonds friches » du plan de relance (P362) en 2021 et 2022, puis
+    # la mesure « recyclage foncier » du fonds vert (P380) depuis 2023

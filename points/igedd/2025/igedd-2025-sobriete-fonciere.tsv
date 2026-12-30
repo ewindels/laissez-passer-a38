@@ -1,0 +1,73 @@
+lieu	position	valeur	facteur	tags
+p133-t309	*			dispositif:recyclage-foncier
+p133-t309	*:0			etape:execution exercice:2021 grandeur:ae unite:euro
+p133-t309	*:1			etape:execution exercice:2021 grandeur:cp unite:euro
+p133-t309	*:2			etape:execution exercice:2022 grandeur:ae unite:euro
+p133-t309	*:3			etape:execution exercice:2022 grandeur:cp unite:euro
+p133-t309	*:4			etape:execution exercice:2023 grandeur:ae unite:euro
+p133-t309	*:5			etape:execution exercice:2023 grandeur:cp unite:euro
+p133-t309	*:6			etape:execution exercice:2024 grandeur:ae unite:euro
+p133-t309	*:7			etape:execution exercice:2024 grandeur:cp unite:euro
+p133-t309	*:8			edition:2025 exercice:2025 grandeur:ae publication:rapport statut:prevision unite:euro
+p133-t309	*:9			edition:2025 exercice:2025 grandeur:cp publication:rapport statut:prevision unite:euro
+p133-t309	*:10			calcul:evolution edition:2025 grandeur:ae periode:2021-2025 publication:rapport statut:prevision
+p133-t309	*:11			calcul:evolution edition:2025 grandeur:cp periode:2021-2025 publication:rapport statut:prevision
+p133-t309	0:0	301000000	1000000	
+p133-t309	0:1	73000000	1000000	
+p133-t309	0:2	379000000	1000000	
+p133-t309	0:3	138000000	1000000	
+p133-t309	0:4	367000000	1000000	
+p133-t309	0:5	147000000	1000000	
+p133-t309	0:6	323000000	1000000	
+p133-t309	0:7	256000000	1000000	
+p133-t309	0:8	202000000	1000000	
+p133-t309	0:9	168000000	1000000	
+p133-t309	0:10	-33		
+p133-t309	0:11	130		
+p148-t549	*			dispositif:recyclage-foncier
+p148-t549	*:1			etape:execution exercice:2021 grandeur:ae unite:euro
+p148-t549	*:2			etape:execution exercice:2021 grandeur:cp unite:euro
+p148-t549	*:3			etape:execution exercice:2022 grandeur:ae unite:euro
+p148-t549	*:4			etape:execution exercice:2022 grandeur:cp unite:euro
+p148-t549	*:5			etape:execution exercice:2023 grandeur:ae unite:euro
+p148-t549	*:6			etape:execution exercice:2023 grandeur:cp unite:euro
+p148-t549	*:7			etape:execution exercice:2024 grandeur:ae unite:euro
+p148-t549	*:8			etape:execution exercice:2024 grandeur:cp unite:euro
+p148-t549	*:9			edition:2025 exercice:2025 grandeur:ae publication:rapport statut:prevision unite:euro
+p148-t549	*:10			edition:2025 exercice:2025 grandeur:cp publication:rapport statut:prevision unite:euro
+p148-t549	*:11			calcul:evolution edition:2025 grandeur:ae periode:2021-2025 publication:rapport statut:prevision
+p148-t549	*:12			calcul:evolution edition:2025 grandeur:cp periode:2021-2025 publication:rapport statut:prevision
+p148-t549	0:*			programme:p362
+p148-t549	1:*			programme:p380
+p148-t549	0:1	301000000	1000000	
+p148-t549	0:2	73000000	1000000	
+p148-t549	0:3	379000000	1000000	
+p148-t549	0:4	138000000	1000000	
+p148-t549	0:5	-2000000	1000000	
+p148-t549	0:6	91000000	1000000	
+p148-t549	0:7	-6000000	1000000	
+p148-t549	0:8	154000000	1000000	
+p148-t549	0:9	0	1000000	
+p148-t549	0:10	168000000	1000000	
+p148-t549	1:1	0	1000000	
+p148-t549	1:2	0	1000000	
+p148-t549	1:3	0	1000000	
+p148-t549	1:4	0	1000000	
+p148-t549	1:5	368000000	1000000	
+p148-t549	1:6	56000000	1000000	
+p148-t549	1:7	329000000	1000000	
+p148-t549	1:8	102000000	1000000	
+p148-t549	1:9	202000000	1000000	
+p148-t549	1:10	0	1000000	
+p148-t549	2:1	301000000	1000000	
+p148-t549	2:2	73000000	1000000	
+p148-t549	2:3	379000000	1000000	
+p148-t549	2:4	138000000	1000000	
+p148-t549	2:5	367000000	1000000	
+p148-t549	2:6	147000000	1000000	
+p148-t549	2:7	323000000	1000000	
+p148-t549	2:8	256000000	1000000	
+p148-t549	2:9	202000000	1000000	
+p148-t549	2:10	168000000	1000000	
+p148-t549	2:11	-33		
+p148-t549	2:12	130		

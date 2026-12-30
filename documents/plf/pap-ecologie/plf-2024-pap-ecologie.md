@@ -733,8 +733,10 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 1 350 765 |  |  | 1 350 765 |  |  |
 | 345 – Service public de l'énergie | LFI 2023 | 21 000 000 000 |  |  | 21 000 000 000 |  |  |
 | + | PLF 2024 | 6 155 000 000 | -70,69 % |  | 5 500 000 000 | -73,81 % |  |
-| 10 – Soutien à l'injection de biométhane | PLF 2024 | 34 349 736 875 509 601 | \+2 448,81 % |  | 34 349 736 875 509 601 | \+2 448,81 % |  |
-| › 10-01 – Soutien à l'injection de biométhane | PLF 2024 | 34 349 736 875 509 601 | \+2 448,81 % |  | 34 349 736 875 509 601 | \+2 448,81 % |  |
+| 10 – Soutien à l'injection de biométhane | LFI 2023 | 34 349 736 |  |  | 34 349 736 |  |  |
+| + | PLF 2024 | 875 509 601 | \+2 448,81 % |  | 875 509 601 | \+2 448,81 % |  |
+| › 10-01 – Soutien à l'injection de biométhane | LFI 2023 | 34 349 736 |  |  | 34 349 736 |  |  |
+| + | PLF 2024 | 875 509 601 | \+2 448,81 % |  | 875 509 601 | \+2 448,81 % |  |
 | 11 – Soutien dans les zones non interconnectées au réseau métropolitain | LFI 2023 | 2 478 057 855 |  |  | 2 478 057 855 |  |  |
 | + | PLF 2024 | 2 236 439 679 | -9,75 % |  | 2 236 439 679 | -9,75 % |  |
 | › 11-01 – Soutien à la transition énergétique dans les ZNI | LFI 2023 | 748 150 974 |  |  | 748 150 974 |  |  |
@@ -749,9 +751,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 63 000 000 | -12,50 % |  | 63 000 000 | -12,50 % |  |
 | › 13-01 – Soutien aux effacements | LFI 2023 | 72 000 000 |  |  | 72 000 000 |  |  |
 | + | PLF 2024 | 63 000 000 | -12,50 % |  | 63 000 000 | -12,50 % |  |
-| 14 – Dispositions sociales pour les consommateurs en situation de précarité | LFI 2023 | 43 928 130 |  |  | 43 928 130 |  |  |
+| 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2023 | 43 928 130 |  |  | 43 928 130 |  |  |
 | + | PLF 2024 | 44 923 343 | \+2,27 % |  | 44 923 343 | \+2,27 % |  |
-| énergétique |  |  |  |  |  |  |  |
 | › 14-01 – Compensation des versements au fond de solidarité logement | LFI 2023 | 29 199 004 |  |  | 29 199 004 |  |  |
 | + | PLF 2024 | 26 723 343 | -8,48 % |  | 26 723 343 | -8,48 % |  |
 | › 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2023 | 7 116 500 |  |  | 7 116 500 |  |  |

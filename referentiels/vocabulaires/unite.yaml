@@ -98,3 +98,5 @@ valeurs:
     nom: Élève par classe
   hectare:
     nom: Hectare
+  hectare-par-million-d-euros:
+    nom: Hectare par million d'euros
