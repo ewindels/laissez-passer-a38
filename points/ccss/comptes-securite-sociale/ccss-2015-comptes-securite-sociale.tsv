@@ -17,7 +17,7 @@ p163-t373	11:5	3900000000	1000000	edition:2015 exercice:2015 publication:ccss st
 p163-t373	11:6	0		calcul:evolution edition:2015 exercice:2015 publication:ccss statut:prevision
 p163-t373	11:7	3490000000	1000000	edition:2015 exercice:2016 publication:ccss statut:prevision unite:euro
 p163-t373	11:8	-10.5		calcul:evolution edition:2015 exercice:2016 publication:ccss statut:prevision
-p191-t333	*			regime:msa
+p191-t333	*			regime:msa-salaries
 p191-t333	44:1	400000000	1000000	exercice:2013 statut:realisation unite:euro
 p191-t333	44:2	0		calcul:evolution exercice:2013 statut:realisation
 p191-t333	44:3	400000000	1000000	exercice:2014 statut:realisation unite:euro

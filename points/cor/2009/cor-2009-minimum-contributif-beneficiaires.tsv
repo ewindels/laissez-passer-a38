@@ -1,0 +1,23 @@
+lieu	position	valeur	facteur	tags
+*	*			prestation:minimum-contributif regime:regime-general statut:realisation
+p006-t168	*			exercice:2008
+p006-t168	*:1			sexe:hommes
+p006-t168	*:2			sexe:femmes
+p006-t168	0:*			grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
+p006-t168	1:*			grandeur:beneficiaires unite:retraite
+p006-t168	0:1	23.7		
+p006-t168	0:2	52.5		
+p006-t168	0:3	38.5		
+p006-t168	1:1	1309926		
+p006-t168	1:2	3059770		
+p006-t168	1:3	4369696		
+p010-t579	*:1			grandeur:depense population:nouveaux-retraites unite:euro
+p010-t579	0:1	237000000	1000000	exercice:2004
+p010-t579	1:1	269000000	1000000	exercice:2005
+p010-t579	2:1	321000000	1000000	exercice:2006
+p010-t579	3:1	346000000	1000000	exercice:2007
+p011-t181	*:1			grandeur:depense unite:euro
+p011-t181	0:1	3875000000	1000000	exercice:2005
+p011-t181	1:1	4268000000	1000000	exercice:2006
+p011-t181	2:1	4666000000	1000000	exercice:2007
+p011-t181	3:1	4806000000	1000000	exercice:2008

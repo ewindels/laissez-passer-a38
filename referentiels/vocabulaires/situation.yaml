@@ -107,3 +107,5 @@ valeurs:
     nom: "Après un deuxième avertissement"
   apres-un-constat-de-negligence-caracterisee:
     nom: "Après un constat de négligence caractérisée"
+  monopensionne:
+    nom: Retraités d'un seul régime

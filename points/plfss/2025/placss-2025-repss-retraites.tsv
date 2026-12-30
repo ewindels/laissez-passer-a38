@@ -2,7 +2,7 @@ lieu	position	valeur	facteur	tags
 *	*			statut:realisation
 p059-t529	*			calcul:moyenne-mensuelle exercice:2024 grandeur:montant unite:euro
 p059-t529	0:1	120		prestation:minimum-contributif regime:regime-general
-p059-t529	0:2	50		prestation:minimum-contributif regime:msa
+p059-t529	0:2	50		prestation:minimum-contributif regime:msa-salaries
 p059-t529	0:3	180		prestation:minimum-garanti regime:sre
 p059-t529	0:4	280		prestation:minimum-garanti regime:cnracl
 p059-t529	0:5	110		prestation:pension-majoree-de-reference regime:msa
@@ -19,7 +19,7 @@ p060-t296	*:8			exercice:2022
 p060-t296	*:9			exercice:2023
 p060-t296	*:10			exercice:2024
 p060-t296	0:*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general
-p060-t296	1:*			prestation:minimum-contributif regime:msa
+p060-t296	1:*			prestation:minimum-contributif regime:msa-salaries
 p060-t296	2:*			prestation:minimum-garanti regime:sre
 p060-t296	3:*			prestation:minimum-garanti regime:cnracl
 p060-t296	4:*			prestation:pension-majoree-de-reference regime:msa
@@ -92,7 +92,7 @@ p060-t435	*:8			exercice:2022
 p060-t435	*:9			exercice:2023
 p060-t435	*:10			exercice:2024
 p060-t435	0:*			edition:2025 prestation:minimum-contributif publication:placss regime:regime-general
-p060-t435	1:*			prestation:minimum-contributif regime:msa
+p060-t435	1:*			prestation:minimum-contributif regime:msa-salaries
 p060-t435	2:*			prestation:minimum-garanti regime:sre
 p060-t435	3:*			prestation:minimum-garanti regime:cnracl
 p060-t435	4:*			prestation:pension-majoree-de-reference regime:msa
@@ -165,7 +165,7 @@ p060-t669	*:9			exercice:2023 grandeur:beneficiaires unite:retraite
 p060-t669	*:10			exercice:2024 grandeur:beneficiaires unite:retraite
 p060-t669	*:11			exercice:2024 grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
 p060-t669	0:*			prestation:minimum-contributif regime:regime-general
-p060-t669	1:*			prestation:minimum-contributif regime:msa
+p060-t669	1:*			prestation:minimum-contributif regime:msa-salaries
 p060-t669	2:*			prestation:minimum-garanti regime:sre
 p060-t669	3:*			prestation:minimum-garanti regime:cnracl
 p060-t669	4:*			prestation:pension-majoree-de-reference regime:msa

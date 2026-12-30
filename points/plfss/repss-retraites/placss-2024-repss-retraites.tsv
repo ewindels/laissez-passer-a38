@@ -5,7 +5,7 @@ p054-t491	*:1			calcul:moyenne-mensuelle grandeur:montant unite:euro
 p054-t491	*:2			grandeur:beneficiaires unite:retraite
 p054-t491	*:3			grandeur:part-de-beneficiaires-parmi-les-retraites unite:pourcentage
 p054-t491	0:*			prestation:minimum-contributif regime:regime-general
-p054-t491	1:*			prestation:minimum-contributif regime:msa
+p054-t491	1:*			prestation:minimum-contributif regime:msa-salaries
 p054-t491	2:*			prestation:minimum-garanti regime:sre
 p054-t491	3:*			prestation:minimum-garanti regime:cnracl
 p054-t491	4:*			prestation:pension-majoree-de-reference regime:msa
@@ -42,7 +42,7 @@ p055-t290	*:12			exercice:2021
 p055-t290	*:13			exercice:2022
 p055-t290	*:14			exercice:2023
 p055-t290	0:*			edition:2024 publication:placss regime:regime-general
-p055-t290	1:*			regime:msa
+p055-t290	1:*			regime:msa-salaries
 p055-t290	2:*			prestation:minimum-garanti regime:sre
 p055-t290	3:*			prestation:minimum-garanti regime:cnracl
 p055-t290	4:*			prestation:pension-majoree-de-reference regime:msa
@@ -122,7 +122,7 @@ p055-t389	*:11			exercice:2021
 p055-t389	*:12			exercice:2022
 p055-t389	*:13			exercice:2023
 p055-t389	0:*			edition:2024 publication:placss regime:regime-general
-p055-t389	1:*			regime:msa
+p055-t389	1:*			regime:msa-salaries
 p055-t389	2:*			prestation:minimum-garanti regime:sre
 p055-t389	3:*			prestation:minimum-garanti regime:cnracl
 p055-t389	4:*			prestation:pension-majoree-de-reference regime:msa
@@ -201,7 +201,7 @@ p055-t603	*:12			exercice:2021
 p055-t603	*:13			exercice:2022
 p055-t603	*:14			exercice:2023
 p055-t603	0:*			regime:regime-general
-p055-t603	1:*			regime:msa
+p055-t603	1:*			regime:msa-salaries
 p055-t603	2:*			prestation:minimum-garanti regime:sre
 p055-t603	3:*			prestation:minimum-garanti regime:cnracl
 p055-t603	4:*			prestation:pension-majoree-de-reference regime:msa

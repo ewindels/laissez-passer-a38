@@ -32,3 +32,6 @@ valeurs:
   regime-general-et-independants:
     nom: Régime général et indépendants
     # seulement quand la source donne la même année avec et sans les indépendants (« 2017 pro forma »)
+  regime-general-et-salaries-agricoles:
+    nom: "Régime général et salariés agricoles (MSA)"
+    # un total « hors RSI » : tous les régimes alignés sauf celui des indépendants

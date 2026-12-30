@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+*	*			exercice:2018 grandeur:depense statut:realisation unite:euro
+p256	(Mico, [7,0 Md€] en 2018)	7000000000	1000000000	prestation:minimum-contributif
+p256	(Miga, [1,6 Md€] en 2018)	1600000000	1000000000	prestation:minimum-garanti
+p256	(PMR, [127,2 M€] en 2018)	127200000	1000000	prestation:pension-majoree-de-reference
