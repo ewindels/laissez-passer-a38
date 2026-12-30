@@ -80,18 +80,15 @@ Différents mécanismes de solidarité (hors réversion) existent au sein du ré
 <!-- tableau id=p007-t113 pages=7 -->
 - **Titre** : Tableau 2 : Structure du financement des dispositifs de solidarité par type de recettes
 
-| Financeur | Recette | Montant | Part |
-| --- | --- | --- | --- |
-| CNAF 8,1 Mds€ 28 % | Cotisations | 5,3 Mds€ | 66 % |
-| CNAF 8,1 Mds€ 28 % | CSG | 1,5 Md€ | 18 % |
-| CNAF 8,1 Mds€ 28 % | Autres ITAF* | 1,3 Md€ | 16 % |
-| FSV 13,3 Mds€ 45 % | CSG | 9,1 Mds€ | 69 % |
-| FSV 13,3 Mds€ 45 % | Autres ITAF | 4,2 Mds€ | 31 % |
-| CNAV 7,9 Mds€ 27 % | Cotisations | 6,7 Mds€ | 85 % |
-| CNAV 7,9 Mds€ 27 % | Autres ITAF* | 1,2 Md€ | 15 % |
-| Ensemble | Cotisations | 12,0 Mds€ | 41 % |
-| Ensemble | CSG | 10,6 Mds€ | 36 % |
-| Ensemble | Autres ITAF | 6,7 Mds€ | 23 % |
+|  |  |  |
+| --- | --- | --- |
+| CNAF 8,1 Mds€ 28 % | Cotisations : 5,3 Mds€ 66 % | Cotisations 12,0 Mds€ 41 % |
+| CNAF 8,1 Mds€ 28 % | CSG : 1,5 Md€ 18 % |  |
+| CNAF 8,1 Mds€ 28 % | Autres ITAF* : 1,3 Md€ 16 % |  |
+| FSV 13,3 Mds€ 45 % | CSG : 9,1 Mds€ 69 % |  |
+| FSV 13,3 Mds€ 45 % | Autres ITAF : 4,2 Mds€ 31 % | CSG 10,6 Mds€ 36 % |
+| CNAV 7,9 Mds€ 27 % | Cotisations : 6,7 Mds€ 85 % |  |
+| CNAV 7,9 Mds€ 27 % | Autres ITAF* : 1,2 Md€ 15 % | Autres ITAF 6,7 Mds€ 23 % |
 
 - **Note** : * y compris cotisations prises en charge par l’Etat.
 <!-- /tableau -->
@@ -101,13 +98,11 @@ Différents mécanismes de solidarité (hors réversion) existent au sein du ré
 <!-- tableau id=p007-t596 pages=7 -->
 - **Titre** : Tableau 3 : Structure du financement des dispositifs de solidarité par type de recettes, hors cotisations sociales
 
-| Financeur | Recette | Montant | Part |
-| --- | --- | --- | --- |
-| CNAF 8,1 Mds€ 28 % | CSG | 4,3 Mds€ | 53 % |
-| CNAF 8,1 Mds€ 28 % | Autres ITAF | 3,8 Mds€ | 47 % |
-| FSV 13,3 Mds€ 45 % | CSG | 9,1 Mds€ | 69 % |
-| FSV 13,3 Mds€ 45 % | Autres ITAF | 4,2 Mds€ | 31 % |
-| CNAV 7,9 Mds€ 27 % | Autres ITAF | 7,9 Mds€ | 100 % |
-| Ensemble | CSG | 13,4 Mds€ | 46 % |
-| Ensemble | Autres ITAF | 15,9 Mds€ | 54 % |
+|  |  |  |
+| --- | --- | --- |
+| CNAF 8,1 Mds€ 28 % | CSG : 4,3 Mds€ 53 % | CSG 13,4 Mds€ 46 % |
+| CNAF 8,1 Mds€ 28 % | Autres ITAF : 3,8 Mds€ 47 % |  |
+| FSV 13,3 Mds€ 45 % | CSG : 9,1 Mds€ 69 % |  |
+| FSV 13,3 Mds€ 45 % | Autres ITAF : 4,2 Mds€ 31 % | Autres ITAF 15,9 Mds€ 54 % |
+| CNAV 7,9 Mds€ 27 % | Autres ITAF : 7,9 Mds€ 100 % |  |
 <!-- /tableau -->

@@ -223,26 +223,6 @@ Ainsi, pour les femmes du flux 2007 bénéficiaires du minimum contributif, la p
 
 # Graphique 1 - Distribution de pensions des bénéficiaires du MICO par genre – flux 2007
 
-8 000
-
-7 000
-
-6 000
-
-5 000
-
-4 000
-
-3 000
-
-2 000
-
-1 000
-
-0
-
-c10 c20 c30 c40 c50 c60 c70 c80 c90
-
 Hommes - DP+MICO Femmes - DP+MICO
 
 Hommes - DP Femmes - DP
@@ -295,49 +275,9 @@ cotisée du bénéfice de la majoration du minimum contributif A partir du 1er a
 
 # Graphique 2 – Répartition des retraités qui restent bénéficiaires selon qu’ils totalisent ou non la durée d’assurance minimum
 
-HOMMES
+HOMMES : Ceux qui ne totalisent pas la durée minimum ; Ceux qui totalisent la durée minimum
 
-FEMMES
-
-100%
-
-100%
-
-<!-- tableau id=p012-t523 pages=12 -->
-|  |
-| --- |
-| 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 |
-<!-- /tableau -->
-
-<!-- tableau id=p012-t523-x334 pages=12 -->
-|  |
-| --- |
-| 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 Celles qui ne totalisent pas la durée minimum Celles qui totalisent la durée minimum |
-<!-- /tableau -->
-
-80%
-
-80%
-
-60%
-
-60%
-
-40%
-
-40%
-
-20%
-
-20%
-
-0%
-
-0%
-
-Ceux qui ne totalisent pas la durée minimum
-
-Ceux qui totalisent la durée minimum
+FEMMES : Celles qui ne totalisent pas la durée minimum ; Celles qui totalisent la durée minimum
 
 majoration pour conjoint à charge et majoration pour tierce personne). En effet, le montant de la majoration de pension de 10% pour enfants est impacté par cette simulation car la part de 10% est appliquée au montant de pension de droit propre éventuellement porté au minimum contributif.
 
@@ -349,61 +289,7 @@ En ne remplissant pas cette condition de durée cotisée minimale, les retraité
 
 # Graphique 3 – Variation du montant moyen de pension du régime général après prise en compte de la durée
 
-0%
-
-2004
-
-2005
-
-2006
-
-2007
-
-2008
-
-2009
-
-2010
-
-2011
-
-2012
-
-2013
-
-2014
-
-2015
-
-2016
-
-2017
-
-2018
-
-2019
-
-2020
-
--1%
-
-<!-- tableau id=p013-t280 pages=13 -->
-|  |  |
-| --- | --- |
-| Hommes | Femmes |
-<!-- /tableau -->
-
--2%
-
--3%
-
--4%
-
--5%
-
--6%
-
--7%
+Hommes ; Femmes
 
 Source : Table de projection au1/20e retenue pour les projections CCSS de septembre 2008
 
