@@ -1,0 +1,896 @@
+lieu	position	valeur	facteur	tags
+p012-t326	*			budget:budget-general exercice:2021 mission:sport-jeunesse-et-vie-associative unite:euro
+p012-t326	*:1			grandeur:ae
+p012-t326	*:2			grandeur:cp
+p012-t326	16:*			etape:execution
+p012-t326	15:1	2188220726		
+p012-t326	15:2	1694103994		
+p012-t326	16:1	2122951331		
+p012-t326	16:2	1533193229		
+p013-t250	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p013-t250	*:2			exercice:2020 grandeur:ae maquette:2021
+p013-t250	*:3			exercice:2021 grandeur:ae
+p013-t250	*:4			exercice:2020 grandeur:cp maquette:2021
+p013-t250	*:5			exercice:2021 grandeur:cp
+p013-t250	0:*			etape:lfi fonds-de-concours:inclus programme:p219
+p013-t250	1:*			etape:execution programme:p219
+p013-t250	2:*			action:p219-01 etape:lfi fonds-de-concours:inclus programme:p219
+p013-t250	3:*			action:p219-01 etape:execution programme:p219
+p013-t250	4:*			action:p219-02 etape:lfi fonds-de-concours:inclus programme:p219
+p013-t250	5:*			action:p219-02 etape:execution programme:p219
+p013-t250	6:*			action:p219-03 etape:lfi fonds-de-concours:inclus programme:p219
+p013-t250	7:*			action:p219-03 etape:execution programme:p219
+p013-t250	8:*			action:p219-04 etape:lfi fonds-de-concours:inclus programme:p219
+p013-t250	9:*			action:p219-04 etape:execution programme:p219
+p013-t250	10:*			etape:lfi fonds-de-concours:inclus programme:p163
+p013-t250	11:*			etape:execution programme:p163
+p013-t250	12:*			action:p163-01 etape:lfi fonds-de-concours:inclus programme:p163
+p013-t250	13:*			action:p163-01 etape:execution programme:p163
+p013-t250	14:*			action:p163-02 etape:lfi fonds-de-concours:inclus programme:p163
+p013-t250	15:*			action:p163-02 etape:execution programme:p163
+p013-t250	16:*			action:p163-04 etape:lfi fonds-de-concours:inclus programme:p163
+p013-t250	17:*			action:p163-04 etape:execution programme:p163
+p013-t250	18:*			action:p163-06 etape:lfi fonds-de-concours:inclus programme:p163
+p013-t250	19:*			action:p163-06 etape:execution programme:p163
+p013-t250	20:*			etape:lfi fonds-de-concours:inclus programme:p350
+p013-t250	21:*			etape:execution programme:p350
+p013-t250	22:*			action:p350-01 etape:lfi fonds-de-concours:inclus programme:p350
+p013-t250	23:*			action:p350-01 etape:execution programme:p350
+p013-t250	24:*			action:p350-04 etape:lfi fonds-de-concours:inclus programme:p350
+p013-t250	25:*			action:p350-04 etape:execution programme:p350
+p013-t250	26:*			action:p350-05 etape:lfi fonds-de-concours:inclus programme:p350
+p013-t250	27:*			action:p350-05 etape:execution programme:p350
+p013-t250	0:2	430693090		
+p013-t250	0:3	433130493		
+p013-t250	0:4	427730535		
+p013-t250	0:5	432235054		
+p013-t250	1:2	421754962		
+p013-t250	1:3	765057159		
+p013-t250	1:4	426263616		
+p013-t250	1:5	685801756		
+p013-t250	2:2	90782352		
+p013-t250	2:3	88937593		
+p013-t250	2:4	90782352		
+p013-t250	2:5	88937593		
+p013-t250	3:2	106289571		
+p013-t250	3:3	217481483		
+p013-t250	3:4	106753591		
+p013-t250	3:5	198147019		
+p013-t250	4:2	273971657		
+p013-t250	4:3	273218268		
+p013-t250	4:4	271009102		
+p013-t250	4:5	272322829		
+p013-t250	5:2	250871723		
+p013-t250	5:3	480007980		
+p013-t250	5:4	255157404		
+p013-t250	5:5	420644332		
+p013-t250	6:2	20611228		
+p013-t250	6:3	25924561		
+p013-t250	6:4	20611228		
+p013-t250	6:5	25924561		
+p013-t250	7:2	20997140		
+p013-t250	7:3	27258314		
+p013-t250	7:4	20942371		
+p013-t250	7:5	26873064		
+p013-t250	8:2	45327853		
+p013-t250	8:3	45050071		
+p013-t250	8:4	45327853		
+p013-t250	8:5	45050071		
+p013-t250	9:2	43596528		
+p013-t250	9:3	40309382		
+p013-t250	9:4	43410250		
+p013-t250	9:5	40137340		
+p013-t250	10:2	660205464		
+p013-t250	10:3	710729340		
+p013-t250	10:4	660205464		
+p013-t250	10:5	710729340		
+p013-t250	11:2	708752240		
+p013-t250	11:3	627435306		
+p013-t250	11:4	708064322		
+p013-t250	11:5	611782606		
+p013-t250	12:2	53781817		
+p013-t250	12:3	72581817		
+p013-t250	12:4	53781817		
+p013-t250	12:5	72581817		
+p013-t250	13:2	63005986		
+p013-t250	13:3	62067382		
+p013-t250	13:4	63261406		
+p013-t250	13:5	61735465		
+p013-t250	14:2	71295807		
+p013-t250	14:3	77095807		
+p013-t250	14:4	71295807		
+p013-t250	14:5	77095807		
+p013-t250	15:2	121866232		
+p013-t250	15:3	141500018		
+p013-t250	15:4	121430359		
+p013-t250	15:5	130733442		
+p013-t250	16:2	505296356		
+p013-t250	16:3	498796356		
+p013-t250	16:4	505296356		
+p013-t250	16:5	498796356		
+p013-t250	17:2	519600051		
+p013-t250	17:3	379480124		
+p013-t250	17:4	519733530		
+p013-t250	17:5	379380464		
+p013-t250	18:2	29831484		
+p013-t250	18:3	62255360		
+p013-t250	18:4	29831484		
+p013-t250	18:5	62255360		
+p013-t250	19:2	4279972		
+p013-t250	19:3	44387782		
+p013-t250	19:4	3639028		
+p013-t250	19:5	39933235		
+p013-t250	20:2	321700000		
+p013-t250	20:3	354700000		
+p013-t250	20:4	129250000		
+p013-t250	20:5	234090000		
+p013-t250	21:2	-54058867		
+p013-t250	21:3	730458867		
+p013-t250	21:4	127731133		
+p013-t250	21:5	235608867		
+p013-t250	22:2	320000000		
+p013-t250	22:3	340256758		
+p013-t250	22:4	129250000		
+p013-t250	22:5	225606758		
+p013-t250	23:2	-54058867		
+p013-t250	23:3	714134129		
+p013-t250	23:4	127731133		
+p013-t250	23:5	226944129		
+p013-t250	24:2	1700000		
+p013-t250	24:3	11100000		
+p013-t250	24:4	0		
+p013-t250	24:5	5140000		
+p013-t250	25:2	0		
+p013-t250	25:3	12800000		
+p013-t250	25:4	0		
+p013-t250	25:5	5140000		
+p013-t250	26:2	0		
+p013-t250	26:3	3343242		
+p013-t250	26:4	0		
+p013-t250	26:5	3343242		
+p013-t250	27:2	0		
+p013-t250	27:3	3524738		
+p013-t250	27:4	0		
+p013-t250	27:5	3524738		
+p037-t263	*			budget:budget-general exercice:2021 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p037-t263	*:2			titre:t2
+p037-t263	*:3			titre:t3
+p037-t263	*:4			titre:t5
+p037-t263	*:5			titre:t6
+p037-t263	*:6			titre:t7
+p037-t263	*:8			etape:lfi fonds-de-concours:inclus
+p037-t263	0:*			action:p219-01
+p037-t263	1:*			action:p219-01 etape:execution
+p037-t263	2:*			action:p219-02
+p037-t263	3:*			action:p219-02 etape:execution
+p037-t263	4:*			action:p219-03
+p037-t263	5:*			action:p219-03 etape:execution
+p037-t263	6:*			action:p219-04
+p037-t263	7:*			action:p219-04 etape:execution
+p037-t263	12:*			etape:execution
+p037-t263	0:2	36964165		etape:lfi
+p037-t263	0:3	6969742		etape:lfi
+p037-t263	0:5	45003686		etape:lfi
+p037-t263	0:7	88937593		etape:lfi
+p037-t263	0:8	88937593		
+p037-t263	1:2	41489184		
+p037-t263	1:3	10721999		
+p037-t263	1:4	-5807		
+p037-t263	1:5	165276106		
+p037-t263	1:7	217481483		
+p037-t263	2:2	57620518		etape:lfi
+p037-t263	2:3	38565258		etape:lfi
+p037-t263	2:5	175832492		etape:lfi
+p037-t263	2:6	1200000		etape:lfi
+p037-t263	2:7	273218268		etape:lfi
+p037-t263	2:8	273218268		
+p037-t263	3:2	50972427		
+p037-t263	3:3	39273675		
+p037-t263	3:4	-106369		
+p037-t263	3:5	388368247		
+p037-t263	3:6	1500000		
+p037-t263	3:7	480007980		
+p037-t263	4:2	5671474		etape:lfi
+p037-t263	4:3	805169		etape:lfi
+p037-t263	4:5	19447918		etape:lfi
+p037-t263	4:7	25924561		etape:lfi
+p037-t263	4:8	25924561		
+p037-t263	5:2	7112432		
+p037-t263	5:3	2238040		
+p037-t263	5:5	17907842		
+p037-t263	5:7	27258314		
+p037-t263	6:2	20796148		etape:lfi
+p037-t263	6:3	21111970		etape:lfi
+p037-t263	6:5	3141953		etape:lfi
+p037-t263	6:7	45050071		etape:lfi
+p037-t263	6:8	45050071		
+p037-t263	7:2	18966484		
+p037-t263	7:3	18257482		
+p037-t263	7:5	3085416		
+p037-t263	7:7	40309382		
+p037-t263	8:2	121052305		etape:lfi
+p037-t263	8:3	67452139		etape:lfi
+p037-t263	8:4	0		etape:lfi
+p037-t263	8:5	243426049		etape:lfi
+p037-t263	8:6	1200000		etape:lfi
+p037-t263	8:7	433130493		etape:lfi
+p037-t263	8:8	433130493		
+p037-t263	12:2	118540527		
+p037-t263	12:3	70491196		
+p037-t263	12:4	-112176		
+p037-t263	12:5	574637611		
+p037-t263	12:6	1500000		
+p037-t263	12:7	765057159		
+p037-t531	*			budget:budget-general exercice:2021 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p037-t531	*:2			titre:t2
+p037-t531	*:3			titre:t3
+p037-t531	*:4			titre:t5
+p037-t531	*:5			titre:t6
+p037-t531	*:6			titre:t7
+p037-t531	*:8			etape:lfi fonds-de-concours:inclus
+p037-t531	0:*			action:p219-01
+p037-t531	1:*			action:p219-01 etape:execution
+p037-t531	2:*			action:p219-02
+p037-t531	3:*			action:p219-02 etape:execution
+p037-t531	4:*			action:p219-03
+p037-t531	5:*			action:p219-03 etape:execution
+p037-t531	6:*			action:p219-04
+p037-t531	7:*			action:p219-04 etape:execution
+p037-t531	12:*			etape:execution
+p037-t531	0:2	36964165		etape:lfi
+p037-t531	0:3	6969742		etape:lfi
+p037-t531	0:5	45003686		etape:lfi
+p037-t531	0:7	88937593		etape:lfi
+p037-t531	0:8	88937593		
+p037-t531	1:2	41489184		
+p037-t531	1:3	10667246		
+p037-t531	1:4	-5807		
+p037-t531	1:5	145996396		
+p037-t531	1:7	198147019		
+p037-t531	2:2	57620518		etape:lfi
+p037-t531	2:3	38565258		etape:lfi
+p037-t531	2:4	1929192		etape:lfi
+p037-t531	2:5	172207861		etape:lfi
+p037-t531	2:6	2000000		etape:lfi
+p037-t531	2:7	272322829		etape:lfi
+p037-t531	2:8	272322829		
+p037-t531	3:2	50972427		
+p037-t531	3:3	39065433		
+p037-t531	3:4	1929192		
+p037-t531	3:5	327077281		
+p037-t531	3:6	1600000		
+p037-t531	3:7	420644332		
+p037-t531	4:2	5671474		etape:lfi
+p037-t531	4:3	805169		etape:lfi
+p037-t531	4:5	19447918		etape:lfi
+p037-t531	4:7	25924561		etape:lfi
+p037-t531	4:8	25924561		
+p037-t531	5:2	7112432		
+p037-t531	5:3	2172257		
+p037-t531	5:5	17588376		
+p037-t531	5:7	26873064		
+p037-t531	6:2	20796148		etape:lfi
+p037-t531	6:3	21111970		etape:lfi
+p037-t531	6:5	3141953		etape:lfi
+p037-t531	6:7	45050071		etape:lfi
+p037-t531	6:8	45050071		
+p037-t531	7:2	18966484		
+p037-t531	7:3	18366940		
+p037-t531	7:5	2803916		
+p037-t531	7:7	40137340		
+p037-t531	8:2	121052305		etape:lfi
+p037-t531	8:3	67452139		etape:lfi
+p037-t531	8:4	1929192		etape:lfi
+p037-t531	8:5	239801418		etape:lfi
+p037-t531	8:6	2000000		etape:lfi
+p037-t531	8:7	432235054		etape:lfi
+p037-t531	8:8	432235054		
+p037-t531	12:2	118540527		
+p037-t531	12:3	70271875		
+p037-t531	12:4	1923385		
+p037-t531	12:5	493465968		
+p037-t531	12:6	1600000		
+p037-t531	12:7	685801756		
+p038-t189	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p038-t189	*:2			titre:t2
+p038-t189	*:3			titre:t3
+p038-t189	*:4			titre:t5
+p038-t189	*:5			titre:t6
+p038-t189	*:6			action:p219-02 titre:t7
+p038-t189	*:7			etape:lfi
+p038-t189	0:*			action:p219-01
+p038-t189	1:*			action:p219-01 etape:execution
+p038-t189	3:*			etape:execution
+p038-t189	4:*			action:p219-03
+p038-t189	5:*			action:p219-03 etape:execution
+p038-t189	6:*			action:p219-04
+p038-t189	7:*			action:p219-04 etape:execution
+p038-t189	0:2	36898415		etape:lfi
+p038-t189	0:3	5709031		etape:lfi
+p038-t189	0:5	48174906		etape:lfi
+p038-t189	0:7	90782352		
+p038-t189	0:8	90782352		etape:lfi fonds-de-concours:inclus
+p038-t189	1:2	37451732		
+p038-t189	1:3	8076263		
+p038-t189	1:4	-15976		
+p038-t189	1:5	60777552		
+p038-t189	1:8	106289571		
+p038-t189	2:2	57522953		action:p219-02 etape:lfi
+p038-t189	2:3	36326303		action:p219-02 etape:lfi
+p038-t189	2:4	500000		action:p219-02 etape:lfi
+p038-t189	2:5	177422401		action:p219-02 etape:lfi
+p038-t189	2:6	2200000		etape:lfi
+p038-t189	2:7	273971657		action:p219-02
+p038-t189	2:8	273971657		action:p219-02 etape:lfi fonds-de-concours:inclus
+p038-t189	3:2	58360783		action:p219-02
+p038-t189	3:3	33912573		action:p219-02
+p038-t189	3:4	199519		action:p219-02
+p038-t189	3:5	158008848		action:p219-02
+p038-t189	3:6	390000		
+p038-t189	3:8	250871723		action:p219-02
+p038-t189	4:2	5660870		etape:lfi
+p038-t189	4:3	512480		etape:lfi
+p038-t189	4:5	14437878		etape:lfi
+p038-t189	4:7	20611228		
+p038-t189	4:8	20611228		etape:lfi fonds-de-concours:inclus
+p038-t189	5:2	5751462		
+p038-t189	5:3	778665		
+p038-t189	5:5	14467013		
+p038-t189	5:8	20997140		
+p038-t189	6:2	20757969		etape:lfi
+p038-t189	6:3	21427931		etape:lfi
+p038-t189	6:5	3141953		etape:lfi
+p038-t189	6:7	45327853		
+p038-t189	6:8	45327853		etape:lfi fonds-de-concours:inclus
+p038-t189	7:2	21068255		
+p038-t189	7:3	19255736		
+p038-t189	7:5	3272537		
+p038-t189	7:8	43596528		
+p038-t415	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p038-t415	*:2			titre:t2
+p038-t415	*:3			titre:t3
+p038-t415	*:4			titre:t5
+p038-t415	*:5			titre:t6
+p038-t415	*:6			action:p219-02 titre:t7
+p038-t415	*:7			etape:lfi
+p038-t415	0:*			action:p219-01
+p038-t415	1:*			action:p219-01 etape:execution
+p038-t415	3:*			etape:execution
+p038-t415	4:*			action:p219-03
+p038-t415	5:*			action:p219-03 etape:execution
+p038-t415	6:*			action:p219-04
+p038-t415	7:*			action:p219-04 etape:execution
+p038-t415	0:2	36898415		etape:lfi
+p038-t415	0:3	5709031		etape:lfi
+p038-t415	0:5	48174906		etape:lfi
+p038-t415	0:7	90782352		
+p038-t415	0:8	90782352		etape:lfi fonds-de-concours:inclus
+p038-t415	1:2	37451732		
+p038-t415	1:3	8435423		
+p038-t415	1:4	61025		
+p038-t415	1:5	60805412		
+p038-t415	1:8	106753591		
+p038-t415	2:2	57522953		action:p219-02 etape:lfi
+p038-t415	2:3	36326303		action:p219-02 etape:lfi
+p038-t415	2:4	2344945		action:p219-02 etape:lfi
+p038-t415	2:5	173614901		action:p219-02 etape:lfi
+p038-t415	2:6	1200000		etape:lfi
+p038-t415	2:7	271009102		action:p219-02
+p038-t415	2:8	271009102		action:p219-02 etape:lfi fonds-de-concours:inclus
+p038-t415	3:2	58360783		action:p219-02
+p038-t415	3:3	34061820		action:p219-02
+p038-t415	3:4	2044463		action:p219-02
+p038-t415	3:5	160400338		action:p219-02
+p038-t415	3:6	290000		
+p038-t415	3:8	255157404		action:p219-02
+p038-t415	4:2	5660870		etape:lfi
+p038-t415	4:3	512480		etape:lfi
+p038-t415	4:5	14437878		etape:lfi
+p038-t415	4:7	20611228		
+p038-t415	4:8	20611228		etape:lfi fonds-de-concours:inclus
+p038-t415	5:2	5751462		
+p038-t415	5:3	784256		
+p038-t415	5:5	14406653		
+p038-t415	5:8	20942371		
+p038-t415	6:2	20757969		etape:lfi
+p038-t415	6:3	21427931		etape:lfi
+p038-t415	6:5	3141953		etape:lfi
+p038-t415	6:7	45327853		
+p038-t415	6:8	45327853		etape:lfi fonds-de-concours:inclus
+p038-t415	7:2	21068255		
+p038-t415	7:3	19098818		
+p038-t415	7:5	3243177		
+p038-t415	7:8	43410250		
+p043-t258	*			budget:budget-general exercice:2021 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p043-t258	*:2			grandeur:ae titre:t2
+p043-t258	*:3			grandeur:ae titre:hors-t2
+p043-t258	*:4			grandeur:ae
+p043-t258	*:5			grandeur:cp titre:t2
+p043-t258	*:6			grandeur:cp titre:hors-t2
+p043-t258	*:7			grandeur:cp
+p043-t258	0:*			action:p219-01 etape:lfi
+p043-t258	1:*			action:p219-01 etape:execution
+p043-t258	2:*			action:p219-02 etape:lfi
+p043-t258	3:*			action:p219-02 etape:execution
+p043-t258	4:*			action:p219-03 etape:lfi
+p043-t258	5:*			action:p219-03 etape:execution
+p043-t258	6:*			action:p219-04 etape:lfi
+p043-t258	7:*			action:p219-04 etape:execution
+p043-t258	8:*			etape:lfi
+p043-t258	11:*			etape:execution
+p043-t258	0:2	36964165		
+p043-t258	0:3	51973428		
+p043-t258	0:4	88937593		fonds-de-concours:inclus
+p043-t258	0:5	36964165		
+p043-t258	0:6	51973428		
+p043-t258	0:7	88937593		fonds-de-concours:inclus
+p043-t258	1:2	41489184		
+p043-t258	1:3	175992299		
+p043-t258	1:4	217481483		
+p043-t258	1:5	41489184		
+p043-t258	1:6	156657835		
+p043-t258	1:7	198147019		
+p043-t258	2:2	57620518		
+p043-t258	2:3	215597750		
+p043-t258	2:4	273218268		fonds-de-concours:inclus
+p043-t258	2:5	57620518		
+p043-t258	2:6	214702311		
+p043-t258	2:7	272322829		fonds-de-concours:inclus
+p043-t258	3:2	50972427		
+p043-t258	3:3	429035553		
+p043-t258	3:4	480007980		
+p043-t258	3:5	50972427		
+p043-t258	3:6	369671905		
+p043-t258	3:7	420644332		
+p043-t258	4:2	5671474		
+p043-t258	4:3	20253087		
+p043-t258	4:4	25924561		fonds-de-concours:inclus
+p043-t258	4:5	5671474		
+p043-t258	4:6	20253087		
+p043-t258	4:7	25924561		fonds-de-concours:inclus
+p043-t258	5:2	7112432		
+p043-t258	5:3	20145882		
+p043-t258	5:4	27258314		
+p043-t258	5:5	7112432		
+p043-t258	5:6	19760632		
+p043-t258	5:7	26873064		
+p043-t258	6:2	20796148		
+p043-t258	6:3	24253923		
+p043-t258	6:4	45050071		fonds-de-concours:inclus
+p043-t258	6:5	20796148		
+p043-t258	6:6	24253923		
+p043-t258	6:7	45050071		fonds-de-concours:inclus
+p043-t258	7:2	18966484		
+p043-t258	7:3	21342898		
+p043-t258	7:4	40309382		
+p043-t258	7:5	18966484		
+p043-t258	7:6	21170856		
+p043-t258	7:7	40137340		
+p043-t258	8:2	121052305		
+p043-t258	8:3	312078188		
+p043-t258	8:4	433130493		
+p043-t258	8:5	121052305		
+p043-t258	8:6	311182749		
+p043-t258	8:7	432235054		
+p043-t258	11:2	118540527		
+p043-t258	11:3	646516631		
+p043-t258	11:4	765057159		
+p043-t258	11:5	118540527		
+p043-t258	11:6	567261228		
+p043-t258	11:7	685801756		
+p094-t506	*			edition:2021 indicateur:part-de-jeunes-realisant-leur-mission-d-interet-general-dans-les-six-mois-suivant-leur-sejour-de-cohesion mission:sport-jeunesse-et-vie-associative point-de-vue:citoyen programme:p163 unite:pourcentage
+p094-t506	0:4	55		exercice:2021 publication:plf statut:prevision
+p094-t506	0:6	21.9		exercice:2021 publication:plr statut:realisation
+p094-t506	0:7	60		exercice:2023 publication:plf statut:objectif
+p096	Sur les [14 653] volontaires ayant réalisé le séjour	14653		dispositif:sejour-de-cohesion-du-service-national-universel exercice:2021 grandeur:beneficiaires statut:realisation unite:personne
+p099-t263	*			budget:budget-general exercice:2021 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p099-t263	*:2			titre:t2
+p099-t263	*:3			titre:t3
+p099-t263	*:4			titre:t6
+p099-t263	*:6			etape:lfi fonds-de-concours:inclus
+p099-t263	0:*			action:p163-01
+p099-t263	1:*			action:p163-01 etape:execution
+p099-t263	2:*			action:p163-02
+p099-t263	3:*			action:p163-02 etape:execution
+p099-t263	4:*			action:p163-04
+p099-t263	5:*			action:p163-04 etape:execution
+p099-t263	6:*			action:p163-06
+p099-t263	7:*			action:p163-06 etape:execution
+p099-t263	12:*			etape:execution
+p099-t263	0:3	257804		etape:lfi
+p099-t263	0:4	54824013		etape:lfi
+p099-t263	0:5	55081817		etape:lfi
+p099-t263	0:6	72581817		
+p099-t263	1:3	579130		
+p099-t263	1:4	61488252		
+p099-t263	1:5	62067382		
+p099-t263	2:3	1803473		etape:lfi
+p099-t263	2:4	75292334		etape:lfi
+p099-t263	2:5	77095807		etape:lfi
+p099-t263	2:6	77095807		
+p099-t263	3:3	1197699		
+p099-t263	3:4	140302319		
+p099-t263	3:5	141500018		
+p099-t263	4:3	498796356		etape:lfi
+p099-t263	4:5	498796356		etape:lfi
+p099-t263	4:6	498796356		
+p099-t263	5:3	375162483		
+p099-t263	5:4	4317641		
+p099-t263	5:5	379480124		
+p099-t263	6:2	12623876		etape:lfi
+p099-t263	6:4	49631484		etape:lfi
+p099-t263	6:5	62255360		etape:lfi
+p099-t263	6:6	62255360		
+p099-t263	7:2	11033062		
+p099-t263	7:3	28503453		
+p099-t263	7:4	4851266		
+p099-t263	7:5	44387782		
+p099-t263	8:2	12623876		etape:lfi
+p099-t263	8:3	500857633		etape:lfi
+p099-t263	8:4	179747831		etape:lfi
+p099-t263	8:5	693229340		etape:lfi
+p099-t263	8:6	710729340		
+p099-t263	12:2	11033062		
+p099-t263	12:3	405442765		
+p099-t263	12:4	210959479		
+p099-t263	12:5	627435306		
+p099-t515	*			budget:budget-general exercice:2021 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p099-t515	*:2			titre:t2
+p099-t515	*:3			titre:t3
+p099-t515	*:4			titre:t6
+p099-t515	*:6			etape:lfi fonds-de-concours:inclus
+p099-t515	0:*			action:p163-01
+p099-t515	1:*			action:p163-01 etape:execution
+p099-t515	2:*			action:p163-02
+p099-t515	3:*			action:p163-02 etape:execution
+p099-t515	4:*			action:p163-04
+p099-t515	5:*			action:p163-04 etape:execution
+p099-t515	6:*			action:p163-06
+p099-t515	7:*			action:p163-06 etape:execution
+p099-t515	12:*			etape:execution
+p099-t515	0:3	257804		etape:lfi
+p099-t515	0:4	54824013		etape:lfi
+p099-t515	0:5	55081817		etape:lfi
+p099-t515	0:6	72581817		
+p099-t515	1:3	318280		
+p099-t515	1:4	61417185		
+p099-t515	1:5	61735465		
+p099-t515	2:3	1803473		etape:lfi
+p099-t515	2:4	75292334		etape:lfi
+p099-t515	2:5	77095807		etape:lfi
+p099-t515	2:6	77095807		
+p099-t515	3:3	1308221		
+p099-t515	3:4	129425221		
+p099-t515	3:5	130733442		
+p099-t515	4:3	498796356		etape:lfi
+p099-t515	4:5	498796356		etape:lfi
+p099-t515	4:6	498796356		
+p099-t515	5:3	375106559		
+p099-t515	5:4	4273905		
+p099-t515	5:5	379380464		
+p099-t515	6:2	12623876		etape:lfi
+p099-t515	6:4	49631484		etape:lfi
+p099-t515	6:5	62255360		etape:lfi
+p099-t515	6:6	62255360		
+p099-t515	7:2	11033062		
+p099-t515	7:3	24048907		
+p099-t515	7:4	4851266		
+p099-t515	7:5	39933235		
+p099-t515	8:2	12623876		etape:lfi
+p099-t515	8:3	500857633		etape:lfi
+p099-t515	8:4	179747831		etape:lfi
+p099-t515	8:5	693229340		etape:lfi
+p099-t515	8:6	710729340		
+p099-t515	12:2	11033062		
+p099-t515	12:3	400781967		
+p099-t515	12:4	199967577		
+p099-t515	12:5	611782606		
+p100-t189	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p100-t189	*:2			titre:t3
+p100-t189	*:3			titre:t6
+p100-t189	*:4			etape:lfi
+p100-t189	0:*			action:p163-01
+p100-t189	1:*			action:p163-01 etape:execution
+p100-t189	2:*			action:p163-02
+p100-t189	3:*			action:p163-02 etape:execution
+p100-t189	4:*			action:p163-04
+p100-t189	5:*			action:p163-04 etape:execution
+p100-t189	6:*			action:p163-06
+p100-t189	7:*			action:p163-06 etape:execution
+p100-t189	0:2	257804		etape:lfi
+p100-t189	0:3	53524013		etape:lfi
+p100-t189	0:4	53781817		
+p100-t189	0:5	53781817		etape:lfi fonds-de-concours:inclus
+p100-t189	1:2	798319		
+p100-t189	1:3	62207666		
+p100-t189	1:5	63005986		
+p100-t189	2:2	1803473		etape:lfi
+p100-t189	2:3	69492334		etape:lfi
+p100-t189	2:4	71295807		
+p100-t189	2:5	71295807		etape:lfi fonds-de-concours:inclus
+p100-t189	3:2	1540565		
+p100-t189	3:3	120325667		
+p100-t189	3:5	121866232		
+p100-t189	4:2	505296356		etape:lfi
+p100-t189	4:4	505296356		
+p100-t189	4:5	505296356		etape:lfi fonds-de-concours:inclus
+p100-t189	5:2	503965668		
+p100-t189	5:3	15634383		
+p100-t189	5:5	519600051		
+p100-t189	6:3	29831484		etape:lfi
+p100-t189	6:4	29831484		
+p100-t189	6:5	29831484		etape:lfi fonds-de-concours:inclus
+p100-t189	7:2	3871232		
+p100-t189	7:3	408740		
+p100-t189	7:5	4279972		
+p100-t401	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p100-t401	*:2			titre:t3
+p100-t401	*:3			titre:t6
+p100-t401	*:4			etape:lfi
+p100-t401	0:*			action:p163-01
+p100-t401	1:*			action:p163-01 etape:execution
+p100-t401	2:*			action:p163-02
+p100-t401	3:*			action:p163-02 etape:execution
+p100-t401	4:*			action:p163-04
+p100-t401	5:*			action:p163-04 etape:execution
+p100-t401	6:*			action:p163-06
+p100-t401	7:*			action:p163-06 etape:execution
+p100-t401	0:2	257804		etape:lfi
+p100-t401	0:3	53524013		etape:lfi
+p100-t401	0:4	53781817		
+p100-t401	0:5	53781817		etape:lfi fonds-de-concours:inclus
+p100-t401	1:2	1051439		
+p100-t401	1:3	62209966		
+p100-t401	1:5	63261406		
+p100-t401	2:2	1803473		etape:lfi
+p100-t401	2:3	69492334		etape:lfi
+p100-t401	2:4	71295807		
+p100-t401	2:5	71295807		etape:lfi fonds-de-concours:inclus
+p100-t401	3:2	1206682		
+p100-t401	3:3	120223677		
+p100-t401	3:5	121430359		
+p100-t401	4:2	505296356		etape:lfi
+p100-t401	4:4	505296356		
+p100-t401	4:5	505296356		etape:lfi fonds-de-concours:inclus
+p100-t401	5:2	504099146		
+p100-t401	5:3	15634383		
+p100-t401	5:5	519733530		
+p100-t401	6:3	29831484		etape:lfi
+p100-t401	6:4	29831484		
+p100-t401	6:5	29831484		etape:lfi fonds-de-concours:inclus
+p100-t401	7:2	3230288		
+p100-t401	7:3	408740		
+p100-t401	7:5	3639028		
+p107-t258	*			budget:budget-general exercice:2021 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p107-t258	*:2			grandeur:ae titre:t2
+p107-t258	*:3			grandeur:ae titre:hors-t2
+p107-t258	*:4			grandeur:ae
+p107-t258	*:5			grandeur:cp titre:t2
+p107-t258	*:6			grandeur:cp titre:hors-t2
+p107-t258	*:7			grandeur:cp
+p107-t258	0:*			action:p163-01 etape:lfi
+p107-t258	1:*			action:p163-01 etape:execution
+p107-t258	2:*			action:p163-02 etape:lfi
+p107-t258	3:*			action:p163-02 etape:execution
+p107-t258	4:*			action:p163-04 etape:lfi
+p107-t258	5:*			action:p163-04 etape:execution
+p107-t258	6:*			action:p163-06 etape:lfi
+p107-t258	7:*			action:p163-06 etape:execution
+p107-t258	8:*			etape:lfi
+p107-t258	11:*			etape:execution
+p107-t258	0:3	55081817		
+p107-t258	0:4	72581817		fonds-de-concours:inclus
+p107-t258	0:6	55081817		
+p107-t258	0:7	72581817		fonds-de-concours:inclus
+p107-t258	1:3	62067382		
+p107-t258	1:4	62067382		
+p107-t258	1:6	61735465		
+p107-t258	1:7	61735465		
+p107-t258	2:3	77095807		
+p107-t258	2:4	77095807		fonds-de-concours:inclus
+p107-t258	2:6	77095807		
+p107-t258	2:7	77095807		fonds-de-concours:inclus
+p107-t258	3:3	141500018		
+p107-t258	3:4	141500018		
+p107-t258	3:6	130733442		
+p107-t258	3:7	130733442		
+p107-t258	4:3	498796356		
+p107-t258	4:4	498796356		fonds-de-concours:inclus
+p107-t258	4:6	498796356		
+p107-t258	4:7	498796356		fonds-de-concours:inclus
+p107-t258	5:3	379480124		
+p107-t258	5:4	379480124		
+p107-t258	5:6	379380464		
+p107-t258	5:7	379380464		
+p107-t258	6:2	12623876		
+p107-t258	6:3	49631484		
+p107-t258	6:4	62255360		fonds-de-concours:inclus
+p107-t258	6:5	12623876		
+p107-t258	6:6	49631484		
+p107-t258	6:7	62255360		fonds-de-concours:inclus
+p107-t258	7:2	11033062		
+p107-t258	7:3	33354720		
+p107-t258	7:4	44387782		
+p107-t258	7:5	11033062		
+p107-t258	7:6	28900173		
+p107-t258	7:7	39933235		
+p107-t258	8:2	12623876		
+p107-t258	8:3	680605464		
+p107-t258	8:4	693229340		
+p107-t258	8:5	12623876		
+p107-t258	8:6	680605464		
+p107-t258	8:7	693229340		
+p107-t258	11:2	11033062		
+p107-t258	11:3	616402244		
+p107-t258	11:4	627435306		
+p107-t258	11:5	11033062		
+p107-t258	11:6	600749544		
+p107-t258	11:7	611782606		
+p127	séjour de cohésion est estimé à [2 371 €] par jeune	2371		calcul:moyenne dispositif:sejour-de-cohesion-du-service-national-universel edition:2021 exercice:2021 grandeur:montant publication:plr statut:realisation unite:euro
+p144-t263	*			budget:budget-general exercice:2021 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p144-t263	*:2			titre:t3
+p144-t263	*:3			titre:t5
+p144-t263	*:4			titre:t6
+p144-t263	*:6			etape:lfi fonds-de-concours:inclus
+p144-t263	0:*			action:p350-01
+p144-t263	1:*			action:p350-01 etape:execution
+p144-t263	2:*			action:p350-02
+p144-t263	4:*			action:p350-04
+p144-t263	5:*			action:p350-04 etape:execution
+p144-t263	6:*			action:p350-05
+p144-t263	7:*			action:p350-05 etape:execution
+p144-t263	12:*			etape:execution
+p144-t263	0:2	10000000		etape:lfi
+p144-t263	0:4	330256758		etape:lfi
+p144-t263	0:5	340256758		etape:lfi
+p144-t263	0:6	340256758		
+p144-t263	1:2	10000000		
+p144-t263	1:3	69504049		
+p144-t263	1:4	634630080		
+p144-t263	1:5	714134129		
+p144-t263	2:5	0		etape:lfi
+p144-t263	2:6	0		
+p144-t263	3:5	0		action:p350-02 etape:execution
+p144-t263	4:4	11100000		etape:lfi
+p144-t263	4:5	11100000		etape:lfi
+p144-t263	4:6	11100000		
+p144-t263	5:4	12800000		
+p144-t263	5:5	12800000		
+p144-t263	6:4	3343242		etape:lfi
+p144-t263	6:5	3343242		etape:lfi
+p144-t263	6:6	3343242		
+p144-t263	7:4	3524738		
+p144-t263	7:5	3524738		
+p144-t263	8:2	10000000		etape:lfi
+p144-t263	8:3	0		etape:lfi
+p144-t263	8:4	344700000		etape:lfi
+p144-t263	8:5	354700000		etape:lfi
+p144-t263	8:6	354700000		
+p144-t263	12:2	10000000		
+p144-t263	12:3	69504049		
+p144-t263	12:4	650954818		
+p144-t263	12:5	730458867		
+p144-t515	*			budget:budget-general exercice:2021 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p144-t515	*:2			titre:t3
+p144-t515	*:3			titre:t5
+p144-t515	*:4			titre:t6
+p144-t515	*:6			etape:lfi fonds-de-concours:inclus
+p144-t515	0:*			action:p350-01
+p144-t515	1:*			action:p350-01 etape:execution
+p144-t515	2:*			action:p350-02
+p144-t515	4:*			action:p350-04
+p144-t515	5:*			action:p350-04 etape:execution
+p144-t515	6:*			action:p350-05
+p144-t515	7:*			action:p350-05 etape:execution
+p144-t515	12:*			etape:execution
+p144-t515	0:2	10000000		etape:lfi
+p144-t515	0:4	215606758		etape:lfi
+p144-t515	0:5	225606758		etape:lfi
+p144-t515	0:6	225606758		
+p144-t515	1:2	10000000		
+p144-t515	1:3	24416457		
+p144-t515	1:4	192527672		
+p144-t515	1:5	226944129		
+p144-t515	2:5	0		etape:lfi
+p144-t515	2:6	0		
+p144-t515	3:5	0		action:p350-02 etape:execution
+p144-t515	4:4	5140000		etape:lfi
+p144-t515	4:5	5140000		etape:lfi
+p144-t515	4:6	5140000		
+p144-t515	5:4	5140000		
+p144-t515	5:5	5140000		
+p144-t515	6:4	3343242		etape:lfi
+p144-t515	6:5	3343242		etape:lfi
+p144-t515	6:6	3343242		
+p144-t515	7:4	3524738		
+p144-t515	7:5	3524738		
+p144-t515	8:2	10000000		etape:lfi
+p144-t515	8:3	0		etape:lfi
+p144-t515	8:4	224090000		etape:lfi
+p144-t515	8:5	234090000		etape:lfi
+p144-t515	8:6	234090000		
+p144-t515	12:2	10000000		
+p144-t515	12:3	24416457		
+p144-t515	12:4	201192410		
+p144-t515	12:5	235608867		
+p145-t189	*			budget:budget-general exercice:2020 grandeur:ae maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t189	*:5			etape:lfi
+p145-t189	1:*			action:p350-02
+p145-t189	4:*			action:p350-05
+p145-t189	1:5	0		
+p145-t189	1:6	0		etape:lfi fonds-de-concours:inclus
+p145-t189	2:6	0		action:p350-02 etape:execution
+p145-t189	4:5	0		
+p145-t189	4:6	0		etape:lfi fonds-de-concours:inclus
+p145-t189	5:6	0		action:p350-05 etape:execution
+p145-t401	*			budget:budget-general exercice:2020 grandeur:cp maquette:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t401	*:5			etape:lfi
+p145-t401	1:*			action:p350-02
+p145-t401	3:*			action:p350-04
+p145-t401	5:*			action:p350-05
+p145-t401	1:5	0		
+p145-t401	1:6	0		etape:lfi fonds-de-concours:inclus
+p145-t401	2:6	0		action:p350-02 etape:execution
+p145-t401	3:5	0		
+p145-t401	3:6	0		etape:lfi fonds-de-concours:inclus
+p145-t401	4:6	0		action:p350-04 etape:execution
+p145-t401	5:5	0		
+p145-t401	5:6	0		etape:lfi fonds-de-concours:inclus
+p145-t401	6:6	0		action:p350-05 etape:execution
+p147-t258	*			budget:budget-general exercice:2021 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p147-t258	*:2			grandeur:ae titre:t2
+p147-t258	*:3			grandeur:ae titre:hors-t2
+p147-t258	*:4			grandeur:ae
+p147-t258	*:5			grandeur:cp titre:t2
+p147-t258	*:6			grandeur:cp titre:hors-t2
+p147-t258	*:7			grandeur:cp
+p147-t258	0:*			action:p350-01 etape:lfi
+p147-t258	1:*			action:p350-01 etape:execution
+p147-t258	2:*			action:p350-02 etape:lfi fonds-de-concours:inclus
+p147-t258	3:*			action:p350-02 etape:execution
+p147-t258	4:*			action:p350-04 etape:lfi
+p147-t258	5:*			action:p350-04 etape:execution
+p147-t258	6:*			action:p350-05 etape:lfi
+p147-t258	7:*			action:p350-05 etape:execution
+p147-t258	8:*			etape:lfi
+p147-t258	11:*			etape:execution
+p147-t258	0:3	340256758		
+p147-t258	0:4	340256758		fonds-de-concours:inclus
+p147-t258	0:6	225606758		
+p147-t258	0:7	225606758		fonds-de-concours:inclus
+p147-t258	1:3	714134129		
+p147-t258	1:4	714134129		
+p147-t258	1:6	226944129		
+p147-t258	1:7	226944129		
+p147-t258	2:4	0		
+p147-t258	2:7	0		
+p147-t258	3:4	0		
+p147-t258	3:7	0		
+p147-t258	4:3	11100000		
+p147-t258	4:4	11100000		fonds-de-concours:inclus
+p147-t258	4:6	5140000		
+p147-t258	4:7	5140000		fonds-de-concours:inclus
+p147-t258	5:3	12800000		
+p147-t258	5:4	12800000		
+p147-t258	5:6	5140000		
+p147-t258	5:7	5140000		
+p147-t258	6:3	3343242		
+p147-t258	6:4	3343242		fonds-de-concours:inclus
+p147-t258	6:6	3343242		
+p147-t258	6:7	3343242		fonds-de-concours:inclus
+p147-t258	7:3	3524738		
+p147-t258	7:4	3524738		
+p147-t258	7:6	3524738		
+p147-t258	7:7	3524738		
+p147-t258	8:2	0		
+p147-t258	8:3	354700000		
+p147-t258	8:4	354700000		
+p147-t258	8:5	0		
+p147-t258	8:6	234090000		
+p147-t258	8:7	234090000		
+p147-t258	11:2	0		
+p147-t258	11:3	730458867		
+p147-t258	11:4	730458867		
+p147-t258	11:5	0		
+p147-t258	11:6	235608867		
+p147-t258	11:7	235608867		

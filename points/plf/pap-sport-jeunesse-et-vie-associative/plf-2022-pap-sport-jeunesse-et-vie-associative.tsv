@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p015-t249	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
 p015-t249	*:1			etape:lfi exercice:2021 grandeur:ae maquette:2022
 p015-t249	*:2			etape:plf exercice:2022 grandeur:ae
 p015-t249	*:4			etape:lfi exercice:2021 grandeur:cp maquette:2022
@@ -83,11 +83,123 @@ p015-t249	15:1	1481059833
 p015-t249	15:2	1485492823		
 p015-t249	15:4	1359554394		
 p015-t249	15:5	1615345927		
-p017-t249	15:1	1481059833		etape:lfi exercice:2021 grandeur:ae maquette:2022
-p017-t249	15:2	1485492823		etape:plf exercice:2022 grandeur:ae
-p017-t249	15:4	1359554394		etape:lfi exercice:2021 grandeur:cp maquette:2022
-p017-t249	15:5	1615345927		etape:plf exercice:2022 grandeur:cp
-p043-t262	*			etape:plf exercice:2022 grandeur:ae
+p017-t249	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p017-t249	*:1			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p017-t249	*:2			etape:plf exercice:2022 grandeur:ae
+p017-t249	*:4			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p017-t249	*:5			etape:plf exercice:2022 grandeur:cp
+p017-t249	0:*			programme:p219
+p017-t249	1:*			programme:p219 titre:t2
+p017-t249	3:*			programme:p219 titre:t3
+p017-t249	4:*			programme:p219 titre:t5
+p017-t249	5:*			programme:p219 titre:t6
+p017-t249	6:*			programme:p219 titre:t7
+p017-t249	7:*			programme:p163
+p017-t249	8:*			programme:p163 titre:t2
+p017-t249	10:*			programme:p163 titre:t3
+p017-t249	11:*			programme:p163 titre:t6
+p017-t249	12:*			programme:p350
+p017-t249	13:*			programme:p350 titre:t3
+p017-t249	14:*			programme:p350 titre:t6
+p017-t249	0:1	433130493		
+p017-t249	0:2	552321501		
+p017-t249	0:4	432235054		
+p017-t249	0:5	547614363		
+p017-t249	1:1	121052305		
+p017-t249	1:2	119713700		
+p017-t249	1:4	121052305		
+p017-t249	1:5	119713700		
+p017-t249	3:1	67452139		
+p017-t249	3:2	71766679		
+p017-t249	3:4	67452139		
+p017-t249	3:5	71066679		
+p017-t249	4:1	0		
+p017-t249	4:2	0		
+p017-t249	4:4	1929192		
+p017-t249	4:5	2017493		
+p017-t249	5:1	243426049		
+p017-t249	5:2	355741122		
+p017-t249	5:4	239801418		
+p017-t249	5:5	352116491		
+p017-t249	6:1	1200000		
+p017-t249	6:2	5100000		
+p017-t249	6:4	2000000		
+p017-t249	6:5	2700000		
+p017-t249	7:1	693229340		
+p017-t249	7:2	772078564		
+p017-t249	7:4	693229340		
+p017-t249	7:5	772078564		
+p017-t249	8:1	12623876		
+p017-t249	8:2	27220507		
+p017-t249	8:4	12623876		
+p017-t249	8:5	27220507		
+p017-t249	10:1	500857633		
+p017-t249	10:2	584184314		
+p017-t249	10:4	500857633		
+p017-t249	10:5	584184314		
+p017-t249	11:1	179747831		
+p017-t249	11:2	160673743		
+p017-t249	11:4	179747831		
+p017-t249	11:5	160673743		
+p017-t249	12:1	354700000		
+p017-t249	12:2	161092758		
+p017-t249	12:4	234090000		
+p017-t249	12:5	295653000		
+p017-t249	13:1	10000000		
+p017-t249	13:2	10000000		
+p017-t249	13:4	10000000		
+p017-t249	13:5	10000000		
+p017-t249	14:1	344700000		
+p017-t249	14:2	151092758		
+p017-t249	14:4	224090000		
+p017-t249	14:5	285653000		
+p017-t249	15:1	1481059833		
+p017-t249	15:2	1485492823		
+p017-t249	15:4	1359554394		
+p017-t249	15:5	1615345927		
+p018-t114	*			budget:budget-general etape:plf exercice:2022 mission:sport-jeunesse-et-vie-associative unite:euro
+p018-t114	*:1			grandeur:ae
+p018-t114	*:3			grandeur:cp
+p018-t114	0:*			programme:p219
+p018-t114	1:*			programme:p219 titre:t2
+p018-t114	3:*			programme:p219 titre:t3
+p018-t114	4:*			programme:p219 titre:t5
+p018-t114	5:*			programme:p219 titre:t6
+p018-t114	6:*			programme:p219 titre:t7
+p018-t114	7:*			programme:p163
+p018-t114	8:*			programme:p163 titre:t2
+p018-t114	10:*			programme:p163 titre:t3
+p018-t114	11:*			programme:p163 titre:t6
+p018-t114	12:*			programme:p350
+p018-t114	13:*			programme:p350 titre:t3
+p018-t114	14:*			programme:p350 titre:t6
+p018-t114	0:1	552321501		
+p018-t114	0:3	547614363		
+p018-t114	1:1	119713700		
+p018-t114	1:3	119713700		
+p018-t114	3:1	71766679		
+p018-t114	3:3	71066679		
+p018-t114	4:1	0		
+p018-t114	4:3	2017493		
+p018-t114	5:1	355741122		
+p018-t114	5:3	352116491		
+p018-t114	6:1	5100000		
+p018-t114	6:3	2700000		
+p018-t114	7:1	772078564		
+p018-t114	7:3	772078564		
+p018-t114	8:1	27220507		
+p018-t114	8:3	27220507		
+p018-t114	10:1	584184314		
+p018-t114	10:3	584184314		
+p018-t114	11:1	160673743		
+p018-t114	11:3	160673743		
+p018-t114	12:1	161092758		
+p018-t114	12:3	295653000		
+p018-t114	13:1	10000000		
+p018-t114	13:3	10000000		
+p018-t114	14:1	151092758		
+p018-t114	14:3	285653000		
+p043-t262	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p043-t262	*:1			titre:t2
 p043-t262	*:2			titre:t3
 p043-t262	*:3			titre:t5
@@ -128,7 +240,7 @@ p043-t262	4:3	0
 p043-t262	4:4	355741122		
 p043-t262	4:5	5100000		
 p043-t262	4:6	552321501		
-p043-t452	*			etape:plf exercice:2022 grandeur:cp
+p043-t452	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p043-t452	*:1			titre:t2
 p043-t452	*:2			titre:t3
 p043-t452	*:3			titre:t5
@@ -169,7 +281,7 @@ p043-t452	4:3	2017493
 p043-t452	4:4	352116491		
 p043-t452	4:5	2700000		
 p043-t452	4:6	547614363		
-p044-t263	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p044-t263	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p044-t263	*:1			titre:t2
 p044-t263	*:2			titre:t3
 p044-t263	*:3			titre:t5
@@ -210,7 +322,7 @@ p044-t263	4:3	0
 p044-t263	4:4	243426049		
 p044-t263	4:5	1200000		
 p044-t263	4:6	433130493		
-p044-t452	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p044-t452	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p044-t452	*:1			titre:t2
 p044-t452	*:2			titre:t3
 p044-t452	*:3			titre:t5
@@ -251,7 +363,7 @@ p044-t452	4:3	1929192
 p044-t452	4:4	239801418		
 p044-t452	4:5	2000000		
 p044-t452	4:6	432235054		
-p048-t286	*			etape:plf exercice:2022
+p048-t286	*			budget:budget-general etape:plf exercice:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p048-t286	*:1			grandeur:ae titre:t2
 p048-t286	*:2			grandeur:ae titre:hors-t2
 p048-t286	*:3			grandeur:ae
@@ -293,7 +405,16 @@ p048-t286	4:3	552321501
 p048-t286	4:4	119713700		
 p048-t286	4:5	427900663		
 p048-t286	4:6	547614363		
-p101-t262	*			etape:plf exercice:2022 grandeur:ae
+p058-t199	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p058-t199	0:0	51340594		edition:2020 exercice:2020 publication:plr statut:realisation
+p058-t199	0:1	0		edition:2022 exercice:2020 publication:plf statut:realisation
+p058-t199	0:4	53550422		edition:2022 exercice:2021 publication:plf statut:prevision
+p092	permettront d’accueillir [50 000] jeunes	50000		dispositif:sejour-de-cohesion-du-service-national-universel etape:plf exercice:2022 grandeur:beneficiaires unite:personne
+p097-t735	*			indicateur:part-de-jeunes-realisant-leur-mission-d-interet-general-dans-les-six-mois-suivant-leur-sejour-de-cohesion mission:sport-jeunesse-et-vie-associative point-de-vue:citoyen programme:p163 publication:plf unite:pourcentage
+p097-t735	0:4	55		edition:2021 exercice:2021 statut:prevision
+p097-t735	0:6	30		edition:2022 exercice:2022 statut:prevision
+p097-t735	0:7	60		edition:2022 exercice:2023 statut:objectif
+p101-t262	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p101-t262	*:1			titre:t2
 p101-t262	*:2			titre:t3
 p101-t262	*:3			titre:t6
@@ -322,7 +443,7 @@ p101-t262	4:1	27220507
 p101-t262	4:2	584184314		
 p101-t262	4:3	160673743		
 p101-t262	4:4	772078564		
-p101-t424	*			etape:plf exercice:2022 grandeur:cp
+p101-t424	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p101-t424	*:1			titre:t2
 p101-t424	*:2			titre:t3
 p101-t424	*:3			titre:t6
@@ -351,7 +472,7 @@ p101-t424	4:1	27220507
 p101-t424	4:2	584184314		
 p101-t424	4:3	160673743		
 p101-t424	4:4	772078564		
-p102-t263	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p102-t263	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p102-t263	*:1			titre:t2
 p102-t263	*:2			titre:t3
 p102-t263	*:3			titre:t6
@@ -380,7 +501,7 @@ p102-t263	4:1	12623876
 p102-t263	4:2	500857633		
 p102-t263	4:3	179747831		
 p102-t263	4:4	693229340		
-p102-t425	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p102-t425	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p102-t425	*:1			titre:t2
 p102-t425	*:2			titre:t3
 p102-t425	*:3			titre:t6
@@ -409,7 +530,7 @@ p102-t425	4:1	12623876
 p102-t425	4:2	500857633		
 p102-t425	4:3	179747831		
 p102-t425	4:4	693229340		
-p106-t286	*			etape:plf exercice:2022
+p106-t286	*			budget:budget-general etape:plf exercice:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p106-t286	*:1			grandeur:ae titre:t2
 p106-t286	*:2			grandeur:ae titre:hors-t2
 p106-t286	*:3			grandeur:ae
@@ -451,7 +572,7 @@ p106-t286	4:3	772078564
 p106-t286	4:4	27220507		
 p106-t286	4:5	744858057		
 p106-t286	4:6	772078564		
-p139-t262	*			etape:plf exercice:2022 grandeur:ae
+p139-t262	*			budget:budget-general etape:plf exercice:2022 grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p139-t262	*:1			titre:t3
 p139-t262	*:2			titre:t6
 p139-t262	0:*			action:p350-01
@@ -474,7 +595,7 @@ p139-t262	3:3	100000
 p139-t262	4:1	10000000		
 p139-t262	4:2	151092758		
 p139-t262	4:3	161092758		
-p139-t416	*			etape:plf exercice:2022 grandeur:cp
+p139-t416	*			budget:budget-general etape:plf exercice:2022 grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p139-t416	*:1			titre:t3
 p139-t416	*:2			titre:t6
 p139-t416	0:*			action:p350-01
@@ -497,7 +618,7 @@ p139-t416	3:3	100000
 p139-t416	4:1	10000000		
 p139-t416	4:2	285653000		
 p139-t416	4:3	295653000		
-p140-t263	*			etape:lfi exercice:2021 grandeur:ae maquette:2022
+p140-t263	*			budget:budget-general etape:lfi exercice:2021 grandeur:ae maquette:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p140-t263	*:1			titre:t3
 p140-t263	*:2			titre:t6
 p140-t263	0:*			action:p350-01
@@ -516,7 +637,7 @@ p140-t263	2:3	3343242
 p140-t263	3:1	10000000		
 p140-t263	3:2	344700000		
 p140-t263	3:3	354700000		
-p140-t403	*			etape:lfi exercice:2021 grandeur:cp maquette:2022
+p140-t403	*			budget:budget-general etape:lfi exercice:2021 grandeur:cp maquette:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p140-t403	*:1			titre:t3
 p140-t403	*:2			titre:t6
 p140-t403	0:*			action:p350-01
@@ -535,7 +656,7 @@ p140-t403	2:3	3343242
 p140-t403	3:1	10000000		
 p140-t403	3:2	224090000		
 p140-t403	3:3	234090000		
-p142-t286	*			etape:plf exercice:2022
+p142-t286	*			budget:budget-general etape:plf exercice:2022 mission:sport-jeunesse-et-vie-associative unite:euro
 p142-t286	*:1			grandeur:ae titre:t2
 p142-t286	*:2			grandeur:ae titre:hors-t2
 p142-t286	*:3			grandeur:ae

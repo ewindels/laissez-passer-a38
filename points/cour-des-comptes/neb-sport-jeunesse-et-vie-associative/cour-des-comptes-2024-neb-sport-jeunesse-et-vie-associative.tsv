@@ -1,0 +1,62 @@
+lieu	position	valeur	facteur	tags
+p047	avait néanmoins été abaissée à [66 000] à la suite	66000		dispositif:sejour-de-cohesion-du-service-national-universel edition:2024 exercice:2024 grandeur:beneficiaires publication:rapport statut:objectif unite:personne
+p047-t359	*:1			exercice:2019
+p047-t359	*:2			exercice:2020
+p047-t359	*:3			exercice:2021
+p047-t359	*:4			exercice:2022
+p047-t359	*:5			exercice:2023
+p047-t359	*:6			exercice:2024
+p047-t359	0:*			dispositif:sejour-de-cohesion-du-service-national-universel etape:lfi grandeur:beneficiaires unite:personne
+p047-t359	1:*			dispositif:sejour-de-cohesion-du-service-national-universel grandeur:beneficiaires statut:realisation unite:personne
+p047-t359	2:*			dispositif:sejour-de-cohesion-du-service-national-universel grandeur:taux-de-realisation-de-l-objectif statut:realisation unite:pourcentage
+p047-t359	3:*			budget:budget-general dispositif:service-national-universel etape:lfi grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p047-t359	4:*			budget:budget-general dispositif:service-national-universel etape:execution grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p047-t359	5:*			budget:budget-general dispositif:service-national-universel grandeur:taux-d-execution mission:sport-jeunesse-et-vie-associative programme:p163 statut:realisation unite:pourcentage
+p047-t359	6:*			calcul:moyenne dispositif:sejour-de-cohesion-du-service-national-universel etape:lfi grandeur:montant unite:euro
+p047-t359	7:*			calcul:moyenne dispositif:sejour-de-cohesion-du-service-national-universel etape:execution grandeur:montant unite:euro
+p047-t359	8:*			calcul:moyenne dispositif:sejour-de-cohesion-du-service-national-universel edition:2024 grandeur:montant publication:rapport statut:realisation unite:euro
+p047-t359	0:2	20000		
+p047-t359	0:3	25000		
+p047-t359	0:4	50000		
+p047-t359	0:5	64000		
+p047-t359	0:6	80000		
+p047-t359	1:1	1978		
+p047-t359	1:2	73		
+p047-t359	1:3	14653		
+p047-t359	1:4	32212		
+p047-t359	1:5	40135		
+p047-t359	1:6	56812		
+p047-t359	2:3	59		
+p047-t359	2:4	64		
+p047-t359	2:5	63		
+p047-t359	2:6	71		
+p047-t359	3:2	30000000	1000000	
+p047-t359	3:3	62200000	1000000	
+p047-t359	3:4	110100000	1000000	
+p047-t359	3:5	140000000	1000000	
+p047-t359	3:6	160000000	1000000	
+p047-t359	4:1	4100000	1000000	
+p047-t359	4:2	3600000	1000000	
+p047-t359	4:3	39900000	1000000	
+p047-t359	4:4	75200000	1000000	
+p047-t359	4:5	96300000	1000000	
+p047-t359	4:6	121100000	1000000	
+p047-t359	5:3	64		
+p047-t359	5:4	68		
+p047-t359	5:5	69		
+p047-t359	5:6	76		
+p047-t359	6:2	1500		
+p047-t359	6:3	2488		
+p047-t359	6:4	2202		
+p047-t359	6:5	2187.5		
+p047-t359	6:6	2000		
+p047-t359	7:1	2056		
+p047-t359	7:3	2725		
+p047-t359	7:4	2335		
+p047-t359	7:5	2399		
+p047-t359	7:6	2131		
+p047-t359	8:1	2991		
+p047-t359	8:3	2303		
+p047-t359	8:4	2274		
+p047-t359	8:5	2475		
+p047-t359	8:6	2138		

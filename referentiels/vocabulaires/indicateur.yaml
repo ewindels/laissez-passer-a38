@@ -233,3 +233,9 @@ valeurs:
     nom: Nombre de ménages bénéficiaires d'une aide aux factures d'énergie
     # indicateur 1.1 du programme 345 jusqu'en 2018 : « Nombre de ménages bénéficiaires » des tarifs sociaux ou du chèque
     # énergie
+  part-de-jeunes-realisant-leur-mission-d-interet-general-dans-les-six-mois-suivant-leur-sejour-de-cohesion:
+    nom: Part de jeunes réalisant leur mission d'intérêt général dans les six mois suivant leur séjour de cohésion
+  taux-de-representativite-des-jeunes-en-qpv:
+    nom: Taux de représentativité des jeunes en QPV
+    # la part des jeunes de quartiers prioritaires dans les séjours de cohésion du SNU, rapportée à leur part dans la
+    # population du même âge

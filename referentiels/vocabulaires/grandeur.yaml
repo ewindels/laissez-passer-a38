@@ -560,3 +560,11 @@ valeurs:
   baisse-du-taux-de-precarite-energetique:
     nom: Baisse du taux de précarité énergétique
     # les points que le dispositif retire au taux ; la source l'imprime sans signe
+  taux-de-realisation-de-l-objectif:
+    nom: Taux de réalisation de l'objectif
+    # le nombre constaté, rapporté à la cible de l'année
+  taux-de-desistement:
+    nom: Taux de désistement
+    # la part des inscrits qui ne sont pas venus
+  encadrants:
+    nom: Encadrants

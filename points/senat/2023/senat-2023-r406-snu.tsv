@@ -1,0 +1,45 @@
+lieu	position	valeur	facteur	tags
+p028-t132	*			dispositif:sejour-de-cohesion-du-service-national-universel exercice:2022
+p028-t132	*:1			edition:2023 grandeur:beneficiaires publication:rapport statut:objectif unite:personne
+p028-t132	*:2			grandeur:dossiers statut:realisation unite:nombre
+p028-t132	*:3			grandeur:beneficiaires statut:realisation unite:personne
+p028-t132	*:4			grandeur:encadrants statut:realisation unite:personne
+p028-t132	0:*			mois:fevrier
+p028-t132	1:*			mois:juin
+p028-t132	2:*			mois:juillet
+p028-t132	0:1	4000		
+p028-t132	0:2	3000		
+p028-t132	0:3	2450		
+p028-t132	0:4	507		
+p028-t132	1:1	23000		
+p028-t132	1:2	16801		
+p028-t132	1:3	14962		
+p028-t132	1:4	2377		
+p028-t132	2:1	23000		
+p028-t132	2:2	19917		
+p028-t132	2:3	15004		
+p028-t132	2:4	2576		
+p028-t132	3:1	50000		
+p028-t132	3:2	39718		
+p028-t132	3:3	32416		
+p028-t132	3:4	5460		
+p039-t433	*			etape:plf
+p039-t433	*:1			budget:budget-general dispositif:service-national-universel grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p039-t433	*:2			dispositif:sejour-de-cohesion-du-service-national-universel grandeur:beneficiaires unite:personne
+p039-t433	*:3			calcul:moyenne dispositif:sejour-de-cohesion-du-service-national-universel grandeur:montant unite:euro
+p039-t433	0:*			exercice:2020
+p039-t433	1:*			exercice:2021
+p039-t433	2:*			exercice:2022
+p039-t433	3:*			exercice:2023
+p039-t433	0:1	29800000	1000000	
+p039-t433	0:2	20000		
+p039-t433	0:3	1490		
+p039-t433	1:1	62300000	1000000	
+p039-t433	1:2	25000		
+p039-t433	1:3	2492		
+p039-t433	2:1	110000000	1000000	
+p039-t433	2:2	50000		
+p039-t433	2:3	2200		
+p039-t433	3:1	140000000	1000000	
+p039-t433	3:2	64000		
+p039-t433	3:3	2187.5		
