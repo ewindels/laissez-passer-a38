@@ -4,35 +4,35 @@
 
 ## Points
 
-- 567804 points dans 1025 documents ; 415664 valeurs distinctes, dont 108461 imprimées plus d'une fois.
+- 567822 points dans 1030 documents ; 415679 valeurs distinctes, dont 108464 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-129604 anomalies dans 3617 documents : 129602 à examiner, 2 venant de la source (`errata` sans `correct`).
+129761 anomalies dans 3618 documents : 129759 à examiner, 2 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
-| `cascade-de-niveaux` | 488 | 0 | 264 |
+| `cascade-de-niveaux` | 492 | 0 | 265 |
 | `cellules-indiscernables` | 55 | 0 | 27 |
-| `chevron-seul` | 15869 | 0 | 2150 |
-| `contradiction` | 111 | 2 | 94 |
+| `chevron-seul` | 15871 | 0 | 2151 |
+| `contradiction` | 112 | 2 | 96 |
 | `couverture-en-titres` | 2676 | 0 | 2676 |
-| `donnee-en-tete` | 208 | 0 | 35 |
-| `en-tete-repete` | 25907 | 0 | 2374 |
-| `folio-en-entete` | 2996 | 0 | 2996 |
+| `donnee-en-tete` | 221 | 0 | 36 |
+| `en-tete-repete` | 25925 | 0 | 2375 |
+| `folio-en-entete` | 2997 | 0 | 2997 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
-| `montant-en-double` | 1155 | 0 | 547 |
+| `montant-en-double` | 1156 | 0 | 548 |
 | `montant-illisible` | 673 | 0 | 199 |
-| `nombres-isoles` | 9180 | 0 | 1326 |
-| `note-en-double-page` | 426 | 0 | 282 |
+| `nombres-isoles` | 9248 | 0 | 1327 |
+| `note-en-double-page` | 429 | 0 | 283 |
 | `pied-de-tableau-hors-bloc` | 750 | 0 | 560 |
-| `plusieurs-montants` | 4934 | 0 | 1194 |
+| `plusieurs-montants` | 4944 | 0 | 1195 |
 | `rangee-coupee` | 989 | 0 | 510 |
-| `saut-niveau-titre` | 49500 | 0 | 3320 |
+| `saut-niveau-titre` | 49536 | 0 | 3321 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |
