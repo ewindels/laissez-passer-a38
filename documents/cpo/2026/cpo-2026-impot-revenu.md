@@ -10,8 +10,8 @@ langue: fr
 source:
   url: https://www.ccomptes.fr/sites/default/files/2026-09/20260930-Impot-sur-le-revenu-reductions-et-credits-depuis-2017.pdf
   recupere_le: '2026-12-30'
-  sha256: d155983288adbb57097a6b475281b43e28d4354b11246ab3691982952b5adffd
-  octets: 8323061
+  sha256: 5f58a4bba59391d4cf36d9f54b6f5ba7d7c41b14af3dd8693213380f4d9b305b
+  octets: 6857891
   pages: 418
 reutilisation:
   regime: information-publique
@@ -592,8 +592,13 @@ En plus des statistiques établies directement à partir des déclarations et de
 <!-- p. 32 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
+- en comptabilité générale, la composante « prélèvement à la source » de l’IR est comptabilisée au moment où a lieu l’opération imposable et la composante solde de l’impôt sur le revenu est comptabilisée au moment où la matière imposable est déclarée ;
+- en comptabilité nationale, les montants encaissés sont ajustés d’une part pour approcher les droits constatés, d’autre part pour déduire l’ensemble des dégrèvements et admissions en non-valeur qui relèvent de l’impôt sur le revenu.
+
+Pour l’année 2024, hors contribution exceptionnelle sur les hauts revenus (CEHR), le montant net d’impôt sur le revenu varie, selon la méthodologie retenue, entre 87,1 Md€ (données de comptabilité nationale) et 89,7 Md€ (données issues des déclarations et des avis d’imposition de la DGFiP), soit un écart de l’ordre de 3 %.
+
 <!-- tableau id=p032-t162 pages=32 -->
-- **Titre** : - en comptabilité générale, la composante « prélèvement à la source » de l’IR est comptabilisée au moment où a lieu l’opération imposable et la composante solde de l’impôt sur le revenu est comptabilisée au moment où la matière imposable est déclarée ; - en comptabilité nationale, les montants encaissés sont ajustés d’une part pour approcher les droits constatés, d’autre part pour déduire l’ensemble des dégrèvements et admissions en non-valeur qui relèvent de l’impôt sur le revenu. Pour l’année 2024, hors contribution exceptionnelle sur les hauts revenus (CEHR), le montant net d’impôt sur le revenu varie, selon la méthodologie retenue, entre 87,1 Md€ (données de comptabilité nationale) et 89,7 Md€ (données issues des déclarations et des avis d’imposition de la DGFiP), soit un écart de l’ordre de 3 %. Tableau n° 1 : recettes d’impôt sur le revenu (en Md€) selon différents référentiels comptables
+- **Titre** : Tableau n° 1 : recettes d’impôt sur le revenu (en Md€) selon différents référentiels comptables
 
 | 2024 | DGFIP | Comptabilité budgétaire | Comptabilité nationale | Compte général de l’État |
 | --- | --- | --- | --- | --- |
@@ -1132,8 +1137,9 @@ En 2024, l’impôt sur le revenu au titre du barème progressif s’est élevé
 <!-- tableau id=p061-t206 pages=61 -->
 - **Titre** : Tableau n° 6 : Évolution de montant d’impôt total, avant réduction et crédits d’impôt entre 2017 et 2024
 
-|  | 2017 | 2018 | 2019 › En Md€ | 2020 › En Md€ | 2021 › En Md€ | 2022 › En Md€ | 2023 › En Md€ | 2024 › En Md€ |
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| En Md€ |  |  |  |  |  |  |  |  |
 | Impôt au barème progressif, avant mécanismes correctifs | 95,1 | 95,5 | 94,7 | 90,0 | 95,2 | 97,8 | 101,0 | 107,9 |
 | Mécanismes correctifs de l'impôt au barème progressif | -8,4 | -8,4 | -8,8 | -7,5 | -7,7 | -8,2 | -8,7 | -9,0 |
 | CEHR | 0,7 | 1,0 | 1,0 | 0,9 | 1,5 | 1,5 | 1,4 | 1,9 |
@@ -1145,9 +1151,10 @@ En 2024, l’impôt sur le revenu au titre du barème progressif s’est élevé
 | CEHR | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |
 | Impôt hors barème | 0,1 | 0,5 | 0,5 | 0,5 | 0,6 | 0,6 | 0,6 | 0,8 |
 | Impôt total, avant réduction et crédits d’impôt | 8,6 | 8,7 | 8,5 | 8,0 | 8,2 | 8,0 | 7,8 | 8,1 |
-<!-- /tableau -->
 
-Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition. Source : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
+- **Note** : Autres dispositifs ; crédits d’impôt au titre des revenus de source étrangère et autres crédits d’impôt visant à éliminer une double imposition.
+- **Source** : CPO, à partir des données de la DGFiP relatives aux déclarations d'impôt sur le revenu des foyers fiscaux (base POTE).
+<!-- /tableau -->
 
 En réduisant de 8,3 Md€ l'impôt dû au titre du barème progressif, la décote diminue sensiblement – voire annule – le montant d'impôt acquitté par les foyers situés au bas de la distribution des revenus. Après prise en compte de ces corrections, près de 40 % des foyers fiscaux sont redevables, au titre de l’imposition au barème avant réductions et crédit d’impôt, d’un impôt inférieur à 0,1 % de leur RFR (soit de l’ordre de moins de 20 €), contre 30 % avant son application.
 
@@ -1541,8 +1548,9 @@ Au titre de leurs revenus 2024, les contribuables ont versé 91,7 Md€ d’imp�
 <!-- tableau id=p075-t362 pages=75 -->
 - **Titre** : Tableau n° 8 : Évolution de l’impôt dû depuis 2017
 
-|  | 2017 | 2018 | 2019 › En Md€ | 2020 › En Md€ | 2021 › En Md€ | 2022 › En Md€ | 2023 › En Md€ | 2024 › En Md€ |
+|  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| En Md€ |  |  |  |  |  |  |  |  |
 | Impôt total, avant réduction et crédits d’impôt | 88,1 | 93,2 | 92,4 | 88,5 | 96,5 | 98,7 | 101,3 | 111,2 |
 | Réductions d'impôt | -5,3 | -5,1 | -5,3 | -5,3 | -5,5 | -5,7 | -5,9 | -6,1 |
 | Crédits d'impôt | -9,2 | -8,5 | -7,8 | -6,6 | -7,2 | -7,8 | -8,5 | -8,9 |
@@ -3987,12 +3995,12 @@ Tableau n° 1 :  Évolution de l’impôt dû depuis 2017 des 40 % des foyers
 | Plafonnement global | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Autres dispositifs | -0,0 | -0,6 | -0,0 | -0,0 | -0,0 | -0,0 | -0,0 | -0,0 |
 | Impôt dû | -1,3 | -1,7 | -1,2 | -1,0 | -1,2 | -1,3 | -1,4 | -1,5 |
-| › En % du RFR |  |  |  |  |  |  |  |  |
-| › Impôt total, avant réduction et crédits d’impôt | 0,1 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |
-| › Réductions d'impôt | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › Crédits d'impôt | -0,9 | -0,9 | -0,8 | -0,7 | -0,8 | -0,8 | -0,9 | -0,9 |
-| › Plafonnement global | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › Autres dispositifs | 0,0 | -0,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| En % du RFR |  |  |  |  |  |  |  |  |
+| Impôt total, avant réduction et crédits d’impôt | 0,1 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |
+| Réductions d'impôt | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Crédits d'impôt | -0,9 | -0,9 | -0,8 | -0,7 | -0,8 | -0,8 | -0,9 | -0,9 |
+| Plafonnement global | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres dispositifs | 0,0 | -0,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Impôt dû | -0,8 | -1,1 | -0,7 | -0,6 | -0,7 | -0,7 | -0,7 | -0,7 |
 <!-- /tableau -->
 
@@ -4099,12 +4107,12 @@ Tableau n° 5 :  Évolution de l’impôt dû depuis 2017 des foyers fiscaux sit
 | Plafonnement global | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Autres dispositifs | -1,1 | -1,7 | -1,1 | -1,2 | -1,5 | -1,6 | -1,7 | -2,1 |
 | Impôt dû | 22,1 | 23,8 | 23,8 | 23,2 | 27,1 | 27,8 | 27,4 | 30,3 |
-| › En % du RFR |  |  |  |  |  |  |  |  |
-| › Impôt total, avant réduction et crédits d’impôt | 26,0 | 24,4 | 23,8 | 23,7 | 22,8 | 22,7 | 22,6 | 21,8 |
-| › Réductions d'impôt | -1,1 | -0,8 | -0,8 | -0,8 | -0,7 | -0,7 | -0,7 | -0,6 |
-| › Crédits d'impôt | -0,9 | -0,7 | -0,5 | -0,5 | -0,4 | -0,4 | -0,5 | -0,4 |
-| › Plafonnement global | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| › Autres dispositifs | -1,1 | -1,5 | -1,0 | -1,1 | -1,2 | -1,2 | -1,3 | -1,4 |
+| En % du RFR |  |  |  |  |  |  |  |  |
+| Impôt total, avant réduction et crédits d’impôt | 26,0 | 24,4 | 23,8 | 23,7 | 22,8 | 22,7 | 22,6 | 21,8 |
+| Réductions d'impôt | -1,1 | -0,8 | -0,8 | -0,8 | -0,7 | -0,7 | -0,7 | -0,6 |
+| Crédits d'impôt | -0,9 | -0,7 | -0,5 | -0,5 | -0,4 | -0,4 | -0,5 | -0,4 |
+| Plafonnement global | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Autres dispositifs | -1,1 | -1,5 | -1,0 | -1,1 | -1,2 | -1,2 | -1,3 | -1,4 |
 | Impôt dû | 23,0 | 21,4 | 21,4 | 21,3 | 20,5 | 20,4 | 20,2 | 19,4 |
 <!-- /tableau -->
 
