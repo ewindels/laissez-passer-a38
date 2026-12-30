@@ -6,6 +6,8 @@
 {"controle": "chevron-seul", "tableau": "p077-t159"}
 {"controle": "chevron-seul", "tableau": "p078-t145"}
 {"controle": "chevron-seul", "tableau": "p087-t158"}
+{"controle": "contradiction", "tableaux": ["cpo-2015-tva-rp6#p154-t118", "cpo-2023-tva-rp2#p016-t110", "plf-2016-vm-t1#p016-t199", "plf-2016-vm-t1#p045-t186"]}
+{"controle": "contradiction", "tableaux": ["cpo-2015-tva-rp6#p154-t118", "plf-2016-vm-t1#p016-t199"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p190-t124"}
 {"controle": "en-tete-repete", "tableau": "p202-t334"}

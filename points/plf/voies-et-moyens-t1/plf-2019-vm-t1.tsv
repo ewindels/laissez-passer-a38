@@ -347,8 +347,8 @@ p042-t526	0:*			grandeur:recette-nette
 p042-t526	1:*			administration:securite-sociale grandeur:recette
 p042-t526	2:*			administration:regions grandeur:recette
 p042-t526	3:*			budget:budget-general grandeur:recette-nette
-p042-t526	4:*			grandeur:recette-brute
-p042-t526	5:*			grandeur:remboursements-et-degrevements
+p042-t526	4:*			budget:budget-general grandeur:recette-brute
+p042-t526	5:*			budget:budget-general grandeur:remboursements-et-degrevements
 p042-t526	0:1	163900000000	1000000000	
 p042-t526	0:2	171300000000	1000000000	
 p042-t526	0:3	177600000000	1000000000	

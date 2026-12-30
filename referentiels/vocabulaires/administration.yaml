@@ -187,3 +187,5 @@ valeurs:
     nom: "Agence française de développement (AFD)"
   regions:
     nom: "Régions"
+  departements-et-intercommunalites:
+    nom: "Départements et intercommunalités (EPCI)"

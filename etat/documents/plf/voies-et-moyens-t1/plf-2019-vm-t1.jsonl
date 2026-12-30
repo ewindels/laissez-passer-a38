@@ -2,6 +2,9 @@
 {"controle": "cellules-indiscernables", "tableau": "p037-t201"}
 {"controle": "chevron-seul", "tableau": "p014-t193"}
 {"controle": "chevron-seul", "tableau": "p025-t361"}
+{"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p013-t520", "cpo-2023-tva-rp2#p016-t110", "plf-2019-vm-t1#p015-t200", "plf-2019-vm-t1#p040-t188", "plf-2019-vm-t1#p042-t526"]}
+{"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p037-t352", "plf-2019-vm-t1#p042-t526"]}
+{"controle": "contradiction", "tableaux": ["plf-2019-vm-t1#p015-t200", "plf-2019-vm-t1#p040-t188", "plf-2019-vm-t1#p042-t526"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p191-t234"}
 {"controle": "folio-en-entete", "page": 5}

@@ -13,6 +13,8 @@ valeurs:
     # l'écart entre ce qui est constaté et une situation reconstituée sans la mesure
   comptabilite-nationale:
     nom: Comptabilité nationale
+    # recettes en droits constatés (Insee, D211 pour la TVA) ; sans ce tag, une recette d'impôt est un encaissement
+    # budgétaire
   enquete-sur-les-forces-de-travail:
     nom: Enquête sur les forces de travail
   estimation-par-enquete:
