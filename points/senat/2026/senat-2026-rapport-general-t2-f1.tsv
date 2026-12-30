@@ -1,0 +1,3 @@
+lieu	position	valeur	facteur	tags
+p016	sur les revenus de [58 700] foyers fiscaux	58700		exercice:2022 grandeur:redevables impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:foyer-fiscal
+p016	égal en 2022 à [1,46 milliard d’euros]	1460000000	1000000000	exercice:2022 grandeur:recette impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:euro
