@@ -686,3 +686,15 @@ valeurs:
   autres-dispositifs-sociaux-de-l-energie:
     nom: Autres dispositifs sociaux de l'électricité et du gaz
     # hors contribution au fonds de solidarité pour le logement et hors affichage déporté
+  service-national-universel:
+    nom: Service national universel
+    alias:
+    - SNU
+    # toutes ses phases, de la préfiguration de 2019 à son extinction en 2025. Ses crédits du programme 163 sont ceux de
+    # l'action p163-06 (depuis 2020) ; ils ne comptent ni l'administration (programme 214) ni les autres ministères
+  sejour-de-cohesion-du-service-national-universel:
+    nom: Séjour de cohésion du service national universel
+    # la première phase, d'environ deux semaines, y compris les « classes et lycées engagés » (2024 et 2025)
+  mission-d-interet-general-du-service-national-universel:
+    nom: Mission d'intérêt général du service national universel
+    # la deuxième phase, après le séjour de cohésion

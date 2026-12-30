@@ -1,6 +1,87 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
-p033-t267	*			grandeur:ae
+*	*			mission:sport-jeunesse-et-vie-associative
+p012-t239	*			budget:budget-general unite:euro
+p012-t239	*:2			grandeur:ae
+p012-t239	*:5			grandeur:cp
+p012-t239	0:*			etape:lfi exercice:2025 maquette:2026 programme:p219
+p012-t239	1:*			etape:plf exercice:2026 programme:p219
+p012-t239	2:*			action:p219-01 etape:lfi exercice:2025 maquette:2026 programme:p219
+p012-t239	3:*			action:p219-01 etape:plf exercice:2026 programme:p219
+p012-t239	4:*			action:p219-02 etape:lfi exercice:2025 maquette:2026 programme:p219
+p012-t239	5:*			action:p219-02 etape:plf exercice:2026 programme:p219
+p012-t239	6:*			action:p219-03 etape:lfi exercice:2025 maquette:2026 programme:p219
+p012-t239	7:*			action:p219-03 etape:plf exercice:2026 programme:p219
+p012-t239	8:*			action:p219-04 etape:lfi exercice:2025 maquette:2026 programme:p219
+p012-t239	9:*			action:p219-04 etape:plf exercice:2026 programme:p219
+p012-t239	10:*			etape:lfi exercice:2025 maquette:2026 programme:p163
+p012-t239	11:*			etape:plf exercice:2026 programme:p163
+p012-t239	12:*			action:p163-01 etape:lfi exercice:2025 maquette:2026 programme:p163
+p012-t239	13:*			action:p163-01 etape:plf exercice:2026 programme:p163
+p012-t239	14:*			action:p163-02 etape:lfi exercice:2025 maquette:2026 programme:p163
+p012-t239	15:*			action:p163-02 etape:plf exercice:2026 programme:p163
+p012-t239	16:*			action:p163-04 etape:lfi exercice:2025 maquette:2026 programme:p163
+p012-t239	17:*			action:p163-04 etape:plf exercice:2026 programme:p163
+p012-t239	18:*			action:p163-06 etape:lfi exercice:2025 maquette:2026 programme:p163
+p012-t239	20:*			etape:lfi exercice:2025 maquette:2026 programme:p350
+p012-t239	22:*			action:p350-01 etape:lfi exercice:2025 maquette:2026 programme:p350
+p012-t239	25:*			action:p385-01 etape:lfi exercice:2025 maquette:2026 programme:p385
+p012-t239	26:*			action:p385-01 etape:plf exercice:2026 programme:p385
+p012-t239	27:*			action:p385-02 etape:plf exercice:2026 programme:p385
+p012-t239	28:*			etape:lfi exercice:2025 maquette:2026
+p012-t239	29:*			etape:plf exercice:2026
+p012-t239	0:2	694658299		
+p012-t239	0:5	593149632		
+p012-t239	1:2	567919047		
+p012-t239	1:5	554410380		
+p012-t239	2:2	297563236		
+p012-t239	2:5	197732221		
+p012-t239	3:2	146604406		
+p012-t239	3:5	146773391		
+p012-t239	4:2	314955146		
+p012-t239	4:5	313126346		
+p012-t239	5:2	338910005		
+p012-t239	5:5	325081205		
+p012-t239	6:2	33645227		
+p012-t239	6:5	33698490		
+p012-t239	7:2	33763371		
+p012-t239	7:5	33816634		
+p012-t239	8:2	48494690		
+p012-t239	8:5	48592575		
+p012-t239	9:2	48641265		
+p012-t239	9:5	48739150		
+p012-t239	10:2	848101987		
+p012-t239	10:5	848101987		
+p012-t239	11:2	626640612		
+p012-t239	11:5	626640612		
+p012-t239	12:2	55589128		
+p012-t239	12:5	55589128		
+p012-t239	13:2	48260543		
+p012-t239	13:5	48260543		
+p012-t239	14:2	147266484		
+p012-t239	14:5	147266484		
+p012-t239	15:2	113380069		
+p012-t239	15:5	113380069		
+p012-t239	16:2	579359187		
+p012-t239	16:5	579359187		
+p012-t239	17:2	465000000		
+p012-t239	17:5	465000000		
+p012-t239	18:2	65887188		
+p012-t239	18:5	65887188		
+p012-t239	20:2	3253000		
+p012-t239	20:5	48205300		
+p012-t239	22:2	3253000		
+p012-t239	22:5	48205300		
+p012-t239	25:2	20000000		
+p012-t239	25:5	9200000		
+p012-t239	26:2	39207649		
+p012-t239	26:5	13205758		
+p012-t239	27:2	361500000		
+p012-t239	27:5	41600000		
+p012-t239	28:2	1566013286		
+p012-t239	28:5	1498656919		
+p012-t239	29:2	1595267308		
+p012-t239	29:5	1235856750		
+p033-t267	*			budget:budget-general grandeur:ae unite:euro
 p033-t267	*:2			titre:t2
 p033-t267	*:3			titre:t3
 p033-t267	*:4			titre:t5
@@ -65,7 +146,7 @@ p033-t267	9:3	76524999
 p033-t267	9:4	5360632		
 p033-t267	9:5	351695231		
 p033-t267	9:6	567919047		
-p033-t463	*			grandeur:cp
+p033-t463	*			budget:budget-general grandeur:cp unite:euro
 p033-t463	*:2			titre:t2
 p033-t463	*:3			titre:t3
 p033-t463	*:4			titre:t5
@@ -130,7 +211,7 @@ p033-t463	9:3	76687499
 p033-t463	9:4	7669332		
 p033-t463	9:5	335715364		
 p033-t463	9:6	554410380		
-p038-t254	*			etape:plf exercice:2026
+p038-t254	*			budget:budget-general etape:plf exercice:2026 unite:euro
 p038-t254	*:1			grandeur:ae titre:t2
 p038-t254	*:2			grandeur:ae titre:hors-t2
 p038-t254	*:3			grandeur:ae
@@ -172,7 +253,13 @@ p038-t254	4:3	567919047
 p038-t254	4:4	134338185		
 p038-t254	4:5	420072195		
 p038-t254	4:6	554410380		
-p084-t267	*			grandeur:ae
+p080-t476	*			indicateur:taux-de-representativite-des-jeunes-en-qpv point-de-vue:citoyen programme:p163 publication:plf unite:pourcentage
+p080-t476	0:2	59		edition:2026 exercice:2023 statut:realisation
+p080-t476	0:4	75		edition:2025 exercice:2025 statut:objectif
+p080-t476	0:5	0		edition:2026 exercice:2026 statut:objectif
+p080-t476	0:6	0		edition:2026 exercice:2027 statut:objectif
+p080-t476	0:7	0		edition:2026 exercice:2028 statut:objectif
+p084-t267	*			budget:budget-general grandeur:ae unite:euro
 p084-t267	*:2			titre:t2
 p084-t267	*:3			titre:t3
 p084-t267	*:4			titre:t6
@@ -226,7 +313,7 @@ p084-t267	9:2	0
 p084-t267	9:3	470763994		
 p084-t267	9:4	155876618		
 p084-t267	9:5	626640612		
-p084-t463	*			grandeur:cp
+p084-t463	*			budget:budget-general grandeur:cp unite:euro
 p084-t463	*:2			titre:t2
 p084-t463	*:3			titre:t3
 p084-t463	*:4			titre:t6
@@ -280,7 +367,7 @@ p084-t463	9:2	0
 p084-t463	9:3	470763994		
 p084-t463	9:4	155876618		
 p084-t463	9:5	626640612		
-p088-t254	*			etape:plf exercice:2026
+p088-t254	*			budget:budget-general etape:plf exercice:2026 unite:euro
 p088-t254	*:1			grandeur:ae titre:t2
 p088-t254	*:2			grandeur:ae titre:hors-t2
 p088-t254	*:3			grandeur:ae
@@ -322,7 +409,7 @@ p088-t254	4:3	626640612
 p088-t254	4:4	0		
 p088-t254	4:5	626640612		
 p088-t254	4:6	626640612		
-p115-t267	*			grandeur:ae
+p115-t267	*			budget:budget-general grandeur:ae unite:euro
 p115-t267	*:2			titre:t3
 p115-t267	*:3			titre:t5
 p115-t267	*:4			titre:t6
@@ -356,7 +443,7 @@ p115-t267	5:2	4000000
 p115-t267	5:3	27571966		
 p115-t267	5:4	369135683		
 p115-t267	5:5	400707649		
-p115-t420	*			grandeur:cp
+p115-t420	*			budget:budget-general grandeur:cp unite:euro
 p115-t420	*:2			titre:t3
 p115-t420	*:3			titre:t5
 p115-t420	*:4			titre:t6
@@ -390,7 +477,7 @@ p115-t420	5:2	4000000
 p115-t420	5:3	7290492		
 p115-t420	5:4	43515266		
 p115-t420	5:5	54805758		
-p117-t254	*			etape:plf exercice:2026
+p117-t254	*			budget:budget-general etape:plf exercice:2026 unite:euro
 p117-t254	*:1			grandeur:ae titre:t2
 p117-t254	*:2			grandeur:ae titre:hors-t2
 p117-t254	*:3			grandeur:ae

@@ -1,0 +1,11 @@
+lieu	position	valeur	facteur	tags
+p040	*			exercice:2025
+p040	alors destinés à accueillir [66 000] jeunes	66000		dispositif:sejour-de-cohesion-du-service-national-universel etape:plf grandeur:beneficiaires unite:personne
+p040	puis une diminution à [65,89 M€] (en AE et en CP) en LFI 2025	65890000	1000000	budget:budget-general dispositif:service-national-universel etape:lfi grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p040	s’élevait à [128,29 M€], alors destinés	128290000	1000000	budget:budget-general dispositif:service-national-universel etape:plf grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p041	55,98 M€ en AE et [60,05 M€] en CP	60050000	1000000	budget:budget-general dispositif:service-national-universel etape:execution exercice:2025 grandeur:cp mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p041	L’exécution s’élève à [55,98 M€] en AE	55980000	1000000	budget:budget-general dispositif:service-national-universel etape:execution exercice:2025 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p041	[17 694] jeunes ont réalisé une « mission	17694		dispositif:mission-d-interet-general-du-service-national-universel exercice:2025 grandeur:beneficiaires statut:realisation unite:personne
+p041	avec un total de [32 115] jeunes accueillis	32115		dispositif:sejour-de-cohesion-du-service-national-universel exercice:2025 grandeur:beneficiaires statut:realisation unite:personne
+p041	cible abaissée à [33 102] jeunes	33102		dispositif:sejour-de-cohesion-du-service-national-universel edition:2025 exercice:2025 grandeur:beneficiaires publication:rapport statut:objectif unite:personne
+p041	jeunes accueillis ([56 812] en 2024)	56812		dispositif:sejour-de-cohesion-du-service-national-universel exercice:2024 grandeur:beneficiaires statut:realisation unite:personne

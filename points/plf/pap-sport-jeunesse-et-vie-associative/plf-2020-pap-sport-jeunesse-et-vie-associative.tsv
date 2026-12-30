@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p011	un socle de [20 000] jeunes volontaires	20000		dispositif:sejour-de-cohesion-du-service-national-universel etape:plf exercice:2020 grandeur:beneficiaires unite:personne
+p017-t249	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
 p017-t249	*:1			etape:lfi exercice:2019 grandeur:ae maquette:2020
 p017-t249	*:2			etape:plf exercice:2020 grandeur:ae
 p017-t249	*:4			etape:lfi exercice:2019 grandeur:cp maquette:2020
@@ -83,11 +84,115 @@ p017-t249	15:1	1174414302
 p017-t249	15:2	1423095184		
 p017-t249	15:4	989740267		
 p017-t249	15:5	1227682629		
-p019-t249	13:1	1174414302		etape:lfi exercice:2019 grandeur:ae maquette:2020
-p019-t249	13:2	1423095184		etape:plf exercice:2020 grandeur:ae
-p019-t249	13:4	989740267		etape:lfi exercice:2019 grandeur:cp maquette:2020
-p019-t249	13:5	1227682629		etape:plf exercice:2020 grandeur:cp
-p049-t262	*			etape:plf exercice:2020 grandeur:ae
+p019-t249	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p019-t249	*:1			etape:lfi exercice:2019 grandeur:ae maquette:2020
+p019-t249	*:2			etape:plf exercice:2020 grandeur:ae
+p019-t249	*:4			etape:lfi exercice:2019 grandeur:cp maquette:2020
+p019-t249	*:5			etape:plf exercice:2020 grandeur:cp
+p019-t249	0:*			programme:p219
+p019-t249	1:*			programme:p219 titre:t2
+p019-t249	3:*			programme:p219 titre:t3
+p019-t249	4:*			programme:p219 titre:t5
+p019-t249	5:*			programme:p219 titre:t6
+p019-t249	6:*			programme:p219 titre:t7
+p019-t249	7:*			programme:p163
+p019-t249	8:*			programme:p163 titre:t3
+p019-t249	9:*			programme:p163 titre:t6
+p019-t249	10:*			programme:p350
+p019-t249	11:*			programme:p350 titre:t3
+p019-t249	12:*			programme:p350 titre:t6
+p019-t249	0:1	324154844		
+p019-t249	0:2	437689720		
+p019-t249	0:4	312230809		
+p019-t249	0:5	434727165		
+p019-t249	1:1	0		
+p019-t249	1:2	120840207		
+p019-t249	1:4	0		
+p019-t249	1:5	120840207		
+p019-t249	3:1	62012914		
+p019-t249	3:2	63975745		
+p019-t249	3:4	62012914		
+p019-t249	3:5	63975745		
+p019-t249	4:1	0		
+p019-t249	4:2	500000		
+p019-t249	4:4	1764565		
+p019-t249	4:5	2344945		
+p019-t249	5:1	261389930		
+p019-t249	5:2	250173768		
+p019-t249	5:4	247801330		
+p019-t249	5:5	246366268		
+p019-t249	6:1	752000		
+p019-t249	6:2	2200000		
+p019-t249	6:4	652000		
+p019-t249	6:5	1200000		
+p019-t249	7:1	612259458		
+p019-t249	7:2	663705464		
+p019-t249	7:4	612259458		
+p019-t249	7:5	663705464		
+p019-t249	8:1	497277650		
+p019-t249	8:2	510223656		
+p019-t249	8:4	497277650		
+p019-t249	8:5	510223656		
+p019-t249	9:1	114981808		
+p019-t249	9:2	153481808		
+p019-t249	9:4	114981808		
+p019-t249	9:5	153481808		
+p019-t249	10:1	238000000		
+p019-t249	10:2	321700000		
+p019-t249	10:4	65250000		
+p019-t249	10:5	129250000		
+p019-t249	11:1	8000000		
+p019-t249	11:2	8000000		
+p019-t249	11:4	8000000		
+p019-t249	11:5	8000000		
+p019-t249	12:1	230000000		
+p019-t249	12:2	313700000		
+p019-t249	12:4	57250000		
+p019-t249	12:5	121250000		
+p019-t249	13:1	1174414302		
+p019-t249	13:2	1423095184		
+p019-t249	13:4	989740267		
+p019-t249	13:5	1227682629		
+p019-t627	*			budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative unite:euro
+p019-t627	*:1			grandeur:ae
+p019-t627	*:3			grandeur:cp
+p019-t627	0:*			programme:p219
+p019-t627	1:*			programme:p219 titre:t2
+p019-t627	3:*			programme:p219 titre:t3
+p019-t627	4:*			programme:p219 titre:t5
+p019-t627	5:*			programme:p219 titre:t6
+p019-t627	6:*			programme:p219 titre:t7
+p019-t627	7:*			programme:p163
+p019-t627	8:*			programme:p163 titre:t3
+p019-t627	9:*			programme:p163 titre:t6
+p019-t627	10:*			programme:p350
+p019-t627	11:*			programme:p350 titre:t3
+p019-t627	12:*			programme:p350 titre:t6
+p019-t627	0:1	437689720		
+p019-t627	0:3	434727165		
+p019-t627	1:1	120840207		
+p019-t627	1:3	120840207		
+p019-t627	3:1	63975745		
+p019-t627	3:3	63975745		
+p019-t627	4:1	500000		
+p019-t627	4:3	2344945		
+p019-t627	5:1	250173768		
+p019-t627	5:3	246366268		
+p019-t627	6:1	2200000		
+p019-t627	6:3	1200000		
+p019-t627	7:1	663705464		
+p019-t627	7:3	663705464		
+p019-t627	8:1	510223656		
+p019-t627	8:3	510223656		
+p019-t627	9:1	153481808		
+p019-t627	9:3	153481808		
+p019-t627	10:1	321700000		
+p019-t627	10:3	129250000		
+p019-t627	11:1	8000000		
+p019-t627	11:3	8000000		
+p019-t627	12:1	313700000		
+p019-t627	12:3	121250000		
+p049-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p049-t262	*:1			titre:t2
 p049-t262	*:2			titre:t3
 p049-t262	*:3			titre:t5
@@ -128,7 +233,7 @@ p049-t262	4:3	500000
 p049-t262	4:4	250173768		
 p049-t262	4:5	2200000		
 p049-t262	4:6	437689720		
-p049-t444	*			etape:plf exercice:2020 grandeur:cp
+p049-t444	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p049-t444	*:1			titre:t2
 p049-t444	*:2			titre:t3
 p049-t444	*:3			titre:t5
@@ -169,7 +274,7 @@ p049-t444	4:3	2344945
 p049-t444	4:4	246366268		
 p049-t444	4:5	1200000		
 p049-t444	4:6	434727165		
-p050-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
+p050-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p050-t263	*:1			titre:t3
 p050-t263	*:2			titre:t5
 p050-t263	*:3			titre:t6
@@ -204,7 +309,7 @@ p050-t263	4:2	0
 p050-t263	4:3	261389930		
 p050-t263	4:4	752000		
 p050-t263	4:5	324154844		
-p050-t444	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
+p050-t444	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p050-t444	*:1			titre:t3
 p050-t444	*:2			titre:t5
 p050-t444	*:3			titre:t6
@@ -239,7 +344,7 @@ p050-t444	4:2	1764565
 p050-t444	4:3	247801330		
 p050-t444	4:4	652000		
 p050-t444	4:5	312230809		
-p055-t232	*			etape:plf exercice:2020
+p055-t232	*			budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p055-t232	*:1			grandeur:ae titre:t2
 p055-t232	*:2			grandeur:ae titre:hors-t2
 p055-t232	*:3			grandeur:ae
@@ -281,7 +386,216 @@ p055-t232	4:3	437689720
 p055-t232	4:4	120840207		
 p055-t232	4:5	313886958		
 p055-t232	4:6	434727165		
-p108-t262	*			etape:plf exercice:2020 grandeur:ae
+p066-t214	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p219 titre:hors-t2 unite:euro
+p066-t214	0:0	63808123		edition:2018 exercice:2018 publication:plr statut:realisation
+p066-t214	0:1	0		edition:2020 exercice:2018 publication:plf statut:realisation
+p066-t214	0:4	58060060		edition:2020 exercice:2019 publication:plf statut:prevision
+p067-t218	*			action:p219-01 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p067-t218	*:1			titre:t2
+p067-t218	*:2			titre:hors-t2
+p067-t218	0:*			grandeur:ae
+p067-t218	1:*			grandeur:cp
+p067-t218	0:1	36898415		
+p067-t218	0:2	58883937		
+p067-t218	0:3	95782352		
+p067-t218	1:1	36898415		
+p067-t218	1:2	58883937		
+p067-t218	1:3	95782352		
+p068-t166	*			action:p219-01 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p068-t166	*:1			grandeur:ae
+p068-t166	*:2			grandeur:cp
+p068-t166	0:*			titre:t2
+p068-t166	1:*			categorie-depense:remunerations-d-activite
+p068-t166	2:*			categorie-depense:cotisations-et-contributions-sociales
+p068-t166	3:*			categorie-depense:prestations-sociales-et-allocations-diverses
+p068-t166	4:*			titre:t3
+p068-t166	5:*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p068-t166	6:*			categorie-depense:subventions-pour-charges-de-service-public
+p068-t166	7:*			titre:t6
+p068-t166	8:*			categorie-depense:transferts-aux-menages
+p068-t166	9:*			categorie-depense:transferts-aux-collectivites-territoriales
+p068-t166	10:*			categorie-depense:transferts-aux-autres-collectivites
+p068-t166	0:1	36898415		
+p068-t166	0:2	36898415		
+p068-t166	1:1	22070810		
+p068-t166	1:2	22070810		
+p068-t166	2:1	14790706		
+p068-t166	2:2	14790706		
+p068-t166	3:1	36899		
+p068-t166	3:2	36899		
+p068-t166	4:1	5709031		
+p068-t166	4:2	5709031		
+p068-t166	5:1	693376		
+p068-t166	5:2	693376		
+p068-t166	6:1	5015655		
+p068-t166	6:2	5015655		
+p068-t166	7:1	53174906		
+p068-t166	7:2	53174906		
+p068-t166	8:1	7000000		
+p068-t166	8:2	7000000		
+p068-t166	9:1	909971		
+p068-t166	9:2	909971		
+p068-t166	10:1	45264935		
+p068-t166	10:2	45264935		
+p068-t166	11:1	95782352		
+p068-t166	11:2	95782352		
+p070-t285	*			action:p219-02 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p070-t285	*:1			titre:t2
+p070-t285	*:2			titre:hors-t2
+p070-t285	0:*			grandeur:ae
+p070-t285	1:*			grandeur:cp
+p070-t285	0:1	57522953		
+p070-t285	0:2	218445334		
+p070-t285	0:3	275968287		
+p070-t285	1:1	57522953		
+p070-t285	1:2	215482779		
+p070-t285	1:3	273005732		
+p072-t152	*			action:p219-02 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p072-t152	*:1			grandeur:ae
+p072-t152	*:2			grandeur:cp
+p072-t152	0:*			titre:t2
+p072-t152	1:*			categorie-depense:remunerations-d-activite
+p072-t152	2:*			categorie-depense:cotisations-et-contributions-sociales
+p072-t152	3:*			categorie-depense:prestations-sociales-et-allocations-diverses
+p072-t152	4:*			titre:t3
+p072-t152	5:*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p072-t152	6:*			categorie-depense:subventions-pour-charges-de-service-public
+p072-t152	7:*			titre:t5
+p072-t152	8:*			categorie-depense:depenses-pour-immobilisations-corporelles-de-l-etat
+p072-t152	9:*			titre:t6
+p072-t152	10:*			categorie-depense:transferts-aux-menages
+p072-t152	11:*			categorie-depense:transferts-aux-entreprises
+p072-t152	12:*			categorie-depense:transferts-aux-collectivites-territoriales
+p072-t152	13:*			categorie-depense:transferts-aux-autres-collectivites
+p072-t152	14:*			titre:t7
+p072-t152	15:*			categorie-depense:dotations-en-fonds-propres
+p072-t152	0:1	57522953		
+p072-t152	0:2	57522953		
+p072-t152	1:1	35147103		
+p072-t152	1:2	35147103		
+p072-t152	2:1	22326746		
+p072-t152	2:2	22326746		
+p072-t152	3:1	49104		
+p072-t152	3:2	49104		
+p072-t152	4:1	36326303		
+p072-t152	4:2	36326303		
+p072-t152	5:1	12701953		
+p072-t152	5:2	12701953		
+p072-t152	6:1	23624350		
+p072-t152	6:2	23624350		
+p072-t152	7:1	500000		
+p072-t152	7:2	2344945		
+p072-t152	8:1	500000		
+p072-t152	8:2	2344945		
+p072-t152	9:1	179419031		
+p072-t152	9:2	175611531		
+p072-t152	10:1	10100000		
+p072-t152	10:2	10100000		
+p072-t152	11:1	271914		
+p072-t152	11:2	303414		
+p072-t152	12:1	56610719		
+p072-t152	12:2	56610719		
+p072-t152	13:1	112436398		
+p072-t152	13:2	108597398		
+p072-t152	14:1	2200000		
+p072-t152	14:2	1200000		
+p072-t152	15:1	2200000		
+p072-t152	15:2	1200000		
+p072-t152	16:1	275968287		
+p072-t152	16:2	273005732		
+p076-t454	*			action:p219-03 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p076-t454	*:1			titre:t2
+p076-t454	*:2			titre:hors-t2
+p076-t454	0:*			grandeur:ae
+p076-t454	1:*			grandeur:cp
+p076-t454	0:1	5660870		
+p076-t454	0:2	14950358		
+p076-t454	0:3	20611228		
+p076-t454	1:1	5660870		
+p076-t454	1:2	14950358		
+p076-t454	1:3	20611228		
+p079-t152	*			action:p219-03 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p079-t152	*:1			grandeur:ae
+p079-t152	*:2			grandeur:cp
+p079-t152	0:*			titre:t2
+p079-t152	1:*			categorie-depense:remunerations-d-activite
+p079-t152	2:*			categorie-depense:cotisations-et-contributions-sociales
+p079-t152	3:*			categorie-depense:prestations-sociales-et-allocations-diverses
+p079-t152	4:*			titre:t3
+p079-t152	5:*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p079-t152	6:*			categorie-depense:subventions-pour-charges-de-service-public
+p079-t152	7:*			titre:t6
+p079-t152	8:*			categorie-depense:transferts-aux-collectivites-territoriales
+p079-t152	9:*			categorie-depense:transferts-aux-autres-collectivites
+p079-t152	0:1	5660870		
+p079-t152	0:2	5660870		
+p079-t152	1:1	3442898		
+p079-t152	1:2	3442898		
+p079-t152	2:1	2212958		
+p079-t152	2:2	2212958		
+p079-t152	3:1	5014		
+p079-t152	3:2	5014		
+p079-t152	4:1	512480		
+p079-t152	4:2	512480		
+p079-t152	5:1	312480		
+p079-t152	5:2	312480		
+p079-t152	6:1	200000		
+p079-t152	6:2	200000		
+p079-t152	7:1	14437878		
+p079-t152	7:2	14437878		
+p079-t152	8:1	100000		
+p079-t152	8:2	100000		
+p079-t152	9:1	14337878		
+p079-t152	9:2	14337878		
+p079-t152	10:1	20611228		
+p079-t152	10:2	20611228		
+p081-t309	*			action:p219-04 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p081-t309	*:1			titre:t2
+p081-t309	*:2			titre:hors-t2
+p081-t309	0:*			grandeur:ae
+p081-t309	1:*			grandeur:cp
+p081-t309	0:1	20757969		
+p081-t309	0:2	24569884		
+p081-t309	0:3	45327853		
+p081-t309	1:1	20757969		
+p081-t309	1:2	24569884		
+p081-t309	1:3	45327853		
+p082-t464	*			action:p219-04 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p082-t464	*:1			grandeur:ae
+p082-t464	*:2			grandeur:cp
+p082-t464	0:*			titre:t2
+p082-t464	1:*			categorie-depense:remunerations-d-activite
+p082-t464	2:*			categorie-depense:cotisations-et-contributions-sociales
+p082-t464	3:*			categorie-depense:prestations-sociales-et-allocations-diverses
+p082-t464	4:*			titre:t3
+p082-t464	5:*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p082-t464	6:*			categorie-depense:subventions-pour-charges-de-service-public
+p082-t464	7:*			titre:t6
+p082-t464	8:*			categorie-depense:transferts-aux-menages
+p082-t464	9:*			categorie-depense:transferts-aux-autres-collectivites
+p082-t464	0:1	20757969		
+p082-t464	0:2	20757969		
+p082-t464	1:1	12347301		
+p082-t464	1:2	12347301		
+p082-t464	2:1	8389123		
+p082-t464	2:2	8389123		
+p082-t464	3:1	21545		
+p082-t464	3:2	21545		
+p082-t464	4:1	21427931		
+p082-t464	4:2	21427931		
+p082-t464	5:1	2012494		
+p082-t464	5:2	2012494		
+p082-t464	6:1	19415437		
+p082-t464	6:2	19415437		
+p082-t464	7:1	3141953		
+p082-t464	7:2	3141953		
+p082-t464	8:1	175000		
+p082-t464	8:2	175000		
+p082-t464	9:1	2966953		
+p082-t464	9:2	2966953		
+p082-t464	10:1	45327853		
+p082-t464	10:2	45327853		
+p108-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p108-t262	*:1			titre:t3
 p108-t262	*:2			titre:t6
 p108-t262	0:*			action:p163-01
@@ -304,7 +618,7 @@ p108-t262	3:3	30000000
 p108-t262	4:1	510223656		
 p108-t262	4:2	153481808		
 p108-t262	4:3	663705464		
-p108-t424	*			etape:plf exercice:2020 grandeur:cp
+p108-t424	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p108-t424	*:1			titre:t3
 p108-t424	*:2			titre:t6
 p108-t424	0:*			action:p163-01
@@ -327,7 +641,7 @@ p108-t424	3:3	30000000
 p108-t424	4:1	510223656		
 p108-t424	4:2	153481808		
 p108-t424	4:3	663705464		
-p109-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
+p109-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p109-t263	*:1			titre:t3
 p109-t263	*:2			titre:t6
 p109-t263	0:*			action:p163-01
@@ -346,7 +660,7 @@ p109-t263	2:3	495204729
 p109-t263	3:1	497277650		
 p109-t263	3:2	114981808		
 p109-t263	3:3	612259458		
-p109-t411	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
+p109-t411	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p109-t411	*:1			titre:t3
 p109-t411	*:2			titre:t6
 p109-t411	0:*			action:p163-01
@@ -365,7 +679,7 @@ p109-t411	2:3	495204729
 p109-t411	3:1	497277650		
 p109-t411	3:2	114981808		
 p109-t411	3:3	612259458		
-p115-t232	*			etape:plf exercice:2020
+p115-t232	*			budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p115-t232	*:1			grandeur:ae titre:t2
 p115-t232	*:2			grandeur:ae titre:hors-t2
 p115-t232	*:3			grandeur:ae
@@ -407,7 +721,113 @@ p115-t232	4:3	663705464
 p115-t232	4:4	0		
 p115-t232	4:5	663705464		
 p115-t232	4:6	663705464		
-p137-t262	*			etape:plf exercice:2020 grandeur:ae
+p116-t214	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p163 titre:hors-t2 unite:euro
+p116-t214	0:0	2289374		edition:2018 exercice:2018 publication:plr statut:realisation
+p116-t214	0:3	0		edition:2020 exercice:2019 publication:plf statut:prevision
+p117-t218	*			action:p163-01 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p117-t218	*:1			titre:t2
+p117-t218	*:2			titre:hors-t2
+p117-t218	0:*			grandeur:ae
+p117-t218	1:*			grandeur:cp
+p117-t218	0:1	0		
+p117-t218	0:2	53944402		
+p117-t218	0:3	53944402		
+p117-t218	1:1	0		
+p117-t218	1:2	53944402		
+p117-t218	1:3	53944402		
+p117-t576	*			action:p163-01 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p117-t576	*:1			grandeur:ae
+p117-t576	*:2			grandeur:cp
+p117-t576	0:*			titre:t3
+p117-t576	1:*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p117-t576	2:*			titre:t6
+p117-t576	3:*			categorie-depense:transferts-aux-autres-collectivites
+p117-t576	0:1	259260		
+p117-t576	0:2	259260		
+p117-t576	1:1	259260		
+p117-t576	1:2	259260		
+p117-t576	2:1	53685142		
+p117-t576	2:2	53685142		
+p117-t576	3:1	53685142		
+p117-t576	3:2	53685142		
+p117-t576	4:1	53944402		
+p117-t576	4:2	53944402		
+p119-t617	*			action:p163-02 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p119-t617	*:1			titre:t2
+p119-t617	*:2			titre:hors-t2
+p119-t617	0:*			grandeur:ae
+p119-t617	1:*			grandeur:cp
+p119-t617	0:1	0		
+p119-t617	0:2	71610327		
+p119-t617	0:3	71610327		
+p119-t617	1:1	0		
+p119-t617	1:2	71610327		
+p119-t617	1:3	71610327		
+p120-t506	*			action:p163-02 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p120-t506	*:1			grandeur:ae
+p120-t506	*:2			grandeur:cp
+p120-t506	0:*			titre:t3
+p120-t506	1:*			categorie-depense:depenses-de-fonctionnement-autres-que-celles-de-personnel
+p120-t506	2:*			titre:t6
+p120-t506	3:*			categorie-depense:transferts-aux-collectivites-territoriales
+p120-t506	4:*			categorie-depense:transferts-aux-autres-collectivites
+p120-t506	0:1	1813661		
+p120-t506	0:2	1813661		
+p120-t506	1:1	1813661		
+p120-t506	1:2	1813661		
+p120-t506	2:1	69796666		
+p120-t506	2:2	69796666		
+p120-t506	3:1	950000		
+p120-t506	3:2	950000		
+p120-t506	4:1	68846666		
+p120-t506	4:2	68846666		
+p120-t506	5:1	71610327		
+p120-t506	5:2	71610327		
+p124-t162	*			action:p163-04 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p124-t162	*:1			titre:t2
+p124-t162	*:2			titre:hors-t2
+p124-t162	0:*			grandeur:ae
+p124-t162	1:*			grandeur:cp
+p124-t162	0:1	0		
+p124-t162	0:2	508150735		
+p124-t162	0:3	508150735		
+p124-t162	1:1	0		
+p124-t162	1:2	508150735		
+p124-t162	1:3	508150735		
+p124-t686	*			action:p163-04 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p124-t686	*:1			grandeur:ae
+p124-t686	*:2			grandeur:cp
+p124-t686	0:*			titre:t3
+p124-t686	1:*			categorie-depense:subventions-pour-charges-de-service-public
+p124-t686	0:1	508150735		
+p124-t686	0:2	508150735		
+p124-t686	1:1	508150735		
+p124-t686	1:2	508150735		
+p124-t686	2:1	508150735		
+p124-t686	2:2	508150735		
+p125-t207	*			action:p163-06 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p125-t207	*:1			titre:t2
+p125-t207	*:2			titre:hors-t2
+p125-t207	0:*			grandeur:ae
+p125-t207	1:*			grandeur:cp
+p125-t207	0:1	0		
+p125-t207	0:2	30000000		
+p125-t207	0:3	30000000		
+p125-t207	1:1	0		
+p125-t207	1:2	30000000		
+p125-t207	1:3	30000000		
+p125-t621	*			action:p163-06 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p125-t621	*:1			grandeur:ae
+p125-t621	*:2			grandeur:cp
+p125-t621	2:*			titre:t6
+p125-t621	3:*			categorie-depense:transferts-aux-autres-collectivites
+p125-t621	2:1	30000000		
+p125-t621	2:2	30000000		
+p125-t621	3:1	30000000		
+p125-t621	3:2	30000000		
+p125-t621	4:1	30000000		
+p125-t621	4:2	30000000		
+p137-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p137-t262	*:1			titre:t3
 p137-t262	*:2			titre:t6
 p137-t262	0:*			action:p350-01
@@ -430,7 +850,7 @@ p137-t262	3:3	1700000
 p137-t262	4:1	8000000		
 p137-t262	4:2	313700000		
 p137-t262	4:3	321700000		
-p137-t448	*			etape:plf exercice:2020 grandeur:cp
+p137-t448	*			budget:budget-general etape:plf exercice:2020 grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p137-t448	*:1			titre:t3
 p137-t448	*:2			titre:t6
 p137-t448	0:*			action:p350-01
@@ -453,7 +873,7 @@ p137-t448	3:3	0
 p137-t448	4:1	8000000		
 p137-t448	4:2	121250000		
 p137-t448	4:3	129250000		
-p138-t263	*			etape:lfi exercice:2019 grandeur:ae maquette:2020
+p138-t263	*			budget:budget-general etape:lfi exercice:2019 grandeur:ae maquette:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p138-t263	*:1			titre:t3
 p138-t263	*:2			titre:t6
 p138-t263	0:*			action:p350-01
@@ -464,7 +884,7 @@ p138-t263	0:3	238000000
 p138-t263	1:1	8000000		
 p138-t263	1:2	230000000		
 p138-t263	1:3	238000000		
-p138-t384	*			etape:lfi exercice:2019 grandeur:cp maquette:2020
+p138-t384	*			budget:budget-general etape:lfi exercice:2019 grandeur:cp maquette:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p138-t384	*:1			titre:t3
 p138-t384	*:2			titre:t6
 p138-t384	0:*			action:p350-01
@@ -475,7 +895,7 @@ p138-t384	0:3	65250000
 p138-t384	1:1	8000000		
 p138-t384	1:2	57250000		
 p138-t384	1:3	65250000		
-p141-t232	*			etape:plf exercice:2020
+p141-t232	*			budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative unite:euro
 p141-t232	*:1			grandeur:ae titre:t2
 p141-t232	*:2			grandeur:ae titre:hors-t2
 p141-t232	*:3			grandeur:ae
@@ -517,3 +937,75 @@ p141-t232	4:3	321700000
 p141-t232	4:4	0		
 p141-t232	4:5	129250000		
 p141-t232	4:6	129250000		
+p142-t214	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p350 titre:hors-t2 unite:euro
+p142-t214	0:0	10000000		edition:2018 exercice:2018 publication:plr statut:realisation
+p142-t214	0:1	0		edition:2020 exercice:2018 publication:plf statut:realisation
+p142-t214	0:4	181790000		edition:2020 exercice:2019 publication:plf statut:prevision
+p143-t218	*			action:p350-01 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p143-t218	*:1			titre:t2
+p143-t218	*:2			titre:hors-t2
+p143-t218	0:*			grandeur:ae
+p143-t218	1:*			grandeur:cp
+p143-t218	0:1	0		
+p143-t218	0:2	320000000		
+p143-t218	0:3	320000000		
+p143-t218	1:1	0		
+p143-t218	1:2	129250000		
+p143-t218	1:3	129250000		
+p143-t612	*			action:p350-01 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p143-t612	*:1			grandeur:ae
+p143-t612	*:2			grandeur:cp
+p143-t612	0:*			titre:t3
+p143-t612	1:*			categorie-depense:subventions-pour-charges-de-service-public
+p143-t612	2:*			titre:t6
+p143-t612	3:*			categorie-depense:transferts-aux-entreprises
+p143-t612	4:*			categorie-depense:transferts-aux-collectivites-territoriales
+p143-t612	0:1	8000000		
+p143-t612	0:2	8000000		
+p143-t612	1:1	8000000		
+p143-t612	1:2	8000000		
+p143-t612	2:1	312000000		
+p143-t612	2:2	121250000		
+p143-t612	3:1	156000000		
+p143-t612	3:2	60625000		
+p143-t612	4:1	156000000		
+p143-t612	4:2	60625000		
+p143-t612	5:1	320000000		
+p143-t612	5:2	129250000		
+p144-t598	*			action:p350-02 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p144-t598	*:1			titre:t2
+p144-t598	*:2			titre:hors-t2
+p144-t598	0:*			grandeur:ae
+p144-t598	1:*			grandeur:cp
+p144-t598	0:1	0		
+p144-t598	0:2	0		
+p144-t598	0:3	0		
+p144-t598	1:1	0		
+p144-t598	1:2	0		
+p144-t598	1:3	0		
+p145-t287	*			action:p350-03 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t287	*:1			titre:t2
+p145-t287	*:2			titre:hors-t2
+p145-t287	0:*			grandeur:ae
+p145-t287	1:*			grandeur:cp
+p145-t287	0:1	0		
+p145-t287	0:2	0		
+p145-t287	0:3	0		
+p145-t287	1:1	0		
+p145-t287	1:2	0		
+p145-t287	1:3	0		
+p145-t498	*			action:p350-04 budget:budget-general etape:plf exercice:2020 mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t498	*:1			titre:t2
+p145-t498	*:2			titre:hors-t2
+p145-t498	0:*			grandeur:ae
+p145-t498	1:*			grandeur:cp
+p145-t498	0:1	0		
+p145-t498	0:2	1700000		
+p145-t498	0:3	1700000		
+p145-t498	1:1	0		
+p145-t498	1:2	0		
+p145-t498	1:3	0		
+p145-t718	*			action:p350-04 budget:budget-general etape:plf exercice:2020 grandeur:ae mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p145-t718	0:1	1700000		titre:t6
+p145-t718	1:1	1700000		categorie-depense:transferts-aux-autres-collectivites
+p145-t718	2:1	1700000		

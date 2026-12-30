@@ -18,7 +18,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 9
+    imprime: "32 215 volontaires"
+    correct: "32 115 volontaires"
+    motif: "coquille : 32 115 volontaires aux pages 87 et 122"
 ---
 
 <!-- p. 1 -->

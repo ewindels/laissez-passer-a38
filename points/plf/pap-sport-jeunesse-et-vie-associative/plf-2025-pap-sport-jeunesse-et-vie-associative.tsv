@@ -1,5 +1,5 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
+p011-t239	*			budget:budget-general mission:sport-jeunesse-et-vie-associative unite:euro
 p011-t239	*:2			grandeur:ae
 p011-t239	*:5			grandeur:cp
 p011-t239	0:*			etape:lfi exercice:2024 maquette:2025 programme:p219
@@ -84,7 +84,7 @@ p011-t239	28:2	1719082843
 p011-t239	28:5	1809794180		
 p011-t239	29:2	1635213286		
 p011-t239	29:5	1578656919		
-p030-t266	*			grandeur:ae
+p030-t266	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p030-t266	*:2			titre:t2
 p030-t266	*:3			titre:t3
 p030-t266	*:4			titre:t5
@@ -160,7 +160,7 @@ p030-t266	9:4	5360632
 p030-t266	9:5	479946290		
 p030-t266	9:6	0		
 p030-t266	9:7	694658299		
-p030-t465	*			grandeur:cp
+p030-t465	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p030-t465	*:2			titre:t2
 p030-t465	*:3			titre:t3
 p030-t465	*:4			titre:t5
@@ -236,7 +236,7 @@ p030-t465	9:4	7669332
 p030-t465	9:5	375966423		
 p030-t465	9:6	0		
 p030-t465	9:7	593149632		
-p034-t254	*			etape:plf exercice:2025
+p034-t254	*			budget:budget-general etape:plf exercice:2025 mission:sport-jeunesse-et-vie-associative unite:euro
 p034-t254	*:1			grandeur:ae titre:t2
 p034-t254	*:2			grandeur:ae titre:hors-t2
 p034-t254	*:3			grandeur:ae
@@ -278,7 +278,19 @@ p034-t254	4:3	694658299
 p034-t254	4:4	132382134		
 p034-t254	4:5	460767498		
 p034-t254	4:6	593149632		
-p085-t268	*			grandeur:ae
+p042-t198	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p219 unite:euro
+p042-t198	0:0	162196381		edition:2023 exercice:2023 publication:plr statut:realisation
+p042-t198	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p042-t198	0:4	64680883		edition:2025 exercice:2024 publication:plf statut:prevision
+p076	permettra de financer [66 000] séjours	66000		dispositif:sejour-de-cohesion-du-service-national-universel etape:plf exercice:2025 grandeur:beneficiaires unite:personne
+p081-t654	*			indicateur:taux-de-representativite-des-jeunes-en-qpv mission:sport-jeunesse-et-vie-associative point-de-vue:citoyen programme:p163 publication:plf unite:pourcentage
+p081-t654	0:2	59		edition:2025 exercice:2022 statut:realisation
+p081-t654	0:3	61		edition:2025 exercice:2023 statut:realisation
+p081-t654	0:4	69		edition:2024 exercice:2024 statut:objectif
+p081-t654	0:5	75		edition:2025 exercice:2025 statut:objectif
+p081-t654	0:6	88		edition:2025 exercice:2026 statut:objectif
+p081-t654	0:7	100		edition:2025 exercice:2027 statut:objectif
+p085-t268	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p085-t268	*:2			titre:t2
 p085-t268	*:3			titre:t3
 p085-t268	*:4			titre:t6
@@ -332,7 +344,7 @@ p085-t268	9:2	27324000
 p085-t268	9:3	706601369		
 p085-t268	9:4	203376618		
 p085-t268	9:5	937301987		
-p085-t464	*			grandeur:cp
+p085-t464	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p085-t464	*:2			titre:t2
 p085-t464	*:3			titre:t3
 p085-t464	*:4			titre:t6
@@ -386,7 +398,7 @@ p085-t464	9:2	27324000
 p085-t464	9:3	706601369		
 p085-t464	9:4	203376618		
 p085-t464	9:5	937301987		
-p089-t254	*			etape:plf exercice:2025
+p089-t254	*			budget:budget-general etape:plf exercice:2025 mission:sport-jeunesse-et-vie-associative unite:euro
 p089-t254	*:1			grandeur:ae titre:t2
 p089-t254	*:2			grandeur:ae titre:hors-t2
 p089-t254	*:3			grandeur:ae
@@ -428,7 +440,11 @@ p089-t254	4:3	937301987
 p089-t254	4:4	27324000		
 p089-t254	4:5	909977987		
 p089-t254	4:6	937301987		
-p120-t266	*			grandeur:ae
+p093-t296	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p163 unite:euro
+p093-t296	0:0	20199562		edition:2023 exercice:2023 publication:plr statut:realisation
+p093-t296	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p093-t296	0:4	13752123		edition:2025 exercice:2024 publication:plf statut:prevision
+p120-t266	*			budget:budget-general grandeur:ae mission:sport-jeunesse-et-vie-associative unite:euro
 p120-t266	*:2			titre:t3
 p120-t266	*:3			titre:t5
 p120-t266	*:4			titre:t6
@@ -472,7 +488,7 @@ p120-t266	7:2	3253000
 p120-t266	7:3	0		
 p120-t266	7:4	0		
 p120-t266	7:5	3253000		
-p120-t441	*			grandeur:cp
+p120-t441	*			budget:budget-general grandeur:cp mission:sport-jeunesse-et-vie-associative unite:euro
 p120-t441	*:2			titre:t3
 p120-t441	*:3			titre:t5
 p120-t441	*:4			titre:t6
@@ -516,7 +532,7 @@ p120-t441	7:2	3253000
 p120-t441	7:3	9000000		
 p120-t441	7:4	35952300		
 p120-t441	7:5	48205300		
-p122-t254	*			etape:plf exercice:2025
+p122-t254	*			budget:budget-general etape:plf exercice:2025 mission:sport-jeunesse-et-vie-associative unite:euro
 p122-t254	*:1			grandeur:ae titre:t2
 p122-t254	*:2			grandeur:ae titre:hors-t2
 p122-t254	*:3			grandeur:ae
@@ -558,3 +574,7 @@ p122-t254	4:3	3253000
 p122-t254	4:4	0		
 p122-t254	4:5	48205300		
 p122-t254	4:6	48205300		
+p123-t296	*			budget:budget-general grandeur:restes-a-payer mission:sport-jeunesse-et-vie-associative programme:p350 unite:euro
+p123-t296	0:0	135689758		edition:2023 exercice:2023 publication:plr statut:realisation
+p123-t296	0:1	0		edition:2025 exercice:2023 publication:plf statut:realisation
+p123-t296	0:4	44952300		edition:2025 exercice:2024 publication:plf statut:prevision
