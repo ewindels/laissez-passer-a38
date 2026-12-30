@@ -1657,6 +1657,9 @@ p373-t286	6:3	3620273195
 p373-t286	6:4	0		
 p373-t286	6:5	3197430224		
 p373-t286	6:6	3197430224		
+p379	*			budget:budget-general dispositif:cheque-energie etape:plf exercice:2022 programme:p174 unite:euro
+p379	958,1 M€ en AE et [837,5 M€] en CP	837500000	1000000	grandeur:cp
+p379	Chèque énergie : [958,1 M€] en AE	958100000	1000000	grandeur:ae
 p409-t262	*			budget:budget-general etape:plf exercice:2022 grandeur:ae titre:t6 unite:euro
 p409-t262	0:1	4738358703		action:p345-09
 p409-t262	1:1	1174671507		sous-action:p345-09-01

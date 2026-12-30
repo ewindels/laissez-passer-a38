@@ -1876,6 +1876,9 @@ p323-t198	*			budget:budget-general grandeur:restes-a-payer programme:p174 unite
 p323-t198	0:0	3037750156		edition:2024 exercice:2024 publication:plr statut:realisation
 p323-t198	0:1	0		edition:2026 exercice:2024 publication:plf statut:realisation
 p323-t198	0:4	301257996		edition:2026 exercice:2025 publication:plf statut:prevision
+p327	*			budget:budget-general dispositif:cheque-energie etape:plf exercice:2026 programme:p174 unite:euro
+p327	674,2 M€ en AE et [654,6 M€] en CP	654600000	1000000	grandeur:cp
+p327	Chèque énergie : [674,2 M€] en AE	674200000	1000000	grandeur:ae
 p360-t267	*			budget:budget-general grandeur:ae titre:t6 unite:euro
 p360-t267	0:2	4398490756		action:p345-09 etape:lfi exercice:2025 maquette:2026
 p360-t267	1:2	7250830175		action:p345-09 etape:plf exercice:2026

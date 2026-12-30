@@ -41,3 +41,7 @@ valeurs:
     nom: "Hypothèse basse de circulation"
   circulation-haute:
     nom: "Hypothèse haute de circulation"
+  apres-versement-du-cheque-energie:
+    nom: "Après versement du chèque énergie"
+  sans-bouclier-tarifaire-ni-cheque-energie:
+    nom: "Sans bouclier tarifaire ni chèque énergie"

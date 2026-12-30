@@ -1,0 +1,70 @@
+lieu	position	valeur	facteur	tags
+p024	*			dispositif:cheque-energie-campagne-annuelle exercice:2016 statut:realisation unite:nombre
+p024	En 2016, un total de [173 143] chèques a été envoyé	173143		grandeur:cheques-emis
+p024	dont [134 997] ont été utilisés	134997		grandeur:cheques-utilises
+p025-t227	*			dispositif:cheque-energie-campagne-annuelle exercice:2018 statut:realisation
+p025-t227	3:1	3603772		grandeur:beneficiaires unite:menage
+p025-t227	3:3	539730795		grandeur:montant-des-cheques-emis unite:euro
+p025-t227	3:5	149.8		calcul:moyenne grandeur:montant-des-cheques-emis unite:euro
+p025-t559	*			dispositif:cheque-energie-campagne-annuelle exercice:2019 statut:realisation
+p025-t559	4:1	5686812		grandeur:beneficiaires unite:menage
+p025-t559	4:3	839656190		grandeur:montant-des-cheques-emis unite:euro
+p025-t559	4:5	147.6		calcul:moyenne grandeur:montant-des-cheques-emis unite:euro
+p027-t138	*			dispositif:cheque-energie-campagne-annuelle exercice:2020 statut:realisation
+p027-t138	4:1	5483261		grandeur:beneficiaires unite:menage
+p027-t138	4:3	812087393		grandeur:montant-des-cheques-emis unite:euro
+p027-t138	4:5	148.1		calcul:moyenne grandeur:montant-des-cheques-emis unite:euro
+p027-t444	*			dispositif:cheque-energie-campagne-annuelle exercice:2021 statut:realisation
+p027-t444	4:1	5833082		grandeur:beneficiaires unite:menage
+p027-t444	4:3	864714547		grandeur:montant-des-cheques-emis unite:euro
+p027-t444	4:5	148.2		calcul:moyenne grandeur:montant-des-cheques-emis unite:euro
+p033-t138	*			dispositif:cheque-energie-campagne-annuelle edition:2022 grandeur:taux-d-usage publication:rapport statut:realisation unite:pourcentage
+p033-t138	0:1	79.1		exercice:2016
+p033-t138	0:2	82.6		exercice:2017
+p033-t138	0:3	78.8		exercice:2018
+p033-t138	0:4	80.4		exercice:2019
+p033-t138	0:5	80.64		exercice:2020
+p033-t138	0:6	65.5		exercice:2021
+p047-t496	*			budget:budget-general dispositif:cheque-energie etape:execution grandeur:cp mission:ecologie-developpement-et-mobilite-durables unite:euro
+p047-t496	*:1			exercice:2016 programme:p345
+p047-t496	*:2			exercice:2017 programme:p345
+p047-t496	*:3			exercice:2018 programme:p345
+p047-t496	*:4			exercice:2019 programme:p345
+p047-t496	*:5			exercice:2020 programme:p174
+p047-t496	0:*			poste:intervention
+p047-t496	1:*			poste:frais-de-gestion
+p047-t496	0:1	19000000	1000000	
+p047-t496	0:2	22600000	1000000	
+p047-t496	0:3	424000000	1000000	
+p047-t496	0:4	694600000	1000000	
+p047-t496	0:5	669500000	1000000	
+p047-t496	1:1	3200000	1000000	
+p047-t496	1:2	2800000	1000000	
+p047-t496	1:3	13600000	1000000	
+p047-t496	1:4	18400000	1000000	
+p047-t496	1:5	21600000	1000000	
+p048-t364	*			statut:realisation
+p048-t364	*:1			exercice:2014
+p048-t364	*:2			exercice:2015
+p048-t364	*:3			exercice:2016
+p048-t364	*:4			exercice:2017
+p048-t364	0:*			dispositif:tarifs-sociaux-de-l-energie grandeur:charges-de-service-public-de-l-energie unite:euro
+p048-t364	1:*			dispositif:tarifs-sociaux-de-l-energie grandeur:charges-de-service-public-de-l-energie poste:compensation-des-pertes-de-recettes unite:euro
+p048-t364	2:*			dispositif:tarifs-sociaux-de-l-energie grandeur:charges-de-service-public-de-l-energie poste:frais-de-gestion unite:euro
+p048-t364	4:*			dispositif:tarif-de-premiere-necessite grandeur:beneficiaires unite:menage
+p048-t364	0:1	279000000	1000000	
+p048-t364	0:2	363400000	1000000	
+p048-t364	0:3	387800000	1000000	
+p048-t364	0:4	366600000	1000000	
+p048-t364	1:1	257100000	1000000	
+p048-t364	1:2	336600000	1000000	
+p048-t364	1:3	364400000	1000000	
+p048-t364	1:4	344800000	1000000	
+p048-t364	2:1	16800000	1000000	
+p048-t364	2:2	16400000	1000000	
+p048-t364	2:3	14300000	1000000	
+p048-t364	2:4	14700000	1000000	
+p048-t364	4:1	2500000	1000000	
+p048-t364	4:2	3200000	1000000	
+p048-t364	4:3	3200000	1000000	
+p048-t364	4:4	3000000	1000000	

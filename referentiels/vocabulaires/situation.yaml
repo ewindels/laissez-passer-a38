@@ -109,3 +109,7 @@ valeurs:
     nom: "Après un constat de négligence caractérisée"
   monopensionne:
     nom: Retraités d'un seul régime
+  attribution-automatique:
+    nom: Attribution automatique, sans demande
+  attribution-sur-demande:
+    nom: Attribution sur demande

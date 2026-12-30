@@ -1933,6 +1933,10 @@ p341-t198	*			budget:budget-general grandeur:restes-a-payer programme:p174 unite
 p341-t198	0:0	1023081530		edition:2025 exercice:2025 publication:plr statut:realisation
 p341-t198	0:1	0		edition:2027 exercice:2025 publication:plf statut:realisation
 p341-t198	0:4	248389495		edition:2027 exercice:2026 publication:plf statut:prevision
+p344	*			budget:budget-general dispositif:cheque-energie-campagne-annuelle etape:plf exercice:2027 poste:intervention programme:p174 unite:euro
+p344	755 M€ en AE et [698,6 M€] en CP	698600000	1000000	grandeur:cp
+p344	Chèque énergie « particuliers » : [755 M€] en AE	755000000	1000000	grandeur:ae
+p345	Agence des services et paiement : [39,2 M€] en AE-CP	39200000	1000000	budget:budget-general dispositif:cheque-energie etape:plf exercice:2027 grandeur:cp poste:frais-de-gestion programme:p174 unite:euro
 p372-t267	*			budget:budget-general grandeur:ae unite:euro
 p372-t267	*:2			titre:t5
 p372-t267	*:3			titre:t6

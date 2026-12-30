@@ -533,3 +533,30 @@ valeurs:
     # la création ou l'extension effective d'espaces urbanisés (loi Climat et résilience, art. 194), pas l'artificialisation
     # nette ; `exercice:2011` va du 1er janvier 2011 au 1er janvier 2012. Recalculée en entier à chaque édition.
     # l'objectif de la loi (- 50 %) compare la décennie 2021-2030 à la décennie 2011-2020
+  charges-de-service-public-de-l-energie:
+    nom: Charges de service public de l'énergie
+    # ce que l'État doit compenser aux fournisseurs et aux réseaux au titre d'une année, selon la Commission de
+    # régulation de l'énergie ; les crédits payés dans l'année sont `cp`
+  montant-des-cheques-emis:
+    nom: Montant des chèques émis
+    # la valeur des chèques envoyés, utilisés ou non ; les crédits payés sont `cp`
+  cheques-emis:
+    nom: Chèques émis
+  cheques-utilises:
+    nom: Chèques utilisés
+    # par année de campagne, même si le chèque sert l'année d'après
+  taux-d-usage:
+    nom: Taux d'usage
+    # la part des chèques émis qui ont été utilisés
+  taux-de-precarite-energetique:
+    nom: Taux de précarité énergétique
+    # la part des ménages qui sont parmi les 30 % les plus modestes et dont l'énergie du logement prend plus de 8 % du
+    # revenu (TEE_3D), avant versement du chèque énergie. Recalculé en entier à chaque édition
+  taux-de-precarite-energetique-corrige-de-la-meteo:
+    nom: Taux de précarité énergétique corrigé de la météo
+  menages-en-precarite-energetique:
+    nom: Ménages en précarité énergétique
+    # même définition que `taux-de-precarite-energetique`
+  baisse-du-taux-de-precarite-energetique:
+    nom: Baisse du taux de précarité énergétique
+    # les points que le dispositif retire au taux ; la source l'imprime sans signe

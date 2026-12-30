@@ -16129,7 +16129,11 @@ Les tarifs sociaux de l’énergie ont été abrogés fin 2017 et remplacés par
 
 ### 2) Contribution aux Fonds de solidarité logement (FSL) : 16,23 M€ en AE et CP payés en 2018
 
-Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leur contribution au fonds de solidarité logement. 16,23 M€ de charges prévisionnelles ont été payées en 2018, complétées par un versement de 12,24 M€ en février 2019 conformément à l’évaluation indiquée par la Commission de régulation de l’énergie. 3) Chèque énergie : 539,73 M€ en AE et 424,04 M€ en CP payés en 2018 539,73 M€ de chèques énergie ont été émis en 2018 dans le cadre de la première année de généralisation du dispositif à l’ensemble du territoire national. Les 424,04 M€ en CP ont permis de rembourser :
+Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leur contribution au fonds de solidarité logement. 16,23 M€ de charges prévisionnelles ont été payées en 2018, complétées par un versement de 12,24 M€ en février 2019 conformément à l’évaluation indiquée par la Commission de régulation de l’énergie.
+
+### 3) Chèque énergie : 539,73 M€ en AE et 424,04 M€ en CP payés en 2018
+
+539,73 M€ de chèques énergie ont été émis en 2018 dans le cadre de la première année de généralisation du dispositif à l’ensemble du territoire national. Les 424,04 M€ en CP ont permis de rembourser :
 
 - 2 510 369 chèques énergie de la campagne 2018 - 16 848 chèque énergie de la campagne 2017 - 401 chèques énergie de la campagne 2016 et d’accompagner 11 157 logements au titre de l’aide spécifique « résidences sociales » 4) Afficheurs déportés de la consommation d’énergie : 39,2 K€ payés en 2018 En application des articles L. 337-3-1 et L. 445-6 du code de l’énergie, les fournisseurs d’électricité et de gaz naturel doivent proposer à leurs clients bénéficiant du TPN ou du TSS, et équipés d’un compteur communicant Linky ou Gazpar, une offre de transmission de leurs données de consommation d’énergie, exprimées en euros, au moyen d’un dispositif déporté d’affichage. Les coûts correspondants sont compensés, dans la limite d’un montant unitaire maximal par ménage qui sera fixé par arrêté du ministre chargé de l’énergie. 39,2 K€ de charges prévisionnelles 2018 ont été payées en 2018, complétés par un versement de 89,2 K€ en février 2019 conformément à l’évaluation indiquée par la Commission de régulation de l’énergie.
 

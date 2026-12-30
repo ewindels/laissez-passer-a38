@@ -16403,7 +16403,9 @@ Sur le périmètre des aides MaPrimeRénov’ instruites par l’Anah pour le co
 
 Sur l’ensemble des aides à la rénovation énergétique de l’Anah, environ 340 800 dossiers ont pu être engagés en 2024 pour un montant total de 3,29 Md€.
 
-Au 1er janvier 2025, l’ensemble des crédits relatifs aux aides MaPrimeRénov’ instruites par l’Anah pour le compte de l’État sont transférés du programme 174 « Énergie, climat et après-mines » rattaché à la mission « Écologie, développement et mobilités durables » vers le programme 135 « Urbanisme, territoires et amélioration de l’habitat » rattaché à la mission « Cohésion des territoires » Chèque énergie (810 241 975 € en AE et 753 644 752 € en CP)
+Au 1er janvier 2025, l’ensemble des crédits relatifs aux aides MaPrimeRénov’ instruites par l’Anah pour le compte de l’État sont transférés du programme 174 « Énergie, climat et après-mines » rattaché à la mission « Écologie, développement et mobilités durables » vers le programme 135 « Urbanisme, territoires et amélioration de l’habitat » rattaché à la mission « Cohésion des territoires »
+
+##### Chèque énergie (810 241 975 € en AE et 753 644 752 € en CP)
 
 La loi du 17 août 2015 relative à la transition énergétique pour la croissance verte a instauré le chèque énergie. Il s’agit d’un titre spécial de paiement permettant aux ménages dont le revenu fiscal de référence est, compte tenu de la composition du ménage, inférieur à un plafond, d’acquitter tout ou partie du montant des dépenses d’énergie relatives à leur logement. Le chèque énergie remplace depuis le 1er janvier 2018 le tarif de première nécessité (TPN) de l’électricité et le tarif spécial de solidarité (TSS) pour le gaz naturel. La gestion du dispositif est confiée à l’Agence de services et de paiement (ASP) en application de l’article L.124-1 du code de l’énergie.
 

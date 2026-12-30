@@ -345,15 +345,12 @@ Mal ajuster le parcours ou parcourir des distances élevées
 Ne pas avoir de véhicule
 
 <!-- p. 9 -->
-<!-- entete-page: de ménages sont en situation -->
 
-## 3,5 millions ESTIMATION DU NOMBRE DE MÉNAGES EN PRÉCARITÉ ÉNERGÉTIQUE, SELON LE TAUX D’EFFORT ÉNERGÉTIQUE
-
-##### de précarité énergétique en 2024 en France métropolitaine
+## ESTIMATION DU NOMBRE DE MÉNAGES EN PRÉCARITÉ ÉNERGÉTIQUE, SELON LE TAUX D’EFFORT ÉNERGÉTIQUE
 
 ÉCONOMIQUE
 
-###### selon le TEE_3D brut. soit 11,5 % de la population.
+3,5 millions de ménages sont en situation de précarité énergétique en 2024 en France métropolitaine selon le TEE_3D brut. soit 11,5 % de la population.
 
 Le taux de précarité énergétique s’appuie sur l’indicateur économique du taux d’effort énergétique des ménages modestes (TEE_3D). Selon cet indicateur, un ménage est en situation de précarité énergétique lorsque la part de son revenu consacrée aux dépenses énergétiques dépasse 8 % et qu’il appartient aux 30 % de ménages les plus modestes en France.
 
@@ -369,55 +366,20 @@ En 2024, la précarité
 
 énergétique a augmenté dans un contexte de fin progressive des mesures exceptionnelles de soutien aux ménages (Ministère de la Transition écologique, septembre 2026)
 
-###### Fig. 3 • Évolution du taux de précarité, selon le TEE_3D, brut et corrigé de la météo (en % des ménages)
+<!-- figure id=p009-f01 pages=9 -->
+- **Titre** : Fig. 3 • Évolution du taux de précarité, selon le TEE_3D, brut et corrigé de la météo (en % des ménages)
+
+|  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Indicateur corrigé de la météo | 11,1 | 11,3 | 12 | 11,2 | 10,8 | 11,5 | 11,3 | 11,6 | 12,5% |
+| Indicateur brut | 11,2 | 11,1 | 11,5 | 10,8 | 9,8 | 11,7 | 10,4 | 10,8 | 11,5% |
+
+- **Champ** : France métropolitaine, hors ménages étudiants
+- **Note** : Précaution de lecture : la révision des données alimentant le modèle induit des évolutions dans les résultats des années passées.
+- **Source** : CGDD (modèle Prometheus 2026)
+<!-- /figure -->
 
 L’indicateur corrigé de la météo, c’est-à-dire neutralisant l’effet des conditions climatiques sur la consommation de chauffage pendant la saison de chauffe (janvier-mai et octobre-décembre) augmente également de 0,9 point, atteignant son plus haut niveau des dernières années.
-
-13%
-
-Source : CGDD (modèle Prometheus 2026) | Champ : France métropolitaine, hors ménages étudiants
-
-Indicateur corrigé de la météo
-
-12,5%
-
-12
-
-11,6
-
-11,7
-
-11,3
-
-11,2
-
-11,3 Indicateur brut
-
-11,5%
-
-Précaution de lecture : la révision des données alimentant le modèle induit des évolutions dans les résultats des années passées.
-
-11,2
-
-10,8 11,5
-
-11%
-
-11,5 11,1
-
-11,1
-
-10,8
-
-10,8
-
-10,4
-
-9,8
-
-9%
-
-2017 2016 2018 2019 2020 2022 2023 2024 2021
 
 <!-- p. 10 -->
 <!-- entete-page: ESTIMATION -->
@@ -436,8 +398,8 @@ En 2024, le bouclier tarifaire est encore partiellement actif sur l’électrici
 |  |  |
 | --- | --- |
 | Sans bouclier tarifaire ni chèque énergie | 12,1 % |
-| › Avec bouclier tarifaire  et sans chèque énergie | 11,5 % |
-| › Avec bouclier tarifaire  et chèque énergie | 10,3 % |
+| Avec bouclier tarifaire et sans chèque énergie | 11,5 % |
+| Avec bouclier tarifaire et chèque énergie | 10,3 % |
 <!-- /tableau -->
 
 Le chèque énergie quant à lui permet une diminution de 1,2 point du taux de précarité énergétique. Son effet est amplifié chez les ménages les plus pauvres (- 9,7 points) car ils ont des revenus plus faibles et reçoivent un montant de chèque en moyenne plus élevé.
@@ -1816,17 +1778,14 @@ Une forte progression des plus jeunes :
 Les ménages en difficulté de gestion de leur budget, désormais minoritaires
 
 <!-- p. 32 -->
-<!-- entete-page: 4,4 -->
 
-###### … et le taux d’utilisation du chèque énergie avoisine celui de 2024
-
-##### de ménages ont reçu un chèque énergie au titre de la campagne 2025
-
-##### millions
+#### CHÈQUE ÉNERGIE
 
 FACTURES
 
-#### CHÈQUE ÉNERGIE
+4,4 millions de ménages ont reçu un chèque énergie au titre de la campagne 2025
+
+###### … et le taux d’utilisation du chèque énergie avoisine celui de 2024
 
 En 2025, 82,4 % des chèques énergie émis ont été utilisés (contre 83,1 % en 2024). Le taux d’utilisation reste provisoire tant que la période d’utilisation est ouverte.
 
@@ -1864,55 +1823,19 @@ Précaution de lecture : (p) les chiffres 2025 et 2026 sont provisoires car le
 
 L’effet d’apprentissage des personnes ayant déjà reçu le chèque par le passé. En 2025, le nombre de ménages bénéfi-ciaires de l’envoi automatique diminue de 1,7 million ; il est possible que ces ménages aient déjà reçu et utilisé le chèque, et maîtrisent davantage le dispositif
 
-liés au rejet de paiement. Le chèque
-
-###### Fig. 30 • Nombre de chèques énergie émis et utilisés (en millions), hors chèques exceptionnels
-
-énergie permet de bénéficier d’une offre de transmission des données de consom-mation d’électricité et de gaz auprès du fournisseur d’énergie.
-
-Chèques utilisés Chèques émis
-
-6
+liés au rejet de paiement. Le chèque énergie permet de bénéficier d’une offre de transmission des données de consom-mation d’électricité et de gaz auprès du fournisseur d’énergie.
 
 En 2025, le montant moyen des chèques utilisés s’élève à 152 €. Les principaux fournisseurs d’énergie déclarent que cela représente 12 à 13 % de la facture totale de leurs clients bénéficiaires du chèque. Les chèques dont le montant est plus élevé sont en général davantage utilisés que les chèques énergie moins dotés.
 
-5,83
+<!-- figure id=p032-f01 pages=32 -->
+- **Titre** : Fig. 30 • Nombre de chèques énergie émis et utilisés (en millions), hors chèques exceptionnels
 
-5,83
+|  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025(p) | 2026(p) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Chèques émis | 3,60 | 5,69 | 5,48 | 5,83 | 5,83 | 5,64 | 5,72 | 4,36 | 4,68 |
+| Chèques utilisés | 2,85 | 4,59 | 4,42 | 4,77 | 4,81 | 4,57 | 4,75 | 3,59 |  |
 
-5,72
-
-5,69
-
-5,64
-
-5,48
-
-4,68
-
-4,77
-
-4,81
-
-4,75 4,36
-
-4,59
-
-4,57
-
-4,42
-
-3,59
-
-3
-
-3,60
-
-2,85
-
-0
-
-2018 2019 2020 2021 2022 2023 2024 2025(p) 2026(p)
+<!-- /figure -->
 
 <!-- p. 33 -->
 <!-- entete-page: Fig. 32 • Effectifs de chèques énergie annuels envoyés en 2025 pour 1 000 ménages -->

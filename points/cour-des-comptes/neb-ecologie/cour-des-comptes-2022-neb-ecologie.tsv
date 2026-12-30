@@ -1,0 +1,31 @@
+lieu	position	valeur	facteur	tags
+p044-t215	*			budget:budget-general exercice:2022 mission:ecologie-developpement-et-mobilite-durables programme:p174 unite:euro
+p044-t215	*:1			etape:lfi-lfr grandeur:ae
+p044-t215	*:2			etape:lfi-lfr grandeur:cp
+p044-t215	*:3			etape:execution grandeur:ae
+p044-t215	*:4			etape:execution grandeur:cp
+p044-t215	0:*			dispositif:cheque-energie-campagne-annuelle
+p044-t215	1:*			dispositif:cheque-energie-exceptionnel
+p044-t215	2:*			dispositif:cheque-fioul poste:intervention
+p044-t215	3:*			dispositif:cheque-bois poste:intervention
+p044-t215	4:*			dispositif:cheque-energie
+p044-t215	0:1	920700000	1000000	poste:intervention
+p044-t215	0:2	800100000	1000000	poste:intervention
+p044-t215	0:3	828100000	1000000	poste:intervention
+p044-t215	0:4	712900000	1000000	poste:exercice-courant
+p044-t215	1:1	1800000000	1000000	poste:intervention
+p044-t215	1:2	1480000000	1000000	poste:intervention
+p044-t215	1:3	1800000000	1000000	poste:intervention
+p044-t215	1:4	867600000	1000000	poste:exercice-courant
+p044-t215	2:1	230000000	1000000	
+p044-t215	2:2	230000000	1000000	
+p044-t215	2:3	230000000	1000000	
+p044-t215	2:4	51900000	1000000	
+p044-t215	3:1	230000000	1000000	
+p044-t215	3:2	230000000	1000000	
+p044-t215	3:3	230000000	1000000	
+p044-t215	3:4	50000000	1000000	
+p044-t215	4:1	3180700000	1000000	
+p044-t215	4:2	2740100000	1000000	
+p044-t215	4:3	3026300000	1000000	
+p044-t215	4:4	1881200000	1000000	
