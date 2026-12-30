@@ -1,4 +1,6 @@
 lieu	position	valeur	facteur	tags
+p033	s’est établi à [925 M€] en 2021	925000000	1000000	exercice:2021 grandeur:recette impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:euro
+p033	versés par [39 300] foyers	39300		exercice:2021 grandeur:redevables impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:foyer-fiscal
 p054-t120	*			exercice:2021 grandeur:cout impot:impot-sur-le-revenu methode:microsimulation statut:realisation unite:euro
 p054-t120	0:2	11062000000	1000000	dispositif:quotient-conjugal
 p054-t120	1:2	16544000000	1000000	dispositif:quotient-familial

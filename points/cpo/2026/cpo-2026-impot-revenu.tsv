@@ -1,0 +1,10 @@
+lieu	position	valeur	facteur	tags
+p061-t206	*			grandeur:impot-emis-par-annee-de-revenus impot:contribution-exceptionnelle-sur-les-hauts-revenus statut:realisation unite:euro
+p061-t206	3:1	700000000	1000000000	exercice:2017
+p061-t206	3:2	1000000000	1000000000	exercice:2018
+p061-t206	3:3	1000000000	1000000000	exercice:2019
+p061-t206	3:4	900000000	1000000000	exercice:2020
+p061-t206	3:5	1500000000	1000000000	exercice:2021
+p061-t206	3:6	1500000000	1000000000	exercice:2022
+p061-t206	3:7	1400000000	1000000000	exercice:2023
+p061-t206	3:8	1900000000	1000000000	exercice:2024

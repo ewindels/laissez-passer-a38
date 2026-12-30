@@ -36,6 +36,10 @@ valeurs:
   cout-par-annee-de-revenus:
     nom: Coût d'une dépense fiscale, par année de revenus
     # les Voies et moyens (grandeur `cout`) donnent le coût par année budgétaire
+  impot-emis-par-annee-de-revenus:
+    nom: Impôt émis, par année de revenus
+    # ce que disent les avis d'imposition : `exercice` est l'année des revenus. L'impôt est émis surtout l'année
+    # suivante, et n'est pas l'encaissement d'une année budgétaire (grandeur `recette`)
   cout-pedagogique:
     nom: Coût pédagogique
     # le prix des formations, quel que soit le payeur
