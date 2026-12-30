@@ -4,12 +4,12 @@
 
 ## Points
 
-- 567857 points dans 1035 documents ; 415712 valeurs distinctes, dont 108466 imprimées plus d'une fois.
-- Documents lus sans aucun point : 0 ; en échec : 1.
+- 567860 points dans 1036 documents ; 415716 valeurs distinctes, dont 108465 imprimées plus d'une fois.
+- Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-129765 anomalies dans 3619 documents : 129763 à examiner, 2 venant de la source (`errata` sans `correct`).
+129762 anomalies dans 3619 documents : 129760 à examiner, 2 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
 | `montant-en-double` | 1156 | 0 | 548 |
 | `montant-illisible` | 673 | 0 | 199 |
-| `nombres-isoles` | 9251 | 0 | 1328 |
+| `nombres-isoles` | 9248 | 0 | 1327 |
 | `note-en-double-page` | 429 | 0 | 283 |
 | `pied-de-tableau-hors-bloc` | 750 | 0 | 560 |
 | `plusieurs-montants` | 4944 | 0 | 1195 |
