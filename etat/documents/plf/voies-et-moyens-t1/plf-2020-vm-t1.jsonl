@@ -1,6 +1,7 @@
 {"controle": "cellules-indiscernables", "tableau": "p014-t198"}
 {"controle": "cellules-indiscernables", "tableau": "p041-t215"}
 {"controle": "chevron-seul", "tableau": "p128-t114"}
+{"controle": "contradiction", "tableaux": ["cpo-2023-tva-rp2#p016-t110", "plf-2020-vm-t1#p014-t198", "plf-2020-vm-t1#p044-t201"]}
 {"controle": "contradiction", "tableaux": ["plf-2020-vm-t1#p031-t201", "plf-2020-vm-t1#p040-t352"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p070-t203"}
