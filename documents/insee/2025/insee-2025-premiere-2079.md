@@ -37,9 +37,7 @@ Avertissement : Le champ de cette étude annuelle inclut désormais les sala
 
 En 2024, le salaire en équivalent temps plein (EQTP) dans le secteur privé s’établit en moyenne à 3 602 euros brut par mois, soit 2 733 euros net de cotisations et contributions sociales figure 1. Ces montants intègrent désormais les salaires des apprentis et des stagiaires, ainsi que les postes situés à Mayotte encadré. Le salaire brut moyen augmente de 3,1 % en
 
-euros courants, un peu plus rapidement que le salaire net moyen qui progresse de 2,8 %. Cet écart d’évolution tient en partie à la baisse de la prime de partage de la valeur (PPV), car cette prime réduit la part des éléments exonérés de cotisations sociales dans la rémunération. En effet, la part de bénéficiaires de la PPV recule pour passer de 23,1 % en 2023 à 14,6 % en 2024 et le
-
-## montant total versé passe de 5,3 milliards d’euros à 3,4 milliards d’euros entre ces deux années.
+euros courants, un peu plus rapidement que le salaire net moyen qui progresse de 2,8 %. Cet écart d’évolution tient en partie à la baisse de la prime de partage de la valeur (PPV), car cette prime réduit la part des éléments exonérés de cotisations sociales dans la rémunération. En effet, la part de bénéficiaires de la PPV recule pour passer de 23,1 % en 2023 à 14,6 % en 2024 et le montant total versé passe de 5,3 milliards d’euros à 3,4 milliards d’euros entre ces deux années.
 
 En 2024, l’augmentation des salaires nets en euros courants est moins marquée qu’en 2023 (+2,8 %, après +4,0 %). Mais la baisse marquée de l’inflation en 2024 (+2,0 % après +4,9 % en 2023 et +5,2 % en 2022)
 
@@ -114,7 +112,7 @@ Aux extrémités de la distribution, un salarié sur dix gagne moins de 1 492 
 figure 3. Un salarié sur cent gagne plus de 10 261 euros net par mois (99e centile), soit 7,3 fois le Smic. Les salaires inférieurs à 1 300 euros net par mois en EQTP correspondent en grande partie à des contrats d’apprentis et de stagiaires, dont les salaires ne sont pas soumis aux règles générales du Smic.
 
 <!-- tableau id=p002-t349 pages=2 -->
-| Quantile | Femmes › 2024 (en euros) | Évolution 2024/2023 (en %, en euros constants) | Hommes › 2024 (en euros) | Hommes › Évolution 2024/2023 (en %, en euros constants) | Ensemble › 2024 (en euros) | Ensemble › Évolution 2024/2023 (en %, en euros constants) |
+| Quantile | Femmes › 2024 (en euros) | Femmes › Évolution 2024/2023 (en %, en euros constants) | Hommes › 2024 (en euros) | Hommes › Évolution 2024/2023 (en %, en euros constants) | Ensemble › 2024 (en euros) | Ensemble › Évolution 2024/2023 (en %, en euros constants) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1er décile1 (D1) | 1 477 | 1,0 | 1 507 | 0,8 | 1 492 | 0,9 |
 | 2e décile | 1 626 | 1,0 | 1 708 | 0,7 | 1 669 | 0,9 |
@@ -248,29 +246,29 @@ constants)
 
 Les « personnes en place », c’est-à-dire les salariés présents du 1er janvier 2023 au 31 décembre 2024 dans le même établissement et avec la même quotité de travail sur les deux années, représentent 52 % du volume de travail en EQTP en 2024. Leur profil est différent de celui
 
-Insee Première l n° 2079 l Octobre 2025 place varie fortement selon la catégorie socioprofessionnelle. Elles sont majoritaires chez les cadres (59,5 %) et les professions intermédiaires (57,9 %), mais un peu moins représentées parmi les employés (43,9 %) et les ouvriers (49,6 %).
+Insee Première l n° 2079 l Octobre 2025
 
 [^1]: 1 Si on ordonne une distribution, les déciles sont les valeurs qui partagent cette distribution en dix parties d’effectifs égaux, la médiane en deux et les centiles en cent. Note : L'intégration d'apprentis et stagiaires, dont les salaires se concentrent majoritairement en dessous du D1, a pour effet de modifier l'ensemble de la distribution salariale et, par conséquent, de décaler tous les autres déciles. Lecture : L'intégration des apprentis, stagiaires et des postes de Mayotte réduit le salaire net moyen en EQTP de 2 814 euros à 2 733 euros net par mois, soit -81 euros. Champ : France, salariés du privé, y compris alternants, stagiaires et bénéficiaires de contrats aidés, hors salariés de l’agriculture et des particuliers employeurs. Source : Insee, base Tous salariés 2024.
 
 <!-- p. 4 -->
-<!-- entete-page: de l’ensemble des salariés : les hommes, les salariés en seconde partie de carrière ainsi que ceux à temps complet ou en contrat à durée indéterminée (CDI) y sont surreprésentés. La part des personnes en personnes en place (RMPP), augmente de 2,6 % en euros constants en 2024 (après +0,8 % en 2023). Cette hausse reflète les gains liés à l’ancienneté et aux progressions de carrière. Par ailleurs, les salariés entrants, jeudi 23 octobre 2025 Ne pas diffuser avant EMBARGO 17H00 est illustratif de cet effet : en euros constants, le salaire net mensuel moyen de l’ensemble des cadres est quasi stable en 2024 (+0,1 %), du fait d’un fort effet de noria, alors qu’il progresse de 2,7 % pour ceux restés en place -->
 
-le plus souvent des jeunes arrivants sur le marché du travail, ont des salaires plus faibles en moyenne que les sortants, correspondant souvent aux générations partant à la retraite : le salaire net moyen des entrants est de 1 982 euros en EQTP et celui des sortants est de 2 811 euros. Cet « effet de noria » pèse pour -1,3 point sur l’évolution d’ensemble (+0,8 %). L’exemple des cadres
+de l’ensemble des salariés : les hommes, les salariés en seconde partie de carrière ainsi que ceux à temps complet ou en contrat à durée indéterminée (CDI) y sont surreprésentés. La part des personnes en place varie fortement selon la catégorie socioprofessionnelle. Elles sont majoritaires chez les cadres (59,5 %) et les professions intermédiaires (57,9 %), mais un peu moins représentées parmi les employés (43,9 %) et les ouvriers (49,6 %).
 
-## dans le même établissement avec la même quotité de travail. l
+Le salaire net moyen en EQTP de ces salariés, appelé rémunération moyenne des personnes en place (RMPP), augmente de 2,6 % en euros constants en 2024 (après +0,8 % en 2023). Cette hausse reflète les gains liés à l’ancienneté et aux progressions de carrière. Par ailleurs, les salariés entrants, le plus souvent des jeunes arrivants sur le marché du travail, ont des salaires plus faibles en moyenne que les sortants, correspondant souvent aux générations partant à la retraite : le salaire net moyen des entrants est de 1 982 euros en EQTP et celui des sortants est de 2 811 euros. Cet « effet de noria » pèse pour -1,3 point sur l’évolution d’ensemble (+0,8 %). L’exemple des cadres est illustratif de cet effet : en euros constants, le salaire net mensuel moyen de l’ensemble des cadres est quasi stable en 2024 (+0,1 %), du fait d’un fort effet de noria, alors qu’il progresse de 2,7 % pour ceux restés en place dans le même établissement avec la même quotité de travail.
 
-## Tom Duquesne, Ndeye Penda Sokhna (Insee)
+Tom Duquesne, Ndeye Penda Sokhna (Insee)
 
 Retrouvez davantage de données associées à cette publication sur insee.fr
 
-<!-- tableau id=p004-t205 pages=4 -->
-- **Titre** : Le salaire net moyen en EQTP de ces salariés, appelé rémunération moyenne des
+# Sources
 
-|  |
-| --- |
-| Sources La base Tous salariés (BTS) est une base statistique sur l’ensemble des salariés, produite à partir des déclarations administratives de leurs employeurs. Sur le champ privé, les salaires annuels et les effectifs sont principalement issus des déclarations sociales nominatives (DSN) que les entreprises adressent à l’administration et que l’Insee traite ensuite. Les salariés du secteur agricole, les agents du secteur public, ainsi que les salariés des particuliers employeurs sont exclus de cette étude. Les bénéficiaires de contrats aidés et de professionnalisation, les apprentis et les stagiaires rémunérés sont en revanche inclus. |
-| Méthodes Le champ couvre la France métropolitaine et les DOM sur ce millésime de la BTS. Pour les séries longues, les données de 1996 à 2023 correspondent à celles de la France hors Mayotte. À partir de 2024, le champ inclut Mayotte. Les écarts observés sur les principaux agrégats étant négligeables, les deux champs peuvent être assimilés. Dans un souci de lisibilité, les résultats sont donc présentés sous l’intitulé « France ». Une observation de salaire correspond à un poste salarié, soit un individu dans un établissement une année donnée (un individu présent dans deux établissements est donc comptabilisé dans deux postes distincts). Toutefois, dans les paragraphes portant sur les primes de partage de la valeur (PPV), l’unité statistique est le salarié. |
-<!-- /tableau -->
+La base Tous salariés (BTS) est une base statistique sur l’ensemble des salariés, produite à partir des déclarations administratives de leurs employeurs. Sur le champ privé, les salaires annuels et les effectifs sont principalement issus des déclarations sociales nominatives (DSN) que les entreprises adressent à l’administration et que l’Insee traite ensuite. Les salariés du secteur agricole, les agents du secteur public, ainsi que les salariés des particuliers employeurs sont exclus de cette étude. Les bénéficiaires de contrats aidés et de professionnalisation, les apprentis et les stagiaires rémunérés sont en revanche inclus.
+
+# Méthodes
+
+Le champ couvre la France métropolitaine et les DOM sur ce millésime de la BTS. Pour les séries longues, les données de 1996 à 2023 correspondent à celles de la France hors Mayotte. À partir de 2024, le champ inclut Mayotte. Les écarts observés sur les principaux agrégats étant négligeables, les deux champs peuvent être assimilés. Dans un souci de lisibilité, les résultats sont donc présentés sous l’intitulé « France ».
+
+Une observation de salaire correspond à un poste salarié, soit un individu dans un établissement une année donnée (un individu présent dans deux établissements est donc comptabilisé dans deux postes distincts). Toutefois, dans les paragraphes portant sur les primes de partage de la valeur (PPV), l’unité statistique est le salarié.
 
 # Pour en savoir plus
 

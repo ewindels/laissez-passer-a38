@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+p001	*			dispositif:prime-de-partage-de-la-valeur statut:realisation
+p001	en 2023 à [14,6 %] en 2024	14.6		calcul:part exercice:2024 grandeur:beneficiaires population:salaries
+p001	le montant total versé passe de [5,3] milliards d’euros à	5300000000	1000000000	exercice:2023 grandeur:montant-verse unite:euro
+p001	milliards d’euros à [3,4] milliards d’euros entre ces deux années	3400000000	1000000000	exercice:2024 grandeur:montant-verse unite:euro
+p001	recule pour passer de [23,1 %] en 2023	23.1		calcul:part exercice:2023 grandeur:beneficiaires population:salaries
