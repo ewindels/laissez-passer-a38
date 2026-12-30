@@ -96,3 +96,5 @@ valeurs:
     nom: "Véhicule-kilomètre"
   eleve-par-classe:
     nom: Élève par classe
+  hectare:
+    nom: Hectare
