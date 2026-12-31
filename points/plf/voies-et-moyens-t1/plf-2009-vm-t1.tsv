@@ -458,3 +458,32 @@ p040-t212	33:1	355000000	1000
 p040-t212	33:2	159000000	1000	
 p040-t212	33:3	148000000	1000	
 p040-t212	33:8	157000000	1000	
+p103-t198	*			grandeur:recette-nette
+p103-t198	*:1			etape:execution exercice:2007
+p103-t198	*:2			edition:2009 exercice:2008 publication:plf statut:prevision
+p103-t198	*:3			edition:2009 exercice:2009 publication:plf statut:prevision
+p103-t198	2:*			impot:droit-sur-les-vins
+p103-t198	3:*			impot:droit-sur-les-produits-intermediaires
+p103-t198	4:*			impot:droit-de-consommation-sur-les-alcools
+p103-t198	5:*			impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
+p103-t198	18:*			impot:cotisation-de-securite-sociale-sur-les-alcools
+p103-t198	19:*			impot:taxe-sur-les-premix
+p103-t198	2:1	117000000	1000000	
+p103-t198	2:2	120000000	1000000	
+p103-t198	2:3	120000000	1000000	affectation:allegements-generaux-de-cotisations
+p103-t198	3:1	113000000	1000000	
+p103-t198	3:2	107000000	1000000	
+p103-t198	3:3	103000000	1000000	
+p103-t198	4:1	1990000000	1000000	
+p103-t198	4:2	2018000000	1000000	
+p103-t198	4:3	2041000000	1000000	
+p103-t198	5:1	382000000	1000000	
+p103-t198	5:2	385000000	1000000	
+p103-t198	5:3	386000000	1000000	
+p103-t198	18:1	413000000	1000000	
+p103-t198	18:2	417000000	1000000	
+p103-t198	18:3	433000000	1000000	
+p103-t198	19:1	0	1000000	
+p103-t198	19:2	0	1000000	
+p103-t198	19:3	0	1000000	
+p103-t198	46:3	26000000	1000000	affectation:regime-des-non-salaries-agricoles impot:droit-sur-les-vins

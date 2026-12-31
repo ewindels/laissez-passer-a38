@@ -10,6 +10,9 @@ valeurs:
     nom: Bières
   spiritueux:
     nom: Spiritueux
+  autres-boissons-alcoolisees:
+    nom: Autres boissons alcoolisées
+    # cidres, poirés et une partie des produits intermédiaires (série OFDT et Insee)
   tabacs:
     nom: Ensemble des produits du tabac
   cigarettes:

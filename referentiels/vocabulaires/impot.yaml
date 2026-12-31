@@ -96,6 +96,15 @@ valeurs:
     nom: Droit sur les bières et les boissons non alcoolisées
   droit-de-consommation-sur-les-alcools:
     nom: Droit de consommation sur les alcools
+  droits-indirects-sur-les-alcools:
+    nom: Droits indirects (accises) sur les alcools, les produits intermédiaires, les bières et les vins
+    # sans la cotisation de sécurité sociale
+  accise-sur-les-vins-et-les-produits-intermediaires:
+    nom: Accise sur les vins, cidres, poirés, hydromels et sur les produits intermédiaires
+    # depuis le PLF 2026, les tableurs du tome I réunissent sous « Accise sur les alcools, perçue sur les catégories
+    # fiscales autre [que] celle des alcools » ces deux droits ; la bière y reste à part, avec les boissons non alcoolisées
+  taxe-sur-les-premix:
+    nom: Taxe sur les prémix (boissons alcooliques sucrées prêtes à consommer)
   taxe-soda:
     nom: Contributions sur les boissons sucrées et édulcorées (« taxe soda »)
   contribution-sur-les-boissons-sucrees:

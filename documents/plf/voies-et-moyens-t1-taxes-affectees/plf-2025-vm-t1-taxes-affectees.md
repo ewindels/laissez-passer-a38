@@ -18,7 +18,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: taxes affectées
+    tableau: p001-t001
+    imprime: "Exécution 2024"
+    correct: "Prévision 2024"
+    motif: "le PLF 2025 ne peut pas connaître l'exécution 2024 ; les mêmes taxes affectées s'y lisent « Prévision 2024 » dans le tome I en PDF (plf-2025-vm-t1)"
+  - feuille: taxes affectées
+    tableau: p001-t001
+    imprime: "Exécution 2025"
+    correct: "Prévision 2025"
+    motif: "le PLF 2025 ne peut pas connaître l'exécution 2025 ; les mêmes taxes affectées s'y lisent « Prévision 2025 » dans le tome I en PDF (plf-2025-vm-t1)"
 ---
 
 <!-- tableau id=p001-t001 feuille="taxes affectées" plage=A1:U283 -->

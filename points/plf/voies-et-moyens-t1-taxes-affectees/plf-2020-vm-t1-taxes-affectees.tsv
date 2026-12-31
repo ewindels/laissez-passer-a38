@@ -1,0 +1,25 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			grandeur:recette-nette unite:euro
+p001-t001	*:10			etape:execution exercice:2018
+p001-t001	*:13			edition:2020 exercice:2019 publication:plf statut:prevision
+p001-t001	*:16			edition:2020 exercice:2020 publication:plf statut:prevision
+p001-t001	1:*			impot:droit-sur-les-bieres-et-boissons-non-alcoolisees
+p001-t001	109:*			impot:droit-sur-les-vins
+p001-t001	134:*			impot:droit-sur-les-produits-intermediaires
+p001-t001	136:*			impot:droit-de-consommation-sur-les-alcools
+p001-t001	299:*			impot:cotisation-de-securite-sociale-sur-les-alcools
+p001-t001	1:10	1025978915		
+p001-t001	1:13	1088050639		
+p001-t001	1:16	1116514044		
+p001-t001	109:10	114854771		
+p001-t001	109:13	110203153		
+p001-t001	109:16	110846740		
+p001-t001	134:10	65718295		
+p001-t001	134:13	63388581		
+p001-t001	134:16	63758771		
+p001-t001	136:10	2201600000		
+p001-t001	136:13	2123553280		
+p001-t001	136:16	2146742481		
+p001-t001	299:10	726308658		
+p001-t001	299:13	700561016		
+p001-t001	299:16	713634682		

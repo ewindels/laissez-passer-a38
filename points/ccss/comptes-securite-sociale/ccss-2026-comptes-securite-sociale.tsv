@@ -1,0 +1,28 @@
+lieu	position	valeur	facteur	tags
+p063-t082	*			administration:securite-sociale grandeur:recette
+p063-t082	*:1			exercice:2024 statut:realisation unite:euro
+p063-t082	*:2			calcul:evolution exercice:2024 statut:realisation
+p063-t082	*:3			exercice:2025 statut:realisation unite:euro
+p063-t082	*:4			calcul:evolution exercice:2025 statut:realisation
+p063-t082	*:5			edition:2026 exercice:2026 publication:ccss statut:prevision unite:euro
+p063-t082	*:6			calcul:evolution edition:2026 exercice:2026 publication:ccss statut:prevision
+p063-t082	*:7			edition:2026 exercice:2027 publication:ccss scenario:tendanciel statut:prevision unite:euro
+p063-t082	*:8			calcul:evolution edition:2026 exercice:2027 publication:ccss scenario:tendanciel statut:prevision
+p063-t082	3:*			impot:taxes-sur-les-tabacs
+p063-t082	7:*			impot:taxes-sur-les-alcools-et-les-boissons
+p063-t082	3:1	13163000000	1000000	
+p063-t082	3:2	-3.8		
+p063-t082	3:3	13060000000	1000000	
+p063-t082	3:4	-0.8		
+p063-t082	3:5	11816000000	1000000	
+p063-t082	3:6	-9.5		
+p063-t082	3:7	11028000000	1000000	
+p063-t082	3:8	-6.7		
+p063-t082	7:1	4726000000	1000000	
+p063-t082	7:2	0		
+p063-t082	7:3	5080000000	1000000	
+p063-t082	7:4	7.5		
+p063-t082	7:5	5028000000	1000000	
+p063-t082	7:6	-1		
+p063-t082	7:7	5129000000	1000000	
+p063-t082	7:8	2		

@@ -4169,15 +4169,19 @@ Le schéma d’affectation du produit des droits d’accises et de la cotisation
 <!-- tableau id=p109-t128 pages=109 -->
 - **Titre** : Tableau 3 – Rendement total des prélèvements sociaux sur les boissons (droits constatés)
 
-|  | 2010 2011 2012 | 2010 2011 2012 | 2013 P | 2014 P |
-| --- | --- | --- | --- | --- |
-| droits indirects sur les alcools, les produits intermédiaires, les bières et les vins | 2 685 2 983 2 583 |  | 3 210 | 3 283 |
-| droit de consommation sur les alcools droit de consommation sur les produits intermédiaires droit de circulation sur les vins, cidres, poirés et hydromels droit sur les bières et les boissons non alcoolisées | 2 106 2 392 1 993 96 94 75 121 122 120 370 375 395 |  | 2 222 72 121 795 | 2 238 73 122 850 |
-| Cotisation de solidarité sur les boissons alcooliques de plus de 18° | 519 592 631 |  | 709 | 714 |
-| Sous-total boissons alcoolisées | 3 204 3 575 3 214 |  | 3 919 | 3 997 |
-| Évolution | 1,4% 11,6% -10,1% |  | 21,9% | 2,0% |
-| taxes sur les boissons non alcoolisées contenant des sucres ajoutés ou édulcorées |  | 351 | 360 | 373 |
-| Total Évolution | 3 204 3 575 3 565 1,4% 11,6% -0,3% |  | 4 279 20,0% | 4 370 2,1% |
+|  | 2010 | 2011 | 2012 | 2013 P | 2014 P |
+| --- | --- | --- | --- | --- | --- |
+| droits indirects sur les alcools, les produits intermédiaires, les bières et les vins | 2 685 | 2 983 | 2 583 | 3 210 | 3 283 |
+| › droit de consommation sur les alcools | 2 106 | 2 392 | 1 993 | 2 222 | 2 238 |
+| › droit de consommation sur les produits intermédiaires | 96 | 94 | 75 | 72 | 73 |
+| › droit de circulation sur les vins, cidres, poirés et hydromels | 121 | 122 | 120 | 121 | 122 |
+| › droit sur les bières et les boissons non alcoolisées | 370 | 375 | 395 | 795 | 850 |
+| Cotisation de solidarité sur les boissons alcooliques de plus de 18° | 519 | 592 | 631 | 709 | 714 |
+| Sous-total boissons alcoolisées | 3 204 | 3 575 | 3 214 | 3 919 | 3 997 |
+| Évolution | 1,4% | 11,6% | -10,1% | 21,9% | 2,0% |
+| taxes sur les boissons non alcoolisées contenant des sucres ajoutés ou édulcorées |  |  | 351 | 360 | 373 |
+| Total | 3 204 | 3 575 | 3 565 | 4 279 | 4 370 |
+| Évolution | 1,4% | 11,6% | -0,3% | 20,0% | 2,1% |
 
 - **Source** : DSS/SD5D
 <!-- /tableau -->

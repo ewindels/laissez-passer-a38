@@ -33,3 +33,7 @@ valeurs:
     nom: "Section 1 du compte (contrôle automatisé)"
   cas-controle-de-la-circulation-section-2:
     nom: "Section 2 du compte (circulation et stationnement routiers)"
+  allegements-generaux-de-cotisations:
+    nom: "Financement des allègements généraux de cotisations sociales"
+  regime-des-non-salaries-agricoles:
+    nom: "Régime de protection sociale des non-salariés agricoles"
