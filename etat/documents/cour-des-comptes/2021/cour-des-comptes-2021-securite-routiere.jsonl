@@ -1,4 +1,6 @@
 {"controle": "chevron-seul", "tableau": "p202-t210"}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-securite-routiere#p039-t283", "cour-des-comptes-2021-securite-routiere#p039-t414", "onisr-2005-comportement-usagers-route#p010", "onisr-2006-comportement-usagers-route#p015-t049"]}
+{"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-securite-routiere#p039-t283", "cour-des-comptes-2021-securite-routiere#p039-t414", "onisr-2006-comportement-usagers-route#p015-t049"]}
 {"controle": "contradiction", "tableaux": ["cour-des-comptes-2021-securite-routiere#p077-t381", "onisr-2024-bilan-accidentalite#p098-t209", "onisr-2024-bilan-accidentalite#p192-t102"]}
 {"controle": "couverture-en-titres", "page": 1}
 {"controle": "en-tete-repete", "tableau": "p202-t210"}
