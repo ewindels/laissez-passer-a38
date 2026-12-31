@@ -59,3 +59,13 @@ valeurs:
     nom: "Les 20 % les plus aidés"
   nouveaux-retraites:
     nom: "Nouveaux retraités (pensions prenant effet dans l'année)"
+  declarant-1:
+    nom: "Déclarant 1"
+  declarant-2:
+    nom: "Déclarant 2 (conjoint)"
+  personnes-a-charge:
+    nom: "Personnes à charge du foyer fiscal"
+  independants:
+    nom: "Indépendants"
+  hors-independants:
+    nom: "Hors indépendants"

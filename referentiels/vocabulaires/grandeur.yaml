@@ -598,3 +598,22 @@ valeurs:
   ouvertures-de-droit:
     nom: Ouvertures de droit
     # les droits ouverts dans l'année ; `beneficiaires` compte les allocataires indemnisés
+  encours:
+    nom: "Encours"
+    # ce que vaut l'épargne placée, à une date : sans `mois`, en fin d'année (la source date parfois ce niveau du
+    # 1er janvier suivant : `exercice:2020` pour le 01/01/2021) ; avec `mois`, à la fin de ce mois
+  titulaires:
+    nom: "Titulaires"
+    # les détenteurs d'un plan ou d'un contrat, à une date (même règle de date que `encours`), d'après les
+    # fédérations professionnelles. Qui a deux types de plan compte sans doute deux fois dans le total
+  adherents:
+    nom: "Adhérents"
+    # les adhérents d'un contrat au 31 décembre, d'après l'enquête de la Drees auprès des organismes ; ils comptent
+    # autant de fois qu'ils ont de contrats
+  declarations-par-annee-de-revenus:
+    nom: "Déclarations où la case est renseignée, par année de revenus"
+    # le nombre de déclarations de revenus (n° 2042) qui remplissent une case, pas un nombre de foyers bénéficiaires :
+    # les cases du déclarant 1 et du déclarant 2 d'un même foyer ne s'additionnent pas. `exercice` est l'année des revenus
+  montant-declare-par-annee-de-revenus:
+    nom: "Montant déclaré, par année de revenus"
+    # la somme des montants écrits dans une case de la déclaration de revenus, avant plafonnement

@@ -1,0 +1,29 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2024 publication:rapport statut:realisation
+p033-t206	*			dispositif:epargne-retraite grandeur:encours unite:euro
+p033-t206	19:1	246000000000	1000000000	exercice:2019
+p033-t206	19:2	269600000000.00003	1000000000	exercice:2020
+p033-t206	19:3	284500000000	1000000000	exercice:2021
+p033-t206	19:4	284500000000	1000000000	exercice:2022
+p046	d’épargne retraite s’élevait à [292,7 Md€]	292700000000	1000000000	dispositif:epargne-retraite exercice:2023 grandeur:encours unite:euro
+p047	encours totaux ([102,7 Md€])	102700000000	1000000000	dispositif:plan-d-epargne-retraite exercice:2023 grandeur:encours unite:euro
+p072	En 2022, [837 815] foyers déduisent	837815		dispositif:plan-d-epargne-retraite exercice:2022 grandeur:beneficiaires-par-annee-de-revenus population:hors-independants unite:foyer-fiscal
+p078-t222	*			exercice:2020 grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p078-t222	0:1	1653457		dispositif:epargne-retraite
+p078-t222	0:2	417603		dispositif:plan-d-epargne-retraite population:hors-independants
+p078-t222	0:3	755353		dispositif:perp-et-assimiles population:hors-independants
+p078-t222	0:4	43595		dispositif:plan-d-epargne-retraite population:independants
+p078-t222	0:5	625609		dispositif:regimes-obligatoires-d-entreprise
+p080	sur [1,5] million foyers fiscaux	1500000	1000000	dispositif:epargne-retraite-individuelle exercice:2021 grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p130-t402	*			exercice:2022 population:hors-independants
+p130-t402	*:1			dispositif:plan-d-epargne-retraite
+p130-t402	*:2			dispositif:perp-et-assimiles
+p130-t402	*:3			dispositif:epargne-retraite-individuelle
+p130-t402	2:*			grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
+p130-t402	4:*			grandeur:montant-declare-par-annee-de-revenus unite:euro
+p130-t402	2:1	837815		
+p130-t402	2:2	527320		
+p130-t402	2:3	1365135		
+p130-t402	4:1	4611700000	1000000	
+p130-t402	4:2	1283000000	1000000	
+p130-t402	4:3	5894700000	1000000	

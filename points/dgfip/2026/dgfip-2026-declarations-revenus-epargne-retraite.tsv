@@ -1,0 +1,532 @@
+lieu	position	valeur	facteur	tags
+p001-t001	*			edition:2026 publication:rapport statut:realisation
+p001-t001	*:3			grandeur:declarations-par-annee-de-revenus unite:nombre
+p001-t001	*:4			grandeur:montant-declare-par-annee-de-revenus unite:euro
+p001-t001	0:*			dispositif:plan-d-epargne-retraite exercice:2019 population:declarant-1
+p001-t001	1:*			dispositif:plan-d-epargne-retraite exercice:2020 population:declarant-1
+p001-t001	2:*			dispositif:plan-d-epargne-retraite exercice:2021 population:declarant-1
+p001-t001	3:*			dispositif:plan-d-epargne-retraite exercice:2022 population:declarant-1
+p001-t001	4:*			dispositif:plan-d-epargne-retraite exercice:2023 population:declarant-1
+p001-t001	5:*			dispositif:plan-d-epargne-retraite exercice:2024 population:declarant-1
+p001-t001	6:*			dispositif:plan-d-epargne-retraite exercice:2019 population:declarant-2
+p001-t001	7:*			dispositif:plan-d-epargne-retraite exercice:2020 population:declarant-2
+p001-t001	8:*			dispositif:plan-d-epargne-retraite exercice:2021 population:declarant-2
+p001-t001	9:*			dispositif:plan-d-epargne-retraite exercice:2022 population:declarant-2
+p001-t001	10:*			dispositif:plan-d-epargne-retraite exercice:2023 population:declarant-2
+p001-t001	11:*			dispositif:plan-d-epargne-retraite exercice:2024 population:declarant-2
+p001-t001	12:*			dispositif:plan-d-epargne-retraite exercice:2019 population:personnes-a-charge
+p001-t001	13:*			dispositif:plan-d-epargne-retraite exercice:2020 population:personnes-a-charge
+p001-t001	14:*			dispositif:plan-d-epargne-retraite exercice:2021 population:personnes-a-charge
+p001-t001	15:*			dispositif:plan-d-epargne-retraite exercice:2022 population:personnes-a-charge
+p001-t001	16:*			dispositif:plan-d-epargne-retraite exercice:2023 population:personnes-a-charge
+p001-t001	17:*			dispositif:plan-d-epargne-retraite exercice:2024 population:personnes-a-charge
+p001-t001	18:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2019 population:declarant-1
+p001-t001	19:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2020 population:declarant-1
+p001-t001	20:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2021 population:declarant-1
+p001-t001	21:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2022 population:declarant-1
+p001-t001	22:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2023 population:declarant-1
+p001-t001	23:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2024 population:declarant-1
+p001-t001	24:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2019 population:declarant-2
+p001-t001	25:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2020 population:declarant-2
+p001-t001	26:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2021 population:declarant-2
+p001-t001	27:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2022 population:declarant-2
+p001-t001	28:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2023 population:declarant-2
+p001-t001	29:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2024 population:declarant-2
+p001-t001	30:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2019 population:personnes-a-charge
+p001-t001	31:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2020 population:personnes-a-charge
+p001-t001	32:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2021 population:personnes-a-charge
+p001-t001	33:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2022 population:personnes-a-charge
+p001-t001	34:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2023 population:personnes-a-charge
+p001-t001	35:*			dispositif:cotisations-d-epargne-retraite-des-independants exercice:2024 population:personnes-a-charge
+p001-t001	36:*			dispositif:regimes-obligatoires-d-entreprise exercice:2006 population:declarant-1
+p001-t001	37:*			dispositif:regimes-obligatoires-d-entreprise exercice:2007 population:declarant-1
+p001-t001	38:*			dispositif:regimes-obligatoires-d-entreprise exercice:2008 population:declarant-1
+p001-t001	39:*			dispositif:regimes-obligatoires-d-entreprise exercice:2009 population:declarant-1
+p001-t001	40:*			dispositif:regimes-obligatoires-d-entreprise exercice:2010 population:declarant-1
+p001-t001	41:*			dispositif:regimes-obligatoires-d-entreprise exercice:2011 population:declarant-1
+p001-t001	42:*			dispositif:regimes-obligatoires-d-entreprise exercice:2012 population:declarant-1
+p001-t001	43:*			dispositif:regimes-obligatoires-d-entreprise exercice:2013 population:declarant-1
+p001-t001	44:*			dispositif:regimes-obligatoires-d-entreprise exercice:2014 population:declarant-1
+p001-t001	45:*			dispositif:regimes-obligatoires-d-entreprise exercice:2015 population:declarant-1
+p001-t001	46:*			dispositif:regimes-obligatoires-d-entreprise exercice:2016 population:declarant-1
+p001-t001	47:*			dispositif:regimes-obligatoires-d-entreprise exercice:2017 population:declarant-1
+p001-t001	48:*			dispositif:regimes-obligatoires-d-entreprise exercice:2018 population:declarant-1
+p001-t001	49:*			dispositif:regimes-obligatoires-d-entreprise exercice:2019 population:declarant-1
+p001-t001	50:*			dispositif:regimes-obligatoires-d-entreprise exercice:2020 population:declarant-1
+p001-t001	51:*			dispositif:regimes-obligatoires-d-entreprise exercice:2021 population:declarant-1
+p001-t001	52:*			dispositif:regimes-obligatoires-d-entreprise exercice:2022 population:declarant-1
+p001-t001	53:*			dispositif:regimes-obligatoires-d-entreprise exercice:2023 population:declarant-1
+p001-t001	54:*			dispositif:regimes-obligatoires-d-entreprise exercice:2024 population:declarant-1
+p001-t001	55:*			dispositif:regimes-obligatoires-d-entreprise exercice:2006 population:declarant-2
+p001-t001	56:*			dispositif:regimes-obligatoires-d-entreprise exercice:2007 population:declarant-2
+p001-t001	57:*			dispositif:regimes-obligatoires-d-entreprise exercice:2008 population:declarant-2
+p001-t001	58:*			dispositif:regimes-obligatoires-d-entreprise exercice:2009 population:declarant-2
+p001-t001	59:*			dispositif:regimes-obligatoires-d-entreprise exercice:2010 population:declarant-2
+p001-t001	60:*			dispositif:regimes-obligatoires-d-entreprise exercice:2011 population:declarant-2
+p001-t001	61:*			dispositif:regimes-obligatoires-d-entreprise exercice:2012 population:declarant-2
+p001-t001	62:*			dispositif:regimes-obligatoires-d-entreprise exercice:2013 population:declarant-2
+p001-t001	63:*			dispositif:regimes-obligatoires-d-entreprise exercice:2014 population:declarant-2
+p001-t001	64:*			dispositif:regimes-obligatoires-d-entreprise exercice:2015 population:declarant-2
+p001-t001	65:*			dispositif:regimes-obligatoires-d-entreprise exercice:2016 population:declarant-2
+p001-t001	66:*			dispositif:regimes-obligatoires-d-entreprise exercice:2017 population:declarant-2
+p001-t001	67:*			dispositif:regimes-obligatoires-d-entreprise exercice:2018 population:declarant-2
+p001-t001	68:*			dispositif:regimes-obligatoires-d-entreprise exercice:2019 population:declarant-2
+p001-t001	69:*			dispositif:regimes-obligatoires-d-entreprise exercice:2020 population:declarant-2
+p001-t001	70:*			dispositif:regimes-obligatoires-d-entreprise exercice:2021 population:declarant-2
+p001-t001	71:*			dispositif:regimes-obligatoires-d-entreprise exercice:2022 population:declarant-2
+p001-t001	72:*			dispositif:regimes-obligatoires-d-entreprise exercice:2023 population:declarant-2
+p001-t001	73:*			dispositif:regimes-obligatoires-d-entreprise exercice:2024 population:declarant-2
+p001-t001	74:*			dispositif:regimes-obligatoires-d-entreprise exercice:2006 population:personnes-a-charge
+p001-t001	75:*			dispositif:regimes-obligatoires-d-entreprise exercice:2007 population:personnes-a-charge
+p001-t001	76:*			dispositif:regimes-obligatoires-d-entreprise exercice:2008 population:personnes-a-charge
+p001-t001	77:*			dispositif:regimes-obligatoires-d-entreprise exercice:2009 population:personnes-a-charge
+p001-t001	78:*			dispositif:regimes-obligatoires-d-entreprise exercice:2010 population:personnes-a-charge
+p001-t001	79:*			dispositif:regimes-obligatoires-d-entreprise exercice:2011 population:personnes-a-charge
+p001-t001	80:*			dispositif:regimes-obligatoires-d-entreprise exercice:2012 population:personnes-a-charge
+p001-t001	81:*			dispositif:regimes-obligatoires-d-entreprise exercice:2013 population:personnes-a-charge
+p001-t001	82:*			dispositif:regimes-obligatoires-d-entreprise exercice:2014 population:personnes-a-charge
+p001-t001	83:*			dispositif:regimes-obligatoires-d-entreprise exercice:2016 population:personnes-a-charge
+p001-t001	84:*			dispositif:regimes-obligatoires-d-entreprise exercice:2017 population:personnes-a-charge
+p001-t001	85:*			dispositif:regimes-obligatoires-d-entreprise exercice:2018 population:personnes-a-charge
+p001-t001	86:*			dispositif:regimes-obligatoires-d-entreprise exercice:2019 population:personnes-a-charge
+p001-t001	87:*			dispositif:regimes-obligatoires-d-entreprise exercice:2020 population:personnes-a-charge
+p001-t001	88:*			dispositif:regimes-obligatoires-d-entreprise exercice:2021 population:personnes-a-charge
+p001-t001	89:*			dispositif:regimes-obligatoires-d-entreprise exercice:2022 population:personnes-a-charge
+p001-t001	90:*			dispositif:regimes-obligatoires-d-entreprise exercice:2023 population:personnes-a-charge
+p001-t001	91:*			dispositif:regimes-obligatoires-d-entreprise exercice:2024 population:personnes-a-charge
+p001-t001	92:*			dispositif:perp-et-assimiles exercice:2006 population:declarant-1
+p001-t001	93:*			dispositif:perp-et-assimiles exercice:2007 population:declarant-1
+p001-t001	94:*			dispositif:perp-et-assimiles exercice:2008 population:declarant-1
+p001-t001	95:*			dispositif:perp-et-assimiles exercice:2009 population:declarant-1
+p001-t001	96:*			dispositif:perp-et-assimiles exercice:2010 population:declarant-1
+p001-t001	97:*			dispositif:perp-et-assimiles exercice:2011 population:declarant-1
+p001-t001	98:*			dispositif:perp-et-assimiles exercice:2012 population:declarant-1
+p001-t001	99:*			dispositif:perp-et-assimiles exercice:2013 population:declarant-1
+p001-t001	100:*			dispositif:perp-et-assimiles exercice:2014 population:declarant-1
+p001-t001	101:*			dispositif:perp-et-assimiles exercice:2015 population:declarant-1
+p001-t001	102:*			dispositif:perp-et-assimiles exercice:2016 population:declarant-1
+p001-t001	103:*			dispositif:perp-et-assimiles exercice:2017 population:declarant-1
+p001-t001	104:*			dispositif:perp-et-assimiles exercice:2018 population:declarant-1
+p001-t001	105:*			dispositif:perp-et-assimiles exercice:2019 population:declarant-1
+p001-t001	106:*			dispositif:perp-et-assimiles exercice:2020 population:declarant-1
+p001-t001	107:*			dispositif:perp-et-assimiles exercice:2021 population:declarant-1
+p001-t001	108:*			dispositif:perp-et-assimiles exercice:2022 population:declarant-1
+p001-t001	109:*			dispositif:perp-et-assimiles exercice:2023 population:declarant-1
+p001-t001	110:*			dispositif:perp-et-assimiles exercice:2024 population:declarant-1
+p001-t001	111:*			dispositif:perp-et-assimiles exercice:2006 population:declarant-2
+p001-t001	112:*			dispositif:perp-et-assimiles exercice:2007 population:declarant-2
+p001-t001	113:*			dispositif:perp-et-assimiles exercice:2008 population:declarant-2
+p001-t001	114:*			dispositif:perp-et-assimiles exercice:2009 population:declarant-2
+p001-t001	115:*			dispositif:perp-et-assimiles exercice:2010 population:declarant-2
+p001-t001	116:*			dispositif:perp-et-assimiles exercice:2011 population:declarant-2
+p001-t001	117:*			dispositif:perp-et-assimiles exercice:2012 population:declarant-2
+p001-t001	118:*			dispositif:perp-et-assimiles exercice:2013 population:declarant-2
+p001-t001	119:*			dispositif:perp-et-assimiles exercice:2014 population:declarant-2
+p001-t001	120:*			dispositif:perp-et-assimiles exercice:2015 population:declarant-2
+p001-t001	121:*			dispositif:perp-et-assimiles exercice:2016 population:declarant-2
+p001-t001	122:*			dispositif:perp-et-assimiles exercice:2017 population:declarant-2
+p001-t001	123:*			dispositif:perp-et-assimiles exercice:2018 population:declarant-2
+p001-t001	124:*			dispositif:perp-et-assimiles exercice:2019 population:declarant-2
+p001-t001	125:*			dispositif:perp-et-assimiles exercice:2020 population:declarant-2
+p001-t001	126:*			dispositif:perp-et-assimiles exercice:2021 population:declarant-2
+p001-t001	127:*			dispositif:perp-et-assimiles exercice:2022 population:declarant-2
+p001-t001	128:*			dispositif:perp-et-assimiles exercice:2023 population:declarant-2
+p001-t001	129:*			dispositif:perp-et-assimiles exercice:2024 population:declarant-2
+p001-t001	130:*			dispositif:perp-et-assimiles exercice:2006 population:personnes-a-charge
+p001-t001	131:*			dispositif:perp-et-assimiles exercice:2007 population:personnes-a-charge
+p001-t001	132:*			dispositif:perp-et-assimiles exercice:2008 population:personnes-a-charge
+p001-t001	133:*			dispositif:perp-et-assimiles exercice:2009 population:personnes-a-charge
+p001-t001	134:*			dispositif:perp-et-assimiles exercice:2010 population:personnes-a-charge
+p001-t001	135:*			dispositif:perp-et-assimiles exercice:2011 population:personnes-a-charge
+p001-t001	136:*			dispositif:perp-et-assimiles exercice:2012 population:personnes-a-charge
+p001-t001	137:*			dispositif:perp-et-assimiles exercice:2013 population:personnes-a-charge
+p001-t001	138:*			dispositif:perp-et-assimiles exercice:2014 population:personnes-a-charge
+p001-t001	139:*			dispositif:perp-et-assimiles exercice:2015 population:personnes-a-charge
+p001-t001	140:*			dispositif:perp-et-assimiles exercice:2016 population:personnes-a-charge
+p001-t001	141:*			dispositif:perp-et-assimiles exercice:2017 population:personnes-a-charge
+p001-t001	142:*			dispositif:perp-et-assimiles exercice:2018 population:personnes-a-charge
+p001-t001	143:*			dispositif:perp-et-assimiles exercice:2019 population:personnes-a-charge
+p001-t001	144:*			dispositif:perp-et-assimiles exercice:2020 population:personnes-a-charge
+p001-t001	145:*			dispositif:perp-et-assimiles exercice:2021 population:personnes-a-charge
+p001-t001	146:*			dispositif:perp-et-assimiles exercice:2022 population:personnes-a-charge
+p001-t001	147:*			dispositif:perp-et-assimiles exercice:2023 population:personnes-a-charge
+p001-t001	148:*			dispositif:perp-et-assimiles exercice:2024 population:personnes-a-charge
+p001-t001	149:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2006 population:declarant-1
+p001-t001	150:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2007 population:declarant-1
+p001-t001	151:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2008 population:declarant-1
+p001-t001	152:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2009 population:declarant-1
+p001-t001	153:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2010 population:declarant-1
+p001-t001	154:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2011 population:declarant-1
+p001-t001	155:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2012 population:declarant-1
+p001-t001	156:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2013 population:declarant-1
+p001-t001	157:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2014 population:declarant-1
+p001-t001	158:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2006 population:declarant-2
+p001-t001	159:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2007 population:declarant-2
+p001-t001	160:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2008 population:declarant-2
+p001-t001	161:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2009 population:declarant-2
+p001-t001	162:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2010 population:declarant-2
+p001-t001	163:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2011 population:declarant-2
+p001-t001	164:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2012 population:declarant-2
+p001-t001	165:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2013 population:declarant-2
+p001-t001	166:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2014 population:declarant-2
+p001-t001	167:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2006 population:personnes-a-charge
+p001-t001	168:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2007 population:personnes-a-charge
+p001-t001	169:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2008 population:personnes-a-charge
+p001-t001	170:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2009 population:personnes-a-charge
+p001-t001	171:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2010 population:personnes-a-charge
+p001-t001	172:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2011 population:personnes-a-charge
+p001-t001	173:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2012 population:personnes-a-charge
+p001-t001	174:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2013 population:personnes-a-charge
+p001-t001	175:*			dispositif:rachat-de-cotisations-d-epargne-retraite exercice:2014 population:personnes-a-charge
+p001-t001	0:3	115720		
+p001-t001	0:4	448371551		
+p001-t001	1:3	349376		
+p001-t001	1:4	1482850258		
+p001-t001	2:3	732874		
+p001-t001	2:4	3028741238		
+p001-t001	3:3	700201		
+p001-t001	3:4	3316387553		
+p001-t001	4:3	853363		
+p001-t001	4:4	3921011312		
+p001-t001	5:3	1200542		
+p001-t001	5:4	5129128323		
+p001-t001	6:3	45362		
+p001-t001	6:4	166579467		
+p001-t001	7:3	137360		
+p001-t001	7:4	551736164		
+p001-t001	8:3	320349		
+p001-t001	8:4	1177267270		
+p001-t001	9:3	298077		
+p001-t001	9:4	1262395046		
+p001-t001	10:3	361612		
+p001-t001	10:4	1481192734		
+p001-t001	11:3	498929		
+p001-t001	11:4	1953442838		
+p001-t001	12:3	1044		
+p001-t001	12:4	6372382		
+p001-t001	13:3	2733		
+p001-t001	13:4	15598504		
+p001-t001	14:3	4255		
+p001-t001	14:4	26525424		
+p001-t001	15:3	5579		
+p001-t001	15:4	32904691		
+p001-t001	16:3	6974		
+p001-t001	16:4	43165983		
+p001-t001	17:3	3797		
+p001-t001	17:4	15147340		
+p001-t001	18:3	12023		
+p001-t001	18:4	34376477		
+p001-t001	19:3	34317		
+p001-t001	19:4	110111978		
+p001-t001	20:3	69324		
+p001-t001	20:4	299263511		
+p001-t001	21:3	100010		
+p001-t001	21:4	460427326		
+p001-t001	22:3	128906		
+p001-t001	22:4	595597137		
+p001-t001	23:3	156206		
+p001-t001	23:4	728927959		
+p001-t001	24:3	4621		
+p001-t001	24:4	10126295		
+p001-t001	25:3	12353		
+p001-t001	25:4	30649996		
+p001-t001	26:3	24117		
+p001-t001	26:4	82758295		
+p001-t001	27:3	34780		
+p001-t001	27:4	127881266		
+p001-t001	28:3	44317		
+p001-t001	28:4	167557685		
+p001-t001	29:3	54155		
+p001-t001	29:4	210231153		
+p001-t001	30:3	59		
+p001-t001	30:4	40042		
+p001-t001	31:3	86		
+p001-t001	31:4	150208		
+p001-t001	32:3	110		
+p001-t001	32:4	234212		
+p001-t001	33:3	110		
+p001-t001	33:4	268019		
+p001-t001	34:3	115		
+p001-t001	34:4	162066		
+p001-t001	35:3	101		
+p001-t001	35:4	164357		
+p001-t001	36:3	489245		
+p001-t001	36:4	746093882		
+p001-t001	37:3	548035		
+p001-t001	37:4	870686505		
+p001-t001	38:3	553541		
+p001-t001	38:4	900218551		
+p001-t001	39:3	554672		
+p001-t001	39:4	919404022		
+p001-t001	40:3	578911		
+p001-t001	40:4	975337309		
+p001-t001	41:3	596018		
+p001-t001	41:4	1039778415		
+p001-t001	42:3	599064		
+p001-t001	42:4	1098180732		
+p001-t001	43:3	656190		
+p001-t001	43:4	1184094439		
+p001-t001	44:3	643994		
+p001-t001	44:4	1606244634		
+p001-t001	45:3	655918		
+p001-t001	45:4	1467296364		
+p001-t001	46:3	645978		
+p001-t001	46:4	1436052095		
+p001-t001	47:3	646904		
+p001-t001	47:4	1318848766		
+p001-t001	48:3	568294		
+p001-t001	48:4	1213378160		
+p001-t001	49:3	551816		
+p001-t001	49:4	1222896476		
+p001-t001	50:3	512053		
+p001-t001	50:4	1134381579		
+p001-t001	51:3	489440		
+p001-t001	51:4	1129674499		
+p001-t001	52:3	514649		
+p001-t001	52:4	1165190185		
+p001-t001	53:3	505306		
+p001-t001	53:4	1200264976		
+p001-t001	54:3	492440		
+p001-t001	54:4	1208420025		
+p001-t001	55:3	127994		
+p001-t001	55:4	142763541		
+p001-t001	56:3	139861		
+p001-t001	56:4	166067649		
+p001-t001	57:3	146262		
+p001-t001	57:4	181959071		
+p001-t001	58:3	157438		
+p001-t001	58:4	196333516		
+p001-t001	59:3	167684		
+p001-t001	59:4	213240374		
+p001-t001	60:3	175952		
+p001-t001	60:4	231512859		
+p001-t001	61:3	177985		
+p001-t001	61:4	290720541		
+p001-t001	62:3	193983		
+p001-t001	62:4	266422683		
+p001-t001	63:3	193163		
+p001-t001	63:4	377301011		
+p001-t001	64:3	195238		
+p001-t001	64:4	393634124		
+p001-t001	65:3	197228		
+p001-t001	65:4	306640295		
+p001-t001	66:3	200209		
+p001-t001	66:4	322021413		
+p001-t001	67:3	180334		
+p001-t001	67:4	313151525		
+p001-t001	68:3	175036		
+p001-t001	68:4	312162599		
+p001-t001	69:3	161216		
+p001-t001	69:4	293988914		
+p001-t001	70:3	156676		
+p001-t001	70:4	297412784		
+p001-t001	71:3	164364		
+p001-t001	71:4	312358244		
+p001-t001	72:3	161348		
+p001-t001	72:4	326248509		
+p001-t001	73:3	158129		
+p001-t001	73:4	335134904		
+p001-t001	74:3	1814		
+p001-t001	74:4	1224165		
+p001-t001	75:3	4525		
+p001-t001	75:4	4588497		
+p001-t001	76:3	5490		
+p001-t001	76:4	6626090		
+p001-t001	77:3	2902		
+p001-t001	77:4	3419219		
+p001-t001	78:3	2538		
+p001-t001	78:4	3028549		
+p001-t001	79:3	2726		
+p001-t001	79:4	2897317		
+p001-t001	80:3	2524		
+p001-t001	80:4	2784379		
+p001-t001	81:3	3340		
+p001-t001	81:4	3390303		
+p001-t001	82:3	3429		
+p001-t001	82:4	3577610		
+p001-t001	83:3	3612		
+p001-t001	83:4	3723679		
+p001-t001	84:3	4012		
+p001-t001	84:4	3762265		
+p001-t001	85:3	2774		
+p001-t001	85:4	3088118		
+p001-t001	86:3	2298		
+p001-t001	86:4	2025242		
+p001-t001	87:3	2027		
+p001-t001	87:4	2026992		
+p001-t001	88:3	2157		
+p001-t001	88:4	2106133		
+p001-t001	89:3	1279		
+p001-t001	89:4	1061118		
+p001-t001	90:3	2594		
+p001-t001	90:4	2581864		
+p001-t001	91:3	2591		
+p001-t001	91:4	3056696		
+p001-t001	92:3	956952		
+p001-t001	92:4	1142958918		
+p001-t001	93:3	951085		
+p001-t001	93:4	1218141170		
+p001-t001	94:3	889860		
+p001-t001	94:4	1151903916		
+p001-t001	95:3	869259		
+p001-t001	95:4	1161835034		
+p001-t001	96:3	842797		
+p001-t001	96:4	1222514718		
+p001-t001	97:3	819235		
+p001-t001	97:4	1197235550		
+p001-t001	98:3	820607		
+p001-t001	98:4	1324688356		
+p001-t001	99:3	825905		
+p001-t001	99:4	1563213648		
+p001-t001	100:3	835740		
+p001-t001	100:4	1666100768		
+p001-t001	101:3	846171		
+p001-t001	101:4	1893205627		
+p001-t001	102:3	831453		
+p001-t001	102:4	2035650706		
+p001-t001	103:3	829430		
+p001-t001	103:4	2725695981		
+p001-t001	104:3	715319		
+p001-t001	104:4	1869220983		
+p001-t001	105:3	699035		
+p001-t001	105:4	1398951982		
+p001-t001	106:3	601157		
+p001-t001	106:4	1408674858		
+p001-t001	107:3	519831		
+p001-t001	107:4	1142568429		
+p001-t001	108:3	420055		
+p001-t001	108:4	904330745		
+p001-t001	109:3	375372		
+p001-t001	109:4	798493131		
+p001-t001	110:3	323424		
+p001-t001	110:4	696647571		
+p001-t001	111:3	425449		
+p001-t001	111:4	482353640		
+p001-t001	112:3	429306		
+p001-t001	112:4	520805507		
+p001-t001	113:3	411497		
+p001-t001	113:4	501668569		
+p001-t001	114:3	407644		
+p001-t001	114:4	508875408		
+p001-t001	115:3	403895		
+p001-t001	115:4	546262889		
+p001-t001	116:3	398311		
+p001-t001	116:4	532736857		
+p001-t001	117:3	394576		
+p001-t001	117:4	578008975		
+p001-t001	118:3	397664		
+p001-t001	118:4	653473840		
+p001-t001	119:3	404180		
+p001-t001	119:4	832434721		
+p001-t001	120:3	408562		
+p001-t001	120:4	828057900		
+p001-t001	121:3	403847		
+p001-t001	121:4	853930411		
+p001-t001	122:3	407842		
+p001-t001	122:4	913979872		
+p001-t001	123:3	353012		
+p001-t001	123:4	566872068		
+p001-t001	124:3	340668		
+p001-t001	124:4	611073879		
+p001-t001	125:3	279766		
+p001-t001	125:4	580629915		
+p001-t001	126:3	230991		
+p001-t001	126:4	459182555		
+p001-t001	127:3	188198		
+p001-t001	127:4	372600078		
+p001-t001	128:3	168776		
+p001-t001	128:4	332520292		
+p001-t001	129:3	147002		
+p001-t001	129:4	294746473		
+p001-t001	130:3	1810		
+p001-t001	130:4	1737793		
+p001-t001	131:3	1742		
+p001-t001	131:4	2211700		
+p001-t001	132:3	1595		
+p001-t001	132:4	1845703		
+p001-t001	133:3	1790		
+p001-t001	133:4	4361908		
+p001-t001	134:3	1668		
+p001-t001	134:4	3964379		
+p001-t001	135:3	1620		
+p001-t001	135:4	3662675		
+p001-t001	136:3	1598		
+p001-t001	136:4	3540951		
+p001-t001	137:3	1573		
+p001-t001	137:4	3543393		
+p001-t001	138:3	1653		
+p001-t001	138:4	3705521		
+p001-t001	139:3	1769		
+p001-t001	139:4	4898601		
+p001-t001	140:3	1723		
+p001-t001	140:4	5050459		
+p001-t001	141:3	1904		
+p001-t001	141:4	5505359		
+p001-t001	142:3	1625		
+p001-t001	142:4	3691866		
+p001-t001	143:3	1373		
+p001-t001	143:4	3021065		
+p001-t001	144:3	2652		
+p001-t001	144:4	16399252		
+p001-t001	145:3	2002		
+p001-t001	145:4	11139692		
+p001-t001	146:3	1271		
+p001-t001	146:4	6039465		
+p001-t001	147:3	1213		
+p001-t001	147:4	5718131		
+p001-t001	148:3	908		
+p001-t001	148:4	3669466		
+p001-t001	149:3	26881		
+p001-t001	149:4	139872004		
+p001-t001	150:3	27699		
+p001-t001	150:4	139071835		
+p001-t001	151:3	25008		
+p001-t001	151:4	120227813		
+p001-t001	152:3	27928		
+p001-t001	152:4	136722264		
+p001-t001	153:3	26202		
+p001-t001	153:4	98723666		
+p001-t001	154:3	20952		
+p001-t001	154:4	87009256		
+p001-t001	155:3	20841		
+p001-t001	155:4	89825343		
+p001-t001	156:3	22888		
+p001-t001	156:4	108560610		
+p001-t001	157:3	22333		
+p001-t001	157:4	110130164		
+p001-t001	158:3	13506		
+p001-t001	158:4	68961350		
+p001-t001	159:3	13695		
+p001-t001	159:4	66592966		
+p001-t001	160:3	12497		
+p001-t001	160:4	56690159		
+p001-t001	161:3	13888		
+p001-t001	161:4	63000424		
+p001-t001	162:3	12838		
+p001-t001	162:4	45327046		
+p001-t001	163:3	10018		
+p001-t001	163:4	38728853		
+p001-t001	164:3	10258		
+p001-t001	164:4	42539953		
+p001-t001	165:3	11147		
+p001-t001	165:4	52160828		
+p001-t001	166:3	10930		
+p001-t001	166:4	52541764		
+p001-t001	167:3	18		
+p001-t001	167:4	66024		
+p001-t001	168:3	28		
+p001-t001	168:4	81087		
+p001-t001	169:3	27		
+p001-t001	169:4	65037		
+p001-t001	170:3	24		
+p001-t001	170:4	101883		
+p001-t001	171:3	25		
+p001-t001	171:4	51366		
+p001-t001	172:3	17		
+p001-t001	172:4	66567		
+p001-t001	173:3	21		
+p001-t001	173:4	95239		
+p001-t001	174:3	29		
+p001-t001	174:4	134357		
+p001-t001	175:3	33		
+p001-t001	175:4	134323		
