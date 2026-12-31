@@ -107,9 +107,9 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 5.4 LA CNAV PREND EN CHARGE LE SOLDE DES REGIMES D’ASSURANCE VIEILLESSE SUIVANTS : .................................... 59 -->
 
 <!-- sommaire -->
+- 5.4 LA CNAV PREND EN CHARGE LE SOLDE DES REGIMES D’ASSURANCE VIEILLESSE SUIVANTS : — p. 59
 - 5.5 LE FCAATA (FONDS DE CESSATION ANTICIPEE D’ACTIVITE DES TRAVAILLEURS DE L’AMIANTE) — p. 60
 - 5.6 LA CNIEG (CAISSE NATIONALE DES INDUSTRIES ÉLECTRIQUES ET GAZIERES) — p. 60
 - 5.7 LA CIPAV (CAISSE INTERPROFESSIONNELLE DE PREVOYANCE ET D’ASSURANCE VIEILLESSE) — p. 61
@@ -159,9 +159,9 @@ errata: []
 10 États financiers combinés de la branche retraite et des comptes annuels de la Caisse nationale
 
 <!-- p. 11 -->
-<!-- entete-page: 19.7 DETTES A L’EGARD DE LA SECURITE SOCIALE ET AUTRES ORGANISMES SOCIAUX .................................................... 88 -->
 
 <!-- sommaire -->
+- 19.7 DETTES A L’EGARD DE LA SECURITE SOCIALE ET AUTRES ORGANISMES SOCIAUX — p. 88
 - 19.8 DETTES A L’EGARD DE L’ÉTAT ET DES ENTITES PUBLIQUES — p. 89
   - 19.8.1 Contributions publiques : régimes spéciaux fermés — p. 89
   - 19.8.2 Autƌes dettes à l’égaƌd de l’État et autƌes eŶtités puďliƋues — p. 89
@@ -220,9 +220,9 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 24.2.1.12 Transferts de droits à pension .......................................................................................................... 120 -->
 
 <!-- sommaire -->
+  - 24.2.1.12 Transferts de droits à pension — p. 120
   - 24.2.2 Contributions publiques — p. 120
 - 24.3 DIVERS PRODUITS TECHNIQUES — p. 121
 - 24.4 REPRISES SUR PROVISIONS ET DEPRECIATIONS POUR CHARGES TECHNIQUES — p. 121
@@ -241,7 +241,8 @@ errata: []
 ## _________
 
 <!-- p. 14 -->
-<!-- entete-page: BILAN COMBINE 2025 -->
+
+BILAN COMBINE 2025
 
 <!-- tableau id=p014-t064 pages=14 -->
 - **Unité** : (en millions d'euros)
@@ -313,7 +314,8 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: BILAN COMBINE 2025 -->
+
+BILAN COMBINE 2025
 
 <!-- tableau id=p015-t064 pages=15 -->
 - **Unité** : (en millions d'euros)
@@ -387,7 +389,8 @@ errata: []
 ## _________
 
 <!-- p. 18 -->
-<!-- entete-page: COMPTE DE RESULTAT COMBINE 2025 -->
+
+COMPTE DE RESULTAT COMBINE 2025
 
 <!-- tableau id=p018-t064 pages=18 -->
 - **Unité** : (en millions d'euros)
@@ -440,7 +443,8 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE DE RESULTAT COMBINE 2025 -->
+
+COMPTE DE RESULTAT COMBINE 2025
 
 <!-- tableau id=p019-t070 pages=19 -->
 - **Unité** : (en million d'euros)
@@ -523,9 +527,8 @@ Le Conseil de normalisation des comptes publics (CNoCP) a adopté le 12 janvier 
 La caisse de sécurité sociale (CSS) de Mayotte possède le statut d’une caisse autonome en vertu de l’ordonnance n° 96-1122 du 20 décembre 1996. L’article 5 de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte a créé un régime de retraite de base obligatoire applicable aux résidents à Mayotte, salariés et assimilés de droit privé et certains agents publics. L’agence centrale des organismes de sécurité sociale (ACOSS) est chargée d’assurer la gestion de la trésorerie des différents régimes et les actions gérés par la CSS de Mayotte car depuis le 1er janvier 2008, la CSS n’a plus d’autonomie financière. L’article 32 de la loi de financement de la sécurité sociale de 2015 (Loi 2014-1554 du 22 décembre 2014) prévoit à compter du 1er janvier 2015 un alignement des circuits comptables et financiers de la CSS de Mayotte au droit commun. Ainsi, la caisse de sécurité sociale de Mayotte assume les compétences des organismes chargés de la gestion des prestations familiales, des prestations d’assurance vieillesse et des caisses d’assurance maladie. Pour assurer le service des prestations des différents régimes, les organismes nationaux attribuent à la caisse de sécurité sociale de Mayotte les dotations dont elle doit disposer pour couvrir les dépenses.
 
 <!-- p. 24 -->
-<!-- entete-page: La direction de la sécurité sociale a donné son accord pour la mise en œuvre du budget unique de gestion -->
 
-administrative dans la CSS de Mayotte à compter du 1er janvier 2019. La mise en œuvre du budget unique pour la CSS a pour conséquence que les charges et produits de gestion administrative sont uniquement présents dans les comptes des branches Maladie et Accident du Travail. Les organismes nationaux attribuent à la caisse de sécurité sociale de Mayotte les dotations dont elle doit disposer pour couvrir les dépenses d’action sociale et de prévention au bénéfice de ces ressortissants. La caisse de sécurité sociale de Mayotte est considérée comme un organisme de base. Cependant, l’intégration de la CSS Mayotte au périmètre de combinaison de la branche retraite n’a pas pu être réalisée. Les comptes de reprise au 31/12/2014 nécessitent encore des analyses et travaux de régularisation. En 2025, seule une partie de ses écritures est retracée dans les comptes combinés de la branche retraite. La CNAV a enregistré dans les comptes de la branche retraite le résultat global (gestions techniques) constaté par la caisse de Mayotte au titre de ses opérations 2025 (Cf. Note 24). La CNAV contribue également aux frais de gestion de la CSS dans le cadre du budget unique des CGSS.
+La direction de la sécurité sociale a donné son accord pour la mise en œuvre du budget unique de gestion administrative dans la CSS de Mayotte à compter du 1er janvier 2019. La mise en œuvre du budget unique pour la CSS a pour conséquence que les charges et produits de gestion administrative sont uniquement présents dans les comptes des branches Maladie et Accident du Travail. Les organismes nationaux attribuent à la caisse de sécurité sociale de Mayotte les dotations dont elle doit disposer pour couvrir les dépenses d’action sociale et de prévention au bénéfice de ces ressortissants. La caisse de sécurité sociale de Mayotte est considérée comme un organisme de base. Cependant, l’intégration de la CSS Mayotte au périmètre de combinaison de la branche retraite n’a pas pu être réalisée. Les comptes de reprise au 31/12/2014 nécessitent encore des analyses et travaux de régularisation. En 2025, seule une partie de ses écritures est retracée dans les comptes combinés de la branche retraite. La CNAV a enregistré dans les comptes de la branche retraite le résultat global (gestions techniques) constaté par la caisse de Mayotte au titre de ses opérations 2025 (Cf. Note 24). La CNAV contribue également aux frais de gestion de la CSS dans le cadre du budget unique des CGSS.
 
 ###### Les unions immobilières des organismes de sécurité sociale (UIOSS)
 
@@ -540,7 +543,8 @@ L'Institut 4.10 est le centre de formation et d'accompagnement du régime géné
 En tant que membre du Groupement d’intérêt public « Modernisation des Données Sociales », la CNAV verse une contribution financière annuelle destinée à couvrir les charges du budget à hauteur de 11,6 % La CNAV verse une contribution financière au GIP Union retraite au titre des frais de fonctionnement du GIP et de la réalisation du collecteur. Par ailleurs, elle reçoit des produits liés à l’exploitation de l’annuaire.
 
 <!-- p. 25 -->
-<!-- entete-page: Dans les deux cas, la CNAV ne détient pas la majorité des droits dans les organismes délibérants. -->
+
+Dans les deux cas, la CNAV ne détient pas la majorité des droits dans les organismes délibérants.
 
 <!-- tableau id=p025-t118 pages=25 -->
 - **Titre** : Le tableau ci-après détaille les principaux montants intégrés dans les comptes combinés au titre des entités exclues du périmètre de combinaison :
@@ -599,9 +603,8 @@ Depuis le 1er janvier 2007, les immobilisations sont comptabilisées par composa
 -Structure et ouvrages assimilés - Agencements et aménagements intérieurs - Menuiseries extérieures - Chauffage, VMC, climatisation, extracteur d’air - Étanchéité et ravalement avec amélioration - Électricité, câblage, transmission communication - Plomberie/sanitaire - Ascenseurs
 
 <!-- p. 28 -->
-<!-- entete-page: Les durées d’amortissement utilisées sont celles appliquées initialement à l’immeuble pour le composant -->
 
-« structure », c’est-à-dire 25 ans pour les biens acquis depuis janvier 2002 et 50 ; 75 et 100 ans pour les biens acquis avant janvier 2002 et sont de 10 ans pour les autres composants. Pour les autres immobilisations, les durées d’amortissement appliquées par le régime général sont les suivantes :
+Les durées d’amortissement utilisées sont celles appliquées initialement à l’immeuble pour le composant « structure », c’est-à-dire 25 ans pour les biens acquis depuis janvier 2002 et 50 ; 75 et 100 ans pour les biens acquis avant janvier 2002 et sont de 10 ans pour les autres composants. Pour les autres immobilisations, les durées d’amortissement appliquées par le régime général sont les suivantes :
 
 <!-- tableau id=p028-t105 pages=28 -->
 | Nature des immobilisations corporelles | Durée des amortissements en années |
@@ -650,9 +653,8 @@ L’ensemble des immobilisations s’amortit sur le mode linéaire.
 Les immobilisations financières comprennent essentiellement des prêts accordés dans le cadre de l’action sanitaire et sociale collective en vue du financement de la construction, de l’extension ou de la rénovation d’établissements hébergeant des personnes âgées (prêts d’une durée de 20 ans) et de l’équipement, à l’exclusion du fonctionnement courant, de ces mêmes établissements (prêts d’une durée de 15 ans). Les prêts ne portent pas intérêt et sont généralement versés en plusieurs échéances. Le fait générateur de l’enregistrement d’un prêt est constitué par le décaissement et l’encaissement. À la clôture des comptes, le montant des prêts immobilisés au bilan correspond aux sommes versées aux emprunteurs qui n’ont pas été remboursées par ces derniers. Une dépréciation est comptabilisée lorsque le recouvrement d’une ou de plusieurs échéances d’un prêt revêt un caractère incertain. Une dépréciation est à constater si une moins-value est constatée ou probable sur un élément d’actif qui reste dans le patrimoine. La dépréciation doit être certaine quant à sa nature (c’est-à-dire être nettement précisée) et l’élément d’actif déprécié nettement individualisé.
 
 <!-- p. 29 -->
-<!-- entete-page: Sont retracées en engagements hors bilan donnés les sommes restantes à verser au titre d’une part des prêts -->
 
-dont le principe a été arrêté par le Conseil d’Administration (reste à verser sur autorisations de programme) et d’autre part des prêts pour lesquels une convention de prêt a été signée (reste à verser sur engagements juridiques). Par ailleurs, des avances de trésorerie sont accordées à des associations prestataires de service dans le cadre de l’action sanitaire et sociale en faveur des personnes âgées.
+Sont retracées en engagements hors bilan donnés les sommes restantes à verser au titre d’une part des prêts dont le principe a été arrêté par le Conseil d’Administration (reste à verser sur autorisations de programme) et d’autre part des prêts pour lesquels une convention de prêt a été signée (reste à verser sur engagements juridiques). Par ailleurs, des avances de trésorerie sont accordées à des associations prestataires de service dans le cadre de l’action sanitaire et sociale en faveur des personnes âgées.
 
 Les comptes de prestataires débiteurs retracent pour l'essentiel trois types de créances :
 
@@ -690,18 +692,16 @@ Les comptes de prestataires débiteurs retracent pour l'essentiel trois types de
 Nota : le plafond AVTS n’a pas été revalorisé en 2015.
 
 <!-- p. 30 -->
-<!-- entete-page: Depuis 2019, la revalorisation annuelle des pensions de retraite et de la plupart des prestations, ayant -->
 
-anciennement lieu en avril et en octobre, intervient au 1er janvier de chaque année et la revalorisation des plafonds de ressources d’ASI au 1er avril de chaque année. Les « indus au décès » correspondent aux excédents de versement faits à l’assuré, aux opposants ou aux organismes sociaux après la mensualité correspondant à la date du décès du prestataire. Ils sont mis en recouvrement après la clôture du compte du prestataire et après calcul du montant des différents types d’excédents de versement après décès. Pour les indus relevant du régime des travailleurs indépendants, il n’est pas fait de différence entre indus vivant et décès. Le suivi des indus est réalisé de manière extra-comptable via l’outil de Suivi Comptable et Administratif des Indus Retraite (OSCAR). Le recouvrement des indus est réalisé en application de l’article L. 355-3 du CSS. Les recouvrements sur succession correspondent aux créances à récupérer à la suite du décès de prestataires (ou de leurs conjoints) qui percevaient l’ASPA (article L. 815-1), l’allocation supplémentaire (ex-article L. 815-2) ou l’ASI (article L. 815-24). Ces créances sont mises en recouvrement :
+Depuis 2019, la revalorisation annuelle des pensions de retraite et de la plupart des prestations, ayant anciennement lieu en avril et en octobre, intervient au 1er janvier de chaque année et la revalorisation des plafonds de ressources d’ASI au 1er avril de chaque année. Les « indus au décès » correspondent aux excédents de versement faits à l’assuré, aux opposants ou aux organismes sociaux après la mensualité correspondant à la date du décès du prestataire. Ils sont mis en recouvrement après la clôture du compte du prestataire et après calcul du montant des différents types d’excédents de versement après décès. Pour les indus relevant du régime des travailleurs indépendants, il n’est pas fait de différence entre indus vivant et décès. Le suivi des indus est réalisé de manière extra-comptable via l’outil de Suivi Comptable et Administratif des Indus Retraite (OSCAR). Le recouvrement des indus est réalisé en application de l’article L. 355-3 du CSS. Les recouvrements sur succession correspondent aux créances à récupérer à la suite du décès de prestataires (ou de leurs conjoints) qui percevaient l’ASPA (article L. 815-1), l’allocation supplémentaire (ex-article L. 815-2) ou l’ASI (article L. 815-24). Ces créances sont mises en recouvrement :
 
 -Si l'actif net de la succession dépasse 39 000 € pour la métropole et si l’allocataire est décédé avant le 1er septembre 2023 (Cf. circulaire 2021-2 du 12/01/2021). - Si l'actif net de la succession dépasse 100 000 € pour la métropole et 150 000 € pour les DOM-TOM et si l’allocataire est décédé entre le 1er septembre 2023 et le 31 décembre 2023 (Cf. circulaire 2023-18 du 11/09/2023). - Si l'actif net de la succession dépasse 105 300 € pour la métropole et 150 000 € pour les DOM-TOM (jusqu’au 31 décembre 2029) et si l’allocataire est décédé à compter du 1er janvier 2024 (Cf. circulaire 2024-16 du 05/04/2024). - Si l'actif net de la succession dépasse 107 616,60 € pour la métropole et 150 000 € pour les DOM-TOM (jusqu’au 31 décembre 2029) et si l’allocataire est décédé à compter du 1er janvier 2025 (Cf. circulaire 2024-39 du 23/12/2024). Conformément au PCUOSS, la comptabilisation des créances correspondant à des « indus du vivant » et à des « indus au décès » est effectuée en contrepartie du crédit des comptes de charges de prestations initialement débités. Par conséquent, les charges de prestations légales retracées par le compte de résultat sont exprimées après déduction des indus de prestations constatés au cours de l’exercice. Les produits relatifs aux recouvrements sur successions sont enregistrés en « Divers produits techniques ». Classement en créances douteuses et dépréciation Jusqu’en 2023, les principaux critères de classement en créances douteuses dépendaient de l’ancienneté de la créance, de l’absence de versement ou de l’espérance de vie du débiteur. Les modalités de détermination de la provision étaient réalisées à partir de critères généraux pour l’ensemble des indus auxquels étaient associés des critères spécifiques selon la nature de l’indu. A compter de l’exercice 2024, un provisionnement fondé sur une méthode statistique est mis en place. La méthode consiste à appliquer un taux de non-recouvrement, qui est déterminé par la caisse nationale pour chaque organisme, au solde des créances existantes au 30/11/N pour les trois types de créances suivants :
 
 -Indus sur vivants - Indus décès - Créances allocation supplémentaire L’étude de recouvrement sur laquelle se base ces taux de dépréciation sera actualisée régulièrement. Le montant de ces créances douteuses est égal au montant de la dépréciation. Les indus prescrits sont provisionnés à 100%.
 
 <!-- p. 31 -->
-<!-- entete-page: Les indus frauduleux ne rentrent pas dans le périmètre du calcul statistique et font l’objet d’une analyse et d’un -->
 
-provisionnement au cas par cas.
+Les indus frauduleux ne rentrent pas dans le périmètre du calcul statistique et font l’objet d’une analyse et d’un provisionnement au cas par cas.
 
 Critères spécifiques aux travailleurs indépendants : La méthode de provisionnement consiste à appliquer à chacun des montants non recouvrés à la clôture de l’exercice les taux suivants :
 
@@ -732,7 +732,8 @@ Les produits sont constitués :
 Il convient de noter, en particulier, que la comptabilisation des produits de prises en charge de cotisations par l’Etat se fait à hauteur du montant des exonérations afférentes à l'exercice selon une logique de droits constatés, indépendamment du montant des crédits budgétaires prévus par les lois de finances et des versements effectués par l’État, conformément au principe de neutralité financière des relations entre l’État et la sécurité sociale. À la clôture de l’exercice, les produits dont le fait générateur se rattache à l’exercice, mais pour lesquels les organismes de l’activité de recouvrement n’ont pas reçu les fonds et/ou la pièce justificative, sont rattachés à cet exercice par la comptabilisation de produits à recevoir. À l’inverse, les produits comptabilisés dans l’exercice, mais portant sur une période ultérieure, font l’objet d’un enregistrement en produits constatés d’avance. Ces éléments sont déterminés par l’ACOSS.
 
 <!-- p. 33 -->
-<!-- entete-page: Particularités de la comptabilisation des produits recouvrés par les services de l’État -->
+
+Particularités de la comptabilisation des produits recouvrés par les services de l’État
 
 Compte tenu des modalités d’affectation et de notification de ces produits par l’État, constitués du reversement des encaissements collectés par l’administration fiscale sans distinction de millésime de rattachement en lien avec leur fait générateur fiscal, les comptes de l’activité de recouvrement et de l’ACOSS ne retracent pas de créances au titre des restes à recouvrer de l’État sur les redevables des recettes qui lui sont affectés.
 
@@ -764,7 +765,6 @@ La CNAV comptabilise en « diverses charges techniques » les pertes sur créanc
 Des produits sont comptabilisés en cas de recouvrement de créances considérées comme irrécouvrables (admises en non-valeur).
 
 <!-- p. 34 -->
-<!-- entete-page: Les opérations d’inventaire -->
 
 En fin d’exercice comptable, il est comptabilisé les opérations d’inventaire suivantes :
 
@@ -783,7 +783,8 @@ Les taux de dépréciation calculés statistiquement sont répartis entre les at
 Les cotisations des artisans et des commerçants générées à compter du 1er janvier 2008 sont calculées et encaissées par le réseau de l’Agence centrale des organismes de sécurité sociale (ACOSS) et les unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) ainsi que les caisses générales de sécurité sociale (CGSS) dans les départements d'outre-mer et leur recouvrement est assuré dans le cadre de la nouvelle organisation du recouvrement des travailleurs indépendants (NORTI). Les cotisations vieillesse antérieures au 1er janvier 2008 sont gérées directement par les organismes locaux.
 
 <!-- p. 35 -->
-<!-- entete-page: Les cotisations prises en charge par l’Etat -->
+
+Les cotisations prises en charge par l’Etat
 
 En matière de cotisations, les travailleurs indépendants peuvent bénéficier d’un financement socialisé des exonérations :
 
@@ -836,9 +837,8 @@ Les versements pour la retraite (VPLR) permettent le rachat d’années incompl�
 Rachat Madelin : articles L. 634-2-1 - I et D.634-2-1 à D634-2-4 du code de la sécurité sociale. Les cotisations doivent être versées dans un délai de trois mois à compter de la notification du décompte de rachat à l’assuré par la caisse. Si à la suite de ce délai de 3 mois, toutes les cotisations n'ont pas été versées, le rachat est annulé et les versements déjà effectués sont remboursés à l'assuré.
 
 <!-- p. 37 -->
-<!-- entete-page: En cas de cessation d'activité, la demande de rachat doit être adressée dans le délai d'un an à compter de la -->
 
-date de cessation. Dans le cas où l'assuré est déjà retraité, ses droits sont révisés à partir du premier jour du mois civil suivant le versement des cotisations.
+En cas de cessation d'activité, la demande de rachat doit être adressée dans le délai d'un an à compter de la date de cessation. Dans le cas où l'assuré est déjà retraité, ses droits sont révisés à partir du premier jour du mois civil suivant le versement des cotisations.
 
 Rachat Conjoint collaborateur articles L. 633-11 et R. 633-67 à R. 633-73
 
@@ -849,9 +849,8 @@ Le décret 2008-845 du 25 août 2008 transfère à la branche retraite, à compt
 Le dispositif de régularisation d’arriérés de cotisations, prévu par l’article R. 351-11 du code de la sécurité sociale, permet aux assurés d’effectuer un versement rétroactif de cotisations d’assurance vieillesse au titre de périodes d’activité salariés rémunérés pour lesquelles les cotisations dues n’ont pas été déclarées par l’employeur ou ne l’ont été qu’en partie.
 
 <!-- p. 38 -->
-<!-- entete-page: Ce dispositif a fait l’objet d’une utilisation croissante depuis 2008 notamment pour remplir les conditions d’un -->
 
-départ à la retraite anticipée avant soixante ans. Depuis octobre 2009, un dispositif d’investigations complémentaires a été mis en place afin d’écarter toute présomption de fraude. Plusieurs situations rencontrées au cours des investigations complémentaires peuvent conduire à décider d’annuler l’opération de rachat et de rembourser les cotisations correspondantes à l’assuré. L’enregistrement initial des remboursements est effectué au compte 471847 – Annulation de rachats de cotisations prescrites, sans incidence sur le compte de résultat. Dans le cadre de son compte courant avec les organismes de la branche retraite, la CNAV centralise les remboursements effectués par ces derniers, qui sont réputés avoir été effectués pour son compte. Ces remboursements viennent en diminution du montant des produits relatifs aux rachats de cotisations de la branche.
+Ce dispositif a fait l’objet d’une utilisation croissante depuis 2008 notamment pour remplir les conditions d’un départ à la retraite anticipée avant soixante ans. Depuis octobre 2009, un dispositif d’investigations complémentaires a été mis en place afin d’écarter toute présomption de fraude. Plusieurs situations rencontrées au cours des investigations complémentaires peuvent conduire à décider d’annuler l’opération de rachat et de rembourser les cotisations correspondantes à l’assuré. L’enregistrement initial des remboursements est effectué au compte 471847 – Annulation de rachats de cotisations prescrites, sans incidence sur le compte de résultat. Dans le cadre de son compte courant avec les organismes de la branche retraite, la CNAV centralise les remboursements effectués par ces derniers, qui sont réputés avoir été effectués pour son compte. Ces remboursements viennent en diminution du montant des produits relatifs aux rachats de cotisations de la branche.
 
 Depuis le 1er janvier 2008, date de création de l’Interlocuteur Social Unique, la gestion du recouvrement s’effectue dans les outils de la branche recouvrement pour toutes les périodes d’activité des travailleurs indépendants postérieures au 1er janvier 2008. Les périodes antérieures (ante-ISU), sont gérées dans l’outil iRachat. Des dépréciations pour créances douteuses sont constituées sur les cotisations restant à recouvrer en fin d’exercice. Les taux de provisionnement sont :
 
@@ -868,7 +867,8 @@ o La contribution sociale de solidarité des sociétés (C3S) (article L. 651-5 
 o La contribution sur les indemnités de mise à la retraite (article L. 137-12 du CSS). o La taxe sur les salaires (article 231 du CGI) dont 63,25 % des recettes en 2025 sont attribuées à la CNAV.
 
 <!-- p. 39 -->
-<!-- entete-page: Les impôts et taxes sur les contrats d’assurance : -->
+
+Les impôts et taxes sur les contrats d’assurance :
 
 o La taxe sur les contrats d’assurance vie en déshérence (article L. 1126-1 5° du CGPPP). o La taxe sur les participations et intéressement en déshérence (livre III de la partie III du CT).
 
@@ -913,7 +913,8 @@ L’estimation repose sur le principe d’une valorisation des dossiers en atten
 -le nombre de dossiers en attente de calcul à la clôture 2025 dont la part des dossiers disposant d’un droit théorique à la liquidation, qui pourraient donner lieu à versement d’une majoration si les conditions de subsidiarité et de ressources étaient remplies, - concernant la provision TS, les taux d’apurement par millésimes sur les 5 derniers exercices ainsi que les projections à N+5, - le nombre de mois de rappels à verser, - le montant moyen mensuel servi. Les majorations exceptionnelles MICO (dites MAJEX) Des premières vagues de paiement de la majoration exceptionnelle des travailleurs indépendants ont déjà été effectuées à la clôture 2025, mais un stock résiduel de dossiers reste à payer. Celui-ci a fait l’objet d’une estimation à partir d’une extraction des fichiers EIRR.
 
 <!-- p. 42 -->
-<!-- entete-page: Les éléments nécessaires au calcul de cette provision sont les suivants : -->
+
+Les éléments nécessaires au calcul de cette provision sont les suivants :
 
 -l’estimation du nombre de dossiers résiduels à la clôture 2025, - le nombre de mois de rappels résiduels à verser, - le montant moyen mensuel. A chaque exercice clos, les provisions pour rappels de prestations sont estimées dans leur globalité. Les provisions de l’exercice N-1 sont intégralement reprises et les dotations de l’exercice N correspondent au montant total des provisions comptabilisées au 31 décembre de l'exercice N.
 
@@ -930,7 +931,8 @@ Chaque litige fait l’objet d’une analyse et une provision est constatée s�
 -l’indu est déprécié en provision pour créances douteuses - la provision pour litige est évaluée à la hauteur du rappel à payer et des dommages et intérêts demandés par la partie adverse Par ailleurs, les frais de procédures, incluant les frais d’avocats, sont provisionnés pour toutes les juridictions et sont évalués à partir d’un coût moyen sur la base de l’historique des deux dernières années. Le coût moyen est déterminé par organisme.
 
 <!-- p. 43 -->
-<!-- entete-page: Estimation statistique -->
+
+Estimation statistique
 
 Le calcul des provisions basé sur une approche statistique est déterminé en deux temps :
 
@@ -949,7 +951,6 @@ Les Dommages et Intérêts (D&I) et article 700 concernent uniquement les juridi
 Les régimes spéciaux de retraite peuvent autoriser les assurés à valider rétroactivement, à leur demande, certaines périodes d’assurance accomplies au régime général par des assurés antérieurement à leur titularisation. Les cotisations vieillesse versées au régime général sont alors annulées et reversées à la caisse de retraite dont dépend l’employeur. Ces opérations sont principalement régies par les articles D. 173-13 du CSS pour les régimes spéciaux autres que ceux de l’État et des collectivités locales et D. 173-19 pour les régimes spéciaux de l’État et des collectivités locales. Une demande d’annulation de versements est établie par le régime spécial. Après avoir vérifié cette demande, la caisse du régime général établit une proposition d’annulation.
 
 <!-- p. 44 -->
-<!-- entete-page: La branche comptabilise : -->
 
 -en charges courantes : les sommes décaissées au cours de l’exercice N,
 
@@ -974,7 +975,8 @@ Le principe de rattachement à l’exercice se traduit notamment par la comptabi
 Les évaluations des besoins Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Les charges à payer correspondent au montant des engagements en cours au 31 décembre dont les factures ont été reçues mais non traitées. Cela correspond aux évaluations commandées et non payées dont les factures ont été reçues mais n’ont pas été enregistrées. Ces évaluations doivent être réalisées sur l’exercice en cours et sont valorisées selon le tarif national de l’évaluation. Les provisions correspondent au montant des engagements en cours au 31 décembre et dont les factures n’ont pas été reçues. Cela correspond aux évaluations commandées et non payées dont les factures n’ont pas été reçues. Ces évaluations sont valorisées en utilisant le tarif national. La rémunération des prestataires habitat (frais d’ingénierie) Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Les charges à payer correspondent aux interventions des prestataires habitat commandées, réalisées et non payées avant le 31 décembre N, dont les factures ont été reçues mais non traitées, valorisées à 100€. Les provisions correspondent aux interventions des prestataires habitat commandées avant le 1er novembre N et non payées, dont les factures n’ont pas été reçues, valorisées à 100€. La prestation d’ergothérapie Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Les charges à payer correspondent aux interventions d’ergothérapeutes commandées et non payées en cours au 31 décembre et dont les factures ont été reçues et non enregistrées. Les provisions correspondent aux interventions d’ergothérapeutes commandées et non payées en cours au 31 décembre et dont les factures n’ont pas été reçues. Le montant de la rémunération de l’ergothérapeute est déterminé par chaque organisme.
 
 <!-- p. 45 -->
-<!-- entete-page: Le Plan d’Aide Personnalisés (PAP) -->
+
+Le Plan d’Aide Personnalisés (PAP)
 
 Les provisions correspondent aux services PAP effectués durant l’exercice dont la facture n’a pas été traitée. Le montant des provisions correspond aux engagements PAP des mois partiellement payés auxquels est appliqué un taux de réalisation qui porte sur une période considérée comme intégralement payée. Les engagements à l’égard des titulaires des aides au titre des années N+1 et N+2 sont présentés en note 28. L’habitat et cadre de vie o Les travaux d’aménagement du logement Les aides aux travaux d’aménagement du logement se décomposent en deux versements :
 
@@ -985,7 +987,8 @@ o Le kit prévention Le kit prévention consiste à verser un forfait au retrait
 -Un forfait prévention, composé de plusieurs types de prestations, pris en charge à 100% par l’Assurance retraite dans la limite d’un plafond maximum de 500 € par an et par bénéficiaire, - Des heures d’accompagnement et de prévention à domicile, - Un forfait coordination, le cas échéant, pris en charge à 100% par l’Assurance retraite d’un montant de 200 € par an et par bénéficiaire en phase de lancement puis de 150 € par an et par bénéficiaire.
 
 <!-- p. 46 -->
-<!-- entete-page: ✓ Le forfait prévention versé aux prestataires : -->
+
+- Le forfait prévention versé aux prestataires :
 
 Les forfaits préventions notifiés aux prestataires mais non encore payés dans leur intégralité sont à inscrire en provisions pour l’année N. Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits en provision le montant total des forfaits prévention avec date d’effet en année N x taux de réalisation du forfait prévention – montant total des forfaits prévention déjà payés en année N. Par ailleurs, est inscrit en engagement hors bilan le prorata N+1 de la première année. Le taux de réalisation est le rapport entre les dépenses réalisées et les engagements prévisionnels.
 
@@ -1006,9 +1009,8 @@ Pour les OSCAR 1 an, à la clôture des comptes de l’année N, sont inscrits :
 -En provision pour la première année : montant total des forfaits coordination avec date d’effet en N x taux de réalisation du forfait coordination – montant total des forfaits coordination déjà versés en N = montant total des forfaits coordination non encore payés en N.
 
 <!-- p. 47 -->
-<!-- entete-page: -En engagement hors bilan pour la deuxième année : montant des forfaits coordination notifié pour N+2 -->
 
-(=50 % du montant total notifié).
+- En engagement hors bilan pour la deuxième année : montant des forfaits coordination notifié pour N+2 (=50 % du montant total notifié).
 
 Les engagements hors bilan pris en compte la deuxième année deviennent des dettes ou des provisions lors de la deuxième année. Pour les OSCAR Aides temporaires, à la clôture des comptes, les mêmes règles que pour les OSCAR pérennes sont appliquées. Le forfait pour la prestation d’appels sortants dans le cadre du dispositif ADH Les charges à payer correspondent aux dossiers ADH notifiés, non encore traités, ni payés dont 1 appel ou plus a été effectué. Les provisions correspondent aux dossiers ADH notifiés, sans appel effectué par l’intervenant social. Ils sont à provisionner à hauteur de 25 % du coût de l’évaluation. L’estimation de la provision se base sur le montant de l’évaluation connu à la date de la notification.
 
@@ -1027,16 +1029,14 @@ Depuis le 1er janvier 2020, la branche recouvrement notifie mensuellement à la 
 Ces charges correspondent essentiellement aux charges de personnel, aux contributions nationales de la branche et aux autres charges de gestion courante.
 
 <!-- p. 48 -->
-<!-- entete-page: Des charges à payer sont constatées notamment pour les congés payés, le compte épargne temps, ainsi que -->
 
-les cotisations sociales et les impositions dues au titre de l’exercice et payées l’exercice suivant (participation à la formation professionnelle, effort de construction et contribution handicapés). Des provisions sont constatées pour l’intéressement, les litiges avec le personnel, la part variable des agents de direction, les primes de résultat des cadres niveau 8 et 9, les médailles du travail et les dettes provisionnées pour congés payés et RTT non prises. Les charges de gestion administrative comprennent également les contributions nationales versées par la CNAV à ses partenaires. Les principales contributions sont présentées en note 5.
+Des charges à payer sont constatées notamment pour les congés payés, le compte épargne temps, ainsi que les cotisations sociales et les impositions dues au titre de l’exercice et payées l’exercice suivant (participation à la formation professionnelle, effort de construction et contribution handicapés). Des provisions sont constatées pour l’intéressement, les litiges avec le personnel, la part variable des agents de direction, les primes de résultat des cadres niveau 8 et 9, les médailles du travail et les dettes provisionnées pour congés payés et RTT non prises. Les charges de gestion administrative comprennent également les contributions nationales versées par la CNAV à ses partenaires. Les principales contributions sont présentées en note 5.
 
 En application des articles L. 114-6 et D. 114-4-2 du code de la sécurité sociale, les comptes des entités combinées sont validés par le Directeur Comptable et Financier national. La validation consiste à attester que « les comptes annuels des organismes locaux sont réguliers et sincères et donnent une image fidèle de leur résultat, de leur situation financière et de leur patrimoine ». Le dispositif de validation concerne les 19 entités de la branche, et a été étendu à la CNAV, pour la gestion de la région Ile-de-France, par ailleurs étant certifiée par la Cour des comptes. Les audits de validation, incluent en missions intermédiaires l’audit de contrôle interne et des systèmes d’information et en missions finales l’audit financier ; ces audits sont réalisés sur pièces pour tous les organismes et sur place pour une sélection d’organismes.
 
-En application de l’arrêté du 30 décembre 2005, le Directeur Comptable et Financier de la CNAV a émis l’opinion de validation suivante sur les comptes des entités combinées de la branche retraite pour l’exercice 2025 dans le rapport de validation des comptes : Validation sans restriction : 13 organismes - CARSAT Alsace-Moselle - CARSAT Aquitaine - CARSAT Auvergne - CARSAT Bourgogne-Franche-Comté - CARSAT Bretagne - CARSAT Centre-Ouest - CARSAT Centre-Val de Loire - CARSAT Languedoc-Roussillon - CARSAT Midi-Pyrénées - CARSAT Nord-Est - CARSAT Normandie - CARSAT Pays de la Loire - CARSAT Rhône-Alpes Validation avec observations :  5 organismes - CARSAT Hauts-de-France - CARSAT Sud-Est - CGSS de Guadeloupe - CGSS de Martinique - CGSS de La Réunion Validation avec observations et corrections : 1 organisme - CGSS de Guyane sociale fixe le périmètre de combinaison de la branche retraite du régime général de sécurité sociale. Les travaux de combinaison consistent en l’élimination des opérations réciproques soit :
+En application de l’arrêté du 30 décembre 2005, le Directeur Comptable et Financier de la CNAV a émis l’opinion de validation suivante sur les comptes des entités combinées de la branche retraite pour l’exercice 2025 dans le rapport de validation des comptes : Validation sans restriction : 13 organismes - CARSAT Alsace-Moselle - CARSAT Aquitaine - CARSAT Auvergne - CARSAT Bourgogne-Franche-Comté - CARSAT Bretagne - CARSAT Centre-Ouest - CARSAT Centre-Val de Loire - CARSAT Languedoc-Roussillon - CARSAT Midi-Pyrénées - CARSAT Nord-Est - CARSAT Normandie - CARSAT Pays de la Loire - CARSAT Rhône-Alpes Validation avec observations :  5 organismes - CARSAT Hauts-de-France - CARSAT Sud-Est - CGSS de Guadeloupe - CGSS de Martinique - CGSS de La Réunion Validation avec observations et corrections : 1 organisme - CGSS de Guyane L’arrêté du 22 mars 2023 portant modification du recueil de normes comptables pour les organismes de sécurité sociale fixe le périmètre de combinaison de la branche retraite du régime général de sécurité sociale. Les travaux de combinaison consistent en l’élimination des opérations réciproques soit :
 
 <!-- p. 49 -->
-<!-- entete-page: L’arrêté du 22 mars 2023 portant modification du recueil de normes comptables pour les organismes de sécurité -->
 
 - les avances - les comptes courants entre la CNAV, les organismes de base - les dotations - les opérations réciproques spécifiques à la CNAV Les comptes d’avances : Il s’agit d’éliminer dans la comptabilité des organismes, les avances consenties par la CNAV pour le financement de leurs investissements et d’éliminer dans les comptes de la CNAV les montants des avances accordées aux organismes. La réconciliation de ces avances concernant la région Ile de France, a été réalisée lors de l’établissement des comptes individuels de la CNAV. Les comptes courants : Ils retracent les dettes et les créances liées à des opérations effectuées entre un organisme national et l’échelon local d’une même branche. La réconciliation a été réalisée lors de l’élaboration des comptes individuels de la CNAV. Il convenait de vérifier qu’à la clôture des comptes, les soldes des comptes 45211x et 4526xx ouverts à la CNAV sont identiques mais de sens inverse aux comptes 4513xx dans les organismes.
 
@@ -1101,9 +1101,8 @@ Dans le cadre de cette intégration financière, le régime général se substit
 La charge pour le régime général de la sécurité sociale liée à cette intégration financière est compensée par l’État, dans les conditions de neutralité financière susmentionnées, par l’affectation de crédits disponibles sur la mission budgétaire « Régimes sociaux et de retraite » pour les programmes 195 et 198 pour 2025.
 
 <!-- p. 52 -->
-<!-- entete-page: Le total des charges et produits de la branche vieillesse augmente, par rapport à 2024, du montant de la -->
 
-contribution de l’Etat, qui s’élève à 4 991 M€ en 2025. La contribution de la CNAV s’élève à 5 613 M€, et le différentiel est constitué d’éléments qui étaient auparavant enregistrés en charges tels que la compensation généralisée vieillesse versée aux régimes spéciaux fermés ou d’éléments comptabilisés en produits sur 2025 (cotisations ou compensation de l’Agirc-Arrco). Par ailleurs, le point XXI de l’article 24 de la LFSS pour 2025 prévoit que les fonds propres constatés à la clôture de l'exercice 2024 des régimes spéciaux de retraite CRPRATP et CPRPF (régimes mentionnés aux b et c du 3° de l'article L. 134-3 du code de la sécurité sociale) font l'objet d'une reprise par la CNAV, qui les enregistre en fonds propres dans ses comptes au plus tard le 30 juin 2025. L’arrêté du 19 juin 2025 prévoit le reversement à la CNAV des montants suivants :
+Le total des charges et produits de la branche vieillesse augmente, par rapport à 2024, du montant de la contribution de l’Etat, qui s’élève à 4 991 M€ en 2025. La contribution de la CNAV s’élève à 5 613 M€, et le différentiel est constitué d’éléments qui étaient auparavant enregistrés en charges tels que la compensation généralisée vieillesse versée aux régimes spéciaux fermés ou d’éléments comptabilisés en produits sur 2025 (cotisations ou compensation de l’Agirc-Arrco). Par ailleurs, le point XXI de l’article 24 de la LFSS pour 2025 prévoit que les fonds propres constatés à la clôture de l'exercice 2024 des régimes spéciaux de retraite CRPRATP et CPRPF (régimes mentionnés aux b et c du 3° de l'article L. 134-3 du code de la sécurité sociale) font l'objet d'une reprise par la CNAV, qui les enregistre en fonds propres dans ses comptes au plus tard le 30 juin 2025. L’arrêté du 19 juin 2025 prévoit le reversement à la CNAV des montants suivants :
 
 -CRPRATP :  26,9 M€. - CPRPF : 38,9 M€.
 
@@ -1130,7 +1129,8 @@ Afin de tenir compte des effets de la réforme de retraite et de compenser parti
 [^1]: 1 Loi n°2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025 – article 19
 
 <!-- p. 54 -->
-<!-- entete-page: Le taux de cotisation vieillesse de base évolue à partir du 1er janvier 2025 : -->
+
+Le taux de cotisation vieillesse de base évolue à partir du 1er janvier 2025 :
 
 <!-- tableau id=p054-t062 pages=54 -->
 |  | 2025 | 2024 |
@@ -1159,10 +1159,9 @@ Le FSV a pour mission de financer divers avantages vieillesse à caractère non 
 
 -chômage indemnisé : la totalité des bénéficiaires des allocations visées à l’article L 135-2 du CSS par renvoi au code du travail (pour le chômage indemnisé, assurance chômage hors formation, allocation de retour à l’emploi – formation, allocation spécifique de solidarité, allocation spéciale du fonds national pour l’emploi (FNE), allocation temporaire d’attente, allocation d’insertion et convention de reclassement personnalisé, allocation des travailleurs indépendants (ATI)). Selon une pratique constante qui a été confirmée par une lettre du 9 mai 2008 du ministre du travail, des relations sociales, de la famille et de la solidarité et du ministre du budget, des comptes publics et la fonction publique, les bénéficiaires de l’allocation équivalent retraite (AER) sont également pris en compte depuis l’entrée en vigueur de cette prestation en 2002. Les effectifs sont notifiés par France Travail au FSV avec copie à la CNAV,
 
--chômage non indemnisé : les effectifs de chômeurs non indemnisés, dans la limite de 29 % d’entre eux (arrêté du 24 décembre 1999), communiqués par France Travail au FSV. Le FSV notifie à la CNAV les effectifs de chômeurs et les montants associés. Les textes ne précisant pas la notion de « chômeur non indemnisé », France travail les détermine en déduisant des chômeurs potentiellement indemnisables la part des chômeurs indemnisés (note du 14 septembre 2011). En ce qui concerne le chômage non indemnisé des travailleurs indépendants, l’arrêté prévu au deuxième alinéa de l’article R.135-16-2 du CSS n’a pas été publié à ce jour et aucun montant n’est comptabilisé à ce titre, ministères concernés, répartis au prorata du nombre de cotisants par régime arrêté par la Commission de compensation visée à l’article L. 114-3 du CSS.
+-chômage non indemnisé : les effectifs de chômeurs non indemnisés, dans la limite de 29 % d’entre eux (arrêté du 24 décembre 1999), communiqués par France Travail au FSV. Le FSV notifie à la CNAV les effectifs de chômeurs et les montants associés. Les textes ne précisant pas la notion de « chômeur non indemnisé », France travail les détermine en déduisant des chômeurs potentiellement indemnisables la part des chômeurs indemnisés (note du 14 septembre 2011). En ce qui concerne le chômage non indemnisé des travailleurs indépendants, l’arrêté prévu au deuxième alinéa de l’article R.135-16-2 du CSS n’a pas été publié à ce jour et aucun montant n’est comptabilisé à ce titre, volontariat civil : les effectifs correspondent aux effectifs réels de volontaires civils communiqués par les ministères concernés, répartis au prorata du nombre de cotisants par régime arrêté par la Commission de compensation visée à l’article L. 114-3 du CSS.
 
 <!-- p. 57 -->
-<!-- entete-page: -volontariat civil : les effectifs correspondent aux effectifs réels de volontaires civils communiqués par les -->
 
 A compter du 1er juillet 2010, le FSV prend en charge, de manière forfaitaire, des validations gratuites de trimestres au titre des périodes d'arrêt de travail (maladie, maternité, accident du travail, maladie professionnelle et invalidité). Les périodes d’arrêt maladie, maternité, invalidité et d’AT/MP sont valorisées sur la base d’effectifs moyens annuels communiqués par la CNAM, et d’une cotisation annuelle forfaitaire, voisine de celle retenues pour les périodes de chômage (indexation sur le SMIC et sur le taux de cotisations de droit commun de l’assurance vieillesse de base du régime général). Par ailleurs, une réfaction est appliquée afin de tenir compte du fait que toutes les périodes en cause ne donnent pas lieu à validation de trimestres (durées trop courtes). A compter du 1er janvier 2012, le FSV prend également à sa charge, de manière forfaitaire, le coût pour le régime général de l’intégration des indemnités journalières maternité dans le salaire annuel moyen permettant d’établir le montant de la pension de retraite. En l’absence de détermination des paramètres de calcul de la contribution forfaitaire du FSV, le produit et la créance correspondants au montant dû par le FSV au titre de l’exercice 2020 n’ont pas été comptabilisés dans les comptes annuels de la branche. Il en résulte une sous-estimation des produits et des créances, dans une mesure non déterminée pour l’exercice 2020. A compter du 1er janvier 2014, le FSV prend en charge des validations gratuites de trimestres d’assurance vieillesse au titre des périodes d'apprentissage. Ces montants sont déterminés sur la base des données transmises par la DARES.
 
@@ -1177,9 +1176,8 @@ Le montant du versement complémentaire de cotisations d’assurance vieillesse 
 Le décret n° 2022-1473 du 25 novembre 2022 portant application de l'article 107 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022 prévoit la validation pour les années 2020 et 2021, au titre de la retraite de base des travailleurs indépendants, des artistes auteurs et des mandataires sociaux, d'un nombre de trimestres équivalent à la moyenne des trimestres validés par l'assuré concerné sur les années 2017, 2018 et 2019. Le FSV a été désigné pour en assurer la prise en charge sur une base forfaitaire.
 
 <!-- p. 58 -->
-<!-- entete-page: Néanmoins, des difficultés techniques n’ont pas permis d’intégrer au RGCU en 2025 la majorité des trimestres -->
 
-« Covid » susceptibles de bénéficier aux travailleurs indépendants. Ainsi, seules les périodes d’assurance attribuées en 2025 par la CNAV aux travailleurs indépendants ayant déposé une demande ont pu être prises en charge par le FSV, à hauteur de de 66 trimestres validés. La majeure partie des trimestres accordés au titre de cette mesure devrait être intégrée au RGCU en 2026.
+Néanmoins, des difficultés techniques n’ont pas permis d’intégrer au RGCU en 2025 la majorité des trimestres « Covid » susceptibles de bénéficier aux travailleurs indépendants. Ainsi, seules les périodes d’assurance attribuées en 2025 par la CNAV aux travailleurs indépendants ayant déposé une demande ont pu être prises en charge par le FSV, à hauteur de de 66 trimestres validés. La majeure partie des trimestres accordés au titre de cette mesure devrait être intégrée au RGCU en 2026.
 
 Par ailleurs, l’article 24 de la loi de financement pour 2025 prévoit la suppression du FSV et le transfert de ses missions à la CNAV. Depuis le 1er janvier 2026, il n’existe donc plus d’échanges financiers entre ces deux organismes. Dès lors, aucun enregistrement comptable ne pourra être effectué, à compter de l’exercice 2026, au titre de ces opérations dans les produits de la CNAV.
 
@@ -1214,18 +1212,16 @@ La loi du 9 août 2004 relative au service public de l’électricité et du gaz
 -d’« équivalents pension » au titre des autres assurés du régime spécial des IEG, qui à la date du 31 décembre 2005, sont encore actifs ou « préretraités » (au sens de la convention financière, les « pré-retraités » sont des assurés titulaires d’une pension de droit direct du régime spécial des IEG qui n’ont pas 60 ans ou ne remplissent pas les conditions pour bénéficier du taux plein sous le régime général), Dès lors que postérieurement au 1er janvier 2005, ils remplissent les conditions de liquidation au taux plein au régime général et sont titulaires d’une pension statutaire de droit direct aux IEG (flux). Les majorations de pensions de 10 % attribuées par la CNIEG aux parents de trois enfants sont prises en charge par la CNAV et compensées par la CNAF. La CNAV comptabilise une charge à payer au titre des prestations dont la date d’entrée en jouissance des droits est antérieure à la clôture de l’exercice et dont la liquidation par la CNAV interviendra l’exercice suivant.
 
 <!-- p. 61 -->
-<!-- entete-page: L’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 prévoit, -->
 
-à compter du 1er janvier 2022, le transfert du recouvrement des cotisations sociales de la CNIEG vers la branche recouvrement du régime général (Cf. article L. 213-1 du code de la sécurité sociale). Ainsi, l’ACOSS reverse à la CNAV, les cotisations des « actifs » qu’elle a recouvrées auprès des employeurs des IEG ainsi que les cotisations dues au titre des « préretraités », qu’elle détermine sur la base de leur dernier salaire d’activité. Les entreprises des IEG doivent à la CNAV un montant de cotisations identique à celui qui résulterait de l’affiliation des assurés des IEG au régime général. Or, ces cotisations sont établies sur la base de l’assiette du régime spécial des IEG, qui est plus étroite que celle du régime général. Afin de retrouver le rendement des cotisations de droit commun, la CNIEG applique par conséquent des taux majorés à l’assiette du régime spécial.
+L’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 prévoit, à compter du 1er janvier 2022, le transfert du recouvrement des cotisations sociales de la CNIEG vers la branche recouvrement du régime général (Cf. article L. 213-1 du code de la sécurité sociale). Ainsi, l’ACOSS reverse à la CNAV, les cotisations des « actifs » qu’elle a recouvrées auprès des employeurs des IEG ainsi que les cotisations dues au titre des « préretraités », qu’elle détermine sur la base de leur dernier salaire d’activité. Les entreprises des IEG doivent à la CNAV un montant de cotisations identique à celui qui résulterait de l’affiliation des assurés des IEG au régime général. Or, ces cotisations sont établies sur la base de l’assiette du régime spécial des IEG, qui est plus étroite que celle du régime général. Afin de retrouver le rendement des cotisations de droit commun, la CNIEG applique par conséquent des taux majorés à l’assiette du régime spécial.
 
 L’annexe comptable de la convention financière ACOSS/CNIEG/CNAV du 4 février 2005 prévoit que la CNIEG et la CNAV enregistrent dans les comptes de l’exercice clos les produits afférents aux cotisations de décembre. La CNAV enregistre en produit à recevoir le montant qui lui est notifié par la CNIEG au titre des cotisations exigibles au vu des déclarations des employeurs qui n’ont pas été réglées au cours de l’exercice. Par ailleurs, un avenant à cette convention financière a été signée entre la CNAV, l’ACOSS et la CNIEG le 4 janvier 2023 afin de prendre en considération le transfert du recouvrement des cotisations sociales recouvrées par la CNIEG vers la branche recouvrement du régime général. La modification de statut national du personnel des IEG issue du décret 2008-627 du 27 juin 2008 réduit à un an la durée minimale d'affiliation permettant à un agent d'ouvrir droit à une pension de retraite du régime spécial d'assurance vieillesse des Industries Electriques et Gazières. L'article 43 de l'Annexe III prévoit que l'intégralité des droits acquis est transférée aux régimes de droit commun (Régime général de base et Ircantec) pour les agents qui n'atteignent pas la durée minimale d'affiliation. Les cotisations, liées aux rétablissements dans les droits au régime général de base, sont enregistrées en droit constaté et le fait générateur est le versement de ces cotisations à l'URSSAF d'Ile de France. Toutefois, les cotisations versées pour des périodes postérieures à la réforme financière du régime spécial des Industries Electriques et Gazières (1er janvier 2005) ont déjà fait l'objet d'un versement au régime général pour constituer des droits au titre de l'adossement. Ces cotisations ne pouvant pas être annulées, elles seront déduites des cotisations reçues. Cela viendra en réduction de la régularisation annuelle déterminée lors de l'arrêté des comptes de chaque exercice. Afin de déterminer le montant de cet ajustement, le décompte des cotisations se fera de manière dissociée entre les périodes antérieures et postérieures au 1er janvier 2005. La part postérieure fera l'objet d'une mention dans l'accord de solde réciproque signé chaque année entre les deux organismes afin de justifier l'écart généré. Afin d’assurer la neutralité financière de l’adossement pour le régime général, la loi du 9 août 2004 a prévu le versement par la CNIEG d’une contribution exceptionnelle, forfaitaire et libératoire, appelée la soulte. Un arrêté du 31 janvier 2005 a fixé le montant de cette contribution à 7 649 M€. A fin 2024, l’intégralité du montant a été encaissée et enregistrée dans les comptes de la CNAV.
 
 L’article 15, XVI, 8° de la loi 2017-1836 du 30/12/2017 a modifié l’article L.640-1 du code de la sécurité sociale et a ainsi redéfini le périmètre d’affiliation des assurés au régime des professions libérales. Le champ des activités relevant de la Caisse interprofessionnelle d’assurance vieillesse des professions libérales (CIPAV) a ainsi évolué, pour ne plus retenir qu’une vingtaine de professions. Les professionnels libéraux ne relevant pas des autres sections de la Caisse nationale d’assurance vieillesse des professions libérales (professions dites « réglementées ») ou des professions limitativement énumérées à l’article L.640-1 du code de la sécurité sociale (professions dites « non réglementées »), relèvent de l’Assurance retraite du régime général, lorsque l’activité a été créée à compter du 1er janvier 2018 pour les micro-entrepreneurs ou à compter du 1er janvier 2019 pour les indépendants de droit commun. Parallèlement, les mêmes dispositions législatives permettaient aux entrepreneurs relevant des professions libérales non règlementées qui ont été affiliés à la CIPAV avant ces dates, d’exercer un droit d’option jusqu’au 31 décembre 2023 pour un rattachement au régime général.
 
 <!-- p. 62 -->
-<!-- entete-page: Un dispositif de compensation financière consécutif au mécanisme de transferts d’affiliations de 2019 à 2023 de -->
 
-la CIPAV au régime général est prévu par la loi de financement de la sécurité sociale pour 2018, mais subordonné à la production d’un rapport du Gouvernement au Parlement document les impacts notamment financiers et démographiques liés à cette compensation. Dans l’attente, aucune compensation à ce titre n’a été constatée dans les comptes au 31 décembre 2025 faute de rapport et de convention fixant son montant.
+Un dispositif de compensation financière consécutif au mécanisme de transferts d’affiliations de 2019 à 2023 de la CIPAV au régime général est prévu par la loi de financement de la sécurité sociale pour 2018, mais subordonné à la production d’un rapport du Gouvernement au Parlement document les impacts notamment financiers et démographiques liés à cette compensation. Dans l’attente, aucune compensation à ce titre n’a été constatée dans les comptes au 31 décembre 2025 faute de rapport et de convention fixant son montant.
 
 - Compte courant ACOSS
 
@@ -1236,7 +1232,8 @@ L’ACOSS assure la tenue du compte courant et gère la trésorerie de la CNAV. 
 Les titulaires de prestations légales domiciliés fiscalement en France pour l’établissement de l’impôt sur le revenu sont assujettis à la contribution sociale généralisée (CSG, au taux de 8,3%, 6,6% ou 3,8%), à la contribution au remboursement de la dette sociale (CRDS, au taux de 0,5 %) et à la contribution additionnelle de solidarité pour l’autonomie (CASA, au taux de 0,3 %) s’ils sont à la charge d’un régime obligatoire français d’assurance maladie. Les assurés qui perçoivent une prestation non contributive ou dont le revenu fiscal de référence est inférieur ou égal à un seuil en sont exonérés. L’assiette des prélèvements de ces trois contributions est constituée de l’ensemble des avantages sauf la Majoration pour Tierce Personne (MTP) et l’allocation veuvage. Les titulaires de prestations légales domiciliés fiscalement hors de France pour l’établissement de l’impôt sur le revenu sont assujettis à une cotisation d’assurance maladie (au taux de 3,2 %). Les titulaires qui reçoivent une pension non contributive en sont exonérés. Les retraités domiciliés fiscalement hors de France et relevant à titre obligatoire d’un régime français à l’assurance maladie sont eux assujettis au prélèvement suivant : Cotisation Assurance Maladie au taux de 3,2 % (COT AM) pour les retraites liées à une carrière salariée (et 7,1 % pour les retraites liées à une carrière indépendante). A compter du 1er avril 2019, il est mis fin au dispositif de précompte de la cotisation d’assurance volontaire maladie sur les pensions retraite. Les retraités s’acquittent désormais de la cotisation d’assurance volontaire maladie directement auprès de la CFE. La constatation des charges de prestations légales auxquelles ils se rapportent constitue le fait générateur de la comptabilisation des prélèvements sociaux précomptés à un compte de tiers. Dans le cadre de son compte courant avec les organismes de la branche retraite, la CNAV centralise les prélèvements sociaux précomptés dans la branche et les reverse à l’ACOSS mensuellement. A compter du 1er janvier 2024, pour les travailleurs indépendants du système d’information ASUR et du mois d’avril 2024 pour les travailleurs salariés et les travailleurs indépendants du système d’information OR  les cotisations et contributions sociales assises sur les pensions de retraite servies par les CARSAT, les CGSS et régimes intégrés à la CNAV (CCIP, CCILRT, CAMR), précomptées lors du versement des prestations aux assurés sociaux, sont déclarées au travers du vecteur déclaratif PASRAU à l’URSSAF Aquitaine, organisme en charge du recouvrement de ces précomptes. L’ACOSS reverse les prélèvements sociaux aux organismes bénéficiaires prévus par le code de la sécurité sociale.
 
 <!-- p. 63 -->
-<!-- entete-page: • Prélèvements à la source sur les pensions de retraite. -->
+
+Prélèvements à la source sur les pensions de retraite.
 
 A compter du 1er janvier 2019, l’impôt sur le revenu assis sur les salaires, pensions ou rentes viagères fait l’objet d’un prélèvement à la source (PAS) par le débiteur de ces revenus lors de leur paiement au contribuable. S’agissant des revenus de remplacement, les organismes du régime général servant les prestations sociales assujetties assurent ce prélèvement sur la base des taux d’imposition communiqués par l’administration fiscale. Le paiement des sommes dues au titre de la retenue à la source est effectué par prélèvement sur un compte central au Trésor ouvert à cet effet dans les livres de l’ACOSS. Contribution aux frais de gestion
 
@@ -1291,7 +1288,8 @@ Ce groupement a été créé par la convention constitutive du 21 février 2000 
 Ce groupement a pour objet de créer les conditions permettant à ses membres de remplir leurs obligations en matière d’information individuelle à l’égard de leurs assurés. Toutes les charges liées aux tâches d’intérêt commun de l’exercice sont couvertes par les contributions des membres proportionnellement au nombre d’assurés actifs relevant de chaque régime, tenant compte d’un coefficient de pondération lorsque les assurés actifs relèvent de plusieurs régimes obligatoires.
 
 <!-- p. 65 -->
-<!-- entete-page: ➢ Contribution au Fonds de Prospective et de Performance de la Sécurité Sociale (FPPSS) -->
+
+- Contribution au Fonds de Prospective et de Performance de la Sécurité Sociale (FPPSS)
 
 Le Fonds de Prospective et de Performance de la Sécurité Sociale (FPPSS) créé par l’article L.114-24 du code de la Sécurité Sociale et introduit par la Loi de Financement de la Sécurité Sociale 2012, a pour objet de financer des études et des actions concourant à la modernisation et à l’amélioration du service public de la Sécurité Sociale. Le décret n°2020-1107 du 03 septembre 2020 a doté ce fonds de deux millions d’euros. L’arrêté du 04 décembre 2020 précise en complément les modalités d'imputation des dépenses du fonds de prospective et de performance de la sécurité sociale sur les budgets des organismes de sécurité sociale contributeurs. La convention du 08 décembre 2022 signée avec chaque Direction Générale des Caisses Nationales précise l’engagement des parties et les circuits associés dans le cadre de la mise en œuvre des projets du Fonds dont l’UCANSS assure le paiement et les Caisses Nationales le financement. L’arrêté du 26 juin 2024 a abondé les dépenses du fonds de prospective et de performance de la sécurité sociale à hauteur de cinq millions d’euros. L’UCANSS assure par ailleurs le secrétariat du Comité de pilotage du fonds. Tableau récapitulatif des créances sur les autres organismes sociaux
 
@@ -1349,7 +1347,6 @@ En application de l’article L 131-7 du code de la sécurité sociale, les mesu
 Le décret n°2012-920 du 27 juillet 2012 précise dans le cadre de la politique de prévention et d’accompagnement du risque dépendance des personnes socialement fragilisées, la création d’un dispositif d’aide au maintien à domicile au bénéfice des fonctionnaires de l’État et des ouvriers de l’État retraités. Le décret 2018-64 du 2 février 2018 modifie le décret n°2012-920 et a pour objet de prolonger le mandat de gestion jusqu’au 31 décembre 2020. Le décret n° 2020-1815 du 30 décembre 2020 remplace le décret n° 2018-64 du 2 février 2018, il confie à la CNAV la gestion du dispositif d’aide au maintien à domicile des retraités de la fonction publique et de l’Etat pour une durée dont le terme est fixé au 31 décembre 2023. Le décret n°2023-1320 du 28 décembre 2023 remplace le décret n°2020-1815, dont le terme est fixé au 31 décembre 2026. Une convention financière conclue en date du 29 décembre 2023 entre la CNAV et l’État détermine les relations financières nécessaires au remboursement de ces dépenses à la CNAV. A cet égard, les dépenses engagées par la CNAV au titre de cette délégation de gestion s’élèvent à 1,8 M€ et sont prises en charge par l’Etat afin de respecter le principe de neutralité financière pour la CNAV. Le dispositif d’aide au maintien à domicile des retraités de la fonction publique d’Etat est adossé sur celui mis en en place par la CNAV pour les retraités du régime général.
 
 <!-- p. 67 -->
-<!-- entete-page: • Accompagnement à Domicile après Hospitalisation (ADH) -->
 
 Mise en œuvre par la CNAV depuis 2003, l’Aide au Retour à Domicile après Hospitalisation (ARDH) est une prestation attribuée aux retraités nécessitant une prise en charge spécifique, liée à une situation de fragilité particulière durant la période de convalescence après un passage en établissement de santé. Cette aide est initialement conçue pour favoriser le retour à domicile en proposant une offre de services (portage de repas, aides techniques, téléalarme, aide-ménagère, etc.) et vise à répondre aux difficultés que rencontre un retraité à la suite d’une hospitalisation, y compris en soins de suite et de réadaptation. Le dispositif a été repensé et fait l’objet d’une évolution. Ce dernier est désormais nommé « Accompagnement à Domicile après Hospitalisation » (ADH) dans un souci de cohérence et de lisibilité, afin de prendre en considération l’ouverture de son périmètre. La circulaire Cnav n°2023-31 du 21 décembre 2023 en définit les principes et modalités. Cette dernière annule et remplace la circulaire n°2011-13 du 3 février 2011. Sont susceptibles de bénéficier de l’ADH les assurés retraités :
 
@@ -1364,9 +1361,8 @@ Depuis le 1er janvier 2025, l’article 15 de la loi de financement de la sécur
 La Caisse d’amortissement de la dette sociale (CADES) a été créée par l’ordonnance n° 96-50 du 24 janvier 1996. L’article 9 de la LFSS pour 2011 prévoyait le transfert en 2011 à la CADES des déficits 2009-2010 des branches Maladie, Vieillesse et Famille du Régime Général ainsi que du FSV, et du déficit prévisionnel 2011 des branches Maladie et Famille. Cet article prévoyait également que la reprise des déficits des exercices 2011 et suivants de la CNAV et du FSV devait être assurée chaque année à compter de 2012, dans la limite de 10 milliards par an et de 62 milliards d’euros sur la période 2011-2018.
 
 <!-- p. 68 -->
-<!-- entete-page: L’article 26 de la LFSS pour 2016 avait permis à la CADES de financer dès 2016 le reliquat des déficits à -->
 
-reprendre. Ainsi, le décret n°2016-110 du 4 février 2016 relatif au transfert à la CADES des déficits du Régime Général et du FSV précisait les montants à répartir entre les branches. Enfin, la loi organique 2020-991 du 7 août 2020 a prévu d’organiser de nouveaux transferts (prévus à hauteur de 136 milliards d’euros) à la CADES afin de tenir compte de l’augmentation des dépenses induite par la crise sanitaire, et de la dette des régimes obligatoires de sécurité sociale. Le remboursement du déficit social est étalé dans le temps et la durée de la CADES est prolongée. La date de fin de remboursement de la dette portée par la CADES est ainsi repoussée de 2024 à 2033. Tout nouveau transfert de dette à la CADES sera accompagné d’une augmentation de ses recettes afin de ne pas accroître la durée d’amortissement de sa dette au‑delà du 31 décembre 2033. L’article 3 du décret n° 2021-40 du 19 janvier 2021 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général, du Fonds de solidarité vieillesse, de la Caisse nationale de retraites des agents des collectivités locales et des établissements publics de santé à effectuer en 2021 fixe le montant du transfert de la CADES pour la CNAV à hauteur de 1 625,6 M€. Le décret n°2022-23 du 11 janvier 2022 prévoit, compte tenu de la situation nette de la branche vieillesse à fin 2020, le remboursement de cette somme à la CADES. Par ailleurs, ce décret prévoyait en 2022 des versements de la CADES pour la CNAV à hauteur de 1 455,4 M€. Cette mesure a été annulée par le décret n° 2022-1724. De ce fait, le montant fixé pour la CNAV n’a pas été versé par la CADES. Le décret n°2022-1724 du 29 décembre 2022 annule le précédent transfert de dette du FSV à la CADES du 20 décembre 2022, initialement prévu par le décret n° 2022-23 du 11 janvier 2022, pour un montant de 1 200,8 M€. Le décret n° 2023-12 du 11 janvier 2023 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2023 fixe le montant du transfert de la Cades à la CNAV à hauteur de 1 716,6 M€. Le décret n° 2024-176 du 6 mars 2024 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2024 fixe le montant du transfert de la Cades à la CNAV à hauteur de 950,4 M€ au titre des opérations de reprise des déficits prévisionnels cumulés à fin 2022. Ce montant a été comptabilisé dans les fonds propres de la CNAV en 2024. Le décret n° 2024-952 du 23 octobre 2024 a permis de régulariser fin 2024 entre attributaires les transferts à la Cades des déficits du régime général et du FSV, sur la base des soldes nets cumulés à fin 2023 désormais connus. Cela n’a pas impacté les comptes de la CNAV.
+L’article 26 de la LFSS pour 2016 avait permis à la CADES de financer dès 2016 le reliquat des déficits à reprendre. Ainsi, le décret n°2016-110 du 4 février 2016 relatif au transfert à la CADES des déficits du Régime Général et du FSV précisait les montants à répartir entre les branches. Enfin, la loi organique 2020-991 du 7 août 2020 a prévu d’organiser de nouveaux transferts (prévus à hauteur de 136 milliards d’euros) à la CADES afin de tenir compte de l’augmentation des dépenses induite par la crise sanitaire, et de la dette des régimes obligatoires de sécurité sociale. Le remboursement du déficit social est étalé dans le temps et la durée de la CADES est prolongée. La date de fin de remboursement de la dette portée par la CADES est ainsi repoussée de 2024 à 2033. Tout nouveau transfert de dette à la CADES sera accompagné d’une augmentation de ses recettes afin de ne pas accroître la durée d’amortissement de sa dette au‑delà du 31 décembre 2033. L’article 3 du décret n° 2021-40 du 19 janvier 2021 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général, du Fonds de solidarité vieillesse, de la Caisse nationale de retraites des agents des collectivités locales et des établissements publics de santé à effectuer en 2021 fixe le montant du transfert de la CADES pour la CNAV à hauteur de 1 625,6 M€. Le décret n°2022-23 du 11 janvier 2022 prévoit, compte tenu de la situation nette de la branche vieillesse à fin 2020, le remboursement de cette somme à la CADES. Par ailleurs, ce décret prévoyait en 2022 des versements de la CADES pour la CNAV à hauteur de 1 455,4 M€. Cette mesure a été annulée par le décret n° 2022-1724. De ce fait, le montant fixé pour la CNAV n’a pas été versé par la CADES. Le décret n°2022-1724 du 29 décembre 2022 annule le précédent transfert de dette du FSV à la CADES du 20 décembre 2022, initialement prévu par le décret n° 2022-23 du 11 janvier 2022, pour un montant de 1 200,8 M€. Le décret n° 2023-12 du 11 janvier 2023 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2023 fixe le montant du transfert de la Cades à la CNAV à hauteur de 1 716,6 M€. Le décret n° 2024-176 du 6 mars 2024 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2024 fixe le montant du transfert de la Cades à la CNAV à hauteur de 950,4 M€ au titre des opérations de reprise des déficits prévisionnels cumulés à fin 2022. Ce montant a été comptabilisé dans les fonds propres de la CNAV en 2024. Le décret n° 2024-952 du 23 octobre 2024 a permis de régulariser fin 2024 entre attributaires les transferts à la Cades des déficits du régime général et du FSV, sur la base des soldes nets cumulés à fin 2023 désormais connus. Cela n’a pas impacté les comptes de la CNAV.
 
 L’article II octies de l’ordonnance n° 96-50 du 24 janvier 1996, introduit par l’article 48 de la loi de financement de la sécurité sociale pour 2026, prévoit une couverture par la CADES des déficits du régime général de sécurité sociale d’un montant de 15 Md€, réparti au prorata des déficits cumulés des exercices 2021 à 2024 de la branche vieillesse, et du déficit 2024 de la branche maladie.
 
@@ -1498,7 +1494,8 @@ cotisations détenues, dans les organismes locaux, à l’égard des travailleur
 Les restes à recouvrer diminuent, en valeur brute, de 1 163,5 M€, principalement en raison de l’opération d’apurement des créances prescrites prévue par le décret n° 2025-578 du 25 juin 2025 (cf. § 12.1). Cette opération a également impacté les dépréciations : la reprise des provisions correspondant à ces créances — précédemment dépréciées à 100 % — a suivi le même mouvement, contribuant ainsi à la baisse globale constatée.
 
 <!-- p. 76 -->
-<!-- entete-page: Les créances de cotisations ante ISU prescrites sont entièrement dépréciées et feront l’objet d’un enregistrement -->
+
+Les créances de cotisations ante ISU prescrites sont entièrement dépréciées et feront l’objet d’un enregistrement
 
 <!-- tableau id=p076-t092 pages=76 -->
 - **Titre** : en admission en non-valeur exceptionnelle en 2026 pour un montant de 136,4 M€. Le montant des produits à recevoir s’établit à 11 903 M€.
@@ -1783,7 +1780,8 @@ Au 31 décembre 2025, l’encours de la CNAV auprès de l’ACOSS s’élève à
 Cette dette s’élève à 1 590,1 M€ en 2025 dont 1 424,1 M€ au titre de la CSG, 105,5 M€ pour la CRDS, 10,6 M€ de cotisations maladie et 49,9 M€ pour la CASA. Cette dette correspond aux échéances de novembre et décembre 2025 dont les déclarations et le recouvrement à l’URSSAF Aquitaine interviendront en 2026 via le vecteur déclaratif PASRAU.
 
 <!-- p. 90 -->
-<!-- entete-page: Le tableau ci-dessous retrace l’évolution de ces prélèvements : -->
+
+Le tableau ci-dessous retrace l’évolution de ces prélèvements :
 
 <!-- tableau id=p090-t072 pages=90 -->
 - **Unité** : (en millions d'euros)
@@ -1967,9 +1965,8 @@ L’évolution du résultat net en 2025 est de - 2 982,6 M€. Cette diminution 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: Le nombre total de retraités au régime général en paiement au 31/12/2025 est de 15 567 450. Celui-ci a -->
 
-augmenté de 1,2 % par rapport à 2024. Les charges relatives aux prestations légales sont de 167 343,1 M€ en 2025 contre 160 930,9 M€ en 2024 soit une augmentation de 4 %. Cette évolution est le résultat de plusieurs facteurs :
+Le nombre total de retraités au régime général en paiement au 31/12/2025 est de 15 567 450. Celui-ci a augmenté de 1,2 % par rapport à 2024. Les charges relatives aux prestations légales sont de 167 343,1 M€ en 2025 contre 160 930,9 M€ en 2024 soit une augmentation de 4 %. Cette évolution est le résultat de plusieurs facteurs :
 
 - Revalorisations des pensions :
 
@@ -1988,7 +1985,6 @@ augmenté de 1,2 % par rapport à 2024. Les charges relatives aux prestations l�
 La réforme des retraites adoptée en 2023, instaurée à partir du 1er septembre 2023, recule progressivement l’âge de départ : l’âge légal de départ à la retraite passe de 62 à 64 ans et l’augmentation de la durée d’assurance issue de la réforme Touraine s’accélère. Au 1er septembre 2023, l’âge légal augmente de 3 mois et la durée d’assurance d’un trimestre. L’âge d’annulation de la décote reste à 67 ans. Aucun départ n’a donc été possible en 2023 entre octobre et décembre et en 2024 entre mai et juillet à l’âge légal, ce qui a induit une baisse du nombre de nouveaux retraités sur les deux précédents exercices. En 2025, l’effet mécanique de ce décalage se traduit au contraire par une hausse du nombre de nouveaux retraités, les générations ayant vu leur départ repoussé en 2023 et 2024 venant s’ajouter aux départs prévus initialement pour 2025. D’autres mesures impactent également les dépenses 2024 et 2025 : augmentation de la retraite minimale, accès facilité aux départs anticipés à la retraite, nouveaux droits familiaux, valorisation de l’activité et facilitation des départs à taux plein, amélioration des transitions activité-retraite, prévention de l’usure professionnelle.
 
 <!-- p. 97 -->
-<!-- entete-page: ▪ La MAJEX -->
 
 L’article 4 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites avait pour objectif d’assurer, à tous les nouveaux retraités bénéficiaires du minimum contributif et ayant une carrière complète, un montant total de retraite (y compris complémentaire) au moins égal à 85 % du Smic net, lors de l’attribution de leur retraite en 2008. Pour atteindre l’objectif initialement fixé en 2003, la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 (article 18) a prévu de majorer le montant du minimum contributif pour les retraités à compter du 1er septembre 2023. Les décrets n° 2023-752 et n° 2023-754 du 10 août 2023 définissent les modalités d’application de cette majoration exceptionnelle. La mise en paiement de la MAJEX s'est effectuée en plusieurs étapes :
 
@@ -2011,28 +2007,28 @@ L’article 4 de la loi n° 2003-775 du 21 août 2003 portant réforme des retra
 Dans le cadre de la mise en œuvre de la majoration exceptionnelle (MAJEX) pour l’année 2025, 52 000 nouveaux entrants sont intégrés dans le système ASUR dont 24 000 nouveaux bénéficiaires. En 2025, le montant constaté dans les comptes de la branche retraite au titre de la MAJEX s’élève à 850,7 M€ contre 958,2 M€ en 2024.
 
 <!-- p. 98 -->
-<!-- entete-page: ▪ Le recul de l’âge légal de départ à la retraite -->
+
+- Le recul de l’âge légal de départ à la retraite
 
 La réforme reporte l’âge légal d’ouverture des droits de 62 à 64 ans. Cet âge est progressivement relevé, à raison de trois mois par génération, à compter des assurés nés à partir du 1er septembre 1961. En 2024, le flux de nouveaux retraités est contenu par 3 mois pendant lesquels aucun assuré n’atteignait l’âge légal de départ à la retraite (de mai à juillet 2024). En 2025, l’effet se poursuit, avec une nouvelle période de décalage liée à la poursuite du relèvement progressif de l’âge légal, le décalage progressif de l’âge légal génère mécaniquement une augmentation du flux de nouveaux retraités, après deux années de ralentissement.
 
 - Mises à jour de l’EIRR : En 2025, les mises à jour EIRR ont eu un impact moins important qu’en 2024 sur les dépenses de l’OR. En effet, au cours de l’année, il y a eu une forte baisse des rappels ainsi qu’une stabilisation des indus. Ce résultat s’explique à la fois par la fin des opérations de traitement EIRR exceptionnel lié la clôture des traitements MAJEX. Les rappels relatifs au traitement de la MAJEX s’élèvent à 13,8 M€, tandis que les indus atteignent 1,1 M€. Ainsi en 2025, le montant annuel des rappels à la suite des mises à jour de l’EIRR est de 67 M€ et le montant annuel des indus s’élève à 17,1 M€ en 2025 Les charges de prestations légales de la branche retraite retracées dans le tableau précédent sont exprimées après déduction des indus constatés au cours de l’exercice.
 
 <!-- p. 99 -->
-<!-- entete-page: Droits propres -->
 
 Le nombre de titulaires de droits propres contributifs au 31 décembre 2025 s’élève à 14 899 930 soit une augmentation de 1,3 % par rapport au 31 décembre 2024 (où il s’élevait à 14 708 605) (hors retraités de la CAMR et y compris retraités bénéficiaires d’un second droit propre). En 2025, parmi l’ensemble des dépenses rattachées aux droits propres, les pensions représentent 93,5 % des dépenses, les majorations 3,8 % et le minimum vieillesse 2,7 %. En 2025, les prestations versées au titre des droits propres ont augmenté de 4,2 % par rapport à 2024 et s’élèvent à 153 075,6 M€. Le nombre de liquidations au cours de l’année et plus particulièrement le nombre d’entrants (retraités en paiement au 31 décembre 2025 dont le 1er paiement a eu lieu au cours de l’année 2025) explique l’évolution dynamique du nombre de retraités en paiement au 31/12/2025. En 2025, le nombre d’entrants a augmenté de 7,8 % (ils étaient 700 898 contre 650 429 en 2024). Avec la réforme de 2023 entrée en vigueur au 1er septembre 2023, l’âge légal de départ à la retraite a été progressivement relevé de 62 à 64 ans à raison de trois mois par génération à compter des assurés nés le 1er septembre 1961. L’âge d’obtention automatique du taux plein (annulation de la décote) reste fixé à 67 ans pour l’ensemble des générations depuis le 1er janvier 2022. En 2025, ce sont principalement les assurés des générations antérieures à 1963 et plus particulièrement la génération 1962 qui entrent au régime général en tant que nouveaux retraités. Pour les générations 1963 et suivantes, ce sont des retraités qui entrent en tant que nouveaux retraités par le biais d’un départ en retraite anticipée.
 
 Au cours de l’année 2025, 505 611 décès ont été enregistrés. Le nombre de décès est en légère augmentation (+ 1,4 %) par rapport à ceux enregistrés au cours de l’année 2024 (498 613). Droits dérivés En 2025, les prestations versées au titre des droits dérivés s’élèvent à 14 230,9 M€ soit une augmentation de 2,2 % par rapport à 2024. Les prestataires titulaires de droits dérivés sont au nombre de 2 798 312 au 31 décembre 2025, et demeurent relativement stables par rapport au 31 décembre 2024 (où ils s’élevaient à 2 798 293). En 2025, les prestations versées au titre des dépenses de droits dérivés (hors majorations PR) ont augmenté de 2,3 % par rapport à 2024 et s’élèvent à 13 325 M€. Les pensions de réversion représentent 99 % de l’ensemble des dépenses des droits dérivés. Les droits dérivés ont été revalorisés de la même manière que les droits personnels en 2025. Ainsi, le montant mensuel moyen de base des pensions de réversion (hors majoration pensions de réversion) servi au 31/12/2025 est de 381,8 € et a évolué de 2,3 % par rapport au montant mensuel moyen servi au 31/12/2024 (373,1 €). En neutralisant les revalorisations de 2025 qui étaient pour rappel de 2,2 % au 1er janvier 2025, le montant moyen est ramené à 373,6 €, légèrement plus élevé +0,1 % que celui servi au 31 décembre 2024. En 2025, la pension moyenne des nouveaux entrants est inférieure de 2 % par rapport au montant servi aux bénéficiaires d’une pension de réversion en paiement au 31/12/2025 (381,8 €).
 
 <!-- p. 100 -->
-<!-- entete-page: Par ailleurs, le montant moyen de la pension des entrants est plus faible que celui des sortants (374,3 € pour -->
 
-les entrants contre 377,5 € pour les sortants), le nombre d’entrants étant par ailleurs en légère hausse en 2025 (+0,9%). L’évolution des dépenses au titre des pensions de réversion (+2,3 %) s’explique par l’évolution du montant moyen servi (+2,3 %) conjuguée à une légère hausse des effectifs (+0,1%). Allocations et majorations Parmi ces allocations et majorations :
+Par ailleurs, le montant moyen de la pension des entrants est plus faible que celui des sortants (374,3 € pour les entrants contre 377,5 € pour les sortants), le nombre d’entrants étant par ailleurs en légère hausse en 2025 (+0,9%). L’évolution des dépenses au titre des pensions de réversion (+2,3 %) s’explique par l’évolution du montant moyen servi (+2,3 %) conjuguée à une légère hausse des effectifs (+0,1%). Allocations et majorations Parmi ces allocations et majorations :
 
 -La majoration pour enfants de 10% (droits propres et droits dérivés, article L.351-12) est de 5 338,7 M€ en 2025 contre 5 170 M€ en 2024. - Les charges au titre de la majoration de l’ancien article L. 814-2, de l’allocation de l’article L. 815-1 (allocation de solidarité pour les personnes âgées : ASPA) et de l’allocation supplémentaire de l’ancien article L. 815-2 s’élèvent à 4 251,2 M€. L'article L. 815-11 du code de la sécurité sociale dispose que : "dans tous les cas, les arrérages versés sont acquis aux bénéficiaires sauf lorsqu'il y a fraude, absence de déclaration du transfert de leur résidence hors du territoire métropolitain ou des collectivités mentionnées à l'article L. 751-1, absence de déclaration des ressources ou omission de ressources dans les déclarations". Le montant des exonérations automatiques ainsi prévues par la loi est intégré dans les charges relatives à l’ASPA. - Les charges relatives aux majorations pour tierce personne (classées en droits propres) sont de 242,8 M€ en 2025. Prestations légales veuvage Le montant des dépenses de l’assurance veuvage versées s’élève à 39,5 M€ en 2025 soit une diminution de 15,2 % par rapport à 2024. Pour rappel, le montant mensuel de l’allocation veuvage est forfaitaire : 713,17 € au 1er janvier 2025 (contre 697,82 € au 1er janvier 2024). Ce montant intégral de l’allocation n’est dû que si le total de l’allocation et des ressources personnelles du conjoint survivant ne dépasse pas le plafond fixé (montant trimestriel de 2 674,39 € depuis le 1er janvier 2025). Le montant de l’allocation veuvage a été revalorisé de 2,2 % au 1er janvier 2025.
 
 <!-- p. 101 -->
-<!-- entete-page: Le tableau ci-après décrit la ventilation par organisme des charges de prestations légales pour les exercices -->
+
+Le tableau ci-après décrit la ventilation par organisme des charges de prestations légales pour les exercices
 
 <!-- tableau id=p101-t080 pages=101 -->
 - **Titre** : 2025 et 2024, en précisant leur part dans le total des charges de prestations légales de la branche.
@@ -2246,9 +2242,8 @@ Les charges d’annulations de versement de cotisations de la branche ont baiss�
 La loi de 2010-1330 portant réforme des retraites (loi n° 2010-1330) a mis fin au dispositif de validation de services. Seuls les fonctionnaires titularisés au plus tard le 1er janvier 2013 peuvent demander une validation de services. Afin d’évaluer le volume financier des transferts entre régimes au titre de ce dispositif qui pourraient avoir lieu au cours des prochaines années, le nombre de fonctionnaires susceptibles de pouvoir encore bénéficier d’une validation de services au sein des régimes spéciaux a fait l’objet d’une première estimation. Le traitement des demandes pour les deux principaux régimes relève de chaque employeur (ministère, établissement de santé, collectivité locale). De fait, les projections d’activité et des transferts à venir sont conditionnées par le traitement de ces dossiers et leur étalement dans le temps.
 
 <!-- p. 107 -->
-<!-- entete-page: Informations complémentaires communiquées par la CNRACL concernant le volume de dossiers pour la fonction -->
 
-publique territoriale et hospitalière. Il existe deux composantes du stock de demandes de validation de services à traiter :
+Informations complémentaires communiquées par la CNRACL concernant le volume de dossiers pour la fonction publique territoriale et hospitalière. Il existe deux composantes du stock de demandes de validation de services à traiter :
 
 -Les demandes en cours de traitement auprès de la CNRACL - Les demandes déposées auprès des employeurs et qui n’ont pas encore été transmises à la CNRACL. Concernant la première composante, selon les informations communiquées par la CNRACL, 1 233 dossiers sont en attente de traitement au 31/12/2025. La caisse estime que 70,5 % de ces dossiers donneront lieu à facturation réelle auprès du régime général soit 869 dossiers. A ces dossiers s’ajoutent 5 382 dossiers pour lesquels un devis a été notifié aux fonctionnaires et sont en attente de réponse. Ces derniers sont pris en compte dans la provision constituée par la branche retraite du régime général. En effet, la CNAV comptabilise une provision pour les dossiers d’annulations de versement en instance de traitement à la clôture au sein de la branche retraite, c’est-à-dire les dossiers pour lesquels le régime spécial s’est prononcé sur l’admission du fonctionnaire au dispositif de validation de service et a transmis au régime général une demande d’estimation du montant de cotisations à reverser (Cf. notes 2 et 17). Concernant la seconde composante, la CNRACL estime que parmi les demandes encore en traitement dans les différentes collectivités, aucune n’est susceptible d’être retournée à la caisse nationale à partir de 2026.
 
@@ -2364,9 +2359,8 @@ Les contributions nationales de la branche s’élèvent à 515,3 M€ et sont c
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Les achats et autres charges de gestion administrative pour 399,7 M€ sont constitués des approvisionnements -->
 
-en eau, énergie et consommables (11,8 M€), des autres charges externes (188,3 M€), des impôts et taxes (85,6 M€), de la valeur comptable des éléments d’actifs cédés (0,6 M€), des autres charges de gestion courante (18,9 M€) et des dotations aux amortissements et provisions (94,5 M€). La diminution en 2025 (-20,5 M€) est liée à la baisse des autres charges externes (-10,7 M€), des dotations aux amortissements, dépréciations et provisions (-5,3 M€), des achats non stockés (-2,8 M€), des valeurs comptables d’éléments d’actifs cédés (-4,8 M€), toutefois compensée par une augmentation des impôts, taxes et versements assimilés (+ 2,5 M€), et des autres charges de gestion courantes (+0,5 M€), Parmi les autres charges externes, la rubrique "Divers" (107 M€) comprend principalement des charges liées à l’assistance technique, de prestations informatiques ainsi que d’autres services divers. Ces charges représentent la part significative de la diminution de ce poste.
+Les achats et autres charges de gestion administrative pour 399,7 M€ sont constitués des approvisionnements en eau, énergie et consommables (11,8 M€), des autres charges externes (188,3 M€), des impôts et taxes (85,6 M€), de la valeur comptable des éléments d’actifs cédés (0,6 M€), des autres charges de gestion courante (18,9 M€) et des dotations aux amortissements et provisions (94,5 M€). La diminution en 2025 (-20,5 M€) est liée à la baisse des autres charges externes (-10,7 M€), des dotations aux amortissements, dépréciations et provisions (-5,3 M€), des achats non stockés (-2,8 M€), des valeurs comptables d’éléments d’actifs cédés (-4,8 M€), toutefois compensée par une augmentation des impôts, taxes et versements assimilés (+ 2,5 M€), et des autres charges de gestion courantes (+0,5 M€), Parmi les autres charges externes, la rubrique "Divers" (107 M€) comprend principalement des charges liées à l’assistance technique, de prestations informatiques ainsi que d’autres services divers. Ces charges représentent la part significative de la diminution de ce poste.
 
 <!-- tableau id=p111-t304 pages=111 -->
 - **Titre** : Le tableau ci-dessous détaille la répartition des charges de personnel et leur évolution entre 2024 et 2025 :
@@ -2396,9 +2390,8 @@ Les produits de cotisations sociales comprennent les éléments suivants, lesque
 - COTISATIONS DES ACTIFS Ainsi, la rubrique « cotisations des actifs » qui s’élève à 113 453,9 M€ présente une augmentation de 2,7 %. Les cotisations des actifs sont constituées des cotisations sociales des salariés pour 106 252,3 M€ et des cotisations sociales des non-salariés pour 7 201,6 M€. Les cotisations sociales des salariés enregistrent en 2025 une progression sensible en comparaison à 2024. En 2025, la croissance des cotisations est principalement tirée par les effets favorables des mesures de la LFSS 2025. En effet, hors effets de ces nouvelles mesures, l’évolution des recettes de cotisations sociales obère un ralentissement comparativement à celle de 2024 (+ 2,6%) dans un contexte d’incertitude politique et internationale pénalisant la reprise de la croissance économique, tirée pour l’essentiel par la consommation et l’investissement privée. Les cotisations des salariés augmentent globalement de 2,5% contre 6,1 % en 2024. Côté secteur privé, l’écart entre l’évolution des cotisations et celle de la masse salariale (+ 1,8 %) est à mettre au crédit de la mesure des allègements de cotisations sociales portée dans la LFSS pour 2025.
 
 <!-- p. 113 -->
-<!-- entete-page: Côté secteur public, le niveau des cotisations de l’année 2024 était nettement impacté par l’attribution de 5 points -->
 
-d’indice aux agents à compter du 1er janvier et par l’effet en année pleine de la revalorisation du point d’indice de juillet 2023. Enfin, pour les autres catégories de cotisants, le rendement global des cotisations augmente moins vite qu’en 2024. Pour les non-salariés les cotisations progressent de 5,1 % en 2025 contre 6,5 % en 2024. Pour rappel, les taux de cotisations d’assurance vieillesse applicables dans la limite du plafond de la sécurité sociale ont été progressivement augmentés par le décret de juillet 2012 (+0,1 point) puis par la loi du 20 janvier 2014 (+0,1 point). Pour 2025, le plafond de la sécurité sociale appliqué pour la détermination des cotisations vieillesse du régime général s’établit à 47 100 € en valeur annuelle (et 3 925 € en valeur mensuelle).
+Côté secteur public, le niveau des cotisations de l’année 2024 était nettement impacté par l’attribution de 5 points d’indice aux agents à compter du 1er janvier et par l’effet en année pleine de la revalorisation du point d’indice de juillet 2023. Enfin, pour les autres catégories de cotisants, le rendement global des cotisations augmente moins vite qu’en 2024. Pour les non-salariés les cotisations progressent de 5,1 % en 2025 contre 6,5 % en 2024. Pour rappel, les taux de cotisations d’assurance vieillesse applicables dans la limite du plafond de la sécurité sociale ont été progressivement augmentés par le décret de juillet 2012 (+0,1 point) puis par la loi du 20 janvier 2014 (+0,1 point). Pour 2025, le plafond de la sécurité sociale appliqué pour la détermination des cotisations vieillesse du régime général s’établit à 47 100 € en valeur annuelle (et 3 925 € en valeur mensuelle).
 
 <!-- tableau id=p113-t195 pages=113 -->
 |  | Part plafonnée | Part déplafonnée | Total |
@@ -2496,7 +2489,8 @@ Le produit des cotisations relatif à l’année de validité 2025 de 5 440,1 M�
 En application de la convention financière CNAF/CNAV signée le 16 décembre 2008, les cotisations d’AVPF comptabilisées au titre des années de validité antérieures à 2025 qui sont réputées non prescrites (2022, 2023 et 2024) ont fait l’objet de régularisations au regard des cotisations réelles (cotisations notifiées par les organismes de la branche famille).
 
 <!-- p. 117 -->
-<!-- entete-page: Ces régularisations ont consisté à constater une majoration des produits à recevoir de l’exercice pour un montant -->
+
+Ces régularisations ont consisté à constater une majoration des produits à recevoir de l’exercice pour un montant
 
 <!-- tableau id=p117-t106 pages=117 -->
 - **Titre** : total de 119,4 M€. Le tableau ci-après décompose, par nature et année de validité, les produits de cotisations d’AVPF comptabilisés en 2025 :
@@ -2534,7 +2528,8 @@ L’évolution de la prise en charge des cotisations par le FSV est de + 627 M�
 -Des cotisations au titre des périodes de chômage de l’exercice pour 555,1 M€ essentiellement due à la hausse du SMIC de + 1,9 %, et liée à la hausse des effectifs pris en charge de 3,5 %, - De la prise en charge des périodes d’arrêts de travail 2025 pour un montant de + 99,7 M€, - Des régularisations de cotisations sur les années antérieures au titre des périodes de volontariat civil, chômage, d’activité partielle, d’apprentissage et de périodes d’arrêts de travail pour un montant en progression de + 21,3 M€.
 
 <!-- p. 118 -->
-<!-- entete-page: Cette progression est compensée par la diminution des postes suivants : -->
+
+Cette progression est compensée par la diminution des postes suivants :
 
 -De la prise en charge des trimestres au titre de la formation professionnelle de - 47,9 M€, - De la prise en charge des périodes d’apprentissages de l’exercice pour - 2 M€.
 
@@ -2740,7 +2735,8 @@ Le tableau ci-dessous précise la situation au 31 décembre 2025 des encours sur
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: • Aides individuelles -->
+
+Aides individuelles
 
 Le montant des engagements hors bilan pour prestations extra-légales sur les exercices 2026 et 2027 s’élève à 145,4 M€ :
 
@@ -2768,16 +2764,16 @@ La loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité social
 -La fin du « droit d’option » intervenant au 31 décembre 2023, l’information précise sur l’ampleur de l’usage de ce dispositif et le niveau exact des engagements transférés de la CNAVPL/CIPAV vers le RG/RCI ne pouvaient être calculés qu’après cette date ;
 
 <!-- p. 127 -->
-<!-- entete-page: -Des évolutions du cadre législatif et réglementaire de l’assiette des cotisations et contributions des -->
 
-travailleurs non-salariés, ainsi que diverses dispositions de la loi du n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 (dite « réforme » des retraites) emportant modification de paramètres majeurs du calcul des retraites, et partant de l’équilibre financiers des régimes, appelaient prise en compte de ces éléments nouveaux dans une perspective globale d’équilibre financier de long terme, impactant le cadre de compensation ; - La conjoncture particulière d’une absence d’instance de gouvernance au sein de la CIPAV, jusqu’à début 2026, qui ne permettait pas la tenue d’une une concertation et une prise de décision telle que voulue par le Législateur. En effet, la loi prévoit que les parties prenantes devront s’accorder sur une convention définissant les modalités de compensation financière. En l’absence de ces éléments prévus par la loi, la CNAV n’a pas été en mesure à la clôture du présent exercice de procéder à une évaluation fiable d’un éventuel impact financier. Concernant spécialement le « droit d’option », la CNAV a enregistré à la clôture de l’exercice 440 demandes d’assurés, dont 423 actifs au moment du dépôt de la demande de droit d’option, tel qu’il résulte des éléments transmis par la CIPAV, auprès de qui les demandes étaient formulées. Sous réserve d’échanges et de vérifications en cours auprès de l’ACOSS, confirmant le statut d’affiliation des personnes concernées, et compte tenu d’un dénombrement de l’ensemble des professionnels libéraux non réglementés recensés au 31 décembre 2025, évalué à 1 075 951 entrepreneurs, il peut être déterminé avec un degré de certitude élevé que l’impact financier de ces affiliations liées au « droit d’option » sera négligeable et ne présente pas de caractère significatif.
+- Des évolutions du cadre législatif et réglementaire de l’assiette des cotisations et contributions des travailleurs non-salariés, ainsi que diverses dispositions de la loi du n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 (dite « réforme » des retraites) emportant modification de paramètres majeurs du calcul des retraites, et partant de l’équilibre financiers des régimes, appelaient prise en compte de ces éléments nouveaux dans une perspective globale d’équilibre financier de long terme, impactant le cadre de compensation ; - La conjoncture particulière d’une absence d’instance de gouvernance au sein de la CIPAV, jusqu’à début 2026, qui ne permettait pas la tenue d’une une concertation et une prise de décision telle que voulue par le Législateur. En effet, la loi prévoit que les parties prenantes devront s’accorder sur une convention définissant les modalités de compensation financière. En l’absence de ces éléments prévus par la loi, la CNAV n’a pas été en mesure à la clôture du présent exercice de procéder à une évaluation fiable d’un éventuel impact financier. Concernant spécialement le « droit d’option », la CNAV a enregistré à la clôture de l’exercice 440 demandes d’assurés, dont 423 actifs au moment du dépôt de la demande de droit d’option, tel qu’il résulte des éléments transmis par la CIPAV, auprès de qui les demandes étaient formulées. Sous réserve d’échanges et de vérifications en cours auprès de l’ACOSS, confirmant le statut d’affiliation des personnes concernées, et compte tenu d’un dénombrement de l’ensemble des professionnels libéraux non réglementés recensés au 31 décembre 2025, évalué à 1 075 951 entrepreneurs, il peut être déterminé avec un degré de certitude élevé que l’impact financier de ces affiliations liées au « droit d’option » sera négligeable et ne présente pas de caractère significatif.
 
 - Indemnités de départ à la retraite L'engagement traduit l'obligation des organismes de la branche retraite, à la clôture de l'exercice, de devoir verser dans le futur des indemnités de départ à la retraite à leurs salariés en activité au cours de l'exercice. Le montant est calculé à partir des données issues de la paie arrêtées au 30 septembre 2025. Il est déterminé par l'UCANSS par la voie d'un calcul actuariel en fonction de l'âge, de l'ancienneté et de la rotation des effectifs. Pour 2025, son montant s'élève à 98,4 M€ au titre des organismes de la branche retraite pris ensemble (98,6 M€ en 2024). On constate en 2025 une baisse du montant de l'engagement d'indemnités de départ à la retraite de -0,2 M€ soit -0,2 %.
 
 - Crédit-bail En 2025, les engagements liés aux redevances de crédit-bail sont non significatifs pour l’ensemble des caisses.
 
 <!-- p. 128 -->
-<!-- entete-page: ➢ Contrats de location simple -->
+
+- Contrats de location simple
 
 Le tableau ci-dessous retrace les redevances ou loyers restant à couvrir jusqu'à la fin des contrats souscrits par les organismes de la branche retraite. Au 31 décembre 2025, les loyers restant à payer s'élèvent à 61,6 M€.
 
@@ -2921,9 +2917,9 @@ Le tableau ci-dessous retrace la répartition des effectifs (données en nombre 
 <!-- /sommaire -->
 
 <!-- p. 136 -->
-<!-- entete-page: 5.7 LA CIPAV (CAISSE INTERPROFESSIONNELLE DE PREVOYANCE ET D’ASSURANCE VIEILLESSE) ................................... 186 -->
 
 <!-- sommaire -->
+  - 5.7 LA CIPAV (CAISSE INTERPROFESSIONNELLE DE PREVOYANCE ET D’ASSURANCE VIEILLESSE) — p. 186
   - 5.8 L’ACOSS (AGENCE CENTRALE DES ORGANISMES DE SECURITE SOCIALE) — p. 187
   - 5.9 LA COMPENSATION DEMOGRAPHIQUE GENERALISEE — p. 188
   - 5.10 CAISSE DE PREVOYANCE ET DE RETRAITE DU PERSONNEL FERROVIAIRE — p. 189
@@ -2971,9 +2967,9 @@ Le tableau ci-dessous retrace la répartition des effectifs (données en nombre 
 <!-- /sommaire -->
 
 <!-- p. 137 -->
-<!-- entete-page: 19.9.2 CSG/CRDS/CASA précomptées sur prestations .............................................................................. 213 -->
 
 <!-- sommaire -->
+    - 19.9.2 CSG/CRDS/CASA précomptées sur prestations — p. 213
     - 19.9.3 Comptes courants des organismes de la branche — p. 215
     - 19.9.4 CNAF ;Caisse NatioŶale d’AlloĐatioŶs FaŵilialesͿ — p. 216
     - 19.9.5 CPSTI (Conseil de la Protection Sociale des Travailleurs Indépendants) — p. 216
@@ -3032,9 +3028,8 @@ Le tableau ci-dessous retrace la répartition des effectifs (données en nombre 
 <!-- /sommaire -->
 
 <!-- p. 138 -->
-<!-- entete-page: NOTE N°Ϯϱ. – PRODUITS DE GESTION COURANTE ......................................................................................... Ϯϰϯ -->
 
-###### NOTE N°Ϯϲ. - RESULTAT FINANCIER ............................................................................................................... Ϯϰϰ NOTE N°Ϯϴ. - LES ENGAGEMENTS HORS BILAN.............................................................................................. Ϯϰϱ
+NOTE N°Ϯϱ. – PRODUITS DE GESTION COURANTE ......................................................................................... Ϯϰϯ NOTE N°Ϯϲ. - RESULTAT FINANCIER ............................................................................................................... Ϯϰϰ NOTE N°Ϯϴ. - LES ENGAGEMENTS HORS BILAN.............................................................................................. Ϯϰϱ
 
 28.1 ENGAGEMENTS HORS BILAN REÇUS .............................................................................................................. 245 28.2 ENGAGEMENTS HORS BILAN DONNES ........................................................................................................... 245 28.2.1 Prestations légales ........................................................................................................................ 245 28.2.2 Action sanitaire et sociale ............................................................................................................. 245 28.2.3 Compensation financière avec la CIPAV ........................................................................................ 246 28.2.4 Gestion administrative .................................................................................................................. 247 NOTE N°Ϯϵ. – REPARTITION DES EFFECTIFS ................................................................................................... Ϯϰϵ GLOSSAIRE  .................................................................................................................................................. ϮϱϬ
 
@@ -3309,9 +3304,8 @@ Le tableau ci-dessous retrace la répartition des effectifs (données en nombre 
 ### ANNEXE ______
 
 <!-- p. 149 -->
-<!-- entete-page: NOTE N°1. - PRESENTATION DE LA CAISSE NATIONALE D’ASSURANCE -->
 
-#### VIEILLESSE
+#### NOTE N°1. - PRESENTATION DE LA CAISSE NATIONALE D’ASSURANCE VIEILLESSE
 
 La Caisse nationale d’assurance vieillesse (CNAV) gère, au niveau national, la branche vieillesse et veuvage, dénommée ci-après « branche retraite » du régime général de la sécurité sociale. La CNAV, établissement public à caractère administratif, remplit une triple fonction :
 
@@ -3322,7 +3316,8 @@ La Caisse nationale d’assurance vieillesse (CNAV) gère, au niveau national, l
 - En outre, conformément à l’article L. 215-1 du code de la sécurité sociale, la CNAV exerce les autres missions suivantes : l’enregistrement et le contrôle des données nécessaires à la détermination des droits à retraite des assurés du régime général, ainsi que l’information et le conseil aux assurés et aux employeurs sur la législation vieillesse. Dans le cadre de l’action sociale, elle accompagne les assurés fragilisés par un problème de santé ou de perte d’autonomie. La branche retraite est composée de vingt organismes : la caisse nationale d’assurance vieillesse (CNAV), qui pilote quinze caisses d’assurance retraite et de la santé au travail (CARSAT) et quatre caisses générales de sécurité sociale (CGSS) compétentes en matière d’assurance vieillesse pour les départements d’outre-mer. Les CARSAT et CGSS sont des organismes de droit privé chargés d'une mission de service public, qui ont pour principales missions de préparer et payer les retraites, d’accompagner les assurés fragilisés par un problème de santé ou de perte d’autonomie (action sociale) et, par ailleurs, au titre de la branche des accidents du travail et maladies professionnelles, de prévenir les risques professionnels et d’assurer la santé et la sécurité au travail. Les comptes de la CNAV retracent les avances et dotations des fonds nationaux d’assurance vieillesse, d’action sociale et de gestion administrative, qui couvrent les dépenses des organismes ayant le même objet. Les comptes incluent également les dépenses de la CNAV en tant qu’organisme régional et les opérations financières entre la branche et l’État, les autres régimes, les branches, les caisses nationales et les fonds de financement du risque vieillesse.
 
 <!-- p. 150 -->
-<!-- entete-page: LES COMPTES ANNUELS DE LA CNAV - ETABLISSEMENT PUBLIC -->
+
+#### LES COMPTES ANNUELS DE LA CNAV - ETABLISSEMENT PUBLIC
 
 Les comptes de la CNAV, établissement public à caractère administratif de l’État, sont établis à la fois toutes gestions comptables confondues et par gestion comptable, ce qui permet de suivre, de manière distincte, les opérations afférentes :
 
@@ -3333,7 +3328,8 @@ Les comptes de la CNAV, établissement public à caractère administratif de l�
 -Au fonds dépourvu de la personnalité juridique dans le cadre duquel la CNAV assure la gestion du régime spécial d’assurance vieillesse des « Chemins de fer secondaires d’intérêt général, des chemins de fer d’intérêt local et des tramways » prévu à l’article L. 715-1 du code de la sécurité sociale (Fonds Spécial d’Assurance Vieillesse des « chemins de fer secondaires »).
 
 <!-- p. 151 -->
-<!-- entete-page: NOTE N°2. - REGLES ET METHODES COMPTABLES -->
+
+#### NOTE N°2. - REGLES ET METHODES COMPTABLES
 
 L’article LO.111-3-17 du code de la sécurité sociale (CSS) dispose que « les comptes des régimes et organismes de sécurité sociale doivent être réguliers, sincères et donner une image fidèle de leur patrimoine et de leur situation financière ». Les principaux textes constitutifs des normes comptables de la branche retraite sont les suivants :
 
@@ -3367,7 +3363,8 @@ Il est à noter que pour les logiciels transférés dans la cadre de la reprise 
 Depuis le 1er janvier 2007, les immobilisations sont comptabilisées par composants, les immobilisations acquises antérieurement à cette date ont été reclassées. La méthode de la réallocation des valeurs nettes comptables a été utilisée. Cette méthode consiste à réallouer les valeurs nettes comptables actuelles pour reconstituer les composants de l’actif. Cette ventilation est appliquée aux valeurs brutes et aux amortissements constatés qui constituent les nouvelles bases amortissables. Cette méthode n’a pas eu d’impact sur les capitaux propres (Avis du Comité d’urgence n° 2003-E) et est conforme aux préconisations du Haut Conseil interministériel de la comptabilité des organismes de sécurité sociale.
 
 <!-- p. 153 -->
-<!-- entete-page: Pour les organismes de sécurité sociale du régime général, les huit composants suivants ont été retenus : -->
+
+Pour les organismes de sécurité sociale du régime général, les huit composants suivants ont été retenus :
 
 -Structure et ouvrages assimilés - Agencements et aménagements intérieurs - Menuiseries extérieures - Chauffage, VMC, climatisation, extracteur d’air - Étanchéité et ravalement avec amélioration - Électricité, câblage, transmission communication - Plomberie/sanitaire - Ascenseurs Les durées d’amortissement utilisées sont celles appliquées initialement à l’immeuble pour le composant « structure », c’est-à-dire 25 ans pour les biens acquis depuis janvier 2002 et 50 ; 75 et 100 ans pour les biens acquis avant janvier 2002 et sont de 10 ans pour les autres composants. Pour les autres immobilisations, les durées d’amortissement sont les suivantes :
 
@@ -3461,9 +3458,8 @@ Ainsi, à compter de 2019, la revalorisation annuelle des pensions de retraite e
 Les « indus au décès » correspondent aux excédents de versement faits à l’assuré, aux opposants ou aux organismes sociaux après la mensualité correspondant à la date du décès du prestataire. Ils sont mis en recouvrement après la clôture du compte du prestataire et après calcul du montant des différents types d’excédents de versement après décès. Pour les indus relevant du régime des travailleurs indépendants, il n’est pas fait de différence entre indus vivant et décès. Le recouvrement des indus est réalisé en application l’article L. 355-3 du code de la sécurité sociale. Le suivi des indus est réalisé de manière extra-comptable via l’Outil de Suivi Comptable et Administratif des Indus Retraite (OSCAR). Le recouvrement des indus est réalisé en application de l’article L. 355-3 du code de la sécurité sociale.
 
 <!-- p. 156 -->
-<!-- entete-page: Les recouvrements sur succession correspondent aux créances à récupérer à la suite du décès de -->
 
-prestataires (ou de leurs conjoints) qui percevaient l’ASPA (article L. 815-1), l’allocation supplémentaire (ex-article L. 815-2) ou l’ASI (article L. 815-24). Ces créances sont mises en recouvrement :
+Les recouvrements sur succession correspondent aux créances à récupérer à la suite du décès de prestataires (ou de leurs conjoints) qui percevaient l’ASPA (article L. 815-1), l’allocation supplémentaire (ex-article L. 815-2) ou l’ASI (article L. 815-24). Ces créances sont mises en recouvrement :
 
 -Si l'actif net de la succession dépasse 39 000 € pour la métropole et si l’allocataire est décédé avant le 1er septembre 2023 (Cf. circulaire 2021-2 du 12/01/2021). - Si l'actif net de la succession dépasse 100 000 € pour la métropole et 150 000 € pour les DOM-TOM et si l’allocataire est décédé entre le 1er septembre 2023 et le 31 décembre 2023 (Cf. circulaire 2023-18 du 11/09/2023). - Si l'actif net de la succession dépasse 105 300 € pour la métropole et 150 000 € pour les DOM-TOM (jusqu’au 31 décembre 2029) et si l’allocataire est décédé à compter du 1er janvier 2024 (Cf. circulaire 2024-16 du 05/04/2024). - Si l'actif net de la succession dépasse 107 616,60 € pour la métropole et 150 000 € pour les DOM-TOM (jusqu’au 31 décembre 2029) et si l’allocataire est décédé à compter du 1er janvier 2025 (Cf. circulaire 2024-39 du 23/12/2024). Conformément au PCUOSS, la comptabilisation des créances correspondant à des « indus du vivant » et à des « indus au décès » est effectuée en contrepartie du crédit des comptes de charges de prestations initialement débités. Par conséquent, les charges de prestations légales retracées par le compte de résultat sont exprimées après déduction des indus de prestations constatés au cours de l’exercice. Les produits relatifs aux recouvrements sur successions sont enregistrés en « Divers produits techniques ». Classement en créances douteuses et dépréciation Jusqu’en 2023, les principaux critères de classement en créances douteuses dépendaient de l’ancienneté de la créance, de l’absence de versement ou de l’espérance de vie du débiteur. Les modalités de détermination de la provision étaient réalisées à partir de critères généraux pour l’ensemble des indus auxquels étaient associés des critères spécifiques selon la nature de l’indu. A compter de l’exercice 2024, un provisionnement fondé sur une méthode statistique est mis en place. La méthode consiste à appliquer un taux de non-recouvrement, qui est déterminé par la caisse nationale pour chaque organisme, au solde des créances existantes au 30/11/N pour les trois types de créances suivants :
 
@@ -3500,7 +3496,8 @@ Les produits sont constitués :
 Il convient de noter, en particulier, que la comptabilisation des produits de prises en charge de cotisations par l’Etat se fait à hauteur du montant des exonérations afférentes à l'exercice selon une logique de droits constatés, indépendamment du montant des crédits budgétaires prévus par les lois de finances et des versements effectués par l’État, conformément au principe de neutralité financière des relations entre l’État et la sécurité sociale. À la clôture de l’exercice, les produits dont le fait générateur se rattache à l’exercice, mais pour lesquels les organismes de l’activité de recouvrement n’ont pas reçu les fonds et/ou la pièce justificative, sont rattachés à cet exercice par la comptabilisation de produits à recevoir. À l’inverse, les produits comptabilisés dans l’exercice, mais portant sur une période ultérieure, font l’objet d’un enregistrement en produits constatés d’avance. Ces éléments sont déterminés par l’ACOSS.
 
 <!-- p. 159 -->
-<!-- entete-page: Particularités de la comptabilisation des produits recouvrés par les services de l’État -->
+
+Particularités de la comptabilisation des produits recouvrés par les services de l’État
 
 Compte tenu des modalités d’affectation et de notification de ces produits par l’État, constitués du reversement des encaissements collectés par l’administration fiscale sans distinction de millésime de rattachement en lien avec leur fait générateur fiscal, les comptes de l’activité de recouvrement et de l’ACOSS ne retracent pas de créances au titre des restes à recouvrer de l’État sur les redevables des recettes qui lui sont affectés.
 
@@ -3530,7 +3527,6 @@ La CNAV comptabilise en « diverses charges techniques » les pertes sur créanc
 Des produits sont comptabilisés en cas de recouvrement de créances considérées comme irrécouvrables (admises en non-valeur).
 
 <!-- p. 160 -->
-<!-- entete-page: Les opérations d’inventaire -->
 
 En fin d’exercice comptable, il est comptabilisé les opérations d’inventaire suivante :
 
@@ -3551,7 +3547,8 @@ Les taux de dépréciation calculés statistiquement sont répartis entre les at
 Les cotisations des artisans et des commerçants générées à compter du 1er janvier 2008 sont calculées et encaissées par le réseau de l’Agence centrale des organismes de sécurité sociale (ACOSS) et les unions de recouvrement des cotisations de sécurité sociale et d'allocations familiales (URSSAF) ainsi que les caisses générales de sécurité sociale (CGSS) dans les départements d'outre-mer et leur recouvrement est assuré dans le cadre de la nouvelle organisation du recouvrement des travailleurs indépendants (NORTI). Les cotisations vieillesse antérieures au 1er janvier 2008 sont gérées directement par les organismes locaux.
 
 <!-- p. 161 -->
-<!-- entete-page: Les cotisations prises en charge par l’Etat -->
+
+Les cotisations prises en charge par l’Etat
 
 En matière de cotisations, les travailleurs indépendants peuvent bénéficier d’un financement socialisé des exonérations :
 
@@ -3596,9 +3593,8 @@ Rachats de cotisations Les rachats donnent l’opportunité à certaines catégo
 -L’annulation de la créance résiduelle et du compte de contrepartie au passif. Les produits qu’elle comptabilise à ce titre correspondent par conséquent à l’ensemble des produits de la branche liés aux rachats et aux VPLR. Les produits comptabilisés sont, le cas échéant, diminués des remboursements effectués dans le cadre des régularisations de cotisations prescrites. Versement pour la retraite des travailleurs indépendants. Rachat Madelin : articles L. 634-2-1 - I et D. 634-2-1 à D. 634-2-4 du code de la sécurité sociale. Les cotisations doivent être versées dans un délai de trois mois à compter de la notification du décompte de rachat à l'assuré par la caisse.
 
 <!-- p. 163 -->
-<!-- entete-page: Si, à la suite de ce délai de 3 mois, toutes les cotisations n'ont pas été versées, le rachat est annulé et les -->
 
-versements déjà effectués sont remboursés à l'assuré. En cas de cessation d'activité, la demande de rachat doit être adressée dans le délai d'un an à compter de la date de cessation. Dans le cas où l'assuré est déjà retraité, ses droits sont révisés à partir du premier jour du mois civil suivant le versement des cotisations. Rachat Conjoint collaborateur articles L. 633-11 et R. 633-67 à R. 633-73 Les conjoints collaborateurs, n’ayant pas adhéré avant la publication de la loi n° 2005-882 du 2 août 2005 au régime d’assurance vieillesse du chef d’entreprise, pouvaient, jusqu’au 31 décembre 2020, racheter des périodes d’assurance vieillesse dans la limite de six années, à condition de pouvoir justifier par tous moyens, avoir participé directement et effectivement à l’activité de l’entreprise. Les modalités de paiement sont identiques à celles du VPLR (donc sur un délai maximal de 5 ans). Si toutes les cotisations n'ont pas été versées, le rachat est interrompu et le delta de versement qui ne permet pas de valider un trimestre est remboursé à l'assuré (il n’y pas de remboursement intégral du rachat sauf si la somme versée ne permet pas de valider a minima 1 trimestre). Ces versements sont comptabilisés en produits dans les comptes des organismes de base.
+Si, à la suite de ce délai de 3 mois, toutes les cotisations n'ont pas été versées, le rachat est annulé et les versements déjà effectués sont remboursés à l'assuré. En cas de cessation d'activité, la demande de rachat doit être adressée dans le délai d'un an à compter de la date de cessation. Dans le cas où l'assuré est déjà retraité, ses droits sont révisés à partir du premier jour du mois civil suivant le versement des cotisations. Rachat Conjoint collaborateur articles L. 633-11 et R. 633-67 à R. 633-73 Les conjoints collaborateurs, n’ayant pas adhéré avant la publication de la loi n° 2005-882 du 2 août 2005 au régime d’assurance vieillesse du chef d’entreprise, pouvaient, jusqu’au 31 décembre 2020, racheter des périodes d’assurance vieillesse dans la limite de six années, à condition de pouvoir justifier par tous moyens, avoir participé directement et effectivement à l’activité de l’entreprise. Les modalités de paiement sont identiques à celles du VPLR (donc sur un délai maximal de 5 ans). Si toutes les cotisations n'ont pas été versées, le rachat est interrompu et le delta de versement qui ne permet pas de valider un trimestre est remboursé à l'assuré (il n’y pas de remboursement intégral du rachat sauf si la somme versée ne permet pas de valider a minima 1 trimestre). Ces versements sont comptabilisés en produits dans les comptes des organismes de base.
 
 Le décret 2008-845 du 25 août 2008 transfère à la branche retraite, à compter du 1er janvier 2010, la gestion des demandes de régularisations afférentes à des périodes relevant du régime général. Les organismes de la branche retraite comptabilisent des créances relatives à la régularisation des cotisations arriérées. Le premier versement de cotisations à l’organisme de recouvrement par un employeur au titre d’un salarié entraîne la création d’un compte au nom de ce dernier où sont reportés, par la suite, tous les versements effectués au cours de sa carrière. Cependant, il peut arriver que l’employeur n’ait pas cotisé. Le salarié ne se trouve pas démuni dans cette situation car il est possible d’obtenir la régularisation tardive de ces cotisations. C’est la régularisation des cotisations arriérées. L’administration admet que le salarié puisse procéder lui-même au versement lorsque l’employeur a disparu ou refuse de l’effectuer lui-même. Le montant de la créance correspond au montant figurant sur le décompte qui est transmis par le technicien carrière au technicien comptable. Ce décompte a valeur de pièce justificative comptable. L’enregistrement initial des créances est effectué au compte 4148 – Cotisations arriérées – en contrepartie d’un compte de passif 419 – Dettes cotisants – sans incidence sur le compte de résultat. L’encaissement d’une recette au-delà du délai de validité du décompte fera systématiquement l’objet d’un remboursement à la partie versante. Le décompte a un statut invalide. Les versements réalisés par l’employeur ou le salarié ne sont pas rattachés en produits au compte de résultat de l’organisme. Dans le cadre de son compte courant avec les organismes de la branche retraite, la CNAV centralise les encaissements effectués par ces derniers, qui sont réputés avoir été effectués pour son compte. Les produits qu’elle comptabilise à ce titre correspondent par conséquent à l’ensemble des produits de la branche. À compter de 2013, les cotisations arriérées des vétérinaires sanitaires intègrent le dispositif des cotisations arriérées employeurs « salariés ». L’instruction ministérielle 2013-2 du 9 avril 2013 présente le dispositif mis en place afin de régulariser la situation des vétérinaires ayant exercé des missions dans le cadre d’un mandat sanitaire avant le 1er janvier 1990. Au cours de ces missions, aucune cotisation n’a été versée par l’État-employeur pour ces assurés. Dans ce contexte, le Ministère de l’Agriculture, de l’Agroalimentaire et de la Forêt a procédé en 2020 à des demandes de régularisation de cotisations arriérées « salariat » telles que prévues à l’article R. 351-11 du code de la sécurité sociale.
 
@@ -3617,9 +3613,8 @@ Les impôts et taxes sur les salaires :
 o La contribution sociale de solidarité des sociétés (C3S) (article L. 651-5 du code de la sécurité sociale) : 100 % du produit de la C3S et de la C3S additionnelle a été affecté à la branche retraite du régime général. o La contribution sur les avantages de préretraite d’entreprise (article L. 137-10 du code de la sécurité sociale).
 
 <!-- p. 165 -->
-<!-- entete-page: o Le forfait social (article L. 137-15 du code de la sécurité sociale) : à compter du 1er septembre 2012, -->
 
-le forfait social sur l’intéressement, la participation, les contributions employeurs à l’épargne salariale augmente de 8 % à 20 %. Toutefois, le taux de 8 % reste applicable notamment aux contributions des employeurs destinées au financement des prestations complémentaires de prévoyance versées au bénéfice de leurs salariés, anciens salariés et de leurs ayants droit. La CNAV est bénéficiaire de la totalité du forfait social. o La contribution sur les régimes de retraite à prestations définies (article L. 137-11 du code de la sécurité sociale).
+o Le forfait social (article L. 137-15 du code de la sécurité sociale) : à compter du 1er septembre 2012, le forfait social sur l’intéressement, la participation, les contributions employeurs à l’épargne salariale augmente de 8 % à 20 %. Toutefois, le taux de 8 % reste applicable notamment aux contributions des employeurs destinées au financement des prestations complémentaires de prévoyance versées au bénéfice de leurs salariés, anciens salariés et de leurs ayants droit. La CNAV est bénéficiaire de la totalité du forfait social. o La contribution sur les régimes de retraite à prestations définies (article L. 137-11 du code de la sécurité sociale).
 
 o La contribution sur les indemnités de mise à la retraite (article L. 137-12 du code de la sécurité sociale). o La taxe sur les salaires (article 231 du code général des impôts) dont 63,25 % des recettes sont attribuées à la CNAV en 2025.
 
@@ -3634,7 +3629,8 @@ o La taxe sur les redevances 3G : 100 % des recettes sont attribuées à la CNAV
 Les rétablissements dans les droits concernent des assurés relevant d'un régime spécial qui ont quitté l’administration, la collectivité ou l’établissement qui les emploie sans avoir droit à une pension d’invalidité ou de vieillesse sous ce régime et dont les droits sont rétablis sous le régime général de sécurité sociale. En vertu de l’article D. 173-15 du décret n° 85-1354 du 17 décembre 1985 du code de la sécurité sociale, ces dispositions sont applicables aux bénéficiaires des régimes de retraite des ouvriers des établissements industriels de l'État, des fonctionnaires civils et militaires, de l'imprimerie nationale et du service d'exploitation industrielle des tabacs et allumettes et aux tributaires de la caisse nationale de retraite des agents des collectivités locales. À titre exclusif, les produits correspondants sont comptabilisés par la CNAV en sa qualité de caisse nationale.
 
 <!-- p. 166 -->
-<!-- entete-page: Ils se composent : -->
+
+Ils se composent :
 
 -des versements recouvrés par les URSSAF au titre de l’ensemble des assurés des régimes spéciaux de retraite, à l’exception des militaires et assimilés (article D. 173-16). Le montant de ces versements est notifié par l’ACOSS sans décomposition par régime. Il est comptabilisé en « Transfert de droit à pension : régimes civils », - d’un versement forfaitaire au titre des militaires et assimilés, fixé annuellement par un arrêté interministériel au titre de l’exercice précédent (article D. 173-17). Ce montant est enregistré en « Contributions publiques ». Ce montant est fixé annuellement par décision concertée du ministre chargé de la sécurité sociale, du ministre chargé de la défense et du ministre chargé du budget, compte tenu du montant moyen de la solde des militaires quittant l'armée sans droit à pension. Il s’agit du flux de départ des militaires ayant effectué moins de deux ans de service dont l’affiliation au régime général leur ouvrira, le moment venu et dans les conditions de droit commun, droit aux retraites de leurs homologues civils. L’assiette retenue, comme pour les fonctionnaires civils, exclut les primes (à l’exception d’une prime spécifique à la gendarmerie). La CNAV ne comptabilise pas de produits à recevoir au titre d’une estimation des rétablissements dans les droits qui donneront lieu à un versement postérieur à l’exercice (assurés des régimes spéciaux de retraite) ou relatifs à l’exercice en cours (militaires et assimilés).
 
@@ -3647,9 +3643,8 @@ Les charges de prestations légales retracées par le compte de résultat sont e
 -les pensions de réversion, - les pensions de veuf et de veuve, - les secours viagers, - les majorations pour enfants, les majorations pensions de réversion (article 353-6), ainsi que les prestations du minimum vieillesse : majoration (ancien article L. 814-2), allocation de solidarité aux personnes âgées ou ASPA (article L. 815-1), allocation supplémentaire (ancien article L. 815-2). - la majoration pour conjoint coexistant des TI qui pour la partie de carrière avant 1973 reste gérée dans le cadre du régime vieillesse de base.
 
 <!-- p. 167 -->
-<!-- entete-page: Concernant l’allocation supplémentaire d’invalidité, l’article 77 de la LFSS pour 2021 a transféré du financement -->
 
-des dépenses ASI de l’Etat vers la CNAM à compter des mensualités de janvier 2021. Ainsi, depuis le 1er janvier 2021, les prestations payées relatives à des périodes antérieures à janvier 2021 sont comptabilisées dans les comptes de classe 4. Les prestations payées relatives à des périodes postérieures au 1er janvier 2021 sont comptabilisées en charges de prestations légales. Concernant les avances de minimum contributif, elles sont comptabilisées en charges de prestations légales dans l’exercice de liquidation de l’avance.
+Concernant l’allocation supplémentaire d’invalidité, l’article 77 de la LFSS pour 2021 a transféré du financement des dépenses ASI de l’Etat vers la CNAM à compter des mensualités de janvier 2021. Ainsi, depuis le 1er janvier 2021, les prestations payées relatives à des périodes antérieures à janvier 2021 sont comptabilisées dans les comptes de classe 4. Les prestations payées relatives à des périodes postérieures au 1er janvier 2021 sont comptabilisées en charges de prestations légales. Concernant les avances de minimum contributif, elles sont comptabilisées en charges de prestations légales dans l’exercice de liquidation de l’avance.
 
 En matière de prestations d’assurance vieillesse, le fait générateur étant la date d’ouverture des droits, des provisions pour rappels de prestations sont comptabilisées, à la clôture de l’exercice N, afin d’intégrer au résultat de l’exercice les charges relatives :
 
@@ -3658,7 +3653,8 @@ En matière de prestations d’assurance vieillesse, le fait générateur étant
 -le nombre de dossiers en attente de calcul à la clôture 2024 dont la part des dossiers disposant d’un droit théorique à la liquidation, qui pourraient donner lieu à versement d’une majoration si les conditions de subsidiarité et de ressources étaient remplies. - concernant la provision OR, les taux d’apurement par millésimes sur les 5 derniers exercices ainsi que les projections à N+5 - le nombre de mois de rappels à verser. - le montant moyen mensuel servi.
 
 <!-- p. 168 -->
-<!-- entete-page: Les majorations exceptionnelles MICO (dites MAJEX) -->
+
+Les majorations exceptionnelles MICO (dites MAJEX)
 
 L'estimation repose sur le principe de valorisation des dossiers résiduels éligibles à la majoration exceptionnelle des travailleurs indépendants à la clôture de l'exercice 2024, à partir d'une extraction des fichiers EIRR. Une première vague de paiement ayant déjà été effectuée, un stock résiduel de dossiers reste à payer à la clôture de l'exercice 2024. Les éléments nécessaires au calcul de cette provision sont les suivants :
 
@@ -3689,7 +3685,6 @@ Les Dommages et Intérêts (D&I) et article 700 concernent uniquement les juridi
 Les régimes spéciaux de retraite peuvent autoriser les assurés à valider rétroactivement, à leur demande, certaines périodes d’assurance accomplies au régime général par des assurés antérieurement à leur titularisation. Les cotisations vieillesse versées au régime général sont alors annulées et reversées à la caisse de retraite dont dépend l’employeur. Ces opérations sont principalement régies par les articles D. 173-13 du code de la sécurité sociale pour les régimes spéciaux autres que ceux de l’État et des collectivités locales et D. 173-19 pour les régimes spéciaux de l’État et des collectivités locales. Une demande d’annulation de versements est établie par le régime spécial. Après avoir vérifié cette demande, la caisse du régime général établit une proposition d’annulation.
 
 <!-- p. 170 -->
-<!-- entete-page: La branche comptabilise : -->
 
 -en charges courantes : les sommes décaissées au cours de l’exercice N,
 
@@ -3702,9 +3697,8 @@ Le principe de rattachement à l’exercice se traduit par la comptabilisation d
 Les évaluations des besoins Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Les charges à payer correspondent au montant des engagements en cours au 31 décembre dont les factures ont été reçues mais non traitées. Cela correspond aux évaluations commandées et non payées dont les factures ont été reçues mais n’ont pas été enregistrées. Ces évaluations doivent être réalisées sur l’exercice en cours et sont valorisées selon le tarif national de l’évaluation. Les provisions correspondent au montant des engagements en cours au 31 décembre et dont les factures n’ont pas été reçues. Cela correspond aux évaluations commandées et non payées dont les factures n’ont pas été reçues. Ces évaluations sont valorisées en utilisant le tarif national. La rémunération des prestataires habitat (frais d’ingénierie) Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Les charges à payer correspondent aux interventions des prestataires habitat commandées, réalisées et non payées avant le 31 décembre N, dont les factures ont été reçues mais non traitées, valorisées à 100€. Les provisions correspondent aux interventions des prestataires habitat commandées avant le 1er novembre N et non payées, dont les factures n’ont pas été reçues, valorisées à 100€. La prestation d’ergothérapie Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Les charges à payer correspondent aux interventions d’ergothérapeutes commandées et non payées en cours au 31 décembre et dont les factures ont été reçues et non enregistrées. Les provisions correspondent aux interventions d’ergothérapeutes commandées et non payées en cours au 31 décembre et dont les factures n’ont pas été reçues. Le montant de la rémunération de l’ergothérapeute est déterminé par chaque organisme.
 
 <!-- p. 171 -->
-<!-- entete-page: L’Habitat et cadre de vie -->
 
-o Les travaux d’aménagement du logement Les aides aux travaux d’aménagement du logement se décomposent en deux versements :
+L’Habitat et cadre de vie o Les travaux d’aménagement du logement Les aides aux travaux d’aménagement du logement se décomposent en deux versements :
 
 -1er versement dès la réception de l’attestation de début de travaux (60%) - le solde dès réception de l’attestation de fin de travaux (40%) Les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes. Il s’agit des dossiers pour lesquels l’attestation de début de travaux a été reçue et le 1er versement est en instance de paiement (60%). Les charges à payer correspondent aux travaux réalisés (attestation de fin de travaux reçue) au domicile des bénéficiaires sur l’exercice en cours et pour lesquels le solde de l’aide financière n’a pas été versé (40%). L’engagement hors bilan correspond au montant des aides notifiées aux retraités pour lesquels les travaux n’ont pas encore été réalisés (attestation de début de travaux non reçues).
 
@@ -3717,7 +3711,8 @@ o Le kit prévention Le kit prévention consiste à verser un forfait au retrait
 - Le forfait prévention versé aux bénéficiaires : Pour les OSCAR 1 an, les factures en instance de paiement à la date d’arrêté des comptes sont enregistrées en dettes pour leur montant exact. Les dettes sont constituées des forfaits attribués n’ayant pas encore fait l’objet d’un paiement à l’assuré. Un retraitement en charges constatées d’avance doit être réalisé pour la fraction courant sur N+1. Le fait générateur des charges constatées d’avances est la date d’effet de la prestation, elles sont calculées et proratisées selon la durée du plan d’aide. Pour les OSCAR 2 ans, versés en une seule fois, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Pour les OSCAR 2 ans, versés en deux fois : pour le premier versement, une charge constatée d’avance est enregistrée à hauteur de la part concernant les exercices futurs. Le second versement est constaté en engagement hors bilan.
 
 <!-- p. 172 -->
-<!-- entete-page: ✓ Heures d’accompagnement et de prévention à domicile : -->
+
+- Heures d’accompagnement et de prévention à domicile :
 
 Les provisions correspondent aux heures effectuées durant l’exercice pour lesquelles la facture n’a pas été transmise. Le montant des provisions correspond aux engagements des heures des mois partiellement payés auxquels est appliqué un taux de réalisation. Il convient de soustraire à ce montant la partie des engagements déjà payée par les organismes. Le taux de réalisation utilisé pour le calcul des provisions doit porter sur une période considérée comme intégralement payée. Il est donc préférable dans le cas des OSCAR, de s’appuyer sur les taux de réalisation des PAP. [(Total des engagements des heures d’accompagnement des mois partiellement payés) x (Taux de réalisation des heures d’accompagnement de l’exercice N-1)] - [Total des dépenses d’heures d’accompagnement des mois partiellement payés] Pour les OSCAR (1 an ou 2 ans) accordés en fin d’exercice, les heures d’accompagnement qui se déroulent année N+1 voire N+2 sont à constater en Engagements hors bilan (EHB).
 
@@ -3748,7 +3743,8 @@ A travers les fonds nationaux dont elle assure la gestion (fonds national d’as
 -des dotations en couverture des charges nettes (charges – produits) de l’assurance vieillesse, de la gestion administrative et de l’action sanitaire et sociale, - des avances pour les emplois nets (dépenses – amortissements ou remboursements émanant de tiers) en capital (investissements et prêts) de la gestion administrative et de l’action sanitaire et sociale (gestions budgétaires), Ces dotations ou avances sont attribuées en cours d’année, dès l’approbation des budgets du fonds national de gestion administrative et du fonds national d’action sanitaire et sociale (gestions budgétaires), et à la clôture des comptes pour l’assurance vieillesse. A la clôture des comptes, les dotations et avances de gestion administrative et d’action sanitaire et sociale sont réajustées en fonction des résultats définitifs des organismes de base. Pour l’assurance vieillesse, la dotation attribuée aux organismes de base couvre les charges nettes de prestations légales, d’annulations de versement de cotisations et d’autres opérations techniques (charges-produits). Quant aux comptes courants des entités du périmètre de combinaison, ils retracent les dettes et les créances relatives aux opérations effectuées avec la CNAV.
 
 <!-- p. 174 -->
-<!-- entete-page: • Dotations et avances de gestion administrative -->
+
+Dotations et avances de gestion administrative
 
 Les dotations de fonctionnement accordées aux organismes de base par le fonds national de gestion administrative sont de 3 catégories :
 
@@ -3769,7 +3765,8 @@ Les principales charges sont :
 -les opérations relatives aux prélèvements sociaux précomptés sur prestations (Cf. note 5), - les opérations relatives à l’ASI (Cf. note 6), - les opérations de rachats de cotisations et versements pour la retraite (Cf. note 2.3.1.1.3), - les opérations de trésorerie, notamment pour la remontée au niveau national d’excédents de trésorerie à la trésorerie générale réalisée dans le cadre de la gestion quotidienne des comptes courants de disponibilités (ces derniers étant alimentés par une opération de tirages sur le compte intermédiaire vieillesse).
 
 <!-- p. 175 -->
-<!-- entete-page: NOTE N°3. - FAITS MARQUANTS DE L’EXERCICE -->
+
+#### NOTE N°3. - FAITS MARQUANTS DE L’EXERCICE
 
 L’article L. 161-25 du code de la sécurité sociale (CSS) prévoit que la revalorisation annuelle du montant des retraites est effectuée sur la base d’un coefficient égal à l’évolution moyenne annuelle des prix à la consommation, hors tabac, des douze derniers indices mensuels de ces prix. Au 1er janvier 2025 le montant des retraites de base, des minima de pension et de certains minima sociaux ont été revalorisés d’un coefficient de 1,022, soit un taux de 2,2 %. La majoration pour tierce personne (MTP), par dérogation à l’article L. 161-25 du code de la sécurité sociale, est revalorisée au taux de 1,7 % (instruction interministérielle n° DSS/2A/2C/2025/32 du 7 mars 2025) sur la base des montants en vigueur au 1er avril 2024. Son montant est porté au 1er avril 2025 à 15 457,65 euros par an, soit 1 288,13 euros par mois.
 
@@ -3800,9 +3797,8 @@ L’article 1er de la loi de financement rectificative de sécurité sociale (LF
 Les salariés recrutés à partir de cette date relèvent du droit commun des salariés de droit privé et sont donc affiliés au régime général pour la retraite de base et à l’Agirc Arrco (AA) pour la retraite complémentaire.
 
 <!-- p. 176 -->
-<!-- entete-page: L’article 15 de la LFSS pour 2024 a déterminé le schéma de financement des régimes spéciaux fermés, -->
 
-applicable au 1er janvier 2025. Outre les régimes précités, ce schéma s’applique également aux régimes suivants :
+L’article 15 de la LFSS pour 2024 a déterminé le schéma de financement des régimes spéciaux fermés, applicable au 1er janvier 2025. Outre les régimes précités, ce schéma s’applique également aux régimes suivants :
 
 - Régime spécial de la Caisse de Prévoyance et de Retraite du Personnel Ferroviaire (CPRPF), fermé au 1er janvier 2020 par l’article 3 de la loi n°2018-515 du 27 juin 2018 pour un nouveau pacte ferroviaire,
 
@@ -3843,9 +3839,8 @@ Ce même décret autorise un apurement exceptionnel des créances prescrites de 
 A fin décembre 2025, les ANV exceptionnelles de cotisations s’élèvent à 1 085,6 M€.
 
 <!-- p. 178 -->
-<!-- entete-page: Les produits et créances de l’activité recouvrement qui impactent les comptes de la branche retraite -->
 
-Afin de tenir compte des effets de la réforme de retraite et de compenser partiellement les besoins accrus de financement, plusieurs mesures ont été mises en place :
+Les produits et créances de l’activité recouvrement qui impactent les comptes de la branche retraite Afin de tenir compte des effets de la réforme de retraite et de compenser partiellement les besoins accrus de financement, plusieurs mesures ont été mises en place :
 
 - La part de la taxe sur les salaires attribuée à la Cnav est passée de 55,57% en 2024 à 63,25% en 2025, ce qui a permis l’enregistrement d’un produit de 11 234,6 M€ en 2025, contre 9 694,3 M€ en 2024.
 
@@ -3865,7 +3860,8 @@ Afin de tenir compte des effets de la réforme de retraite et de compenser parti
 1 Loi n°2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025 – article 19
 
 <!-- p. 179 -->
-<!-- entete-page: NOTE N°4. - CHANGEMENTS DE METHODES COMPTABLES -->
+
+#### NOTE N°4. - CHANGEMENTS DE METHODES COMPTABLES
 
 Comptabilisation d’un produit à recevoir de cotisations au titre des redressements à la suite de contrôle externe des Urssaf Dans le cadre d’un redressement à la suite de contrôle externe, le fait générateur de la comptabilisation des produits est juridiquement la fin de la période contradictoire. Toutefois, jusqu’à l’exercice 2024, compte tenu des limites du système d’information de l’Urssaf, le fait générateur appliqué était la date d’envoi de la mise en demeure, ayant pour effet le décalage de la constatation des produits afférents de quelques semaines. A la suite à la mise en place d’évolutions dans le système d’informations de l’Urssaf permettant d’identifier la date du contradictoire et de travaux de fiabilisation de cette donnée, le fait générateur appliqué a évolué à compter de 2025 pour être aligné sur le fait générateur juridique. Ainsi, un produit à recevoir a été comptabilisé fin 2025 au titre des redressements mis en recouvrement en 2025 avec une date de fin de la période contradictoire en 2024, ainsi qu’un produit à recevoir a été comptabilisé fin 2025 au titre des redressements mis en recouvrement en 2026 avec une date de fin de la période contradictoire en 2025. A ce titre, ont été comptabilisés dans les comptes 2025 :
 
@@ -3878,18 +3874,16 @@ Comptabilisation d’un produit à recevoir de cotisations au titre des redresse
 Ces opérations conduisent à présenter 60,4 M€ de produits à recevoir au bilan à la clôture 2025 et génèrent une variation de produits à recevoir en résultat de –1,1 M€. Comptabilisation d’une dépréciation pour l’indemnité de 10 % sur les indus frauduleux La loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023 (LFSS 2023) qui a introduit une spécificité en matière d’indu frauduleux : l’organisme recouvre, « en contrepartie des frais de gestion qu’il engage », une indemnité équivalant à 10 % des sommes versées à tort, lorsque le versement indu est qualifié de fraude. L’indemnité doit être dépréciée dans les mêmes proportions que l’indu auquel elle est rattachée. Au 31/12/2025, le montant de la dépréciation de la majoration de 10 % sur les indus frauduleux s’élève à 0,2 M€.
 
 <!-- p. 180 -->
-<!-- entete-page: NOTE N°5. - RELATIONS AVEC LES AUTRES ORGANISMES DE -->
 
-#### SECURITE SOCIALE
+#### NOTE N°5. - RELATIONS AVEC LES AUTRES ORGANISMES DE SECURITE SOCIALE
 
 Au sein des organismes de sécurité sociale, on retrouve les caisses nationales du régime général ainsi que d’autres régimes de sécurité sociale.
 
 Le FSV a pour mission de financer divers avantages vieillesse à caractère non contributif relevant de la solidarité nationale servis par les régimes de vieillesse de la sécurité sociale et de prendre en charge certaines périodes au titre de l’assurance vieillesse. Prise en charge de prestations En application de l’article L. 135-2 du code de la sécurité sociale, le FSV prend en charge plusieurs prestations non contributives du régime général, il s’agit des prestations différentielles du minimum vieillesse, à l’exception des allocations de l’article L. 815-24 et de l’ancien article L. 815-3. Le décret n° 2017-583 du 20 avril 2017 précisait le montant des transferts dus par le Fonds de Solidarité Vieillesse durant la période 2017-2019. La CNAV comptabilise en produit la contribution du FSV. Le montant facturé par la CNAV au FSV correspond à celui des prestations, minoré des recouvrements sur successions liées aux allocations des articles L. 815-1 et ancien L. 815-2 et majoré des pertes sur créances de prestations. Les produits sont enregistrés en fonction des notifications reçues du FSV. Ils comprennent également les frais de gestion afférents à la gestion par la branche retraite des allocations des articles L. 815-1 et ancien L. 815-2, ainsi que les remises de gestion afférentes aux recouvrements sur successions. Certaines notifications portent sur un montant provisoire au titre de l’exercice N, puis sur un montant définitif arrêté à la clôture de l’exercice N + 1 en fonction de données plus récentes. Dans les comptes de l’exercice N + 1, des régularisations sur exercice antérieur, positives ou négatives, sont enregistrées à ce titre, selon le cas en produits ou en charges Prises en charge de cotisations En application des dispositions de l’article L. 135-2 du code de la sécurité sociale, le Fonds de Solidarité Vieillesse (FSV) compense financièrement l’absence de cotisations au titre de périodes non travaillées mais assimilées à des périodes de cotisation au titre du chômage, de certaines formes de volontariat civil.
 
 <!-- p. 181 -->
-<!-- entete-page: Le FSV détermine le versement forfaitaire à sa charge en appliquant le taux de la cotisation d’assurance -->
 
-vieillesse (part patronale et salariale) à 90 % du SMIC horaire annuel moyen multiplié par les effectifs suivants :
+Le FSV détermine le versement forfaitaire à sa charge en appliquant le taux de la cotisation d’assurance vieillesse (part patronale et salariale) à 90 % du SMIC horaire annuel moyen multiplié par les effectifs suivants :
 
 -chômage indemnisé : la totalité des bénéficiaires des allocations visées à l’article L. 135-2 du code de la sécurité sociale par renvoi au code du travail (pour le chômage indemnisé, assurance chômage hors formation, allocation de retour à l’emploi – formation, allocation spécifique de solidarité, allocation spéciale du fonds national pour l’emploi (FNE), allocation temporaire d’attente, allocation d’insertion et convention de reclassement personnalisé, allocation des travailleurs indépendants (ATI)). Selon une pratique constante qui a été confirmée par une lettre du 9 mai 2008 du ministre du travail, des relations sociales, de la famille et de la solidarité et du ministre du budget, des comptes publics et la fonction publique, les bénéficiaires de l’allocation équivalent retraite (AER) sont également pris en compte depuis l’entrée en vigueur de cette prestation en 2002. Les effectifs sont notifiés par France Travail au FSV avec copie à la CNAV,
 
@@ -3900,9 +3894,8 @@ vieillesse (part patronale et salariale) à 90 % du SMIC horaire annuel moyen mu
 A compter du 1er juillet 2010, le FSV prend en charge, de manière forfaitaire, des validations gratuites de trimestres au titre des périodes d'arrêt de travail (maladie, maternité, accident du travail, maladie professionnelle et invalidité). Les périodes d’arrêt maladie, maternité, invalidité et d’AT/MP sont valorisées sur la base d’effectifs moyens annuels communiqués par la CNAM, et d’une cotisation annuelle forfaitaire, voisine de celle retenues pour les périodes de chômage (indexation sur le SMIC et sur le taux de cotisations de droit commun de l’assurance vieillesse de base du régime général). Par ailleurs, une réfaction est appliquée afin de tenir compte du fait que toutes les périodes en cause ne donnent pas lieu à validation de trimestres (durées trop courtes). A compter du 1er janvier 2012, le FSV prend également à sa charge, de manière forfaitaire, le coût pour le régime général de l’intégration des indemnités journalières maternité dans le salaire annuel moyen permettant d’établir le montant de la pension de retraite. En l’absence de détermination des paramètres de calcul de la contribution forfaitaire du FSV, le produit et la créance correspondants au montant dû par le FSV au titre de l’exercice 2020 n’ont pas été comptabilisés dans les comptes annuels de la branche. Il en résulte une sous-estimation des produits et des créances, dans une mesure non déterminée pour l’exercice 2020. A compter du 1er janvier 2014, le FSV prend en charge des validations gratuites de trimestres d’assurance vieillesse au titre des périodes d'apprentissage. Ces montants sont déterminés sur la base des données transmises par la DARES.
 
 <!-- p. 182 -->
-<!-- entete-page: Le montant du versement complémentaire de cotisations d’assurance vieillesse mentionné au dernier alinéa -->
 
-de l’article L. 6243-3 du code du travail est égal, au titre d’une année civile et pour chaque apprenti, au produit :
+Le montant du versement complémentaire de cotisations d’assurance vieillesse mentionné au dernier alinéa de l’article L. 6243-3 du code du travail est égal, au titre d’une année civile et pour chaque apprenti, au produit :
 
 - Du nombre de trimestres validés au titre du versement complémentaire, qui est égal à la différence entre le nombre de trimestres couverts au cours de l’année par le contrat et le nombre de trimestres donnant lieu à validation pour l’assurance vieillesse (données transmises par les services statistiques du ministère chargé du travail) ;
 
@@ -3949,16 +3942,14 @@ La loi du 9 août 2004 relative au service public de l’électricité et du gaz
 -d’« équivalents pension » au titre des autres assurés du régime spécial des IEG, qui à la date du 31 décembre 2005, sont encore actifs ou « préretraités » (au sens de la convention financière, les « pré-retraités » sont des assurés titulaires d’une pension de droit direct du régime spécial des IEG qui n’ont pas 60 ans ou ne remplissent pas les conditions pour bénéficier du taux plein sous le régime général), dès lors que postérieurement au 1er janvier 2005, ils remplissent les conditions de liquidation au taux plein au régime général et sont titulaires d’une pension statutaire de droit direct aux IEG (flux). Les majorations de pensions de 10 % attribuées par la CNIEG aux parents de trois enfants sont prises en charge par la CNAV et compensées par la CNAF. La CNAV comptabilise une charge à payer au titre des prestations dont la date d’entrée en jouissance des droits est antérieure à la clôture de l’exercice et dont la liquidation par la CNAV interviendra l’exercice suivant.
 
 <!-- p. 186 -->
-<!-- entete-page: L’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 prévoit, -->
 
-à partir du 1er janvier 2022, le transfert du recouvrement des cotisations sociales de la CNIEG vers la branche recouvrement du régime général (Cf. article L. 213-1 du code de la sécurité sociale). Ainsi, l’ACOSS reverse à la CNAV, les cotisations des « actifs » qu’elle a recouvrées auprès des employeurs des IEG ainsi que les cotisations dues au titre des « préretraités », qu’elle détermine sur la base de leur dernier salaire d’activité. Les entreprises des IEG doivent à la CNAV un montant de cotisations identique à celui qui résulterait de l’affiliation des assurés des IEG au régime général. Or, ces cotisations sont établies sur la base de l’assiette du régime spécial des IEG, qui est plus étroite que celle du régime général. Afin de retrouver le rendement des cotisations de droit commun, la CNIEG applique par conséquent des taux majorés à l’assiette du régime spécial. L’annexe comptable de la convention financière ACOSS /CNIEG/CNAV du 4 février 2005 prévoit que la CNIEG et la CNAV enregistrent dans les comptes de l’exercice clos les produits afférents aux cotisations de décembre. La CNAV enregistre en produit à recevoir le montant qui lui est notifié par la CNIEG au titre des cotisations exigibles au vu des déclarations des employeurs qui n’ont pas été réglées au cours de l’exercice. Par ailleurs, un avenant à cette convention financière a été signée entre la CNAV, l’ACOSS et la CNIEG, le 4 janvier 2023, afin de prendre en considération le transfert du recouvrement des cotisations sociales recouvrées par la CNIEG vers la branche recouvrement du régime général. La modification de statut national du personnel des IEG issue du décret 2008-627 du 27 juin 2008 réduit à un an la durée minimale d'affiliation permettant à un agent d'ouvrir droit à une pension de retraite du régime spécial d'assurance vieillesse des Industries Electriques et Gazières. L'article 43 de l'Annexe III prévoit que l'intégralité des droits acquis est transférée aux régimes de droit commun (Régime général de base et Ircantec) pour les agents qui n'atteignent pas la durée minimale d'affiliation. Les cotisations, liées aux rétablissements dans les droits au régime général de base, sont enregistrées en droit constaté et le fait générateur est le versement de ces cotisations à l'URSSAF d'Ile de France. Toutefois, les cotisations versées pour des périodes postérieures à la réforme financière du régime spécial des Industries Electriques et Gazières (1er janvier 2005) ont déjà fait l'objet d'un versement au régime général pour constituer des droits au titre de l'adossement. Ces cotisations ne pouvant pas être annulées, elles seront déduites des cotisations reçues. Cela viendra en réduction de la régularisation annuelle déterminée lors de l'arrêté des comptes de chaque exercice. Afin de déterminer le montant de cet ajustement, le décompte des cotisations se fera de manière dissociée entre les périodes antérieures et postérieures au 1er janvier 2005. La part postérieure fera l'objet d'une mention dans l'accord de solde réciproque signé chaque année entre les deux organismes afin de justifier l'écart généré. Afin d’assurer la neutralité financière de l’adossement pour le régime général, la loi du 9 août 2004 a prévu le versement par la CNIEG d’une contribution exceptionnelle, forfaitaire et libératoire, appelée la soulte. Un arrêté du 31 janvier 2005 a fixé le montant de cette contribution à 7 649 M€. A fin 2024, l’intégralité du montant a été encaissée et enregistrée dans les comptes de la CNAV.
+L’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 prévoit, à partir du 1er janvier 2022, le transfert du recouvrement des cotisations sociales de la CNIEG vers la branche recouvrement du régime général (Cf. article L. 213-1 du code de la sécurité sociale). Ainsi, l’ACOSS reverse à la CNAV, les cotisations des « actifs » qu’elle a recouvrées auprès des employeurs des IEG ainsi que les cotisations dues au titre des « préretraités », qu’elle détermine sur la base de leur dernier salaire d’activité. Les entreprises des IEG doivent à la CNAV un montant de cotisations identique à celui qui résulterait de l’affiliation des assurés des IEG au régime général. Or, ces cotisations sont établies sur la base de l’assiette du régime spécial des IEG, qui est plus étroite que celle du régime général. Afin de retrouver le rendement des cotisations de droit commun, la CNIEG applique par conséquent des taux majorés à l’assiette du régime spécial. L’annexe comptable de la convention financière ACOSS /CNIEG/CNAV du 4 février 2005 prévoit que la CNIEG et la CNAV enregistrent dans les comptes de l’exercice clos les produits afférents aux cotisations de décembre. La CNAV enregistre en produit à recevoir le montant qui lui est notifié par la CNIEG au titre des cotisations exigibles au vu des déclarations des employeurs qui n’ont pas été réglées au cours de l’exercice. Par ailleurs, un avenant à cette convention financière a été signée entre la CNAV, l’ACOSS et la CNIEG, le 4 janvier 2023, afin de prendre en considération le transfert du recouvrement des cotisations sociales recouvrées par la CNIEG vers la branche recouvrement du régime général. La modification de statut national du personnel des IEG issue du décret 2008-627 du 27 juin 2008 réduit à un an la durée minimale d'affiliation permettant à un agent d'ouvrir droit à une pension de retraite du régime spécial d'assurance vieillesse des Industries Electriques et Gazières. L'article 43 de l'Annexe III prévoit que l'intégralité des droits acquis est transférée aux régimes de droit commun (Régime général de base et Ircantec) pour les agents qui n'atteignent pas la durée minimale d'affiliation. Les cotisations, liées aux rétablissements dans les droits au régime général de base, sont enregistrées en droit constaté et le fait générateur est le versement de ces cotisations à l'URSSAF d'Ile de France. Toutefois, les cotisations versées pour des périodes postérieures à la réforme financière du régime spécial des Industries Electriques et Gazières (1er janvier 2005) ont déjà fait l'objet d'un versement au régime général pour constituer des droits au titre de l'adossement. Ces cotisations ne pouvant pas être annulées, elles seront déduites des cotisations reçues. Cela viendra en réduction de la régularisation annuelle déterminée lors de l'arrêté des comptes de chaque exercice. Afin de déterminer le montant de cet ajustement, le décompte des cotisations se fera de manière dissociée entre les périodes antérieures et postérieures au 1er janvier 2005. La part postérieure fera l'objet d'une mention dans l'accord de solde réciproque signé chaque année entre les deux organismes afin de justifier l'écart généré. Afin d’assurer la neutralité financière de l’adossement pour le régime général, la loi du 9 août 2004 a prévu le versement par la CNIEG d’une contribution exceptionnelle, forfaitaire et libératoire, appelée la soulte. Un arrêté du 31 janvier 2005 a fixé le montant de cette contribution à 7 649 M€. A fin 2024, l’intégralité du montant a été encaissée et enregistrée dans les comptes de la CNAV.
 
 L’article 15, XVI, 8° de la loi 2017-1836 du 30/12/2017 a modifié l’article L.640-1 du code de la sécurité sociale et a ainsi redéfini le périmètre d’affiliation des assurés au régime des professions libérales. Le champ des activités relevant de la Caisse interprofessionnelle d’assurance vieillesse des professions libérales (CIPAV) a ainsi évolué, pour ne plus retenir qu’une vingtaine de professions. Les professionnels libéraux ne relevant pas des autres sections de la Caisse nationale d’assurance vieillesse des professions libérales (professions dites « réglementées ») ou des professions limitativement énumérées à l’article L.640-1 du code de la sécurité sociale (professions dites « non réglementées »), relèvent de l’Assurance retraite du régime général, lorsque l’activité a été créée à compter du 1er janvier 2018 pour les micro-entrepreneurs ou à compter du 1er janvier 2019 pour les indépendants de droit commun. Parallèlement, les mêmes dispositions législatives permettaient aux entrepreneurs relevant des professions libérales non règlementées qui ont été affiliés à la CIPAV avant ces dates, d’exercer un droit d’option jusqu’au 31 décembre 2023 pour un rattachement au régime général.
 
 <!-- p. 187 -->
-<!-- entete-page: Un dispositif de compensation financière consécutif au mécanisme de transferts d’affiliations de 2019 à 2023 de -->
 
-la CIPAV au régime général est prévu par la loi de financement de la sécurité sociale pour 2018, mais subordonné à la production d’un rapport du Gouvernement au Parlement document les impacts notamment financiers et démographiques liés à cette compensation. Dans l’attente, aucune compensation à ce titre n’a été constatée dans les comptes au 31 décembre 2025 faute de rapport et de convention fixant son montant.
+Un dispositif de compensation financière consécutif au mécanisme de transferts d’affiliations de 2019 à 2023 de la CIPAV au régime général est prévu par la loi de financement de la sécurité sociale pour 2018, mais subordonné à la production d’un rapport du Gouvernement au Parlement document les impacts notamment financiers et démographiques liés à cette compensation. Dans l’attente, aucune compensation à ce titre n’a été constatée dans les comptes au 31 décembre 2025 faute de rapport et de convention fixant son montant.
 
 - Compte courant ACOSS
 
@@ -3969,7 +3960,8 @@ L’ACOSS assure la tenue du compte courant et gère la trésorerie de la CNAV. 
 Les titulaires de prestations légales domiciliés fiscalement en France pour l’établissement de l’impôt sur le revenu sont assujettis à la contribution sociale généralisée (CSG, au taux de 8,3%, 6,6% ou 3,8%), à la contribution au remboursement de la dette sociale (CRDS, au taux de 0,5 %) et à la contribution additionnelle de solidarité pour l’autonomie (CASA, au taux de 0,3 %) s’ils sont à la charge d’un régime obligatoire français d’assurance maladie. Les assurés qui perçoivent une prestation non contributive ou dont le revenu fiscal de référence est inférieur ou égal à un seuil en sont exonérés. L’assiette des prélèvements de ces trois contributions est constituée de l’ensemble des avantages sauf la Majoration pour Tierce Personne (MTP) et l’allocation veuvage. Les titulaires de prestations légales domiciliés fiscalement hors de France pour l’établissement de l’impôt sur le revenu sont assujettis à une cotisation d’assurance maladie (au taux de 3,2 %). Les titulaires qui reçoivent une pension non contributive en sont exonérés. Les retraités domiciliés fiscalement hors de France et relevant à titre obligatoire d’un régime français à l’assurance maladie sont eux assujettis au prélèvement suivant : Cotisation Assurance Maladie au taux de 3,2 % (COT AM) pour les retraites liées à une carrière salariée (et 7,1 % pour les retraites liées à une carrière indépendante). A compter du 1er avril 2019, il est mis fin au dispositif de précompte de la cotisation d’assurance volontaire maladie sur les pensions retraite. Les retraités s’acquittent désormais de la cotisation d’assurance volontaire maladie directement auprès de la CFE. La constatation des charges de prestations légales auxquelles ils se rapportent constitue le fait générateur de la comptabilisation des prélèvements sociaux précomptés à un compte de tiers. Dans le cadre de son compte courant avec les organismes de la branche retraite, la CNAV centralise les prélèvements sociaux précomptés dans la branche et les reverse à l’ACOSS mensuellement. A compter  du 1er janvier 2024, pour les travailleurs indépendants du système d’information ASUR et du mois d’avril 2024 pour les travailleurs salariés et les travailleurs indépendants du système d’information OR, les cotisations et contributions sociales assises sur les pensions de retraite servies par les CARSAT, les CGSS et régimes intégrés à la CNAV (CCIP, CCILRT, CAMR), précomptées lors du versement des prestations aux assurés sociaux, sont déclarées au travers du vecteur déclaratif PASRAU à l’URSSAF Aquitaine, organisme en charge du recouvrement de ces précomptes. L’ACOSS reverse les prélèvements sociaux aux organismes bénéficiaires prévus par le code de la sécurité sociale.
 
 <!-- p. 188 -->
-<!-- entete-page: • Prélèvements à la source sur les pensions de retraite. -->
+
+Prélèvements à la source sur les pensions de retraite.
 
 A compter du 1er janvier 2019, l’impôt sur le revenu assis sur les salaires, pensions ou rentes viagères fait l’objet d’un prélèvement à la source (PAS) par le débiteur de ces revenus lors de leur paiement au contribuable. S’agissant des revenus de remplacement, les organismes du régime général servant les prestations sociales assujetties assurent ce prélèvement sur la base des taux d’imposition communiqués par l’administration fiscale. Le paiement des sommes dues au titre de la retenue à la source est effectué par prélèvement sur un compte central au Trésor ouvert à cet effet dans les livres de l’ACOSS.
 
@@ -4026,12 +4018,14 @@ Ce groupement a été créé par la convention constitutive du 21 février 2000 
 Ce groupement a pour objet de créer les conditions permettant à ses membres de remplir leurs obligations en matière d’information individuelle à l’égard de leurs assurés. Toutes les charges liées aux tâches d’intérêt commun de l’exercice sont couvertes par les contributions des membres proportionnellement au nombre d’assurés actifs relevant de chaque régime, tenant compte d’un coefficient de pondération lorsque les assurés actifs relèvent de plusieurs régimes obligatoires.
 
 <!-- p. 190 -->
-<!-- entete-page: ➢ Contribution au Fonds de Prospective et de Performance de la Sécurité Sociale (FPPSS) -->
+
+- Contribution au Fonds de Prospective et de Performance de la Sécurité Sociale (FPPSS)
 
 Le Fonds de Prospective et de Performance de la Sécurité Sociale (FPPSS) créé par l’article L.114-24 du code de la sécurité sociale et introduit par la Loi de finance de la sécurité sociale 2012, a pour objet de financer des études et des actions concourant à la modernisation et à l’amélioration du service public de la sécurité sociale. L’UCANSS assure par ailleurs le secrétariat du Comité de pilotage du fonds. En 2025, la CNAV n’a fait l’objet d’aucun appel de fonds.
 
 <!-- p. 191 -->
-<!-- entete-page: NOTE N°6. – RELATIONS AVEC L’ÉTAT ET AUTRES ENTITÉS PUBLIQUES -->
+
+#### NOTE N°6. – RELATIONS AVEC L’ÉTAT ET AUTRES ENTITÉS PUBLIQUES
 
 Les impôts et taxes recouvrés par l’État et reversés à la branche retraite comprennent principalement :
 
@@ -4046,7 +4040,6 @@ En application de l’article L. 131-7 du code de la sécurité sociale, les mes
 - L’aide au maintien à domicile pour les agents retraités de la fonction publique d’État Le décret n°2012-920 du 27 juillet 2012 précise dans le cadre de la politique de prévention et d’accompagnement du risque dépendance des personnes socialement fragilisées, la création d’un dispositif d’aide au maintien à domicile au bénéfice des fonctionnaires de l’État et des ouvriers de l’État retraités. Le décret n°2018-64 du 2 février 2018 modifie le décret n°2012-920 et a pour objet de prolonger le mandat de gestion jusqu’au 31 décembre 2020. Le décret n° 2020-1815 du 30 décembre 2020 remplace le décret n°2018-64 du 2 février 2018, il confie à la CNAV la gestion du dispositif d’aide au maintien à domicile des retraités de la fonction publique et de l’Etat pour une durée dont le terme est fixé au 31 décembre 2023. Le décret n°2023-1320 du 28 décembre 2023 remplace le décret n°2020-1815, dont le terme est fixé au 31 décembre 2026. Une convention financière conclue en date du 29 décembre 2023 entre la CNAV et l’État détermine les relations financières nécessaires au remboursement de ces dépenses à la CNAV. A cet égard, les dépenses engagées par la CNAV au titre de cette délégation de gestion s’élèvent à 1,8 M€ et sont prises en charge par l’Etat afin de respecter le principe de neutralité financière pour la CNAV. Le dispositif d’aide au maintien à domicile des retraités de la fonction publique d’Etat est adossé sur celui mis en en place par la CNAV pour les retraités du régime général.
 
 <!-- p. 192 -->
-<!-- entete-page: • Accompagnement à Domicile après Hospitalisation (ADH) -->
 
 Mise en œuvre par la Cnav depuis 2003, l’Aide au Retour à Domicile après Hospitalisation (ARDH) est une prestation attribuée aux retraités nécessitant une prise en charge spécifique, liée à une situation de fragilité particulière durant la période de convalescence après un passage en établissement de santé. Cette aide est initialement conçue pour favoriser le retour à domicile en proposant une offre de services (portage de repas, aides techniques, téléalarme, aide-ménagère, etc.) et vise à répondre aux difficultés que rencontre un retraité à la suite d’une hospitalisation, y compris en soins de suite et de réadaptation. Le dispositif a été repensé et fait l’objet d’une évolution. Ce dernier est désormais nommé « Accompagnement à Domicile après Hospitalisation » (ADH) dans un souci de cohérence et de lisibilité, afin de prendre en considération l’ouverture de son périmètre. La circulaire Cnav n° 2023-31 du 21 décembre 2023 en définit les principes et modalités. Cette dernière annule et remplace la circulaire n° 2011-13 du 3 février 2011. Sont susceptibles de bénéficier de l’ADH les assurés retraités :
 
@@ -4059,26 +4052,28 @@ Depuis le 1er janvier 2025, l’article 15 de la loi de financement de la sécur
 La Caisse d’amortissement de la dette sociale (CADES) a été créée par l’ordonnance n° 96-50 du 24 janvier 1996. L’article 9 de la LFSS pour 2011 prévoyait le transfert en 2011 à la CADES des déficits 2009-2010 des branches Maladie, Vieillesse et Famille du Régime Général ainsi que du FSV, et du déficit prévisionnel 2011 des branches Maladie et Famille. Cet article prévoyait également que la reprise des déficits des exercices 2011 et suivants de la CNAV et du FSV devait être assurée chaque année à compter de 2012, dans la limite de 10 milliards par an et de 62 milliards d’euros sur la période 2011-2018.
 
 <!-- p. 193 -->
-<!-- entete-page: L’article 26 de la LFSS pour 2016 avait permis à la CADES de financer dès 2016 le reliquat des déficits à -->
 
-reprendre. Ainsi, le décret n°2016-110 du 4 février 2016 relatif au transfert à la CADES des déficits du Régime Général et du FSV précisait les montants à répartir entre les branches. Enfin, la loi organique 2020-991 du 7 août 2020 a prévu d’organiser de nouveaux transferts (prévus à hauteur de 136 milliards d’euros) à la CADES afin de tenir compte de l’augmentation des dépenses induite par la crise sanitaire, et de la dette des régimes obligatoires de sécurité sociale. Le remboursement du déficit social est étalé dans le temps et la durée de la CADES est prolongée. La date de fin de remboursement de la dette portée par la CADES est ainsi repoussée de 2024 à 2033. Tout nouveau transfert de dette à la CADES sera accompagné d’une augmentation de ses recettes afin de ne pas accroître la durée d’amortissement de sa dette au‑delà du 31 décembre 2033. L’article 3 du décret n° 2021-40 du 19 janvier 2021 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général, du Fonds de solidarité vieillesse, de la Caisse nationale de retraites des agents des collectivités locales et des établissements publics de santé à effectuer en 2021 fixe le montant du transfert de la CADES pour la CNAV à hauteur de 1 625,6 M€. Le décret n°2022-23 du 11 janvier 2022 prévoit, compte tenu de la situation nette de la branche vieillesse à fin 2020, le remboursement de cette somme à la CADES. Par ailleurs, ce décret prévoyait en 2022 des versements de la CADES pour la CNAV à hauteur de 1 455,4 M€. Cette mesure a été annulée par le décret n° 2022-1724. De ce fait, le montant fixé pour la CNAV n’a pas été versé par la CADES. Le décret n°2022-1724 du 29 décembre 2022 annule le précédent transfert de dette du FSV à la CADES du 20 décembre 2022, initialement prévu par le décret n° 2022-23 du 11 janvier 2022, pour un montant de 1 200,8 M€. Le décret n° 2023-12 du 11 janvier 2023 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2023 fixe le montant du transfert de la Cades à la CNAV à hauteur de 1 716,6 M€. Le décret n° 2024-176 du 6 mars 2024 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2024 fixe le montant du transfert de la Cades à la CNAV à hauteur de 950,4 M€ au titre des opérations de reprise des déficits prévisionnels cumulés à fin 2022. Ce montant a été comptabilisé dans les fonds propres de la CNAV en 2024. Le décret n° 2024-952 du 23 octobre 2024 a permis de régulariser fin 2024 entre attributaires les transferts à la Cades des déficits du régime général et du FSV, sur la base des soldes nets cumulés à fin 2023 désormais connus. Cela n’a pas impacté les comptes de la CNAV.
+L’article 26 de la LFSS pour 2016 avait permis à la CADES de financer dès 2016 le reliquat des déficits à reprendre. Ainsi, le décret n°2016-110 du 4 février 2016 relatif au transfert à la CADES des déficits du Régime Général et du FSV précisait les montants à répartir entre les branches. Enfin, la loi organique 2020-991 du 7 août 2020 a prévu d’organiser de nouveaux transferts (prévus à hauteur de 136 milliards d’euros) à la CADES afin de tenir compte de l’augmentation des dépenses induite par la crise sanitaire, et de la dette des régimes obligatoires de sécurité sociale. Le remboursement du déficit social est étalé dans le temps et la durée de la CADES est prolongée. La date de fin de remboursement de la dette portée par la CADES est ainsi repoussée de 2024 à 2033. Tout nouveau transfert de dette à la CADES sera accompagné d’une augmentation de ses recettes afin de ne pas accroître la durée d’amortissement de sa dette au‑delà du 31 décembre 2033. L’article 3 du décret n° 2021-40 du 19 janvier 2021 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général, du Fonds de solidarité vieillesse, de la Caisse nationale de retraites des agents des collectivités locales et des établissements publics de santé à effectuer en 2021 fixe le montant du transfert de la CADES pour la CNAV à hauteur de 1 625,6 M€. Le décret n°2022-23 du 11 janvier 2022 prévoit, compte tenu de la situation nette de la branche vieillesse à fin 2020, le remboursement de cette somme à la CADES. Par ailleurs, ce décret prévoyait en 2022 des versements de la CADES pour la CNAV à hauteur de 1 455,4 M€. Cette mesure a été annulée par le décret n° 2022-1724. De ce fait, le montant fixé pour la CNAV n’a pas été versé par la CADES. Le décret n°2022-1724 du 29 décembre 2022 annule le précédent transfert de dette du FSV à la CADES du 20 décembre 2022, initialement prévu par le décret n° 2022-23 du 11 janvier 2022, pour un montant de 1 200,8 M€. Le décret n° 2023-12 du 11 janvier 2023 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2023 fixe le montant du transfert de la Cades à la CNAV à hauteur de 1 716,6 M€. Le décret n° 2024-176 du 6 mars 2024 relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général et des établissements publics de santé à effectuer en 2024 fixe le montant du transfert de la Cades à la CNAV à hauteur de 950,4 M€ au titre des opérations de reprise des déficits prévisionnels cumulés à fin 2022. Ce montant a été comptabilisé dans les fonds propres de la CNAV en 2024. Le décret n° 2024-952 du 23 octobre 2024 a permis de régulariser fin 2024 entre attributaires les transferts à la Cades des déficits du régime général et du FSV, sur la base des soldes nets cumulés à fin 2023 désormais connus. Cela n’a pas impacté les comptes de la CNAV.
 
 L’article II octies de l’ordonnance n° 96-50 du 24 janvier 1996, introduit par l’article 48 de la loi de financement de la sécurité sociale pour 2026, prévoit une couverture par la CADES des déficits du régime général de sécurité sociale d’un montant de 15 Md€, réparti au prorata des déficits cumulés des exercices 2021 à 2024 de la branche vieillesse, et du déficit 2024 de la branche maladie.
 
 La reprise de déficit de 15 Md€ (dont 5,9 Md€ pour la branche vieillesse) sera réalisée conformément à l’échéancier prévu par le décret du 30 mars 2026.
 
 <!-- p. 194 -->
-<!-- entete-page: NOTE N°7. – RELATIONS AVEC LES ORGANISMES TIERS -->
+
+#### NOTE N°7. – RELATIONS AVEC LES ORGANISMES TIERS
 
 Les principales opérations sont décrites en notes 5 et 6.
 
 <!-- p. 195 -->
-<!-- entete-page: NOTE N°8. - ÉVÉNEMENTS POSTERIEURS A LA CLOTURE -->
+
+#### NOTE N°8. - ÉVÉNEMENTS POSTERIEURS A LA CLOTURE
 
 ##### NEANT
 
 <!-- p. 196 -->
-<!-- entete-page: NOTE N°9. - IMMOBILISATIONS INCORPORELLES ET CORPORELLES -->
+
+#### NOTE N°9. - IMMOBILISATIONS INCORPORELLES ET CORPORELLES
 
 <!-- tableau id=p196-t159 pages=196 -->
 - **Titre** : Le tableau ci-dessous retrace l’évolution des immobilisations incorporelles.
@@ -4107,7 +4102,8 @@ Les augmentations d’immobilisations enregistrées en 2025 correspondent à des
 Le poste Construction progresse de 32 M€, principalement en raison des travaux réalisés en 2025 sur la rénovation du siège de la CNAV pour 23,4 M€.
 
 <!-- p. 197 -->
-<!-- entete-page: NOTE N°10.- IMMOBILISATIONS FINANCIERES -->
+
+#### NOTE N°10.- IMMOBILISATIONS FINANCIERES
 
 <!-- tableau id=p197-t121 pages=197 -->
 - **Titre** : Le tableau ci-après retrace l’évolution des immobilisations financières en 2025.
@@ -4133,7 +4129,8 @@ Les avances comptabilisées au bilan pour 730,5 M€ correspondent à des avance
 Dans le cadre de sa politique d’action sociale, l’Assurance Retraite octroie des prêts à des entités publiques ou privées afin de permettre la réalisation de projets favorisant le maintien de l’autonomie des retraités, l’amélioration de leurs conditions de vie ou le développement d’infrastructures et de services à vocation sociale. Peuvent en bénéficier notamment les collectivités territoriales, les établissements publics, les organismes de logement social, les associations, les fondations ainsi que les structures privées à but non lucratif engagées dans des actions en faveur des personnes âgées.
 
 <!-- p. 198 -->
-<!-- entete-page: Le détail des avances par organisme est indiqué dans les tableaux ci-dessous : -->
+
+Le détail des avances par organisme est indiqué dans les tableaux ci-dessous :
 
 <!-- tableau id=p198-t081 pages=198 -->
 - **Titre** : AVANCES DU FONDS NATIONAL D'ACTION SANITAIRE ET SOCIALE
@@ -4158,12 +4155,14 @@ Dans le cadre de sa politique d’action sociale, l’Assurance Retraite octroie
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: NOTE N°11.- STOCK ET EN-COURS -->
+
+#### NOTE N°11.- STOCK ET EN-COURS
 
 ##### NEANT
 
 <!-- p. 200 -->
-<!-- entete-page: NOTE N°12.- CREANCES D’EXPLOITATION ET ECHEANCIER -->
+
+#### NOTE N°12.- CREANCES D’EXPLOITATION ET ECHEANCIER
 
 Pour des raisons liées à la nature de l’activité, le délai de recouvrement des créances d’exploitation ne peut être déterminé avec certitude. Il est, cependant, généralement inférieur à un an, à l’exception :
 
@@ -4212,7 +4211,8 @@ Le montant des indus prescrits (frauduleux et cas général) s’élève à 22,2
 Les restes à recouvrer diminuent, en valeur brute, de 691,9 M€, principalement en raison de l’opération d’apurement des créances prescrites prévue par le décret n° 2025-578 du 25 juin 2025 (cf. § 12.1). Cette opération a également impacté les dépréciations : la reprise des provisions pour dépréciation correspondant à ces créances — précédemment dépréciées à 100 % — a suivi le même mouvement, contribuant ainsi à la baisse globale constatée. Les créances de cotisations ante ISU prescrites sont entièrement dépréciées et feront l’objet d’un enregistrement en admission en non-valeur exceptionnelle en 2026 pour un montant de 14 M€.
 
 <!-- p. 202 -->
-<!-- entete-page: Le montant des produits à recevoir s’établit à 11 903 M€. -->
+
+Le montant des produits à recevoir s’établit à 11 903 M€.
 
 <!-- tableau id=p202-t057 pages=202 -->
 - **Unité** : (en millions d'euros)
@@ -4319,7 +4319,8 @@ L’article 1er de la loi de financement rectificative de sécurité sociale (LF
 Les « autres » créances de la CNAV s’élèvent à 81,3 M€ au 31 décembre 2025 contre 0,3 M€ au 31 décembre 2024. Ce poste intègre le produit à recevoir de l’AGIRC-ARRCO, au titre des cotisations évaluées sur les nouveaux cotisants des régimes spéciaux de la CPRPF et de la CRP RATP, dans le cadre de leur compensation financière, pour un montant de 66,4 M€. Par ailleurs, il comprend également les soldes au titre des dotations d’équilibre versées aux régimes spéciaux fermés, notamment la Caisse Autonome Nationale de la Sécurité Sociale dans les Mines (CANSSM) pour 12,8 M€ et la SEITA pour 1,5 M€.
 
 <!-- p. 206 -->
-<!-- entete-page: NOTE N°13.- OPERATIONS POUR COMPTE DE TIERS -->
+
+#### NOTE N°13.- OPERATIONS POUR COMPTE DE TIERS
 
 Depuis le 1er janvier 2020, le régime général est chargé de gérer la liquidation et le paiement des retraites de base et des retraites complémentaires des travailleurs indépendants. Contrairement aux retraites de base des travailleurs indépendants qui sont retracées dans les charges de la CARSAT/CGSS, les retraites complémentaires des travailleurs indépendants sont liquidées pour le compte du CPSTI : elles sont donc isolées dans une gestion comptable spécifique et ne figurent pas dans les comptes annuels des CARSAT/CGSS. Cette gestion comptable retrace également les opérations liées au recouvrement des cotisations antérieures à 2008 sur le périmètre de la retraite complémentaire et du régime invalidité-décès. A titre d’information, le montant total des retraites complémentaires comptabilisé pour le compte du CPSTI par la CNAV Ile-de-France s’élève à 293,4 M€ en 2025 et concerne 176 292 retraités.
 
@@ -4330,14 +4331,14 @@ o Le champ précis de la délégation de gestion, o Les modalités de réception
 Pour la CNAV Ile-de-France, le montant engagé en 2025 au titre de ce dispositif est de 2 M€ sans frais de gestion.
 
 <!-- p. 207 -->
-<!-- entete-page: NOTE N°14.- AUTRES DEBITEURS, COMPTES TRANSITOIRES OU -->
 
-#### D’ATTENTE
+#### NOTE N°14.- AUTRES DEBITEURS, COMPTES TRANSITOIRES OU D’ATTENTE
 
 Le poste “Débiteurs divers et comptes transitoires ou d’attente” sont stables, il s’élève à 0,9 M€ au 31 décembre 2025 contre 1 M€ au 31 décembre 2024.
 
 <!-- p. 208 -->
-<!-- entete-page: NOTE N°15.- TABLEAU DES FLUX DE TRESORERIE -->
+
+#### NOTE N°15.- TABLEAU DES FLUX DE TRESORERIE
 
 <!-- tableau id=p208-t110 pages=208 -->
 - **Titre** : Le tableau ci-après décrit la variation de la trésorerie entre le 31 décembre 2024 et le 31 décembre 2025.
@@ -4356,7 +4357,8 @@ Le poste “Débiteurs divers et comptes transitoires ou d’attente” sont sta
 Au 31 décembre 2025, l’encours de la CNAV auprès de l’ACOSS s’élève à - 10 903,3 M€ (contre - 5 105 M€ au 31 décembre 2024).
 
 <!-- p. 209 -->
-<!-- entete-page: NOTE N°16.- FONDS PROPRES -->
+
+#### NOTE N°16.- FONDS PROPRES
 
 <!-- tableau id=p209-t119 pages=209 -->
 - **Titre** : Le tableau ci-après retrace la variation des fonds propres par rapport à l’exercice précédent.
@@ -4381,7 +4383,8 @@ La baisse des fonds propres, qui s’établit à - 5 407,7 M€, s’explique 
 - un changement de méthode notifié par l’ACOSS concernant un produit à recevoir de cotisations 2024, pour un montant de + 61,5 M€.
 
 <!-- p. 210 -->
-<!-- entete-page: NOTE N°17.– PROVISIONS POUR RISQUES ET CHARGES -->
+
+#### NOTE N°17.– PROVISIONS POUR RISQUES ET CHARGES
 
 <!-- tableau id=p210-t108 pages=210 -->
 - **Titre** : Le tableau ci-après retrace l’évolution des provisions :
@@ -4428,12 +4431,14 @@ La provision s’élève à 765,5 M€ en 2025 contre 738,2 M€ en 2024. Cette 
 Les provisions de gestion administrative sont comptabilisées pour un montant de 8,3 M€ au 31 décembre 2025 contre 10,4 M€ au 31 décembre 2024 soit une évolution de - 20,2%.
 
 <!-- p. 211 -->
-<!-- entete-page: NOTE N°18. – DETTES FINANCIERES -->
+
+#### NOTE N°18. – DETTES FINANCIERES
 
 Les dettes financières s’élèvent à moins de 0,01 M€. Elles sont composées intégralement de dépôts et cautionnements reçus. Leur montant est resté stable entre 2024 et 2025.
 
 <!-- p. 212 -->
-<!-- entete-page: NOTE N°19.– DETTES NON FINANCIERES D’EXPLOITATION ET ECHEANCIER -->
+
+#### NOTE N°19.– DETTES NON FINANCIERES D’EXPLOITATION ET ECHEANCIER
 
 Pour des raisons inhérentes à l’activité, le délai d’apurement des dettes d’exploitation ne peut être déterminé avec précision.
 
@@ -4486,7 +4491,8 @@ Au 31 décembre 2025, l’encours de la CNAV auprès de l’ACOSS s’élève à
 Cette dette s’élève à 1 591 M€ en 2025 dont 1 425 M€ au titre de la CSG, 105,6 M€ pour la CRDS, 10,5 M€ de cotisations maladie et 49,9 M€ pour la CASA. Cette dette correspond aux échéances de novembre et décembre 2025 dont les déclarations et le recouvrement à l’URSSAF Aquitaine interviendront en 2026 via le vecteur déclaratif PASRAU.
 
 <!-- p. 214 -->
-<!-- entete-page: Le tableau ci-dessous retrace l’évolution de ces prélèvements : -->
+
+Le tableau ci-dessous retrace l’évolution de ces prélèvements :
 
 <!-- tableau id=p214-t073 pages=214 -->
 - **Titre** : (en millions d'euros)
@@ -4621,14 +4627,14 @@ Les autres dettes à l’égard des organismes et des autres régimes de sécuri
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: NOTE N°20.- AUTRES CREDITEURS, COMPTES TRANSITOIRES OU -->
 
-#### D’ATTENTE
+#### NOTE N°20.- AUTRES CREDITEURS, COMPTES TRANSITOIRES OU D’ATTENTE
 
 Les éléments de cette note ont été déplacés au § 19.10 de la note 19.
 
 <!-- p. 219 -->
-<!-- entete-page: NOTE N°21.– SOLDES INTERMEDIAIRES DE GESTION -->
+
+#### NOTE N°21.– SOLDES INTERMEDIAIRES DE GESTION
 
 <!-- tableau id=p219-t102 pages=219 -->
 - **Titre** : Le tableau ci-après présente les soldes intermédiaires de gestion.
@@ -4664,7 +4670,8 @@ L’évolution du résultat net en 2025 est de - 2 981,9 M€. Cette baisse est 
 - A la baisse du résultat financier à hauteur de 93,8 M€, (Cf. note 26).
 
 <!-- p. 220 -->
-<!-- entete-page: NOTE N°22.- CHARGES DE GESTION TECHNIQUE -->
+
+#### NOTE N°22.- CHARGES DE GESTION TECHNIQUE
 
 <!-- tableau id=p220-t153 pages=220 -->
 - **Titre** : Le tableau ci-après retrace les charges relatives aux prestations légales :
@@ -4716,7 +4723,8 @@ L’évolution du résultat net en 2025 est de - 2 981,9 M€. Cette baisse est 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: Le montant des prestations légales 33 188,5 M€ indiqué dans le tableau ci-dessus comprend : -->
+
+Le montant des prestations légales 33 188,5 M€ indiqué dans le tableau ci-dessus comprend :
 
 -les prestations légales de l’activité de caisse régionale pour l’Ile-de-France de la CNAV 33 171,6 M€ dont 884,5 M€ concernant les retraites liquidées sous ASUR), auxquelles s’ajoutent deux catégories de prestations : - les prestations versées au titre du régime spécial des chemins de fer secondaires (12,8 M€) dont le nombre de bénéficiaire est très faible et diminue d’année en année : ils sont 1 242 retraités en paiement au 31 décembre 2025 soit 18,3 % de moins que fin 2024.
 
@@ -4735,7 +4743,8 @@ Le montant des retraites de base, des minima de pension et de certains minima so
 - Revalorisation des plafonds de ressources de l’allocation supplémentaire d’invalidité : l’allocation supplémentaire d’invalidité (ASI) est revalorisée au 1er avril de chaque année (article L. 816-3 et article L. 341-6 du code de la sécurité sociale). L’instruction ministérielle n° DSS/2A/2C/2025/32 du 7 mars 2025 a revalorisé au 1er avril 2025 les plafonds de ressources de l’ASI au taux de 1,017 % (soit une augmentation de 1,7 %).
 
 <!-- p. 222 -->
-<!-- entete-page: ➢ La Réforme des retraites de 2023 -->
+
+- La Réforme des retraites de 2023
 
 La réforme des retraites adoptée en 2023, instaurée à partir du 1er septembre 2023 recule progressivement l’âge de départ : l’âge légal de départ à la retraite passe de 62 à 64 ans et l’augmentation de la durée d’assurance issue de la réforme Touraine s’accélère. Au 1er septembre 2023, l’âge légal augmente de 3 mois et la durée d’assurance d’un trimestre. L’âge d’annulation de la décote reste à 67 ans. Aucun départ n’a donc été possible en 2023 entre octobre et décembre et en 2024 entre mai et juillet à l’âge légal, ce qui a induit une baisse du nombre de nouveaux retraités sur les deux précédents exercices. En 2025, l’effet mécanique de ce décalage se traduit au contraire par une hausse du nombre de nouveaux retraités, les générations ayant vu leur départ repoussé en 2023 et 2024 venant s’ajouter aux départs prévus initialement pour 2025. D’autres mesures impactent également les dépenses 2024 et 2025 : augmentation de la retraite minimale, accès facilité aux départs anticipés à la retraite, nouveaux droits familiaux, valorisation de l’activité et facilitation des départs à taux plein, amélioration des transitions activité-retraite, prévention de l’usure professionnelle.
 
@@ -4780,14 +4789,12 @@ Droits propres Le nombre de titulaires de droits propres au 31 décembre 2025 s�
 Droits dérivés Le nombre de prestataires de pensions de droits dérivés (hors retraités des chemins de Fer) est en légère augmentation entre 2025 (534 938) et 2024 (533 707). On peut faire la distinction entre une augmentation du nombre de bénéficiaires de pensions de réversion de + 0,3 % et une diminution de -8,2 % des bénéficiaires de pensions de veufs ou de veuves. Les dépenses au titre des droits dérivés s’élèvent à 2 678 M€ contre 2 636,2 M€ en 2024 soit une augmentation de 1,6 %.
 
 <!-- p. 224 -->
-<!-- entete-page: Cette augmentation s’explique par la hausse de la dépense liée aux pensions de réversion + 1,6 %, faiblement -->
 
-impactée par la baisse de la dépense liée aux pensions de veufs ou de veuves -4,9 %, l’effectif étant très minoritaire par rapport à celui des pensions de réversion. En 2025, les pensions de réversion (servies seules ou cumulées à un Droit Propre du Régime Général) représentent 99,4 % des pensions de Droits Dérivés, les pensions de veufs et veuves (spécifiques aux salariés) ne représentant que 0,5 %. Cette répartition est quasiment identique à celle de 2024. Concernant les pensions de réversion, le montant mensuel moyen des prestataires « en stock » est quant à lui en augmentation de 1,6 % (355,7 € au 31/12/2025 contre 350 € au 31/12/2024), en lien direct avec la revalorisation au 1er janvier 2025. La hausse de la dépense au titre des pensions de réversion s’explique donc par une augmentation du montant mensuel moyen servi. En ce qui concerne les pensions de veuf ou de veuve, le montant mensuel augmente de 1,7 % entre 2024 (429,7 €) et 2025 (437,1 €), en lien avec la revalorisation appliquée aux retraites en 2025. Toutefois, malgré une diminution de nouveaux bénéficiaires par rapport à 2024 (11 nouveaux retraités en 2025 contre 14 en 2024), le ratio sortants/entrants reste nettement favorable aux sortants avec 147 décès contre 11 attributions. Allocations et majorations Parmi ces allocations et majorations : - La majoration pour enfants de 10% (droits propres et droits dérivés, article L. 351-12) et la majoration forfaitaire pour enfants (droits propres et droits dérivés, article L. 353-5) sont de 972,2 M€ en 2025 contre 941,9 M€ en 2024. - Les charges au titre de la majoration de l’ancien article L. 814-2, de l’allocation de l’article L. 815-1 (allocation de solidarité pour les personnes âgées : ASPA) et de l’allocation supplémentaire de l’ancien article L. 815-2 (droits propres et droits dérivés) s’élèvent à 869,2 M€ en 2025 contre 814,8 M€ en 2024. L'article L. 815-11 du code de la sécurité sociale dispose que : "dans tous les cas, les arrérages versés sont acquis aux bénéficiaires sauf lorsqu'il y a fraude, absence de déclaration du transfert de leur résidence hors du territoire métropolitain ou des collectivités mentionnées à l'article L. 751-1, absence de déclaration des ressources ou omission de ressources dans les déclarations". Le montant des exonérations automatiques ainsi prévues par la loi est intégré dans les charges relatives à l’ASPA. - Les charges relatives aux majorations pour tierce personne (classées en droits propres) sont relativement stable 26,2 M€ en 2025 (27 M€ en 2024). Divers Le poste « divers » de 0,2 M€ retrace notamment les charges de prestations légales relatives à des droits liquidés en dehors des systèmes d’information (« paiements hors électronique »), des charges à payer au titre des rappels liés aux révisions à la suite de litiges avec les prestataires. Pour information, les charges de prestations légales relatives à des droits liquidés en dehors des systèmes d’information ou « paiements hors électronique » sont de - 0,1 M€. Prestations Veuvage Les prestations veuvage se chiffrent à 19,9 M€ en 2025 contre 25,9 M€ en 2024 soit une baisse de – 23,2 %. Pour rappel, le montant de l’allocation veuvage est forfaitaire (713,17 € au 1er janvier 2025 contre 697,82 € au 1er janvier 2024). Le montant intégral de l’allocation n’est dû que si le total de l’allocation et des ressources personnelles du conjoint survivant ne dépasse pas le plafond fixé (montant trimestriel de 2 674,39 €). Le montant de l’allocation veuvage a été revalorisé de 2,2 % au 1er janvier 2025. Prestations Invalidité L’Allocation Supplémentaire d’Invalidité (ASI) est un dispositif qui a été mis en place pour permettre à des personnes invalides, qui ne remplissent pas les conditions pour bénéficier de l’Allocation de Solidarité aux Personnes Agées (ASPA), de percevoir une prestation mensuelle en complément de leurs revenus.
+Cette augmentation s’explique par la hausse de la dépense liée aux pensions de réversion + 1,6 %, faiblement impactée par la baisse de la dépense liée aux pensions de veufs ou de veuves -4,9 %, l’effectif étant très minoritaire par rapport à celui des pensions de réversion. En 2025, les pensions de réversion (servies seules ou cumulées à un Droit Propre du Régime Général) représentent 99,4 % des pensions de Droits Dérivés, les pensions de veufs et veuves (spécifiques aux salariés) ne représentant que 0,5 %. Cette répartition est quasiment identique à celle de 2024. Concernant les pensions de réversion, le montant mensuel moyen des prestataires « en stock » est quant à lui en augmentation de 1,6 % (355,7 € au 31/12/2025 contre 350 € au 31/12/2024), en lien direct avec la revalorisation au 1er janvier 2025. La hausse de la dépense au titre des pensions de réversion s’explique donc par une augmentation du montant mensuel moyen servi. En ce qui concerne les pensions de veuf ou de veuve, le montant mensuel augmente de 1,7 % entre 2024 (429,7 €) et 2025 (437,1 €), en lien avec la revalorisation appliquée aux retraites en 2025. Toutefois, malgré une diminution de nouveaux bénéficiaires par rapport à 2024 (11 nouveaux retraités en 2025 contre 14 en 2024), le ratio sortants/entrants reste nettement favorable aux sortants avec 147 décès contre 11 attributions. Allocations et majorations Parmi ces allocations et majorations : - La majoration pour enfants de 10% (droits propres et droits dérivés, article L. 351-12) et la majoration forfaitaire pour enfants (droits propres et droits dérivés, article L. 353-5) sont de 972,2 M€ en 2025 contre 941,9 M€ en 2024. - Les charges au titre de la majoration de l’ancien article L. 814-2, de l’allocation de l’article L. 815-1 (allocation de solidarité pour les personnes âgées : ASPA) et de l’allocation supplémentaire de l’ancien article L. 815-2 (droits propres et droits dérivés) s’élèvent à 869,2 M€ en 2025 contre 814,8 M€ en 2024. L'article L. 815-11 du code de la sécurité sociale dispose que : "dans tous les cas, les arrérages versés sont acquis aux bénéficiaires sauf lorsqu'il y a fraude, absence de déclaration du transfert de leur résidence hors du territoire métropolitain ou des collectivités mentionnées à l'article L. 751-1, absence de déclaration des ressources ou omission de ressources dans les déclarations". Le montant des exonérations automatiques ainsi prévues par la loi est intégré dans les charges relatives à l’ASPA. - Les charges relatives aux majorations pour tierce personne (classées en droits propres) sont relativement stable 26,2 M€ en 2025 (27 M€ en 2024). Divers Le poste « divers » de 0,2 M€ retrace notamment les charges de prestations légales relatives à des droits liquidés en dehors des systèmes d’information (« paiements hors électronique »), des charges à payer au titre des rappels liés aux révisions à la suite de litiges avec les prestataires. Pour information, les charges de prestations légales relatives à des droits liquidés en dehors des systèmes d’information ou « paiements hors électronique » sont de - 0,1 M€. Prestations Veuvage Les prestations veuvage se chiffrent à 19,9 M€ en 2025 contre 25,9 M€ en 2024 soit une baisse de – 23,2 %. Pour rappel, le montant de l’allocation veuvage est forfaitaire (713,17 € au 1er janvier 2025 contre 697,82 € au 1er janvier 2024). Le montant intégral de l’allocation n’est dû que si le total de l’allocation et des ressources personnelles du conjoint survivant ne dépasse pas le plafond fixé (montant trimestriel de 2 674,39 €). Le montant de l’allocation veuvage a été revalorisé de 2,2 % au 1er janvier 2025. Prestations Invalidité L’Allocation Supplémentaire d’Invalidité (ASI) est un dispositif qui a été mis en place pour permettre à des personnes invalides, qui ne remplissent pas les conditions pour bénéficier de l’Allocation de Solidarité aux Personnes Agées (ASPA), de percevoir une prestation mensuelle en complément de leurs revenus.
 
 <!-- p. 225 -->
-<!-- entete-page: Ces prestations invalidité correspondent à des mensualités ayant une date d’entrée en jouissance postérieure -->
 
-au 1er janvier 2021. En 2025, les prestations invalidité représentent, comme pour 2024, un total de 0,1 M€. Le nombre de titulaire de pensions d’invalidité (retraités en paiement) est de 15 en 2025 contre 19 en 2024. En 2025, aucun décès de prestataire d’ASI n’est enregistré. Le droit à l’ASI prend fin dès que le titulaire remplit la condition d’âge pour avoir droit à l’ASPA.
+Ces prestations invalidité correspondent à des mensualités ayant une date d’entrée en jouissance postérieure au 1er janvier 2021. En 2025, les prestations invalidité représentent, comme pour 2024, un total de 0,1 M€. Le nombre de titulaire de pensions d’invalidité (retraités en paiement) est de 15 en 2025 contre 19 en 2024. En 2025, aucun décès de prestataire d’ASI n’est enregistré. Le droit à l’ASI prend fin dès que le titulaire remplit la condition d’âge pour avoir droit à l’ASPA.
 
 Les charges relatives aux prestations et aux subventions d’action sanitaire et sociale, qui correspondent à l’activité de caisse régionale pour l’Ile-de-France de la CNAV, recouvrent les postes suivants :
 
@@ -4981,7 +4988,8 @@ Le tableau ci-après retrace les dotations attribuées aux organismes de la bran
 Les dotations aux provisions pour charges techniques d’un montant de 511 M€ sont traitées dans les notes 12 (Cf. note 12.2.1 Dépréciation des comptes tiers) et 17 (Provision pour risques et charges).
 
 <!-- p. 231 -->
-<!-- entete-page: NOTE N°23. - CHARGES DE GESTION COURANTE (GESTION ADMINISTRATIVE) -->
+
+#### NOTE N°23. - CHARGES DE GESTION COURANTE (GESTION ADMINISTRATIVE)
 
 Ces charges correspondent pour l’essentiel aux contributions nationales de la branche, aux autres charges de gestion administrative et aux charges de personnel.
 
@@ -5044,7 +5052,8 @@ Les charges de personnel ont augmenté de 10,5 M€ entre 2024 et 2025 soit + 4,
 -le déploiement complet de la nouvelle classification prévue par le protocole du 22 novembre 2024. Sa mise en œuvre s’est traduite par un impact haussier sur les charges de personnel, via l’augmentation mécanique des coefficients, les repositionnements et le versement des compléments associés. Ce dernier constitue le fait majeur expliquant une part significative de la variation de la masse salariale 2025, - l’augmentation de la rémunération moyenne des personnels en place (RMPP) de + 3,8 %. Le salaire moyen progresse de 2,54 % en 2025 sous l’effet des mesures salariales marquées principalement par le déploiement de la nouvelle classification avec effet rétroactif au 1er janvier 2025 et la hausse sensible du poste heures supplémentaires et indemnités différentielles. L’année 2025 enregistre également une hausse du nombre de congés non pris et une diminution du montant de rachat de RTT liée à la limite fixée à 7 jours contre 10 jours en 2024, - la hausse globale de l’effectif de 60,23 équivalent temps plein moyen annuel passant de 3 417,75 ETPMA en 2024 à 3 477,98 ETPMA en 2025. Cette variation s’est traduite par l’augmentation de 15,2% du nombre de CDD et de 1,5% du nombre de CDI. A noter, la baisse du nombre de départs à la retraite par rapport à l’année précédente (-25 départs), le volume des autres départs démissions, mutations et licenciement étant en légère hausse (+7 départs).
 
 <!-- p. 234 -->
-<!-- entete-page: NOTE N°24.- PRODUITS DE GESTION TECHNIQUE -->
+
+#### NOTE N°24.- PRODUITS DE GESTION TECHNIQUE
 
 Les produits de cotisations sociales comprennent les éléments suivants, lesquels sont affectés à la CNAV en sa qualité de caisse nationale (à l’exception d’une partie des rachats de cotisations et de versements pour la retraite).
 
@@ -5059,9 +5068,8 @@ Les produits de cotisations sociales comprennent les éléments suivants, lesque
 - COTISATIONS DES ACTIFS La rubrique « cotisations des actifs » qui s’élève à 113 951,3 M€ présente une augmentation de 2,6 %. Les cotisations des actifs sont constituées des cotisations sociales des salariés pour 106 252,3 M€ et des cotisations sociales des non-salariés pour 7 200,7 M€. Les cotisations sociales des salariés enregistrent en 2025 une progression sensible en comparaison à 2024. En 2025, la croissance des cotisations est principalement tirée par les effets favorables des mesures de la LFSS 2025. En effet, hors effets de ces nouvelles mesures, l’évolution des recettes de cotisations sociales obère un ralentissement comparativement à celle de 2024 (+ 2,6%) dans un contexte d’incertitude politique et internationale pénalisant la reprise de la croissance économique, tirée pour l’essentiel par la consommation et l’investissement privée. Les cotisations des salariés augmentent globalement de 2,5% contre 6,1 % en 2024.
 
 <!-- p. 235 -->
-<!-- entete-page: Côté secteur privé, l’écart entre l’évolution des cotisations et celle de la masse salariale (+ 1,8 %) est à mettre -->
 
-au crédit de la mesure des allègements de cotisations sociales portée dans la LFSS pour 2025. Côté secteur public, le niveau des cotisations de l’année 2024 était nettement impacté par l’attribution de 5 points d’indice aux agents à compter du 1er janvier et par l’effet en année pleine de la revalorisation du point d’indice de juillet 2023. Enfin, pour les autres catégories de cotisants, le rendement global des cotisations augmente moins vite qu’en 2024. Pour les non-salariés les cotisations progressent de 5,1 % en 2025 contre 6,5 % en 2024. Pour rappel, les taux de cotisations d’assurance vieillesse applicables dans la limite du plafond de la sécurité sociale ont été progressivement augmentés par le décret de juillet 2012 (+0,1 point) puis par la loi du 20 janvier 2014 (+0,1 point). Pour 2025, le plafond de la sécurité sociale appliqué pour la détermination des cotisations vieillesse du régime général s’établit à 47 100 € en valeur annuelle (et 3 925 € en valeur mensuelle).
+Côté secteur privé, l’écart entre l’évolution des cotisations et celle de la masse salariale (+ 1,8 %) est à mettre au crédit de la mesure des allègements de cotisations sociales portée dans la LFSS pour 2025. Côté secteur public, le niveau des cotisations de l’année 2024 était nettement impacté par l’attribution de 5 points d’indice aux agents à compter du 1er janvier et par l’effet en année pleine de la revalorisation du point d’indice de juillet 2023. Enfin, pour les autres catégories de cotisants, le rendement global des cotisations augmente moins vite qu’en 2024. Pour les non-salariés les cotisations progressent de 5,1 % en 2025 contre 6,5 % en 2024. Pour rappel, les taux de cotisations d’assurance vieillesse applicables dans la limite du plafond de la sécurité sociale ont été progressivement augmentés par le décret de juillet 2012 (+0,1 point) puis par la loi du 20 janvier 2014 (+0,1 point). Pour 2025, le plafond de la sécurité sociale appliqué pour la détermination des cotisations vieillesse du régime général s’établit à 47 100 € en valeur annuelle (et 3 925 € en valeur mensuelle).
 
 <!-- tableau id=p235-t218 pages=235 -->
 |  | Part plafonnée | Part déplafonnée | Total |
@@ -5163,7 +5171,8 @@ Le produit des cotisations relatif à l’année de validité 2025 de 5 440,1 M�
 En application de la convention financière CNAF/CNAV signée le 16 décembre 2008, les cotisations d’AVPF comptabilisées au titre des années de validité antérieures à 2025 qui sont réputées non prescrites (2022, 2023 et 2024) ont fait l’objet de régularisations au regard des cotisations réelles (cotisations notifiées par les organismes de la branche famille). Ces régularisations ont consisté à constater une majoration des produits à recevoir de l’exercice pour un montant total de 119,4 M€.
 
 <!-- p. 239 -->
-<!-- entete-page: Le tableau ci-après décompose, par nature et année de validité, les produits de cotisations d’AVPF -->
+
+Le tableau ci-après décompose, par nature et année de validité, les produits de cotisations d’AVPF
 
 <!-- tableau id=p239-t071 pages=239 -->
 - **Titre** : comptabilisés en 2025 :
@@ -5201,7 +5210,8 @@ L’évolution de la prise en charge des cotisations par le FSV est de + 627 M�
 -Des cotisations au titre des périodes de chômage de l’exercice pour 555,1 M€ essentiellement due à la hausse du SMIC de + 1,9 %, et liée à la hausse des effectifs pris en charge de 3,5 %, - De la prise en charge des périodes d’arrêts de travail 2025 pour un montant de + 99,7 M€, - Des régularisations de cotisations sur les années antérieures au titre des périodes de volontariat civil, chômage, d’activité partielle, d’apprentissage et de périodes d’arrêts de travail pour un montant en progression de + 21,3 M€,
 
 <!-- p. 240 -->
-<!-- entete-page: Cette progression est compensée par la diminution des postes suivants : -->
+
+Cette progression est compensée par la diminution des postes suivants :
 
 -De la prise en charge des trimestres au titre de la formation professionnelle de - 47,9 M€, - De la prise en charge des périodes d’apprentissages de l’exercice pour - 2 M€.
 
@@ -5268,7 +5278,8 @@ En application de l’article L. 225-6 du code de la sécurité sociale, l’ACO
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: Le régime général intègre le résultat de l’exercice 2025 de la caisse de sécurité sociale de Mayotte (Cf. notes 1 -->
+
+Le régime général intègre le résultat de l’exercice 2025 de la caisse de sécurité sociale de Mayotte (Cf. notes 1
 
 et 5).
 
@@ -5305,7 +5316,8 @@ Le poste « Contributions publiques » s’élève à 47,2 M€ en 2025 contre 6
 Les reprises aux provisions pour charges techniques d’un montant de 419 M€ et des dépréciations des actifs circulants pour 624,2 M€ dans le compte de résultat sont traitées dans les notes 12 et 17.
 
 <!-- p. 243 -->
-<!-- entete-page: NOTE N°25.– PRODUITS DE GESTION COURANTE -->
+
+#### NOTE N°25.– PRODUITS DE GESTION COURANTE
 
 <!-- tableau id=p243-t110 pages=243 -->
 - **Titre** : Le tableau ci-après retrace l’évolution des produits de gestion courante et explique leur solde :
@@ -5339,7 +5351,8 @@ Les produits de gestion courante s’élèvent à 167,6 M€ en 2025 contre 161,
 - des autres recettes dont les frais de charges administratives pour le CPSTI pour 2,5 M€ Compensée par une baisse des frais de gestion des dispositifs pris en charge par la CNAV pour 1,4M€.
 
 <!-- p. 244 -->
-<!-- entete-page: NOTE N°26.- RESULTAT FINANCIER -->
+
+#### NOTE N°26.- RESULTAT FINANCIER
 
 <!-- tableau id=p244-t110 pages=244 -->
 - **Titre** : Le résultat financier s’établit à -277,6 M€ en 2025 contre -183,8 M€ en 2024.
@@ -5361,7 +5374,8 @@ Les produits de gestion courante s’élèvent à 167,6 M€ en 2025 contre 161,
 L’ACOSS est chargée d’assurer le suivi séparé de la gestion de trésorerie des branches du régime général. Chaque branche se voit affecter les charges et produits financiers correspondant à ses propres besoins ou capacités de financement. Les intérêts financiers sont calculés à partir des soldes quotidiens de trésorerie, hors intérêts, en date de valeur du compte de la branche retraite. Ce calcul est réalisé en début d’exercice suivant, puis un arrêté ministériel fixe le taux applicable à l’exercice, conformément à l’article R. 255-6 du code de la sécurité sociale. Pour 2025, le taux d'intérêt applicable aux branches est fixé à 2,25 % contre 2,98 % en 2024, soit une baisse de 0,73 point. Ce taux reflète les conditions effectives de financement supportées par l'ACOSS. L’année 2025, caractérisée par une inflation proche de 2% et une croissance modérée, a conforté la Banque Centrale Européenne dans le maintien à 2% de son principal taux depuis juin 2025. Dans cette perspective, le taux annuel des branches en 2025 apparaît cohérent avec l’évolution des taux directeurs et les conditions de financement observées sur les marchés. Cette baisse du taux s’accompagne d’une diminution des produits financiers (-9,3 M€). Par ailleurs, les charges financières enregistrées par la CNAV augmentent de 84,5 M€ en 2025. Cette hausse résulte principalement de la dégradation du solde du compte-courant, elle-même liée à l’aggravation du déficit comptable de l’exercice.
 
 <!-- p. 245 -->
-<!-- entete-page: NOTE N°28. - LES ENGAGEMENTS HORS BILAN -->
+
+#### NOTE N°28. - LES ENGAGEMENTS HORS BILAN
 
 Néant.
 
@@ -5396,7 +5410,6 @@ Le tableau ci-dessous décrit la situation au 31 décembre 2025 des encours sur 
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: En cours sur engagements juridiques -->
 
 Le tableau ci-dessous précise la situation au 31 décembre 2025 des encours sur engagements juridiques, qui correspondent aux sommes restantes à verser au titre de prêts pour lesquels un contrat (ou une convention) avec le bénéficiaire du prêt est en vigueur à la clôture des comptes. Ces encours s'élèvent à 13,5 M€ au 31 décembre 2025 et se décomposent de la manière suivante, par année d'origine :
 
@@ -5433,9 +5446,8 @@ Le tableau ci-dessous précise la situation au 31 décembre 2025 des encours sur
 La loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale (LFSS) pour 2018 a modifié les dispositions de l’article L. 640-1 du Code de la sécurité sociale, déterminant la liste des professions libérales affiliées à la Caisse interprofessionnelle de prévoyance et d’assurance vieillesse des professions libérales (CIPAV), en réduisant à une vingtaine de professions le périmètre d’affiliation de ladite caisse. L’article 15 (XVI – 8°) de la même loi de financement de la sécurité sociale pour 2018 organise le transfert des autres professions libérales antérieurement affiliées à la CIPAV vers le régime de retraite des travailleurs indépendants, intégré au Régime Général. Ce transfert d’affiliation est fixé au 1er janvier 2018 pour les professionnels libéraux relevant du statut de la micro-entreprise, au 1er janvier 2019 pour les statuts de droit commun. Le même article 15 – XVI – 8° prévoit par ailleurs la faculté pour les professionnels libéraux antérieurement affiliés à la CIPAV et ne relevant plus du champ fermé des professions limitativement listées par l’article L. 640-1 du Code de la sécurité sociale, d’opter pour un rattachement au régime de retraite des travailleurs indépendants, pour leur régime de base et complémentaire. Cette faculté devait être exercée entre le 1er janvier 2019 et le 31 décembre 2023, dans des conditions fixées par le décret n° 2019-1358 du 13 décembre 2019.
 
 <!-- p. 247 -->
-<!-- entete-page: Enfin, l’article 15 de la LFSS pour 2018 modifie l’article 50 (XVI) de la loi n° 2016-1827 du 23 décembre 2016, -->
 
-qui prévoit que :
+Enfin, l’article 15 de la LFSS pour 2018 modifie l’article 50 (XVI) de la loi n° 2016-1827 du 23 décembre 2016, qui prévoit que :
 
 - Les transferts induits par le 8° du XVI de l'article 15 de la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018 donnent lieu à compensation financière entre les régimes concernés ;
 
@@ -5485,7 +5497,8 @@ Le tableau ci-dessous indique les engagements au titre des marchés pluriannuels
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: NOTE N°29.– REPARTITION DES EFFECTIFS -->
+
+#### NOTE N°29.– REPARTITION DES EFFECTIFS
 
 Le tableau ci-dessous retrace la répartition des effectifs (données en nombre de personnes physiques) de la CNAV Ile de France (Etablissement public).
 
@@ -5497,9 +5510,8 @@ Le tableau ci-dessous retrace la répartition des effectifs (données en nombre 
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: GLOSSAIRE -->
 
-# A
+# GLOSSAIRE A
 
 ACED : Aides aux cotisants en difficulté
 
@@ -5566,7 +5578,8 @@ CCMSA : Caisse centrale de la mutualité sociale agricole
 CDC : Caisse des dépôts et consignations
 
 <!-- p. 251 -->
-<!-- entete-page: CER : Cumul Emploi Retraite -->
+
+CER : Cumul Emploi Retraite
 
 CET : Compte Epargne Temps
 

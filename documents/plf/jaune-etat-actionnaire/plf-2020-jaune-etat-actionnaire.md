@@ -71,18 +71,16 @@ errata: []
 ###### 16 L’APE en 5 dates
 
 <!-- p. 4 -->
-<!-- entete-page: BRUNO MINISTRE DE L’ÉCONOMIE -->
 
-###### LE MAIRE
+BRUNO LE MAIRE
 
-###### ET DES FINANCES
+MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 # AVANT-PROPOS
 
 Depuis 2017, nous poursuivons la mise en œuvre des engagements du Gouvernement en matière économique : restaurer la compétitivité, mieux rémunérer le travail et financer l’innovation. L’Agence des participations de l’État est un élément essentiel pour atteindre ces objectifs économiques.
 
 <!-- p. 5 -->
-<!-- entete-page: “La vision de l’État actionnaire que je dé- -->
 
 ###### fends est celle d’un État qui investit dans l’avenir et qui protège notre souveraineté.”
 
@@ -117,7 +115,10 @@ Un dernier mot plus personnel, pour les agents de l’Agence des participations 
 Commissaire aux participations de l’État depuis août 2015, Martin Vial revient sur les faits marquants de 2018-2019, le rôle de l’Agence au regard de sa doctrine d’investissement et son attention soutenue à la responsabilité sociale et environnementale des entreprises du portefeuille.
 
 <!-- p. 7 -->
-<!-- entete-page: Quels sont les événements marquants à retenir de cette période 2018-2019 ? actionnaire, leurs conditions de développement et qui veille à leur bonne gouvernance. -->
+
+Quels sont les événements marquants à retenir de cette période 2018-2019 ?
+
+actionnaire, leurs conditions de développement et qui veille à leur bonne gouvernance.
 
 Dans la période récente, l’Agence des participations de l’État a contribué activement à de grandes réformes sectorielles dont la mise en œuvre est en cours et se poursuivra en 2019.
 
@@ -202,7 +203,8 @@ Au sein de chaque secteur, la taille des cercles est proportionnelle à la capit
 # PANORAMA GÉNÉRAL
 
 <!-- p. 10 -->
-<!-- entete-page: UNE LOGIQUE PATRIMONIALE DE LONG TERME -->
+
+UNE LOGIQUE PATRIMONIALE DE LONG TERME
 
 La création de l’Agence en 2004 en qualité de service à compétence nationale répondait à la nécessité de clarifier le rôle d’actionnaire de l’État et de la promotion de ses intérêts patrimoniaux à côté des fonctions régulatrices, de prélèvement d’impôts, de tutelle sectorielle, d’acheteur que l’État exerce.
 
@@ -243,7 +245,8 @@ les entreprises en difficulté dont la disparition pourrait entraîner un risque
 ### MISSIONS ET DOCTRINE
 
 <!-- p. 11 -->
-<!-- entete-page: UN CADRE DE GOUVERNANCE NORMALISÉ ET PROFESSIONNALISÉ PRIVILÉGIER UNE GOUVERNANCE DISSOCIÉE DANS LES GRANDES -->
+
+UN CADRE DE GOUVERNANCE NORMALISÉ ET PROFESSIONNALISÉ
 
 Grâce à la modernisation du cadre de gouvernance permise par l’ordonnance de 2014, l’État exerce son rôle dans les organes de gouvernance dans un cadre normalisé :
 
@@ -261,7 +264,7 @@ La capacité à identifier et recruter au sein de chaque conseil les profils d�
 
 L’État a participé en 2018 à la nomination de 700 administrateurs qui siègent actuellement aux conseils des entreprises du périmètre APE, dont 315 administrateurs représentants ou proposés par l’État.
 
-###### ENTREPRISES
+PRIVILÉGIER UNE GOUVERNANCE DISSOCIÉE DANS LES GRANDES ENTREPRISES
 
 L’État actionnaire privilégie la dissociation des fonctions dans les grandes entreprises, qui permet une clarification des rôles respectifs du président du conseil d’administration et du directeur général et assure un équilibre de gouvernance, tout particulièrement lorsque le capital de l’entreprise concernée est réparti entre plusieurs actionnaires ou très dispersé. Cette clarification a démontré son efficacité au sein du portefeuille de l’APE.
 
@@ -280,7 +283,8 @@ Les représentants de l’État interviennent tout au long de l’année dans le
 #### E T NOMINATIONS
 
 <!-- p. 12 -->
-<!-- entete-page: LES FEMMES ET LES HOMMES DE L’APE -->
+
+LES FEMMES ET LES HOMMES DE L’APE
 
 Pour l’exercice de ses missions, l’APE dispose d’une équipe resserrée de 53 personnes, majoritairement fonctionnaires. Au 1er juillet 2019, elle compte 27 cadres dirigeants et chargés de participations (Direction générale et directions de participations) traditionnellement issus de corps d’ingénieurs (44%), mais également, dans un souci de diversification des profils, issus d’autres corps (30% d’administrateurs civils, 33% de fonctionnaires issus d’autres corps - INSEE, Banque de France, IGF, Cour des comptes) ou des contractuels. Près de 30% des cadres supérieurs de l’APE sont en outre diplômés d’une grande école de commerce.
 
@@ -619,9 +623,8 @@ Une procédure de référendum d’initiative partagée ayant été engagée par
 Héritière de la Loterie nationale créée en 1933, la Française des Jeux est aujourd’hui principalement présente dans deux secteurs : le monopole des jeux de loterie et de grattage, ainsi que des paris sportifs en point de vente ; le secteur concurrentiel des paris sportifs en ligne. Elle est la deuxième plus importante loterie en Europe et la quatrième au niveau mondial. Le projet d’entreprise « FDJ 2020 » met l’accent sur le numérique au service de ses 26 millions de clients et de ses 32 000 points de vente. L’élargissement de son actionnariat doit accompagner l’entreprise dans la stratégie de modernisation de son activité.
 
 <!-- p. 18 -->
-<!-- entete-page: La loi PACTE permet de moderniser le cadre dans lequel s’exerce l’activité de la Française des Jeux -->
 
-et plus généralement du secteur des jeux d’argent. Elle prévoit ainsi la mise en place d’une autorité indépendante de régulation commune à la Française des Jeux, au PMU et aux paris sportifs, afin d’offrir les meilleures garanties en termes de lutte contre le jeu excessif, le jeu des mineurs, la fraude et le blanchiment d’argent. Elle clarifie également la fiscalité spécifique applicable aux activités de la Française des Jeux, tout en garantissant le maintien du niveau de ressources publiques retiré de ces activités.
+La loi PACTE permet de moderniser le cadre dans lequel s’exerce l’activité de la Française des Jeux et plus généralement du secteur des jeux d’argent. Elle prévoit ainsi la mise en place d’une autorité indépendante de régulation commune à la Française des Jeux, au PMU et aux paris sportifs, afin d’offrir les meilleures garanties en termes de lutte contre le jeu excessif, le jeu des mineurs, la fraude et le blanchiment d’argent. Elle clarifie également la fiscalité spécifique applicable aux activités de la Française des Jeux, tout en garantissant le maintien du niveau de ressources publiques retiré de ces activités.
 
 Cette privatisation devrait être mise en œuvre dans les prochains mois et prendra la forme, si les conditions de marché le permettent, d’une introduction en bourse, avec la possibilité pour tous les Français de souscrire à cette mise sur le marché. À l’issue de l’opération, l’État restera actionnaire à 20% de l’entreprise et continuera de participer activement à sa gouvernance et au contrôle étroit de l’entreprise qui conservera, pour une durée de 25 ans, le monopole dont elle dispose actuellement.
 
@@ -646,7 +649,6 @@ Par ailleurs, le Gouvernement a souhaité relancer l’actionnariat populaire à
 Enfin, la loi PACTE comporte des dispositions visant à favoriser l’actionnariat salarié dans les entreprises à participation publique à l’occasion d’opérations sur leur capital.
 
 <!-- p. 19 -->
-<!-- entete-page: LA PROTECTION DES ACTIFS STRATÉGIQUES -->
 
 ###### L’État détient aujourd’hui une action spécifique dans quatre entreprises :
 
@@ -681,7 +683,6 @@ L’ADIT est un leader européen de l’intelligence stratégique, de la préven
 ### L ’ É T A T ACTIONNAIRE RESPONSABLE
 
 <!-- p. 20 -->
-<!-- entete-page: L’ACTIONNARIAT SALARIÉ -->
 
 L’État actionnaire promeut le développement de l’actionnariat salarié dans les entreprises de son portefeuille. La loi PACTE renforce les dispositions pour favoriser l’actionnariat salarié dans les entreprises à participation publique à l’occasion d’opérations sur leur capital.
 
@@ -905,11 +906,10 @@ Au sein du secteur énergie et mines, la période a ainsi été marquée par la 
 Au sein du secteur aéronautique et défense, les titres Airbus et Safran poursuivent leur forte croissance, soutenue et ininterrompue depuis plus de sept ans, de nouveau portés par de solides performances opérationnelles et financières en 2019.
 
 <!-- p. 26 -->
-<!-- entete-page: Le titre ADP a terminé en baisse significative (- 19,9%) entre juin 2018 et juin 2019 nonobstant une bonne avec la dynamique de croissance : l’effondrement de certains marchés comme la Turquie ou l’Argentine, -->
 
-performance opérationnelle et de solides résultats financiers. Alors que la loi PACTE autorisant la privatisation et modifiant le régime juridique d’ADP a été promulguée en mai 2019, après confirmation par le Conseil Constitutionnel de sa conformité à la Constitution, une procédure de référendum d’initiative partagée (RIP), prévoyant la qualification d’ADP en service public national, a été parallèlement initiée. Les investisseurs qui anticipaient une cession des parts de l’État consécutive à la promulgation de la loi PACTE sur des niveaux de valorisation attractifs ont négativement réagi à un risque de remise en cause du projet de privatisation par la procédure en cours.
+Le titre ADP a terminé en baisse significative (- 19,9%) entre juin 2018 et juin 2019 nonobstant une bonne performance opérationnelle et de solides résultats financiers. Alors que la loi PACTE autorisant la privatisation et modifiant le régime juridique d’ADP a été promulguée en mai 2019, après confirmation par le Conseil Constitutionnel de sa conformité à la Constitution, une procédure de référendum d’initiative partagée (RIP), prévoyant la qualification d’ADP en service public national, a été parallèlement initiée. Les investisseurs qui anticipaient une cession des parts de l’État consécutive à la promulgation de la loi PACTE sur des niveaux de valorisation attractifs ont négativement réagi à un risque de remise en cause du projet de privatisation par la procédure en cours.
 
-Au sein du secteur automobile, Renault a perdu 24,1% sur la période comprise entre juin 2018 et juin 2019, sous-performant un secteur (- 10,5%) qui doit faire face à de profondes mutations nécessitant d’importants investissements, et ce, dans un contexte de concurrence exacerbée qui pèse sur les marges. Renault a réussi à maintenir sa performance financière en 2018 malgré de nombreuses difficultés rompant la fermeture du marché iranien, des taux de change défavorables, l’accélération de l’évolution du mix énergétique. Suite à l’arrestation de l’ancien PDG de Renault, la gouvernance de l’Alliance a été revue. En mai 2019, Renault a reçu une offre de fusion de la part de Fiat Chrysler Automobiles. Après des discussions approfondies entre les parties prenantes, l’offre a été retirée, faute d’accord de toutes les parties de l’Alliance.
+Au sein du secteur automobile, Renault a perdu 24,1% sur la période comprise entre juin 2018 et juin 2019, sous-performant un secteur (- 10,5%) qui doit faire face à de profondes mutations nécessitant d’importants investissements, et ce, dans un contexte de concurrence exacerbée qui pèse sur les marges. Renault a réussi à maintenir sa performance financière en 2018 malgré de nombreuses difficultés rompant avec la dynamique de croissance : l’effondrement de certains marchés comme la Turquie ou l’Argentine, la fermeture du marché iranien, des taux de change défavorables, l’accélération de l’évolution du mix énergétique. Suite à l’arrestation de l’ancien PDG de Renault, la gouvernance de l’Alliance a été revue. En mai 2019, Renault a reçu une offre de fusion de la part de Fiat Chrysler Automobiles. Après des discussions approfondies entre les parties prenantes, l’offre a été retirée, faute d’accord de toutes les parties de l’Alliance.
 
 Entre juin 2018 et juin 2019, le cours d’Air France - KLM a enregistré une forte hausse de 21,0% et a largement surperformé son indice de référence sectoriel européen, ce dernier étant en baisse significative (- 14,8%) sur la période. Le groupe a présenté des résultats 2018 résilients alors que son conseil d’administration a approuvé à l’unanimité en février 2019 de nouveaux principes de gouvernance managériale dans le but de simplifier et améliorer la gouvernance de l’entreprise pour redevenir le leader européen du secteur du transport aérien. Un plan stratégique est en préparation courant 2019 pour une présentation au marché à l’automne 2019.
 
@@ -990,7 +990,8 @@ Bien que la baisse du titre EDF (- 19,7%) ait particulièrement pesé sur la per
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: POURSUITE D’UNE POLITIQUE DE DIVIDENDES ADAPTÉE À LA SITUATION DU SECTEUR ÉNERGÉTIQUE -->
+
+POURSUITE D’UNE POLITIQUE DE DIVIDENDES ADAPTÉE À LA SITUATION DU SECTEUR ÉNERGÉTIQUE
 
 L’État a opté depuis l’exercice 2015 pour le versement des dividendes d’EDF en actions, ce qui explique, à l’instar de 2016 et 2017, la part importante des dividendes perçus en titres par l’État en 2018.
 
@@ -1066,7 +1067,8 @@ Faire évoluer la SNCF vers une organisation plus efficace et plus unifiée tout
 [^1]: 1 Les startups de la Deep Tech proposent des produits ou des services sur la base d’innovations de rupture.
 
 <!-- p. 29 -->
-<!-- entete-page: Mettre en place un nouveau cadre pour l’emploi des salariés du ferroviaire ; de 267M€ conformément à un arrêté du 26 novembre 2018. À l’issue de cette opération, l’État détient une -->
+
+Mettre en place un nouveau cadre pour l’emploi des salariés du ferroviaire ;
 
 Améliorer la performance de la SNCF, notamment à travers un nouveau projet stratégique d’entreprise ;
 
@@ -1090,7 +1092,7 @@ Conformément à un arrêté du 26 juin 2018, l’État a cédé au cours de l�
 
 L’État a acquis au cours de l’exercice, auprès du
 
-Commissariat à l’énergie atomique et aux énergies alternatives (CEA), 12 774 282 actions de la société Orano représentant 4,8% du capital pour un montant participation de 50% plus une action du capital de la société Orano SA. Cette opération n’a pas d’incidence sur les comptes combinés, Orano étant déjà enregistré par intégration globale dans les comptes combinés.
+Commissariat à l’énergie atomique et aux énergies alternatives (CEA), 12 774 282 actions de la société Orano représentant 4,8% du capital pour un montant de 267M€ conformément à un arrêté du 26 novembre 2018. À l’issue de cette opération, l’État détient une participation de 50% plus une action du capital de la société Orano SA. Cette opération n’a pas d’incidence sur les comptes combinés, Orano étant déjà enregistré par intégration globale dans les comptes combinés.
 
 La société STX France a été détenue jusqu’en juillet
 
@@ -1109,9 +1111,10 @@ Il revendra 50% du capital à Fincantieri et en prêtera
 1% dès que la Commission européenne, désormais seule compétente, aura donné son accord.
 
 <!-- p. 30 -->
-<!-- entete-page: Aussi le caractère transitoire du contrôle détenu actuellement par l’État doit s’apprécier comme un Dans les comptes combinés, cette opération a été reclassée conformément à la norme IFRS 5 en actifs -->
 
-portage de titres qui résulte de la contrainte de l’actionnaire coréen souhaitant clore la vente avant l’été 2018.
+Dans les comptes combinés, cette opération a été reclassée conformément à la norme IFRS 5 en actifs
+
+Aussi le caractère transitoire du contrôle détenu actuellement par l’État doit s’apprécier comme un portage de titres qui résulte de la contrainte de l’actionnaire coréen souhaitant clore la vente avant l’été 2018.
 
 <!-- tableau id=p030-t106 pages=30 -->
 - **Titre** : destinés à être cédé et pour une valeur de capitaux propres correspondant à sa valeur d’acquisition.
@@ -1148,7 +1151,8 @@ Le résultat net part du Groupe est en diminution par rapport à l’exercice pr
 de 1,4Md€ à des variations de juste valeur de titres de dettes et de capitaux propres sur des actifs dédiés après application d’IFRS9 et des plus-value de cessions réalisées à hauteur de 12M€ en 2018 contre +1,3Md€ en 2017 avant application d’IFRS9. Ces éléments négatifs viennent en diminution d’une amélioration de l’EBITDA de 0,8Md€.
 
 <!-- p. 31 -->
-<!-- entete-page: Chiffre d’affaires Le chiffre d’affaires du secteur Transports a progressé de 754M€ sur l’exercice soit +1,8%. Cette amélioration -->
+
+Chiffre d’affaires
 
 <!-- tableau id=p031-t056 pages=31 -->
 |  | 31.12.2017 | 31.12.2018 |
@@ -1165,7 +1169,7 @@ de 1,4Md€ à des variations de juste valeur de titres de dettes et de capitaux
 | Total | 140 331 | 143 477 |
 <!-- /tableau -->
 
-est due essentiellement à ADP du fait de l’intégration globale de TAV Airports depuis le 2nd semestre 2017, et d’AIG (Airport International Group, concessionnaire de l’aéroport d’Amman) en avril 2018 ; de la croissance du produit des redevances aéronautiques à Paris Aéroport, portée par la dynamique du trafic passagers (+ 3,8%) et la hausse des tarifs au 1er avril 2018 (+ 2,1%) malgré les grèves du premier semestre 2018. Le chiffre d’affaires de la SNCF a stagné sur l’exercice, hors impact de la grève, la progression de l’activité dépasse les attentes et a progressé de +3,9% par rapport à 2017, l’impact des 39 jours de grève pour le Groupe correspond à environ 890M€ d’activité perdue.
+Le chiffre d’affaires du secteur Transports a progressé de 754M€ sur l’exercice soit +1,8%. Cette amélioration est due essentiellement à ADP du fait de l’intégration globale de TAV Airports depuis le 2nd semestre 2017, et d’AIG (Airport International Group, concessionnaire de l’aéroport d’Amman) en avril 2018 ; de la croissance du produit des redevances aéronautiques à Paris Aéroport, portée par la dynamique du trafic passagers (+ 3,8%) et la hausse des tarifs au 1er avril 2018 (+ 2,1%) malgré les grèves du premier semestre 2018. Le chiffre d’affaires de la SNCF a stagné sur l’exercice, hors impact de la grève, la progression de l’activité dépasse les attentes et a progressé de +3,9% par rapport à 2017, l’impact des 39 jours de grève pour le Groupe correspond à environ 890M€ d’activité perdue.
 
 Le chiffre d’affaires du secteur Autres services augmente de 681M€ sur l’exercice soit 3,7%. Cette progression est essentiellement due à La Poste (+ 674M€) et à sa filiale Geopost (+557M€).
 
@@ -1209,7 +1213,8 @@ Le chiffre d’affaires du secteur Energie a augmenté de 2Md€ soit +2,8% sur 
 Cette variation positive de l’Ebitda est due au secteur Energie (+1,1Md€ essentiellement lié à l’accroissement de la production nucléaire et hydraulique sur l’exercice d’EDF), au secteur aérien (+0,3Md€ en particulier sur ADP), contrebalancé par la baisse du secteur autres services (-0,5Md€ lié à l’augmentation des charges de personnel suite à la diminution du CICE et à l’attribution d’une prime de pouvoir d’achat à La Poste).
 
 <!-- p. 32 -->
-<!-- entete-page: Montant des investissements annuels -->
+
+Montant des investissements annuels
 
 12 000
 
@@ -1380,9 +1385,8 @@ Autres
 Les capitaux propres combinés part du Groupe sont en augmentation de 6,8Md€, compte tenu essentiellement d’un résultat de la période de 4,9Md€, d’augmentation de capital de 3,1Md€ et de dividendes versés d’un montant de 3,7Md€.
 
 <!-- p. 33 -->
-<!-- entete-page: FICHES -->
 
-###### ENTREPRISES
+FICHES ENTREPRISES
 
 ###### ÉNERGIE
 
@@ -1737,7 +1741,7 @@ un développement international ciblé ;
 
 le recentrage de ses activités sur son cœur de métier, les médicaments issus des protéines plasmatiques ou recombinantes.
 
-au traitement des maladies rares, le LFB commercialise, prioritaire­ment sur le territoire français, les médicaments qui en sont issus
+au traitement des maladies rares, le LFB commercialise, prioritairement sur le territoire français, les médicaments qui en sont issus
 
 ###### l’État, a été créée le 7 juillet 2006
 
@@ -2066,7 +2070,7 @@ En savoir + knds.com
 
 d’armement terrestre disposant d’une offre complète de produits (véhicules, armes et munitions) pour répondre aux besoins des armées française et allemande et à l’export
 
-de droit hollandais dirigée par un conseil de surveillance de 7 membres dont 2 représentants de l’État Français et un directoire composé de 3 membres dont les dirigeants exécutifs de Nexter et KMW, également co-­directeur général de KNDS
+de droit hollandais dirigée par un conseil de surveillance de 7 membres dont 2 représentants de l’État Français et un directoire composé de 3 membres dont les dirigeants exécutifs de Nexter et KMW, également co-directeur général de KNDS
 
 ###### La société est détenue à parité par l’État français (via GIAT Industries) et les actionnaires de KMW
 
@@ -2154,7 +2158,7 @@ que la frappe de monnaies étrangères, la vente de monnaies de collection à va
 
 (+ 16% par rapport à 2017) et un résultat d’exploitation de 2,1M€
 
-###### L’entreprise emploie un peu plus de 500 collabo­rateurs à Paris et Pessac
+###### L’entreprise emploie un peu plus de 500 collaborateurs à Paris et Pessac
 
 ###### Marc Schwartz est PDG
 
@@ -2180,13 +2184,14 @@ Ce rendement résulte de l’implication de l’ensemble des personnels de l’e
 Avec des participations dans une quinzaine d’entreprises financières ou de services, l’État est un acteur important de ce secteur structurant de l’économie française.
 
 <!-- p. 59 -->
-<!-- entete-page: Trois chantiers majeurs ont concerné différentes entités de ce portefeuille : privatisation. L’entreprise une fois privatisée sera régulée par une autorité indépendante qui aura compétence -->
+
+Trois chantiers majeurs ont concerné différentes entités de ce portefeuille :
 
 Dans l’audiovisuel, l’année 2018 a été marquée par le lancement par le gouvernement d’une réforme en profondeur de l’audiovisuel public. Celle-ci vise à moderniser les entités du secteur (en premier lieu France Télévisions et Radio France, mais également France Médias Monde, Arte France, l’INA et TV5Monde – ces deux derniers organismes ne relevant pas du portefeuille de l’APE) dans un souci d’efficience et d’adaptation aux nouveaux défis présentés par la mutation rapide des médias (érosion de l’audience de la télévision en linéaire, irruption de nouveaux acteurs, rôle majeur joué par les réseaux sociaux). La réforme passera notamment par des investissements importants dans le numérique et par des coopérations beaucoup plus intenses entre les différents acteurs publics. Dans cette perspective, France Télévisions puis Radio France ont annoncé le lancement de plans de transformation ambitieux et le projet commun de développer un média global de proximité par la combinaison des savoir-faire de France 3 et des antennes locales France Bleu. De nombreuses autres initiatives ont animé le secteur, comme par exemple le lancement par France Télévisions, aux côtés de ses principaux concurrents privés TF1 et M6, de l’agrégateur de contenus en ligne Salto.
 
 La mise en place d’un grand pôle financier public a été annoncée et préparée fin 2018 et dans le premier semestre 2019. La réalisation de cette ambition passe par l’apport au groupe La Poste de la part du capital de CNP Assurances détenue par la Caisse des Dépôts et l’État. Ce mouvement permettra d’une part à la Caisse des Dépôts de prendre le contrôle du groupe La Poste et d’autre part à La Banque Postale de prendre celui de CNP Assurances. Au niveau plus opérationnel, cette opération permettra de renforcer tant La Banque Postale que CNP Assurances en intégrant le fonctionnement de ces deux acteurs majeurs du secteur financier français en un seul bancassureur apte, comme ses principaux concurrents, à déployer l’ensemble des solutions de banque et d’assurance au bénéfice de ses clients. Au niveau supérieur, l’opération, conjointe avec la cession de SFIL par l’État à la CDC, permettra une coordination par la Caisse des Dépôts de l’action des principales entités financières publiques (La Banque Postale et CNP, SFIL, Bpifrance et la Banque des Territoires) afin de proposer des gammes complètes et bien articulées de solutions à leurs clientèles (secteur public local, organismes de logement social, entreprises notamment). La réalisation effective de l’opération devrait survenir au cours du premier trimestre 2020.
 
-Le projet de privatisation de la Française des Jeux, annoncée lors de la présentation de la loi PACTE au printemps 2018, a fait l’objet d’une préparation intense et a franchi des étapes essentielles. Le Parlement a autorisé cette privatisation, confirmé le monopole de FDJ pour une durée de 25 ans et adopté une réforme du cadre fiscal et de régulation de l’entreprise nécessaire pour sécuriser l’ensemble des acteurs préalablement à la sur l’ensemble du secteur des jeux (à l’exception des casinos). Sa fiscalité sera modernisée et permettra tant aux ressources publiques qu’à l’entreprise de bénéficier de façon prédictible de la croissance future de l’activité. Le gouvernement souhaite que cette privatisation soit réalisée par le biais d’une introduction en bourse, qui serait la première pour une entreprise publique depuis ADP en 2005, l’État conservant 20% du capital de FDJ. Cette opération vise également à relancer l’actionnariat individuel, une partie du capital devant être réservée au grand public. L’ensemble des chantiers préalables sont engagés pour une réalisation effective la plus rapide possible en fonction des conditions de marché.
+Le projet de privatisation de la Française des Jeux, annoncée lors de la présentation de la loi PACTE au printemps 2018, a fait l’objet d’une préparation intense et a franchi des étapes essentielles. Le Parlement a autorisé cette privatisation, confirmé le monopole de FDJ pour une durée de 25 ans et adopté une réforme du cadre fiscal et de régulation de l’entreprise nécessaire pour sécuriser l’ensemble des acteurs préalablement à la privatisation. L’entreprise une fois privatisée sera régulée par une autorité indépendante qui aura compétence sur l’ensemble du secteur des jeux (à l’exception des casinos). Sa fiscalité sera modernisée et permettra tant aux ressources publiques qu’à l’entreprise de bénéficier de façon prédictible de la croissance future de l’activité. Le gouvernement souhaite que cette privatisation soit réalisée par le biais d’une introduction en bourse, qui serait la première pour une entreprise publique depuis ADP en 2005, l’État conservant 20% du capital de FDJ. Cette opération vise également à relancer l’actionnariat individuel, une partie du capital devant être réservée au grand public. L’ensemble des chantiers préalables sont engagés pour une réalisation effective la plus rapide possible en fonction des conditions de marché.
 
 D’autres entreprises du secteur ont également connu une activité soutenue, en ligne avec leurs plans d’investissement et de développement, à l’exemple de la Semmaris ou d’IN Groupe (ex Imprimerie Nationale).
 
@@ -2670,7 +2675,7 @@ d’économie mixte d’aménagement et de gestion du marché d’intérêt nati
 
 ###### L’État detient 33,34% du capital de Semmaris, Crédit Agricole Assurances (Predi Rungis) 33,34%, la Ville de Paris 13,19% ; le Département Val-de-Marne 5,6% ; la CDC 4,6%, et les professionnels 9,9%
 
-###### Le chiffre d’affaires 2018 des 1 209 entre­prises du marché s’élève à 9 390M€
+###### Le chiffre d’affaires 2018 des 1 209 entreprises du marché s’élève à 9 390M€
 
 ###### 1200 salariés sont employés par Semmaris
 
@@ -2882,7 +2887,7 @@ L’année 2018 a été marquée par l’adoption du Nouveau pacte ferroviaire, 
 
 ###### administrateurs dont un tiers de représentants des salariés
 
-###### Le groupe emploie environ 54 097 collabo­rateurs
+###### Le groupe emploie environ 54 097 collaborateurs
 
 ###### SNCF Réseau a affiché,
 
@@ -3015,7 +3020,7 @@ premier port de France pour le trafic de conteneurs (environ 60% du trafic cont
 
 ###### Baptiste Maurand est président du directoire du GPMH depuis le 14 avril 2019
 
-###### Le port du Havre emploie environ 1 200 collabo­rateurs
+###### Le port du Havre emploie environ 1 200 collaborateurs
 
 Le chiffre d’affaires du GPMH est en hausse de 2,4% à 195M€. L’excédent brut d’exploitation s’élève à 71,6M€, en augmentation de 27% par rapport à l’année précédente. L’endettement financier net diminue de 205M€ à 164M€, et passe sous le seuil des trois années de marge brute, alors que ce ratio (dette nette/marge brute) dépassait 7 en 2016, et traduit la gestion maitrisée du port.
 
@@ -3139,7 +3144,8 @@ En 2018, l’État a continué à soutenir les efforts de dialogue menés avec l
 # ANNEXES
 
 <!-- p. 89 -->
-<!-- entete-page: PARTICIPATIONS -->
+
+PARTICIPATIONS
 
 ##### ANNEXE 1
 
@@ -3229,7 +3235,6 @@ En 2018, l’État a continué à soutenir les efforts de dialogue menés avec l
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: GOUVERNANCE -->
 
 ##### ANNEXE 2
 
@@ -3239,7 +3244,7 @@ ENTREPRISE ADMINISTRATEURS AUTRES PARTICIPANTS
 
 Énergie
 
-AREVA SA Forme sociale : SA Gouver­nance : Conseil d’administration
+AREVA SA Forme sociale : SA Gouvernance : Conseil d’administration
 
 Représentant de l’État : Bruno VINCENT
 
@@ -3263,7 +3268,7 @@ EDF* Forme sociale : SA
 
 Représentants de l’État : Martin VIAL
 
-Gouver­nance : Conseil d’administration
+Gouvernance : Conseil d’administration
 
 Représentants des salariés : Jacky CHORIN, Christian TAXIL, Marie-Hélène MEYLING, Christine CHABAUTY, Jean-Paul RIGNAC, Christophe CUVILLIEZ
 
@@ -3281,7 +3286,7 @@ ENGIE* Forme sociale : SA
 
 Représentant de l’État : Isabelle BUI
 
-Gouver­nance : Conseil d’administration
+Gouvernance : Conseil d’administration
 
 Représentants des salariés : Philippe LEPAGE, Alain BEULLIER, Christophe AGOGUE
 
@@ -3303,7 +3308,7 @@ ERAMET* Forme sociale : SA
 
 Représentant de l’État : Bruno VINCENT
 
-Gouver­nance : Conseil d’administration
+Gouvernance : Conseil d’administration
 
 Représentants des salariés : Jean Philippe LETELLIER ; Fréderic GAIDOU
 
@@ -3322,10 +3327,10 @@ Autres administrateurs élus en AG : Michel ANTSELEVE, Sonia SIKORAV, Christel
 | --- | --- | --- |
 | LABORATOIRE FRANCAIS DU FRACTIONNEMENT ET DES BIOTECHNOLOGIES | Représentant de l’État : Jérémie GUE |  |
 | › Forme sociale : SA | Représentants des salariés : |  |
-| ›› Gouvern­ance : Conseil d’administration | Will STEVENS, Jérôme WACRENIER, Dominique SAINT- | Contrôleur économique et |
+| ›› Gouvernance : Conseil d’administration | Will STEVENS, Jérôme WACRENIER, Dominique SAINT- | Contrôleur économique et |
 | ›› PDG : Denis DELVAL Commissaires aux comptes Cailliau Dedouit & Associés, PWC Date de renouvellement ou de première nomination : 4/5/2012 | PICQ Administrateurs élus en AG proposés par l’État : Gilles BRISSON, Eric DRAPE, Laurence MEGARD, François AUVIGNE, Corinne FAU, Pascale AUGÉ, Denis DELVAL | financier : Marc GAZAVE |
 | ›› ORANO Forme sociale : SA | Représentant de l’État : Bruno VINCENT |  |
-| ››› Gouver­nance : Conseil d’administration Président du conseil d’administration : | Représentants des salariés : Catherine DEIANA, Alexia DRAVET | Commissaire du gouvernement : Laurent MICHEL |
+| ››› Gouvernance : Conseil d’administration Président du conseil d’administration : | Représentants des salariés : Catherine DEIANA, Alexia DRAVET | Commissaire du gouvernement : Laurent MICHEL |
 | ››› Philippe VARIN Directeur général : Philippe KNOCHE | Administrateurs élus en AG proposés par l’État : Francois MESTRE, Philippe SOULIE, Marie-Solange TISSIER, François JACQ, Francois DELATTRE | Contrôleur économique et financier : Vincent BERJOT |
 | ›› Commissaires aux comptes KPMG, PWC Date de renouvellement ou de première nomination : 24/5/2018, 24/5/2018 | Autres Administrateurs élus en AG : Patrick PELATA, Philippe VARIN, Claude IMAUVEN, Marie-Hélène SARTORIUS, Philippe KNOCHE | Censeurs : Thomas COURBE |
 <!-- /tableau -->
@@ -3333,7 +3338,7 @@ Autres administrateurs élus en AG : Michel ANTSELEVE, Sonia SIKORAV, Christel
 <!-- tableau id=p093-t301 pages=93 -->
 | Industrie |
 | --- |
-| AIRBUS* Administrateurs élus en AG : Forme sociale : Société de droit néérlandais Claudia NEMAT, Catherine GUILLOUARD, Carlos TAVARES, Guillaume FAURY, Hermann-Josef Gouver­nance : Conseil d’administration LAMBERTI, Victor CHU, Maria Amparo Moraleda Président du conseil d’administration : Denis Martinez, Jean-Pierre CLAMADIEU, Ralph D. CROSBY, RANQUE René OBERMANN, Denis RANQUE, Paul DRAYSON |
+| AIRBUS* Administrateurs élus en AG : Forme sociale : Société de droit néérlandais Claudia NEMAT, Catherine GUILLOUARD, Carlos TAVARES, Guillaume FAURY, Hermann-Josef Gouvernance : Conseil d’administration LAMBERTI, Victor CHU, Maria Amparo Moraleda Président du conseil d’administration : Denis Martinez, Jean-Pierre CLAMADIEU, Ralph D. CROSBY, RANQUE René OBERMANN, Denis RANQUE, Paul DRAYSON |
 <!-- /tableau -->
 
 Président exécutif: Guillaume FAURY
@@ -3344,11 +3349,11 @@ Président exécutif: Guillaume FAURY
 | Ernst & Young Date de renouvellement ou de première nomination : 28/4/2016 |  |  |
 | --- | --- | --- |
 | CHANTIERS DE L’ATLANTIQUE Forme sociale : SA | Représentant de l’État : Vacant |  |
-| › Gouver­nance : Conseil d’administration Président du conseil d’administration : Bernard CHAMBON Directeur général : Laurent CASTAING | Administrateur représentant les salariés : Eddy LE BELLER Administrateurs élus en AG proposés par l’État : Bernard CHAMBON, Suzanne KUCHAREKOVA MILKO | Contrôleur économique et financier : Jacques PAULTRE DE LAMOTTE Censeur : |
+| › Gouvernance : Conseil d’administration Président du conseil d’administration : Bernard CHAMBON Directeur général : Laurent CASTAING | Administrateur représentant les salariés : Eddy LE BELLER Administrateurs élus en AG proposés par l’État : Bernard CHAMBON, Suzanne KUCHAREKOVA MILKO | Contrôleur économique et financier : Jacques PAULTRE DE LAMOTTE Censeur : |
 | ›› Commissaires aux comptes KPMG Date de renouvellement ou de première nomination : 27/6/2015 | Autre Administrateur élu en AG : Hervé GUILLOU | Corinne COLLOC’H |
 | ›› DEFENSE CONSEIL INTERNATIONAL | Représentant de l’État : |  |
 | ›› Forme sociale : SA | Pierre JEANNIN |  |
-| ›› Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : |  |
+| ›› Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : |  |
 | ››› PDG : Samuel FRINGANT | Eveline SPINA, Benoit CATZARAS, Henri SCHRICKE, Thierry CARLIER, Elisabeth KAHN | Commissaire du gouvernement : Christian PROTAR |
 | › | Administrateurs élus en AG : Samuel FRINGANT, Patrick BELVAL, Patrick BONNET, Laurent GIOVACHINI, Guillaume GISCARD D’ESTAING | Contrôleur économique et financier : Jacques PAULTRE DE LA MOTTE |
 |  | Représentants du Comité Social et économique : Patrick CARIOU, Myriam BOUTOUBA, Sylvie GRELET, Eleonore CORTES |  |
@@ -3360,245 +3365,245 @@ Président exécutif: Guillaume FAURY
 | ENTREPRISE | ADMINISTRATEURS | AUTRES PARTICIPANTS |
 | --- | --- | --- |
 | KNDS Forme sociale : Société de droit néérlandais | Administrateurs élus en AG : Axel J. ARENDT, Félix BODE, Antoine BOUVIER, Pierre |  |
-| › Gouver­nance : Conseil de surveillance | JEANNIN, Utz-Hellmuth FELCHT, Christian JOURQUIN, |  |
+| › Gouvernance : Conseil de surveillance | JEANNIN, Utz-Hellmuth FELCHT, Christian JOURQUIN, |  |
 | ›› Président du Conseil de surveillance : Christian JOURQUIN | François MESTRE, |  |
 | ›› Présidence exécutive : Stéphane MAYER (Co-Président executif), Frank HAUN (Co-Président executif) |  |  |
 | ›› MONNAIE DE PARIS Forme sociale : EPIC | Représentants de l’État : Pierre Marie FROMION, Arnaud BEAUFORT, Philippe |  |
-| ›› Gouver­nance : Conseil d’administration | ALIX, Clément ROBERT, Eric BERTRAND, Michèle |  |
+| ›› Gouvernance : Conseil d’administration | ALIX, Clément ROBERT, Eric BERTRAND, Michèle |  |
 | ›› PDG : Marc SCHWARTZ | FEJOZ, Christopher MILES |  |
 | ›› Commissaires aux comptes KPMG Date de renouvellement ou de première | Représentants des salariés : Guillaume TOUBLET, Laurence CLOYER DIE, Christophe ROBIEUX, Pascal RENCKER, Bruno DECAIX, Julien SABOURET, Olivier CREPIN | Contrôleur économique et financier : Anne CAZALA |
 | ›› nomination : 10/4/2013 | Personnalités qualiféi es : Constance DE POLIGNAC, Magali VIANDIER, Dominique-Jean CHERTIER, Erik LINQUIER, Gilles LIVCHITZ, Marc SCHWARTZ, François LEMASSON |  |
 | ›› NAVAL GROUP Forme sociale : SA | Représentant de l’État : Pierre JEANNIN |  |
-| ››› Gouvern­ance : Conseil d’administration PDG : Hervé GUILLOU | Représentants des salariés : Laurent CHAGNAS, Jacques ANDRE, Joel RICAUD, | Commissaire du gouvernement : Anne-Chantal LE NOAN |
+| ››› Gouvernance : Conseil d’administration PDG : Hervé GUILLOU | Représentants des salariés : Laurent CHAGNAS, Jacques ANDRE, Joel RICAUD, | Commissaire du gouvernement : Anne-Chantal LE NOAN |
 | ›› Commissaires aux comptes Ernst & Young, Mazars Date de renouvellement ou de première nomination : 25/4/2014, 6/5/2015 | Thierry BARBARIN, Isabelle ROUE, Gilles RAPALE Administrateurs élus en AG proposés par l’État : Bernard RÉtat, Jacques HARDELAY, Sandra LAGUMINA, Caroline LAURENT, Sophie MANTEL | Contrôleur économique et financier : Jacques PAULTRE DE LAMOTHE Censeur : |
 | ›› | Autres Administrateurs élus en AG : Luc REMONT, Patrice CAINE, Hervé GUILLOU, Nathalie RAVILLY, Pascal BOUCHIAT, Gabrielle GAUTHEY | Gabriel CUMENGE |
 | ›› ODAS Forme sociale : SA | Représentant de l’État : Pierre JEANNIN |  |
-| ›› Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : |  |
+| ›› Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : |  |
 | ›› PDG : Daniel ARGENSON | Christophe MAURIET, Gabriel CUMENGE, Thierry CARLIER | Censeurs : Gilles FOULTIER, Jean François |
 | ›› Commissaires aux comptes RSM - Expertise et Audit, KPMG Date de renouvellement ou de première nomination : 25/6/2010, 26/6/2014 | Autres Administrateurs élus en AG : Daniel ARGENSON, Benoît DUSSAUGEY, Jean-Luc LAMOTHE, Pascale SOURISSE, Dominique MAUDET, Olivier TRAVERT, Thierry SIMON, Alain GUILLOU | MARTIN, Eric BLANC-GARIN |
 | ›› RENAULT* Forme sociale : SA | Représentant de l’État : Martin VIAL |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› Président du conseil d’administration : Jean | Richard GENTIL, Frederic BARRAT, Eric PERSONNE |  |
 | ›› Dominique SENART | Administrateur élu en AG proposé par l’État : |  |
 | ›› Directeur général : Thierry BOLLORE | Thomas COURBE |  |
 | ›› Commissaires aux comptes Ernst & Young, KPMG Date de renouvellement ou de première nomination : 27/3/1979, 30/4/2014 | Autres administrateurs élus en AG : Annette WINKLER, Patrick THOMAS, Yu SERIZAWA, Pascale SOURISSE, Marie-Annick DARMAILLAC, Thierry DEREZ, Olivia QIU, Yasuhiro YAMAUCHI, Miriem BENSALAH CHAQROUN, Pierre FLEURIOT, Jean Dominique SENARD, Catherine BARBA |  |
 | › | Autre Administrateur élu par les salariés actionnaires : Benoit OSTERTAG |  |
 | ›› SAFRAN* Forme sociale : SA | Représentant de l’État : Hélène DANTOINE |  |
-| ›› Gouvern­ance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› Président du conseil d’administration : Ross | Brigitte LESSCHAEVE, Daniel MAZALTARIM |  |
 | ›› MCINNES | Administrateur élu en AG proposé par l’État : |  |
 | ›› Directeur général : Philippe PETITCOLIN Commissaires aux comptes Ernst & Young, Mazars Date de renouvellement ou de première nomination : 27/5/2010, 28/5/2008 | Vincent IMBERT Autres Administrateurs élus en AG : Laurent GUILLOT, Ross MCINNES, Monique COHEN, Philippe PETITCOLIN, Didier DOMANGE, Hélène AURIOL POTIER, Jean-Lou CHAMEAU, Odile DESFORGES, Patrick PELATA, Sophie ZURQUIYAH, Robert PEUGEOT | Commissaire du gouvernement : Eric MERESSE |
 | › | Autres Administrateurs élus par les salariés actionnaires : Gérard MARDINE, Eliane CARRE-COPIN |  |
 | ›› SNPE Forme sociale : SA | Représentant de l’État : Simon DESINDES | Commissaire du gouvernement : |
-| ››› Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : | Gérard GIBOT |
+| ››› Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : | Gérard GIBOT |
 | ›› Président directeur général : Thierry | Vincent MENUET, Julia MARIS, Thierry ROUFFET | Contrôleur économique et |
 | ›› FRANCOU | Autres Administrateurs élus en AG : Dominique HENRI, Charles de LAUZUN, Nicolas MILLION, Thierry FRANCOU | financier : Renaud BACHY |
 | ›› THALES* Forme sociale : SA | Représentant de l’État : Odile RENAUD-BASSO |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› PDG : Patrice CAINE | Frédérique SAINCT, Anne-Marie HUNOT SCHMIT |  |
 | ›› Commissaires aux comptes Ernst & Young, Mazars Date de renouvellement ou de première | Administrateurs élus en AG proposés par l’État : Bernard FONTANA, Laurence BROSETA, Delphine D’AMARZIT |  |
 | ›› nomination : 15/5/2003, 25/6/1983 | Autres Administrateurs élus en AG : Patrice CAINE, Armelle de MADRE, Marie-Françoise WALBAUM, Anne-Claire TAITTINGER, Ann TAYLOR, Yannick D’ESCATHA, Charles EDELSTENNE, Loïk SEGALEN, Eric TRAPPIER |  |
 | › | Autre Administrateur élu par les salariés actionnaires : Philippe LEPINAY |  |
 | ›› TECHNICATOME Forme sociale : SA | Représentant de l’État : Pierre JEANNIN | Commissaire du gouvernement : |
-| ››› Gouver­nance : Conseil d’administration | Représentants des salariés : | Denis CHEVILLOT |
+| ››› Gouvernance : Conseil d’administration | Représentants des salariés : | Denis CHEVILLOT |
 | ›› PDG : Loic ROCARD Commissaires aux comptes Ernst & Young, Mazars Date de renouvellement ou de première nomination : 19/12/2014, 6/20/2002 | Sandra BRISSON, Philippe DUBOIS, Thierry DOUGNAC, Odile MATTE Administrateurs élus en AG proposés par l’État : Anne-Marie CHOHO, Cécile PREVIEU, Thierry ROUFFET, Loic ROCARD, Bernard SALHA | Contrôleur économique et financier : Jean-Pierre DUDOGNON Censeur : Christophe RIBOULLEAU - |
 | ›› | Autres Administrateurs élus en AG : Nathalie SMIRNOV, Domitille LAUDE | François GELEZNIKOFF |
 | ›› Transports |  |  |
 | ›› ADP* Forme sociale : SA | Représentant de l’État : Isabelle BUI |  |
-| ›› Gouver­nance : Conseil d’administration PDG : Augustin DE ROMANET DE BEAUNE Commissaires aux comptes Deloitte, Ernst & Young Date de renouvellement ou de première nomination : 18/5/2015 | Représentants des salariés : Laurence ARRIEU, Christelle MARTIN, Jean-Paul JOUVENT, Joël VIDY, Brigitte BLANC, Frédéric GILLET Administrateurs élus en AG proposés par l’État : Fanny LETIER, Perrine VIDALENCHE, Christophe MIRMAND, Geneviève CHAUX-DEBRY, Michel MASSONI | Commissaire du gouvernement : Patrick GANDIL Contrôleur économique et financier : Béatrice DE LAVERGNE Censeurs : Anne HIDALGO, Valérie |
+| ›› Gouvernance : Conseil d’administration PDG : Augustin DE ROMANET DE BEAUNE Commissaires aux comptes Deloitte, Ernst & Young Date de renouvellement ou de première nomination : 18/5/2015 | Représentants des salariés : Laurence ARRIEU, Christelle MARTIN, Jean-Paul JOUVENT, Joël VIDY, Brigitte BLANC, Frédéric GILLET Administrateurs élus en AG proposés par l’État : Fanny LETIER, Perrine VIDALENCHE, Christophe MIRMAND, Geneviève CHAUX-DEBRY, Michel MASSONI | Commissaire du gouvernement : Patrick GANDIL Contrôleur économique et financier : Béatrice DE LAVERGNE Censeurs : Anne HIDALGO, Valérie |
 | ›› | Autres Administrateurs élus en AG : Françoise DEBRUS, Xavier HUILLARD, Augustin DE ROMANET DE BEAUNE, Jacoba Van der MEIJS, Dick BENSHOP, Jacques GOUNON | PECRESSE, Christine JANODET et Patrick RENAUD. |
 | ›› AEROPORT DE BORDEAUX-MERIGNAC Forme sociale : SA | Représentant de l’État : Stéphanie PETARD |  |
-| ››› Gouver­nance : Conseil de surveillance | Administrateurs élus en AG proposés par l’État : | Contrôleur économique et |
+| ››› Gouvernance : Conseil de surveillance | Administrateurs élus en AG proposés par l’État : | Contrôleur économique et |
 | ››› Présidente du Conseil de surveillance : Geneviève CHAUX- DEBRY | Alice Anne MEDARD, Renaud LAHEURTE, Elisabeth DALLO, Isabelle MARTEL, Jean-Paul DEPECKER, Alain | financier : Guynot DU CHEYRON D’ABZAC |
 | ›› Président du Directoire : Pascal PERSONNE | Marcheteau, Geneviève CHAUX-DEBRY, Patricia LOUIN | Censeurs : |
 | ›› Commissaires aux comptes Grant Thornton Date de renouvellement ou de première nomination : 26/6/2018 | Autres Administrateurs élus en AG : Mathieu BERGE, Nicolas FLORIAN, Patrick BOBET, Christine BOST, Pascal FAUGERE, Patrick SEGUIN, Nicole PIZZAMIGLIA, Alain DRIVET | Marie RECALDE, Gervais GAUDIERE |
 | ›› AEROPORT DE GUADELOUPE - POLE CARAIBES | Représentant de l’État : Régis BAUDOIN |  |
-| ››› Forme sociale : SA Gouvern­ance : Conseil de surveillance Président du Conseil de surveillance : Pierre CAUSSADE | Administrateurs élus en AG proposés par l’État : Guy BENSAID, Pierre CAUSSADE, Patricia LOUIN, Alain MARCHETEAU, Jean-François BOYER, Yves GARRIGUES, Philippe GUSTIN | Contrôleur économique et financier : Sylvain ROUSSELLE |
+| ››› Forme sociale : SA Gouvernance : Conseil de surveillance Président du Conseil de surveillance : Pierre CAUSSADE | Administrateurs élus en AG proposés par l’État : Guy BENSAID, Pierre CAUSSADE, Patricia LOUIN, Alain MARCHETEAU, Jean-François BOYER, Yves GARRIGUES, Philippe GUSTIN | Contrôleur économique et financier : Sylvain ROUSSELLE |
 | ›› Président du Directoire : Alain BIEVRE Commissaires aux comptes KPMG Date de renouvellement ou de première nomination : 30/9/2014 | Autres Administrateurs élus en AG : Denis LESUEUR, Patrick VIAL-COLLET, David ARNOUX, Michel CLAVERIE-CASTETNAU, Guy LOSBAR, Eric JALTON, Josette BOREL-LICERTIN | Censeurs : Frédéric GUIGNIER, Jocelyn JALTON, Bruno PIERREPONT |
 | ›› AEROPORT DE LA MARTINIQUE AIME CESAIRE | Représentant de l’État : Mathilde RAVANEL |  |
-| ››› Forme sociale : SA Gouver­nance : Conseil de surveillance | Administrateurs élus en AG proposés par l’État : Francois BEDOS, Patrick BOURVEN, Christian | Contrôleur économique et |
+| ››› Forme sociale : SA Gouvernance : Conseil de surveillance | Administrateurs élus en AG proposés par l’État : Francois BEDOS, Patrick BOURVEN, Christian | Contrôleur économique et |
 | ››› Président du Conseil de surveillance : René BRUN | FORMAGNE, Franck ROBINE, Danielle BENADON, Jean Michel VERHNES, René BRUN | financier : Sylvain ROUSSELLE |
 | ›› Président du Directoire : Frantz THODIARD | Autres Administrateurs élus en AG : | Censeurs : |
 | ›› Commissaires aux comptes KPMG Date de renouvellement ou de première nomination : 27/6/2012 | Justin LERIGAB, Jean-Pierre BIDAULT DES CHAUMES, Philip EADIE, Marius NARCISSOT, Lucien RANGON, Carole FOULARD, Roland LAMEYNARDIE | Rémi ARIBO, Frédéric GUIGNIER |
 | ›› AEROPORT DE LA REUNION - ROLAND GARROS | Représentant de l’État : Philippe MARSEILLE |  |
-| ››› Forme sociale : SA Gouver­nance : Conseil de surveillance Présidente du Conseil de surveillance : Marie | Administrateurs élus en AG proposés par l’État : Gilles DESHAYES, Olivier VASSEROT, Jean Michel MAURIN, Marie Anne BACOT, Claire DREYFUS- | Contrôleur économique et financier : Iris RABENJA |
+| ››› Forme sociale : SA Gouvernance : Conseil de surveillance Présidente du Conseil de surveillance : Marie | Administrateurs élus en AG proposés par l’État : Gilles DESHAYES, Olivier VASSEROT, Jean Michel MAURIN, Marie Anne BACOT, Claire DREYFUS- | Contrôleur économique et financier : Iris RABENJA |
 | ›› Anne BACOT | CLOAREC, Christian MARTY | Censeurs : |
 | ››› Président du Directoire : Guillaume BRANLAT | Autres Administrateurs élus en AG : | Lionel MONTOCCHIO, André |
 | ›› Commissaires aux comptes Mazars Date de renouvellement ou de première nomination : 25/4/2017 | Bernard PICARDO, Jean Pierre HIVANOE, Jean-Louis LAGOURGUE, Raza AZGARALY, Pascal PONAPIN, Joël MONGIN, Ibrahim PATEL | M’VOULAMA, Jean-Marie VIRAPOULE |
 | ›› AEROPORT DE MARSEILLE PROVENCE Forme sociale : SA | Représentant de l’État : Cédric GARCIN |  |
-| ›› Gouver­nance : Conseil de surveillance Président du Conseil de surveillance : Jean-Paul OURLIAC | Administrateurs élus en AG proposés par l’État : Régis BAUDOIN, Anne Laure de CHAMMARD, Christine CABAU-WOEHREL, Pierre DARTOUT, Florence INZERILLI, Jean-Paul OURLIAC, Corine TOURASSE | Contrôleur économique et financier : Hubert MONZAT Censeurs : |
+| ›› Gouvernance : Conseil de surveillance Président du Conseil de surveillance : Jean-Paul OURLIAC | Administrateurs élus en AG proposés par l’État : Régis BAUDOIN, Anne Laure de CHAMMARD, Christine CABAU-WOEHREL, Pierre DARTOUT, Florence INZERILLI, Jean-Paul OURLIAC, Corine TOURASSE | Contrôleur économique et financier : Hubert MONZAT Censeurs : |
 | ››› Président du Directoire : Philippe BERNAND | Autres Administrateurs élus en AG : | Pascal AGULLO, Mme Dominique |
 | ›› Commissaires aux comptes KMPG Date de renouvellement ou de première nomination : 12/12/2012 | Jean-Luc CHAUVIN, Philippe BLANQUEFORT, Philippe SAVINEL, Régine WEIMAR, Gérard GAZAY, Eric LE DISSES, Maxime TOMMASINI | FLEURY-VLASTO, Eric LEOTARD, Loïc GACHON, Yves TATIBOUET, Didier PARAKIAN |
 | ›› AEROPORT DE MONTPELLIER - MEDITERRANEE | Représentant de l’État : Nathalie DIERYCKXVISSCHERS |  |
-| ››› Forme sociale : SA Gouvern­ance : Conseil de surveillance Président du Conseil de surveillance : Pierre VIEU | Administrateurs élus en AG proposés par l’État : Henri BAYOL, Jean-Yves BELOTTE, Pierre POUESSEL, Claire DREYFUS-CLOAREC, Didier KRUGER, Florence ROUSSE, Pierre VIEU | Contrôleur économique et financier : Hubert MONZAT |
+| ››› Forme sociale : SA Gouvernance : Conseil de surveillance Président du Conseil de surveillance : Pierre VIEU | Administrateurs élus en AG proposés par l’État : Henri BAYOL, Jean-Yves BELOTTE, Pierre POUESSEL, Claire DREYFUS-CLOAREC, Didier KRUGER, Florence ROUSSE, Pierre VIEU | Contrôleur économique et financier : Hubert MONZAT |
 | ›› Président du Directoire : Emmanuel BREHMER Commissaires aux comptes Mazars Date de renouvellement ou de première nomination : 12/6/2014 | Autres Administrateurs élus en AG : André DELJARRY, Eric DEMON, Michel FROMONT, Bertin NAHUM, Carole DELGA, Philippe VIDAL, Stéphan ROSSIGNOL | Censeurs: Samuel BARREAULT, Nicolas DUBOIS, Philippe SAUREL |
 | ›› AEROPORT DE STRASBOURG - ENTZHEIM Forme sociale : SA | Représentant de l’État : Matthieu ASTRUC |  |
-| ››› Gouver­nance : Conseil de surveillance Président du Conseil de surveillance : Jean Michel VERNHES | Administrateurs élus en AG proposés par l’État : Hervé VANLAER, Florence INZERILLI, Jean Michel VERNHES, Jean Luc MARX, Bernard HOUTEER, Caroline MONTALCINO, Olivier VASSEROT | Contrôleur économique et financier : Iris RABENJA |
+| ››› Gouvernance : Conseil de surveillance Président du Conseil de surveillance : Jean Michel VERNHES | Administrateurs élus en AG proposés par l’État : Hervé VANLAER, Florence INZERILLI, Jean Michel VERNHES, Jean Luc MARX, Bernard HOUTEER, Caroline MONTALCINO, Olivier VASSEROT | Contrôleur économique et financier : Iris RABENJA |
 | ›› Président du Directoire : Thomas DUBUS Commissaires aux comptes Ernst & Young Date de renouvellement ou de première nomination : 1/12/2010 | Autres Administrateurs élus en AG : Frédéric BIERRY, Caroline BARRIERE, Christian DEBEVE, Bertrand ANGSTHELM, Arsene DAHL, Jean-Louis HEIMBURGER, Bernard STIRNWEISS | Censeur : Christian MARTY |
 | ›› AEROPORT DE TOULOUSE-BLAGNAC Forme sociale : SA | Représentant de l’État : Philippe MARSEILLE |  |
-| ›› Gouver­nance : Conseil de surveillance | Administratrice élue en AG proposé par l’État : |  |
+| ›› Gouvernance : Conseil de surveillance | Administratrice élue en AG proposé par l’État : |  |
 | ›› Président du Conseil de surveillance : Charles | Caroline MONTALCINO | Censeurs : |
 | ›› CHAMPION Président du Directoire : Philippe CREBASSA | Autres Administrateurs élus en AG : Marcus BALMFORTH, Ning MA, Charles CHAMPION, Mike POON, Robert SHI, Wei ZHANG, André GUIRAUD, Philippe ROBARDEY, Alain DI CRESCENZO, Patrice COHADE, Pascal BOUREAU, Bernard KELLER, Vincent GAREL | Laurence CASALIS - Joseph CARLES - Sacha BRIAND - Alain TOPPAN - Nicolas DUBOIS |
 | ›› AIR FRANCE KLM* Forme sociale : SA | Représentant de l’État : Martin VIAL |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› Présidente du conseil d’administration : Anne | Karim BELABBAS, Mathi BOUTS |  |
 | ›› Marie COUDERC | Administrateurs élus en AG proposés par l’État : |  |
 | ›› Directeur général : Ben SMITH | Jean-Dominique COMOLLI, Astrid PANOSYAN |  |
 | ›› Commissaires aux comptes Deloitte, KPMG Date de renouvellement ou de première | Autres Administrateur élus par les salariés actionnaires : François ROBARDET, Paul FARGES |  |
 | ›› nomination : 25/9/1998, 25/9/2002 | Autres administrateurs élus en AG : Benjamin SMITH, Anne Marie IDRAC, Isabelle PARIZE, Bing TANG, George MATTSON, Isabelle BOUILLOT, Jaap DE HOOP SCHEFFER, Maryse AULAGNON, Leni BOEREN, Anne Marie COUDERC, Alexander WYNAENDTS, Cees ’t HART |  |
 | ›› ATMB Forme sociale : SA | Représentants de l’État : Mathilde GRAMMONT, Adrien BICHET, Gérard SAUZET, |  |
-| ›› Gouver­nance : Conseil d’administration | Christine DEFFAYET, Sébastien JUSTUM |  |
+| ›› Gouvernance : Conseil d’administration | Christine DEFFAYET, Sébastien JUSTUM |  |
 | ››› Président du conseil d’administration : Thierry REPENTIN | Autre Administrateur : Thierry REPENTIN | Contrôleur économique et financier : Hubert MONZAT |
 | ›› Directeur général : Philippe REDOULEZ Commissaires aux comptes KPMG Date de renouvellement ou de première nomination : 26/4/2013 | Autres Administrateurs élus en AG : Jean-Philippe DEMAEL, Camille BONENFANT-JEANNENEY, Jean-Marc SIMON, Christian MONTEIL, Jacques MORET, Claude HAEGI | Commissaire du gouvernement : Sandrine CHINZY |
 | ›› CAISSE NATIONALE DES AUTOROUTES Forme sociale : EPA | Représentants de l’État : Sebastien JUSTUM, Laurent PICHARD, Gilles ORZONI, |  |
-| ›› Gouver­nance : Conseil d’administration | Magali ROQUES, Sandrine CHINZI |  |
+| ›› Gouvernance : Conseil d’administration | Magali ROQUES, Sandrine CHINZI |  |
 | ›› Présidente du conseil d’administration : Sandrine CHINZI | Autre Administrateur : Vincent DELSART |  |
 | ›› FONDS POUR LE DEVELOPPEMENT POLITIQUE INTERMODALE Forme sociale : EPA | Représentants de l’État : Philippe MATHERON, Sandrine CHINZI, Valérie CHAMPAGNE, Pascal MAILHOS, Sébastien JUSTUM, |  |
-| ›› Gouver­nance : Conseil d’administration Président du conseil d’administration : Monique NOVAT | Laurent PICHARD, Christine DEFFAYET, Francis CHARPENTIER, Monique NOVAT, Hervé de TREGLODE Élus locaux : Jean DEGUERRY, Christiane AGARRAT, Jean-Claude | Contrôleur économique et financier : Hubert MONZAT |
+| ›› Gouvernance : Conseil d’administration Président du conseil d’administration : Monique NOVAT | Laurent PICHARD, Christine DEFFAYET, Francis CHARPENTIER, Monique NOVAT, Hervé de TREGLODE Élus locaux : Jean DEGUERRY, Christiane AGARRAT, Jean-Claude | Contrôleur économique et financier : Hubert MONZAT |
 | ›› Commissaires aux comptes Ekylis, KPMG | PEYRIN, Patrick MIGNOLA, Christian MONTEIL, Michel BOUVARD |  |
 | ›› Date de renouvellement ou de première nomination : 20/6/2013 | Personnalités qualiféi es : Gérard SAUZET, Patrick VIEU, Louis BESSON |  |
 | ›› GRAND PORT MARITIME DE BORDEAUX Forme sociale : EP | Représentants de l’État : Didier LALLEMENT, Alice-Anne MEDARD, Isabelle |  |
-| ›› Gouver­nance : Conseil de surveillance | MARTEL, Jean-Louis ROUQUETTE, Emmanuelle |  |
+| ›› Gouvernance : Conseil de surveillance | MARTEL, Jean-Louis ROUQUETTE, Emmanuelle |  |
 | ››› Président du Conseil de surveillance : Pascal LEFEVRE | BAUDOIN Représentants des salariés : Sandrine LAVERGNE, Alain TOUGERON | Commissaire du gouvernement : Laurence MATRINGE |
 | ›› Président du Directoire : Jean- Fréderic LAURENT Commissaires aux comptes | Élus locaux : Jean-Pierre TURON, Jean TOUZEAU, Stéphan DELAUX, Philippe DORTHE, Mathieu BERGE | Contrôleur économique et financier : Guynot DU CHEYRON D’ABZAC |
 | ›› Exco, KPMG Date de renouvellement ou de première nomination : 24/7/2012, 21/6/2018 | Personnalités qualiféi es : Alain AUTRUFFE, Jean-François BROU, Pascal LEFEVRE, Nicole PIZZAMIGLIA, Alain DRIVET |  |
 | ›› GRAND PORT MARITIME DE DUNKERQUE Forme sociale : EP | Représentants de l’État : Laurent TAPADINHAS, Michel LALANDE, Adrien |  |
-| ›› Gouver­nance : Conseil de surveillance | BICHET, Jean-Paul DEPECKER, Jean-Yves BELOTTE |  |
+| ›› Gouvernance : Conseil de surveillance | BICHET, Jean-Paul DEPECKER, Jean-Yves BELOTTE |  |
 | ›› Présidente du Conseil de surveillance : Emmanuelle VERGER Président du Directoire : Stéphane RAISON Commissaires aux comptes Alliance Experts, KPMG Date de renouvellement ou de première | Représentants des salariés : Guy BOURBONNAUD, Vincent HOGARD, Christophe FERYN Élus locaux : Franck DHERSIN, Xavier BERTRAND, Patrice VERGRIETE, Jean-Yves FREMONT, Martine ARLABOSSE | Commissaire du gouvernement : Nicolas TRIFT Contrôleur économique et financier : Iris RABENJA |
 | ›› nomination : 24/7/2012, 29/6/2018 | Personnalités qualiféi es : Emmanuelle VERGER, François LAVALLEE, Laurence JACQUES, Régis DEGELCKE, François SOULET DE BRUGIERE |  |
 | ›› GRAND PORT MARITIME DE LA GUADELOUPE Forme sociale : EP | Représentants de l’État : Philippe GUSTIN, Sylvie MONTOUT, Jean-François BOYER, Guy BENSAID |  |
-| ›› Gouver­nance : Conseil de surveillance | Représentants des salariés : | Commissaire du gouvernement : |
+| ›› Gouvernance : Conseil de surveillance | Représentants des salariés : | Commissaire du gouvernement : |
 | ››› Présidente du Conseil de surveillance : | Olivier KINDEUR, Daniel DELBE, Patricia ROSE | Bernard BUISSON |
 | ›› Marie-Luce PENCHARD | Élus locaux : | Contrôleur économique et |
 | ›› Président du Directoire : Yves SALAUN Commissaires aux comptes Mazars Date de renouvellement ou de première nomination : 2/11/2018 | Ary CHALUS, Brigitte RODES, Hélène POLIFONTE, Jos GUIOLET, Marie Luce PENCHARD Personnalités qualiféi es : Bruno BLANDIN, Tania GALVANI, Jean-Yves BELAYE, Franck CHAULET, Frédérick LACOUR | financier : Sylvain ROUSSELLE |
 | ›› GRAND PORT MARITIME DE LA GUYANE Forme sociale : EP | Représentants de l’État : Fabrice FAURE, Raynald VALLEE, Anne BOLLIET, Lionel |  |
-| ›› Gouver­nance : Conseil de surveillance | HOULLIER |  |
+| ›› Gouvernance : Conseil de surveillance | HOULLIER |  |
 | ›› Présidente du Conseil de surveillance : Brigitte PETERSEN Président du Directoire : Philippe LEMOINE | Représentants des salariés : Auriette CHANDELY, Sandy BOUCHENAFA, Alain HATIL Élus locaux : Isabelle PATIENT, Jocelyn HO-TIN-HOE, Myriam TOMBA, Didier BRIOLIN, Serge BAFAU | Contrôleur économique et financier : François FAYOL |
 | › | Personnalités qualiféi es : Joseph HO CHO SHU, Bernard BOULLANGER, Brigitte PETERSEN, Jean-Yves HO-YOU-FAT, Carine SINAI-BOSSOU |  |
 | ›› GRAND PORT MARITIME DE LA MARTINIQUE Forme sociale : EP | Représentants de l’État : Michel PELTIER, Patrick BOURVEN, Franck ROBINE, |  |
-| ›› Gouver­nance : Conseil de surveillance | Rémi STEINER |  |
+| ›› Gouvernance : Conseil de surveillance | Rémi STEINER |  |
 | ›› Président du Conseil de surveillance : Philippe JOCK Président du Directoire : Jean-Rémy VILLAGEOIS | Représentants des salariés : Jean Michel VION, Jean Paul ZOZIME, Ghislaine CLIO Élus locaux : Yann MONPLAISIR, Michel BRANCHI, Frantz THODIARD, Luc JOUYE de GRANDMAISON | Contrôleur économique et financier : Sylvain ROUSSELLE |
 | ›› Commissaires aux comptes Mazars Date de renouvellement ou de première nomination : 18/12/2013 | Personnalités qualiféi es : Marie Andrée VICTOIRE JEAN MARIE, Céline ROSE, Sandrine CASANOVA, Emmanuel LISE, Philippe NEGOUAI, Philippe JOCK |  |
 | ›› GRAND PORT MARITIME DE LA REUNION Forme sociale : EP | Représentants de l’État : Eric MEVELEC, Michel LAFFITTE, Amaury de SAINT |  |
-| ›› Gouver­nance : Conseil de surveillance | QUENTIN, Jean Michel MAURIN |  |
+| ›› Gouvernance : Conseil de surveillance | QUENTIN, Jean Michel MAURIN |  |
 | ››› Président du Conseil de surveillance : Olivier HOARAU | Représentants des salariés : Jean Michel PAYET, Sylvio LERIVAIN, Giovanny FILAIN | Commissaire du gouvernement : Bernard BUISSON |
-| ›› Président du Directoire : Eric LE­GRIGEOIS Commissaires aux comptes KPMG Date de renouvellement ou de première nomination : 9/10/2013 | Élus locaux : Dominique FOURNEL, Sergio ERAPA, Olivier HOARAU, Henry HIPPOLYTE Personnalités qualiféi es : Shenaz BAGOT, Anita GERMOND-MASSON, Alain GAUDIN, Cyrille SERAPHIN, Cyrille RICKMOUNIE, Bernard ROBERT | Contrôleur économique et financier : Iris RABENJA |
+| ›› Président du Directoire : Eric LEGRIGEOIS Commissaires aux comptes KPMG Date de renouvellement ou de première nomination : 9/10/2013 | Élus locaux : Dominique FOURNEL, Sergio ERAPA, Olivier HOARAU, Henry HIPPOLYTE Personnalités qualiféi es : Shenaz BAGOT, Anita GERMOND-MASSON, Alain GAUDIN, Cyrille SERAPHIN, Cyrille RICKMOUNIE, Bernard ROBERT | Contrôleur économique et financier : Iris RABENJA |
 | ›› GRAND PORT MARITIME DE LA ROCHELLE Forme sociale : EP | Représentants de l’État : Didier LALLEMENT, Anne-Alice MEDARD, Elodie |  |
-| ›› Gouver­nance : Conseil de surveillance | BOULCH, Eric BANEL, Laurent GARNIER |  |
+| ›› Gouvernance : Conseil de surveillance | BOULCH, Eric BANEL, Laurent GARNIER |  |
 | ››› Président du Conseil de surveillance : Thierry HAUTIER | Représentants des salariés : Christophe BERTAUD, Catherine KUNTZ, Pascal COURTHEOUX | Commissaire du gouvernement : Laurence MATRINGE |
 | ›› Président du Directoire : Michel PUYRAZAT Commissaires aux comptes KPMG | Élus locaux : Jean-François FOUNTAINE, Sylvie MARCILLY, Sophorn GARGOULLAUD, Maryline SIMONE, Mathieu BERGE | Contrôleur économique et financier : Guynot DU CHEYRON D’ABZAC |
 | ›› Date de renouvellement ou de première nomination : 8/6/2018 | Personnalités qualiféi es : Thierry HAUTIER, Martine JOURDREN, Leslie WIDMAN, François PAPIN, Alain POCHON |  |
 | ›› GRAND PORT MARITIME DE MARSEILLE Forme sociale : EP | Représentants de l’État : Jean Paul OURLIAC, Pierre DARTOUT, Corinne |  |
-| ›› Gouver­nance : Conseil de surveillance | TOURASSE, Hervé le Floch’ LOUBOUTIN, Cédric |  |
+| ›› Gouvernance : Conseil de surveillance | TOURASSE, Hervé le Floch’ LOUBOUTIN, Cédric |  |
 | ›› Président du Conseil de surveillance : Jean- | GARCIN |  |
 | ›› Marc FORNERI | Représentants des salariés : | Commissaire du gouvernement : |
 | ›› Président du Directoire : Hervé MARTEL (interim) | Julien GALLARDO, Eddy BERTOLINI, Alexandre ANTONAKAS | Marc PAPINUTTI Contrôleur économique et |
 | ›› Commissaires aux comptes Deloitte, Mazars Date de renouvellement ou de première | Élus locaux : Renaud MUSELIER, Philippe MAURIZOT, Gerard GAZAY, Roland BLUM, Martial ALVAREZ | financier : Jean Baptiste LEBRUN |
 | ›› nomination : 24/7/2012 | Personnalités qualiféi es : Patrick SAYER, Elisabeth AYRAULT, Alain LACROIX, Jean-Marc FORNERI, Jean Luc CHAUVIN |  |
 | ›› GRAND PORT MARITIME DE NANTES - SAINT NAZAIRE Forme sociale : EP | Représentants de l’État : Véronique PY, Jean-Claude LE CLECH, Claude d’HARCOURT, Annick BONNEVILLE, Céline |  |
-| ›› Gouver­nance : Conseil de surveillance | KERENFLEC’H |  |
+| ›› Gouvernance : Conseil de surveillance | KERENFLEC’H |  |
 | ›› Président du Conseil de surveillance (interim) : Francis BERTOLOTTI Président du Directoire : Olivier TRETOUT | Représentants des salariés : Bertrand HERRERO, Laurence PAITEL, Valérie VILLEMAINE Élus locaux : | Commissaire du gouvernement : M. AGOGUE-ESCARE Contrôleur économique et financier : |
 | ›› Commissaires aux comptes Mazars, KPMG | Christelle MORANCAIS, Sébastien PILARD, Philippe GROSVALET, Johanna ROLLAND, David SAMZUN | Guynot DU CHEYRON D’ABZAC |
 | ›› Date de renouvellement ou de première nomination : 2/11/2012, 16/3/2018 | Personnalités qualiféi es : Francis BERTOLOTTI, Vincent DUGUAY, Yann TRICHARD, Yann TAINGUY |  |
 | ›› GRAND PORT MARITIME DE ROUEN Forme sociale : EP | Représentants de l’État : Fabienne DUFAY, Stephanie PETARD, Pierre André |  |
-| ›› Gouver­nance : Conseil de surveillance | DURAND, Patrick BERG |  |
+| ›› Gouvernance : Conseil de surveillance | DURAND, Patrick BERG |  |
 | ››› Président du Conseil de surveillance : Frédéric HENRY (interim) | Représentants des salariés : Dany GUINIOT, Marie-Laure MOULIN, Patrice TOURNIER | Commissaire du gouvernement : Alexis VUILLEMIN |
 | ›› Président du Directoire : Pascal GABET (interim) Commissaires aux comptes | Élus locaux : Bertrand BELLANGER, Julien DEMAZURE, Jean Baptiste GASTINNE, Yvon ROBERT, Frédéric SANCHEZ | Contrôleur économique et financier : François FAYOL |
 | ›› KPMG, Mazars Date de renouvellement ou de première nomination : 24/7/2012 | Personnalités qualiféi es : Philippe DEHAYS, Francois LORIOT, Frédéric HENRY, Anne LARPIN-POURDIEU, Thierry GUIMBAUD |  |
 | ›› GRAND PORT MARITIME DU HAVRE Forme sociale : EP | Représentants de l’État : Pierre André DURAND, Thierry TUOT, Patrick BERG, |  |
-| ›› Gouver­nance : Conseil de surveillance | Suzanne KUCHAREKOVA-MILKO, Adrien BICHET |  |
+| ›› Gouvernance : Conseil de surveillance | Suzanne KUCHAREKOVA-MILKO, Adrien BICHET |  |
 | ›› Présidente du Conseil de surveillance : Emmanuele PERRON Président du Directoire : Baptiste MAURAND (interim) | Représentants des salariés : Jean-François EMERY, Franck HERMIER, Baptiste TABOUILLOT Élus locaux : Jean-Baptiste GASTINNE, Hubert DEJEAN DE | Contrôleur économique et financier : François FAYOL |
 | ›› Commissaires aux comptes KPMG, Deloitte | LA BATIE, Agnès FIRMIN LE BODO, Jean Baptiste GASTINE, Agnes CANAYER |  |
 | ›› Date de renouvellement ou de première nomination : 24/7/2012, 28/9/2018 | Personnalités qualiféi es : Léa LASSARAT, Emmanuèle PERRON, Pascal MORIN, Matthieu CHABANEL, Jean-Michel GENESTIER |  |
 | ›› PORT AUTONOME DE PARIS Forme sociale : EPIC | Représentants de l’État : Delphine ISSAC, Julien CHARLES, Thierry GUIMBAUD, |  |
-| ›› Gouver­nance : Conseil d’administration | Emmanuelle GAY, Benjamin LEPERCHEY |  |
+| ›› Gouvernance : Conseil d’administration | Emmanuelle GAY, Benjamin LEPERCHEY |  |
 | ›› Présidente du conseil d’administration : Catherine RIVOALLON | Représentants des salariés : Ouiza BETOUCHE, Olivier COUTON, Patricia DOUBLET, Paul-Vincent VALTAT |  |
 | ›› Directrice générale : Régine BREHIER | Autre Administrateur : |  |
 | ›› Commissaires aux comptes Deloitte, Mazars Date de renouvellement ou de première nomination : 24/7/2012 | Michel VALACHE Élus locaux : Marc HOURSON, Jérome GUYARD, Christophe NADJOVSKI, Frédérique DENIS, Jean-François LEGARET, Alain AUDHEON, Jean Louis MISSIKA, Nicole GOUETA, Philippe ROULEAU, Nicole POINSOT, Jean-François RAYNAL | Commissaire du gouvernement : Pascal HORNUNG Contrôleur économique et financier : François FAYOL |
 | › | Personnalités qualiféi es : Vacant, André POIRET, Annie DUCELLIER, Patrice Henry DUCHÊNE, Didier LEANDRI, Catherine RIVOALLON, Sandra DALLE, Jean-François DALAISE, Michel DOURLENT, Gilles CAMBOURNAC |  |
 | ›› RATP Forme sociale : EPIC | Représentants de l’État : Augustin DE ROMANET DE BEAUNE, Sylvie FRANCOIS, |  |
-| ›› Gouver­nance : Conseil d’administration | Michel CADOT, Marie-Anne BACOT, Emmanuelle GAY, |  |
+| ›› Gouvernance : Conseil d’administration | Michel CADOT, Marie-Anne BACOT, Emmanuelle GAY, |  |
 | ›› PDG : Catherine GUILLOUARD | Roland PEYLET, Denis CHARISSOUX, Isabelle BUI |  |
 | ›› Commissaires aux comptes KPMG, Mazars Date de renouvellement ou de première nomination : 26/3/2015 | Représentants des salariés : Gilles SAVARET, Abdel Halim LAOUANI, Didier LE PAHUN, Claire JEUNET-MANCY, Michel Fayolle, Fabrizio PIRAS, Michel RIZZI, Laurence DE WILDE-GHIKH, Gilles ROUE | Commissaire du gouvernement : Marc Papinutti Contrôleur économique et financier : |
 | ›› | Personnalités qualiféi es : Pascale LUCIANI-BOYER, Annick LEPETIT, Michèle BELLON, Michel BABUT, Chiara CORAZZA, Catherine GUILLOUARD, Bruno ANGLES, Stéphane BERNARDELLI, Patrice RAULIN | Philippe DUPUIS |
 | ›› SNCF Forme sociale : EPIC | Représentants de l’État : Jean-Henry PYRONNET, Pascale ANDREANI, Christiane |  |
-| ›› Gouver­nance : Conseil de surveillance | BARRET, Jean BASSERES, Amélie VERDIER, Francis |  |
+| ›› Gouvernance : Conseil de surveillance | BARRET, Jean BASSERES, Amélie VERDIER, Francis |  |
 | ››› Président du Conseil de surveillance : Frédéric SAINT-GEOURS | ROL-TANGUY, Nathalie COLLIN, Sophie MOUGARD, François AUVIGNE, Serge MORVAN, Frédéric SAINT-GEOURS | Commissaire du gouvernement : Marc PAPINUTTI |
 | ›› Commissaires aux comptes Ernst & Young, PWC Date de renouvellement ou de première nomination : 9/6/2015 | Représentants des salariés : Lionel CHAUTRU, Florence DUMOND, Julien TROCCAZ, Christine GRAFFIEDI, François GRASA, Bruno LACROIX, Sébastien MARIANI, Hayet SOUISSI | Contrôleur économique et financier : Philippe DUPUIS |
 | › | Autres administrateurs : Valerie PECRESSE, Jean ROTTNER, Zivka PARK, Hervé MAUREY |  |
 | ›› SNCF RESEAU Forme sociale : EPIC | Représentants de l’État : Patrick JEANTET, Cédric GARCIN, Corinne ETAIX, Anne |  |
-| ›› Gouver­nance : Conseil d’administration | FLORETTE, Denis CHARISSOUX |  |
+| ›› Gouvernance : Conseil d’administration | FLORETTE, Denis CHARISSOUX |  |
 | ››› Président du conseil d’administration : Patrick JEANTET | Représentants des salariés : Fanny ARAV, Didier BOUSQUIÉ, Muriel DAUVERGNE, Jean-René DELÉPINE, Christine MEQUIGNON, Céline PIERRE, Thierry SALMON, Guy ZIMA | Contrôleur économique et financier : Philippe DUPUIS |
 | ›› | Autres Administrateurs : Stéphane VOLANT, Benjamin RAIGNEAU, Carole DESNOST, Joëlle BRAVAIS, Patricia LACOSTE, Anne BILLIAU, Dominique MAILLARD | Commissaire du gouvernement : Sandrine CHINZI |
 | › | Personnalités qualiféi es : Michel NEUGNOT, Anne LASSMANN-TRAPPIER, Stephane BEAUDET, Pascale VIE |  |
 | ›› SNCF MOBILITES Forme sociale : EPIC | Représentants de l’État : François-Régis ORIZET, Hélène DANTOINE, Guillaume |  |
-| ›› Gouver­nance : Conseil d’administration | PEPY, Sophie MANTEL, Nicole GONTIER |  |
+| ›› Gouvernance : Conseil d’administration | PEPY, Sophie MANTEL, Nicole GONTIER |  |
 | ››› Président du conseil d’administration : Guillaume PEPY | Représentants des salariés : Véronique MARTIN, Laurent COOPER, Xavier PORTAL, Eric SANTINELLI, Thierry MARTY, Pascal LANZILLOTTI | Commissaire du gouvernement : Alexis VUILLEMIN |
 | ›› | Autres administrateurs : Christophe FANICHET, Mercedes ERRA, Beatrice COSSA DUMURGIER, Marie SAVINAS, Laurent TREVISIANI | Contrôleur économique et financier : Philippe DUPUIS |
 | › | Personnalités qualiféi es : Philippe SEGRETAIN, Marc DEBRINCAT |  |
 | ›› SOCIETE FRANCAISE DU TUNNEL ROUTIER DU FREJUS Forme sociale : SA | Représentants de l’État : Christine DEFFAYET, Sébastien JUSTUM, Véronique MAYOUSSE, Frédéric SAUTRON, Monique NOVAT, |  |
-| ›› Gouver­nance : Conseil d’administration | Laurent PICHARD |  |
+| ›› Gouvernance : Conseil d’administration | Laurent PICHARD |  |
 | ›› Président du conseil d’administration : Thierry REPENTIN | Autres Administrateurs élus en AG : Thierry RAEVEL, Jean VAYLET, Georges LOUIS, Valérie CHAMPAGNE | Contrôleur économique et financier : |
 | ›› Directeur général : Didier SIMMONET | Élus locaux : | Hubert MONZAT |
 | ›› Commissaires aux comptes Pyramide Conseils | Michel BOUVARD, Michel DANTIN, Christiane AGARRAT, Bernard PERAZIO, Jean-Claude RAFFIN |  |
 | ›› Date de renouvellement ou de première nomination : 15/6/2017 | Personnalités qualiféi es : Pierre RIMATTEI, Thierry REPENTIN |  |
 | ›› Services & finance |  |  |
 | ›› ARTE FRANCE Forme sociale : SA | Représentant de l’État : Charles SARRAZIN |  |
-| ›› Gouver­nance : Conseil de surveillance | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil de surveillance | Représentants des salariés : |  |
 | ››› Président du Conseil de surveillance : Bernard-Henry LEVY | Beatrice BEJAOUI, Pascale CASADESUS, Jérôme VERNET | Commissaire du gouvernement : Martin AJDARI / |
 | ›› Présidente du Directoire : Véronique CAYLA | Administrateurs élus en AG proposés par l’État : Nathalie COSTE CERDAN, Thomas SERVAL | Contrôleur général économique et financier : |
 | ›› Commissaires aux comptes KPMG, Mazars Date de renouvellement ou de première nomination : 20/6/2011, 29/6/2017 | Autres administrateurs élus en AG : Delphine ERNOTTE CUNCI, Laurent VALLET, Sibyle VEIL, Jean-Dominique GIULIANI, Bernard-Henry LEVY, Nicolas SEYDOUX | Jean-Charles AUBERNON |
 | ›› BPI FRANCE SA Forme sociale : SA | Représentants de l’État : Claire CHEREMETINSKY, Guillaume BOUDY, Martin |  |
-| ›› Gouver­nance : Conseil d’administration | VIAL, Vacant |  |
+| ›› Gouvernance : Conseil d’administration | VIAL, Vacant |  |
 | ›› Président du conseil d’administration : Eric LOMBARD | Représentants des salariés : Marie DELEAGE, Philippe BAYEUX |  |
 | ›› Directeur général : Nicolas DUFOURCQ | Autres Administrateurs : Sophie FERRACCI, Olivier SICHEL, Eric LOMBARD, Virginie CHAPRON DU JEU | Commissaire du gouvernement : Emmanuel CHARRON |
 | › | Elue locale : Marie-Guite DUFAY |  |
 | › | Personnalités qualiféi es : |  |
 | › | Claire DUMAS, Bernard DELPIT, Nicolas DUFOURCQ |  |
 | ›› BPI FRANCE EPIC Forme sociale : EPIC | Représentants de l’État : Véronique BARRY, Yann POUEZAT, Alban Hautier, Pierre |  |
-| ›› Gouvern­ance : Conseil d’administration | Louis AUTIN, Christian BODIN |  |
+| ›› Gouvernance : Conseil d’administration | Louis AUTIN, Christian BODIN |  |
 | ›› PDG : Christian BODIN |  | Commissaire du gouvernement : |
 | ››› Commissaires aux comptes KPMG, Mazars Date de renouvellement ou de première nomination : 26/7/2011, 20/2/2006 |  | Emmanuel CHARRON |
 | ››› CIVIPOL Forme sociale : SA | Représentant de l’État : Hadrien BOLNOT | Commissaire du gouvernement : Sophie HATT |
-| ›› Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : | Contrôleur économique et |
+| ›› Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : | Contrôleur économique et |
 | ›› PDG : Yann JOUNOT | Benoit CATZARAS, Antoine GOBELET | financier : |
 | ››› | Autres Administrateurs élus en AG : | Renaud BACHY |
 | ›› | Yann JOUNOT, Vincent CLAUDON, Samuel FRINGANT, François PERRACHON, Lionel LE CLEI, Philippe DEVOS | Censeur : Jacques WITKOWSKI |
 | ›› CNP ASSURANCES* Forme sociale : SA | Représentant de l’État : Charles SARRAZIN |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› Président du conseil d’administration : Jean- | Philippe BARTOLI, Laurence GUITARD |  |
 | ›› Paul FAUGERE | Autres administrateurs élus en AG : |  |
 | ›› Directeur général : Antoine LISSOWSKI | Florence LUSTMAN, Eric LOMBARD, Laurent MIGNON, Alexandra BASSO, Rose-Marie VAN LERBERGHE, Laurence GIRAUDON, Marcia CAMPBELL, Virginie |  |
 | › | CHAPRON DU JEU, Jean-Paul FAUGERE, Stéphane PALLEZ, Jean-Yves FOREL, Olivier MAREUSE, Olivier |  |
 | › | FABAS, Philippe WAHL, Rémy WEBER |  |
 | ›› CONSORTIUM DE REALISATION Forme sociale : SA | Représentant de l’État : Frédérique DUGUE |  |
-| ›› Gouver­nance : Conseil d’administration | Administrateur élu en AG proposé par l’État : |  |
+| ›› Gouvernance : Conseil d’administration | Administrateur élu en AG proposé par l’État : |  |
 | ›› Président du conseil d’administration : | Claire WAYSAND | Contrôleur économique et |
 | ›› François LEMASSON Commissaires aux comptes Deloitte, PWC Date de renouvellement ou de première nomination : 6/6/2019, 5/5/2015 | Autres Administrateurs élus en AG : Antoine Bied-Charreton, François Lemasson | financier : Emmanuel CHARRON |
 | ›› DEXIA* Forme sociale : Société de droit Belge | Représentant de l’État : Claire CHEREMETINSKY |  |
-| ›› Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État Belge : |  |
+| ›› Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État Belge : |  |
 | ›› Président du conseil d’administration : Gilles | Koen VAN LOO, Michel TISON, Alexandre DE GEEST |  |
 | ›› DENOYEL | Administrateurs élus en AG proposés par l’État Français : |  |
 | ›› Directeur général : Wouter DEVRIENDT | Bertrand DUMONT, Thierry FRANCQ |  |
 | ›› Commissaires aux comptes Deloitte, Mazars Date de renouvellement ou de première nomination : 17/5/2017 | Autres administrateurs élus en AG : Alexandra SERIZAY, Bart BRONSELAER, Tamar JOULIA-PARIS, Véronique HUGUES, Wouter DEVRIENDT, Giovani ALBANESE, Gilles DENOYEL |  |
 | ›› FDJ Forme sociale : SA | Représentant de l’État : Schwan BADIROU-GAFARI |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ››› PDG : Stéphane PALLEZ | Xavier LEHONGRE, Agnès LYON-CAEN, Philippe PIRANI, Claire VIDEAU, Michel DURAND | Commissaire du gouvernement : Sophie MANTEL |
 | ›› Commissaires aux comptes Deloitte, PWC Date de renouvellement ou de première nomination : 30/6/2009, 25/5/2016 | Administrateurs élus en AG proposés par l’État : Xavier GIRRE, Didier TRUTT, Ghislaine DOUKHAN, Catherine DELMAS-COMOLLI, Mélanie JODER, Henri SERRES | Contrôleur économique et financier : Denis VILAIN |
 | › | Autres Administrateurs élus en AG : Stéphane PALLEZ, Henri LACAILLE, Olivier ROUSSEL |  |
 | ›› FRANCE MEDIAS MONDE Forme sociale : SA | Représentants de l’État : Jean-Marc OLERON, Martin AJDARI, Frédérique |  |
-| ›› Gouver­nance : Conseil d’administration | BREDIN, Elodie BOULCH, Francois DELATTRE |  |
+| ›› Gouvernance : Conseil d’administration | BREDIN, Elodie BOULCH, Francois DELATTRE |  |
 | ›› PDG : Marie-Christine SARAGOSSE Commissaires aux comptes Deloitte, PWC Date de renouvellement ou de première nomination : 30/6/2015 | Représentants des salariés : Sébastien FARCIS, Catherine ROLLAND Autres Administrateurs : Bernard MIYET, Francis HUSS, Jacques MARTIAL, France ZOBDA, Brigitte LEFEVRE, Marie-Christine SARAGOSSE, Céline BOULAY-ESPERONNIER, Pierre-Alain RAPHAN | Contrôleur économique et financier : Jean-Marie BRINON |
 | ›› FRANCE TELEVISIONS Forme sociale : SA | Représentants de l’État : Martin AJDARI, Amélie VERDIER, Charles SARRAZIN, |  |
-| ›› Gouver­nance : Conseil d’administration | Frédérique BREDIN, Charles GIUSTI |  |
+| ›› Gouvernance : Conseil d’administration | Frédérique BREDIN, Charles GIUSTI |  |
 | ›› PDG : Delphine ERNOTTE CUNCI Commissaires aux comptes Ernst & Young, KPMG Date de renouvellement ou de première nomination : 23/7/2012, 19/6/2018 | Représentants des salariés : Sophie BAIVIER, Laurent BIGNOLAS Autres Administrateurs : Bruno STUDER, Catherine MORIN-DESAILLY, Benoït THIEULIN, Christophe BEAUX, Chantal JANNET, Didier BANQUY, Delphine ERNOTTE CUNCI | Contrôleur économique et financier : Jean Charles AUBERNON |
 | ›› IMPRIMERIE NATIONALE Forme sociale : SA | Représentant de l’État : Schwann BADIROU-GAFARI |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› PDG : Didier TRUTT | Leïla GHALI, Nicolas DUBREUCQ, Oussama SENHAJI, Martine GUIGNARD | Contrôleur économique et |
 | ›› Commissaires aux comptes Deloitte, KPMG Date de renouvellement ou de première | Administrateurs élus en AG proposés par l’État : Henri SERRES, Mireille CAMPANA, Valérie THEROND | financier : Anne CAZALA |
 | ›› nomination : 25/4/2014, 24/6/2010 | Autres Administrateurs élus en AG : Anne LANGE, Chantal LORY, Michel GONNET, Didier TRUTT |  |
 | ›› LA POSTE Forme sociale : SA | Représentant de l’État : Charles SARRAZIN |  |
-| ›› Gouvern­ance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› PDG : Philippe WAHL | Alain BARD, Yves RENAUD, Annette RIVARD, Jacques DUMANS, Brigitte JONON, Jean-Yves LAUTRIDOU, |  |
 | ›› Commissaires aux comptes | Hugo REIS |  |
 | ››› KPMG, PWC Date de renouvellement ou de première nomination : 29/6/2009, 11/6/2015 | Administrateurs élus en AG proposés par l’État : Marie-Pierre DE BAILLIENCOURT, Corinne LEJBOWICZ, Martin AJDARI, Serge MORVAN, Sophie | Commissaire du gouvernement : Thomas COURBE |
@@ -3607,20 +3612,20 @@ Président exécutif: Guillaume FAURY
 | › | Administrateur élu en AG sur proposition de l’État et de la CDC : Philippe WAHL |  |
 | › | Autres Administrateurs : Agnes LEBRUN, Hélène CARNET |  |
 | ›› ORANGE* Forme sociale : SA | Représentant de l’État : Hélène DANTOINE |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› PDG : Stéphane RICHARD | Fabrice JOLYS, René OLLIER, Sébastien CROZIER |  |
 | ›› Commissaires aux comptes Ernst & Young, KPMG | Administratrice élue en AG proposée par l’État : Anne LANGE |  |
 | ›› Date de renouvellement ou de première nomination : 18/9/1991, 27/5/2015 | Autre Administrateur élu par les salariés actionnaires : Luc MARINO |  |
 | › | Autres administrateurs élus en AG : Stéphane RICHARD, Nicolas DUFOURCQ, Anne-Gabrielle HEILBRONNER, Charles-Henri FILIPPI, Christel HEYDEMANN, Bernard RAMANANTSOA, Alexandre BOMPARD, Helle KRISTOFFERSEN, Jean-Michel SEVERINO |  |
 | ›› RADIO FRANCE Forme sociale : SA | Représentants de l’État : Martin AJDARI, Sylviane TARSOT-GILLERY, Jean-Marc |  |
-| ›› Gouver­nance : Conseil d’administration | OLERON, Claire WAYSAND |  |
+| ›› Gouvernance : Conseil d’administration | OLERON, Claire WAYSAND |  |
 | ›› PDG : Sibyle VEIL Commissaires aux comptes Ernst & Young, Mazars Date de renouvellement ou de première nomination : 14/6/2012, 28/6/2018 | Représentants des salariés : Lionel THOMPSON, Jean-Paul QUENNESSON Autres Administrateurs : Jean-Raymond HUGONET, Céline CALVEZ, Michèle REISER, Frédérique PFRUNDER, Jean-Luc VERGNE, Nicolas COLIN, Sibyle VEIL | Contrôleur économique et financier : Jean-Marie BRINON |
 | ›› SEMMARIS Forme sociale : SAEM | Représentant de l’État : Schwan BADIROU-GAFARI |  |
-| ›› Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : |  |
+| ›› Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : |  |
 | ›› PDG : Stéphane LAYANI | Yolaine DE COURSON, Serge LHERMITTE, Philippe BERNAND, vacant | Censeurs : |
 | ›› Commissaires aux comptes Cailliau Dedouit & Associés, KPMG Date de renouvellement ou de première nomination : 30/5/2012, 27/6/2013 | Autres Administrateurs élus en AG : Pascal SAVOLDELLI, Alaf GABELOTAUD, Jean-Jacques ARNOULT, Magali CHESSE, Francoise DEBRUS, Alain BOYER, Eric DUMAS, Jean-Jacques DUCHAMP, Florence HARDY, Stéphane LAYANI, Christian PEPINEAU, Alain TARAVELLA | Philippe SOLIGNAC, Hervé BILLET |
 | ›› SFIL Forme sociale : SA | Représentant de l’État : Schwan BADIROU-GAFARI |  |
-| ›› Gouver­nance : Conseil d’administration | Représentants des salariés : |  |
+| ›› Gouvernance : Conseil d’administration | Représentants des salariés : |  |
 | ›› Présidente du conseil d’administration : Chantal LORY | Sandrine PERAUD-CHEMLA, Marion DOMALAIN, Frédéric GUILLEMIN, Pascal CARDINEAUD, Thomas MORISSE |  |
 | ›› Directeur général : Philippe MILLS | Administrateur élu en AG proposé par l’État : |  |
 | ›› Commissaires aux comptes | Gabriel CUMENGE |  |
@@ -3628,11 +3633,11 @@ Président exécutif: Guillaume FAURY
 | › | Administrateur élu en AG proposée par la CDC : Virginie FERNANDES |  |
 | › | Autres Administrateurs élus en AG : Pierre SORBETS, Chantal LORY, Jean-Pierre BALLIGAND, Françoise DE PANAFIEU, Catherine KOPP, Philippe MILLS |  |
 | ›› SOCIETE DE VALORISATION FONCIERE ET IMMOBILIERE | Représentant de l’État : Elodie BOULCH |  |
-| ›› Forme sociale : SA Gouvern­ance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : Sebastien BAKHOUCHE, Thierry WAHL, Philippe | Contrôleur économique et |
+| ›› Forme sociale : SA Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : Sebastien BAKHOUCHE, Thierry WAHL, Philippe | Contrôleur économique et |
 | ›› Président du conseil d’administration : Vacant | BAUCHOT, vacant | financier : |
 | ›› Commissaires aux comptes RSM, PWC Date de renouvellement ou de première nomination : 27/6/2018, 28/6/2012 | Autres Administrateurs élus en AG : Olivier DEBAINS, Michel HAINQUE | François MAGNIEN |
 | ›› SOCIETE POUR LE LOGEMENT INTERMEDIAIRE | Représentant de l’État : Schwan BADIROU-GAFARI |  |
-| ›› Forme sociale : SAS Gouver­nance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : Michel COLIN, François DELARUE, Etienne FLORET, |  |
+| ›› Forme sociale : SAS Gouvernance : Conseil d’administration | Administrateurs élus en AG proposés par l’État : Michel COLIN, François DELARUE, Etienne FLORET, |  |
 | ›› Président du conseil d’administration : Michel | Benoît AMEYE |  |
 | ›› COLIN | Autres Administrateurs : |  |
 | ›› Commissaires aux comptes PWC Date de renouvellement ou de première nomination : 5/10/2015 | Cécile DE GUILLEBON, Vincent MAHE |  |
@@ -3641,7 +3646,8 @@ Président exécutif: Guillaume FAURY
 <!-- p. 106 -->
 
 <!-- p. 108 -->
-<!-- entete-page: RÉMUNÉRATION 2018 -->
+
+RÉMUNÉRATION 2018
 
 ##### ANNEXE3
 
@@ -3705,11 +3711,10 @@ Président exécutif: Guillaume FAURY
 (5) Mme Kocher bénéficie d’un système de retraite supplémentaire où l’entreprise ne garantit pas de niveau de retraite mais verse un abondement annuel composé pour moitié de cotisations versées à un organisme tiers dans le cadre d’un régime facultatif de retraite à cotisations définies et pour moitié une somme en numéraire. (6) La part variable de M. Richard se décompose en une part variable annuelle (60%) et une rémunération variable pluriannuelle (LTIP, 40%). (7) M. Richard a renoncé à precevoir ses jetons de présence. (8) La rémunération variable versée en numéraire de M. Ghosn (soit 25% du total ) au titre de 2018 a été rejetée lors de l’AG 2019. En outre, aucun des éléments de rémunération dont devait bénéficier M. Ghosn n’a été attribué puisque le conseil d’administration a décidé de ne pas activer la clause de non concurrence, de ne pas attribuer les actions reçues entre 2014 et 2018, de ne pas verser de rente au titre régime de retraite à prestations définies (« retraite-chapeau ») et de ne pas verser la part variable au titre de 2018 payable par remise différée d’actions car il ne pourrait pas remplir les conditions de présence pour en bénéficier.
 
 <!-- p. 110 -->
-<!-- entete-page: RÉMUNÉRATION DES DIRIGEANTS -->
 
 ##### ANNEXE4
 
-###### DES ENTREPRISES PUBLIQUES AU TITRE DE L’ANNÉE 2019
+RÉMUNÉRATION DES DIRIGEANTS DES ENTREPRISES PUBLIQUES AU TITRE DE L’ANNÉE 2019
 
 <!-- tableau id=p110-t124 pages=110 -->
 - **Titre** : Décisions prises en application de l’article 3  du décret n° 53-707 du 9 août 1953, modifié par décret n°2012-615 du 26 juillet 2012 (1)
@@ -3781,7 +3786,8 @@ Président exécutif: Guillaume FAURY
 généraux délégués, présidents-directeurs généraux, présidents et membres de directoire, présidents de conseil de surveillance, présidents, gérants et, d’une manière générale, des personnes qui, quel que soit leur titre, exercent des fonctions équivalentes, sont rendues publiques.
 
 <!-- p. 112 -->
-<!-- entete-page: PRINCIPALES OPÉRATIONS -->
+
+PRINCIPALES OPÉRATIONS
 
 ##### ANNEXE5
 
@@ -3814,7 +3820,8 @@ L’ensemble des documents budgétaires sont consultables sur le site http://www
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: RECETTES ET EMPLOIS DU CAS -->
+
+RECETTES ET EMPLOIS DU CAS
 
 ##### ANNEXE6
 
@@ -3905,7 +3912,8 @@ Ces données doivent être interprétées avec prudence car les montants n’ont
 Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des dépenses intervenues ces dix dernières années liées aux interventions en fonds propres ou au désendettement de l’État. Les versements du budget général ont permis de financer pour l’essentiel des opérations du grand emprunt (2010), la recapitalisation de Dexia (2012), le Mécanisme européen de stabilité (2012, 2013 et 2014), plusieurs opérations en fonds propres des programmes d’investissements d’avenir (2013, 2014, 2015, 2016, 2018 et 2019) et une partie des opérations de recapitalisation de la filière nucléaire (2017). Par ailleurs, l’écart observé entre ressources et emplois du CAS PFE pour une année considérée fait évoluer le niveau du solde du CAS PFE, dont le montant est reportable de droit.
 
 <!-- p. 116 -->
-<!-- entete-page: Pour mémoire, conformément à sa doctrine d’emploi détaillé à l’article 48 de la loi de finances pour 2006, le CAS PFE retrace : -->
+
+Pour mémoire, conformément à sa doctrine d’emploi détaillé à l’article 48 de la loi de finances pour 2006, le CAS PFE retrace :
 
 1° En recettes :
 
@@ -3938,7 +3946,8 @@ e) les commissions bancaires, frais juridiques et autres frais qui sont directem
 L’ensemble des documents budgétaires sont consultables sur le site http://www.performance-publique.budget.gouv.fr Le PAP détaille les actions de chacun des programmes. Ils sont également accessibles via le site internet de l’APE à l’adresse suivante : http://www.economie.gouv.fr/agence-participations-etat/letat-actionnaire-et-lolf.
 
 <!-- p. 117 -->
-<!-- entete-page: FÉMINISATION DES INSTANCES -->
+
+FÉMINISATION DES INSTANCES
 
 ##### ANNEXE7
 
@@ -3974,9 +3983,8 @@ PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES -->
 
-ENTREPRISES NON COTEES DU PÉRIMÈTRE DE L’APE APRES AG 2019
+PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES NON COTEES DU PÉRIMÈTRE DE L’APE APRES AG 2019
 
 <!-- tableau id=p118-t082 pages=118-119 -->
 - **Titre** : (Hors administrateurs salariés et censeurs)
@@ -4043,7 +4051,8 @@ ENTREPRISES NON COTEES DU PÉRIMÈTRE DE L’APE APRES AG 2019
 <!-- p. 119 -->
 
 <!-- p. 120 -->
-<!-- entete-page: EFFECTIFS PAR ENTREPRISE ET -->
+
+EFFECTIFS PAR ENTREPRISE ET
 
 ##### ANNEXE8
 
@@ -4126,7 +4135,8 @@ ENTREPRISES NON COTEES DU PÉRIMÈTRE DE L’APE APRES AG 2019
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: L’ÉQUIPE DIRIGEANTE -->
+
+L’ÉQUIPE DIRIGEANTE
 
 ##### ANNEXE9
 
@@ -4171,9 +4181,8 @@ Charles Sarrazin a exercé des fonctions de magistrat fiscaliste au Tribunal adm
 Entre janvier 2015 et août 2017, il a exercé, toujours au sein de la direction générale du Trésor, les fonctions de sous-directeur en charge du financement international des entreprises. De janvier à mai 2012, Charles Sarrazin a en outre occupé au sein du cabinet du Premier ministre les fonctions de conseiller économie, finances et entreprises.
 
 <!-- p. 123 -->
-<!-- entete-page: Charles Sarrazin est diplômé de l’École polytechnique, de l’ENSAE, de l’Institut d’études politiques de Paris et Avant de rejoindre l’APE en mai 2019, elle était, depuis 2017, secrétaire générale du Club de Paris, chef de -->
 
-de l’École nationale d’administration.
+Charles Sarrazin est diplômé de l’École polytechnique, de l’ENSAE, de l’Institut d’études politiques de Paris et de l’École nationale d’administration.
 
 Il siège aux conseils d’administration de La Poste, CNP Assurances, Bpifrance Participations, Bpifrance Investissement et Arte.
 
@@ -4195,7 +4204,7 @@ Isabelle BUI est directrice de participations en charge du secteur Transports de
 
 A l’issue de sa scolarité à l’ÉNA, Isabelle Bui débute sa carrière au ministère de l’Économie et des Finances, en 2008, à la direction générale du Trésor comme adjointe au chef de bureau « Investissements, propriété intellectuelle et services ». Après deux autres postes au Trésor dans les bureaux « Investissements, lutte contre la criminalité financière et sanctions » et « Financement du logement et activité d’intérêt général », elle rejoint le groupe Total en 2012. Elle y occupe les fonctions d’adjointe au directeur « Affaires publiques internationales » - chargée des affaires multilatérales jusqu’en 2014. De retour à la direction générale du Trésor, elle est nommée chef de bureau « Services bancaires et moyens de paiement ».
 
-bureau « Endettement, financement international et secrétariat du Club de Paris ».
+Avant de rejoindre l’APE en mai 2019, elle était, depuis 2017, secrétaire générale du Club de Paris, chef de bureau « Endettement, financement international et secrétariat du Club de Paris ».
 
 Diplômée de Science Po Paris, Isabelle Bui est également ancienne élève de l’ENA (2006-2008).
 
@@ -4220,7 +4229,10 @@ En janvier 2017, elle a rejoint la direction Industrie de l’APE pour suivre le
 Suzanne Kucharekova Milko est titulaire d’une maîtrise d’histoire et fait partie de la promotion Marie Curie de l’ÉNA (2012).
 
 <!-- p. 124 -->
-<!-- entete-page: Claire VERNET-GARNIER Jérémie GUÉ -->
+
+Claire VERNET-GARNIER
+
+Jérémie GUÉ
 
 Claire VERNET-GARNIER est responsable du pôle Finance de l’Agence depuis avril 2018, en charge des opérations de marché primaire et secondaire actions du portefeuille.
 

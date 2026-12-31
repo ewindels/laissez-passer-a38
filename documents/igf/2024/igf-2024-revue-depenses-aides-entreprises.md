@@ -2841,7 +2841,11 @@ En outre ils peuvent réaliser eux-mêmes les prestations d’accompagnement (av
 [^2]: 2 Au nombre de quatre, les CPDE sont des établissements d’utilité publique exerçant une mission de service public de préservation de l’emploi et de l’équilibre de la balance des paiements (article 2 de la loi n° 78-654 du 22 juin 1978) qui repose sur des actions collectives au service d’une profession ou d’un secteur d’activité (aide à la diffusion de l’innovation et des nouvelles technologies dans la filière, actions de promotion, accompagnement au développement international…)
 
 <!-- p. 89 -->
-<!-- entete-page: Tableau 1 : Nature de l’accompagnement proposé par les différentes catégories d’acteurs Annexe I publics 3 -->
+<!-- entete-page: Annexe I -->
+
+Tableau 1 : Nature de l’accompagnement proposé par les différentes catégories d’acteurs publics
+
+- 3 -
 
 <!-- tableau id=p089-t101 pages=89 -->
 |  |  | Nature de l’accompagnement | Nature de l’accompagnement |
@@ -3429,9 +3433,11 @@ Les ressources affectées au plan « Quartiers 2030 » sont ainsi sept fois plus
 [^27]: 27 Les 14 M€ de crédits ont en réalité été ouverts sur le programme 134 « Développement des entreprises et régulations » mais sont en cours de transfert sur le programme 147 « Politique de la ville ».
 
 <!-- p. 103 -->
-<!-- entete-page: « Entreprenariat pour tous » entre 2017 et 2023 puis du plan Quartiers 2030 en 2024 (en M€) Tableau 10 : Évolution des dotations publiques reçues pour le financement du plan Annexe I 17 -->
+<!-- entete-page: Annexe I 17 -->
 
 <!-- tableau id=p103-t101 pages=103 -->
+- **Titre** : Tableau 10 : Évolution des dotations publiques reçues pour le financement du plan « Entreprenariat pour tous » entre 2017 et 2023 puis du plan Quartiers 2030 en 2024 (en M€)
+
 | Origine des dotations | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 103 | - | - | 4 | 4 | 4 | 4 | 4 | 3 |
@@ -3473,9 +3479,9 @@ Source : Mission d’après retraitement des données transmises par Bpifrance.
 Si l’on considère l’ensemble de l’activité d’accompagnement de Bpifrance, y compris les actions d’accompagnement portées par plan « Quartiers 2030 » (ex programme « Entreprenariat pour tous »), le coût pour l’État a été multiplié par 11 en cinq ans, passant de 12 M€ en 2019 à 128 M€ en 2024 (cf. graphique 5).
 
 <!-- p. 104 -->
-<!-- entete-page: 18 l’État, y compris du plan « Quartiers 2030 » (ex plan « Entreprenariat pour tous ») entre 2017 Graphique 5 : Évolution du coût de l’activité d’accompagnement pour le budget général de Annexe I -->
+<!-- entete-page: Annexe I 18 -->
 
-et 2024 (en M€)
+Graphique 5 : Évolution du coût de l’activité d’accompagnement pour le budget général de l’État, y compris du plan « Quartiers 2030 » (ex plan « Entreprenariat pour tous ») entre 2017 et 2024 (en M€)
 
 128
 
@@ -3751,7 +3757,9 @@ Comme prévu par l’article R.1-1-8 du CPCE, une partie de ce montant (20 M€)
 [^33]: 33 « Les mutations du service universel postal », Avril 2021, M. Jean Launay.
 
 <!-- p. 111 -->
-<!-- entete-page: Graphique 8 : Montant de la compensation budgétaire versée au groupe La Poste au titre du SUP entre 2021 et 2025 (en M€) Annexe I 25 -->
+<!-- entete-page: Annexe I 25 -->
+
+Graphique 8 : Montant de la compensation budgétaire versée au groupe La Poste au titre du SUP entre 2021 et 2025 (en M€)
 
 525
 
@@ -3863,7 +3871,9 @@ Hormis pour la presse gratuite, la diffusion de la presse imprimée se réalise 
 - la vente par abonnement où la presse est distribuée au lecteur par postage ou livrée par portage.
 
 <!-- p. 114 -->
-<!-- entete-page: 28 Graphique 9 : Répartition des canaux de distribution de la presse écrite en 2023 (en %) Annexe I -->
+<!-- entete-page: Annexe I 28 -->
+
+Graphique 9 : Répartition des canaux de distribution de la presse écrite en 2023 (en %)
 
 32 %
 
@@ -3955,7 +3965,9 @@ public du groupe La Poste (en millions d’exemplaires)
 Source : Mission, d’après les données fournies par la DGE.
 
 <!-- p. 116 -->
-<!-- entete-page: 30 Encadré 4 : La CPPAP Annexe I -->
+<!-- entete-page: Annexe I 30 -->
+
+Encadré 4 : La CPPAP
 
 La Commission paritaire des publications et agences de presse (CPPAP) est une instance dont les missions, l’organisation et la composition sont prévues par le décret n°97-1065 du 20 novembre 1997.  Son rôle est de :
 
@@ -3998,9 +4010,11 @@ En 2022, le déficit net pour le groupe La Poste s’est élevé à 254 M€ con
 - la contribution de l’Etat qui est passée de 232 M€ à 84 M€ sur la période.
 
 <!-- p. 117 -->
-<!-- entete-page: Tableau 18 : Evolution des couts de la mission de service public de distribution de la presse entre 2008 et 2022 (en M€) Annexe I 31 -->
+<!-- entete-page: Annexe I 31 -->
 
 <!-- tableau id=p117-t101 pages=117 -->
+- **Titre** : Tableau 18 : Evolution des couts de la mission de service public de distribution de la presse entre 2008 et 2022 (en M€)
+
 |  | Coûts attribuables (A) | Chiffre d’affaires éditeurs (B) | Déficit commercial (C)=(B)+(A) | Compensation budgétaire (D) | Déficit net (C)+(D) |
 | --- | --- | --- | --- | --- | --- |
 | 2012 | -946 | 433 | -513 | 232 | -281 |
@@ -4037,7 +4051,9 @@ Suite à la réforme entrée en vigueur au 1er janvier 2023, la compensation du 
 [^40]: 40 Notification SA.102817 (2022/N).
 
 <!-- p. 118 -->
-<!-- entete-page: 32 Graphique 12 : Trajectoire de la compensation versée par l’État français au groupe La Poste au titre de la mission « distribution de la presse » entre 2018 et 2026 (en M€) Annexe I -->
+<!-- entete-page: Annexe I 32 -->
+
+Graphique 12 : Trajectoire de la compensation versée par l’État français au groupe La Poste au titre de la mission « distribution de la presse » entre 2018 et 2026 (en M€)
 
 140
 
@@ -4190,7 +4206,9 @@ Graphique 14 : Cartographie des points de contact postaux en 2022 en France mét
 Source : ARCEP, d’après les données du groupe La Poste.
 
 <!-- p. 122 -->
-<!-- entete-page: 36 Graphique 15 : Cartographie des points de contact postaux du réseau dit complémentaire en 2022 en France métropolitaine Annexe I -->
+<!-- entete-page: Annexe I 36 -->
+
+Graphique 15 : Cartographie des points de contact postaux du réseau dit complémentaire en 2022 en France métropolitaine
 
 Source : ARCEP, d’après les données du groupe La Poste.
 
@@ -4236,7 +4254,9 @@ Tableau 21 : Evolution du mode de financement du fonds de péréquation territor
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 38 Encadré 6 : La modification du financement du fonds postal national de péréquation suite à la suppression de la CVAE Annexe I -->
+<!-- entete-page: Annexe I 38 -->
+
+Encadré 6 : La modification du financement du fonds postal national de péréquation suite à la suppression de la CVAE
 
 Jusqu’en 2021, le fonds était financé à 80 % par un abattement sur la cotisation sur la valeur ajoutée des entreprises (CVAE) et à 20 % par des abattements sur la taxe foncière et les contributions économiques territoriales dues par La Poste. Le taux des abattements était arrêté chaque année par décret.
 
@@ -4304,9 +4324,11 @@ Toutefois, le titulaire d’un livret A ne dispose pas de moyens de paiement (ch
 [^46]: 46 Personnes décédées en cours d’année, mineurs de moins de 16 ans, clients considérés comme « patrimoniaux », détenteurs de cartes bancaires haut de gamme, d’une assurance vie ou présentant une surface financière de plus de 20 000 €.
 
 <!-- p. 126 -->
-<!-- entete-page: 40 Tableau 22 : Historique du nombre de clients MAB et des entrées/sorties entre 2018 et 2022 Annexe I -->
+<!-- entete-page: Annexe I 40 -->
 
 <!-- tableau id=p126-t089 pages=126 -->
+- **Titre** : Tableau 22 : Historique du nombre de clients MAB et des entrées/sorties entre 2018 et 2022
+
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Clients de la MAB global | 2018 1 528 659 | 2019 1 491 357 | 2020 1 363 287 | 2021 1 391 360 | 1 376 199 |
@@ -4386,7 +4408,9 @@ L’article 184 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 202
 La MAB est financée directement par le budget général de l’État. La compensation est versée sous forme d’une subvention imputée sur le programme 305 « Stratégies économiques ».
 
 <!-- p. 128 -->
-<!-- entete-page: 42 Graphique 17 : Montant de la compensation à La Banque Postale fixée pour la mission d’accessibilité bancaire entre 2023 et 2026 (en M€) Annexe I -->
+<!-- entete-page: Annexe I 42 -->
+
+Graphique 17 : Montant de la compensation à La Banque Postale fixée pour la mission d’accessibilité bancaire entre 2023 et 2026 (en M€)
 
 350
 
@@ -4421,7 +4445,9 @@ Le groupe La Poste est une société anonyme depuis la loi n° 2010-123 du 9 fé
 [^49]: 49 « Au service de tous, utile à chacun, La Poste, entreprise de proximité humaine et territoriale, développe les échanges et tisse des liens essentiels en contribuant aux biens communs de la société tout entière. »
 
 <!-- p. 129 -->
-<!-- entete-page: Graphique 18 : Actionnariat du groupe La Poste Annexe I 43 -->
+<!-- entete-page: Annexe I 43 -->
+
+Graphique 18 : Actionnariat du groupe La Poste
 
 34%
 
@@ -4613,7 +4639,9 @@ Par la suite, la compensation du SUP de 520 M€ a permis de résorber en partie
 [^52]: 52 Dette nette (10 Mds€) moins passifs de location (4 Mds€)
 
 <!-- p. 132 -->
-<!-- entete-page: 46 Graphique 21 : Part du déficit supporté sur le chiffre d’affaires du groupe La Poste entre 2017 et 2022 (en %) Annexe I -->
+<!-- entete-page: Annexe I 46 -->
+
+Graphique 21 : Part du déficit supporté sur le chiffre d’affaires du groupe La Poste entre 2017 et 2022 (en %)
 
 4,5%
 
@@ -4808,7 +4836,9 @@ Source : Mission, d’après données DGDDI de livraisons de tabac, base de donn
 Les activités de vente de tabac sont également associées à deux autres activités commissionnées : les jeux et loteries de la Française des Jeux (FDJ) et du Pari Mutuel Urbain (PMU). La part de la VA due à ces deux activités commissionnées a augmenté d’environ 4 points entre 2015 et 2019, passant d’environ 25 % de la VA totale à 29 %.
 
 <!-- p. 137 -->
-<!-- entete-page: Graphique 23 : Part des principales commissions dans la valeur ajoutée totale des débits Annexe I 51 -->
+<!-- entete-page: Annexe I 51 -->
+
+Graphique 23 : Part des principales commissions dans la valeur ajoutée totale des débits
 
 90%
 
@@ -4903,7 +4933,9 @@ Néanmoins, l’écart de revenus s’est réduit de 5 points entre 2021 et 2022
 [^61]: 61 Le revenu est ici le montant de revenu perçu par le gérant avant impôts et cotisations.
 
 <!-- p. 139 -->
-<!-- entete-page: Graphique 25 : Décomposition prix-volume de l'évolution de la somme des remises nettes des débitants de tabac entre 2005 et 2023 Annexe I 53 -->
+<!-- entete-page: Annexe I 53 -->
+
+Graphique 25 : Décomposition prix-volume de l'évolution de la somme des remises nettes des débitants de tabac entre 2005 et 2023
 
 20%
 
@@ -5075,7 +5107,9 @@ Ces aides au fonctionnement et à l’investissement figurent dans des contrats 
 [^62]: 62 Régime d’allocations viagères en faveur des gérants de débits de tabac (RAVGDT)
 
 <!-- p. 141 -->
-<!-- entete-page: Encadré 9 : Le protocole 2023-2027 Annexe I 55 -->
+<!-- entete-page: Annexe I 55 -->
+
+Encadré 9 : Le protocole 2023-2027
 
 Le protocole pour la période 2023-2027 a été signé le jeudi 19 janvier. Il prolonge sur cinq ans les aides aux buralistes pour un montant programmée de 301 M€, soit une baisse de 77 M€ par rapport à l’ancien protocole. Les aides au fonctionnement diminuent et sont désormais réservées aux plus petits débitants (CA tabac de moins de 400 k€). Les aides à la diversification sont en hausse de 50 M€ alors que l’aide à la sécurité voit son enveloppe diminuer de près de 45 M€. Outre les aides prévues par ce protocole, il indique également une hausse du taux de remise nette de 0,20 points entre 2023 et 2025, passant ainsi de 8,15 % à 8,35 %.
 
@@ -5193,9 +5227,11 @@ Le rapport de l’IGF de 202264 a également relevé l’existence de pratiques 
 [^64]: 64 Rapport IGF de préparation de la suite du protocole avec la Confédération des buralistes, juillet 2022.
 
 <!-- p. 144 -->
-<!-- entete-page: 58 Tableau 34 : Analyse des bénéficiaires de l’aide à la sécurité sur la période 2018-2021 Annexe I -->
+<!-- entete-page: Annexe I 58 -->
 
 <!-- tableau id=p144-t089 pages=144 -->
+- **Titre** : Tableau 34 : Analyse des bénéficiaires de l’aide à la sécurité sur la période 2018-2021
+
 | Montant du CA tabac en 2022 | Nombre de bénéficiaires | Nombre total de débits | Part des débits bénéficiaires pour chaque tranche de CA | Part des débits bénéficiaires | Montant total de l’aide (k€) | Part du montant | Montant moyen perçu (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-250 k€ | 1 454 | 4 292 | 34 % | 10% | 7 835 | 9 % | 5 388 |
@@ -5226,9 +5262,11 @@ S’agissant du fonds de transformation, le nouveau protocole d’accord pour la
 Une analyse des bénéficiaires de l’aide à la transformation sur la période allant de 2019 à 2022 montre que cette aide bénéficie principalement aux plus grands débitants (cf. tableau 37). Les débitants ayant un CA tabac de plus de 1 000 k€ représentent 31 % des bénéficiaires et 55 % du montant total de l’aide sur cette période contre 18 % des bénéficiaires et 1 % du montant total pour les débitants ayant un CA tabac de moins de 250 k€
 
 <!-- p. 145 -->
-<!-- entete-page: Tableau 36 : Analyse des bénéficiaires de l’aide à la transformation sur la période 2019-2022 Annexe I 59 -->
+<!-- entete-page: Annexe I 59 -->
 
 <!-- tableau id=p145-t089 pages=145 -->
+- **Titre** : Tableau 36 : Analyse des bénéficiaires de l’aide à la transformation sur la période 2019-2022
+
 | Montant du CA tabac en 2022 | Nombre de bénéficiaires | Nombre total de débits | Part des débits bénéficiaires pour chaque tranche de CA | Part des débits bénéficiaires | Montant total (k€) | Part du montant | Montant moyen perçu (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-250 k€ | 25 | 4 292 | 1 % | 18 % | 418 | 1 % | 16 735 |
@@ -5265,9 +5303,11 @@ Le nombre de demandeurs a baissé de 95 % pour l’IFA classique et de 75 % pour
 [^67]: 67 Arrêté du 24 août 2023 modifiant l'arrêté du 27 juin 2023 relatif aux conditions d'application du décret n° 2023-507 du 27 juin 2023 portant création d'une aide à la transformation des débits de tabac ordinaires.
 
 <!-- p. 146 -->
-<!-- entete-page: 60 Tableau 37 : Nombres de demandeurs de l’IFA Annexe I -->
+<!-- entete-page: Annexe I 60 -->
 
 <!-- tableau id=p146-t089 pages=146 -->
+- **Titre** : Tableau 37 : Nombres de demandeurs de l’IFA
+
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Classique | 57 | 56 | 50 | 71 | 75 | 60 | 59 | 22 | 41 | 24 | 16 | 3 |
@@ -5452,7 +5492,9 @@ Schéma 2 : Mécanisme des contrats d’obligation d’achat d’électricité
 Source : Mission.
 
 <!-- p. 153 -->
-<!-- entete-page: 5 Schéma 3 : Mécanisme des contrats de complément de rémunération Annexe II -->
+<!-- entete-page: Annexe II 5 -->
+
+Schéma 3 : Mécanisme des contrats de complément de rémunération
 
 Source : Mission.
 
@@ -5699,9 +5741,11 @@ Ce soutien repose sur une grille de tarifs réduits d’accises sur les différe
 [^31]: 31 Cf. 2014/746/UE: Décision de la Commission du 27 octobre 2014 établissant, conformément à la directive 2003/87/CE du Parlement européen et du Conseil, la liste des secteurs et sous-secteurs considérés comme exposés à un risque important de fuite de carbone, pour la période 2015-2019 (les secteurs figurent en annexe).
 
 <!-- p. 162 -->
-<!-- entete-page: Tableau 3 : Tarifs réduits d’accises sur l’électricité, le gaz et les charbons utilisés par les entreprises énergo-intensives Annexe II 14 -->
+<!-- entete-page: Annexe II 14 -->
 
 <!-- tableau id=p162-t101 pages=162 -->
+- **Titre** : Tableau 3 : Tarifs réduits d’accises sur l’électricité, le gaz et les charbons utilisés par les entreprises énergo-intensives
+
 | Énergie | Numéro de dépense fiscale | Entreprises ciblées | Consommations prises en compte pour l'application du tarif réduit | Niveau minimal d'intensité énergétique32 | Tarif réduit | Coût pour l'État (en › M€) | Coût pour l'État (en › M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | (€/MWh) |  |  |
@@ -6276,9 +6320,11 @@ En 2024, le droit de l’Union européenne autorise les pays membres à applique
 [^7]: 7 Article 98 de la directive (UE) 2022/542 du Conseil du 5 avril 2022 modifiant les directives 2006/112/CE et (UE) 2020/285 en ce qui concerne les taux de taxe sur la valeur ajoutée.
 
 <!-- p. 178 -->
-<!-- entete-page: 3 Tableau 1 : Structure des possibilités de taux réduits de TVA pour les états-membres Annexe III -->
+<!-- entete-page: Annexe III 3 -->
 
 <!-- tableau id=p178-t089 pages=178 -->
+- **Titre** : Tableau 1 : Structure des possibilités de taux réduits de TVA pour les états-membres
+
 | Paramètres › Structure des taux | Taux super-réduit (0-5 %) › Un taux à 0 % et un taux entre 0 et 5 % | Taux réduit (5-15%) › Deux taux | Taux normal (>15 %) › Un taux plein |
 | --- | --- | --- | --- |
 | Biens et services éligibles | 7 items parmi les 7 items « prioritaires » ou ceux bénéficiant d’une clause de gel | 24 items parmi les 33 itemsdéfinis dans l’annexe III de la directive | - |
@@ -6324,7 +6370,9 @@ La France utilise également les possibilités offertes par le droit européen e
 [^12]: 12 Article 278 ter du code général des impôts (désormais abrogé).
 
 <!-- p. 179 -->
-<!-- entete-page: Encadré 1 : Taux de TVA applicables en Corse et dans les départements et régions d’outre-mer Annexe III 4 -->
+<!-- entete-page: Annexe III 4 -->
+
+Encadré 1 : Taux de TVA applicables en Corse et dans les départements et régions d’outre-mer
 
 L’article 297 du code général des impôts définit la structure de taux applicable en Corse. Le taux normal demeure à 20 % sauf pour les ventes de produits pétroliers livrés en Corse (13 %). Le taux super-réduit à 2,1 % voit sa liste de biens et services éligibles élargies par les opérations visées au 1°, 1°-00 bis, 1°-0 bis et 3° du A de l'article 278-0 bis et à l'article 278 bis et par les prestations de services visées aux B, C, et E à H de l'article 278-0 bis et aux a à b nonies de l'article 279. Le taux super-réduit à 2,1 % passe à 0,9 % pour les livraisons d’animaux de boucherie vivants à des personnes non assujetties et les 140 premières représentations théâtrales.
 
@@ -6356,7 +6404,9 @@ Source : Articles 294 à 297 du code général des impôts ; Conseil des prélè
 [^13]: 13 Le cadre juridique de la taxe sur la valeur ajoutée, rapport particulier n°1, Mars 2015, CPO.
 
 <!-- p. 180 -->
-<!-- entete-page: 5 Graphique 2 : Ecart entre taux normal de TVA et taux effectif dans l’UE en 2021 Annexe III -->
+<!-- entete-page: Annexe III 5 -->
+
+Graphique 2 : Ecart entre taux normal de TVA et taux effectif dans l’UE en 2021
 
 30
 
@@ -6511,9 +6561,11 @@ Sur l’ensemble des taux réduits, 23 ne sont pas considérés comme des dépen
 À l’inverse, 44 mesures sont considérées comme dépenses fiscales par le tome II du projet de loi de finances pour 2023. Parmi ces mesures, les 34 dispositifs qui correspondent à un taux réduit ou super-réduit de TVA – au sens de la directive européenne – ont coûté environ 10 milliards d’euros en 2022 (cf. tableau 6).
 
 <!-- p. 184 -->
-<!-- entete-page: 9 Tableau 6 : Synthèse des dépenses fiscales et non fiscales liées à la TVA et recensées par la Annexe III mission -->
+<!-- entete-page: Annexe III 9 -->
 
 <!-- tableau id=p184-t101 pages=184 -->
+- **Titre** : Tableau 6 : Synthèse des dépenses fiscales et non fiscales liées à la TVA et recensées par la mission
+
 | Catégorie | Nombre de dispositifs | Coût en 2022 (en M€) |
 | --- | --- | --- |
 | Dépenses fiscales | 44 | 10 320 |
@@ -6792,9 +6844,11 @@ Une suppression de ce taux réduit pourrait engendrer une recette supplémentair
 [^22]: 22 Contrat d’avenir entre les organisations professionnelles et l’Etat en faveur des consommateurs, des salariés et de la modernisation du secteur de la restauration signé le 28 mars 2009.
 
 <!-- p. 192 -->
-<!-- entete-page: 17 Tableau 10 : Fiche synthétique Annexe III -->
+<!-- entete-page: Annexe III 17 -->
 
 <!-- tableau id=p192-t089 pages=192 -->
+- **Titre** : Tableau 10 : Fiche synthétique
+
 |  |  |  |
 | --- | --- | --- |
 | N° dépense fiscale |  | 730221 |
@@ -7093,9 +7147,11 @@ La mission constate que l’application du taux normal à ces services permettra
 Cette hausse du taux pourra donner lieu à une modification à la baisse de la part du chiffre d’affaires des services de télévision diffusés par voie hertzienne consacrée à la production audiovisuelle et cinématographique. Les nouvelles obligations des SMAD compenseraient cette baisse de la part du chiffre d’affaires pour la production d’œuvres audiovisuelles et cinématographiques.
 
 <!-- p. 199 -->
-<!-- entete-page: Tableau 16 : Fiche synthétique Annexe III 24 -->
+<!-- entete-page: Annexe III 24 -->
 
 <!-- tableau id=p199-t089 pages=199 -->
+- **Titre** : Tableau 16 : Fiche synthétique
+
 |  |  |  |
 | --- | --- | --- |
 | N° dépense fiscale |  | 730233 |
@@ -7159,9 +7215,11 @@ L’eau non additionnée de sucre ou d’édulcorants, ni aromatisée, est ident
 [^40]: 40 Étude Xerfi, « La fabrication et le marché des soft drinks et jus », novembre 2023.
 
 <!-- p. 201 -->
-<!-- entete-page: Tableau 17 : Estimation de l’impact sur les finances publiques de l’application d’un taux réduit de 5,5 % sur les ventes d’eau en bouteille Annexe III 26 -->
+<!-- entete-page: Annexe III 26 -->
 
 <!-- tableau id=p201-t101 pages=201 -->
+- **Titre** : Tableau 17 : Estimation de l’impact sur les finances publiques de l’application d’un taux réduit de 5,5 % sur les ventes d’eau en bouteille
+
 |  | Situation actuelle : application d’un taux réduit (5,5 %) | Hypothèse : application du |
 | --- | --- | --- |
 | Indicateur |  |  |
@@ -7516,7 +7574,9 @@ Tableau 25 : Liste des biens et services bénéficiant du taux intermédiaire à
 Parmi les pays européens disposant de deux taux réduits, la France choisit d’appliquer un taux (10 %) qui se situe à la douzième position. La moyenne non pondérée de ces taux réduits est de 11,6 %.
 
 <!-- p. 209 -->
-<!-- entete-page: Graphique 6 : Taux intermédiaires dans l’UE Annexe III 34 -->
+<!-- entete-page: Annexe III 34 -->
+
+Graphique 6 : Taux intermédiaires dans l’UE
 
 20
 

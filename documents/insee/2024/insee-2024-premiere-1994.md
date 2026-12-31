@@ -56,7 +56,10 @@ Les progressions observées pour les chômeurs et les inactifs interviennent dan
 ## sources et méthodes.
 
 <!-- p. 2 -->
-<!-- entete-page: 1. Taux d'accès à la formation des personnes de 18 à 69 ans selon leurs caractéristiques en 2022 2. Taux d’accès à la formation non formelle à but professionnel en 2016 et 2022 -->
+
+\1. Taux d'accès à la formation des personnes de 18 à 69 ans selon leurs caractéristiques en 2022
+
+\2. Taux d’accès à la formation non formelle à but professionnel en 2016 et 2022
 
 <!-- tableau id=p002-t073 pages=2 -->
 - **Titre** : en %
@@ -130,9 +133,8 @@ L’accès à la formation varie fortement selon le niveau de diplôme. Tous typ
 Les résidents des départements d’outre-mer (DOM) se forment moins (29 %) que ceux de France métropolitaine (48 %). Dans les DOM, à caractéristiques individuelles
 
 <!-- p. 3 -->
-<!-- entete-page: données (sexe, tranche d’âge, etc.), la -->
 
-## participation à la formation reste moins fréquente que dans l’Hexagone.
+données (sexe, tranche d’âge, etc.), la participation à la formation reste moins fréquente que dans l’Hexagone.
 
 # Encadré – Un recours à la formation en France un peu plus élevé
 
@@ -237,9 +239,10 @@ Lecture : En 2022, 40 % des travailleurs indépendants en emploi ont suivi au mo
 ### Insee Première l n° 1994 l Avril 2024
 
 <!-- p. 4 -->
-<!-- entete-page: 4. Caractéristiques des formations non formelles à but professionnel, selon le statut d'activité du bénéficiaire à l’entrée en formation en 2022 trouver du travail et/ou à changer de métier -->
 
-## (39 % des formations suivies), à améliorer les perspectives de carrière (18 %) ou à créer une entreprise (18 %).
+\4. Caractéristiques des formations non formelles à but professionnel, selon le statut d'activité du bénéficiaire à l’entrée en formation en 2022
+
+trouver du travail et/ou à changer de métier (39 % des formations suivies), à améliorer les perspectives de carrière (18 %) ou à créer une entreprise (18 %).
 
 <!-- tableau id=p004-t064 pages=4 -->
 | Caractéristiques | Emploi | Chômage | Ensemble | en % |

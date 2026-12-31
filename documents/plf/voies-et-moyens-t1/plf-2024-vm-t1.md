@@ -3131,6 +3131,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: 118 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p118-t128 pages=118 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe - Contribution exceptionnelle des organismes complémentaires en santé aux dépenses liées à la gestion de l'épidémie de Covid-19 Art. 3 et 10 du PLFSS 2021 | Exécution 2022 Néant | Prévision 2023 Néant | Prévision 2024 Néant |
 | --- | --- | --- | --- |
 | - Droit de licence sur la rémunération des débitants de tabacs Art. L. 568 du CGI et art. L.131-8 du Code de la sécurité sociale | 369 331 | 369 331 | 364 506 |
@@ -3168,6 +3170,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 119 -->
 
 <!-- tableau id=p119-t128 pages=119 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe - Taxes sur les friches commerciales Art. 1530 du CGI | Exécution 2022 Néant | Prévision 2023 Néant | Prévision 2024 Néant |
 | --- | --- | --- | --- |
 | Communes et départements (part communale) | 3 081 | 3 081 | 11 348 |
@@ -3200,6 +3204,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: 120 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p120-t128 pages=120-122 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
 | Communes ou EPCI (établissements publics de coopération intercommunale) à fiscalité propre et Départements - part départementale | 11 335 | 11 335 | 22 098 |
@@ -3369,6 +3375,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: 126 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p126-t128 pages=126-127 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe Art. 1607 bis,1607 Ter, 1608, 1609, 1609 B, 1609C, 1609D, 1609 F du CGI et art. L321-1 et L324-1 du Code de l'urbanisme | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
 | Etablissement public foncier de Normandie | 10 479 | 10 151 | 10 151 |

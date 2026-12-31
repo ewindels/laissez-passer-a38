@@ -4583,7 +4583,8 @@ Au niveau infranational, la quasi-totalité des provinces et des territoires off
 6
 
 <!-- p. 160 -->
-<!-- entete-page: Table 1: Provincial and territorial tax credits -->
+
+Table 1: Provincial and territorial tax credits
 
 <!-- tableau id=p160-t052 pages=160 -->
 | Province/Territory | Eligible Program name Eligible entity expenditures Credit rate Credit rate refundability Ceiling for eligible expenditures Carryback/Carryforward |

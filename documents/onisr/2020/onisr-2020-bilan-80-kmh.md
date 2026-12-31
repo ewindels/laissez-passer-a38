@@ -384,7 +384,8 @@ si on compare avec la moyenne des mêmes mois sur 2013-2017.
 - Les voitures ont roulé en moyenne 3,5 km/h moins vite – Les camions ont roulé en moyenne 1,8 km/h moins vite – Pas de changement concernant les pelotons de véhicules
 
 <!-- p. 12 -->
-<!-- entete-page: Evolution des vitesses moyennes avant/après -->
+
+Evolution des vitesses moyennes avant/après
 
 ### (période juin 2018-décembre 2019)
 
@@ -403,7 +404,8 @@ Evolution des vitesses moyennes mensuelles des véhicules légers et des poids l
 [^20]: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020
 
 <!-- p. 13 -->
-<!-- entete-page: Evolution des vitesses pratiquées avant/après -->
+
+Evolution des vitesses pratiquées avant/après
 
 ### (période juin 2018 –décembre 2019)
 
@@ -474,7 +476,8 @@ Perte de
 [^800]: 800 M€
 
 <!-- p. 18 -->
-<!-- entete-page: Suivi des temps de parcours avant/après -->
+
+Suivi des temps de parcours avant/après
 
 ### (entre juin 2018 et juin 2019)
 
@@ -487,7 +490,8 @@ En semaine : - 8h, 17h - 10h-15h Le samedi :
 - 15h.
 
 <!-- p. 19 -->
-<!-- entete-page: Suivi des temps de parcours avant/après -->
+
+Suivi des temps de parcours avant/après
 
 ### (entre juin 2018 et juin 2019)
 
@@ -504,9 +508,8 @@ Evolution des temps de parcours entre juin 2018 et juin 2019 (en seconde/km)
 Gain>2s Gain 1 à 2s Gain<1s Perte <1s Perte 1 à 2s Perte 2 à 3s Perte>3s
 
 <!-- p. 20 -->
-<!-- entete-page: Questionnaire sur le ressenti des usagers -->
 
-### avant/après mise en place de la mesure
+Questionnaire sur le ressenti des usagers avant/après mise en place de la mesure
 
 #### Avant
 

@@ -565,9 +565,9 @@ Le plus souvent, l’enfant d’une famille recomposée a d’abord vécu avec s
 [^7]: 7 G. Desplanques, « Les familles recomposées en 1990 », Population et société n°286, 1994.
 
 <!-- p. 20 -->
-<!-- entete-page: Tableau 6 : Situation familiale des couples avec enfants et de ces enfants en 1990 -->
 
 <!-- tableau id=p020-t086 pages=20 -->
+- **Titre** : Tableau 6 : Situation familiale des couples avec enfants et de ces enfants en 1990
 - **Unité** : En milliers
 
 | Tous les enfants sont du couple actuel Aucun enfant n'est du couple actuel Il y a des enfants du couple actuel Familles recomposées (avec enfants) Total | Couples du couple actuel | Enfants | vivant avec un beau-parent | Total |
@@ -660,9 +660,8 @@ Pour les couples, dans les cas - usuels - où le conjoint est actif, la particip
 Autre indicateur concernant la montée de l’activité féminine, la proportion de femmes n’ayant jamais travaillé à 35 ans, en fonction de leur année de naissance : pour les générations anciennes, nées entre 1925 et 1934, une femme sur cinq n’avait jamais travaillé avant 35 ans ; cette proportion tombe à 13 % pour les femmes nées entre 1935 et 1944 ; elle passe à moins de 8 % pour les générations nées après la guerre. Cette baisse de l’inactivité des femmes résulte à la fois de la baisse de l’inactivité pour chaque niveau de diplôme et d’un effet de structure lié à l’élévation des diplômes obtenus.
 
 <!-- p. 23 -->
-<!-- entete-page: Tableau 9 : Proportion de femmes n’ayant jamais travaillé avant 35 ans -->
 
-suivant la date de naissance et le nombre d’enfants
+Tableau 9 : Proportion de femmes n’ayant jamais travaillé avant 35 ans suivant la date de naissance et le nombre d’enfants
 
 <!-- tableau id=p023-t113 pages=23 -->
 - **Unité** : En %
@@ -870,7 +869,8 @@ DETAIL DES PRESTATIONS ET AVANTAGES LIES A LA FAMILLE EN 2000
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: DETAIL DES PRESTATIONS ET AVANTAGES LIES A LA FAMILLE EN 1990 -->
+
+DETAIL DES PRESTATIONS ET AVANTAGES LIES A LA FAMILLE EN 1990
 
 <!-- tableau id=p031-t073 pages=31 -->
 - **Unité** : En millions d'euros 2000
@@ -1603,7 +1603,8 @@ A l’exception du RMI, des aides au logement, de l’allocation de garde d’en
 La BMAF n’a pas été revalorisée en janvier 1996. De ce fait sur la décennie écoulée, le pouvoir d’achat de la BMAF n’a pas été intégralement maintenu. En euros constants, la BMAF de 2001 est inférieure de 0,6 % à celle de 1990.
 
 <!-- p. 57 -->
-<!-- entete-page: Tableau : Evolution de la BMAF, des plafonds APJE, CF et ARS (en euros constants) -->
+
+Tableau : Evolution de la BMAF, des plafonds APJE, CF et ARS (en euros constants)
 
 <!-- tableau id=p057-t083 pages=57 -->
 - **Titre** : Base 100 en 1990
@@ -1664,9 +1665,10 @@ Au cours de la décennie 90, le nombre de bénéficiaires de prestations liées 
 [^27]: 27 Voir N. Blanpain, « Les prestations familiales et de logement en 2001 », Etudes et résultats n°202, Drees, 2002.
 
 <!-- p. 59 -->
-<!-- entete-page: Tableau : Bénéficiaires tous régimes des prestations depuis 1990 ( métropole) -->
 
 <!-- tableau id=p059-t066 pages=59 -->
+- **Titre** : Tableau : Bénéficiaires tous régimes des prestations depuis 1990 ( métropole)
+
 | Nombre de bénéficiaires en milliers | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entretien des enfants |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1744,7 +1746,8 @@ L’allocation de parent isolé (API) est une allocation différentielle versée
 L’allocation de soutien familial (ASF) est versée sans condition de ressources pour élever un enfant privé de l’aide de l’un ou des deux parents. L’allocation peut également être attribuée à titre d’avance sur une pension alimentaire impayée. Ouvrent droit à l’ASF : tout enfant orphelin de père ou de mère, ou de père et de mère (le taux variant selon que l’enfant est orphelin d’un ou de deux parents) ; tout enfant dont la filiation n’est pas légalement établie à l’égard de l’un ou l’autre parent ; tout enfant dont le père ou la mère se soustrait ou se trouve hors d’état de faire face à ses obligations d’entretien ou au versement d’une pension alimentaire fixée par jugement Dans ce dernier cas, l’allocation est versée à titre d’avance sur pension alimentaire et la Caf est subrogée dans les droits du parent créancier pour récupérer la pension fixée par décision de justice.
 
 <!-- p. 62 -->
-<!-- entete-page: Barème des prestations familiales au 1er janvier 2002 (avant CRDS) -->
+
+Barème des prestations familiales au 1er janvier 2002 (avant CRDS)
 
 <!-- tableau id=p062-t069 pages=62 -->
 | allocations familiales 2 enfants 3 enfants 4 enfants par enfant supplémentaire majoration par enfant 11-15 ans majoration par enfant 16-19 ans complément familial allocation pour jeune enfant allocation parentale d'éducation taux plein taux réduit 50-80% taux réduit <50% allocation de présence parentale allocation de soutien familial taux plein taux réduit majoration AFEAMA enfant<3 ans 3ans<enfant<6 ans allocation d'éducation spéciale complément AES (1 à 6) allocation de rentrée scolaire (3) allocation parent isolé 1 enfant par enfant supplémentaire | % BMAF | Montant mensuel (en €) | Plafond de Plafond de Plafond de Majoration ressources (1) 1 ressources ressources plafond (2) enfant 2 enfants 3 enfants |
@@ -1809,9 +1812,8 @@ pour les familles avec enfant(s) de moins de 21 ans
 Lecture : Ces graphiques représentent les densités (estimées par méthode des noyaux) des revenus primaires des ménages ne comprenant pas d’enfant (en haut) et des ménages comprenant au moins un enfant à charge au sens des prestations familiales (en bas). Ont été portées sur chaque graphique les valeurs du premier et du neuvième décile (trait en pointillés fins), les valeurs du premier et du troisième quartile (trait en pointillés épais), ainsi que le revenu médian (trait en gras). Le revenu médian s’interprète ainsi : la moitié des ménages ont un revenu inférieur à sa valeur. La moitié des ménages sans enfant ont un revenu inférieur à 23 400 euros par an. La moitié des ménages avec enfant ont un revenu inférieur à 29 900 euros. Les ménages avec enfant ont dans l’ensemble des revenus plus élevés.
 
 <!-- p. 65 -->
-<!-- entete-page: De la même façon, 10 % des ménages ont un revenu initial inférieur au premier décile et 10 % des ménages ont -->
 
-un revenu supérieur au neuvième décile. Par exemple, 10% des ménages avec enfants ont des revenus inférieurs à 11 600 euros (graphique du bas), contre 7 760 euros pour les ménages sans enfant. Les 10% des ménages aux plus hauts revenus parmi les ménages avec enfants ont des revenus supérieurs à 63 500 euros, contre 52 300 euros pour les ménages sans enfant. Le premier quartile donne le revenu en dessous duquel se situent 25% des ménages. Le troisième quartile donne le revenu au dessus duquel se situent 25% des ménages. Champ : ménages dont la personne de référence n’est pas étudiante et a moins de 60 ans. Source : Insee-DGI, enquête Revenus fiscaux 1997 (actualisée 2001), modèle INES, calculs Insee.
+De la même façon, 10 % des ménages ont un revenu initial inférieur au premier décile et 10 % des ménages ont un revenu supérieur au neuvième décile. Par exemple, 10% des ménages avec enfants ont des revenus inférieurs à 11 600 euros (graphique du bas), contre 7 760 euros pour les ménages sans enfant. Les 10% des ménages aux plus hauts revenus parmi les ménages avec enfants ont des revenus supérieurs à 63 500 euros, contre 52 300 euros pour les ménages sans enfant. Le premier quartile donne le revenu en dessous duquel se situent 25% des ménages. Le troisième quartile donne le revenu au dessus duquel se situent 25% des ménages. Champ : ménages dont la personne de référence n’est pas étudiante et a moins de 60 ans. Source : Insee-DGI, enquête Revenus fiscaux 1997 (actualisée 2001), modèle INES, calculs Insee.
 
 Si elles ont des revenus globaux en moyenne plus élevés, ces familles ont également des charges plus importantes que les ménages sans enfant. En conséquence, elles ont des niveaux de vie, avant redistribution, plus faibles en moyenne que ceux-ci.
 
@@ -2124,10 +2126,9 @@ Quel que soit le niveau de vie initial, après redistribution, les familles nomb
 
 Trois niveaux de vie initiaux ont été considérés, correspondant aux 3ème, 7ème et 16ème vingtile de niveau de vie avant redistribution. Note : La première colonne du tableau représente la variation de niveau de vie par rapport au niveau de vie initial ( en pourcentage), après versement des impôts, hors avantages fiscaux liés aux enfants (il s’agit ici de la variante « basse »). Les colonnes suivantes représentent la variation de niveau de vie par rapport au niveau de vie initial, à différentes étapes du circuit redistributif : après l’aide fiscale, variante « basse » (colonne 2) ; après les prestations familiales au sens large (c’est-à-dire y compris prestations scolaires, API et AES) (colonne 3) ; après les prestations logement et pauvreté (colonne 4).
 
-Lecture : pour un couple sans enfant ayant un niveau de vie avant redistribution de 6 400 euros annuel, les impôts entraînent une baisse de son niveau de vie de 5%. Après prise en compte de l’aide fiscale liée aux enfants, le niveau de vie de ce couple est de 3% inférieur à son niveau de vie initial. Ce résultat peut sembler paradoxal, mais il provient du fait qu’un certain nombre de ces couples sans enfants ont des enfants à charge fiscalement en dehors du ménage. Le versement de prestations liées aux enfants laisse inchangé ce niveau de vie. En revanche, après versement des autres transferts (minima sociaux, prestations logement et handicap), le niveau de vie du couple sans enfant est de 22% supérieur à son niveau de vie initial. Un couple avec 4 enfants au niveau de vie initial. Champ : ménages dont la personne de référence n’est pas étudiante et a moins de 60 ans. Source : Insee-DGI, enquête Revenus fiscaux 1997 (actualisée 2001), modèle INES, calculs Insee
+Lecture : pour un couple sans enfant ayant un niveau de vie avant redistribution de 6 400 euros annuel, les impôts entraînent une baisse de son niveau de vie de 5%. Après prise en compte de l’aide fiscale liée aux enfants, le niveau de vie de ce couple est de 3% inférieur à son même niveau de vie initial (6 400 euros) aura après redistribution un niveau de vie supérieur de 49% à son niveau de vie initial. Ce résultat peut sembler paradoxal, mais il provient du fait qu’un certain nombre de ces couples sans enfants ont des enfants à charge fiscalement en dehors du ménage. Le versement de prestations liées aux enfants laisse inchangé ce niveau de vie. En revanche, après versement des autres transferts (minima sociaux, prestations logement et handicap), le niveau de vie du couple sans enfant est de 22% supérieur à son niveau de vie initial. Un couple avec 4 enfants au niveau de vie initial. Champ : ménages dont la personne de référence n’est pas étudiante et a moins de 60 ans. Source : Insee-DGI, enquête Revenus fiscaux 1997 (actualisée 2001), modèle INES, calculs Insee
 
 <!-- p. 80 -->
-<!-- entete-page: même niveau de vie initial (6 400 euros) aura après redistribution un niveau de vie supérieur de 49% à son -->
 
 ## 5- L’effet redistributif des transferts liés aux enfants comparativement à celui des autres transferts
 
@@ -2255,9 +2256,8 @@ Ces effets de progressivité en fonction du nombre d’enfants pour les couples 
 [^43]: 43 Il s’agit ici d’une moyenne, non pondérée par les effectifs, du gain différentiel de transferts entre n et n-1 enfants. Cette moyenne caractérise ainsi les effets du système redistributif, sans interférer avec les structures sous-jacentes.
 
 <!-- p. 88 -->
-<!-- entete-page: Graphique 1 : surcroît de revenu disponible d’un couple ayant un enfant -->
 
-par rapport à un couple n’ayant pas d’enfant
+Graphique 1 : surcroît de revenu disponible d’un couple ayant un enfant par rapport à un couple n’ayant pas d’enfant
 
 Note de lecture commune aux graphiques 1 à 6 : les ménages ont été regroupés en fonction de leur revenu primaire (par tranches de 0,5 Smic). Sur ce premier graphique, on compare le revenu disponible dont dispose un couple n’ayant pas d’enfant au revenu disponible dont dispose un couple ayant un enfant, et ceci pour chaque tranche de niveau de revenu initial. Par exemple, pour le premier point de la courbe correspondant à un revenu primaire annuel compris entre 0 et 0,5 Smic, les couples ayant  un enfant disposent in fine d’un transfert net annuel supérieur de 2800 euros à celui des couples sans enfant. En moyenne théorique, le supplément de transfert généré par le premier enfant dans un couple est de 1800 euros (droite en pointillés). La répartition des couples à un enfant a également été portée sur le graphique (histogramme du bas). Par exemple, il y a 1% des couples avec un enfant qui ont des revenus d’activité inférieurs à 0,5 Smic.
 

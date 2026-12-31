@@ -42,9 +42,10 @@ En France, les ZFE sont introduites sous forme expérimentale à partir de 2017
 Entre 2017 et 2023, douze grandes agglomérations françaises ont mis en place une ZFE : Paris, Lyon, Marseille, Toulouse, Rouen, Nice, Reims, Grenoble, Montpellier, Strasbourg, Saint‑Étienne et Clermont‑Ferrand. Dans ces deux dernières agglomérations, les restrictions s’appliquent uniquement aux véhicules utilitaires, elles ne concernent pas les voitures particulières.
 
 <!-- p. 2 -->
-<!-- entete-page: en fonction de son type d’énergie et de sa 1. Répartition des catégories Crit'Air dans le parc de voiture -->
 
-norme Euro. Les véhicules les moins bien classés font ainsi l’objet d’interdictions de circulation progressives. Cette étude estime l’effet agrégé des neuf ZFE applicables aux voitures particulières mises en place jusqu'en 2023 dans les intercommunalités des grandes métropoles régionales, sur la composition du parc de voitures et les émissions atmosphériques associées
+\1. Répartition des catégories Crit'Air dans le parc de voiture
+
+en fonction de son type d’énergie et de sa norme Euro. Les véhicules les moins bien classés font ainsi l’objet d’interdictions de circulation progressives. Cette étude estime l’effet agrégé des neuf ZFE applicables aux voitures particulières mises en place jusqu'en 2023 dans les intercommunalités des grandes métropoles régionales, sur la composition du parc de voitures et les émissions atmosphériques associées
 
 1 et électrique (E) 2 3 4 5 et non classé
 
@@ -112,12 +113,13 @@ Les estimations économétriques permettent de décomposer l’évolution du par
 
 # Sur cinq ans, le parc des voitures Crit’Air 1 et électriques augmente fortement, de 88,4 %, dans les intercommunalités ayant mis
 
-Insee Analyses l n° 124 l Août 2026 hausse, 5,8 points sont attribuables au dispositif lui‑même. À l’inverse, le parc Crit’Air 2 diminue de 4,3 %, alors qu’il aurait augmenté de 2,8 % en l’absence de ZFE. Pour les voitures Crit’Air 3 et 4, les ZFE accentuent une baisse déjà engagée : leurs effets estimés atteignent respectivement ‑4,5 et ‑5,5 points, à comparer à des baisses observées de 34,5 % et 53,6 %. Enfin, le parc des véhicules Crit’Air 5 et non classés recule très fortement, de 64,1 %, mais l’effet estimé des ZFE n’est pas statistiquement significatif pour cette catégorie, sans doute du fait de leur présence déjà marginale dans le parc lors de la mise en œuvre des ZFE, avec une part moyenne inférieure à 5 %. La Métropole du Grand Paris, trop différente des villes sans ZFE, n’est pas incluse dans les estimations agrégées. Une évaluation complémentaire, menée avec une autre méthode empirique, suggère que la ZFE y aurait renforcé la progression des voitures Crit’Air 1 et le recul des voitures Crit’Air 2 à 4 [Garson et al., 2026]. Des effets d’ampleur comparable sont obtenus pour les véhicules utilitaires légers, mais les résultats sont plus fragiles.
+Insee Analyses l n° 124 l Août 2026 en place une ZFE figure 3. Sur cette hausse, 5,8 points sont attribuables au dispositif lui‑même. À l’inverse, le parc Crit’Air 2 diminue de 4,3 %, alors qu’il aurait augmenté de 2,8 % en l’absence de ZFE. Pour les voitures Crit’Air 3 et 4, les ZFE accentuent une baisse déjà engagée : leurs effets estimés atteignent respectivement ‑4,5 et ‑5,5 points, à comparer à des baisses observées de 34,5 % et 53,6 %. Enfin, le parc des véhicules Crit’Air 5 et non classés recule très fortement, de 64,1 %, mais l’effet estimé des ZFE n’est pas statistiquement significatif pour cette catégorie, sans doute du fait de leur présence déjà marginale dans le parc lors de la mise en œuvre des ZFE, avec une part moyenne inférieure à 5 %. La Métropole du Grand Paris, trop différente des villes sans ZFE, n’est pas incluse dans les estimations agrégées. Une évaluation complémentaire, menée avec une autre méthode empirique, suggère que la ZFE y aurait renforcé la progression des voitures Crit’Air 1 et le recul des voitures Crit’Air 2 à 4 [Garson et al., 2026]. Des effets d’ampleur comparable sont obtenus pour les véhicules utilitaires légers, mais les résultats sont plus fragiles.
 
 [^1]: 1 Les zones à faibles émissions (ZFE) régionales correspondent aux neuf intercommunalités ayant mis en place, jusqu’en 2023, une ZFE applicable aux voitures particulières (VP). Lecture : Dans la ZFE de la Métropole du Grand Paris, les émissions de NOx des VP ont diminué de 57,4 % entre 2014 et 2024. Champ : France. Source : SDES, RSVERO, OMINEA, Citepa, 2014 et 2024.
 
 <!-- p. 3 -->
-<!-- entete-page: en place une ZFE figure 3. Sur cette 3. Effets des zones à faibles émissions (ZFE) sur le parc de voitures -->
+
+\3. Effets des zones à faibles émissions (ZFE) sur le parc de voitures
 
 Évolution observée Évolution contrefactuelle sans ZFE Intervalle de confiance
 
@@ -170,11 +172,10 @@ Enfin, l’impact des ZFE apparaît plus marqué dans les communes à revenu int
 Insee Analyses l n° 124 l Août 2026
 
 <!-- p. 4 -->
-<!-- entete-page: Un effet modéré des ZFE sur des 4. Effets des zones à faibles émissions (ZFE) sur les émissions polluantes -->
 
-# émissions déjà en forte baisse
+Un effet modéré des ZFE sur des émissions déjà en forte baisse
 
-# des voitures
+4. Effets des zones à faibles émissions (ZFE) sur les émissions polluantes des voitures
 
 Les ZFE contribuent à réduire les émissions polluantes du parc automobile, mais cet effet reste là aussi limité au regard de la baisse tendancielle liée au renouvellement du parc. Comme pour l’analyse de la composition du parc, cette contribution est mesurée sur une période de cinq ans, allant de trois ans avant la mise en place de la ZFE à deux ans après. Sur cette période, les émissions d’oxydes d’azote diminuent de 38,9 % dans les intercommunalités dotées d’une ZFE, dont 4,6 points sont attribuables au dispositif figure 4. Pour les particules fines, la baisse totale atteint 31,1 %, avec une contribution des ZFE de seulement 1,4 point. L’effet est plus marqué pour les oxydes d’azote, car les normes Euro récentes ont fortement réduit ces émissions pour l’ensemble des motorisations. Pour les particules fines, la baisse concerne surtout les véhicules diesel. Les émissions des autres voitures, même anciennes, sont déjà relativement faibles.
 

@@ -124,9 +124,8 @@ Dans cette perspective, l’article 2 tend à unifier les droits et devoirs de t
 Comme l’actuel PPAE, le contrat d’engagement préciserait tant les engagements de l’organisme référent que ceux du demandeur d’emploi, notamment, en cas de recherche d’une activité salariée, les éléments constitutifs de l’offre raisonnable d’emploi que le demandeur d’emploi est tenu d’accepter. De plus, il contiendrait un plan d’action précisant les objectifs d’insertion sociale ou professionnelle et, le cas échéant, le niveau d’intensité de l’accompagnement requis, et comportant des actions de formation, d’accompagnement et d’appui.
 
 <!-- p. 5 -->
-<!-- entete-page: Ce contrat d’engagement unifié peut offrir un cadre permettant de rendre plus effectifs les -->
 
-engagements des demandeurs d’emploi. En revanche, l’article 2 ne traduit pas l’exigence, pourtant essentielle afin de garantir le renforcement de l'accompagnement des demandeurs d'emploi dans un parcours plus intensif, de mobiliser les personnes éloignées de l’emploi pendant une durée hebdomadaire prédéfinie. La commission a donc complété la définition du contrat d’engagement afin qu’il précise la durée hebdomadaire d'activité qu'il sera demandé au demandeur d'emploi d'accomplir. Cette durée devra être d’au moins 15 heures.
+Ce contrat d’engagement unifié peut offrir un cadre permettant de rendre plus effectifs les engagements des demandeurs d’emploi. En revanche, l’article 2 ne traduit pas l’exigence, pourtant essentielle afin de garantir le renforcement de l'accompagnement des demandeurs d'emploi dans un parcours plus intensif, de mobiliser les personnes éloignées de l’emploi pendant une durée hebdomadaire prédéfinie. La commission a donc complété la définition du contrat d’engagement afin qu’il précise la durée hebdomadaire d'activité qu'il sera demandé au demandeur d'emploi d'accomplir. Cette durée devra être d’au moins 15 heures.
 
 La commission a complété la définition du contrat d’engagement afin qu’elle traduise l’exigence d’une durée d’activité hebdomadaire d’au moins 15 heures.
 

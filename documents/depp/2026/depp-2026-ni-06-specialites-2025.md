@@ -158,7 +158,10 @@ sont un peu moins choisies qu’à la rentrée
 terminale générale. Elles sont surreprésentées
 
 <!-- p. 2 -->
-<!-- entete-page: dans les enseignements artistiques, en Ì 1 Les enseignements de spécialité en terminale générale en 2024 et 2025 (en %) -->
+
+dans les enseignements artistiques, en
+
+Ì 1 Les enseignements de spécialité en terminale générale en 2024 et 2025 (en %)
 
 HLP (82,2 % des élèves d’HLP en classe de
 

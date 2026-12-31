@@ -48,13 +48,12 @@ Trois départements ont moins de 3 % de surfaces artificialisées : la Lozère
 Lecture : 10,1 % de la superficie de l’Ain est artificialisé ; c'est 8,7 % sur l’ensemble de la France hors Guyane. Champ : France hors Guyane. Source : IGN, référentiel OCS GE.
 
 <!-- p. 2 -->
-<!-- entete-page: 8 % dans les départements de Bourgogne-population donnée. Ainsi dans la région Pays sont relativement faibles (4 %). Plus encore -->
 
-Franche-Comté, hormis le territoire de Belfort (14 %). Avec la Corse, cette région a le taux de surfaces artificialisées et la densité de population les plus faibles (respectivement près de 40 et 60 habitants par km²).
+8 % dans les départements de Bourgogne-Franche-Comté, hormis le territoire de Belfort (14 %). Avec la Corse, cette région a le taux de surfaces artificialisées et la densité de population les plus faibles (respectivement près de 40 et 60 habitants par km²).
 
-de la Loire, Saumur, petite ville (au sens de la grille de densité) de 26 000 habitants, située à environ 70 km d’Angers, a un taux de surfaces artificialisées de 28 %, soit 8 points de moins que la commune de Vertou, ayant aussi 26 000 habitants dans la même région mais située à proximité de la ville de Nantes et classée comme ceinture urbaine selon la grille de densité. En Provence-Alpes-Côte d'Azur, Bollène, catégorisée comme petite ville et peuplée d’environ 14 000 habitants, située à 50 km d’Avignon, a un taux de surfaces artificialisées de 25 % soit 23 points de moins que la commune d’Ollioules, ceinture urbaine ayant aussi 14 000 habitants mais située à moins de 10 km de la ville de Toulon dans le Var.
+population donnée. Ainsi dans la région Pays de la Loire, Saumur, petite ville (au sens de la grille de densité) de 26 000 habitants, située à environ 70 km d’Angers, a un taux de surfaces artificialisées de 28 %, soit 8 points de moins que la commune de Vertou, ayant aussi 26 000 habitants dans la même région mais située à proximité de la ville de Nantes et classée comme ceinture urbaine selon la grille de densité. En Provence-Alpes-Côte d'Azur, Bollène, catégorisée comme petite ville et peuplée d’environ 14 000 habitants, située à 50 km d’Avignon, a un taux de surfaces artificialisées de 25 % soit 23 points de moins que la commune d’Ollioules, ceinture urbaine ayant aussi 14 000 habitants mais située à moins de 10 km de la ville de Toulon dans le Var.
 
-que dans l’urbain, le taux de surfaces artificialisées peut fortement varier dans le rural, du fait de spécificités géographiques, de la présence d’équipements logistiques ou du tourisme [Châtel et al., 2021].
+sont relativement faibles (4 %). Plus encore que dans l’urbain, le taux de surfaces artificialisées peut fortement varier dans le rural, du fait de spécificités géographiques, de la présence d’équipements logistiques ou du tourisme [Châtel et al., 2021].
 
 # Les ceintures urbaines sont plus artificialisées que les petites villes
 
@@ -92,10 +91,11 @@ En moyenne, plus de la moitié (56 %) de la superficie des grands centres urbai
 - **Note** : L’usage routier correspond aux routes et aux infrastructures associées (parkings, aires de repos, etc.). Les sols perméables sans végétation sont des terrains stabilisés et compactés, recouverts de matériaux minéraux (voies ferrées, chemins, carrières, chantiers, etc.). Les sols réaffectés correspondent à des sols non artificialisés définis comme étant artificialisés dans le cadre des adaptations précisées par décrets encadré. Lecture : En 2021, 32,7 % des sols artificialisés des grands centres urbains sont imperméables en raison du bâti. Champ : France hors Guyane et Mayotte. Sources : Insee ; IGN, référentiel OCS GE.
 <!-- /tableau -->
 
-Insee Première l n° 2103 l Mai 2026 végétation (jardins) augmente dans les communes moins denses, où il est plus fréquent de disposer d’espaces verts près des logements ou des entreprises, hormis dans le rural à habitat très dispersé. Dans ces communes très peu artificialisées (moins de 4 %), où il existe une forte présence de champs, les routes représentent plus de 30 % des surfaces artificialisées (10 points de plus qu’au niveau national).
+Insee Première l n° 2103 l Mai 2026 La part des sols perméables avec de la végétation (jardins) augmente dans les communes moins denses, où il est plus fréquent de disposer d’espaces verts près des logements ou des entreprises, hormis dans le rural à habitat très dispersé. Dans ces communes très peu artificialisées (moins de 4 %), où il existe une forte présence de champs, les routes représentent plus de 30 % des surfaces artificialisées (10 points de plus qu’au niveau national).
 
 <!-- p. 3 -->
-<!-- entete-page: La part des sols perméables avec de la 4. Surface bâtie selon l’usage et le niveau de densité des communes en 2021 -->
+
+\4. Surface bâtie selon l’usage et le niveau de densité des communes en 2021
 
 <!-- tableau id=p003-t067 pages=3 -->
 | Résidentiel individuel | Résidentiel collectif Primaire | Secondaire |  | Tertiaire | Tertiaire |
@@ -150,7 +150,8 @@ Retrouvez davantage de données associées à cette publication sur insee.fr
 Insee Première l n° 2103 l Mai 2026
 
 <!-- p. 4 -->
-<!-- entete-page: Encadré – Un référentiel pour le suivi de l’artificialisation -->
+
+Encadré – Un référentiel pour le suivi de l’artificialisation
 
 L'artificialisation est définie par le code de l’urbanisme comme l'altération durable de tout ou partie des fonctions écologiques d'un sol, en particulier de ses fonctions biologiques, hydriques et climatiques, ainsi que de son potentiel agronomique par son occupation ou son usage. On parle alors de surface artificialisée.
 

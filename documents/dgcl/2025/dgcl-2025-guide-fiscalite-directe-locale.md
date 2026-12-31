@@ -126,7 +126,8 @@ Tableau 1 - Fiscalité directe locale et transferts de TVA en 2024 : montants et
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: Graphique 1 - Produits de la fiscalité directe locale et montants des transferts de TVA, selon le niveau de -->
+
+Graphique 1 - Produits de la fiscalité directe locale et montants des transferts de TVA, selon le niveau de
 
 collectivité bénéficiaire, en 2023 et 2024
 
@@ -145,9 +146,8 @@ en 2024
 Source : DGCL. Données DGFiP, REI ; Banatic.
 
 <!-- p. 9 -->
-<!-- entete-page: Depuis 2023, et la finalisation de la réforme portant sur 0,8 %). En 2024, la structure de la TFPB intercommunale -->
 
-la taxe d’habitation sur les résidences principales, les collectivités conservent le bénéfice du produit de la taxe d’habitation sur les résidences secondaires (THRS), avec d’éventuelles majorations, ainsi que la TH sur les logements vacants (THLV1). Par ailleurs, les départements et les régions ne perçoivent plus de taxes « ménages » depuis 2021.
+Depuis 2023, et la finalisation de la réforme portant sur la taxe d’habitation sur les résidences principales, les collectivités conservent le bénéfice du produit de la taxe d’habitation sur les résidences secondaires (THRS), avec d’éventuelles majorations, ainsi que la TH sur les logements vacants (THLV1). Par ailleurs, les départements et les régions ne perçoivent plus de taxes « ménages » depuis 2021.
 
 A la suite de cette réforme, la base de la TH des communes et des GFP ne porte plus que sur les résidences secondaires. Leurs valeurs locatives sont augmentées en 2024 par l’application d‘un coefficient de revalorisation de 3,9%, tenant compte de l’indice des prix à la consommation harmonisé (IPCH), publié par l’INSEE, mais les bases THRS des communes perdent près de 6% et s’établissent à 13,5 Md€ en 2024, contre 14,3 Md€ en 2023. La baisse des bases de THRS est équivalente pour les GFP, à - 5,1%, pour atteindre 11,7 Md€, tandis que les syndicats voient leur base de THRS baisser de plus de 33%, à 1,1 Md€, contre 1,6 Md€ en 2023 (tableau 2).
 
@@ -157,7 +157,7 @@ C’est désormais la TFPB qui constitue la taxe locale la plus importante puisq
 
 La TFPB dévolue aux communes augmente de + 5,2 %, contre + 7,3 % pour la part intercommunale (tableau 3). Compte tenu de la revalorisation des bases sous l’effet de la hausse des prix, l’effet base pour la TFPB, c’est-à-dire la part de la variation du produit imputable à l’évolution des bases, est une nouvelle fois sensiblement plus élevé (+ 5,2%) que l’effet taux (+
 
-1 Voir BIS n°196 : Les taxes sur les logements vacants et sur les résidences secondaires, Mai 2025 est toujours différente de celle du secteur communal, puisque l’effet taux contribue à hauteur de + 2,4 % de la hausse de + 7,1 % du produit, tandis que l’effet base y contribue pour 4,6 % (tableau 3).
+1 Voir BIS n°196 : Les taxes sur les logements vacants et sur les résidences secondaires, Mai 2025 0,8 %). En 2024, la structure de la TFPB intercommunale est toujours différente de celle du secteur communal, puisque l’effet taux contribue à hauteur de + 2,4 % de la hausse de + 7,1 % du produit, tandis que l’effet base y contribue pour 4,6 % (tableau 3).
 
 La taxe foncière sur les propriétés non-bâties (TFNB), affectée elle aussi, au secteur communal, continue sa progression et dépasse désormais très légèrement 1,3 Md€ en incluant la taxe additionnelle (elle augmente de + 4,4 % % en 2024, après + 7,7 % en 2023). Sa part dans les recettes fiscales du bloc communal reste faible, à hauteur de 2 % du total. Son taux moyen progresse relativement peu : + 0,26 point, mais à rapporter à un taux moyen toujours plus élevé que celui des autres taxes « ménages » (graphique 7), puisqu’il s’établit cette année à plus de 55% sur l’ensemble du secteur communal.
 
@@ -182,7 +182,8 @@ Le produit des impositions forfaitaires des entreprises de réseaux (IFER) progr
 Enfin, la taxe sur les surfaces commerciales (TASCOM) à destination du secteur communal uniquement, s’élève désormais à plus d’1 Md€, contre 935 M€ en 2023, en progression de +11,1 %, après + 10,4 % en 2023.
 
 <!-- p. 11 -->
-<!-- entete-page: Graphique 5 - Produits de la fiscalité directe locale, selon le type de taxes, en 2023 et 2024 -->
+
+Graphique 5 - Produits de la fiscalité directe locale, selon le type de taxes, en 2023 et 2024
 
 Source : DGCL. Données DGFiP, REI ; Banatic.
 
@@ -201,7 +202,8 @@ Les autres taxes annexes que sont la taxe additionnelle spéciale annuelle (TASA
 Source : DGCL. Données DGFiP, REI (données 2024) ; Banatic.
 
 <!-- p. 12 -->
-<!-- entete-page: Graphique 7 - Évolution des produits, des bases et des taux moyens des différentes taxes directes locales, de 2014 à 2024 -->
+
+Graphique 7 - Évolution des produits, des bases et des taux moyens des différentes taxes directes locales, de 2014 à 2024
 
 Taxe d’habitation (TH)
 

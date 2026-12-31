@@ -212,11 +212,12 @@ Pour les fonctionnaires de l'État, les taux s'appliquent au traitement indiciai
 1 Décret n° 2025-86 du 30 janvier 2025 relatif au taux de cotisations vieillesse des employeurs des agents affiliés à la Caisse nationale de retraites des agents des collectivités locales. 2 Taux pour des salaires inférieurs au plafond de la Sécurité Sociale (PASS). Correspond à la somme des taux de cotisation employeur retraite à la Cnav (8,55% sous 1 PSS, et 2,11% sur tous salaires), auquel on ajoute le taux de cotisation employeur à l’Agirc-Arrco (4,72% sous 1 PASS) et la contribution d’équilibre général (1,29% sous 1 PASS). 3 Rapport national d’activité de l’assurance retraite 2025, page 108.
 
 <!-- p. 9 -->
-<!-- entete-page: -Le périmètre des droits : les prestations d'invalidité et les dispositifs de solidarité familiale relèvent, dans le régime général, d'autres branches (maladie, famille), alors qu'ils sont intégralement supportés par le régime de la fonction publique d'État ; L'assiette : les primes sont incluses dans l'assiette de cotisation du secteur privé, mais en règle -->
+
+- Le périmètre des droits : les prestations d'invalidité et les dispositifs de solidarité familiale relèvent, dans le régime général, d'autres branches (maladie, famille), alors qu'ils sont intégralement supportés par le régime de la fonction publique d'État ;
 
 ###### -
 
-##### générale exclues de celle des fonctionnaires de l'État.
+- L'assiette : les primes sont incluses dans l'assiette de cotisation du secteur privé, mais en règle générale exclues de celle des fonctionnaires de l'État.
 
 ##### Les différences structurelles majeures entre ces deux régimes rendent donc toute comparaison des taux de cotisation peu opérante.
 
@@ -235,9 +236,8 @@ Sources : Calculs Direction du Budget ; hypothèses de salaire et de taux de cot
 2025), Urssaf.
 
 <!-- p. 10 -->
-<!-- entete-page: Figure A bis : Décomposition de la rémunération et des cotisations et contributions sociales associées à un cas type de -->
 
-###### militaire (y.c. primes)
+Figure A bis : Décomposition de la rémunération et des cotisations et contributions sociales associées à un cas type de militaire (y.c. primes)
 
 Lecture : pour un militaire, 50 % de la rémunération totale correspond à des cotisations retraite (46 % de contribution employeur, 4 % de cotisation salariale) ;
 
@@ -262,7 +262,8 @@ Sources : Calculs Direction du Budget ; hypothèses de salaire et de taux de cot
 ##### cette proportion atteint 30 % pour le ministère de l'Intérieur. Elle est élevée car elle vient compenser le déséquilibre démographique entre fonctionnaires en activité et fonctionnaires à la retraite (cf. partie II). En moyenne, pour l’ensemble des ministères, cette proportion de crédits consacrée aux retraites s’élève à environ 13 %.
 
 <!-- p. 11 -->
-<!-- entete-page: Figure B : répartition prévisionnelle des crédits du ministère de l’Education nationale en 2027 -->
+
+Figure B : répartition prévisionnelle des crédits du ministère de l’Education nationale en 2027
 
 Méthodologie : Les contributions employeur aux pensions de retraite des fonctionnaires civils et militaires correspondent aux versements prévisionnels de l'État au programme 741 « Pensions civiles et militaires de retraite et allocations temporaires d'invalidité » du compte d'affectation spéciale (CAS) « Pensions
 
@@ -275,7 +276,8 @@ Ce graphique n'intègre pas les transferts entre le CAS « Pensions » et les op
 ##### Ainsi, plus d’un tiers (34 %) de la masse salariale du ministère finance le système de retraites.
 
 <!-- p. 12 -->
-<!-- entete-page: Figure B bis : répartition prévisionnelle des crédits du ministère de l’Intérieur en 2027 -->
+
+Figure B bis : répartition prévisionnelle des crédits du ministère de l’Intérieur en 2027
 
 Méthodologie : Les contributions employeur aux pensions de retraite des fonctionnaires civils et militaires correspondent aux versements prévisionnels de l'État au programme 741 « Pensions civiles et militaires de retraite et allocations temporaires d'invalidité » du compte d'affectation spéciale (CAS) « Pensions ». Par construction, il est considéré que les cotisations salariales correspondent à une part de la masse salariale hors contributions employeur, dès lors que ces dernières sont prélevées sur les traitements des fonctionnaires cotisants.
 
@@ -312,7 +314,8 @@ Ce graphique n'intègre pas les transferts entre le CAS « Pensions » et les op
 4 La pension de base pour un salarié est complétée par la pension complémentaire de l’Agirc-Arrco. 5 Martin Chopard, Romain Guirriec, Serge Herbillon-Leprince, Anthony Marino, Clément Rousset (DREES), « Retraite : règles de la fonction publique et du privé - Comparaison du calcul des droits à la retraite à l'aide du modèle Trajectoire », Les Dossiers de la DREES, n°103, novembre 2022. 6 Les retraités et la retraite, Drees, juillet 2025. 7Cour des comptes, Les retraites des fonctionnaires de l’Etat, septembre 2026. 8 Source : COR.
 
 <!-- p. 14 -->
-<!-- entete-page: effet d'environ 8 points de PIB la moyenne de l'Union européenne et 2,7 points de cet écart tiennent aux seules dépenses de vieillesse, loin devant les autres postes. Plus largement, sur les 50 dernières années, 80 % de l'augmentation des dépenses publiques vient des dépenses sociales9, au premier rang desquelles les retraites et la santé, sous l'effet, avant tout, du vieillissement de la population. -->
+
+effet d'environ 8 points de PIB la moyenne de l'Union européenne et 2,7 points de cet écart tiennent aux seules dépenses de vieillesse, loin devant les autres postes. Plus largement, sur les 50 dernières années, 80 % de l'augmentation des dépenses publiques vient des dépenses sociales9, au premier rang desquelles les retraites et la santé, sous l'effet, avant tout, du vieillissement de la population.
 
 ###### Figure C : écart de dépenses publiques par rapport à la zone euro (2023)
 
@@ -331,7 +334,8 @@ Note : zone euro à 16 pays.
 9 Source : FIPECO.
 
 <!-- p. 15 -->
-<!-- entete-page: Figure D : variation des dépenses publiques sur la période 2000-2023 (en points de % du PIB) -->
+
+Figure D : variation des dépenses publiques sur la période 2000-2023 (en points de % du PIB)
 
 Source : traitement Inspection générale des finances, données OCDE.
 
@@ -586,9 +590,10 @@ Source : Rapport sur les comptes de la sécurité sociale, automne 2025, retrait
 1 Hors contrats aidés, chiffres DGAFP à fin 2023 issus de la publication « Evolution des effectifs de la fonction publique en 2023 », stats rapides de juillet 2024.
 
 <!-- p. 18 -->
-<!-- entete-page: -2,5 millions de pensionnés au 31 décembre 2025 ; il a versé 65 Md€ de pensions de retraite et d’invalidité en 202512 ; Le régime des agents des fonctions publiques territoriale et hospitalière, ou régime de la caisse nationale de retraites des agents des collectivités locales (CNRACL), compte 2,2 millions de titulaires -->
 
-##### cotisants et 1,7 million de pensionnés au 31 décembre 2025 ; la CNRACL a versé 31 Md€ de pensions au titre des branches vieillesse et invalidité en 202513 ;
+2,5 millions de pensionnés au 31 décembre 2025 ; il a versé 65 Md€ de pensions de retraite et d’invalidité en 202512 ;
+
+- Le régime des agents des fonctions publiques territoriale et hospitalière, ou régime de la caisse nationale de retraites des agents des collectivités locales (CNRACL), compte 2,2 millions de titulaires cotisants et 1,7 million de pensionnés au 31 décembre 2025 ; la CNRACL a versé 31 Md€ de pensions au titre des branches vieillesse et invalidité en 202513 ;
 
 ##### -Le régime des ouvriers d’État (géré par le FSPOEIE) compte 0,02 million de cotisants et 0,09 million de pensionnés au 31 décembre 2025, pour 2,1 Md€ de prestations versées en 2025 ;
 
@@ -621,7 +626,8 @@ Source : Rapport sur les comptes de la sécurité sociale, automne 2025, retrait
 16 Les salariés non-cadres étaient affiliés à l’Arrco. Les salariés cadres l’étaient à l’Arrco et à l’Agirc. Ces deux régimes ont fusionné au 1er janvier 2019.
 
 <!-- p. 19 -->
-<!-- entete-page: la branche d’activité des industries électriques et gazières (IEG)17, employés des mines, marins, agents de la banque de France, etc. -->
+
+la branche d’activité des industries électriques et gazières (IEG)17, employés des mines, marins, agents de la banque de France, etc.
 
 ##### Chacun de ces régimes fait l’objet d’une fiche de présentation dans le rapport annuel sur les comptes de la sécurité sociale18.
 
@@ -660,9 +666,8 @@ Source : direction de la Sécurité sociale, retraitements direction du Budget.
 19 Suite à une hausse de +4 points du taux au 1er janvier 2026. Le taux s’élevait à 78,28 % en 2025.
 
 <!-- p. 21 -->
-<!-- entete-page: Figure 3A : Structuration des recettes 2025 du CAS Pensions en fonction du taux de contribution employeur retenu, en -->
 
-###### volume
+Figure 3A : Structuration des recettes 2025 du CAS Pensions en fonction du taux de contribution employeur retenu, en volume
 
 70,0
 
@@ -719,9 +724,8 @@ Source : données d’exécution CAS Pensions 2025 - Traitement Direction du Bud
 ##### le ratio de cotisants par pensionné de droit direct est bien supérieur au régime général (1,5)
 
 <!-- p. 22 -->
-<!-- entete-page: qu’au régime des fonctionnaires d’Etat (0,9420). Cet écart à la faveur du régime général, qui pourrait en théorie davantage contribuer au titre de la compensation démographique inter-régimes21, limite d’autant plus la comparaison avec celui-ci. Les taux de cotisation d’équilibre élevés du régime des fonctionnaires d’Etat s’expliquent donc en réalité surtout par ses -->
 
-##### caractéristiques démographiques, et non par le niveau des droits versés. En effet, rappelons que les règles spécifiques de ce régime ne permettent pas à la majorité des agents publics de bénéficier d’une retraite plus importante que celle prévue par les règles du régime général, à salaire égal. Pour la génération 1958 par exemple, si les règles du privé étaient appliquées aux fonctionnaires sédentaires, leur pension moyenne augmenterait de 1,5 %, et 62 % d’entre eux seraient avantagés22.
+qu’au régime des fonctionnaires d’Etat (0,9420). Cet écart à la faveur du régime général, qui pourrait en théorie davantage contribuer au titre de la compensation démographique interrégimes21, limite d’autant plus la comparaison avec celui-ci. Les taux de cotisation d’équilibre élevés du régime des fonctionnaires d’Etat s’expliquent donc en réalité surtout par ses caractéristiques démographiques, et non par le niveau des droits versés. En effet, rappelons que les règles spécifiques de ce régime ne permettent pas à la majorité des agents publics de bénéficier d’une retraite plus importante que celle prévue par les règles du régime général, à salaire égal. Pour la génération 1958 par exemple, si les règles du privé étaient appliquées aux fonctionnaires sédentaires, leur pension moyenne augmenterait de 1,5 %, et 62 % d’entre eux seraient avantagés22.
 
 ##### Partant de ces constats de différences structurelles, d’autres conventions comptables pourraient être envisagées, afin de prendre en compte les spécificités du régime de la fonction publique d’Etat, dans le cadre de l’obligation d’équilibre du régime prescrite par le législateur organique.
 
@@ -736,9 +740,10 @@ Source : données d’exécution CAS Pensions 2025 - Traitement Direction du Bud
 20 Cour des comptes, Les retraites des fonctionnaires de l’Etat, septembre 2026. 21 Cour des comptes, « La Sécurité sociale. Rapport sur l’application des lois de financement de la sécurité sociale », chapitre III, « La compensation démographique entre régimes de retraite : un dispositif complexe, artificiel et mal géré », mai 2024. La compensation démographique n’a permis de financer en 2025 que moins de 2 % des pensions du régime des fonctionnaires d’Etat. 22 Martin Chopard, Romain Guirriec, Serge Herbillon-Leprince, Anthony Marino, Clément Rousset (DREES), « Retraite : règles de la fonction publique et du privé - Comparaison du calcul des droits à la retraite à l'aide du modèle Trajectoire », Les Dossiers de la DREES, n°103, novembre 2022. Il faut noter que 62 % des fonctionnaires seraient gagnants, 32 % perdants et 6 % ne verraient pas leur situation significativement changée. 23 Cour des comptes (septembre 2026), Les Retraites des fonctionnaires de l’Etat. 24 Aubert, Patrick, Pedrono, Maïlys, Tô, Maxime, Tochev, Todor (juin 2025). « Retraites des fonctionnaires d'État : faut-il changer la convention comptable ? », Perspectives budgétaires, chapitre 3. Institut des politiques publiques. 25 Y compris les bonifications qui majorent la pension après l’âge d’ouverture des droits des retraités partis au titre des catégories actives, ce qui ne figure pas dans le rapport de la Cour. 26 Ces deux différences, à elles seules, expliquent une différence de 9 points de pourcentage entre les deux taux.
 
 <!-- p. 23 -->
-<!-- entete-page: -Elle ne permet toujours pas une véritable équivalence avec le taux de cotisation du secteur privé, facilitant une comparaison entre les taux du régime de la fonction publique d’Etat et le régime général, étant donné que des différences structurelles demeurent entre ces derniers : • Le taux présenté ne tient pas compte de la différence d’assiette27 entre le régime général et -->
 
-##### la fonction publique de l’Etat ;
+- Elle ne permet toujours pas une véritable équivalence avec le taux de cotisation du secteur privé, facilitant une comparaison entre les taux du régime de la fonction publique d’Etat et le régime général, étant donné que des différences structurelles demeurent entre ces derniers :
+
+- Le taux présenté ne tient pas compte de la différence d’assiette27 entre le régime général et la fonction publique de l’Etat ;
 
 - La comparaison entre régimes nécessiterait d’harmoniser les modalités de financement car la branche vieillesse est financée à 66 % par des cotisations28. Ainsi, une comparaison complète avec le régime général nécessiterait de tenir compte de ce financement partiel par cotisations ;
 
@@ -761,9 +766,8 @@ Source : données d’exécution CAS Pensions 2025 - Traitement Direction du Bud
 27 Au régime général, les salariés cotisent sur l’ensemble de leur rémunération, primes comprises, alors que dans le régime de la fonction publique, seul le traitement indiciaire est soumis aux cotisations, et non la plupart des primes. 28 Selon le Rapport annuel du COR de juin 2026 « Evolution et perspectives des retraites en France », les cotisations (hors contributions d’équilibre et cotisations imputées au sens de la comptabilité nationale) représentent 277 Md€ soit 65,6% des ressources du système de retraite en 2025.
 
 <!-- p. 24 -->
-<!-- entete-page: La convention comptable actuellement utilisée a une incidence sur la présentation -->
 
-#### des dépenses de personnel des ministères
+La convention comptable actuellement utilisée a une incidence sur la présentation des dépenses de personnel des ministères
 
 ##### L’impact d’un taux de contribution employeur comme levier d’équilibrage du régime est notable sur la présentation des dépenses de personnel des ministères, car les crédits alloués à chaque ministère comprennent les contributions employeurs dues au titre du financement de la retraite des fonctionnaires (aussi appelées dépenses de « T2 CAS »). Ces dépenses sont donc artificiellement majorées. Cette majoration n’a cependant pas d’impact direct sur les comparaisons internationales et les indicateurs de comptabilité nationale (tels que le PIB ou le niveau de dépenses publiques29), puisque ces derniers se fondent sur des méthodologies indépendantes des taux de contribution employeur de l’Etat au CAS Pensions, en comptabilité budgétaire. Seule une modification de la convention de calcul de certains indicateurs en comptabilité nationale30 ou une modification du taux de cotisation salarial des fonctionnaires au CAS
 
@@ -824,9 +828,8 @@ Reste des dépenses (dépenses hors dépenses de personnel)
 29 Ces indicateurs ne prennent pas en compte le taux de cotisation de l’Etat employeur au CAS Pensions pour déterminer le montant des cotisations employeur de l’Etat, mais se fonde sur les « cotisations sociales imputées ». La méthode actuelle de calcul de ces cotisations imputées, dite « méthode du solde », consiste à déduire le montant de ces cotisations comme la différence entre le montant des dépenses de retraite et le montant des cotisations à la charge des fonctionnaires au CAS Pensions. 30 Une autre méthode de calcul des cotisations sociales imputées, celle dite du « taux raisonnable », existe pour la prise en compte des cotisations employeur en comptabilité nationale. Si, et seulement si, cette convention venait à être adoptée et que le « taux raisonnable » venait à être le même qu’un nouveau taux de contribution employeur au CAS Pensions, alors les agrégats de comptabilité nationale se verraient être modifiés.
 
 <!-- p. 25 -->
-<!-- entete-page: *Pour le ministère de l'Enseignement supérieur, de la recherche et de l'espace uniquement. Ce ministère comprend de nombreux opérateurs dont les -->
 
-contributions au CAS Pensions sont majoritairement faites sur la base de dépenses de fonctionnement (T3), qui sont en grande partie compensées par l'Etat par une subvention pour charge de service public. Les cotisations salariales correspondantes et les dépenses de personnel servant d’assiette aux cotisations et aux contributions ne sont pas représentées. Seules celles correspondant à des dépenses le personnel au sens strict de dépenses de titre 2 le sont.
+*Pour le ministère de l'Enseignement supérieur, de la recherche et de l'espace uniquement. Ce ministère comprend de nombreux opérateurs dont les contributions au CAS Pensions sont majoritairement faites sur la base de dépenses de fonctionnement (T3), qui sont en grande partie compensées par l'Etat par une subvention pour charge de service public. Les cotisations salariales correspondantes et les dépenses de personnel servant d’assiette aux cotisations et aux contributions ne sont pas représentées. Seules celles correspondant à des dépenses le personnel au sens strict de dépenses de titre 2 le sont.
 
 Note : (1) Les ministères Santé, familles, autonomie et personnes handicapées, et Transports ne sont pas représentés car ils ne présentent pas de dépenses au titre des contributions employeur de l'Etat au CAS Pensions. Les ministères Aménagement du territoire et décentralisation et Ville et logement dépensent moins de 1 % de leurs crédits dans les contributions employeur au titre du régime de retraite des fonctionnaires de l'Etat. (2) Les cotisations salariales correspondent à une estimation de la part du traitement indiciaire des fonctionnaires reversée au CAS Pensions au titre des cotisations salariales.
 
@@ -949,9 +952,8 @@ Source : traitement Direction du Budget.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: Nota : ce tableau présente la situation en termes de retraite. Seuls les régimes qui comportent encore des cotisants sont présentés. Le tableau ne distingue pas -->
 
-les régimes particuliers relatifs aux pensions d’invalidité et aux rentes d’accidents du travail. Une présentation détaillée des six régimes des agents de la fonction publique est effectuée dans le chapitre II. Les 11 régimes spéciaux sont surlignés en gris.
+Nota : ce tableau présente la situation en termes de retraite. Seuls les régimes qui comportent encore des cotisants sont présentés. Le tableau ne distingue pas les régimes particuliers relatifs aux pensions d’invalidité et aux rentes d’accidents du travail. Une présentation détaillée des six régimes des agents de la fonction publique est effectuée dans le chapitre II. Les 11 régimes spéciaux sont surlignés en gris.
 
 ##### Les régimes de retraite subventionnés par l’Etat sont pour la plupart anciens et antérieurs à la création de la sécurité sociale, et sont ainsi majoritairement des « régimes spéciaux » au sens de l’article L. 711-1 du code de la sécurité sociale. Outre les régimes de la fonction publique, il s'agit principalement des régimes de retraite de la caisse de prévoyance et de retraite du personnel ferroviaire, de celui du personnel de la RATP, du régime social des marins, et du régime des anciens mineurs, ainsi que de plusieurs autres petits régimes fermés.
 
@@ -987,9 +989,8 @@ les régimes particuliers relatifs aux pensions d’invalidité et aux rentes d�
 Nota : (1) Concernant les bénéficiaires de pensions, certains pensionnés peuvent percevoir plusieurs pensions d’un même régime (droits directs et dérivés) ou de régimes différents. Pour le régime des agents de la RATP, sont inclus les bénéficiaires de pensions de coordination (assurés n’ayant pas atteint la durée de stage leur permettant d’avoir droit à une pension du régime spécial – leur pension reste servie par le régime spécial selon les règles des régimes de droit commun cependant). (2) Ce tableau n'intègre pas les micro-régimes fermés financées par subvention de l’Etat CRRFOM, etc.) et les régimes des assemblées. Les régimes de la FP ne sont pas rappelés dans ce tableau.
 
 <!-- p. 29 -->
-<!-- entete-page: * La subvention indiquée pour le régime n'intègre pas 39 M€ de prise en charge de cotisations retraite par le programme 205 du budget général. ** Les taxes -->
 
-affectées à la CRPCEN (380 M€) correspondent à la taxe sur les émoluments. *** Les taxes affectées à la CNBF (4,1 M€) correspondent aux droits de plaidoiries.
+* La subvention indiquée pour le régime n'intègre pas 39 M€ de prise en charge de cotisations retraite par le programme 205 du budget général. ** Les taxes affectées à la CRPCEN (380 M€) correspondent à la taxe sur les émoluments. *** Les taxes affectées à la CNBF (4,1 M€) correspondent aux droits de plaidoiries.
 
 La seconde partie du tableau présente les taxes affectées aux régimes des non-salariés du secteur agricole.
 
@@ -1036,7 +1037,8 @@ La seconde partie du tableau présente les taxes affectées aux régimes des non
 37  Y compris contribution au titre de l’allocation temporaire d’invalidité (ATI). 38 Les montants pour la CNRACL sont présentés en comptabilité en droits constatés (les montants perçus au cours de l’année N au titre de l’année N-1 sont comptés dans l’année N-1), alors que les valeurs pour l’Etat sont en comptabilité budgétaire (les recettes de l’année N sont comptabilisées dans tous les cas en année N). 39 Les montants pour la CNRACL sont présentés en comptabilité en droits constatés (les montants perçus au cours de l’année N au titre de l’année N-1 sont comptés dans l’année N-1) alors que les valeurs pour l’État sont en comptabilité budgétaire (les recettes de l’année N sont comptabilisées dans tous les cas en année N).
 
 <!-- p. 31 -->
-<!-- entete-page: 2027). Ces documents sont disponibles sur le site internet de la direction du budget. Pour la CNRACL, le rapport annuel des comptes pour l’exercice 2025 est disponible sur leur site internet. -->
+
+2027). Ces documents sont disponibles sur le site internet de la direction du budget. Pour la CNRACL, le rapport annuel des comptes pour l’exercice 2025 est disponible sur leur site internet.
 
 ##### 2) La progression des dépenses de pensions des régimes de la fonction publique en 2025 (+ 3,6 %) s’explique notamment par le niveau de revalorisation des pensions
 
@@ -1061,7 +1063,8 @@ La seconde partie du tableau présente les taxes affectées aux régimes des non
 41 Les pensions des agents publics sont indexées sur les prix depuis 2003, comme pour les pensions de base des salariés du secteur privé (avant 2003, leur revalorisation était liée à celle du traitement indiciaire des actifs).
 
 <!-- p. 32 -->
-<!-- entete-page: Figure 6 : Évolution des dépenses de pensions des trois versants de la fonction publique depuis 1990 (en base 100 en 1990) -->
+
+Figure 6 : Évolution des dépenses de pensions des trois versants de la fonction publique depuis 1990 (en base 100 en 1990)
 
 Source : DGFiP (service des retraites de l’État), CDC, Insee (indice des prix à la consommation des ménages hors tabac France entière)
 
@@ -1084,9 +1087,8 @@ N.B. : le taux de croissance affiché sur les graphiques est le rythme moyen de 
 ##### La pension moyenne progresse régulièrement (+2 % en moyenne depuis 1990), avec une accélération ces dernières années sous l’effet du haut niveau de revalorisation des pensions.
 
 <!-- p. 33 -->
-<!-- entete-page: Les assiettes de cotisations continuent à s’éroder au FSPOEIE mais ont progressé -->
 
-#### fortement à la CNRACL
+Les assiettes de cotisations continuent à s’éroder au FSPOEIE mais ont progressé fortement à la CNRACL
 
 ##### L’équilibre des régimes ne peut pas être déduit simplement des évolutions des dépenses, mais dépend également de la progression des recettes. Les recettes du FSPOEIE se caractérisent par des produits de cotisation en régression depuis 2011. Si elles progressent en moyenne de 0,5 % par an depuis 1990, elles diminuent de -4,5 % par an en moyenne sur les cinq dernières années, sous l’effet du recul du nombre de cotisants (-6,6 % par an en moyenne).
 
@@ -1099,9 +1101,8 @@ N.B. : le taux de croissance affiché sur les graphiques est le rythme moyen de 
 Source : Caisse des dépôts et consignations (CNRACL et FSPOEIE).
 
 <!-- p. 34 -->
-<!-- entete-page: Les dépenses de retraites, élément prépondérant de la dynamique du budget de -->
 
-#### l’Etat, voient leur poids relatif augmenter après une diminution dans la période récente (2020-2023)
+Les dépenses de retraites, élément prépondérant de la dynamique du budget de l’Etat, voient leur poids relatif augmenter après une diminution dans la période récente (2020-2023)
 
 ##### L’État est le principal financeur des régimes des retraites des fonctionnaires de l’État et des ouvriers de l’État puisqu’en 2025 il finance à hauteur d’environ 73% les dépenses de pension de ces régimes.
 
@@ -1116,7 +1117,8 @@ Source : DGFiP (service des retraites de l’État), CDC, PLRG de chaque année 
 42 Il s’agit d‘une baisse des dépenses sous norme (Périmètre des dépenses de l’Etat). Source : PLRG 2024.
 
 <!-- p. 35 -->
-<!-- entete-page: Figure 9 : Evolution des dépenses de pension et du poids de la prise en charge par l’Etat -->
+
+Figure 9 : Evolution des dépenses de pension et du poids de la prise en charge par l’Etat
 
 Source : PLRG de chaque année (ou lois de fin de gestion), retraitement DB.
 
@@ -1164,9 +1166,8 @@ Source : PLRG de chaque année (ou lois de fin de gestion), retraitement DB.
 45 Taux OAT€i 2047 au 31/12/2025. Les OAT€i (Obligations assimilables du Trésor indexées) sont retenues par convention en tant que références d’actualisation pour le calcul des engagements de l’État et diffèrent selon la duration du dispositif. Pour les engagements dont la duration est supérieure à 10 ans, le taux de rendement de l’OAT€i 2047 au 31/12/2025 est de 2,21 %. Pour les engagements dont la duration est inférieure à 10 ans, le taux de rendement de l’OAT€i 2034 au 31/12/2025 est de 1,50 %.
 
 <!-- p. 37 -->
-<!-- entete-page: Le montant de 1 366 Md€ correspond au taux d’actualisation de 2,21 % net d’inflation (il serait de 1 565 Md€ au 31 décembre 2025 avec le taux d’actualisation retenu dans le CGE 2024 de 1,38 %, soit 8 Md€ de moins que la valeur de l’an dernier). Sur ce montant, un peu plus de 58 % des engagements concernent les agents déjà à la retraite au 31 décembre 2025. Il convient de souligner que le montant des engagements ne doit être -->
 
-##### considéré que comme un ordre de grandeur, notamment pour la partie correspondant aux droits des agents actuellement en activité, étant donné les incertitudes qui entourent nécessairement les données et les hypothèses, du fait en particulier de la variété et de la complexité des règles statutaires, des informations encore imparfaites sur les carrières, des choix de gestion à venir et de politique salariale de l’État-employeur.
+Le montant de 1 366 Md€ correspond au taux d’actualisation de 2,21 % net d’inflation (il serait de 1 565 Md€ au 31 décembre 2025 avec le taux d’actualisation retenu dans le CGE 2024 de 1,38 %, soit 8 Md€ de moins que la valeur de l’an dernier). Sur ce montant, un peu plus de 58 % des engagements concernent les agents déjà à la retraite au 31 décembre 2025. Il convient de souligner que le montant des engagements ne doit être considéré que comme un ordre de grandeur, notamment pour la partie correspondant aux droits des agents actuellement en activité, étant donné les incertitudes qui entourent nécessairement les données et les hypothèses, du fait en particulier de la variété et de la complexité des règles statutaires, des informations encore imparfaites sur les carrières, des choix de gestion à venir et de politique salariale de l’État-employeur.
 
 #### 31,3 Md€ d’engagements au titre des ouvriers d’État
 
@@ -1339,9 +1340,10 @@ Nota : les montants indiqués ci-dessus couvrent les dépenses de pensions ou d�
 ##### compter du 1er janvier 2012, une indexation de ce taux sur les taux de contribution employeur du régime général. Ce taux a atteint 35,01 %.
 
 <!-- p. 44 -->
-<!-- entete-page: Tableau 14 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État -->
 
 <!-- tableau id=p044-t077 pages=44 -->
+- **Titre** : Tableau 14 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
+
 | Année détachés49 | Taux des employeurs de fonctionnaires de l’État › civils, et agents détachés49 | Taux des employeurs de fonctionnaires de l’État › au titre des ATI | Taux des employeurs de fonctionnaires de l’État › militaires | Taux patronal › CNRACL | Taux patronal › FSPOEIE | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2000 |  |  |  | 25,60 % | 24,00 % | 15,50 % |
@@ -1407,7 +1409,8 @@ Lecture : Parmi les retraités du régime général, 63 % sont monopensionnés, 
 ##### La part des polypensionnés parmi les femmes est sensiblement inférieure à celle parmi les hommes, dans l’ensemble des régimes de la fonction publique. Ceci témoigne d’une disparité importante de la mobilité au cours de la carrière professionnelle passée selon le sexe. Parmi les pensionnés du régime de la CNRACL, il y a ainsi une proportion quasiment deux fois plus faible de monopensionnés parmi les hommes (15%) que parmi les femmes (28%, cf. graphique 14).
 
 <!-- p. 46 -->
-<!-- entete-page: Graphique 16 : Part des polypensionnés selon le sexe et les régimes d’affiliation -->
+
+Graphique 16 : Part des polypensionnés selon le sexe et les régimes d’affiliation
 
 Source : DREES, EIR 2020.
 
@@ -1648,9 +1651,8 @@ Solde de l’exercice 2025 du régime (P741) : -2,02 Md€ (solde cumulé du CAS
 [^56]: 56 Prélèvement sur le produit des retenues salariales et contributions employeurs, au taux maximum de 0,8 % pour le fonds d’action sociale (arrêté du 2 mai
 
 <!-- p. 56 -->
-<!-- entete-page: Le conseil d’administration de la CNRACL se réunit une fois par trimestre en séance plénière. Assurant le contrôle de la gestion du régime, il délibère sur les questions d’ordre général concernant l’institution et, dans ce cadre, se prononce sur le budget de gestion administrative, les comptes annuels, la politique de placement des actifs financiers, les politiques d’action sociale et de prévention des risques professionnels. Ses -->
 
-##### délibérations sont soumises au droit d’opposition dont disposent les ministres chargés du budget et de la sécurité sociale.
+Le conseil d’administration de la CNRACL se réunit une fois par trimestre en séance plénière. Assurant le contrôle de la gestion du régime, il délibère sur les questions d’ordre général concernant l’institution et, dans ce cadre, se prononce sur le budget de gestion administrative, les comptes annuels, la politique de placement des actifs financiers, les politiques d’action sociale et de prévention des risques professionnels. Ses délibérations sont soumises au droit d’opposition dont disposent les ministres chargés du budget et de la sécurité sociale.
 
 ##### Le conseil peut émettre des avis sur tout sujet concernant la CNRACL. Le décret n° 2007- 173 du 7 février
 
@@ -1669,7 +1671,8 @@ Solde de l’exercice 2025 du régime (P741) : -2,02 Md€ (solde cumulé du CAS
 59 Mécanisme de compensation démographique propre aux régimes de la fonction publique et aux régimes spéciaux visant à instaurer des flux financiers des régimes les plus favorisés sur le plan démographiques vers ceux l’étant le moins. Ce dispositif a complètement pris fin en 2012, suite à la loi n°74-1094 du 24 décembre 1974. 60 Le résultat 2012, proche de l’équilibre, s’est amélioré par rapport aux exercices 2010 et 2011 principalement grâce à la comptabilisation d’un produit exceptionnel de 690 M€ correspondant au transfert à la CNRACL, fin 2012, des réserves du fonds ATIACL pour 450 M€ et du fonds FCCPA pour 240M€ (fonds de compensation de la cessation progressive d’activité).
 
 <!-- p. 57 -->
-<!-- entete-page: le niveau des revalorisations suivantes. Cette baisse des dépenses est corrélée à une hausse concomitante des recettes du régime du fait d’une hausse des taux de cotisation employeur et salarial et d’une progression de la masse salariale. -->
+
+le niveau des revalorisations suivantes. Cette baisse des dépenses est corrélée à une hausse concomitante des recettes du régime du fait d’une hausse des taux de cotisation employeur et salarial et d’une progression de la masse salariale.
 
 ##### Depuis 2018, le régime est de nouveau déficitaire avec une dégradation désormais rapide de sa situation démographique. En 2025, avec 2,15 millions de cotisants et 1,67 million de retraités au 31 décembre 2025, la
 
@@ -1706,7 +1709,8 @@ Solde de l’exercice 2025 du régime (P741) : -2,02 Md€ (solde cumulé du CAS
 ##### 2024 et s’élèvent à 421 M€. Ce montant versé par la CNRACL diminue progressivement en raison de la dégradation tendancielle de son ratio démographique. Cette tendance se poursuivra dans les années à venir en raison des départs en retraite d’effectifs importants de fonctionnaires territoriaux recrutés à l’occasion de la première vague de décentralisation.
 
 <!-- p. 58 -->
-<!-- entete-page: Récapitulatif : Caisse nationale de retraites des agents des collectivités locales (CNRACL) -->
+
+Récapitulatif : Caisse nationale de retraites des agents des collectivités locales (CNRACL)
 
 <!-- tableau id=p058-t083 pages=58 -->
 - **Titre** : I. Données juridiques
@@ -2323,7 +2327,8 @@ Source : Rapport annuel 2025 de l’ERAFP.
 81 La partie de la rémunération supérieure à huit fois le plafond de la Sécurité sociale ne donne lieu à aucun prélèvement de cotisations et n’ouvre aucun droit à retraite complémentaire.
 
 <!-- p. 78 -->
-<!-- entete-page: Les taux de cotisation applicables sont fonction de ces deux tranches et sont répartis entre l’employeur et l’agent. Le tableau ci-dessous présente les taux de cotisation réels (y compris application du taux d’appel)82, appliqués depuis le 1er janvier 1992. -->
+
+Les taux de cotisation applicables sont fonction de ces deux tranches et sont répartis entre l’employeur et l’agent. Le tableau ci-dessous présente les taux de cotisation réels (y compris application du taux d’appel)82, appliqués depuis le 1er janvier 1992.
 
 ###### Tableau 24 : Taux de cotisation réels depuis 1992
 
@@ -2378,11 +2383,12 @@ Agent Employeur Agent Employeur
 84 Direction de la Sécurité sociale (DSS), Direction du Budget (DB), Direction générale de l’administration et de la fonction publique (DGAFP), Direction générale des collectivités locales (DGCL), Direction générale de l’offre de soins (DGOS).
 
 <!-- p. 79 -->
-<!-- entete-page: fixation de ces paramètres doit toutefois s’inscrire dans le respect des deux critères de solvabilité prévus par les textes institutifs de l’Ircantec : disposer d’une réserve de précaution d’au moins une année et demie de prestations à l’horizon -->
+
+fixation de ces paramètres doit toutefois s’inscrire dans le respect des deux critères de solvabilité prévus par les textes institutifs de l’Ircantec :
 
 ###### -
 
-##### de 20 ans ;
+- disposer d’une réserve de précaution d’au moins une année et demie de prestations à l’horizon de 20 ans ;
 
 ##### -garantir le paiement des pensions, à l’horizon de 30 ans, par les cotisations futures et les réserves du régime.
 
@@ -2417,7 +2423,8 @@ Agent Employeur Agent Employeur
 88 Dont les capitaux décès, d’un montant de 9 M€ et les autres charges et dotations aux provisions pour 54 M€. 89 La charge annuelle de transferts payés étant compensée par la reprise de la provision pour transferts.
 
 <!-- p. 80 -->
-<!-- entete-page: Le solde de gestion technique90 s’établit ainsi à 681 M€ en 2025 contre 805 M€ en 2024. -->
+
+Le solde de gestion technique90 s’établit ainsi à 681 M€ en 2025 contre 805 M€ en 2024.
 
 ##### Par ailleurs, l’Ircantec met en œuvre une politique d’action sociale à destination de ses affiliés : en 2025, un budget de 13,1 M€ de prestations sociales ont été accordés (hors prêts individuels et collectifs).
 
@@ -2494,7 +2501,8 @@ Source : Ircantec
 94 À date, l’effectif cotisant 2025 n’est pas encore stabilisé 95 Il s’agit du nombre de contrats ayant cotisé dans l’exercice, qui diffère du nombre de non titulaires présents au 31 décembre. 96 L’affiliation aux régimes complémentaires s’appuie désormais sur la nature du contrat de travail et plus sur la nature juridique de l’employeur. Ainsi, à compter du 1er janvier 2017, les nouveaux contrats de droit privé sont affiliés à l’Agirc-Arrco et les nouveaux contrats de droit public à l’Ircantec.
 
 <!-- p. 82 -->
-<!-- entete-page: Aux 3,25 millions d’actifs cotisants affiliés en 2024, s'ajoutent 13,8 millions d’anciens cotisants ayant acquis des droits à l’Ircantec mais n’y cotisant plus. Parmi ces derniers, 10,9 % ont plus de 65 ans. -->
+
+Aux 3,25 millions d’actifs cotisants affiliés en 2024, s'ajoutent 13,8 millions d’anciens cotisants ayant acquis des droits à l’Ircantec mais n’y cotisant plus. Parmi ces derniers, 10,9 % ont plus de 65 ans.
 
 ##### En 2025, 284 800 actifs ont fait valoir leurs droits à retraite dans le régime (y compris élus), contre 254 500 en
 
@@ -2519,7 +2527,8 @@ Source : Ircantec. Traitement DGAFP, département des études et des statistique
 Champ : liquidations 2025 de droit direct à l'Ircantec, régime salariés (les élus sont exclus)
 
 <!-- p. 83 -->
-<!-- entete-page: Tableau 28 : Répartition des nouveaux retraités de droit direct du régime salarié de l'Ircantec ayant liquidé en 2025 selon -->
+
+Tableau 28 : Répartition des nouveaux retraités de droit direct du régime salarié de l'Ircantec ayant liquidé en 2025 selon
 
 <!-- tableau id=p083-t072 pages=83 -->
 - **Titre** : le statut et la fonction publique d'appartenance
@@ -2580,9 +2589,8 @@ Champ : liquidations 2025 de droit direct à l'Ircantec, régime salariés (les 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: En 2025, 57,3 % des nouveaux retraités ont perçu un capital unique, en hausse de 1,0 point par rapport à 2024. La hausse continue observée au cours des années précédentes résulte d’une baisse du non-recours au régime, qui était très élevé pour les affiliés ayant acquis peu de droits. La meilleure information des assurés grâce notamment au droit à l’information sur la retraite ainsi que les projets de simplification en gestion -->
 
-##### expliquent cette baisse du non-recours.
+En 2025, 57,3 % des nouveaux retraités ont perçu un capital unique, en hausse de 1,0 point par rapport à 2024. La hausse continue observée au cours des années précédentes résulte d’une baisse du non-recours au régime, qui était très élevé pour les affiliés ayant acquis peu de droits. La meilleure information des assurés grâce notamment au droit à l’information sur la retraite ainsi que les projets de simplification en gestion expliquent cette baisse du non-recours.
 
 ##### La rente moyenne annuelle versée par l’Ircantec s’élève à 1 859 €, dont 1 931 € pour les droits propres et 1 232
 
@@ -2607,7 +2615,8 @@ Champ : liquidations 2025 de droit direct à l'Ircantec, régime salariés (les 
 ##### (62 ans et 5 mois) du fait des dernières réformes des retraites (décalage des âges de départ à la retraite et allongement des durées d’assurance).
 
 <!-- p. 85 -->
-<!-- entete-page: Récapitulatif : Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec) -->
+
+Récapitulatif : Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
 
 <!-- tableau id=p085-t096 pages=85 -->
 - **Titre** : I. Données juridiques
@@ -2679,9 +2688,8 @@ Champ : liquidations 2025 de droit direct à l'Ircantec, régime salariés (les 
 97 À l’exception des agents titulaires des fonctions publiques territoriale et hospitalière occupant un emploi à temps non complet, de moins de 28 heures par semaine, qui sont affiliés au régime général et à l’Ircantec. 98 Le fonctionnement de ce régime est régi par le décret n°2003-1306 du 26 décembre 2003 relatif au régime de retraite des fonctionnaires affiliés à la Caisse nationale de retraites des agents des collectivités locales, qui reprend les règles prévues au CPCMR. 99 Cette caisse de retraite des fonctionnaires hospitaliers et territoriaux a été ensuite organisée par le décret n°47-1846 du 19 septembre 1947.
 
 <!-- p. 88 -->
-<!-- entete-page: 2) L’alignement des règles des fonctionnaires avec celles du privé par des réformes depuis 2003 -->
 
-##### Les régimes de retraite des fonctionnaires ont été concernés par les réformes structurelles des régimes de retraite par répartition qui ont été engagées à partir de 2003 dans l’objectif de rétablir l’équilibre financier du système de retraite, compte tenu notamment de l’augmentation de l’espérance de vie et des évolutions démographiques qui pèsent sur les perspectives financières du système de retraite. Aussi, dans un souci d’équité, il a été décidé que les efforts demandés aux assurés porteraient sur l’ensemble des régimes de retraite ; qui plus est, ces réformes ont initié l’harmonisation des droits à retraite entre régimes, par l’alignement de certains droits dérogatoires des fonctionnaires sur les règles du régime général d’assurance vieillesse.
+2) L’alignement des règles des fonctionnaires avec celles du privé par des réformes depuis 2003 Les régimes de retraite des fonctionnaires ont été concernés par les réformes structurelles des régimes de retraite par répartition qui ont été engagées à partir de 2003 dans l’objectif de rétablir l’équilibre financier du système de retraite, compte tenu notamment de l’augmentation de l’espérance de vie et des évolutions démographiques qui pèsent sur les perspectives financières du système de retraite. Aussi, dans un souci d’équité, il a été décidé que les efforts demandés aux assurés porteraient sur l’ensemble des régimes de retraite ; qui plus est, ces réformes ont initié l’harmonisation des droits à retraite entre régimes, par l’alignement de certains droits dérogatoires des fonctionnaires sur les règles du régime général d’assurance vieillesse.
 
 ##### Ainsi, la loi n°2003-775 du 21 août 2003 portant réforme des retraites, la loi n° 2008-1330 du 17 décembre
 
@@ -2733,9 +2741,8 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 100 La réforme de 2023 a été suspendue, à partir du 1er septembre 2026 et jusqu’en 2028, par la loi de finances de la Sécurité Sociale pour 2026. Voir V.2.i et la suite de la partie III.
 
 <!-- p. 89 -->
-<!-- entete-page: La fermeture de dispositifs spécifiques à la fonction publique et le rapprochement -->
 
-#### des règles juridiques
+La fermeture de dispositifs spécifiques à la fonction publique et le rapprochement des règles juridiques
 
 ##### 1) L’alignement et l’alongement de la durée d’assurance exigible pour le versement d’une retraite à taux plein
 
@@ -2774,7 +2781,8 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 101 Augmentations générales des traitements, attributions de points d’indice, transposition de mesures statutaires.
 
 <!-- p. 90 -->
-<!-- entete-page: • La poursuite de la progression de la durée de référence -->
+
+- La poursuite de la progression de la durée de référence
 
 ##### La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de 2017 cette répartition statistique des gains d’espérance de vie, pour inscrire une trajectoire de durée de référence dans le code de la sécurité sociale (article L. 161-17-3). À partir de la génération 1958 et jusqu’à la génération 1973, dans un souci de lisibilité et de prévisibilité pour les assurés et dans une logique de recherche de la viabilité financière du système de retraite français à long terme, la durée d’assurance de référence progresse régulièrement d’un trimestre toutes les trois générations. La loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 accélère cette progression : la durée d’assurance requise progresse d’un trimestre
 
@@ -2802,9 +2810,8 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 102 Cour des comptes, Les pensions des fonctionnaires civils de l’État, rapport public particulier, éditions du JO, avril 2003, pages 111 à 130
 
 <!-- p. 91 -->
-<!-- entete-page: 3) L’alignement du taux de cotisation des fonctionnaires sur celui des salariés du secteur privé -->
 
-##### Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2020 une convergence des taux de retenues pour pension applicables aux agents vers la somme des taux de cotisation salariale des régimes de droit commun (régime général + régime complémentaire Arrco) au niveau du Smic. À cette convergence se sont ajoutées les hausses successives des taux prévues par le décret du 2 juillet 2012 élargissant le dispositif
+3) L’alignement du taux de cotisation des fonctionnaires sur celui des salariés du secteur privé Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2020 une convergence des taux de retenues pour pension applicables aux agents vers la somme des taux de cotisation salariale des régimes de droit commun (régime général + régime complémentaire Arrco) au niveau du Smic. À cette convergence se sont ajoutées les hausses successives des taux prévues par le décret du 2 juillet 2012 élargissant le dispositif
 
 ##### « carrières longues » et par la réforme des retraites de 2014.
 
@@ -2858,7 +2865,8 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 ##### Les fonctionnaires ne remplissant pas la clause de stage, appelés titulaires sans droit à pension, étaient affiliés
 
 <!-- p. 92 -->
-<!-- entete-page: rétroactivement au régime général et à l’Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités locales (Ircantec)103, avec le transfert des périodes d’assurance et le versement rétroactif des cotisations patronales et salariales. -->
+
+rétroactivement au régime général et à l’Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités locales (Ircantec)103, avec le transfert des périodes d’assurance et le versement rétroactif des cotisations patronales et salariales.
 
 ##### Ces transferts ont engendré des difficultés, tant pour les régimes que pour les assurés : dès lors, le décret n°
 
@@ -2887,9 +2895,8 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 104 Cette mesure est applicable aux militaires recrutés à compter du 1er janvier 2014. 105 Période transitoire en raison du recul de l’âge d’ouverture des droits prévu par la réforme de 2023. 106 L’article L. 25 du CPCMR prévoit toutefois un droit à liquidation de la pension à 52 ans pour les militaires qui ont accompli au moins 15 ans de services effectifs. 107 L’article 53 de la loi n°2010-1330 du 9 novembre 2010 prévoit cette suppression. Pour les fonctionnaires territoriaux à temps non-complet, le délai de deux ans court à compter de l'affiliation au régime de la Caisse nationale de retraites des agents des collectivités locales, intervenue au plus tard le 1er janvier 2015
 
 <!-- p. 93 -->
-<!-- entete-page: Pour les pensions liquidées à compter du 1er juillet 2011, la rémunération est désormais interrompue à compter du jour de la cessation d’activité, comme c’est le cas pour les salariés. Si les conditions d’ouverture du droit sont remplies, la pension est due à compter du premier jour du mois qui suit le départ de l’agent et est versée à la fin de ce mois. Toutefois, la pension est versée à compter de la cessation d’activité pour les fonctionnaires -->
 
-##### radiés des cadres par limite d’âge ou pour invalidité.
+Pour les pensions liquidées à compter du 1er juillet 2011, la rémunération est désormais interrompue à compter du jour de la cessation d’activité, comme c’est le cas pour les salariés. Si les conditions d’ouverture du droit sont remplies, la pension est due à compter du premier jour du mois qui suit le départ de l’agent et est versée à la fin de ce mois. Toutefois, la pension est versée à compter de la cessation d’activité pour les fonctionnaires radiés des cadres par limite d’âge ou pour invalidité.
 
 ##### 6) La fermeture du dispositif de cessation progressive d’activité
 
@@ -2920,11 +2927,12 @@ retraite: à partir du 1er septembre 2023, l’âge de départ en retraite augme
 ##### Toutefois, ils se voient appliquer les règles générales de calcul de la retraite, c'est-à-dire celles de leur année de naissance et non plus celles de l’année à laquelle ils ont atteint les conditions requises. Néanmoins, deux exceptions à cette dernière règle ont été mises en œuvre :
 
 <!-- p. 94 -->
-<!-- entete-page: -pour les fonctionnaires ayant présenté leur demande de pension avant le 1er janvier 2011, sous réserve d'une radiation des cadres prenant effet au plus tard le 1er juillet 2011 ; pour les fonctionnaires qui, au plus tard le 1er janvier 2011, avaient atteint ou se trouvaient à -->
+
+- pour les fonctionnaires ayant présenté leur demande de pension avant le 1er janvier 2011, sous réserve d'une radiation des cadres prenant effet au plus tard le 1er juillet 2011 ;
 
 ###### -
 
-##### moins de 5 années de l'âge d'ouverture des droits à pension applicable avant l'entrée en vigueur de la loi du 9 novembre 2010.
+- pour les fonctionnaires qui, au plus tard le 1er janvier 2011, avaient atteint ou se trouvaient à moins de 5 années de l'âge d'ouverture des droits à pension applicable avant l'entrée en vigueur de la loi du 9 novembre 2010.
 
 ##### Par définition, ces exceptions n’ont plus cours. Le graphique ci-dessous montre la baisse progressive du nombre de bénéficiaires du dispositif, après le pic de départs en 2011 (18 010).
 
@@ -2945,9 +2953,8 @@ Source : DGFiP, Service des retraites de l'État
 ##### Ces nouvelles conditions ont été mises en œuvre de manière progressive par le décret n° 2010- 1744 du 30 décembre 2010 relatif aux conditions d’attribution du minimum garanti dans les régimes de retraite des fonctionnaires et des ouvriers d’État : l’âge d’ouverture du droit au MIGA et l’âge d’annulation de la décote convergent par génération jusqu’à la génération 1954 pour laquelle l’alignement est complet.
 
 <!-- p. 95 -->
-<!-- entete-page: La loi du 9 novembre 2010 a par ailleurs prévu un mécanisme de coordination entre le régime général et les régimes de la fonction publique. L’écrêtement du MIGA, dont l’entrée en vigueur avait été initialement prévue au 1er juillet 2012 par cette loi du 9 novembre 2010, a été reculé au 1er juillet 2013, par la loi du 12 mars 2012 -->
 
-##### sur la fonction publique. Ce nouveau dispositif permet que le MIGA soit, de même que le MICO, versé sous réserve que le montant total des pensions personnelles n’excède pas un montant fixé par décret. Toutefois, à ce jour, le pouvoir règlementaire n’a toujours pas fixé de plafond.
+La loi du 9 novembre 2010 a par ailleurs prévu un mécanisme de coordination entre le régime général et les régimes de la fonction publique. L’écrêtement du MIGA, dont l’entrée en vigueur avait été initialement prévue au 1er juillet 2012 par cette loi du 9 novembre 2010, a été reculé au 1er juillet 2013, par la loi du 12 mars 2012 sur la fonction publique. Ce nouveau dispositif permet que le MIGA soit, de même que le MICO, versé sous réserve que le montant total des pensions personnelles n’excède pas un montant fixé par décret. Toutefois, à ce jour, le pouvoir règlementaire n’a toujours pas fixé de plafond.
 
 ##### Si les conditions requises pour bénéficier du MIGA ont été alignées sur celles prévues pour le MICO, son mode de calcul reste différent (cf. partie III.2.c).
 
@@ -2974,7 +2981,8 @@ Source : DGFiP, Service des retraites de l'État
 ##### Suite à un rapport de mai 2025 de la Cour des comptes77 qui faisait état d’un dispositif coûteux, générant d’importants effets d’aubaine et dont les paramètres semblaient incohérents avec l’allongement de la vie professionnelle et le report de l’âge de départ à la retraite, l’article 102 de la loi n° 2025-1403 du 30 décembre
 
 <!-- p. 96 -->
-<!-- entete-page: 2025 de financement de la sécurité sociale pour 2026 est venu réformer le cumul emploi-retraite et plus particulièrement l’accès au cumul intégral. -->
+
+2025 de financement de la sécurité sociale pour 2026 est venu réformer le cumul emploi-retraite et plus particulièrement l’accès au cumul intégral.
 
 ##### Les règles juridiques encadrant le cumul emploi-retraite des fonctionnaires sont donc désormais alignées avec celles applicables aux salariés (cf. partie III.2.f.). Seuls les titulaires d’une pension militaire continuent de se voir appliquer des mesures dérogatoires de cumul, dans les mêmes conditions que celles prévues antérieurement à la dernière réforme.
 
@@ -3003,7 +3011,8 @@ Source : DGFiP, Service des retraites de l'État
 ##### assurés nés entre le 1er janvier 1952 et le 31 décembre 1954.
 
 <!-- p. 97 -->
-<!-- entete-page: À l’issue de la phase transitoire, en 2017, -->
+
+À l’issue de la phase transitoire, en 2017,
 
 <!-- tableau id=p097-t040 pages=97 -->
 | Agent de la catégorie sédentaire né… | Age d’ouverture du droit |
@@ -3079,7 +3088,8 @@ Source : DGFiP, Service des retraites de l'État
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: compter de la génération née à partir du 1er septembre 1966 pour atteindre 59 ans à la -->
+
+compter de la génération née à partir du 1er septembre 1966 pour atteindre 59 ans à la
 
 <!-- tableau id=p098-t042 pages=98 -->
 | entre le 1/09/1966 et le 31/12/1966 | 57 ans et 3 mois |
@@ -3231,7 +3241,8 @@ S’agissant des catégories actives, l’âge
 ##### 59 ans (cf. ci-dessus).
 
 <!-- p. 100 -->
-<!-- entete-page: La loi de financement de la sécurité sociale pour 2023 n’a pas augmenté l’âge d’annulation de la décote en parallèle du rehaussement de l’âge d’ouverture -->
+
+La loi de financement de la sécurité sociale pour 2023 n’a pas augmenté l’âge d’annulation de la décote en parallèle du rehaussement de l’âge d’ouverture
 
 <!-- tableau id=p100-t069 pages=100 -->
 | Pour les agents dont la limite d’âge était de 55 ans avant la loi du 9 novembre | Pour les agents dont la limite d’âge était de 55 ans avant la loi du 9 novembre |
@@ -3276,7 +3287,8 @@ S’agissant des catégories actives, l’âge
 ##### À l’instar du régime général, la loi du 21 août 2003 a instauré un double mécanisme de modulation du montant de la pension en fonction de la durée d’assurance tous régimes, qui a pour finalité d’inciter les fonctionnaires
 
 <!-- p. 101 -->
-<!-- entete-page: à prolonger leur durée d’activité, tout en assurant une liberté de choix individuel de la date de départ en retraite qui soit neutre financièrement pour le régime : une minoration (décote) et une majoration (surcote). -->
+
+à prolonger leur durée d’activité, tout en assurant une liberté de choix individuel de la date de départ en retraite qui soit neutre financièrement pour le régime : une minoration (décote) et une majoration (surcote).
 
 ##### La décote
 
@@ -3313,7 +3325,8 @@ S’agissant des catégories actives, l’âge
 ##### Afin de prendre en compte certaines situations spécifiques, la décote ne s’applique pas dans plusieurs cas, même si le fonctionnaire ne justifie pas de la durée d’assurance requise. Ainsi, pour limiter les effets de la décote pour les carrières les plus courtes, il est prévu un âge d’annulation la décote. A compter de cet âge, la pension est liquidée sans décote, même si la durée d’assurance nécessaire est incomplète. Pour les générations 1958 et suivantes et hors catégories actives, l’âge d’annulation de la décote est de 67 ans, comme dans le secteur privé (cf. supra, III.1.c.1). L’article 66 de la loi du 21 août 2003 portant réforme des retraites a prévu une montée en charge progressive de l’âge auquel s’annule la décote, pour les générations dont les années d'ouverture des droits à pension s'échelonnent de 2005 à 2020.
 
 <!-- p. 102 -->
-<!-- entete-page: La décote n’est pas applicable aux fonctionnaires handicapés dont l’incapacité permanente est au moins égale à 50 % ou mis à la retraite pour invalidité, ni aux pensions de réversion lorsque le fonctionnaire décède avant d’avoir pu liquider sa pension. -->
+
+La décote n’est pas applicable aux fonctionnaires handicapés dont l’incapacité permanente est au moins égale à 50 % ou mis à la retraite pour invalidité, ni aux pensions de réversion lorsque le fonctionnaire décède avant d’avoir pu liquider sa pension.
 
 ##### Ce mécanisme de décote est également applicable aux militaires dont la limite d’âge est supérieure ou égale
 
@@ -3352,7 +3365,8 @@ S’agissant des catégories actives, l’âge
 ##### L. 14 du CPCMR, une surcote ouverte dès l’année précédant l’âge d’ouverture des droits des fonctionnaires sédentaires, lorsque celui-ci est égal ou supérieur à 63 ans, pour l’ensemble des fonctionnaires ayant bénéficié d’une bonification de durée de services ou d’une majoration de durée d’assurance au titre de la naissance, de l’adoption ou de l’éducation d’enfants et ayant acquis une durée d’assurance au moins égale à celle requise pour obtenir le taux plein.
 
 <!-- p. 103 -->
-<!-- entete-page: Ce dispositif permet de surcoter dans les conditions de surcote classique (1,25% par trimestre) au cours de l’année précédant l’âge permettant de surcoter, soit une surcote pouvant aller jusqu’à 5%. Passé cet âge, la surcote classique trouve à s’appliquer. -->
+
+Ce dispositif permet de surcoter dans les conditions de surcote classique (1,25% par trimestre) au cours de l’année précédant l’âge permettant de surcoter, soit une surcote pouvant aller jusqu’à 5%. Passé cet âge, la surcote classique trouve à s’appliquer.
 
 ##### 3) Les évolutions des règles de revalorisation des pensions ont été appliquées pour l’ensemble des régimes
 
@@ -3391,11 +3405,12 @@ S’agissant des catégories actives, l’âge
 ##### -la borne liée à l’âge de 18 ans disparaissait. Le dispositif permettait aux assurés ayant commencé à travailler avant 20 ans et ayant les années de cotisation requises pour liquider une retraite à taux plein (41,5 ans pour les personnes qui atteignent 60 ans en 2015) de partir à la retraite à 60 ans ;
 
 <!-- p. 104 -->
-<!-- entete-page: -la condition d’acquisition d’une durée d’assurance supérieure de 8 trimestres à la durée d’assurance permettant de bénéficier d’une retraite à taux plein a été supprimée pour un départ à 60 ans ; la double condition de durée d’assurance validée et de durée d’assurance cotisée a été -->
+
+- la condition d’acquisition d’une durée d’assurance supérieure de 8 trimestres à la durée d’assurance permettant de bénéficier d’une retraite à taux plein a été supprimée pour un départ à 60 ans ;
 
 ###### -
 
-##### supprimée, il ne demeure désormais qu’une seule condition de durée d’assurance cotisée ;
+- la double condition de durée d’assurance validée et de durée d’assurance cotisée a été supprimée, il ne demeure désormais qu’une seule condition de durée d’assurance cotisée ;
 
 ##### -les conditions de prise en compte des périodes n’ayant pas donné lieu à cotisation (trimestres « réputés cotisés ») ont été assouplies.
 
@@ -3416,7 +3431,8 @@ S’agissant des catégories actives, l’âge
 109 6° du I de l’article 11 de la loi n°2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 et article D351-1-1 du code de la sécurité sociale.
 
 <!-- p. 105 -->
-<!-- entete-page: Tableau 39A : Évolution des trimestres réputés cotisés pour la retraite anticipée pour longue carrière effectués dans la -->
+
+Tableau 39A : Évolution des trimestres réputés cotisés pour la retraite anticipée pour longue carrière effectués dans la
 
 <!-- tableau id=p105-t079 pages=105 -->
 - **Titre** : fonction publique ou dans un autre régime de base obligatoire
@@ -3447,9 +3463,10 @@ S’agissant des catégories actives, l’âge
 110 Décret n°2026_700 du 29 juillet 2026 111 Cf. Article 105 de la loi ° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026.
 
 <!-- p. 106 -->
-<!-- entete-page: Tableau 39B : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique -->
 
 <!-- tableau id=p106-t066 pages=106 -->
+- **Titre** : Tableau 39B : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique
+
 | Date de naissance | Début d'activité | Nombre de trimestres cotisés | Age de départ autorisé : |
 | --- | --- | --- | --- |
 |  | Avant 16 ans | 171 | 56 ans |
@@ -3499,11 +3516,12 @@ S’agissant des catégories actives, l’âge
 ##### L’article L. 9 bis du code des pensions civiles et militaires de retraite comme l’article 12 du décret n°2003-1306 du 26 décembre 2003 relatif au régime de retraite des fonctionnaires affiliés à la Caisse nationale de retraites des agents des collectivités territoriales laissent à l’assuré le choix entre trois formules de rachat, qui ont des effets différenciés sur la future pension :
 
 <!-- p. 107 -->
-<!-- entete-page: -augmenter la durée de services et bonifications pris en compte à la liquidation prévue à l’article L. 13 du CPCMR : le taux de liquidation de la pension est majoré ; augmenter la durée d’assurance uniquement : cette option permet de réduire la décote mais -->
+
+- augmenter la durée de services et bonifications pris en compte à la liquidation prévue à l’article L. 13 du CPCMR : le taux de liquidation de la pension est majoré ;
 
 ###### -
 
-##### n’a pas d’impact sur le taux de liquidation de la pension ;
+- augmenter la durée d’assurance uniquement : cette option permet de réduire la décote mais n’a pas d’impact sur le taux de liquidation de la pension ;
 
 ##### -obtenir les deux résultats précédents à la fois : les années d’études rachetées sont prises en compte dans la durée d’assurance et dans la durée de liquidation.
 
@@ -3528,7 +3546,8 @@ S’agissant des catégories actives, l’âge
 112 Le principe de neutralité actuarielle pour le régime signifie que pour les deux régimes de retraite des fonctionnaires (régime du CPCMR et régime de la CNRACL), le choix individuel fait par le fonctionnaire ou le militaire de racheter ses années d’études ne doit pas peser sur l’équilibre financier de ces régimes
 
 <!-- p. 108 -->
-<!-- entete-page: 5) La possibilité de cotiser au-delà de la quotité travaillée pour les agents à temps partiel -->
+
+5) La possibilité de cotiser au-delà de la quotité travaillée pour les agents à temps partiel
 
 ##### La possibilité de cotiser sur une assiette de rémunération équivalente à un temps plein a été ouverte dès 1993 pour les salariés du secteur privé employés à temps plein, qui passaient à temps partiel. Elle permet d’augmenter le salaire pris en compte dans le calcul de la pension lors de la liquidation.
 
@@ -3561,9 +3580,8 @@ S’agissant des catégories actives, l’âge
 113 Décret n° 2023-753 du 10 août 2023 portant application de l’article 26 de la loi n°2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 relatif au cumul emploi retraite et à la retraite progressive.
 
 <!-- p. 109 -->
-<!-- entete-page: Le dispositif législatif régissant les fonctionnaires civils de l’Etat et les magistrats a été complété par un décret114 qui précise notamment les modalités applicables aux procédures de demandes de retraite progressive ainsi que l’articulation entre la demande de retraite progressive et la demande de temps partiel, pour les fonctionnaires qui ne sont pas déjà à temps partiel. Enfin, il précise les conditions d’annulation, de -->
 
-##### suspension de pension ainsi que les règles applicables pour la modification de la quotité de temps partiel.
+Le dispositif législatif régissant les fonctionnaires civils de l’Etat et les magistrats a été complété par un décret114 qui précise notamment les modalités applicables aux procédures de demandes de retraite progressive ainsi que l’articulation entre la demande de retraite progressive et la demande de temps partiel, pour les fonctionnaires qui ne sont pas déjà à temps partiel. Enfin, il précise les conditions d’annulation, de suspension de pension ainsi que les règles applicables pour la modification de la quotité de temps partiel.
 
 ##### Le dispositif de retraite progressive applicable aux fonctionnaires territoriaux et hospitaliers ainsi qu’aux ouvriers de l’Etat a été largement défini par décret, comme cela est habituellement le cas pour la définition des règles applicables à ces régimes. Les paramètres sont toutefois identiques à ceux applicables au régime des pensions civiles et militaires82.
 
@@ -3632,9 +3650,8 @@ S’agissant des catégories actives, l’âge
 ##### L’article 6 de la loi du 9 novembre 2010 portant réforme des retraites - dans son article 6 - complétée par le décret n° 2011-2073 du 30 décembre 2011, a renforcé le droit à l’information individuelle des assurés sur leur retraite.
 
 <!-- p. 111 -->
-<!-- entete-page: La loi portant réforme des retraites de 2010 a institué une information générale aux primo- cotisants. Ainsi, dans l'année qui suit la première année au cours de laquelle il a validé une durée d'assurance d'au moins deux trimestres dans un des régimes de retraite légalement obligatoires, l'assuré bénéficie d'une information générale sur le système de retraite par répartition. Cette information porte notamment sur les règles -->
 
-##### d'acquisition de droits à pension, sur l’incidence sur ces derniers des modalités d’exercice de l’activité professionnelle et sur les événements susceptibles d'affecter la carrière.
+La loi portant réforme des retraites de 2010 a institué une information générale aux primo- cotisants. Ainsi, dans l'année qui suit la première année au cours de laquelle il a validé une durée d'assurance d'au moins deux trimestres dans un des régimes de retraite légalement obligatoires, l'assuré bénéficie d'une information générale sur le système de retraite par répartition. Cette information porte notamment sur les règles d'acquisition de droits à pension, sur l’incidence sur ces derniers des modalités d’exercice de l’activité professionnelle et sur les événements susceptibles d'affecter la carrière.
 
 ##### Par ailleurs, tout assuré âgé d’au moins 45 ans pourra demander à bénéficier d’un entretien personnalisé portant sur sa retraite. Cet entretien devra nécessairement aborder les points suivants :
 
@@ -3693,7 +3710,8 @@ S’agissant des catégories actives, l’âge
 115 A l’exception des emplois dits insalubres (Institut médico-légal de la préfecture de police de Paris) et des agents des réseaux souterrains des égouts pour lesquels le droit au départ à l’âge de 54 ans est acquis avec 32 ans de services effectifs dont 12 ans dans un de ces emplois dont la moitié est effectuée de manière consécutive.
 
 <!-- p. 113 -->
-<!-- entete-page: La survenance de la limite d’âge entraîne de plein droit la rupture du lien entre l’agent et l’administration, cette dernière étant tenue de prononcer l’admission d’office d’un fonctionnaire à la retraite, à compter du jour où il dépasse la limite d’âge qui lui est applicable. -->
+
+La survenance de la limite d’âge entraîne de plein droit la rupture du lien entre l’agent et l’administration, cette dernière étant tenue de prononcer l’admission d’office d’un fonctionnaire à la retraite, à compter du jour où il dépasse la limite d’âge qui lui est applicable.
 
 ##### Dans certaines conditions, il est possible pour le fonctionnaire d’exercer au-delà de la limite d’âge :
 
@@ -3753,7 +3771,8 @@ S’agissant des catégories actives, l’âge
 ##### Les principales règles de calcul des pensions des fonctionnaires et des militaires n’ont pas été modifiées par les réformes intervenues depuis 2003. Le montant de la pension est ainsi égal à 75 % du rapport entre le nombre de trimestres acquis et le nombre de trimestres requis l’année pour obtenir le taux plein, multiplié par le traitement indiciaire brut (les primes étant exclues, sauf exceptions) correspondant à l’emploi et au grade effectivement détenus depuis six mois au moment du départ en retraite.
 
 <!-- p. 115 -->
-<!-- entete-page: Figure 42 : Éléments de calcul de la pension de retraite d'un agent titulaire de la fonction publique -->
+
+Figure 42 : Éléments de calcul de la pension de retraite d'un agent titulaire de la fonction publique
 
 ##### En comparaison, au régime général, la pension de base est calculée en multipliant le salaire annuel moyen brut des 25 meilleures années par un taux de 50 %117. À l’instar du régime de la fonction publique, la pension est proratisée en fonction de la durée de services (et bonifications) effectuée dans le régime par rapport à la durée de référence requise, puis soumise à une éventuelle décote ou surcote calculée en fonction de la durée d’assurance tous régimes
 
@@ -3809,9 +3828,8 @@ Arrco), qui ne doit pas être omis dans les comparaisons entre fonctionnaires et
 118 A titre d’exemple, un fonctionnaire ayant droit au minimum garanti, qui prendrait sa retraite après 25 ans de services, toucherait 95,4 % de la rémunération correspondant à l’indice majoré 218 en 2005 et 93,1 % de celle correspondant à l’indice majoré 219 en 2006.
 
 <!-- p. 117 -->
-<!-- entete-page: La loi du 21 août 2003 a prévu une augmentation progressive de l’indice de référence du MIGA, par passage de l’indice majoré 216 fin 2003 à l’indice majoré 227 au 1er janvier 2013. Depuis 2004, ce montant est revalorisé chaque année, sauf disposition législative contraire, sur la base de l’indice des prix à la consommation des ménages hors tabac119. Les pensions liquidées et portées au minimum sont également indexées dans les -->
 
-##### mêmes conditions. En contrepartie, le taux plein du MIGA est acquis pour une durée de service plus longue.
+La loi du 21 août 2003 a prévu une augmentation progressive de l’indice de référence du MIGA, par passage de l’indice majoré 216 fin 2003 à l’indice majoré 227 au 1er janvier 2013. Depuis 2004, ce montant est revalorisé chaque année, sauf disposition législative contraire, sur la base de l’indice des prix à la consommation des ménages hors tabac119. Les pensions liquidées et portées au minimum sont également indexées dans les mêmes conditions. En contrepartie, le taux plein du MIGA est acquis pour une durée de service plus longue.
 
 ##### Celle-ci a augmenté de façon progressive, passant de vingt-cinq à quarante ans entre 2003 et 2013120.
 
@@ -3834,9 +3852,10 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 119 Articles L. 16 et L. 17 du code des pensions civiles et militaires et L. 161-23-1 du code de la sécurité sociale. 120 A titre d’exemple, un fonctionnaire ayant droit au minimum garanti, qui prendrait sa retraite après 25 ans de services, toucherait 95,4 % de la rémunération correspondant à l’indice majoré 218 en 2005 et 93,1 % de celle correspondant à l’indice majoré 219 en 2006. 121  La durée retenue pour le calcul inclut aussi quelques bonifications pour le décompte de la période comprise entre quinze et trente ans de services effectifs. Il s’agit des bénéfices de campagne et des bonifications pour l’exécution d’un service aérien ou sous-marin
 
 <!-- p. 118 -->
-<!-- entete-page: Tableau 45 : Formule de calcul du minimum garanti -->
 
 <!-- tableau id=p118-t069 pages=118 -->
+- **Titre** : Tableau 45 : Formule de calcul du minimum garanti
+
 | Situation au | « MIGA max » : Montant |  | Par année supplémentaire | Par année |
 | --- | --- | --- | --- | --- |
 |  |  | Part du MIGA max pour une pension |  |  |
@@ -3910,7 +3929,8 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Les bonifications et majorations de durée d’assurance -->
+
+Les bonifications et majorations de durée d’assurance
 
 ##### 1) Nature des bonifications et majorations de durée d’assurance
 
@@ -3947,7 +3967,8 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 123 Policiers : article 1er de la loi n° 57-444 du 8 avril 1957 ; ICNA : article 5 de la loi n° 89-1007 du 31 décembre 1989 ; surveillants pénitentiaires : article 24 (II) de la loi n° 96-452 du 28 mai 1996 ; douaniers : article 93 (I) de la loi n° 2003-1312 du 30 décembre 2003 de finances rectificative pour 2003.
 
 <!-- p. 120 -->
-<!-- entete-page: 2) Les effets des bonifications et des majorations de durée d’assurance sur le calcul des pensions -->
+
+2) Les effets des bonifications et des majorations de durée d’assurance sur le calcul des pensions
 
 - Effet sur le calcul de la durée d’assurance et sur la décote et la surcote
 
@@ -3978,7 +3999,8 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 124 Pour des précisions, voir Jaune Pensions 2013 page 77, section 3.2.4.
 
 <!-- p. 121 -->
-<!-- entete-page: la loi portant réforme des retraites de 2003 qui a opéré une distinction entre le cas des enfants nés ou adoptés avant le 1er janvier 2004 et celui des enfants nés ou adoptés après cette date. Ces dispositifs n’ont pas été remis en cause par la loi n° 2010-1330 du 9 novembre 2010, qui a plutôt élargi leurs conditions d’éligibilité. -->
+
+la loi portant réforme des retraites de 2003 qui a opéré une distinction entre le cas des enfants nés ou adoptés avant le 1er janvier 2004 et celui des enfants nés ou adoptés après cette date. Ces dispositifs n’ont pas été remis en cause par la loi n° 2010-1330 du 9 novembre 2010, qui a plutôt élargi leurs conditions d’éligibilité.
 
 ##### Dans les deux cas, les nouveaux dispositifs adoptés visent à compenser les préjudices de carrière induits par les interruptions d’activité professionnelle ou les passages à temps partiel consécutifs à l’arrivée des enfants.
 
@@ -4005,7 +4027,8 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 ##### -pour les pères et les mères, par un nouveau dispositif de validation, à titre gratuit, permettant de prendre en compte, dans la constitution du droit à pension, des périodes d’interruption ou de réduction d’activité pour l’éducation d’un enfant (temps partiel de droit pour élever un enfant, congé parental, congé de présence parentale, disponibilité pour élever un enfant),
 
 <!-- p. 122 -->
-<!-- entete-page: dans la limite de trois ans par enfant, et ce, sans contrepartie de paiement de cotisations (art. L. 9-1° du CPCMR et 11-1° du décret n°2003-1306 du 26 décembre 2003 précité). -->
+
+dans la limite de trois ans par enfant, et ce, sans contrepartie de paiement de cotisations (art. L. 9-1° du CPCMR et 11-1° du décret n°2003-1306 du 26 décembre 2003 précité).
 
 ##### Suite à la création de la bonification d’un trimestre pour enfant né après 2004, l’un des deux trimestres de la
 
@@ -4032,9 +4055,10 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 ##### La bonification de dépaysement (articles L. 12 a, R.11, R.12, D. 8 et D. 9, du CPCMR et 4° du I de l’article 15 du décret n°2003-1306 du 26 décembre 2003) s’ajoute aux services effectivement accomplis par le fonctionnaire civil qui en bénéficie. Elle est égale à une fraction variable, selon le territoire concerné, de la durée de ces services. L’article R. 11 du code précise la valeur de la bonification de dépaysement en fonction du lieu où ont été accomplis les services considérés :
 
 <!-- p. 123 -->
-<!-- entete-page: Tableau 48 : Taux de bonification de dépaysement acquise en fonction du territoire -->
 
 <!-- tableau id=p123-t063 pages=123 -->
+- **Titre** : Tableau 48 : Taux de bonification de dépaysement acquise en fonction du territoire
+
 |  | Ancienne AOF, Togo, Cameroun, ancienne Indochine, anciens |  |
 | --- | --- | --- |
 | Algérie, Maroc, Tunisie (avant |  |  |
@@ -4071,9 +4095,10 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 125 D’un point de vue juridique, la guerre ne peut avoir lieu sans avoir été officiellement déclarée, ce que la France n’a plus fait depuis la Seconde Guerre mondiale 126  Trois extensions de la campagne double ont été effectuées par décret : les militaires ayant participé à la guerre du Golf en 1991 par le décret n°2005-169 du 23 février 2005, les militaires ayant été exposés à des situations de combat en Algérie, au Maroc, en Tunisie, entre le 1er janvier 1952 et le 2 juillet 1962 par le décret n°2010-890 du 29 juillet 2010 et les militaires ayant été exposés à des situations de combat sur le territoire de l’Afghanistan à compter du 3 octobre 2001 par le décret n°2011-1459 du 8 novembre 2011.
 
 <!-- p. 124 -->
-<!-- entete-page: Tableau 49 : Bénéfices de campagne acquis en fonction du territoire -->
 
 <!-- tableau id=p124-t069 pages=124 -->
+- **Titre** : Tableau 49 : Bénéfices de campagne acquis en fonction du territoire
+
 |  | Pas de bonification | Demi-campagne | Demi-campagne | Campagne simple |
 | --- | --- | --- | --- | --- |
 |  | Service militaire |  | Militaires envoyés de la métropole |  |
@@ -4115,9 +4140,8 @@ NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise po
 127 La réduction de la condition de fidélité pour les agents civils et militaires, de 15 à 2 années, intervenue dans le cadre des lois portant réforme des retraites du 9 novembre 2010 et du 20 janvier 2014 a conduit à préciser par une disposition que le bénéfice des bonifications attribuées au titre du dépaysement, des bénéfices de campagne et des services aériens ou sous-marins commandés (articles L. 12 a, c et d du CPCMR et 15-I-1°, 4° et 6° du décret n° 2003-1306) resterait réservé aux agents qui comptent au moins quinze années de services effectifs ou qui sont radiés des cadres pour invalidité
 
 <!-- p. 125 -->
-<!-- entete-page: La bonification du cinquième est une compensation en termes de retraite pour des personnels ayant un âge de départ à la retraite généralement précoce. Elle consiste à accorder une annuité supplémentaire par période de cinq années de services effectifs. Elle est toujours plafonnée à cinq annuités. Le bénéfice des bonifications est soumis à une condition de durée de services effectifs minimale qui diffère selon les corps -->
 
-##### particuliers.
+La bonification du cinquième est une compensation en termes de retraite pour des personnels ayant un âge de départ à la retraite généralement précoce. Elle consiste à accorder une annuité supplémentaire par période de cinq années de services effectifs. Elle est toujours plafonnée à cinq annuités. Le bénéfice des bonifications est soumis à une condition de durée de services effectifs minimale qui diffère selon les corps particuliers.
 
 ##### L’article 10 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 a supprimé les mécanismes de dégressivité ou d’annulation des bonifications acquises qui existaient pour certains métiers de catégorie active ou super active. Ce même article a supprimé les clauses d’achèvement sur les bonifications acquises qui imposaient aux fonctionnaires concernés de terminer leur carrière dans leur métier pour pouvoir bénéficier de la bonification de durée de services afférente. La loi a toutefois maintenu un plafond transversal de vingt trimestres à ces bonifications.
 
@@ -4203,7 +4227,8 @@ n.s. : secret statistique ou non significatif ; n.p : non pertinent
 128 Cette condition d’éducation n’est pas exigée des parents d’enfants décédés
 
 <!-- p. 127 -->
-<!-- entete-page: Tableau 52 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants parmi les pensions civiles et -->
+
+Tableau 52 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants parmi les pensions civiles et
 
 <!-- tableau id=p127-t080 pages=127 -->
 - **Titre** : militaires en paiement au 31/12/2025
@@ -4315,7 +4340,8 @@ Cette indemnité de retraite était calculée par application au montant en prin
 130 Cette date, correspondant au moment où la réforme a été portée à connaissance, a été fixée afin d’éviter les effets d’aubaine.
 
 <!-- p. 129 -->
-<!-- entete-page: soumis au « régime ancien modifié » ; les nouveaux bénéficiaires de l’indemnité temporaire de retraite sont soumis aux « nouvelles conditions d’entrée dans le régime ». -->
+
+soumis au « régime ancien modifié » ; les nouveaux bénéficiaires de l’indemnité temporaire de retraite sont soumis aux « nouvelles conditions d’entrée dans le régime ».
 
 ##### Les bénéficiaires justifiant d’une condition de résidence antérieure au 13 octobre 2008 conservent le bénéfice de l’indemnité temporaire de retraite, à condition de remplir les anciennes conditions d'attribution.
 
@@ -4344,7 +4370,8 @@ Cette indemnité de retraite était calculée par application au montant en prin
 ##### -une radiation des cadres depuis moins de cinq an.
 
 <!-- p. 130 -->
-<!-- entete-page: Figure 55 : Évolution du plafond de l’indemnité temporaire de retraite (euros par an) -->
+
+Figure 55 : Évolution du plafond de l’indemnité temporaire de retraite (euros par an)
 
 ##### Le bénéfice de l’indemnité temporaire de retraite de l’ancienne réglementation a été étendu aux pensionnés radiés des cadres au plus tard le 31 décembre 2008 et présents sur le territoire au titre duquel ils demandent l’attribution de l’indemnité temporaire antérieurement au 13 octobre 2008.
 
@@ -4369,9 +4396,8 @@ Cette indemnité de retraite était calculée par application au montant en prin
 ##### La réforme a également modifié le champ des activités dérogatoires dont les revenus peuvent être entièrement cumulés avec la pension.
 
 <!-- p. 131 -->
-<!-- entete-page: Par ailleurs, le délai de carence de six mois en cas de reprise d’activité chez le même employeur est supprimé. Les obligations de rupture du lien avec l’employeur (contrat de travail) et de cessation d’activité agricole sont néanmoins maintenues, et, en cas de non-respect de cette condition, le versement de la pension est suspendu. La liste des activités pouvant être poursuivie sans lien avec l’employeur est renvoyée au pouvoir -->
 
-##### réglementaire.
+Par ailleurs, le délai de carence de six mois en cas de reprise d’activité chez le même employeur est supprimé. Les obligations de rupture du lien avec l’employeur (contrat de travail) et de cessation d’activité agricole sont néanmoins maintenues, et, en cas de non-respect de cette condition, le versement de la pension est suspendu. La liste des activités pouvant être poursuivie sans lien avec l’employeur est renvoyée au pouvoir réglementaire.
 
 ##### Il existe et demeure une spécificité du régime des fonctionnaires, issue des règles statutaires qui le régissent
 
@@ -4396,7 +4422,8 @@ Cette indemnité de retraite était calculée par application au montant en prin
 131 Ainsi, un fonctionnaire radié des cadres à sa limite d’âge (65 ou 67 ans selon son année de naissance) pourra reprendre une activité professionnelle dans le secteur privé mais ne pourra pas se faire recruter par un employeur public comme agent contractuel, sauf en cas de dérogations très particulières.
 
 <!-- p. 132 -->
-<!-- entete-page: -si l’assuré est titulaire d’une pension civile : sa pension est annulée à compter de sa titularisation et il acquiert, au titre de son nouvel emploi, des droits à pension unique prenant en compte ses droits déjà acquis. -->
+
+- si l’assuré est titulaire d’une pension civile : sa pension est annulée à compter de sa titularisation et il acquiert, au titre de son nouvel emploi, des droits à pension unique prenant en compte ses droits déjà acquis.
 
 ###### Encart statistique 4 : Les retraités fonctionnaires ou militaires ayant cumulé leur pension avec les revenus d’une activité (ensemble des retraités en 2016)
 
@@ -4453,11 +4480,12 @@ Source : EIR 2026, Drees.
 ##### Cette différence d’objectif se traduit par l’existence de spécificités. Ainsi, dans le régime des fonctionnaires et des militaires, la pension est versée au conjoint ou conjoint divorcé survivant à la condition qu’il ne soit pas remarié ou qu’il ne vive pas en situation de concubinage notoire, alors que, dans le régime général, aucune
 
 <!-- p. 133 -->
-<!-- entete-page: condition d’absence de vie maritale n’est exigée. De plus, le CPCMR prévoit que le versement de la pension de réversion est soumis à plusieurs conditions alternatives : la durée du mariage (un mariage ayant duré quatre ans ouvre droit à la réversion ; cela peut -->
+
+condition d’absence de vie maritale n’est exigée. De plus, le CPCMR prévoit que le versement de la pension de réversion est soumis à plusieurs conditions alternatives :
 
 ###### -
 
-##### être le cas également lorsque le fonctionnaire a accompli au moins deux ans de services valables pour la retraite entre son mariage et sa cessation d’activité) ;
+- la durée du mariage (un mariage ayant duré quatre ans ouvre droit à la réversion ; cela peut être le cas également lorsque le fonctionnaire a accompli au moins deux ans de services valables pour la retraite entre son mariage et sa cessation d’activité) ;
 
 ##### -un ou plusieurs enfants sont issus du mariage (y compris les enfants nés avant le mariage, reconnus par le père au nom duquel les droits à pension ont été acquis) ;
 
@@ -4490,7 +4518,8 @@ Source : EIR 2026, Drees.
 ##### Le Conseil constitutionnel a jugé que cette disposition entraînait une inégalité de traitement entre les enfants (les orphelins issus de lits où le nombre d’enfants est élevé étant désavantagés par rapport à ceux dont le
 
 <!-- p. 134 -->
-<!-- entete-page: nombre d’enfants est plus faible) et a prononcé l’inconstitutionnalité de l’article L. 43 à compter du 1er janvier 2012. -->
+
+nombre d’enfants est plus faible) et a prononcé l’inconstitutionnalité de l’article L. 43 à compter du 1er janvier 2012.
 
 ##### L’article 162 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est venu modifier les règles
 
@@ -4531,7 +4560,8 @@ Source : EIR 2026, Drees.
 ##### -les militaires dont la limite d’âge est supérieure ou égale à 57 ans et qui partent à la retraite à compter de l’AOD abaissé de 10 ans (soit 54 ans à terme), se voient appliquer les mêmes règles
 
 <!-- p. 136 -->
-<!-- entete-page: de décote que les fonctionnaires civils : une décote de 1,25 % par trimestre manquant s'applique, dans la limite de 20 trimestres. Ce taux de 1,25 % s’applique à partir de la génération née en 1954. Pour les générations antérieures, le taux de la décote varie en fonction de l’année d’ouverture des droits : 1 % en 2013, 1,125 % en 2014, 1,25 % en 2015 et après. -->
+
+de décote que les fonctionnaires civils : une décote de 1,25 % par trimestre manquant s'applique, dans la limite de 20 trimestres. Ce taux de 1,25 % s’applique à partir de la génération née en 1954. Pour les générations antérieures, le taux de la décote varie en fonction de l’année d’ouverture des droits : 1 % en 2013, 1,125 % en 2014, 1,25 % en 2015 et après.
 
 ##### -les militaires qui ne correspondent pas à ces conditions cumulatives (limite d’âge inférieure à 57 ans ou départ à la retraite avant l’AOD abaissé de 10 ans), dont la durée de services effectifs est inférieure à 118 trimestres pour les officiers et militaires engagés sous contrat, 90 trimestres pour les officiers sous contrat et 78 trimestres pour les non officiers et les militaires commissionnés sous contrat (soit la durée de services requise augmentée de 10 trimestres), se voient appliquer une règle plus favorable, dite décote « carrière courte », selon laquelle la décote est de 1,25 % par trimestre mais dans la limite de 10 trimestres.
 
@@ -4564,7 +4594,8 @@ Source : EIR 2026, Drees.
 ##### 1) Le maintien d’âges de départ anticipé pour certaines catégories dites actives
 
 <!-- p. 137 -->
-<!-- entete-page: Sont classés dans la catégorie active les emplois présentant un risque particulier (dangerosité, insalubrité…) ou des fatigues exceptionnelles. -->
+
+Sont classés dans la catégorie active les emplois présentant un risque particulier (dangerosité, insalubrité…) ou des fatigues exceptionnelles.
 
 ##### Le CPCMR (article L. 24) et ainsi que le décret n° 2003-1306 du 26 décembre 2003 pour la CNRACL (fonctionnaires territoriaux et hospitaliers) prévoient une ouverture anticipée des droits à pension, à l’âge de
 
@@ -4678,7 +4709,8 @@ Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL
 132 Lorsque le régime général maintien du côté de l’activité des personnes dont l’aptitude au travail est plus ou moins diminuée (les indemnisations proviennent de la CNAM et non de la CNAV), le régime spécial des fonctionnaires les fait basculer, sauf cas particuliers, du côté de la retraite.
 
 <!-- p. 140 -->
-<!-- entete-page: Il bénéficie alors d’une pension civile d’invalidité. L’invalidité est imputable au service lorsqu’elle résulte de l’exercice des fonctions (art. L. 27 du CPCMR et 36 du décret n° 2003- 1306) ou non imputable lorsqu’elle n’en résulte pas (art. L. 29 du CPCMR et article 39 du décret n° 2003-1306). -->
+
+Il bénéficie alors d’une pension civile d’invalidité. L’invalidité est imputable au service lorsqu’elle résulte de l’exercice des fonctions (art. L. 27 du CPCMR et 36 du décret n° 2003- 1306) ou non imputable lorsqu’elle n’en résulte pas (art. L. 29 du CPCMR et article 39 du décret n° 2003-1306).
 
 ##### À la différence du régime général, le régime des fonctionnaires ne prévoit pas de classement par catégorie en fonction du degré d’invalidité. De même, le droit à pension n’est pas subordonné à un taux minimum d’invalidité ; il est accordé dès lors que le fonctionnaire se trouve dans l’incapacité permanente d’exercer ses fonctions.
 
@@ -4707,7 +4739,8 @@ Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL
 ##### Un cas spécifique existe pour l’assuré qui, à l'issue d'un congé de maladie pour maladie non professionnelle, est atteint d'une invalidité réduisant sa capacité de travail au moins des 2/3 et qui ne peut ni reprendre ses fonctions, ni être reclassé, ni être mis en retraite pour invalidité. Restant en disponibilité pour raisons de santé, il peut alors prétendre à l'allocation d'invalidité temporaire qui s’apparente à la pension d’invalidité
 
 <!-- p. 141 -->
-<!-- entete-page: d’un salarié de droit privé. En vertu du principe d’auto-assurance, l’employeur public finance et verse lui-même cette prestation133. -->
+
+d’un salarié de droit privé. En vertu du principe d’auto-assurance, l’employeur public finance et verse luimême cette prestation133.
 
 ###### Figure 59 : Prise en charge de l’invalidité dans la fonction publique
 
@@ -4722,9 +4755,8 @@ Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL
 133 Cette situation demeure marginale (elle est généralement associée à la mise en disponibilité d’office pour raison de santé). Le cas le plus fréquent reste la mise à la retraite pour invalidité.
 
 <!-- p. 142 -->
-<!-- entete-page: Le régime des fonctionnaires est désormais aligné sur celui du régime général. La loi du 20 janvier 2014 en a étendu le champ des bénéficiaires : auparavant réservée aux assurés handicapés atteint d’une incapacité permanente d’au moins 80 % ou reconnus comme travailleur handicapé, la retraite anticipée pour handicap est désormais possible pour tout assuré justifiant, alors qu’il était atteint d’une incapacité permanente de 50 -->
 
-##### %, d’une certaine durée d’assurance et d’assurance cotisée. La loi n°270-2023 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 a ensuite supprimé la condition de durée d’assurance, pour ne garder que celle se rapportant aux trimestres cotisés.
+Le régime des fonctionnaires est désormais aligné sur celui du régime général. La loi du 20 janvier 2014 en a étendu le champ des bénéficiaires : auparavant réservée aux assurés handicapés atteint d’une incapacité permanente d’au moins 80 % ou reconnus comme travailleur handicapé, la retraite anticipée pour handicap est désormais possible pour tout assuré justifiant, alors qu’il était atteint d’une incapacité permanente de 50 %, d’une certaine durée d’assurance et d’assurance cotisée. La loi n°270-2023 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 a ensuite supprimé la condition de durée d’assurance, pour ne garder que celle se rapportant aux trimestres cotisés.
 
 <!-- p. 143 -->
 
@@ -4771,9 +4803,8 @@ Sources : DGFiP (SRE), Caisse des dépôts et consignations (CNRACL, FSPOEIE).
 Champ : Ayants droit et ayants cause. Pour l’État : ensemble des pensionnés du régime, hors ATI, quel que soit leur ancien employeur (ministères, établissements publics, La Poste, Orange SA…). Pour la CNRACL : Ensemble des pensionnés du régime.
 
 <!-- p. 145 -->
-<!-- entete-page: Le nombre total de pensionnés suit une progression régulière134, avec toutefois des évolutions contrastées suivant les régimes. Depuis 1990, les effectifs ont augmenté respectivement de 945 720 retraités pour l’État et de 1 265 263 retraités pour la CNRACL. L’évolution des effectifs de retraités de l’État depuis 1990 intègre cependant une baisse des effectifs de pensionnés militaires (-35 214 depuis 1990) provenant de la diminution -->
 
-##### des pensionnés de droits dérivés (-49 846). Le régime des ouvriers d’État a vu se réduire le nombre de retraités de 23 934 depuis 2000.
+Le nombre total de pensionnés suit une progression régulière134, avec toutefois des évolutions contrastées suivant les régimes. Depuis 1990, les effectifs ont augmenté respectivement de 945 720 retraités pour l’État et de 1 265 263 retraités pour la CNRACL. L’évolution des effectifs de retraités de l’État depuis 1990 intègre cependant une baisse des effectifs de pensionnés militaires (-35 214 depuis 1990) provenant de la diminution des pensionnés de droits dérivés (-49 846). Le régime des ouvriers d’État a vu se réduire le nombre de retraités de 23 934 depuis 2000.
 
 ##### Ces progressions proviennent essentiellement des pensions de droit direct135. En 2025, ces pensions représentent près de 83 % du stock de pensions civiles de l’État et 88 % des pensions de la CNRACL et leurs effectifs ont augmenté en moyenne annuelle de respectivement de 2,4 % et 4,6 % depuis 1990. Les augmentations sont en revanche plus faibles pour les pensions de droit dérivé : respectivement 0,9 % et 2,2
 
@@ -4824,7 +4855,8 @@ Champ : Ensemble des départs en retraite de fonctionnaires, quel que soit leur 
 137 Détails dans l’annexe statistique, tableau B-12.
 
 <!-- p. 147 -->
-<!-- entete-page: pic de mortalité : on compte environ 38 000 liquidations en 2025 dans l’ensemble de la fonction publique (y compris ouvriers d’Etat), soit 23 % des nouvelles liquidations, une proportion proche de la moyenne constatée entre 2000 et 2022 (22,4%). -->
+
+pic de mortalité : on compte environ 38 000 liquidations en 2025 dans l’ensemble de la fonction publique (y compris ouvriers d’Etat), soit 23 % des nouvelles liquidations, une proportion proche de la moyenne constatée entre 2000 et 2022 (22,4%).
 
 ##### La proportion de droits dérivés parmi le total des liquidations donne une indication sur la situation démographique des régimes. Dans un régime où le nombre d’actifs affiliés diminue, la part des liquidations de droit dérivé augmente : c’est le cas pour la fonction publique d’État où les liquidations de droit dérivé représentent 31 % des liquidations de pensions civiles et 36 % des pensions militaires138, ainsi que pour le régime des ouvriers d’État où les liquidations de droit dérivé représentent 48 % du flux de liquidation en 2025.
 
@@ -4839,7 +4871,8 @@ Champ : Ensemble des liquidations de pensions de droit dérivé.
 138 Le taux élevé du régime des militaires s’explique en outre par le taux de féminisation très faible et l’espérance de vie accrue des femmes par rapport aux hommes.
 
 <!-- p. 148 -->
-<!-- entete-page: Figure 65 : Pourcentage des ayants cause dans le total des liquidations de 1990 à 2025 -->
+
+Figure 65 : Pourcentage des ayants cause dans le total des liquidations de 1990 à 2025
 
 Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations (CNRACL, FSPOEIE).
 
@@ -4912,7 +4945,8 @@ Champ : Ensemble des liquidations de pensions de droit dérivé.
 139 Âge moyen de radiation des cadres (cf. glossaire « Radiation »). 140 Cette progression est suspendue à partir du 1er septembre 2026 et jusqu’en janvier 2028 par la suspension de la réforme des retraites de 2023, ce qui n’a cependant pas d’effet sur les pensions liquidées en 2025.
 
 <!-- p. 150 -->
-<!-- entete-page: Tableau 68 : Âge moyen de départ en retraite pour les fonctionnaires civils, -->
+
+Tableau 68 : Âge moyen de départ en retraite pour les fonctionnaires civils,
 
 <!-- tableau id=p150-t080 pages=150 -->
 - **Titre** : séparé entre catégories sédentaires et actives
@@ -4968,7 +5002,8 @@ Source : Base des pensions du Service des retraites de l’État, données Cnav.
 Champ : Pensions de retraite civiles d'ayants-droit entrées en paiement l’année considérée.
 
 <!-- p. 151 -->
-<!-- entete-page: 2) Pour les titulaires civils, les départs avant l’âge légal d’ouverture des droits des régimes de retraite de droit commun sont principalement dus aux catégories actives. -->
+
+2) Pour les titulaires civils, les départs avant l’âge légal d’ouverture des droits des régimes de retraite de droit commun sont principalement dus aux catégories actives.
 
 ##### Les départs d'agents de catégorie active représentent 19 % des départs dans la fonction publique d’État et
 
@@ -5002,7 +5037,8 @@ Champ : Pensions de retraite civiles d'ayants-droit entrées en paiement l’ann
 141 Cf. tableaux B3, B-3bis, B-4 et B-5 de l’annexe statistique ; et les tableaux de la série C pour les départs anticipés.
 
 <!-- p. 152 -->
-<!-- entete-page: Graphique 71 : Répartition par type de départ du flux 2025 de droit direct (en %) -->
+
+Graphique 71 : Répartition par type de départ du flux 2025 de droit direct (en %)
 
 Sources : DGFiP (Service des retraites de l’État) ; CNRACL.
 
@@ -5011,7 +5047,8 @@ Lecture : Parmi les agents civils de la FPE, 59,9 % liquident une pension pour a
 ##### En 2025, les départs se produisent principalement à quelques âges-clefs : le principal pic de départ s’effectue à l’âge d’ouverture des droits de la catégorie sédentaire, peu après 62 ans, avec un second pic à 60 ans compte tenu des départs anticipés au titre du dispositif carrières longues. Les actifs, qui ont un âge d’ouverture des droits de 57 ans, liquident à cet âge mais également plus tard, en raison de l’augmentation de la durée d’assurance requise pour le taux plein qui les incite à prolonger leur activité. Deux autres pics de moindre ampleur sont constatés, l’un après 65 ans, qui concerne les fonctionnaires qui partent à leur limite d’âge, et l’autre autour de 57 ans, qui concerne les fonctionnaires dont l’âge d’ouverture des droits est de 52 ans (policiers principalement) et qui prolongent de quelques années leur activité afin d’améliorer leur taux de liquidation. Les âges de départ des militaires sont atypiques, avec notamment un nombre massif de départs avant 40 ans qui résulte de leurs règles spécifiques de liquidation (possibilité de liquider après 17 ans de service pour les non-officiers et après 27 ans de services pour les officiers).
 
 <!-- p. 153 -->
-<!-- entete-page: Graphique 72 : Ventilation selon l'âge de liquidation des pensions de droit direct entrées en paiement en 2025 -->
+
+Graphique 72 : Ventilation selon l'âge de liquidation des pensions de droit direct entrées en paiement en 2025
 
 Sources : Base des pensions de la DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations
 
@@ -5083,7 +5120,8 @@ Note : La légende est commune aux deux graphes.
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: 2) La pension moyenne des nouveaux pensionnés est supérieure à la pension moyenne du stock, mis à part pour le FSPOEIE -->
+
+2) La pension moyenne des nouveaux pensionnés est supérieure à la pension moyenne du stock, mis à part pour le FSPOEIE
 
 ##### La progression de la pension moyenne des nouveaux pensionnés traduit entre autres une hausse régulière de l’indice retenu pour la liquidation des pensions. Cela est particulièrement remarquable pour les fonctionnaires de l’État, dont l’indice moyen de liquidation est passé pour les civils de 498 en 1992, à 621 en
 
@@ -5117,7 +5155,8 @@ Note : La légende est commune aux deux graphes.
 144 Le point d’indice est réhaussé pour atteindre 58,2004 au 01/07/2022, et 59,0734 au 01/07/2023.
 
 <!-- p. 156 -->
-<!-- entete-page: Graphique 77 : Évolution de la pension mensuelle de droit direct moyenne des liquidants, et des prix, entre 2000 et 2024 -->
+
+Graphique 77 : Évolution de la pension mensuelle de droit direct moyenne des liquidants, et des prix, entre 2000 et 2024
 
 ###### (montant mensuel brut en € courants / base 100 en 2000)
 
@@ -5210,9 +5249,8 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 148 Cf. partie IV.5 du Rapport sur les pensions de retraite de la fonction publique 2013 (Jaune 2013). 149 Source : DGFIP – Service des retraites de l’Etat, CDC. Traitement DB. Les pourcentages sont calculés sur la base des nouvelles pension en paiement (non interrompues).
 
 <!-- p. 159 -->
-<!-- entete-page: Graphique 81 : Distribution des âges de radiation des cadres pour les pensions portées au minimum garanti -->
 
-###### parmi les pensions entrées en paiement en 2025
+Graphique 81 : Distribution des âges de radiation des cadres pour les pensions portées au minimum garanti parmi les pensions entrées en paiement en 2025
 
 ###### Pensions civiles FPE
 
@@ -5227,7 +5265,8 @@ Champ : Pensions civiles des FPE, FPT et FPH et pensions militaires d’ayants d
 Sources : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations (CNRACL, FSPOEIE).
 
 <!-- p. 160 -->
-<!-- entete-page: 2) Les bénéficiaires sont des agents à durées de carrière courtes et indices faibles. -->
+
+2) Les bénéficiaires sont des agents à durées de carrière courtes et indices faibles.
 
 ##### Proratisation du minimum garanti
 
@@ -5274,7 +5313,8 @@ Sources : Base des pensions de la DGFiP (Service des retraites de l'État) ; Cai
 150 Dernier indice détenu durant six mois par le fonctionnaire avant sa retraite. L'indice est un déterminant du traitement indiciaire brut qui est le produit de l'indice par la valeur du point de la fonction publique.
 
 <!-- p. 161 -->
-<!-- entete-page: Tableau 83 : Comparaison des durées de services et des indices moyens entre les bénéficiaires du minimum garanti et les -->
+
+Tableau 83 : Comparaison des durées de services et des indices moyens entre les bénéficiaires du minimum garanti et les
 
 <!-- tableau id=p161-t078 pages=161 -->
 - **Titre** : autres liquidants
@@ -5320,7 +5360,8 @@ Sources : Base des pensions de la DGFiP (Service des retraites de l'État) ; Cai
 n.s. non significatif.
 
 <!-- p. 162 -->
-<!-- entete-page: • Le bénéfice financier moyen est compris entre 62 et 162 € par mois, selon les versants de la fonction publique. -->
+
+- Le bénéfice financier moyen est compris entre 62 et 162 € par mois, selon les versants de la fonction publique.
 
 ##### Le gain financier apporté par le minimum garanti est de l'ordre de 10 à 20 % du montant moyen de pension avant application du MIGA. En 2025, il est plus élevé dans les fonctions publiques territoriale et hospitalière.
 
@@ -5371,7 +5412,8 @@ Tableau 85 : Gain financier procuré par le minimum garanti pour les bénéficia
 ##### Pour les pensions civiles et militaires de retraite, l’article 211 de la loi de finances pour 2011 modifié par l’article 111 de la loi de finances pour 2014 prévoit, sur demande présentée dans un délai de quatre ans à compter du 31 décembre 2010, date de la publication du décret n° 2010-1691 du 30 décembre 2010, un alignement de l’indice. En outre, il décristallise les situations de famille, ouvrant ainsi droit à pension de
 
 <!-- p. 164 -->
-<!-- entete-page: réversion à des ayants cause qui en étaient jusque-là exclus. Cet alignement permet aussi aux pensionnés de bénéficier des majorations pour enfants. -->
+
+réversion à des ayants cause qui en étaient jusque-là exclus. Cet alignement permet aussi aux pensionnés de bénéficier des majorations pour enfants.
 
 ##### Les modalités de mise en œuvre des mesures de l’article 211 de la loi de finances pour 2011 sont globalement les mêmes qu’en 2007 (décristallisations des prestations du feu). Dans la mesure où elles représentent une très large majorité du coût et des dossiers liés à la décristallisation, le bilan présenté ci-dessous en application des dispositions de l’article 211 de la loi de finances pour 2011 se concentre sur les pensions civiles et militaires de retraite.
 
@@ -5392,9 +5434,10 @@ Tableau 85 : Gain financier procuré par le minimum garanti pour les bénéficia
 ##### Pour l’année 2016, le surcoût lié à la décristallisation des pensions a été estimé à : 24,6 millions d’euros pour les pensions cristallisées en 2010 et décristallisées uniquement du point, 37,2 millions d’euros pour les pensions cristallisées en 2010 et revalorisées de l’indice et du point depuis le 1er janvier 2011. Ce dernier montant se décompose comme suit : 11,3 millions pour la revalorisation du point, 10,1 millions d’euros pour la revalorisation de l’indice et 15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
 
 <!-- p. 165 -->
-<!-- entete-page: Tableau 86 : Impact de la décristallisation pour 2016 -->
 
 <!-- tableau id=p165-t066 pages=165 -->
+- **Titre** : Tableau 86 : Impact de la décristallisation pour 2016
+
 |  | Pensions civiles › Effectifs › Droit direct | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit dérivé | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit dérivé | Effectifs › Ensemble | Pensions civiles et militaires de retraite › Effectifs › Ensemble | Pensions civiles et militaires de retraite › Montants* › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pensions décristallisées du point |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5491,7 +5534,8 @@ Champ : Emplois principaux au 31 décembre, tous statuts, France (hors Mayotte).
 152 Les éléments de cette partie sont à retrouver dans le rapport annuel de la DGAFP sur l’état de la fonction publique et dans le « Stats rapide » n°136 « Caractéristiques des agents de la fonction publique en 2024 ».
 
 <!-- p. 168 -->
-<!-- entete-page: Entre 2011 et 2024, la part d’agents de 50 ans ou plus a augmenté de 8 points de pourcentage, passant de 30 à 38% (graphique 89). C’est dans la FPT que cette hausse est la plus importante : +11 points, contre +8 points pour la FPE et +5 points pour la FPH, sur la période 2011-2024. -->
+
+Entre 2011 et 2024, la part d’agents de 50 ans ou plus a augmenté de 8 points de pourcentage, passant de 30 à 38% (graphique 89). C’est dans la FPT que cette hausse est la plus importante : +11 points, contre +8 points pour la FPE et +5 points pour la FPH, sur la période 2011-2024.
 
 ###### Graphique 88 : Part des 50 ans ou plus dans la fonction publique depuis 2011 (en %)
 
@@ -5534,7 +5578,8 @@ Champ : Emplois principaux au 31 décembre, tous statuts, France (hors Mayotte).
 ##### Depuis 2011, les 50 ans ou plus représentent une part de plus en plus importante des fonctionnaires (graphique 90). Ils représentent jusqu’à 51% d’entre eux dans la FPT, en 2024 (contre 36 % en 2011).
 
 <!-- p. 169 -->
-<!-- entete-page: Graphique 89 : Part des 50 ans ou plus au sein des fonctionnaires (en %) -->
+
+Graphique 89 : Part des 50 ans ou plus au sein des fonctionnaires (en %)
 
 55
 
@@ -5593,7 +5638,8 @@ Source : Siasp, Insee. Traitement DGAFP-SDessi.
 Champ : Emplois principaux au 31 décembre, France (hors Mayotte). Hors bénéficiaires de contrats aidés.
 
 <!-- p. 170 -->
-<!-- entete-page: 6) La part des 50 ans ou plus augmente plus rapidement dans la fonction publique -->
+
+6) La part des 50 ans ou plus augmente plus rapidement dans la fonction publique
 
 ##### Entre 2014 et 2024, la part des 50 ans ou plus dans la fonction publique est supérieure de 7 points en moyenne par an à celle du secteur privé (graphique 92). Néanmoins, elles croissent sensiblement au même rythme, avec une hausse de 6 points sur la période dans la fonction publique contre 4 points dans le secteur privé.
 
@@ -5668,7 +5714,8 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 ##### -Permettre de poursuivre leur activité jusqu’à 65 ans ;
 
 <!-- p. 172 -->
-<!-- entete-page: -Mise en extinction progressive de l’indemnité temporaire de retraite (ITR), qui consiste en une majoration de retraite pour les anciens fonctionnaires de l’État ou militaires résidant dans certains départements ou territoires d’outre-mer. -->
+
+- Mise en extinction progressive de l’indemnité temporaire de retraite (ITR), qui consiste en une majoration de retraite pour les anciens fonctionnaires de l’État ou militaires résidant dans certains départements ou territoires d’outre-mer.
 
 ##### Ensuite, la réforme de 2010 a modifié les paramètres du régime de retraite des agents de l’État essentiellement par les mesures transversales d’augmentation progressive de l’âge légal de départ de 60 à 62 ans et de hausse de l’âge d’annulation de la décote de 65 à 67 ans.
 
@@ -5697,9 +5744,10 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 ##### 1965 uniquement. Le tableau ci-dessous récapitule la durée d’assurance requise pour le taux plein par génération, en vigueur pour les retraites prenant effet à compter du 1er septembre 2026.
 
 <!-- p. 173 -->
-<!-- entete-page: Tableau 92 et 93 : Durée d’assurance requise pour atteindre le taux plein par génération -->
 
 <!-- tableau id=p173-t065 pages=173 -->
+- **Titre** : Tableau 92 et 93 : Durée d’assurance requise pour atteindre le taux plein par génération
+
 | Année des 60 ans › Année des 62 ans › Année de naissance | 2010 › 1950 | 2011 › 1951 | 2012 › 1952 | 2013 › 1953 | 2013 › 1953 | 2014 › 1954 | 2014 › 1954 | 2015 › 2017 › 1955 | 2015 › 2017 › 1955 | 2016 › 2018 › 1956 | 2016 › 2018 › 1956 | 2017 › 2019 › 1957 | 2017 › 2019 › 1957 | 2018 › 2020 › 1958 | 2019 › 2021 › 1959 | 2019 › 2021 › 1959 | 2020 › 2022 › 1960 | 2020 › 2022 › 1960 | 2021 › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1961 |
@@ -5730,9 +5778,10 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 ##### La progressivité de la mise en place de ces facteurs d’incitation au maintien en activité diffère l’atteinte du plein effet de ces mesures, les générations étant progressivement concernées. Ainsi en 2023, 37 % des fonctionnaires partant en retraite étaient soumis aux paramètres de l’année 2023 (168 trmestres ou plus). Ils représentent 51 % des départs en 2024, puis 64 % en 2025. Un décalage progressif est ainsi constaté : parmi les fonctionnaires partant en retraite en 2025, 99 % sont soumis à une durée d’assurance minimale supérieure à 40,5 ans (162 trimestres), contre moins de 40 % en 2010.
 
 <!-- p. 174 -->
-<!-- entete-page: Tableau 94 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence -->
 
 <!-- tableau id=p174-t072 pages=174 -->
+- **Titre** : Tableau 94 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
+
 |  | Durée de | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5764,7 +5813,8 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 ##### En revanche, si la durée de services et bonifications acquise a également augmenté sur longue période, elle connaît une certaine stabilité, voire une légère diminution sur la période récente, ce malgré la hausse de la durée d’assurance requise pour le taux plein. Ce phénomène peut s’expliquer par des entrées de plus en plus tardives dans la fonction publique, ainsi que par une progression des carrières mixtes, ou encore un recul des bonifications.
 
 <!-- p. 175 -->
-<!-- entete-page: Tableau 95 : Durée moyenne des services et bonifications acquis selon le sexe et le motif de départ, des nouvelles pensions -->
+
+Tableau 95 : Durée moyenne des services et bonifications acquis selon le sexe et le motif de départ, des nouvelles pensions
 
 <!-- tableau id=p175-t079 pages=175 -->
 - **Titre** : civiles de droit direct radiées pour ancienneté (en trimestres)
@@ -5793,9 +5843,10 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 ##### Toutefois il convient de prendre en compte à la fois les effets des réformes des retraites et ceux liés à la réforme de leur statut qui ont pris effet au 1er juillet 2005 et qui ont notamment introduit un recul des limites d'âge : en 10 ans, la proportion de nouvelles pensions acquises sur la base d’une durée de 150 trimestres a été divisée par deux, et par six en 20 ans.
 
 <!-- p. 176 -->
-<!-- entete-page: Tableau 96 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence -->
 
 <!-- tableau id=p176-t065 pages=176 -->
+- **Titre** : Tableau 96 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence
+
 |  | Durée de | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | référence |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5827,9 +5878,10 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 ##### En conséquence, la durée moyenne des services et bonifications (149,5 trimestres en 2025) acquis des militaires a progressé de dix trimestres environ par rapport à 2003.
 
 <!-- p. 177 -->
-<!-- entete-page: Tableau 97 : Caractéristiques moyennes des nouvelles pensions de droit direct des militaires -->
 
 <!-- tableau id=p177-t065 pages=177 -->
+- **Titre** : Tableau 97 : Caractéristiques moyennes des nouvelles pensions de droit direct des militaires
+
 | Flux Flux 2004 | Durée moyenne des services et des bonifications acquis (en trimestres) 139,4 | Age moyen à la radiation des cadres 45,66 | Taux moyen de liquidation après décote (1) 66,23 | Indice moyen de liquidation (1) 474 | Montant moyen annuel hors accessoires 17 374 € |
 | --- | --- | --- | --- | --- | --- |
 | Flux 2005 | 140,2 | 45,95 | 66,35 | 484 | 18 040 € |
@@ -5869,9 +5921,8 @@ Note : dans l’enquête Emploi en continu, la part des 50 ans ou plus est un pe
 153 75% des bénéficiaires du régime de la CNRACL étaient polypensionnés en 2024. Source : « Les retraités et les retraites », 2025, DREES.
 
 <!-- p. 178 -->
-<!-- entete-page: Graphique 98 : Evolution de la durée moyenne d’assurance tous régimes acquise pour les flux de pensionnés des fonctions -->
 
-###### publiques territoriale et hospitalière entre 2010 et 2024
+Graphique 98 : Evolution de la durée moyenne d’assurance tous régimes acquise pour les flux de pensionnés des fonctions publiques territoriale et hospitalière entre 2010 et 2024
 
 176
 
@@ -5923,7 +5974,8 @@ Source : Caisse des dépôts et consignations (CNRACL).
 ##### Il est difficile de distinguer les effets dus aux réformes des retraites de 2003, 2010, ou 2023, de ceux dus aux mesures catégorielles, qui peuvent inciter les agents à différer leurs départs afin que leurs pensions intègrent les revalorisations indiciaires correspondantes ; et ceux liés à la conjoncture économique. Il est en effet possible que ce report résulte pour partie de la mise en œuvre de mesures catégorielles, et notamment la création d’échelons terminaux supplémentaires incitant les agents à différer leurs départs afin d’engranger les effets de ces mesures pour le calcul de leurs retraites. La conjoncture économique peut aussi jouer dans
 
 <!-- p. 179 -->
-<!-- entete-page: les choix individuels de départ à la retraite, comme cela a été le cas en 2009, où l’augmentation de l’âge de départ a été particulièrement marquée. -->
+
+les choix individuels de départ à la retraite, comme cela a été le cas en 2009, où l’augmentation de l’âge de départ a été particulièrement marquée.
 
 ###### Graphiques 99 et 100 : Répartition des nouvelles pensions civiles radiées pour ancienneté, par âge à la radiation des cadres, selon la catégorie active ou sédentaire
 
@@ -5976,7 +6028,8 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 2) Fonctions publiques territoriale et hospitalière -->
+
+2) Fonctions publiques territoriale et hospitalière
 
 ##### La CNRACL présente un bilan comparable au régime des fonctionnaires de l’État. L’âge moyen de la liquidation de la pension des catégories sédentaires a augmenté d’environ 3 ans et 4 mois entre 2005 et 2025, tandis que celui des catégories actives a progressé d’environ 4 ans et 10 mois.
 
@@ -6016,7 +6069,8 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 ##### Afin de permettre un ajustement des comportements individuels à la réforme, une montée en charge très progressive de la décote, s’étalant de 2006 à 2020, a été prévue. Cette montée en charge porte à la fois sur le coefficient de la décote, qui passe de 0,125 % par trimestre manquant en 2006 à 1,25 % pour les titulaires qui atteindront l’âge d’ouverture des droits à partir de 2015, et sur l’âge d’annulation de la décote. La durée de décote est de plus plafonnée à 20 trimestres. Ainsi, l’effet maximal de la décote progresse de 0,5 % en
 
 <!-- p. 181 -->
-<!-- entete-page: 2006 à 25 % en 2020. Enfin, il faut souligner que les montants mensuels moyens de décote et de surcote détaillés ci-après sont en euros courants. Il en découle qu’une part importante de l’écart constaté entre 2004 et 2025 s’explique par l’inflation. -->
+
+2006 à 25 % en 2020. Enfin, il faut souligner que les montants mensuels moyens de décote et de surcote détaillés ci-après sont en euros courants. Il en découle qu’une part importante de l’écart constaté entre 2004 et 2025 s’explique par l’inflation.
 
 ##### 1) Fonction publique de l’État
 
@@ -6048,9 +6102,10 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 154 En 2012, l’effectif de nouveaux retraités avait connu une forte baisse (-34 %), principalement liée au contrecoup des départs anticipés massifs pour parents de trois enfants de 2011 et à la montée en charge de la mesure d’âge. De ce fait, alors que l’effectif de surcotés se réduisait à 16 910 concernés contre 21 000 en 2011, la part des surcotés avait progressée.
 
 <!-- p. 182 -->
-<!-- entete-page: Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct concernées par la décote -->
 
 <!-- tableau id=p182-t066 pages=182 -->
+- **Titre** : Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct concernées par la décote
+
 |  | 2004 | 2005 | 2006 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des agents atteints | - | - | 12% | … | 17% | 16% | 15% | 16% | 14% | 13% | 13% | 14% | 14% | 14% | 16% | 17% | 19% | 19% | 18% | 18% |
@@ -6112,7 +6167,8 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 ##### La surcote permet de compenser en partie l’effet de la baisse de taux de liquidation due à l’allongement de la durée de référence. L’écart entre le taux moyen de liquidation avec surcote ou décote, et le taux moyen
 
 <!-- p. 183 -->
-<!-- entete-page: de liquidation sans surcote ou décote est en effet positif ; il est passé de 0,5 point en 2005 à plus de deux points et demi en 2012. Cet écart est ensuite redescendu jusqu’à un environ de 1,3 points en 2020. Il est de 2,1 points en 2025. -->
+
+de liquidation sans surcote ou décote est en effet positif ; il est passé de 0,5 point en 2005 à plus de deux points et demi en 2012. Cet écart est ensuite redescendu jusqu’à un environ de 1,3 points en 2020. Il est de 2,1 points en 2025.
 
 <!-- tableau id=p183-t133 pages=183 -->
 - **Titre** : Tableau 107 : Taux de liquidation des nouvelles pensions civiles de droit direct avec radiation des cadres pour ancienneté (hors minimum garanti)
@@ -6175,11 +6231,12 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 ##### -Le dispositif de carrière longue, dont les conditions d’accès ont été étendues en 2012, ce qui a conduit à une nette augmentation des effectifs concernés
 
 <!-- p. 184 -->
-<!-- entete-page: -Le minimum garanti, dont le taux moyen de liquidation a diminué d’année en année. La réforme de 2010 a en particulier induit des conditions plus restrictives dans l’attribution du dispositif. Les pensions de veufs, pour lesquelles la condition d’âge a été abolie en 2004, avec de plus la -->
+
+- Le minimum garanti, dont le taux moyen de liquidation a diminué d’année en année. La réforme de 2010 a en particulier induit des conditions plus restrictives dans l’attribution du dispositif.
 
 ###### -
 
-##### suppression du plafonnemnet du montant de la pension appliqué jusqu’en 2003.
+- Les pensions de veufs, pour lesquelles la condition d’âge a été abolie en 2004, avec de plus la suppression du plafonnemnet du montant de la pension appliqué jusqu’en 2003.
 
 ##### Pour une présentation détaillée de ces modifications et leur impact financier de court-terme, voir les versions précédentes de ce rapport.
 
@@ -6198,7 +6255,8 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 ##### -Les autres mesures de la réforme ont un impact financier négligeable pour les dépenses de pensions de l’État.
 
 <!-- p. 185 -->
-<!-- entete-page: Tableau 109 : Amélioration de la situation financière des régimes de retraite la FPE et des ouvriers d’État apportée par la -->
+
+Tableau 109 : Amélioration de la situation financière des régimes de retraite la FPE et des ouvriers d’État apportée par la
 
 <!-- tableau id=p185-t079 pages=185 -->
 - **Titre** : réforme 2013 entre 2014 et 2018
@@ -6241,7 +6299,8 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 155 Le décret n°2023-435 du 3 juin 2023 transpose les dispositions de la loi du 14 avril 2023 au régime du FPSOEIE.
 
 <!-- p. 186 -->
-<!-- entete-page: sans réforme. Elle augmenterait linéairement jusqu’en 2035 environ où elle atteindrait +1,5 %. Au-delà de cette date, l’impact de la réforme sur les recettes s’estomperait progressivement tout en restant positif. -->
+
+sans réforme. Elle augmenterait linéairement jusqu’en 2035 environ où elle atteindrait +1,5 %. Au-delà de cette date, l’impact de la réforme sur les recettes s’estomperait progressivement tout en restant positif.
 
 #### La suspension de la réforme de 2023
 
@@ -6284,9 +6343,10 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 ##### 1er janvier 2024, les pensions d’invalidité ont été revalorisées de 4,60% le 1er avril 2024. En 2025, les taux de revalorisation ont été de 2,20% et 1,70%, respectivement pour les pensions de retraites et les pensions d’invalidité. La décélération de l’inflation en 2025 a provoqué une revalorisation de 0,90% et 0,80% en 2026.
 
 <!-- p. 188 -->
-<!-- entete-page: Tableau 110 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité -->
 
 <!-- tableau id=p188-t069 pages=188 -->
+- **Titre** : Tableau 110 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
+
 | Date d'effet de la revalorisation des pensions de retraite | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
 | --- | --- | --- | --- |
 | 01/04/2010 | 0,90% | 01/04/2010 | 0,90% |
@@ -6331,7 +6391,8 @@ de catégorie active au moment de leur départ à la retraite peuvent partir à 
 ##### -Elles induisent d’abord une augmentation rapide des recettes perçues, dû à l’accroissement des assiettes de rémunération soumises à cotisation (employeur et salarié). Du point de vue des finances publiques, il convient toutefois de distinguer la part relative aux cotisations salariales, qui a un impact favorable sur le solde public, de celle relatives aux cotisations patronales qui induit, quant à elle, des transferts entre sous-secteurs des administrations publiques et reste neutre sur le solde.
 
 <!-- p. 189 -->
-<!-- entete-page: -Elles ont également un impact immédiat sur le niveau des pensions entrées en paiement à partir de 2016-2017 compte tenu de l’évolution des indices moyens à la liquidation, soutenant progressivement et durablement la croissance de la pension moyenne servie par les régimes de retraite. -->
+
+- Elles ont également un impact immédiat sur le niveau des pensions entrées en paiement à partir de 2016-2017 compte tenu de l’évolution des indices moyens à la liquidation, soutenant progressivement et durablement la croissance de la pension moyenne servie par les régimes de retraite.
 
 ##### Au-delà du protocole « PPCR », la refonte des grilles des professions paramédicales et des personnels non- médicaux décidée dans le cadre des accords du Ségur de la santé du 13 juillet 2020 sur les carrières, les métiers et les rémunérations, qui intègrent le complément de traitement indiciaire de 49 points ouvrant un droit à pension depuis septembre 2020, a un impact de même nature sur la trajectoire financière des régimes de la fonction publique, en particulier à la CNRACL.
 
@@ -6360,7 +6421,8 @@ Le rapport annuel du COR de juin 2026 procède à une actualisation complète de
 156 Sous la convention « conforme à la législation » (anciennement convention EPR pour « Equilibre permanent des régimes ») consistant à équilibrer le régime des retraites de l’État et les régimes spéciaux « équilibrés » chaque année. Elle correspond à la réglementation actuelle.
 
 <!-- p. 191 -->
-<!-- entete-page: Graphiques 111 et 112 : Perspectives d’équilibre à long terme du système de retraite français -->
+
+Graphiques 111 et 112 : Perspectives d’équilibre à long terme du système de retraite français
 
 Source : rapport de juin 2026 du COR
 
@@ -6383,9 +6445,10 @@ Lecture : en 2070, le solde du système de retraite serait déficitaire de -2,4 
 ##### S’agissant de la CNRACL, sur la base de ces hypothèses, les projections du COR de juin 2024 ont confirmé la dégradation de son rapport démographique entre cotisants et pensionnés tout au long de la projection. Sur la base de ces hypothèses, le ratio démographique du régime de la fonction publique d’État serait stable :
 
 <!-- p. 192 -->
-<!-- entete-page: Tableau 113 : Évolution du ratio démographique des régimes de retraite de la fonction publique -->
 
 <!-- tableau id=p192-t069 pages=192 -->
+- **Titre** : Tableau 113 : Évolution du ratio démographique des régimes de retraite de la fonction publique
+
 | Rapport démographique corrigé * Fonctionnaires civils et militaires de l'État | 2024 0,9 | 2030 0,9 | 2040 0,9 | 2050 0,9 | 2060 0,9 | 2070 0,9 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnaires territoriaux et hospitaliers (CNRACL) | 1,5 | 1,3 | 1,1 | 1,0 | 1,0 | 0,9 |
@@ -6414,7 +6477,8 @@ Lecture : en 2070, le solde du système de retraite serait déficitaire de -2,4 
 ##### Les graphiques ci-après donnent le profil de ces évolutions pour le régime de retraite de l’État et la CNRACL.
 
 <!-- p. 193 -->
-<!-- entete-page: Figure 114 : Évolution du nombre de cotisants et de pensionnés des régimes de retraite de la fonction publique -->
+
+Figure 114 : Évolution du nombre de cotisants et de pensionnés des régimes de retraite de la fonction publique
 
 ###### Fonction publique d’Etat
 
@@ -6456,7 +6520,8 @@ Source : calculs réalisés dans le cadre de l’exercice de projection 2024 du 
 *Le rapport démographique corrigé est le rapport entre, d’une part, la somme du nombre de retraités de droits directs et de la moitié du nombre de retraités de droits dérivés et, d’autre part, le nombre de cotisants.
 
 <!-- p. 194 -->
-<!-- entete-page: • Projections du solde technique des régimes de la fonction publique157 -->
+
+- Projections du solde technique des régimes de la fonction publique157
 
 ##### Il convient de noter que pour la fonction publique d’Etat, le solde technique158 du régime est projeté selon la convention EPR (pour Équilibre Permanent des Régimes équilibrés)159 dans laquelle l’équilibre financier du régime est assuré par l’ajustement du taux de la contribution due par les employeurs de fonctionnaires de l’État au compte d’affectation spéciale « Pensions » (CAS Pensions). En appliquant cette règle, le régime est par construction en permanence à l’équilibre. En raison notamment du rapport démographique du régime, cet ajustement conduit à fixer des taux très élevés (depuis 2014 et jusqu’en 2024, ils s’élèvent à 74,28 %160 pour les fonctionnaires civils et 126,07 % pour les militaires) qui, par leur nature, ne peuvent être comparés directement à la contribution des employeurs des salariés du secteur privé.
 
@@ -6479,9 +6544,8 @@ Source : calculs réalisés dans le cadre de l’exercice de projection 2024 du 
 157 Dans le scénario de référence, reposant sur les hypothèses démographiques centrales de l’Insee (poursuite des gains de mortalité, fécondité de 1,8 enfant par femme et solde migratoire net de 70 000 personnes par an), une croissance annuelle de la productivité horaire du travail de 1,0 % (cible atteinte en 2040) et un taux de chômage de 5,0 % (cible atteinte en 2030). 158 La notion de « solde technique » correspond à la différence entre les ressources (cotisations encaissées, subvention d’équilibre du solde technique, ITAF) et les prestations versées. Elle exclut les dépenses de gestion et d’action sociale et les transferts entre régimes de retraite liés au dispositif de compensation démographique et à l’intégration financière de certains régimes au régime général. 159 Maintenant appelée Convention « conforme à la législation ». Cette convention reflète la législation actuelle du système de retraite : elle est retenue pour présenter les comptes dans le cadre de la Commission des comptes de la Sécurité sociale et sert de cadre aux débats parlementaires des lois de financement de la sécurité sociale. 160 Relevé à 78,28% en 2025, puis 82,28% en 2026.
 
 <!-- p. 195 -->
-<!-- entete-page: -L’évolution des ressources du régime reflète les évolutions combinées des effectifs de cotisants, du taux de cotisation global à la charge des salariés et des employeurs et du traitement moyen. Sur l’observé, elle résulte directement des évolutions règlementaires portant sur le taux de cotisation global et la rémunération des fonctionnaires et, en projection, -->
 
-##### des hypothèses techniques portant sur la valeur du point d’indice. Exprimées en part de PIB, les ressources seraient stables à partir de 2035.
+- L’évolution des ressources du régime reflète les évolutions combinées des effectifs de cotisants, du taux de cotisation global à la charge des salariés et des employeurs et du traitement moyen. Sur l’observé, elle résulte directement des évolutions règlementaires portant sur le taux de cotisation global et la rémunération des fonctionnaires et, en projection, des hypothèses techniques portant sur la valeur du point d’indice. Exprimées en part de PIB, les ressources seraient stables à partir de 2035.
 
 ##### -La masse des pensions de droit direct et dérivé serait en croissance régulière jusqu’au début des années 2050 sous l’impulsion notamment de l’évolution de la démographie du régime, puis décroîtrait légèrement jusqu’en 2070, où elle retrouverait son niveau de 2023.
 
@@ -6502,9 +6566,8 @@ Source : calculs réalisés dans le cadre de l’exercice de projection 2024 du 
 ## Partie VI Annexes – Données statistiques et glossaire
 
 <!-- p. 197 -->
-<!-- entete-page: En 2018, le Service des Retraites de l’État (SRE) a revu le contenu et la forme des séries statistiques diffusées sur les pensionnés de la fonction publique d’État civile et militaire. Par souci de cohérence, le champ des données présentées dans le présent rapport sur les pensions de retraite de la fonction publique a également été revu. Jusqu’au rapport annexé au PLF 2018, les pensions anciennement cristallisées, les pensions -->
 
-##### d’orphelins (principales et temporaires) et, pour les militaires, les soldes de réserve, ne faisaient pas l’objet du même traitement selon les différents tableaux.
+En 2018, le Service des Retraites de l’État (SRE) a revu le contenu et la forme des séries statistiques diffusées sur les pensionnés de la fonction publique d’État civile et militaire. Par souci de cohérence, le champ des données présentées dans le présent rapport sur les pensions de retraite de la fonction publique a également été revu. Jusqu’au rapport annexé au PLF 2018, les pensions anciennement cristallisées, les pensions d’orphelins (principales et temporaires) et, pour les militaires, les soldes de réserve, ne faisaient pas l’objet du même traitement selon les différents tableaux.
 
 ##### Désormais, toutes les données et indicateurs du SRE intègrent les pensions d’orphelins, les pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM) et les soldes de réserve (pensionnés de moins de 67 ans). Les séries longues n’ont toutefois été ajustées qu’à compter de l’année 2013, ce qui peut induire sur certains tableaux des rupture de champ entre 2012 et 2013.
 
@@ -6561,7 +6624,10 @@ Source : calculs réalisés dans le cadre de l’exercice de projection 2024 du 
 - Tableau n°B-10 : Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2025
 
 <!-- p. 199 -->
-<!-- entete-page: • • Tableau n°B-11 : Pensions de droit dérivé (réversion) entrées en paiement en 2025 dans les régimes des FP et des ouvriers d'État : principales caractéristiques Tableau n°B-12 : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2011 à 2025 -->
+
+- Tableau n°B-11 : Pensions de droit dérivé (réversion) entrées en paiement en 2025 dans les régimes des FP et des ouvriers d'État : principales caractéristiques
+
+- Tableau n°B-12 : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2011 à 2025
 
 - Tableau n°B-13 : Décès en 2025 de pensionnés relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
 
@@ -6606,7 +6672,10 @@ Source : calculs réalisés dans le cadre de l’exercice de projection 2024 du 
 ##### D/ Séries sur la situation financière et démographique des régimes de retraite en 2025
 
 <!-- p. 200 -->
-<!-- entete-page: • • Tableau n°D-1 : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État Tableau n°D-2 : Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État -->
+
+- Tableau n°D-1 : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
+
+- Tableau n°D-2 : Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
 
 - Tableau n°D-3 : Dépenses et recettes du régime des pensions civiles et militaires de l'État et au titre des allocations temporaires d'invalidité (ATI) (programme 741 du compte d'affectation spéciale Pensions)
 
@@ -6744,7 +6813,8 @@ Source : calculs réalisés dans le cadre de l’exercice de projection 2024 du 
 ### Tableau n°A-3
 
 <!-- p. 203 -->
-<!-- entete-page: Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une -->
+
+Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une
 
 <!-- tableau id=p203-t079 pages=203 -->
 - **Titre** : pension en paiement au 31 décembre, de 2016 à 2025
@@ -6974,7 +7044,8 @@ Note : Les durées moyennes sont celles des seuls bénéficiaires, et sont expri
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: Pensions de droit dérivé -->
+
+Pensions de droit dérivé
 
 <!-- tableau id=p206-t056 pages=206 -->
 | Effectifs | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 189 615 37 244 152 371 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 189 615 37 244 152 371 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 189 615 37 244 152 371 | Ensemble des pensions civiles de la FPE total Hommes Femmes 227 375 42 786 184 589 | Ensemble des pensions civiles de la FPE total Hommes Femmes 227 375 42 786 184 589 | Ensemble des pensions civiles de la FPE total Hommes Femmes 227 375 42 786 184 589 | Pensions militaires de la FPE total Hommes Femmes 115 497 2 538 112 959 | Pensions militaires de la FPE total Hommes Femmes 115 497 2 538 112 959 | Pensions militaires de la FPE total Hommes Femmes 115 497 2 538 112 959 | Pensions de la FPT (CNRACL) (1) Pensions de la FPH (CNRACL) (1) total Hommes Femmes total Hommes Femmes 72 621 12 140 60 481 38 602 15 755 22 847 | Pensions de la FPT (CNRACL) (1) Pensions de la FPH (CNRACL) (1) total Hommes Femmes total Hommes Femmes 72 621 12 140 60 481 38 602 15 755 22 847 | Pensions de la FPT (CNRACL) (1) Pensions de la FPH (CNRACL) (1) total Hommes Femmes total Hommes Femmes 72 621 12 140 60 481 38 602 15 755 22 847 | Pensions de la FPT (CNRACL) (1) Pensions de la FPH (CNRACL) (1) total Hommes Femmes total Hommes Femmes 72 621 12 140 60 481 38 602 15 755 22 847 | Pensions de la FPT (CNRACL) (1) Pensions de la FPH (CNRACL) (1) total Hommes Femmes total Hommes Femmes 72 621 12 140 60 481 38 602 15 755 22 847 | Pensions de la FPT (CNRACL) (1) Pensions de la FPH (CNRACL) (1) total Hommes Femmes total Hommes Femmes 72 621 12 140 60 481 38 602 15 755 22 847 | Ensemble des pensions de la CNRACL total Hommes Femmes 111 223 27 895 83 328 | Ensemble des pensions de la CNRACL total Hommes Femmes 111 223 27 895 83 328 | Ensemble des pensions de la CNRACL total Hommes Femmes 111 223 27 895 83 328 |
@@ -7058,9 +7129,8 @@ Note : Les durées moyennes sont celles des seuls bénéficiaires, et sont expri
 (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
 
 <!-- p. 208 -->
-<!-- entete-page: (3) Sur les 2 298 départs pour motifs familiaux de fonctionnaires civils de l'Etat en 2023, 2 271 correspondent réellement à des départs anticipés, c'est-à-dire -->
 
-avant l'âge d'ouverture des droits d'un sédentaire. De même, sur les 5 087 départs pour motifs familiaux à la CNRACL, 2 587 sont avant l'âge d'ouverture des droits. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations
+(3) Sur les 2 298 départs pour motifs familiaux de fonctionnaires civils de l'Etat en 2023, 2 271 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. De même, sur les 5 087 départs pour motifs familiaux à la CNRACL, 2 587 sont avant l'âge d'ouverture des droits. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations
 
 - pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
 
@@ -7405,9 +7475,8 @@ significatif
 (3) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’Etat.
 
 <!-- p. 213 -->
-<!-- entete-page: (4) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En -->
 
-effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées.
+(4) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées.
 
 (5) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti.
 
@@ -7475,7 +7544,8 @@ Pour les indicateurs concernant la décote, les départs pour motifs d'anciennet
 (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées.
 
 <!-- p. 214 -->
-<!-- entete-page: (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. -->
+
+(6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti.
 
 (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant.
 
@@ -7675,9 +7745,8 @@ Source : DGFiP (Service des retraites de l'État).
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: Champ : Titulaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent -->
 
-du régime général et de l'Ircantec ne sont pas pris en compte.
+Champ : Titulaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte.
 
 (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté.
 
@@ -7885,7 +7954,8 @@ Note : Les pensions de droit dérivé (ou pensions de réversion) sont attribué
 (2)  Les données sont issues des titres définitifs uniquement. Les pensions en état d'avances ne sont pas prises en compte.
 
 <!-- p. 221 -->
-<!-- entete-page: (3) Pour les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont prises en compte. -->
+
+(3) Pour les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont prises en compte.
 
 (4) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte.
 
@@ -8472,9 +8542,8 @@ NB : Les données des années 2011 à 2015 sont disponibles dans les rapports pr
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: Montant moyen de la pension (euros 15 498 18 674 19 381 19 509 20 205 20 378 20 896 22 530 21 852 22 841 23 403 -->
 
-par an) pour les autres départs
+Montant moyen de la pension (euros 15 498 18 674 19 381 19 509 20 205 20 378 20 896 22 530 21 852 22 841 23 403 par an) pour les autres départs
 
 Source : Caisse des dépôts et consignations (CNRACL).
 
@@ -8610,7 +8679,6 @@ NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est in
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: Source : Caisse des dépôts et consignations (CNRACL). -->
 
 Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent:
 
@@ -8797,7 +8865,8 @@ MP n'est pas couvert par le régime général.
 (affiliations rétroactives) 345 220 291 292 311 103 237 243 242 197 173 129 110 111 116 70
 
 <!-- p. 236 -->
-<!-- entete-page: Transfert vers la CNRACL : - 258 279 200 228 258 279 327 361 408 454 493 510 556 654 692 -->
+
+Transfert vers la CNRACL : - 258 279 200 228 258 279 327 361 408 454 493 510 556 654 692
 
 <!-- tableau id=p236-t047 pages=236 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -9055,7 +9124,8 @@ Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes
 ##### Au sein des régimes de retraite de la fonction publique, un ayant cause est une veuve, un veuf, un orphelin ou encore un conjoint divorcé du fonctionnaire, militaire ou magistrat, en droit d’obtenir au
 
 <!-- p. 242 -->
-<!-- entete-page: décès de ce dernier la réversion de sa pension ou les droits à pension acquis par lui en cas de décès en activité. -->
+
+décès de ce dernier la réversion de sa pension ou les droits à pension acquis par lui en cas de décès en activité.
 
 # B
 
@@ -9078,7 +9148,8 @@ Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes
 ##### Compte individuel de retraite. Un CIR est constitué pour chaque fonctionnaire afin de permettre l’enregistrement de ses droits à retraite au fur et à mesure de leur carrière et de faciliter l’exercice du droit à l’information sur la retraite.
 
 <!-- p. 243 -->
-<!-- entete-page: CNRACL La Caisse nationale de retraites des agents des collectivités locales (CNRACL) est la caisse de retraite des agents titulaires de la fonction publique territoriale et de la fonction publique hospitalière dont la durée hebdomadaire de travail est d’au minimum 28 heures (voir partie II). -->
+
+CNRACL La Caisse nationale de retraites des agents des collectivités locales (CNRACL) est la caisse de retraite des agents titulaires de la fonction publique territoriale et de la fonction publique hospitalière dont la durée hebdomadaire de travail est d’au minimum 28 heures (voir partie II).
 
 ##### Compensation démographique Mécanisme de solidarité financière entre les différents régimes de retraite. Il a pour objectif de compenser les écarts relatifs aux capacités contributives et aux caractéristiques démographiques de l’ensemble des régimes de retraite de base.
 
@@ -9103,7 +9174,8 @@ Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes
 ##### Durée de liquidation ou durée de services et bonifications Elle est égale à la durée de services réalisés en tant que fonctionnaire, augmenté d’éventuelles bonifications. Pour bénéficier d’une retraite des régimes de la fonction publique, une condition
 
 <!-- p. 244 -->
-<!-- entete-page: minimale de 2 ans de durée de services effectifs est nécessaire pour les fonctionnaires civils et militaires de l’État. Si cette durée n’est pas atteinte, le fonctionnaire est réaffilié rétroactivement au régime général. -->
+
+minimale de 2 ans de durée de services effectifs est nécessaire pour les fonctionnaires civils et militaires de l’État. Si cette durée n’est pas atteinte, le fonctionnaire est réaffilié rétroactivement au régime général.
 
 # F
 
@@ -9136,7 +9208,8 @@ Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes
 ##### Limite d’âge Dans la fonction publique, la limite d’âge est l’âge auquel le fonctionnaire est admis d’office à la retraite, sans décote. Il peut néanmoins poursuivre son activité dans certains cas. Pour les
 
 <!-- p. 245 -->
-<!-- entete-page: fonctionnaires de catégorie sédentaire, cet âge coïncide avec l’âge de la retraite à taux plein pour les salariés du privé, soit entre 65 et 67 ans (67 à partir de la génération née en 1955). -->
+
+fonctionnaires de catégorie sédentaire, cet âge coïncide avec l’âge de la retraite à taux plein pour les salariés du privé, soit entre 65 et 67 ans (67 à partir de la génération née en 1955).
 
 ##### LOLF
 
@@ -9195,7 +9268,8 @@ Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes
 ##### Régimes alignés Régimes ayant choisi, en 1973, de se rapprocher du régime général en adoptant les mêmes règles pour le calcul des droits à retraite. Les régimes alignés regroupent le régime général des salariés, le régime
 
 <!-- p. 247 -->
-<!-- entete-page: des artisans et des commerçants et le régime agricole (pour les salariés agricoles). Ces régimes ont mis en place une « demande unique de retraite » pour simplifier les démarches des assurés ayant relevé de plusieurs d'entre eux. -->
+
+des artisans et des commerçants et le régime agricole (pour les salariés agricoles). Ces régimes ont mis en place une « demande unique de retraite » pour simplifier les démarches des assurés ayant relevé de plusieurs d'entre eux.
 
 ##### Régimes spéciaux Ensemble des régimes de retraite couvrant certaines catégories particulières de salariés du secteur public (régime de retraite des fonctionnaires civils et militaires de l’État et CNRACL) ou parapublic (exemple : régimes de la SNCF, de la RATP, des clercs et employés de notaire, des ouvriers de l'État, de l'Opéra de Paris, de la Banque de France...).
 
@@ -9224,7 +9298,8 @@ Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes
 ##### Dans les régimes de salariés, montant (appelé également « salaire de référence ») servant de base au calcul de la retraite de base. Ce montant correspond à la moyenne des salaires (revalorisés à la date de la retraite) des 25 meilleures années. Le nombre d'années retenues est fixé dans chaque régime en proportion du temps passé dans celui-ci.
 
 <!-- p. 248 -->
-<!-- entete-page: SRE Service des retraites de l’État. Service à compétence nationale rattaché à la direction générale des finances publiques (DGFiP), chargé de liquider les pensions sur la base des informations fournies par les ministères employeurs et de coordonner les acteurs de la chaîne des pensions. -->
+
+SRE Service des retraites de l’État. Service à compétence nationale rattaché à la direction générale des finances publiques (DGFiP), chargé de liquider les pensions sur la base des informations fournies par les ministères employeurs et de coordonner les acteurs de la chaîne des pensions.
 
 ##### Surcote Majoration appliquée au montant de la future pension d'un assuré qui choisit de continuer à travailler après l’atteinte de l’âge d’ouverture des droits et alors qu'il a atteint la durée d'assurance nécessaire pour bénéficier d'une retraite à taux plein.
 

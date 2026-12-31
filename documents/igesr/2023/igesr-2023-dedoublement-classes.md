@@ -324,7 +324,8 @@ en CE1, Note d’Information n° 22.03, DEPP : https://doi.org/10.48464/
 [^9]: 9 Andreu S. et al. (2021). Évaluations repères 2020 de début de CP et de CE1 : baisse des performances par rapport à 2019, notamment en français en CE1, et hausse des écarts selon les secteurs de scolarisation, Note d’Information n° 21.02, DEPP : https://www.education.gouv.fr/evaluations‐reperes‐2020‐de‐debut‐de‐cp‐et‐de‐ce1‐baisse‐des‐performances‐par‐rapport‐ 2019‐notamment‐309156 Crise sanitaire de 2020 et ses suites : que nous apprennent les données de la DEPP ?, Synthèse de la DEPP, n° 5, DEPP, 2022 : https://education.gouv.fr/media/115552/download Andreu S. et al. (2022). Confinement et fermeture des écoles au printemps 2020 : le vécu des familles d’enfants scolarisés en CP et
 
 <!-- p. 16 -->
-<!-- entete-page: Tableau n° 1 : Les perturbations du système éducatif pendant la crise sanitaire -->
+
+Tableau n° 1 : Les perturbations du système éducatif pendant la crise sanitaire
 
 Premier confinement du 17 mars au 11 mai 2020 : les écoles sont fermées.
 
@@ -420,9 +421,10 @@ Dans les autres champs directement liés à la lecture et l’écritur
 Le lexique est évalué dans le cadre des évaluations nationales à travers un champ intitulé « comprendre des mots à l’oral ». Entre 2018 et 2022, les résultats ont baissé sur ce champ en REP+ et en REP comme dans le secteur public hors éducation prioritaire, comme le montre le tableau ci‐dessous. La baisse est plus marquée en REP+ que dans les autres secteurs.
 
 <!-- p. 20 -->
-<!-- entete-page: Tableau n° 3 : Pourcentages d’élèves en réussite aux évaluations nationales de septembre 2018 et 2022 -->
 
 <!-- tableau id=p020-t071 pages=20 -->
+- **Titre** : Tableau n° 3 : Pourcentages d’élèves en réussite aux évaluations nationales de septembre 2018 et 2022
+
 |  |  |  | REP+ | REP | HEP |
 | --- | --- | --- | --- | --- | --- |
 | Lexique | Comprendre des mots à l’oral (CE1) | 2018 | 50,6 % | 60,4 % | 81,3 % |

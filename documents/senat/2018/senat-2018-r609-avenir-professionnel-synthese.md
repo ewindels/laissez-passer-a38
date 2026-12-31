@@ -37,15 +37,15 @@ N° DLC–126  (2017–2018) 2 JUILLET 2018 missions et à devenir des opérateu
 Quant à l’assurance chômage, le texte étend son bénéfice aux démissionnaires et aux indépendants sous de strictes conditions.
 
 <!-- p. 2 -->
-<!-- entete-page: Avenir professionnel Le Gouvernement pourra par décret instaurer un Si la commission partage la philosophie 2 -->
+<!-- entete-page: Avenir professionnel 2 -->
 
-bonus-malus et modifier les règles du cumul allocation-salaire pour lutter contre le recours excessif aux contrats courts. Les contributions salariales à l’assurance chômage seront remplacées par des ressources fiscales dont le montant sera fixé par les lois financières. La négociation de la convention d’assurance chômage par les partenaires sociaux devra respecter le document de cadrage du Premier ministre. Les règles du contrôle des obligations des demandeurs d’emploi sont revues. Plusieurs volets se sont greffés à ce noyau dur :
+Le Gouvernement pourra par décret instaurer un bonus-malus et modifier les règles du cumul allocation-salaire pour lutter contre le recours excessif aux contrats courts. Les contributions salariales à l’assurance chômage seront remplacées par des ressources fiscales dont le montant sera fixé par les lois financières. La négociation de la convention d’assurance chômage par les partenaires sociaux devra respecter le document de cadrage du Premier ministre. Les règles du contrôle des obligations des demandeurs d’emploi sont revues. Plusieurs volets se sont greffés à ce noyau dur :
 
 - la lutte contre les fraudes au détachement et le travail illégal ;
 
 - l’emploi des travailleurs handicapés ;
 
-- la promotion de l’égalité professionnelle entre générale du projet de loi, la méthode suivie par le Gouvernement pour son élaboration apparaît contestable, en raison :
+- la promotion de l’égalité professionnelle entre Si la commission partage la philosophie générale du projet de loi, la méthode suivie par le Gouvernement pour son élaboration apparaît contestable, en raison :
 
 - de l’absence d’évaluation générale, publique et impartiale du système de formation et d’apprentissage actuel ;
 
@@ -121,11 +121,11 @@ La commission s’est opposée à la suppression des cotisations salariales à l
 En troisième lieu, elle s’est opposée au dispositif du bonus-malus proposé par le Gouvernement.
 
 <!-- p. 4 -->
-<!-- entete-page: Avenir professionnel Elle a considéré que le critère des fins de contrat de la négociation de la convention d’assurance 4 -->
+<!-- entete-page: Avenir professionnel 4 -->
 
-pour moduler la contribution des employeurs à l’assurance chômage était peu opérationnel et pénalisant pour de très nombreux secteurs d’activités. En conséquence, elle a supprimé la possibilité offerte au Gouvernement de fixer par décret en Conseil d’État les règles relatives au bonus-malus et celles portant sur le cumul allocation salaire si les négociations de branche n’aboutissent pas. En quatrième lieu, la commission a souhaité renforcer la place du Parlement dans le pilotage de l’assurance chômage.
+Elle a considéré que le critère des fins de contrat pour moduler la contribution des employeurs à l’assurance chômage était peu opérationnel et pénalisant pour de très nombreux secteurs d’activités. En conséquence, elle a supprimé la possibilité offerte au Gouvernement de fixer par décret en Conseil d’État les règles relatives au bonus-malus et celles portant sur le cumul allocation salaire si les négociations de branche n’aboutissent pas. En quatrième lieu, la commission a souhaité renforcer la place du Parlement dans le pilotage de l’assurance chômage.
 
-Le Gouvernement devra en effet lui communiquer le projet de document de cadrage chômage au plus tard quatre mois avant sa fin de validité. Chaque commission compétente pourra s’exprimer sur ce document essentiel, sans préjudice des prérogatives reconnues au Gouvernement.
+Le Gouvernement devra en effet lui communiquer le projet de document de cadrage de la négociation de la convention d’assurance chômage au plus tard quatre mois avant sa fin de validité. Chaque commission compétente pourra s’exprimer sur ce document essentiel, sans préjudice des prérogatives reconnues au Gouvernement.
 
 Enfin, la commission a prévu la remise, avant le 30 juin 2019, d’un rapport d’évaluation intermédiaire sur l’expérimentation « zéro chômage de longue durée », établi par un comité scientifique spécifique, afin d’étudier l’opportunité d’anticiper sa généralisation compte tenu des bons résultats déjà observés.
 

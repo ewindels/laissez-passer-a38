@@ -52,9 +52,10 @@ Synthèse : Répartition des PTZ (2025 et 2024) par zone géographique (effectif
 Ensemble 44 466 199 135 € 64 012 € 33.2% (déclarations arrêtées au 31/03/2026)
 
 <!-- p. 3 -->
-<!-- entete-page: Annexe 1 : Répartition en 2025 des émissions PTZ par type d'opération et zone géographique (effectifs) -->
 
 <!-- tableau id=p003-t070 pages=3 -->
+- **Titre** : Annexe 1 : Répartition en 2025 des émissions PTZ par type d'opération et zone géographique (effectifs)
+
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
 | --- | --- | --- | --- | --- |
 |  | Effectif % colonne % ligne Effectif % colonne % ligne Effectif % colonne % ligne Effectif % colonne % ligne |  |  |  |
@@ -125,9 +126,10 @@ Ensemble 18 991 100.0% 26.0% 14 704 100.0% 20.2% 9 789 100.0% 13.4% 29 422 100.0
 [^27]: 27 433 37.6% 100.0%
 
 <!-- p. 4 -->
-<!-- entete-page: Annexe 1 : Répartition des émissions à compter d'avril 2025 des PTZ par type d'opération et zone géographique (effectifs) -->
 
 <!-- tableau id=p004-t070 pages=4 -->
+- **Titre** : Annexe 1 : Répartition des émissions à compter d'avril 2025 des PTZ par type d'opération et zone géographique (effectifs)
+
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
 | --- | --- | --- | --- | --- |
 |  | Effectif % colonne % ligne Effectif % colonne % ligne Effectif % colonne % ligne Effectif % colonne % ligne |  |  |  |
@@ -198,9 +200,10 @@ Ensemble 16 642 100.0% 25.3% 13 406 100.0% 20.4% 8 913 100.0% 13.6% 26 793 100.0
 [^23]: 23 681 36.0% 100.0%
 
 <!-- p. 5 -->
-<!-- entete-page: Annexe 2 : Répartition en 2025 des émissions PTZ par type d'opération et zone géographique (caractéristiques moyennes) -->
 
 <!-- tableau id=p005-t069 pages=5 -->
+- **Titre** : Annexe 2 : Répartition en 2025 des émissions PTZ par type d'opération et zone géographique (caractéristiques moyennes)
+
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
 | --- | --- | --- | --- | --- |
 |  | Montant Montant Montant Montant Quotité du Montant Quotité du Montant Quotité du Montant Quotité du Montant moyen moyen moyen moyen PTZ moyen PTZ PTZ moyen PTZ PTZ moyen PTZ PTZ moyen PTZ d'opération d'opération d'opération d'opération |  |  |  |
@@ -264,9 +267,10 @@ Ensemble 264 459 € 31% 77 612 € 221 836 € 29% 60 290 € 190 545 € 31% 5
 [^158]: 158 881 € 33.6% 51 575 € 238
 
 <!-- p. 6 -->
-<!-- entete-page: Annexe 2 : Répartition des émissions à compter d'avril 2025 des PTZ par type d'opération et zone géographique (caractéristiques moyennes) -->
 
 <!-- tableau id=p006-t069 pages=6 -->
+- **Titre** : Annexe 2 : Répartition des émissions à compter d'avril 2025 des PTZ par type d'opération et zone géographique (caractéristiques moyennes)
+
 | 2025 | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C | Zone A Zone B1 Zone B2 Zone C |
 | --- | --- | --- | --- | --- |
 |  | Montant Montant Montant Montant Quotité du Montant Quotité du Montant Quotité du Montant Quotité du Montant moyen moyen moyen moyen PTZ moyen PTZ PTZ moyen PTZ PTZ moyen PTZ PTZ moyen PTZ d'opération d'opération d'opération d'opération |  |  |  |
@@ -1021,9 +1025,10 @@ Tranche 1 Tranche 2 Tranche 3 Tranche 4
 # Ensemble DROM (déclarations arrêtées au 31 mars de l'année N+1)
 
 <!-- p. 22 -->
-<!-- entete-page: Annexe 15 (DROM) : Répartition des ménages bénéficiaires de PTZ DROM selon l'âge de l'emprunteur -->
 
 <!-- tableau id=p022-t073 pages=22 -->
+- **Titre** : Annexe 15 (DROM) : Répartition des ménages bénéficiaires de PTZ DROM selon l'âge de l'emprunteur
+
 | âge <=25 25< âge <=35 35< âge <=45 45< âge <=65 65< âge | 2024 › 4 1.4% 93 33.1% 118 42.0% 64 22.8% 2 0.7% | 2025 › 36 4.8% 326 43.5% 275 36.7% 109 14.5% 4 0.5% |
 | --- | --- | --- |
 | Ensemble DOM | 281 100% | 750 100% |

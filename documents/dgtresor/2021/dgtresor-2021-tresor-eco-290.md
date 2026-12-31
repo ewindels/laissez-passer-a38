@@ -42,7 +42,8 @@ Source : Calculs DG Trésor.
 #TrésorEco ● n° 290 ● Septembre 2021 ● p.1 Direction générale du Trésor
 
 <!-- p. 2 -->
-<!-- entete-page: 1. L'innovation, facteur clef de la croissance à long terme -->
+
+# 1. L'innovation, facteur clef de la croissance à long terme
 
 L'innovation est un facteur clef de la croissance et de la compétitivité à long terme. Les activités de recherche et développement (R&D), en ce qu'elles favorisent l'innovation, génèrent des externalités positives, c'est-à-dire des bénéfices pour la collectivité qui ne sont pas pris en compte par les entreprises lorsqu'elles prennent leurs décisions d'investissement en R&D. Sans intervention de l'État, les investissements en R&D des entreprises seraient donc inférieurs à leur optimum social. Le crédit d'impôt recherche (CIR) permet de rehausser le niveau d'investissement en R&D des entreprises privées pour se rapprocher du niveau socialement optimal.
 
@@ -62,12 +63,11 @@ La Commission nationale d'évaluation des politiques d'innovation (CNEPI) a publ
 
 (1) Balcone T. et C. Schweitzer (2019), « La recherche et développement des entreprises françaises au sein de l'Union Européenne : spécificités sectorielles et financement public », Insee Référence. (2) Et cela depuis la transformation du Crédit d'Impôt pour la Compétitivité et l'Emploi (CICE) en allègement de cotisations sociales en 2019.
 
-Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.2 n'aurait pas été réalisée en l'absence du dispositif4. En
+Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.2 de ce rapport confirment le constat déjà mis en avant par le passé d'un effet d'additionnalité du CIR sur la dépense de R&D des entreprises : un euro de CIR génère un euro de dépense de R&D additionnelle, qui n'aurait pas été réalisée en l'absence du dispositif4. En
 
 <!-- p. 3 -->
-<!-- entete-page: de ce rapport confirment le constat déjà mis en avant par le passé d'un effet d'additionnalité du CIR sur la dépense de R&D des entreprises : un euro de CIR génère un euro de dépense de R&D additionnelle, qui s'appuyant sur ces résultats issus de travaux microéconomiques, nous proposons une extension macroéconomique de l'évaluation de l'effet de la réforme du CIR de 2008 à l'économie dans son -->
 
-ensemble (évaluation dite « bouclée »).
+s'appuyant sur ces résultats issus de travaux microéconomiques, nous proposons une extension macroéconomique de l'évaluation de l'effet de la réforme du CIR de 2008 à l'économie dans son ensemble (évaluation dite « bouclée »).
 
 ### Encadré 1 : Rapport d'évaluation du CIR par la CNEPI de 2021
 
@@ -86,7 +86,8 @@ a. « Évaluation du crédit d'impôt recherche », rapport CNEPI, juin 2021. b.
 #TrésorEco ● n° 290 ● Septembre 2021 ● p.3 Direction générale du Trésor
 
 <!-- p. 4 -->
-<!-- entete-page: 2. Le soutien public à la R&D et à l'innovation -->
+
+# 2. Le soutien public à la R&D et à l'innovation
 
 ## 2.1 Justification économique et diversité du soutien public à la R&D privée
 
@@ -109,13 +110,12 @@ volume de R&D « verte » (en augmentant le coût à investir dans la R&D « gri
 Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.4
 
 <!-- p. 5 -->
-<!-- entete-page: innovation (CII)18, dont l'effet macroéconomique n'est -->
 
 ## 2.2 Le crédit d'impôt recherche constitue le principal dispositif de soutien à la R&D en France
 
 La France se caractérise par un soutien public parmi les plus élevés de l'OCDE : en 2017, le financement public à la R&D privée (soutien direct et incitation fiscale) représente 0,4 % du PIB en France contre 0,21 % du PIB aux États-Unis et 0,07 % en Allemagne16.
 
-Mis en place en 1983, le CIR est un dispositif fiscal imputé sur l'impôt sur les sociétés (IS) et calculé sur la base des dépenses de R&D des entreprises17. Avant sa réforme en 2008, le calcul du CIR était basé à la fois sur le volume et sur l'accroissement des dépenses de R&D : le taux appliqué sur le volume des dépenses était de 10 % et celui appliqué à l'accroissement des dépenses de R&D était de 40 % (de plus, un plafond du CIR à 16 M€ par entreprise était instauré). La réforme du CIR de 2008 a supprimé la part calculée sur l'accroissement des dépenses et le CIR n'est désormais calculée que sur le volume à un taux de 30 % jusqu'à 100 M€ puis de 5 % sur le volume additionnel. Après 2008, le dispositif a vu son périmètre et certaines de ses règles évoluer légèrement. En 2013, pour les PME, le CIR est élargi aux dépenses d'innovation, telles les dépenses de conception de prototypes de nouveaux produits. C'est le crédit impôt pas évalué dans le cadre de la présente étude.
+Mis en place en 1983, le CIR est un dispositif fiscal imputé sur l'impôt sur les sociétés (IS) et calculé sur la base des dépenses de R&D des entreprises17. Avant sa réforme en 2008, le calcul du CIR était basé à la fois sur le volume et sur l'accroissement des dépenses de R&D : le taux appliqué sur le volume des dépenses était de 10 % et celui appliqué à l'accroissement des dépenses de R&D était de 40 % (de plus, un plafond du CIR à 16 M€ par entreprise était instauré). La réforme du CIR de 2008 a supprimé la part calculée sur l'accroissement des dépenses et le CIR n'est désormais calculée que sur le volume à un taux de 30 % jusqu'à 100 M€ puis de 5 % sur le volume additionnel. Après 2008, le dispositif a vu son périmètre et certaines de ses règles évoluer légèrement. En 2013, pour les PME, le CIR est élargi aux dépenses d'innovation, telles les dépenses de conception de prototypes de nouveaux produits. C'est le crédit impôt innovation (CII)18, dont l'effet macroéconomique n'est pas évalué dans le cadre de la présente étude.
 
 Entre 2005 et 2019, la DIRDE française est passée de 22,5 Md€ à 32,2 Md€, soit de 1,27 à 1,45 point de PIB (cf. Graphique 2). On constate une hausse des créances de CIR, de 0,1 pt de PIB en 2007 à 0,3 pt de PIB en 2019, dont la plus grande partie a eu lieu entre 2007 et 2008 dès la mise en œuvre de la réforme du CIR, puis une stabilisation des créances en part de PIB depuis 2013.
 
@@ -139,16 +139,15 @@ CIR annuelle de l'État diffère donc des créances de l'année correspondante. 
 
 (19) Dufernez A. S. et al. (2017), « Le modèle macroéconométrique Mésange : réestimation et nouveautés », Document de travail DG Trésor n° 2017-04. (20) Ventilées entre capital et travail proportionnellement à leurs parts respectives dans les dépenses de R&D hors dépenses de fonctionnement.
 
-#TrésorEco ● n° 290 ● Septembre 2021 ● p.5 Direction générale du Trésor composent pour environ 80 % de masse salariale et 20 % de dépenses en capital22. En suivant cette répartition capital/travail des dépenses de R&D des entreprises, la réforme de 2008 peut être modélisée comme une baisse du coût du travail des travailleurs qualifiés de l'ordre de 0,16 pt de PIB23 et d'une baisse du coût du capital de l'ordre de 0,03 pt de PIB24, une fois l'état stationnaire atteint.
+#TrésorEco ● n° 290 ● Septembre 2021 ● p.5 Direction générale du Trésor Une fois montée en charge, la réforme de 2008 du CIR a entraîné une hausse des créances de CIR de 0,19 pt de PIB21, contribuant à baisser le coût de la R&D d'un montant équivalent. Les dépenses en R&D se composent pour environ 80 % de masse salariale et 20 % de dépenses en capital22. En suivant cette répartition capital/travail des dépenses de R&D des entreprises, la réforme de 2008 peut être modélisée comme une baisse du coût du travail des travailleurs qualifiés de l'ordre de 0,16 pt de PIB23 et d'une baisse du coût du capital de l'ordre de 0,03 pt de PIB24, une fois l'état stationnaire atteint.
 
 [^200]: 200 M€/an.
 
 <!-- p. 6 -->
-<!-- entete-page: Une fois montée en charge, la réforme de 2008 du CIR a entraîné une hausse des créances de CIR de 0,19 pt de PIB21, contribuant à baisser le coût de la R&D d'un montant équivalent. Les dépenses en R&D se son ensemble (cf. § 2.1). Pour prendre en compte ces externalités de l'innovation, on fait l'hypothèse que les entreprises ne bénéficiant pas du CIR voient leur productivité du travail augmenter dans une proportion -->
 
 À long terme, la hausse de dépense en R&D se traduit en innovations de produits (hausse de la qualité des biens produits, développement de nouveaux produits) ou de procédé (amélioration de la qualité et de l'efficience des processus de production) qui permettent d'améliorer la productivité des entreprises25. Lopez et Mairesse (2018)26 estiment que la réforme du CIR de 2008 a entraîné une hausse moyenne de 1,7 % de la productivité apparente du travail pour les entreprises bénéficiaires et que la matérialisation de ces effets interviendrait après 5 ans.
 
-L'innovation ne bénéficie toutefois pas uniquement aux entreprises ayant des activités de R&D, mais aussi plus largement, par des effets indirects, à l'économie dans deux fois moindre27 que les bénéficiaires. Cet effet est appliqué aux secteurs pour lesquels l'intensité en R&D, mesurée par le ratio entre la dépense de R&D et la valeur ajoutée du secteur, est supérieure à celle de l'économie française28 (soit les secteurs de l'industrie manufacturière, de l'information et de la communication ainsi que celui des activités spécialisées, scientifiques et techniques).
+L'innovation ne bénéficie toutefois pas uniquement aux entreprises ayant des activités de R&D, mais aussi plus largement, par des effets indirects, à l'économie dans son ensemble (cf. § 2.1). Pour prendre en compte ces externalités de l'innovation, on fait l'hypothèse que les entreprises ne bénéficiant pas du CIR voient leur productivité du travail augmenter dans une proportion deux fois moindre27 que les bénéficiaires. Cet effet est appliqué aux secteurs pour lesquels l'intensité en R&D, mesurée par le ratio entre la dépense de R&D et la valeur ajoutée du secteur, est supérieure à celle de l'économie française28 (soit les secteurs de l'industrie manufacturière, de l'information et de la communication ainsi que celui des activités spécialisées, scientifiques et techniques).
 
 Au total, la réforme du CIR de 2008 induirait une augmentation de 0,35 % de la productivité du travail au niveau de l'ensemble de l'économie, soit la somme des effets directs de l'innovation29 (0,25 %) et des effets de diffusion de l'innovation30 (0,10 %). Ceci peut être modélisé comme une hausse de l'efficience du travail à partir de la 5ème année telle que la productivité apparente du travail augmente de 0,35 % à long terme.
 
@@ -163,7 +162,6 @@ réforme.
 Direction générale du Trésor #TrésorEco ● n° 290 ● Septembre 2021 ● p.6
 
 <!-- p. 7 -->
-<!-- entete-page: ●Un effet positif sur l'activité à moyen terme : à -->
 
 ## 3.2 Impact macroéconomique de la réforme de 2008 du CIR
 
@@ -173,7 +171,7 @@ En prenant en compte le financement (cf. Graphique en première page), la réfor
 
 –0,1 pt de PIB redevenant positif à partir de 5 ans, combinaison d'une lente montée en charge des effets de la R&D sur la productivité et d'un impact négatif à court terme de la baisse des dépenses publiques permettant de financer le CIR.
 
-horizon 2023, soit 15 ans après la mise en place de la réforme, le PIB serait rehaussé de 0,5 pt de PIB, notamment grâce aux effets de l'innovation sur la productivité du travail. L'emploi bénéficierait également de la réforme du CIR puisque, à horizon 2023, près de 30 000 emplois seraient créés.
+●Un effet positif sur l'activité à moyen terme : à horizon 2023, soit 15 ans après la mise en place de la réforme, le PIB serait rehaussé de 0,5 pt de PIB, notamment grâce aux effets de l'innovation sur la productivité du travail. L'emploi bénéficierait également de la réforme du CIR puisque, à horizon 2023, près de 30 000 emplois seraient créés.
 
 ●Un effet positif sur l'activité à long terme, la réforme
 
@@ -189,10 +187,11 @@ Dans ce cadre, la réforme du CIR en 2008 est modélisée par une hausse permane
 
 a. Roeger W., Varga J. et in't J. Veld (2008), "Structural Reforms in the EU: A simulation-based analysis using the QUEST model with endogenous growth", European Economy Economic Paper, 351. D'Auria F., Pagano A., Ratto M. et J. Varga (2009), "A comparison of structural reform scenarios across the EU member states: Simulation-based analysis using the QUEST model with endogenous growth", European Economy - Econ Paper n° 392. b. Un institut de recherche représentatif fixe le niveau de l'emploi de façon à maximiser le profit étant donné le niveau des salaires, les stocks de connaissances disponibles et les coûts d'ajustement associés à l'embauche de nouveaux travailleurs. c. Ce mécanisme ralentit la montée en charge des effets sur le PIB car, l'offre de travail très qualifié étant contrainte, le secteur produisant les biens finaux se retrouve pénalisé par ce mouvement des travailleurs vers la recherche. d. La règle budgétaire assure la neutralité budgétaire des politiques publiques à long terme car la taxe forfaitaire s'ajuste de sorte que la dette atteigne sa cible de long terme.
 
-#TrésorEco ● n° 290 ● Septembre 2021 ● p.7 Direction générale du Trésor modèle macroéconomique NEMESIS, dans le cadre du dernier rapport de la CNEPI en 2021 (cf. Encadré 1), serait près de deux fois plus important. Par ailleurs, les résultats obtenus avec le modèle Mésange et calibrés à l'aide de la littérature économique récente, sont conformes à l'estimation ex ante proposée par la DG Trésor en 2009, qui estimait un impact de la réforme non financée compris entre +0,3 et +0,6 pt de PIB à horizon 15 ans33.
+#TrésorEco ● n° 290 ● Septembre 2021 ● p.7 Direction générale du Trésor Une modélisation ne prenant pas en compte le financement de la réforme suggère qu'un gain de PIB de l'ordre de 0,6 pt de PIB aurait été généré à horizon 15 ans. À titre de comparaison, l'effet estimé par le modèle macroéconomique NEMESIS, dans le cadre du dernier rapport de la CNEPI en 2021 (cf. Encadré 1), serait près de deux fois plus important. Par ailleurs, les résultats obtenus avec le modèle Mésange et calibrés à l'aide de la littérature économique récente, sont conformes à l'estimation ex ante proposée par la DG Trésor en 2009, qui estimait un impact de la réforme non financée compris entre +0,3 et +0,6 pt de PIB à horizon 15 ans33.
 
 <!-- p. 8 -->
-<!-- entete-page: Une modélisation ne prenant pas en compte le financement de la réforme suggère qu'un gain de PIB de l'ordre de 0,6 pt de PIB aurait été généré à horizon 15 ans. À titre de comparaison, l'effet estimé par le Mésange repose largement sur le calibrage du choc d'efficience, réalisé à partir d'une seule évaluation microéconomique, dont le recul temporel est limité34. -->
+
+Mésange repose largement sur le calibrage du choc d'efficience, réalisé à partir d'une seule évaluation microéconomique, dont le recul temporel est limité34.
 
 Les effets de la réforme du CIR seraient donc relativement longs à se matérialiser pleinement. Leur estimation demeure par ailleurs entourée d'une forte incertitude. Outre la modélisation spécifique du secteur de la R&D, présente dans QUEST mais pas dans Mésange, l'évaluation de la réforme par le modèle
 

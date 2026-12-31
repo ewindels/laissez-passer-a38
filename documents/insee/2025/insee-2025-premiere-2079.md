@@ -21,7 +21,8 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: LES SALAIRES DANS LE SECTEUR PRIVÉ EN 2024 -->
+
+LES SALAIRES DANS LE SECTEUR PRIVÉ EN 2024
 
 # Avec le reflux de l’inflation, le pouvoir d’achat des salaires progresse à nouveau
 
@@ -58,14 +59,13 @@ En 2024, l’augmentation des salaires nets en euros courants est moins marqué
 | Ensemble | 3 602 | 3,1 | 1,1 | 2 733 | 2,8 | 0,8 | 100,0 | 2,6 | 52,0 |
 <!-- /tableau -->
 
-Ensemble hors Mayotte et hors apprentis et stagiaires 3 731 3,3 1,2 2 814 2,9 0,9 94,7 2,4 54,1 Ensemble hors Mayotte 3 604 3,1 1,1 2 733 2,8 0,8 99,9 2,6 52,0 Ensemble hors apprentis et stagiaires 3 729 3,3 1,2 2 813 2,9 0,9 94,8 2,4 54,1 des salaires : en euros constants, le salaire net moyen augmente de 0,8 % en 2024, après -1,3 % en 2022 puis -1,0 % en 2023. Ce regain en 2024 permet à peine d’atteindre le niveau de 2019 en euros constants, alors que le pouvoir d’achat des salaires avait augmenté de 0,6 % en moyenne par an entre 1996 et 2019.
+Ensemble hors Mayotte et hors apprentis et stagiaires 3 731 3,3 1,2 2 814 2,9 0,9 94,7 2,4 54,1 Ensemble hors Mayotte 3 604 3,1 1,1 2 733 2,8 0,8 99,9 2,6 52,0 Ensemble hors apprentis et stagiaires 3 729 3,3 1,2 2 813 2,9 0,9 94,8 2,4 54,1 permet le redressement du pouvoir d’achat des salaires : en euros constants, le salaire net moyen augmente de 0,8 % en 2024, après -1,3 % en 2022 puis -1,0 % en 2023. Ce regain en 2024 permet à peine d’atteindre le niveau de 2019 en euros constants, alors que le pouvoir d’achat des salaires avait augmenté de 0,6 % en moyenne par an entre 1996 et 2019.
 
 [^1]: 1 En EQTP. 2 Rémunération moyenne des personnes en place (RMPP). 3 Salariés présents du 1er janvier 2023 au 31 décembre 2024 dans le même établissement et avec la même quotité de travail sur les deux années. 4 Y compris les chefs d'entreprise salariés. Lecture : Entre 2023 et 2024, le salaire net moyen en EQTP de l'ensemble des salariés du privé a augmenté de 0,8 % en euros constants. Champ : France, salariés du privé, y compris alternants, stagiaires et bénéficiaires de contrats aidés, hors salariés de l’agriculture et des particuliers employeurs. Source : Insee, base Tous salariés 2024.
 
 <!-- p. 2 -->
-<!-- entete-page: permet le redressement du pouvoir d’achat 2. Distribution des salaires mensuels nets en équivalent temps -->
 
-# plein (EQTP) en 2024
+2. Distribution des salaires mensuels nets en équivalent temps plein (EQTP) en 2024
 
 effectifs, en milliers d'EQTP
 
@@ -192,9 +192,8 @@ Insee Première l n° 2079 l Octobre 2025
 [^1]: 1 Si on ordonne une distribution, les déciles sont les valeurs qui partagent cette distribution en dix parties d’effectifs égaux et la médiane en deux. Lecture : Entre 1996 et 2024, le 9e décile des salaires nets en EQTP a augmenté de 13,3 % en euros constants et le premier décile de 17,8 %. Champ : France, salariés du privé, y compris alternants, stagiaires et bénéficiaires de contrats aidés, hors salariés de l’agriculture et des particuliers employeurs. Source : Insee, bases Tous salariés, séries longues sur les salaires.
 
 <!-- p. 3 -->
-<!-- entete-page: net moyen est plus élevée dans l’industrie -->
 
-## (+1,1 % en euros constants) que dans le tertiaire (+0,7 %) et la construction (+0,4 %).
+net moyen est plus élevée dans l’industrie (+1,1 % en euros constants) que dans le tertiaire (+0,7 %) et la construction (+0,4 %).
 
 # Encadré - Impacts de l’élargissement du champ aux apprentis et
 

@@ -62,11 +62,10 @@ Les inégalités d’accès à la formation, en particulier entre salariés sur 
 La recherche conduisant à ces travaux a bénéficié du soutien de l’ANR (ANR-18-CE26-0021) Pour plus d’information, se référer au site du programme de recherche Squapin https://squapin. hypotheses.org/
 
 <!-- p. 2 -->
-<!-- entete-page: purement individuelle indépendante des facteurs -->
 
 Précisions sur les données 1
 
-externes. Or, la capacité à aspirer à se former est lar-gement façonnée par le contexte et les interactions avec l’environnement professionnel. Son développe-ment dépend notamment du rapport de l’entreprise à la formation, de son caractère formateur et donc de la manière dont l’univers professionnel offre des res-sources pour explorer un futur teinté de formation.
+purement individuelle indépendante des facteurs externes. Or, la capacité à aspirer à se former est lar-gement façonnée par le contexte et les interactions avec l’environnement professionnel. Son développe-ment dépend notamment du rapport de l’entreprise à la formation, de son caractère formateur et donc de la manière dont l’univers professionnel offre des res-sources pour explorer un futur teinté de formation.
 
 ### L’aspiration à se former est approchée par la question : « Souhaiteriez-vous vous for-mer dans les 5 années à venir ? » présente dans le questionnaire de la première phase du dispositif d’enquête Defis.
 

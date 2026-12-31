@@ -47,13 +47,12 @@ Le 30 avril 2024, la CJUE a précisé qu’un État membre peut imposer une cons
 En outre, quelle que soit la gravité de l’infraction, si une autorité publique nationale est autorisée à accéder à des données d’identité de personnes soupçonnées d’avoir commis des infractions, elle ne doit pas être en mesure de tirer des conclusions précises sur la vie privée des internautes. C’est pourquoi si l’autorité publique a déjà, à deux reprises, mis en relation les données d’identité d’un même abonné avec des informations sur le contenu d’œuvres qu’il aurait piratées, elle ne peut procéder à une troisième mise en indépendante.
 
 <!-- p. 2 -->
-<!-- entete-page: relation de ce type sans y avoir été préalablement autorisée par une juridiction ou une entité administrative -->
 
 # Le traitement de données doit être revu pour être conforme au droit de l’UE
 
 Tirant les conséquences de l’arrêt de la CJUE, et au vu des arguments des associations requérantes, le Conseil d’État juge aujourd’hui que le décret du 5 mars 2010 fixant les règles de traitement des données ne respecte pas le droit de l’Union européenne.
 
-En effet, il n’empêche pas l’Arcom de recevoir des données d’identité des opérateurs internet qui n’auraient pas été conservées de manière cloisonnée, comme l’exige le droit européen en matière de lutte contre des infractions pénales ne présentant pas une particulière gravité. Il autorise également l’Arcom à mettre en relation une troisième fois pour une même personne, les données d’identification des abonnés avec les informations sur les contenus piratés, sans que cette mise en relation soit subordonnée à l’autorisation d’une juridiction ou d’une entité administrative indépendante.
+En effet, il n’empêche pas l’Arcom de recevoir des données d’identité des opérateurs internet qui n’auraient pas été conservées de manière cloisonnée, comme l’exige le droit européen en matière de lutte contre des infractions pénales ne présentant pas une particulière gravité. Il autorise également l’Arcom à mettre en relation une troisième fois pour une même personne, les données d’identification des abonnés avec les informations sur les contenus piratés, sans que cette mise en relation soit subordonnée à l’autorisation d’une juridiction ou d’une entité administrative relation de ce type sans y avoir été préalablement autorisée par une juridiction ou une entité administrative indépendante.
 
 Il ordonne donc au Gouvernement de revoir le décret pour le mettre en conformité avec ces exigences
 
@@ -70,7 +69,8 @@ Décision n° 433539, association la Quadrature du net et autres, du 30 avril 20
 # Pour en savoir plus sur la procédure de réponse graduée et sur l’arrêt de la cour, voir page 3
 
 <!-- p. 3 -->
-<!-- entete-page: La procédure de réponse graduée pour la protection des droits d’auteur -->
+
+La procédure de réponse graduée pour la protection des droits d’auteur
 
 Tout titulaire d'un accès à internet est tenu de veiller à ce que sa connexion ne soit pas utilisée pour reproduire, représenter ou mettre à disposition des œuvres protégées par le droit d'auteur ou un droit voisin sans l'autorisation des titulaires de ces droits (article L. 336-3 du code de la propriété intellectuelle). Pour assurer le respect de cette obligation, la loi confie à l'Autorité de régulation de la communication audiovisuelle et numérique (Arcom) la mise en œuvre d'une procédure dite de « réponse graduée », articulée en trois paliers successifs.
 
