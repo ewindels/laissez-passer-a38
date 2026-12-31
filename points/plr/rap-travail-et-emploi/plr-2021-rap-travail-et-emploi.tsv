@@ -340,6 +340,12 @@ p026-t171	8:3	7.2
 p026-t171	8:4	6.7		
 p026-t171	8:5	7.4		
 p026-t171	8:6	7.8		
+p027-t679	*			edition:2021 indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation point-de-vue:usager programme:p102 unite:pourcentage
+p027-t679	0:2	56.8		exercice:2019 publication:plr statut:realisation
+p027-t679	0:3	50.1		exercice:2020 publication:plr statut:realisation
+p027-t679	0:4	54.5		exercice:2021 publication:plf statut:prevision
+p027-t679	0:5	52		exercice:2021 publication:plr statut:prevision
+p027-t679	0:6	56.9		exercice:2021 publication:plr statut:realisation
 p036-t263	*			budget:budget-general exercice:2021 grandeur:ae unite:euro
 p036-t263	*:2			titre:t3
 p036-t263	*:3			titre:t6

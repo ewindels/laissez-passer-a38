@@ -4492,8 +4492,10 @@ Concernant l’atteinte de l’objectif d’accès à la formation pour les dema
 | › Bac + 2 ou supérieur | 41,3 % | 33,7 % | 46,5 % |
 | › Non renseigné | 3,8 % | 4,4 % | 3,4 % |
 
-- **Source** : rapport d’activité 2025 caisse des dépôts et consignations Le CPF 2025 s’inscrit pleinement dans une logique d’accès et de maintien dans l’emploi, avec une année 2025 marquée par une forte augmentation de la part de formations certifiantes (60% contre 51% en 2024) et une augmentation de la part de la VAE (de 1 à 3%).
+- **Source** : rapport d’activité 2025 caisse des dépôts et consignations
 <!-- /tableau -->
+
+Le CPF 2025 s’inscrit pleinement dans une logique d’accès et de maintien dans l’emploi, avec une année 2025 marquée par une forte augmentation de la part de formations certifiantes (60% contre 51% en 2024) et une augmentation de la part de la VAE (de 1 à 3%).
 
 ### Typologie des dossiers de formation souscrits en 2024 et 2025
 

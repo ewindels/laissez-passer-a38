@@ -32,3 +32,9 @@ valeurs:
   correction-des-variations-climatiques:
     nom: Correction des variations climatiques
     # ce qu'auraient été les émissions ou la consommation avec un climat moyen
+  declarations-prealables-a-l-embauche:
+    nom: "Reprises d'emploi repérées par les déclarations préalables à l'embauche (DPAE)"
+    # l'embauche déclarée, même sans suite ; niveaux non comparables à ceux de la DSN
+  declarations-sociales-nominatives:
+    nom: "Reprises d'emploi repérées par les déclarations sociales nominatives (DSN)"
+    # le contrat qui a eu lieu

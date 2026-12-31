@@ -175,6 +175,11 @@ p019-t538	6:3	3.1
 p019-t538	6:5	3.4		
 p019-t538	6:6	3.6		
 p019-t538	6:7	3.8		
+p022-t345	*			indicateur:taux-de-sortie-dans-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p022-t345	0:2	31.3		edition:2015 exercice:2012 statut:realisation
+p022-t345	0:3	37.3		edition:2015 exercice:2013 statut:realisation
+p022-t345	0:4	41.8		edition:2014 exercice:2014 statut:prevision
+p022-t345	0:5	41.8		edition:2015 exercice:2014 statut:prevision
 p028-t254	*			budget:budget-general etape:plf exercice:2015 grandeur:ae unite:euro
 p028-t254	*:2			titre:t3
 p028-t254	*:3			titre:t6

@@ -398,6 +398,30 @@ p028-t453	7:3	35
 p028-t453	7:4	34.9		
 p028-t453	7:5	35.2		
 p028-t453	7:6	35.9		
+p029-t620	*			point-de-vue:usager programme:p102 publication:plf unite:pourcentage
+p029-t620	*:2			edition:2026 exercice:2023 statut:realisation
+p029-t620	*:3			edition:2026 exercice:2024 statut:realisation
+p029-t620	*:4			edition:2025 exercice:2025 statut:objectif
+p029-t620	*:5			edition:2026 exercice:2026 statut:objectif
+p029-t620	*:6			edition:2026 exercice:2027 statut:objectif
+p029-t620	0:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-a-visee-emploi-direct
+p029-t620	1:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-a-visee-emploi-direct-femmes
+p029-t620	2:*			indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation-a-visee-emploi-direct-hommes
+p029-t620	0:2	65.2		
+p029-t620	0:3	64.9		
+p029-t620	0:4	65		
+p029-t620	0:5	67		
+p029-t620	0:6	69.5		
+p029-t620	1:2	62.5		
+p029-t620	1:3	62.2		
+p029-t620	1:4	62.3		
+p029-t620	1:5	64.3		
+p029-t620	1:6	66.8		
+p029-t620	2:2	67.6		
+p029-t620	2:3	67.3		
+p029-t620	2:4	67.4		
+p029-t620	2:5	69.4		
+p029-t620	2:6	71.9		
 p038-t251	*			budget:budget-general grandeur:ae unite:euro
 p038-t251	*:2			titre:t3
 p038-t251	*:3			titre:t5

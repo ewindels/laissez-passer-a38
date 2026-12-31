@@ -1,0 +1,12 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:compte-personnel-de-formation edition:2019 publication:plf statut:realisation
+p026-t399	*			grandeur:depense unite:euro
+p026-t399	*:1			exercice:2015
+p026-t399	*:2			exercice:2016
+p026-t399	6:*			financeur:opca-et-opco poste:hors-frais-de-gestion situation:non-inscrits-a-france-travail
+p026-t399	14:*			financeur:fpspp situation:inscrits-a-france-travail
+p026-t399	6:1	172000000	1000000	
+p026-t399	6:2	383000000	1000000	
+p026-t399	14:1	121000000	1000000	
+p026-t399	14:2	160000000	1000000	
+p102	font état de plus de [256 000] actions de formation ayant entraîné la mobilisation du CPF	256000		exercice:2017 financeur:opca-et-opco grandeur:actions-de-formation-financees situation:non-inscrits-a-france-travail unite:nombre

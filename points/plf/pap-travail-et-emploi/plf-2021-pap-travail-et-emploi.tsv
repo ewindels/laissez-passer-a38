@@ -211,6 +211,9 @@ p027-t307	8:2	7.5
 p027-t307	8:3	7.8		
 p027-t307	8:5	6		
 p027-t307	8:6	6.7		
+p028-t752	*			edition:2021 indicateur:taux-d-acces-a-l-emploi-6-mois-apres-une-formation point-de-vue:usager programme:p102 publication:plf statut:prevision unite:pourcentage
+p028-t752	0:5	48		exercice:2020
+p028-t752	0:6	54.5		exercice:2021
 p037-t262	*			budget:budget-general etape:plf exercice:2021 grandeur:ae unite:euro
 p037-t262	*:1			titre:t3
 p037-t262	*:2			titre:t6

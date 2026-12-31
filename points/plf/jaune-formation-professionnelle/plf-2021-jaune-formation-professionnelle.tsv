@@ -1,0 +1,15 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:compte-personnel-de-formation edition:2021 publication:plf statut:realisation
+p028-t150	*			grandeur:depense unite:euro
+p028-t150	*:1			exercice:2017
+p028-t150	*:2			exercice:2018
+p028-t150	2:*			financeur:opca-et-opco situation:non-inscrits-a-france-travail
+p028-t150	13:*			financeur:fpspp situation:inscrits-a-france-travail
+p028-t150	2:1	650000000	1000000	
+p028-t150	2:2	740000000	1000000	
+p028-t150	13:1	100000000	1000000	
+p028-t150	13:2	145000000	1000000	
+p095	*			situation:non-inscrits-a-france-travail unite:nombre
+p095	(plus de [389 000] actions en 2018)	389000		exercice:2018 grandeur:entrees-en-formation
+p095	font état de plus de [291 000] actions de formation	291000		exercice:2019 financeur:opca-et-opco grandeur:actions-de-formation-financees
+p095	plus de [372 900] actions de formation (hors demandeurs d'emploi)	372900		exercice:2019 grandeur:entrees-en-formation

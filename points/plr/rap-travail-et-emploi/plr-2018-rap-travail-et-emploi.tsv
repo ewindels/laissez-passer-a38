@@ -311,6 +311,13 @@ p027-t171	7:3	4.4		indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
 p027-t171	7:4	3.4		indicateur:taux-de-retour-a-l-emploi-des-femmes
 p027-t171	7:5	3.5		indicateur:taux-de-retour-a-l-emploi-des-femmes
 p027-t171	7:7	3.6		indicateur:taux-de-retour-a-l-emploi-des-femmes
+p028-t480	*			indicateur:taux-d-acces-a-l-emploi-durable-6-mois-apres-une-formation-prescrite-par-pole-emploi point-de-vue:usager programme:p102 unite:pourcentage
+p028-t480	0:2	30.5		edition:2018 exercice:2016 publication:plr statut:realisation
+p028-t480	0:3	29.6		edition:2018 exercice:2017 publication:plr statut:realisation
+p028-t480	0:4	28.3		edition:2018 exercice:2018 publication:plf statut:prevision
+p028-t480	0:5	28.3		edition:2019 exercice:2018 publication:plf statut:prevision
+p028-t480	0:6	33.2		edition:2018 exercice:2018 publication:plr statut:realisation
+p028-t480	0:7	28.3		edition:2018 exercice:2018 publication:plf statut:objectif
 p036-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
 p036-t255	*:2			titre:t3
 p036-t255	*:3			titre:t6
