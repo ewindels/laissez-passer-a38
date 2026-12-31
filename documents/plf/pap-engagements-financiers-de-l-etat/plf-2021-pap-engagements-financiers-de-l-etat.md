@@ -2349,16 +2349,15 @@ Sources : SGFGAS - DG Trésor - Banque de France - Caisse des dépôts et consi
 <!-- tableau id=p078-t398 pages=78 -->
 - **Titre** : 2. Évolution de la répartition de l'épargne des ménages
 
-|  | Unité | 2016 | 2017* | 2018 | 2019 |
-| --- | --- | --- | --- | --- | --- |
-|  |  | définitif | semi- définitif | semi-définitif | provisoire |
-| › Liquidités | Md€ ( %) | 1 432,4 (32 %) | 1 491,2 (31 %) | 1 559,3 (33 %) | 1 648,7 (31 %) |
-| ›› Épargne contractuelle | Md€ ( %) |  |  |  |  |
-| ››› Obligations | Md€ ( %) | 64,3 (1 %) | 54,5 (1 %) | 45,1 (1 %) | 42,1 (1 %) |
-| ›››› Actions et participations | Md€ ( %) | 1 198,4 (27 %) | 1 217,7 (25 %) | 1 184,7 (25 %) | 1 363,9 (26 %) |
-| ››››› OPCVM généraux | Md€ ( %) | 220,5 (5 %) | 321,5 (7 %) | 272,0 (6 %) | 298,0 (6 %) |
-| ›››››› Assurance-vie | Md€ ( %) | 1 566,6 (35 %) | 1 728,1 (36 %) | 1 697,1 (35 %) | 1 864,1 (36 %) |
-| ›››› Total | Md€ ( %) | 4 482,2 (100 %) | 4 813,0 (100 %) | 4 758,2 (100 %) | 5 216,8 (100 %) |
+|  | Unité | 2016 › définitif › Md€ | 2016 › définitif › % | 2017* › semi- définitif › Md€ | 2017* › semi- définitif › % | 2018 › semi-définitif › Md€ | 2018 › semi-définitif › % | 2019 › provisoire › Md€ | 2019 › provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ ( %) | 1 432,4 | 32 % | 1 491,2 | 31 % | 1 559,3 | 33 % | 1 648,7 | 31 % |
+| Épargne contractuelle | Md€ ( %) | 1 432,4 | 32 % | 1 491,2 | 31 % | 1 559,3 | 33 % | 1 648,7 | 31 % |
+| Obligations | Md€ ( %) | 64,3 | 1 % | 54,5 | 1 % | 45,1 | 1 % | 42,1 | 1 % |
+| Actions et participations | Md€ ( %) | 1 198,4 | 27 % | 1 217,7 | 25 % | 1 184,7 | 25 % | 1 363,9 | 26 % |
+| OPCVM généraux | Md€ ( %) | 220,5 | 5 % | 321,5 | 7 % | 272,0 | 6 % | 298,0 | 6 % |
+| Assurance-vie | Md€ ( %) | 1 566,6 | 35 % | 1 728,1 | 36 % | 1 697,1 | 35 % | 1 864,1 | 36 % |
+| Total | Md€ ( %) | 4 482,2 | 100 % | 4 813,0 | 100 % | 4 758,2 | 100 % | 5 216,8 | 100 % |
 
 - **Note** : * Définitif non encore disponible.
 <!-- /tableau -->

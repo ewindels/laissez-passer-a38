@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p076	*			dispositif:assurance-vie edition:2015 publication:plr statut:realisation unite:euro
+p076	année 2015 à [24,6 milliards d’euros]	24600000000	1000000000	exercice:2015 grandeur:collecte-nette
+p076	après [22,6 milliards d’euros] en 2014	22600000000	1000000000	exercice:2014 grandeur:collecte-nette
+p076	se sont élevés à [1 580 milliards d’euros]	1580000000000	1000000000	exercice:2015 grandeur:encours

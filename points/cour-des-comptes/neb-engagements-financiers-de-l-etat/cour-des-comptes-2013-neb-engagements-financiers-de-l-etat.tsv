@@ -1,0 +1,7 @@
+lieu	position	valeur	facteur	tags
+p057-t233	*			dispositif:assurance-vie edition:2013 grandeur:encours publication:rapport statut:realisation unite:euro
+p057-t233	9:1	1249500000000	1000000	exercice:2009
+p057-t233	9:2	1339900000000	1000000	exercice:2010
+p057-t233	9:3	1357000000000	1000000	exercice:2011
+p057-t233	9:4	1398479000000	1000000	exercice:2012
+p057-t233	9:5	1462713000000	1000000	exercice:2013

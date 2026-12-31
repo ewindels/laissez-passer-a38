@@ -2748,11 +2748,15 @@ Précisions méthodologiques : Pour les sous-indicateurs 1 à 3, il s'agit pour 
 <!-- tableau id=p107-t131 pages=107 -->
 - **Titre** : Évolution de la répartition de l'épargne des ménages
 
-| Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md € (%) | 2006 Réalisation › 738 (23,7) › 246 (7,9) › 40 (1,3) › 697 (22,3) | 2007 Réalisation › 794,5 (25) › 230,8 (7,5) › 41,4 (1,3) › 626,6 (19,7) | 2008 Réalisation › 873 (28,3) › 206 (6,7) › 39 (1,3) › 496 (16,1) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md € (%) | 271 (8,7) | 259,7 (8,2) | 224 (7,3) |
-| Assurance-vie | Md € (%) | 1 125 (36,1) | 1228,6 (38,6) | 1247 (40,4) |
-| Total | Md € | 3 117 | 3 181,6 | 3 086 |
+|  | Unité | 2006 Réalisation › Md € | 2006 Réalisation › % | 2007 Réalisation › Md € | 2007 Réalisation › % | 2008 Réalisation › Md € | 2008 Réalisation › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md € (%) | 738 | 23,7 | 794,5 | 25 | 873 | 28,3 |
+| Épargne contractuelle | Md € (%) | 246 | 7,9 | 230,8 | 7,5 | 206 | 6,7 |
+| Obligations | Md € (%) | 40 | 1,3 | 41,4 | 1,3 | 39 | 1,3 |
+| Actions et participations | Md € (%) | 697 | 22,3 | 626,6 | 19,7 | 496 | 16,1 |
+| OPCVM généraux | Md € (%) | 271 | 8,7 | 259,7 | 8,2 | 224 | 7,3 |
+| Assurance-vie | Md € (%) | 1 125 | 36,1 | 1228,6 | 38,6 | 1247 | 40,4 |
+| Total | Md € | 3 117 |  | 3 181,6 |  | 3 086 |  |
 <!-- /tableau -->
 
 Précisions méthodologiques : Les liquidités comprennent les dépôts transférables, les placements à vues, les livrets A et Bleus, les livrets jeunes, les livrets de développement durable ainsi que les livrets d’épargne populaire, les placements à échéance et les OPCVM monétaires. L'épargne contractuelle est constituée des plans et comptes épargne logement. Les actions et participations regroupent les actions cotées ou non et les autres participations détenues en direct. Sources des données : les données sont issues des comptes financiers trimestriels de la Banque de France. RÉCAPITULATION DES ACTIONS

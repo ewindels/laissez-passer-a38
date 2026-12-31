@@ -2315,18 +2315,20 @@ Sous-indicateurs 3 et 4 : l’unité a été modifiée à l’occasion du PAP 20
 
 Les taux de détention indiqués pour 2014-2016 correspondent ainsi aux taux observés à fin 2014/début 2015 tels que renseignés dans l’enquête « Patrimoine » de 2014-2015. Concernant le taux de détention d’assurance-vie, publié par l’INSEE, l’assurance décès volontaire n’est pas comptabilisée dans le patrimoine, ce qui explique les écarts avec les chiffres publiés dans les précédents PAP. L’actualisation de ces taux ne pourra se faire que lors de la diffusion de la prochaine enquête. L’enquête « Patrimoine », précédemment réalisée tous les six ans, s’inscrit désormais dans un cadre européen avec une périodicité de trois ans. Sources des données : Sous-indicateurs 1 et 2 : simulations à partir des échantillons de revenus de la DGFiP constitués à partir des déclarations fiscales. Sous-indicateurs 3 et 4 : enquête patrimoine de l’INSEE 2014-2015 Sous-indicateurs 5 et 6 : AFG (association française de gestion financière) Sous-indicateur 7 : Banque de France, calculs DG Trésor
 
-<!-- tableau id=p087-t345 pages=87 -->
-- **Titre** : Livret A : Direction du fonds d’épargne de la Caisse des dépôts et consignations Évolution de la répartition de l'épargne des ménages :
+Livret A : Direction du fonds d’épargne de la Caisse des dépôts et consignations
 
-|  | Unité | 2014 définitif | 2015 semi-définitif | 2016 provisoire |
-| --- | --- | --- | --- | --- |
-| Liquidités | Md€ ( %) | 969 (23,5 %) | 988 (23,0 %) | 1 013 (22,0 %) |
-| › Épargne contractuelle | Md€ ( %) | 238 (5,8 %) | 261 (6,1 %) | 279 (6,1 %) |
-| ›› Obligations | Md€ ( %) | 77 (1,9 %) | 66 (1,5 %) | 62 (1,4 %) |
-| ›› Actions et participations | Md€ ( %) | 949 (23,0 %) | 1 012 (23,5 %) | 1 056 (22,9 %) |
-| ›› OPCVM généraux | Md€ ( %) | 283 (6,9 %) | 313 (7,3 %) | 270 (5,9 %) |
-| ›› Assurance-vie | Md€ ( %) | 1 603 (38,9 %) | 1 665 (38,7 %) | 1 921 (41,7 %) |
-| › Total | Md€ ( %) | 4 119 (100 %) | 4 305 (100 %) | 4602 (100 %) |
+<!-- tableau id=p087-t345 pages=87 -->
+- **Titre** : Évolution de la répartition de l'épargne des ménages :
+
+|  | Unité | 2014 définitif › Md€ | 2014 définitif › % | 2015 semi-définitif › Md€ | 2015 semi-définitif › % | 2016 provisoire › Md€ | 2016 provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ ( %) | 969 | 23,5 % | 988 | 23,0 % | 1 013 | 22,0 % |
+| Épargne contractuelle | Md€ ( %) | 238 | 5,8 % | 261 | 6,1 % | 279 | 6,1 % |
+| Obligations | Md€ ( %) | 77 | 1,9 % | 66 | 1,5 % | 62 | 1,4 % |
+| Actions et participations | Md€ ( %) | 949 | 23,0 % | 1 012 | 23,5 % | 1 056 | 22,9 % |
+| OPCVM généraux | Md€ ( %) | 283 | 6,9 % | 313 | 7,3 % | 270 | 5,9 % |
+| Assurance-vie | Md€ ( %) | 1 603 | 38,9 % | 1 665 | 38,7 % | 1 921 | 41,7 % |
+| Total | Md€ ( %) | 4 119 | 100 % | 4 305 | 100 % | 4602 | 100 % |
 <!-- /tableau -->
 
 Commentaires techniques :

@@ -1,0 +1,7 @@
+lieu	position	valeur	facteur	tags
+p048-t367	*			dispositif:assurance-vie edition:2012 grandeur:encours publication:rapport statut:realisation unite:euro
+p048-t367	8:1	1144000000000	1000000	exercice:2008
+p048-t367	8:2	1249500000000	1000000	exercice:2009
+p048-t367	8:3	1339900000000	1000000	exercice:2010
+p048-t367	8:4	1357000000000	1000000	exercice:2011
+p048-t367	8:5	1385500000000	1000000	exercice:2012 mois:novembre

@@ -1,12 +1,43 @@
 lieu	position	valeur	facteur	tags
 *	*			edition:2024 publication:rapport statut:realisation
-p033-t206	*			dispositif:epargne-retraite grandeur:encours unite:euro
-p033-t206	19:1	246000000000	1000000000	exercice:2019
-p033-t206	19:2	269600000000.00003	1000000000	exercice:2020
-p033-t206	19:3	284500000000	1000000000	exercice:2021
-p033-t206	19:4	284500000000	1000000000	exercice:2022
+p033-t206	*			grandeur:encours unite:euro
+p033-t206	*:1			exercice:2019
+p033-t206	*:2			exercice:2020
+p033-t206	*:3			exercice:2021
+p033-t206	*:4			exercice:2022
+p033-t206	0:*			dispositif:placements-financiers-des-menages methode:comptes-financiers-des-menages
+p033-t206	6:*			dispositif:assurance-vie-en-euros methode:comptes-financiers-des-menages
+p033-t206	13:*			dispositif:assurance-vie-en-unites-de-compte methode:comptes-financiers-des-menages
+p033-t206	19:*			dispositif:epargne-retraite
+p033-t206	0:1	5437100000000	1000000000	
+p033-t206	0:2	5665500000000	1000000000	
+p033-t206	0:3	6025000000000	1000000000	
+p033-t206	0:4	5785600000000	1000000000	
+p033-t206	6:1	1697900000000	1000000000	
+p033-t206	6:2	1719100000000	1000000000	
+p033-t206	6:3	1676700000000	1000000000	
+p033-t206	6:4	1470500000000	1000000000	
+p033-t206	13:1	386500000000	1000000000	
+p033-t206	13:2	413100000000	1000000000	
+p033-t206	13:3	484800000000	1000000000	
+p033-t206	13:4	436600000000	1000000000	
+p033-t206	19:1	246000000000	1000000000	
+p033-t206	19:2	269600000000.00003	1000000000	
+p033-t206	19:3	284500000000	1000000000	
+p033-t206	19:4	284500000000	1000000000	
+p034	*			exercice:2023 unite:euro
+p034	a atteint [1 923 Md€] à la fin 2023	1923000000000	1000000000	dispositif:assurance-vie grandeur:encours
+p034	nette positive de [30 Md€] sur les unités	30000000000	1000000000	dispositif:assurance-vie-en-unites-de-compte grandeur:collecte-nette
 p046	d’épargne retraite s’élevait à [292,7 Md€]	292700000000	1000000000	dispositif:epargne-retraite exercice:2023 grandeur:encours unite:euro
 p047	encours totaux ([102,7 Md€])	102700000000	1000000000	dispositif:plan-d-epargne-retraite exercice:2023 grandeur:encours unite:euro
+p065-t422	*			dispositif:assurance-vie exercice:2021 grandeur:taux-de-detention methode:estimation-par-enquete unite:pourcentage
+p065-t422	0:2	22.1		age:moins-de-30
+p065-t422	1:2	33.4		age:30-39
+p065-t422	2:2	38		age:40-49
+p065-t422	3:2	42.3		age:50-59
+p065-t422	4:2	46.4		age:60-69
+p065-t422	5:2	48.2		age:70-et-plus
+p065-t422	6:2	40.5		
 p072	En 2022, [837 815] foyers déduisent	837815		dispositif:plan-d-epargne-retraite exercice:2022 grandeur:beneficiaires-par-annee-de-revenus population:hors-independants unite:foyer-fiscal
 p078-t222	*			exercice:2020 grandeur:beneficiaires-par-annee-de-revenus unite:foyer-fiscal
 p078-t222	0:1	1653457		dispositif:epargne-retraite

@@ -1,0 +1,27 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2016 publication:plf statut:realisation
+p077	*			unite:euro
+p077	([15,7 milliards d’euros] sur les fonds euro	15700000000	1000000000	dispositif:assurance-vie-en-euros exercice:2014 grandeur:collecte-nette
+p077	2014 atteignant [22,6 milliards d’euros]	22600000000	1000000000	dispositif:assurance-vie exercice:2014 grandeur:collecte-nette
+p077	et [6,9 milliards d’euros] en unités de compte	6900000000	1000000000	dispositif:assurance-vie-en-unites-de-compte exercice:2014 grandeur:collecte-nette
+p077	se sont élevés à [1 522 milliards d’euros]	1522000000000	1000000000	dispositif:assurance-vie exercice:2014 grandeur:encours
+p077	sur l’année 2013 ([11,0 milliards d’euros]	11000000000	1000000000	dispositif:assurance-vie exercice:2013 grandeur:collecte-nette
+p087-t466	*			dispositif:assurance-vie grandeur:taux-de-detention methode:estimation-par-enquete unite:pourcentage
+p087-t466	3:2	41.8		exercice:2012
+p087-t466	3:3	41.8		exercice:2013
+p087-t466	3:4	41.8		exercice:2014
+p088-t294	*			methode:comptes-financiers-des-menages
+p088-t294	*:2			exercice:2012 grandeur:encours unite:euro
+p088-t294	*:4			exercice:2013 grandeur:encours unite:euro
+p088-t294	*:6			exercice:2014 grandeur:encours unite:euro
+p088-t294	5:*			dispositif:assurance-vie
+p088-t294	6:*			dispositif:placements-financiers-des-menages
+p088-t294	5:2	1474000000000	1000000000	
+p088-t294	5:3	38.4		exercice:2012 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p088-t294	5:4	1530000000000	1000000000	
+p088-t294	5:5	38.2		exercice:2013 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p088-t294	5:6	1591000000000	1000000000	
+p088-t294	5:7	38.7		exercice:2014 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p088-t294	6:2	3843000000000	1000000000	
+p088-t294	6:4	4008000000000	1000000000	
+p088-t294	6:6	4108000000000	1000000000	

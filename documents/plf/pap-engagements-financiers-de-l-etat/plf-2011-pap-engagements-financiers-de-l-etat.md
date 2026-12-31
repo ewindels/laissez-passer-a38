@@ -2641,11 +2641,15 @@ Précisions méthodologiques : Pour les données 1 à 3, il s'agit pour 2009 des
 <!-- tableau id=p098-t131 pages=98 -->
 - **Titre** : Évolution de la répartition de l'épargne des ménages
 
-| Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md € (%) | 2007 Définitif › 795 (23,9) › 231 (6,9) › 41 (1,2) › 745 (22,4) | 2008 Semi-définitif › 861 (27,9) › 205 (6,6) › 41 (1,3) › 516 (16,7) | 2009 Provisoire › 857 (25,8) › 209 (6,3) › 45 (1,4) › 614 (18,5) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md € (%) | 283 (8,5) | 223 (7,2) | 241 (7,3) |
-| Assurance-vie | Md € (%) | 1 235 (37,1) | 1 244 (40,2) | 1 358 (40,8) |
-| Total | Md € | 3 329 | 3 091 | 3 324 |
+|  | Unité | 2007 Définitif › Md € | 2007 Définitif › % | 2008 Semi-définitif › Md € | 2008 Semi-définitif › % | 2009 Provisoire › Md € | 2009 Provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md € (%) | 795 | 23,9 | 861 | 27,9 | 857 | 25,8 |
+| Épargne contractuelle | Md € (%) | 231 | 6,9 | 205 | 6,6 | 209 | 6,3 |
+| Obligations | Md € (%) | 41 | 1,2 | 41 | 1,3 | 45 | 1,4 |
+| Actions et participations | Md € (%) | 745 | 22,4 | 516 | 16,7 | 614 | 18,5 |
+| OPCVM généraux | Md € (%) | 283 | 8,5 | 223 | 7,2 | 241 | 7,3 |
+| Assurance-vie | Md € (%) | 1 235 | 37,1 | 1 244 | 40,2 | 1 358 | 40,8 |
+| Total | Md € | 3 329 |  | 3 091 |  | 3 324 |  |
 <!-- /tableau -->
 
 Précisions méthodologiques : Les liquidités comprennent les dépôts transférables, les placements à vues, les livrets A et Bleus, les livrets jeunes, les livrets de développement durable, les comptes d’épargne logement ainsi que les livrets d’épargne populaire, les placements à échéance et les OPCVM monétaires. L'épargne contractuelle est constituée principalement des plans d’épargne-logement et des plans d’épargne-populaire. Les actions et participations regroupent les actions, cotées ou non, et les parts sociales détenues en direct par les ménages. L’encours d’assurance-vie correspond aux droits nets des ménages sur les provisions techniques d’assurance-vie dans les comptes des assureurs et des mutuelles. Sources des données : comptes financiers trimestriels de la Banque de France. RÉCAPITULATION DES ACTIONS

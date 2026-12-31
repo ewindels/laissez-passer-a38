@@ -1,0 +1,25 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2018 publication:plf statut:realisation
+p077	*			dispositif:assurance-vie unite:euro
+p077	elle avait atteint [23,5 milliards d’euros]	23500000000	1000000000	exercice:2015 grandeur:collecte-nette
+p077	se sont élevés à [1 634,5 milliards d’euros]	1634500000000	1000000000	exercice:2016 grandeur:encours
+p077	s’établit à [17,1 milliards d’euros]	17100000000.000002	1000000000	exercice:2016 grandeur:collecte-nette
+p086-t478	*			dispositif:assurance-vie grandeur:taux-de-detention methode:estimation-par-enquete territoire:france-metropolitaine unite:pourcentage
+p086-t478	3:2	36.5		exercice:2014
+p086-t478	3:3	36.5		exercice:2015
+p086-t478	3:4	36.5		exercice:2016
+p087-t345	*			methode:comptes-financiers-des-menages
+p087-t345	*:2			exercice:2014 grandeur:encours unite:euro
+p087-t345	*:4			exercice:2015 grandeur:encours unite:euro
+p087-t345	*:6			exercice:2016 grandeur:encours unite:euro
+p087-t345	5:*			dispositif:assurance-vie
+p087-t345	6:*			dispositif:placements-financiers-des-menages
+p087-t345	5:2	1603000000000	1000000000	
+p087-t345	5:3	38.9		exercice:2014 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p087-t345	5:4	1665000000000	1000000000	
+p087-t345	5:5	38.7		exercice:2015 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p087-t345	5:6	1921000000000	1000000000	
+p087-t345	5:7	41.7		exercice:2016 grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p087-t345	6:2	4119000000000	1000000000	
+p087-t345	6:4	4305000000000	1000000000	
+p087-t345	6:6	4602000000000	1000000000	

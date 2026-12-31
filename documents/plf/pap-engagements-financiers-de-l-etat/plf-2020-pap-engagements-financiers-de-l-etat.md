@@ -2273,16 +2273,15 @@ Livret A : Direction du fonds d’épargne de la Caisse des dépôts et consigna
 <!-- tableau id=p080-t452 pages=80 -->
 - **Titre** : 3. Évolution de la répartition de l'épargne des ménages
 
-|  | Unité | 2016 | 2017 | 2018 |
-| --- | --- | --- | --- | --- |
-|  |  | définitif | Semi-définitif | provisoire |
-| › Liquidités | Md€ (%) | 1 432,4 (32%) | 1 498,9 (33%) | 1 520,4 (33%) |
-| ›› Épargne contractuelle | Md€ (%) |  |  |  |
-| ››› Obligations | Md€ (%) | 64,3 (1%) | 58,1 (1%) | 47,5 (1%) |
-| ›››› Actions et participations | Md€ (%) | 1 198,4 (27%) | 1 205,8 (26%) | 1 213,4 (27%) |
-| ››››› OPCVM généraux | Md€ (%) | 220,5 (5%) | 218,1 (5%) | 205 (5%) |
-| ››››› Assurance-vie | Md€ (%) | 1 566,6 (35%) | 1 581,9 (35%) | 1 576,7 (35%) |
-| ››› Total | Md€ (%) | 4 482,2 (100%) | 4 562,8 (100%) | 4 563 (100%) |
+|  | Unité | 2016 › définitif › Md€ | 2016 › définitif › % | 2017 › Semi-définitif › Md€ | 2017 › Semi-définitif › % | 2018 › provisoire › Md€ | 2018 › provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 1 432,4 | 32 % | 1 498,9 | 33 % | 1 520,4 | 33 % |
+| Épargne contractuelle | Md€ (%) | 1 432,4 | 32 % | 1 498,9 | 33 % | 1 520,4 | 33 % |
+| Obligations | Md€ (%) | 64,3 | 1 % | 58,1 | 1 % | 47,5 | 1 % |
+| Actions et participations | Md€ (%) | 1 198,4 | 27 % | 1 205,8 | 26 % | 1 213,4 | 27 % |
+| OPCVM généraux | Md€ (%) | 220,5 | 5 % | 218,1 | 5 % | 205 | 5 % |
+| Assurance-vie | Md€ (%) | 1 566,6 | 35 % | 1 581,9 | 35 % | 1 576,7 | 35 % |
+| Total | Md€ (%) | 4 482,2 | 100 % | 4 562,8 | 100 % | 4 563 | 100 % |
 <!-- /tableau -->
 
 #### Commentaires techniques :

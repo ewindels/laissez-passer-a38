@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+p070	*			edition:2024 exercice:2021 methode:comptes-financiers-des-menages publication:rapport statut:realisation
+p070	l’encours d’assurance-vie ([2 165,5 Md€])	2165500000000	1000000000	dispositif:assurance-vie grandeur:encours unite:euro
+p070	s’élevait à [36 %] de l’ensemble	36		dispositif:assurance-vie grandeur:part-dans-l-epargne-financiere unite:pourcentage
+p070	à hauteur de [1 676,7 Md€]	1676700000000	1000000000	dispositif:assurance-vie-en-euros grandeur:encours unite:euro
+p070	à hauteur de [484,8 Md€]	484800000000	1000000000	dispositif:assurance-vie-en-unites-de-compte grandeur:encours unite:euro

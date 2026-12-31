@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p514	*			dispositif:assurance-vie edition:2018 exercice:2017 publication:rapport statut:realisation
+p514	au total [54] millions de contrats	54000000	1000000	grandeur:contrats unite:nombre
+p514	pour les [37] millions d’épargnants	37000000	1000000	grandeur:titulaires unite:personne

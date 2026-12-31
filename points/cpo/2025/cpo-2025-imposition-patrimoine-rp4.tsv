@@ -1,8 +1,12 @@
 lieu	position	valeur	facteur	tags
-p129-t058	*			grandeur:redevables impot:droits-de-mutation-a-titre-gratuit-par-deces statut:realisation unite:succession
+*	*			statut:realisation
+p129-t058	*			grandeur:redevables impot:droits-de-mutation-a-titre-gratuit-par-deces unite:succession
 p129-t058	2:4	124163		exercice:2018
 p129-t058	2:5	137868		exercice:2019
 p129-t058	2:6	137021		exercice:2020
 p129-t058	2:7	165644		exercice:2021
 p129-t058	2:8	171146		exercice:2022
 p129-t058	2:9	183837		exercice:2023
+p150	*			dispositif:assurance-vie edition:2025 exercice:2025 mois:janvier publication:rapport
+p150	environ [19] millions de Français assuré	19000000	1000000	grandeur:titulaires unite:personne
+p150	était de [2 020 Md€] à la fin	2020000000000	1000000000	grandeur:encours unite:euro

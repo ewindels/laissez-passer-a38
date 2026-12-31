@@ -2859,11 +2859,15 @@ Pour les données 1 à 3, il s'agit pour 2010 des revenus perçus en 2009 et dé
 <!-- tableau id=p098-t154 pages=98 -->
 - **Titre** : Évolution de la répartition de l'épargne des ménages
 
-| Liquidités › Epargne contractuelle › Obligations › Actions et participations | Unité › Md€ (%) | 2008 Définitif › 870 (28,7%) › 198 (6,5%) › 55 (1,8%) › 548 (18,1%) | 2009 Semi-définitif › 868 (26,5%) › 203 (6,2%) › 64 (1,9%) › 675 (20,6%) | 2010 Provisoire › 891 (25,8%) › 209 (6,1%) › 61 (1,8%) › 726 (21%) |
-| --- | --- | --- | --- | --- |
-| OPCVM généraux | Md€ (%) | 175 (5,8%) | 183 (5,6%) | 209 (6%) |
-| Assurance-vie | Md€ (%) | 1 185 (39,1%) | 1 286 (39,2%) | 1 361 (39,4%) |
-| Total | Md€ | 3 032 | 3 279 | 3 457 |
+|  | Unité | 2008 Définitif › Md€ | 2008 Définitif › % | 2009 Semi-définitif › Md€ | 2009 Semi-définitif › % | 2010 Provisoire › Md€ | 2010 Provisoire › % |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Liquidités | Md€ (%) | 870 | 28,7 % | 868 | 26,5 % | 891 | 25,8 % |
+| Epargne contractuelle | Md€ (%) | 198 | 6,5 % | 203 | 6,2 % | 209 | 6,1 % |
+| Obligations | Md€ (%) | 55 | 1,8 % | 64 | 1,9 % | 61 | 1,8 % |
+| Actions et participations | Md€ (%) | 548 | 18,1 % | 675 | 20,6 % | 726 | 21 % |
+| OPCVM généraux | Md€ (%) | 175 | 5,8 % | 183 | 5,6 % | 209 | 6 % |
+| Assurance-vie | Md€ (%) | 1 185 | 39,1 % | 1 286 | 39,2 % | 1 361 | 39,4 % |
+| Total | Md€ | 3 032 |  | 3 279 |  | 3 457 |  |
 <!-- /tableau -->
 
 Précisions méthodologiques

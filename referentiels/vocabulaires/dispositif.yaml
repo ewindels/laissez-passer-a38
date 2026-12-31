@@ -739,6 +739,22 @@ valeurs:
   rupture-conventionnelle-collective:
     nom: Rupture conventionnelle collective
     # par accord collectif validé par l'administration, depuis 2018
+  assurance-vie:
+    nom: "Assurance-vie"
+    # contrats d'assurance en cas de vie et de capitalisation ; ni les contrats en cas de décès seuls, ni l'assurance emprunteur
+  assurance-vie-pep-et-retraite-compris:
+    nom: "Assurance-vie, y compris PEP assurance et contrats de retraite"
+    # la notion de l'Insee Première n° 1361 (enquêtes Patrimoine 1998 à 2010) ; les publications suivantes de l'Insee
+    # comptent à part l'épargne retraite, et leur taux d'assurance-vie est plus bas
+  assurance-vie-hors-epargne-retraite:
+    nom: "Assurance-vie, hors épargne retraite"
+    # supports rachetables, d'après les collectes suivies par l'ACPR
+  assurance-vie-en-euros:
+    nom: "Assurance-vie, supports en euros"
+  assurance-vie-en-unites-de-compte:
+    nom: "Assurance-vie, supports en unités de compte"
+  placements-financiers-des-menages:
+    nom: "Ensemble des placements financiers des ménages"
   epargne-retraite:
     nom: "Épargne retraite supplémentaire (anciens et nouveaux produits)"
   plan-d-epargne-retraite:
