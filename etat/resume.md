@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-130470 anomalies dans 3634 documents : 130468 à examiner, 2 venant de la source (`errata` sans `correct`).
+130470 anomalies dans 3634 documents : 130467 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@
 | `cascade-de-niveaux` | 493 | 0 | 266 |
 | `cellules-indiscernables` | 58 | 0 | 30 |
 | `chevron-seul` | 15920 | 0 | 2158 |
-| `contradiction` | 134 | 2 | 129 |
+| `contradiction` | 133 | 3 | 129 |
 | `couverture-en-titres` | 2683 | 0 | 2683 |
 | `donnee-en-tete` | 221 | 0 | 36 |
 | `en-tete-repete` | 25962 | 0 | 2386 |
