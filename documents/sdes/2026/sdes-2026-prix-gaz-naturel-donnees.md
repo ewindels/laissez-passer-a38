@@ -17,7 +17,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: "Eurostat Gaz résidentiel"
+    tableau: p009-t005
+    imprime: "TAXES NON ENERGETIQUES"
+    motif: "la colonne donne toutes les taxes hors TVA, taxes énergétiques comprises : pour la France en 2025, 20,3 est la somme de la contribution tarifaire d'acheminement (3,8) et de l'accise (16,5) du graphique 2"
 ---
 
 # Graph1
@@ -119,20 +123,19 @@ GRAPHIQUE 4  : décomposition du prix hors TVA du gaz naturel pour les entrepri
 
 En €/MWh PCS (euros courants)
 
-<!-- tableau id=p004-t030 feuille=Graph4 plage=A30:C30 -->
-- **Titre** : Note : les taxes comprennent l’accise du gaz et la Contribution Tarifaire à l’Acheminement (CTA).
+Note : les taxes comprennent l’accise du gaz et la Contribution Tarifaire à l’Acheminement (CTA).
 
-|  |  |
-| --- | --- |
-| Note : les taxes comprennent l’accise du gaz et la contribution tarifaire d’acheminement (CTA). | Source : SDES, enquête transparence des prix du gaz et de l’électricité |
+Note : les taxes comprennent l’accise du gaz et la contribution tarifaire d’acheminement (CTA).
 
-- **Note** : les prix pour la tranche de consommation I5 en 2023 ont été révisés à la hausse du fait d’un problème détecté dans les déclarations à l’enquête. Les chiffres 2023 ne sont donc pas comparables à ceux diffusés dans la publication précédente.
-- **Source** : SDES, enquête Transparence des prix du gaz et de l’électricité
-<!-- /tableau -->
+Source : SDES, enquête transparence des prix du gaz et de l’électricité
+
+Note : les prix pour la tranche de consommation I5 en 2023 ont été révisés à la hausse du fait d’un problème détecté dans les déclarations à l’enquête. Les chiffres 2023 ne sont donc pas comparables à ceux diffusés dans la publication précédente.
+
+Source : SDES, enquête Transparence des prix du gaz et de l’électricité
+
+# Graph5
 
 <!-- tableau id=p005-t002 feuille=Graph5 plage=A2:T7 -->
-- **Titre** : Graph5
-
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | I2 (278 - 2 778 MWh PCS) | 34,5 | 38,0 | 38,5 | 38,1 | 43,4 | 48,8 | 49,7 | 48,2 | 44,4 | 40,3 | 40,3 | 44,0 | 46,5 | 45,1 | 47,5 | 70,0 | 97,0 | 92,4 | 89,2 |
@@ -259,15 +262,9 @@ Sources : SDES, enquête Transparence des prix du gaz et de l'électricité ; Eu
 
 # Eurostat Gaz non résidentiel
 
-<!-- tableau id=p008-t002 feuille="Eurostat Gaz non résidentiel" plage=A2:B2 -->
+<!-- tableau id=p008-t005 feuille="Eurostat Gaz non résidentiel" plage=A5:G320 -->
 - **Titre** : Composantes du prix hors TVA du gaz pour les clients non résidentiels
 
-|  |  |
-| --- | --- |
-| Source | https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_203_C/default/table?lang=fr |
-<!-- /tableau -->
-
-<!-- tableau id=p008-t005 feuille="Eurostat Gaz non résidentiel" plage=A5:G320 -->
 | GEO | PAYS | ANNEE | RESEAU | FOURNITURE | TAXES | PRIX HTVA |
 | --- | --- | --- | --- | --- | --- | --- |
 | AT | Autriche | 2025 | 5,7 | 42,5 | 12,4 | 60,6 |
@@ -585,19 +582,15 @@ Sources : SDES, enquête Transparence des prix du gaz et de l'électricité ; Eu
 | UK | Royaume-Uni | 2019 | 6,6 | 20 | 1,6 | 28,2 |
 | UK | Royaume-Uni | 2018 | #N/A | #N/A | #N/A | #N/A |
 | UK | Royaume-Uni | 2017 | #N/A | #N/A | #N/A | #N/A |
+
+- **Source** : https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_203_C/default/table?lang=fr
 <!-- /tableau -->
 
 # Eurostat Gaz résidentiel
 
-<!-- tableau id=p009-t002 feuille="Eurostat Gaz résidentiel" plage=A2:B2 -->
+<!-- tableau id=p009-t005 feuille="Eurostat Gaz résidentiel" plage=A5:H320 -->
 - **Titre** : Composantes du prix TTC du gaz pour les clients résidentiels
 
-|  |  |
-| --- | --- |
-| Source | https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_202_C/default/table?lang=fr |
-<!-- /tableau -->
-
-<!-- tableau id=p009-t005 feuille="Eurostat Gaz résidentiel" plage=A5:H320 -->
 | GEO | PAYS | ANNEE | RESEAU | FOURNITURE | TAXES NON ENERGETIQUES | TVA | PRIX TTC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AT | Autriche | 2025 | 24,6 | 63 | 16,9 | 20,9 | 125,4 |
@@ -915,4 +908,6 @@ Sources : SDES, enquête Transparence des prix du gaz et de l'électricité ; Eu
 | UK | Royaume-Uni | 2019 | 11,2 | 34,6 | 2,6 | 2,4 | 50,8 |
 | UK | Royaume-Uni | 2018 | 11,6 | 32,9 | 2,3 | 2,3 | 49,1 |
 | UK | Royaume-Uni | 2017 | 13,1 | 30,8 | 1,5 | 2,3 | 47,7 |
+
+- **Source** : https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_202_C/default/table?lang=fr
 <!-- /tableau -->

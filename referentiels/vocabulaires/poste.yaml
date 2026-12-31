@@ -1,6 +1,6 @@
 cle: poste
-sens: un poste du produit d'un impôt ou d'une amende (par mode de recouvrement ou par assiette), du budget d'un organisme, ou des crédits d'un dispositif
-absent: tout le produit, tout le budget ou tous les crédits
+sens: un poste du produit d'un impôt ou d'une amende (par mode de recouvrement ou par assiette), du budget d'un organisme, des crédits d'un dispositif, ou d'un prix
+absent: tout le produit, tout le budget, tous les crédits ou tout le prix
 # Ancien slug « composante », hors vocabulaire. Les transferts à une administration vont dans
 # administration, pas ici.
 valeurs:
@@ -195,3 +195,25 @@ valeurs:
   hors-frais-de-gestion:
     nom: "Hors frais de gestion"
     # toute la dépense, sauf ce que les organismes gestionnaires gardent pour leurs frais
+  reseau:
+    nom: "Réseau"
+    # l'acheminement : transport et distribution
+  reseau-de-distribution:
+    nom: "Réseau de distribution"
+  reseau-de-transport:
+    nom: "Réseau de transport"
+  fourniture:
+    nom: "Fourniture"
+    # l'énergie elle-même et sa commercialisation
+  taxes-hors-tva:
+    nom: "Taxes hors TVA"
+    alias:
+    - Taxes énergétiques
+  contribution-tarifaire-d-acheminement:
+    nom: "Contribution tarifaire d'acheminement"
+    alias:
+    - CTA
+  accise:
+    nom: "Accise"
+  tva:
+    nom: "TVA"

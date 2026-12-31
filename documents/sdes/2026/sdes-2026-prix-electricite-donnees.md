@@ -17,7 +17,16 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: "Graph6"
+    tableau: p006-t004
+    imprime: "Évolution 2023-24"
+    correct: "Évolution 2024-25"
+    motif: "l'onglet « Eurostat élec non résidentiel » donne pour l'UE à 27 181,3 en 2024 et 175,6 en 2025, soit les -3 % de la colonne, que la note de lecture date de 2024 à 2025"
+  - feuille: "Complément"
+    tableau: p007-t001
+    imprime: "2024"
+    motif: "la première rangée « Ensemble », datée de 2024, est celle de 2025 : elle suit les tranches de 2025 et reprend les valeurs 2025 du graphique 4 (34,8 et 96,0) ; la vraie rangée 2024 suit les tranches de 2024"
 ---
 
 # Graph1
@@ -42,10 +51,12 @@ Note : HTT = prix hors toutes taxes ; HTVA = prix hors TVA ; TTC = prix tou
 
 Source : SDES, enquête Transparence des prix du gaz et de l'électricité
 
-<!-- tableau id=p002-t001 feuille="Graph 2" plage=A1:H8 -->
-- **Titre** : Graph 2
+# Graph 2
 
-| Décomposition du prix TTC de l’électricité pour les ménages en France entre 2019 et 2025 › Euros/MWh | Décomposition du prix TTC de l’électricité pour les ménages en France entre 2019 et 2025 › 2019 | Décomposition du prix TTC de l’électricité pour les ménages en France entre 2019 et 2025 › 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+<!-- tableau id=p002-t001 feuille="Graph 2" plage=A1:H8 -->
+- **Titre** : Décomposition du prix TTC de l’électricité pour les ménages en France entre 2019 et 2025
+
+| Euros/MWh | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réseau de distribution | 39,5 | 41,9 | 43,7 | 46,7 | 50,5 | 53,3 | 57,9 |
 | Réseau de transport | 10,8 | 10,9 | 11,2 | 11,2 | 11,5 | 12,0 | 13,8 |
@@ -119,10 +130,9 @@ Graphique 4 : décomposition du prix HTVA de l’électricité pour les entrepri
 
 # Graph5
 
-Évolution du prix hors TVA de l’électricité pour les entreprises en France par niveau de consommation
-
 <!-- tableau id=p005-t003 feuille=Graph5 plage=A3:T8 -->
-- **Titre** : Euros/MWh
+- **Titre** : Évolution du prix hors TVA de l’électricité pour les entreprises en France par niveau de consommation
+- **Unité** : Euros/MWh
 
 | Tranche | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -263,7 +273,7 @@ Sources : SDES, enquête Transparence des prix du gaz et de l’électricité ; 
 <!-- tableau id=p008-t002 feuille="Eurostat élec non résidentiel" plage=A2:G382 -->
 - **Titre** : Composantes du prix hors TVA de l'électricité pour les clients non résidentiels
 
-| Source › GEO | https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_205_C__custom_7067418/default/table?lang=fr › PAYS | ANNEE | RESEAU | FOURNITURE | TAXES HTVA | PRIX HTVA |
+| GEO | PAYS | ANNEE | RESEAU | FOURNITURE | TAXES HTVA | PRIX HTVA |
 | --- | --- | --- | --- | --- | --- | --- |
 | AL | République d'Albanie | 2025 | 57,1 | 74,9 | 0 | 132 |
 | AL | République d'Albanie | 2024 | 55,9 | 73,3 | 0 | 129,2 |
@@ -643,19 +653,15 @@ Sources : SDES, enquête Transparence des prix du gaz et de l’électricité ; 
 | XK | Kosovo | 2019 | 13,6 | 42,9 | 2,6 | 59,1 |
 | XK | Kosovo | 2018 | #N/A | #N/A | #N/A | #N/A |
 | XK | Kosovo | 2017 | #N/A | #N/A | #N/A | #N/A |
+
+- **Source** : https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_205_C__custom_7067418/default/table?lang=fr
 <!-- /tableau -->
 
 # Eurostat élec résidentiel
 
-<!-- tableau id=p009-t002 feuille="Eurostat élec résidentiel" plage=A2:B2 -->
+<!-- tableau id=p009-t005 feuille="Eurostat élec résidentiel" plage=A5:H392 -->
 - **Titre** : Composantes du prix TTC de l'électricité pour les clients résidentiels
 
-|  |  |
-| --- | --- |
-| Source | https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_204_C/default/table |
-<!-- /tableau -->
-
-<!-- tableau id=p009-t005 feuille="Eurostat élec résidentiel" plage=A5:H392 -->
 | GEO | PAYS | ANNEE | RESEAU | FOURNITURE | TAXES HTVA | TVA | PRIX TTC |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AL | République d'Albanie | 2025 | 74,9 | 23 | 0 | 19,6 | 117,5 |
@@ -1045,4 +1051,6 @@ Sources : SDES, enquête Transparence des prix du gaz et de l’électricité ; 
 | XK | Kosovo | 2019 | 34,2 | 19,4 | 2,5 | 4,5 | 60,6 |
 | XK | Kosovo | 2018 | 25,4 | 29,1 | 1,5 | 4,5 | 60,5 |
 | XK | Kosovo | 2017 | 25,4 | 30,6 | 1,8 | 8 | 65,8 |
+
+- **Source** : https://ec.europa.eu/eurostat/databrowser/view/NRG_PC_204_C/default/table
 <!-- /tableau -->

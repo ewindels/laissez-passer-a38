@@ -438,3 +438,69 @@ valeurs:
     nom: "Paris, zone 13 de l'Olap"
   paris-zone-olap-14:
     nom: "Paris, zone 14 de l'Olap"
+  zone-euro:
+    nom: "Zone euro"
+  albanie:
+    nom: "Albanie"
+  autriche:
+    nom: "Autriche"
+  belgique:
+    nom: "Belgique"
+  bosnie-herzegovine:
+    nom: "Bosnie-Herzégovine"
+  bulgarie:
+    nom: "Bulgarie"
+  chypre:
+    nom: "Chypre"
+  croatie:
+    nom: "Croatie"
+  estonie:
+    nom: "Estonie"
+  georgie:
+    nom: "Géorgie"
+  grece:
+    nom: "Grèce"
+  islande:
+    nom: "Islande"
+  kosovo:
+    nom: "Kosovo"
+  lettonie:
+    nom: "Lettonie"
+  liechtenstein:
+    nom: "Liechtenstein"
+  lituanie:
+    nom: "Lituanie"
+  luxembourg:
+    nom: "Luxembourg"
+  malte:
+    nom: "Malte"
+  montenegro:
+    nom: "Monténégro"
+  norvege:
+    nom: "Norvège"
+  pologne:
+    nom: "Pologne"
+  portugal:
+    nom: "Portugal"
+  roumanie:
+    nom: "Roumanie"
+  royaume-uni:
+    nom: "Royaume-Uni"
+  serbie:
+    nom: "Serbie"
+  slovaquie:
+    nom: "Slovaquie"
+  slovenie:
+    nom: "Slovénie"
+  turquie:
+    nom: "Turquie"
+  ukraine:
+    nom: "Ukraine"
+  macedoine-du-nord:
+    nom: "Macédoine du Nord"
+    alias:
+    - Macédoine
+  moldavie:
+    nom: "Moldavie"
+    alias:
+    - Moldova
