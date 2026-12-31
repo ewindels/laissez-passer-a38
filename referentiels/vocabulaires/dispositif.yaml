@@ -787,3 +787,13 @@ valeurs:
   pere:
     nom: "Plan d'épargne retraite entreprises (PERE)"
     # l'ancien produit d'avant la loi Pacte, pas le PER obligatoire
+  heures-supplementaires-et-complementaires:
+    nom: "Heures supplémentaires et complémentaires (la rémunération elle-même)"
+    # les salariés à temps complet et à temps partiel ensemble ; `heures-supplementaires` ne vise que le temps complet
+  heures-complementaires:
+    nom: "Heures complémentaires des salariés à temps partiel (la rémunération elle-même)"
+  exoneration-heures-supplementaires-tepa-part-salariale:
+    nom: "Exonération des heures supplémentaires et complémentaires (loi TEPA), cotisations salariales"
+  exoneration-heures-supplementaires-tepa-part-patronale:
+    nom: "Exonération des heures supplémentaires et complémentaires (loi TEPA), déduction patronale"
+    # toutes les entreprises ; à partir de septembre 2012, seules les plus petites : `deductions-heures-supplementaires`

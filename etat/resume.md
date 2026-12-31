@@ -4,7 +4,7 @@
 
 ## Points
 
-- 576466 points dans 1090 documents ; 421812 valeurs distinctes, dont 110236 imprimées plus d'une fois.
+- 577198 points dans 1094 documents ; 422525 valeurs distinctes, dont 110253 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
