@@ -1301,25 +1301,6 @@ Provence-Alpes-Côte-d’Azur
 
 Pays de la Loire régionale de santé peut les réunir pour définir les modalités d’élaboration du projet de PTA et, le cas échéant, désigne l’opérateur. En 2018, deux tiers des projets sont à l’initiative des professionnels des dispositifs d’appui à la coordination préexistants et un tiers à l’initiative des professionnels de santé de ville.
 
-[^4]: 4 250 498
-
-[^3]: 3 520 508
-
-[^2]: 2 991 757
-
-[^2]: 2 786 000
-
-[^1]: 1 341 429
-
-[^518]: 518 021
-
-[^1]: 1 181 442
-
-[^1]: 1 000 000 100 000
-
-[^518]: 518 021
-
-[^270]: 270 000
 
 <!-- p. 31 -->
 
@@ -1877,9 +1858,6 @@ On constate une diminution du nombre de réseaux de cancérologie en 2018. Les b
 | Total | 44 | 39 | 31 | 14 446 287 | 11 451 047 | 8 973 017 |
 <!-- /tableau -->
 
-[^2]: 2 508 535 553 979 553 979
-
-[^40]: 40 000
 
 <!-- p. 35 -->
 
@@ -2588,13 +2566,6 @@ visant à renforcer la dynamique initiée en matière
 
 400
 
-[^1]: 1 300
-
-[^1]: 1 200
-
-[^1]: 1 100
-
-[^1]: 1 000
 
 <!-- p. 53 -->
 

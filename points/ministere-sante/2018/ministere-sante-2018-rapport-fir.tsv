@@ -1,0 +1,18 @@
+lieu	position	valeur	facteur	tags
+p078-t104	*			financeur:fonds-d-intervention-regional unite:euro
+p078-t104	*:4			etape:execution exercice:2018 grandeur:ae
+p078-t104	*:5			etape:execution exercice:2018 grandeur:cp
+p078-t104	13:*			dispositif:praticien-territorial-de-medecine-generale
+p078-t104	18:*			dispositif:praticien-territorial-de-medecine-ambulatoire
+p078-t104	19:*			dispositif:praticien-isole-a-activite-saisonniere
+p078-t104	20:*			dispositif:praticien-territorial-medical-de-remplacement
+p078-t104	13:2	2241231		exercice:2016 grandeur:depense statut:realisation
+p078-t104	13:3	2494325		etape:execution exercice:2017 grandeur:cp
+p078-t104	13:4	2072534		
+p078-t104	13:5	2009756		
+p078-t104	18:4	120562		
+p078-t104	18:5	112247		
+p078-t104	19:4	20427		
+p078-t104	19:5	20427		
+p078-t104	20:4	4658		
+p078-t104	20:5	4658		

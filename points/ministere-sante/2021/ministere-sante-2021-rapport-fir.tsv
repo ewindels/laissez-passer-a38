@@ -1,0 +1,22 @@
+lieu	position	valeur	facteur	tags
+p093-t118	*			etape:execution exercice:2021 financeur:fonds-d-intervention-regional unite:euro
+p093-t118	*:3			grandeur:ae
+p093-t118	*:4			grandeur:cp
+p093-t118	146:*			dispositif:praticien-territorial-de-medecine-generale
+p093-t118	150:*			dispositif:praticien-territorial-de-medecine-ambulatoire
+p093-t118	151:*			dispositif:praticien-isole-a-activite-saisonniere
+p093-t118	152:*			dispositif:praticien-territorial-medical-de-remplacement
+p093-t118	153:*			dispositif:quatre-cents-medecins
+p093-t118	155:*			dispositif:contrat-de-debut-d-exercice
+p093-t118	146:3	2100000	1000000	
+p093-t118	146:4	2100000	1000000	
+p093-t118	150:3	300000	1000000	
+p093-t118	150:4	300000	1000000	
+p093-t118	151:3	0	1000000	
+p093-t118	151:4	0	1000000	
+p093-t118	152:3	600000	1000000	
+p093-t118	152:4	600000	1000000	
+p093-t118	153:3	2500000	1000000	
+p093-t118	153:4	2500000	1000000	
+p093-t118	155:3	600000	1000000	
+p093-t118	155:4	600000	1000000	

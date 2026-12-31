@@ -1736,7 +1736,7 @@ Les résultats à date, le cas échéant :
 
 Les perspectives L’agence, en accord avec les acteurs prévoit de consolider la mise en place du SAS en Sarthe en 2022 par la mobilisation des crédits nationaux, l’application de l’avenant 9 de la convention médicale et l’inscription des médecins dans la plateforme digiltale. De même, en Vendée, le premier décroché en mode SAS est programmé pour début septembre 2022. Enfin, vont démarrer en 2022, les travaux d’accompagnement des deux derniers départements, le Maine-et-Loire et la Mayenne.
 
-[^446]: 446 décisions de consultations chez un professionnel de santé ont été prises.
+446 décisions de consultations chez un professionnel de santé ont été prises.
 
 <!-- p. 61 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->
@@ -2051,11 +2051,11 @@ d’une part de toute action visant à améliorer la prise en compte des attente
 
 Répartition des dépenses au sein de la mission 5
 
-[^7]: 7 % Formation des représentants des usagers
+7 % Formation des représentants des usagers
 
-[^53]: 53 % Autres Mission 5
+53 % Autres Mission 5
 
-[^40]: 40 % Recueil de la parole des usagers et citoyens
+40 % Recueil de la parole des usagers et citoyens
 
 <!-- p. 73 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2021 -->

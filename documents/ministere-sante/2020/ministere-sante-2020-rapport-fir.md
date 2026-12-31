@@ -1477,7 +1477,7 @@ générés par des restructurations engagées par les établissements. Ces besoi
 
 financière d’un emprunt bancaire contracté par la structure pour la construction de la cité hospitalière du même nom.
 
-[^54]: 54 % du budget de la mission 4 soit 15,2 M€ ont été attribués, dans le cadre d’aide à la contractualisation (ex. crédits AC), — Au CHU de Martinique (13,3 M€), pour soutenir la politique
+54 % du budget de la mission 4 soit 15,2 M€ ont été attribués, dans le cadre d’aide à la contractualisation (ex. crédits AC), — Au CHU de Martinique (13,3 M€), pour soutenir la politique
 
 <!-- p. 61 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2020 61 -->

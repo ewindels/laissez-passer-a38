@@ -184,3 +184,7 @@ valeurs:
   permis-de-conduire:
     nom: "Permis de conduire"
     # toutes catégories
+  medecine:
+    nom: "Études de médecine"
+  odontologie:
+    nom: "Études d'odontologie"

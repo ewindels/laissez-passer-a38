@@ -1,5 +1,13 @@
 lieu	position	valeur	facteur	tags
-p537-t210	*			exercice:2015 impot:impot-sur-le-revenu statut:realisation
+*	*			statut:realisation
+p250	*			categorie-sociale:medecins-liberaux
+p250	adhérents pour une aide globale de [32,7 M€], soit	32700000	1000000	dispositif:option-demographie exercice:2015 grandeur:depense unite:euro
+p250	dépense cumulée de [63,4 M€] à fin 2010	63400000	1000000	dispositif:majoration-des-honoraires-en-zone-deficitaire grandeur:depense periode:2007-2010 unite:euro
+p250	premier dispositif comptait [2 351] médecins adhérents	2351		dispositif:option-demographie exercice:2015 grandeur:beneficiaires mois:decembre unite:personne
+p251	*			dispositif:cesp-et-praticiens-territoriaux grandeur:depense unite:euro
+p251	a beaucoup crû, de [8,3 M€] en 2013	8300000	1000000	exercice:2013
+p251	en 2013 à [20,4 M€] en 2015	20400000	1000000	exercice:2015
+p537-t210	*			exercice:2015 impot:impot-sur-le-revenu
 p537-t210	*:1			grandeur:cout unite:euro
 p537-t210	*:2			grandeur:beneficiaires unite:nombre
 p537-t210	22:*			dispositif:quotient-familial

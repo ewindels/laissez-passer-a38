@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
-p022-t168	*			exercice:2021 grandeur:patients-sans-medecin-traitant statut:realisation
+*	*			statut:realisation
+p022-t168	*			exercice:2021 grandeur:patients-sans-medecin-traitant
 p022-t168	*:1			unite:personne
 p022-t168	*:2			calcul:part
 p022-t168	1:*			sexe:hommes
@@ -37,3 +38,9 @@ p022-t168	10:1	335000
 p022-t168	10:2	5.6		
 p022-t168	11:1	228000		
 p022-t168	11:2	5.7		
+p048	*			exercice:2022 grandeur:contrats mois:janvier unite:nombre
+p048	(CNAM) recense [4 651] contrats incitatifs en cours	4651		dispositif:aides-demographiques-de-l-assurance-maladie
+p048	[1 999] contrats, aide	1999		dispositif:contrat-d-aide-a-l-installation-des-medecins
+p048	[120] contrats, aide	120		dispositif:contrat-de-solidarite-territoriale-pour-les-medecins
+p048	[2 446] contrats, aide	2446		dispositif:contrat-de-stabilisation-et-de-coordination-des-medecins
+p048	[86] contrats, aide	86		dispositif:contrat-de-transition-pour-les-medecins

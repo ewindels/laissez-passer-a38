@@ -44,3 +44,6 @@ valeurs:
     # gestionnaire de Mon compte formation, qui paie les organismes de formation depuis novembre 2019
   non-renseigne:
     nom: "Financeur non renseigné"
+  fonds-d-intervention-regional:
+    nom: "Fonds d'intervention régional (FIR)"
+    # le fonds que gèrent les agences régionales de santé

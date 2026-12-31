@@ -203,9 +203,11 @@ Sur les 955 CESP offerts en 2023-2024, 240 contrats concernent la région Ile-de
 
 35,9 % des CESP en odontologie concernent la région Ile-de-France.
 
-Sur les 5 dernières campagnes, toutes disciplines confondues pour les étudiants et internes, la progression du nombre de CESP offerts au niveau national est de + 22,1 %. Le nombre de contrats offerts est parfois quasiment le même selon la région. Si on observe le nombre de CESP offerts en médecine, quel que soit le cycle, deux régions enregistrent de fortes variations, + 59,3 % % pour l’Ile-de-France et + 137,1 % pour la Réunion. A l’inverse, la région Grand-Est enregistre la plus forte baisse (- 26,5 %). En odontologie, l’Ile-de-France a 3 fois plus de contrats offerts en 2023-2024 qu’en 2019-2020. Tableau 3 : Evolution du nombre de CESP offerts selon les régions sur les cinq dernières campagnes
+Sur les 5 dernières campagnes, toutes disciplines confondues pour les étudiants et internes, la progression du nombre de CESP offerts au niveau national est de + 22,1 %. Le nombre de contrats offerts est parfois quasiment le même selon la région. Si on observe le nombre de CESP offerts en médecine, quel que soit le cycle, deux régions enregistrent de fortes variations, + 59,3 % % pour l’Ile-de-France et + 137,1 % pour la Réunion. A l’inverse, la région Grand-Est enregistre la plus forte baisse (- 26,5 %). En odontologie, l’Ile-de-France a 3 fois plus de contrats offerts en 2023-2024 qu’en 2019-2020.
 
 <!-- tableau id=p009-t413 pages=9 -->
+- **Titre** : Tableau 3 : Evolution du nombre de CESP offerts selon les régions sur les cinq dernières campagnes
+
 | Région | Evolution 2019/2020 / 2023-2024 (en %) › Médecine › Etudiants / Etudiants de 2d cycle | Evolution 2019/2020 / 2023-2024 (en %) › Médecine › Internes / Etudiants de 3è cycle | Evolution 2019/2020 / 2023-2024 (en %) › Médecine › Ensemble | Evolution 2019/2020 / 2023-2024 (en %) › Odontologie › Etudiants / Etudiants de 2d cycle | Evolution 2019/2020 / 2023-2024 (en %) › Odontologie › Internes / Etudiants de 3è cycle | Evolution 2019/2020 / 2023-2024 (en %) › Odontologie › Ensemble | Ensemble étudiants |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône Alpes | 5,9 | 6,7 | 6,3 | 0,0 | 0,0 | 0,0 | 4,9 |
@@ -350,9 +352,11 @@ Sur les trois dernières campagnes, en médecine, l’ensemble des régions enre
 
 <!-- p. 16 -->
 
-Toutes disciplines confondues, en France métropolitaine, deux régions enregistrent les plus fortes évolutions, il s’agit de la Bourgogne-Franche Comté, avec une augmentation de 129,4 % (+ 22 candidats) et la région PACA, avec + 96 %, soit 24 candidats de plus. Avec la Normandie, l’Auvergne-Rhône-Alpes sont les deux régions pour lesquelles le nombre de candidats sélectionnés a diminué, avec respectivement – 17,4 % et -5,6 %, du fait de l’odontologie pour cette dernière. Tableau 7 : Répartition régionale et évolution des candidats sélectionnés de la campagne 2023-2024
+Toutes disciplines confondues, en France métropolitaine, deux régions enregistrent les plus fortes évolutions, il s’agit de la Bourgogne-Franche Comté, avec une augmentation de 129,4 % (+ 22 candidats) et la région PACA, avec + 96 %, soit 24 candidats de plus. Avec la Normandie, l’Auvergne-Rhône-Alpes sont les deux régions pour lesquelles le nombre de candidats sélectionnés a diminué, avec respectivement – 17,4 % et -5,6 %, du fait de l’odontologie pour cette dernière.
 
 <!-- tableau id=p016-t168 pages=16 -->
+- **Titre** : Tableau 7 : Répartition régionale et évolution des candidats sélectionnés de la campagne 2023-2024
+
 | Régions | Médecine › Etudiants de 2ème cycle | Médecine › Etudiants 3ème cycle | Médecine › Total | Médecine › Evolution entre 2020-2023 (%) | Odontologie › Etudiants de 2ème cycle | Odontologie › Etudiants 3ème cycle | Odontologie › Total | Odontologie › Evolution entre 2020-2023 (%) | Ensemble › Etudiants de 2ème cycle | Ensemble › Etudiants 3ème cycle | Ensemble › Total | Ensemble › Evolution entre 2020-2023 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes | 31 | 23 | 54 | 3,8 | 14 |  | 14 | -30,0 | 45 | 23 | 68 | -5,6 |
@@ -423,9 +427,11 @@ Au vu de l’augmentation constatée des contrats signés sur les trois dernièr
 
 <!-- p. 19 -->
 
-En 2023-2024, cette part est de 68,8 % pour la médecine. Pour l’odontologie, c’est différent, si elle avait en début de dispositif plus de contrats signés que de contrats offerts, aujourd’hui c’est l’inverse, seule la moitié (52,1 %) des contrats offerts sont signés. La proportion relevée pour les étudiants de 2ème cycle en médecine est élevée, ils représentent 80,9 %, contre 53,4 % pour le troisième cycle. Sur l’ensemble des contrats offerts et signés depuis le début du dispositif, c’est donc près de 75 % de contrats signés en second cycle et la moitié en troisième cycle. Tableau 9 : Part des CESP signés sur les CESP offerts
+En 2023-2024, cette part est de 68,8 % pour la médecine. Pour l’odontologie, c’est différent, si elle avait en début de dispositif plus de contrats signés que de contrats offerts, aujourd’hui c’est l’inverse, seule la moitié (52,1 %) des contrats offerts sont signés. La proportion relevée pour les étudiants de 2ème cycle en médecine est élevée, ils représentent 80,9 %, contre 53,4 % pour le troisième cycle. Sur l’ensemble des contrats offerts et signés depuis le début du dispositif, c’est donc près de 75 % de contrats signés en second cycle et la moitié en troisième cycle.
 
 <!-- tableau id=p019-t204 pages=19 -->
+- **Titre** : Tableau 9 : Part des CESP signés sur les CESP offerts
+
 | Discipline et statut › Campagnes | Médecine › Etudiants / Etudiants de 2d cycle | Médecine › Internes / Etudiants de 3è cycle | Médecine › Total | Odontologie › Etudiants / Etudiants de 2d cycle | Odontologie › Internes / Etudiants de 3è cycle | Odontologie › Total | Ensemble › Etudiants / Etudiants de 2d cycle | Ensemble › Internes / Etudiants de 3è cycle | Ensemble › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010-2011 | 52,0 | 22,5 | 37,3 |  |  |  | 52,0 | 22,5 | 37,3 |
@@ -522,15 +528,16 @@ Au 31 décembre 2024, 2 490 contrats CESP sont en cours.  Près de la moitié de
 
 Aide à la lecture : 21,6 % des allocataires actuels du CESP sont des étudiants (2e ou 3e cycle) de médecine inscrits en 2023-2024 »
 
-4 contrats issus de la première campagne (2010-2011), soit 0,2 % de l’ensemble des contrats, sont toujours en cours au 31 décembre 2024 et seraient donc proches du terme de leur formation (complément de formation, report de soutenance de thèse, …) et ainsi du bénéfice de l’allocation mensuelle. Tableau 12 : Distribution des allocataires au 31 décembre 2024 selon l’année d’inscription et proportion selon l’année d’inscription
+4 contrats issus de la première campagne (2010-2011), soit 0,2 % de l’ensemble des contrats, sont toujours en cours au 31 décembre 2024 et seraient donc proches du terme de leur formation (complément de formation, report de soutenance de thèse, …) et ainsi du bénéfice de l’allocation mensuelle.
 
 <!-- tableau id=p023-t546 pages=23 -->
+- **Titre** : Tableau 12 : Distribution des allocataires au 31 décembre 2024 selon l’année d’inscription et proportion selon l’année d’inscription
+
 | Discipline et année d'inscription | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | Total | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Médecine | 4 | 4 | 8 | 9 | 25 | 53 | 78 | 122 | 166 | 160 | 173 | 330 | 491 | 538 | 2 161 | 86,8 |
 | Odontologie |  |  |  |  | 1 | 1 | 11 | 15 | 25 | 8 | 14 | 68 | 100 | 86 | 329 | 13,2 |
-| Nombre total | 4 | 4 | 8 | 9 | 26 | 54 | 89 | 137 | 191 | 168 | 187 | 398 | 591 | 624 | 2 490 |  |
-| d'allocataires |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 100 |
+| Nombre total d’allocataires | 4 | 4 | 8 | 9 | 26 | 54 | 89 | 137 | 191 | 168 | 187 | 398 | 591 | 624 | 2 490 | 100 |
 | Part (en %) | 0,2 | 0,2 | 0,3 | 0,4 | 1,0 | 2,2 | 3,6 | 5,5 | 7,7 | 6,7 | 7,5 | 16,0 | 23,7 | 25,1 | 100 |  |
 <!-- /tableau -->
 
@@ -666,9 +673,11 @@ On observe un accroissement de la part des femmes au sein des allocataires de CE
 
 Quel que soit le DES, 90,3 % d’entre eux concerne la spécialité de médecine générale (90,9 % pour les hommes et 90 % chez les femmes).
 
-Sur les près de 10 % restants, la psychiatrie compte 23 allocataires (1,6 % des femmes, 1,6 % des hommes), suivie de la médecine d’urgence, avec 15 étudiants (1 % des femmes et 0,8 % des hommes), la gynécologie-obstétrique, avec 13 étudiants (1 % des femmes et 0,5 % des hommes), la gériatrie (11 étudiants, avec 1 % des femmes et 0,5 % des hommes) et l’ophtalmologie, avec 10 étudiants (0,5 % des femmes et 0,9 % des hommes). Les autres spécialités comptent moins de 10 étudiants. Tableau 16 : Répartition des étudiants de troisième cycle par spécialité
+Sur les près de 10 % restants, la psychiatrie compte 23 allocataires (1,6 % des femmes, 1,6 % des hommes), suivie de la médecine d’urgence, avec 15 étudiants (1 % des femmes et 0,8 % des hommes), la gynécologie-obstétrique, avec 13 étudiants (1 % des femmes et 0,5 % des hommes), la gériatrie (11 étudiants, avec 1 % des femmes et 0,5 % des hommes) et l’ophtalmologie, avec 10 étudiants (0,5 % des femmes et 0,9 % des hommes). Les autres spécialités comptent moins de 10 étudiants.
 
 <!-- tableau id=p029-t311 pages=29 -->
+- **Titre** : Tableau 16 : Répartition des étudiants de troisième cycle par spécialité
+
 | Discipline /niveaux /spécialités | Discipline /niveaux /spécialités | Discipline /niveaux /spécialités | Femmes | Femmes | Hommes | Hommes | Ensemble | Ensemble | % sans les non renseignés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Dermatologie et vénérologie | 2 | 1,1 | 1 | 0,7 | 3 | 0,9 | 1,2 |
@@ -820,9 +829,11 @@ S’agissant des CESP en médecine, 23 % des allocataires sont en Ile-de-France.
 
 <!-- p. 33 -->
 
-3.7 Durée de contrat des allocataires Au 31 décembre 2024, toutes disciplines et statuts confondus, les étudiants et internes perçoivent une allocation depuis 3,6 ans en moyenne. Cette durée est légèrement plus faible pour les étudiants en odontologie (3,1 ans), ces derniers étant entrés dans le dispositif plus tardivement (2013-2014) mais également car certains étudiants sont en cycle cours. S’agissant des CESP en médecine, les étudiants de 3ème cycle enregistrent une durée moyenne de contrat de 4 ans et les étudiants de 2ème cycle, de 1,6 an. Tableau 18 : Répartition des CESP selon la durée dans le contrat au 31 décembre 2024
+3.7 Durée de contrat des allocataires Au 31 décembre 2024, toutes disciplines et statuts confondus, les étudiants et internes perçoivent une allocation depuis 3,6 ans en moyenne. Cette durée est légèrement plus faible pour les étudiants en odontologie (3,1 ans), ces derniers étant entrés dans le dispositif plus tardivement (2013-2014) mais également car certains étudiants sont en cycle cours. S’agissant des CESP en médecine, les étudiants de 3ème cycle enregistrent une durée moyenne de contrat de 4 ans et les étudiants de 2ème cycle, de 1,6 an.
 
 <!-- tableau id=p033-t226 pages=33 -->
+- **Titre** : Tableau 18 : Répartition des CESP selon la durée dans le contrat au 31 décembre 2024
+
 | Campagnes et durée dans le contrat | Campagnes et durée dans le contrat | Campagnes et durée dans le contrat | Etudiants 2ème cycle | CESP Médecine | CESP Médecine › Etudiants 3ème cycle | CESP Médecine › Etudiants 3ème cycle | CESP Médecine › Total | CESP Médecine › Total | CESP Médecine › % | CESP Médecine › % | Etudiants 2ème cycle | CESP odontologie | CESP odontologie | CESP odontologie › Etudiants › 3ème cycle | CESP odontologie › Total | CESP odontologie › Total | CESP odontologie › % | CESP | Ensemble CESP › CESP | Ensemble CESP › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010-2011 |  | 14 - 15 ans |  |  |  | 4 |  | 4 | 0,2 |  |  |  |  |  |  |  |  |  | 4 | 0,2 |

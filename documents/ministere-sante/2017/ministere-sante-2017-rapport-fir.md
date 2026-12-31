@@ -2121,13 +2121,6 @@ rémunération destinés à favoriser la mobilité et l’adap-tation des person
 
 15  Celles-ci peuvent comprendre des dépenses d’investissement dans les conditions et dans la limite d’un montant fixées par arrêté des ministres chargés de la santé, de la sécurité sociale, du budget, des personnes âgées et des personnes handicapées
 
-[^1]: 1 300
-
-[^1]: 1 200
-
-[^1]: 1 100
-
-[^1]: 1 000
 
 <!-- p. 51 -->
 

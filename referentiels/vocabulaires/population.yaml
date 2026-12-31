@@ -109,3 +109,7 @@ valeurs:
     nom: "Grandes sections en REP"
   grandes-sections-en-rep-plus:
     nom: "Grandes sections en REP+"
+  etudiants-de-deuxieme-cycle:
+    nom: "Étudiants de deuxième cycle"
+  etudiants-de-troisieme-cycle:
+    nom: "Étudiants de troisième cycle, internes compris"

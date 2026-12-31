@@ -736,15 +736,15 @@ Répartition des dépenses au sein de  la mission 1
 
 que des risques environnementaux
 
-[^7]: 7 % Prévention des traumatismes, des handicaps et de la perte d’autonomie
+7 % Prévention des traumatismes, des handicaps et de la perte d’autonomie
 
-[^7]: 7 % Actions de pilotage régional et soutien
+7 % Actions de pilotage régional et soutien
 
-[^45]: 45 % Promotion de la santé, éducation à la santé et prévention des maladies et des comportements à risque ainsi
+45 % Promotion de la santé, éducation à la santé et prévention des maladies et des comportements à risque ainsi
 
-[^22]: 22 % Prévention et gestion des situations sanitaires exceptionnelles
+22 % Prévention et gestion des situations sanitaires exceptionnelles
 
-[^18]: 18 % Dépistage et le diagnostic de maladies transmissibles
+18 % Dépistage et le diagnostic de maladies transmissibles
 
 <!-- p. 33 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
@@ -1601,7 +1601,7 @@ mutualisés : démarches qualité, PAI, SI, permanence des soins, qualité de vi
 
 - Lancement et accompagnement des territoires candidats à une démarche plus intégrée.
 
-[^165]: 165 K€ alloués à la FHF pour trois ans (2022-2024) — Constitution d’une mission d’ingénierie ; — Diagnostic des coopérations existantes
+165 K€ alloués à la FHF pour trois ans (2022-2024) — Constitution d’une mission d’ingénierie ; — Diagnostic des coopérations existantes
 
 <!-- p. 59 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
@@ -2048,7 +2048,7 @@ LES MAISONS MÉDICALES DE GARDE (MMG)
 
 Pour maintenir une offre de soins sur les territoires de permanence des soins, et encourager les médecins à participer au tour de garde malgré l’érosion de la démographie médicale, les médecins sont incités à se regrouper autour d’un projet de MMG. Nous pouvons citer comme exemple le projet mené dans le département du Jura où une MMG a ouvert à proximité du CH de Dole. Un autre projet a vu le jour également en 2022 porté par la structure SOS médecins de Sens. Les médecins se sont organisés pour assurer une activité SOS et une activité de consultations de soins non programmés au sein d’une MMG. Le montage a permis de renforcer la réponse aux besoins de la population. En 2023, une expérimentation a démarré avec l’emploi d’IDEL qui assurent des actes en amont afin que les médecins puissent accueillir en consultation plus de patients (activité à 15 000 passages/an). Les MMG sont au nombre de 12 en 2022. Le coût global de fonctionnement s’élève à 803 K€. Une MMG de plus en Haute Saône a été accompagnée au démarrage pour un montant de 15 K€.
 
-[^35]: 35 % astreintes MMG, 26 % actes y compris delta MM et 8 % astreintes MM ;
+35 % astreintes MMG, 26 % actes y compris delta MM et 8 % astreintes MM ;
 
 <!-- p. 72 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
@@ -2615,11 +2615,11 @@ Voir l’annexe n°2 détaillant tous les changements de nomenclature de la miss
 
 Répartition des dépenses au sein de la mission 5
 
-[^15]: 15 % Formation des représentants des usagers
+15 % Formation des représentants des usagers
 
-[^38]: 38 % Autres Mission 5
+38 % Autres Mission 5
 
-[^47]: 47 % Recueil de la parole des usagers et citoyens
+47 % Recueil de la parole des usagers et citoyens
 
 <!-- p. 92 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->

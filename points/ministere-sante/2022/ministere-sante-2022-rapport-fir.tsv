@@ -1,0 +1,19 @@
+lieu	position	valeur	facteur	tags
+p116-t230	*			etape:execution exercice:2022 financeur:fonds-d-intervention-regional unite:euro
+p116-t230	*:3			grandeur:ae
+p116-t230	*:4			grandeur:cp
+p116-t230	160:*			dispositif:praticien-territorial-de-medecine-generale
+p116-t230	163:*			dispositif:praticien-territorial-de-medecine-ambulatoire
+p116-t230	164:*			dispositif:praticien-territorial-medical-de-remplacement
+p116-t230	165:*			dispositif:quatre-cents-medecins
+p116-t230	167:*			dispositif:contrat-de-debut-d-exercice
+p116-t230	160:3	900000	1000000	
+p116-t230	160:4	900000	1000000	
+p116-t230	163:3	100000	1000000	
+p116-t230	163:4	100000	1000000	
+p116-t230	164:3	400000	1000000	
+p116-t230	164:4	400000	1000000	
+p116-t230	165:3	2200000	1000000	
+p116-t230	165:4	2300000	1000000	
+p116-t230	167:3	2000000	1000000	
+p116-t230	167:4	2000000	1000000	

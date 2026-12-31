@@ -1085,11 +1085,11 @@ Si, au terme du délai accordé par l'agence régionale de santé, les mesures n
 | --- | --- | --- | --- | --- |
 | Mission 1 | 1.1 | Actions de pilotage régional et de soutien dans le domaine de la prévention et de l'observation en santé, de l'évaluation des programmes de santé et de la diffusion des bonnes pratiques | 52,55 | 52,00 |
 | › | 1.1.1 | Actions relatives au pilotage de la santé publique | 12,85 | 13,23 |
-| ›› | 1.1.2 | Actions de soutien et partenariat | 16,26 | 17,93 |
-| ›› | 1.1.3 | Actions de veille et de surveillance sanitaire | 2,49 | 2,16 |
-| ›› | 1.1.4 | Evaluation, expertises, études et recherches | 15,05 | 13,68 |
-| ›› | 1.1.5 | Pôles régionaux de compétence (PRC) | 5,90 | 4,99 |
-| › | 1.2 | Actions en matière de promotion de la santé, d'éducation à la santé et de prévention des maladies, des comportements à risque ainsi que des risques environnementaux, en particulier d'éducation thérapeutique des patients | 348,38 | 341,50 |
+| › | 1.1.2 | Actions de soutien et partenariat | 16,26 | 17,93 |
+| › | 1.1.3 | Actions de veille et de surveillance sanitaire | 2,49 | 2,16 |
+| › | 1.1.4 | Evaluation, expertises, études et recherches | 15,05 | 13,68 |
+| › | 1.1.5 | Pôles régionaux de compétence (PRC) | 5,90 | 4,99 |
+|  | 1.2 | Actions en matière de promotion de la santé, d'éducation à la santé et de prévention des maladies, des comportements à risque ainsi que des risques environnementaux, en particulier d'éducation thérapeutique des patients | 348,38 | 341,50 |
 | › | 1.2.1 | Dépistage néonatal de la surdité | 1,92 | 1,92 |
 | › | 1.2.2 | Education thérapeutique du patient | 80,16 | 82,45 |
 | › | 1.2.3 | Vaccinations : financement des dispositifs assurant la mise en œuvre des compétences sanitaires recentralisées | 19,10 | 18,90 |
@@ -1108,167 +1108,162 @@ Si, au terme du délai accordé par l'agence régionale de santé, les mesures n
 | › | 1.2.16 | Prévention des autres maladies chroniques | 4,41 | 4,58 |
 | › | 1.2.17 | Prévention des risques liés à l'environnement: protection des eaux | 1,54 | 1,47 |
 | › | 1.2.18 | Prévention des risques liés à l'environnement: habitat, milieux intérieurs | 4,83 | 7,37 |
-| › | 1.2.19 1.2.20 1.2.21 1.2.22 1.2.23 1.2.24 1.2.25 1.2.26 1.2.27 1.2.28 1.2.29 1.2.30 1.2.31 1.2.32 1.2.33 1.3 1.3.1 1.3.2 1.3.3 1.3.4 1.3.5 1.3.6 1.3.7 1.4 1.4.1 1.5 | Prévention des risques liés à l'environnement: autres risques, dont environnement extérieur | 8,42 | 8,37 |
-|  |  | Prévention des risques liés au travail | 0,09 | 0,04 |
-|  |  | Promotion de la santé des populations en difficulté | 33,88 | 37,95 |
-|  |  | Périnatalité et petite enfance | 9,77 | 8,78 |
-| › |  | Lutte contre les traumatismes et les violences | 1,60 | 2,19 |
-| › |  | Projets pilotes accompagnement des patients | 1,57 | 2,14 |
-| › |  | Expérimentation jeune en souffrance psychique | 0,75 | 0,42 |
-| › |  | Expérimentation vaccination contre la grippe par les pharmaciens | 2,07 | 2,32 |
-| › |  | Centres régionaux de dépistage néonatal | 7,88 | 9,00 |
-| › |  | Actions de prévention à destination des enfants, des adolescents et des jeunes | 15,09 | 13,74 |
-| › |  | Actions de lutte contre les addictions (hors fonds de lutte contre les addictions) | 2,40 | 2,47 |
-| › |  | Actions de lutte contre les addictions (fonds de lutte contre les addictions) | 25,55 | 20,79 |
-| › |  | Dépistage néonatal (déficit en MCAD) | 1,32 | 1,22 |
-| › |  | Prise en charge du psychotraumatisme | 2,27 | 3,27 |
-| › |  | Service sanitaire en santé | 1,46 | 0,65 |
-| › |  | Actions destinées à assurer le dépistage et le diagnostic de maladies transmissibles | 135,55 | 161,13 |
-| › |  | COREVIH | 17,10 | 17,46 |
-| › |  | Centre d'information, de dépistage et de diagnostic des infections sexuellement transmissibles (CIDDIST) (exercices antérieurs à | 0,00 | 0,00 |
-| › |  | 2016) |  |  |
-| › |  | SIDA, IST et hépatites: financement des autres activités | 15,12 | 17,30 |
-| › |  | Tuberculose: financement des dispositifs assurant la mise en œuvre des compétences sanitaires recentralisées | 29,82 | 31,20 |
-| › |  | Tuberculose: financement des autres activités | 1,00 | 0,76 |
-| › |  | Centre de dépistage anonyme et gratuit (CDAG) (exercices antérieurs à 2016) | 0,11 | 0,11 |
-| › |  | Centre gratuit d'information, de dépistage et de diagnostic (CeGIDD) | 87,52 | 94,31 |
-| › |  | Actions mises en œuvre dans le cadre de la prévention et de la gestion des situations sanitaires exceptionnelles | 5,51 | 4,08 |
-| › |  | Financement d'actions de gestion des urgences et d'événements sanitaires exceptionnels | 5,51 | 4,08 |
-| › |  | Actions de prévention des traumatismes, des handicaps et de la perte d'autonomie | 86,33 | 68,38 |
-|  | 1.5.1 1.5.2 1.5.3 1.6 1.7 1.8 | Expérimentations relatives aux médicaments dans les EHPAD | 0,00 | 0,00 |
-|  |  | Consultations mémoires | 62,46 | 62,48 |
-|  |  | Prévention des handicaps et de la perte d'autonomie | 6,32 | 5,89 |
-|  |  | Autres Mission 1 | 16,92 | 1,67 |
-| › |  | Autres Mission 1 (médico-social) | 0,63 | 0,51 |
-| › |  | COVID-19 |  |  |
-| › Mission 2 | 2.1 2.1.1 2.1.2 2.1.3 2.1.4 2.1.5 2.1.6 2.1.7 2.1.8 2.1.9 2.1.10 2.1.11 2.1.12 2.1.13 2.2 2.2.1 2.2.2 2.2.3 2.2.4 2.3 2.3.1 | Développement des parcours de santé coordonnés et des modes d'exercice dont l'objectif est d'expérimenter de nouvelles pratiques, organisations ou coopérations entre structures sanitaires et médico-sociales et les professionnels de santé, en particulier grâce aux systèmes d'information en santé | 145,77 | 125,10 |
-| › |  | Télémédecine | 29,38 | 27,00 |
-| › |  | Télémédecine - expérimentations article 36 LFSS 2014- actes (protégé) | 5,72 | 5,30 |
-| › |  | Télémédecine - expérimentations article 36 LFSS 2014-forfaits structures (protégé) | 7,86 | 0,57 |
-| › |  | Coordination des parcours de soins en cancérologie - volet libéraux | 0,78 | 0,67 |
-| › |  | Plateformes territoriales d'appui à la coordination des parcours de soins | 42,21 | 48,41 |
-| › |  | Diversification des modes d'exercice des professionnels hospitaliers et libéraux | 0,81 | 1,35 |
-| › |  | Centres spécialisés et intégrés de prise en charge de l'obésité sévère | 2,37 | 2,36 |
-| › |  | Maisons de naissance | 1,33 | 1,52 |
-| › |  | Expérimentation douleur chronique | 0,00 | 0,00 |
-| › |  | Expérimentation OBEPEDIA | 0,53 | 0,63 |
-| › |  | Services numériques d'appui à la coordination polyvalente | 42,18 | 26,98 |
-| › |  | Communautés professionnelles territoriales de santé (CPTS) | 5,56 | 5,41 |
-| › |  | Organisations innovantes | 7,04 | 4,89 |
-| › |  | Réseaux de santé mentionnés à l'article L.6321-1 | 135,64 | 126,44 |
-| › |  | Dispositifs spécifiques régionaux-cancérologie | 10,18 | 10,57 |
-| › |  | Dispositifs spécifiques régionaux-périnatalité | 15,32 | 14,48 |
-| › |  | Réseaux monothématiques (incl. Prestations dérogatoires) | 48,02 | 45,15 |
-| › |  | Réseaux pluri thématiques | 62,12 | 56,24 |
-| › |  | Actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre sanitaire | 516,41 | 519,04 |
-| › |  | Structures de prises en charge des adolescents | 28,09 | 28,28 |
-| › | 2.3.2 2.3.3 2.3.4 2.3.5 2.3.6 2.3.7 2.3.8 2.3.9 2.3.10 2.3.11 2.3.12 2.3.13 2.3.14 2.3.15 2.3.16 2.3.17 2.3.18 2.3.19 2.3.20 2.3.21 2.3.22 2.3.23 2.3.24 2.3.25 2.3.26 2.3.27 2.3.28 2.4 | Equipes mobiles de soins palliatifs | 140,65 | 144,67 |
-|  |  | Equipe Ressource Régionale de Soins Palliatifs Pédiatriques | 4,64 | 4,73 |
-|  |  | Equipe de liaison en addictologie | 56,24 | 56,20 |
-|  |  | Pratique de soins en cancérologie | 83,53 | 86,38 |
-|  |  | Pratique de soins en cancérologie - volet libéraux | 3,19 | 3,85 |
-| › |  | Psychologues et assistants sociaux hors plan cancer | 20,81 | 21,92 |
-| › |  | Equipes mobiles de gériatrie | 87,28 | 90,11 |
-| › |  | Groupe de qualité entre pairs | 2,65 | 2,57 |
-| › |  | Actions de coopération internationale (outre-mer) | 0,04 | 0,04 |
-| › |  | Médecins correspondants SAMU | 6,70 | 6,66 |
-| › |  | Carences ambulancières | 38,99 | 40,28 |
-| › |  | Postes d'assistants spécialistes - Plan cancer | 2,16 | 2,16 |
-| › |  | Postes médicaux partagés - Plan cancer | 0,00 | 0,00 |
-| › |  | Unités consultations dédiées pour personnes en situation de handicap | 7,19 | 6,96 |
-| › |  | CREX | 0,00 | 0,00 |
-| › |  | PNSP : retour d'expérience dont PEC (conciliation médicamenteuse) | 2,56 | 2,68 |
-| › |  | PNSP - simulation en santé | 3,06 | 3,75 |
-| › |  | PNSP : Structures régionales d'appui à la qualité et la sécurité des soins | 6,37 | 5,01 |
-| › |  | PNSP : Revue de morbi-mortalité pluriprofessionnelles ville-hôpital et réduction des événements indésirables graves | 0,00 | 0,00 |
-| › |  | PNSP : Réduction des évènements indésirables graves | 0,15 | 0,14 |
-| › |  | Prise en charge des infections ostéo-articulaires (dont RCP) | 0,57 | 0,21 |
-| › |  | Filières accident vasculaire cérébral | 4,43 | 4,57 |
-| › |  | Expérimentations relatives à la prise en charge de l'insufisances rénale chronique terminale (IRCT) | 2,10 | 2,13 |
-| › |  | Expérimentations relatives aux hébergements pour patients | 0,55 | 0,58 |
-| › |  | Unités de coordination d'oncogériatrie (UCOG) | 4,00 | 3,64 |
-| › |  | Soutien à la structuration du secteur des transports sanitaires | 1,32 | 0,52 |
-| › |  | Aide financière des transporteurs sanitaires au titre de la garde ambulancière - Mesure transitoire | 9,14 | 0,95 |
-| › |  | Actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale, particulièrement lorsque la complexité et l'urgence des situations le nécessitent | 183,94 | 161,11 |
-| › | 2.4.1 2.4.2 2.4.3 2.4.4 2.4.5 2.4.6 2.4.7 2.4.8 2.4.9 2.4.10 2.4.11 2.4.12 2.4.13 2.4.14 2.4.15 2.4.16 2.4.17 2.5 2.5.1 2.5.2 2.6 2.6.1 2.7 2.8 | Plan Alzheimer ou Unités cognitives comportementales | 0,00 | 0,00 |
-|  |  | Personnes âgées en risque de perte d'autonomie | 1,45 | 0,12 |
-|  |  | Plan personnalisé de santé (PAERPA) : PPS |  |  |
-|  |  | (protégé) |  |  |
-|  |  | Personnes âgées en risque de perte d'autonomie autre (PAERPA) : autres que PPS (protégé) | 21,78 | 20,19 |
-| › |  | Unités d'hébergements renforcées en EHPAD | 0,00 | 0,05 |
-| › |  | Unités cognitives comportementales | 0,00 | 0,00 |
-| › |  | Groupe d'entraide mutuelle (GEM) | 41,04 | 42,37 |
-| › |  | Pôles d'activités et de soins adaptés (PASA) en | 0,00 | 0,00 |
-| › |  | EHPAD |  |  |
-| › |  | Equipe spécialisée Alzheimer (ESA) en EHPAD | 0,00 | 0,00 |
-| › |  | Plateforme de répit | 0,02 | 0,02 |
-| › |  | MAIA | 85,95 | 76,10 |
-| › |  | Accompagnement des aidants (dont SPASAD) | 4,77 | 4,43 |
-| › |  | Professionnalisation des SAAD | 1,74 | 0,75 |
-| › |  | Habitat inclusif PA | 1,32 | 0,38 |
-| › |  | Habitat inclusif PH | 5,88 | 3,00 |
-| › |  | SI suivi des décisions d'orientation des CDAPH en ESMS | 0,45 | 0,18 |
-| › |  | Emploi accompagné PH | 10,27 | 9,51 |
-| › |  | Généralisation du forfait hébergement temporaire en sortie d'hôpital | 8,97 | 4,01 |
-| › |  | Actions favorisant un exercice pluridisciplinaire et regroupé des professionnels de santé | 9,40 | 12,13 |
-| › |  | Exercices pluridisciplinaire et regroupé des professionnels de santé | 9,05 | 11,88 |
-| › |  | Démarches d'appui aux fédérations régionales et plateforme nationale programme PACTE | 0,35 | 0,25 |
-| › |  | Actions des centres périnataux de proximité mentionnés à l'article R. 6123-50, en vue d'améliorer la qualité et la sécurité des soins | 23,90 | 23,03 |
-| › |  | Centres périnataux de proximité | 23,90 | 23,03 |
-| › |  | Autres Mission 2 (sanitaire) | 98,11 | 55,76 |
-| › |  | Autres Mission 2 (médico-social) | 16,22 | 14,53 |
-| › Mission 3 | 3.1 | Rémunérations forfaitaires versées en application de l'article R. 6315-6 aux médecins qui participent à la permanence des soins | 159,58 | 155,40 |
-| ›› | 3.1.1 | Astreintes en ville | 83,58 | 79,42 |
-| ›› | 3.1.2 | Participation au financement de la régulation | 62,41 | 62,42 |
-| ›› | 3.1.3 | Structures de régulation libérale | 6,02 | 6,17 |
-| ›› | 3.1.4 | Actes financés dans le cadre de l'expérimentation relative à la permanence des soins ambulatoires (PDSA) | 7,57 | 7,40 |
-| › | 3.2 3.2.1 3.3 3.3.1 3.3.2 3.3.3 3.4 3.4.1 3.4.2 3.4.3 3.4.4 3.4.5 3.4.6 3.4.7 3.4.8 3.4.9 3.4.10 3.5 | Actions ou des structures qui concourent à l'amélioration de la permanence des soins ambulatoires, en particulier les maisons médicales de garde | 13,98 | 14,08 |
-|  |  | Maisons médicales de garde | 13,98 | 14,08 |
-| › |  | Permanence des soins en établissement de santé mentionnée au 1° de l'article L. 6112-1, dans le respect des dispositions de l'article R.6112-28 | 680,24 | 692,05 |
-| › |  | Gardes en établissements privés | 25,61 | 25,13 |
-| › |  | Astreintes | 51,72 | 46,77 |
-| › |  | Permanence des soins en établissements publics | 602,91 | 620,15 |
-| › |  | Actions favorisant une meilleure répartition géographique des professionnels de santé, en particulier au sein des dispositifs mentionnés à l'article L.6323-5 | 32,05 | 31,55 |
-| › |  | Praticiens territoriaux de médecine générale | 2,33 | 1,88 |
-| › |  | (PTMG) |  |  |
-| › |  | Exercices regroupés en centres de santé | 3,15 | 3,34 |
-| › |  | Exercices regroupés en maisons de santé pluri-professionnelles | 17,67 | 21,69 |
-| › |  | Exercices regroupés en pôle de santé | 0,02 | 0,02 |
-| › |  | Projets de recherche maisons et centres de santé | 1,00 | 0,03 |
-| › |  | Praticiens territoriaux de médecine ambulatoire (PTMA) | 0,21 | 0,14 |
-| › |  | Praticiens isolés à activité saisonnière (PIAS) | 0,90 | 0,04 |
-| › |  | Praticiens territoriaux médicaux de remplacement (PTMR) | 0,11 | 0,04 |
-| › |  | 400 médecins généralistes en zone sous dense | 1,47 | 0,57 |
-| › |  | Infirmiers en pratique avancée | 5,19 | 3,79 |
-| › |  | Autres Mission 3 | 20,79 | 23,86 |
-| › Mission 4 | 4.1 4.1.1 4.1.2 4.1.3 4.1.4 4.1.5 4.1.6 | Frais de conseil, de pilotage et d'accompagnement de la mise en œuvre des actions visant à améliorer la performance des structures sanitaires | 12,44 | 10,99 |
-| › |  | Frais de conseil, de pilotage et d'accompagnement de la mise en œuvre des actions visant à améliorer la performance des structures sanitaires | 8,58 | 6,95 |
-| › |  | Appui à la fiabilisation et à la certification des comptes | 0,00 | 0,06 |
-| › |  | Appui au déploiement de la comptabilité analytique | 0,07 | 0,08 |
-| › |  | Généralisation facturation individuelle des établissements de santé (FIDES) | 0,00 | 0,00 |
-| › |  | Programme performance hospitalière pour des achats responsables (PHARE) | 1,18 | 1,06 |
-| › |  | Appui au déploiement d'Ophélie | 0,00 | 0,00 |
-| › | 4.1.7 4.1.8 4.2 4.2.1 4.2.2 4.2.3 4.2.4 4.2.5 4.2.6 4.2.7 4.2.8 4.2.9 4.2.10 4.3 4.3.1 4.4 4.4.1 4.5 4.5.1 4.5.2 4.5.3 | Appui au déploiement de la dématérialisation | 0,00 | 0,02 |
-|  |  | Autres projets d'amélioration de la performance | 2,61 | 2,83 |
-|  |  | Opérations de modernisation, d'adaptation et de restructuration des établissements ou de leurs groupements. Ces opérations peuvent comprendre des subventions d'investissement dans la limite d'un montant fixé par arrêté des ministères chargés de la santé, de la sécurité sociale et du budget | 894,50 | 950,92 |
-| › |  | Réorganisations hospitalières | 21,50 | 30,58 |
-| › |  | Gestion des risques | 0,65 | 0,65 |
-| › |  | Accords de bonnes pratiques hospitalières | 1,72 | 1,56 |
-| › |  | Actions de modernisation et de restructuration | 113,24 | 108,09 |
-| › |  | Autres aides à la contractualisation | 138,44 | 132,81 |
-| › |  | Maintien de l'activité déficitaire | 40,35 | 39,85 |
-| › |  | Amélioration de l'offre | 62,56 | 60,63 |
-| › |  | Aides à l'investissement hors plans nationaux | 504,54 | 565,53 |
-| › |  | Promotion des biosimilaires | 1,69 | 1,30 |
-| › |  | Intéressement CAQES | 9,81 | 9,92 |
-| › |  | Actions permettant la mutualisation des moyens des professionnels et structures sanitaires de la région, en matière de systèmes d'information, de groupement d'achats, d'accompagnement de la modernisation et des restructurations ou d'ingénierie de projets | 45,57 | 37,18 |
-| › |  | Mutualisation des moyens et structures sanitaires | 45,47 | 37,18 |
-| › |  | Contrats locaux d'amélioration des conditions de travail ayant préalablement fait l'objet d'un diagnostic de situation réalisé par le Comité d'hygiène, de sécurité et des conditions de travail ainsi que d'un accord négocié entre le responsable et les organisations syndicales représentatives de la structure sanitaire concernée | 6,89 | 8,20 |
-| › |  | Contrats locaux d'amélioration des conditions de travail (CLACT) | 6,89 | 8,20 |
-| › |  | Actions visant à l'efficience dans les structures sanitaires, spécialement en matière de gestion prévisionnelle des métiers, des emplois et des compétences | 13,43 | 12,94 |
-| › |  | Gestion prévisionnelle des métiers et des compétences (GPMC) achats logiciel | 0,03 | 0,03 |
-| › |  | Gestion prévisionnelle des métiers et des compétences(GPMC) actions de formation | 1,96 | 1,92 |
-| › |  | Gestion prévisionnelle des métiers et des compétences (GPMC) actions d'accompagnement | 11,44 | 10,99 |
+| › | 1.2.19 | Prévention des risques liés à l'environnement: autres risques, dont environnement extérieur | 8,42 | 8,37 |
+| › | 1.2.20 | Prévention des risques liés au travail | 0,09 | 0,04 |
+| › | 1.2.21 | Promotion de la santé des populations en difficulté | 33,88 | 37,95 |
+| › | 1.2.22 | Périnatalité et petite enfance | 9,77 | 8,78 |
+| › | 1.2.23 | Lutte contre les traumatismes et les violences | 1,60 | 2,19 |
+| › | 1.2.24 | Projets pilotes accompagnement des patients | 1,57 | 2,14 |
+| › | 1.2.25 | Expérimentation jeune en souffrance psychique | 0,75 | 0,42 |
+| › | 1.2.26 | Expérimentation vaccination contre la grippe par les pharmaciens | 2,07 | 2,32 |
+| › | 1.2.27 | Centres régionaux de dépistage néonatal | 7,88 | 9,00 |
+| › | 1.2.28 | Actions de prévention à destination des enfants, des adolescents et des jeunes | 15,09 | 13,74 |
+| › | 1.2.29 | Actions de lutte contre les addictions (hors fonds de lutte contre les addictions) | 2,40 | 2,47 |
+| › | 1.2.30 | Actions de lutte contre les addictions (fonds de lutte contre les addictions) | 25,55 | 20,79 |
+| › | 1.2.31 | Dépistage néonatal (déficit en MCAD) | 1,32 | 1,22 |
+| › | 1.2.32 | Prise en charge du psychotraumatisme | 2,27 | 3,27 |
+| › | 1.2.33 | Service sanitaire en santé | 1,46 | 0,65 |
+|  | 1.3 | Actions destinées à assurer le dépistage et le diagnostic de maladies transmissibles | 135,55 | 161,13 |
+| › | 1.3.1 | COREVIH | 17,10 | 17,46 |
+| › | 1.3.2 | Centre d'information, de dépistage et de diagnostic des infections sexuellement transmissibles (CIDDIST) (exercices antérieurs à 2016) | 0,00 | 0,00 |
+| › | 1.3.3 | SIDA, IST et hépatites: financement des autres activités | 15,12 | 17,30 |
+| › | 1.3.4 | Tuberculose: financement des dispositifs assurant la mise en œuvre des compétences sanitaires recentralisées | 29,82 | 31,20 |
+| › | 1.3.5 | Tuberculose: financement des autres activités | 1,00 | 0,76 |
+| › | 1.3.6 | Centre de dépistage anonyme et gratuit (CDAG) (exercices antérieurs à 2016) | 0,11 | 0,11 |
+| › | 1.3.7 | Centre gratuit d'information, de dépistage et de diagnostic (CeGIDD) | 87,52 | 94,31 |
+|  | 1.4 | Actions mises en œuvre dans le cadre de la prévention et de la gestion des situations sanitaires exceptionnelles | 5,51 | 4,08 |
+| › | 1.4.1 | Financement d'actions de gestion des urgences et d'événements sanitaires exceptionnels | 5,51 | 4,08 |
+|  | 1.5 | Actions de prévention des traumatismes, des handicaps et de la perte d'autonomie | 86,33 | 68,38 |
+| › | 1.5.1 | Expérimentations relatives aux médicaments dans les EHPAD | 0,00 | 0,00 |
+| › | 1.5.2 | Consultations mémoires | 62,46 | 62,48 |
+| › | 1.5.3 | Prévention des handicaps et de la perte d'autonomie | 6,32 | 5,89 |
+|  | 1.6 | Autres Mission 1 | 16,92 | 1,67 |
+|  | 1.7 | Autres Mission 1 (médico-social) | 0,63 | 0,51 |
+|  | 1.8 | COVID-19 |  |  |
+| Mission 2 | 2.1 | Développement des parcours de santé coordonnés et des modes d'exercice dont l'objectif est d'expérimenter de nouvelles pratiques, organisations ou coopérations entre structures sanitaires et médico-sociales et les professionnels de santé, en particulier grâce aux systèmes d'information en santé | 145,77 | 125,10 |
+| › | 2.1.1 | Télémédecine | 29,38 | 27,00 |
+| › | 2.1.2 | Télémédecine - expérimentations article 36 LFSS 2014- actes (protégé) | 5,72 | 5,30 |
+| › | 2.1.3 | Télémédecine - expérimentations article 36 LFSS 2014-forfaits structures (protégé) | 7,86 | 0,57 |
+| › | 2.1.4 | Coordination des parcours de soins en cancérologie - volet libéraux | 0,78 | 0,67 |
+| › | 2.1.5 | Plateformes territoriales d'appui à la coordination des parcours de soins | 42,21 | 48,41 |
+| › | 2.1.6 | Diversification des modes d'exercice des professionnels hospitaliers et libéraux | 0,81 | 1,35 |
+| › | 2.1.7 | Centres spécialisés et intégrés de prise en charge de l'obésité sévère | 2,37 | 2,36 |
+| › | 2.1.8 | Maisons de naissance | 1,33 | 1,52 |
+| › | 2.1.9 | Expérimentation douleur chronique | 0,00 | 0,00 |
+| › | 2.1.10 | Expérimentation OBEPEDIA | 0,53 | 0,63 |
+| › | 2.1.11 | Services numériques d'appui à la coordination polyvalente | 42,18 | 26,98 |
+| › | 2.1.12 | Communautés professionnelles territoriales de santé (CPTS) | 5,56 | 5,41 |
+| › | 2.1.13 | Organisations innovantes | 7,04 | 4,89 |
+|  | 2.2 | Réseaux de santé mentionnés à l'article L.6321-1 | 135,64 | 126,44 |
+| › | 2.2.1 | Dispositifs spécifiques régionaux-cancérologie | 10,18 | 10,57 |
+| › | 2.2.2 | Dispositifs spécifiques régionaux-périnatalité | 15,32 | 14,48 |
+| › | 2.2.3 | Réseaux monothématiques (incl. Prestations dérogatoires) | 48,02 | 45,15 |
+| › | 2.2.4 | Réseaux pluri thématiques | 62,12 | 56,24 |
+|  | 2.3 | Actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre sanitaire | 516,41 | 519,04 |
+| › | 2.3.1 | Structures de prises en charge des adolescents | 28,09 | 28,28 |
+| › | 2.3.2 | Equipes mobiles de soins palliatifs | 140,65 | 144,67 |
+| › | 2.3.3 | Equipe Ressource Régionale de Soins Palliatifs Pédiatriques | 4,64 | 4,73 |
+| › | 2.3.4 | Equipe de liaison en addictologie | 56,24 | 56,20 |
+| › | 2.3.5 | Pratique de soins en cancérologie | 83,53 | 86,38 |
+| › | 2.3.6 | Pratique de soins en cancérologie - volet libéraux | 3,19 | 3,85 |
+| › | 2.3.7 | Psychologues et assistants sociaux hors plan cancer | 20,81 | 21,92 |
+| › | 2.3.8 | Equipes mobiles de gériatrie | 87,28 | 90,11 |
+| › | 2.3.9 | Groupe de qualité entre pairs | 2,65 | 2,57 |
+| › | 2.3.10 | Actions de coopération internationale (outre-mer) | 0,04 | 0,04 |
+| › | 2.3.11 | Médecins correspondants SAMU | 6,70 | 6,66 |
+| › | 2.3.12 | Carences ambulancières | 38,99 | 40,28 |
+| › | 2.3.13 | Postes d'assistants spécialistes - Plan cancer | 2,16 | 2,16 |
+| › | 2.3.14 | Postes médicaux partagés - Plan cancer | 0,00 | 0,00 |
+| › | 2.3.15 | Unités consultations dédiées pour personnes en situation de handicap | 7,19 | 6,96 |
+| › | 2.3.16 | CREX | 0,00 | 0,00 |
+| › | 2.3.17 | PNSP : retour d'expérience dont PEC (conciliation médicamenteuse) | 2,56 | 2,68 |
+| › | 2.3.18 | PNSP - simulation en santé | 3,06 | 3,75 |
+| › | 2.3.19 | PNSP : Structures régionales d'appui à la qualité et la sécurité des soins | 6,37 | 5,01 |
+| › | 2.3.20 | PNSP : Revue de morbi-mortalité pluriprofessionnelles ville-hôpital et réduction des événements indésirables graves | 0,00 | 0,00 |
+| › | 2.3.21 | PNSP : Réduction des évènements indésirables graves | 0,15 | 0,14 |
+| › | 2.3.22 | Prise en charge des infections ostéo-articulaires (dont RCP) | 0,57 | 0,21 |
+| › | 2.3.23 | Filières accident vasculaire cérébral | 4,43 | 4,57 |
+| › | 2.3.24 | Expérimentations relatives à la prise en charge de l'insufisances rénale chronique terminale (IRCT) | 2,10 | 2,13 |
+| › | 2.3.25 | Expérimentations relatives aux hébergements pour patients | 0,55 | 0,58 |
+| › | 2.3.26 | Unités de coordination d'oncogériatrie (UCOG) | 4,00 | 3,64 |
+| › | 2.3.27 | Soutien à la structuration du secteur des transports sanitaires | 1,32 | 0,52 |
+| › | 2.3.28 | Aide financière des transporteurs sanitaires au titre de la garde ambulancière - Mesure transitoire | 9,14 | 0,95 |
+|  | 2.4 | Actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale, particulièrement lorsque la complexité et l'urgence des situations le nécessitent | 183,94 | 161,11 |
+| › | 2.4.1 | Plan Alzheimer ou Unités cognitives comportementales | 0,00 | 0,00 |
+| › | 2.4.2 | Personnes âgées en risque de perte d'autonomie Plan personnalisé de santé (PAERPA) : PPS (protégé) | 1,45 | 0,12 |
+| › | 2.4.3 | Personnes âgées en risque de perte d'autonomie autre (PAERPA) : autres que PPS (protégé) | 21,78 | 20,19 |
+| › | 2.4.4 | Unités d'hébergements renforcées en EHPAD | 0,00 | 0,05 |
+| › | 2.4.5 | Unités cognitives comportementales | 0,00 | 0,00 |
+| › | 2.4.6 | Groupe d'entraide mutuelle (GEM) | 41,04 | 42,37 |
+| › | 2.4.7 | Pôles d'activités et de soins adaptés (PASA) en EHPAD | 0,00 | 0,00 |
+| › | 2.4.8 | Equipe spécialisée Alzheimer (ESA) en EHPAD | 0,00 | 0,00 |
+| › | 2.4.9 | Plateforme de répit | 0,02 | 0,02 |
+| › | 2.4.10 | MAIA | 85,95 | 76,10 |
+| › | 2.4.11 | Accompagnement des aidants (dont SPASAD) | 4,77 | 4,43 |
+| › | 2.4.12 | Professionnalisation des SAAD | 1,74 | 0,75 |
+| › | 2.4.13 | Habitat inclusif PA | 1,32 | 0,38 |
+| › | 2.4.14 | Habitat inclusif PH | 5,88 | 3,00 |
+| › | 2.4.15 | SI suivi des décisions d'orientation des CDAPH en ESMS | 0,45 | 0,18 |
+| › | 2.4.16 | Emploi accompagné PH | 10,27 | 9,51 |
+| › | 2.4.17 | Généralisation du forfait hébergement temporaire en sortie d'hôpital | 8,97 | 4,01 |
+|  | 2.5 | Actions favorisant un exercice pluridisciplinaire et regroupé des professionnels de santé | 9,40 | 12,13 |
+| › | 2.5.1 | Exercices pluridisciplinaire et regroupé des professionnels de santé | 9,05 | 11,88 |
+| › | 2.5.2 | Démarches d'appui aux fédérations régionales et plateforme nationale programme PACTE | 0,35 | 0,25 |
+|  | 2.6 | Actions des centres périnataux de proximité mentionnés à l'article R. 6123-50, en vue d'améliorer la qualité et la sécurité des soins | 23,90 | 23,03 |
+| › | 2.6.1 | Centres périnataux de proximité | 23,90 | 23,03 |
+|  | 2.7 | Autres Mission 2 (sanitaire) | 98,11 | 55,76 |
+|  | 2.8 | Autres Mission 2 (médico-social) | 16,22 | 14,53 |
+| Mission 3 | 3.1 | Rémunérations forfaitaires versées en application de l'article R. 6315-6 aux médecins qui participent à la permanence des soins | 159,58 | 155,40 |
+| › | 3.1.1 | Astreintes en ville | 83,58 | 79,42 |
+| › | 3.1.2 | Participation au financement de la régulation | 62,41 | 62,42 |
+| › | 3.1.3 | Structures de régulation libérale | 6,02 | 6,17 |
+| › | 3.1.4 | Actes financés dans le cadre de l'expérimentation relative à la permanence des soins ambulatoires (PDSA) | 7,57 | 7,40 |
+|  | 3.2 | Actions ou des structures qui concourent à l'amélioration de la permanence des soins ambulatoires, en particulier les maisons médicales de garde | 13,98 | 14,08 |
+| › | 3.2.1 | Maisons médicales de garde | 13,98 | 14,08 |
+|  | 3.3 | Permanence des soins en établissement de santé mentionnée au 1° de l'article L. 6112-1, dans le respect des dispositions de l'article R.6112-28 | 680,24 | 692,05 |
+| › | 3.3.1 | Gardes en établissements privés | 25,61 | 25,13 |
+| › | 3.3.2 | Astreintes | 51,72 | 46,77 |
+| › | 3.3.3 | Permanence des soins en établissements publics | 602,91 | 620,15 |
+|  | 3.4 | Actions favorisant une meilleure répartition géographique des professionnels de santé, en particulier au sein des dispositifs mentionnés à l'article L.6323-5 | 32,05 | 31,55 |
+| › | 3.4.1 | Praticiens territoriaux de médecine générale (PTMG) | 2,33 | 1,88 |
+| › | 3.4.2 | Exercices regroupés en centres de santé | 3,15 | 3,34 |
+| › | 3.4.3 | Exercices regroupés en maisons de santé pluri-professionnelles | 17,67 | 21,69 |
+| › | 3.4.4 | Exercices regroupés en pôle de santé | 0,02 | 0,02 |
+| › | 3.4.5 | Projets de recherche maisons et centres de santé | 1,00 | 0,03 |
+| › | 3.4.6 | Praticiens territoriaux de médecine ambulatoire (PTMA) | 0,21 | 0,14 |
+| › | 3.4.7 | Praticiens isolés à activité saisonnière (PIAS) | 0,90 | 0,04 |
+| › | 3.4.8 | Praticiens territoriaux médicaux de remplacement (PTMR) | 0,11 | 0,04 |
+| › | 3.4.9 | 400 médecins généralistes en zone sous dense | 1,47 | 0,57 |
+| › | 3.4.10 | Infirmiers en pratique avancée | 5,19 | 3,79 |
+|  | 3.5 | Autres Mission 3 | 20,79 | 23,86 |
+| Mission 4 | 4.1 | Frais de conseil, de pilotage et d'accompagnement de la mise en œuvre des actions visant à améliorer la performance des structures sanitaires | 12,44 | 10,99 |
+| › | 4.1.1 | Frais de conseil, de pilotage et d'accompagnement de la mise en œuvre des actions visant à améliorer la performance des structures sanitaires | 8,58 | 6,95 |
+| › | 4.1.2 | Appui à la fiabilisation et à la certification des comptes | 0,00 | 0,06 |
+| › | 4.1.3 | Appui au déploiement de la comptabilité analytique | 0,07 | 0,08 |
+| › | 4.1.4 | Généralisation facturation individuelle des établissements de santé (FIDES) | 0,00 | 0,00 |
+| › | 4.1.5 | Programme performance hospitalière pour des achats responsables (PHARE) | 1,18 | 1,06 |
+| › | 4.1.6 | Appui au déploiement d'Ophélie | 0,00 | 0,00 |
+| › | 4.1.7 | Appui au déploiement de la dématérialisation | 0,00 | 0,02 |
+| › | 4.1.8 | Autres projets d'amélioration de la performance | 2,61 | 2,83 |
+|  | 4.2 | Opérations de modernisation, d'adaptation et de restructuration des établissements ou de leurs groupements. Ces opérations peuvent comprendre des subventions d'investissement dans la limite d'un montant fixé par arrêté des ministères chargés de la santé, de la sécurité sociale et du budget | 894,50 | 950,92 |
+| › | 4.2.1 | Réorganisations hospitalières | 21,50 | 30,58 |
+| › | 4.2.2 | Gestion des risques | 0,65 | 0,65 |
+| › | 4.2.3 | Accords de bonnes pratiques hospitalières | 1,72 | 1,56 |
+| › | 4.2.4 | Actions de modernisation et de restructuration | 113,24 | 108,09 |
+| › | 4.2.5 | Autres aides à la contractualisation | 138,44 | 132,81 |
+| › | 4.2.6 | Maintien de l'activité déficitaire | 40,35 | 39,85 |
+| › | 4.2.7 | Amélioration de l'offre | 62,56 | 60,63 |
+| › | 4.2.8 | Aides à l'investissement hors plans nationaux | 504,54 | 565,53 |
+| › | 4.2.9 | Promotion des biosimilaires | 1,69 | 1,30 |
+| › | 4.2.10 | Intéressement CAQES | 9,81 | 9,92 |
+|  | 4.3 | Actions permettant la mutualisation des moyens des professionnels et structures sanitaires de la région, en matière de systèmes d'information, de groupement d'achats, d'accompagnement de la modernisation et des restructurations ou d'ingénierie de projets | 45,57 | 37,18 |
+| › | 4.3.1 | Mutualisation des moyens et structures sanitaires | 45,47 | 37,18 |
+|  | 4.4 | Contrats locaux d'amélioration des conditions de travail ayant préalablement fait l'objet d'un diagnostic de situation réalisé par le Comité d'hygiène, de sécurité et des conditions de travail ainsi que d'un accord négocié entre le responsable et les organisations syndicales représentatives de la structure sanitaire concernée | 6,89 | 8,20 |
+| › | 4.4.1 | Contrats locaux d'amélioration des conditions de travail (CLACT) | 6,89 | 8,20 |
+|  | 4.5 | Actions visant à l'efficience dans les structures sanitaires, spécialement en matière de gestion prévisionnelle des métiers, des emplois et des compétences | 13,43 | 12,94 |
+| › | 4.5.1 | Gestion prévisionnelle des métiers et des compétences (GPMC) achats logiciel | 0,03 | 0,03 |
+| › | 4.5.2 | Gestion prévisionnelle des métiers et des compétences(GPMC) actions de formation | 1,96 | 1,92 |
+| › | 4.5.3 | Gestion prévisionnelle des métiers et des compétences (GPMC) actions d'accompagnement | 11,44 | 10,99 |
 |  | 4.6 | Aides individuelles, de prestations et de compléments de rémunération destinés à favoriser l'efficience des structures sanitaires engagées dans des opérations de modernisation et d'adaptation, spécialement la mobilité et l'adaptation de leurs personnels | 24,08 | 23,91 |
 | › | 4.6.1 | Autres dispositifs de ressources humaines | 7,20 | 7,31 |
 | › | 4.6.2 | Aides à la mobilité | 2,09 | 1,32 |
@@ -1276,15 +1271,15 @@ Si, au terme du délai accordé par l'agence régionale de santé, les mesures n
 | › | 4.6.4 | Indemnités de départ volontaire | 10,13 | 9,55 |
 | › | 4.6.5 | Remboursement de différentiel de rémunération | 0,06 | 0,44 |
 | › | 4.6.6 | Actions de reconversion professionnelle | 2,46 | 3,63 |
-| › | 4.7 | Efficience des structures médico-sociales et améliorations des conditions de travail de leurs personnels | 11,53 | 9,93 |
+|  | 4.7 | Efficience des structures médico-sociales et améliorations des conditions de travail de leurs personnels | 11,53 | 9,93 |
 | › | 4.7.1 | Efficiences des structures médico-sociales | 6,42 | 5,70 |
 | › | 4.7.2 | Amélioration des conditions de travail des personnels des structures médico-sociales | 5,11 | 4,24 |
-| › | 4.8 | Autres Mission 4 (sanitaire) | 19,72 | 13,07 |
-| › | 4.9 | Autres Mission 4 (médico-social) | 3,57 | 3,37 |
-| › Mission 5 | 5.1 | Toute action visant à améliorer la prise en compte des attentes et des besoins des usagers du système de santé, et des formations des représentants de ces derniers | 2,51 | 1,85 |
+|  | 4.8 | Autres Mission 4 (sanitaire) | 19,72 | 13,07 |
+|  | 4.9 | Autres Mission 4 (médico-social) | 3,57 | 3,37 |
+| Mission 5 | 5.1 | Toute action visant à améliorer la prise en compte des attentes et des besoins des usagers du système de santé, et des formations des représentants de ces derniers | 2,51 | 1,85 |
 | › | 5.1.1 | Formation des représentants des usagers | 0,79 | 0,49 |
 | › | 5.1.2 | Recueil de la parole des usagers et citoyens | 1,72 | 1,35 |
-| › | 5.2 | Autres mission 5 | 2,17 | 2,04 |
+|  | 5.2 | Autres mission 5 | 2,17 | 2,04 |
 | Total |  |  | 3700,76 | 3657,75 |
 <!-- /tableau -->
 
