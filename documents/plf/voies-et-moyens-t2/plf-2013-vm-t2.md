@@ -882,7 +882,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t303 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 37 | 35 | 35 |
 <!-- /tableau -->
@@ -904,7 +904,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t423 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -926,7 +926,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t543 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -948,7 +948,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t663 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -976,7 +976,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t180 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 270 | 280 | 290 |
 <!-- /tableau -->
@@ -998,7 +998,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t292 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -1028,7 +1028,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t302 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 440 | 1 100 | 550 |
 <!-- /tableau -->
@@ -1050,7 +1050,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t446 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 260 | 270 | 270 |
 <!-- /tableau -->
@@ -1072,7 +1072,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t574 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 340 | 350 | 350 |
 <!-- /tableau -->
@@ -1098,7 +1098,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t164 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 80 | 82 | 82 |
 <!-- /tableau -->
@@ -1120,7 +1120,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t284 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -1143,7 +1143,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t431 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 410 | 420 | 420 |
 <!-- /tableau -->
@@ -1167,7 +1167,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t575 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 090 | 1 190 | 1 300 |
 <!-- /tableau -->
@@ -1194,7 +1194,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t164 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 130 | 136 | 142 |
 <!-- /tableau -->
@@ -1216,7 +1216,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t292 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 985 | 1 025 | 1 070 |
 <!-- /tableau -->
@@ -1239,7 +1239,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t431 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -1261,7 +1261,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t543 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 355 | 355 | 265 |
 <!-- /tableau -->
@@ -1288,7 +1288,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t164 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 34 | 40 | 45 |
 <!-- /tableau -->
@@ -1310,7 +1310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t292 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 185 | 230 | 285 |
 <!-- /tableau -->
@@ -1332,7 +1332,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t412 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 270 | 1 470 | 1 570 |
 <!-- /tableau -->
@@ -1355,7 +1355,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t576 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 220 | 235 | 235 |
 <!-- /tableau -->
@@ -1382,7 +1382,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t164 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 235 | 180 | 150 |
 <!-- /tableau -->
@@ -1404,7 +1404,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t292 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 95 | 60 | 50 |
 <!-- /tableau -->
@@ -1426,7 +1426,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t420 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 51 | 46 | 40 |
 <!-- /tableau -->
@@ -1448,7 +1448,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t532 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 015 | 1 130 | 650 |
 <!-- /tableau -->
@@ -1475,7 +1475,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t164 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 27 | 39 | 39 |
 <!-- /tableau -->
@@ -1497,7 +1497,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t292 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 700 | 480 | 410 |
 <!-- /tableau -->
@@ -1519,7 +1519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t412 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 8 | 7 | 6 |
 <!-- /tableau -->
@@ -1541,7 +1541,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t532 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 105 | 2 860 | 2 460 |
 <!-- /tableau -->
@@ -1563,7 +1563,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t644 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 67 | 38 | 32 |
 <!-- /tableau -->
@@ -1589,7 +1589,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t164 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -1611,7 +1611,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t284 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | ε | ε |
 <!-- /tableau -->
@@ -1634,7 +1634,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t423 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 6 | 5 |
 <!-- /tableau -->
@@ -1656,7 +1656,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t535 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 32 | 33 | 28 |
 <!-- /tableau -->
@@ -1683,7 +1683,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t164 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -1705,7 +1705,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t284 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1727,7 +1727,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t412 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 11 | 12 | 12 |
 <!-- /tableau -->
@@ -1749,7 +1749,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t540 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1775,7 +1775,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t164 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 195 | 210 | 210 |
 <!-- /tableau -->
@@ -1798,7 +1798,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t295 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1821,7 +1821,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t442 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 28 | 26 | 22 |
 <!-- /tableau -->
@@ -1844,7 +1844,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t590 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 9 | 7 |
 <!-- /tableau -->
@@ -1870,7 +1870,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t164 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 900 | 2 000 | 2 100 |
 <!-- /tableau -->
@@ -1893,7 +1893,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t319 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 863 | 2 100 | 1 465 |
 <!-- /tableau -->
@@ -1915,7 +1915,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t447 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1937,7 +1937,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t567 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 16 | 28 | 24 |
 <!-- /tableau -->
@@ -1963,7 +1963,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t164 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 56 | 110 | 145 |
 <!-- /tableau -->
@@ -1985,7 +1985,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t292 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 240 | 450 | 620 |
 <!-- /tableau -->
@@ -2007,7 +2007,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t428 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 120 | 225 | 310 |
 <!-- /tableau -->
@@ -2029,7 +2029,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t580 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -2055,7 +2055,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t164 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 68 | 210 | nc |
 <!-- /tableau -->
@@ -2077,7 +2077,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t292 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2099,7 +2099,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t420 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 9 | 12 | 11 |
 <!-- /tableau -->
@@ -2122,7 +2122,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t559 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 6 | 6 |
 <!-- /tableau -->
@@ -2149,7 +2149,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t164 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | 2 | 2 |
 <!-- /tableau -->
@@ -2173,7 +2173,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t308 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 295 | 295 | 300 |
 <!-- /tableau -->
@@ -2195,7 +2195,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t428 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2223,7 +2223,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t302 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2245,7 +2245,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t422 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2267,7 +2267,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t542 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 120 | 1 440 | 1 440 |
 <!-- /tableau -->
@@ -2293,7 +2293,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t164 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 275 | 290 | 305 |
 <!-- /tableau -->
@@ -2316,7 +2316,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t303 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -2339,7 +2339,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t434 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 250 | 270 | 290 |
 <!-- /tableau -->
@@ -2361,7 +2361,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t554 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -2387,7 +2387,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t164 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -2410,7 +2410,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t319 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 830 | 860 | 890 |
 <!-- /tableau -->
@@ -2432,7 +2432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t447 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2454,7 +2454,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t567 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 350 | 350 | 350 |
 <!-- /tableau -->
@@ -2480,7 +2480,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t164 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2502,7 +2502,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t292 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -2525,7 +2525,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t415 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 99 | 99 | 99 |
 <!-- /tableau -->
@@ -2547,7 +2547,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t527 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -2574,7 +2574,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t164 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 22 | 22 | 22 |
 <!-- /tableau -->
@@ -2597,7 +2597,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t311 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2617,7 +2617,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t401 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2640,7 +2640,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t548 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
@@ -2666,7 +2666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t164 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 210 | 210 | 210 |
 <!-- /tableau -->
@@ -2689,7 +2689,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t311 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 6 | 8 |
 <!-- /tableau -->
@@ -2711,7 +2711,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t423 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -2734,7 +2734,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t562 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | - | - |
 <!-- /tableau -->
@@ -2760,7 +2760,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t164 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 520 | 1 540 | 1 070 |
 <!-- /tableau -->
@@ -2782,7 +2782,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t292 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -2804,7 +2804,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t420 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 230 | 250 |
 <!-- /tableau -->
@@ -2826,7 +2826,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t548 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2848,7 +2848,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t668 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 12 | 12 |
 <!-- /tableau -->
@@ -2874,7 +2874,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t164 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 4 |
 <!-- /tableau -->
@@ -2896,7 +2896,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t284 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -2918,7 +2918,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t420 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | ε |
 <!-- /tableau -->
@@ -2942,7 +2942,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t556 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 47 | 50 | 50 |
 <!-- /tableau -->
@@ -2968,7 +2968,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t164 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 900 | 1 900 | 1 900 |
 <!-- /tableau -->
@@ -2992,7 +2992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t330 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -3014,7 +3014,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t450 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 320 | 320 | 320 |
 <!-- /tableau -->
@@ -3037,7 +3037,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t582 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
@@ -3063,7 +3063,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t164 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 35 | 43 | 50 |
 <!-- /tableau -->
@@ -3085,7 +3085,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t284 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3107,7 +3107,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t396 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3129,7 +3129,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t524 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 5 | 4 |
 <!-- /tableau -->
@@ -3151,7 +3151,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t652 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -3179,7 +3179,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t180 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3201,7 +3201,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t300 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3223,7 +3223,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t420 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3247,7 +3247,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t547 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 930 | 3 100 | 3 280 |
 <!-- /tableau -->
@@ -3275,7 +3275,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t180 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
@@ -3297,7 +3297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t308 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 39 | 39 | nc |
 <!-- /tableau -->
@@ -3319,7 +3319,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t428 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 7 | nc |
 <!-- /tableau -->
@@ -3341,7 +3341,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t548 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 9 | 9 | nc |
 <!-- /tableau -->
@@ -3367,7 +3367,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t164 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3389,7 +3389,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t316 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3420,7 +3420,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t302 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 950 | 950 | 950 |
 <!-- /tableau -->
@@ -3443,7 +3443,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t449 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -3465,7 +3465,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t577 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -3491,7 +3491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t164 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 23 | 23 | 23 |
 <!-- /tableau -->
@@ -3513,7 +3513,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t300 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 455 | 455 | 455 |
 <!-- /tableau -->
@@ -3535,7 +3535,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t436 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 37 | 37 | 37 |
 <!-- /tableau -->
@@ -3557,7 +3557,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t572 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 14 | 14 | 14 |
 <!-- /tableau -->
@@ -3583,7 +3583,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t164 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | - | - |
 <!-- /tableau -->
@@ -3605,7 +3605,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t284 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -3627,7 +3627,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t404 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -3649,7 +3649,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t532 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 25 | 30 |
 <!-- /tableau -->
@@ -3671,7 +3671,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t660 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -3699,7 +3699,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t180 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3729,7 +3729,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t302 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 660 | 510 | 580 |
 <!-- /tableau -->
@@ -3751,7 +3751,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t414 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 160 | 270 | 410 |
 <!-- /tableau -->
@@ -3773,7 +3773,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t526 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 30 | 40 |
 <!-- /tableau -->
@@ -3795,7 +3795,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t638 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 70 | 100 | 130 |
 <!-- /tableau -->
@@ -3822,7 +3822,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t164 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 40 | 60 | 60 |
 <!-- /tableau -->
@@ -3844,7 +3844,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t276 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 15 | 20 | 25 |
 <!-- /tableau -->
@@ -3866,7 +3866,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t388 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3886,7 +3886,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t486 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 300 | nc | nc |
 <!-- /tableau -->
@@ -3908,7 +3908,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t598 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3934,7 +3934,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t164 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 115 | 120 | 120 |
 <!-- /tableau -->
@@ -3956,7 +3956,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t276 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 000 | 1 000 | 1 200 |
 <!-- /tableau -->
@@ -3978,7 +3978,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t396 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4000,7 +4000,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t508 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4020,7 +4020,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t606 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 4 | nc |
 <!-- /tableau -->
@@ -4046,7 +4046,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t164 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 230 | 180 | 330 |
 <!-- /tableau -->
@@ -4068,7 +4068,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t276 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4090,7 +4090,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t404 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 8 | 7 | 6 |
 <!-- /tableau -->
@@ -4112,7 +4112,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t516 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -4134,7 +4134,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t636 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | - | 2 |
 <!-- /tableau -->
@@ -4162,7 +4162,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t180 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 360 | 370 | - |
 <!-- /tableau -->
@@ -4186,7 +4186,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t307 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 4 | nc |
 <!-- /tableau -->
@@ -4208,7 +4208,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t427 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4238,7 +4238,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t302 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 30 | 45 |
 <!-- /tableau -->
@@ -4260,7 +4260,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t438 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 15 | 25 | 25 |
 <!-- /tableau -->
@@ -4282,7 +4282,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t558 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | - |
 <!-- /tableau -->
@@ -4308,7 +4308,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t164 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -4330,7 +4330,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t300 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | 80 | 90 |
 <!-- /tableau -->
@@ -4352,7 +4352,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t436 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
@@ -4374,7 +4374,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t558 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | - | 260 |
 <!-- /tableau -->
@@ -4400,7 +4400,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t180 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4422,7 +4422,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t308 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4444,7 +4444,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t428 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
@@ -4468,7 +4468,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t558 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -4494,7 +4494,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t164 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | - | - |
 <!-- /tableau -->
@@ -4516,7 +4516,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t284 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 350 | 375 | 375 |
 <!-- /tableau -->
@@ -4540,7 +4540,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t420 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 200 | nc |
 <!-- /tableau -->
@@ -4562,7 +4562,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t548 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4582,7 +4582,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t646 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4606,7 +4606,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t164 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4628,7 +4628,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t284 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4648,7 +4648,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t390 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -4670,7 +4670,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t510 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4690,7 +4690,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t608 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4716,7 +4716,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t164 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -4738,7 +4738,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t292 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4768,7 +4768,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t302 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4792,7 +4792,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t438 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4812,7 +4812,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t544 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4834,7 +4834,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t664 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -4860,7 +4860,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t164 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 16 | 16 | 16 |
 <!-- /tableau -->
@@ -4882,7 +4882,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t284 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4906,7 +4906,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t436 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4928,7 +4928,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t556 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4950,7 +4950,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t684 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4976,7 +4976,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t180 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5006,7 +5006,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t302 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 170 | nc | nc |
 <!-- /tableau -->
@@ -5028,7 +5028,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t422 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | nc | nc |
 <!-- /tableau -->
@@ -5052,7 +5052,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t558 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 52 | nc | nc |
 <!-- /tableau -->
@@ -5080,7 +5080,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t180 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 9 | nc | nc |
 <!-- /tableau -->
@@ -5104,7 +5104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t323 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5134,7 +5134,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t302 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -5156,7 +5156,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t422 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5176,7 +5176,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t528 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -5200,7 +5200,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t664 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5226,7 +5226,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t164 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -5249,7 +5249,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t319 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5271,7 +5271,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t431 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5294,7 +5294,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t578 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 16 | nc | nc |
 <!-- /tableau -->
@@ -5324,7 +5324,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t314 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 156 | 156 | 156 |
 <!-- /tableau -->
@@ -5346,7 +5346,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t442 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | ε |
 <!-- /tableau -->
@@ -5378,7 +5378,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t315 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -5402,7 +5402,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t450 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 9 | 5 | - |
 <!-- /tableau -->
@@ -5424,7 +5424,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t578 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | - | - |
 <!-- /tableau -->
@@ -5450,7 +5450,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t164 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5472,7 +5472,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t300 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 9 | 5 | - |
 <!-- /tableau -->
@@ -5494,7 +5494,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t420 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 18 | - | - |
 <!-- /tableau -->
@@ -5516,7 +5516,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t556 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 43 | 22 | - |
 <!-- /tableau -->
@@ -5542,7 +5542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t164 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 4 | 4 |
 <!-- /tableau -->
@@ -5566,7 +5566,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t300 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 070 | 2 850 | 3 350 |
 <!-- /tableau -->
@@ -5588,7 +5588,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t420 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -5610,7 +5610,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t540 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5630,7 +5630,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t638 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5654,7 +5654,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t164 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -5685,7 +5685,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t314 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -5709,7 +5709,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t442 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -5733,7 +5733,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t569 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 34 | 45 | 45 |
 <!-- /tableau -->
@@ -5759,7 +5759,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t164 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5781,7 +5781,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t276 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5801,7 +5801,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t374 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 37 | 50 | 50 |
 <!-- /tableau -->
@@ -5824,7 +5824,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t513 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 570 | 700 | 800 |
 <!-- /tableau -->
@@ -5847,7 +5847,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t652 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 460 | 500 | 500 |
 <!-- /tableau -->
@@ -5873,7 +5873,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t164 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
@@ -5895,7 +5895,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t276 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 100 | 1 340 | 1 370 |
 <!-- /tableau -->
@@ -5917,7 +5917,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t420 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 28 | 33 | 33 |
 <!-- /tableau -->
@@ -5939,7 +5939,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t540 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 32 | 23 | 23 |
 <!-- /tableau -->
@@ -5961,7 +5961,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t660 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 23 | 24 | 24 |
 <!-- /tableau -->
@@ -5987,7 +5987,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t164 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 30 | nc |
 <!-- /tableau -->
@@ -6009,7 +6009,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t284 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 70 | 95 | 110 |
 <!-- /tableau -->
@@ -6031,7 +6031,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t420 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 72 | 74 | 74 |
 <!-- /tableau -->
@@ -6053,7 +6053,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t540 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -6081,7 +6081,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t314 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 85 | 85 | 90 |
 <!-- /tableau -->
@@ -6103,7 +6103,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t434 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 130 | 130 | 135 |
 <!-- /tableau -->
@@ -6125,7 +6125,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t562 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | 4 | 4 |
 <!-- /tableau -->
@@ -6151,7 +6151,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t164 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -6181,7 +6181,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t314 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6203,7 +6203,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t428 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6225,7 +6225,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t540 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -6247,7 +6247,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t652 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 4 | - |
 <!-- /tableau -->
@@ -6275,7 +6275,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t180 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -6297,7 +6297,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t308 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | - | - |
 <!-- /tableau -->
@@ -6322,7 +6322,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t454 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6344,7 +6344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t566 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | - | - |
 <!-- /tableau -->
@@ -6371,7 +6371,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t164 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6393,7 +6393,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t284 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -6415,7 +6415,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t404 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 31 | nc | nc |
 <!-- /tableau -->
@@ -6437,7 +6437,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t524 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 11 | nc | nc |
 <!-- /tableau -->
@@ -6461,7 +6461,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t660 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6485,7 +6485,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t164 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -6507,7 +6507,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t276 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6529,7 +6529,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t396 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -6551,7 +6551,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t524 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | - | 5 |
 <!-- /tableau -->
@@ -6575,7 +6575,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t660 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6599,7 +6599,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t164 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -6621,7 +6621,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t300 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 18 | 19 | 19 |
 <!-- /tableau -->
@@ -6643,7 +6643,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t436 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -6675,7 +6675,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t303 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -6698,7 +6698,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t458 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 000 | 1 000 | 1 000 |
 <!-- /tableau -->
@@ -6720,7 +6720,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t578 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6744,7 +6744,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t164 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6766,7 +6766,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t300 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6786,7 +6786,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t406 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6808,7 +6808,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t542 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6830,7 +6830,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t662 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 17 | nc | nc |
 <!-- /tableau -->
@@ -6858,7 +6858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t180 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6878,7 +6878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t286 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | nc | nc |
 <!-- /tableau -->
@@ -6900,7 +6900,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t398 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6920,7 +6920,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t520 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6944,7 +6944,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t164 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 840 | nc | nc |
 <!-- /tableau -->
@@ -6966,7 +6966,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t316 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6988,7 +6988,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t436 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7010,7 +7010,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t580 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7036,7 +7036,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t164 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 40 | nc |
 <!-- /tableau -->
@@ -7058,7 +7058,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t276 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -7082,7 +7082,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t412 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -7104,7 +7104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t532 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7134,7 +7134,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t302 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7157,7 +7157,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t449 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7179,7 +7179,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t569 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7205,7 +7205,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t286 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 185 | - | - |
 <!-- /tableau -->
@@ -7227,7 +7227,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t407 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -7250,7 +7250,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t546 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -7272,7 +7272,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t666 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -7298,7 +7298,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t164 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 175 | 180 | 180 |
 <!-- /tableau -->
@@ -7320,7 +7320,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t292 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -7343,7 +7343,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t455 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7364,7 +7364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t572 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 15 | 16 | 16 |
 <!-- /tableau -->
@@ -7390,7 +7390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t164 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 150 | 30 | nc |
 <!-- /tableau -->
@@ -7412,7 +7412,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t292 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 57 | 59 | 59 |
 <!-- /tableau -->
@@ -7435,7 +7435,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t423 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -7457,7 +7457,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t551 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 130 | 350 | - |
 <!-- /tableau -->
@@ -7483,7 +7483,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t164 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 60 | 160 | - |
 <!-- /tableau -->
@@ -7505,7 +7505,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t292 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -7527,7 +7527,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t420 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
@@ -7549,7 +7549,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t532 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -7572,7 +7572,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t663 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7598,7 +7598,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t164 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | - | 225 |
 <!-- /tableau -->
@@ -7620,7 +7620,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t300 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7642,7 +7642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t412 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 8 | 7 | 12 |
 <!-- /tableau -->
@@ -7665,7 +7665,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t543 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -7691,7 +7691,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t164 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -7713,7 +7713,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t292 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 850 | 680 | nc |
 <!-- /tableau -->
@@ -7735,7 +7735,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t420 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 4 | nc |
 <!-- /tableau -->
@@ -7757,7 +7757,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t540 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -7783,7 +7783,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t286 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 583 | - | - |
 <!-- /tableau -->
@@ -7805,7 +7805,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t415 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7837,7 +7837,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t303 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7857,7 +7857,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t393 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 40 | 35 |
 <!-- /tableau -->
@@ -7879,7 +7879,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t513 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 46 | 21 | 40 |
 <!-- /tableau -->
@@ -7901,7 +7901,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t633 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7925,7 +7925,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t164 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 15 | 5 | 14 |
 <!-- /tableau -->
@@ -7947,7 +7947,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t284 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 190 | 70 | 170 |
 <!-- /tableau -->
@@ -7969,7 +7969,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t404 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 131 | 39 | 120 |
 <!-- /tableau -->
@@ -7991,7 +7991,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t524 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | nc | nc |
 <!-- /tableau -->
@@ -8015,7 +8015,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t668 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 12 | 21 | 21 |
 <!-- /tableau -->
@@ -8041,7 +8041,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t164 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 482 | 320 | 482 |
 <!-- /tableau -->
@@ -8063,7 +8063,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t276 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 86 | 80 | 86 |
 <!-- /tableau -->
@@ -8088,7 +8088,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t423 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8116,7 +8116,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t286 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8139,7 +8139,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t426 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
@@ -8169,7 +8169,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t287 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8191,7 +8191,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t415 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -8219,7 +8219,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t286 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -8249,7 +8249,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t302 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8270,7 +8270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t419 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8292,7 +8292,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t539 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8312,7 +8312,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t653 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8336,7 +8336,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t164 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -8358,7 +8358,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t300 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
@@ -8380,7 +8380,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t420 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8402,7 +8402,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t556 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -8428,7 +8428,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t164 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8451,7 +8451,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t311 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8473,7 +8473,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t431 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -8495,7 +8495,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t584 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -8522,7 +8522,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t164 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8547,7 +8547,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t319 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
@@ -8569,7 +8569,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t439 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -8593,7 +8593,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t582 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8622,7 +8622,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t180 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8650,7 +8650,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t302 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8672,7 +8672,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t438 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8695,7 +8695,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t579 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
@@ -8721,7 +8721,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t164 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -8743,7 +8743,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t276 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -8765,7 +8765,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t404 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8787,7 +8787,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t540 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -8813,7 +8813,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t164 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8836,7 +8836,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t319 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8858,7 +8858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t439 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -8886,7 +8886,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t286 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8914,7 +8914,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t286 pages=160 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8936,7 +8936,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t415 pages=160 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8958,7 +8958,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t535 pages=160 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 12 | 12 |
 <!-- /tableau -->
@@ -8988,7 +8988,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t302 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9008,7 +9008,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t416 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9032,7 +9032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t552 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9058,7 +9058,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p162-t164 pages=162 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9086,7 +9086,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t286 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -9116,7 +9116,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t287 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9136,7 +9136,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t385 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9164,7 +9164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t286 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9186,7 +9186,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t407 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 185 | 190 | 190 |
 <!-- /tableau -->
@@ -9208,7 +9208,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t527 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 140 | 1 225 | 1 255 |
 <!-- /tableau -->
@@ -9230,7 +9230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t647 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -9260,7 +9260,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t302 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -9284,7 +9284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t452 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 600 | 600 | 600 |
 <!-- /tableau -->
@@ -9308,7 +9308,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t618 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9337,7 +9337,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t180 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 5 | 5 |
 <!-- /tableau -->
@@ -9359,7 +9359,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t308 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -9381,7 +9381,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t436 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9404,7 +9404,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t567 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 8 | 9 | 9 |
 <!-- /tableau -->
@@ -9434,7 +9434,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t302 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 100 | 1 150 | 1 200 |
 <!-- /tableau -->
@@ -9456,7 +9456,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t422 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 180 | 180 |
 <!-- /tableau -->
@@ -9478,7 +9478,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t558 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 960 | 870 | 890 |
 <!-- /tableau -->
@@ -9500,7 +9500,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t670 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 230 | 210 | 210 |
 <!-- /tableau -->
@@ -9526,7 +9526,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t164 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 840 | 780 | 790 |
 <!-- /tableau -->
@@ -9550,7 +9550,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t346 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -9572,7 +9572,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t466 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 850 | 800 | 800 |
 <!-- /tableau -->
@@ -9594,7 +9594,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t643 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 90 | 60 | 40 |
 <!-- /tableau -->
@@ -9620,7 +9620,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t164 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 800 | 5 230 | 5 330 |
 <!-- /tableau -->
@@ -9642,7 +9642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t292 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 210 | 220 | 250 |
 <!-- /tableau -->
@@ -9666,7 +9666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t523 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -9688,7 +9688,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t643 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 90 | 80 | 80 |
 <!-- /tableau -->
@@ -9714,7 +9714,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t164 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -9736,7 +9736,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t284 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 460 | 420 | 430 |
 <!-- /tableau -->
@@ -9758,7 +9758,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t412 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -9780,7 +9780,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t540 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 300 | 3 010 | 3 080 |
 <!-- /tableau -->
@@ -9809,7 +9809,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t180 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 60 | 90 | 90 |
 <!-- /tableau -->
@@ -9831,7 +9831,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t292 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 6 | 6 |
 <!-- /tableau -->
@@ -9853,7 +9853,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t420 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 190 | 1 820 | 1 920 |
 <!-- /tableau -->
@@ -9876,7 +9876,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t551 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 180 | 265 | 270 |
 <!-- /tableau -->
@@ -9898,7 +9898,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p172-t663 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 225 | 230 |
 <!-- /tableau -->
@@ -9924,7 +9924,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p173-t164 pages=173 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 20 | nc |
 <!-- /tableau -->
@@ -9952,7 +9952,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t286 pages=174 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 12 | 12 | 12 |
 <!-- /tableau -->
@@ -9974,7 +9974,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t407 pages=174 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -9996,7 +9996,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p174-t527 pages=174 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 133 | 133 | 133 |
 <!-- /tableau -->
@@ -10023,7 +10023,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p175-t164 pages=175 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 165 | 170 | 175 |
 <!-- /tableau -->
@@ -10057,7 +10057,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t316 pages=176 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 22 | 22 | 22 |
 <!-- /tableau -->
@@ -10080,7 +10080,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t456 pages=176 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 270 | 250 | 250 |
 <!-- /tableau -->
@@ -10102,7 +10102,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p176-t608 pages=176 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 8 | - |
 <!-- /tableau -->
@@ -10128,7 +10128,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t164 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10150,7 +10150,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t292 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -10172,7 +10172,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t428 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 4 |
 <!-- /tableau -->
@@ -10194,7 +10194,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p177-t556 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 253 | 253 | 253 |
 <!-- /tableau -->
@@ -10220,7 +10220,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t164 pages=178 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -10244,7 +10244,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t308 pages=178 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 080 | 2 080 | 2 100 |
 <!-- /tableau -->
@@ -10267,7 +10267,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t447 pages=178 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -10289,7 +10289,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p178-t575 pages=178 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10315,7 +10315,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t164 pages=179 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -10337,7 +10337,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t284 pages=179 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -10359,7 +10359,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t412 pages=179 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -10381,7 +10381,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t532 pages=179 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10405,7 +10405,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p179-t676 pages=179 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10433,7 +10433,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t180 pages=180 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 104 | 104 | 104 |
 <!-- /tableau -->
@@ -10455,7 +10455,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t300 pages=180 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 320 | 330 | 330 |
 <!-- /tableau -->
@@ -10477,7 +10477,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t428 pages=180 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 40 | 42 | 42 |
 <!-- /tableau -->
@@ -10499,7 +10499,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p180-t556 pages=180 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 130 | 130 | - |
 <!-- /tableau -->
@@ -10525,7 +10525,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p181-t164 pages=181 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10555,7 +10555,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t302 pages=182 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10576,7 +10576,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t411 pages=182 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -10598,7 +10598,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p182-t539 pages=182 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -10630,7 +10630,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p183-t315 pages=183 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10653,7 +10653,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p183-t447 pages=183 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10675,7 +10675,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p183-t583 pages=183 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10703,7 +10703,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p184-t180 pages=184 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -10731,7 +10731,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p185-t286 pages=185 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 438 | 462 | 466 |
 <!-- /tableau -->
@@ -10753,7 +10753,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p185-t398 pages=185 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 56 | 51 | 47 |
 <!-- /tableau -->
@@ -10775,7 +10775,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p185-t510 pages=185 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 36 | - | - |
 <!-- /tableau -->
@@ -10803,7 +10803,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p186-t286 pages=186 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10835,7 +10835,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p187-t303 pages=187 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 12 | 6 | nc |
 <!-- /tableau -->
@@ -10857,7 +10857,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p187-t431 pages=187 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | ε | nc |
 <!-- /tableau -->
@@ -10879,7 +10879,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p187-t551 pages=187 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | - |
 <!-- /tableau -->
@@ -10905,7 +10905,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p188-t164 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | ε | nc |
 <!-- /tableau -->
@@ -10927,7 +10927,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p188-t292 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 1 | nc |
 <!-- /tableau -->
@@ -10949,7 +10949,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p188-t420 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 7 | nc |
 <!-- /tableau -->
@@ -10971,7 +10971,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p188-t564 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 9 | 20 | nc |
 <!-- /tableau -->
@@ -10997,7 +10997,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p189-t164 pages=189 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11027,7 +11027,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p190-t302 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 240 | 203 | nc |
 <!-- /tableau -->
@@ -11049,7 +11049,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p190-t414 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 18 | 29 | nc |
 <!-- /tableau -->
@@ -11071,7 +11071,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p190-t534 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
@@ -11093,7 +11093,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p190-t646 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
@@ -11119,7 +11119,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p191-t164 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 113 | 103 | nc |
 <!-- /tableau -->
@@ -11141,7 +11141,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p191-t276 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -11163,7 +11163,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p191-t388 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 5 | nc |
 <!-- /tableau -->
@@ -11185,7 +11185,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p191-t516 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 8 | 8 |
 <!-- /tableau -->
@@ -11209,7 +11209,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p191-t644 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -11235,7 +11235,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p192-t164 pages=192 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11255,7 +11255,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p192-t254 pages=192 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -11277,7 +11277,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p192-t374 pages=192 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 66 | 77 | 92 |
 <!-- /tableau -->
@@ -11307,7 +11307,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p193-t302 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 176 | 176 | 178 |
 <!-- /tableau -->
@@ -11329,7 +11329,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p193-t430 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 7 | 6 | nc |
 <!-- /tableau -->
@@ -11351,7 +11351,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p193-t542 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -11373,7 +11373,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p193-t662 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | nc |
 <!-- /tableau -->
@@ -11399,7 +11399,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p194-t164 pages=194 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | nc |
 <!-- /tableau -->
@@ -11421,7 +11421,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p194-t284 pages=194 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -11443,7 +11443,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p194-t412 pages=194 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -11467,7 +11467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p194-t540 pages=194 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 102 | 22 | 22 |
 <!-- /tableau -->
@@ -11489,7 +11489,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p194-t660 pages=194 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11513,7 +11513,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p195-t164 pages=195 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 11 | 12 | 12 |
 <!-- /tableau -->
@@ -11543,7 +11543,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p196-t302 pages=196 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 237 | 1 274 | 1 344 |
 <!-- /tableau -->
@@ -11567,7 +11567,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p196-t430 pages=196 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 29 | 30 | 31 |
 <!-- /tableau -->
@@ -11589,7 +11589,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p196-t558 pages=196 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
@@ -11611,7 +11611,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p196-t678 pages=196 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 27 | 29 | 32 |
 <!-- /tableau -->
@@ -11641,7 +11641,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p197-t302 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 3 | nc |
 <!-- /tableau -->
@@ -11663,7 +11663,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p197-t422 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | ε | nc |
 <!-- /tableau -->
@@ -11685,7 +11685,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p197-t534 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -11707,7 +11707,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p197-t654 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 6 |
 <!-- /tableau -->
@@ -11733,7 +11733,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p198-t164 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 | 3 | nc |
 <!-- /tableau -->
@@ -11755,7 +11755,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p198-t276 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 | 3 | nc |
 <!-- /tableau -->
@@ -11777,7 +11777,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p198-t388 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 6 | 6 | nc |
 <!-- /tableau -->
@@ -11799,7 +11799,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p198-t516 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 12 | nc |
 <!-- /tableau -->
@@ -11821,7 +11821,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p198-t628 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -11849,7 +11849,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p199-t180 pages=199 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -13644,7 +13644,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p247-t320 pages=247 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 375 | 385 | 390 |
 <!-- /tableau -->
@@ -13670,7 +13670,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p247-t535 pages=247 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 585 | 600 | 600 |
 <!-- /tableau -->
@@ -13690,7 +13690,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p247-t633 pages=247 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 065 | 2 100 | 2 100 |
 <!-- /tableau -->
@@ -13717,7 +13717,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p248-t180 pages=248 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -13737,7 +13737,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p248-t269 pages=248 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 21 | 19 | 19 |
 <!-- /tableau -->
@@ -13757,7 +13757,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p248-t359 pages=248 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 110 | 2 050 | 2 345 |
 <!-- /tableau -->
@@ -13781,7 +13781,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p248-t545 pages=248 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13812,7 +13812,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p249-t192 pages=249 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -13836,7 +13836,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p249-t378 pages=249 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 290 | 1 300 | 1 300 |
 <!-- /tableau -->
@@ -13859,7 +13859,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p249-t494 pages=249 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 140 | 115 | - |
 <!-- /tableau -->
@@ -13880,7 +13880,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p249-t595 pages=249 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13907,7 +13907,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p250-t192 pages=250 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 000 | 1 650 | 1 650 |
 <!-- /tableau -->
@@ -13927,7 +13927,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p250-t282 pages=250 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 30 | 30 |
 <!-- /tableau -->
@@ -13947,7 +13947,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p250-t372 pages=250 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13969,7 +13969,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p250-t478 pages=250 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13987,7 +13987,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p250-t554 pages=250 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14005,7 +14005,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p250-t629 pages=250 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 40 | - | - |
 <!-- /tableau -->
@@ -14030,7 +14030,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p251-t164 pages=251 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 140 | 1 590 | 810 |
 <!-- /tableau -->
@@ -14052,7 +14052,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p251-t278 pages=251 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14074,7 +14074,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p251-t378 pages=251 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 030 | 1 030 | - |
 <!-- /tableau -->
@@ -14094,7 +14094,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p251-t484 pages=251 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14112,7 +14112,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p251-t552 pages=251 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14130,7 +14130,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p251-t628 pages=251 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 51 | nc | nc |
 <!-- /tableau -->
@@ -14158,7 +14158,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p252-t180 pages=252 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 180 | - | - |
 <!-- /tableau -->
@@ -14183,7 +14183,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p252-t384 pages=252 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -14205,7 +14205,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p252-t504 pages=252 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -14228,7 +14228,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p252-t645 pages=252 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 87 | 87 | 87 |
 <!-- /tableau -->
@@ -14253,7 +14253,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p253-t164 pages=253 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -14274,7 +14274,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p253-t273 pages=253 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14292,7 +14292,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p253-t349 pages=253 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -14317,7 +14317,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p253-t553 pages=253 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -14337,7 +14337,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p253-t651 pages=253 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14360,7 +14360,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p254-t164 pages=254 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -14384,7 +14384,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p254-t349 pages=254 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14404,7 +14404,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p254-t449 pages=254 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 89 | 89 | 89 |
 <!-- /tableau -->
@@ -14432,7 +14432,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p255-t204 pages=255 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 050 | 1 150 | 1 150 |
 <!-- /tableau -->
@@ -14456,7 +14456,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p255-t348 pages=255 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14476,7 +14476,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p255-t446 pages=255 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -14496,7 +14496,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p255-t544 pages=255 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -14517,7 +14517,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p255-t661 pages=255 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 130 | 130 | 130 |
 <!-- /tableau -->
@@ -14542,7 +14542,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p256-t164 pages=256 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14561,7 +14561,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p256-t267 pages=256 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -14582,7 +14582,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p256-t384 pages=256 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -14603,7 +14603,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p256-t493 pages=256 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -14635,7 +14635,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p257-t317 pages=257 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14654,7 +14654,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p257-t396 pages=257 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14673,7 +14673,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p257-t483 pages=257 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14696,7 +14696,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p257-t669 pages=257 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14720,7 +14720,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p258-t164 pages=258 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14739,7 +14739,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p258-t251 pages=258 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 120 | 120 | 120 |
 <!-- /tableau -->
@@ -14764,7 +14764,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p258-t468 pages=258 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14783,7 +14783,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p258-t554 pages=258 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14804,7 +14804,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p258-t649 pages=258 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14829,7 +14829,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p259-t189 pages=259 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14858,7 +14858,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p260-t290 pages=260 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 4 140 | 6 950 | nc |
 <!-- /tableau -->
@@ -14879,7 +14879,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p260-t415 pages=260 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14897,7 +14897,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p260-t482 pages=260 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 530 | 2 550 | 2 550 |
 <!-- /tableau -->
@@ -14919,7 +14919,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p260-t660 pages=260 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 23 800 | 25 100 | nc |
 <!-- /tableau -->
@@ -14945,7 +14945,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p261-t164 pages=261 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -14963,7 +14963,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p261-t232 pages=261 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 18 500 | 19 200 | nc |
 <!-- /tableau -->
@@ -14983,7 +14983,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p261-t322 pages=261 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -15003,7 +15003,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p261-t470 pages=261 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 920 | 1 910 | 1 910 |
 <!-- /tableau -->
@@ -15025,7 +15025,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p261-t656 pages=261 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -15056,7 +15056,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p262-t305 pages=262 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 514 | - | 665 |
 <!-- /tableau -->
@@ -15078,7 +15078,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p262-t418 pages=262 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 406 | 200 | 400 |
 <!-- /tableau -->
@@ -15108,7 +15108,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p263-t305 pages=263 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -15128,7 +15128,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p263-t403 pages=263 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -15150,7 +15150,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p263-t539 pages=263 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -15173,7 +15173,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p263-t672 pages=263 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -15198,7 +15198,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p264-t164 pages=264 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 12 | 8 | 4 |
 <!-- /tableau -->
@@ -15218,7 +15218,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p264-t254 pages=264 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -15239,7 +15239,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p264-t355 pages=264 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -15260,7 +15260,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p264-t456 pages=264 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 2 | 2 | - |
 <!-- /tableau -->
@@ -15283,7 +15283,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p264-t588 pages=264 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -15309,7 +15309,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p265-t164 pages=265 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 660 | 10 | 10 |
 <!-- /tableau -->
@@ -15335,7 +15335,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p265-t380 pages=265 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 65 | 65 | 65 |
 <!-- /tableau -->
@@ -15357,7 +15357,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p265-t493 pages=265 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -15375,7 +15375,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p265-t561 pages=265 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -15401,7 +15401,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p266-t290 pages=266 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 350 | 350 | 350 |
 <!-- /tableau -->
@@ -15431,7 +15431,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p267-t305 pages=267 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 278 | 278 | 278 |
 <!-- /tableau -->
@@ -15452,7 +15452,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p267-t414 pages=267 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 80 | 70 | 65 |
 <!-- /tableau -->
@@ -15473,7 +15473,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p267-t523 pages=267 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 3 000 | 3 000 | 3 000 |
 <!-- /tableau -->

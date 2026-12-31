@@ -927,7 +927,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t295 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 39 | 37 | 34 |
 <!-- /tableau -->
@@ -948,7 +948,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t404 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -969,7 +969,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t513 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -990,7 +990,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t630 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 28 | 30 | - |
 <!-- /tableau -->
@@ -1017,7 +1017,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t170 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 315 | 317 | 320 |
 <!-- /tableau -->
@@ -1038,7 +1038,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t271 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -1067,7 +1067,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t233 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 540 | 547 | 550 |
 <!-- /tableau -->
@@ -1088,7 +1088,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t342 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 550 | 550 | 550 |
 <!-- /tableau -->
@@ -1109,7 +1109,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t458 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 390 | 390 | 390 |
 <!-- /tableau -->
@@ -1130,7 +1130,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t560 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 120 | 110 | 110 |
 <!-- /tableau -->
@@ -1151,7 +1151,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t661 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 125 | 135 | 135 |
 <!-- /tableau -->
@@ -1177,7 +1177,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t155 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 580 | 580 | 580 |
 <!-- /tableau -->
@@ -1200,7 +1200,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t278 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 365 | 1 390 | 1 410 |
 <!-- /tableau -->
@@ -1222,7 +1222,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t407 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 154 | 152 | 152 |
 <!-- /tableau -->
@@ -1243,7 +1243,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t516 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 200 | 1 200 | 1 200 |
 <!-- /tableau -->
@@ -1265,7 +1265,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t636 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 8 | 9 |
 <!-- /tableau -->
@@ -1290,7 +1290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t155 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 138 | 110 | 90 |
 <!-- /tableau -->
@@ -1312,7 +1312,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t298 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 54 | 45 | 46 |
 <!-- /tableau -->
@@ -1333,7 +1333,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t415 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 295 | 288 | 288 |
 <!-- /tableau -->
@@ -1354,7 +1354,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t524 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 490 | 1 425 | - |
 <!-- /tableau -->
@@ -1376,7 +1376,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t667 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 170 | 173 | 180 |
 <!-- /tableau -->
@@ -1402,7 +1402,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t155 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 65 | 57 | 57 |
 <!-- /tableau -->
@@ -1423,7 +1423,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t263 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 32 | 32 | 32 |
 <!-- /tableau -->
@@ -1444,7 +1444,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t380 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -1465,7 +1465,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t481 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 678 | 1 675 | 1 560 |
 <!-- /tableau -->
@@ -1487,7 +1487,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t602 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 43 | 47 | 48 |
 <!-- /tableau -->
@@ -1512,7 +1512,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t155 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 282 | 304 | 304 |
 <!-- /tableau -->
@@ -1533,7 +1533,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t263 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -1554,7 +1554,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t380 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 37 | - | - |
 <!-- /tableau -->
@@ -1575,7 +1575,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t481 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 24 | 24 | 24 |
 <!-- /tableau -->
@@ -1596,7 +1596,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t590 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -1617,7 +1617,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t706 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 4 | - |
 <!-- /tableau -->
@@ -1642,7 +1642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t155 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 47 | 60 | 67 |
 <!-- /tableau -->
@@ -1664,7 +1664,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t282 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | ε | ε |
 <!-- /tableau -->
@@ -1685,7 +1685,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t399 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1706,7 +1706,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t516 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 15 | 17 | 17 |
 <!-- /tableau -->
@@ -1727,7 +1727,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t632 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1752,7 +1752,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t155 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 170 | 170 | 175 |
 <!-- /tableau -->
@@ -1774,7 +1774,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t275 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -1796,7 +1796,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t403 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 21 | 21 | 28 |
 <!-- /tableau -->
@@ -1818,7 +1818,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t539 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 27 | 35 | 35 |
 <!-- /tableau -->
@@ -1839,7 +1839,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t647 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 017 | 2 080 | 4 740 |
 <!-- /tableau -->
@@ -1865,7 +1865,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t155 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 414 | 147 | 100 |
 <!-- /tableau -->
@@ -1886,7 +1886,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t263 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1907,7 +1907,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t372 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 30 | 29 | 42 |
 <!-- /tableau -->
@@ -1928,7 +1928,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t496 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 166 | 172 | 178 |
 <!-- /tableau -->
@@ -1949,7 +1949,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t605 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 774 | 760 | 760 |
 <!-- /tableau -->
@@ -1974,7 +1974,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t155 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 387 | 380 | 380 |
 <!-- /tableau -->
@@ -1995,7 +1995,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t296 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 225 | 205 | 205 |
 <!-- /tableau -->
@@ -2016,7 +2016,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t404 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | ε | ε |
 <!-- /tableau -->
@@ -2037,7 +2037,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t513 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 23 | 22 | 22 |
 <!-- /tableau -->
@@ -2059,7 +2059,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t648 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
@@ -2085,7 +2085,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t155 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2106,7 +2106,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t271 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 191 | 354 | 554 |
 <!-- /tableau -->
@@ -2127,7 +2127,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t380 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2148,7 +2148,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t496 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2169,7 +2169,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t605 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | 17 |
 <!-- /tableau -->
@@ -2195,7 +2195,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t170 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 405 | 405 | 405 |
 <!-- /tableau -->
@@ -2216,7 +2216,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t286 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2235,7 +2235,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t373 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -2264,7 +2264,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t233 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2285,7 +2285,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t350 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2306,7 +2306,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t451 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 440 | 1 600 | 1 600 |
 <!-- /tableau -->
@@ -2327,7 +2327,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t560 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 440 | 450 | 455 |
 <!-- /tableau -->
@@ -2349,7 +2349,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t696 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 360 | 375 | 380 |
 <!-- /tableau -->
@@ -2374,7 +2374,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t155 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 72 | 74 | 79 |
 <!-- /tableau -->
@@ -2395,7 +2395,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t263 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 135 | 135 | 135 |
 <!-- /tableau -->
@@ -2417,7 +2417,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t391 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -2438,7 +2438,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t500 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 375 | 375 | 375 |
 <!-- /tableau -->
@@ -2459,7 +2459,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t608 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2484,7 +2484,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t155 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 55 | 55 | 55 |
 <!-- /tableau -->
@@ -2505,7 +2505,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t263 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 155 | 155 | 155 |
 <!-- /tableau -->
@@ -2526,7 +2526,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t365 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 180 | 175 | 175 |
 <!-- /tableau -->
@@ -2548,7 +2548,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t541 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 47 | 62 | 65 |
 <!-- /tableau -->
@@ -2570,7 +2570,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t668 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2593,7 +2593,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t155 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -2615,7 +2615,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t290 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 163 | 159 | nc |
 <!-- /tableau -->
@@ -2636,7 +2636,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t415 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 290 | 295 | 300 |
 <!-- /tableau -->
@@ -2658,7 +2658,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t551 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 9 | 9 | 9 |
 <!-- /tableau -->
@@ -2679,7 +2679,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t652 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 31 | 31 | 31 |
 <!-- /tableau -->
@@ -2704,7 +2704,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t155 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2725,7 +2725,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t271 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 289 | 315 | 335 |
 <!-- /tableau -->
@@ -2746,7 +2746,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t388 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
@@ -2767,7 +2767,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t496 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 13 | 10 | 7 |
 <!-- /tableau -->
@@ -2788,7 +2788,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t598 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -2813,7 +2813,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t155 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -2834,7 +2834,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t279 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2855,7 +2855,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t396 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | 24 | 27 |
 <!-- /tableau -->
@@ -2876,7 +2876,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t521 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 10 | 11 |
 <!-- /tableau -->
@@ -2900,7 +2900,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t663 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -2925,7 +2925,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t155 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 960 | 1 905 | 1 905 |
 <!-- /tableau -->
@@ -2947,7 +2947,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t298 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2966,7 +2966,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t386 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 380 | 400 | 420 |
 <!-- /tableau -->
@@ -2987,7 +2987,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t494 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 120 | 125 | 125 |
 <!-- /tableau -->
@@ -3008,7 +3008,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t596 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 63 | 66 | 68 |
 <!-- /tableau -->
@@ -3033,7 +3033,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t155 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3056,7 +3056,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t278 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3077,7 +3077,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t387 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
@@ -3098,7 +3098,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t496 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3121,7 +3121,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t619 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 045 | 4 060 | 4 075 |
 <!-- /tableau -->
@@ -3146,7 +3146,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t155 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -3167,7 +3167,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t264 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 250 | 250 | 250 |
 <!-- /tableau -->
@@ -3188,7 +3188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t373 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 107 | nc | nc |
 <!-- /tableau -->
@@ -3209,7 +3209,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t481 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 21 | 21 | 21 |
 <!-- /tableau -->
@@ -3230,7 +3230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t598 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 18 | nc | nc |
 <!-- /tableau -->
@@ -3255,7 +3255,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t155 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3274,7 +3274,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t265 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 126 | 124 | nc |
 <!-- /tableau -->
@@ -3296,7 +3296,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t401 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | ε | 0 |
 <!-- /tableau -->
@@ -3325,7 +3325,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t233 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -3348,7 +3348,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t357 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 355 | nc | nc |
 <!-- /tableau -->
@@ -3370,7 +3370,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t478 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 37 | nc | nc |
 <!-- /tableau -->
@@ -3391,7 +3391,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t586 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -3416,7 +3416,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t155 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -3437,7 +3437,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t271 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 285 | 190 | 95 |
 <!-- /tableau -->
@@ -3458,7 +3458,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t388 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 17 | 14 | 10 |
 <!-- /tableau -->
@@ -3479,7 +3479,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t505 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
@@ -3500,7 +3500,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t621 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3521,7 +3521,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t723 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 68 | 68 | 68 |
 <!-- /tableau -->
@@ -3546,7 +3546,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t243 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -3567,7 +3567,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t352 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -3588,7 +3588,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t468 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | 12 |
 <!-- /tableau -->
@@ -3611,7 +3611,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t592 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -3640,7 +3640,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t233 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 714 | 802 | 858 |
 <!-- /tableau -->
@@ -3661,7 +3661,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t335 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 324 | 267 | 278 |
 <!-- /tableau -->
@@ -3682,7 +3682,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t436 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 36 | 30 | 30 |
 <!-- /tableau -->
@@ -3703,7 +3703,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t538 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 148 | 124 | 127 |
 <!-- /tableau -->
@@ -3725,7 +3725,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t658 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 37 | 31 | 31 |
 <!-- /tableau -->
@@ -3750,7 +3750,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t155 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 16 | 13 | 13 |
 <!-- /tableau -->
@@ -3771,7 +3771,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t256 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3790,7 +3790,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t343 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 320 | 320 | 320 |
 <!-- /tableau -->
@@ -3811,7 +3811,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t451 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3832,7 +3832,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t553 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 170 | nc | nc |
 <!-- /tableau -->
@@ -3853,7 +3853,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t654 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 530 | 1 475 | 1 490 |
 <!-- /tableau -->
@@ -3878,7 +3878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t155 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -3899,7 +3899,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t263 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3918,7 +3918,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t358 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
@@ -3939,7 +3939,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t466 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 272 | 184 | 184 |
 <!-- /tableau -->
@@ -3960,7 +3960,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t568 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3981,7 +3981,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t684 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 2 | 1 |
 <!-- /tableau -->
@@ -4006,7 +4006,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t155 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -4027,7 +4027,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t263 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4050,7 +4050,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t395 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4071,7 +4071,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t504 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | 1 | 1 |
 <!-- /tableau -->
@@ -4100,7 +4100,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t233 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4121,7 +4121,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t350 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4142,7 +4142,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t458 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4163,7 +4163,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t583 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4188,7 +4188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t155 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 35 | 40 | 40 |
 <!-- /tableau -->
@@ -4209,7 +4209,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t271 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4230,7 +4230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t381 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 20 | 20 | nc |
 <!-- /tableau -->
@@ -4251,7 +4251,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t506 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 40 | 30 | nc |
 <!-- /tableau -->
@@ -4274,7 +4274,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t629 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4295,7 +4295,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t754 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4320,7 +4320,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t243 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4343,7 +4343,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t354 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 172 | nc | nc |
 <!-- /tableau -->
@@ -4364,7 +4364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t462 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 157 | 190 | nc |
 <!-- /tableau -->
@@ -4387,7 +4387,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t594 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 120 | 120 | nc |
 <!-- /tableau -->
@@ -4408,7 +4408,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t710 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4431,7 +4431,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t155 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4450,7 +4450,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t241 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4471,7 +4471,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t350 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4490,7 +4490,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t452 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 60 | nc | nc |
 <!-- /tableau -->
@@ -4511,7 +4511,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t561 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4532,7 +4532,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t669 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 | 5 | 5 |
 <!-- /tableau -->
@@ -4557,7 +4557,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t155 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
@@ -4584,7 +4584,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t233 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4607,7 +4607,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t365 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4626,7 +4626,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t460 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 23 | 23 | 23 |
 <!-- /tableau -->
@@ -4647,7 +4647,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t576 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 19 | 19 | 19 |
 <!-- /tableau -->
@@ -4668,7 +4668,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t685 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4695,7 +4695,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t170 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -4716,7 +4716,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t271 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 14 | 14 | 14 |
 <!-- /tableau -->
@@ -4737,7 +4737,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t381 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4758,7 +4758,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t482 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4787,7 +4787,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t233 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 78 | nc | nc |
 <!-- /tableau -->
@@ -4808,7 +4808,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t343 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 13 | nc | nc |
 <!-- /tableau -->
@@ -4831,7 +4831,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t467 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 35 | 35 | nc |
 <!-- /tableau -->
@@ -4854,7 +4854,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t592 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 12 | nc | nc |
 <!-- /tableau -->
@@ -4879,7 +4879,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t155 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4900,7 +4900,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t264 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | - | - |
 <!-- /tableau -->
@@ -4929,7 +4929,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t233 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 1 | ε |
 <!-- /tableau -->
@@ -4950,7 +4950,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t342 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4969,7 +4969,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t428 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4992,7 +4992,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t545 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -5013,7 +5013,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t653 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | nc | nc |
 <!-- /tableau -->
@@ -5047,7 +5047,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t253 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 87 | 100 | nc |
 <!-- /tableau -->
@@ -5068,7 +5068,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t378 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 0 | - |
 <!-- /tableau -->
@@ -5089,7 +5089,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t495 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5110,7 +5110,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t596 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -5144,7 +5144,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t315 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -5165,7 +5165,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t440 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 3 | 2 |
 <!-- /tableau -->
@@ -5186,7 +5186,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t541 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | 1 | 1 |
 <!-- /tableau -->
@@ -5207,7 +5207,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t650 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 | 4 | 1 |
 <!-- /tableau -->
@@ -5235,7 +5235,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t163 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | 4 | 8 |
 <!-- /tableau -->
@@ -5258,7 +5258,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t302 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 555 | 5 707 | 5 802 |
 <!-- /tableau -->
@@ -5279,7 +5279,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t412 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5298,7 +5298,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t506 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 173 | 176 | 180 |
 <!-- /tableau -->
@@ -5332,7 +5332,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t253 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -5355,7 +5355,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t370 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -5376,7 +5376,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t471 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 80 | 450 | 720 |
 <!-- /tableau -->
@@ -5397,7 +5397,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t580 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5418,7 +5418,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t689 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 51 | 56 | 56 |
 <!-- /tableau -->
@@ -5446,7 +5446,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t163 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | ε | ε |
 <!-- /tableau -->
@@ -5467,7 +5467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t271 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5486,7 +5486,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t358 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 94 | 109 | nc |
 <!-- /tableau -->
@@ -5508,7 +5508,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t478 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 930 | 990 | nc |
 <!-- /tableau -->
@@ -5530,7 +5530,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t606 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 231 | 213 | 213 |
 <!-- /tableau -->
@@ -5558,7 +5558,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t163 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 23 | 22 | 22 |
 <!-- /tableau -->
@@ -5579,7 +5579,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t264 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 935 | 776 | 951 |
 <!-- /tableau -->
@@ -5600,7 +5600,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t366 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 51 | 48 | 48 |
 <!-- /tableau -->
@@ -5621,7 +5621,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t475 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 29 | 49 | nc |
 <!-- /tableau -->
@@ -5642,7 +5642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t585 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 26 | 25 | 28 |
 <!-- /tableau -->
@@ -5663,7 +5663,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t686 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 12 | 10 | 10 |
 <!-- /tableau -->
@@ -5691,7 +5691,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t163 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 75 | 57 | 51 |
 <!-- /tableau -->
@@ -5712,7 +5712,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t264 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 77 | 67 | 67 |
 <!-- /tableau -->
@@ -5733,7 +5733,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t373 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5752,7 +5752,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t452 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 12 898 | 16 451 | 20 964 |
 <!-- /tableau -->
@@ -5773,7 +5773,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t554 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 40 | 85 | 125 |
 <!-- /tableau -->
@@ -5807,7 +5807,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t253 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 36 | 24 | 12 |
 <!-- /tableau -->
@@ -5828,7 +5828,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t362 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 192 | 196 | 201 |
 <!-- /tableau -->
@@ -5849,7 +5849,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t487 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 46 | 55 | 61 |
 <!-- /tableau -->
@@ -5870,7 +5870,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t603 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -5904,7 +5904,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t253 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5925,7 +5925,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t355 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5946,7 +5946,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t456 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 6 | 5 | 5 |
 <!-- /tableau -->
@@ -5969,7 +5969,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t573 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -5999,7 +5999,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t178 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6020,7 +6020,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t279 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6041,7 +6041,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t388 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
@@ -6062,7 +6062,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t496 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -6083,7 +6083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t605 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -6104,7 +6104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t699 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6130,7 +6130,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t163 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | - | - |
 <!-- /tableau -->
@@ -6151,7 +6151,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t264 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6172,7 +6172,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t389 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -6193,7 +6193,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t506 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6216,7 +6216,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t629 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6242,7 +6242,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t163 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 119 | 125 | 125 |
 <!-- /tableau -->
@@ -6263,7 +6263,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t296 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 9 | 9 | 9 |
 <!-- /tableau -->
@@ -6284,7 +6284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t420 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -6305,7 +6305,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t529 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -6327,7 +6327,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t664 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6356,7 +6356,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t295 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 150 | 150 | 150 |
 <!-- /tableau -->
@@ -6378,7 +6378,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t447 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 220 | 1 220 | 1 220 |
 <!-- /tableau -->
@@ -6400,7 +6400,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t566 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6419,7 +6419,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t646 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6442,7 +6442,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t155 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6463,7 +6463,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t271 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6484,7 +6484,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t373 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 9 | 9 | 9 |
 <!-- /tableau -->
@@ -6507,7 +6507,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t504 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6526,7 +6526,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t591 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 90 | 110 | nc |
 <!-- /tableau -->
@@ -6547,7 +6547,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t692 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6570,7 +6570,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t155 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6589,7 +6589,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t265 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 550 | nc | nc |
 <!-- /tableau -->
@@ -6610,7 +6610,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t414 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6631,7 +6631,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t524 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6652,7 +6652,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t656 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -6677,7 +6677,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t155 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 480 | nc | nc |
 <!-- /tableau -->
@@ -6698,7 +6698,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t263 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 90 | 90 | 90 |
 <!-- /tableau -->
@@ -6721,7 +6721,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t395 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 0 | - |
 <!-- /tableau -->
@@ -6742,7 +6742,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t504 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6771,7 +6771,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t233 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6798,7 +6798,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t218 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -6820,7 +6820,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t346 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -6841,7 +6841,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t454 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 97 | 60 | nc |
 <!-- /tableau -->
@@ -6862,7 +6862,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t563 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -6888,7 +6888,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t155 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6908,7 +6908,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t268 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 86 | 3 | 3 |
 <!-- /tableau -->
@@ -6929,7 +6929,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t377 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 46 | nc | nc |
 <!-- /tableau -->
@@ -6950,7 +6950,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t486 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 58 | 121 | 121 |
 <!-- /tableau -->
@@ -6972,7 +6972,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t606 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -6993,7 +6993,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t731 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 9 | 8 | 8 |
 <!-- /tableau -->
@@ -7018,7 +7018,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t243 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 54 | 126 | 126 |
 <!-- /tableau -->
@@ -7040,7 +7040,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t364 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7061,7 +7061,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t465 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 11 | 14 | 21 |
 <!-- /tableau -->
@@ -7083,7 +7083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t586 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 27 | nc |
 <!-- /tableau -->
@@ -7104,7 +7104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t694 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -7129,7 +7129,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t155 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 186 | 660 | nc |
 <!-- /tableau -->
@@ -7150,7 +7150,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t271 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 19 | 40 | 46 |
 <!-- /tableau -->
@@ -7171,7 +7171,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t380 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -7192,7 +7192,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t513 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | 2 | 6 |
 <!-- /tableau -->
@@ -7213,7 +7213,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t614 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -7244,7 +7244,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t295 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | - |
 <!-- /tableau -->
@@ -7263,7 +7263,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t374 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 75 | 75 | - |
 <!-- /tableau -->
@@ -7284,7 +7284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t483 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 52 | 52 | - |
 <!-- /tableau -->
@@ -7305,7 +7305,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t608 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | - |
 <!-- /tableau -->
@@ -7329,7 +7329,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t155 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 22 | 22 | - |
 <!-- /tableau -->
@@ -7350,7 +7350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t263 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 200 | 210 | - |
 <!-- /tableau -->
@@ -7371,7 +7371,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t372 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 61 | 63 | - |
 <!-- /tableau -->
@@ -7392,7 +7392,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t473 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | nc | - |
 <!-- /tableau -->
@@ -7415,7 +7415,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t605 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 634 | 660 | - |
 <!-- /tableau -->
@@ -7440,7 +7440,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t155 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 179 | 200 | - |
 <!-- /tableau -->
@@ -7468,7 +7468,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t218 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7495,7 +7495,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t233 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -7512,7 +7512,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t291 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | 52 |
 <!-- /tableau -->
@@ -7531,7 +7531,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t393 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | 10 |
 <!-- /tableau -->
@@ -7552,7 +7552,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t503 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | - | 200 |
 <!-- /tableau -->
@@ -7580,7 +7580,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t280 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7601,7 +7601,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t397 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -7628,7 +7628,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t218 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7657,7 +7657,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t233 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7677,7 +7677,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t355 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | 1 | 1 |
 <!-- /tableau -->
@@ -7698,7 +7698,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t464 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7717,7 +7717,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t558 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7736,7 +7736,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t652 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 62 | 65 | 65 |
 <!-- /tableau -->
@@ -7761,7 +7761,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t155 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
@@ -7782,7 +7782,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t271 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7803,7 +7803,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t388 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 20 | 21 | 21 |
 <!-- /tableau -->
@@ -7824,7 +7824,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t505 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7846,7 +7846,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t648 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7871,7 +7871,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t155 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -7892,7 +7892,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t288 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 115 | 115 | 115 |
 <!-- /tableau -->
@@ -7914,7 +7914,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t415 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7936,7 +7936,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t543 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7955,7 +7955,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t653 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 20 | - | - |
 <!-- /tableau -->
@@ -7980,7 +7980,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t155 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8001,7 +8001,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t296 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8020,7 +8020,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t406 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8042,7 +8042,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t543 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -8063,7 +8063,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t651 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8090,7 +8090,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t170 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8114,7 +8114,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t314 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8133,7 +8133,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t400 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8152,7 +8152,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t502 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8179,7 +8179,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t233 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8200,7 +8200,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t374 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8222,7 +8222,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t503 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8243,7 +8243,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t611 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 22 | 22 | 22 |
 <!-- /tableau -->
@@ -8268,7 +8268,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t155 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -8289,7 +8289,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t271 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | nc | nc |
 <!-- /tableau -->
@@ -8310,7 +8310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t396 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8331,7 +8331,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t506 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8352,7 +8352,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t614 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -8379,7 +8379,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t218 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8400,7 +8400,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t320 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 33 | 33 | 33 |
 <!-- /tableau -->
@@ -8421,7 +8421,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t428 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
@@ -8448,7 +8448,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t233 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8467,7 +8467,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t336 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8490,7 +8490,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t460 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -8511,7 +8511,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t576 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8538,7 +8538,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t218 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 53 | 53 | 53 |
 <!-- /tableau -->
@@ -8559,7 +8559,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t327 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8588,7 +8588,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t280 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -8615,7 +8615,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t218 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8636,7 +8636,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t327 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 154 | 154 | 154 |
 <!-- /tableau -->
@@ -8657,7 +8657,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t435 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 400 | 1 450 | 1 500 |
 <!-- /tableau -->
@@ -8678,7 +8678,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t544 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -8707,7 +8707,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t233 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 84 | 84 | 84 |
 <!-- /tableau -->
@@ -8729,7 +8729,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t361 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 572 | 572 | 572 |
 <!-- /tableau -->
@@ -8751,7 +8751,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t497 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -8775,7 +8775,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t664 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -8800,7 +8800,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t155 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -8821,7 +8821,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t271 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8843,7 +8843,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t392 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -8872,7 +8872,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t233 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 860 | 890 | 920 |
 <!-- /tableau -->
@@ -8893,7 +8893,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t342 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 205 | 205 | 205 |
 <!-- /tableau -->
@@ -8914,7 +8914,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t458 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 690 | 710 | 730 |
 <!-- /tableau -->
@@ -8935,7 +8935,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t560 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 178 | 183 | 188 |
 <!-- /tableau -->
@@ -8960,7 +8960,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t155 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 880 | 905 | 930 |
 <!-- /tableau -->
@@ -8982,7 +8982,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t307 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 29 | 30 | 30 |
 <!-- /tableau -->
@@ -9003,7 +9003,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t415 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 155 | 2 155 | 2 155 |
 <!-- /tableau -->
@@ -9025,7 +9025,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t599 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 24 | 24 | 24 |
 <!-- /tableau -->
@@ -9046,7 +9046,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t724 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 450 | 3 540 | 3 640 |
 <!-- /tableau -->
@@ -9071,7 +9071,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t243 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 202 | 203 | 206 |
 <!-- /tableau -->
@@ -9093,7 +9093,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t451 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9112,7 +9112,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t546 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 120 | 140 | 158 |
 <!-- /tableau -->
@@ -9133,7 +9133,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t654 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 55 | 55 | 55 |
 <!-- /tableau -->
@@ -9154,7 +9154,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t756 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 750 | 770 | 790 |
 <!-- /tableau -->
@@ -9179,7 +9179,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t243 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -9200,7 +9200,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t360 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 544 | 2 615 | 2 683 |
 <!-- /tableau -->
@@ -9221,7 +9221,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t468 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 35 | 40 | 40 |
 <!-- /tableau -->
@@ -9242,7 +9242,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t641 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 180 | 1 200 | 1 240 |
 <!-- /tableau -->
@@ -9264,7 +9264,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t777 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 110 | 75 | 75 |
 <!-- /tableau -->
@@ -9291,7 +9291,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t258 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 60 | 61 | 62 |
 <!-- /tableau -->
@@ -9312,7 +9312,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t367 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -9333,7 +9333,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t483 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 530 | 2 515 | 2 510 |
 <!-- /tableau -->
@@ -9354,7 +9354,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t592 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 160 | 160 | 165 |
 <!-- /tableau -->
@@ -9375,7 +9375,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p151-t693 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 175 | 180 | 185 |
 <!-- /tableau -->
@@ -9400,7 +9400,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p152-t155 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 30 | 30 | nc |
 <!-- /tableau -->
@@ -9427,7 +9427,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t218 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 38 | 39 | 40 |
 <!-- /tableau -->
@@ -9448,7 +9448,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t327 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 19 | 19 | 20 |
 <!-- /tableau -->
@@ -9469,7 +9469,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t435 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 125 | 130 | 130 |
 <!-- /tableau -->
@@ -9491,7 +9491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p153-t579 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 650 | 650 | 650 |
 <!-- /tableau -->
@@ -9524,7 +9524,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t309 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 29 | 35 | 42 |
 <!-- /tableau -->
@@ -9546,7 +9546,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t429 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 35 | - | - |
 <!-- /tableau -->
@@ -9567,7 +9567,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t570 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9588,7 +9588,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p154-t687 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9613,7 +9613,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t155 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 12 | 17 | 25 |
 <!-- /tableau -->
@@ -9634,7 +9634,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t271 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
@@ -9655,7 +9655,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t380 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 37 | 40 | 44 |
 <!-- /tableau -->
@@ -9676,7 +9676,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t496 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9697,7 +9697,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t598 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 785 | 1 835 | 1 965 |
 <!-- /tableau -->
@@ -9718,7 +9718,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p155-t715 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 102 | 102 | 104 |
 <!-- /tableau -->
@@ -9743,7 +9743,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t243 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -9764,7 +9764,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t352 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 155 | 156 | 155 |
 <!-- /tableau -->
@@ -9785,7 +9785,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t468 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 75 | 75 | 75 |
 <!-- /tableau -->
@@ -9806,7 +9806,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t570 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9827,7 +9827,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p156-t686 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 228 | 350 | 515 |
 <!-- /tableau -->
@@ -9851,7 +9851,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t155 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 14 | 18 | 22 |
 <!-- /tableau -->
@@ -9872,7 +9872,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t271 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 69 | 69 | 69 |
 <!-- /tableau -->
@@ -9893,7 +9893,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t404 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9914,7 +9914,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t513 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
@@ -9937,7 +9937,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p157-t652 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9964,7 +9964,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t170 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 996 | 1 055 | 1 169 |
 <!-- /tableau -->
@@ -9985,7 +9985,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t278 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 425 | 758 | 1 137 |
 <!-- /tableau -->
@@ -10006,7 +10006,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t387 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 84 | 135 | 182 |
 <!-- /tableau -->
@@ -10027,7 +10027,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p158-t496 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 153 | 197 | 247 |
 <!-- /tableau -->
@@ -10056,7 +10056,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t233 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 297 | 297 | 297 |
 <!-- /tableau -->
@@ -10077,7 +10077,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t350 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
@@ -10098,7 +10098,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t458 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 561 | nc | nc |
 <!-- /tableau -->
@@ -10119,7 +10119,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p159-t567 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 186 | 186 | 186 |
 <!-- /tableau -->
@@ -10155,7 +10155,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t315 pages=160 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10177,7 +10177,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p160-t436 pages=160 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10204,7 +10204,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t218 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 563 | 569 | 580 |
 <!-- /tableau -->
@@ -10225,7 +10225,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t320 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 21 | 17 | 14 |
 <!-- /tableau -->
@@ -10246,7 +10246,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p161-t421 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -10271,7 +10271,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p162-t218 pages=162 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10302,7 +10302,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t295 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | ε | nc |
 <!-- /tableau -->
@@ -10323,7 +10323,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t420 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | ε | nc |
 <!-- /tableau -->
@@ -10344,7 +10344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t536 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | ε | nc |
 <!-- /tableau -->
@@ -10365,7 +10365,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p163-t653 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 1 | nc |
 <!-- /tableau -->
@@ -10390,7 +10390,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t155 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 25 | 20 | 20 |
 <!-- /tableau -->
@@ -10411,7 +10411,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t271 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 2 | nc |
 <!-- /tableau -->
@@ -10432,7 +10432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p164-t404 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | 11 | 11 |
 <!-- /tableau -->
@@ -10461,7 +10461,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t233 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 158 | 26 | nc |
 <!-- /tableau -->
@@ -10482,7 +10482,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t335 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 37 | 14 | nc |
 <!-- /tableau -->
@@ -10503,7 +10503,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t436 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 105 | 67 | nc |
 <!-- /tableau -->
@@ -10524,7 +10524,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t545 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -10545,7 +10545,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p165-t646 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 0 | nc |
 <!-- /tableau -->
@@ -10570,7 +10570,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t155 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 8 | 8 | 9 |
 <!-- /tableau -->
@@ -10591,7 +10591,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t263 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 6 | 3 | nc |
 <!-- /tableau -->
@@ -10614,7 +10614,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t395 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 116 | 118 | 121 |
 <!-- /tableau -->
@@ -10635,7 +10635,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t496 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 42 | nc | nc |
 <!-- /tableau -->
@@ -10655,7 +10655,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t587 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10676,7 +10676,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p166-t695 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 80 | nc | nc |
 <!-- /tableau -->
@@ -10705,7 +10705,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t232 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 138 | 124 | 125 |
 <!-- /tableau -->
@@ -10726,7 +10726,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t349 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 1 | nc |
 <!-- /tableau -->
@@ -10747,7 +10747,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t458 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -10768,7 +10768,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t568 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10789,7 +10789,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p167-t669 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -10814,7 +10814,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t155 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -10837,7 +10837,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t271 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 174 | 34 | 34 |
 <!-- /tableau -->
@@ -10858,7 +10858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t381 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -10879,7 +10879,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p168-t490 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 9 | 9 | 9 |
 <!-- /tableau -->
@@ -10908,7 +10908,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t233 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 385 | 1 647 | 1 698 |
 <!-- /tableau -->
@@ -10931,7 +10931,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t350 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 60 | 61 | 63 |
 <!-- /tableau -->
@@ -10952,7 +10952,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t458 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 37 | 38 | 40 |
 <!-- /tableau -->
@@ -10973,7 +10973,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p169-t567 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -11001,7 +11001,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t233 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | ε | ε |
 <!-- /tableau -->
@@ -11022,7 +11022,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t343 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
@@ -11043,7 +11043,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t459 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11064,7 +11064,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t561 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 | ε | ε |
 <!-- /tableau -->
@@ -11085,7 +11085,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p170-t662 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | ε | ε |
 <!-- /tableau -->
@@ -11110,7 +11110,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t155 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 13 | 14 | 14 |
 <!-- /tableau -->
@@ -11131,7 +11131,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t263 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 4 | nc |
 <!-- /tableau -->
@@ -11152,7 +11152,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t380 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | - | 11 | 11 |
 <!-- /tableau -->
@@ -11175,7 +11175,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p171-t512 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | ε | ε |
 <!-- /tableau -->
@@ -12925,7 +12925,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p218-t309 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 690 | 725 | 750 |
 <!-- /tableau -->
@@ -12950,7 +12950,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p218-t503 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 586 | 595 | 595 |
 <!-- /tableau -->
@@ -12969,7 +12969,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p218-t590 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 910 | 1 900 | 1 900 |
 <!-- /tableau -->
@@ -12990,7 +12990,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p218-t691 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 12 | 12 |
 <!-- /tableau -->
@@ -13016,7 +13016,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p219-t155 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 740 | 4 655 | 4 705 |
 <!-- /tableau -->
@@ -13040,7 +13040,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p219-t331 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -13065,7 +13065,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p219-t526 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 155 | 155 | 155 |
 <!-- /tableau -->
@@ -13088,7 +13088,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p219-t691 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 960 | 2 085 | 2 160 |
 <!-- /tableau -->
@@ -13115,7 +13115,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t170 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13137,7 +13137,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t339 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 000 | 1 100 | 1 160 |
 <!-- /tableau -->
@@ -13156,7 +13156,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t419 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -13175,7 +13175,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t505 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13194,7 +13194,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t584 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13211,7 +13211,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t657 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13228,7 +13228,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p220-t721 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 780 | 1 960 | 2 110 |
 <!-- /tableau -->
@@ -13257,7 +13257,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p221-t181 pages=221 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13278,7 +13278,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p221-t269 pages=221 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13295,7 +13295,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p221-t326 pages=221 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13312,7 +13312,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p221-t391 pages=221 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13336,7 +13336,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p221-t567 pages=221 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13357,7 +13357,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p221-t676 pages=221 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -13384,7 +13384,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p222-t170 pages=222 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 67 | nc | nc |
 <!-- /tableau -->
@@ -13403,7 +13403,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p222-t256 pages=222 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13423,7 +13423,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p222-t354 pages=222 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13440,7 +13440,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p222-t418 pages=222 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13464,7 +13464,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p222-t602 pages=222 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 30 | - | - |
 <!-- /tableau -->
@@ -13483,7 +13483,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p222-t688 pages=222 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13507,7 +13507,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p223-t155 pages=223 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13530,7 +13530,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p223-t320 pages=223 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13549,7 +13549,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p223-t408 pages=223 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 303 | 300 | 300 |
 <!-- /tableau -->
@@ -13576,7 +13576,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p223-t624 pages=223 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 350 | 1 530 | nc |
 <!-- /tableau -->
@@ -13599,7 +13599,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p223-t748 pages=223 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13626,7 +13626,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t174 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | nc | nc |
 <!-- /tableau -->
@@ -13645,7 +13645,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t260 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -13665,7 +13665,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t366 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 120 | 120 | 120 |
 <!-- /tableau -->
@@ -13685,7 +13685,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t480 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13703,7 +13703,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t579 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13723,7 +13723,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t685 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 180 | 180 | 180 |
 <!-- /tableau -->
@@ -13743,7 +13743,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p224-t782 pages=224 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -13787,7 +13787,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p226-t326 pages=226 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13805,7 +13805,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p226-t402 pages=226 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13823,7 +13823,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p226-t485 pages=226 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13849,7 +13849,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p226-t660 pages=226 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13867,7 +13867,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p226-t743 pages=226 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13899,7 +13899,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p227-t174 pages=227 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 75 | 75 | 75 |
 <!-- /tableau -->
@@ -13927,7 +13927,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p227-t378 pages=227 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13945,7 +13945,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p227-t453 pages=227 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13965,7 +13965,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p227-t543 pages=227 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13989,7 +13989,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p227-t710 pages=227 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14017,7 +14017,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p228-t291 pages=228 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 5 590 | 4 270 | nc |
 <!-- /tableau -->
@@ -14037,7 +14037,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p228-t405 pages=228 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14054,7 +14054,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p228-t462 pages=228 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 720 | 2 750 | 1 980 |
 <!-- /tableau -->
@@ -14075,7 +14075,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p228-t620 pages=228 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 24 900 | 19 200 | nc |
 <!-- /tableau -->
@@ -14094,7 +14094,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p228-t706 pages=228 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14116,7 +14116,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p229-t155 pages=229 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 19 000 | 17 600 | nc |
 <!-- /tableau -->
@@ -14135,7 +14135,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p229-t241 pages=229 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14154,7 +14154,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p229-t370 pages=229 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -14184,7 +14184,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p230-t306 pages=230 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 1 143 | 1 200 | - |
 <!-- /tableau -->
@@ -14206,7 +14206,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p230-t419 pages=230 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 500 | 510 | - |
 <!-- /tableau -->
@@ -14236,7 +14236,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p231-t306 pages=231 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -14255,7 +14255,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p231-t393 pages=231 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 429 | 429 | 429 |
 <!-- /tableau -->
@@ -14276,7 +14276,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p231-t517 pages=231 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 92 | 95 | 95 |
 <!-- /tableau -->
@@ -14298,7 +14298,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p231-t638 pages=231 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 170 | 180 | 180 |
 <!-- /tableau -->
@@ -14318,7 +14318,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p231-t728 pages=231 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -14342,7 +14342,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p232-t155 pages=232 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 27 | 29 | 29 |
 <!-- /tableau -->
@@ -14362,7 +14362,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p232-t245 pages=232 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -14384,7 +14384,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p232-t351 pages=232 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 22 | 13 | 13 |
 <!-- /tableau -->
@@ -14405,7 +14405,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p232-t452 pages=232 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14430,7 +14430,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p232-t647 pages=232 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 73 | 73 | 73 |
 <!-- /tableau -->
@@ -14451,7 +14451,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p232-t748 pages=232 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14472,7 +14472,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p233-t155 pages=233 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14497,7 +14497,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p234-t291 pages=234 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 570 | 590 | 600 |
 <!-- /tableau -->
@@ -14527,7 +14527,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p235-t306 pages=235 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 377 | 434 | 434 |
 <!-- /tableau -->
@@ -14547,7 +14547,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p235-t404 pages=235 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 265 | 355 | 355 |
 <!-- /tableau -->
@@ -14567,7 +14567,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p235-t501 pages=235 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | 2 835 | 3 015 | 3 015 |
 <!-- /tableau -->
@@ -14591,7 +14591,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p235-t693 pages=235 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14618,7 +14618,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p236-t291 pages=236 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14637,7 +14637,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p236-t394 pages=236 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14656,7 +14656,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p236-t480 pages=236 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14675,7 +14675,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p236-t560 pages=236 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -14694,7 +14694,7 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 <!-- tableau id=p236-t670 pages=236 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2016 | 2017 | 2018 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
