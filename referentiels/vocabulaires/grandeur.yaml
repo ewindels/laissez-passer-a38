@@ -631,3 +631,9 @@ valeurs:
   indice-des-heures-supplementaires-par-salarie:
     nom: "Indice du nombre moyen d'heures supplémentaires par salarié (base 100 au 1er trimestre 2013)"
     # Dares, données corrigées des variations saisonnières ; tous les salariés à temps complet aux heures, qu'ils en fassent ou non
+  part-de-beneficiaires-parmi-les-salaries:
+    nom: "Part de bénéficiaires parmi les salariés"
+  part-de-femmes-parmi-les-beneficiaires:
+    nom: "Part de femmes parmi les bénéficiaires"
+  taux-de-revalorisation:
+    nom: "Taux de revalorisation"

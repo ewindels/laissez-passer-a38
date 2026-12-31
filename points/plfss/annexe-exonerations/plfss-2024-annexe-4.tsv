@@ -1,6 +1,8 @@
 lieu	position	valeur	facteur	tags
-*	*			grandeur:cout unite:euro
-p049-t117	*			administration:robss
+p024	*			dispositif:reduction-generale exercice:2022 grandeur:beneficiaires statut:realisation
+p024	a bénéficié à [12,6] millions de salariés	12600000	1000000	unite:salarie
+p024	et [1,9]  million d’employeurs	1900000	1000000	unite:etablissement
+p049-t117	*			administration:robss grandeur:cout unite:euro
 p049-t117	*:1			etape:execution exercice:2022
 p049-t117	*:2			edition:2024 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
 p049-t117	*:4			edition:2024 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
@@ -153,7 +155,7 @@ p049-t117	49:4	1000000	1000000
 p049-t117	51:1	0	1000000	
 p049-t117	51:2	0	1000000	
 p049-t117	51:4	0	1000000	
-p050-t091	*			administration:robss
+p050-t091	*			administration:robss grandeur:cout unite:euro
 p050-t091	*:1			etape:execution exercice:2022
 p050-t091	*:2			edition:2024 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
 p050-t091	*:4			edition:2024 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
@@ -181,7 +183,7 @@ p050-t091	4:4	42000000	1000000
 p050-t091	5:1	41000000	1000000	
 p050-t091	5:2	41000000	1000000	
 p050-t091	5:4	43000000	1000000	
-p056-t188	*			administration:asso-hors-robss
+p056-t188	*			administration:asso-hors-robss grandeur:cout unite:euro
 p056-t188	*:1			etape:execution exercice:2022
 p056-t188	*:2			edition:2024 exercice:2023 publication:plfss scenario:tendanciel statut:prevision
 p056-t188	*:3			edition:2024 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
@@ -222,7 +224,7 @@ p056-t188	13:1	3000000	1000000	dispositif:travailleurs-independants-outre-mer
 p056-t188	15:1	12000000	1000000	
 p056-t188	15:2	15000000	1000000	
 p056-t188	15:3	16000000	1000000	
-p057-t124	*			edition:2024 exercice:2024 publication:plfss scenario:tendanciel statut:prevision
+p057-t124	*			edition:2024 exercice:2024 grandeur:cout publication:plfss scenario:tendanciel statut:prevision unite:euro
 p057-t124	*:1			administration:securite-sociale
 p057-t124	*:2			administration:robss
 p057-t124	0:*			categorie-exoneration:allegements-generaux

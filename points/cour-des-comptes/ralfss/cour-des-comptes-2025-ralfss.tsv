@@ -1,0 +1,8 @@
+lieu	position	valeur	facteur	tags
+p121	*			exercice:2023 statut:realisation
+p121	ce dispositif concerne [19] millions de salariés	19000000	1000000	dispositif:baisse-taux-maladie-6-points grandeur:beneficiaires unite:salarie
+p121	ce dispositif concerne [20,8] millions de salariés	20800000	1000000	dispositif:baisse-taux-allocations-familiales grandeur:beneficiaires unite:salarie
+p121	elle s’applique à [12,8] millions de salariés	12800000	1000000	dispositif:reduction-generale grandeur:beneficiaires unite:salarie
+p121	et s’élève à [9,5 Md€]	9500000000	1000000000	dispositif:baisse-taux-allocations-familiales grandeur:cout unite:euro
+p121	pour un coût de [26,7 Md€]	26700000000	1000000000	dispositif:baisse-taux-maladie-6-points grandeur:cout unite:euro
+p121	pour un coût de [39,2 Md€]	39200000000	1000000000	dispositif:reduction-generale grandeur:cout unite:euro

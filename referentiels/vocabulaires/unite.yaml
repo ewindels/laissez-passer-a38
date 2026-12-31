@@ -100,3 +100,5 @@ valeurs:
     nom: Hectare
   hectare-par-million-d-euros:
     nom: Hectare par million d'euros
+  euro-par-heure:
+    nom: Euro par heure
