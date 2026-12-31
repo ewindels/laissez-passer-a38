@@ -4,12 +4,12 @@
 
 ## Points
 
-- 592771 points dans 1261 documents ; 436020 valeurs distinctes, dont 111671 imprimées plus d'une fois.
+- 594030 points dans 1279 documents ; 437257 valeurs distinctes, dont 111693 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-127748 anomalies dans 3663 documents : 127745 à examiner, 3 venant de la source (`errata` sans `correct`).
+127753 anomalies dans 3665 documents : 127750 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -21,17 +21,17 @@
 | `contradiction` | 149 | 3 | 147 |
 | `couverture-en-titres` | 2687 | 0 | 2687 |
 | `donnee-en-tete` | 224 | 0 | 37 |
-| `en-tete-repete` | 25919 | 0 | 2401 |
+| `en-tete-repete` | 25925 | 0 | 2403 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
-| `montant-en-double` | 1157 | 0 | 549 |
+| `montant-en-double` | 1155 | 0 | 549 |
 | `montant-illisible` | 674 | 0 | 200 |
-| `nombres-isoles` | 9559 | 0 | 1352 |
+| `nombres-isoles` | 9560 | 0 | 1353 |
 | `note-en-double-page` | 436 | 0 | 286 |
 | `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
-| `plusieurs-montants` | 4975 | 0 | 1206 |
-| `rangee-coupee` | 996 | 0 | 516 |
-| `saut-niveau-titre` | 49967 | 0 | 3345 |
+| `plusieurs-montants` | 4973 | 0 | 1206 |
+| `rangee-coupee` | 995 | 0 | 515 |
+| `saut-niveau-titre` | 49970 | 0 | 3346 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |

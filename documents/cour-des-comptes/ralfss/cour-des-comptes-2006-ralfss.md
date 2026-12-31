@@ -18,7 +18,12 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 20
+    tableau: p020-t212
+    cellule: [Total, "Economies prévues en 2004 pour 2005"]
+    imprime: "2 868 M€"
+    motif: "les trois lignes font 1 870 ; l'écart de 998 M€ est l'objectif de maîtrise médicalisée, donné sous le tableau, que le détail omet"
 ---
 
 <!-- p. 1 -->
@@ -460,9 +465,9 @@ réelles estimées (tous régimes)
 | Mesures | Economies prévues en 2004 pour 2005 | Economies réelles estimées début 2006 |
 | --- | --- | --- |
 | Contribution forfaitaire (1 €) | 650 M€ | 430 M€ |
-| › Politique du médicament* | 900 M€ | 520 M€ |
-| ›› Renforcement du contrôle des IJ | 320 M€ | 721 M€ |
-| › Total | 2 868 M€ | 1 671 M€ |
+| Politique du médicament* | 900 M€ | 520 M€ |
+| Renforcement du contrôle des IJ | 320 M€ | 721 M€ |
+| Total | 2 868 M€ | 1 671 M€ |
 
 - **Note** : * Ce chiffrage inclut une économie de 60 M€ sur le médicament à l’hôpital.
 - **Source** : DSS et CNAMTS

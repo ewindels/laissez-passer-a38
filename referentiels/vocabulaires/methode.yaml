@@ -38,3 +38,9 @@ valeurs:
   declarations-sociales-nominatives:
     nom: "Reprises d'emploi repérées par les déclarations sociales nominatives (DSN)"
     # le contrat qui a eu lieu
+  comptes-nationaux-base-2000:
+    nom: "Comptes nationaux, base 2000"
+  comptes-nationaux-base-2005:
+    nom: "Comptes nationaux, base 2005"
+  extrapolation-a-partir-du-regime-general:
+    nom: "Extrapolation du régime général à tous les régimes"

@@ -19,7 +19,10 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: Ma.2.13.3_G2
+    imprime: "Champ : Soins de ville - régime général, France entière pour les montants."
+    motif: "le rapport qui publie ces montants (p. 220) les donne pour tous les régimes ; l'édition 2024 imprime pour le régime général 527,3 et 815,0 M€ en 2009, 636,3 et 832,0 M€ en 2022, contre 602, 877, 727 et 896 ici : ce sont des montants tous régimes"
 ---
 
 # TOC

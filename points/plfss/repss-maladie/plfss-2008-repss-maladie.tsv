@@ -1,0 +1,83 @@
+lieu	position	valeur	facteur	tags
+p018-t141	*			edition:2008 grandeur:depense publication:plfss soin:consommation-de-soins-et-de-biens-medicaux statut:realisation
+p018-t141	*:1			exercice:2000 unite:euro-par-habitant
+p018-t141	*:2			calcul:part exercice:2000 repartition:financeur
+p018-t141	*:3			exercice:2001 unite:euro-par-habitant
+p018-t141	*:4			calcul:part exercice:2001 repartition:financeur
+p018-t141	*:5			exercice:2002 unite:euro-par-habitant
+p018-t141	*:6			calcul:part exercice:2002 repartition:financeur
+p018-t141	*:7			exercice:2003 unite:euro-par-habitant
+p018-t141	*:8			calcul:part exercice:2003 repartition:financeur
+p018-t141	*:9			exercice:2004 unite:euro-par-habitant
+p018-t141	*:10			calcul:part exercice:2004 repartition:financeur
+p018-t141	*:11			exercice:2005 unite:euro-par-habitant
+p018-t141	*:12			calcul:part exercice:2005 repartition:financeur
+p018-t141	*:13			exercice:2006 unite:euro-par-habitant
+p018-t141	*:14			calcul:part exercice:2006 repartition:financeur
+p018-t141	2:*			financeur:regimes-obligatoires-d-assurance-maladie
+p018-t141	3:*			financeur:etat-collectivites-locales-et-cmu-c
+p018-t141	4:*			financeur:organismes-complementaires
+p018-t141	5:*			financeur:menages
+p018-t141	0:1	1895		
+p018-t141	0:3	1990		
+p018-t141	0:5	2102		
+p018-t141	0:7	2222		
+p018-t141	0:9	2322		
+p018-t141	0:11	2397		
+p018-t141	0:13	2477		
+p018-t141	2:1	1460		
+p018-t141	2:2	77.1		
+p018-t141	2:3	1531		
+p018-t141	2:4	77		
+p018-t141	2:5	1622		
+p018-t141	2:6	77.1		
+p018-t141	2:7	1719		
+p018-t141	2:8	77.4		
+p018-t141	2:9	1794		
+p018-t141	2:10	77.3		
+p018-t141	2:11	1850		
+p018-t141	2:12	77.2		
+p018-t141	2:13	1908		
+p018-t141	2:14	77		
+p018-t141	3:1	23		
+p018-t141	3:2	1.2		
+p018-t141	3:3	27		
+p018-t141	3:4	1.3		
+p018-t141	3:5	29		
+p018-t141	3:6	1.4		
+p018-t141	3:7	31		
+p018-t141	3:8	1.4		
+p018-t141	3:9	31		
+p018-t141	3:10	1.4		
+p018-t141	3:11	32		
+p018-t141	3:12	1.3		
+p018-t141	3:13	34		
+p018-t141	3:14	1.4		
+p018-t141	4:1	242		
+p018-t141	4:2	12.8		
+p018-t141	4:3	253		
+p018-t141	4:4	12.7		
+p018-t141	4:5	267		
+p018-t141	4:6	12.7		
+p018-t141	4:7	283		
+p018-t141	4:8	12.7		
+p018-t141	4:9	304		
+p018-t141	4:10	13.1		
+p018-t141	4:11	312		
+p018-t141	4:12	13		
+p018-t141	4:13	323		
+p018-t141	4:14	13.1		
+p018-t141	5:1	170		
+p018-t141	5:2	9		
+p018-t141	5:3	179		
+p018-t141	5:4	9		
+p018-t141	5:5	184		
+p018-t141	5:6	8.8		
+p018-t141	5:7	190		
+p018-t141	5:8	8.5		
+p018-t141	5:9	192		
+p018-t141	5:10	8.3		
+p018-t141	5:11	203		
+p018-t141	5:12	8.5		
+p018-t141	5:13	212		
+p018-t141	5:14	8.6		

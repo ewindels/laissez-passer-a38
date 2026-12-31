@@ -371,6 +371,24 @@ valeurs:
     # la différence entre le prix plafonné et la part de l'assurance maladie obligatoire
   reforme-du-100-pour-cent-sante-hausse-du-recours:
     nom: Réforme du 100 % santé, hausse du recours
+  participation-forfaitaire-de-18-euros:
+    nom: "Participation forfaitaire de 18 euros sur les actes lourds"
+  forfait-journalier-hospitalier:
+    nom: "Forfait journalier hospitalier"
+  majoration-du-ticket-moderateur-hors-parcours-de-soins:
+    nom: "Majoration du ticket modérateur hors du parcours de soins"
+  ticket-moderateur-des-transports-et-soins-paramedicaux-apres-un-acte-lourd:
+    nom: "Ticket modérateur des transports et soins paramédicaux après un acte lourd"
+  ticket-moderateur-des-dispositifs-medicaux:
+    nom: "Ticket modérateur des dispositifs médicaux"
+  hausses-de-la-participation-des-assures:
+    nom: "Ensemble des hausses de la participation des assurés"
+  politique-du-medicament:
+    nom: "Politique du médicament"
+  controle-des-indemnites-journalieres:
+    nom: "Contrôle des indemnités journalières"
+  mesures-de-la-reforme-de-l-assurance-maladie-de-2004:
+    nom: "Ensemble des mesures d'économies de la réforme de l'assurance maladie de 2004"
   franchises-medicales:
     nom: Franchises médicales
   participations-forfaitaires:

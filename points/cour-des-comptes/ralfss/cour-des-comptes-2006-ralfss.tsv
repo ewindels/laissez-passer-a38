@@ -1,0 +1,16 @@
+lieu	position	valeur	facteur	tags
+p020-t212	*			exercice:2005 grandeur:economie publication:rapport unite:euro
+p020-t212	*:1			edition:2004 statut:prevision
+p020-t212	*:2			edition:2006 statut:realisation
+p020-t212	0:*			dispositif:participations-forfaitaires
+p020-t212	1:*			dispositif:politique-du-medicament
+p020-t212	2:*			dispositif:controle-des-indemnites-journalieres
+p020-t212	3:*			dispositif:mesures-de-la-reforme-de-l-assurance-maladie-de-2004
+p020-t212	0:1	650000000	1000000	
+p020-t212	0:2	430000000	1000000	
+p020-t212	1:1	900000000	1000000	
+p020-t212	1:2	520000000	1000000	
+p020-t212	2:1	320000000	1000000	
+p020-t212	2:2	721000000	1000000	
+p020-t212	3:1	2868000000	1000000	
+p020-t212	3:2	1671000000	1000000	

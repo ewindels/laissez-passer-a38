@@ -108,3 +108,5 @@ valeurs:
     nom: Tonne de CO2
   euro-par-metre-carre:
     nom: "Euro par mètre carré"
+  euro-par-habitant:
+    nom: "Euro par habitant"

@@ -1990,17 +1990,16 @@ Source : réalisation DGOS-R2 & USID sur données DREES, SAE, 2010. Les différe
 Objectif n°1 : assurer un égal accès aux soins Indicateur n° 1-2 : Financement des dépenses de santé et reste à charge des ménages 1er sous-indicateur : part de la consommation de soins et de biens médicaux prise en charge par les administrations publiques Finalité : les régimes obligatoires d’assurance maladie et, pour une contribution plus modeste, le budget de l’État, le Fonds CMU et les collectivités locales, concourent de façon décisive à la prise en charge des dépenses de santé au moyen d’une mutualisation complète des risques individuels de maladie. L’évolution de leur contribution au financement de l’ensemble des dépenses de santé fournit donc un indicateur agrégé des conditions de l’accès aux soins de l’ensemble de la population, même s’il ne rend pas compte des inégalités qui peuvent exister entre individus selon les niveaux de revenu. Résultats : la répartition du financement de la consommation de soins et de biens médicaux entre les régimes obligatoires et complémentaires, l’Etat et les ménages évolue de la manière suivante :
 
 <!-- tableau id=p084-t293 pages=84 -->
-|  | INSEE, base2000 › 2000 2005 | INSEE, base 2005 › 2005 | INSEE, base 2005 › 2006 | INSEE, base 2005 › 2007 | INSEE, base 2005 › 2008 | INSEE, base 2005 › 2009 | INSEE, base 2005 › 2010 | Objectif 2012 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part de la consommation de soins et de biens médicaux financée par des administrations publiques |  |  |  |  |  |  |  |  |
-| - Régimes obligatoires d’assurance maladie (1) | 77,1 77,0 | 76,8 | 76,3 | 76,3 | 75,7 | 75,8 | 75,8 |  |
-| - État, le Fonds CMU, les collectivités locales (2) | 1,2 1,3 | 1,2 | 1,3 | 1,3 | 1,2 | 1,2 | 1,2 |  |
-| Ensemble des administrations publiques (1) + (2) | 78,3 78,3 | 78,1 | 77,6 | 77,6 | 77,0 | 77,0 | 77,1 |  |
-|  |  |  |  |  |  |  |  | Pas de |
-| Part de la consommation de soins et de biens médicaux financée par des acteurs privés |  |  |  |  |  |  |  | diminution |
-| - Opérateurs de couvertures maladie complémentaires | 12,8 13,2 | 13,0 | 13,0 | 13,1 | 13,3 | 13,4 | 13,5 |  |
-| - Ménages (reste à charge) | 9,0 8,4 | 9,0 | 9,4 | 9,3 | 9,7 | 9,6 | 9,4 |  |
-| Ensemble | 100,0 99,9 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |  |
+|  | INSEE, base2000 › 2000 | INSEE, base2000 › 2005 | INSEE, base 2005 › 2005 | INSEE, base 2005 › 2006 | INSEE, base 2005 › 2007 | INSEE, base 2005 › 2008 | INSEE, base 2005 › 2009 | INSEE, base 2005 › 2010 | Objectif 2012 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Part de la consommation de soins et de biens médicaux financée par des administrations publiques |  |  |  |  |  |  |  |  |  |
+| - Régimes obligatoires d’assurance maladie (1) | 77,1 | 77,0 | 76,8 | 76,3 | 76,3 | 75,7 | 75,8 | 75,8 |  |
+| - État, le Fonds CMU, les collectivités locales (2) | 1,2 | 1,3 | 1,2 | 1,3 | 1,3 | 1,2 | 1,2 | 1,2 |  |
+| Ensemble des administrations publiques (1) + (2) | 78,3 | 78,3 | 78,1 | 77,6 | 77,6 | 77,0 | 77,0 | 77,1 | Pas de diminution |
+| Part de la consommation de soins et de biens médicaux financée par des acteurs privés |  |  |  |  |  |  |  |  |  |
+| - Opérateurs de couvertures maladie complémentaires | 12,8 | 13,2 | 13,0 | 13,0 | 13,1 | 13,3 | 13,4 | 13,5 |  |
+| - Ménages (reste à charge) | 9,0 | 8,4 | 9,0 | 9,4 | 9,3 | 9,7 | 9,6 | 9,4 |  |
+| Ensemble | 100,0 | 99,9 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |  |
 
 - **Source** : DREES, comptes nationaux de la santé 2010.
 <!-- /tableau -->
