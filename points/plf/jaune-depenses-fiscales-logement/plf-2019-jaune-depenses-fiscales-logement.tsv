@@ -1,0 +1,88 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2019 publication:plf
+p024-t288	*			depense-fiscale:210313
+p024-t288	*:1			exercice:2005 statut:realisation
+p024-t288	*:2			exercice:2006 statut:realisation
+p024-t288	*:3			exercice:2007 statut:realisation
+p024-t288	*:4			exercice:2008 statut:realisation
+p024-t288	*:5			exercice:2009 statut:realisation
+p024-t288	*:6			exercice:2010 statut:realisation
+p024-t288	*:8			exercice:2012 statut:realisation
+p024-t288	*:9			exercice:2013 statut:realisation
+p024-t288	*:10			exercice:2014 statut:realisation
+p024-t288	*:11			exercice:2015 statut:realisation
+p024-t288	*:12			exercice:2016 statut:realisation
+p024-t288	0:*			grandeur:cout unite:euro
+p024-t288	1:*			grandeur:prets-emis unite:nombre
+p024-t288	0:1	0	1000000	
+p024-t288	0:2	115000000	1000000	
+p024-t288	0:3	290000000	1000000	
+p024-t288	0:4	490000000	1000000	
+p024-t288	0:5	685000000	1000000	
+p024-t288	0:6	885000000	1000000	
+p024-t288	0:7	1040000000	1000000	exercice:2011 statut:realisation
+p024-t288	0:8	1260000000	1000000	
+p024-t288	0:9	1240000000	1000000	
+p024-t288	0:10	1155000000	1000000	
+p024-t288	0:11	1065000000	1000000	
+p024-t288	0:12	935000000	1000000	
+p024-t288	0:13	746000000	1000000	exercice:2017 statut:realisation
+p024-t288	0:14	899000000	1000000	exercice:2018 statut:prevision
+p024-t288	0:15	1096000000	1000000	exercice:2019 statut:prevision
+p024-t288	1:1	200897		
+p024-t288	1:2	237106		
+p024-t288	1:3	245238		
+p024-t288	1:4	210155		
+p024-t288	1:5	216138		
+p024-t288	1:6	285037		
+p024-t288	1:8	80565		
+p024-t288	1:9	44161		
+p024-t288	1:10	48096		
+p024-t288	1:11	59899		
+p024-t288	1:12	116745		
+p025-t485	*			indicateur:part-des-beneficiaires-du-ptz-a-revenus-modestes unite:pourcentage
+p025-t485	0:2	38		exercice:2009 statut:realisation
+p025-t485	0:3	36		exercice:2010 statut:realisation
+p025-t485	0:4	28		exercice:2011 statut:realisation
+p025-t485	0:5	33		exercice:2012 statut:realisation
+p025-t485	0:6	44		exercice:2013 statut:realisation
+p025-t485	0:7	45		exercice:2014 statut:realisation
+p025-t485	0:8	37		exercice:2015 statut:realisation
+p025-t485	0:9	45		exercice:2016 statut:prevision
+p025-t485	0:10	43		exercice:2017 statut:realisation
+p025-t485	0:11	45		exercice:2018 statut:prevision
+p025-t485	0:12	45		exercice:2019 statut:prevision
+p026-t126	*			depense-fiscale:210313
+p026-t126	*:1			exercice:2011 statut:realisation
+p026-t126	*:2			exercice:2012 statut:realisation
+p026-t126	*:3			exercice:2013 statut:realisation
+p026-t126	*:4			exercice:2014 statut:realisation
+p026-t126	*:5			exercice:2015 statut:realisation
+p026-t126	*:6			exercice:2016 statut:realisation
+p026-t126	*:7			exercice:2017 statut:realisation unite:euro
+p026-t126	*:8			exercice:2018 statut:prevision unite:euro
+p026-t126	0:*			grandeur:plafond-de-depense-generationnelle
+p026-t126	1:*			grandeur:depense-generationnelle
+p026-t126	2:*			grandeur:prets-emis unite:nombre
+p026-t126	0:1	2600000000	1000000000	unite:euro
+p026-t126	0:2	820000000	1000000000	unite:euro
+p026-t126	0:3	820000000	1000000000	unite:euro
+p026-t126	0:4	820000000	1000000000	unite:euro
+p026-t126	0:5	1000000000	1000000000	unite:euro
+p026-t126	0:6	2100000000	1000000000	unite:euro
+p026-t126	0:7	2100000000	1000000000	
+p026-t126	0:8	2100000000	1000000000	
+p026-t126	1:1	2280000000	1000000000	unite:euro
+p026-t126	1:2	630000000	1000000000	unite:euro
+p026-t126	1:3	630000000	1000000000	unite:euro
+p026-t126	1:4	620000000	1000000000	unite:euro
+p026-t126	1:5	500000000	1000000000	unite:euro
+p026-t126	1:6	1500000000	1000000000	unite:euro
+p026-t126	1:7	1810000000	1000000000	
+p026-t126	1:8	1420000000	1000000000	
+p026-t126	2:1	355692		
+p026-t126	2:2	80565		
+p026-t126	2:3	44161		
+p026-t126	2:4	48096		
+p026-t126	2:5	59899		
+p026-t126	2:6	116745		

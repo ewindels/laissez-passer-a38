@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p006	*			depense-fiscale:210313 exercice:2025 statut:realisation
+p006	la production totale pour 2025 est de [72 906] PTZ	72906		grandeur:prets-emis unite:nombre
+p006	pour un montant total de [4216,5 M€]	4216500000	1000000	grandeur:montant-des-prets-emis unite:euro

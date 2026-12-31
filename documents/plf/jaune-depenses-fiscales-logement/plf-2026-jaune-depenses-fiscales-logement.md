@@ -971,12 +971,9 @@ S’agissant d’une aide annuelle allouée à des particuliers bailleurs, il se
 <!-- tableau id=p039-t282 pages=39 -->
 - **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
-|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 Prévi sion | 2026 Prévi sion |
+|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 Prévision | 2026 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépe |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| › nse | 1162 | 1069 | 878 | 750 | 899 | 1062 | 1119 | 1063 |  |  |  |  |  |
-| › fiscale |  |  |  |  |  |  |  |  | 877 | 703 | 652 | 697 | 838 |
-| › (M€) |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dépense fiscale (M€) | 1162 | 1069 | 878 | 750 | 899 | 1062 | 1119 | 1063 | 877 | 703 | 652 | 697 | 838 |
 
 - **Source** : SGFGAS (PTZ) – Prévisions DHUP pour 2025 et 2026.
 <!-- /tableau -->
@@ -1020,7 +1017,7 @@ La proportion des ménages de la tranche 1 (tranche correspondant aux revenus le
 : revenu fiscal de référence inférieur à 25 000 € en zone A et 15 000 € en zone C pour une personne seule) parmi les bénéficiaires du PTZ illustre l’orientation de cette aide vers les ménages pour lesquels elle est déterminante.
 
 <!-- tableau id=p041-t382 pages=41 -->
-|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 Prévisi on | 2026 Prévisi on |
+|  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 Prévision | 2026 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des bénéficiaires du PTZ ou PTZ+ à revenus modestes (tranche 1) | 45 | 37 | 45 | 43 | 43 | 39 | 35 | 32 | 30 | 31 | 45 | 37 | 39 |
 
@@ -1053,11 +1050,9 @@ Le zonage ABC, dont les dernières révisions datent de juillet 2024 et de septe
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (pré.) | 2026 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Plafond de dépense générationn elle | 1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
-| Dépense générationn elle effective | 0,53 | 1,22 | 1,60 | 1,41 | 0,95 | 0,34 | 0,36 | 0,68 | 1,07 | 1,17 | 1,39 | 1,51 |
-| Nombre de |  |  | 123 |  |  |  |  |  |  |  |  |  |
-|  | 59 899 | 116 745 |  | 87 434 | 92 786 | 66 732 | 74 545 | 63 647 | 48 311 | 44 466 | 67 600 | 70 500 |
-| PTZ émis |  |  | 477 |  |  |  |  |  |  |  |  |  |
+| Plafond de dépense générationnelle | 1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
+| Dépense générationnelle effective | 0,53 | 1,22 | 1,60 | 1,41 | 0,95 | 0,34 | 0,36 | 0,68 | 1,07 | 1,17 | 1,39 | 1,51 |
+| Nombre de PTZ émis | 59 899 | 116 745 | 123 477 | 87 434 | 92 786 | 66 732 | 74 545 | 63 647 | 48 311 | 44 466 | 67 600 | 70 500 |
 
 - **Source** : DGALN-DHUP, Chiffrage générationnel du crédit d’impôt 2014-2026.
 <!-- /tableau -->

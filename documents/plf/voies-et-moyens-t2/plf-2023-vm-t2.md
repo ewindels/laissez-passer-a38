@@ -25,6 +25,10 @@ errata:
     imprime: "-152"
     correct: "152"
     motif: "signe : les lignes sont des coûts positifs, 150 + 2 + 0 = 152"
+  - page: 103
+    tableau: p103-c01
+    imprime: "522 Ménages"
+    motif: "unité ou valeur fausse : 74 545 prêts ont été émis en 2021 (rapport sur les dépenses fiscales en faveur du logement, PLF 2023, p. 25)"
 ---
 
 <!-- p. 1 -->

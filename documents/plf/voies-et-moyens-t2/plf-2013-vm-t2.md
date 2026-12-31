@@ -23,6 +23,10 @@ errata:
     tableau: p073-c03
     imprime: "1 861 830"
     motif: "nombre de bénéficiaires impossible : 8 M€ en 2011 feraient 4 € chacun ; les éditions voisines donnent 6 080 (2010, PLF 2012) et 8 310 (2012, PLF 2014)"
+  - page: 123
+    tableau: p123-c02
+    imprime: "1 190"
+    motif: "unité ou valeur fausse : la même fiche donne 1 050 000 ménages pour 2010 (PLF 2012), et 355 692 prêts ont été émis en 2011 (rapport sur les dépenses fiscales en faveur du logement, PLF 2019, p. 24)"
 ---
 
 <!-- p. 1 -->

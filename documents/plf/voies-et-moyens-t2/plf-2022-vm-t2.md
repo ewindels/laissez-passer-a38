@@ -18,7 +18,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 114
+    tableau: p114-c01
+    imprime: "690 Ménages"
+    motif: "unité ou valeur fausse : 66 732 prêts ont été émis en 2020 (rapport sur les dépenses fiscales en faveur du logement, PLF 2022, p. 24)"
 ---
 
 <!-- p. 1 -->

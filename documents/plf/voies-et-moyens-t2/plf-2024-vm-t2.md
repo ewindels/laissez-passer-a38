@@ -18,7 +18,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 114
+    tableau: p114-c03
+    imprime: "107 Ménages"
+    motif: "unité ou valeur fausse : 63 647 prêts ont été émis en 2022 (rapport sur les dépenses fiscales en faveur du logement, PLF 2024, p. 30)"
 ---
 
 <!-- p. 1 -->

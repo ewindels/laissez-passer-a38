@@ -1,0 +1,80 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2025 publication:plf
+p035-t234	*			depense-fiscale:210313 grandeur:cout unite:euro
+p035-t234	0:1	1162000000	1000000	exercice:2014 statut:realisation
+p035-t234	0:2	1069000000	1000000	exercice:2015 statut:realisation
+p035-t234	0:3	878000000	1000000	exercice:2016 statut:realisation
+p035-t234	0:4	750000000	1000000	exercice:2017 statut:realisation
+p035-t234	0:5	899000000	1000000	exercice:2018 statut:realisation
+p035-t234	0:6	1062000000	1000000	exercice:2019 statut:realisation
+p035-t234	0:7	1119000000	1000000	exercice:2020 statut:realisation
+p035-t234	0:8	1063000000	1000000	exercice:2021 statut:realisation
+p035-t234	0:9	877000000	1000000	exercice:2022 statut:realisation
+p035-t234	0:10	703000000	1000000	exercice:2023 statut:realisation
+p035-t234	0:11	593000000	1000000	exercice:2024 statut:prevision
+p035-t234	0:12	600000000	1000000	exercice:2025 statut:prevision
+p036-t700	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 unite:pourcentage
+p036-t700	0:2	45		exercice:2014 statut:realisation
+p036-t700	0:3	37		exercice:2015 statut:realisation
+p036-t700	0:4	45		exercice:2016 statut:realisation
+p036-t700	0:5	43		exercice:2017 statut:realisation
+p036-t700	0:6	43		exercice:2018 statut:realisation
+p036-t700	0:7	39		exercice:2019 statut:realisation
+p036-t700	0:8	35		exercice:2020 statut:realisation
+p036-t700	0:9	32		exercice:2021 statut:realisation
+p036-t700	0:10	30		exercice:2022 statut:realisation
+p036-t700	0:11	31		exercice:2023 statut:realisation
+p036-t700	0:12	33		exercice:2024 statut:prevision
+p036-t700	0:13	33		exercice:2025 statut:prevision
+p037-t514	*			depense-fiscale:210313
+p037-t514	*:1			exercice:2014 statut:realisation
+p037-t514	*:2			exercice:2015 statut:realisation
+p037-t514	*:3			exercice:2016 statut:realisation
+p037-t514	*:4			exercice:2017 statut:realisation
+p037-t514	*:5			exercice:2018 statut:realisation
+p037-t514	*:6			exercice:2019 statut:realisation
+p037-t514	*:7			exercice:2020 statut:realisation
+p037-t514	*:8			exercice:2021 statut:realisation
+p037-t514	*:9			exercice:2022 statut:realisation
+p037-t514	*:10			exercice:2023 statut:realisation
+p037-t514	*:11			exercice:2024 statut:prevision
+p037-t514	*:12			exercice:2025 statut:prevision
+p037-t514	0:*			grandeur:plafond-de-depense-generationnelle unite:euro
+p037-t514	1:*			grandeur:depense-generationnelle unite:euro
+p037-t514	2:*			grandeur:prets-emis unite:nombre
+p037-t514	0:1	820000000	1000000000	
+p037-t514	0:2	1000000000	1000000000	
+p037-t514	0:3	2100000000	1000000000	
+p037-t514	0:4	2100000000	1000000000	
+p037-t514	0:5	2100000000	1000000000	
+p037-t514	0:6	2100000000	1000000000	
+p037-t514	0:7	2100000000	1000000000	
+p037-t514	0:8	2100000000	1000000000	
+p037-t514	0:9	2100000000	1000000000	
+p037-t514	0:10	2100000000	1000000000	
+p037-t514	0:11	2100000000	1000000000	
+p037-t514	0:12	2100000000	1000000000	
+p037-t514	1:1	630000000	1000000000	
+p037-t514	1:2	530000000	1000000000	
+p037-t514	1:3	1220000000	1000000000	
+p037-t514	1:4	1600000000	1000000000	
+p037-t514	1:5	1410000000	1000000000	
+p037-t514	1:6	950000000	1000000000	
+p037-t514	1:7	340000000	1000000000	
+p037-t514	1:8	360000000	1000000000	
+p037-t514	1:9	680000000	1000000000	
+p037-t514	1:10	1070000000	1000000000	
+p037-t514	1:11	1000000000	1000000000	
+p037-t514	1:12	960000000	1000000000	
+p037-t514	2:1	48096		
+p037-t514	2:2	59899		
+p037-t514	2:3	116745		
+p037-t514	2:4	123477		
+p037-t514	2:5	87434		
+p037-t514	2:6	92786		
+p037-t514	2:7	66732		
+p037-t514	2:8	74545		
+p037-t514	2:9	63647		
+p037-t514	2:10	48311		
+p037-t514	2:11	40000		
+p037-t514	2:12	40000		

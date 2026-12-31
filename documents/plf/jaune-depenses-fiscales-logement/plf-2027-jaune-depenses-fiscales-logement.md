@@ -1017,7 +1017,7 @@ OBJECTIFS VISÉS
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (Prév) | 2027 (Prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépen se fiscale (M€) | 1162 | 1069 | 878 | 750 | 899 | 1062 | 1119 | 1063 | 877 | 703 | 652 | 697 | 903 | 1209 |
+| Dépense fiscale (M€) | 1162 | 1069 | 878 | 750 | 899 | 1062 | 1119 | 1063 | 877 | 703 | 652 | 697 | 903 | 1209 |
 
 - **Source** : FGAS (PTZ) – Prévisions DHUP pour 2027.
 <!-- /tableau -->
@@ -1093,7 +1093,7 @@ Le zonage ABC, dont les dernières révisions substantielles datent de juillet 2
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (prév.) | 2027 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépense généra-tionnelle effective | 0,53 | 1,22 | 1,60 | 1,41 | 0,95 | 0,34 | 0,36 | 0,68 | 1,07 | 1,17 | 1,42 | 2,08 | 2,08 |
+| Dépense générationnelle effective | 0,53 | 1,22 | 1,60 | 1,41 | 0,95 | 0,34 | 0,36 | 0,68 | 1,07 | 1,17 | 1,42 | 2,08 | 2,08 |
 | Nombre de PTZ émis | 59 899 | 116 745 | 123 477 | 87 434 | 92 786 | 66 732 | 74 545 | 63 647 | 48 311 | 44 466 | 72 906 | 82 900 | 82 900 |
 
 - **Source** : DGALN-DHUP, Chiffrage générationnel du crédit d’impôt 2014-2027. Ces prévisions ne tiennent pas compte d’éventuelles évolutions du dispositif qui seraient introduites par le projet de loi de finances pour 2027.
