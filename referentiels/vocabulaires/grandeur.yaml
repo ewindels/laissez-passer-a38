@@ -324,6 +324,18 @@ valeurs:
   amendes:
     nom: "Amendes"
     # amendes émises ou enregistrées
+  mis-en-cause:
+    nom: "Mis en cause"
+    # personnes mises en cause dans une infraction élucidée (SSMSI)
+  taux-de-paiement:
+    nom: "Taux de paiement"
+    # amendes payées au stade minoré ou forfaitaire, avant majoration
+  taux-de-recouvrement-des-amendes-majorees:
+    nom: "Taux de recouvrement des amendes majorées"
+    # montants recouvrés sur les montants majorés pris en charge
+  taux-de-paiement-et-de-recouvrement:
+    nom: "Taux de paiement et de recouvrement"
+    # tous stades : paiement minoré ou forfaitaire, puis recouvrement après majoration
   amendes-recues:
     nom: "Amendes reçues"
     # reçues par le centre national de traitement

@@ -75,3 +75,6 @@ valeurs:
     nom: "Importation de chien d'attaque"
   exces-de-vitesse:
     nom: "Excès de vitesse"
+  delits-non-routiers:
+    nom: "Délits non routiers"
+    # tous les délits hors circulation routière, dont l'usage de stupéfiants

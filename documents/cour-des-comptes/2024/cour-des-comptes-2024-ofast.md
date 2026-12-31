@@ -1518,11 +1518,16 @@ Source : Agence nationale de traitement automatisé des infractions (ANTAI). Les
 
 L’entrée en vigueur du dispositif a été suivie d’une diminution de moitié des mises en cause pour usage seul, hors AFD, ce qui tend à confirmer que l’AFD remplit l’un de ses objectifs, qui est de rendre plus rapide la sanction d’infractions légères et de permettre aux forces de l’ordre de se concentrer sur les affaires les plus importantes.
 
-Graphique n° 12 :  Nombre de personnes mises en cause pour usage de stupéfiants selon le
+<!-- figure id=p068-f02 pages=68 -->
+- **Titre** : Graphique n° 12 : Nombre de personnes mises en cause pour usage de stupéfiants selon le type de procédures
 
-type de procédures
+| AFD | 2020 | 2021 | 2022 | 2023 |
+| --- | --- | --- | --- | --- |
+| Ensemble des mis en cause | 29 400 | 105 400 | 143 300 | 162 200 |
+| Mis en cause majeurs | 29 400 | 105 400 | 143 300 | 162 200 |
 
-Source : SSMI, bases statistiques des mis en cause pour infractions élucidées par la police et la gendarmerie entre 2016 et 2023.
+- **Source** : SSMI, bases statistiques des mis en cause pour infractions élucidées par la police et la gendarmerie entre 2016 et 2023.
+<!-- /figure -->
 
 Depuis leur généralisation, le nombre d’amendes forfaitaires prononcées augmente progressivement au détriment des procédures traditionnelles. La Préfecture de police indique, d’ailleurs, que le nombre d’AFD dressées pour la consommation de stupéfiants à Paris a augmenté de 76 % entre 2022 et 2023.
 

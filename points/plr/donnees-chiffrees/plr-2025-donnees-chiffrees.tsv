@@ -1,2 +1,4 @@
 lieu	position	valeur	facteur	tags
-p005-t001	109:4	967327122.44		etape:execution exercice:2025 ligne-recette:1726 unite:euro
+p005-t001	*			etape:execution exercice:2025 unite:euro
+p005-t001	109:4	967327122.44		ligne-recette:1726
+p005-t001	326:4	46900765.47		dispositif:amende-forfaitaire-delictuelle infraction:delits-non-routiers ligne-recette:2505

@@ -97,6 +97,12 @@ p041-t258	7:2	200
 p041-t258	7:3	3750		
 p041-t258	8:1	500		
 p041-t258	8:3	15000		
+p051	Depuis 2020, [137,5 M€] ont été encaissés	137500000	1000000	dispositif:amende-forfaitaire-delictuelle grandeur:montant-recouvre infraction:delits-non-routiers periode:2020-2025 unite:euro
+p054	*			dispositif:amende-forfaitaire-delictuelle grandeur:taux-de-paiement unite:pourcentage
+p054	en 2022 ([27,5 %])	27.5		exercice:2022
+p054	plus élevé : [34,6 %]	34.6		infraction:usage-de-stupefiants periode:2018-2024
+p054	s’élève à [24,1 %]	24.1		periode:2018-2024
+p056	entre 2019 et 2023, était de [17,5 %]	17.5		dispositif:amende-forfaitaire-delictuelle grandeur:taux-de-recouvrement-des-amendes-majorees periode:2019-2023 unite:pourcentage
 p099-t177	*			exercice:2026 unite:euro
 p099-t177	*:2			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire-minoree
 p099-t177	*:3			dispositif:amende-forfaitaire-delictuelle grandeur:amende-forfaitaire
