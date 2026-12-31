@@ -17,7 +17,19 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 6
+    tableau: p006-t047
+    cellule: [Total général, "2023-2025 › Objectifs"]
+    imprime: "186767"
+    correct: "184507"
+    motif: "total incohérent : la somme des régions fait 184 507, valeur que donne le texte p. 4"
+  - page: 6
+    tableau: p006-t047
+    cellule: [Total général, "2023-2025 › Réalisations"]
+    imprime: "150908"
+    correct: "148728"
+    motif: "total incohérent : la somme des régions fait 148 728, valeur que donne le texte p. 4"
 ---
 
 <!-- p. 1 -->
@@ -232,7 +244,7 @@ La commission a été également attentive aux difficultés rencontrées, qu’e
 
 La commission a tout particulièrement pris en compte la situation des communes nouvellement entrantes dans le dispositif et soumises à des obligations de rattrapage pour la première fois à l’occasion de la période triennale 2023-2025 considérant que les exigences du dispositif en matière de construction et de transformation du parc de logements requièrent un temps d’appropriation par la commune afin qu’elle conçoive et mette en œuvre les outils nécessaires à cette fin. Aussi, suivant ce principe, la commission a approuvé l’absence d’intention de carence des préfets vis-à-vis de 30 communes nouvellement entrantes n’ayant pas respecté l’ensemble de leurs objectifs triennaux (11 d’entre elles ont respecté leurs objectifs triennaux en dépit de leur entrée dans le dispositif).
 
- La commission nationale SRU ne limite pas à une analyse de données chiffrées : au-delà de
+⇨ La commission nationale SRU ne limite pas à une analyse de données chiffrées : au-delà de
 
 l’atteinte des objectifs, les membres de la commission se prêtent à un examen qualitatif et multifactoriel.
 

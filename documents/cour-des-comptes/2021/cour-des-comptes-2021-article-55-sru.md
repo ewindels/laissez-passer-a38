@@ -14,7 +14,10 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 16
+    imprime: "précédent bilan triennal (264 communes)"
+    motif: "le rapport se contredit : 264 communes carencées après le bilan 2014-2016 p. 16 et 58, 269 p. 78, comme le document de politique transversale « Ville » du PLF 2019"
 ---
 
 <!-- p. 1 -->
