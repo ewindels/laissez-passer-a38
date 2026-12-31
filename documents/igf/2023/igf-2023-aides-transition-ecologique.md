@@ -1295,9 +1295,8 @@ Compte tenu de ces éléments, la mission rappelle la conclusion du rapport du C
 2
 
 <!-- p. 71 -->
-<!-- entete-page: Les dispositifs de Bpifrance mobilisant le bilan de la banque représentent -->
 
-### 2,26 Md€ soit 89 % du total des dispositifs (garanties comprises)
+### Les dispositifs de Bpifrance mobilisant le bilan de la banque représentent 2,26 Md€ soit 89 % du total des dispositifs (garanties comprises)
 
 Financements privés
 
@@ -1384,9 +1383,8 @@ Fonds bois et éco-matériaux
 3
 
 <!-- p. 72 -->
-<!-- entete-page: Les dispositifs de Bpifrance ne mobilisant pas le bilan de la banque -->
 
-### représentent 268,4 M€ soit 11 % du total des dispositifs (garanties comprises)
+### Les dispositifs de Bpifrance ne mobilisant pas le bilan de la banque représentent 268,4 M€ soit 11 % du total des dispositifs (garanties comprises)
 
 Financements
 
@@ -1624,9 +1622,8 @@ Total 265,10 2 452 100,00 %
 6
 
 <!-- p. 75 -->
-<!-- entete-page: Les dispositifs d’aide à la transition écologique de l’Ademe sont financés à la fois sur -->
 
-##### budget propre et en compte de tiers
+##### Les dispositifs d’aide à la transition écologique de l’Ademe sont financés à la fois sur budget propre et en compte de tiers
 
 ###### Financements en compte de tiers
 
@@ -1699,7 +1696,8 @@ Note méthodologique :
 7
 
 <!-- p. 76 -->
-<!-- entete-page: Focus : Présentation des dispositifs d’accompagnement et d’études de l’Ademe en 2022* -->
+
+### Focus : Présentation des dispositifs d’accompagnement et d’études de l’Ademe en 2022*
 
 <!-- tableau id=p076-t038 pages=76 -->
 | Audit installations solaires Étude géothermie Etudes récupération chaleur Etudes projets de chaufferie thermiques collectives – surface/aérotherm. – 1,5 M€ fatale – 1,4 M€ biomasse – 0,7 M€ 0,08 M€ Etudes réseaux de chaleur Test de réponse thermique Etude installation solaire AMO chaufferie biomasse – ou de froid EnR – 0,5 M€ de terrain – 0,2 M€ thermique – 0,2 M€ 0,07 M€ | Etudes préalables Subvention aux études Etudes gestion biodéchets construction installation de alimentation durable – 2 M€ des acteurs éco – 0,3 M€ méthanisation – 1 M€ Etudes lutte contre le Etude d’écoconception des Etudes projet économie de gaspillage alimentaire – 0,02 produits et services – 2M€ fonctionnalité – 0,4 M€ M€ | Audit énergétique en industrie – 0,7 M€ | ACT – 0,6 M€ | Etudes requalification des Etudes reconversion friches friches industrielles – 0,04 M€ pollution/polluées – 0,4 M€ | Etudes autoconsommation photovoltaïque – 0,3 M€ | Études opportunité déploiement hydrogène – 0,3 M€ | Aides aux études mobilité durable – 0,3 M€ | Elaboration feuilles de routes pour emballage plastiques à usage unique – 1,7 M€ |
@@ -1764,7 +1762,8 @@ France 2030
 8
 
 <!-- p. 77 -->
-<!-- entete-page: Focus : Présentation des dispositifs de financement de l’Ademe en 2022 -->
+
+### Focus : Présentation des dispositifs de financement de l’Ademe en 2022
 
 <!-- tableau id=p077-t042 pages=77 -->
 | Financement de la R&D |  | Tremplin – 9 M€ |  |  |  |  |
@@ -1856,9 +1855,8 @@ des énergies renouv. – 1,5 M€ SCB – 48 M€
 10
 
 <!-- p. 79 -->
-<!-- entete-page: Les dispositifs de transition écologique des CCI et CMA reçoivent des -->
 
-## financements européens, nationaux et locaux, publics et privés
+## Les dispositifs de transition écologique des CCI et CMA reçoivent des financements européens, nationaux et locaux, publics et privés
 
 ###### Financements
 
@@ -1959,9 +1957,8 @@ disponibles
 11
 
 <!-- p. 80 -->
-<!-- entete-page: Les dispositifs d’aide à la transition écologique ont coûté au moins 32 M€ aux CCI -->
 
-##### en 2021, hors cofinancements notamment des collectivités territoriales
+##### Les dispositifs d’aide à la transition écologique ont coûté au moins 32 M€ aux CCI en 2021, hors cofinancements notamment des collectivités territoriales
 
 ###### Les données existantes ne permettent pas de cartographier exhaustivement tous les dispositifs des CCI
 
@@ -2035,7 +2032,8 @@ Source : Enquête auprès des CCI, sur un échantillon de 8 CCI régionales.
 12
 
 <!-- p. 81 -->
-<!-- entete-page: Les CMA ne disposent pas d’une comptabilité analytique permettant de chiffrer le -->
+
+##### Les CMA ne disposent pas d’une comptabilité analytique permettant de chiffrer le coût des dispositifs de transition écologique, que la mission estime à plus de 13 M€ en 2022 hors cofinancements
 
 <!-- tableau id=p081-t015 pages=81 -->
 | Les dispositifs nationaux représentent plus de la moitié des dispositifs de transition écologique portés par les CMA | Une enquête auprès des CMA montre que : | Les dispositifs nationaux ont représenté ~75 % du coût | total des dispositifs en 2022 | Le dispositif national « Performa environnement » (qui comprenait France Relance) en particulier représentait ~60 % du coût total des dispositifs en 2022 |  | Offre des CMA en matière d’aide à la transition écologique, part du montant total en 2022 Dispositifs régionaux 25% | Autres dispositifs nationaux 6% Performa Environnement (dont France Relance) 63% Eco-défis des commerçants et artisans (national) 6% | Source : Enquête auprès des CMA, sur un échantillon de 8 CMA régionales. |  |  |  |
@@ -2076,7 +2074,8 @@ Source : Enquête auprès des CMA, sur un échantillon de 8 CMA régionales.
 14
 
 <!-- p. 83 -->
-<!-- entete-page: Focus : La CDC co-investit avec Ademe investissement sur près de la moitié des lignes -->
+
+### Focus : La CDC co-investit avec Ademe investissement sur près de la moitié des lignes
 
 <!-- tableau id=p083-t022 pages=83 -->
 | Co-investissements CDC et Ademe investissement | Mode Montant Caisse des Ademe d’investissement Projet / fonds total du Dépôts Investissement de la CDC projet / fonds | Eiffel Gaz Vert 210 M€ 40,0 M€ 15,0 M€ | Fonds en fonds Climat propres de la BDT Infrastructure 92,1 M€ 15,0 M€ 15,0 M€ Fund | Neoline 74,0 M€ 3,8 M€ 7,2 M€ Obligations Dijon Métropole 7 M€ (Prêt convertibles BDT 25,3 M€ 0,9 M€ Smart Energhy mezzanine) | Fonds propres BDT et Territoires Qarnot 12,5 M€ 3 M€ 2,5 M€ d’innovation France 2030 | Total - 413,9 M€ 68,8 M€ 40,6 M€ | Source : Ademe ; CDC ; mission. |  |  |  |
@@ -2110,7 +2109,8 @@ Source : Enquête auprès des CMA, sur un échantillon de 8 CMA régionales.
 16
 
 <!-- p. 85 -->
-<!-- entete-page: Focus : les dispositifs d’accompagnement sont financés et opérés par quatre opérateurs -->
+
+### Focus : les dispositifs d’accompagnement sont financés et opérés par quatre opérateurs
 
 ###### Bpifrance CCI et CMA Caisse des
 

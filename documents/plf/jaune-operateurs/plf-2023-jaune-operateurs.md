@@ -8306,6 +8306,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 199 -->
 
 <!-- tableau id=p199-t150 pages=199 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 210 | Capacité d'autofinancement |  |
@@ -8394,6 +8396,8 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 201 -->
 
 <!-- tableau id=p201-t150 pages=201 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 15 595 | Capacité d'autofinancement |  |
@@ -9016,6 +9020,8 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 215 -->
 
 <!-- tableau id=p215-t150 pages=215 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 475 |
@@ -9105,6 +9111,8 @@ Opérateur rattaché au programme 111 « Amélioration de la qualité de l'empl
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 003 |
@@ -9195,6 +9203,8 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 99 668 | Capacité d'autofinancement |  |
@@ -9524,6 +9534,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 226 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p226-t150 pages=226 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 2 467 | Capacité d'autofinancement |  |
@@ -9616,6 +9628,8 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 228 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p228-t150 pages=228 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 1 283 | Capacité d'autofinancement |  |
@@ -9710,6 +9724,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 230 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p230-t150 pages=230 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 250 218 |
@@ -9804,6 +9820,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 232 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p232-t150 pages=232 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 140 619 | Capacité d'autofinancement |  |
@@ -9892,6 +9910,8 @@ Opérateur rattaché au programme 161 « Sécurité civile » de la mission «
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 234 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p234-t150 pages=234 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 2 037 | Capacité d'autofinancement |  |
@@ -9980,6 +10000,8 @@ Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 236 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p236-t150 pages=236 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 1 617 |
@@ -10069,6 +10091,8 @@ Opérateur rattaché au programme 753 « Contrôle et modernisation de la polit
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 238 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p238-t150 pages=238 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 14 200 |
@@ -10158,6 +10182,8 @@ Opérateur rattaché au programme 354 « Administration territoriale de l'État
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 240 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p240-t150 pages=240 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 35 895 |
@@ -10257,6 +10283,8 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 242 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p242-t150 pages=242 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 846 | Capacité d'autofinancement |  |
@@ -10345,6 +10373,8 @@ Opérateur rattaché au programme 124 « Conduite et soutien des politiques san
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 244 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p244-t150 pages=244 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 5 086 |
@@ -10536,6 +10566,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 248 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p248-t150 pages=248 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 7 908 |
@@ -10633,6 +10665,8 @@ Opérateur rattaché au programme 142 « Enseignement supérieur et recherche a
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 250 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p250-t150 pages=250 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 60 |
@@ -10681,6 +10715,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 251 -->
 
 <!-- tableau id=p251-t150 pages=251 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 1 276 |
@@ -10849,6 +10885,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 255 -->
 
 <!-- tableau id=p255-t150 pages=255 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 045 |
@@ -10943,6 +10981,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 257 -->
 
 <!-- tableau id=p257-t150 pages=257 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 207 |
@@ -11034,6 +11074,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 259 -->
 
 <!-- tableau id=p259-t150 pages=259 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 8 371 |
@@ -11084,6 +11126,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 260 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p260-t150 pages=260 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 460 |
@@ -11174,6 +11218,8 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 262 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p262-t150 pages=262 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 794 |
@@ -11269,6 +11315,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 264 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p264-t150 pages=264 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 478 | Capacité d'autofinancement |  |
@@ -11361,6 +11409,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 266 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p266-t150 pages=266 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 32 500 | Capacité d'autofinancement |  |
@@ -11678,6 +11728,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 273 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 172 | Capacité d'autofinancement |  |
@@ -11765,6 +11817,8 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 275 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 28 650 |
@@ -12100,6 +12154,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 282 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p282-t150 pages=282 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 3 430 | Capacité d'autofinancement |  |
@@ -12187,6 +12243,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 284 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p284-t150 pages=284 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement |  |
@@ -12236,6 +12294,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 285 -->
 
 <!-- tableau id=p285-t150 pages=285 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 5 721 | Capacité d'autofinancement |  |
@@ -12330,6 +12390,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 287 -->
 
 <!-- tableau id=p287-t150 pages=287 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 5 577 | Capacité d'autofinancement |  |
@@ -12421,6 +12483,8 @@ Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 289 -->
 
 <!-- tableau id=p289-t150 pages=289 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 294 |
@@ -12511,6 +12575,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 291 -->
 
 <!-- tableau id=p291-t150 pages=291 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 53 724 | Capacité d'autofinancement |  |
@@ -12605,6 +12671,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 293 -->
 
 <!-- tableau id=p293-t150 pages=293 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 303 | Capacité d'autofinancement |  |
@@ -12698,6 +12766,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 295 -->
 
 <!-- tableau id=p295-t150 pages=295 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 15 703 |
@@ -12791,6 +12861,8 @@ Opérateur rattaché au programme 193 « Recherche spatiale » de la mission �
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 297 -->
 
 <!-- tableau id=p297-t150 pages=297 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 51 571 |
@@ -12885,6 +12957,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 299 -->
 
 <!-- tableau id=p299-t150 pages=299 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 1 948 | Capacité d'autofinancement |  |
@@ -12974,6 +13048,8 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 301 -->
 
 <!-- tableau id=p301-t150 pages=301 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 162 033 | Capacité d'autofinancement |  |
@@ -13065,6 +13141,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 303 -->
 
 <!-- tableau id=p303-t150 pages=303 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 347 | Capacité d'autofinancement |  |
@@ -13155,6 +13233,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 305 -->
 
 <!-- tableau id=p305-t150 pages=305 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 205 023 |
@@ -13248,6 +13328,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 307 -->
 
 <!-- tableau id=p307-t150 pages=307 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 117 | Capacité d'autofinancement |  |
@@ -13342,6 +13424,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 309 -->
 
 <!-- tableau id=p309-t150 pages=309 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 529 | Capacité d'autofinancement |  |
@@ -13436,6 +13520,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 311 -->
 
 <!-- tableau id=p311-t150 pages=311 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 2 189 | Capacité d'autofinancement |  |
@@ -13530,6 +13616,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 313 -->
 
 <!-- tableau id=p313-t150 pages=313 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 1 571 | Capacité d'autofinancement |  |
@@ -13620,6 +13708,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 315 -->
 
 <!-- tableau id=p315-t150 pages=315 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 11 601 | Capacité d'autofinancement |  |
@@ -17572,6 +17662,8 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 400 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p400-t150 pages=400 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 3 750 567 | Capacité d'autofinancement |  |
@@ -18419,6 +18511,8 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 418 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p418-t150 pages=418 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 10 000 | Capacité d'autofinancement |  |
@@ -19049,6 +19143,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 432 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p432-t150 pages=432 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 |
@@ -19145,6 +19241,8 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 434 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p434-t150 pages=434 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 847 |
@@ -19237,6 +19335,8 @@ Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 436 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p436-t150 pages=436 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 147 |
@@ -19327,6 +19427,8 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 438 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p438-t150 pages=438 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 1 497 |
@@ -19418,6 +19520,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 440 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p440-t150 pages=440 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 265 | Capacité d'autofinancement |  |
@@ -19505,6 +19609,8 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 442 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p442-t150 pages=442 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 32 146 | Capacité d'autofinancement |  |
@@ -19594,6 +19700,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 444 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p444-t150 pages=444 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 12 306 |
@@ -19686,6 +19794,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 446 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p446-t150 pages=446 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 2 432 |
@@ -19776,6 +19886,8 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 448 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p448-t150 pages=448 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 128 |
@@ -19871,6 +19983,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 450 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p450-t150 pages=450 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 513 |
@@ -20828,6 +20942,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 471 -->
 
 <!-- tableau id=p471-t150 pages=471 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 3 773 |
@@ -20921,6 +21037,8 @@ Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission «�
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 473 -->
 
 <!-- tableau id=p473-t150 pages=473 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 4 988 |
@@ -21010,6 +21128,8 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 475 -->
 
 <!-- tableau id=p475-t150 pages=475 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 2 890 |
@@ -21060,6 +21180,8 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 476 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p476-t150 pages=476 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 14 998 |
@@ -21155,6 +21277,8 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 478 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p478-t150 pages=478 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 137 |
@@ -21241,6 +21365,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 480 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p480-t150 pages=480 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 591 | Capacité d'autofinancement |  |
@@ -21332,6 +21458,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 482 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p482-t150 pages=482 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 2 734 | Capacité d'autofinancement |  |
@@ -21424,6 +21552,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 484 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p484-t150 pages=484 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 874 | Capacité d'autofinancement |  |
@@ -21512,6 +21642,8 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 486 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p486-t150 pages=486 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 4 902 | Capacité d'autofinancement |  |
@@ -22063,6 +22195,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 498 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p498-t150 pages=498 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 4 875 | Capacité d'autofinancement |  |
@@ -22153,6 +22287,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 500 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p500-t150 pages=500 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 20 |
@@ -22244,6 +22380,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 502 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p502-t150 pages=502 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 12 779 | Capacité d'autofinancement |  |
@@ -22338,6 +22476,8 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 504 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p504-t150 pages=504 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 74 | Capacité d'autofinancement |  |
@@ -22426,6 +22566,8 @@ Opérateur rattaché au programme 104 « Intégration et accès à la nationali
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 506 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p506-t150 pages=506 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 12 463 |
@@ -22517,6 +22659,8 @@ Opérateur rattaché au programme 303 « Immigration et asile » de la mission
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 508 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p508-t150 pages=508 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 1 260 | Capacité d'autofinancement |  |
@@ -22605,6 +22749,8 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 510 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p510-t150 pages=510 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 5 364 | Capacité d'autofinancement |  |
@@ -22701,6 +22847,8 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 512 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p512-t150 pages=512 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 18 444 |
@@ -22790,6 +22938,8 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 514 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p514-t150 pages=514 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 18 663 |
@@ -22840,6 +22990,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 515 -->
 
 <!-- tableau id=p515-t150 pages=515 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 250 |
@@ -22931,6 +23083,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 517 -->
 
 <!-- tableau id=p517-t150 pages=517 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 100 | Capacité d'autofinancement |  |
@@ -23023,6 +23177,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 519 -->
 
 <!-- tableau id=p519-t150 pages=519 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 5 734 | Capacité d'autofinancement |  |
@@ -23115,6 +23271,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 521 -->
 
 <!-- tableau id=p521-t150 pages=521 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 4 741 | Capacité d'autofinancement |  |
@@ -23210,6 +23368,8 @@ Opérateur rattaché au programme 224 « Soutien aux politiques du ministère d
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 523 -->
 
 <!-- tableau id=p523-t150 pages=523 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 321 | Capacité d'autofinancement |  |
@@ -23300,6 +23460,8 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 525 -->
 
 <!-- tableau id=p525-t150 pages=525 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 129 |
@@ -23395,6 +23557,8 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 527 -->
 
 <!-- tableau id=p527-t150 pages=527 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 62 200 | Capacité d'autofinancement |  |
@@ -23444,6 +23608,8 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 528 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p528-t150 pages=528 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 5 889 |
@@ -23538,6 +23704,8 @@ Opérateur rattaché au programme 231 « Vie étudiante » de la mission « R
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 530 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p530-t150 pages=530 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 33 904 |
@@ -23631,6 +23799,8 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 532 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p532-t150 pages=532 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 12 552 | Capacité d'autofinancement |  |
@@ -23679,6 +23849,8 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 533 -->
 
 <!-- tableau id=p533-t150 pages=533 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 145 746 | Capacité d'autofinancement |  |
@@ -23929,6 +24101,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 539 -->
 
 <!-- tableau id=p539-t150 pages=539 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 968 | Capacité d'autofinancement |  |
@@ -24019,6 +24193,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 541 -->
 
 <!-- tableau id=p541-t150 pages=541 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 1 269 | Capacité d'autofinancement |  |
@@ -24109,6 +24285,8 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 543 -->
 
 <!-- tableau id=p543-t150 pages=543 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 1 400 | Capacité d'autofinancement |  |
@@ -24202,6 +24380,8 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 545 -->
 
 <!-- tableau id=p545-t150 pages=545 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement | 5 624 | Capacité d'autofinancement |  |
@@ -24293,6 +24473,8 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 547 -->
 
 <!-- tableau id=p547-t150 pages=547 -->
+- **Unité** : en milliers d'euros
+
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
 | Insufffisance d'autofinancement |  | Capacité d'autofinancement | 292 203 |

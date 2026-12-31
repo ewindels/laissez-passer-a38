@@ -30493,6 +30493,8 @@ TOTAL 55 616
 <!-- entete-page: 570 Opérateurs de l’État PLF 2020 (en milliers d'euros) -->
 
 <!-- tableau id=p569-t149 pages=569 -->
+- **Unité** : en milliers d'euros
+
 |  | Compte financier 2018 | Budget initial 2019 |
 | --- | --- | --- |
 | Fonds de roulement au 31/12 | 3 176 | 2 989 |

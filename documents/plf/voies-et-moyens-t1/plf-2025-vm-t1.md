@@ -2758,6 +2758,8 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 <!-- entete-page: 102 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- tableau id=p102-t128 pages=102-106 -->
+- **Unité** : en milliers d'euros
+
 | Loi fixant le plafonnement | 2024 | 2024 | 2024 | 2025 | 2025 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taxe et bénéficiaire |  |  |  |  |  |  |
@@ -3083,6 +3085,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 115 -->
 
 <!-- tableau id=p115-t128 pages=115 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe - Droits perçus au profit de la Caisse nationale de l'assurance maladie des travailleurs salariés (CNAMTS) en matière de produits de santé, taxe annuelle due par les laboratoires de biologie médicale Art. 1635 bis AE à AH du CGI, art. 5321-3 du Code de la santé publique et art. 1600-0 R du CGI - Contribution exceptionnelle des organismes complémentaires en santé aux dépenses liées à la gestion de l'épidémie de Covid-19 Art. 3 et 10 du PLFSS 2021 - Droit de licence sur la rémunération des débitants de tabacs Art. L. 568 du CGI et art. L.131-8 du Code de la sécurité sociale | Exécution 2023 70 053 Néant 361 565 | Prévision 2024 71 000 Néant 360 119 | Prévision 2025 69 772 Néant 358 678 |
 | --- | --- | --- | --- |
 | Organisme mutualiste | Néant | Néant | Néant |
@@ -3117,6 +3121,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: 116 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
 <!-- tableau id=p116-t128 pages=116 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe - Taxe de ski de fond Art. L2333-81 du Code général des collectivités territoriales - Taxes d'enlèvement des ordures ménagères Art. 1520 à 1526 du CGI - Taxes sur les friches commerciales Art. 1530 du CGI | Exécution 2023 1 999 548 139 Néant | Prévision 2024 2 081 579 302 Néant | Prévision 2025 2 166 606 336 Néant |
 | --- | --- | --- | --- |
 | Communes et départements (part communale) | 10 568 | 11 001 | 11 452 |
@@ -3145,6 +3151,8 @@ Une case est grisée quand la taxe n'existe pas.
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 117 -->
 
 <!-- tableau id=p117-t128 pages=117-119 -->
+- **Unité** : en milliers d'euros
+
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- |
 | - Taxe de ski de fond Art. L2333-81 du Code général des collectivités territoriales | 1 530 | 1 592 | 1 658 |

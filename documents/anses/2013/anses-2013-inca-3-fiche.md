@@ -26,11 +26,10 @@ errata: []
 2014-2015
 
 <!-- p. 2 -->
-<!-- entete-page: Étude POUR MIEUX ÉVALUER -->
 
-## VOS BÉNÉFICES ET RISQUES ALIMENTAIRES, NOUS AVONS
+## POUR MIEUX ÉVALUER VOS BÉNÉFICES ET RISQUES ALIMENTAIRES, NOUS AVONS
 
-## Individuelle Nationale
+## Étude Individuelle Nationale
 
 ## des Consommations Alimentaires 3 (INCA3)
 
@@ -53,7 +52,8 @@ L’ Agence nationale de sécurité sanitaire de l’alimen-tation, de l’envir
 Au cours de la dernière décennie, les pouvoirs publics ont lancé plusieurs programmes en lien avec l’ali-mentation : le Programme National Nutrition Santé (PNNS) et le Programme National pour l’Alimentation (PNA). L’étude INCA3 fournira les arguments scienti-fi ques pour poursuivre, renforcer ou encore modifi er la politique nutritionnelle et alimentaire de la France en identifi ant les axes d’améliorations et d’actions.
 
 <!-- p. 3 -->
-<!-- entete-page: Contribuer à assurer la sécurité sanitaire des aliments VOTRE FOYER A ÉTÉ -->
+
+Contribuer à assurer la sécurité sanitaire des aliments
 
 Les aliments contiennent naturellement des nutriments, comme les vitamines et les minéraux. Mais ils peuvent contenir des composés résultant d’une transformation industrielle (additifs) ou d’une contamination chimique (dioxines, pesticides). Dans ces der-niers cas, il est très important de vérifi er que les quantités de contaminants ou d’additifs réellement consommées sont sans risque pour le consommateur. Pour cela, il est indis-pensable de connaître vos consommations alimentaires.
 
@@ -65,7 +65,7 @@ Un décret et un arrêté sur l’équi-libre nutritionnel des repas servis aux 
 
 L’Anses mène des études sur la contamination des aliments. En croi-sant les résultats de ces études avec les consommations alimentaires des études INCA, l’Anses surveille l’exposi-tion de la population vivant en France, aux substances toxiques présentes dans l’alimentation et alerte les pouvoirs publics en cas de dépassement.
 
-# CHOISI
+VOTRE FOYER A ÉTÉ CHOISI
 
 4 000 participants à l’étude INCA3 sont atten-dus. Votre foyer a été tiré au sort au sein du recensement de la population de l’Insee. Une seule personne (un enfant ou un adulte) de votre foyer sera sélectionnée au hasard pour participer à l’étude. Pour garantir la fi abilité de l’étude, elle ne pourra pas être remplacée par une autre. Concrètement, la personne sélectionnée devra :
 
@@ -94,7 +94,8 @@ tions alimentaires d’une journée entière, lors d’interviews téléphonique
 L’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) évalue les risques alimen-taires et nutritionnels en France : elle doit donc disposer de données détaillées sur les consommations alimentaires. L’Institut national de prévention et d’éducation pour la santé (Inpes) est partenaire de l’étude. Pour la réalisation de l’étude, l’Anses a sélectionné la société spécialisée GfK ISL.
 
 <!-- p. 4 -->
-<!-- entete-page: QUELS SONT VOS DROITS ? -->
+
+QUELS SONT VOS DROITS ?
 
 Votre participation à cette étude est entiè-rement volontaire. Vous êtes libre de vous opposer à y participer. Vous pouvez égale-ment décider de vous retirer de l’étude à tout moment sans aucun dommage ou pénalité. Dans cette hypothèse, les données préala-blement recueillies vous concernant seront détruites. La consultation, l’exploitation ou toute utilisation de vos données personnelles feront l’objet d’un traitement informatisé et codé, sans mention des nom et prénom, à des fins statistiques pour répondre aux objectifs de l’étude. Aucune donnée nominative vous concernant ne sera transmise à l’Anses. Les données codées pourront également, dans des conditions assurant leur confidentialité, être transmises par l’Anses aux autorités de santé françaises ou européennes pour leurs besoins d’études statistiques. En revanche, elles ne seront en aucun cas communiquées à
 
@@ -110,6 +111,6 @@ Si vous souhaitez davantage d’informations sur l’étude INCA3, ou si vous av
 
 par téléphone, en appelant le numéro d’appel gratuit depuis un poste fixe
 
-0 800 74 07 57, du lundi au vendredi de 9h30 à 12h30 et de 13h30 à 18h30 et le samedi de 9h30 à 14h00, par courriel, en envoyant un mes­sage à anses.inca3@gfk.com
+0 800 74 07 57, du lundi au vendredi de 9h30 à 12h30 et de 13h30 à 18h30 et le samedi de 9h30 à 14h00, par courriel, en envoyant un message à anses.inca3@gfk.com
 
 Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail 27-31 avenue du général Leclerc 94701 Maisons-Alfort Cedex www.anses.fr

@@ -44,7 +44,6 @@ qualité, à taux d’effort donné. Néan-moins, ces aides peuvent avoir un eff
 En 2012, les pouvoirs publics ont consacré 15,8 milliards d’euros d’aides personnel-les pour les locataires dont 8,1 milliards pour le secteur locatif privé. Les aides au logement regroupent l’aide personna-lisée au logement (APL), l’allocation de logement familiale (ALF) et l’allocation de logement sociale (ALS - sources et méthodes). L’augmentation du budget de l’État consacré à ces aides est continue depuis la fin des années 1970 et a été particulièrement forte pendant les années 1990 (figure 1). Cette augmentation résulte
 
 <!-- p. 2 -->
-<!-- entete-page: 1 Aides au logement ciblant les locataires : montant total et nombre de bénéficiaires -->
 
 Budget de l’État alloué aux aides au logement ciblant les locataires
 
@@ -52,7 +51,7 @@ Nombre de locataires bénéficiaires
 
 des aides au logement
 
-18 000 en millions d’euros en milliers
+18 000 1 Aides au logement ciblant les locataires : montant total et nombre de bénéficiaires en millions d’euros en milliers
 
 6 000
 
@@ -182,13 +181,12 @@ L’effet inflationniste des aides au logement en France et dans d’autres pays
 En France, les études de Laferrère et le Blanc (2002) et Fack (2005) concluent à l’effet inflationniste des aides au logement dans les années 1990. Ces deux analyses sont centrées sur la réforme des aides au logement entre 1991 et 1993, qui a provoqué une forte augmentation du nombre de bénéficiaires. Cette augmentation aurait cependant permis aux nouveaux locataires aidés d’habiter des logements de meilleure qualité, suggérant une efficacité partielle des aides. Dans d’autres pays, les résultats sont proches. En Finlande, l’analyse de Kangasharju (2010) révèle également un effet inflationniste des allocations pour le logement versées aux ménages modestes dans le secteur locatif privé. Aux États-Unis, l’étude de Susin (2002) révèle un impact inflationniste des « bons de loyers » (rent vouchers) à la fois pour les ménages bénéficiaires et pour les ménages modestes non subventionnés. L’augmentation totale des loyers causée par ces aides est même supérieure aux sommes totales dépensées. Au Royaume-Uni, l’étude de Gibbons et Manning (2006) évalue l’effet de la mise en place d’une réduction des allocations logement pour les nouveaux locataires et montre que cette baisse s’est traduite par une diminution des loyers. En revanche, les données utilisées ne permettent pas de contrôler totalement une possible variation de la qualité du logement habité. Enfin, plusieurs études citées précédemment quantifient la part de l’aide absorbée par une augmentation du loyer. Elle se situerait entre 60 % et 80 %, suggérant un effet limité mais non nul des aides sur le pouvoir d’achat des bénéficiaires.
 
 <!-- p. 3 -->
-<!-- entete-page: Ces différences de loyer peuvent toutefois d’être concernés plus fréquemment par les logements dans le parc privé. Il est donc -->
 
-refléter des caractéristiques intrinsèques aux agglomérations autres que leur taille de 1975. Aussi doit-on chercher à mesurer toutes choses égales par ailleurs les écarts de loyers entre la zone II, où les aides sont plus élevées, et la zone III. À cet effet, on comparera donc les agglomérations dont la population est juste inférieure à 100 000 habi-tants avec celles situées juste au-dessus de ce seuil, en contrôlant des caractéristiques obser-vées des logements et des agglomérations (sources et méthodes).
+Ces différences de loyer peuvent toutefois refléter des caractéristiques intrinsèques aux agglomérations autres que leur taille de 1975. Aussi doit-on chercher à mesurer toutes choses égales par ailleurs les écarts de loyers entre la zone II, où les aides sont plus élevées, et la zone III. À cet effet, on comparera donc les agglomérations dont la population est juste inférieure à 100 000 habi-tants avec celles situées juste au-dessus de ce seuil, en contrôlant des caractéristiques obser-vées des logements et des agglomérations (sources et méthodes).
 
-aides. Enfin, cet effet est stable sur longue période : les loyers seraient plus élevés dans la zone II aussi bien dans les années 1990 que dans les années 2000.
+d’être concernés plus fréquemment par les aides. Enfin, cet effet est stable sur longue période : les loyers seraient plus élevés dans la zone II aussi bien dans les années 1990 que dans les années 2000.
 
-possible que les gains potentiels liés au zonage soient trop faibles pour qu’une augmentation significative du parc puisse être observée.
+logements dans le parc privé. Il est donc possible que les gains potentiels liés au zonage soient trop faibles pour qu’une augmentation significative du parc puisse être observée.
 
 ## Une absence d’effet notable sur la qualité ou la quantité des logements locatifs privés
 
@@ -214,18 +212,19 @@ Données
 
 Les données utilisées sont issues de l’en-quête « Loyers et charges » de l’Insee entre 1987 et 2012. Cette enquête trimes-trielle sert à mesurer l’évolution des loyers dans le cadre du calcul de l’indice des prix à la consommation. Près de 5 000 ména-ges sont interrogés pendant 5 trimestres consécutifs sur les caractéristiques de
 
-Lecture : le loyer par m du loyer et des charges. Avec l’enquête Logement de l’Insee, elle constitue une des rares sources statistiques permettant d’observer le montant des loyers et les caractéristiques des logements. Pour mener les estimations, les données de l’enquête ont été enrichies avec des données sur la commune de résidence des enquêtés : revenu fiscal moyen de la commune depuis 1985, recensements de 1968 à 2009.
+Lecture : le loyer par m
+
+leur logement, le mode de location, le montant du loyer et des charges. Avec l’enquête Logement de l’Insee, elle constitue une des rares sources statistiques permettant d’observer le montant des loyers et les caractéristiques des logements. Pour mener les estimations, les données de l’enquête ont été enrichies avec des données sur la commune de résidence des enquêtés : revenu fiscal moyen de la commune depuis 1985, recensements de 1968 à 2009.
 
 [^3]: 3 L’effet de l’appartenance à la zone II sur différentes caractéristiques du marché locatif privé
 
 [^2]: 2 des logements locatifs est plus élevé de 5,3 % dans les agglomérations de la zone II par rapport à celles de la zone III, toutes choses égales par ailleurs. Champ : secteur locatif privé. Source : Insee, enquête Loyers et charges entre 2005 et 2012, recensement de la population de 1975, recensement de la popula-tion de 2009 pour la dernière colonne.
 
 <!-- p. 4 -->
-<!-- entete-page: leur logement, le mode de location, le montant présentent certaines spécificités : il « proches » du seuil les agglomérations -->
 
-s’agit de zones défavorisées ou qui ont un marché immobilier très tendu. La localisation en zone II est par consé-quent endogène, c’est-à-dire qu’elle est liée au niveau des loyers. C’est pourquoi, dans l’étude, le seuil de 100 000 habi-tants a été utilisé comme instrument ; c’est la comparaison, toutes choses égales par ailleurs, des agglomérations autour du seuil de 100 000 habitants qui permet de mesurer l’effet causal du zonage et donc de la variation du niveau d’aide sur les loyers, compte tenu de la variété des situations du marché de l’immobilier parmi les agglomérations considérées. Les caractéristiques intrinsèques (surface, nombre de pièces, ancienneté d’occupa-tion, date d’achèvement, présence d’un jardin, d’un balcon, d’une salle d’eau et d’une baignoire, nombre de logements du bâtiment, maison individuelle, équipements de sécurité) et extrinsè-ques du logement (densité de popula-tion, part des espaces verts, part du secteur locatif privé, croissance de la population de l’agglomération dans le passé) sont utilisées comme variables de contrôle, pour s’assurer que d’éven-tuelles différences entre zones suscep-tibles d’affecter le niveau des loyers ne biaisent pas ces estimations. De même, cette méthode permet de mesurer l’im-pact des différences d’aides sur la quali-té ou la quantité de logements locatifs offerts au sein de ces mêmes aggloméra-tions. Cette méthode fournit un effet dit « local » des différences d’aides entre les zones II et III sur le montant des loyers, c’est-à-dire valable pour les seules agglomérations proches du seuil de 100 000 habitants (on considère ici comme
+présentent certaines spécificités : il s’agit de zones défavorisées ou qui ont un marché immobilier très tendu. La localisation en zone II est par consé-quent endogène, c’est-à-dire qu’elle est liée au niveau des loyers. C’est pourquoi, dans l’étude, le seuil de 100 000 habi-tants a été utilisé comme instrument ; c’est la comparaison, toutes choses égales par ailleurs, des agglomérations autour du seuil de 100 000 habitants qui permet de mesurer l’effet causal du zonage et donc de la variation du niveau d’aide sur les loyers, compte tenu de la variété des situations du marché de l’immobilier parmi les agglomérations considérées. Les caractéristiques intrinsèques (surface, nombre de pièces, ancienneté d’occupa-tion, date d’achèvement, présence d’un jardin, d’un balcon, d’une salle d’eau et d’une baignoire, nombre de logements du bâtiment, maison individuelle, équipements de sécurité) et extrinsè-ques du logement (densité de popula-tion, part des espaces verts, part du secteur locatif privé, croissance de la population de l’agglomération dans le passé) sont utilisées comme variables de contrôle, pour s’assurer que d’éven-tuelles différences entre zones suscep-tibles d’affecter le niveau des loyers ne biaisent pas ces estimations. De même, cette méthode permet de mesurer l’im-pact des différences d’aides sur la quali-té ou la quantité de logements locatifs offerts au sein de ces mêmes aggloméra-tions. Cette méthode fournit un effet dit « local » des différences d’aides entre les zones II et III sur le montant des loyers, c’est-à-dire valable pour les seules agglomérations proches du seuil de 100 000 habitants (on considère ici comme
 
-dont la population est comprise entre 50 000 et 200 000 habitants). On peut extrapoler les résultats à l’ensemble du dispositif d’aide sous l’hypothèse que l’offre de logements évolue de la même façon dans les autres agglomérations.
+« proches » du seuil les agglomérations dont la population est comprise entre 50 000 et 200 000 habitants). On peut extrapoler les résultats à l’ensemble du dispositif d’aide sous l’hypothèse que l’offre de logements évolue de la même façon dans les autres agglomérations.
 
 # Bibliographie
 

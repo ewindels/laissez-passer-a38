@@ -18,7 +18,8 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: L’ESSENTIEL SUR… -->
+
+## L’ESSENTIEL SUR…
 
 # …la proposition de loi visant à FACILITER LA MISE EN ŒUVRE
 
@@ -45,9 +46,8 @@ Ces objectifs sont traduits, très concrètement, par des obligations applicable
 [^8]: 8 MARS 2023
 
 <!-- p. 2 -->
-<!-- entete-page: B. MAIS LA MISE EN PRATIQUE DU « ZAN » SE HEURTE À L’INADÉQUATION DES -->
 
-## TEXTES D’APPLICATION ET À DES DIFFICULTÉS PRATIQUES MAL ANTICIPÉES
+B. MAIS LA MISE EN PRATIQUE DU « ZAN » SE HEURTE À L’INADÉQUATION DES TEXTES D’APPLICATION ET À DES DIFFICULTÉS PRATIQUES MAL ANTICIPÉES
 
 Depuis l’adoption de la loi, les nombreuses difficultés concrètes relayées par les élus locaux témoignent du manque d’anticipation et d’accompagnement dont a fait preuve le Gouvernement dans l’application de cette politique structurante pour les décennies à venir.
 
@@ -76,7 +76,8 @@ Si le texte fixe aux collectivités territoriales d’ambitieux objectifs pour l
 Pour la période 2021-2031, on estime qu’environ 20 000 hectares, soit environ 15 % de l’enveloppe nationale d’artificialisation permise en application de l’objectif de réduction de 50 %, pourraient être consommés par de grands projets d’État, tels les grands ports maritimes, les liaisons ferroviaires à grande vitesse ou encore le Canal Seine-Nord. Les régions concernées devront renoncer à nombre de projets régionaux ou locaux, puisque pour compenser cet impact des grands projets nationaux, elles seraient dans
 
 <!-- p. 3 -->
-<!-- entete-page: certains cas tenues d’atteindre une réduction non pas de 50 %, mais de 85 % de l’artificialisation régionale. -->
+
+certains cas tenues d’atteindre une réduction non pas de 50 %, mais de 85 % de l’artificialisation régionale.
 
 En outre, rien dans la loi Climat-résilience n’impose la réduction de l’impact de ces grands projets : la loi ne prévoit que la possibilité de mutualiser les projets d’ampleur régionale ou nationale.
 
@@ -240,10 +241,9 @@ La commission spéciale a également adopté deux amendements identiques (COM-19
 
 - Préserver les dispositifs locaux d’observation de l’artificialisation
 
-Par l’adoption de trois amendements identiques (COM-14, 23 et 85), la commission spéciale a souhaité, à l’article 11, sécuriser les dispositifs locaux d’observation foncière, en précisant que la mise à disposition par l’État des données de consommation d’espaces et d’artificialisation n’est pas exclusive des données leurs trajectoires d’artificialisation.
+Par l’adoption de trois amendements identiques (COM-14, 23 et 85), la commission spéciale a souhaité, à l’article 11, sécuriser les dispositifs locaux d’observation foncière, en précisant que la mise à disposition par l’État des données de consommation d’espaces et d’artificialisation n’est pas exclusive des données locales que les régions et les autres collectivités pourraient collecter pour suivre leurs trajectoires d’artificialisation.
 
 <!-- p. 9 -->
-<!-- entete-page: locales que les régions et les autres collectivités pourraient collecter pour suivre -->
 
 - Doter les élus locaux de nouveaux outils efficaces pour lutter contre l’artificialisation
 

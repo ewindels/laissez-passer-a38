@@ -3699,6 +3699,8 @@ P129 - Coordination du travail gouvernemental | P134 - Développement des entrep
 <!-- entete-page: 112 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p112-t134 pages=112 -->
+- **Unité** : en milliers d'euros
+
 |  | Exécution 2023 | Exécution 2023 | Exécution 2024 | Exécution 2024 | Exécution 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Autorisations d'engagement | Crédits de paiement | Autorisations d'engagement | Crédits de paiement | Autorisations d'engagement | Crédits de paiement |
@@ -3708,6 +3710,8 @@ P129 - Coordination du travail gouvernemental | P134 - Développement des entrep
 P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations économiques et développement de l'emploi | P104 - Intégration et accès à la nationalité française | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P137 - Égalité entre les femmes et les hommes | P138 - Emploi outre-mer | P147 - Politique de la ville | P163 - Jeunesse et vie associative | P177 - Hébergement, parcours vers le logement et insertion des personnes vulnérables | P303 - Immigration et asile | P304 - Inclusion sociale et protection des personnes | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- tableau id=p112-t266 pages=112 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 344 629 | 359 617 | 383 780 | 376 013 | 345 457 | 342 013 |
@@ -3742,6 +3746,8 @@ P135 - Urbanisme, territoires et amélioration de l'habitat
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 113 -->
 
 <!-- tableau id=p113-t134 pages=113 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -3754,6 +3760,8 @@ P135 - Urbanisme, territoires et amélioration de l'habitat
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P134 - Développement des entreprises et régulations | P135 - Urbanisme, territoires et amélioration de l'habitat | P138 - Emploi outre-mer | P146 - Équipement des forces | P155 - Soutien des ministères sociaux | P214 - Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports | P343 - Plan France Très haut débit | P349 - Accès, qualité et transformation des services publics | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p113-t332 pages=113 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 67 898 | 67 898 | 87 271 | 87 271 | 69 466 | 69 466 |
@@ -3776,6 +3784,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P131 - Création | P144 - Environnement et prospective de la politique de défense | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P361 - Transmission des savoirs et démocratisation de la culture | P421 - Soutien des progrès de l'enseignement et de la recherche | P422 - Valorisation de la recherche | P424 - Financement des investissements stratégiques | P425 - Financement structurel des écosystèmes d'innovation
 
 <!-- tableau id=p113-t663 pages=113 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 37 912 | 37 912 | 41 102 | 41 102 | 39 725 | 39 725 |
@@ -3790,6 +3800,8 @@ P131 - Création | P144 - Environnement et prospective de la politique de défen
 <!-- entete-page: 114 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p114-t141 pages=114 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANSC - Agence nationale du numérique de la sécurité civile |  |  |  |  |  |  |
@@ -3811,6 +3823,7 @@ P131 - Création | P144 - Environnement et prospective de la politique de défen
 
 <!-- tableau id=p114-t536 pages=114 -->
 - **Titre** : P129 - Coordination du travail gouvernemental | P303 - Immigration et asile | P354 - Administration territoriale de l'État
+- **Unité** : en milliers d'euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3833,6 +3846,8 @@ P131 - Création | P144 - Environnement et prospective de la politique de défen
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 115 -->
 
 <!-- tableau id=p115-t141 pages=115 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASC - Agence du service civique |  |  |  |  |  |  |
@@ -3845,6 +3860,8 @@ P131 - Création | P144 - Environnement et prospective de la politique de défen
 P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations économiques et développement de l'emploi | P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P131 - Création | P134 - Développement des entreprises et régulations | P139 - Enseignement privé du premier et du second degrés | P141 - Enseignement scolaire public du second degré | P143 - Enseignement technique agricole | P147 - Politique de la ville | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P157 - Handicap et dépendance | P162 - Interventions territoriales de l'État | P174 - Énergie, climat et après-mines | P182 - Protection judiciaire de la jeunesse | P205 - Mer, pêche et aquaculture | P219 - Sport | P230 - Vie de l'élève | P304 - Inclusion sociale et protection des personnes | P343 - Plan France Très haut débit | P344 - Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | P345 - Service public de l'énergie | P362 - Ecologie – mise en extinction du plan de relance | P775 - Développement et transfert en agriculture
 
 <!-- tableau id=p115-t379 pages=115 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 177 207 | 177 470 | 181 883 | 181 911 | 193 340 | 193 273 |
@@ -3857,6 +3874,8 @@ P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations écono
 P142 - Enseignement supérieur et recherche agricoles | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P206 - Sécurité et qualité sanitaires de l'alimentation | P776 - Recherche appliquée et innovation en agriculture
 
 <!-- tableau id=p115-t509 pages=115 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 773 | 773 | 873 | 873 | 809 | 809 |
@@ -3874,6 +3893,8 @@ P105 - Action de la France en Europe et dans le monde | P107 - Administration p�
 <!-- entete-page: 116 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p116-t134 pages=116 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -3887,6 +3908,8 @@ P105 - Action de la France en Europe et dans le monde | P107 - Administration p�
 P147 - Politique de la ville | P157 - Handicap et dépendance | P175 - Patrimoines | P185 - Diplomatie culturelle et d'influence | P224 - Soutien aux politiques du ministère de la culture | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p116-t327 pages=116 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 208 504 | 208 504 | 212 729 | 212 729 | 213 214 | 213 214 |
@@ -3898,6 +3921,7 @@ P147 - Politique de la ville | P157 - Handicap et dépendance | P175 - Patrimoin
 
 <!-- tableau id=p116-t457 pages=116 -->
 - **Titre** : P224 - Soutien aux politiques du ministère de la culture | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
+- **Unité** : en milliers d'euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3911,6 +3935,8 @@ P147 - Politique de la ville | P157 - Handicap et dépendance | P175 - Patrimoin
 P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P159 - Expertise, information géographique et météorologie | P161 - Sécurité civile | P162 - Interventions territoriales de l'État | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P174 - Énergie, climat et après-mines | P181 - Prévention des risques | P185 - Diplomatie culturelle et d'influence | P204 - Prévention, sécurité sanitaire et offre de soins | P209 - Solidarité à l'égard des pays en développement | P230 - Vie de l'élève | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p116-t614 pages=116 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 91 186 | 91 047 | 95 153 | 95 159 | 92 907 | 92 875 |
@@ -3938,6 +3964,8 @@ Transferts
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 117 -->
 
 <!-- tableau id=p117-t141 pages=117 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CAMPUS France |  |  |  |  |  |  |
@@ -3957,6 +3985,8 @@ CEA - Commissariat à l'énergie atomique et aux énergies alternatives
 P113 - Paysages, eau et biodiversité | P129 - Coordination du travail gouvernemental | P144 - Environnement et prospective de la politique de défense | P146 - Équipement des forces | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P178 - Préparation et emploi des forces | P185 - Diplomatie culturelle et d'influence | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P207 - Sécurité et éducation routières | P212 - Soutien de la politique de la défense | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P362 - Ecologie – mise en extinction du plan de relance | P424 - Financement des investissements stratégiques
 
 <!-- tableau id=p117-t500 pages=117 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 1 814 579 | 1 814 579 | 1 992 637 | 1 989 824 | 1 890 251 | 1 891 648 |
@@ -3969,6 +3999,8 @@ P113 - Paysages, eau et biodiversité | P129 - Coordination du travail gouvernem
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P123 - Conditions de vie outre-mer | P162 - Interventions territoriales de l'État | P205 - Mer, pêche et aquaculture | P362 - Ecologie – mise en extinction du plan de relance | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p117-t639 pages=117 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 0 | 18 | 7 000 | 7 000 | 0 | 0 |
@@ -3983,6 +4015,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- entete-page: 118 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p118-t141 pages=118 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 | Crédits de paiement | Exécution 2024 | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |  |  |
@@ -4009,6 +4043,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P131 - Création | P140 - Enseignement scolaire public du premier degré | P147 - Politique de la ville | P224 - Soutien aux politiques du ministère de la culture | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p118-t446 pages=118 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 14 080 | 14 080 | 13 719 | 13 719 | 14 141 | 14 141 |
@@ -4024,6 +4060,8 @@ P131 - Création | P140 - Enseignement scolaire public du premier degré | P147 
 P123 - Conditions de vie outre-mer | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P162 - Interventions territoriales de l'État | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P185 - Diplomatie culturelle et d'influence | P206 - Sécurité et qualité sanitaires de l'alimentation | P209 - Solidarité à l'égard des pays en développement | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p118-t649 pages=118 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 134 313 | 134 333 | 137 619 | 137 619 | 136 514 | 136 514 |
@@ -4039,6 +4077,8 @@ P104 - Intégration et accès à la nationalité française | P107 - Administrat
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 119 -->
 
 <!-- tableau id=p119-t141 pages=119-120 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4108,6 +4148,8 @@ CNED - Centre national d'enseignement à distance
 P105 - Action de la France en Europe et dans le monde | P129 - Coordination du travail gouvernemental | P139 - Enseignement privé du premier et du second degrés | P141 - Enseignement scolaire public du second degré | P185 - Diplomatie culturelle et d'influence | P214 - Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports | P230 - Vie de l'élève | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- tableau id=p120-t409 pages=120 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 34 250 | 34 250 | 31 301 | 31 301 | 25 776 | 25 776 |
@@ -4120,6 +4162,8 @@ P105 - Action de la France en Europe et dans le monde | P129 - Coordination du t
 P144 - Environnement et prospective de la politique de défense | P159 - Expertise, information géographique et météorologie | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - Patrimoines | P193 - Recherche spatiale | P205 - Mer, pêche et aquaculture
 
 <!-- tableau id=p120-t539 pages=120 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 719 425 | 719 425 | 766 388 | 766 388 | 721 747 | 721 747 |
@@ -4141,6 +4185,8 @@ P144 - Environnement et prospective de la politique de défense | P159 - Experti
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 121 -->
 
 <!-- tableau id=p121-t141 pages=121 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4158,6 +4204,8 @@ P144 - Environnement et prospective de la politique de défense | P159 - Experti
 P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P135 - Urbanisme, territoires et amélioration de l'habitat | P141 - Enseignement scolaire public du second degré | P144 - Environnement et prospective de la politique de défense | P147 - Politique de la ville | P150 - Formations supérieures et recherche universitaire | P155 - Soutien des ministères sociaux | P159 - Expertise, information géographique et météorologie | P161 - Sécurité civile | P162 - Interventions territoriales de l'État | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - Patrimoines | P181 - Prévention des risques | P185 - Diplomatie culturelle et d'influence | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P206 - Sécurité et qualité sanitaires de l'alimentation | P209 - Solidarité à l'égard des pays en développement | P212 - Soutien de la politique de la défense | P216 - Conduite et pilotage des politiques de l'intérieur | P224 - Soutien aux politiques du ministère de la culture | P231 - Vie étudiante | P305 - Stratégies économiques | P310 - Conduite et pilotage de la politique de la justice | P334 - Livre et industries culturelles | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P361 - Transmission des savoirs et démocratisation de la culture | P424 - Financement des investissements stratégiques | P751 - Structures et dispositifs de sécurité routière
 
 <!-- tableau id=p121-t450 pages=121 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 2 962 744 | 2 962 421 | 2 959 145 | 2 959 338 | 2 936 944 | 2 937 005 |
@@ -4242,6 +4290,8 @@ Dotations en fonds propres
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 123 -->
 
 <!-- tableau id=p123-t134 pages=123 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4253,6 +4303,8 @@ Dotations en fonds propres
 P144 - Environnement et prospective de la politique de défense | P169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | P178 - Préparation et emploi des forces | P212 - Soutien de la politique de la défense | P231 - Vie étudiante
 
 <!-- tableau id=p123-t283 pages=123 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 34 135 | 34 135 | 35 000 | 35 000 | 36 721 | 36 721 |
@@ -4265,6 +4317,8 @@ P144 - Environnement et prospective de la politique de défense | P169 - Reconna
 P113 - Paysages, eau et biodiversité | P131 - Création | P135 - Urbanisme, territoires et amélioration de l'habitat | P141 - Enseignement scolaire public du second degré | P147 - Politique de la ville | P150 - Formations supérieures et recherche universitaire | P175 - Patrimoines | P185 - Diplomatie culturelle et d'influence | P209 - Solidarité à l'égard des pays en développement | P224 - Soutien aux politiques du ministère de la culture | P230 - Vie de l'élève | P231 - Vie étudiante | P334 - Livre et industries culturelles | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p123-t440 pages=123 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 56 705 | 56 705 | 59 326 | 59 326 | 59 982 | 59 982 |
@@ -4277,6 +4331,8 @@ P113 - Paysages, eau et biodiversité | P131 - Création | P135 - Urbanisme, ter
 P137 - Égalité entre les femmes et les hommes | P185 - Diplomatie culturelle et d'influence | P224 - Soutien aux politiques du ministère de la culture | P231 - Vie étudiante | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p123-t570 pages=123 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 11 381 | 11 381 | 12 005 | 12 005 | 11 976 | 11 976 |
@@ -4304,6 +4360,8 @@ Dotations en fonds propres
 <!-- entete-page: 124 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p124-t134 pages=124 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4315,6 +4373,8 @@ Dotations en fonds propres
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P129 - Coordination du travail gouvernemental | P137 - Égalité entre les femmes et les hommes | P141 - Enseignement scolaire public du second degré | P144 - Environnement et prospective de la politique de défense | P147 - Politique de la ville | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P150 - Formations supérieures et recherche universitaire | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - Patrimoines | P181 - Prévention des risques | P185 - Diplomatie culturelle et d'influence | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P203 - Infrastructures et services de transports | P207 - Sécurité et éducation routières | P209 - Solidarité à l'égard des pays en développement | P215 - Conduite et pilotage des politiques de l'agriculture | P224 - Soutien aux politiques du ministère de la culture | P231 - Vie étudiante | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P361 - Transmission des savoirs et démocratisation de la culture | P362 - Ecologie – mise en extinction du plan de relance | P424 - Financement des investissements stratégiques
 
 <!-- tableau id=p124-t355 pages=124 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 874 573 | 874 618 | 906 002 | 905 987 | 917 688 | 917 688 |
@@ -4327,6 +4387,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P138 - Emploi outre-mer | P205 - Mer, pêche et aquaculture | P219 - Sport | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p124-t485 pages=124 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 12 420 | 12 520 | 12 384 | 12 384 | 12 999 | 13 013 |
@@ -4336,6 +4398,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- tableau id=p124-t568 pages=124 -->
+- **Unité** : en milliers d'euros
+
 | P105 - Action de la France en Europe et dans le monde \| P212 - Soutien de la politique de la défense \| P230 - Vie de l'élève |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 20 334 | 20 334 | 20 835 | 20 835 | 20 870 | 20 797 |
@@ -4369,6 +4433,8 @@ Transferts
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 125 -->
 
 <!-- tableau id=p125-t141 pages=125 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4406,6 +4472,8 @@ Transferts
 <!-- entete-page: 126 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p126-t141 pages=126 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |  |
@@ -4463,6 +4531,8 @@ P144 - Environnement et prospective de la politique de défense | P146 - Équipe
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 127 -->
 
 <!-- tableau id=p127-t141 pages=127 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4533,6 +4603,8 @@ Transferts
 <!-- entete-page: 128 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p128-t141 pages=128 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4554,6 +4626,8 @@ EPPGHV - Etablissement public du parc et de la grande halle de la Villette
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P131 - Création | P140 - Enseignement scolaire public du premier degré | P141 - Enseignement scolaire public du second degré | P230 - Vie de l'élève | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p128-t495 pages=128 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 24 876 | 24 876 | 27 049 | 27 049 | 24 425 | 24 425 |
@@ -4610,6 +4684,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- entete-page: 130 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p130-t134 pages=130 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4620,6 +4696,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement technique agricole | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P185 - Diplomatie culturelle et d'influence | P205 - Mer, pêche et aquaculture | P206 - Sécurité et qualité sanitaires de l'alimentation | P209 - Solidarité à l'égard des pays en développement | P215 - Conduite et pilotage des politiques de l'agriculture | P304 - Inclusion sociale et protection des personnes | P362 - Ecologie – mise en extinction du plan de relance | P775 - Développement et transfert en agriculture | P776 - Recherche appliquée et innovation en agriculture
 
 <!-- tableau id=p130-t288 pages=130 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 120 557 | 120 177 | 126 084 | 126 484 | 111 259 | 110 516 |
@@ -4653,6 +4731,8 @@ P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement tech
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 131 -->
 
 <!-- tableau id=p131-t141 pages=131-132 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4714,6 +4794,8 @@ P142 - Enseignement supérieur et recherche agricoles | P143 - Enseignement tech
 P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P131 - Création | P144 - Environnement et prospective de la politique de défense | P162 - Interventions territoriales de l'État | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P174 - Énergie, climat et après-mines | P181 - Prévention des risques | P205 - Mer, pêche et aquaculture | P206 - Sécurité et qualité sanitaires de l'alimentation
 
 <!-- tableau id=p132-t248 pages=132 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 186 319 | 186 319 | 189 282 | 189 282 | 206 849 | 206 849 |
@@ -4726,6 +4808,8 @@ P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P13
 P113 - Paysages, eau et biodiversité | P135 - Urbanisme, territoires et amélioration de l'habitat | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P159 - Expertise, information géographique et météorologie | P174 - Énergie, climat et après-mines | P181 - Prévention des risques | P203 - Infrastructures et services de transports | P206 - Sécurité et qualité sanitaires de l'alimentation | P207 - Sécurité et éducation routières | P218 - Conduite et pilotage des politiques économiques et financières | P230 - Vie de l'élève | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P349 - Accès, qualité et transformation des services publics
 
 <!-- tableau id=p132-t405 pages=132 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 93 804 | 93 804 | 90 757 | 90 757 | 100 595 | 100 595 |
@@ -4753,6 +4837,8 @@ P113 - Paysages, eau et biodiversité | P135 - Urbanisme, territoires et amélio
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 133 -->
 
 <!-- tableau id=p133-t134 pages=133 -->
+- **Unité** : en milliers d'euros
+
 |  | Exécution 2023 | Exécution 2023 | Exécution 2024 | Exécution 2024 | Exécution 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Autorisations d'engagement | Crédits de paiement | Autorisations d'engagement | Crédits de paiement | Autorisations d'engagement | Crédits de paiement |
@@ -4762,6 +4848,8 @@ P113 - Paysages, eau et biodiversité | P135 - Urbanisme, territoires et amélio
 P111 - Amélioration de la qualité de l'emploi et des relations du travail | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P161 - Sécurité civile | P174 - Énergie, climat et après-mines | P181 - Prévention des risques | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P204 - Prévention, sécurité sanitaire et offre de soins | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P424 - Financement des investissements stratégiques
 
 <!-- tableau id=p133-t270 pages=133 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 24 781 | 24 781 | 38 961 | 38 961 | 39 117 | 39 099 |
@@ -4785,6 +4873,7 @@ P111 - Amélioration de la qualité de l'emploi et des relations du travail | P1
 
 <!-- tableau id=p133-t648 pages=133 -->
 - **Titre** : INRAE - Institut national pour la recherche en agriculture, alimentation et environnement
+- **Unité** : en milliers d'euros
 
 | P112 - Impulsion et coordination de la politique d'aménagement du territoire \| P113 - Paysages, eau et biodiversité \| P135 - Urbanisme, territoires et | P112 - Impulsion et coordination de la politique d'aménagement du territoire \| P113 - Paysages, eau et biodiversité \| P135 - Urbanisme, territoires et |
 | --- | --- |
@@ -4803,6 +4892,8 @@ P111 - Amélioration de la qualité de l'emploi et des relations du travail | P1
 <!-- entete-page: 134 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p134-t134 pages=134 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4813,6 +4904,8 @@ P111 - Amélioration de la qualité de l'emploi et des relations du travail | P1
 P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - Patrimoines | P209 - Solidarité à l'égard des pays en développement | P224 - Soutien aux politiques du ministère de la culture | P230 - Vie de l'élève | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p134-t261 pages=134 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 91 572 | 91 572 | 96 281 | 96 281 | 97 033 | 97 033 |
@@ -4825,6 +4918,8 @@ P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - P
 P129 - Coordination du travail gouvernemental | P144 - Environnement et prospective de la politique de défense | P155 - Soutien des ministères sociaux | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P185 - Diplomatie culturelle et d'influence | P209 - Solidarité à l'égard des pays en développement | P212 - Soutien de la politique de la défense | P214 - Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports | P224 - Soutien aux politiques du ministère de la culture | P424 - Financement des investissements stratégiques | P723 - Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- tableau id=p134-t418 pages=134 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 192 657 | 191 741 | 205 309 | 205 798 | 209 018 | 209 054 |
@@ -4835,6 +4930,8 @@ P129 - Coordination du travail gouvernemental | P144 - Environnement et prospect
 <!-- /tableau -->
 
 <!-- tableau id=p134-t523 pages=134 -->
+- **Unité** : en milliers d'euros
+
 | P185 - Diplomatie culturelle et d'influence \| P209 - Solidarité à l'égard des pays en développement \| P219 - Sport |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 25 770 | 25 770 | 26 070 | 26 070 | 25 262 | 25 262 |
@@ -4874,6 +4971,8 @@ Subvention pour charges d'investissement
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 135 -->
 
 <!-- tableau id=p135-t141 pages=135 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | INSP - Institut national du service public |  |  |  |  |  |  |
@@ -4917,6 +5016,8 @@ Subventions pour charges de service public
 <!-- entete-page: 136 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p136-t134 pages=136 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4929,6 +5030,8 @@ Subventions pour charges de service public
 P141 - Enseignement scolaire public du second degré | P144 - Environnement et prospective de la politique de défense | P146 - Équipement des forces | P147 - Politique de la ville | P150 - Formations supérieures et recherche universitaire | P169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | P185 - Diplomatie culturelle et d'influence | P424 - Financement des investissements stratégiques
 
 <!-- tableau id=p136-t314 pages=136 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 41 542 | 41 542 | 44 281 | 44 281 | 45 397 | 45 397 |
@@ -4945,6 +5048,8 @@ P141 - Enseignement scolaire public du second degré | P144 - Environnement et p
 P129 - Coordination du travail gouvernemental | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P174 - Énergie, climat et après-mines | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P207 - Sécurité et éducation routières | P751 - Structures et dispositifs de sécurité routière
 
 <!-- tableau id=p136-t530 pages=136 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 16 772 | 16 772 | 17 459 | 17 459 | 16 491 | 16 541 |
@@ -4957,6 +5062,8 @@ P129 - Coordination du travail gouvernemental | P172 - Recherches scientifiques 
 P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P159 - Expertise, information géographique et météorologie | P161 - Sécurité civile | P174 - Énergie, climat et après-mines | P181 - Prévention des risques | P193 - Recherche spatiale | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- tableau id=p136-t678 pages=136 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 196 422 | 196 422 | 203 599 | 203 599 | 201 129 | 201 129 |
@@ -4972,6 +5079,8 @@ P175 - Patrimoines | P219 - Sport | P224 - Soutien aux politiques du ministère 
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 137 -->
 
 <!-- tableau id=p137-t141 pages=137 -->
+- **Unité** : en milliers d'euros
+
 | Exécution 2023 › Opérateurs ou catégorie d'opérateurs Autorisations › Programmes budgétaires financeurs d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |
@@ -5029,6 +5138,8 @@ P175 - Patrimoines | P219 - Sport | P224 - Soutien aux politiques du ministère 
 <!-- entete-page: 138 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p138-t141 pages=138-139 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs › Titres et catégories de financement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Transferts | 0 | 0 | 134 | 108 | 156 | 135 |
@@ -5092,6 +5203,8 @@ P175 - Patrimoines | P219 - Sport | P224 - Soutien aux politiques du ministère 
 P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P174 - Énergie, climat et après-mines | P205 - Mer, pêche et aquaculture | P206 - Sécurité et qualité sanitaires de l'alimentation | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p139-t334 pages=139 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 78 782 | 78 784 | 112 670 | 112 661 | 114 206 | 114 192 |
@@ -5103,6 +5216,8 @@ P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P14
 P111 - Amélioration de la qualité de l'emploi et des relations du travail | P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P204 - Prévention, sécurité sanitaire et offre de soins | P310 - Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p139-t456 pages=139 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 2 872 | 2 872 | 2 901 | 2 901 | 2 777 | 2 727 |
@@ -5129,6 +5244,8 @@ P129 - Coordination du travail gouvernemental | P147 - Politique de la ville | P
 <!-- entete-page: 140 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p140-t134 pages=140 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5140,6 +5257,8 @@ P129 - Coordination du travail gouvernemental | P147 - Politique de la ville | P
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P144 - Environnement et prospective de la politique de défense | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P424 - Financement des investissements stratégiques
 
 <!-- tableau id=p140-t283 pages=140 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 119 461 | 119 461 | 121 336 | 121 336 | 117 998 | 117 998 |
@@ -5152,6 +5271,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P123 - Conditions de vie outre-mer | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P161 - Sécurité civile | P174 - Énergie, climat et après-mines | P175 - Patrimoines | P181 - Prévention des risques | P200 - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | P206 - Sécurité et qualité sanitaires de l'alimentation | P362 - Ecologie – mise en extinction du plan de relance | P723 - Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- tableau id=p140-t440 pages=140 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 187 252 | 187 197 | 187 057 | 187 044 | 179 003 | 179 053 |
@@ -5164,6 +5285,8 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P103 - Accompagnement des mutations économiques et développement de l'emploi | P150 - Formations supérieures et recherche universitaire | P214 - Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports
 
 <!-- tableau id=p140-t575 pages=140 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 24 817 | 24 656 | 21 716 | 21 790 | 22 078 | 22 210 |
@@ -5195,6 +5318,8 @@ Dotations en fonds propres
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 141 -->
 
 <!-- tableau id=p141-t134 pages=141 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5205,6 +5330,8 @@ Dotations en fonds propres
 P103 - Accompagnement des mutations économiques et développement de l'emploi | P142 - Enseignement supérieur et recherche agricoles | P150 - Formations supérieures et recherche universitaire | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P175 - Patrimoines | P185 - Diplomatie culturelle et d'influence | P214 - Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports | P224 - Soutien aux politiques du ministère de la culture | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p141-t279 pages=141 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 89 106 | 88 851 | 82 056 | 82 431 | 81 479 | 81 479 |
@@ -5216,6 +5343,7 @@ P103 - Accompagnement des mutations économiques et développement de l'emploi |
 
 <!-- tableau id=p141-t414 pages=141 -->
 - **Titre** : P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P212 - Soutien de la politique de la défense | P224 - Soutien aux politiques du ministère de la culture
+- **Unité** : en milliers d'euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5232,6 +5360,8 @@ Parcs nationaux
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P123 - Conditions de vie outre-mer | P149 - Compétitivité et durabilité de l'agriculture et de l'agroalimentaire | P161 - Sécurité civile | P175 - Patrimoines | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P361 - Transmission des savoirs et démocratisation de la culture | P362 - Ecologie – mise en extinction du plan de relance | P380 - Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p141-t599 pages=141 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 100 | 246 | 0 | 166 | 202 | 202 |
@@ -5253,6 +5383,8 @@ Subventions pour charges de service public
 <!-- entete-page: 142 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p142-t141 pages=142 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5280,6 +5412,8 @@ Subventions pour charges de service public
 P131 - Création | P141 - Enseignement scolaire public du second degré | P147 - Politique de la ville | P175 - Patrimoines | P185 - Diplomatie culturelle et d'influence | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p142-t440 pages=142 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 23 822 | 23 822 | 24 695 | 24 695 | 25 788 | 25 788 |
@@ -5292,6 +5426,8 @@ P131 - Création | P141 - Enseignement scolaire public du second degré | P147 -
 P105 - Action de la France en Europe et dans le monde | P113 - Paysages, eau et biodiversité | P129 - Coordination du travail gouvernemental | P144 - Environnement et prospective de la politique de défense | P146 - Équipement des forces | P161 - Sécurité civile | P181 - Prévention des risques | P205 - Mer, pêche et aquaculture | P212 - Soutien de la politique de la défense
 
 <!-- tableau id=p142-t579 pages=142 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 45 154 | 45 154 | 45 288 | 45 288 | 45 720 | 45 720 |
@@ -5301,6 +5437,8 @@ P105 - Action de la France en Europe et dans le monde | P113 - Paysages, eau et 
 <!-- /tableau -->
 
 <!-- tableau id=p142-t662 pages=142 -->
+- **Unité** : en milliers d'euros
+
 | P131 - Création \| P141 - Enseignement scolaire public du second degré \| P147 - Politique de la ville |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 10 180 | 10 180 | 9 842 | 9 842 | 10 357 | 10 357 |
@@ -5316,6 +5454,8 @@ P131 - Création
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 143 -->
 
 <!-- tableau id=p143-t141 pages=143 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5343,6 +5483,8 @@ P131 - Création
 P147 - Politique de la ville | P150 - Formations supérieures et recherche universitaire | P174 - Énergie, climat et après-mines | P185 - Diplomatie culturelle et d'influence | P224 - Soutien aux politiques du ministère de la culture | P361 - Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p143-t448 pages=143 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 65 602 | 65 602 | 88 429 | 88 429 | 101 609 | 101 609 |
@@ -5364,6 +5506,8 @@ Subventions pour charges de service public
 <!-- entete-page: 144 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p144-t134 pages=144 -->
+- **Unité** : en milliers d'euros
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2023 › Autorisations d'engagement | Crédits de paiement | Exécution 2024 › Autorisations d'engagement | Crédits de paiement | Exécution 2025 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5376,6 +5520,8 @@ Subventions pour charges de service public
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P122 - Concours spécifiques et administration | P181 - Prévention des risques | P203 - Infrastructures et services de transports | P217 - Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | P348 - Performance et résilience des bâtiments de l'État et de ses opérateurs | P723 - Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- tableau id=p144-t323 pages=144 -->
+- **Unité** : en milliers d'euros
+
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 247 464 | 247 464 | 252 235 | 252 235 | 247 032 | 247 032 |
@@ -8582,6 +8728,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 226 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p226-t134 pages=226 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions de déploiement |  |  | 335 | 450 |  |  |  |  | 335 | 450 |
@@ -8885,6 +9033,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 234 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p234-t134 pages=234 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 70 | 70 | 1 130 | 1 130 | 3 400 460 | 3 756 000 |  |  | 3 401 660 | 3 757 200 |
@@ -9031,6 +9181,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 238 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p238-t134 pages=238 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accueil des pensionnaires et des résidents |  |  | 1 572 | 1 562 |  |  |  |  | 1 572 | 1 562 |
@@ -9318,6 +9470,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 246 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p246-t134 pages=246 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Capitalisation | 5 424 | 5 424 | 1 082 | 1 086 |  |  |  |  | 6 505 | 6 509 |
@@ -9505,6 +9659,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 251 -->
 
 <!-- tableau id=p251-t134 pages=251 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CONTROLE ET SUITES | 10 514 | 10 514 | 519 | 526 |  |  |  |  | 11 033 | 11 041 |
@@ -9660,6 +9816,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 255 -->
 
 <!-- tableau id=p255-t134 pages=255 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Autres services publics et privés | 604 | 16 |  | 39 | 659 |
@@ -9853,6 +10011,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 260 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p260-t134 pages=260 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses |  |  |  |  | 4 670 | 4 670 |  |  | 4 670 | 4 670 |
@@ -10043,6 +10203,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 265 -->
 
 <!-- tableau id=p265-t134 pages=265 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement des pratiques |  |  |  |  | 206 738 | 312 617 |  |  | 206 738 | 312 617 |
@@ -10227,6 +10389,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 270 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p270-t134 pages=270 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité d'expertise, d'évaluation et d'autorisation | 44 223 | 44 223 | 15 141 | 15 878 |  |  | 508 | 558 | 59 873 | 60 660 |
@@ -10417,6 +10581,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 275 -->
 
 <!-- tableau id=p275-t134 pages=275 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration générale |  |  | 5 498 | 7 381 |  |  | 1 555 | 765 | 7 053 | 8 146 |
@@ -10615,6 +10781,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 280 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p280-t134 pages=280 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses de personnels | 17 681 | 17 681 | 9 645 | 9 498 |  |  |  |  | 27 326 | 27 179 |
@@ -10815,6 +10983,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 285 -->
 
 <!-- tableau id=p285-t134 pages=285 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01. Dépenses patrimoniales relevant du schéma pluriannuel de stratégie immobilière |  |  | 20 138 | 14 163 |  |  | 9 621 | 3 980 | 29 760 | 18 143 |
@@ -11034,6 +11204,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 291 -->
 
 <!-- tableau id=p291-t134 pages=291 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | D101 - Formation initiale et continue de niveau Licence | 93 289 | 93 289 | 10 849 | 11 008 |  |  | 1 185 | 1 342 | 105 323 | 105 638 |
@@ -11146,6 +11318,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 294 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p294-t134 pages=294 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion valorisation | 54 889 | 54 889 | 7 614 | 7 496 |  |  | 7 081 | 6 971 | 69 584 | 69 356 |
@@ -11300,6 +11474,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 298 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p298-t134 pages=298 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Activités de service | 7 237 | 5 018 |  |  | 12 255 |
@@ -11452,6 +11628,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 302 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p302-t134 pages=302 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accueil des étudiants et des chercheurs étrangers | 1 208 | 1 208 | 1 295 | 1 305 |  |  | 37 | 1 037 | 2 540 | 3 551 |
@@ -11604,6 +11782,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 306 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p306-t134 pages=306 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | CEA Défense | 466 885 | 2 411 884 |  | 798 289 | 3 677 058 |
@@ -11713,6 +11893,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 309 -->
 
 <!-- tableau id=p309-t134 pages=309 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion / valorisation | 1 169 | 1 169 | 841 | 841 |  |  |  |  | 2 010 | 2 010 |
@@ -11903,6 +12085,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 314 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p314-t134 pages=314 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dissémination des connaissances | 724 | 724 | 86 | 86 |  |  |  |  | 811 | 811 |
@@ -12091,6 +12275,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 319 -->
 
 <!-- tableau id=p319-t134 pages=319 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses artistiques | 1 312 | 1 312 | 4 237 | 4 237 |  |  |  |  | 5 549 | 5 549 |
@@ -12198,6 +12384,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 322 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p322-t134 pages=322 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action 12: diffusion, valorisation et transfert des connaissances et technologies | 7 679 | 2 059 |  | 10 | 9 748 |
@@ -12542,6 +12730,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 331 -->
 
 <!-- tableau id=p331-t134 pages=331 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments |  |  | 1 608 | 5 023 |  |  | 200 | 200 | 1 808 | 5 223 |
@@ -12733,6 +12923,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 336 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p336-t134 pages=336 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres soutiens aux industries cinématographiques et audiovisuelles | 2 250 | 2 250 | 11 875 | 11 966 | 61 731 | 64 091 | 175 |  | 76 031 | 78 307 |
@@ -12926,6 +13118,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 341 -->
 
 <!-- tableau id=p341-t134 pages=341 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Conception des supports pédagogiques | 16 010 | 16 010 | 3 693 | 3 624 |  |  | 1 269 | 1 354 | 20 972 | 20 989 |
@@ -13121,6 +13315,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 346 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p346-t134 pages=346 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonction support | 5 476 | 5 476 | 1 173 | 1 172 |  |  | 78 | 78 | 6 727 | 6 726 |
@@ -13315,6 +13511,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 351 -->
 
 <!-- tableau id=p351-t134 pages=351 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Ressources humaines | 30 089 | 30 089 | 372 | 372 |  |  |  |  | 30 460 | 30 460 |
@@ -13511,6 +13709,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 356 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p356-t134 pages=356 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement | 1 572 | 1 572 | 265 | 281 | 204 | 204 | 105 | 366 | 2 145 | 2 422 |
@@ -13703,6 +13903,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 361 -->
 
 <!-- tableau id=p361-t134 pages=361 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignements, services communs et pédagogiques | 18 372 | 18 372 | 2 361 | 2 394 |  |  | 593 | 593 | 21 327 | 21 359 |
@@ -13896,6 +14098,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 366 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p366-t134 pages=366 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | D101 - Formation initiale et continue de niveau Licence | 77 | 77 | 25 | 25 |  |  |  |  | 102 | 102 |
@@ -14002,6 +14206,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t134 pages=369 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Formation académique | 5 334 | 5 334 | 350 | 350 | 25 | 25 | 200 | 300 | 5 909 | 6 009 |
@@ -14198,6 +14404,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 374 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p374-t134 pages=374 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01.Développer une formation militaire d'excellence | 26 166 | 26 166 | 1 693 | 1 693 |  |  | 7 001 | 7 120 | 34 860 | 34 979 |
@@ -14393,6 +14601,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t134 pages=379 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignements, services communs et pédagogiques | 3 971 | 3 971 | 1 593 | 1 702 |  |  | 935 | 895 | 6 499 | 6 569 |
@@ -14592,6 +14802,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 384 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p384-t134 pages=384 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 Formation initiale et continue de niveau Licence | 23 718 | 23 718 | 2 442 | 2 435 |  |  | 885 | 885 | 27 045 | 27 038 |
@@ -14702,6 +14914,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t134 pages=387 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Budget initial 2025 | 13 641 | 13 641 | 12 662 | 12 662 |  |  | 5 274 | 5 388 | 31 577 | 31 692 |
@@ -14897,6 +15111,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 392 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p392-t134 pages=392 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activités académiques | 54 791 | 54 791 | 13 577 | 13 494 |  |  | 614 | 734 | 68 982 | 69 019 |
@@ -15086,6 +15302,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 397 -->
 
 <!-- tableau id=p397-t134 pages=397 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments - immobiliers |  |  | 1 123 | 1 123 |  |  | 365 | 380 | 1 488 | 1 502 |
@@ -15283,6 +15501,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 402 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p402-t134 pages=402 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Diffusion des connaissances | 1 181 | 1 181 | 652 | 665 |  |  | 52 | 52 | 1 885 | 1 898 |
@@ -15475,6 +15695,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 407 -->
 
 <!-- tableau id=p407-t134 pages=407 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement et pédagogie | 4 930 | 4 930 | 1 268 | 1 268 |  |  | 274 | 284 | 6 471 | 6 481 |
@@ -15810,6 +16032,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 416 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p416-t134 pages=416 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignements, services communs et pédagogiques | 3 129 | 3 129 | 1 717 | 1 650 |  |  | 419 | 419 | 5 265 | 5 198 |
@@ -16006,6 +16230,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 421 -->
 
 <!-- tableau id=p421-t134 pages=421 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENSEIGNEMENT | 14 187 | 14 187 | 4 289 | 4 289 |  |  | 2 420 | 2 920 | 20 896 | 21 396 |
@@ -16201,6 +16427,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 426 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p426-t134 pages=426 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concerts et spectacles | 31 101 | 31 101 | 16 183 | 16 224 |  |  | 60 | 160 | 47 344 | 47 484 |
@@ -16395,6 +16623,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 431 -->
 
 <!-- tableau id=p431-t134 pages=431 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments et domaines | 1 225 | 1 225 | 3 762 | 3 906 |  |  | 5 024 | 3 141 | 10 011 | 8 273 |
@@ -16590,6 +16820,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 436 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p436-t134 pages=436 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aquarium | 150 | 150 | 321 | 321 |  |  | 41 | 41 | 512 | 512 |
@@ -16783,6 +17015,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 441 -->
 
 <!-- tableau id=p441-t134 pages=441 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonction de soutien | 1 003 | 1 003 | 676 | 676 |  |  | 52 | 52 | 1 731 | 1 731 |
@@ -16974,6 +17208,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 446 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p446-t134 pages=446 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Connaissance du patrimoine et diffusion culturelle | 2 070 | 2 070 | 14 712 | 14 899 |  |  | 340 | 340 | 17 122 | 17 309 |
@@ -17169,6 +17405,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 451 -->
 
 <!-- tableau id=p451-t134 pages=451 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration et logistique | 98 | 98 | 155 | 184 |  |  | 8 | 28 | 261 | 310 |
@@ -17349,6 +17587,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 456 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p456-t134 pages=456 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions annexes |  |  |  |  | 9 291 | 9 291 |  |  | 9 291 | 9 291 |
@@ -17723,6 +17963,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 466 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p466-t134 pages=466 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Administration et direction générale | 2 003 | 879 |  | 272 | 3 154 |
@@ -17873,6 +18115,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 470 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p470-t134 pages=470 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Communication | 461 | 461 | 1 737 | 2 583 |  |  |  |  | 2 198 | 3 044 |
@@ -17983,6 +18227,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 473 -->
 
 <!-- tableau id=p473-t134 pages=473 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Construire et déployer à l’échelle nationale des services numériques publics (patrimoine commun) pour faciliter les parcours des personnes en insertion, le travail des acteurs de l'insertion et l'engagement des employeurs | 3 618 | 986 |  | 3 467 | 8 071 |
@@ -18134,6 +18380,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 477 -->
 
 <!-- tableau id=p477-t134 pages=477 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENSEIGNEMENT | 12 539 | 12 539 | 3 085 | 3 076 |  |  |  |  | 15 624 | 15 615 |
@@ -18327,6 +18575,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 482 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p482-t134 pages=482 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01- Achat et entretien des chevaux |  |  | 1 346 | 1 346 |  |  | 400 | 400 | 1 746 | 1 746 |
@@ -18401,6 +18651,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 484 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p484-t134 pages=484 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | 1 - Mobilité durable | 20 403 | 12 931 |  |  | 33 334 |
@@ -18596,6 +18848,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 489 -->
 
 <!-- tableau id=p489-t134 pages=489 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Créer et valoriser des compétences, des connaissances et de l'innovation | 16 656 | 16 656 | 1 870 | 1 768 |  |  | 353 | 463 | 18 879 | 18 887 |
@@ -18785,6 +19039,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 494 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p494-t134 pages=494 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AUTRES / AUTRES DEPENSES |  |  | 486 | 468 |  |  |  |  | 486 | 468 |
@@ -19175,6 +19431,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 504 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p504-t134 pages=504 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Formation initiale | 118 | 118 | 914 | 913 |  |  |  |  | 1 031 | 1 030 |
@@ -19368,6 +19626,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 509 -->
 
 <!-- tableau id=p509-t134 pages=509 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement, services communs et pédagogiques | 1 658 | 1 658 | 2 112 | 2 122 |  |  | 111 | 165 | 3 881 | 3 944 |
@@ -20142,6 +20402,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 529 -->
 
 <!-- tableau id=p529-t134 pages=529 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accompagnement, conseil et expertise | 222 | 222 | 1 913 | 1 531 |  |  | 59 | 48 | 2 195 | 1 800 |
@@ -20325,6 +20587,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 534 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p534-t134 pages=534 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IR Concordia | 2 006 | 2 006 | 3 640 | 4 672 |  |  | 1 690 | 2 290 | 7 336 | 8 968 |
@@ -20473,6 +20737,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 538 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p538-t134 pages=538 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de personnel | 872 |  |  |  | 872 |
@@ -20674,6 +20940,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 543 -->
 
 <!-- tableau id=p543-t134 pages=543 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement | 16 376 | 16 376 | 2 162 | 1 949 |  |  | 480 | 688 | 19 017 | 19 013 |
@@ -20823,6 +21091,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 547 -->
 
 <!-- tableau id=p547-t134 pages=547 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Domaine marchand | 19 074 | 7 674 |  | 3 262 | 30 010 |
@@ -21014,6 +21284,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 552 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p552-t134 pages=552 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions commerciales | 20 900 | 20 900 | 4 136 | 5 936 |  |  | 197 | 230 | 25 233 | 27 067 |
@@ -21208,6 +21480,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 557 -->
 
 <!-- tableau id=p557-t134 pages=557 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments et domaines | 637 | 637 | 2 007 | 6 766 |  |  | 2 905 | 1 925 | 5 550 | 9 328 |
@@ -21401,6 +21675,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 562 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p562-t134 pages=562 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Préservation des collections et mise en valeur du patrimoine |  |  | 285 | 321 |  |  | 286 | 743 | 571 | 1 064 |
@@ -21669,6 +21945,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 569 -->
 
 <!-- tableau id=p569-t134 pages=569 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments et domaines |  |  | 60 370 | 52 551 |  |  | 185 210 | 61 611 | 245 580 | 114 162 |
@@ -21861,6 +22139,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 574 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p574-t134 pages=574 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments et domaines |  |  | 235 | 214 |  |  | 174 | 124 | 409 | 338 |
@@ -22054,6 +22334,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 579 -->
 
 <!-- tableau id=p579-t134 pages=579 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bâtiments et domaines |  |  | 2 522 | 3 359 |  |  | 1 101 | 1 490 | 3 623 | 4 850 |
@@ -22243,6 +22525,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 584 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p584-t134 pages=584 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A.1. Incarner l’établissement de référence en matière de surveillance et de données sur l’eau, la biodiversité et les milieux marins | 26 805 | 26 805 | 4 036 | 3 997 | 38 164 | 31 001 | 1 566 | 1 568 | 70 571 | 63 371 |
@@ -22342,6 +22626,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 587 -->
 
 <!-- tableau id=p587-t134 pages=587 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Observation | 1 740 | 1 740 | 4 010 | 4 024 |  |  |  |  | 5 750 | 5 763 |
@@ -22527,6 +22813,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 592 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p592-t134 pages=592 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité |  |  | 22 345 | 22 345 |  |  |  |  | 22 345 | 22 345 |
@@ -22721,6 +23009,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 597 -->
 
 <!-- tableau id=p597-t134 pages=597 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Activités conduites par les unités de recherche | 143 451 | 143 451 | 31 346 | 34 885 |  |  | 42 185 | 30 706 | 216 982 | 209 042 |
@@ -22878,6 +23168,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 601 -->
 
 <!-- tableau id=p601-t134 pages=601 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Collecter la documentation relative à l'information et l'orientation | 5 304 | 5 304 | 165 | 165 |  |  | 234 | 234 | 5 703 | 5 703 |
@@ -23071,6 +23363,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 606 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p606-t134 pages=606 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses artistiques | 38 085 | 38 085 | 21 593 | 20 788 |  |  |  |  | 59 678 | 58 873 |
@@ -23262,6 +23556,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 611 -->
 
 <!-- tableau id=p611-t134 pages=611 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres charges |  |  | 25 | 25 |  |  |  |  | 25 | 25 |
@@ -23452,6 +23748,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 616 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p616-t134 pages=616 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accompagner les acteurs du territoire dans une logique de développement durable | 5 317 | 5 317 | 1 816 | 1 919 | 1 045 | 1 089 | 458 | 750 | 8 635 | 9 076 |
@@ -23604,6 +23902,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 620 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p620-t134 pages=620 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctions support | 22 272 | 22 272 | 8 815 | 9 006 |  |  | 3 900 | 2 010 | 34 987 | 33 288 |
@@ -23949,6 +24249,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 629 -->
 
 <!-- tableau id=p629-t134 pages=629 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Coordonner et assurer l'acquisition de la connaissance | 15 568 | 15 568 | 2 462 | 3 217 |  |  | 2 055 | 1 990 | 20 086 | 20 775 |
@@ -24099,6 +24401,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 633 -->
 
 <!-- tableau id=p633-t134 pages=633 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses artistiques | 1 071 | 1 071 | 1 320 | 1 320 |  |  |  |  | 2 391 | 2 391 |
@@ -24290,6 +24594,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 638 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p638-t134 pages=638 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses artistiques | 1 960 | 1 960 | 2 293 | 2 470 |  |  | 137 | 137 | 4 390 | 4 567 |
@@ -24487,6 +24793,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) 643 -->
 
 <!-- tableau id=p643-t134 pages=643 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | D101 - Formation initiale et continue de niveau Licence | 3 895 116 | 3 895 116 | 233 433 | 226 067 |  |  | 62 583 | 65 721 | 4 191 132 | 4 186 903 |
@@ -24596,6 +24904,8 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 <!-- entete-page: 646 Annexe au projet de loi de finances : Opérateurs de l'État (en milliers d'euros) -->
 
 <!-- tableau id=p646-t134 pages=646 -->
+- **Unité** : en milliers d'euros
+
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement |  |  | 14 500 | 14 500 |  |  | 10 668 | 6 600 | 25 168 | 21 100 |

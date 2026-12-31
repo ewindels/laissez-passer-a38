@@ -8584,6 +8584,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 208 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p208-t151 pages=208 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 838 179 | 838 179 | Recettes globalisées : | 1 152 810 |
@@ -8669,6 +8671,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 210 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p210-t151 pages=210 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 | 70 | Recettes globalisées : | 3 753 103 |
@@ -8810,6 +8814,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 213 -->
 
 <!-- tableau id=p213-t151 pages=213 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 006 | 3 006 | Recettes globalisées : | 8 151 |
@@ -8897,6 +8903,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 215 -->
 
 <!-- tableau id=p215-t151 pages=215 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 130 007 | 130 007 | Recettes globalisées : | 2 236 883 |
@@ -9517,6 +9525,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 229 -->
 
 <!-- tableau id=p229-t151 pages=229 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 26 350 | 26 350 | Recettes globalisées : | 46 177 |
@@ -9609,6 +9619,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 231 -->
 
 <!-- tableau id=p231-t151 pages=231 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 584 | 9 584 | Recettes globalisées : | 239 918 |
@@ -9703,6 +9715,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 233 -->
 
 <!-- tableau id=p233-t151 pages=233 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 33 948 | 33 948 | Recettes globalisées : | 885 380 |
@@ -9795,6 +9809,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 235 -->
 
 <!-- tableau id=p235-t151 pages=235 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 270 | 8 270 | Recettes globalisées : | 315 695 |
@@ -9886,6 +9902,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 237 -->
 
 <!-- tableau id=p237-t151 pages=237 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 493 | 1 493 | Recettes globalisées : | 15 816 |
@@ -9977,6 +9995,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 239 -->
 
 <!-- tableau id=p239-t151 pages=239 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 108 929 | 108 929 | Recettes globalisées : | 137 411 |
@@ -10066,6 +10086,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 241 -->
 
 <!-- tableau id=p241-t151 pages=241 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 620 | 6 620 | Recettes globalisées : | 142 929 |
@@ -10157,6 +10179,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 243 -->
 
 <!-- tableau id=p243-t151 pages=243 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 773 | 10 773 | Recettes globalisées : | 315 377 |
@@ -10759,6 +10783,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 256 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p256-t151 pages=256 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 929 544 | 929 544 | Recettes globalisées : | 1 269 471 |
@@ -10868,6 +10894,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 259 -->
 
 <!-- tableau id=p259-t151 pages=259 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 158 204 | 158 204 | Recettes globalisées : | 244 670 |
@@ -10962,6 +10990,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 261 -->
 
 <!-- tableau id=p261-t151 pages=261 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 995 | 2 995 | Recettes globalisées : | 7 525 |
@@ -11463,6 +11493,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 272 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p272-t151 pages=272 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 651 | 11 651 | Recettes globalisées : | 40 801 |
@@ -11610,6 +11642,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 275 -->
 
 <!-- tableau id=p275-t151 pages=275 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 222 767 | 222 767 | Recettes globalisées : | 242 599 |
@@ -12151,6 +12185,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 287 -->
 
 <!-- tableau id=p287-t151 pages=287 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 93 110 | 93 110 | Recettes globalisées : | 142 196 |
@@ -13841,6 +13877,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 323 -->
 
 <!-- tableau id=p323-t151 pages=323 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 961 | 961 | Recettes globalisées : | 2 443 |
@@ -13928,6 +13966,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 325 -->
 
 <!-- tableau id=p325-t151 pages=325 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 25 380 | 25 380 | Recettes globalisées : | 29 560 |
@@ -14022,6 +14062,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 327 -->
 
 <!-- tableau id=p327-t151 pages=327 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 4 122 | 4 122 | Recettes globalisées : | 6 706 |
@@ -14115,6 +14157,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 329 -->
 
 <!-- tableau id=p329-t151 pages=329 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 29 431 | 29 431 | Recettes globalisées : | 35 378 |
@@ -14209,6 +14253,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 331 -->
 
 <!-- tableau id=p331-t151 pages=331 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 32 995 | 32 995 | Recettes globalisées : | 61 898 |
@@ -14300,6 +14346,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 333 -->
 
 <!-- tableau id=p333-t151 pages=333 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 523 | 6 523 | Recettes globalisées : | 14 759 |
@@ -14390,6 +14438,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 335 -->
 
 <!-- tableau id=p335-t151 pages=335 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 80 099 | 80 099 | Recettes globalisées : | 189 394 |
@@ -14488,6 +14538,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 337 -->
 
 <!-- tableau id=p337-t151 pages=337 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 957 593 | 957 593 | Recettes globalisées : | 1 244 593 |
@@ -14598,6 +14650,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 340 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p340-t151 pages=340 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 389 | 12 389 | Recettes globalisées : | 23 516 |
@@ -14685,6 +14739,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 342 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p342-t151 pages=342 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 350 | 17 350 | Recettes globalisées : | 24 419 |
@@ -14776,6 +14832,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 344 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p344-t151 pages=344 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 88 505 | 88 505 | Recettes globalisées : | 127 247 |
@@ -14866,6 +14924,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 346 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p346-t151 pages=346 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 948 | 18 948 | Recettes globalisées : | 36 186 |
@@ -14955,6 +15015,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 348 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p348-t151 pages=348 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 096 | 19 096 | Recettes globalisées : | 32 956 |
@@ -15047,6 +15109,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 350 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p350-t151 pages=350 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 25 679 | 25 679 | Recettes globalisées : | 36 404 |
@@ -15142,6 +15206,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 352 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p352-t151 pages=352 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 36 389 | 36 389 | Recettes globalisées : | 32 660 |
@@ -15235,6 +15301,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 354 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p354-t151 pages=354 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 985 | 9 985 | Recettes globalisées : | 12 274 |
@@ -15329,6 +15397,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 356 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p356-t151 pages=356 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 110 | 7 110 | Recettes globalisées : | 12 502 |
@@ -15423,6 +15493,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 358 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p358-t151 pages=358 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 970 | 5 970 | Recettes globalisées : | 7 684 |
@@ -15561,6 +15633,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 361 -->
 
 <!-- tableau id=p361-t151 pages=361 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 471 | 19 471 | Recettes globalisées : | 30 455 |
@@ -15652,6 +15726,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 363 -->
 
 <!-- tableau id=p363-t151 pages=363 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 263 | 8 263 | Recettes globalisées : | 13 057 |
@@ -15742,6 +15818,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t151 pages=365 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 21 189 | 21 189 | Recettes globalisées : | 32 567 |
@@ -15835,6 +15913,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 367 -->
 
 <!-- tableau id=p367-t151 pages=367 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 207 | 9 207 | Recettes globalisées : | 24 993 |
@@ -15928,6 +16008,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t151 pages=369 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 766 | 11 766 | Recettes globalisées : | 24 385 |
@@ -16022,6 +16104,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 371 -->
 
 <!-- tableau id=p371-t151 pages=371 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 261 | 17 261 | Recettes globalisées : | 22 841 |
@@ -16110,6 +16194,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t151 pages=373 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 123 | 7 123 | Recettes globalisées : | 8 687 |
@@ -16200,6 +16286,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 375 -->
 
 <!-- tableau id=p375-t151 pages=375 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 314 | 3 314 | Recettes globalisées : | 8 144 |
@@ -16293,6 +16381,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 377 -->
 
 <!-- tableau id=p377-t151 pages=377 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 53 229 | 53 229 | Recettes globalisées : | 89 956 |
@@ -16389,6 +16479,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t151 pages=379 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 57 134 | 57 134 | Recettes globalisées : | 116 478 |
@@ -16480,6 +16572,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 381 -->
 
 <!-- tableau id=p381-t151 pages=381 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 498 | 18 498 | Recettes globalisées : | 54 445 |
@@ -16576,6 +16670,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t151 pages=383 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 373 | 1 373 | Recettes globalisées : | 14 333 |
@@ -16666,6 +16762,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 385 -->
 
 <!-- tableau id=p385-t151 pages=385 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 700 | 5 700 | Recettes globalisées : | 11 647 |
@@ -16758,6 +16856,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t151 pages=387 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 847 | 13 847 | Recettes globalisées : | 47 956 |
@@ -16852,6 +16952,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 389 -->
 
 <!-- tableau id=p389-t151 pages=389 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 770 | 3 770 | Recettes globalisées : | 184 778 |
@@ -16939,6 +17041,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t151 pages=391 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 037 | 11 037 | Recettes globalisées : | 14 545 |
@@ -17030,6 +17134,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 393 -->
 
 <!-- tableau id=p393-t151 pages=393 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 62 866 | 62 866 | Recettes globalisées : | 102 669 |
@@ -17123,6 +17229,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 395 -->
 
 <!-- tableau id=p395-t151 pages=395 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 687 | 687 | Recettes globalisées : | 9 693 |
@@ -17215,6 +17323,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 397 -->
 
 <!-- tableau id=p397-t151 pages=397 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 700 | 700 | Recettes globalisées : | 1 558 |
@@ -17300,6 +17410,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 399 -->
 
 <!-- tableau id=p399-t151 pages=399 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 23 361 | 23 361 | Recettes globalisées : | 29 630 |
@@ -17387,6 +17499,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 401 -->
 
 <!-- tableau id=p401-t151 pages=401 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 500 | 18 500 | Recettes globalisées : | 29 683 |
@@ -17471,6 +17585,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 403 -->
 
 <!-- tableau id=p403-t151 pages=403 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement | 10 546 489 | 10 546 489 | Recettes globalisées : | 375 500 |
@@ -17620,6 +17736,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 407 -->
 
 <!-- tableau id=p407-t151 pages=407 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 81 005 | 81 005 | Recettes globalisées : | 118 117 |
@@ -17735,6 +17853,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 410 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p410-t151 pages=410 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 22 112 | 22 112 | Recettes globalisées : | 29 869 |
@@ -17940,6 +18060,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t151 pages=415 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 623 | 1 623 | Recettes globalisées : | 2 976 |
@@ -18027,6 +18149,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 417 -->
 
 <!-- tableau id=p417-t151 pages=417 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -18436,6 +18560,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 427 -->
 
 <!-- tableau id=p427-t151 pages=427 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 39 108 | 39 108 | Recettes globalisées : | 55 703 |
@@ -18598,6 +18724,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 431 -->
 
 <!-- tableau id=p431-t151 pages=431 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 121 112 | 121 112 | Recettes globalisées : | 244 931 |
@@ -18688,6 +18816,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 433 -->
 
 <!-- tableau id=p433-t151 pages=433 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 117 571 | 117 571 | Recettes globalisées : | 117 656 |
@@ -18782,6 +18912,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 435 -->
 
 <!-- tableau id=p435-t151 pages=435 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 796 | 5 796 | Recettes globalisées : | 11 387 |
@@ -18870,6 +19002,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 437 -->
 
 <!-- tableau id=p437-t151 pages=437 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 033 | 1 033 | Recettes globalisées : | 1 902 |
@@ -18958,6 +19092,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 439 -->
 
 <!-- tableau id=p439-t151 pages=439 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 457 | 19 457 | Recettes globalisées : | 24 436 |
@@ -20217,6 +20353,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 466 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p466-t151 pages=466 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 34 476 | 34 476 | Recettes globalisées : | 43 605 |
@@ -20309,6 +20447,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 468 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p468-t151 pages=468 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 827 | 13 827 | Recettes globalisées : | 27 442 |
@@ -20402,6 +20542,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 470 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p470-t151 pages=470 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 310 | 8 310 | Recettes globalisées : | 13 650 |
@@ -20490,6 +20632,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 472 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p472-t151 pages=472 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 311 | 5 311 | Recettes globalisées : | 20 304 |
@@ -20580,6 +20724,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 474 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p474-t151 pages=474 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 4 170 | 4 170 | Recettes globalisées : | 10 251 |
@@ -20670,6 +20816,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 476 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p476-t151 pages=476 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 40 606 | 40 606 | Recettes globalisées : | 46 827 |
@@ -20857,6 +21005,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 480 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p480-t151 pages=480 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 160 194 | 160 194 | Recettes globalisées : | 277 807 |
@@ -21200,6 +21350,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 488 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p488-t151 pages=488 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 249 130 | 249 130 | Recettes globalisées : | 390 858 |
@@ -21295,6 +21447,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 490 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p490-t151 pages=490 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 418 | 1 418 | Recettes globalisées : | 3 598 |
@@ -21385,6 +21539,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 492 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p492-t151 pages=492 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 855 | 5 855 | Recettes globalisées : | 23 936 |
@@ -21479,6 +21635,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 494 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p494-t151 pages=494 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 43 900 | 43 900 | Recettes globalisées : | 89 090 |
@@ -21570,6 +21728,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 496 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p496-t151 pages=496 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 129 | 6 129 | Recettes globalisées : | 11 012 |
@@ -21664,6 +21824,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 498 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p498-t151 pages=498 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 701 | 12 701 | Recettes globalisées : | 18 139 |
@@ -21824,6 +21986,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 502 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p502-t151 pages=502 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 133 082 | 133 082 | Recettes globalisées : | 190 861 |
@@ -21918,6 +22082,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 504 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p504-t151 pages=504 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 501 | 2 501 | Recettes globalisées : | 5 922 |
@@ -22010,6 +22176,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 506 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p506-t151 pages=506 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 350 | 350 | Recettes globalisées : | 1 259 |
@@ -22101,6 +22269,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 508 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p508-t151 pages=508 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 673 | 7 673 | Recettes globalisées : | 15 101 |
@@ -23980,6 +24150,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 548 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p548-t151 pages=548 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 43 800 | 43 800 | Recettes globalisées : | 59 956 |
@@ -24129,6 +24301,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 552 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p552-t151 pages=552 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 222 | 8 222 | Recettes globalisées : | 12 518 |
@@ -24219,6 +24393,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 554 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p554-t151 pages=554 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 248 | 11 248 | Recettes globalisées : | 17 706 |
@@ -24310,6 +24486,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 556 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p556-t151 pages=556 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 7 783 | 7 783 | Recettes globalisées : | 11 482 |
@@ -24403,6 +24581,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 558 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p558-t151 pages=558 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 74 630 | 74 630 | Recettes globalisées : | 124 364 |
@@ -24495,6 +24675,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 560 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 (en milliers d'euros) -->
 
 <!-- tableau id=p560-t151 pages=560 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 639 162 | 12 639 162 | Recettes globalisées : | 15 331 422 |
@@ -24605,6 +24787,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 563 -->
 
 <!-- tableau id=p563-t151 pages=563 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 265 610 | 265 610 | Recettes globalisées : | 442 080 |
@@ -24698,6 +24882,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État (en milliers d'euros) 565 -->
 
 <!-- tableau id=p565-t151 pages=565 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 75 909 | 75 909 | Recettes globalisées : | 136 456 |

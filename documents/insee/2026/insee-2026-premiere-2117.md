@@ -18,7 +18,8 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: NIVEAU DE VIE ET PAUVRETÉ EN 2024 -->
+
+NIVEAU DE VIE ET PAUVRETÉ EN 2024
 
 # Les niveaux de vie augmentent sans freiner les inégalités
 
@@ -105,13 +106,12 @@ D1 après redistribution
 Note : Les données de 2020 présentent des fragilités liées aux difficultés de production en 2020. Lecture : Avant redistribution, le niveau de vie plafond des 10 % des personnes les moins aisées (premier décile, D1) baisse de 6,7 % en euros constants entre 2008 et 2024 (indice 93,3, base 100 en 2008). Il augmente de 1,4 % entre 2023 et 2024. Champ : France métropolitaine, personnes vivant dans un logement ordinaire, dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Sources : Insee-DGI, enquêtes Revenus fiscaux et sociaux rétropolées de 1996 à 2004 ; Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux de 2005 à 2024.
 
 <!-- p. 2 -->
-<!-- entete-page: Par ailleurs, les revenus des placements plus aisés est soutenu en 2024 par la L’indice de Gini augmente pour -->
 
-financiers restent élevés en 2024. Les rendements des livrets exonérés et de l’assurance-vie, dont les taux se sont globalement maintenus, ont augmenté en euros constants du fait de la baisse rapide de l’inflation en 2024.
+Par ailleurs, les revenus des placements financiers restent élevés en 2024. Les rendements des livrets exonérés et de l’assurance-vie, dont les taux se sont globalement maintenus, ont augmenté en euros constants du fait de la baisse rapide de l’inflation en 2024.
 
-revalorisation des pensions de retraite ainsi que par la hausse des revenus du patrimoine. Les taux de rendement des placements financiers restent élevés en 2024 alors que l’inflation diminue. Les revenus des capitaux mobiliers déclarés à l’administration fiscale, qui comprennent notamment les dividendes, augmentent fortement (+32 %). En haut de la distribution, l’anticipation de l’entrée en vigueur à partir de 2025 de la Contribution différentielle sur les hauts revenus (CDHR) a pu contribuer au versement accru de dividendes en 2024 [Pequignot et al., 2025].
+plus aisés est soutenu en 2024 par la revalorisation des pensions de retraite ainsi que par la hausse des revenus du patrimoine. Les taux de rendement des placements financiers restent élevés en 2024 alors que l’inflation diminue. Les revenus des capitaux mobiliers déclarés à l’administration fiscale, qui comprennent notamment les dividendes, augmentent fortement (+32 %). En haut de la distribution, l’anticipation de l’entrée en vigueur à partir de 2025 de la Contribution différentielle sur les hauts revenus (CDHR) a pu contribuer au versement accru de dividendes en 2024 [Pequignot et al., 2025].
 
-la deuxième année consécutive à 0,302 (+0,005 point) et atteint en 2024 un maximum depuis 1996 figure 2. Par ailleurs, les 20 % les plus aisés perçoivent 38,8 % de la somme des niveaux de vie, soit 4,6 fois plus [ratio (100-S80)/S20] que les 20 % les plus modestes qui en perçoivent 8,4 %. Ce rapport des sommes de niveaux de vie atteint ainsi un nouveau maximum. En effet, entre 2019 et 2024, la part détenue par les plus modestes a baissé de 0,5 point, tandis que la part perçue par les plus aisés a augmenté de 1,4 point. En revanche, le rapport interdécile, rapport entre le niveau de vie plancher des 10 % les plus aisés et le niveau de vie plafond des 10 % les plus modestes, reste quasi stable entre 2023 et 2024 à 3,48 (-0,01 point), du fait d’une progression du D1 légèrement supérieure à celle du D9 (+1,7 % contre +1,4 %). Par construction, cet indicateur ne prend pas en compte l’augmentation des niveaux de vie au-delà du 9e décile (+1,9 % pour le 95e centile), qui tire à la hausse les deux autres indicateurs d’inégalité.
+L’indice de Gini augmente pour la deuxième année consécutive à 0,302 (+0,005 point) et atteint en 2024 un maximum depuis 1996 figure 2. Par ailleurs, les 20 % les plus aisés perçoivent 38,8 % de la somme des niveaux de vie, soit 4,6 fois plus [ratio (100-S80)/S20] que les 20 % les plus modestes qui en perçoivent 8,4 %. Ce rapport des sommes de niveaux de vie atteint ainsi un nouveau maximum. En effet, entre 2019 et 2024, la part détenue par les plus modestes a baissé de 0,5 point, tandis que la part perçue par les plus aisés a augmenté de 1,4 point. En revanche, le rapport interdécile, rapport entre le niveau de vie plancher des 10 % les plus aisés et le niveau de vie plafond des 10 % les plus modestes, reste quasi stable entre 2023 et 2024 à 3,48 (-0,01 point), du fait d’une progression du D1 légèrement supérieure à celle du D9 (+1,7 % contre +1,4 %). Par construction, cet indicateur ne prend pas en compte l’augmentation des niveaux de vie au-delà du 9e décile (+1,9 % pour le 95e centile), qui tire à la hausse les deux autres indicateurs d’inégalité.
 
 # Le niveau de vie des personnes les plus modestes se redresse
 
@@ -198,9 +198,8 @@ Notes : Les données de 2020 présentent des fragilités liées aux difficulté
 Insee Première l n° 2117 l Juillet 2026
 
 <!-- p. 3 -->
-<!-- entete-page: Le taux de pauvreté se stabilise -->
 
-# à son plus haut niveau
+Le taux de pauvreté se stabilise à son plus haut niveau
 
 # Encadré – Pourquoi le taux de pauvreté ne baisse-t-il pas en 2024 ?
 
@@ -265,14 +264,13 @@ En 2024, le niveau de vie médian des retraités, soutenu par les revalorisatio
 
 ## Parmi les personnes en emploi, le niveau de vie médian des salariés augmente de 1,9 % sous l’effet du redressement des salaires
 
-Insee Première l n° 2117 l Juillet 2026 des salariés s’établit en légère hausse à 6,9 % (+0,3 point par rapport à 2023). Pour les salariés les plus modestes, la revalorisation du Smic (+1,1 % en janvier 2024 puis +2,0 % en novembre, soit +0,2 % en moyenne annuelle après prise en compte de l’inflation) est inférieure en 2024 à celle des retraites et des prestations sociales.
+Insee Première l n° 2117 l Juillet 2026 en 2024. En revanche le taux de pauvreté des salariés s’établit en légère hausse à 6,9 % (+0,3 point par rapport à 2023). Pour les salariés les plus modestes, la revalorisation du Smic (+1,1 % en janvier 2024 puis +2,0 % en novembre, soit +0,2 % en moyenne annuelle après prise en compte de l’inflation) est inférieure en 2024 à celle des retraites et des prestations sociales.
 
 <!-- p. 4 -->
-<!-- entete-page: en 2024. En revanche le taux de pauvreté Le taux de pauvreté des familles +1,3 point en 2023, et prolonge ainsi -->
 
-# monoparentales diminue légèrement
+Le taux de pauvreté des familles monoparentales diminue légèrement
 
-une tendance à la hausse observée ces dernières années. L’année 2022 avait été marquée par la mise en œuvre temporaire d’aides exceptionnelles, dont la non-reconduction en 2023 a particulièrement affecté les familles avec enfants.l
++1,3 point en 2023, et prolonge ainsi une tendance à la hausse observée ces dernières années. L’année 2022 avait été marquée par la mise en œuvre temporaire d’aides exceptionnelles, dont la non-reconduction en 2023 a particulièrement affecté les familles avec enfants.l
 
 En 2024, le taux de pauvreté des familles monoparentales diminue de 0,3 point, à 34,0 %. Cette légère baisse est portée par la hausse de la durée d’activité des personnes qui sont en emploi seulement une partie de l’année. Elle ne compense toutefois que très partiellement la forte augmentation intervenue en 2023, en dépit d’une revalorisation exceptionnelle en novembre 2022 de l’allocation de soutien familial : entre 2022 et 2024, le taux de pauvreté des familles monoparentales a ainsi augmenté de 2,2 points, contre 0,9 point pour l’ensemble de la population.
 

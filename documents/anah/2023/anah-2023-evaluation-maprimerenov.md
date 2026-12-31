@@ -124,7 +124,8 @@ Image de vectorjuice sur Freepik
 Image de vectorjuice sur Freepik
 
 <!-- p. 8 -->
-<!-- entete-page: SOURCE D’INFORMATION AYANT PERMIS DE CONNAÎTRE MA PRIME RÉNOV’ -->
+
+### SOURCE D’INFORMATION AYANT PERMIS DE CONNAÎTRE MA PRIME RÉNOV’
 
 Comment avez-vous connu MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -199,7 +200,8 @@ Autre
 * Dans les vagues 1 à 3, l’item posé était : « Grâce à un conseiller FAIRE (« Faciliter, Accompagner et informer pour la Rénovation Energétique »)
 
 <!-- p. 9 -->
-<!-- entete-page: ANCIENNETÉ DE LA DEMANDE DE FINANCEMENT MA PRIME RÉNOV’ -->
+
+### ANCIENNETÉ DE LA DEMANDE DE FINANCEMENT MA PRIME RÉNOV’
 
 Quand avez-vous effectué votre demande pour MaPrimeRenov' ? Base : Ensemble (7318 personnes)
 
@@ -226,7 +228,8 @@ Depuis décembre 2022
 Ne sait plus
 
 <!-- p. 10 -->
-<!-- entete-page: PERSONNES AYANT RÉALISÉ LES DÉMARCHES POUR BÉNÉFICIER DE MA PRIME RÉNOV’ -->
+
+### PERSONNES AYANT RÉALISÉ LES DÉMARCHES POUR BÉNÉFICIER DE MA PRIME RÉNOV’
 
 Les démarches pour obtenir MaPrimeRénov’ ont-elles été effectuées par...? Base : Ensemble (7318 personnes)
 
@@ -283,7 +286,8 @@ Autre
 2% 1% 1% 1%
 
 <!-- p. 11 -->
-<!-- entete-page: ANCIENNETÉ DES TRAVAUX RÉALISÉS -->
+
+### ANCIENNETÉ DES TRAVAUX RÉALISÉS
 
 Depuis quand les travaux effectués grâce à MaPrimeRénov’ ont-ils été réalisés ? Base : Ensemble (7318 personnes)
 
@@ -336,7 +340,8 @@ Ne sait plus
 2% 1% 1% 1%
 
 <!-- p. 12 -->
-<!-- entete-page: PROVENANCE DES AIDES MA PRIME RÉNOV’ -->
+
+### PROVENANCE DES AIDES MA PRIME RÉNOV’
 
 Selon vous, par qui sont versées les aides de MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -389,7 +394,8 @@ Ne se prononce pas
 ---
 
 <!-- p. 13 -->
-<!-- entete-page: RECOURS AUX CERTIFICATS D’ÉCONOMIE D’ÉNERGIE -->
+
+### RECOURS AUX CERTIFICATS D’ÉCONOMIE D’ÉNERGIE
 
 Pour ces travaux, avez-vous bénéficié des certificats d'économie d'énergie (CEE) dits parfois "prime énergie" ? Base : Ensemble (7318 personnes)
 
@@ -440,7 +446,8 @@ Vous ne savez vraiment pas
 1%
 
 <!-- p. 14 -->
-<!-- entete-page: AIDES AU FINANCEMENT DES TRAVAUX -->
+
+### AIDES AU FINANCEMENT DES TRAVAUX
 
 Pour financer vos travaux, en complément des différentes aides, avez-vous fait appel à… ? Base : Ensemble (7318 personnes)
 
@@ -497,7 +504,8 @@ Ne se prononce pas
 Total supérieur à 100% car plusieurs réponses étaient possibles
 
 <!-- p. 15 -->
-<!-- entete-page: AIDES DES COLLECTIVITÉS LOCALES AU FINANCEMENT DES TRAVAUX -->
+
+### AIDES DES COLLECTIVITÉS LOCALES AU FINANCEMENT DES TRAVAUX
 
 Et toujours pour ces travaux, avez-vous bénéficié d'aides financières de la part de collectivités territoriales (commune, Intercommunalité, département, région) ? Base : Ensemble (7318 personnes)
 
@@ -532,7 +540,8 @@ Janvier 2023 : 91%
 Image de vectorjuice sur Freepik
 
 <!-- p. 17 -->
-<!-- entete-page: RELATION AVEC LES DIFFÉRENTS INTERLOCUTEURS -->
+
+### RELATION AVEC LES DIFFÉRENTS INTERLOCUTEURS
 
 Au cours de vos démarches avec vos interlocuteurs (en ligne, par téléphone, en présentiel…), diriez-vous que vous avez été plutôt satisfait ou plutôt mécontent de chacun des éléments suivants ? Base : Ensemble (7318 personnes)
 
@@ -627,7 +636,6 @@ interlocuteur (par mail, par téléphone, à un guichet…)
 Très satisfait Assez satisfait Assez mécontent Très mécontent Non concerné
 
 <!-- p. 18 -->
-<!-- entete-page: RECOURS À UN CONSEILLER FRANCE RÉNOV’ -->
 
 Et plus précisément, au cours de vos démarches, avez-vous eu recours à un conseiller France Rénov’ * ? Base : Ensemble (7318 personnes)
 
@@ -684,7 +692,8 @@ Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout Ne se prononce
 pas
 
 <!-- p. 19 -->
-<!-- entete-page: SIMPLICITÉ DU PARCOURS POUR BÉNÉFICIER DE MA PRIME RÉNOV’ -->
+
+### SIMPLICITÉ DU PARCOURS POUR BÉNÉFICIER DE MA PRIME RÉNOV’
 
 De manière générale, diriez-vous que votre parcours pour bénéficier de MaPrimeRénov’ a été… ? Base : Ensemble (7318 personnes)
 
@@ -723,7 +732,8 @@ Très simple Assez simple Assez compliqué Très compliqué Ne sait pas
 Image de vectorjuice sur Freepik
 
 <!-- p. 21 -->
-<!-- entete-page: SATISFACTION GLOBALE À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV -->
+
+### SATISFACTION GLOBALE À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV
 
 Dans l’ensemble, diriez-vous que vous êtes satisfait du dispositif MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -766,7 +776,8 @@ Janvier
 Très satisfait Assez satisfait Plutôt pas satisfait Pas du tout satisfait Ne se prononce pas
 
 <!-- p. 22 -->
-<!-- entete-page: RAISONS DE SATISFACTION À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV’ -->
+
+### RAISONS DE SATISFACTION À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV’
 
 Et plus précisément, pourquoi êtes-vous satisfait du dispositif MaPrimeRénov’ ?
 
@@ -808,7 +819,8 @@ Et plus précisément, pourquoi êtes-vous satisfait du dispositif MaPrimeRénov
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: RAISONS D’INSATISFACTION À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV -->
+
+### RAISONS D’INSATISFACTION À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV
 
 Et plus précisément, pourquoi n’êtes-vous pas satisfait du dispositif MaPrimeRénov’ ?
 
@@ -851,7 +863,8 @@ Et plus précisément, pourquoi n’êtes-vous pas satisfait du dispositif MaPri
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: SATISFACTION DÉTAILLÉE À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV -->
+
+### SATISFACTION DÉTAILLÉE À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV
 
 Et plus précisément êtes-vous satisfait vis-à-vis... ? Base : Ensemble (7318 personnes)
 
@@ -1002,7 +1015,8 @@ le versement de la prime
 Très satisfait Assez satisfait Peu satisfait Pas du tout satisfait Vous ne savez pas vraiment Ne se prononce pas
 
 <!-- p. 25 -->
-<!-- entete-page: IMPACT DE L’AIDE MA PRIME RÉNOV’ SUR LES TRAVAUX -->
+
+### IMPACT DE L’AIDE MA PRIME RÉNOV’ SUR LES TRAVAUX
 
 Diriez-vous que l’aide MaPrimeRenov’ vous a permis … Base : Ensemble (7318 personnes)
 
@@ -1067,7 +1081,8 @@ De réaliser des travaux plus ambitieux
 Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout Ne se prononce pas
 
 <!-- p. 26 -->
-<!-- entete-page: SATISFACTION VIS-À-VIS DES TRAVAUX RÉALISÉS -->
+
+### SATISFACTION VIS-À-VIS DES TRAVAUX RÉALISÉS
 
 Êtes-vous satisfait de chacun de ces aspects ? Base : Ensemble (7318 personnes)
 
@@ -1146,7 +1161,8 @@ Le rapport qualité-prix des travaux
 Très satisfait Assez satisfait Peu satisfait Pas du tout satisfait Ne se prononce pas
 
 <!-- p. 27 -->
-<!-- entete-page: IMPACT DES TRAVAUX SUR LES DÉPENSES DE CHAUFFAGE -->
+
+### IMPACT DES TRAVAUX SUR LES DÉPENSES DE CHAUFFAGE
 
 Avez-vous noté depuis les travaux une réduction de vos dépenses de chauffage ? Base : Ensemble (7318 personnes)
 
@@ -1197,7 +1213,8 @@ Janvier
 Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout Ne sait pas
 
 <!-- p. 28 -->
-<!-- entete-page: CAPACITÉ À RÉALISER LES TRAVAUX SANS L’OBTENTION DE MA PRIME RÉNOV’ -->
+
+### CAPACITÉ À RÉALISER LES TRAVAUX SANS L’OBTENTION DE MA PRIME RÉNOV’
 
 Auriez-vous réalisé les mêmes travaux même si vous n'aviez pas bénéficié d'aides publiques ? Base : Ensemble (7318 personnes)
 
@@ -1248,7 +1265,6 @@ Montant entre 2000€ et 3999€ : 76%
 Certainement Probablement Probablement pas Certainement pas Ne se prononce pas
 
 <!-- p. 29 -->
-<!-- entete-page: MONTANT DE L’AIDE PERÇU -->
 
 Le montant de l'aide perçu correspondait-il globalement à ce vous envisagiez avant d’entamer la démarche ? Base : Ensemble (7318 personnes)
 
@@ -1303,7 +1319,8 @@ Ne se prononce pas
 Ont effectué des travaux d’isolation : 50%
 
 <!-- p. 30 -->
-<!-- entete-page: NIVEAU DE RECOMMANDATION DU DISPOSITIF MA PRIME RÉNOV’ -->
+
+### NIVEAU DE RECOMMANDATION DU DISPOSITIF MA PRIME RÉNOV’
 
 Au final si un de vos proches envisageait de réaliser des travaux d’isolation, de chauffage, de ventilation ou d’audit énergétique à son domicile, lui conseilleriez-vous de réaliser les démarches pour tenter de bénéficier du dispositif MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 

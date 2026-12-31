@@ -1640,9 +1640,11 @@ Source : DARES, base « mouvements de main-d’œuvre », consultée le 25 j
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 10 Tableau 2 : Part des types de rupture de contrat de travail dans le secteur privé dans le total des sorties d’emplois à durée indéterminée Annexe I -->
+<!-- entete-page: Annexe I 10 -->
 
 <!-- tableau id=p056-t101 pages=56 -->
+- **Titre** : Tableau 2 : Part des types de rupture de contrat de travail dans le secteur privé dans le total des sorties d’emplois à durée indéterminée
+
 | Année | Démissions de CDI | Ruptures conventionnelles de CDI | Licenciements économiques de CDI | Licenciements non économiques de CDI | Départs en retraite après un CDI | Sorties pour autre motif de CDI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2007 | 56 % | 0 % | 6 % | 18 % | 11 % | 10 % |
@@ -1676,7 +1678,11 @@ Le même système d’information RUPCO permet de connaître, parmi les suppress
 Le dispositif de rupture conventionnelle collective (RCC) ne concerne pour sa part qu’un nombre relativement réduit de suppressions d’emploi : après une hausse dans les deux années suivant la création du dispositif (près de 15 000 emplois concernés en 2020), le nombre annuel d’emplois concernés par des accords de rupture conventionnelles collectives, comme le nombre des emplois concernés, s’est réduit de près de moitié, à moins de 8 000 en 2023 (7 261) et 2024 (7 581).
 
 <!-- p. 57 -->
-<!-- entete-page: Graphique 2 : Évolution du nombre des PSE et du nombre des suppressions d’emplois prévues Annexe I par les PSE 11 -->
+<!-- entete-page: Annexe I -->
+
+Graphique 2 : Évolution du nombre des PSE et du nombre des suppressions d’emplois prévues par les PSE
+
+- 11 -
 
 900
 
@@ -2199,7 +2205,9 @@ Mme B négocie avec son employeur une rupture conventionnelle individuelle. Pré
 - la moitié du montant de l’indemnité, soit 150 000 €, dans la limite de 6 PASS (limite non atteinte). Le montant exempté est donc de 240 000 €, soit 60 000 € restant assujettis. In fine, est assujettie à l’IR la somme brute de 120 000 €, et exemptée la somme de 240 000 €. De l’assiette de 120 000 € seront encore déduites les cotisations salariales et une fraction de la CSG payées sur les revenus imposables. En matière de cotisations sociales : est exemptée la somme exemptée d’IR dans la limite de 2 PASS, soit 100 000 €. La somme assujettie aux cotisations sociales est donc de 260 000 €, dans la limite des seuils spécifiques à chaque cotisation. Les cotisations payées sur cette assiette sont créatrices de droits à l’assurance retraite et à la retraite complémentaire. En matière de CSG et CRDS : l’ensemble des indemnités sont assujetties, à l’exception de celles qui sont à la fois prévues par la loi ou la convention collective et exemptées d’IR, soit en l’espèce 120 000 €. Cette somme est cependant également écrêtée à 2 PASS, soit 100 000 €. La somme soumise à CSG et CRDS est donc de 260 000 € également. Le prélèvement spécifique à la charge de l’employeur s’applique au taux de 30 % sur l’assiette exemptée de cotisations sociales, soit ici 100 000 €. La somme due est donc de 30 000 €.
 
 <!-- p. 74 -->
-<!-- entete-page: 28 Encadré 3 : Licenciement avec écrêtement fiscal et assujettissement au premier euro Annexe I -->
+<!-- entete-page: Annexe I 28 -->
+
+Encadré 3 : Licenciement avec écrêtement fiscal et assujettissement au premier euro
 
 Mme C est licenciée pour motif personnel. Précédemment à son licenciement, elle percevait une rémunération annuelle brute de 300 000 €. Elle perçoit au moment de son départ, outre son dernier mois de salaire, 550 000 € ainsi décomposés:
 
@@ -2369,7 +2377,9 @@ Les indemnités transactionnelles se voient en principe appliquer le régime d�
 CSS dans le cas du versement d’indemnités transactionnelles
 
 <!-- p. 81 -->
-<!-- entete-page: Encadré 9 : Exemple d’application de la jurisprudence de la Cour de cassation sur les indemnités transactionnelles Annexe I 35 -->
+<!-- entete-page: Annexe I 35 -->
+
+Encadré 9 : Exemple d’application de la jurisprudence de la Cour de cassation sur les indemnités transactionnelles
 
 La société X souhaite se séparer de son salarié M. F. La loi, la convention collective et le contrat de M. F conduiraient celui-ci à percevoir une indemnité d’au minimum 100 000 €, dont 80 000 € d’indemnités légales et conventionnelles et 20 000 € d’indemnités supraconventionnelles. Par ailleurs, la société X reconnaît avoir causé à M. F divers préjudices au cours de l’exécution du contrat de travail ; elle est prête, pour éviter un procès, à transiger sur le versement de 50 000 €, ce qu’accepte M. F. Le total des indemnités de rupture versées à M. F s’élèverait à 150 000 €. L’on fait l’hypothèse que la rémunération annuelle brute de M. F était de 50 000 € et que le plafond annuel de la sécurité sociale s’élève à 50 000 € également. Si la société X versait à M. F une indemnité de licenciement de 150 000 €, alors en application du régime prévu par les articles 80 duodecies du code général des impôts et L. 242-1 et L. 136-1-1 du CSS (cf. annexe I), alors l’assiette assujettie serait de :
 
@@ -2654,9 +2664,11 @@ Si cette analyse ne permet pas d’estimer une marge d’erreur sur les chiffrag
 [^17]: 17 Ainsi, plusieurs ruptures figurant dans l’échantillon donnent lieu à des écarts qui ne sont pas considérés par des anomalies dans la mesure où l’explication la plus probable est une erreur dans le SIRC.
 
 <!-- p. 92 -->
-<!-- entete-page: 9 Tableau 2 : Détail des anomalies identifiées, hors montants nuls en DSN Annexe II -->
+<!-- entete-page: Annexe II 9 -->
 
 <!-- tableau id=p092-t089 pages=92 -->
+- **Titre** : Tableau 2 : Détail des anomalies identifiées, hors montants nuls en DSN
+
 | N° | Données disponibles dans le SIRC SIRC | Données disponibles en DSN | Nature et ampleur de l’écart |
 | --- | --- | --- | --- |
 | 1 | 400 € d’indemnités légales, aucune autre indemnité | 500 € d’indemnités légales et conventionnelles, aucune autre indemnité | 20 % d’écart entre les deux déclarations, sans explication |
@@ -2743,9 +2755,11 @@ Source : URSSAF d’Ile de France
 Les montants régularisés donnent lieu à saisine dans le système d’information des URSSAF par nature d’indemnités selon une nomenclature comprenant 19 codes. Le montant des régularisations n’est toutefois connu à l’échelon national qu’à un niveau agrégé en quatre codes (cf. tableau 2).
 
 <!-- p. 95 -->
-<!-- entete-page: Tableau 3 : Codes et typologies des agrégats relatifs aux régularisations Annexe II 12 -->
+<!-- entete-page: Annexe II 12 -->
 
 <!-- tableau id=p095-t089 pages=95 -->
+- **Titre** : Tableau 3 : Codes et typologies des agrégats relatifs aux régularisations
+
 | Code | Nature des indemnités soumis à régularisation |
 | --- | --- |
 | 445 | Indemnités de rupture forcée soumises à cotisation (congé payés, préavis, non concurrence). |
@@ -2759,9 +2773,11 @@ Les montants régularisés donnent lieu à saisine dans le système d’informat
 Les montants régularisés dans le cadre de ces contrôles sont modestes. Pour l’essentiel, il s’agit de régularisations à la charge des entreprises : sur la période de 2019 à 2024, 8 158 régularisations débitrices ont été notifiées, pour un montant de 113,55 M€ (cf. tableau 3). De façon marginale, les régularisations peuvent être opérées au bénéfice des entreprises en cas de trop versé : sur la même période, 620 régularisations créditrices ont été notifiées, pour un montant de 6,26 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: 13 Tableau 4 : Nombre et montant des régularisations débitrices Annexe II -->
+<!-- entete-page: Annexe II 13 -->
 
 <!-- tableau id=p096-t089 pages=96 -->
+- **Titre** : Tableau 4 : Nombre et montant des régularisations débitrices
+
 | Année et code relatif aux indemnités concernées | Nombre de régularisations | Montants des régularisations |
 | --- | --- | --- |
 | 2019 | 2 283 | 23,81 M€ |
@@ -2997,7 +3013,9 @@ Plus spécifiquement, les indemnités de fin de contrat à durée indéterminée
 [^9]: 9 Andreas Kettemann, Francis Kramarz, Josef Zweimüller (2017). « Job Mobility and Creative Destruction : Flexicurity in the Land of Schumpeter ». CEPR Working Paper.
 
 <!-- p. 106 -->
-<!-- entete-page: Encadré 1 : Réforme de l’indemnisation des ruptures de contrat de travail en 2003 en Autriche Annexe III 3 -->
+<!-- entete-page: Annexe III 3 -->
+
+Encadré 1 : Réforme de l’indemnisation des ruptures de contrat de travail en 2003 en Autriche
 
 Avant la réforme du 1er janvier 2003, l’Autriche disposait d’une indemnisation des fins de contrat à durée indéterminée similaire à celle de la France. Elle exigeait des entreprises le paiement d’une indemnité à un salarié licencié, indemnité qui dépendait de l’ancienneté du salarié dans l’entreprise. À partir du 1er janvier 2003, l’employeur doit transférer 1,53 % du salaire actuel du salarié sur un compte de pension, qui appartient au salarié et sur lequel il perçoit des intérêts. Lorsque l’emploi prenait fin, que ce soit par un licenciement ou une démission, le salarié reste propriétaire de son compte de pension. Bien que les droits ne soient jamais perdus, l’accès aux fonds du compte de pension est réglementé. Le retrait des fonds n’est possible qu’après trois ans d’ancienneté, après un licenciement, lorsque l’entreprise et le salarié conviennent mutuellement de mettre fin au contrat de travail, ou à la fin d’un contrat temporaire. En revanche, lorsque le salarié démissionne de son entreprise (ou est licencié pour faute), il n’a aucun droit de retirer les fonds du compte de pension. Il en résulte que l’indemnité de licenciement du salarié ne dépend plus de l’ancienneté dans l’entreprise, mais de la durée de cotisation totale.
 
@@ -3261,7 +3279,9 @@ Du point de vue des finances publiques, la démission est moins coûteuse que la
 [^34]: 34 Robert Gibbons, Lawrence F. Katz (1991). « Layoffs and Lemons ». Journal of Labor Economics
 
 <!-- p. 116 -->
-<!-- entete-page: Graphique 5 : Caractéristiques des trois catégories de rupture de contrat de travail pour un salarié ne pouvant pas liquider ses droits à la retraite du point de vue des finances publiques Annexe III 13 -->
+<!-- entete-page: Annexe III 13 -->
+
+Graphique 5 : Caractéristiques des trois catégories de rupture de contrat de travail pour un salarié ne pouvant pas liquider ses droits à la retraite du point de vue des finances publiques
 
 Source : Mission. Note de lecture : la couleur verte signale un élément qui présente un coût immédiat pour les finances publiques associé au type de rupture étudié tandis que la couleur rouge est associée à un élément qui présente des recettes ou une absence de dépense.
 
@@ -3427,7 +3447,9 @@ En effet, entre 2014 et 2024 (cf. graphique 7) :
 L’augmentation des licenciements est donc modérée, en particulier en comparaison à la hausse des démissions. Cela suppose qu’un rééquilibrage a pu avoir lieu conduisant les ruptures à se substituer davantage, sur la période récente, à des licenciements plutôt qu’à des démissions.
 
 <!-- p. 120 -->
-<!-- entete-page: Graphique 7 : Décomposition de la hausse du nombre de démissions, ruptures conventionnelles (RC) et licenciements entre 2014 et 2024 Annexe III 17 -->
+<!-- entete-page: Annexe III 17 -->
+
+Graphique 7 : Décomposition de la hausse du nombre de démissions, ruptures conventionnelles (RC) et licenciements entre 2014 et 2024
 
 Source : DARES.
 
@@ -3545,7 +3567,11 @@ Enfin, 63 % des conventions collectives analysées, soit 36 conventions sur 57, 
 [^42]: 42 Sophie BELLON, Olivier MERIAUX, Jean-Manuel SOUSSAN, Favoriser l’emploi des travailleurs expérimentés - Rapport remis au Gouvernement le 14 janvier 2020.
 
 <!-- p. 124 -->
-<!-- entete-page: Tableau 4 : Conventions collectives plus favorables que le minimum légal pour l’ensemble des Annexe III salariés 21 -->
+<!-- entete-page: Annexe III -->
+
+Tableau 4 : Conventions collectives plus favorables que le minimum légal pour l’ensemble des salariés
+
+- 21 -
 
 <!-- tableau id=p124-t101 pages=124 -->
 | Convention collective | Nombre de salariés | Part des salariés parmi les 57 conventions collectives analysées |
@@ -3593,9 +3619,11 @@ Source : Direction générale du travail ; Légifrance ; calculs mission. Note d
 [^1]: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18
 
 <!-- p. 125 -->
-<!-- entete-page: 22 Tableau 5 : Conventions collectives plus favorables que le minimum légal pour les cadres uniquement Annexe III -->
+<!-- entete-page: Annexe III 22 -->
 
 <!-- tableau id=p125-t101 pages=125 -->
+- **Titre** : Tableau 5 : Conventions collectives plus favorables que le minimum légal pour les cadres uniquement
+
 | Convention collective | Nombre de salariés | Part des salariés parmi les 57 conventions collectives analysées |
 | --- | --- | --- |
 | Acteurs lien social et familial | 81 639 | 0,7 % |
@@ -3671,9 +3699,11 @@ Ancienneté (en année)
 Source : Direction générale du travail ; Légifrance ; calculs mission.
 
 <!-- p. 126 -->
-<!-- entete-page: Tableau 6 : Conventions collectives qui ne sont pas plus favorables que le minimum légal Annexe III 23 -->
+<!-- entete-page: Annexe III 23 -->
 
 <!-- tableau id=p126-t089 pages=126 -->
+- **Titre** : Tableau 6 : Conventions collectives qui ne sont pas plus favorables que le minimum légal
+
 | Convention collective | salariés Nombre de | Part des salariés parmi les 57 conventions collectives analysées |
 | --- | --- | --- |
 | Aide, accompagnement, soins et services à domicile (BAD) | NC | NC |
@@ -3720,7 +3750,9 @@ Source : Direction générale du travail ; Légifrance ; calculs mission.
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: 24 Graphique 11 : Effectifs salariés couverts par des indemnités de rupture supérieures ou égales au montant des indemnités légales Annexe III -->
+<!-- entete-page: Annexe III 24 -->
+
+Graphique 11 : Effectifs salariés couverts par des indemnités de rupture supérieures ou égales au montant des indemnités légales
 
 6 520 843
 
@@ -3757,7 +3789,9 @@ Parmi les cadres, les écarts sont importants puisqu’après deux ans d’ancie
 [^43]: 43 DARES (2022). « Les ruptures conventionnelles en 2021 : de nouveau en hausse après la crise sanitaire ». DARES Résultats n° 37.
 
 <!-- p. 128 -->
-<!-- entete-page: Graphique 12 : Indemnité de rupture conventionnelle par catégorie socioprofessionnelle et ancienneté dans l’entreprise (médiane et troisième quartile) en 2021 Annexe III 25 -->
+<!-- entete-page: Annexe III 25 -->
+
+Graphique 12 : Indemnité de rupture conventionnelle par catégorie socioprofessionnelle et ancienneté dans l’entreprise (médiane et troisième quartile) en 2021
 
 0,65
 
@@ -3952,7 +3986,9 @@ Pour un cadre de trois ans d’ancienneté, les allocations chômage perçues d�
 [^49]: 49 Ce qui correspond au salaire mensuel net moyen en équivalent temps plein en 2023 dans le secteur privé d’un cadre d’après l’INSEE. Voir : https://www.insee.fr/fr/statistiques/7457170.
 
 <!-- p. 132 -->
-<!-- entete-page: contrat de travail pour des cadres de trois et dix ans d’ancienneté rémunérés 6 905 € brut mensuel Graphique 13 : Montants perçus d’allocations chômage et d’indemnités légales de rupture de Annexe III 29 -->
+<!-- entete-page: Annexe III 29 -->
+
+Graphique 13 : Montants perçus d’allocations chômage et d’indemnités légales de rupture de contrat de travail pour des cadres de trois et dix ans d’ancienneté rémunérés 6 905 € brut mensuel
 
 Source : Mission.
 
@@ -3969,7 +4005,9 @@ Pour un employé de trois ans d’ancienneté, les allocations chômage perçues
 [^50]: 50 Ce qui correspond au salaire mensuel net moyen en équivalent temps plein en 2023 dans le secteur privé d’un employé d’après l’INSEE. Voir : https://www.insee.fr/fr/statistiques/7457170.
 
 <!-- p. 133 -->
-<!-- entete-page: 30 contrat de travail pour des employés de trois et dix ans d’ancienneté rémunérés 2 504 € brut Graphique 14 : Montants perçus d’allocations chômage et d’indemnités légales de rupture de Annexe III -->
+<!-- entete-page: Annexe III 30 -->
+
+Graphique 14 : Montants perçus d’allocations chômage et d’indemnités légales de rupture de contrat de travail pour des employés de trois et dix ans d’ancienneté rémunérés 2 504 € brut
 
 <!-- sommaire -->
 - mensuel Source : Mission. Cas-type d’un salarié au salaire net mensuel de 2 730 €51 et 3 476 € brut mensuel selon son niveau L’indemnité légale de rupture de contrat de travail est croissante avec l’ancienneté tandis que le d’ancienneté montant mensuel de l’allocation chômage suivant l’ancienneté n’en dépend pas. Il en résulte que le nombre de mois au chômage avant que le montant perçu d’allocation chômage ne dépasse l’indemnité légale de rupture est croissant avec l’ancienneté dans l’emploi. Toutefois, avec une ancienneté de seize ans, l’allocation chômage perçue dépasse l’indemnité légale de rupture en huit mois, ce qui est inférieur à la durée moyenne d’indemnisation (cf. tableau 7). Tableau 9 : Comparaison des montants perçus d’indemnité légale de rupture de contrat de travail et d’allocation chômage selon l’ancienneté d’un salarié au salaire mensuel moyen dans le secteur privé en 2023 (soit 2 730 € net mensuel) Montant mensuel de Nombre de mois au Montant de l’indemnité Nombre d’années l’allocation chômage chômage avant que le légale de rupture en € d’ancienneté en € montant de A dépasse 2 (A) 1 738 0 (B) le montant de B 4 3 476 — p. 1
@@ -4121,7 +4159,11 @@ Le coût de la dépense fiscale indiqué en 2011 et 2012 et le nombre de bénéf
 [^8]: 8 Le tome II de l’annexe voies et moyens précise chaque année « pour chaque dépense chiffrée, la fiabilité de l’estimation est précisée depuis le PLF pour 2006. Cette indication concerne le coût de la première année chiffrée. Elle peut être « très bonne » ou « bonne ». Le chiffrage peut également constituer un simple ordre de grandeur. »
 
 <!-- p. 140 -->
-<!-- entete-page: Tableau 2 : Chiffrage de la dépense fiscale relative à la rupture conventionnelle dans les voies et Annexe IV moyens 4 -->
+<!-- entete-page: Annexe IV -->
+
+Tableau 2 : Chiffrage de la dépense fiscale relative à la rupture conventionnelle dans les voies et moyens
+
+4 %
 
 <!-- tableau id=p140-t101 pages=140 -->
 | Projet de loi de finances | Nombre de bénéficiaires | Coût de la dépense fiscale (en M€) | Évolution du nombre de bénéficiaire par rapport à l'année précédente | Évolution du coût par rapport à l'année précédente |
@@ -4242,9 +4284,11 @@ Il en résulte qu’en 2024, les indemnités prises en compte par la DSS dans le
 [^10]: 10 Voir annexe II pour la définition des différents codes types.
 
 <!-- p. 143 -->
-<!-- entete-page: 7 Tableau 4 : Exploitation des codes types indemnités dans le chiffrage des niches sociales Annexe IV -->
+<!-- entete-page: Annexe IV 7 -->
 
 <!-- tableau id=p143-t089 pages=143 -->
+- **Titre** : Tableau 4 : Exploitation des codes types indemnités dans le chiffrage des niches sociales
+
 | Indemnités déclarées au titre d’une rupture de contrat de travail dans la DSN | Code type de l’indemnité | L’indemnité est incluse dans le chiffrage des niches sociales (O/N) | L’indemnité devrait être incluse dans le chiffrage des niches sociales (O/N) | Montant en 2024 (M€) |
 | --- | --- | --- | --- | --- |
 | Indemnités de rupture conventionnelle | 001 | O | O | 2 420 |
@@ -4266,9 +4310,9 @@ Il en résulte qu’en 2024, les indemnités prises en compte par la DSS dans le
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: indemnités de rupture et part des indemnités prises en compte par la DSS dans le chiffrage des Graphique 1 : Déclaration des indemnités de rupture en DSN, régime socio-fiscal associé à ces Annexe IV 8 -->
+<!-- entete-page: Annexe IV 8 -->
 
-dépenses sociales
+Graphique 1 : Déclaration des indemnités de rupture en DSN, régime socio-fiscal associé à ces indemnités de rupture et part des indemnités prises en compte par la DSS dans le chiffrage des dépenses sociales
 
 Source : Mission. NB : La taille des blocs du graphique est fictive et ne reflète pas la part respective des différents éléments. Note de lecture : L’indemnité perçue par le salarié à l’occasion d’une rupture est décomposée dans la DSN entre l’indemnité légale de départ, l’indemnité conventionnelle supplémentaire par rapport à l’indemnité légale et l’indemnité transactionnelle ou supra-conventionnelle supplémentaire par rapport à l’indemnité conventionnelle.
 
@@ -4374,9 +4418,11 @@ Il en résulte que (cf. tableau 8) la dépense fiscale associée à la rupture c
 [^11]: 11 Les non-salariés correspondent aux mandataires sociaux. Leurs indemnités moyennes étant élevées (73 342 € en 2024 contre 31 471 € pour les cadres et 12 029 € pour l’ensemble des bénéficiaires), leur taux marginal moyen d’imposition est assimilé à celui des cadres.
 
 <!-- p. 147 -->
-<!-- entete-page: 11 Tableau 8 : Comparaison de l’estimation des dépenses fiscales associées à la rupture du contrat de travail réalisée par la DLF et la mission Annexe IV -->
+<!-- entete-page: Annexe IV 11 -->
 
 <!-- tableau id=p147-t101 pages=147 -->
+- **Titre** : Tableau 8 : Comparaison de l’estimation des dépenses fiscales associées à la rupture du contrat de travail réalisée par la DLF et la mission
+
 | Mode de rupture | Chiffrage DLF | Chiffrage mission |
 | --- | --- | --- |
 | Rupture conventionnelle individuelle | 279 | 339 |
@@ -4472,9 +4518,11 @@ Tableau 10 : Chiffrage des exemptions sociales de cotisations et contributions e
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: Tableau 11 : Comparaison de l’estimation des niches sociales après allègements généraux associées aux ruptures de contrat de travail de la DSS et de la mission (en M€) Annexe IV 14 -->
+<!-- entete-page: Annexe IV 14 -->
 
 <!-- tableau id=p150-t101 pages=150 -->
+- **Titre** : Tableau 11 : Comparaison de l’estimation des niches sociales après allègements généraux associées aux ruptures de contrat de travail de la DSS et de la mission (en M€)
+
 | Mode de rupture | Chiffrage DSS | Chiffrage mission |
 | --- | --- | --- |
 | Licenciement | 919 | 1 324 |
@@ -4518,9 +4566,11 @@ Il en résulte une perte de recettes pour les administrations de sécurité soci
 [^12]: 12 Décret n° 2019-797 du 26 juillet 2019 relatif au régime d'assurance chômage.
 
 <!-- p. 151 -->
-<!-- entete-page: 15 Tableau 13 : Chiffrage des pertes de recettes sur un périmètre toutes administrations sociales Annexe IV -->
+<!-- entete-page: Annexe IV 15 -->
 
 <!-- tableau id=p151-t089 pages=151 -->
+- **Titre** : Tableau 13 : Chiffrage des pertes de recettes sur un périmètre toutes administrations sociales
+
 | Indicateur | Indemnités de licenciement | Indemnités de rupture conventionnelle | Indemnités de mise à la retraite | Total |
 | --- | --- | --- | --- | --- |
 | Perte de cotisations avant allègements généraux nette de la contribution patronale (I = | 1 861 | 821 | 14 |  |
@@ -5993,9 +6043,11 @@ Tableau 30 : Effet net des scénarios simulés sur les recettes des administrati
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: 27 Tableau 31 : Effet net des scénarios simulés sur les recettes des administrations publiques, par administration publique (en M€) Annexe V -->
+<!-- entete-page: Annexe V 27 -->
 
 <!-- tableau id=p181-t101 pages=181 -->
+- **Titre** : Tableau 31 : Effet net des scénarios simulés sur les recettes des administrations publiques, par administration publique (en M€)
+
 | Administration publique | Indemnité conventionnelle Scénario 1 | 1 PASS Scénario 2 | 2 PASS Scénario 3 | Contribution patronale Scénario 4 |
 | --- | --- | --- | --- | --- |
 | État | 152 | 189 | 99 | 0 |
@@ -6036,9 +6088,11 @@ Tableau 32 : Effet net des scénarios simulés sur les recettes des administrati
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: Tableau 33 : Effet net des scénarios simulés sur les recettes des administrations publiques, par mode de rupture (en %) Annexe V 28 -->
+<!-- entete-page: Annexe V 28 -->
 
 <!-- tableau id=p182-t101 pages=182 -->
+- **Titre** : Tableau 33 : Effet net des scénarios simulés sur les recettes des administrations publiques, par mode de rupture (en %)
+
 | Mode de rupture | Indemnité conventionnelle Scénario 1 | 1 PASS Scénario 2 | 2 PASS Scénario 3 | Contribution patronale Scénario 4 |
 | --- | --- | --- | --- | --- |
 | Licenciement économique | 20 % | 22 % | 16 % | 0 % |
@@ -6084,9 +6138,11 @@ Tableau 34 : Prélèvement supplémentaire pesant sur la catégorie selon le sc�
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: 29 Tableau 35 : Prélèvement supplémentaire pesant sur la catégorie selon le scénario évalué par la mission, en pourcentage des indemnités brutes reçues en 2024 Annexe V -->
+<!-- entete-page: Annexe V 29 -->
 
 <!-- tableau id=p183-t101 pages=183 -->
+- **Titre** : Tableau 35 : Prélèvement supplémentaire pesant sur la catégorie selon le scénario évalué par la mission, en pourcentage des indemnités brutes reçues en 2024
+
 | Catégorie | Part des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution |
 | --- | --- | --- | --- | --- | --- |
 |  |  | conventionnelle |  |  | patronale |
@@ -6119,7 +6175,11 @@ Le coût des prélèvements supplémentaires peut néanmoins être effectivement
 - dans le cas où le prélèvement affecte l’employeur et où l’indemnité de départ aurait été l’indemnité légale ou conventionnelle, l’employeur peut refuser une rupture conventionnelle qu’il aurait accepté si le régime socio-fiscal n’avait pas évolué.
 
 <!-- p. 184 -->
-<!-- entete-page: Tableau 36 : Répartition des prélèvements supplémentaires entre salariés et employeurs Annexe V (en M€) 30 -->
+<!-- entete-page: Annexe V -->
+
+Tableau 36 : Répartition des prélèvements supplémentaires entre salariés et employeurs (en M€)
+
+- 30 -
 
 <!-- tableau id=p184-t101 pages=184 -->
 | Sujet du prélèvement | Indemnité conventionnelle | 1 PASS | 2 PASS | Contribution patronale |

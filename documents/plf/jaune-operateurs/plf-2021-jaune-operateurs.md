@@ -5856,6 +5856,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 196 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p196-t150 pages=196 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 78 898 | 78 898 | Recettes globalisées : | 594 695 |
@@ -5953,6 +5955,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 198 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p198-t150 pages=198 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 783 705 | 783 705 | Recettes globalisées : | 1 085 498 |
@@ -6046,6 +6050,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 200 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p200-t150 pages=200 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 675 | 1 675 | Recettes globalisées : | 2 664 |
@@ -6138,6 +6144,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 202 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p202-t150 pages=202 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 64 | 64 | Recettes globalisées : | 2 981 577 |
@@ -6361,6 +6369,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 207 -->
 
 <!-- tableau id=p207-t150 pages=207 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 124 109 | 124 109 | Recettes globalisées : | 2 153 611 |
@@ -7006,6 +7016,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 221 -->
 
 <!-- tableau id=p221-t150 pages=221 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 24 400 | 24 400 | Recettes globalisées : | 41 728 |
@@ -7102,6 +7114,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 993 | 9 993 | Recettes globalisées : | 286 052 |
@@ -7199,6 +7213,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 225 -->
 
 <!-- tableau id=p225-t150 pages=225 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 22 346 | 22 346 | Recettes globalisées : | 734 048 |
@@ -7297,6 +7313,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 227 -->
 
 <!-- tableau id=p227-t150 pages=227 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 240 | 5 240 | Recettes globalisées : | 276 202 |
@@ -7390,6 +7408,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 229 -->
 
 <!-- tableau id=p229-t150 pages=229 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 237 | 1 237 | Recettes globalisées : | 3 044 |
@@ -7482,6 +7502,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 231 -->
 
 <!-- tableau id=p231-t150 pages=231 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 100 872 | 100 872 | Recettes globalisées : | 141 762 |
@@ -7575,6 +7597,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 233 -->
 
 <!-- tableau id=p233-t150 pages=233 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 021 | 5 021 | Recettes globalisées : | 130 360 |
@@ -7672,6 +7696,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 235 -->
 
 <!-- tableau id=p235-t150 pages=235 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 300 | 8 300 | Recettes globalisées : | 255 835 |
@@ -8286,6 +8312,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 248 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p248-t150 pages=248 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 830 679 | 830 679 | Recettes globalisées : | 1 161 713 |
@@ -8399,6 +8427,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 251 -->
 
 <!-- tableau id=p251-t150 pages=251 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 143 782 | 143 782 | Recettes globalisées : | 216 664 |
@@ -8497,6 +8527,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 253 -->
 
 <!-- tableau id=p253-t150 pages=253 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 999 | 2 999 | Recettes globalisées : | 7 278 |
@@ -9159,6 +9191,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 267 -->
 
 <!-- tableau id=p267-t150 pages=267 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 196 800 | 196 800 | Recettes globalisées : | 239 349 |
@@ -9615,6 +9649,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 277 -->
 
 <!-- tableau id=p277-t150 pages=277 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 82 290 | 82 290 | Recettes globalisées : | 130 520 |
@@ -9757,6 +9793,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 280 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p280-t150 pages=280 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 64 599 | 64 599 | Recettes globalisées : | 114 853 |
@@ -9851,6 +9889,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 282 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p282-t150 pages=282 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -9921,6 +9961,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 284 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p284-t150 pages=284 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 575 | 13 575 | Recettes globalisées : | 17 334 |
@@ -10015,6 +10057,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 286 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p286-t150 pages=286 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 33 841 | 33 841 | Recettes globalisées : | 731 926 |
@@ -10111,6 +10155,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 288 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p288-t150 pages=288 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -10181,6 +10227,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 290 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p290-t150 pages=290 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 54 200 | 54 200 | Recettes globalisées : | 85 561 |
@@ -10277,6 +10325,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 292 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p292-t150 pages=292 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 251 749 | 251 749 | Recettes globalisées : | 1 280 746 |
@@ -10357,6 +10407,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 294 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p294-t150 pages=294 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 800 | 3 800 | Recettes globalisées : | 24 074 |
@@ -10451,6 +10503,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 296 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p296-t150 pages=296 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 329 | 3 329 | Recettes globalisées : | 43 271 |
@@ -10530,6 +10584,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 298 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p298-t150 pages=298 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 27 140 | 27 140 | Recettes globalisées : | 34 838 |
@@ -10723,6 +10779,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 302 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p302-t150 pages=302 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -10793,6 +10851,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 304 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p304-t150 pages=304 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 600 | 11 600 | Recettes globalisées : | 14 068 |
@@ -10891,6 +10951,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 306 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p306-t150 pages=306 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 20 936 | 20 936 | Recettes globalisées : | 26 750 |
@@ -10989,6 +11051,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 308 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p308-t150 pages=308 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 30 264 | 30 264 | Recettes globalisées : | 35 180 |
@@ -11087,6 +11151,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 310 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p310-t150 pages=310 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 64 255 | 64 255 | Recettes globalisées : | 90 150 |
@@ -11200,6 +11266,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 313 -->
 
 <!-- tableau id=p313-t150 pages=313 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 906 | 906 | Recettes globalisées : | 1 862 |
@@ -11292,6 +11360,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 315 -->
 
 <!-- tableau id=p315-t150 pages=315 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 20 100 | 20 100 | Recettes globalisées : | 22 971 |
@@ -11386,6 +11456,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 317 -->
 
 <!-- tableau id=p317-t150 pages=317 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -11456,6 +11528,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 319 -->
 
 <!-- tableau id=p319-t150 pages=319 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 27 333 | 27 333 | Recettes globalisées : | 35 609 |
@@ -11555,6 +11629,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 321 -->
 
 <!-- tableau id=p321-t150 pages=321 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 33 340 | 33 340 | Recettes globalisées : | 60 497 |
@@ -11648,6 +11724,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 323 -->
 
 <!-- tableau id=p323-t150 pages=323 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -11718,6 +11796,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 65 233 | 65 233 | Recettes globalisées : | 164 712 |
@@ -11813,6 +11893,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 327 -->
 
 <!-- tableau id=p327-t150 pages=327 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 754 183 | 754 183 | Recettes globalisées : | 1 012 784 |
@@ -11927,6 +12009,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 330 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p330-t150 pages=330 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 14 043 | 14 043 | Recettes globalisées : | 20 445 |
@@ -12019,6 +12103,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 332 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p332-t150 pages=332 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 050 | 16 050 | Recettes globalisées : | 21 802 |
@@ -12114,6 +12200,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 334 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p334-t150 pages=334 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 27 829 | 27 829 | Recettes globalisées : | 35 430 |
@@ -12212,6 +12300,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 336 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p336-t150 pages=336 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 87 600 | 87 600 | Recettes globalisées : | 131 996 |
@@ -12304,6 +12394,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 338 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p338-t150 pages=338 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 268 | 17 268 | Recettes globalisées : | 33 595 |
@@ -12399,6 +12491,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 340 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p340-t150 pages=340 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 402 | 19 402 | Recettes globalisées : | 35 867 |
@@ -12495,6 +12589,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 342 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p342-t150 pages=342 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 22 512 | 22 512 | Recettes globalisées : | 33 382 |
@@ -12592,6 +12688,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 344 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p344-t150 pages=344 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 275 | 15 275 | Recettes globalisées : | 30 878 |
@@ -12688,6 +12786,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 346 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p346-t150 pages=346 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -12758,6 +12858,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 348 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p348-t150 pages=348 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 993 | 5 993 | Recettes globalisées : | 11 183 |
@@ -12851,6 +12953,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 350 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p350-t150 pages=350 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -12966,6 +13070,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 353 -->
 
 <!-- tableau id=p353-t150 pages=353 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 660 | 17 660 | Recettes globalisées : | 22 604 |
@@ -13062,6 +13168,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 355 -->
 
 <!-- tableau id=p355-t150 pages=355 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -13132,6 +13240,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 357 -->
 
 <!-- tableau id=p357-t150 pages=357 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 508 | 19 508 | Recettes globalisées : | 27 855 |
@@ -13226,6 +13336,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 359 -->
 
 <!-- tableau id=p359-t150 pages=359 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 695 | 15 695 | Recettes globalisées : | 22 622 |
@@ -13323,6 +13435,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 361 -->
 
 <!-- tableau id=p361-t150 pages=361 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 454 | 15 454 | Recettes globalisées : | 20 499 |
@@ -13417,6 +13531,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 363 -->
 
 <!-- tableau id=p363-t150 pages=363 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 182 | 10 182 | Recettes globalisées : | 20 636 |
@@ -13514,6 +13630,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t150 pages=365 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 973 | 5 973 | Recettes globalisées : | 8 013 |
@@ -13593,6 +13711,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 367 -->
 
 <!-- tableau id=p367-t150 pages=367 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 028 | 3 028 | Recettes globalisées : | 6 934 |
@@ -13692,6 +13812,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t150 pages=369 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 50 460 | 50 460 | Recettes globalisées : | 89 927 |
@@ -13791,6 +13913,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 371 -->
 
 <!-- tableau id=p371-t150 pages=371 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 52 012 | 52 012 | Recettes globalisées : | 83 606 |
@@ -13887,6 +14011,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t150 pages=373 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 192 | 17 192 | Recettes globalisées : | 54 988 |
@@ -13982,6 +14108,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 375 -->
 
 <!-- tableau id=p375-t150 pages=375 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 100 | 5 100 | Recettes globalisées : | 10 957 |
@@ -14081,6 +14209,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 377 -->
 
 <!-- tableau id=p377-t150 pages=377 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 852 | 12 852 | Recettes globalisées : | 46 718 |
@@ -14175,6 +14305,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t150 pages=379 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -14245,6 +14377,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 381 -->
 
 <!-- tableau id=p381-t150 pages=381 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 645 | 10 645 | Recettes globalisées : | 14 637 |
@@ -14340,6 +14474,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t150 pages=383 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 56 561 | 56 561 | Recettes globalisées : | 122 599 |
@@ -14437,6 +14573,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 385 -->
 
 <!-- tableau id=p385-t150 pages=385 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 575 | 575 | Recettes globalisées : | 18 708 |
@@ -14535,6 +14673,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t150 pages=387 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 621 | 621 | Recettes globalisées : | 1 299 |
@@ -14628,6 +14768,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 389 -->
 
 <!-- tableau id=p389-t150 pages=389 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 100 | 16 100 | Recettes globalisées : | 23 841 |
@@ -14722,6 +14864,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t150 pages=391 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement | 10 485 200 | 10 485 200 | Recettes globalisées : | 448 610 |
@@ -15361,6 +15505,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 405 -->
 
 <!-- tableau id=p405-t150 pages=405 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 187 015 | 187 015 | Recettes globalisées : | 307 392 |
@@ -15459,6 +15605,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 407 -->
 
 <!-- tableau id=p407-t150 pages=407 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 42 945 | 42 945 | Recettes globalisées : | 66 105 |
@@ -15629,6 +15777,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 411 -->
 
 <!-- tableau id=p411-t150 pages=411 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 111 406 | 111 406 | Recettes globalisées : | 222 860 |
@@ -15723,6 +15873,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 413 -->
 
 <!-- tableau id=p413-t150 pages=413 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 111 600 | 111 600 | Recettes globalisées : | 159 894 |
@@ -15819,6 +15971,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t150 pages=415 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 650 | 6 650 | Recettes globalisées : | 9 653 |
@@ -15911,6 +16065,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 417 -->
 
 <!-- tableau id=p417-t150 pages=417 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 980 | 980 | Recettes globalisées : | 1 856 |
@@ -16004,6 +16160,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 419 -->
 
 <!-- tableau id=p419-t150 pages=419 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 652 | 18 652 | Recettes globalisées : | 24 241 |
@@ -17388,6 +17546,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 448 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p448-t150 pages=448 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 855 | 12 855 | Recettes globalisées : | 28 148 |
@@ -17483,6 +17643,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 450 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p450-t150 pages=450 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 578 | 8 578 | Recettes globalisées : | 14 097 |
@@ -17577,6 +17739,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 452 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p452-t150 pages=452 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 4 365 | 4 365 | Recettes globalisées : | 15 381 |
@@ -17672,6 +17836,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 454 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p454-t150 pages=454 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 912 | 912 | Recettes globalisées : | 6 859 |
@@ -17771,6 +17937,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 456 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p456-t150 pages=456 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 35 346 | 35 346 | Recettes globalisées : | 42 310 |
@@ -17967,6 +18135,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 460 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p460-t150 pages=460 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 156 111 | 156 111 | Recettes globalisées : | 271 977 |
@@ -18329,6 +18499,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 468 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p468-t150 pages=468 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 244 745 | 244 745 | Recettes globalisées : | 370 123 |
@@ -19050,6 +19222,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 483 -->
 
 <!-- tableau id=p483-t150 pages=483 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 122 204 | 122 204 | Recettes globalisées : | 204 210 |
@@ -19147,6 +19321,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 485 -->
 
 <!-- tableau id=p485-t150 pages=485 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -19216,6 +19392,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 487 -->
 
 <!-- tableau id=p487-t150 pages=487 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -19286,6 +19464,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 489 -->
 
 <!-- tableau id=p489-t150 pages=489 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 820 | 5 820 | Recettes globalisées : | 12 245 |
@@ -19463,6 +19643,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 493 -->
 
 <!-- tableau id=p493-t150 pages=493 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 359 | 3 359 | Recettes globalisées : | 11 182 |
@@ -19558,6 +19740,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 495 -->
 
 <!-- tableau id=p495-t150 pages=495 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 184 500 | 184 500 | Recettes globalisées : | 377 839 |
@@ -19656,6 +19840,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 497 -->
 
 <!-- tableau id=p497-t150 pages=497 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 330 | 2 330 | Recettes globalisées : | 2 791 |
@@ -19749,6 +19935,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 499 -->
 
 <!-- tableau id=p499-t150 pages=499 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 941 | 70 941 | Recettes globalisées : | 294 579 |
@@ -19843,6 +20031,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 501 -->
 
 <!-- tableau id=p501-t150 pages=501 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 60 009 | 60 009 | Recettes globalisées : | 89 646 |
@@ -19928,6 +20118,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 503 -->
 
 <!-- tableau id=p503-t150 pages=503 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 50 611 | 50 611 | Recettes globalisées : | 45 245 |
@@ -20028,6 +20220,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 505 -->
 
 <!-- tableau id=p505-t150 pages=505 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 158 645 | 158 645 | Recettes globalisées : | 235 399 |
@@ -20840,6 +21034,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 522 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p522-t150 pages=522 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 86 323 | 86 323 | Recettes globalisées : | 110 039 |
@@ -20938,6 +21134,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 524 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p524-t150 pages=524 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 544 997 | 544 997 | Recettes globalisées : | 1 132 384 |
@@ -21067,6 +21265,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 527 -->
 
 <!-- tableau id=p527-t150 pages=527 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 259 | 70 259 | Recettes globalisées : | 887 086 |
@@ -21331,6 +21531,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 533 -->
 
 <!-- tableau id=p533-t150 pages=533 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -21400,6 +21602,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 535 -->
 
 <!-- tableau id=p535-t150 pages=535 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -21469,6 +21673,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 537 -->
 
 <!-- tableau id=p537-t150 pages=537 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -21538,6 +21744,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 539 -->
 
 <!-- tableau id=p539-t150 pages=539 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -21608,6 +21816,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 541 -->
 
 <!-- tableau id=p541-t150 pages=541 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 283 | 70 283 | Recettes globalisées : | 126 107 |
@@ -21705,6 +21915,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2021 BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT Opérateurs de l’État (en milliers d'euros) 543 -->
 
 <!-- tableau id=p543-t150 pages=543 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 628 574 | 11 628 574 | Recettes globalisées : | 13 997 390 |
@@ -21819,6 +22031,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 546 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p546-t150 pages=546 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 253 740 | 253 740 | Recettes globalisées : | 436 580 |
@@ -21915,6 +22129,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 548 Opérateurs de l’État BUDGETS INITIAUX 2020 DES OPÉRATEURS DE L’ÉTAT PLF 2021 (en milliers d'euros) -->
 
 <!-- tableau id=p548-t150 pages=548 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 99 234 | 99 234 | Recettes globalisées : | 112 949 |

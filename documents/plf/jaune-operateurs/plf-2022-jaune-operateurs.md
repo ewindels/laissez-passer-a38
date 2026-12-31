@@ -7690,6 +7690,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 123 658 | 123 658 | Recettes globalisées : | 2 172 206 |
@@ -8336,6 +8338,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 231 -->
 
 <!-- tableau id=p231-t150 pages=231 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 24 450 | 24 450 | Recettes globalisées : | 45 491 |
@@ -8432,6 +8436,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 233 -->
 
 <!-- tableau id=p233-t150 pages=233 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 962 | 9 962 | Recettes globalisées : | 269 102 |
@@ -8529,6 +8535,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 235 -->
 
 <!-- tableau id=p235-t150 pages=235 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 24 504 | 24 504 | Recettes globalisées : | 1 035 169 |
@@ -8628,6 +8636,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 237 -->
 
 <!-- tableau id=p237-t150 pages=237 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 700 | 6 700 | Recettes globalisées : | 289 650 |
@@ -8721,6 +8731,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 239 -->
 
 <!-- tableau id=p239-t150 pages=239 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 360 | 1 360 | Recettes globalisées : | 4 865 |
@@ -8813,6 +8825,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 241 -->
 
 <!-- tableau id=p241-t150 pages=241 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 100 443 | 100 443 | Recettes globalisées : | 132 994 |
@@ -8907,6 +8921,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 243 -->
 
 <!-- tableau id=p243-t150 pages=243 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 192 | 5 192 | Recettes globalisées : | 130 500 |
@@ -9003,6 +9019,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 245 -->
 
 <!-- tableau id=p245-t150 pages=245 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 500 | 8 500 | Recettes globalisées : | 259 286 |
@@ -9630,6 +9648,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 258 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p258-t150 pages=258 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 850 747 | 850 747 | Recettes globalisées : | 1 168 969 |
@@ -9743,6 +9763,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 261 -->
 
 <!-- tableau id=p261-t150 pages=261 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 145 738 | 145 738 | Recettes globalisées : | 223 831 |
@@ -9837,6 +9859,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 263 -->
 
 <!-- tableau id=p263-t150 pages=263 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 096 | 3 096 | Recettes globalisées : | 7 301 |
@@ -9978,6 +10002,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 266 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p266-t150 pages=266 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 97 217 | 97 217 | Recettes globalisées : | 388 843 |
@@ -10074,6 +10100,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 268 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p268-t150 pages=268 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 14 536 | 14 536 | Recettes globalisées : | 22 092 |
@@ -10169,6 +10197,8 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 270 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p270-t150 pages=270 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 019 | 10 019 | Recettes globalisées : | 21 071 |
@@ -10496,6 +10526,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 277 -->
 
 <!-- tableau id=p277-t150 pages=277 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 197 036 | 197 036 | Recettes globalisées : | 236 072 |
@@ -11028,6 +11060,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 289 -->
 
 <!-- tableau id=p289-t150 pages=289 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 81 475 | 81 475 | Recettes globalisées : | 129 977 |
@@ -11171,6 +11205,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 292 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p292-t150 pages=292 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 65 092 | 65 092 | Recettes globalisées : | 114 182 |
@@ -11269,6 +11305,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 294 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p294-t150 pages=294 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -11339,6 +11377,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 296 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p296-t150 pages=296 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 407 | 13 407 | Recettes globalisées : | 17 307 |
@@ -11433,6 +11473,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 298 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p298-t150 pages=298 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 33 883 | 33 883 | Recettes globalisées : | 805 249 |
@@ -11530,6 +11572,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 300 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p300-t150 pages=300 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -11600,6 +11644,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 302 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p302-t150 pages=302 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 54 206 | 54 206 | Recettes globalisées : | 83 701 |
@@ -11699,6 +11745,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 304 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p304-t150 pages=304 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 256 080 | 256 080 | Recettes globalisées : | 1 193 325 |
@@ -11897,6 +11945,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 308 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p308-t150 pages=308 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 400 | 8 400 | Recettes globalisées : | 26 710 |
@@ -11992,6 +12042,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 310 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p310-t150 pages=310 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 26 218 | 26 218 | Recettes globalisées : | 35 836 |
@@ -12185,6 +12237,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 314 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p314-t150 pages=314 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -12266,6 +12320,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 316 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p316-t150 pages=316 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 930 | 11 930 | Recettes globalisées : | 14 140 |
@@ -12360,6 +12416,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 318 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p318-t150 pages=318 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 21 589 | 21 589 | Recettes globalisées : | 26 859 |
@@ -12458,6 +12516,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 320 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p320-t150 pages=320 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 30 780 | 30 780 | Recettes globalisées : | 35 941 |
@@ -12552,6 +12612,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 322 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p322-t150 pages=322 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 68 373 | 68 373 | Recettes globalisées : | 119 044 |
@@ -12664,6 +12726,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 880 | 880 | Recettes globalisées : | 1 761 |
@@ -12752,6 +12816,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 327 -->
 
 <!-- tableau id=p327-t150 pages=327 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 23 000 | 23 000 | Recettes globalisées : | 26 346 |
@@ -12849,6 +12915,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 329 -->
 
 <!-- tableau id=p329-t150 pages=329 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -12930,6 +12998,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 331 -->
 
 <!-- tableau id=p331-t150 pages=331 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 27 104 | 27 104 | Recettes globalisées : | 36 258 |
@@ -13028,6 +13098,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 333 -->
 
 <!-- tableau id=p333-t150 pages=333 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -13097,6 +13169,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 335 -->
 
 <!-- tableau id=p335-t150 pages=335 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -13167,6 +13241,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 337 -->
 
 <!-- tableau id=p337-t150 pages=337 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 68 980 | 68 980 | Recettes globalisées : | 177 672 |
@@ -13261,6 +13337,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 339 -->
 
 <!-- tableau id=p339-t150 pages=339 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 840 527 | 840 527 | Recettes globalisées : | 1 138 256 |
@@ -13375,6 +13453,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 342 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p342-t150 pages=342 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 340 | 12 340 | Recettes globalisées : | 21 210 |
@@ -13466,6 +13546,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 344 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p344-t150 pages=344 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 565 | 16 565 | Recettes globalisées : | 21 911 |
@@ -13560,6 +13642,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 346 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p346-t150 pages=346 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 29 763 | 29 763 | Recettes globalisées : | 36 546 |
@@ -13658,6 +13742,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 348 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p348-t150 pages=348 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 89 335 | 89 335 | Recettes globalisées : | 122 916 |
@@ -13750,6 +13836,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 350 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p350-t150 pages=350 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 686 | 17 686 | Recettes globalisées : | 32 237 |
@@ -13842,6 +13930,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 352 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p352-t150 pages=352 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 19 300 | 19 300 | Recettes globalisées : | 35 205 |
@@ -13938,6 +14028,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 354 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p354-t150 pages=354 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 22 991 | 22 991 | Recettes globalisées : | 33 355 |
@@ -14035,6 +14127,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 356 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p356-t150 pages=356 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 816 | 15 816 | Recettes globalisées : | 30 606 |
@@ -14131,6 +14225,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 358 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p358-t150 pages=358 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -14212,6 +14308,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 360 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p360-t150 pages=360 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 539 | 6 539 | Recettes globalisées : | 10 911 |
@@ -14306,6 +14404,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 362 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p362-t150 pages=362 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -14432,6 +14532,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 365 -->
 
 <!-- tableau id=p365-t150 pages=365 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 711 | 16 711 | Recettes globalisées : | 22 245 |
@@ -14525,6 +14627,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 367 -->
 
 <!-- tableau id=p367-t150 pages=367 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -14606,6 +14710,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 369 -->
 
 <!-- tableau id=p369-t150 pages=369 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 20 492 | 20 492 | Recettes globalisées : | 28 900 |
@@ -14701,6 +14807,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 371 -->
 
 <!-- tableau id=p371-t150 pages=371 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 282 | 16 282 | Recettes globalisées : | 23 379 |
@@ -14798,6 +14906,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 373 -->
 
 <!-- tableau id=p373-t150 pages=373 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 16 195 | 16 195 | Recettes globalisées : | 20 797 |
@@ -14892,6 +15002,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 375 -->
 
 <!-- tableau id=p375-t150 pages=375 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 9 723 | 9 723 | Recettes globalisées : | 20 349 |
@@ -14988,6 +15100,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 377 -->
 
 <!-- tableau id=p377-t150 pages=377 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 392 | 6 392 | Recettes globalisées : | 8 398 |
@@ -15082,6 +15196,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 379 -->
 
 <!-- tableau id=p379-t150 pages=379 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 3 163 | 3 163 | Recettes globalisées : | 7 052 |
@@ -15182,6 +15298,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 381 -->
 
 <!-- tableau id=p381-t150 pages=381 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 49 796 | 49 796 | Recettes globalisées : | 85 433 |
@@ -15281,6 +15399,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 383 -->
 
 <!-- tableau id=p383-t150 pages=383 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 52 212 | 52 212 | Recettes globalisées : | 93 051 |
@@ -15376,6 +15496,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 385 -->
 
 <!-- tableau id=p385-t150 pages=385 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 17 356 | 17 356 | Recettes globalisées : | 52 221 |
@@ -15473,6 +15595,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 387 -->
 
 <!-- tableau id=p387-t150 pages=387 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement | 577 2 614 | 577 2 614 | Recettes globalisées : | 3 275 |
@@ -15564,6 +15688,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 389 -->
 
 <!-- tableau id=p389-t150 pages=389 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 200 | 5 200 | Recettes globalisées : | 10 188 |
@@ -15660,6 +15786,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 391 -->
 
 <!-- tableau id=p391-t150 pages=391 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 991 | 12 991 | Recettes globalisées : | 48 586 |
@@ -15755,6 +15883,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 393 -->
 
 <!-- tableau id=p393-t150 pages=393 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses › Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement | Autorisations d’engagement › 3 570 2 280 21 280 | Crédits de paiement › 3 570 2 480 51 353 | Recettes › Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres › Recettes fléchées : – financements de l’État fléchés – autres financements publics fléchés – recettes propres fléchées |  |
 | --- | --- | --- | --- | --- |
 | Total des dépenses Solde budgétaire (excédent) | 27 130 | 57 403 | Total des recettes Solde budgétaire (déficit) | 57 403 |
@@ -15837,6 +15967,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 395 -->
 
 <!-- tableau id=p395-t150 pages=395 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 10 892 | 10 892 | Recettes globalisées : | 14 305 |
@@ -15932,6 +16064,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 397 -->
 
 <!-- tableau id=p397-t150 pages=397 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 57 749 | 57 749 | Recettes globalisées : | 95 739 |
@@ -16029,6 +16163,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 399 -->
 
 <!-- tableau id=p399-t150 pages=399 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 521 | 521 | Recettes globalisées : | 6 106 |
@@ -16127,6 +16263,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 401 -->
 
 <!-- tableau id=p401-t150 pages=401 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 628 | 628 | Recettes globalisées : | 1 298 |
@@ -16220,6 +16358,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 403 -->
 
 <!-- tableau id=p403-t150 pages=403 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 15 883 | 15 883 | Recettes globalisées : | 23 336 |
@@ -16315,6 +16455,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 405 -->
 
 <!-- tableau id=p405-t150 pages=405 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement | 10 566 193 | 10 566 193 | Recettes globalisées : | 530 364 |
@@ -16464,6 +16606,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 408 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p408-t150 pages=408 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 79 830 | 79 830 | Recettes globalisées : | 118 971 |
@@ -16771,6 +16915,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 415 -->
 
 <!-- tableau id=p415-t150 pages=415 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 375 | 1 375 | Recettes globalisées : | 2 647 |
@@ -17180,6 +17326,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 424 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p424-t150 pages=424 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 108 442 | 108 442 | Recettes globalisées : | 231 663 |
@@ -17275,6 +17423,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 426 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p426-t150 pages=426 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 112 646 | 112 646 | Recettes globalisées : | 160 550 |
@@ -17371,6 +17521,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 428 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p428-t150 pages=428 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 6 670 | 6 670 | Recettes globalisées : | 9 835 |
@@ -17464,6 +17616,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 430 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p430-t150 pages=430 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 980 | 980 | Recettes globalisées : | 1 846 |
@@ -17557,6 +17711,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 432 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p432-t150 pages=432 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 18 693 | 18 693 | Recettes globalisées : | 24 551 |
@@ -17658,6 +17814,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 434 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p434-t150 pages=434 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 13 900 | 13 900 | Recettes globalisées : | 108 400 |
@@ -18841,6 +18999,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 459 -->
 
 <!-- tableau id=p459-t150 pages=459 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 12 826 | 12 826 | Recettes globalisées : | 28 167 |
@@ -18936,6 +19096,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 461 -->
 
 <!-- tableau id=p461-t150 pages=461 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 8 620 | 8 620 | Recettes globalisées : | 14 156 |
@@ -19028,6 +19190,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 463 -->
 
 <!-- tableau id=p463-t150 pages=463 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 4 411 | 4 411 | Recettes globalisées : | 15 773 |
@@ -19122,6 +19286,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 465 -->
 
 <!-- tableau id=p465-t150 pages=465 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 2 225 | 2 225 | Recettes globalisées : | 7 730 |
@@ -19222,6 +19388,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 467 -->
 
 <!-- tableau id=p467-t150 pages=467 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 36 470 | 36 470 | Recettes globalisées : | 42 105 |
@@ -19417,6 +19585,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 471 -->
 
 <!-- tableau id=p471-t150 pages=471 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 151 221 | 151 221 | Recettes globalisées : | 272 687 |
@@ -19929,6 +20099,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 482 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p482-t150 pages=482 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 1 288 | 1 288 | Recettes globalisées : | 3 376 |
@@ -20023,6 +20195,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 484 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p484-t150 pages=484 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 577 | 5 577 | Recettes globalisées : | 23 039 |
@@ -20121,6 +20295,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 486 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p486-t150 pages=486 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 39 210 | 39 210 | Recettes globalisées : | 74 029 |
@@ -20217,6 +20393,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 488 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p488-t150 pages=488 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 5 783 | 5 783 | Recettes globalisées : | 6 447 |
@@ -20312,6 +20490,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 490 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p490-t150 pages=490 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 008 | 11 008 | Recettes globalisées : | 12 268 |
@@ -22702,6 +22882,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 540 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p540-t150 pages=540 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 41 410 | 41 410 | Recettes globalisées : | 52 672 |
@@ -22862,6 +23044,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 544 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p544-t150 pages=544 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -22931,6 +23115,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 546 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p546-t150 pages=546 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -23000,6 +23186,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 548 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p548-t150 pages=548 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |
 | --- | --- | --- | --- |
 | Personnel dont contribution employeur au CAS Pensions Fonctionnement Intervention Investissement |  |  | Recettes globalisées : – subvention pour charges de service public – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres |
@@ -23070,6 +23258,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 550 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p550-t150 pages=550 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 70 249 | 70 249 | Recettes globalisées : | 131 552 |
@@ -23166,6 +23356,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES 552 Opérateurs de l’État PLF 2022 (en milliers d'euros) -->
 
 <!-- tableau id=p552-t150 pages=552 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 11 282 422 | 11 282 422 | Recettes globalisées : | 13 595 309 |
@@ -23280,6 +23472,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 555 -->
 
 <!-- tableau id=p555-t150 pages=555 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 253 867 | 253 867 | Recettes globalisées : | 423 504 |
@@ -23377,6 +23571,8 @@ Avertissement : les dépenses 2021 présentées par destination n'incluent pas
 <!-- entete-page: AUTORISATIONS BUDGÉTAIRES PLF 2022 Opérateurs de l’État (en milliers d'euros) 557 -->
 
 <!-- tableau id=p557-t150 pages=557 -->
+- **Unité** : en milliers d'euros
+
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
 | Personnel | 108 655 | 108 655 | Recettes globalisées : | 123 578 |

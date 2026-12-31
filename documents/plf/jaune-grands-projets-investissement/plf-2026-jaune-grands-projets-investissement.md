@@ -852,7 +852,8 @@ L’intervention de l’État à travers des aides octroyées à des agents éco
 Le SGPI a élaboré un guide d’évaluation socio-économique à l’intention de ses opérateurs dans le cadre de l’exécution du Plan France 2030 dans un effort de rationaliser et de cadrer les principaux éléments constitutifs d’une évaluation socio-économique d’un projet d’investissement public de soutien à l’innovation. Ont ainsi été identifiés comme axes à ces évaluations l’analyse financière du projet, l’analyse d’indicateurs socio-économiques et de politiques publiques classiques, ainsi qu’une série d’indicateurs afférant à des axes spécifiques aux fins poursuivies. On peut citer le développement de la maturité technologique, le développement économique, le rayonnement scientifique, la transition écologique, l’autonomie stratégique du pays, entre autres.
 
 <!-- p. 30 -->
-<!-- entete-page: Tableau 4 – Les contre-expertises réalisées et en cours en 2025 -->
+
+Tableau 4 – Les contre-expertises réalisées et en cours en 2025
 
 #### Registre du SGPI des contre-expertises
 
@@ -865,7 +866,8 @@ Les procédures instituées par le décret n°2013-1211 (modifié par le décret
 [^11]: 11 New Evidence on the Quality of Public Investment Management in the EU. op cit.
 
 <!-- p. 32 -->
-<!-- entete-page: Liste des figures et des tableaux -->
+
+Liste des figures et des tableaux
 
 <!-- tableau id=p032-t101 pages=32 -->
 - **Titre** : Liste des Figures

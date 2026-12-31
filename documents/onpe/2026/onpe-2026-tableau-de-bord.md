@@ -72,7 +72,8 @@ L’utilisation de plusieurs indicateurs et l’explo-ration de nouveaux repose 
 ###### Président de l’ADEME
 
 <!-- p. 3 -->
-<!-- entete-page: LE PANORAMA DE LA PRÉCARITÉ ÉNERGÉTIQUE -->
+
+LE PANORAMA DE LA PRÉCARITÉ ÉNERGÉTIQUE
 
 Cette page contient les données existantes les plus récentes en date du 30/09/26
 
@@ -119,7 +120,10 @@ sont en situation de privation matérielle et sociale en France en 2024. C’est
 ont été subventionnées par MaPrimeRénov’ par geste par l’Anah en 2025 chez les ménages modestes et très modestes. (5)
 
 <!-- p. 4 -->
-<!-- entete-page: Un niveau de lecture adapté à chaque degré d’expertise Vous découvrez le sujet ? -->
+
+Un niveau de lecture adapté à chaque degré d’expertise
+
+Vous découvrez le sujet ?
 
 # CLÉS DE LECTURE
 
@@ -165,7 +169,8 @@ Les données et l’analyse détaillent l’information, voire renseignent à l�
 Les données sont fournies par les partenaires de l’ONPE ou collectées via l’open data. Les contenus sont analysés par les fournisseurs de données ou Énergies Demain, puis discutés et ajustés par les membres de l’ONPE. Enfin, le document est validé par la DGEC, le CGDD et l’ADEME.
 
 <!-- p. 5 -->
-<!-- entete-page: Fig. 1 • Année de référence des principaux indicateurs Quantification et qualification de la précarité énergétique -->
+
+Fig. 1 • Année de référence des principaux indicateurs Quantification et qualification de la précarité énergétique
 
 <!-- tableau id=p005-t079 pages=5 -->
 - **Titre** : Estimation du nombre de ménages en précarité énergétique selon le taux d’effort énergétique 2024
@@ -382,7 +387,6 @@ En 2024, la précarité
 L’indicateur corrigé de la météo, c’est-à-dire neutralisant l’effet des conditions climatiques sur la consommation de chauffage pendant la saison de chauffe (janvier-mai et octobre-décembre) augmente également de 0,9 point, atteignant son plus haut niveau des dernières années.
 
 <!-- p. 10 -->
-<!-- entete-page: ESTIMATION -->
 
 DU NOMBRE DE MÉNAGES EN PRÉCARITÉ ÉNERGÉTIQUE, SELON LE TAUX D’EFFORT ÉNERGÉTIQUE
 
@@ -429,13 +433,12 @@ L’INSEE construit un indicateur de vulnérabilité énergétique. Un ménage e
 5,1 % à 9,4 %
 
 <!-- p. 11 -->
-<!-- entete-page: des foyers modestes* ont souffert du froid Fig. 7 • Vous déclarez -->
 
 43%
 
-##### chez eux au cours de l’hiver 2025-2026
+des foyers modestes* ont souffert du froid chez eux au cours de l’hiver 2025-2026
 
-avoir souffert du froid dans votre logement au cours de l’hiver dernier. Était-ce en raison...
+Fig. 7 • Vous déclarez avoir souffert du froid dans votre logement au cours de l’hiver dernier. Était-ce en raison...
 
 #### PROPORTION DE MÉNAGES SOUFFRANT DU FROID DANS LE LOGEMENT
 
@@ -626,11 +629,10 @@ d'énergie"
 Les moins de 35 ans sont particulièrement concernés : 78 % ont restreint leur chauffage et 55 % ont rencontré des difficultés de paiement. 47 % des foyers modestes ont rencontré des difficultés de paiement.
 
 <!-- p. 13 -->
-<!-- entete-page: 9 de personnes sont en -->
 
-##### millions
+9 millions
 
-##### situation de privation matérielle et sociale en France en 2025
+de personnes sont en situation de privation matérielle et sociale en France en 2025
 
 CONSÉQUENTIELLE
 
@@ -768,11 +770,10 @@ Groupe de travail
 2017 2016 2018 2019 2021 2020 2023 2022 2025 2024
 
 <!-- p. 15 -->
-<!-- entete-page: c’est le montant médian des impayés -->
 
 ### 500 €
 
-##### d’énergie pour les ménages accompagnés par le Secours Catholique en 2025
+c’est le montant médian des impayés d’énergie pour les ménages accompagnés par le Secours Catholique en 2025
 
 ###### Le profil des ménages en situation d’impayés
 
@@ -808,7 +809,8 @@ En 2025, parmi l’ensemble des ménages en situation d’impayés, 49,2 % son
 2017 2016 2018 2019 2021 2020 2023 2022 2025 2024
 
 <!-- p. 16 -->
-<!-- entete-page: Les interventions pour impayés diminuent légèrement en 2025 -->
+
+Les interventions pour impayés diminuent légèrement en 2025
 
 Au total, les fournisseurs d’énergie ont diminué de 3,7 % leurs demandes d’interventions pour impayés par rapport à 2024. Alors que les coupures de gaz ont augmenté de près de 4 %, les fournisseurs d’électricité ont été plus enclins à ne plus couper l’électricité chez leurs
 
@@ -879,11 +881,10 @@ L’extension de l’application de la trêve hivernale au gaz
 propane
 
 <!-- p. 17 -->
-<!-- entete-page: des foyers modestes* déclarent avoir -->
 
 ### 67% PROPORTION DE MÉNAGES SOUFFRANT D’UN EXCÈS DE CHALEUR DANS LEUR LOGEMENT
 
-### souffert de l’excès de chaleur chez eux pendant l’été 2026 22 %
+des foyers modestes* déclarent avoir souffert de l’excès de chaleur chez eux pendant l’été 2026 22 %
 
 ESTIVALE
 
@@ -949,11 +950,10 @@ Précaution de lecture : (*) les niveaux de vie des ménages sont reconstitué
 [^65]: 65 %
 
 <!-- p. 18 -->
-<!-- entete-page: des personnes ayant souffert du froid -->
 
 ### 4/5
 
-##### en hiver ont également souffert d’un excès de chaleur en été
+des personnes ayant souffert du froid en hiver ont également souffert d’un excès de chaleur en été
 
 PROPORTION DE MÉNAGES SOUFFRANT D’UN EXCÈS DE CHALEUR DANS  LEUR LOGEMENT
 
@@ -990,13 +990,12 @@ parent est une femme avec les mêmes caractéristiques de statut d’occupation 
 39 %
 
 <!-- p. 19 -->
-<!-- entete-page: La précarité mobilité recoupe mobilité contraignantes comme les à un proche (52 %). Parallèlement, -->
 
-###### quatre situations cumulables
+La précarité mobilité recoupe quatre situations cumulables
 
-longues distances ou qui n’ont pas d’autre choix que la voiture
+mobilité contraignantes comme les longues distances ou qui n’ont pas d’autre choix que la voiture
 
-ces personnes restreignent leurs dépenses dans d’autres postes pour assurer les trajets quotidiens : les loisirs (35 %, contre 22 % pour la popula-tion totale), l’alimentation (28 %, France : 15 %), les dépenses pour les enfants (25 %), le chauffage (24 %), les soins de santé (23 %)…
+à un proche (52 %). Parallèlement, ces personnes restreignent leurs dépenses dans d’autres postes pour assurer les trajets quotidiens : les loisirs (35 %, contre 22 % pour la popula-tion totale), l’alimentation (28 %, France : 15 %), les dépenses pour les enfants (25 %), le chauffage (24 %), les soins de santé (23 %)…
 
 #### ESTIMATION DU NOMBRE DE MÉNAGES EN PRÉCARITÉ MOBILITÉ
 
@@ -1161,11 +1160,10 @@ Le rapport interdécile D9/D1 mesure les inéga-lités de revenus. C’est le ra
 <!-- /figure -->
 
 <!-- p. 22 -->
-<!-- entete-page: 9,8 de personnes résidant en logement ordinaire en France métropolitaine -->
 
-##### millions
+9,8 millions
 
-##### vivent sous le seuil de pauvreté à 60 % en 2024
+de personnes résidant en logement ordinaire en France métropolitaine vivent sous le seuil de pauvreté à 60 % en 2024
 
 ###### REPÈRES SUR
 
@@ -1657,9 +1655,8 @@ Cette frise chronologique vise à faciliter l’interprétation de l’évolutio
 Tableaux de bord 2015 à 2024 (ONPE)
 
 <!-- p. 30 -->
-<!-- entete-page: Fig. 29 • Ménages bénéficiaires du FSL énergie -->
 
-###### en 2025 parmi les clients d’EDF, ENGIE et TotalEnergies (pour 1000 ménages)
+Fig. 29 • Ménages bénéficiaires du FSL énergie en 2025 parmi les clients d’EDF, ENGIE et TotalEnergies (pour 1000 ménages)
 
 ###### Une variété de stratégies territoriales d’attribution du FSL énergie
 
@@ -1838,7 +1835,8 @@ En 2025, le montant moyen des chèques utilisés s’élève à 152 €. Les pri
 <!-- /figure -->
 
 <!-- p. 33 -->
-<!-- entete-page: Fig. 32 • Effectifs de chèques énergie annuels envoyés en 2025 pour 1 000 ménages -->
+
+Fig. 32 • Effectifs de chèques énergie annuels envoyés en 2025 pour 1 000 ménages
 
 ###### En 2025, 96,6 % des chèques servent à régler des factures d’énergie
 
@@ -2064,11 +2062,10 @@ Précautions de lecture : (*) ces aides concernent également des ménages à 
 En 2025, les plafonds de revenus annuels s’établissent respec-tivement à 22 015 € et 17 153 € pour les ménages modestes et très modestes hors Île-de-France (28 933 € et 23 768 € en Île-de-France).
 
 <!-- p. 37 -->
-<!-- entete-page: Fig. 36 • MPR’ Parcours Accompagné Propriétaires Fig. 37 • MPR’ Copropriétés* -->
 
-###### occupants modestes et très modestes engagés en 2025
+Fig. 36 • MPR’ Parcours Accompagné Propriétaires occupants modestes et très modestes engagés en 2025
 
-###### engagés en 2025
+Fig. 37 • MPR’ Copropriétés* engagés en 2025
 
 ###### DISPOSITIFS DE L’ANAH POUR LA RÉNOVATION ÉNERGÉTIQUE
 
@@ -2153,7 +2150,8 @@ La poursuite de la tendance s’explique par l’attractivité du dispositif «�
 2020 2021 2022 2023 2024 2025
 
 <!-- p. 39 -->
-<!-- entete-page: 2 000 Fig. 39 • Nombre de chantiers d’ARA engagés par l’ANCB 1868 -->
+
+Fig. 39 • Nombre de chantiers d’ARA engagés par l’ANCB 2 000
 
 1 476
 
@@ -2232,7 +2230,8 @@ La diminution des risques d’abandon par une mobilisation soutenue des habitant
 L’inclusion sociale des ménages en grande difficulté
 
 <!-- p. 40 -->
-<!-- entete-page: Neuf opérations standardisées représentent 85 % des volumes de CEE « précarité énergétique » délivrés -->
+
+Neuf opérations standardisées représentent 85 % des volumes de CEE « précarité énergétique » délivrés
 
 Pour la période du 01/01/2022 au 31/05/2026
 
@@ -2303,9 +2302,12 @@ appartements individuels » (depuis décembre 2023)
 (depuis juillet 2025)
 
 <!-- p. 41 -->
-<!-- entete-page: SLIME Territoires Zéro Exclusion Énergétique Location sociale de voitures électriques -->
 
-###### 2025
+SLIME
+
+Territoires Zéro Exclusion Énergétique
+
+Location sociale de voitures électriques 2025
 
 ##### 56,13 M€
 
@@ -2504,7 +2506,8 @@ factures d’énergie et 57 % les aides auxquelles ils ont droit ; 53 % des 
 35 % des ménages déclarent noter une amélioration de leur confort, et 15 % de leur état de santé
 
 <!-- p. 43 -->
-<!-- entete-page: Les résultats du programme -->
+
+Les résultats du programme
 
 Entre mars 2024 et mai 2026 :
 
@@ -2737,9 +2740,8 @@ LIFE & Horizon 2020 à propos de la précarité énergétique (recensement EPAH 
 L’EPAH est la principale initiative européenne visant à lutter contre la précarité énergétique et à accélérer la transition énergétique juste des collectivités locales européennes. C’est un centre de ressources majeur.
 
 <!-- p. 48 -->
-<!-- entete-page: Fig. 45 • Part de la population -->
 
-nationale déclarant une incapacité à maintenir une température adéquate dans le logement en hiver en 2025
+Fig. 45 • Part de la population nationale déclarant une incapacité à maintenir une température adéquate dans le logement en hiver en 2025
 
 #### QUANTIFICATION ET QUALIFICATION DU PHÉNOMÈNE
 

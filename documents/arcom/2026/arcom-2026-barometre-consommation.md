@@ -24,7 +24,8 @@ errata: []
 # Novembre 2026
 
 <!-- p. 2 -->
-<!-- entete-page: EVOLUTION DE LA CONSOMMATION GLOBALE DES CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS -->
+
+EVOLUTION DE LA CONSOMMATION GLOBALE DES CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS
 
 ### La consommation globale des contenus culturels et sportifs dématérialisés se maintient à un niveau élevé en 2026. 47,6 millions des internautes français sont consommateurs.
 
@@ -73,7 +74,8 @@ sportifs (Millions)
 2014 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
 
 <!-- p. 3 -->
-<!-- entete-page: CONSOMMATION DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS AU COURS DES 12 DERNIERS MOIS -->
+
+CONSOMMATION DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS AU COURS DES 12 DERNIERS MOIS
 
 ### La consommation par contenu est majoritairement stable ces dernières années. Les séries, les podcasts et les logiciels ont vu leur consommation diminuer en 2026.
 
@@ -280,7 +282,8 @@ Spectacles vivants
 2018 2019 2020 2021 2022 2023 2024 2025 2026
 
 <!-- p. 4 -->
-<!-- entete-page: TAUX DE CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS AU COURS DES 12 DERNIERS MOIS -->
+
+TAUX DE CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS AU COURS DES 12 DERNIERS MOIS
 
 ### Sur le long terme, la consommation illicite a diminué et ne concerne plus qu’un quart des internautes français de plus de 15 ans en 2026.
 
@@ -339,7 +342,8 @@ Base : Ensemble des internautes français de 15 ans et plus (4500 ind.)
 - Non-consommateurs
 
 <!-- p. 5 -->
-<!-- entete-page: TAUX DE CONSOMMATION ILLICITE PAR CONTENUS CULTURELS ET SPORTIFS SUR LES 5 DERNIÈRES ANNÉES -->
+
+TAUX DE CONSOMMATION ILLICITE PAR CONTENUS CULTURELS ET SPORTIFS SUR LES 5 DERNIÈRES ANNÉES
 
 ### Comme les années précédentes, les contenus les plus consommés de manière illicite par les internautes sont les films, les séries, la musique et les jeux vidéo.
 
@@ -500,7 +504,8 @@ Spectacles vivants
 2019 2020 2021 2022 2023 2024 2025 2026
 
 <!-- p. 6 -->
-<!-- entete-page: CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS -->
+
+CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS
 
 ### Bien que moins consommés, le spectacle vivant, les logiciels et les livres numériques ou audio figurent parmi les contenus les plus fortement consommés de manière illégale.
 
@@ -611,7 +616,8 @@ derniers mois
 [^17]: 17 %
 
 <!-- p. 7 -->
-<!-- entete-page: PÉNÉTRATION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES CONSOMMATEURS ILLICITES -->
+
+PÉNÉTRATION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES CONSOMMATEURS ILLICITES
 
 ### Combinés, les réseaux sociaux et les plateformes de partage de vidéo sont le premier moyen de consommation illicite, et sont utilisés par 56 % des consommateurs illicites.
 
@@ -812,7 +818,8 @@ D'autres moyens illégaux
 [^1]: 1 %
 
 <!-- p. 8 -->
-<!-- entete-page: MOYENS DE CONSOMMATION ILLICITE – SELON LE PROFIL DES CONSOMMATEURS ILLICITES Nouvelle question -->
+
+MOYENS DE CONSOMMATION ILLICITE – SELON LE PROFIL DES CONSOMMATEURS ILLICITES Nouvelle question
 
 ### Plus de la moitié des moins de 40 ans utilisent les réseaux sociaux et plateformes de partage vidéo à des fins illicites. • On note un usage du pair à pair particulièrement élevé chez les 25 - 39 ans.
 
@@ -871,7 +878,8 @@ Au global, 14% des internautes utilisent les réseaux sociaux ou les plateformes
 Réseaux sociaux ou plateformes de partage de vidéo Plateformes de partage de vidéo Réseaux sociaux Sites de streaming Réseaux pair à pair
 
 <!-- p. 9 -->
-<!-- entete-page: EVOLUTION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES MOINS DE 40 ANS -->
+
+EVOLUTION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES MOINS DE 40 ANS
 
 Les réseaux sociaux progressent fortement dans les pratiques illicites des moins de 40 ans
 
@@ -915,7 +923,8 @@ Sites de streaming Réseaux sociaux Réseaux pair à pair
 Sites de streaming Réseaux sociaux Réseaux de pair à pair
 
 <!-- p. 10 -->
-<!-- entete-page: Nouvelle question ANCIENNETÉ D’USAGE DES RÉSEAUX SOCIAUX ET PLATEFORMES DE PARTAGE DE VIDÉO POUR LA CONSOMMATION ILLICITE -->
+
+ANCIENNETÉ D’USAGE DES RÉSEAUX SOCIAUX ET PLATEFORMES DE PARTAGE DE VIDÉO POUR LA CONSOMMATION ILLICITE Nouvelle question
 
 ## La consommation illicite sur les réseaux sociaux et les plateformes de partage de vidéo est une pratiques récente. • 51 % des internautes qui utilisent les réseaux sociaux ou les services de partage de vidéo pour la consommation illicite le font depuis moins de 3 ans.
 
@@ -950,7 +959,8 @@ Au global, 14% des internautes utilisent les réseaux sociaux ou les plateformes
 ↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 11 -->
-<!-- entete-page: MOYENS DE CONSOMMATION ILLICITE SUR LES RÉSEAUX SOCIAUX Nouvelles questions -->
+
+MOYENS DE CONSOMMATION ILLICITE SUR LES RÉSEAUX SOCIAUX Nouvelles questions
 
 ### Et ceux qui y ont recourt ont tendance à consommer directement sur la plateforme utilisée.
 
@@ -999,7 +1009,8 @@ Autres types de liens
 …via des liens ou recommandations de sites sur le réseau social/la plateforme
 
 <!-- p. 12 -->
-<!-- entete-page: Nouvelle question RAISONS D’USAGE DES RÉSEAUX SOCIAUX ET PLATEFORMES DE PARTAGE DE VIDÉO POUR LA CONSOMMATION ILLICITE -->
+
+RAISONS D’USAGE DES RÉSEAUX SOCIAUX ET PLATEFORMES DE PARTAGE DE VIDÉO POUR LA CONSOMMATION ILLICITE Nouvelle question
 
 L’accès facile aux contenus, les interactions avec des communautés et la présence de contenus plus courts et ludiques motivent la consommation illicite sur les réseaux sociaux et les plateformes de partage de vidéo.
 
@@ -1247,7 +1258,8 @@ Note de lecture :  47% des consommateurs  illicites de contenus sportifs le font
 ↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 16 -->
-<!-- entete-page: FREINS À LA CONSOMMATION LICITE DE CONTENUS CULTURELS OU SPORTIFS DÉMATÉRIALISÉS -->
+
+FREINS À LA CONSOMMATION LICITE DE CONTENUS CULTURELS OU SPORTIFS DÉMATÉRIALISÉS
 
 ### Le prix reste le principal frein à la consommation de contenus culturels ou sportifs dématérialisés.
 
@@ -1376,7 +1388,8 @@ Je ne connais pas de sites légaux
 ↗/↘Evolutions significatives à 95 % avec la vague précédente
 
 <!-- p. 17 -->
-<!-- entete-page: ENSEIGNEMENTS CLÉS -->
+
+ENSEIGNEMENTS CLÉS
 
 - 90 % des internautes Français, soit 47,6 millions, ont consommé au moins un contenu culturel ou sportif dématérialisé en 2026, en hausse de 21 pts par rapport à 2014. Les séries, les podcasts et les logiciels ont vu leur consommation diminuer en 2026.
 

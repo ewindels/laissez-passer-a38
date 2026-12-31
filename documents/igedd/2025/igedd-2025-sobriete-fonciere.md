@@ -2088,7 +2088,9 @@ L’étude montre ensuite que, à l’échelle nationale, les recettes fiscales 
 [^17]: 17 6,6 % si on ajoute les locaux construits dans des tissus urbains discontinus.
 
 <!-- p. 74 -->
-<!-- entete-page: 20 Figure 3 : Part de la taxe foncière sur les propriétés bâties provenant de l’artificialisation en 2022 Annexe I -->
+<!-- entete-page: Annexe I 20 -->
+
+Figure 3 : Part de la taxe foncière sur les propriétés bâties provenant de l’artificialisation en 2022
 
 Source : Les recettes fiscales de l’artificialisation avant le ZAN (2011-2021) : quelles retombées et quelles inégalités entre territoires territoriaux ?
 
@@ -2157,9 +2159,11 @@ Parmi les outils fiscaux relevant du périmètre de la mission (cf. tableau 8), 
 [^25]: 25 Cantuarias-Villessuzanne, C., Audrain-Demey, G., Gillet, L., Guémar, C., Pineau, R., & Maleyre, I. (2021). La structure de la fiscalité immobilière et foncière : effets sur l’étalement urbain et l’artificialisation des sols. Dans C. Cantuarias-Villessuzanne (dir.), Investissement immobilier et objectif « zéro artificialisation nette ». Mis en ligne le 06 février 2023, Cahiers ESPI2R, consulté le 13 juin 2025. URL : https://www.cahiers-espi2r.fr/1006.
 
 <!-- p. 77 -->
-<!-- entete-page: groupements à fiscalité propre) pour les prélèvements obligatoires étudiés par la mission Tableau 8 : Produits perçus en 2023 par le bloc communal (communes, syndicats et Annexe I 23 -->
+<!-- entete-page: Annexe I 23 -->
 
 <!-- tableau id=p077-t101 pages=77 -->
+- **Titre** : Tableau 8 : Produits perçus en 2023 par le bloc communal (communes, syndicats et groupements à fiscalité propre) pour les prélèvements obligatoires étudiés par la mission
+
 | Nom du prélèvement obligatoire | Montant (en M€) |
 | --- | --- |
 | Taxes liées à la détention (propriété ou occupation) | 65 335 |
@@ -2227,7 +2231,9 @@ Source : Les collectivités locales en chiffres 2009 – 2024.
 [^26]: 26 Rapport de l’expertise scientifique collective, INRA/IFSTTAR, décembre 2017, pages 150 et suivantes.
 
 <!-- p. 79 -->
-<!-- entete-page: communal (communes, syndicats et groupements à fiscalité propre) en k€ constants 2023 Graphique 17 : Évolution des recettes de TFPNB entre 2009 et 2023 pour le bloc Annexe I 25 -->
+<!-- entete-page: Annexe I 25 -->
+
+Graphique 17 : Évolution des recettes de TFPNB entre 2009 et 2023 pour le bloc communal (communes, syndicats et groupements à fiscalité propre) en k€ constants 2023
 
 1 300
 
@@ -2389,7 +2395,9 @@ Même si les preuves de cet effet sont fragiles compte-tenu des écarts importan
 [^35]: 35 Ibid.
 
 <!-- p. 83 -->
-<!-- entete-page: Graphique 20 : Part des recettes de taxe foncière sur les propriétés non bâties dans les recettes totales de la commune, en fonction de son pourcentage d’artificialisation Annexe I 29 -->
+<!-- entete-page: Annexe I 29 -->
+
+Graphique 20 : Part des recettes de taxe foncière sur les propriétés non bâties dans les recettes totales de la commune, en fonction de son pourcentage d’artificialisation
 
 70 %
 
@@ -2578,7 +2586,9 @@ De plus, l'augmentation du nombre d'avis cumulé de TLV et de THLV entre 2023 et
 [^45]: 45 « La lutte contre les logements vacants dans le parc privé », Cour des Comptes, 7 mars 2025.
 
 <!-- p. 86 -->
-<!-- entete-page: 32 Graphique 22 : Montants de TLV et de THLV en 2023 et 2024 Annexe I -->
+<!-- entete-page: Annexe I 32 -->
+
+Graphique 22 : Montants de TLV et de THLV en 2023 et 2024
 
 2023
 
@@ -2854,7 +2864,9 @@ En 2023, la Tascom a généré 935 M€ pour le bloc communal (communes, syndica
 [^52]: 52 L'article 77 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010 affecte, depuis le 1er janvier 2011, la TASCOM à la commune sur le territoire de laquelle est situé l’établissement imposable.
 
 <!-- p. 92 -->
-<!-- entete-page: 38 communal (communes, syndicats et groupements à fiscalité propre) en k€ constants 2023 Graphique 27 : Évolution des recettes de Tascom entre 2009 et 2023 pour le bloc Annexe I -->
+<!-- entete-page: Annexe I 38 -->
+
+Graphique 27 : Évolution des recettes de Tascom entre 2009 et 2023 pour le bloc communal (communes, syndicats et groupements à fiscalité propre) en k€ constants 2023
 
 1 200
 
@@ -2889,9 +2901,11 @@ En 2016, 54 collectivités avaient instauré la TFC pour 417 locaux imposés et 
 [^54]: 54 Cerema, La taxe sur les friches commerciales ; fiche-outil de novembre 2020.
 
 <!-- p. 93 -->
-<!-- entete-page: Tableau 9 : Nombre de communes ayant mis en place la TFC en 2023, par niveau de densité Insee Annexe I 39 -->
+<!-- entete-page: Annexe I 39 -->
 
 <!-- tableau id=p093-t101 pages=93 -->
+- **Titre** : Tableau 9 : Nombre de communes ayant mis en place la TFC en 2023, par niveau de densité Insee
+
 | Niveau de densité Insee | Nombre de communes | Montant perçu (en €) |
 | --- | --- | --- |
 | Grands centres urbains | 137 | 3 602 008 |
@@ -2951,7 +2965,9 @@ Le rapport récent relatif à la stratégie nationale biodiversité estime que l
 Pour mémoire, l’activité de vente du commerce de détail est principalement (à hauteur de 67 %) localisée en périphérie des villes, sur les zones en extension urbaine (cf. graphique 29).
 
 <!-- p. 94 -->
-<!-- entete-page: 40 Graphique 29 : Répartition des ventes du commerce, par lieux de vente, en 2024 Annexe I -->
+<!-- entete-page: Annexe I 40 -->
+
+Graphique 29 : Répartition des ventes du commerce, par lieux de vente, en 2024
 
 Source : Pascal Madry, Catherine Sabbah, City Linked – « Le commerce dans tous ses étals ».
 
@@ -3758,7 +3774,9 @@ La surface créée par projet est également plus importante en zone tendue8 (72
 [^8]: 8 Le zonage « ABC » classe les communes en fonction du niveau de tension sur le marché du logement (cf. Annexe I).
 
 <!-- p. 125 -->
-<!-- entete-page: Graphique 2 : Surface moyenne créée par permis de construire délivré en 2023 (en m2 par projet), par niveau de densité Insee Annexe II 13 -->
+<!-- entete-page: Annexe II 13 -->
+
+Graphique 2 : Surface moyenne créée par permis de construire délivré en 2023 (en m2 par projet), par niveau de densité Insee
 
 794
 
@@ -4155,7 +4173,11 @@ Tableau 8 : Dépenses et déficits moyens par hectare pour les 129 projets laur�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: Graphique 6 : Montant de dépenses moyen par hectare (en € / ha) des 129 projets lauréats du Annexe II fonds friche 23 -->
+<!-- entete-page: Annexe II -->
+
+Graphique 6 : Montant de dépenses moyen par hectare (en € / ha) des 129 projets lauréats du fonds friche
+
+- 23 -
 
 3,3 M€
 
@@ -4481,9 +4503,11 @@ Les concours de l’État en faveur des collectivités territoriales (65,9 Md€
 - d’autres concours financiers qui ne sont pas étudiés dans la présente annexe.
 
 <!-- p. 146 -->
-<!-- entete-page: Tableau 1 : Concours de l’État en faveur des collectivités territoriales – autorisations d’engagement votées en loi de finances initiale pour 2024 (en Md€) Annexe III 2 -->
+<!-- entete-page: Annexe III 2 -->
 
 <!-- tableau id=p146-t101 pages=146 -->
+- **Titre** : Tableau 1 : Concours de l’État en faveur des collectivités territoriales – autorisations d’engagement votées en loi de finances initiale pour 2024 (en Md€)
+
 | Catégorie | Nom | AE 2024 (en Md€) | Part dans le total (en %) |
 | --- | --- | --- | --- |
 | Concours financiers rentrant dans le périmètre de l’article 14 loi de programmation des finances publiques (LPFP) pour 2023-2027 |  |  |  |
@@ -4905,7 +4929,9 @@ couvertes par un SRADDET. Le plafond hors PENE de consommation pour ces dernièr
 [^4]: 4 On parle de PLUi « sectoriel » lorsque celui-ci ne couvre qu’une partie du territoire d’un établissement public de coopération intercommunale (EPCI).
 
 <!-- p. 163 -->
-<!-- entete-page: Graphique 1 : Calendrier de mise à jour des schémas de planification prévu par la loi Annexe IV 3 -->
+<!-- entete-page: Annexe IV 3 -->
+
+Graphique 1 : Calendrier de mise à jour des schémas de planification prévu par la loi
 
 Source : Article 194 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (dite « Loi Climat et résilience ») modifié par la loi n° 2021-630 du 20 juillet 2023.
 
@@ -4925,7 +4951,9 @@ Source : Article 194 de la loi n° 2021-1104 du 22 août 2021 portant lutte cont
 [^5]: 5 L’adoption désigne la décision politique de validation du schéma par le conseil régional ; elle précède l’étape administrative d’approbation du schéma par le préfet de région, qui lui confère une valeur prescriptive.
 
 <!-- p. 164 -->
-<!-- entete-page: 4 Graphique 2 : État d’avancement de la planification régionale (hors outre-mer) à fin juin 2025 Annexe IV -->
+<!-- entete-page: Annexe IV 4 -->
+
+Graphique 2 : État d’avancement de la planification régionale (hors outre-mer) à fin juin 2025
 
 Source : Mission d’après données DHUP.
 
@@ -5001,9 +5029,11 @@ Selon la Fédération des SCoT, le travail de révision des schémas a conduit l
 [^11]: 11 L’enquête menée par la Fédération des SCoT est susceptible de présenter un biais haussier (les EPCI ayant répondu étant a priori davantage engagés dans la démarche de prise en compte du ZAN) ; l’enquête menée auprès des services déconcentrés de l’Etat est quant à elle susceptible de présenter un biais baisser (les services déconcentrés étant a priori plus exigeants dans la qualification des SCoT qui intègrent ou sont en cours d’intégration du ZAN).
 
 <!-- p. 167 -->
-<!-- entete-page: Tableau 1 : État d’avancement de l’intégration de la trajectoire de sobriété foncière dans les SCoT à fin avril 2025 selon l’enquête menée par la Fédération des SCoT Annexe IV 7 -->
+<!-- entete-page: Annexe IV 7 -->
 
 <!-- tableau id=p167-t101 pages=167 -->
+- **Titre** : Tableau 1 : État d’avancement de l’intégration de la trajectoire de sobriété foncière dans les SCoT à fin avril 2025 selon l’enquête menée par la Fédération des SCoT
+
 | État d'avancement de l'intégration de la trajectoire de sobriété foncière | Nombre de SCoT | Part dans le total des réponses |
 | --- | --- | --- |
 | Intégration effective ou en cours | 210 | 69 % |
@@ -5039,7 +5069,9 @@ L’ensemble du territoire n’est cependant pas couvert par un SCoT. À fin 202
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 8 Graphique 3 : Couverture des communes par un schéma de cohérence territoriale (SCoT) au 31 décembre 2024 Annexe IV -->
+<!-- entete-page: Annexe IV 8 -->
+
+Graphique 3 : Couverture des communes par un schéma de cohérence territoriale (SCoT) au 31 décembre 2024
 
 Source : DHUP, données SuDocUH au 31 décembre 2024.
 
@@ -5104,9 +5136,11 @@ Source : DHUP ; données SuDocUH au 31 décembre 2024.
 [^15]: 15 Le règlement national d’urbanisme (RNU), défini aux articles R. 111-1 à R 111-53 du code de l’urbanisme, est le cadre juridique qui s’applique de manière supplétive dans les communes non couvertes par un document d’urbanisme (PLU, PLUi, carte communale ou plan d’occupation des sols) ; il encadre notamment l’implantation, la desserte, l’aspect et la préservation des constructions.
 
 <!-- p. 171 -->
-<!-- entete-page: Tableau 3 : Couverture des communes par un plan local d’urbanisme (PLU) ou un PLU intercommunal (PLUi) Annexe IV 11 -->
+<!-- entete-page: Annexe IV 11 -->
 
 <!-- tableau id=p171-t101 pages=171 -->
+- **Titre** : Tableau 3 : Couverture des communes par un plan local d’urbanisme (PLU) ou un PLU intercommunal (PLUi)
+
 | Documents opposables | Nombre de communes | % % communes | Population | % population | Superficie (km2) | % superficie |
 | --- | --- | --- | --- | --- | --- | --- |
 | PLUi | 14 147 | 40 % | 39 917 552 | 58 % | 234 910 | 35 % |
@@ -5215,7 +5249,9 @@ Le budget de l’État, via le programme 135 « urbanisme, territoires et améli
 [^19]: 19 Projet annuel de performance du programme 135« urbanisme, territoires et amélioration de l’habitat », 2025.
 
 <!-- p. 175 -->
-<!-- entete-page: Graphique 6 : Couverture territoriale des agences d’urbanisme en 2024 Annexe IV 15 -->
+<!-- entete-page: Annexe IV 15 -->
+
+Graphique 6 : Couverture territoriale des agences d’urbanisme en 2024
 
 Source : Rapport d’activité de la Fédération nationale des agences d’urbanisme, mars 2025.
 
@@ -5230,7 +5266,9 @@ Ils sont à la disposition des collectivités et des administrations publiques q
 [^21]: 21 Articles 6 à 8 de la loi 77-2 du 3 janvier 1977 sur l’architecture.
 
 <!-- p. 176 -->
-<!-- entete-page: 16 Graphique 7 : Couverture territoriale des CAUE en 2025 Annexe IV -->
+<!-- entete-page: Annexe IV 16 -->
+
+Graphique 7 : Couverture territoriale des CAUE en 2025
 
 Source : Fédération nationale des CAUE (FNCAUE).
 
@@ -5278,7 +5316,9 @@ Le PNR peut se voir déléguer par le département son droit de préemption dans
 [^23]: 23 Cf. articles L. 333-1 à 4 et L. 335-1 du code de l’environnement.
 
 <!-- p. 178 -->
-<!-- entete-page: 18 Graphique 8 : Couverture territoriale des PNR en 2025 Annexe IV -->
+<!-- entete-page: Annexe IV 18 -->
+
+Graphique 8 : Couverture territoriale des PNR en 2025
 
 Source : Fédération des parc naturels régionaux (FPNR).
 
@@ -5316,7 +5356,9 @@ Ce rythme de consommation relève toutefois davantage de choix urbanistiques que
 [^25]: 25 Loi n° 2023-630 du 20 juillet 2023 visant à faciliter la mise en œuvre des objectifs de lutte contre l'artificialisation des sols et à renforcer l'accompagnement des élus locaux.
 
 <!-- p. 180 -->
-<!-- entete-page: 20 Graphique 9 : Évolution de la consommation annuelle d’ENAF sur le territoire hexagonal entre 2009 et 2023 (en ha), par niveau de densité Insee Annexe IV -->
+<!-- entete-page: Annexe IV 20 -->
+
+Graphique 9 : Évolution de la consommation annuelle d’ENAF sur le territoire hexagonal entre 2009 et 2023 (en ha), par niveau de densité Insee
 
 30 000
 
@@ -5400,7 +5442,9 @@ La TSE constitue la deuxième ressource financière des EPF (23 % pour les EPFE 
 La couverture de la France métropolitaine par les établissements publics fonciers est incomplète (cf. graphique 10), notamment dans les régions Centre-Val de Loire et Bourgogne-Franche-Comté mais après des extensions récentes de périmètres (EPF de Grand-Est en 2020, EPF de Hauts-de-France en 2021), près de 95 % de la population française vit dans un territoire couvert par un établissement public foncier, qu’il soit d’Etat ou local.
 
 <!-- p. 182 -->
-<!-- entete-page: 22 Graphique 10 : Cartographie de la couverture des EPFE et des EPFL (octobre 2024) Annexe IV -->
+<!-- entete-page: Annexe IV 22 -->
+
+Graphique 10 : Cartographie de la couverture des EPFE et des EPFL (octobre 2024)
 
 Source : DHUP.
 
