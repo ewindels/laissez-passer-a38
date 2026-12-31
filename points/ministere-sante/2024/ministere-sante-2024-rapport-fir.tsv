@@ -1,0 +1,19 @@
+lieu	position	valeur	facteur	tags
+p064-t306	*			etape:execution exercice:2024 financeur:fonds-d-intervention-regional unite:euro
+p064-t306	*:3			grandeur:ae
+p064-t306	*:4			grandeur:cp
+p064-t306	161:*			dispositif:praticien-territorial-de-medecine-generale
+p064-t306	164:*			dispositif:praticien-territorial-de-medecine-ambulatoire
+p064-t306	165:*			dispositif:praticien-territorial-medical-de-remplacement
+p064-t306	166:*			dispositif:quatre-cents-medecins
+p064-t306	168:*			dispositif:contrat-de-debut-d-exercice
+p064-t306	161:3	300000	1000000	
+p064-t306	161:4	400000	1000000	
+p064-t306	164:3	0	1000000	
+p064-t306	164:4	0	1000000	
+p064-t306	165:3	1200000	1000000	
+p064-t306	165:4	1200000	1000000	
+p064-t306	166:3	3000000	1000000	
+p064-t306	166:4	2300000	1000000	
+p064-t306	168:3	1800000	1000000	
+p064-t306	168:4	1700000	1000000	

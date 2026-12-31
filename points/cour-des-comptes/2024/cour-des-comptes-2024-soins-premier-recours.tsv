@@ -1,0 +1,13 @@
+lieu	position	valeur	facteur	tags
+p165	*			statut:realisation
+p165	(CAIM, [196] en 2017)	196		dispositif:contrat-d-aide-a-l-installation-des-medecins exercice:2017 grandeur:contrats unite:nombre
+p165	(CSTM, [35] en 2017)	35		dispositif:contrat-de-solidarite-territoriale-pour-les-medecins exercice:2017 grandeur:contrats unite:nombre
+p165	(Coscom, [261] en 2017)	261		dispositif:contrat-de-stabilisation-et-de-coordination-des-medecins exercice:2017 grandeur:contrats unite:nombre
+p165	(Cotram, [16] en 2017)	16		dispositif:contrat-de-transition-pour-les-medecins exercice:2017 grandeur:contrats unite:nombre
+p165	Il y avait [1 713] contrats d’aide	1713		dispositif:contrat-d-aide-a-l-installation-des-medecins exercice:2020 grandeur:contrats mois:decembre unite:nombre
+p165	[124] contrats de solidarité territoriale	124		dispositif:contrat-de-solidarite-territoriale-pour-les-medecins exercice:2020 grandeur:contrats mois:decembre unite:nombre
+p165	[2 676] contrats de stabilisation	2676		dispositif:contrat-de-stabilisation-et-de-coordination-des-medecins exercice:2020 grandeur:contrats mois:decembre unite:nombre
+p165	[31,6 M€] pour les médecins ;	31600000	1000000	categorie-sociale:medecins-liberaux dispositif:aides-demographiques-de-l-assurance-maladie exercice:2020 grandeur:depense unite:euro
+p165	[99] contrats de transition	99		dispositif:contrat-de-transition-pour-les-medecins exercice:2020 grandeur:contrats mois:decembre unite:nombre
+p165	montant total d’aides de [28,7 M€] intégrant	28700000	1000000	categorie-sociale:medecins-liberaux dispositif:aides-demographiques-de-l-assurance-maladie exercice:2020 grandeur:depense mois:decembre unite:euro
+p165	zone sous-dense, [4 600] environ bénéficiaient d’un contrat conventionnel	4600		categorie-sociale:medecins-liberaux dispositif:aides-demographiques-de-l-assurance-maladie exercice:2020 grandeur:beneficiaires mois:decembre unite:personne

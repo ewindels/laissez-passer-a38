@@ -1,0 +1,19 @@
+lieu	position	valeur	facteur	tags
+p066-t110	*			etape:execution exercice:2019 financeur:fonds-d-intervention-regional unite:euro
+p066-t110	*:3			grandeur:ae
+p066-t110	*:4			grandeur:cp
+p066-t110	142:*			dispositif:praticien-territorial-de-medecine-generale
+p066-t110	147:*			dispositif:praticien-territorial-de-medecine-ambulatoire
+p066-t110	148:*			dispositif:praticien-isole-a-activite-saisonniere
+p066-t110	149:*			dispositif:praticien-territorial-medical-de-remplacement
+p066-t110	150:*			dispositif:quatre-cents-medecins
+p066-t110	142:3	2330000	1000000	
+p066-t110	142:4	1880000	1000000	
+p066-t110	147:3	210000	1000000	
+p066-t110	147:4	140000	1000000	
+p066-t110	148:3	900000	1000000	
+p066-t110	148:4	40000	1000000	
+p066-t110	149:3	110000	1000000	
+p066-t110	149:4	40000	1000000	
+p066-t110	150:3	1470000	1000000	
+p066-t110	150:4	570000	1000000	

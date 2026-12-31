@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+p076-t104	*			dispositif:praticien-territorial-de-medecine-generale financeur:fonds-d-intervention-regional unite:euro
+p076-t104	13:2	2162723		exercice:2015 grandeur:depense statut:realisation
+p076-t104	13:3	2241231		exercice:2016 grandeur:depense statut:realisation
+p076-t104	13:4	2468699		etape:execution exercice:2017 grandeur:ae
+p076-t104	13:5	2494325		etape:execution exercice:2017 grandeur:cp

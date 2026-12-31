@@ -396,6 +396,23 @@ valeurs:
     nom: Contrat de début d'exercice (CDE)
   praticien-territorial-de-medecine-generale:
     nom: Praticien territorial de médecine générale (PTMG)
+  praticien-territorial-de-medecine-ambulatoire:
+    nom: Praticien territorial de médecine ambulatoire (PTMA)
+  praticien-territorial-medical-de-remplacement:
+    nom: Praticien territorial médical de remplacement (PTMR)
+  praticien-isole-a-activite-saisonniere:
+    nom: Praticien isolé à activité saisonnière (PIAS)
+  cesp-et-praticiens-territoriaux:
+    nom: Contrats d'engagement de service public, de praticien territorial et de praticien isolé
+    # les trois dispositifs de l'État en 2013-2015 : CESP, PTMG et PTMA, PIAS ; `aides-de-l-etat-a-l-installation` ne
+    # compte pas le CESP
+  option-demographie:
+    nom: Option démographie de la convention médicale de 2011
+    # l'aide de l'assurance maladie aux médecins des zones déficitaires, de 2012 à 2016 ; les contrats Caim, Coscom,
+    # Cotram et CSTM l'ont remplacée
+  majoration-des-honoraires-en-zone-deficitaire:
+    nom: Majoration de 20 % des honoraires en zone déficitaire (avenant n° 20 de 2007)
+    # l'aide de l'assurance maladie qui a précédé l'option démographie
   quatre-cents-medecins:
     nom: Dispositif « 400 médecins »
   exoneration-de-cotisations-des-medecins-en-zone-sous-dense:

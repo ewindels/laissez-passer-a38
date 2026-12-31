@@ -1,0 +1,19 @@
+lieu	position	valeur	facteur	tags
+p084-t256	*			etape:execution exercice:2020 financeur:fonds-d-intervention-regional unite:euro
+p084-t256	*:3			grandeur:ae
+p084-t256	*:4			grandeur:cp
+p084-t256	130:*			dispositif:praticien-territorial-de-medecine-generale
+p084-t256	134:*			dispositif:praticien-territorial-de-medecine-ambulatoire
+p084-t256	135:*			dispositif:praticien-isole-a-activite-saisonniere
+p084-t256	136:*			dispositif:praticien-territorial-medical-de-remplacement
+p084-t256	137:*			dispositif:quatre-cents-medecins
+p084-t256	130:3	2400000	1000000	
+p084-t256	130:4	2400000	1000000	
+p084-t256	134:3	200000	1000000	
+p084-t256	134:4	200000	1000000	
+p084-t256	135:3	20000	1000000	
+p084-t256	135:4	20000	1000000	
+p084-t256	136:3	1100000	1000000	
+p084-t256	136:4	1100000	1000000	
+p084-t256	137:3	1100000	1000000	
+p084-t256	137:4	1100000	1000000	

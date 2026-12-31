@@ -1,6 +1,6 @@
 lieu	position	valeur	facteur	tags
-*	*			exercice:2023 statut:realisation
-p021-t453	*			categorie-sociale:medecins-liberaux
+p020	A la même date, [1 800] de ces contrats donnaient encore lieu	1800		dispositif:contrat-d-engagement-de-service-public exercice:2022 formation:medecine grandeur:beneficiaires mois:decembre statut:realisation unite:personne
+p021-t453	*			categorie-sociale:medecins-liberaux exercice:2023 statut:realisation
 p021-t453	*:1			grandeur:depense unite:euro
 p021-t453	*:2			grandeur:beneficiaires unite:personne
 p021-t453	*:3			grandeur:cout unite:euro
@@ -29,7 +29,7 @@ p021-t453	7:3	31200000	1000000
 p021-t453	7:4	8955		grandeur:beneficiaires unite:personne
 p021-t453	8:1	89500000	1000000	
 p021-t453	8:3	31200000	1000000	
-p024-t298	*			categorie-sociale:medecins-liberaux
+p024-t298	*			categorie-sociale:medecins-liberaux exercice:2023 statut:realisation
 p024-t298	*:1			grandeur:cout unite:euro
 p024-t298	*:2			grandeur:beneficiaires unite:personne
 p024-t298	0:*			dispositif:exoneration-de-benefices-zrr
@@ -45,7 +45,7 @@ p024-t298	2:2	377
 p024-t298	3:1	700000	1000000	
 p024-t298	3:2	1600		
 p024-t298	4:1	82900000	1000000	dispositif:aides-des-zones-economiques
-p027-t163	*			categorie-sociale:medecins-liberaux
+p027-t163	*			categorie-sociale:medecins-liberaux exercice:2023 statut:realisation
 p027-t163	*:1			grandeur:depense unite:euro
 p027-t163	*:2			grandeur:beneficiaires unite:personne
 p027-t163	*:3			grandeur:cout unite:euro
@@ -72,7 +72,7 @@ p027-t163	5:6	377
 p027-t163	6:1	65500000	1000000	dispositif:aides-des-zones-sanitaires-aux-medecins-installes
 p027-t163	6:3	31200000	1000000	dispositif:aides-des-zones-sanitaires
 p027-t163	6:5	82200000	1000000	dispositif:exonerations-de-benefices-zonees
-p028-t478	*			categorie-sociale:medecins-liberaux
+p028-t478	*			categorie-sociale:medecins-liberaux exercice:2023 statut:realisation
 p028-t478	*:1			dispositif:exoneration-fiscale-pdsa
 p028-t478	*:2			dispositif:exoneration-de-benefices-zrr
 p028-t478	*:3			dispositif:exoneration-de-benefices-zfu
@@ -92,7 +92,7 @@ p028-t478	2:1	3487
 p028-t478	2:2	20026		
 p028-t478	2:3	11329		
 p028-t478	2:4	15371		
-p029-t647	*			calcul:part categorie-sociale:medecins-non-generalistes
+p029-t647	*			calcul:part categorie-sociale:medecins-non-generalistes exercice:2023 statut:realisation
 p029-t647	*:1			grandeur:depense
 p029-t647	*:2			grandeur:beneficiaires
 p029-t647	0:*			dispositif:aides-demographiques-de-l-assurance-maladie
@@ -107,7 +107,7 @@ p029-t647	2:1	19.8
 p029-t647	2:2	14.9		
 p029-t647	3:1	48		
 p029-t647	3:2	47		
-p038-t149	*			categorie-sociale:medecins-liberaux unite:euro
+p038-t149	*			categorie-sociale:medecins-liberaux exercice:2023 statut:realisation unite:euro
 p038-t149	*:1			population:10-pour-cent-les-plus-aides
 p038-t149	*:2			population:20-pour-cent-les-plus-aides
 p038-t149	0:*			dispositif:aides-demographiques-et-reductions-d-impot grandeur:depense
@@ -134,7 +134,7 @@ p038-t149	6:1	4400000	1000000
 p038-t149	6:2	11700000	1000000	
 p038-t149	7:1	2900000	1000000	
 p038-t149	7:2	5600000	1000000	
-p038-t520	*			population:20-pour-cent-les-plus-aides
+p038-t520	*			exercice:2023 population:20-pour-cent-les-plus-aides statut:realisation
 p038-t520	*:1			categorie-sociale:medecins-generalistes-liberaux
 p038-t520	*:2			categorie-sociale:medecins-non-generalistes
 p038-t520	*:3			calcul:part categorie-sociale:medecins-generalistes-liberaux
@@ -179,12 +179,20 @@ p038-t520	7:1	5200000	1000000	grandeur:cout unite:euro
 p038-t520	7:2	400000	1000000	grandeur:cout unite:euro
 p038-t520	7:3	92.6		grandeur:depense
 p038-t520	7:4	7.4		grandeur:depense
-p093-t217	*			categorie-sociale:medecins-liberaux grandeur:depense unite:euro
+p062	*			categorie-sociale:medecins-liberaux dispositif:contrat-d-aide-a-l-installation-des-medecins grandeur:depense unite:euro
+p062	de [37 M€]127 en 2023	37000000	1000000	exercice:2023 statut:realisation
+p062	puis de [60 M€] en 2024	60000000	1000000	exercice:2024 statut:realisation
+p062	ramené à [19 M€] en 2026	19000000	1000000	edition:2025 exercice:2026 publication:rapport statut:prevision
+p093	*			categorie-sociale:medecins-liberaux dispositif:exoneration-de-cotisations-des-medecins-en-zone-sous-dense periode:2020-2024 statut:realisation
+p093	seuls [349] praticiens ont bénéficié	349		grandeur:beneficiaires unite:personne
+p093	s’est élevé à [4,2 M€]	4200000	1000000	grandeur:depense unite:euro
+p093-t217	*			categorie-sociale:medecins-liberaux exercice:2023 grandeur:depense statut:realisation unite:euro
 p093-t217	0:1	500000	1000000	dispositif:praticien-territorial-de-medecine-generale
 p093-t217	0:2	2700000	1000000	dispositif:contrat-de-debut-d-exercice
 p093-t217	0:3	800000	1000000	dispositif:exoneration-de-cotisations-des-medecins-en-zone-sous-dense
 p093-t217	0:4	2800000	1000000	dispositif:quatre-cents-medecins
 p093-t217	0:5	6800000	1000000	dispositif:aides-de-l-etat-a-l-installation
+p103-t490	*			exercice:2023 statut:realisation
 p103-t490	*:1			grandeur:beneficiaires unite:entreprise
 p103-t490	*:2			categorie-sociale:medecins-liberaux grandeur:beneficiaires unite:personne
 p103-t490	*:3			calcul:part categorie-sociale:medecins-liberaux grandeur:beneficiaires
