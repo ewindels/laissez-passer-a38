@@ -1,5 +1,44 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:travail-et-emploi
+p028-t178	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p028-t178	*:2			edition:2024 exercice:2021 statut:realisation
+p028-t178	*:3			edition:2024 exercice:2022 statut:realisation
+p028-t178	*:4			edition:2023 exercice:2023 statut:objectif
+p028-t178	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-donnees-administratives
+p028-t178	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-donnees-administratives
+p028-t178	2:*			indicateur:taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-donnees-administratives
+p028-t178	3:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-donnees-administratives
+p028-t178	4:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-donnees-administratives
+p028-t178	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-administratives
+p028-t178	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-donnees-administratives
+p028-t178	7:*			indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-donnees-administratives
+p028-t178	8:*			indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-administratives
+p028-t178	0:2	8.1		
+p028-t178	0:3	9.1		
+p028-t178	0:4	8.9		
+p028-t178	1:2	31		
+p028-t178	1:3	37		
+p028-t178	2:2	6.6		
+p028-t178	2:3	7.4		
+p028-t178	2:4	7.2		
+p028-t178	3:2	2.8		
+p028-t178	3:3	3.7		
+p028-t178	3:4	3.7		
+p028-t178	4:2	4.8		
+p028-t178	4:3	5.6		
+p028-t178	4:4	5.8		
+p028-t178	5:2	4		
+p028-t178	5:3	4.5		
+p028-t178	5:4	4.3		
+p028-t178	6:2	6.7		
+p028-t178	6:3	7.8		
+p028-t178	6:4	7.6		
+p028-t178	7:2	12.2		
+p028-t178	7:3	13.6		
+p028-t178	7:4	13.1		
+p028-t178	8:2	7.8		
+p028-t178	8:3	8.8		
+p028-t178	8:4	8.6		
 p039-t265	*			budget:budget-general grandeur:ae unite:euro
 p039-t265	*:2			titre:t3
 p039-t265	*:3			titre:t5

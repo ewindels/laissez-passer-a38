@@ -1,6 +1,6 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p011-t407	*			exercice:2009
+*	*			mission:travail-et-emploi
+p011-t407	*			budget:budget-general exercice:2009 unite:euro
 p011-t407	*:3			grandeur:ae
 p011-t407	*:4			grandeur:cp
 p011-t407	21:*			etape:execution
@@ -8,6 +8,7 @@ p011-t407	21:3	13722443125
 p011-t407	21:4	13650698783		
 p011-t407	22:3	13939654998		
 p011-t407	22:4	13892554039		
+p013-t242	*			budget:budget-general unite:euro
 p013-t242	*:2			exercice:2008 grandeur:ae maquette:2009
 p013-t242	*:3			exercice:2009 grandeur:ae
 p013-t242	*:4			exercice:2008 grandeur:cp maquette:2009
@@ -192,7 +193,7 @@ p013-t242	36:2	8993590
 p013-t242	36:3	11304755		
 p013-t242	36:4	7171679		
 p013-t242	36:5	7375023		
-p020-t254	*			exercice:2009 grandeur:ae
+p020-t254	*			budget:budget-general exercice:2009 grandeur:ae unite:euro
 p020-t254	*:3			titre:t3
 p020-t254	*:4			titre:t6
 p020-t254	*:6			etape:lfi fonds-de-concours:inclus
@@ -259,7 +260,7 @@ p020-t254	12:6	5977104824
 p020-t254	16:3	1500572660		
 p020-t254	16:4	4752482948		
 p020-t254	16:5	6253055608		
-p021-t254	*			exercice:2009 grandeur:cp
+p021-t254	*			budget:budget-general exercice:2009 grandeur:cp unite:euro
 p021-t254	*:3			titre:t3
 p021-t254	*:4			titre:t6
 p021-t254	*:6			etape:lfi fonds-de-concours:inclus
@@ -326,7 +327,7 @@ p021-t254	12:6	6030646184
 p021-t254	16:3	1417914580		
 p021-t254	16:4	4764149323		
 p021-t254	16:5	6182063903		
-p022-t255	*			exercice:2008 grandeur:ae maquette:2009
+p022-t255	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 unite:euro
 p022-t255	*:3			titre:t3
 p022-t255	*:4			titre:t6
 p022-t255	*:5			etape:lfi
@@ -393,7 +394,7 @@ p022-t255	12:6	6335109300		etape:lfi fonds-de-concours:inclus
 p022-t255	13:3	1626852093		
 p022-t255	13:4	5004311842		
 p022-t255	13:6	6631163935		
-p022-t530	*			exercice:2008 grandeur:cp maquette:2009
+p022-t530	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 unite:euro
 p022-t530	*:3			titre:t3
 p022-t530	*:4			titre:t6
 p022-t530	*:5			etape:lfi
@@ -460,7 +461,27 @@ p022-t530	12:6	6345349300		etape:lfi fonds-de-concours:inclus
 p022-t530	13:3	1578171672		
 p022-t530	13:4	5068066557		
 p022-t530	13:6	6646238229		
-p044-t221	*			exercice:2009
+p031-t274	*			edition:2009 point-de-vue:citoyen programme:p102 unite:pourcentage
+p031-t274	*:2			exercice:2007 publication:plr statut:realisation
+p031-t274	*:3			exercice:2008 publication:plr statut:realisation
+p031-t274	*:7			exercice:2011 publication:plf statut:objectif
+p031-t274	0:*			indicateur:taux-de-retour-a-l-emploi-durable-des-beneficiaires-du-rmi
+p031-t274	1:*			indicateur:taux-de-retour-a-l-emploi-durable-des-beneficiaires-de-l-ass
+p031-t274	2:*			indicateur:taux-de-retour-a-l-emploi-durable-des-travailleurs-handicapes
+p031-t274	3:*			indicateur:taux-de-retour-a-l-emploi-durable-des-personnes-residant-en-zus
+p031-t274	0:2	1.8		
+p031-t274	0:3	1.8		
+p031-t274	0:7	7		
+p031-t274	1:2	1		
+p031-t274	1:3	0.9		
+p031-t274	1:7	1.5		
+p031-t274	2:2	1.4		
+p031-t274	2:3	1.4		
+p031-t274	2:7	6.5		
+p031-t274	3:2	2.6		
+p031-t274	3:3	2.1		
+p031-t274	3:7	7		
+p044-t221	*			budget:budget-general exercice:2009 unite:euro
 p044-t221	*:4			grandeur:ae titre:hors-t2
 p044-t221	*:5			grandeur:ae
 p044-t221	*:7			grandeur:cp titre:hors-t2
@@ -535,7 +556,7 @@ p044-t221	15:4	6253055608
 p044-t221	15:5	6253055608		
 p044-t221	15:7	6182063903		
 p044-t221	15:8	6182063903		
-p096-t254	*			exercice:2009 grandeur:ae
+p096-t254	*			budget:budget-general exercice:2009 grandeur:ae unite:euro
 p096-t254	*:3			titre:t3
 p096-t254	*:4			titre:t6
 p096-t254	*:6			etape:lfi fonds-de-concours:inclus
@@ -625,7 +646,7 @@ p096-t254	18:6	5254989914
 p096-t254	22:3	10075038		
 p096-t254	22:4	6618597059		
 p096-t254	22:5	6628672097		
-p097-t254	*			exercice:2009 grandeur:cp
+p097-t254	*			budget:budget-general exercice:2009 grandeur:cp unite:euro
 p097-t254	*:3			titre:t3
 p097-t254	*:4			titre:t6
 p097-t254	*:6			etape:lfi fonds-de-concours:inclus
@@ -715,7 +736,7 @@ p097-t254	18:6	5263189914
 p097-t254	22:3	41856600		
 p097-t254	22:4	6555326759		
 p097-t254	22:5	6597183359		
-p098-t255	*			exercice:2008 grandeur:ae maquette:2009
+p098-t255	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 unite:euro
 p098-t255	*:3			titre:t3
 p098-t255	*:4			etape:execution titre:t5
 p098-t255	*:5			titre:t6
@@ -811,7 +832,7 @@ p098-t255	19:3	196982314		etape:execution
 p098-t255	19:4	-4208		
 p098-t255	19:5	5140291851		etape:execution
 p098-t255	19:7	5337269957		etape:execution
-p099-t254	*			exercice:2008 grandeur:cp maquette:2009
+p099-t254	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 unite:euro
 p099-t254	*:3			titre:t3
 p099-t254	*:4			etape:execution titre:t5
 p099-t254	*:5			titre:t6
@@ -907,7 +928,7 @@ p099-t254	19:3	207511722		etape:execution
 p099-t254	19:4	360		
 p099-t254	19:5	5140967580		etape:execution
 p099-t254	19:7	5348479662		etape:execution
-p125-t221	*			exercice:2009
+p125-t221	*			budget:budget-general exercice:2009 unite:euro
 p125-t221	*:4			grandeur:ae titre:hors-t2
 p125-t221	*:5			grandeur:ae
 p125-t221	*:7			grandeur:cp titre:hors-t2
@@ -1012,7 +1033,7 @@ p125-t221	21:4	6628672097
 p125-t221	21:5	6628672097		
 p125-t221	21:7	6597183359		
 p125-t221	21:8	6597183359		
-p172-t254	*			exercice:2009 grandeur:ae
+p172-t254	*			budget:budget-general exercice:2009 grandeur:ae unite:euro
 p172-t254	*:3			titre:t2
 p172-t254	*:4			titre:t3
 p172-t254	*:5			etape:execution titre:t5
@@ -1060,7 +1081,7 @@ p172-t254	11:4	30178795		etape:execution
 p172-t254	11:5	320381		
 p172-t254	11:6	18022967		etape:execution
 p172-t254	11:7	49367701		etape:execution
-p172-t502	*			exercice:2009 grandeur:cp
+p172-t502	*			budget:budget-general exercice:2009 grandeur:cp unite:euro
 p172-t502	*:3			titre:t2
 p172-t502	*:4			titre:t3
 p172-t502	*:5			etape:execution titre:t5
@@ -1107,7 +1128,7 @@ p172-t502	11:4	36732552		etape:execution
 p172-t502	11:5	0		
 p172-t502	11:6	46879724		etape:execution
 p172-t502	11:7	84457834		etape:execution
-p173-t255	*			exercice:2008 grandeur:ae maquette:2009
+p173-t255	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 unite:euro
 p173-t255	*:3			titre:t2
 p173-t255	*:4			titre:t3
 p173-t255	*:5			titre:t6
@@ -1151,7 +1172,7 @@ p173-t255	8:3	3579551
 p173-t255	8:4	51491400		
 p173-t255	8:5	103397235		
 p173-t255	8:7	158468186		
-p173-t464	*			exercice:2008 grandeur:cp maquette:2009
+p173-t464	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 unite:euro
 p173-t464	*:3			titre:t2
 p173-t464	*:4			titre:t3
 p173-t464	*:5			titre:t6
@@ -1195,7 +1216,7 @@ p173-t464	8:3	3579551
 p173-t464	8:4	62258024		
 p173-t464	8:5	51456290		
 p173-t464	8:7	117293865		
-p190-t221	*			exercice:2009
+p190-t221	*			budget:budget-general exercice:2009 unite:euro
 p190-t221	*:3			grandeur:ae titre:t2
 p190-t221	*:4			grandeur:ae titre:hors-t2
 p190-t221	*:5			grandeur:ae
@@ -1250,7 +1271,7 @@ p190-t221	10:5	49367701
 p190-t221	10:6	845558		
 p190-t221	10:7	83612276		
 p190-t221	10:8	84457834		
-p210-t254	*			exercice:2009 grandeur:ae
+p210-t254	*			budget:budget-general exercice:2009 grandeur:ae unite:euro
 p210-t254	*:3			titre:t2
 p210-t254	*:4			titre:t3
 p210-t254	*:5			titre:t5
@@ -1318,7 +1339,7 @@ p210-t254	16:4	187495943
 p210-t254	16:5	14050365		
 p210-t254	16:6	14605742		
 p210-t254	16:7	791347719		
-p211-t254	*			exercice:2009 grandeur:cp
+p211-t254	*			budget:budget-general exercice:2009 grandeur:cp unite:euro
 p211-t254	*:3			titre:t2
 p211-t254	*:4			titre:t3
 p211-t254	*:5			titre:t5
@@ -1386,7 +1407,7 @@ p211-t254	16:4	180125384
 p211-t254	16:5	14784078		
 p211-t254	16:6	16888556		
 p211-t254	16:7	786993687		
-p212-t255	*			exercice:2008 grandeur:ae maquette:2009
+p212-t255	*			budget:budget-general exercice:2008 grandeur:ae maquette:2009 unite:euro
 p212-t255	*:3			titre:t2
 p212-t255	*:4			titre:t3
 p212-t255	*:5			titre:t5
@@ -1456,7 +1477,7 @@ p212-t255	13:4	187176431
 p212-t255	13:5	12425052		
 p212-t255	13:6	8164052		
 p212-t255	13:8	735527991		
-p212-t530	*			exercice:2008 grandeur:cp maquette:2009
+p212-t530	*			budget:budget-general exercice:2008 grandeur:cp maquette:2009 unite:euro
 p212-t530	*:3			titre:t2
 p212-t530	*:4			titre:t3
 p212-t530	*:5			titre:t5
@@ -1526,7 +1547,7 @@ p212-t530	13:4	181974475
 p212-t530	13:5	10064213		
 p212-t530	13:6	9502982		
 p212-t530	13:8	729304126		
-p225-t221	*			exercice:2009
+p225-t221	*			budget:budget-general exercice:2009 unite:euro
 p225-t221	*:3			grandeur:ae titre:t2
 p225-t221	*:4			grandeur:ae titre:hors-t2
 p225-t221	*:5			grandeur:ae

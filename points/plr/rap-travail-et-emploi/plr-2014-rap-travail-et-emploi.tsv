@@ -1,6 +1,6 @@
 lieu	position	valeur	facteur	tags
-*	*			budget:budget-general mission:travail-et-emploi unite:euro
-p012-t316	*			exercice:2014
+*	*			mission:travail-et-emploi
+p012-t316	*			budget:budget-general exercice:2014 unite:euro
 p012-t316	*:1			grandeur:ae
 p012-t316	*:2			grandeur:cp
 p012-t316	26:*			etape:execution
@@ -8,6 +8,7 @@ p012-t316	26:1	11648657755
 p012-t316	26:2	10673971206		
 p012-t316	27:1	11851480067		
 p012-t316	27:2	11013981030		
+p013-t231	*			budget:budget-general unite:euro
 p013-t231	*:2			exercice:2013 grandeur:ae maquette:2014
 p013-t231	*:3			exercice:2014 grandeur:ae
 p013-t231	*:4			exercice:2013 grandeur:cp maquette:2014
@@ -207,7 +208,51 @@ p013-t231	40:3	150000000
 p013-t231	40:5	150000000		
 p013-t231	41:3	126000000		
 p013-t231	41:5	126000000		
-p033-t255	*			exercice:2014 grandeur:ae
+p022-t308	*			point-de-vue:citoyen programme:p102 unite:pourcentage
+p022-t308	*:2			edition:2014 exercice:2012 publication:plr statut:realisation
+p022-t308	*:3			edition:2014 exercice:2013 publication:plr statut:realisation
+p022-t308	*:4			edition:2014 exercice:2014 publication:plf statut:prevision
+p022-t308	*:5			edition:2015 exercice:2014 publication:plf statut:prevision
+p022-t308	*:6			edition:2014 exercice:2014 publication:plr statut:realisation
+p022-t308	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics
+p022-t308	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics
+p022-t308	2:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa
+p022-t308	3:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans
+p022-t308	4:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-de-l-ass
+p022-t308	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p022-t308	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-zus
+p022-t308	0:2	4.3		
+p022-t308	0:3	3.9		
+p022-t308	0:4	10		
+p022-t308	0:5	4.5		
+p022-t308	0:6	3.7		
+p022-t308	1:2	2.6		
+p022-t308	1:3	2.5		
+p022-t308	1:5	2.7		
+p022-t308	1:6	2.4		
+p022-t308	2:2	3.3		
+p022-t308	2:3	3		
+p022-t308	2:5	3.3		
+p022-t308	2:6	2.7		
+p022-t308	3:2	2.2		
+p022-t308	3:3	2		
+p022-t308	3:5	2.2		
+p022-t308	3:6	1.8		
+p022-t308	4:2	1.2		
+p022-t308	4:3	1.1		
+p022-t308	4:5	1.2		
+p022-t308	4:6	1		
+p022-t308	5:2	1.9		
+p022-t308	5:3	1.7		
+p022-t308	5:4	2.1		
+p022-t308	5:5	1.8		
+p022-t308	5:6	1.6		
+p022-t308	5:7	2.1		edition:2014 exercice:2014 publication:plf statut:objectif
+p022-t308	6:2	3.5		
+p022-t308	6:3	3.1		
+p022-t308	6:5	3.4		
+p022-t308	6:6	3		
+p033-t255	*			budget:budget-general exercice:2014 grandeur:ae unite:euro
 p033-t255	*:2			titre:t3
 p033-t255	*:3			titre:t6
 p033-t255	*:5			etape:lfi fonds-de-concours:inclus
@@ -274,7 +319,7 @@ p033-t255	12:5	7599691577
 p033-t255	16:2	1593151348		
 p033-t255	16:3	6388091092		
 p033-t255	16:4	7981242440		
-p034-t256	*			exercice:2014 grandeur:cp
+p034-t256	*			budget:budget-general exercice:2014 grandeur:cp unite:euro
 p034-t256	*:2			titre:t3
 p034-t256	*:3			titre:t6
 p034-t256	*:5			etape:lfi fonds-de-concours:inclus
@@ -341,7 +386,7 @@ p034-t256	12:5	7273452400
 p034-t256	16:2	1618948807		
 p034-t256	16:3	5574844386		
 p034-t256	16:4	7193793193		
-p035-t255	*			exercice:2013 grandeur:ae maquette:2014
+p035-t255	*			budget:budget-general exercice:2013 grandeur:ae maquette:2014 unite:euro
 p035-t255	*:2			titre:t3
 p035-t255	*:3			titre:t6
 p035-t255	*:4			etape:lfi
@@ -408,7 +453,7 @@ p035-t255	12:5	7868503077		etape:lfi fonds-de-concours:inclus
 p035-t255	13:2	1599736998		
 p035-t255	13:3	6278291063		
 p035-t255	13:5	7878028061		
-p035-t519	*			exercice:2013 grandeur:cp maquette:2014
+p035-t519	*			budget:budget-general exercice:2013 grandeur:cp maquette:2014 unite:euro
 p035-t519	*:2			titre:t3
 p035-t519	*:3			titre:t6
 p035-t519	*:4			etape:lfi
@@ -475,7 +520,7 @@ p035-t519	12:5	5761419330		etape:lfi fonds-de-concours:inclus
 p035-t519	13:2	1639092488		
 p035-t519	13:3	4334502660		
 p035-t519	13:5	5973595148		
-p040-t224	*			exercice:2014
+p040-t224	*			budget:budget-general exercice:2014 unite:euro
 p040-t224	*:3			grandeur:ae titre:hors-t2
 p040-t224	*:4			grandeur:ae
 p040-t224	*:6			grandeur:cp titre:hors-t2
@@ -550,7 +595,7 @@ p040-t224	15:3	7981242440
 p040-t224	15:4	7981242440		
 p040-t224	15:6	7193793193		
 p040-t224	15:7	7193793193		
-p100-t255	*			exercice:2014 grandeur:ae
+p100-t255	*			budget:budget-general exercice:2014 grandeur:ae unite:euro
 p100-t255	*:2			titre:t3
 p100-t255	*:3			titre:t6
 p100-t255	*:5			etape:lfi fonds-de-concours:inclus
@@ -642,7 +687,7 @@ p100-t255	20:5	3672704161
 p100-t255	24:2	43488513		
 p100-t255	24:3	2700425427		
 p100-t255	24:4	2743913940		
-p101-t256	*			exercice:2014 grandeur:cp
+p101-t256	*			budget:budget-general exercice:2014 grandeur:cp unite:euro
 p101-t256	*:2			titre:t3
 p101-t256	*:3			titre:t6
 p101-t256	*:5			etape:lfi fonds-de-concours:inclus
@@ -734,7 +779,7 @@ p101-t256	20:5	2895641221
 p101-t256	24:2	56154764		
 p101-t256	24:3	2496354034		
 p101-t256	24:4	2552508798		
-p102-t255	*			exercice:2013 grandeur:ae maquette:2014
+p102-t255	*			budget:budget-general exercice:2013 grandeur:ae maquette:2014 unite:euro
 p102-t255	*:2			titre:t3
 p102-t255	*:3			titre:t6
 p102-t255	*:4			etape:execution titre:t7
@@ -830,7 +875,7 @@ p102-t255	21:2	60596738		etape:execution
 p102-t255	21:3	3800489385		etape:execution
 p102-t255	21:4	-50000000		
 p102-t255	21:6	3811086123		etape:execution
-p103-t256	*			exercice:2013 grandeur:cp maquette:2014
+p103-t256	*			budget:budget-general exercice:2013 grandeur:cp maquette:2014 unite:euro
 p103-t256	*:2			titre:t3
 p103-t256	*:3			titre:t6
 p103-t256	*:4			etape:execution titre:t7
@@ -926,7 +971,7 @@ p103-t256	21:2	55725085		etape:execution
 p103-t256	21:3	3703255479		etape:execution
 p103-t256	21:4	-50000000		
 p103-t256	21:6	3708980564		etape:execution
-p110-t224	*			exercice:2014
+p110-t224	*			budget:budget-general exercice:2014 unite:euro
 p110-t224	*:3			grandeur:ae titre:hors-t2
 p110-t224	*:4			grandeur:ae
 p110-t224	*:6			grandeur:cp titre:hors-t2
@@ -1031,7 +1076,7 @@ p110-t224	23:3	2743913940
 p110-t224	23:4	2743913940		
 p110-t224	23:6	2552508798		
 p110-t224	23:7	2552508798		
-p160-t255	*			exercice:2014 grandeur:ae
+p160-t255	*			budget:budget-general exercice:2014 grandeur:ae unite:euro
 p160-t255	*:2			titre:t3
 p160-t255	*:3			etape:execution titre:t5
 p160-t255	*:4			titre:t6
@@ -1074,7 +1119,7 @@ p160-t255	12:2	22337796		etape:execution
 p160-t255	12:3	263887		
 p160-t255	12:4	38380870		etape:execution
 p160-t255	12:5	60982553		etape:execution
-p160-t524	*			exercice:2014 grandeur:cp
+p160-t524	*			budget:budget-general exercice:2014 grandeur:cp unite:euro
 p160-t524	*:2			titre:t3
 p160-t524	*:3			etape:execution titre:t5
 p160-t524	*:4			titre:t6
@@ -1117,7 +1162,7 @@ p160-t524	12:2	22799099		etape:execution
 p160-t524	12:3	64990		
 p160-t524	12:4	37422325		etape:execution
 p160-t524	12:5	60286414		etape:execution
-p161-t255	*			exercice:2013 grandeur:ae maquette:2014
+p161-t255	*			budget:budget-general exercice:2013 grandeur:ae maquette:2014 unite:euro
 p161-t255	*:2			titre:t3
 p161-t255	*:3			etape:execution titre:t5
 p161-t255	*:4			titre:t6
@@ -1160,7 +1205,7 @@ p161-t255	8:2	21575327		etape:execution
 p161-t255	8:3	179894		
 p161-t255	8:4	15815708		etape:execution
 p161-t255	8:6	37570929		etape:execution
-p161-t467	*			exercice:2013 grandeur:cp maquette:2014
+p161-t467	*			budget:budget-general exercice:2013 grandeur:cp maquette:2014 unite:euro
 p161-t467	*:2			titre:t3
 p161-t467	*:3			etape:execution titre:t5
 p161-t467	*:4			titre:t6
@@ -1206,7 +1251,7 @@ p161-t467	8:2	24845381		etape:execution
 p161-t467	8:3	420304		
 p161-t467	8:4	40833840		etape:execution
 p161-t467	8:6	66099525		etape:execution
-p166-t224	*			exercice:2014
+p166-t224	*			budget:budget-general exercice:2014 unite:euro
 p166-t224	*:3			grandeur:ae titre:hors-t2
 p166-t224	*:4			grandeur:ae
 p166-t224	*:6			grandeur:cp titre:hors-t2
@@ -1251,7 +1296,7 @@ p166-t224	11:3	60982553
 p166-t224	11:4	60982553		
 p166-t224	11:6	60286414		
 p166-t224	11:7	60286414		
-p192-t255	*			exercice:2014 grandeur:ae
+p192-t255	*			budget:budget-general exercice:2014 grandeur:ae unite:euro
 p192-t255	*:2			titre:t2
 p192-t255	*:3			titre:t3
 p192-t255	*:4			titre:t5
@@ -1321,7 +1366,7 @@ p192-t255	16:3	102122906
 p192-t255	16:4	3470082		
 p192-t255	16:5	574683		
 p192-t255	16:6	736518822		
-p193-t256	*			exercice:2014 grandeur:cp
+p193-t256	*			budget:budget-general exercice:2014 grandeur:cp unite:euro
 p193-t256	*:2			titre:t2
 p193-t256	*:3			titre:t3
 p193-t256	*:4			titre:t5
@@ -1391,7 +1436,7 @@ p193-t256	16:3	106918081
 p193-t256	16:4	3675749		
 p193-t256	16:5	437820		
 p193-t256	16:6	741382801		
-p194-t255	*			exercice:2013 grandeur:ae maquette:2014
+p194-t255	*			budget:budget-general exercice:2013 grandeur:ae maquette:2014 unite:euro
 p194-t255	*:2			titre:t2
 p194-t255	*:3			titre:t3
 p194-t255	*:4			titre:t5
@@ -1459,7 +1504,7 @@ p194-t255	13:3	140887079
 p194-t255	13:4	4818920		
 p194-t255	13:5	403083		
 p194-t255	13:7	767910412		
-p195-t256	*			exercice:2013 grandeur:cp maquette:2014
+p195-t256	*			budget:budget-general exercice:2013 grandeur:cp maquette:2014 unite:euro
 p195-t256	*:2			titre:t2
 p195-t256	*:3			titre:t3
 p195-t256	*:4			titre:t5
@@ -1527,7 +1572,7 @@ p195-t256	13:3	151396333
 p195-t256	13:4	4725918		
 p195-t256	13:5	523457		
 p195-t256	13:7	778447038		
-p200-t224	*			exercice:2014
+p200-t224	*			budget:budget-general exercice:2014 unite:euro
 p200-t224	*:2			grandeur:ae titre:t2
 p200-t224	*:3			grandeur:ae titre:hors-t2
 p200-t224	*:4			grandeur:ae
@@ -1628,19 +1673,19 @@ p200-t224	15:4	736518822
 p200-t224	15:5	630351151		
 p200-t224	15:6	111031650		
 p200-t224	15:7	741382801		
-p238-t255	*			exercice:2014 grandeur:ae programme:p412
+p238-t255	*			budget:budget-general exercice:2014 grandeur:ae programme:p412 unite:euro
 p238-t255	*:1			titre:t6
 p238-t255	2:*			etape:lfi
 p238-t255	2:1	150000000		
 p238-t255	2:2	150000000		fonds-de-concours:inclus
 p238-t255	6:1	126000000		etape:execution
-p238-t442	*			exercice:2014 grandeur:cp programme:p412
+p238-t442	*			budget:budget-general exercice:2014 grandeur:cp programme:p412 unite:euro
 p238-t442	*:1			titre:t6
 p238-t442	2:*			etape:lfi
 p238-t442	2:1	150000000		
 p238-t442	2:2	150000000		fonds-de-concours:inclus
 p238-t442	6:1	126000000		etape:execution
-p241-t224	*			exercice:2014 programme:p412
+p241-t224	*			budget:budget-general exercice:2014 programme:p412 unite:euro
 p241-t224	*:2			grandeur:ae titre:hors-t2
 p241-t224	*:3			grandeur:ae
 p241-t224	*:5			grandeur:cp titre:hors-t2

@@ -1,5 +1,30 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:solidarite-insertion-et-egalite-des-chances
+p010-t587	*			point-de-vue:citoyen publication:plf unite:pourcentage
+p010-t587	*:3			edition:2019 exercice:2017 statut:realisation
+p010-t587	*:4			edition:2018 exercice:2018 statut:prevision
+p010-t587	*:5			edition:2019 exercice:2018 statut:prevision
+p010-t587	*:6			edition:2019 exercice:2019 statut:prevision
+p010-t587	*:7			edition:2019 exercice:2020 statut:objectif
+p010-t587	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p010-t587	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p010-t587	2:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p010-t587	0:2	8.5		edition:2019 exercice:2016 statut:realisation
+p010-t587	0:3	8.5		
+p010-t587	0:4	9.5		
+p010-t587	0:5	9.5		
+p010-t587	0:6	9.5		
+p010-t587	0:7	10.5		
+p010-t587	1:3	30.4		
+p010-t587	1:4	31		
+p010-t587	1:5	31		
+p010-t587	1:6	31.5		
+p010-t587	1:7	32		
+p010-t587	2:3	81.3		
+p010-t587	2:4	79.5		
+p010-t587	2:5	79.5		
+p010-t587	2:6	80		
+p010-t587	2:7	80.5		
 p012-t243	*			budget:budget-general unite:euro
 p012-t243	*:1			etape:lfi exercice:2018 grandeur:ae maquette:2019
 p012-t243	*:2			etape:plf exercice:2019 grandeur:ae
@@ -164,6 +189,31 @@ p014-t243	16:1	19643554173		etape:lfi exercice:2018 grandeur:ae maquette:2019
 p014-t243	16:2	21108801146		etape:plf exercice:2019 grandeur:ae
 p014-t243	16:4	19650668589		etape:lfi exercice:2018 grandeur:cp maquette:2019
 p014-t243	16:5	21131477508		etape:plf exercice:2019 grandeur:cp
+p024-t480	*			point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
+p024-t480	*:3			edition:2019 exercice:2017 statut:realisation
+p024-t480	*:4			edition:2018 exercice:2018 statut:prevision
+p024-t480	*:5			edition:2019 exercice:2018 statut:prevision
+p024-t480	*:6			edition:2019 exercice:2019 statut:prevision
+p024-t480	*:7			edition:2019 exercice:2020 statut:objectif
+p024-t480	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p024-t480	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p024-t480	2:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p024-t480	0:2	8.5		edition:2019 exercice:2016 statut:realisation
+p024-t480	0:3	8.5		
+p024-t480	0:4	9.5		
+p024-t480	0:5	9.5		
+p024-t480	0:6	9.5		
+p024-t480	0:7	10.5		
+p024-t480	1:3	30.4		
+p024-t480	1:4	31		
+p024-t480	1:5	31		
+p024-t480	1:6	31.5		
+p024-t480	1:7	32		
+p024-t480	2:3	81.3		
+p024-t480	2:4	79.5		
+p024-t480	2:5	79.5		
+p024-t480	2:6	80		
+p024-t480	2:7	80.5		
 p026-t372	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
 p026-t372	0:2	3.8		edition:2019 exercice:2016 statut:realisation
 p026-t372	0:3	7.1		edition:2019 exercice:2017 statut:realisation

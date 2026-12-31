@@ -345,6 +345,69 @@ p017-t193	118:2	20026687591
 p017-t193	118:5	20820551935		
 p017-t193	119:2	19087173283		
 p017-t193	119:5	18851988905		
+p032-t354	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p032-t354	*:2			edition:2027 exercice:2024 statut:realisation
+p032-t354	*:3			edition:2027 exercice:2025 statut:realisation
+p032-t354	*:4			edition:2026 exercice:2026 statut:objectif
+p032-t354	*:5			edition:2027 exercice:2027 statut:objectif
+p032-t354	*:6			edition:2027 exercice:2028 statut:objectif
+p032-t354	*:7			edition:2027 exercice:2029 statut:objectif
+p032-t354	0:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-de-tous-les-publics
+p032-t354	1:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-demandeurs-d-emploi-de-longue-duree
+p032-t354	2:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-beneficiaires-du-rsa-et-de-l-ass
+p032-t354	3:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-seniors-de-plus-de-50-ans
+p032-t354	4:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-travailleurs-handicapes
+p032-t354	5:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-personnes-residant-en-qpv
+p032-t354	6:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-jeunes-de-moins-de-25-ans
+p032-t354	7:*			indicateur:taux-d-acces-a-l-emploi-a-6-mois-des-femmes
+p032-t354	0:2	37.1		
+p032-t354	0:3	36.8		
+p032-t354	0:4	37.5		
+p032-t354	0:5	38.2		
+p032-t354	0:6	38.2		
+p032-t354	0:7	38.2		
+p032-t354	1:2	33		
+p032-t354	1:3	33.2		
+p032-t354	1:4	33.8		
+p032-t354	1:5	34.5		
+p032-t354	1:6	34.5		
+p032-t354	1:7	34.5		
+p032-t354	2:2	20.5		
+p032-t354	2:3	19.5		
+p032-t354	2:4	19.9		
+p032-t354	2:5	20.2		
+p032-t354	2:6	20.2		
+p032-t354	2:7	20.2		
+p032-t354	3:2	24.9		
+p032-t354	3:3	24.7		
+p032-t354	3:4	25.3		
+p032-t354	3:5	25.8		
+p032-t354	3:6	25.8		
+p032-t354	3:7	25.8		
+p032-t354	4:2	17.9		
+p032-t354	4:3	17.4		
+p032-t354	4:4	17.7		
+p032-t354	4:5	18		
+p032-t354	4:6	18		
+p032-t354	4:7	18		
+p032-t354	5:2	32.1		
+p032-t354	5:3	31.4		
+p032-t354	5:4	32		
+p032-t354	5:5	32.6		
+p032-t354	5:6	32.6		
+p032-t354	5:7	32.6		
+p032-t354	6:2	50.8		
+p032-t354	6:3	48.3		
+p032-t354	6:4	49.2		
+p032-t354	6:5	50.1		
+p032-t354	6:6	50.1		
+p032-t354	6:7	50.1		
+p032-t354	7:2	35		
+p032-t354	7:3	34.7		
+p032-t354	7:4	35.4		
+p032-t354	7:5	36		
+p032-t354	7:6	36		
+p032-t354	7:7	36		
 p044-t266	*			budget:budget-general grandeur:ae unite:euro
 p044-t266	*:2			titre:t3
 p044-t266	*:3			titre:t5

@@ -149,6 +149,63 @@ p017-t249	15:1	13410433069		etape:lfi exercice:2019 grandeur:ae maquette:2020
 p017-t249	15:2	13518727232		etape:plf exercice:2020 grandeur:ae
 p017-t249	15:4	12450918883		etape:lfi exercice:2019 grandeur:cp maquette:2020
 p017-t249	15:5	12771593249		etape:plf exercice:2020 grandeur:cp
+p027-t264	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p027-t264	*:2			edition:2020 exercice:2017 statut:realisation
+p027-t264	*:3			edition:2020 exercice:2018 statut:realisation
+p027-t264	*:4			edition:2019 exercice:2019 statut:prevision
+p027-t264	*:5			edition:2020 exercice:2019 statut:prevision
+p027-t264	*:7			edition:2020 exercice:2020 statut:objectif
+p027-t264	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-en-septembre
+p027-t264	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-en-septembre
+p027-t264	2:*			indicateur:taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-en-septembre
+p027-t264	3:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-en-septembre
+p027-t264	4:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-en-septembre
+p027-t264	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-en-septembre
+p027-t264	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-en-septembre
+p027-t264	7:*			indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-en-septembre
+p027-t264	8:*			indicateur:taux-de-retour-a-l-emploi-des-femmes-en-septembre
+p027-t264	0:2	4.5		
+p027-t264	0:3	4.4		
+p027-t264	0:4	4.5		
+p027-t264	0:5	4.5		
+p027-t264	0:7	5		
+p027-t264	1:2	3.1		
+p027-t264	1:3	2.8		
+p027-t264	1:4	3		
+p027-t264	1:5	3		
+p027-t264	1:7	3.5		
+p027-t264	2:2	1.4		
+p027-t264	2:3	1.4		
+p027-t264	3:2	2.2		
+p027-t264	3:3	2.4		
+p027-t264	3:4	2.5		
+p027-t264	3:5	2.5		
+p027-t264	3:7	2.5		
+p027-t264	4:2	2		
+p027-t264	4:3	2		
+p027-t264	4:4	2.1		
+p027-t264	4:5	2.1		
+p027-t264	4:7	2.2		
+p027-t264	5:2	1.8		
+p027-t264	5:3	2.1		
+p027-t264	5:4	1.9		
+p027-t264	5:5	1.9		
+p027-t264	5:7	2.2		
+p027-t264	6:2	3.4		
+p027-t264	6:3	3.3		
+p027-t264	6:4	3.3		
+p027-t264	6:5	3.3		
+p027-t264	6:7	3.7		
+p027-t264	7:2	7.6		
+p027-t264	7:3	7.3		
+p027-t264	7:4	6.9		
+p027-t264	7:5	6.9		
+p027-t264	7:7	7.7		
+p027-t264	8:2	4.4		
+p027-t264	8:3	4.2		
+p027-t264	8:4	3.6		
+p027-t264	8:5	3.6		
+p027-t264	8:7	4.5		
 p036-t262	*			budget:budget-general etape:plf exercice:2020 grandeur:ae unite:euro
 p036-t262	*:1			titre:t3
 p036-t262	*:2			titre:t6

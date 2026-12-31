@@ -16,6 +16,12 @@ valeurs:
     nom: Patients sans ALD
   foyers-eligibles:
     nom: Foyers éligibles à la prestation
+  foyers-eligibles-durables:
+    nom: Foyers éligibles plusieurs trimestres de l'année
+  foyers-eligibles-durables-recourants:
+    nom: Foyers éligibles plusieurs trimestres de l'année et recourants
+  foyers-eligibles-durables-non-recourants:
+    nom: Foyers éligibles plusieurs trimestres de l'année et non recourants
   foyers-recourants:
     nom: Foyers recourants
   foyers-non-recourants:

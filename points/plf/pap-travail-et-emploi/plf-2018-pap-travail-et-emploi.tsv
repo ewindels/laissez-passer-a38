@@ -131,6 +131,58 @@ p015-t243	15:1	16442024736		etape:lfi exercice:2017 grandeur:ae maquette:2018
 p015-t243	15:2	13708189215		etape:plf exercice:2018 grandeur:ae
 p015-t243	15:4	15457772811		etape:lfi exercice:2017 grandeur:cp maquette:2018
 p015-t243	15:5	15366090267		etape:plf exercice:2018 grandeur:cp
+p028-t250	*			point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p028-t250	*:2			edition:2018 exercice:2015 statut:realisation
+p028-t250	*:3			edition:2018 exercice:2016 statut:realisation
+p028-t250	*:4			edition:2017 exercice:2017 statut:prevision
+p028-t250	*:6			edition:2018 exercice:2018 statut:prevision
+p028-t250	*:7			edition:2018 exercice:2020 statut:objectif
+p028-t250	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics
+p028-t250	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics
+p028-t250	2:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass
+p028-t250	3:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans
+p028-t250	4:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes
+p028-t250	5:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv
+p028-t250	6:*			indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans
+p028-t250	7:*			indicateur:taux-de-retour-a-l-emploi-des-femmes
+p028-t250	0:2	3.4		
+p028-t250	0:3	3.7		
+p028-t250	0:4	3.8		
+p028-t250	0:6	3.9		
+p028-t250	0:7	4		
+p028-t250	1:2	2.3		
+p028-t250	1:3	2.4		
+p028-t250	1:4	2.5		
+p028-t250	1:6	2.6		
+p028-t250	1:7	2.8		
+p028-t250	2:2	2.1		
+p028-t250	2:3	2		
+p028-t250	2:4	2.4		
+p028-t250	2:6	2.4		
+p028-t250	2:7	2.5		
+p028-t250	3:2	1.6		
+p028-t250	3:3	1.7		
+p028-t250	3:4	1.9		
+p028-t250	3:6	2		
+p028-t250	3:7	2.2		
+p028-t250	4:2	1.5		
+p028-t250	4:3	1.5		
+p028-t250	4:4	1.7		
+p028-t250	4:6	1.8		
+p028-t250	4:7	2		
+p028-t250	5:2	2.8		
+p028-t250	5:3	2.9		
+p028-t250	5:4	3		
+p028-t250	5:6	3.1		
+p028-t250	5:7	3.3		
+p028-t250	6:2	5.6		
+p028-t250	6:3	6.1		
+p028-t250	6:6	6.7		
+p028-t250	6:7	7		
+p028-t250	7:2	3.3		
+p028-t250	7:3	3.3		
+p028-t250	7:6	3.4		
+p028-t250	7:7	3.6		
 p037-t255	*			budget:budget-general etape:plf exercice:2018 grandeur:ae unite:euro
 p037-t255	*:1			titre:t3
 p037-t255	*:2			titre:t6

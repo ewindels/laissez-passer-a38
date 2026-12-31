@@ -164,6 +164,53 @@ p017-t249	15:1	13731633725		etape:lfi exercice:2020 grandeur:ae maquette:2021
 p017-t249	15:2	14140439255		etape:plf exercice:2021 grandeur:ae
 p017-t249	15:4	12984499742		etape:lfi exercice:2020 grandeur:cp maquette:2021
 p017-t249	15:5	13380932703		etape:plf exercice:2021 grandeur:cp
+p027-t307	*			edition:2021 point-de-vue:citoyen programme:p102 publication:plf unite:pourcentage
+p027-t307	*:2			exercice:2018 statut:realisation
+p027-t307	*:3			exercice:2019 statut:realisation
+p027-t307	*:5			exercice:2020 statut:prevision
+p027-t307	*:6			exercice:2021 statut:prevision
+p027-t307	0:*			indicateur:taux-de-retour-a-l-emploi-de-tous-les-publics-donnees-administratives
+p027-t307	1:*			indicateur:taux-de-retour-a-l-emploi-durable-de-tous-les-publics-donnees-administratives
+p027-t307	2:*			indicateur:taux-de-retour-a-l-emploi-des-demandeurs-d-emploi-de-longue-duree-donnees-administratives
+p027-t307	3:*			indicateur:taux-de-retour-a-l-emploi-des-beneficiaires-du-rsa-et-de-l-ass-donnees-administratives
+p027-t307	4:*			indicateur:taux-de-retour-a-l-emploi-des-seniors-de-plus-de-50-ans-donnees-administratives
+p027-t307	5:*			indicateur:taux-de-retour-a-l-emploi-des-travailleurs-handicapes-donnees-administratives
+p027-t307	6:*			indicateur:taux-de-retour-a-l-emploi-des-personnes-residant-en-qpv-donnees-administratives
+p027-t307	7:*			indicateur:taux-de-retour-a-l-emploi-des-jeunes-de-moins-de-25-ans-donnees-administratives
+p027-t307	8:*			indicateur:taux-de-retour-a-l-emploi-des-femmes-donnees-administratives
+p027-t307	0:2	7.9		
+p027-t307	0:3	8.1		
+p027-t307	0:5	6.3		
+p027-t307	0:6	7		
+p027-t307	1:2	34.1		
+p027-t307	1:3	34.3		
+p027-t307	2:2	6.3		
+p027-t307	2:3	6.5		
+p027-t307	2:5	5		
+p027-t307	2:6	5.6		
+p027-t307	3:2	3.5		
+p027-t307	3:3	3.6		
+p027-t307	3:5	2.8		
+p027-t307	3:6	3.1		
+p027-t307	4:2	4.5		
+p027-t307	4:3	4.8		
+p027-t307	4:5	3.7		
+p027-t307	4:6	4.1		
+p027-t307	5:2	3.1		
+p027-t307	5:3	3		
+p027-t307	5:5	3		
+p027-t307	6:2	5.4		
+p027-t307	6:3	5.4		
+p027-t307	6:5	4.2		
+p027-t307	6:6	4.7		
+p027-t307	7:2	9.5		
+p027-t307	7:3	9.8		
+p027-t307	7:5	7.6		
+p027-t307	7:6	8.5		
+p027-t307	8:2	7.5		
+p027-t307	8:3	7.8		
+p027-t307	8:5	6		
+p027-t307	8:6	6.7		
 p037-t262	*			budget:budget-general etape:plf exercice:2021 grandeur:ae unite:euro
 p037-t262	*:1			titre:t3
 p037-t262	*:2			titre:t6

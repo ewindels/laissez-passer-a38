@@ -1,0 +1,10 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2010 mission:solidarite-insertion-et-egalite-des-chances publication:plr statut:realisation unite:pourcentage
+p012-t498	0:2	17.5		exercice:2010 indicateur:part-des-beneficiaires-du-rsa-sans-emploi-qui-reprennent-une-activite
+p031-t265	*			indicateur:part-des-beneficiaires-du-rsa-sans-emploi-qui-reprennent-une-activite programme:p304
+p031-t265	0:2	24.3		exercice:2008
+p031-t265	0:3	22.5		exercice:2009
+p031-t265	0:6	17.5		exercice:2010
+p031-t650	*			indicateur:taux-de-sortie-du-rsa-pour-depassement-de-ressources-personnes-isolees-sans-enfant point-de-vue:citoyen programme:p304
+p031-t650	0:3	23		exercice:2009
+p031-t650	0:6	18.9		exercice:2010

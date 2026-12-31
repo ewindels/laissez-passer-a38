@@ -1,5 +1,45 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:solidarite-insertion-et-egalite-des-chances
+p010-t218	*			point-de-vue:citoyen unite:pourcentage
+p010-t218	*:2			edition:2017 exercice:2015 publication:plr statut:realisation
+p010-t218	*:5			edition:2018 exercice:2017 publication:plf statut:prevision
+p010-t218	*:6			edition:2017 exercice:2017 publication:plr statut:realisation
+p010-t218	*:7			edition:2017 exercice:2017 publication:plf statut:objectif
+p010-t218	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p010-t218	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p010-t218	2:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p010-t218	0:2	7		
+p010-t218	0:3	8.5		edition:2017 exercice:2016 publication:plr statut:realisation
+p010-t218	0:4	9		edition:2017 exercice:2017 publication:plf statut:prevision
+p010-t218	0:5	9		
+p010-t218	0:6	8.5		
+p010-t218	0:7	9		
+p010-t218	1:2	31.6		
+p010-t218	1:5	30.5		
+p010-t218	1:6	30.4		
+p010-t218	1:7	33.9		
+p010-t218	2:5	79		
+p010-t218	2:6	81.3		
+p028-t320	*			point-de-vue:citoyen programme:p304 unite:pourcentage
+p028-t320	*:2			edition:2017 exercice:2015 publication:plr statut:realisation
+p028-t320	*:5			edition:2018 exercice:2017 publication:plf statut:prevision
+p028-t320	*:6			edition:2017 exercice:2017 publication:plr statut:realisation
+p028-t320	*:7			edition:2017 exercice:2017 publication:plf statut:objectif
+p028-t320	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p028-t320	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p028-t320	2:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p028-t320	0:2	7		
+p028-t320	0:3	8.5		edition:2017 exercice:2016 publication:plr statut:realisation
+p028-t320	0:4	9		edition:2017 exercice:2017 publication:plf statut:prevision
+p028-t320	0:5	9		
+p028-t320	0:6	8.5		
+p028-t320	0:7	9		
+p028-t320	1:2	31.6		
+p028-t320	1:5	30.5		
+p028-t320	1:6	30.4		
+p028-t320	1:7	33.9		
+p028-t320	2:5	79		
+p028-t320	2:6	81.3		
 p029-t724	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 unite:pourcentage
 p029-t724	0:3	3.8		edition:2017 exercice:2016 publication:plr statut:realisation
 p029-t724	0:4	3		edition:2017 exercice:2017 publication:plf statut:prevision

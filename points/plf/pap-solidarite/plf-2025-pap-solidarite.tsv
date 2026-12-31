@@ -1,5 +1,40 @@
 lieu	position	valeur	facteur	tags
 *	*			mission:solidarite-insertion-et-egalite-des-chances
+p010-t236	*			point-de-vue:citoyen publication:plf unite:pourcentage
+p010-t236	*:2			edition:2025 exercice:2022 statut:realisation
+p010-t236	*:3			edition:2025 exercice:2023 statut:realisation
+p010-t236	*:4			edition:2024 exercice:2024 statut:objectif
+p010-t236	*:5			edition:2025 exercice:2025 statut:objectif
+p010-t236	*:6			edition:2025 exercice:2026 statut:objectif
+p010-t236	*:7			edition:2025 exercice:2027 statut:objectif
+p010-t236	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p010-t236	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p010-t236	2:*			indicateur:part-des-familles-monoparentales-allocataires-du-rsa-sans-emploi-qui-reprennent-une-activite-et-accedent-a-la-prime-d-activite
+p010-t236	3:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p010-t236	0:2	9.6		
+p010-t236	0:3	9.7		
+p010-t236	0:4	10		
+p010-t236	0:5	10		
+p010-t236	0:6	10.2		
+p010-t236	0:7	10.4		
+p010-t236	1:2	31.6		
+p010-t236	1:3	32.3		
+p010-t236	1:4	32.5		
+p010-t236	1:5	32.5		
+p010-t236	1:6	32.7		
+p010-t236	1:7	32.9		
+p010-t236	2:2	6.1		
+p010-t236	2:3	6.1		
+p010-t236	2:4	7		
+p010-t236	2:5	6.5		
+p010-t236	2:6	6.6		
+p010-t236	2:7	6.7		
+p010-t236	3:2	81.5		
+p010-t236	3:3	82.1		
+p010-t236	3:4	84		
+p010-t236	3:5	84		
+p010-t236	3:6	84.2		
+p010-t236	3:7	84.4		
 p011-t209	*			indicateur:part-des-beneficiaires-de-l-aah-de-moins-de-65-ans-percevant-des-ressources-d-activite point-de-vue:citoyen publication:plf unite:pourcentage
 p011-t209	2:2	22		edition:2025 exercice:2022 statut:realisation
 p011-t209	2:3	20		edition:2025 exercice:2023 statut:realisation
@@ -164,6 +199,41 @@ p012-t239	64:2	30379215216
 p012-t239	64:5	30477105347		
 p012-t239	65:2	30377240010		
 p012-t239	65:5	30373601344		
+p022-t593	*			point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
+p022-t593	*:2			edition:2025 exercice:2022 statut:realisation
+p022-t593	*:3			edition:2025 exercice:2023 statut:realisation
+p022-t593	*:4			edition:2024 exercice:2024 statut:objectif
+p022-t593	*:5			edition:2025 exercice:2025 statut:objectif
+p022-t593	*:6			edition:2025 exercice:2026 statut:objectif
+p022-t593	*:7			edition:2025 exercice:2027 statut:objectif
+p022-t593	0:*			indicateur:part-des-foyers-allocataires-du-rsa-sans-emploi-dont-un-membre-reprend-une-activite-et-accede-a-la-prime-d-activite
+p022-t593	1:*			indicateur:part-des-couples-allocataires-du-rsa-sans-emploi-dont-le-membre-qui-accede-a-la-prime-d-activite-est-une-femme
+p022-t593	2:*			indicateur:part-des-familles-monoparentales-allocataires-du-rsa-sans-emploi-qui-reprennent-une-activite-et-accedent-a-la-prime-d-activite
+p022-t593	3:*			indicateur:taux-de-maintien-dans-l-emploi-des-travailleurs-beneficiaires-de-la-prime-d-activite
+p022-t593	0:2	9.6		
+p022-t593	0:3	9.7		
+p022-t593	0:4	10		
+p022-t593	0:5	10		
+p022-t593	0:6	10.2		
+p022-t593	0:7	10.4		
+p022-t593	1:2	31.6		
+p022-t593	1:3	32.3		
+p022-t593	1:4	32.5		
+p022-t593	1:5	32.5		
+p022-t593	1:6	32.7		
+p022-t593	1:7	32.9		
+p022-t593	2:2	6.1		
+p022-t593	2:3	6.1		
+p022-t593	2:4	7		
+p022-t593	2:5	6.5		
+p022-t593	2:6	6.6		
+p022-t593	2:7	6.7		
+p022-t593	3:2	81.5		
+p022-t593	3:3	82.1		
+p022-t593	3:4	84		
+p022-t593	3:5	84		
+p022-t593	3:6	84.2		
+p022-t593	3:7	84.4		
 p025-t281	*			indicateur:taux-de-sortie-de-la-prime-d-activite-pour-depassement-de-ressources point-de-vue:citoyen programme:p304 publication:plf unite:pourcentage
 p025-t281	0:2	5.8		edition:2025 exercice:2022 statut:realisation
 p025-t281	0:3	6.6		edition:2025 exercice:2023 statut:realisation
