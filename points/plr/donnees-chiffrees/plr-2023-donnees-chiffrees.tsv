@@ -1,4 +1,6 @@
 lieu	position	valeur	facteur	tags
-p005-t001	*			exercice:2023 ligne-recette:1726 unite:euro
-p005-t001	146:7	741722328.1		etape:execution
-p005-t001	175:4	587684814		etape:lfi
+p005-t001	*			exercice:2023 unite:euro
+p005-t001	*:7			etape:execution
+p005-t001	146:7	741722328.1		ligne-recette:1726
+p005-t001	175:4	587684814		etape:lfi ligne-recette:1726
+p005-t001	272:7	27460680.26		dispositif:amende-forfaitaire-delictuelle infraction:delits-non-routiers ligne-recette:2505

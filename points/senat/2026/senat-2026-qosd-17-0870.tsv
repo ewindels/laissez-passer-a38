@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p002	*			dispositif:amende-forfaitaire-delictuelle grandeur:taux-de-paiement-et-de-recouvrement infraction:usage-de-stupefiants statut:realisation unite:pourcentage
+p002	[41 %] pour 2025	41		exercice:2025
+p002	[47 %] pour 2024	47		exercice:2024
+p002	[52 %] pour 2023	52		exercice:2023

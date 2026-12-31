@@ -1934,8 +1934,10 @@ Une circulaire de politique pénale a été diffusée le 13 juillet 2016, relati
 | % CRPC | 9 % | 9 % | 10 % | 10 % | 11 % | 7 % | 9 % | 9 % | 9 % |
 | Personnes dans les affaires classées après composition pénale | 9 645 | 10 455 | 9 873 | 9 376 | 8 663 | 6 377 | 7 253 | 5 642 | 5 160 |
 
-- **Source** : Ministère de la justice/SSER, Tables SID-CASSIOPEE, traitement DACG/PEPP Champ : tribunaux correctionnels, tribunaux pour enfants et juges es enfants. Statistiques des amendes forfaitaires délictuelles émises pour usage illicite de stupéfiants (Source ANTAI, traitement DACG/PEPP) : 162 323 amendes forfaitaires pour usage de stupéfiants ont été émises en 2023. On en comptait 105 800 en 2021 et 143 717 en 2022. Sur la période 2019 à 2023, le taux d’exécution de 45 %.
+- **Source** : Ministère de la justice/SSER, Tables SID-CASSIOPEE, traitement DACG/PEPP Champ : tribunaux correctionnels, tribunaux pour enfants et juges es enfants.
 <!-- /tableau -->
+
+Statistiques des amendes forfaitaires délictuelles émises pour usage illicite de stupéfiants (Source ANTAI, traitement DACG/PEPP) : 162 323 amendes forfaitaires pour usage de stupéfiants ont été émises en 2023. On en comptait 105 800 en 2021 et 143 717 en 2022. Sur la période 2019 à 2023, le taux d’exécution de 45 %.
 
 La lutte contre les trafics de stupéfiants.
 

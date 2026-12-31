@@ -17,7 +17,14 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - feuille: "Lisez-moi"
+    imprime: "Figure 1 - Nombre d’infractions de destructions et dégradations volontaires enregistrées entre 2016 et 2025"
+    motif: "les figures 1 à 7 de cette liste sont celles de la fiche des destructions et dégradations volontaires ; les onglets portent leurs vrais titres"
+  - feuille: "Figure 2"
+    tableau: p003-t005
+    imprime: "Figure 2 - Nombre de mis en cause pour usage de stupéfiants enregistrés entre 2016 et 2024"
+    motif: "le tableau va jusqu'à 2025"
 ---
 
 # Lisez-moi
@@ -90,10 +97,9 @@ Pour tout renseignement concernant nos statistiques, vous pouvez nous contacter 
 
 # Figure 1
 
-Figure 1 -  Nombre de mis en cause pour trafic de stupéfiants enregistrés entre 2016 et 2025
-
 <!-- tableau id=p002-t005 feuille="Figure 1" plage=A5:B15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 1 - Nombre de mis en cause pour trafic de stupéfiants enregistrés entre 2016 et 2025
+- **Unité** : Mis en cause
 
 | Année | Nombre de mis en cause |
 | --- | --- |
@@ -115,10 +121,9 @@ Figure 1 -  Nombre de mis en cause pour trafic de stupéfiants enregistrés entr
 
 # Figure 2
 
-Figure 2 -  Nombre de mis en cause pour usage de stupéfiants enregistrés entre 2016 et 2024
-
 <!-- tableau id=p003-t005 feuille="Figure 2" plage=A5:B15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 2 - Nombre de mis en cause pour usage de stupéfiants enregistrés entre 2016 et 2024
+- **Unité** : Mis en cause
 
 | Année | Nombre de mis en cause |
 | --- | --- |
@@ -140,10 +145,9 @@ Figure 2 -  Nombre de mis en cause pour usage de stupéfiants enregistrés entre
 
 # Figure 3
 
-Figure 3 - Évolution du nombre de mis en cause pour usage ou trafic de stupéfiants (en %)
-
 <!-- tableau id=p004-t005 feuille="Figure 3" plage=A5:D14 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 3 - Évolution du nombre de mis en cause pour usage ou trafic de stupéfiants (en %)
+- **Unité** : Mis en cause
 
 | Année d'élucidation | Trafic de stupéfiants | Usage de stupéfiants | AFD |
 | --- | --- | --- | --- |
@@ -164,10 +168,9 @@ Figure 3 - Évolution du nombre de mis en cause pour usage ou trafic de stupéfi
 
 # Figure 4
 
-Figure 4 - Effectifs, part et évolution des principaux types de stupéfiants renseignés dans les procédures qui impliquent des mis en cause pour trafic ou usage de stupéfiants en 2025
-
 <!-- tableau id=p005-t005 feuille="Figure 4" plage=A5:G15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 4 - Effectifs, part et évolution des principaux types de stupéfiants renseignés dans les procédures qui impliquent des mis en cause pour trafic ou usage de stupéfiants en 2025
+- **Unité** : Mis en cause
 
 | Type de produit stupéfiant impliqué | Trafic de stupéfiants › Mis en cause en 2025 | Trafic de stupéfiants › Évolution par rapport à 2024 | Trafic de stupéfiants › Part des mis en cause pour trafic en 2025 | Usage de stupéfiants › Mis en cause en 2025 | Usage de stupéfiants › Évolution par rapport à 2024 | Usage de stupéfiants › Part des mis en cause pour usage en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -189,10 +192,9 @@ Figure 4 - Effectifs, part et évolution des principaux types de stupéfiants re
 
 # Figure 5
 
-Figure 5 - Nombre de mis en cause pour usage de stupéfiants, selon le type de procédure (amendes forfaitaires délictuelles [AFD])
-
 <!-- tableau id=p006-t005 feuille="Figure 5" plage=A5:F15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 5 - Nombre de mis en cause pour usage de stupéfiants, selon le type de procédure (amendes forfaitaires délictuelles [AFD])
+- **Unité** : Mis en cause
 
 | Année | Majeurs : usage de stupéfiants | Majeurs : AFD | Majeurs : procédures classiques | Mineurs : usage de stupéfiants | Total usage de stupéfiants |
 | --- | --- | --- | --- | --- | --- |
@@ -214,10 +216,9 @@ Figure 5 - Nombre de mis en cause pour usage de stupéfiants, selon le type de p
 
 # Figure 6
 
-Figure 6 - Nombre de mis en cause pour usage de stupéfiants pour 1 000 habitants en 2025, selon le département de commission
-
 <!-- tableau id=p007-t005 feuille="Figure 6" plage=A5:B106 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 6 - Nombre de mis en cause pour usage de stupéfiants pour 1 000 habitants en 2025, selon le département de commission
+- **Unité** : Mis en cause
 
 | Département de commission des faits | Nombre de mis en cause pour 1000 habitants en 2025 |
 | --- | --- |
@@ -330,10 +331,9 @@ Figure 6 - Nombre de mis en cause pour usage de stupéfiants pour 1 000 habitan
 
 # Figure 7
 
-Figure 7 - Nombre de mis en cause pour usage de stupéfiants pour 1000 habitants  en 2025, selon la taille d’unité urbaine
-
 <!-- tableau id=p008-t005 feuille="Figure 7" plage=A5:C15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 7 - Nombre de mis en cause pour usage de stupéfiants pour 1000 habitants en 2025, selon la taille d’unité urbaine
+- **Unité** : Mis en cause
 
 | Taille d'unité urbaine | Taux pour 1 000 habitants en 2025 - France | Taux pour 1 000 habitants en 2025 - France métropolitaine |
 | --- | --- | --- |
@@ -355,10 +355,9 @@ Figure 7 - Nombre de mis en cause pour usage de stupéfiants pour 1000 habitants
 
 # Figure 8
 
-Figure 8 - Nombre de mis en cause pour trafic de stupéfiants pour 1 000 habitants en 2025, selon le département de commission
-
 <!-- tableau id=p009-t005 feuille="Figure 8" plage=A5:B106 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 8 - Nombre de mis en cause pour trafic de stupéfiants pour 1 000 habitants en 2025, selon le département de commission
+- **Unité** : Mis en cause
 
 | Département de commission des faits | Nombre de mis en cause pour 1000 habitants en 2025 |
 | --- | --- |
@@ -471,10 +470,9 @@ Figure 8 - Nombre de mis en cause pour trafic de stupéfiants pour 1 000 habita
 
 # Figure 9
 
-Figure 9 - Nombre de mis en cause pour trafic de stupéfiants, pour 1 000 habitants en 2025, selon la taille d’unité urbaine
-
 <!-- tableau id=p010-t005 feuille="Figure 9" plage=A5:C15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 9 - Nombre de mis en cause pour trafic de stupéfiants, pour 1 000 habitants en 2025, selon la taille d’unité urbaine
+- **Unité** : Mis en cause
 
 | Taille d'unité urbaine | Taux pour 1 000 habitants en 2025 - France | Taux pour 1 000 habitants en 2025 - France métropolitaine |
 | --- | --- | --- |
@@ -496,10 +494,9 @@ Figure 9 - Nombre de mis en cause pour trafic de stupéfiants, pour 1 000 habita
 
 # Figure 10
 
-Figure 10 - Nombre de mis en cause pour usage ou trafic de stupéfiants en 2025, par sexe et par âge
-
 <!-- tableau id=p011-t005 feuille="Figure 10" plage=A5:E18 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 10 - Nombre de mis en cause pour usage ou trafic de stupéfiants en 2025, par sexe et par âge
+- **Unité** : Mis en cause
 
 |  | Usage de stupéfiants › Effectifs | Usage de stupéfiants › % | Trafic de stupéfiants › Effectifs | Trafic de stupéfiants › % |
 | --- | --- | --- | --- | --- |
@@ -524,10 +521,9 @@ Figure 10 - Nombre de mis en cause pour usage ou trafic de stupéfiants en 2025,
 
 # Figure 11
 
-Figure 11 -  Nationalité des personnes mises en cause pour usage ou trafic de stupéfiants en 2025 (en %)
-
 <!-- tableau id=p012-t005 feuille="Figure 11" plage=A5:C15 -->
-- **Titre** : Mis en cause
+- **Titre** : Figure 11 - Nationalité des personnes mises en cause pour usage ou trafic de stupéfiants en 2025 (en %)
+- **Unité** : Mis en cause
 
 |  |  |  |
 | --- | --- | --- |
@@ -550,10 +546,9 @@ Figure 11 -  Nationalité des personnes mises en cause pour usage ou trafic de s
 
 # Complementaire Usage UU
 
-Tableau complémentaire - Mis en cause pour usage de stupéfiants pour 1 000 habitants, par taille d'unité urbaine et par type de stupéfiant, en 2025
-
 <!-- tableau id=p013-t005 feuille="Complementaire Usage UU" plage=A5:D41 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Mis en cause pour usage de stupéfiants pour 1 000 habitants, par taille d'unité urbaine et par type de stupéfiant, en 2025
+- **Unité** : Mis en cause
 
 | Unités urbaines | Type de stupéfiant | Part des mis en cause pour ce type de stupéfiant | Mis en cause pour 1 000 habitants |
 | --- | --- | --- | --- |
@@ -601,10 +596,9 @@ Tableau complémentaire - Mis en cause pour usage de stupéfiants pour 1 000 hab
 
 # Complementaire Trafic UU
 
-Tableau complémentaire - Mis en cause pour trafic de stupéfiants pour 1 000 habitants, par taille d'unité urbaine et par type de stupéfiant, en 2025
-
 <!-- tableau id=p014-t005 feuille="Complementaire Trafic UU" plage=A5:D41 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Mis en cause pour trafic de stupéfiants pour 1 000 habitants, par taille d'unité urbaine et par type de stupéfiant, en 2025
+- **Unité** : Mis en cause
 
 | Unités urbaines | Type de stupéfiant | Part des mis en cause pour ce type de stupéfiant | Mis en cause pour 1 000 habitants |
 | --- | --- | --- | --- |
@@ -652,10 +646,9 @@ Tableau complémentaire - Mis en cause pour trafic de stupéfiants pour 1 000 ha
 
 # Complementaire Usage Dpt
 
-Tableau complémentaire - Mis en cause pour usage de stupéfiants pour 10 000 habitants, par département et par type de stupéfiant, en 2025
-
 <!-- tableau id=p015-t005 feuille="Complementaire Usage Dpt" plage=A5:C409 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Mis en cause pour usage de stupéfiants pour 10 000 habitants, par département et par type de stupéfiant, en 2025
+- **Unité** : Mis en cause
 
 | Département | Type de stupéfiant | Mis en cause pour 10 000 habitants |
 | --- | --- | --- |
@@ -1071,10 +1064,9 @@ Tableau complémentaire - Mis en cause pour usage de stupéfiants pour 10 000 ha
 
 # Complementaire Trafic Dpt
 
-Tableau complémentaire - Mis en cause pour trafic de stupéfiants pour 10 000 habitants, par département et par type de stupéfiant, en 2025
-
 <!-- tableau id=p016-t005 feuille="Complementaire Trafic Dpt" plage=A5:C409 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Mis en cause pour trafic de stupéfiants pour 10 000 habitants, par département et par type de stupéfiant, en 2025
+- **Unité** : Mis en cause
 
 | Département | Type de stupéfiant | Mis en cause pour 10 000 habitants |
 | --- | --- | --- |
@@ -1490,10 +1482,9 @@ Tableau complémentaire - Mis en cause pour trafic de stupéfiants pour 10 000 h
 
 # Complementaire par Sexe
 
-Tableau complémentaire - Part de femmes parmi les mis en cause pour trafic et usage de différents stupéfiants, en 2025
-
 <!-- tableau id=p017-t005 feuille="Complementaire par Sexe" plage=A5:C14 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Part de femmes parmi les mis en cause pour trafic et usage de différents stupéfiants, en 2025
+- **Unité** : Mis en cause
 
 |  |  |  |
 | --- | --- | --- |
@@ -1515,10 +1506,9 @@ Tableau complémentaire - Part de femmes parmi les mis en cause pour trafic et u
 
 # Complementaire par Age
 
-Tableau complémentaire - Part de différentes tranches d'âge parmi les mis en cause pour trafic et usage de différents stupéfiants, en 2025
-
 <!-- tableau id=p018-t005 feuille="Complementaire par Age" plage=A5:D59 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Part de différentes tranches d'âge parmi les mis en cause pour trafic et usage de différents stupéfiants, en 2025
+- **Unité** : Mis en cause
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1585,10 +1575,9 @@ Tableau complémentaire - Part de différentes tranches d'âge parmi les mis en 
 
 # Complementaire par Natio
 
-Tableau complémentaire - Part de différents groupes de nationalités parmi les mis en cause pour trafic et usage de différents stupéfiants, en 2025
-
 <!-- tableau id=p019-t005 feuille="Complementaire par Natio" plage=A5:D95 -->
-- **Titre** : Mis en cause
+- **Titre** : Tableau complémentaire - Part de différents groupes de nationalités parmi les mis en cause pour trafic et usage de différents stupéfiants, en 2025
+- **Unité** : Mis en cause
 
 |  |  |  |  |
 | --- | --- | --- | --- |
