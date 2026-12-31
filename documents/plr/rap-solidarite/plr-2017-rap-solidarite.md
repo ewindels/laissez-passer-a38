@@ -184,9 +184,9 @@ Sur les quatre derniers exercices, la mutualisation des fonctions support d’ad
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres eprend une activité et accède à la prime d'activité | % | 7 | 8,5 | 9 | 9 | 8,5 | 9 |
-| Part des couples allocataires du RSA sans emploi dont au moins un des membres accédant à la prime d’activité est une emme | % | 31,6 |  | ND | 30,5 | 30,4 | 33,9 |
-| Taux de maintien dans l'emploi des ravailleurs bénéficiaires de la prime d'activité | % |  |  | N.D. | 79 | 81,3 | N.D. |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité | % | 7 | 8,5 | 9 | 9 | 8,5 | 9 |
+| Part des couples allocataires du RSA sans emploi dont au moins un des membres accédant à la prime d’activité est une femme | % | 31,6 |  | ND | 30,5 | 30,4 | 33,9 |
+| Taux de maintien dans l'emploi des travailleurs bénéficiaires de la prime d'activité | % |  |  | N.D. | 79 | 81,3 | N.D. |
 <!-- /tableau -->
 
 ### OBJECTIF MSE.2 (P304.3) : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins

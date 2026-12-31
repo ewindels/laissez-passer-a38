@@ -116,8 +116,12 @@ En %
 <!-- tableau id=p005-t004 feuille="Tableau 2" plage=B4:I17 -->
 - **Titre** : Situation au 31 décembre 2021
 
-| Proportion de sortants des minima sociaux1 fin 2022 avec un emploi (salarié ou non salarié)2 avec un emploi salarié avec un emploi non salarié | + | RSA › RSA non majoré › 26 › 14 › 12 › 3 | RSA › RSA majoré › 22 › 12 › 11 › 1 | RSA › Ensemble › 26 › 14 › 12 › 2 | ASS › 31 › 18 › 15 › 3 | AAH › 5 › 1 › 0 | Ensemble des minima1 › 20 › 10 › 9 › 2 |
+|  |  | RSA › RSA non majoré | RSA › RSA majoré | RSA › Ensemble | ASS | AAH | Ensemble des minima1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| Proportion de sortants des minima sociaux1 fin 2022 |  | 26 | 22 | 26 | 31 | 5 | 20 |
+| › avec un emploi (salarié ou non salarié)2 |  | 14 | 12 | 14 | 18 | 1 | 10 |
+| › avec un emploi salarié |  | 12 | 11 | 12 | 15 | 1 | 9 |
+| › avec un emploi non salarié |  | 3 | 1 | 2 | 3 | 0 | 2 |
 | Proportion parmi les sortants des minima sociaux1 fin 2022 | En emploi, dont | 55 | 53 | 54 | 57 | 28 | 53 |
 | › | en emploi salarié uniquement | 44 | 49 | 45 | 48 | 25 | 44 |
 | › | en emploi non salarié uniquement | 8 | 3 | 7 | 8 | 2 | 7 |

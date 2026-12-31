@@ -173,8 +173,8 @@ S’agissant de la protection juridique des majeurs, cette loi prévoit égaleme
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part des foyers allocataires du RSA sans mploi dont au moins l'un des membres eprend une activité | % | 6,8 | 7 | 8 | 7,1 | 7 | 9 |
-| Part des foyers allocataires du RSA sans mploi dont au moins l'un des membres eprenant une activité est une femme | % | 32,2 | 31,8 | 33,9 | 32,2 | 31,6 | 33,9 |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité | % | 6,8 | 7 | 8 | 7,1 | 7 | 9 |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprenant une activité est une femme | % | 32,2 | 31,8 | 33,9 | 32,2 | 31,6 | 33,9 |
 <!-- /tableau -->
 
 ### OBJECTIF MSE.2 (P304.5) : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins

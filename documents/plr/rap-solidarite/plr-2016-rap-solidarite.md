@@ -203,8 +203,8 @@ Ces réformes de structure ont été accompagnées financièrement tout au long 
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part des foyers allocataires du RSA sans mploi dont au moins l'un des membres eprend une activité et accède à la prime 'activité | % | 7 | 7 | 7,6 | 11,5 | 8,5 | 9 |
-| Part des foyers allocataires du RSA sans mploi où au moins un des membres eprenant une activité est une femme | % | 31,8 | 31,6 | 32,3 |  | 30,2 | 33,9 |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité | % | 7 | 7 | 7,6 | 11,5 | 8,5 | 9 |
+| Part des foyers allocataires du RSA sans emploi où au moins un des membres reprenant une activité est une femme | % | 31,8 | 31,6 | 32,3 |  | 30,2 | 33,9 |
 <!-- /tableau -->
 
 ### OBJECTIF MSE.2 (P304.3) : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins

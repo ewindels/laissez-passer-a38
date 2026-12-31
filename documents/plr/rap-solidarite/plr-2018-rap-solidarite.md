@@ -180,9 +180,9 @@ Enfin, la mutualisation des crédits de fonctionnement a franchi une nouvelle é
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres eprend une activité et accède à la prime d'activité | % | 8,5 | 8,5 | 9,5 | 9,5 | 8,4 | 10,5 |
-| Part des couples allocataires du RSA sans emploi dont au moins un des membres accédant à la prime d’activité est une emme | % | SO | 30,4 | 31 | 31 | 30,2 | 32 |
-| Taux de maintien dans l'emploi des ravailleurs bénéficiaires de la prime d'activité | % | SO | 81,3 | 79,5 | 79,5 | 80,3 | 80,5 |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la prime d'activité | % | 8,5 | 8,5 | 9,5 | 9,5 | 8,4 | 10,5 |
+| Part des couples allocataires du RSA sans emploi dont au moins un des membres accédant à la prime d’activité est une femme | % | SO | 30,4 | 31 | 31 | 30,2 | 32 |
+| Taux de maintien dans l'emploi des travailleurs bénéficiaires de la prime d'activité | % | SO | 81,3 | 79,5 | 79,5 | 80,3 | 80,5 |
 <!-- /tableau -->
 
 ### OBJECTIF MSE.2 (P304.3) : Garantir aux adultes vulnérables une protection juridique adaptée à leurs besoins

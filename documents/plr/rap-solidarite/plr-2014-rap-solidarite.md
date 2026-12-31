@@ -178,8 +178,8 @@ Concernant l’égalité entre les femmes et les hommes, l’année 2014 a été
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n°304 ) | Unité | Réalisation 2014 |
 | --- | --- | --- |
-| art des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité | % | 7 |
-| art des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprenant une activité est une femme | % | 31,8 |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité | % | 7 |
+| Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprenant une activité est une femme | % | 31,8 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
