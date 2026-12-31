@@ -740,3 +740,6 @@ valeurs:
   radars-mis-en-service:
     nom: "Radars mis en service"
     # mis en service dans l'année
+  prises-en-charge:
+    nom: "Créances prises en charge"
+    # ce que le comptable public doit recouvrer dans l'année

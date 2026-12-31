@@ -853,3 +853,8 @@ valeurs:
     nom: "Radars tourelles et urbains"
   controle-par-les-forces-de-l-ordre-et-radars-mobiles:
     nom: "Contrôle par les forces de l'ordre, radars mobiles compris"
+  amendes-toutes-natures:
+    nom: "Amendes (circulation, stationnement et autres)"
+    # l'ensemble des amendes, y compris hors circulation
+  amendes-de-stationnement:
+    nom: "Amendes de stationnement"
