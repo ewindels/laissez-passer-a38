@@ -70,7 +70,9 @@ En contrepartie d’un engagement de servir en zone sous-dense en termes d’off
 
 Le décret n° 2020-268 du 17 mars 2020 relatif au contrat d'engagement de service public prévu à l'article L. 632-6 du code de l'éducation intervenant en application de l’article 8 de la loi du 24 juillet 2019 relative à l'organisation et à la transformation du système de santé a abrogé :
 
- le décret n° 2010-735 du 29 juin 2010 relatif au contrat d'engagement de service public durant les études médicales,  le décret n° 2013-735 du 14 août 2013 relatif au contrat d'engagement de service public durant les études odontologiques. Les dispositions de ce décret sont applicables aux CESP conclus à compter de son entrée en vigueur (20 mars 2020). Les contrats conclus avant cette date restent soumis aux dispositions réglementaires qui leur étaient applicables avant l’entrée en vigueur du présent décret.
+- le décret n° 2010-735 du 29 juin 2010 relatif au contrat d'engagement de service public durant les études médicales,
+
+- le décret n° 2013-735 du 14 août 2013 relatif au contrat d'engagement de service public durant les études odontologiques. Les dispositions de ce décret sont applicables aux CESP conclus à compter de son entrée en vigueur (20 mars 2020). Les contrats conclus avant cette date restent soumis aux dispositions réglementaires qui leur étaient applicables avant l’entrée en vigueur du présent décret.
 
 - Le CESP ne pourra désormais plus être conclu avec les étudiants du premier cycle mais uniquement avec les étudiants de 2ème et 3ème cycle des études de médecine ou d’odontologie (et non plus à l’issue des épreuves de fin de 1ère année) (à compter de 2019).
 
@@ -94,21 +96,21 @@ Quand Logigramme de la procédure CESP N° de l’étape
 
 Etape 1 : Arrêté fixant le nombre et la répartition des CESP offerts au titre de l’année universitaire n 1-1 En février, la DGOS rédige l’arrêté interministériel fixant le nombre et la répartition des CESP offerts au titre de l’année universitaire n et le transmet au MINEFI et au MESRI pour contreseing ; 1-2 Elle initie la publication de l’arrêté au J.O 1-3 Après publication de l’arrêté au J.O, le CNG le met en ligne sur son site internet
 
-# 
+①
 
 Etape 2 : Dépôt des candidatures au CESP Une candidature au CESP peut être déposée par tout étudiant ou interne en médecine ou en odontologie, à tout moment de son cursus, à compter du second cycle des études médicales et odontologiques à la dernière année d’internat. Le dépôt des candidatures se fait, en général, aux mois d’octobre et novembre de chaque année. Les étudiants et internes en médecine et en odontologie intéressés par le CESP : Remplissent le formulaire type pour le dépôt de candidature, constituent leur dossier selon les indications données dans le formulaire type et l’adressent au service de la scolarité de leur UFR avant la fin du mois de novembre ;
 
-# 
+②
 
 Etape 3 : Commissions de sélection Les commissions de sélection se réunissent en novembre et décembre. Chaque commission de sélection est présidée par le directeur de l’UFR et composée du directeur général d’ARS, du président du CNOM, du président de l’Union régionale des professionnels de santé (URPS), d’un directeur d’un établissement public de santé de la région et d’un interne et d’un étudiant en médecine, tous deux désignés par le directeur de l’UFR sur proposition des organisations syndicales représentatives : 3-1 Chaque commission procède à un premier examen sur dossier et convoque ensuite les candidats retenus pour un entretien individuel permettant d’apprécier leur projet professionnel ; 3-2 Chaque commission se prononce en fonction des résultats universitaires et des projets professionnels des candidats et établit les listes de classement (liste principale et liste complémentaire) ; 3-3   Elles rédigent les procès-verbaux 3-4   Elles adressent au DGPH/HU-CESP du CNG le P.V de la commission de sélection, les listes de classement et les dossiers des candidats. En cas de divergence d’appréciation entre les membres de la commission pour l’inscription ou le classement d’un étudiant ou interne sur la liste des personnes retenues, la commission procède au vote à main levée. Le directeur général de l’Agence régionale de santé, ou son représentant, a voix prépondérante en cas de partage égal des voix.
 
-# 
+③
 
 <!-- p. 6 -->
 
 Etape 4 : Traitement des dossiers reçus par le CNG Le traitement des dossiers de CESP par le CNG s’effectue de mai à novembre. Chaque gestionnaire HU/CESP détient un portefeuille régionalisé. 4-1 Les gestionnaires CESP vérifient les P.V et les dossiers des candidats ; 4-2 Ils enregistrent les candidatures dans l’application CESP ; 4-3 Ils éditent les contrats et les lettres d’accompagnement par publipostage via l’application CESP ; 4-4 Ils envoient aux candidats inscrits sur les listes principales les contrats en deux exemplaires en courrier recommandé avec AR; 4-5 Les candidats retournent au CNG, dans un délai de trente jours, les contrats signés par leurs soins accompagnés de l’attestation de carte vitale et d’un RIB; 4-6 A réception des contrats par le CNG, ceux-ci sont transmis, sous couvert de la voie hiérarchique, à la DG/DGA du CNG pour signature ; 4-7 Le DGPH/HU/CESP transmet un exemplaire des contrats signés par les deux parties aux intéressés ; 4-8 Un exemplaire du contrat signé est adressé à l’unité finances pour mise en paiement. En cas de non signature d’un contrat par un candidat d’une liste principale, il est adressé au candidat de la liste complémentaire idoine un contrat dans les mêmes conditions que ci-dessus à partir de l’étape 4-3
 
-# 
+④
 
 <!-- tableau id=p006-t278 pages=6 -->
 |  |
@@ -118,11 +120,11 @@ Etape 4 : Traitement des dossiers reçus par le CNG Le traitement des dossiers d
 | Etape 7 : CESP et ECN Les allocataires devant passer les ECN font l’objet d’un traitement différencié dans l’application CELINE (logiciel de traitement des ECN). De ce fait, en mars, les gestionnaires CESP : Exportent sous Excel la liste des allocataires passant les ECN Adressent cette liste via un mail au DCAEMDP/UCM pour intégration des données dans l’application CELINE. |
 <!-- /tableau -->
 
-# 
+⑤
 
-# 
+⑥
 
-# 
+⑦
 
 <!-- p. 7 -->
 
@@ -271,15 +273,17 @@ Après fongibilité et donc second arrêté fixant le nombre de postes restant �
 
 L’Ile-de-France représente la plus grande proportion de contrats CESP (25,1 %), elle est suivie par les régions Grand-Est avec 10,2 % des contrats et Auvergne-Rhône Alpes, avec 9 % des contrats offerts.
 
- Les étudiants de 2ème et 3ème cycle des études de médecine ou d’odontologie souhaitant signer un contrat d'engagement de service public en font la demande auprès du directeur de l'unité de formation et de recherche de médecine ou d'odontologie ou de la composante universitaire dont ils relèvent. La demande est accompagnée d'un dossier, dont la composition est fixée par arrêté des ministres chargés de la santé et de l'enseignement supérieur.
+- Les étudiants de 2ème et 3ème cycle des études de médecine ou d’odontologie souhaitant signer un contrat d'engagement de service public en font la demande auprès du directeur de l'unité de formation et de recherche de médecine ou d'odontologie ou de la composante universitaire dont ils relèvent. La demande est accompagnée d'un dossier, dont la composition est fixée par arrêté des ministres chargés de la santé et de l'enseignement supérieur.
 
- Une commission de sélection des candidatures est instituée dans chaque UFR concernée. Elle comprend les membres suivants ou leurs représentants : Pour l’UFR de médecine, le directeur de l’UFR, président de la commission, le directeur général de l’ARS, le président du conseil régional de l'ordre des médecins, le président de l'union régionale des professionnels de santé compétente pour les médecins libéraux, un directeur d'établissement public de santé de la région désigné par la Fédération hospitalière de France, un étudiant de 2ème cycle en médecine désigné par les organisations d'étudiants représentées au sein des conseils de faculté, un étudiant de 3ème cycle des études de médecine inscrit en médecine générale et un étudiant de 3ème cycle des études de médecine inscrit dans une autre spécialité, désignés par les organisations d'étudiants représentées au sein des conseils d’UFR.
+- Une commission de sélection des candidatures est instituée dans chaque UFR concernée. Elle comprend les membres suivants ou leurs représentants : Pour l’UFR de médecine, le directeur de l’UFR, président de la commission, le directeur général de l’ARS, le président du conseil régional de l'ordre des médecins, le président de l'union régionale des professionnels de santé compétente pour les médecins libéraux, un directeur d'établissement public de santé de la région désigné par la Fédération hospitalière de France, un étudiant de 2ème cycle en médecine désigné par les organisations d'étudiants représentées au sein des conseils de faculté, un étudiant de 3ème cycle des études de médecine inscrit en médecine générale et un étudiant de 3ème cycle des études de médecine inscrit dans une autre spécialité, désignés par les organisations d'étudiants représentées au sein des conseils d’UFR.
 
 <!-- p. 12 -->
 
- Pour l’UFR d'odontologie, le directeur de l’UFR, président de la commission, les directeurs généraux des agences régionales de santé de l'inter-région, le président du conseil régional de l'ordre des chirurgiens-dentistes de la région de l’UFR, le président de l'union régionale des professionnels de santé compétente pour les chirurgiens-dentistes libéraux de la région de l’UFR ou de la composante, un directeur d'un établissement public de santé de la région désigné par la Fédération hospitalière de France, un étudiant de deuxième cycle en odontologie désigné par les organisations d'étudiants représentées au sein des conseils d’UFR, un étudiant de 3ème cycle des études d'odontologie inscrit en cycle court et un étudiant de 3ème cycle des études odontologiques inscrit en cycle long, désignés par les organisations d'étudiants représentées au sein des conseils d’UFR.
+- Pour l’UFR d'odontologie, le directeur de l’UFR, président de la commission, les directeurs généraux des agences régionales de santé de l'inter-région, le président du conseil régional de l'ordre des chirurgiens-dentistes de la région de l’UFR, le président de l'union régionale des professionnels de santé compétente pour les chirurgiens-dentistes libéraux de la région de l’UFR ou de la composante, un directeur d'un établissement public de santé de la région désigné par la Fédération hospitalière de France, un étudiant de deuxième cycle en odontologie désigné par les organisations d'étudiants représentées au sein des conseils d’UFR, un étudiant de 3ème cycle des études d'odontologie inscrit en cycle court et un étudiant de 3ème cycle des études odontologiques inscrit en cycle long, désignés par les organisations d'étudiants représentées au sein des conseils d’UFR.
 
- Les candidats retenus après cet examen sont convoqués pour un entretien individuel permettant d'apprécier leur projet professionnel. Les commissions se prononcent en fonction des résultats universitaires et des projets professionnels pour l'ensemble des candidats. Elles procèdent au classement des candidats par ordre de mérite dans la limite du nombre de contrats ouverts pour chaque catégorie. Les commissions établissent également une liste complémentaire pour chaque catégorie de candidats, pouvant compter un nombre d'inscrits au plus égal à quatre fois le nombre des contrats proposés pour cette catégorie. Le directeur de l’UFR concernée rend ces listes publiques par tout moyen et les communique au directeur général du Centre national de gestion. Elles sont valables pendant l'année universitaire au titre de laquelle elles ont été établies. Un arrêté des ministres chargés de la santé et de l'enseignement supérieur précise les modalités d'examen des demandes par les commissions.  Dès réception des listes, le directeur général du Centre national de gestion propose aux candidats retenus, selon leur classement et jusqu'à épuisement du nombre de contrats ouverts, la signature d'un contrat d'engagement de service public. Le candidat auquel un contrat est proposé dispose d'un délai de trente jours pour faire parvenir le contrat signé, par tout moyen donnant date certaine à sa réception, au directeur général du Centre national de gestion.
+- Les candidats retenus après cet examen sont convoqués pour un entretien individuel permettant d'apprécier leur projet professionnel. Les commissions se prononcent en fonction des résultats universitaires et des projets professionnels pour l'ensemble des candidats. Elles procèdent au classement des candidats par ordre de mérite dans la limite du nombre de contrats ouverts pour chaque catégorie. Les commissions établissent également une liste complémentaire pour chaque catégorie de candidats, pouvant compter un nombre d'inscrits au plus égal à quatre fois le nombre des contrats proposés pour cette catégorie. Le directeur de l’UFR concernée rend ces listes publiques par tout moyen et les communique au directeur général du Centre national de gestion. Elles sont valables pendant l'année universitaire au titre de laquelle elles ont été établies. Un arrêté des ministres chargés de la santé et de l'enseignement supérieur précise les modalités d'examen des demandes par les commissions.
+
+- Dès réception des listes, le directeur général du Centre national de gestion propose aux candidats retenus, selon leur classement et jusqu'à épuisement du nombre de contrats ouverts, la signature d'un contrat d'engagement de service public. Le candidat auquel un contrat est proposé dispose d'un délai de trente jours pour faire parvenir le contrat signé, par tout moyen donnant date certaine à sa réception, au directeur général du Centre national de gestion.
 
 #### 2.2.1 Evolution du nombre de candidats sélectionnés
 
