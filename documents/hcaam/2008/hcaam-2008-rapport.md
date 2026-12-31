@@ -21,15 +21,9 @@ errata: []
 
 <!-- p. 1 -->
 
-# Rapport
+# Rapport du Haut Conseil pour l’Avenir de l’Assurance Maladie
 
-# du Haut Conseil
-
-# pour l’Avenir de
-
-# l’Assurance Maladie
-
-# Juillet 2008
+Juillet 2008
 
 <!-- p. 2 -->
 
@@ -530,29 +524,9 @@ Répartition de la dépense de santé 2006 par segment
 
 M€
 
-70 000
-
-<!-- tableau id=p021-t242 pages=21 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-| Hôpital | Honoraires | Médicaments | Dispositifs médicaux |
-<!-- /tableau -->
-
-60 000
-
-50 000
-
-40 000
+Hôpital Honoraires Médicaments Dispositifs médicaux
 
 Ménages OCAM AM
-
-30 000
-
-20 000
-
-10 000
-
-0
 
 Source : DREES, comptes nationaux de la santé 2006 (septembre 2007)
 

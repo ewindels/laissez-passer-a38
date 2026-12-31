@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
-p065-t007	*			grandeur:quantite statut:realisation unite:litre-d-alcool-pur-par-habitant
+*	*			statut:realisation
+p065-t007	*			grandeur:quantite unite:litre-d-alcool-pur-par-habitant
 p065-t007	*:1			produit:vins
 p065-t007	*:2			produit:bieres
 p065-t007	*:3			produit:spiritueux
@@ -244,7 +245,7 @@ p114-t032	4:14	246883000000	1000000
 p114-t032	4:15	248365000000	1000000	
 p114-t032	4:16	256373000000	1000000	
 p114-t032	4:17	265408000000	1000000	
-p141-t006	*			edition:2025 exercice:2024 financeur:menages grandeur:depense publication:placss statut:realisation
+p141-t006	*			edition:2025 exercice:2024 financeur:menages grandeur:depense publication:placss
 p141-t006	*:1			unite:euro-par-habitant
 p141-t006	*:2			calcul:part repartition:financeur
 p141-t006	1:*			soin:dispositifs-medicaux
@@ -260,7 +261,7 @@ p141-t006	3:1	133
 p141-t006	3:2	12		
 p141-t006	4:1	40		
 p141-t006	4:2	2		
-p145-t006	*			calcul:part edition:2025 grandeur:depense publication:placss repartition:financeur soin:consommation-de-soins-et-de-biens-medicaux statut:realisation
+p145-t006	*			calcul:part edition:2025 grandeur:depense publication:placss repartition:financeur soin:consommation-de-soins-et-de-biens-medicaux
 p145-t006	*:1			exercice:2014
 p145-t006	*:2			exercice:2020
 p145-t006	*:3			exercice:2021
@@ -295,7 +296,7 @@ p145-t006	3:3	8
 p145-t006	3:4	8		
 p145-t006	3:5	7.7		
 p145-t006	3:6	7.8		
-p149-t007	*			grandeur:volume panier:100-pour-cent-sante statut:realisation
+p149-t007	*			grandeur:volume panier:100-pour-cent-sante
 p149-t007	*:2			calcul:part soin:audioprotheses
 p149-t007	*:3			calcul:part soin:equipements-d-optique
 p149-t007	*:4			calcul:part soin:protheses-dentaires
@@ -425,7 +426,7 @@ p149-t007	26:4	55.7
 p149-t007	27:2	36.7		
 p149-t007	27:3	22.1		
 p149-t007	27:4	54.9		
-p151-t008	*			grandeur:beneficiaires statut:realisation
+p151-t008	*			grandeur:beneficiaires
 p151-t008	*:1			panier:100-pour-cent-sante soin:audioprotheses unite:personne
 p151-t008	*:2			soin:audioprotheses unite:personne
 p151-t008	*:3			calcul:part panier:100-pour-cent-sante soin:audioprotheses

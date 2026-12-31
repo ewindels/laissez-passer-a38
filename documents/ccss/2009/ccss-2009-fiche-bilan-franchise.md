@@ -21,15 +21,13 @@ errata: []
 
 <!-- p. 1 -->
 
-# Rapport à la Commission des comptes de la sécurité sociale de Juin 2009
+Rapport à la Commission des comptes de la sécurité sociale de Juin 2009
 
-10-6
-
-# BILAN DE LA FRANCHISE
+# 10-6 BILAN DE LA FRANCHISE
 
 La LFSS pour 2008 a mis en place une nouvelle modalité de participation des assurés qui vient s’ajouter au ticket modérateur et à la participation forfaitaire de 1 € sur les actes médicaux et les analyses biologiques : la franchise de 50 centimes par boîte de médicament et par acte d’auxiliaire médical et de 2 € par transport.
 
-# En 2008, le rendement de la mesure serait proche de 900 M€
+## En 2008, le rendement de la mesure serait proche de 900 M€
 
 Le rendement au titre du régime général approcherait les 750 M€1. Près de 625 M€ sont liés aux franchises sur les boîtes de médicaments, soit 85 % du rendement total et 2,4 % de la dépense en médicaments remboursables. Les franchises sur les actes d’auxiliaires s’élèvent à 102 M€, réparties pour moitié entre actes d’infirmières et actes de masseurs kinésithérapeutes, soit à peu près 1,5 % de la dépense remboursable de chaque poste. Le rendement de la franchise sur les transports est moindre au regard de la dépense remboursable (2,5 Md€ pour le régime général), de l’ordre de 17 M€. Au total, une extrapolation laisse présager un rendement tous régimes de l’ordre de 890 M€ pour 2008, légèrement supérieur aux 850 M€ initialement prévus.
 
@@ -41,21 +39,7 @@ Pas d’effet notable sur la consommation d’actes d’auxiliaires… Le graphi
 
 <!-- p. 2 -->
 
-# Graphique 1. Dépense remboursable en volume (indice base 100 en janvier 2006)
-
-125
-
-120
-
-115
-
-110
-
-105
-
-100
-
-95
+### Graphique 1. Dépense remboursable en volume (indice base 100 en janvier 2006)
 
 janv-06 juil-06 janv-07 juil-07 janv-08 juil-08
 
@@ -76,20 +60,6 @@ Source : CNAM, dépenses CVSV en date de soins ; champ : métropole, régime gé
 - **Source** : CNAM, dépenses CVSV en date de soins ; champ : métropole, régime général.
 <!-- /tableau -->
 
-# Graphique 2. Evolution du nombre de conditionnements trimestriels vendus (en millions de boites)
-
-2 400 000
-
-2 000 000
-
-1 600 000
-
-1 200 000
-
-800 000
-
-400 000
-
-0
+### Graphique 2. Evolution du nombre de conditionnements trimestriels vendus (en millions de boites)
 
 janv-06 juil-06 janv-07 juil-07 janv-08 juil-08 Source : GERS; champ : métropole, ensemble des médicaments remboursables ; les grands conditionnements ne concernent que certaines classes pharmaceutiques liées au traitement de certaines maladies chroniques (diabète, maladies cardio-vasculaires, ostéoporose,…).

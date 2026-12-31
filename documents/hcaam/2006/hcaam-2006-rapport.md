@@ -21,15 +21,9 @@ errata: []
 
 <!-- p. 1 -->
 
-# Rapport
+# Rapport du Haut Conseil pour l’Avenir de l’Assurance Maladie
 
-# du Haut Conseil
-
-# pour l’Avenir de
-
-# l’Assurance Maladie
-
-# Juillet 2006
+Juillet 2006
 
 <!-- p. 2 -->
 
@@ -1269,29 +1263,9 @@ Le tableau suivant retrace l’évolution hebdomadaire des consultations selon l
 
 Evolution hebdomadaire des consultations selon la position dans le parcours : 2 positionnements
 
-90,0%
-
-80,0%
-
 Consultations parcours de soins (1) + (2)
 
-70,0%
-
-60,0%
-
-50,0%
-
-40,0%
-
 Consultations hors parcours de soins (3)
-
-30,0%
-
-20,0%
-
-10,0%
-
-0,0%
 
 10/08/2005 17/08/2005 24/08/2005 31/08/2005 07/09/2005 14/09/2005 21/09/2005 28/09/2005 05/10/2005 12/10/2005 19/10/2005 26/10/2005 02/11/2005 09/11/2005 16/11/2005 23/11/2005 30/11/2005 07/12/2005 14/12/2005 21/12/2005 28/12/2005 04/01/2006 11/01/2006 18/01/2006 25/01/2006 01/02/2006 08/02/2006 15/02/2006 22/02/2006 01/03/2006 08/03/2006 15/03/2006 22/03/2006 29/03/2006 05/04/2006 12/04/2006 19/04/2006 26/04/2006 03/05/2006 10/05/2006 17/05/2006 24/05/2006
 
@@ -1400,21 +1374,7 @@ La mise en place du médecin traitant a entrainé un certain nombre de difficult
 
 Nombre et motif de saisines des conciliateurs
 
-1200
-
 mars-avr-05 mai-05 juin-05 juil-05 août-sept-oct-05 nov-05 déc-05 janv-06 févr-06 mars-avr-06 mai-06
-
-1000
-
-800
-
-600
-
-400
-
-200
-
-0
 
 difficultés pour trouver un médecin traitant Tous motifs
 
@@ -1479,44 +1439,6 @@ Ainsi la baisse assez forte du nombre de journées à indemniser ne se traduit p
 <!-- p. 61 -->
 
 Dépenses d’indemnités journalières du régime général en date de soins
-
-638
-
-588
-
-538
-
-488
-
-438
-
-388
-
-338
-
-janv-94
-
-janv-95
-
-janv-96
-
-janv-97
-
-janv-98
-
-janv-99
-
-janv-00
-
-janv-01
-
-janv-02
-
-janv-03
-
-janv-04
-
-janv-05
 
 Série CVS-CJO en valeur Tendance
 
@@ -1591,13 +1513,13 @@ Dans son bilan elle évalue à 721M€ tous régimes74 les économies réalisée
 |  | Objectif de la maîtrise médicalisée › Tendance | Objectif de la maîtrise médicalisée › Objectif/ tendance | Objectif de la maîtrise médicalisée › Taux d’évolution attendu | Objectif de la maîtrise médicalisée › Montants | Prévisions des économies tous régimes sur 2005 (données à fin décembre 2005) › Taux | Prévisions des économies tous régimes sur 2005 (données à fin décembre 2005) › Montants |
 | --- | --- | --- | --- | --- | --- | --- |
 | Antibiotiques | 0,0% | -10,0% | -10,0% | 91M€ | -3,8% | 35M€ |
-| › Statines | 12,5% | -12,5% | -1,5% | 161M€ | 1,9% | 122M€ |
-| ›› Psychotropes | 0,0% | -10 ,0% | -10,0% | 33M€ | -3,3% | 11M€ |
-| ››› Arrêt travail | 3,3% | -1,6% | 1,6% | 150M€ | -1,6% | 432M€ |
-| ›››› ALD (PS libéraux) | 0,7 point | -5 points (*) |  | 340M€ | -1,3 point | 88M€ |
-| ›› ALD (Etablissements) |  | -5 points (*) |  | 115M€ | 1,6 point | 0M€ |
-| ››› Génériques |  | 5 points |  | 55M€ | 3 points | 33M€ |
-| ›› AcBUS |  |  |  | 53M€ |  | 0M€ |
+| Statines | 12,5% | -12,5% | -1,5% | 161M€ | 1,9% | 122M€ |
+| Psychotropes | 0,0% | -10 ,0% | -10,0% | 33M€ | -3,3% | 11M€ |
+| Arrêt travail | 3,3% | -1,6% | 1,6% | 150M€ | -1,6% | 432M€ |
+| ALD (PS libéraux) | 0,7 point | -5 points (*) |  | 340M€ | -1,3 point | 88M€ |
+| ALD (Etablissements) |  | -5 points (*) |  | 115M€ | 1,6 point | 0M€ |
+| Génériques |  | 5 points |  | 55M€ | 3 points | 33M€ |
+| AcBUS |  |  |  | 53M€ |  | 0M€ |
 | Total |  |  |  | 998M€ |  | 721M€ |
 
 - **Source** : CNAMTS (2006) (*)Dépenses en rapport avec une ALD/ total des dépenses du bizone
@@ -2070,17 +1992,17 @@ La politique conventionnelle permet une mutualisation et une répartition diffé
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux K | 2% | 3% | 3% | 4% | 3% | 1% |
-| › CA HT ville remboursable (A) | 13 500 M€ | 14 330 M€ | 14 930 M€ | 15 840 M€ | 16 820M€ | 17 970M€ |
-| ›› Evolution par rapport année n-1 | \+8,9% | \+7,2% | \+4,2% | \+6,1% | \+6,2% | \+6,8% |
-| ››› Dépassement par rapport au taux K | 854 M€ | 559M€ | 171M€ | 330M€ | 510M€ | 980M€ |
+| CA HT ville remboursable (A) | 13 500 M€ | 14 330 M€ | 14 930 M€ | 15 840 M€ | 16 820M€ | 17 970M€ |
+| Evolution par rapport année n-1 | \+8,9% | \+7,2% | \+4,2% | \+6,1% | \+6,2% | \+6,8% |
+| Dépassement par rapport au taux K | 854 M€ | 559M€ | 171M€ | 330M€ | 510M€ | 980M€ |
 | Rendement du système |  |  |  |  |  |  |
 | › Baisses de prix et déremboursement | 183M€ | 360M€ | 107M€ | nc | 24M€ | 160M€ |
-| ›› Remises brutes totales | 411M€ | 262M€ | 204M€ | 254M€ | 381M€ | 501M€ |
-| ››› Crédits de remises utilisés | 137M€ | 79M€ | 75M€ | 64M€ | 32M€ | 93M€ |
-| ›››› Remises nettes totales (B) | 274M€ | 183M€ | 129M€ | 190M€ | 349M€ | 408M€ |
-| ››››› Montant théorique clause sauvegarde | 442M€ | 370M€ | 100M€ | 150M€ | 296M€ | 523M€112 |
-| ›››››› Remises (B) / Chiffre d’affaires (A) | 2,03% | 1,27% | 0,86% | 1,20% | 2,07% | 2,27% |
-| ›››››› Remises (B) / Accroissement CA | 24,9% | 22,0% | 21,5% | 20,9% | 35,6% | 35,5% |
+| › Remises brutes totales | 411M€ | 262M€ | 204M€ | 254M€ | 381M€ | 501M€ |
+| › Crédits de remises utilisés | 137M€ | 79M€ | 75M€ | 64M€ | 32M€ | 93M€ |
+| › Remises nettes totales (B) | 274M€ | 183M€ | 129M€ | 190M€ | 349M€ | 408M€ |
+| › Montant théorique clause sauvegarde | 442M€ | 370M€ | 100M€ | 150M€ | 296M€ | 523M€112 |
+| › Remises (B) / Chiffre d’affaires (A) | 2,03% | 1,27% | 0,86% | 1,20% | 2,07% | 2,27% |
+| › Remises (B) / Accroissement CA | 24,9% | 22,0% | 21,5% | 20,9% | 35,6% | 35,5% |
 
 - **Source** : données CEPS, calculs : secrétariat général HCAAM
 <!-- /tableau -->
@@ -2384,19 +2306,18 @@ Elles s’élevaient à 4 270M€ (2 310M€ pour les mesures impactant le rende
 | Type de revenus/ Types de recettes | Modification de l’assiette | Modification du taux de la CSG | Rendement de la mesure |
 | --- | --- | --- | --- |
 | CSG122 Activité salariée | L’assiette passe de 95 % du revenu brut à 97 %. |  | 1 000 M€ |
-| › CSG Allocations chômage | L’assiette passe de 95 % de l’allocation chômage à 97% |  |  |
-| ›› CSG Retraite/préretraite Invalidité |  | Le taux passe de 6,2 à 6,6% | 560 M€ |
-| ››› CSG Patrimoine Placements |  | Le taux passe de 7,5 à 8,2% | 650 M€ |
-| ›› CSG Jeux (gains< 1 500€) |  | Le taux passe de 7,5% à 9,5% | 100 M€ |
-| ›› CSG Jeux (gains > 1 500€) |  | Le taux passe de 10 à 12% |  |
+| CSG Allocations chômage | L’assiette passe de 95 % de l’allocation chômage à 97% |  |  |
+| CSG Retraite/préretraite Invalidité |  | Le taux passe de 6,2 à 6,6% | 560 M€ |
+| CSG Patrimoine Placements |  | Le taux passe de 7,5 à 8,2% | 650 M€ |
+| CSG Jeux (gains< 1 500€) |  | Le taux passe de 7,5% à 9,5% | 100 M€ |
+| CSG Jeux (gains > 1 500€) |  | Le taux passe de 10 à 12% |  |
 | TOTAL CSG |  |  | 2 310 M€ |
-| › Contribution additionnelle à la contribution sociale de solidarité des sociétés (C3S)(à partir du 1/01/2005) |  | Hausse de 0,03 % (passage de 0,13 à 0,16 %) | 780 M€ |
-| ›› Droits de consommation sur les tabacs (à partir du 1/01/2005) |  | Modification de la répartition des droits fixés en Loi de Finances Initiale pour 2005 | 1 000 M€ |
-| ››› Contribution sur les dépenses de promotion « médicaments »123 |  | Modification des taux appliqués à chaque tranche (en moyenne + 30 % de hausse) 16 % → 19 % 21 % → 29 % 27 % → 36 % 32 % → 39 % | 50 M€ |
-| ››› Contribution sur les dépenses de |  | Doublement du taux de 5% à | 20 M€ |
-| ››› promotion « dispositifs » |  | 10% |  |
-| ›››› Contribution sur le Chiffre d’affaires en spécialités remboursables des laboratoires pharmaceutiques (cette taxe exceptionnelle créée par la LFSS 2004 a été pérennisée)124 | Chiffre d’affaires, sauf génériques hors Tarif Forfaitaire de Responsabilité | Modification du taux 0,525% → 0,6 % | 110 M€ |
-| › TOTAL autres mesures |  |  | 1 960 M€ |
+| Contribution additionnelle à la contribution sociale de solidarité des sociétés (C3S)(à partir du 1/01/2005) |  | Hausse de 0,03 % (passage de 0,13 à 0,16 %) | 780 M€ |
+| Droits de consommation sur les tabacs (à partir du 1/01/2005) |  | Modification de la répartition des droits fixés en Loi de Finances Initiale pour 2005 | 1 000 M€ |
+| Contribution sur les dépenses de promotion « médicaments »123 |  | Modification des taux appliqués à chaque tranche (en moyenne + 30 % de hausse) 16 % → 19 % 21 % → 29 % 27 % → 36 % 32 % → 39 % | 50 M€ |
+| Contribution sur les dépenses de promotion « dispositifs » |  | Doublement du taux de 5% à 10% | 20 M€ |
+| Contribution sur le Chiffre d’affaires en spécialités remboursables des laboratoires pharmaceutiques (cette taxe exceptionnelle créée par la LFSS 2004 a été pérennisée)124 | Chiffre d’affaires, sauf génériques hors Tarif Forfaitaire de Responsabilité | Modification du taux 0,525% → 0,6 % | 110 M€ |
+| TOTAL autres mesures |  |  | 1 960 M€ |
 | TOTAL CSG + autres mesures |  |  | 4 270M€ |
 <!-- /tableau -->
 
@@ -2414,21 +2335,21 @@ décembre 2005. Article 73 de la loi n°2004-810. 124 La contribution est versé
 |  |  | Maladie | AT-MP | Vieillesse | Famille | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur PEL | LFSS | 572 |  | 32 | 113 | 717 |
-| › | 01/04/06125 | 1 232 |  | 69 | 243 | 1 544 |
-| › C3S secteur public | LFSS | 14 |  |  |  | 14 |
-| › | Avril 2006 | 14 |  |  |  | 14 |
-| › Taxe CA Laboratoires | LFSS | 300 |  |  |  | 300 |
-| › | Avril 2006 | 260 |  |  |  | 260 |
-| › Droits Tabac pour CMUC | LFSS126 | -178 |  |  |  | -178 |
-| › | Avril 2006 | -178 |  |  |  | -178 |
-| › Abattement temps partiel | LFSS | 45 | 5 | 38 | 12 | 100 |
-| › | Avril 2006 | 45 | 5 | 38 | 12 | 100 |
-| › Indemnités de rupture | LFSS | 20 | 3 | 17 | 4 | 44 |
-| › | Avril 2006 | 0 | 0 | 0 | 0 | 0 |
-| › Compensation Application RTT | LFSS | 7 |  | 5 | 2 | 14 |
-| › | Avril 2006 | 0 |  | 0 | 0 | 0 |
+| Prélèvement sur PEL | 01/04/06125 | 1 232 |  | 69 | 243 | 1 544 |
+| C3S secteur public | LFSS | 14 |  |  |  | 14 |
+| C3S secteur public | Avril 2006 | 14 |  |  |  | 14 |
+| Taxe CA Laboratoires | LFSS | 300 |  |  |  | 300 |
+| Taxe CA Laboratoires | Avril 2006 | 260 |  |  |  | 260 |
+| Droits Tabac pour CMUC | LFSS126 | -178 |  |  |  | -178 |
+| Droits Tabac pour CMUC | Avril 2006 | -178 |  |  |  | -178 |
+| Abattement temps partiel | LFSS | 45 | 5 | 38 | 12 | 100 |
+| Abattement temps partiel | Avril 2006 | 45 | 5 | 38 | 12 | 100 |
+| Indemnités de rupture | LFSS | 20 | 3 | 17 | 4 | 44 |
+| Indemnités de rupture | Avril 2006 | 0 | 0 | 0 | 0 | 0 |
+| Compensation Application RTT | LFSS | 7 |  | 5 | 2 | 14 |
+| Compensation Application RTT | Avril 2006 | 0 |  | 0 | 0 | 0 |
 | Total | LFSS | 780 | 8 | 92 | 131 | 1011 |
-| › | Avril 2006 | 1 373 | 5 | 107 | 255 | 1 740 |
+| Total | Avril 2006 | 1 373 | 5 | 107 | 255 | 1 740 |
 
 - **Source** : annexe 9 du LFSS 2006
 <!-- /tableau -->
