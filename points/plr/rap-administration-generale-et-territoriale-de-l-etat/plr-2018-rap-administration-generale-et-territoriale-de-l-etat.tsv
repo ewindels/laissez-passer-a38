@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p136	*			budget:budget-general dispositif:fipd etape:execution exercice:2018 programme:p216 unite:euro
+p136	60,87 M€ en AE et [70,53 M€] en CP ont été consommés	70530000	1000000	grandeur:cp
+p136	Sur ces crédits, [60,87 M€] en AE	60870000	1000000	grandeur:ae

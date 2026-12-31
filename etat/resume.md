@@ -4,24 +4,24 @@
 
 ## Points
 
-- 579156 points dans 1111 documents ; 423863 valeurs distinctes, dont 110588 imprimées plus d'une fois.
+- 579317 points dans 1125 documents ; 424000 valeurs distinctes, dont 110609 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-130473 anomalies dans 3634 documents : 130470 à examiner, 3 venant de la source (`errata` sans `correct`).
+130486 anomalies dans 3637 documents : 130483 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
 | `action-en-texte` | 2306 | 0 | 189 |
 | `caractere-prive` | 160 | 0 | 68 |
 | `cascade-de-niveaux` | 493 | 0 | 266 |
-| `cellules-indiscernables` | 58 | 0 | 30 |
+| `cellules-indiscernables` | 59 | 0 | 31 |
 | `chevron-seul` | 15920 | 0 | 2158 |
 | `contradiction` | 140 | 3 | 137 |
-| `couverture-en-titres` | 2683 | 0 | 2683 |
+| `couverture-en-titres` | 2685 | 0 | 2685 |
 | `donnee-en-tete` | 221 | 0 | 36 |
-| `en-tete-repete` | 25961 | 0 | 2386 |
+| `en-tete-repete` | 25962 | 0 | 2387 |
 | `folio-en-entete` | 3000 | 0 | 3000 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
@@ -32,7 +32,7 @@
 | `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
 | `plusieurs-montants` | 4968 | 0 | 1202 |
 | `rangee-coupee` | 991 | 0 | 513 |
-| `saut-niveau-titre` | 49825 | 0 | 3328 |
+| `saut-niveau-titre` | 49834 | 0 | 3330 |
 | `sommaire-en-tableau` | 1 | 0 | 1 |
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |

@@ -187,3 +187,8 @@ valeurs:
   compensation-des-pertes-de-recettes:
     nom: "Compensation des pertes de recettes"
     # ce que les tarifs sociaux font perdre aux fournisseurs, hors frais de gestion
+  voie-publique:
+    nom: "Voie publique"
+    # pour la vidéoprotection, les caméras qui filment la voie publique (hors bâtiments et sites ouverts au public)
+  credits-du-plan-de-relance:
+    nom: "Crédits du plan de relance"

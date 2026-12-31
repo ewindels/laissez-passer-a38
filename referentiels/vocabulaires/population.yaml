@@ -73,3 +73,9 @@ valeurs:
     nom: "Première personne à charge du foyer fiscal"
   deuxieme-personne-a-charge:
     nom: "Deuxième personne à charge du foyer fiscal"
+  communes:
+    nom: "Communes"
+  epci:
+    nom: "Établissements publics de coopération intercommunale (EPCI)"
+  communes-et-epci:
+    nom: "Communes et EPCI"

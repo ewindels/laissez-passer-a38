@@ -1,0 +1,50 @@
+lieu	position	valeur	facteur	tags
+p002-t060	*			dispositif:fipd-videoprotection statut:realisation
+p002-t060	*:1			exercice:2007
+p002-t060	*:2			exercice:2008
+p002-t060	*:3			exercice:2009
+p002-t060	*:4			exercice:2010
+p002-t060	*:5			exercice:2011
+p002-t060	*:6			exercice:2012
+p002-t060	*:7			exercice:2013
+p002-t060	0:*			grandeur:credits-consacres unite:euro
+p002-t060	1:*			grandeur:credits-consacres poste:credits-du-plan-de-relance unite:euro
+p002-t060	2:*			grandeur:beneficiaires population:communes unite:nombre
+p002-t060	3:*			grandeur:beneficiaires population:epci unite:nombre
+p002-t060	4:*			grandeur:credits-consacres population:communes-et-epci unite:euro
+p002-t060	5:*			grandeur:cameras-financees population:communes-et-epci unite:nombre
+p002-t060	0:1	13400000	1000000	
+p002-t060	0:2	11700000	1000000	
+p002-t060	0:3	15400000	1000000	
+p002-t060	0:4	29900000	1000000	
+p002-t060	0:5	29700000	1000000	
+p002-t060	0:6	24730000	1000000	
+p002-t060	0:7	19690000	1000000	
+p002-t060	1:4	2000000	1000000	
+p002-t060	1:5	2000000	1000000	
+p002-t060	2:1	246		
+p002-t060	2:2	293		
+p002-t060	2:3	377		
+p002-t060	2:4	616		
+p002-t060	2:5	485		
+p002-t060	2:6	488		
+p002-t060	2:7	315		
+p002-t060	3:1	16		
+p002-t060	3:2	19		
+p002-t060	3:3	40		
+p002-t060	3:5	41		
+p002-t060	3:6	36		
+p002-t060	3:7	21		
+p002-t060	4:1	13400000	1000000	
+p002-t060	4:2	11700000	1000000	
+p002-t060	4:3	15400000	1000000	
+p002-t060	4:4	24980000	1000000	
+p002-t060	4:5	29500000	1000000	
+p002-t060	4:6	22010000	1000000	
+p002-t060	4:7	19240000	1000000	
+p002-t060	5:2	2500		
+p002-t060	5:3	4961		
+p002-t060	5:4	5232		
+p002-t060	5:5	5554		
+p002-t060	5:6	4715		
+p002-t060	5:7	3652		

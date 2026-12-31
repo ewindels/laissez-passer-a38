@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p168	*			budget:budget-general etape:execution exercice:2021 programme:p216 unite:euro
+p168	71,25 M€ d’AE et [70,32 M€] de CP	70320000	1000000	dispositif:fipd grandeur:cp
+p168	soit [71,25 M€] d’AE	71250000	1000000	dispositif:fipd grandeur:ae
+p168	soutien à la vidéo-protection ([14,7 M€])	14700000	1000000	dispositif:fipd-videoprotection grandeur:ae

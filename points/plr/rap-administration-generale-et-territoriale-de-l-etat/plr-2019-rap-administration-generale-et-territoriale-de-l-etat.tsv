@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p139	*			budget:budget-general etape:execution exercice:2019 programme:p216 unite:euro
+p139	60,24 M€ d’AE et [54,63 M€] de CP	54630000	1000000	dispositif:fipd grandeur:cp
+p139	Les dépenses de l’action 10 « Fonds interministériel de prévention de la délinquance », soit [60,24 M€] d’AE	60240000	1000000	dispositif:fipd grandeur:ae
+p139	des installations de vidéoprotection à hauteur de [13,5 M€]	13500000	1000000	dispositif:fipd-videoprotection grandeur:ae
