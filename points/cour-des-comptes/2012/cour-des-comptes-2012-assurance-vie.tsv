@@ -4,7 +4,7 @@ p009	*			dispositif:assurance-vie methode:comptes-financiers-des-menages
 p009	contre [24 %] en 1997	24		exercice:1997 grandeur:part-dans-l-epargne-financiere unite:pourcentage
 p009	soit [35 %] de l’épargne financière	35		exercice:2010 grandeur:part-dans-l-epargne-financiere unite:pourcentage
 p009	son encours s’élève à [1 360 Md€]	1360000000000	1000000000	exercice:2010 grandeur:encours unite:euro
-p026	*			dispositif:assurance-vie grandeur:encours unite:euro
+p026	*			dispositif:assurance-vie grandeur:provisions-mathematiques unite:euro
 p026	en 1992 à [1 317,5 Md€] fin 2010	1317500000000	1000000000	exercice:2010
 p026	passées de [189,6 Md€] en 1992	189600000000	1000000000	exercice:1992
 p029	*			dispositif:assurance-vie-pep-et-retraite-compris grandeur:taux-de-detention methode:estimation-par-enquete unite:pourcentage

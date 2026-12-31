@@ -2564,10 +2564,10 @@ La proposition de loi est adoptée dans la rédaction issue des travaux de la co
 
 Le sort des amendements examinés par la commission est retracé dans le tableau suivant :
 
+Proposition de loi tendant à renforcer la protection des épargnants
+
 <!-- tableau id=p134-t186 pages=134 -->
 - **Titre** : TABLEAU DES SORTS
-
-Proposition de loi tendant à renforcer la protection des épargnants
 
 | Auteur | N° | Sort de l’amendement |
 | --- | --- | --- |

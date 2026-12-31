@@ -4,12 +4,12 @@
 
 ## Points
 
-- 579771 points dans 1131 documents ; 424383 valeurs distinctes, dont 110665 imprimées plus d'une fois.
+- 580104 points dans 1146 documents ; 424699 valeurs distinctes, dont 110679 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-130488 anomalies dans 3638 documents : 130485 à examiner, 3 venant de la source (`errata` sans `correct`).
+130490 anomalies dans 3639 documents : 130487 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -18,7 +18,7 @@
 | `cascade-de-niveaux` | 493 | 0 | 266 |
 | `cellules-indiscernables` | 59 | 0 | 31 |
 | `chevron-seul` | 15920 | 0 | 2158 |
-| `contradiction` | 141 | 3 | 139 |
+| `contradiction` | 142 | 3 | 141 |
 | `couverture-en-titres` | 2685 | 0 | 2685 |
 | `donnee-en-tete` | 221 | 0 | 36 |
 | `en-tete-repete` | 25963 | 0 | 2388 |
@@ -37,7 +37,7 @@
 | `somme-des-actions` | 4 | 0 | 3 |
 | `sous-code-sans-niveau` | 185 | 0 | 61 |
 | `suivi-cp-en-grille` | 11 | 0 | 10 |
-| `tableau-texte-non-type` | 8103 | 0 | 1266 |
+| `tableau-texte-non-type` | 8104 | 0 | 1267 |
 | `tableau-une-colonne` | 106 | 0 | 73 |
 | `titre-courant-en-texte` | 220 | 0 | 220 |
 | `titre-numero` | 638 | 0 | 10 |

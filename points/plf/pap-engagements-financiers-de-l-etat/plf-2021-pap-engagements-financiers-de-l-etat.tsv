@@ -294,7 +294,8 @@ p050-t286	12:4	0
 p050-t286	12:5	2504800000		
 p050-t286	12:6	2504800000		
 p069	*			edition:2021 publication:plf statut:realisation unite:euro
-p069	de ces provisions ([391 Md€])	391000000000	1000000000	dispositif:assurance-vie-en-unites-de-compte exercice:2019 grandeur:encours
+p069	de ces provisions ([391 Md€])	391000000000	1000000000	dispositif:assurance-vie-en-unites-de-compte exercice:2019 grandeur:provisions-mathematiques
+p069	et atteignent [1722,1 Md€] au 31 décembre 2019	1722100000000	1000000000	dispositif:assurance-vie exercice:2019 grandeur:provisions-mathematiques
 p069	l’année 2018 de [20,1 Md€]	20100000000	1000000000	dispositif:assurance-vie exercice:2018 grandeur:collecte-nette
 p069	se sont élevés à [1 783 Md€]	1783000000000	1000000000	dispositif:assurance-vie exercice:2019 grandeur:encours
 p069	s’est établie à [20,4 Md€]	20400000000	1000000000	dispositif:assurance-vie exercice:2019 grandeur:collecte-nette

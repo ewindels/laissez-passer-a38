@@ -90,3 +90,9 @@ p037-t457	3:5	3793000	1000
 p037-t457	3:6	5018000	1000	
 p037-t457	3:7	6170000	1000	
 p037-t457	3:8	7036000	1000	
+p096	*			dispositif:assurance-vie unite:euro
+p096	([1 911] milliards fin juin 2023)	1911000000000	1000000000	exercice:2023 grandeur:encours mois:juin
+p096	2021 à [1 842 milliards d’euros]	1842000000000	1000000000	exercice:2022 grandeur:encours
+p096	atteint [14,3 milliards d’euros] en 2022	14300000000	1000000000	exercice:2022 grandeur:collecte-nette
+p096	contre [22,4] milliards en 2021	22400000000	1000000000	exercice:2021 grandeur:collecte-nette
+p096	est passé de [1 873 milliards d’euros]	1873000000000	1000000000	exercice:2021 grandeur:encours

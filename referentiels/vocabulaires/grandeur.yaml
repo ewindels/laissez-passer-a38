@@ -615,6 +615,9 @@ valeurs:
     nom: "Encours"
     # ce que vaut l'épargne placée, à une date : sans `mois`, en fin d'année (la source date parfois ce niveau du
     # 1er janvier suivant : `exercice:2020` pour le 01/01/2021) ; avec `mois`, à la fin de ce mois
+  provisions-mathematiques:
+    nom: "Provisions mathématiques"
+    # l'encours des contrats sans la provision pour participation aux bénéfices, que `encours` compte
   collecte-nette:
     nom: "Collecte nette"
     # les versements moins les retraits (cotisations moins prestations), dans l'année ; négative en cas de décollecte

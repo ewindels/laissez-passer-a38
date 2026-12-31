@@ -1,0 +1,31 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:assurance-vie-pep-et-retraite-compris edition:2011 methode:estimation-par-enquete publication:rapport statut:realisation territoire:france-metropolitaine
+p001	*			exercice:2010 grandeur:titulaires
+p001	appartenant à [11,2] millions de ménages	11200000	1000000	unite:menage
+p001	détenus par [14,6] millions de personnes	14600000	1000000	unite:personne
+p001-t611	*			grandeur:taux-de-detention unite:pourcentage
+p001-t611	0:1	34.5		exercice:2004
+p001-t611	0:2	41		exercice:2010
+p002-t448	*			grandeur:taux-de-detention unite:pourcentage
+p002-t448	*:1			exercice:2004
+p002-t448	*:2			exercice:2010
+p002-t448	1:*			age:moins-de-30
+p002-t448	2:*			age:30-39
+p002-t448	3:*			age:40-49
+p002-t448	4:*			age:50-59
+p002-t448	5:*			age:60-69
+p002-t448	6:*			age:70-et-plus
+p002-t448	1:1	18.7		
+p002-t448	1:2	22.9		
+p002-t448	2:1	34.9		
+p002-t448	2:2	38.6		
+p002-t448	3:1	38.1		
+p002-t448	3:2	43.4		
+p002-t448	4:1	41.6		
+p002-t448	4:2	47.5		
+p002-t448	5:1	36.1		
+p002-t448	5:2	46.7		
+p002-t448	6:1	31.3		
+p002-t448	6:2	41.3		
+p002-t448	23:1	34.5		
+p002-t448	23:2	41		
