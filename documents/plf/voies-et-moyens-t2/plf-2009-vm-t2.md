@@ -865,7 +865,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t303 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -885,7 +885,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t401 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -906,7 +906,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t510 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -926,7 +926,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t608 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
@@ -946,7 +946,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p041-t697 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
@@ -970,7 +970,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t164 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 370 | 390 | 400 |
 <!-- /tableau -->
@@ -990,7 +990,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t262 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -1012,7 +1012,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t367 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 230 | 245 | 260 |
 <!-- /tableau -->
@@ -1032,7 +1032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p042-t457 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -1060,7 +1060,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t302 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 500 | 1 600 | 1 700 |
 <!-- /tableau -->
@@ -1080,7 +1080,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t408 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 170 | 180 | 190 |
 <!-- /tableau -->
@@ -1100,7 +1100,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t514 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 315 | 350 | 380 |
 <!-- /tableau -->
@@ -1120,7 +1120,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p043-t604 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 65 |
 <!-- /tableau -->
@@ -1144,7 +1144,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t164 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 85 | 90 | 95 |
 <!-- /tableau -->
@@ -1165,7 +1165,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t289 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 365 | 385 | 405 |
 <!-- /tableau -->
@@ -1187,7 +1187,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t411 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 835 | 950 | 950 |
 <!-- /tableau -->
@@ -1208,7 +1208,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t528 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 115 | 120 | 120 |
 <!-- /tableau -->
@@ -1228,7 +1228,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p044-t634 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 780 | 840 | 840 |
 <!-- /tableau -->
@@ -1253,7 +1253,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t164 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -1273,7 +1273,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t254 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 240 | 250 | 250 |
 <!-- /tableau -->
@@ -1294,7 +1294,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t379 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -1314,7 +1314,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t485 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 115 | 145 | 145 |
 <!-- /tableau -->
@@ -1334,7 +1334,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p045-t583 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 190 | 1 200 | 1 200 |
 <!-- /tableau -->
@@ -1359,7 +1359,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t164 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 230 | 235 | 245 |
 <!-- /tableau -->
@@ -1380,7 +1380,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t273 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 160 | 180 | 180 |
 <!-- /tableau -->
@@ -1400,7 +1400,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t371 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 135 | 160 | 150 |
 <!-- /tableau -->
@@ -1420,7 +1420,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t477 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 45 | 45 |
 <!-- /tableau -->
@@ -1440,7 +1440,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t567 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 873 | 2 050 | 1 500 |
 <!-- /tableau -->
@@ -1461,7 +1461,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p046-t692 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -1485,7 +1485,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t164 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 530 | 600 | 800 |
 <!-- /tableau -->
@@ -1505,7 +1505,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t262 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 15 | - |
 <!-- /tableau -->
@@ -1525,7 +1525,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t384 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -1545,7 +1545,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t474 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 4 520 | 4 400 | 3 900 |
 <!-- /tableau -->
@@ -1565,7 +1565,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t564 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 80 | 80 |
 <!-- /tableau -->
@@ -1585,7 +1585,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p047-t654 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 2 | 3 |
 <!-- /tableau -->
@@ -1609,7 +1609,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t164 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 95 | 20 | 20 |
 <!-- /tableau -->
@@ -1629,7 +1629,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t262 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 490 | 540 | 540 |
 <!-- /tableau -->
@@ -1649,7 +1649,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t352 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1670,7 +1670,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t469 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 6 | 6 |
 <!-- /tableau -->
@@ -1690,7 +1690,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t559 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 22 | 35 | 15 |
 <!-- /tableau -->
@@ -1710,7 +1710,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p048-t665 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 25 | 30 | 30 |
 <!-- /tableau -->
@@ -1735,7 +1735,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t164 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 72 | 10 | 10 |
 <!-- /tableau -->
@@ -1755,7 +1755,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t254 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 2 | 5 |
 <!-- /tableau -->
@@ -1775,7 +1775,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t352 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -1795,7 +1795,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t458 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 6 | 7 | 7 |
 <!-- /tableau -->
@@ -1815,7 +1815,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t564 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1835,7 +1835,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p049-t670 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 170 | 175 | 180 |
 <!-- /tableau -->
@@ -1860,7 +1860,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t164 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -1882,7 +1882,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t292 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -1903,7 +1903,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t417 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 7 | 7 |
 <!-- /tableau -->
@@ -1924,7 +1924,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t542 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 1 500 | 1 500 |
 <!-- /tableau -->
@@ -1946,7 +1946,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p050-t686 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 230 | 1 170 |
 <!-- /tableau -->
@@ -1971,7 +1971,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t164 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | 1 |
 <!-- /tableau -->
@@ -1993,7 +1993,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t278 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 250 | 265 | 280 |
 <!-- /tableau -->
@@ -2013,7 +2013,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p051-t375 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2039,7 +2039,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t302 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2059,7 +2059,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t400 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2079,7 +2079,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t498 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 900 | 1 000 | 1 300 |
 <!-- /tableau -->
@@ -2099,7 +2099,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p052-t596 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 210 | 240 | 270 |
 <!-- /tableau -->
@@ -2124,7 +2124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t164 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -2145,7 +2145,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t273 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | 220 | 240 |
 <!-- /tableau -->
@@ -2165,7 +2165,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t371 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -2185,7 +2185,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t461 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -2206,7 +2206,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t594 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 500 | 550 | 590 |
 <!-- /tableau -->
@@ -2226,7 +2226,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p053-t700 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 25 | 30 | 30 |
 <!-- /tableau -->
@@ -2250,7 +2250,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t164 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2270,7 +2270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t262 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 760 | 830 | 850 |
 <!-- /tableau -->
@@ -2290,7 +2290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t368 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2310,7 +2310,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t474 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -2330,7 +2330,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t564 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
@@ -2350,7 +2350,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p054-t654 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 250 | 250 | 250 |
 <!-- /tableau -->
@@ -2374,7 +2374,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t164 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -2395,7 +2395,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t281 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2415,7 +2415,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t371 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2436,7 +2436,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t496 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 35 | 40 |
 <!-- /tableau -->
@@ -2457,7 +2457,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p055-t613 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 50 | 50 |
 <!-- /tableau -->
@@ -2482,7 +2482,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t164 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -2502,7 +2502,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t254 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 7 | 16 | 25 |
 <!-- /tableau -->
@@ -2522,7 +2522,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t360 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -2542,7 +2542,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t466 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 230 | 900 |
 <!-- /tableau -->
@@ -2563,7 +2563,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t583 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | 3 |
 <!-- /tableau -->
@@ -2583,7 +2583,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p056-t689 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -2605,7 +2605,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t164 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -2625,7 +2625,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t255 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -2645,7 +2645,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t345 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 600 | 1 650 | 1 700 |
 <!-- /tableau -->
@@ -2666,7 +2666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t478 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 25 | 25 |
 <!-- /tableau -->
@@ -2686,7 +2686,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t576 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 180 | 200 | 210 |
 <!-- /tableau -->
@@ -2706,7 +2706,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p057-t674 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 250 | 280 | 300 |
 <!-- /tableau -->
@@ -2730,7 +2730,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t164 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 20 | 30 |
 <!-- /tableau -->
@@ -2750,7 +2750,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t262 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 10 | 15 |
 <!-- /tableau -->
@@ -2771,7 +2771,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t363 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -2793,7 +2793,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t484 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2813,7 +2813,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t582 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -2833,7 +2833,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p058-t680 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2859,7 +2859,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t180 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 290 | 2 490 | 2 620 |
 <!-- /tableau -->
@@ -2881,7 +2881,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t285 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
@@ -2901,7 +2901,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t391 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 80 | 75 | 80 |
 <!-- /tableau -->
@@ -2921,7 +2921,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t489 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2939,7 +2939,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t565 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2959,7 +2959,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p059-t679 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2983,7 +2983,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p060-t164 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3003,7 +3003,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p060-t294 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3032,7 +3032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t302 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 800 | 800 | 800 |
 <!-- /tableau -->
@@ -3054,7 +3054,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t430 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 35 | 25 |
 <!-- /tableau -->
@@ -3075,7 +3075,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t539 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -3096,7 +3096,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p061-t648 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | ε | - |
 <!-- /tableau -->
@@ -3121,7 +3121,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t164 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -3141,7 +3141,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t278 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 220 | 300 | 350 |
 <!-- /tableau -->
@@ -3162,7 +3162,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t387 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -3183,7 +3183,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t504 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 15 | 20 |
 <!-- /tableau -->
@@ -3203,7 +3203,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t602 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 5 | 7 |
 <!-- /tableau -->
@@ -3224,7 +3224,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p062-t711 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3246,7 +3246,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t164 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 10 | 20 |
 <!-- /tableau -->
@@ -3267,7 +3267,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t273 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 10 | 25 |
 <!-- /tableau -->
@@ -3288,7 +3288,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t382 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 5 | 5 |
 <!-- /tableau -->
@@ -3311,7 +3311,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t515 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -3331,7 +3331,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p063-t629 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -3359,7 +3359,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t302 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 800 | 700 | 700 |
 <!-- /tableau -->
@@ -3380,7 +3380,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t403 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 180 | 230 | 300 |
 <!-- /tableau -->
@@ -3401,7 +3401,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t504 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 30 |
 <!-- /tableau -->
@@ -3422,7 +3422,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p064-t605 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 80 | 130 | 150 |
 <!-- /tableau -->
@@ -3448,7 +3448,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t164 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 90 | 110 | 120 |
 <!-- /tableau -->
@@ -3469,7 +3469,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t265 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 30 | 30 |
 <!-- /tableau -->
@@ -3490,7 +3490,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t366 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3508,7 +3508,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t442 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 300 | 300 | 300 |
 <!-- /tableau -->
@@ -3529,7 +3529,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t543 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3549,7 +3549,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p065-t633 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3573,7 +3573,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t164 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -3594,7 +3594,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t265 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 200 | 2 600 | 2 800 |
 <!-- /tableau -->
@@ -3615,7 +3615,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t374 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3633,7 +3633,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t442 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3651,7 +3651,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t518 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 2 | 2 |
 <!-- /tableau -->
@@ -3672,7 +3672,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p066-t635 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 400 | 400 | 400 |
 <!-- /tableau -->
@@ -3696,7 +3696,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t164 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3717,7 +3717,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t281 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 8 | 10 |
 <!-- /tableau -->
@@ -3739,7 +3739,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t386 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 330 | 330 | 300 |
 <!-- /tableau -->
@@ -3759,7 +3759,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t476 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 55 | 60 | 60 |
 <!-- /tableau -->
@@ -3781,7 +3781,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t590 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 7 | 7 |
 <!-- /tableau -->
@@ -3801,7 +3801,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p067-t688 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -3829,7 +3829,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t302 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -3849,7 +3849,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t408 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3869,7 +3869,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t506 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -3889,7 +3889,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p068-t604 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3915,7 +3915,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t180 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3935,7 +3935,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t286 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -3959,7 +3959,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t408 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
@@ -3979,7 +3979,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t506 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -3999,7 +3999,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p069-t604 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 240 | 320 | 350 |
 <!-- /tableau -->
@@ -4026,7 +4026,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t180 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | 200 | 100 |
 <!-- /tableau -->
@@ -4047,7 +4047,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t297 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4065,7 +4065,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t372 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4083,7 +4083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t448 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4103,7 +4103,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t546 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4121,7 +4121,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p070-t630 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 500 | 500 | 200 |
 <!-- /tableau -->
@@ -4146,7 +4146,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t164 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4164,7 +4164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t240 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4185,7 +4185,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p071-t349 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 2 | 2 |
 <!-- /tableau -->
@@ -4214,7 +4214,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t302 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4235,7 +4235,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t419 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4258,7 +4258,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t544 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4276,7 +4276,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p072-t611 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4300,7 +4300,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t164 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4321,7 +4321,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t281 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 15 | 15 |
 <!-- /tableau -->
@@ -4343,7 +4343,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t394 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 10 | 10 |
 <!-- /tableau -->
@@ -4364,7 +4364,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t504 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 10 | 10 |
 <!-- /tableau -->
@@ -4385,7 +4385,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p073-t629 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4409,7 +4409,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p074-t180 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 1 | 1 |
 <!-- /tableau -->
@@ -4438,7 +4438,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t302 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
@@ -4458,7 +4458,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t400 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4481,7 +4481,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t524 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -4503,7 +4503,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p075-t638 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 20 | 5 |
 <!-- /tableau -->
@@ -4530,7 +4530,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p076-t180 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4558,7 +4558,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t302 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 5 | 5 |
 <!-- /tableau -->
@@ -4579,7 +4579,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t411 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4597,7 +4597,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t487 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -4620,7 +4620,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p077-t619 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4645,7 +4645,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t164 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 3 | 2 |
 <!-- /tableau -->
@@ -4666,7 +4666,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t289 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4687,7 +4687,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t390 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4709,7 +4709,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t526 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -4729,7 +4729,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p078-t632 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 12 | nc | nc |
 <!-- /tableau -->
@@ -4757,7 +4757,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t314 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 600 | 600 | 600 |
 <!-- /tableau -->
@@ -4780,7 +4780,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p079-t455 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -4811,7 +4811,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t315 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
@@ -4834,7 +4834,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t439 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4855,7 +4855,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t564 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 4 | 4 |
 <!-- /tableau -->
@@ -4876,7 +4876,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p080-t681 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4901,7 +4901,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t164 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -4922,7 +4922,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t273 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -4943,7 +4943,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t398 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -4964,7 +4964,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t523 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -4984,7 +4984,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p081-t621 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | 0 |
 <!-- /tableau -->
@@ -5010,7 +5010,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t164 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -5032,7 +5032,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t278 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 000 | 1 390 | 2 010 |
 <!-- /tableau -->
@@ -5052,7 +5052,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t375 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 6 | - | - |
 <!-- /tableau -->
@@ -5072,7 +5072,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t473 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5090,7 +5090,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t549 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5108,7 +5108,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p082-t633 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5134,7 +5134,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p083-t164 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 1 | 2 |
 <!-- /tableau -->
@@ -5164,7 +5164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t314 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -5185,7 +5185,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t415 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5203,7 +5203,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t515 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 0 | 0 |
 <!-- /tableau -->
@@ -5223,7 +5223,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p084-t621 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -5249,7 +5249,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t180 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -5271,7 +5271,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t285 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -5292,7 +5292,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t394 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5312,7 +5312,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t484 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5330,7 +5330,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t560 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 60 | 60 |
 <!-- /tableau -->
@@ -5351,7 +5351,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p085-t677 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 235 | 250 | 250 |
 <!-- /tableau -->
@@ -5376,7 +5376,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t164 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 370 | 330 | 330 |
 <!-- /tableau -->
@@ -5396,7 +5396,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t262 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 12 | 10 | 10 |
 <!-- /tableau -->
@@ -5416,7 +5416,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t352 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 300 | 500 | 700 |
 <!-- /tableau -->
@@ -5436,7 +5436,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t442 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 2 | - |
 <!-- /tableau -->
@@ -5456,7 +5456,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t532 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 8 | 12 | 12 |
 <!-- /tableau -->
@@ -5476,7 +5476,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p086-t630 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 11 | 8 | 8 |
 <!-- /tableau -->
@@ -5500,7 +5500,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t164 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5520,7 +5520,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p087-t254 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -5549,7 +5549,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t314 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 140 | 145 | 150 |
 <!-- /tableau -->
@@ -5570,7 +5570,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t431 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -5592,7 +5592,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p088-t552 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -5621,7 +5621,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t314 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5639,7 +5639,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t382 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -5661,7 +5661,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t487 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5681,7 +5681,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t577 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -5702,7 +5702,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p089-t678 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 1 | 1 |
 <!-- /tableau -->
@@ -5729,7 +5729,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t180 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 6 | 6 |
 <!-- /tableau -->
@@ -5749,7 +5749,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t286 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 15 | 15 |
 <!-- /tableau -->
@@ -5772,7 +5772,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t410 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5792,7 +5792,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t500 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | ε | nc |
 <!-- /tableau -->
@@ -5813,7 +5813,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p090-t617 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5837,7 +5837,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t164 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5858,7 +5858,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t273 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 70 | 75 | 80 |
 <!-- /tableau -->
@@ -5879,7 +5879,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t382 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 500 | nc | nc |
 <!-- /tableau -->
@@ -5900,7 +5900,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t491 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -5922,7 +5922,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t604 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5940,7 +5940,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p091-t688 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5964,7 +5964,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t164 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5984,7 +5984,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t262 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6006,7 +6006,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t384 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6026,7 +6026,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t481 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 125 | nc | nc |
 <!-- /tableau -->
@@ -6047,7 +6047,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p092-t598 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 8 | 9 | 10 |
 <!-- /tableau -->
@@ -6073,7 +6073,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p093-t298 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6101,7 +6101,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t303 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -6122,7 +6122,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t436 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 650 | 650 | 650 |
 <!-- /tableau -->
@@ -6142,7 +6142,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t526 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6160,7 +6160,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t602 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 2 |
 <!-- /tableau -->
@@ -6180,7 +6180,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p094-t716 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6202,7 +6202,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t164 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6222,7 +6222,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t278 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6242,7 +6242,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t368 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 18 | nc | nc |
 <!-- /tableau -->
@@ -6262,7 +6262,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t474 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -6284,7 +6284,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t595 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6302,7 +6302,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p095-t679 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6324,7 +6324,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t164 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -6344,7 +6344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t254 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6362,7 +6362,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t354 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6380,7 +6380,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t462 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 100 | nc | nc |
 <!-- /tableau -->
@@ -6400,7 +6400,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t568 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6420,7 +6420,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p096-t666 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6444,7 +6444,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t164 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6465,7 +6465,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t265 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | 3 |
 <!-- /tableau -->
@@ -6485,7 +6485,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t355 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -6507,7 +6507,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t468 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 1 | 0 |
 <!-- /tableau -->
@@ -6527,7 +6527,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p097-t566 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6555,7 +6555,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t302 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -6577,7 +6577,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t407 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | ε | nc |
 <!-- /tableau -->
@@ -6598,7 +6598,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t532 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -6618,7 +6618,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p098-t638 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 205 | 139 | 61 |
 <!-- /tableau -->
@@ -6642,7 +6642,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t164 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6662,7 +6662,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p099-t262 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6688,7 +6688,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t286 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 85 | 90 | 95 |
 <!-- /tableau -->
@@ -6708,7 +6708,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t384 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -6729,7 +6729,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t502 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6750,7 +6750,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p100-t610 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
@@ -6774,7 +6774,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t164 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6794,7 +6794,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t270 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -6814,7 +6814,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t376 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 150 | 150 | 250 |
 <!-- /tableau -->
@@ -6834,7 +6834,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t482 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -6855,7 +6855,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p101-t623 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6878,7 +6878,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t164 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 20 | 25 |
 <!-- /tableau -->
@@ -6898,7 +6898,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t262 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 200 | nc |
 <!-- /tableau -->
@@ -6918,7 +6918,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t368 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | nc | nc |
 <!-- /tableau -->
@@ -6938,7 +6938,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t466 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -6959,7 +6959,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t575 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6979,7 +6979,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p102-t681 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | nc | nc |
 <!-- /tableau -->
@@ -7003,7 +7003,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t164 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | nc | nc |
 <!-- /tableau -->
@@ -7023,7 +7023,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t262 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7043,7 +7043,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t368 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | - |
 <!-- /tableau -->
@@ -7063,7 +7063,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t474 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 1 | 5 |
 <!-- /tableau -->
@@ -7083,7 +7083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t564 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -7104,7 +7104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p103-t673 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -7128,7 +7128,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t164 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7148,7 +7148,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t254 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | ε |
 <!-- /tableau -->
@@ -7168,7 +7168,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t368 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 1 | 1 |
 <!-- /tableau -->
@@ -7188,7 +7188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t458 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7209,7 +7209,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t559 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | 10 |
 <!-- /tableau -->
@@ -7230,7 +7230,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p104-t668 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7255,7 +7255,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t164 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | 1 |
 <!-- /tableau -->
@@ -7275,7 +7275,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p105-t270 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 730 | nc | nc |
 <!-- /tableau -->
@@ -7301,7 +7301,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p106-t286 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 489 | 489 | 489 |
 <!-- /tableau -->
@@ -7331,7 +7331,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t303 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7349,7 +7349,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t370 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 75 | 75 | 75 |
 <!-- /tableau -->
@@ -7369,7 +7369,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t468 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -7389,7 +7389,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t566 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7407,7 +7407,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p107-t642 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -7431,7 +7431,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t164 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 104 | 104 | 104 |
 <!-- /tableau -->
@@ -7451,7 +7451,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t262 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 128 | 127 | 126 |
 <!-- /tableau -->
@@ -7471,7 +7471,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t360 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
@@ -7491,7 +7491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t459 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -7511,7 +7511,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t557 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 620 | 620 |
 <!-- /tableau -->
@@ -7532,7 +7532,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p108-t658 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 40 | 40 |
 <!-- /tableau -->
@@ -7560,7 +7560,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p109-t180 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7586,7 +7586,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t286 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7605,7 +7605,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t406 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7626,7 +7626,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p110-t523 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 90 | 90 | 90 |
 <!-- /tableau -->
@@ -7654,7 +7654,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t287 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7674,7 +7674,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p111-t393 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
@@ -7700,7 +7700,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p112-t286 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -7728,7 +7728,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t302 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7747,7 +7747,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t397 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
@@ -7767,7 +7767,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t495 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7785,7 +7785,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t579 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7803,7 +7803,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p113-t663 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 25 | 20 | 20 |
 <!-- /tableau -->
@@ -7827,7 +7827,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t164 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -7847,7 +7847,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t262 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7867,7 +7867,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t376 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -7887,7 +7887,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t482 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7908,7 +7908,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p114-t607 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7932,7 +7932,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t164 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7952,7 +7952,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t270 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -7972,7 +7972,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t400 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
@@ -7995,7 +7995,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t533 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 55 | 65 | 70 |
 <!-- /tableau -->
@@ -8015,7 +8015,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p115-t631 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 2 | - |
 <!-- /tableau -->
@@ -8039,7 +8039,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t164 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | 1 |
 <!-- /tableau -->
@@ -8061,7 +8061,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t286 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8084,7 +8084,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p116-t418 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8110,7 +8110,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t302 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -8131,7 +8131,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t411 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8152,7 +8152,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t530 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 3 |
 <!-- /tableau -->
@@ -8173,7 +8173,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p117-t638 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8198,7 +8198,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t164 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -8218,7 +8218,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t270 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
@@ -8238,7 +8238,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t368 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 7 | 5 |
 <!-- /tableau -->
@@ -8258,7 +8258,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t474 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8278,7 +8278,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p118-t572 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -8303,7 +8303,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t164 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8324,7 +8324,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t297 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8344,7 +8344,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p119-t395 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 10 | 30 |
 <!-- /tableau -->
@@ -8370,7 +8370,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p120-t286 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8396,7 +8396,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t286 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8416,7 +8416,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t392 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8436,7 +8436,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p121-t482 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -8462,7 +8462,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t286 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8480,7 +8480,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p122-t354 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 800 | 1 900 | 2 000 |
 <!-- /tableau -->
@@ -8508,7 +8508,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t302 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8526,7 +8526,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t394 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8549,7 +8549,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t518 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8570,7 +8570,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p123-t636 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8594,7 +8594,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p124-t286 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 20 | 20 |
 <!-- /tableau -->
@@ -8620,7 +8620,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p125-t286 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8646,7 +8646,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t287 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8664,7 +8664,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p126-t363 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8690,7 +8690,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t286 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8711,7 +8711,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t396 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
@@ -8731,7 +8731,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t493 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 100 | 1 150 | 1 180 |
 <!-- /tableau -->
@@ -8751,7 +8751,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p127-t591 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | 225 | 225 |
 <!-- /tableau -->
@@ -8779,7 +8779,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t302 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | nc | nc |
 <!-- /tableau -->
@@ -8800,7 +8800,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t403 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8818,7 +8818,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t503 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 75 | 75 | 75 |
 <!-- /tableau -->
@@ -8839,7 +8839,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p128-t620 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 500 | 550 | 600 |
 <!-- /tableau -->
@@ -8864,7 +8864,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t164 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 5 | 10 |
 <!-- /tableau -->
@@ -8887,7 +8887,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t329 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -8907,7 +8907,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t435 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -8928,7 +8928,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t552 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -8949,7 +8949,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p129-t661 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -8978,7 +8978,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t302 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 350 | 370 | 390 |
 <!-- /tableau -->
@@ -8998,7 +8998,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t400 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -9018,7 +9018,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t498 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 510 | 1 570 | 1 610 |
 <!-- /tableau -->
@@ -9038,7 +9038,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p130-t588 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -9062,7 +9062,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t164 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 740 | 770 | 790 |
 <!-- /tableau -->
@@ -9083,7 +9083,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t297 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -9103,7 +9103,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t387 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -9123,7 +9123,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t485 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 750 | 780 | 800 |
 <!-- /tableau -->
@@ -9144,7 +9144,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p131-t642 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -9168,7 +9168,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t164 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 4 800 | 5 100 | 5 400 |
 <!-- /tableau -->
@@ -9188,7 +9188,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t262 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 90 | 120 |
 <!-- /tableau -->
@@ -9209,7 +9209,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t395 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9229,7 +9229,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t493 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 100 | 100 | 110 |
 <!-- /tableau -->
@@ -9249,7 +9249,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t591 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 15 | 15 | 20 |
 <!-- /tableau -->
@@ -9269,7 +9269,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p132-t697 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 280 | 290 | 300 |
 <!-- /tableau -->
@@ -9295,7 +9295,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t180 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -9315,7 +9315,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t269 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -9335,7 +9335,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t375 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 070 | 1 100 | 1 140 |
 <!-- /tableau -->
@@ -9355,7 +9355,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t473 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 200 | 205 | 210 |
 <!-- /tableau -->
@@ -9375,7 +9375,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p133-t563 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 175 | 180 | 185 |
 <!-- /tableau -->
@@ -9401,7 +9401,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t286 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -9421,7 +9421,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t376 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
@@ -9441,7 +9441,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t474 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9460,7 +9460,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p134-t569 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 240 | 250 | 260 |
 <!-- /tableau -->
@@ -9491,7 +9491,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t316 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 90 | 14 | 27 |
 <!-- /tableau -->
@@ -9512,7 +9512,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t434 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 4 | ε | ε |
 <!-- /tableau -->
@@ -9532,7 +9532,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t540 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 500 | 939 | 651 |
 <!-- /tableau -->
@@ -9552,7 +9552,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p135-t670 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 20 | 15 |
 <!-- /tableau -->
@@ -9576,7 +9576,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t164 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9597,7 +9597,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t281 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 33 | 4 |
 <!-- /tableau -->
@@ -9617,7 +9617,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t379 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 24 | - |
 <!-- /tableau -->
@@ -9637,7 +9637,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t485 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 5 | 5 |
 <!-- /tableau -->
@@ -9657,7 +9657,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p136-t591 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 1 | 1 |
 <!-- /tableau -->
@@ -9681,7 +9681,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t164 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 200 | 200 |
 <!-- /tableau -->
@@ -9703,7 +9703,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t302 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 100 | 1 000 | 950 |
 <!-- /tableau -->
@@ -9723,7 +9723,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t408 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -9743,7 +9743,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t522 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9763,7 +9763,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p137-t628 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -9787,7 +9787,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t164 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 2 | 2 |
 <!-- /tableau -->
@@ -9807,7 +9807,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t270 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 0 | 0 |
 <!-- /tableau -->
@@ -9829,7 +9829,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t384 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9851,7 +9851,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t497 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 130 | 133 | 133 |
 <!-- /tableau -->
@@ -9871,7 +9871,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p138-t595 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
@@ -9895,7 +9895,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t164 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 217 | 220 | 230 |
 <!-- /tableau -->
@@ -9915,7 +9915,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t270 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 21 | 21 | 22 |
 <!-- /tableau -->
@@ -9935,7 +9935,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t376 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 85 | 140 | - |
 <!-- /tableau -->
@@ -9955,7 +9955,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p139-t482 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9983,7 +9983,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p140-t287 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10008,7 +10008,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t286 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 471 | 475 | 488 |
 <!-- /tableau -->
@@ -10028,7 +10028,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p141-t376 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 87 | 87 | - |
 <!-- /tableau -->
@@ -10054,7 +10054,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t286 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -10074,7 +10074,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p142-t392 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10104,7 +10104,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t303 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 278 | 290 | 320 |
 <!-- /tableau -->
@@ -10124,7 +10124,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t393 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 5 | 4 | 4 |
 <!-- /tableau -->
@@ -10144,7 +10144,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t482 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -10164,7 +10164,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t572 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 6 | 7 | 8 |
 <!-- /tableau -->
@@ -10184,7 +10184,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p143-t662 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10208,7 +10208,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t164 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 95 | 92 | 94 |
 <!-- /tableau -->
@@ -10228,7 +10228,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t262 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -10248,7 +10248,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t352 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
@@ -10270,7 +10270,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t465 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 76 | 79 | 84 |
 <!-- /tableau -->
@@ -10290,7 +10290,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t555 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10308,7 +10308,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t623 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10326,7 +10326,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p144-t699 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10352,7 +10352,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t302 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 315 | 266 | 266 |
 <!-- /tableau -->
@@ -10372,7 +10372,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t400 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 166 | 170 | 170 |
 <!-- /tableau -->
@@ -10392,7 +10392,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t506 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 7 | 8 | 8 |
 <!-- /tableau -->
@@ -10412,7 +10412,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t596 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -10432,7 +10432,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p145-t694 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -10456,7 +10456,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t164 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | 1 | 1 |
 <!-- /tableau -->
@@ -10476,7 +10476,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t262 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | 0 | 0 |
 <!-- /tableau -->
@@ -10499,7 +10499,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t386 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 38 | 38 | 38 |
 <!-- /tableau -->
@@ -10519,7 +10519,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t484 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10537,7 +10537,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p146-t560 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
@@ -10565,7 +10565,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t302 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 207 | 1 227 | 1 259 |
 <!-- /tableau -->
@@ -10587,7 +10587,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t407 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 15 | 15 | 16 |
 <!-- /tableau -->
@@ -10607,7 +10607,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p147-t505 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 374 | 384 | 407 |
 <!-- /tableau -->
@@ -10635,7 +10635,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t302 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
@@ -10655,7 +10655,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t400 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 16 | 19 | 20 |
 <!-- /tableau -->
@@ -10675,7 +10675,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t498 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 11 | 9 | 9 |
 <!-- /tableau -->
@@ -10695,7 +10695,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t596 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 3 | 4 | 4 |
 <!-- /tableau -->
@@ -10715,7 +10715,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p148-t694 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 64 | 67 | 70 |
 <!-- /tableau -->
@@ -10739,7 +10739,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t164 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10761,7 +10761,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t300 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 36 | 36 | 37 |
 <!-- /tableau -->
@@ -10781,7 +10781,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t390 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 19 | 21 | 22 |
 <!-- /tableau -->
@@ -10801,7 +10801,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t480 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 6 | 14 | 16 |
 <!-- /tableau -->
@@ -10821,7 +10821,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t578 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | - | 25 |
 <!-- /tableau -->
@@ -10843,7 +10843,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p149-t691 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 272 | 299 | 321 |
 <!-- /tableau -->
@@ -10867,7 +10867,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t164 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 16 | 18 | 20 |
 <!-- /tableau -->
@@ -10887,7 +10887,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t254 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 33 | 35 | 37 |
 <!-- /tableau -->
@@ -10907,7 +10907,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t352 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 40 | 44 | 50 |
 <!-- /tableau -->
@@ -10927,7 +10927,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t450 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 440 | 428 | 538 |
 <!-- /tableau -->
@@ -10947,7 +10947,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t540 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 250 | 250 | 200 |
 <!-- /tableau -->
@@ -10967,7 +10967,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 <!-- tableau id=p150-t646 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | - | ε | ε |
 <!-- /tableau -->
@@ -13043,7 +13043,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p201-t314 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 515 | 545 | 565 |
 <!-- /tableau -->
@@ -13060,7 +13060,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p201-t378 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 660 | 1 730 | 1 795 |
 <!-- /tableau -->
@@ -13079,7 +13079,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p201-t459 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -13096,7 +13096,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p201-t515 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -13113,7 +13113,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p201-t572 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 905 | 1 925 | 1 965 |
 <!-- /tableau -->
@@ -13134,7 +13134,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p201-t718 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -13159,7 +13159,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t192 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 200 | 1 200 | 1 200 |
 <!-- /tableau -->
@@ -13176,7 +13176,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t248 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -13193,7 +13193,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t305 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -13212,7 +13212,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t377 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13227,7 +13227,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t420 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13242,7 +13242,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t463 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -13259,7 +13259,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t519 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 570 | 620 | 620 |
 <!-- /tableau -->
@@ -13278,7 +13278,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t600 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13297,7 +13297,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t667 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 2 650 | 2 930 | 2 280 |
 <!-- /tableau -->
@@ -13314,7 +13314,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p202-t740 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13336,7 +13336,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t164 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13355,7 +13355,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t296 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 55 | 55 | 55 |
 <!-- /tableau -->
@@ -13372,7 +13372,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t361 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13391,7 +13391,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t493 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -13408,7 +13408,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t558 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13423,7 +13423,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t593 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -13444,7 +13444,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p203-t739 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13466,7 +13466,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p204-t180 pages=204 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 65 | 70 | 70 |
 <!-- /tableau -->
@@ -13487,7 +13487,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p204-t362 pages=204 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -13504,7 +13504,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p204-t427 pages=204 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13531,7 +13531,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t284 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13546,7 +13546,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t318 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 1 870 | 2 010 | 2 110 |
 <!-- /tableau -->
@@ -13565,7 +13565,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t457 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 25 200 | nc | nc |
 <!-- /tableau -->
@@ -13582,7 +13582,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t522 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13597,7 +13597,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t556 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 15 500 | nc | nc |
 <!-- /tableau -->
@@ -13614,7 +13614,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t613 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13631,7 +13631,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p205-t722 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 700 | 790 | 830 |
 <!-- /tableau -->
@@ -13658,7 +13658,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p206-t299 pages=206 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 380 | 420 | 385 |
 <!-- /tableau -->
@@ -13677,7 +13677,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p206-t379 pages=206 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 295 | 465 | 455 |
 <!-- /tableau -->
@@ -13704,7 +13704,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p207-t284 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13725,7 +13725,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p207-t438 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13744,7 +13744,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p207-t518 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 110 | 30 | 10 |
 <!-- /tableau -->
@@ -13765,7 +13765,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p207-t664 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -13784,7 +13784,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p207-t745 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13803,7 +13803,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p208-t164 pages=208 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -13826,7 +13826,7 @@ Les tables de correspondances ci-après permettent de faire le lien entre les ar
 <!-- tableau id=p209-t284 pages=209 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| 2007 | 2008 | 2009 |
 | --- | --- | --- |
 | 330 | 340 | 450 |
 <!-- /tableau -->

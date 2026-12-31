@@ -894,7 +894,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p027-t217 pages=27 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 150 | 110 | 110 |
 <!-- /tableau -->
@@ -913,7 +913,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p027-t344 pages=27 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -932,7 +932,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p027-t451 pages=27 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -951,7 +951,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p027-t568 pages=27 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -976,7 +976,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p028-t182 pages=28 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -995,7 +995,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p028-t289 pages=28 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
@@ -1014,7 +1014,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p028-t415 pages=28 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 25 | 1 | 5 |
 <!-- /tableau -->
@@ -1034,7 +1034,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p028-t542 pages=28 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 320 | 430 |
 <!-- /tableau -->
@@ -1055,7 +1055,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p028-t677 pages=28 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 220 | 240 | 250 |
 <!-- /tableau -->
@@ -1079,7 +1079,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p029-t182 pages=29 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -1107,7 +1107,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p030-t217 pages=30 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1470 | 1570 | 1670 |
 <!-- /tableau -->
@@ -1126,7 +1126,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p030-t344 pages=30 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 185 | 200 | 215 |
 <!-- /tableau -->
@@ -1145,7 +1145,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p030-t470 pages=30 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 310 | 335 | 355 |
 <!-- /tableau -->
@@ -1164,7 +1164,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p030-t568 pages=30 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 60 | 65 | 65 |
 <!-- /tableau -->
@@ -1188,7 +1188,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p031-t182 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 85 | 90 | 95 |
 <!-- /tableau -->
@@ -1208,7 +1208,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p031-t319 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 310 | 320 | 330 |
 <!-- /tableau -->
@@ -1229,7 +1229,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p031-t454 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 590 | 690 | 770 |
 <!-- /tableau -->
@@ -1249,7 +1249,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p031-t600 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 80 | 85 | 110 |
 <!-- /tableau -->
@@ -1273,7 +1273,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p032-t182 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 240 | 250 | 310 |
 <!-- /tableau -->
@@ -1293,7 +1293,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p032-t319 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | _ | _ |
 <!-- /tableau -->
@@ -1312,7 +1312,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p032-t435 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 165 | 15 | 10 |
 <!-- /tableau -->
@@ -1331,7 +1331,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p032-t533 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 140 | 170 | 180 |
 <!-- /tableau -->
@@ -1356,7 +1356,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p033-t182 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -1375,7 +1375,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p033-t298 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -1394,7 +1394,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p033-t425 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1700 | 1820 | 1820 |
 <!-- /tableau -->
@@ -1414,7 +1414,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p033-t572 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 385 | 390 | 390 |
 <!-- /tableau -->
@@ -1439,7 +1439,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p034-t182 pages=34 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 120 | 120 | 125 |
 <!-- /tableau -->
@@ -1458,7 +1458,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p034-t298 pages=34 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 90 | 95 | 95 |
 <!-- /tableau -->
@@ -1477,7 +1477,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p034-t415 pages=34 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -1496,7 +1496,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p034-t541 pages=34 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 350 | 380 | 420 |
 <!-- /tableau -->
@@ -1521,7 +1521,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p035-t182 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 25 |
 <!-- /tableau -->
@@ -1540,7 +1540,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p035-t298 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 250 | 310 | 400 |
 <!-- /tableau -->
@@ -1559,7 +1559,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p035-t415 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -1578,7 +1578,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p035-t561 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -1597,7 +1597,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p035-t658 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2450 | 2700 | 2730 |
 <!-- /tableau -->
@@ -1621,7 +1621,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p036-t182 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 10 |
 <!-- /tableau -->
@@ -1640,7 +1640,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p036-t308 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | 1 | 1 |
 <!-- /tableau -->
@@ -1659,7 +1659,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p036-t434 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 50 | 105 |
 <!-- /tableau -->
@@ -1678,7 +1678,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p036-t551 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 90 | 310 |
 <!-- /tableau -->
@@ -1702,7 +1702,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p037-t182 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 720 |
 <!-- /tableau -->
@@ -1721,7 +1721,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p037-t298 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 25 |
 <!-- /tableau -->
@@ -1740,7 +1740,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p037-t415 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -1761,7 +1761,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p037-t540 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 220 | 230 | 240 |
 <!-- /tableau -->
@@ -1780,7 +1780,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p037-t657 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -1806,7 +1806,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p038-t217 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -1823,7 +1823,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p038-t313 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -1842,7 +1842,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p038-t438 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 950 | 970 | 960 |
 <!-- /tableau -->
@@ -1861,7 +1861,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p038-t564 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 175 | 180 | 195 |
 <!-- /tableau -->
@@ -1886,7 +1886,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p039-t182 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -1906,7 +1906,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p039-t328 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 180 | 190 | 200 |
 <!-- /tableau -->
@@ -1925,7 +1925,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p039-t445 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -1944,7 +1944,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p039-t561 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 50 | 55 | 60 |
 <!-- /tableau -->
@@ -1969,7 +1969,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p040-t182 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 465 | 500 | 500 |
 <!-- /tableau -->
@@ -1988,7 +1988,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p040-t308 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -2007,7 +2007,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p040-t415 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2026,7 +2026,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p040-t531 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 480 | 500 | 520 |
 <!-- /tableau -->
@@ -2045,7 +2045,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p040-t649 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2069,7 +2069,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p041-t182 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -2088,7 +2088,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p041-t298 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 155 | 155 | 155 |
 <!-- /tableau -->
@@ -2107,7 +2107,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p041-t415 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | 0 | 0 |
 <!-- /tableau -->
@@ -2127,7 +2127,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p041-t552 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 240 | 250 | 260 |
 <!-- /tableau -->
@@ -2151,7 +2151,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p042-t182 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -2171,7 +2171,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p042-t338 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2188,7 +2188,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p042-t423 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 2 | ε |
 <!-- /tableau -->
@@ -2209,7 +2209,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p042-t580 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -2233,7 +2233,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p043-t182 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 60 | 120 |
 <!-- /tableau -->
@@ -2252,7 +2252,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p043-t308 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 20 |
 <!-- /tableau -->
@@ -2272,7 +2272,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p043-t445 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 3 | 5 | 10 |
 <!-- /tableau -->
@@ -2293,7 +2293,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p043-t570 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -2317,7 +2317,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p044-t182 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1650 | 1700 | 1700 |
 <!-- /tableau -->
@@ -2337,7 +2337,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p044-t366 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -2356,7 +2356,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p044-t492 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -2375,7 +2375,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p044-t609 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 130 | 150 | 170 |
 <!-- /tableau -->
@@ -2399,7 +2399,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p045-t182 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -2418,7 +2418,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p045-t294 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2435,7 +2435,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p045-t388 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 90 | _ | _ |
 <!-- /tableau -->
@@ -2454,7 +2454,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p045-t505 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2473,7 +2473,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p045-t613 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2499,7 +2499,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p046-t199 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2050 | 2150 | 2300 |
 <!-- /tableau -->
@@ -2520,7 +2520,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p046-t315 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
@@ -2539,7 +2539,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p046-t441 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2556,7 +2556,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p046-t545 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2573,7 +2573,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p046-t649 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -2597,7 +2597,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p047-t182 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -2623,7 +2623,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p048-t217 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 5 | _ |
 <!-- /tableau -->
@@ -2644,7 +2644,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p048-t352 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 950 | 1020 | 1070 |
 <!-- /tableau -->
@@ -2664,7 +2664,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p048-t489 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2683,7 +2683,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p048-t605 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 60 | 70 | 70 |
 <!-- /tableau -->
@@ -2708,7 +2708,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p049-t182 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 210 | 120 | 80 |
 <!-- /tableau -->
@@ -2727,7 +2727,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p049-t317 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2746,7 +2746,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p049-t434 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 25 | 20 |
 <!-- /tableau -->
@@ -2765,7 +2765,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p049-t551 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2787,7 +2787,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p050-t182 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 80 | 190 | 300 |
 <!-- /tableau -->
@@ -2807,7 +2807,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p050-t338 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 140 | 140 | 130 |
 <!-- /tableau -->
@@ -2826,7 +2826,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p050-t483 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 2 |
 <!-- /tableau -->
@@ -2854,7 +2854,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p051-t217 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1900 | 1720 | 1700 |
 <!-- /tableau -->
@@ -2873,7 +2873,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p051-t334 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 450 | 450 | 440 |
 <!-- /tableau -->
@@ -2892,7 +2892,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p051-t441 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 60 | 50 | 50 |
 <!-- /tableau -->
@@ -2912,7 +2912,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p051-t568 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 170 | 180 | 180 |
 <!-- /tableau -->
@@ -2931,7 +2931,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p051-t685 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 120 | 100 | 90 |
 <!-- /tableau -->
@@ -2955,7 +2955,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p052-t182 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -2974,7 +2974,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p052-t289 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2991,7 +2991,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p052-t374 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | _ |
 <!-- /tableau -->
@@ -3010,7 +3010,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p052-t500 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 370 | 385 | 380 |
 <!-- /tableau -->
@@ -3029,7 +3029,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p052-t618 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3053,7 +3053,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p053-t183 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3072,7 +3072,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p053-t308 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 500 | 490 | 370 |
 <!-- /tableau -->
@@ -3092,7 +3092,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p053-t445 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 3520 | 3680 | 3510 |
 <!-- /tableau -->
@@ -3111,7 +3111,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p053-t552 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3128,7 +3128,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p053-t637 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3150,7 +3150,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p054-t182 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3167,7 +3167,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p054-t285 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 640 | 630 | 610 |
 <!-- /tableau -->
@@ -3186,7 +3186,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p054-t383 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -3207,7 +3207,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p054-t527 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 360 | 360 | 270 |
 <!-- /tableau -->
@@ -3226,7 +3226,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p054-t634 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3250,7 +3250,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p055-t182 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 2050 |
 <!-- /tableau -->
@@ -3271,7 +3271,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p055-t316 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 590 | 460 | 460 |
 <!-- /tableau -->
@@ -3291,7 +3291,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p055-t443 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | _ | _ |
 <!-- /tableau -->
@@ -3310,7 +3310,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p055-t570 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3328,7 +3328,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p055-t675 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -3356,7 +3356,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p056-t217 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | _ | _ |
 <!-- /tableau -->
@@ -3375,7 +3375,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p056-t325 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | _ | _ |
 <!-- /tableau -->
@@ -3394,7 +3394,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p056-t451 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | _ | _ |
 <!-- /tableau -->
@@ -3413,7 +3413,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p056-t568 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3430,7 +3430,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p056-t672 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
@@ -3454,7 +3454,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p057-t182 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 5 | 10 |
 <!-- /tableau -->
@@ -3475,7 +3475,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p057-t316 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | _ | _ |
 <!-- /tableau -->
@@ -3495,7 +3495,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p057-t448 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | _ | _ |
 <!-- /tableau -->
@@ -3512,7 +3512,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p057-t544 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3531,7 +3531,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p057-t661 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3557,7 +3557,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p058-t210 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | _ | _ |
 <!-- /tableau -->
@@ -3576,7 +3576,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p058-t335 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3594,7 +3594,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p058-t441 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3611,7 +3611,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p058-t544 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -3630,7 +3630,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p058-t661 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -3656,7 +3656,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p059-t199 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3673,7 +3673,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p059-t303 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -3692,7 +3692,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p059-t411 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3709,7 +3709,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p059-t505 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3726,7 +3726,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p059-t590 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3743,7 +3743,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p059-t675 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3765,7 +3765,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p060-t182 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 820 | 820 | 820 |
 <!-- /tableau -->
@@ -3785,7 +3785,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p060-t319 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3811,7 +3811,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p061-t217 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3828,7 +3828,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p061-t312 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3845,7 +3845,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p061-t406 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3865,7 +3865,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p061-t538 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3882,7 +3882,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p061-t614 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | _ | _ |
 <!-- /tableau -->
@@ -3904,7 +3904,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p062-t182 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3925,7 +3925,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p062-t325 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3944,7 +3944,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p062-t432 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -3963,7 +3963,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p062-t559 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3982,7 +3982,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p062-t671 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4005,7 +4005,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p063-t182 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4032,7 +4032,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p064-t217 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 135 | 150 | 150 |
 <!-- /tableau -->
@@ -4052,7 +4052,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p064-t345 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -4072,7 +4072,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p064-t473 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4094,7 +4094,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p064-t607 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -4120,7 +4120,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p065-t199 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -4148,7 +4148,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p066-t217 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4165,7 +4165,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p066-t312 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4182,7 +4182,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p066-t406 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4201,7 +4201,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p066-t509 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 5 | 0 |
 <!-- /tableau -->
@@ -4220,7 +4220,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p066-t637 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4244,7 +4244,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p067-t182 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | ε | 1 |
 <!-- /tableau -->
@@ -4264,7 +4264,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p067-t328 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 100 |
 <!-- /tableau -->
@@ -4283,7 +4283,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p067-t436 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -4309,7 +4309,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p068-t228 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 600 | 670 | 730 |
 <!-- /tableau -->
@@ -4331,7 +4331,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p068-t393 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
@@ -4350,7 +4350,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p068-t538 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 350 | 760 | 800 |
 <!-- /tableau -->
@@ -4374,7 +4374,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p069-t182 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4391,7 +4391,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p069-t295 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4409,7 +4409,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p069-t400 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 580 | 490 | 480 |
 <!-- /tableau -->
@@ -4439,7 +4439,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p070-t228 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4459,7 +4459,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p070-t361 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4477,7 +4477,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p070-t476 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4495,7 +4495,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p070-t581 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -4515,7 +4515,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p070-t699 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4538,7 +4538,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p071-t182 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -4558,7 +4558,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p071-t319 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4576,7 +4576,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p071-t433 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 8 | 5 |
 <!-- /tableau -->
@@ -4596,7 +4596,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p071-t551 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | nc | nc |
 <!-- /tableau -->
@@ -4622,7 +4622,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p072-t199 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4640,7 +4640,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p072-t304 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 480 | 730 | 760 |
 <!-- /tableau -->
@@ -4659,7 +4659,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p072-t421 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4677,7 +4677,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p072-t536 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 15 | 10 |
 <!-- /tableau -->
@@ -4696,7 +4696,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p072-t643 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4718,7 +4718,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p073-t182 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4735,7 +4735,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p073-t266 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4752,7 +4752,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p073-t361 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 0 | 50 |
 <!-- /tableau -->
@@ -4781,7 +4781,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p074-t239 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 40 | 0 | 0 |
 <!-- /tableau -->
@@ -4801,7 +4801,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p074-t366 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4819,7 +4819,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p074-t462 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4837,7 +4837,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p074-t585 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 7 | 5 | 4 |
 <!-- /tableau -->
@@ -4861,7 +4861,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p075-t182 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | 0 | 0 |
 <!-- /tableau -->
@@ -4881,7 +4881,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p075-t328 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 5 | 10 |
 <!-- /tableau -->
@@ -4900,7 +4900,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p075-t454 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | 1 | ε |
 <!-- /tableau -->
@@ -4921,7 +4921,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p075-t598 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4945,7 +4945,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p076-t199 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4963,7 +4963,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p076-t314 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4982,7 +4982,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p076-t430 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5000,7 +5000,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p076-t536 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 35 | 40 | 45 |
 <!-- /tableau -->
@@ -5020,7 +5020,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p076-t664 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5044,7 +5044,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p077-t182 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5061,7 +5061,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p077-t285 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 30 | 30 |
 <!-- /tableau -->
@@ -5081,7 +5081,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p077-t422 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 90 | 90 | 90 |
 <!-- /tableau -->
@@ -5101,7 +5101,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p077-t578 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | nc |
 <!-- /tableau -->
@@ -5124,7 +5124,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p078-t182 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 100 | 450 |
 <!-- /tableau -->
@@ -5143,7 +5143,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p078-t298 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 10 | 33 |
 <!-- /tableau -->
@@ -5162,7 +5162,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p078-t414 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 515 |
 <!-- /tableau -->
@@ -5181,7 +5181,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p078-t522 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | nc | nc |
 <!-- /tableau -->
@@ -5198,7 +5198,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p078-t606 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
@@ -5226,7 +5226,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p079-t239 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 130 | 190 | 200 |
 <!-- /tableau -->
@@ -5248,7 +5248,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p079-t385 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 140 | 260 |
 <!-- /tableau -->
@@ -5277,7 +5277,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p080-t228 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5294,7 +5294,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p080-t322 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5311,7 +5311,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p080-t408 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 330 | 410 | 420 |
 <!-- /tableau -->
@@ -5332,7 +5332,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p080-t542 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | 3 |
 <!-- /tableau -->
@@ -5358,7 +5358,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p081-t199 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -5378,7 +5378,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p081-t336 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -5400,7 +5400,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p081-t481 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -5420,7 +5420,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p081-t590 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 5 | 5 |
 <!-- /tableau -->
@@ -5445,7 +5445,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p082-t182 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -5465,7 +5465,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p082-t310 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5485,7 +5485,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p082-t436 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 125 | 130 | 130 |
 <!-- /tableau -->
@@ -5505,7 +5505,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p082-t564 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5530,7 +5530,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p083-t199 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5548,7 +5548,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p083-t304 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5566,7 +5566,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p083-t409 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5583,7 +5583,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p083-t523 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5602,7 +5602,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p083-t631 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5626,7 +5626,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p084-t182 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5644,7 +5644,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p084-t297 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5666,7 +5666,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p084-t460 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5685,7 +5685,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p084-t577 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 150 | 165 | 170 |
 <!-- /tableau -->
@@ -5709,7 +5709,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p085-t182 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5727,7 +5727,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p085-t287 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 5 | 15 |
 <!-- /tableau -->
@@ -5753,7 +5753,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p086-t216 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -5783,7 +5783,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p087-t217 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5800,7 +5800,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p087-t331 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 270 | nc | nc |
 <!-- /tableau -->
@@ -5820,7 +5820,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p087-t468 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5837,7 +5837,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p087-t544 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 0 | 0 |
 <!-- /tableau -->
@@ -5856,7 +5856,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p087-t641 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5879,7 +5879,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p088-t182 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -5898,7 +5898,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p088-t299 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5917,7 +5917,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p088-t434 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -5936,7 +5936,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p088-t541 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -5962,7 +5962,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p089-t199 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5979,7 +5979,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p089-t303 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5996,7 +5996,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p089-t407 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -6015,7 +6015,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p089-t514 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6032,7 +6032,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p089-t618 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6054,7 +6054,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p090-t182 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6071,7 +6071,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p090-t285 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -6092,7 +6092,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p090-t421 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6111,7 +6111,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p090-t527 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 0 | 0 |
 <!-- /tableau -->
@@ -6130,7 +6130,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p090-t636 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6158,7 +6158,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p091-t217 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
@@ -6180,7 +6180,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p091-t364 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6200,7 +6200,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p091-t520 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6219,7 +6219,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p091-t655 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 290 | 285 | 215 |
 <!-- /tableau -->
@@ -6243,7 +6243,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p092-t182 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | ε |
 <!-- /tableau -->
@@ -6262,7 +6262,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p092-t289 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -6288,7 +6288,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p093-t205 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 65 | 65 | 70 |
 <!-- /tableau -->
@@ -6307,7 +6307,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p093-t322 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1780 | 1780 | 2210 |
 <!-- /tableau -->
@@ -6327,7 +6327,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p093-t498 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6345,7 +6345,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p093-t613 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6368,7 +6368,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p094-t182 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
@@ -6387,7 +6387,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p094-t308 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6404,7 +6404,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p094-t412 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6423,7 +6423,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p094-t556 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -6442,7 +6442,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p094-t664 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 80 | 210 | 210 |
 <!-- /tableau -->
@@ -6466,7 +6466,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p095-t182 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6484,7 +6484,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p095-t325 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6502,7 +6502,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p095-t440 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 25 | 25 |
 <!-- /tableau -->
@@ -6522,7 +6522,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p095-t596 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 65 | 115 | 115 |
 <!-- /tableau -->
@@ -6547,7 +6547,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p096-t182 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6566,7 +6566,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p096-t308 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 25 | 60 |
 <!-- /tableau -->
@@ -6586,7 +6586,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p096-t454 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -6605,7 +6605,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p096-t590 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | nc | nc |
 <!-- /tableau -->
@@ -6627,7 +6627,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p097-t182 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | 20 | 120 |
 <!-- /tableau -->
@@ -6646,7 +6646,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p097-t317 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | ε | 5 |
 <!-- /tableau -->
@@ -6672,7 +6672,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p098-t205 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 560 | 560 | 560 |
 <!-- /tableau -->
@@ -6698,7 +6698,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p099-t205 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6715,7 +6715,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p099-t309 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -6735,7 +6735,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p099-t447 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 160 | 160 | 150 |
 <!-- /tableau -->
@@ -6764,7 +6764,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p100-t217 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6781,7 +6781,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p100-t302 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 55 | 55 | 55 |
 <!-- /tableau -->
@@ -6800,7 +6800,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p100-t410 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -6819,7 +6819,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p100-t526 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6836,7 +6836,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p100-t622 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6860,7 +6860,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p101-t182 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 25 | 25 |
 <!-- /tableau -->
@@ -6881,7 +6881,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p101-t316 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -6902,7 +6902,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p101-t441 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6928,7 +6928,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p102-t217 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 405 | 430 | 430 |
 <!-- /tableau -->
@@ -6948,7 +6948,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p102-t373 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6966,7 +6966,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p102-t469 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 65 | 70 | 70 |
 <!-- /tableau -->
@@ -6985,7 +6985,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p102-t586 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 135 | 135 | 135 |
 <!-- /tableau -->
@@ -7009,7 +7009,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p103-t182 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7027,7 +7027,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p103-t296 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7044,7 +7044,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p103-t391 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 25 | 30 | 30 |
 <!-- /tableau -->
@@ -7063,7 +7063,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p103-t508 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7082,7 +7082,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p103-t624 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -7106,7 +7106,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p104-t182 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7123,7 +7123,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p104-t286 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 75 |
 <!-- /tableau -->
@@ -7144,7 +7144,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p104-t420 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 100 | 100 | 105 |
 <!-- /tableau -->
@@ -7163,7 +7163,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p104-t537 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 245 | 250 | 255 |
 <!-- /tableau -->
@@ -7192,7 +7192,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p105-t217 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7209,7 +7209,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p105-t321 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 50 |
 <!-- /tableau -->
@@ -7236,7 +7236,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p106-t205 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7253,7 +7253,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p106-t309 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7279,7 +7279,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p107-t205 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -7307,7 +7307,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p108-t217 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7325,7 +7325,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p108-t332 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | nc | nc |
 <!-- /tableau -->
@@ -7344,7 +7344,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p108-t440 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7361,7 +7361,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p108-t544 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7378,7 +7378,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p108-t657 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7400,7 +7400,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p109-t182 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 55 | 55 | 55 |
 <!-- /tableau -->
@@ -7419,7 +7419,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p109-t298 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 15 | 15 | 20 |
 <!-- /tableau -->
@@ -7438,7 +7438,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p109-t426 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7457,7 +7457,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p109-t542 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -7476,7 +7476,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p109-t650 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7501,7 +7501,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p110-t182 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 70 | 120 | _ |
 <!-- /tableau -->
@@ -7520,7 +7520,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p110-t318 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7539,7 +7539,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p110-t424 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | _ | 3 |
 <!-- /tableau -->
@@ -7560,7 +7560,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p110-t569 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -7579,7 +7579,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p110-t676 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7601,7 +7601,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p111-t182 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 60 | 60 | 50 |
 <!-- /tableau -->
@@ -7620,7 +7620,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p111-t298 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -7641,7 +7641,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p111-t432 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 50 | 40 | 40 |
 <!-- /tableau -->
@@ -7660,7 +7660,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p111-t550 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7685,7 +7685,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p112-t182 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 310 | 325 | 210 |
 <!-- /tableau -->
@@ -7713,7 +7713,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p113-t217 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7731,7 +7731,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p113-t333 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7751,7 +7751,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p113-t494 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -7770,7 +7770,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p113-t601 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7787,7 +7787,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p113-t686 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7811,7 +7811,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p114-t183 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7830,7 +7830,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p114-t289 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 5 | 15 |
 <!-- /tableau -->
@@ -7849,7 +7849,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p114-t407 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7869,7 +7869,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p114-t544 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7888,7 +7888,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p114-t660 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7911,7 +7911,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p115-t182 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 70 | 130 | _ |
 <!-- /tableau -->
@@ -7938,7 +7938,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p116-t217 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7964,7 +7964,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p117-t206 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7983,7 +7983,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p117-t333 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8010,7 +8010,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p118-t205 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8027,7 +8027,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p118-t281 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8053,7 +8053,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p119-t217 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8070,7 +8070,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p119-t350 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8089,7 +8089,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p119-t472 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8106,7 +8106,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p119-t576 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8130,7 +8130,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p120-t205 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8155,7 +8155,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p121-t205 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8172,7 +8172,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p121-t300 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8189,7 +8189,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p121-t385 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8206,7 +8206,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p121-t480 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8233,7 +8233,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p122-t205 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8250,7 +8250,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p122-t300 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 120 | 120 | 120 |
 <!-- /tableau -->
@@ -8270,7 +8270,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p122-t447 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 850 | 880 | 910 |
 <!-- /tableau -->
@@ -8289,7 +8289,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p122-t573 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 90 | 90 | 90 |
 <!-- /tableau -->
@@ -8317,7 +8317,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p123-t217 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8335,7 +8335,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p123-t323 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8352,7 +8352,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p123-t457 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8371,7 +8371,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p123-t582 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8393,7 +8393,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p124-t182 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -8413,7 +8413,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p124-t328 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 320 | 360 | 400 |
 <!-- /tableau -->
@@ -8435,7 +8435,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p124-t502 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8452,7 +8452,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p124-t596 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8474,7 +8474,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p125-t182 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8492,7 +8492,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p125-t296 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8509,7 +8509,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p125-t410 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8526,7 +8526,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p125-t513 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 55 | 60 | 60 |
 <!-- /tableau -->
@@ -8545,7 +8545,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p125-t649 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8571,7 +8571,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p126-t217 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8590,7 +8590,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p126-t330 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 275 | 290 | 300 |
 <!-- /tableau -->
@@ -8609,7 +8609,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p126-t446 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -8629,7 +8629,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p126-t593 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1445 | 1500 | 1545 |
 <!-- /tableau -->
@@ -8653,7 +8653,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p127-t182 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -8672,7 +8672,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p127-t289 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 680 | 700 | 725 |
 <!-- /tableau -->
@@ -8692,7 +8692,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p127-t436 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -8711,7 +8711,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p127-t553 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 40 | 45 | 50 |
 <!-- /tableau -->
@@ -8735,7 +8735,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p128-t182 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 675 | 750 | 790 |
 <!-- /tableau -->
@@ -8755,7 +8755,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p128-t357 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 65 | 60 | 60 |
 <!-- /tableau -->
@@ -8774,7 +8774,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p128-t483 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 4100 | 4200 | 4350 |
 <!-- /tableau -->
@@ -8793,7 +8793,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p128-t619 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 85 | 105 | 130 |
 <!-- /tableau -->
@@ -8818,7 +8818,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p129-t182 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -8839,7 +8839,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p129-t307 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
@@ -8858,7 +8858,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p129-t414 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -8877,7 +8877,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p129-t531 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 980 | 1040 | 1100 |
 <!-- /tableau -->
@@ -8896,7 +8896,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p129-t638 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 225 | 230 | 235 |
 <!-- /tableau -->
@@ -8920,7 +8920,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p130-t182 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 190 | 200 | 205 |
 <!-- /tableau -->
@@ -8939,7 +8939,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p130-t279 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 130 | 135 | 140 |
 <!-- /tableau -->
@@ -8965,7 +8965,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p131-t205 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -8985,7 +8985,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p131-t324 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -9005,7 +9005,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p131-t441 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9031,7 +9031,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p132-t205 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 220 | 225 | 230 |
 <!-- /tableau -->
@@ -9051,7 +9051,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p132-t342 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 105 | 110 | 115 |
 <!-- /tableau -->
@@ -9071,7 +9071,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p132-t478 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 70 | 75 | 75 |
 <!-- /tableau -->
@@ -9092,7 +9092,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p132-t626 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -9117,7 +9117,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p133-t182 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -9137,7 +9137,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p133-t319 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -9156,7 +9156,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p133-t454 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 170 | 255 | 325 |
 <!-- /tableau -->
@@ -9175,7 +9175,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p133-t599 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 55 | 60 | 65 |
 <!-- /tableau -->
@@ -9199,7 +9199,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p134-t182 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1215 | 1250 | 1300 |
 <!-- /tableau -->
@@ -9218,7 +9218,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p134-t290 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9239,7 +9239,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p134-t423 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1400 | 1490 | 1410 |
 <!-- /tableau -->
@@ -9258,7 +9258,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p134-t549 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 6 | 7 | 7 |
 <!-- /tableau -->
@@ -9277,7 +9277,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p134-t676 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9301,7 +9301,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p135-t183 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9322,7 +9322,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p135-t325 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9344,7 +9344,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p135-t461 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 125 | 120 | 120 |
 <!-- /tableau -->
@@ -9363,7 +9363,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p135-t568 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9387,7 +9387,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p136-t182 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 180 | 260 | 220 |
 <!-- /tableau -->
@@ -9406,7 +9406,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p136-t298 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 16 | 21 | 23 |
 <!-- /tableau -->
@@ -9433,7 +9433,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p137-t205 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9469,7 +9469,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p139-t205 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 7 | 6 | 5 |
 <!-- /tableau -->
@@ -9488,7 +9488,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p139-t312 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9505,7 +9505,7 @@ Droit annuel de francisation et de navigation 94
 <!-- tableau id=p139-t406 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2004 | Evaluation pour 2005 | Evaluation pour 2006 |
 | --- | --- | --- |
 | 4 | 4 | 5 |
 <!-- /tableau -->

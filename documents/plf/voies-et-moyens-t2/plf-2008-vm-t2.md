@@ -1032,7 +1032,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p031-t218 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 80 | 60 | 70 |
 <!-- /tableau -->
@@ -1054,7 +1054,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p031-t408 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -1076,7 +1076,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p031-t570 pages=31 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
@@ -1103,7 +1103,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p032-t182 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | _ | _ |
 <!-- /tableau -->
@@ -1126,7 +1126,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p032-t382 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 4 | _ |
 <!-- /tableau -->
@@ -1148,7 +1148,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p032-t552 pages=32 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | ε | ε |
 <!-- /tableau -->
@@ -1175,7 +1175,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p033-t182 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | _ | _ |
 <!-- /tableau -->
@@ -1197,7 +1197,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p033-t344 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 490 | 380 | 400 |
 <!-- /tableau -->
@@ -1219,7 +1219,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p033-t506 pages=33 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
@@ -1248,7 +1248,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p034-t199 pages=34 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 240 | 240 | 260 |
 <!-- /tableau -->
@@ -1270,7 +1270,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p034-t361 pages=34 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -1301,7 +1301,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p035-t218 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1560 | 1500 | 1640 |
 <!-- /tableau -->
@@ -1323,7 +1323,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p035-t389 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 180 | 180 | 200 |
 <!-- /tableau -->
@@ -1345,7 +1345,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p035-t570 pages=35 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 340 | 340 | 380 |
 <!-- /tableau -->
@@ -1372,7 +1372,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p036-t182 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 60 | 60 | 65 |
 <!-- /tableau -->
@@ -1394,7 +1394,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p036-t353 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 90 | 90 | 100 |
 <!-- /tableau -->
@@ -1417,7 +1417,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p036-t563 pages=36 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 370 | 365 | 390 |
 <!-- /tableau -->
@@ -1446,7 +1446,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p037-t199 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 820 | 880 | 820 |
 <!-- /tableau -->
@@ -1469,7 +1469,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p037-t418 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 115 | 120 | 125 |
 <!-- /tableau -->
@@ -1491,7 +1491,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p037-t589 pages=37 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 350 | 800 | 800 |
 <!-- /tableau -->
@@ -1519,7 +1519,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p038-t182 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -1541,7 +1541,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p038-t344 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 220 | 230 |
 <!-- /tableau -->
@@ -1564,7 +1564,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p038-t544 pages=38 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -1591,7 +1591,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p039-t182 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | 120 | 120 |
 <!-- /tableau -->
@@ -1613,7 +1613,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p039-t353 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2060 | 2100 | 1040 |
 <!-- /tableau -->
@@ -1636,7 +1636,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p039-t591 pages=39 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 220 | 235 | 235 |
 <!-- /tableau -->
@@ -1664,7 +1664,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p040-t182 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 150 | 160 | 140 |
 <!-- /tableau -->
@@ -1686,7 +1686,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p040-t362 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 110 | 140 | 140 |
 <!-- /tableau -->
@@ -1708,7 +1708,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p040-t534 pages=40 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 40 | 40 |
 <!-- /tableau -->
@@ -1735,7 +1735,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p041-t182 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 990 | 1900 | 2400 |
 <!-- /tableau -->
@@ -1758,7 +1758,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p041-t391 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
@@ -1780,7 +1780,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p041-t572 pages=41 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 450 | 500 | 550 |
 <!-- /tableau -->
@@ -1807,7 +1807,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p042-t182 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -1829,7 +1829,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p042-t382 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -1851,7 +1851,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p042-t534 pages=42 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3240 | 4230 | 4230 |
 <!-- /tableau -->
@@ -1878,7 +1878,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p043-t182 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 50 | 50 |
 <!-- /tableau -->
@@ -1900,7 +1900,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p043-t362 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -1922,7 +1922,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p043-t553 pages=43 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 75 | 100 | _ |
 <!-- /tableau -->
@@ -1949,7 +1949,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p044-t182 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 190 | _ | _ |
 <!-- /tableau -->
@@ -1971,7 +1971,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p044-t353 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 440 | 520 | 520 |
 <!-- /tableau -->
@@ -1993,7 +1993,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p044-t533 pages=44 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -2021,7 +2021,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p045-t182 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3 | 5 | 5 |
 <!-- /tableau -->
@@ -2043,7 +2043,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p045-t334 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
@@ -2065,7 +2065,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p045-t506 pages=45 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -2093,7 +2093,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p046-t182 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 60 | 70 | 70 |
 <!-- /tableau -->
@@ -2115,7 +2115,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p046-t334 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2137,7 +2137,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p046-t505 pages=46 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2164,7 +2164,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p047-t182 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
@@ -2186,7 +2186,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p047-t362 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -2208,7 +2208,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p047-t544 pages=47 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 165 | 175 | 175 |
 <!-- /tableau -->
@@ -2236,7 +2236,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p048-t182 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
@@ -2259,7 +2259,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p048-t382 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 30 | 30 |
 <!-- /tableau -->
@@ -2282,7 +2282,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p048-t591 pages=48 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 1 |
 <!-- /tableau -->
@@ -2310,7 +2310,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p049-t182 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 1260 |
 <!-- /tableau -->
@@ -2333,7 +2333,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p049-t400 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 220 |
 <!-- /tableau -->
@@ -2356,7 +2356,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p049-t580 pages=49 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 250 | 250 | 270 |
 <!-- /tableau -->
@@ -2383,7 +2383,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p050-t182 pages=50 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -2412,7 +2412,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p051-t218 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2434,7 +2434,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p051-t397 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2456,7 +2456,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p051-t579 pages=51 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 900 | 900 | 900 |
 <!-- /tableau -->
@@ -2483,7 +2483,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p052-t182 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 220 | 250 |
 <!-- /tableau -->
@@ -2506,7 +2506,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p052-t381 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 35 | 45 |
 <!-- /tableau -->
@@ -2529,7 +2529,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p052-t581 pages=52 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 210 | 220 |
 <!-- /tableau -->
@@ -2556,7 +2556,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p053-t182 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -2578,7 +2578,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p053-t372 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
@@ -2601,7 +2601,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p053-t572 pages=53 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 520 | 520 | 570 |
 <!-- /tableau -->
@@ -2628,7 +2628,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p054-t182 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 25 | 30 | 30 |
 <!-- /tableau -->
@@ -2650,7 +2650,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p054-t353 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -2672,7 +2672,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p054-t534 pages=54 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 900 | 800 | 850 |
 <!-- /tableau -->
@@ -2699,7 +2699,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p055-t181 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2721,7 +2721,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p055-t353 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -2743,7 +2743,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p055-t524 pages=55 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
@@ -2770,7 +2770,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p056-t182 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 250 | 250 | 270 |
 <!-- /tableau -->
@@ -2792,7 +2792,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p056-t400 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -2815,7 +2815,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p056-t607 pages=56 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -2842,7 +2842,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p057-t181 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -2865,7 +2865,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p057-t390 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | _ | _ |
 <!-- /tableau -->
@@ -2887,7 +2887,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p057-t553 pages=57 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -2914,7 +2914,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p058-t182 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 50 |
 <!-- /tableau -->
@@ -2937,7 +2937,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p058-t363 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -2959,7 +2959,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p058-t533 pages=58 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
@@ -2986,7 +2986,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p059-t182 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 5 |
 <!-- /tableau -->
@@ -3008,7 +3008,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p059-t372 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 400 |
 <!-- /tableau -->
@@ -3031,7 +3031,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p059-t552 pages=59 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -3058,7 +3058,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p060-t182 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1600 | 1600 | 1700 |
 <!-- /tableau -->
@@ -3081,7 +3081,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p060-t429 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3103,7 +3103,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p060-t610 pages=60 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 250 | 210 | 210 |
 <!-- /tableau -->
@@ -3130,7 +3130,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p061-t182 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 210 | 220 | 250 |
 <!-- /tableau -->
@@ -3152,7 +3152,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p061-t353 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 25 |
 <!-- /tableau -->
@@ -3174,7 +3174,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p061-t543 pages=61 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
@@ -3201,7 +3201,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p062-t181 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -3225,7 +3225,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p062-t371 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -3247,7 +3247,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p062-t561 pages=62 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -3274,7 +3274,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p063-t181 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3298,7 +3298,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p063-t390 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2350 | 2330 | 2550 |
 <!-- /tableau -->
@@ -3322,7 +3322,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p063-t579 pages=63 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
@@ -3349,7 +3349,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p064-t182 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 130 | 90 | 100 |
 <!-- /tableau -->
@@ -3371,7 +3371,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p064-t353 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -3391,7 +3391,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p064-t524 pages=64 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3418,7 +3418,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p065-t182 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -3438,7 +3438,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p065-t324 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -3460,7 +3460,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p065-t533 pages=65 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -3492,7 +3492,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p066-t218 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1270 | 1100 | 1100 |
 <!-- /tableau -->
@@ -3515,7 +3515,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p066-t398 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
@@ -3537,7 +3537,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p066-t570 pages=66 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -3564,7 +3564,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p067-t182 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 90 | 80 | 80 |
 <!-- /tableau -->
@@ -3586,7 +3586,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p067-t363 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | _ | _ |
 <!-- /tableau -->
@@ -3608,7 +3608,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p067-t534 pages=67 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 1 |
 <!-- /tableau -->
@@ -3635,7 +3635,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p068-t182 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 55 | 50 | 50 |
 <!-- /tableau -->
@@ -3657,7 +3657,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p068-t372 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 300 | 400 |
 <!-- /tableau -->
@@ -3679,7 +3679,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p068-t554 pages=68 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 120 | 90 | 90 |
 <!-- /tableau -->
@@ -3706,7 +3706,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p069-t182 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 10 | 15 |
 <!-- /tableau -->
@@ -3728,7 +3728,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p069-t352 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 5 | 10 |
 <!-- /tableau -->
@@ -3750,7 +3750,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p069-t515 pages=69 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 0 | nc |
 <!-- /tableau -->
@@ -3775,7 +3775,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p070-t182 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 10 | 50 |
 <!-- /tableau -->
@@ -3797,7 +3797,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p070-t372 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 30 |
 <!-- /tableau -->
@@ -3819,7 +3819,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p070-t552 pages=70 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | 5 |
 <!-- /tableau -->
@@ -3848,7 +3848,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p071-t199 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -3868,7 +3868,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p071-t361 pages=71 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -3899,7 +3899,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p072-t218 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1500 | 1000 | 900 |
 <!-- /tableau -->
@@ -3921,7 +3921,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p072-t389 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 240 | 220 | 280 |
 <!-- /tableau -->
@@ -3943,7 +3943,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p072-t550 pages=72 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 15 | 15 |
 <!-- /tableau -->
@@ -3970,7 +3970,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p073-t182 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 100 | 100 | 140 |
 <!-- /tableau -->
@@ -3993,7 +3993,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p073-t400 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 90 | 70 | 80 |
 <!-- /tableau -->
@@ -4015,7 +4015,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p073-t562 pages=73 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -4042,7 +4042,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p074-t182 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4062,7 +4062,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p074-t324 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 300 | 250 | 300 |
 <!-- /tableau -->
@@ -4084,7 +4084,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p074-t495 pages=74 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4111,7 +4111,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p075-t181 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4133,7 +4133,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p075-t363 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 250 | 250 | 250 |
 <!-- /tableau -->
@@ -4155,7 +4155,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p075-t543 pages=75 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3600 | 2800 | 3200 |
 <!-- /tableau -->
@@ -4182,7 +4182,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p076-t182 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4202,7 +4202,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p076-t324 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4222,7 +4222,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p076-t476 pages=76 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4249,7 +4249,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p077-t182 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 550 | 400 | 400 |
 <!-- /tableau -->
@@ -4271,7 +4271,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p077-t343 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4293,7 +4293,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p077-t524 pages=77 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 3 | 8 |
 <!-- /tableau -->
@@ -4322,7 +4322,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p078-t199 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 290 | 290 | 300 |
 <!-- /tableau -->
@@ -4344,7 +4344,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p078-t370 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 35 | 35 |
 <!-- /tableau -->
@@ -4366,7 +4366,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p078-t542 pages=78 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2470 | 1690 | 1790 |
 <!-- /tableau -->
@@ -4395,7 +4395,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p079-t199 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 400 | 100 | 200 |
 <!-- /tableau -->
@@ -4417,7 +4417,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p079-t352 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4438,7 +4438,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p079-t515 pages=79 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4469,7 +4469,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p080-t218 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -4491,7 +4491,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p080-t408 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -4513,7 +4513,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p080-t589 pages=80 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -4540,7 +4540,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p081-t181 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | _ |
 <!-- /tableau -->
@@ -4564,7 +4564,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p081-t380 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -4586,7 +4586,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p081-t562 pages=81 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -4615,7 +4615,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p082-t210 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | _ | _ |
 <!-- /tableau -->
@@ -4638,7 +4638,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p082-t402 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
@@ -4660,7 +4660,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p082-t573 pages=82 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -4687,7 +4687,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p083-t182 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
@@ -4709,7 +4709,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p083-t372 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -4732,7 +4732,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p083-t562 pages=83 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
@@ -4759,7 +4759,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p084-t182 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 100 | 100 | 120 |
 <!-- /tableau -->
@@ -4781,7 +4781,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p084-t344 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4801,7 +4801,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p084-t496 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4821,7 +4821,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p084-t638 pages=84 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4846,7 +4846,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p085-t182 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4866,7 +4866,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p085-t350 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1000 | 1000 | 1000 |
 <!-- /tableau -->
@@ -4888,7 +4888,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p085-t540 pages=85 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4913,7 +4913,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p086-t182 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | nc | nc |
 <!-- /tableau -->
@@ -4933,7 +4933,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p086-t342 pages=86 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -4964,7 +4964,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p087-t218 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -4984,7 +4984,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p087-t369 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5004,7 +5004,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p087-t521 pages=87 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5032,7 +5032,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p088-t199 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5052,7 +5052,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p088-t332 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5074,7 +5074,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p088-t522 pages=88 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -5101,7 +5101,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p089-t182 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 15 |
 <!-- /tableau -->
@@ -5125,7 +5125,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p089-t371 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -5147,7 +5147,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p089-t533 pages=89 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -5174,7 +5174,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p090-t182 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5196,7 +5196,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p090-t351 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5217,7 +5217,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p090-t514 pages=90 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5242,7 +5242,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p091-t182 pages=91 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 2 | 3 |
 <!-- /tableau -->
@@ -5273,7 +5273,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p092-t218 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 190 | 140 | 140 |
 <!-- /tableau -->
@@ -5296,7 +5296,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p092-t400 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 35 | _ | _ |
 <!-- /tableau -->
@@ -5319,7 +5319,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p092-t582 pages=92 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5349,7 +5349,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p093-t199 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 35 | 35 |
 <!-- /tableau -->
@@ -5373,7 +5373,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p093-t388 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 60 | 180 |
 <!-- /tableau -->
@@ -5397,7 +5397,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p093-t597 pages=93 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5424,7 +5424,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p094-t199 pages=94 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 1 | 1 |
 <!-- /tableau -->
@@ -5455,7 +5455,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p095-t218 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5475,7 +5475,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p095-t379 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5495,7 +5495,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p095-t531 pages=95 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
@@ -5524,7 +5524,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p096-t199 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5546,7 +5546,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p096-t380 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 3 | 3 |
 <!-- /tableau -->
@@ -5569,7 +5569,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p096-t589 pages=96 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -5597,7 +5597,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p097-t182 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -5621,7 +5621,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p097-t392 pages=97 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -5652,7 +5652,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p098-t228 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
@@ -5677,7 +5677,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p098-t456 pages=98 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -5704,7 +5704,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p099-t182 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -5726,7 +5726,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p099-t391 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5746,7 +5746,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p099-t572 pages=99 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -5773,7 +5773,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p100-t182 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 600 | 600 | 600 |
 <!-- /tableau -->
@@ -5796,7 +5796,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p100-t388 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -5818,7 +5818,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p100-t578 pages=100 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
@@ -5850,7 +5850,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p101-t228 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5873,7 +5873,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p101-t428 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5894,7 +5894,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p101-t601 pages=101 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5920,7 +5920,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p102-t182 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -5943,7 +5943,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p102-t364 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -5964,7 +5964,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p102-t518 pages=102 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | 0 | 5 |
 <!-- /tableau -->
@@ -5992,7 +5992,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p103-t182 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6013,7 +6013,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p103-t345 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3 | 0 | 0 |
 <!-- /tableau -->
@@ -6036,7 +6036,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p103-t518 pages=103 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -6067,7 +6067,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p104-t199 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6088,7 +6088,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p104-t372 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 800 | 1000 | 1390 |
 <!-- /tableau -->
@@ -6110,7 +6110,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p104-t534 pages=104 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6136,7 +6136,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p105-t182 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 15 | 3 | 0 |
 <!-- /tableau -->
@@ -6158,7 +6158,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p105-t344 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6178,7 +6178,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p105-t514 pages=105 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6203,7 +6203,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p106-t182 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6223,7 +6223,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p106-t342 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 50 | 50 |
 <!-- /tableau -->
@@ -6246,7 +6246,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p106-t552 pages=106 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -6278,7 +6278,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p107-t239 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6299,7 +6299,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p107-t402 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6320,7 +6320,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p107-t594 pages=107 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 5 | 0 |
 <!-- /tableau -->
@@ -6348,7 +6348,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p108-t181 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 0 | 0 |
 <!-- /tableau -->
@@ -6373,7 +6373,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p108-t401 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -6397,7 +6397,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p108-t581 pages=108 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6422,7 +6422,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p109-t182 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3 | _ | _ |
 <!-- /tableau -->
@@ -6444,7 +6444,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p109-t343 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6465,7 +6465,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p109-t516 pages=109 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 39 | 40 | 40 |
 <!-- /tableau -->
@@ -6492,7 +6492,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p110-t181 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6514,7 +6514,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p110-t344 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6534,7 +6534,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p110-t514 pages=110 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 55 | 55 |
 <!-- /tableau -->
@@ -6562,7 +6562,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p111-t182 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 170 | 235 | 250 |
 <!-- /tableau -->
@@ -6585,7 +6585,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p111-t410 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 270 | 300 | 300 |
 <!-- /tableau -->
@@ -6607,7 +6607,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p111-t571 pages=111 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -6634,7 +6634,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p112-t182 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 120 | 300 | 500 |
 <!-- /tableau -->
@@ -6656,7 +6656,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p112-t353 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -6678,7 +6678,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p112-t523 pages=112 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 10 | 10 |
 <!-- /tableau -->
@@ -6705,7 +6705,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p113-t182 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -6727,7 +6727,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p113-t362 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -6749,7 +6749,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p113-t534 pages=113 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
@@ -6776,7 +6776,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p114-t182 pages=114 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 300 | 300 |
 <!-- /tableau -->
@@ -6807,7 +6807,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p115-t239 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -6830,7 +6830,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p115-t420 pages=115 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 30 | 40 |
 <!-- /tableau -->
@@ -6859,7 +6859,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p116-t199 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 300 | _ | _ |
 <!-- /tableau -->
@@ -6884,7 +6884,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p116-t436 pages=116 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 5 |
 <!-- /tableau -->
@@ -6915,7 +6915,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p117-t228 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -6935,7 +6935,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p117-t380 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -6959,7 +6959,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p117-t569 pages=117 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -6986,7 +6986,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p118-t182 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
@@ -7008,7 +7008,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p118-t362 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 5 |
 <!-- /tableau -->
@@ -7032,7 +7032,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p118-t560 pages=118 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7060,7 +7060,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p119-t181 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | 15 |
 <!-- /tableau -->
@@ -7086,7 +7086,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p119-t429 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7109,7 +7109,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p119-t593 pages=119 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 15 | nc |
 <!-- /tableau -->
@@ -7138,7 +7138,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p120-t181 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7161,7 +7161,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p120-t354 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7184,7 +7184,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p120-t547 pages=120 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 130 | 140 | 140 |
 <!-- /tableau -->
@@ -7212,7 +7212,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p121-t182 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7233,7 +7233,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p121-t360 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -7258,7 +7258,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p121-t580 pages=121 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7284,7 +7284,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p122-t182 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7305,7 +7305,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p122-t354 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7325,7 +7325,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p122-t525 pages=122 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7352,7 +7352,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p123-t181 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7374,7 +7374,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p123-t353 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7398,7 +7398,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p123-t561 pages=123 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -7425,7 +7425,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p124-t182 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | nc | nc |
 <!-- /tableau -->
@@ -7447,7 +7447,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p124-t353 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7468,7 +7468,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p124-t516 pages=124 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -7497,7 +7497,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p125-t216 pages=125 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
@@ -7529,7 +7529,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p126-t218 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7549,7 +7549,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p126-t408 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 370 | 370 | 370 |
 <!-- /tableau -->
@@ -7571,7 +7571,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p126-t589 pages=126 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7596,7 +7596,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p127-t182 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 5 | 5 |
 <!-- /tableau -->
@@ -7618,7 +7618,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p127-t363 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7638,7 +7638,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p127-t533 pages=127 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7665,7 +7665,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p128-t181 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7687,7 +7687,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p128-t343 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | nc | nc |
 <!-- /tableau -->
@@ -7711,7 +7711,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p128-t561 pages=128 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7736,7 +7736,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p129-t182 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7756,7 +7756,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p129-t343 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 15 | 10 |
 <!-- /tableau -->
@@ -7778,7 +7778,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p129-t514 pages=129 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7803,7 +7803,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p130-t182 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -7823,7 +7823,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p130-t372 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
@@ -7845,7 +7845,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p130-t571 pages=130 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7872,7 +7872,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p131-t182 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
@@ -7894,7 +7894,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p131-t391 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -7918,7 +7918,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p131-t580 pages=131 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | ε | 0 |
 <!-- /tableau -->
@@ -7945,7 +7945,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p132-t181 pages=132 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -7976,7 +7976,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p133-t218 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | 0 | nc |
 <!-- /tableau -->
@@ -8001,7 +8001,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p133-t427 pages=133 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 7 | nc |
 <!-- /tableau -->
@@ -8030,7 +8030,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p134-t181 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 0 | 0 |
 <!-- /tableau -->
@@ -8053,7 +8053,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p134-t383 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 165 | 205 | 105 |
 <!-- /tableau -->
@@ -8076,7 +8076,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p134-t584 pages=134 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8104,7 +8104,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p135-t181 pages=135 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | ε | nc |
 <!-- /tableau -->
@@ -8134,7 +8134,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p136-t205 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 80 | 85 | 90 |
 <!-- /tableau -->
@@ -8156,7 +8156,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p136-t377 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2600 | 3200 | 4000 |
 <!-- /tableau -->
@@ -8179,7 +8179,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p136-t596 pages=136 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -8207,7 +8207,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p137-t181 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8230,7 +8230,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p137-t382 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -8252,7 +8252,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p137-t572 pages=137 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 2 | 3 |
 <!-- /tableau -->
@@ -8279,7 +8279,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p138-t181 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8301,7 +8301,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p138-t390 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | _ |
 <!-- /tableau -->
@@ -8323,7 +8323,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p138-t553 pages=138 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 140 | 160 | 180 |
 <!-- /tableau -->
@@ -8350,7 +8350,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p139-t182 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -8373,7 +8373,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p139-t429 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8394,7 +8394,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p139-t600 pages=139 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 10 | 20 |
 <!-- /tableau -->
@@ -8421,7 +8421,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p140-t182 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 160 | 30 | nc |
 <!-- /tableau -->
@@ -8443,7 +8443,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p140-t353 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 150 | nc | nc |
 <!-- /tableau -->
@@ -8465,7 +8465,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p140-t543 pages=140 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 50 | 50 |
 <!-- /tableau -->
@@ -8493,7 +8493,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p141-t181 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8515,7 +8515,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p141-t372 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 150 | nc | nc |
 <!-- /tableau -->
@@ -8537,7 +8537,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p141-t553 pages=141 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
@@ -8564,7 +8564,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p142-t182 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
@@ -8586,7 +8586,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p142-t362 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -8608,7 +8608,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p142-t543 pages=142 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
@@ -8635,7 +8635,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p143-t181 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 2 | 10 |
 <!-- /tableau -->
@@ -8657,7 +8657,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p143-t334 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -8680,7 +8680,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p143-t515 pages=143 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 25 | 30 |
 <!-- /tableau -->
@@ -8707,7 +8707,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p144-t181 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | 10 |
 <!-- /tableau -->
@@ -8729,7 +8729,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p144-t334 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
@@ -8752,7 +8752,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p144-t555 pages=144 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 1 | 1 |
 <!-- /tableau -->
@@ -8779,7 +8779,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p145-t181 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | 2 |
 <!-- /tableau -->
@@ -8801,7 +8801,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p145-t352 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | 15 |
 <!-- /tableau -->
@@ -8824,7 +8824,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p145-t552 pages=145 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
@@ -8853,7 +8853,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p146-t205 pages=146 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 620 | 620 | 620 |
 <!-- /tableau -->
@@ -8882,7 +8882,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p147-t205 pages=147 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
@@ -8914,7 +8914,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p148-t218 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -8934,7 +8934,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p148-t369 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
@@ -8956,7 +8956,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p148-t531 pages=148 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 40 | 35 |
 <!-- /tableau -->
@@ -8983,7 +8983,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p149-t182 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9003,7 +9003,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p149-t334 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9025,7 +9025,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p149-t514 pages=149 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 80 | 75 | 75 |
 <!-- /tableau -->
@@ -9052,7 +9052,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p150-t182 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -9076,7 +9076,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p150-t370 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -9098,7 +9098,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p150-t532 pages=150 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 380 |
 <!-- /tableau -->
@@ -9124,7 +9124,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p151-t182 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 160 |
 <!-- /tableau -->
@@ -9148,7 +9148,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p151-t408 pages=151 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9179,7 +9179,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p152-t218 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
@@ -9202,7 +9202,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p152-t446 pages=152 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9230,7 +9230,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p153-t182 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9252,7 +9252,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p153-t353 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -9274,7 +9274,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p153-t524 pages=153 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9302,7 +9302,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p154-t181 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9324,7 +9324,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p154-t363 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9346,7 +9346,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p154-t543 pages=154 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9373,7 +9373,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p155-t182 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -9395,7 +9395,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p155-t362 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9415,7 +9415,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p155-t534 pages=155 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
@@ -9442,7 +9442,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p156-t182 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | 1 |
 <!-- /tableau -->
@@ -9467,7 +9467,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p156-t409 pages=156 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
@@ -9496,7 +9496,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p157-t205 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9517,7 +9517,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p157-t414 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -9540,7 +9540,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p157-t605 pages=157 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -9569,7 +9569,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p158-t205 pages=158 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 3 | nc | nc |
 <!-- /tableau -->
@@ -9599,7 +9599,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p159-t205 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9621,7 +9621,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p159-t386 pages=159 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9650,7 +9650,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p160-t205 pages=160 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -9681,7 +9681,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p161-t218 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9702,7 +9702,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p161-t388 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | ε | nc |
 <!-- /tableau -->
@@ -9724,7 +9724,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p161-t550 pages=161 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9749,7 +9749,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p162-t182 pages=162 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -9769,7 +9769,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p162-t343 pages=162 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
@@ -9791,7 +9791,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p162-t534 pages=162 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
@@ -9818,7 +9818,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p163-t181 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9840,7 +9840,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p163-t353 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9862,7 +9862,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p163-t515 pages=163 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9890,7 +9890,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p164-t182 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | _ | _ |
 <!-- /tableau -->
@@ -9912,7 +9912,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p164-t362 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9934,7 +9934,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p164-t524 pages=164 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -9961,7 +9961,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p165-t182 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -9983,7 +9983,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p165-t401 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 3 | 10 |
 <!-- /tableau -->
@@ -10004,7 +10004,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p165-t553 pages=165 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 60 |
 <!-- /tableau -->
@@ -10030,7 +10030,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p166-t182 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 5 | 10 |
 <!-- /tableau -->
@@ -10054,7 +10054,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p166-t408 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 40 | 60 |
 <!-- /tableau -->
@@ -10076,7 +10076,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p166-t580 pages=166 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10103,7 +10103,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p167-t182 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 150 | 130 | 130 |
 <!-- /tableau -->
@@ -10125,7 +10125,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p167-t343 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -10147,7 +10147,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p167-t505 pages=167 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10174,7 +10174,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p168-t182 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 40 | 10 |
 <!-- /tableau -->
@@ -10198,7 +10198,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p168-t390 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
@@ -10220,7 +10220,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p168-t551 pages=168 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10248,7 +10248,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p169-t182 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 700 | 600 | 600 |
 <!-- /tableau -->
@@ -10272,7 +10272,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p169-t361 pages=169 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10301,7 +10301,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p170-t218 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10321,7 +10321,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p170-t379 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10344,7 +10344,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p170-t587 pages=170 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -10371,7 +10371,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p171-t182 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -10393,7 +10393,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p171-t362 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10415,7 +10415,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p171-t524 pages=171 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10442,7 +10442,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p172-t182 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 35 | nc | nc |
 <!-- /tableau -->
@@ -10464,7 +10464,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p172-t353 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10486,7 +10486,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p172-t534 pages=172 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10513,7 +10513,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p173-t181 pages=173 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10536,7 +10536,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p173-t391 pages=173 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
@@ -10566,7 +10566,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p174-t216 pages=174 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10595,7 +10595,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p175-t205 pages=175 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10617,7 +10617,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p175-t386 pages=175 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10639,7 +10639,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p175-t558 pages=175 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -10668,7 +10668,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p176-t205 pages=176 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10688,7 +10688,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p176-t348 pages=176 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1600 | 1700 | 1700 |
 <!-- /tableau -->
@@ -10719,7 +10719,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p177-t218 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10739,7 +10739,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p177-t417 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10761,7 +10761,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p177-t606 pages=177 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10786,7 +10786,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p178-t182 pages=178 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10813,7 +10813,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p179-t205 pages=179 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -10842,7 +10842,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p180-t205 pages=180 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10870,7 +10870,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p181-t205 pages=181 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10890,7 +10890,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p181-t367 pages=181 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -10919,7 +10919,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p182-t205 pages=182 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -10939,7 +10939,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p182-t357 pages=182 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
@@ -10962,7 +10962,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p182-t567 pages=182 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1010 | 1040 | 1070 |
 <!-- /tableau -->
@@ -10989,7 +10989,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p183-t182 pages=183 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
@@ -11020,7 +11020,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p184-t217 pages=184 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11042,7 +11042,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p184-t389 pages=184 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11062,7 +11062,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p184-t579 pages=184 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
@@ -11090,7 +11090,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p185-t182 pages=185 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 450 | 500 | 550 |
 <!-- /tableau -->
@@ -11113,7 +11113,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p185-t391 pages=185 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 1 | 1 |
 <!-- /tableau -->
@@ -11143,7 +11143,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p186-t199 pages=186 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -11165,7 +11165,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p186-t380 pages=186 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -11187,7 +11187,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p186-t561 pages=186 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -11215,7 +11215,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p187-t182 pages=187 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -11246,7 +11246,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p188-t218 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 330 | 350 | 360 |
 <!-- /tableau -->
@@ -11268,7 +11268,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p188-t398 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 55 | 60 | 60 |
 <!-- /tableau -->
@@ -11290,7 +11290,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p188-t589 pages=188 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1650 | 1700 | 1750 |
 <!-- /tableau -->
@@ -11317,7 +11317,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p189-t182 pages=189 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 150 | 150 | 150 |
 <!-- /tableau -->
@@ -11339,7 +11339,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p189-t362 pages=189 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 740 | 760 | 790 |
 <!-- /tableau -->
@@ -11362,7 +11362,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p189-t572 pages=189 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -11389,7 +11389,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p190-t182 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 40 | 45 | 50 |
 <!-- /tableau -->
@@ -11411,7 +11411,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p190-t353 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 790 | 910 | 1040 |
 <!-- /tableau -->
@@ -11433,7 +11433,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p190-t582 pages=190 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
@@ -11460,7 +11460,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p191-t182 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 4700 | 5050 | 5400 |
 <!-- /tableau -->
@@ -11482,7 +11482,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p191-t363 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 50 | 80 |
 <!-- /tableau -->
@@ -11505,7 +11505,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p191-t572 pages=191 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -11532,7 +11532,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p192-t182 pages=192 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 50 | 100 | 150 |
 <!-- /tableau -->
@@ -11554,7 +11554,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p192-t353 pages=192 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
@@ -11578,7 +11578,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p192-t561 pages=192 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 45 | 45 | 50 |
 <!-- /tableau -->
@@ -11605,7 +11605,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p193-t182 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -11627,7 +11627,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p193-t353 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1050 | 1070 | 1090 |
 <!-- /tableau -->
@@ -11649,7 +11649,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p193-t515 pages=193 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 205 | 210 |
 <!-- /tableau -->
@@ -11676,7 +11676,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p194-t182 pages=194 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 155 | 160 | 165 |
 <!-- /tableau -->
@@ -11705,7 +11705,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p195-t205 pages=195 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
@@ -11727,7 +11727,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p195-t367 pages=195 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
@@ -11749,7 +11749,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p195-t530 pages=195 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11775,7 +11775,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p196-t182 pages=196 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 200 | 200 | 210 |
 <!-- /tableau -->
@@ -11806,7 +11806,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p197-t205 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 142 | 135 | 140 |
 <!-- /tableau -->
@@ -11828,7 +11828,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p197-t386 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 98 | 100 | 100 |
 <!-- /tableau -->
@@ -11850,7 +11850,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p197-t566 pages=197 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 82 | 85 | 30 |
 <!-- /tableau -->
@@ -11878,7 +11878,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p198-t182 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 4 | _ | _ |
 <!-- /tableau -->
@@ -11900,7 +11900,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p198-t363 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 259 | 610 | 1090 |
 <!-- /tableau -->
@@ -11922,7 +11922,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p198-t581 pages=198 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -11949,7 +11949,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p199-t182 pages=199 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1395 | 1430 | _ |
 <!-- /tableau -->
@@ -11971,7 +11971,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p199-t353 pages=199 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -11991,7 +11991,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p199-t514 pages=199 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 36 | 37 | 38 |
 <!-- /tableau -->
@@ -12020,7 +12020,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p200-t199 pages=200 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1470 | 1400 | 1470 |
 <!-- /tableau -->
@@ -12042,7 +12042,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p200-t380 pages=200 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
@@ -12064,7 +12064,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p200-t570 pages=200 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12091,7 +12091,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p201-t181 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -12115,7 +12115,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p201-t390 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
@@ -12139,7 +12139,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p201-t569 pages=201 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 120 | 130 | 130 |
 <!-- /tableau -->
@@ -12166,7 +12166,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p202-t182 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -12188,7 +12188,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p202-t382 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 196 | 240 | 280 |
 <!-- /tableau -->
@@ -12210,7 +12210,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p202-t562 pages=202 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 21 | 25 | 30 |
 <!-- /tableau -->
@@ -12237,7 +12237,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p203-t182 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 143 | 76 | _ |
 <!-- /tableau -->
@@ -12259,7 +12259,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p203-t352 pages=203 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
@@ -12289,7 +12289,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p204-t205 pages=204 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -12317,7 +12317,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p205-t205 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | _ | _ |
 <!-- /tableau -->
@@ -12339,7 +12339,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p205-t386 pages=205 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -12369,7 +12369,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p206-t218 pages=206 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 265 | 278 | 291 |
 <!-- /tableau -->
@@ -12391,7 +12391,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p206-t379 pages=206 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 5 | 4 |
 <!-- /tableau -->
@@ -12413,7 +12413,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p206-t541 pages=206 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 5 | 3 | 3 |
 <!-- /tableau -->
@@ -12440,7 +12440,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p207-t182 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 6 | 7 | 7 |
 <!-- /tableau -->
@@ -12462,7 +12462,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p207-t334 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
@@ -12484,7 +12484,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p207-t505 pages=207 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 95 | 95 | 96 |
 <!-- /tableau -->
@@ -12511,7 +12511,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p208-t181 pages=208 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12533,7 +12533,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p208-t334 pages=208 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12557,7 +12557,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p208-t524 pages=208 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 52 | 55 | 57 |
 <!-- /tableau -->
@@ -12584,7 +12584,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p209-t182 pages=209 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -12604,7 +12604,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p209-t324 pages=209 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -12624,7 +12624,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p209-t476 pages=209 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -12653,7 +12653,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p210-t218 pages=210 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 322 | 315 | 319 |
 <!-- /tableau -->
@@ -12675,7 +12675,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p210-t398 pages=210 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 163 | 166 | 170 |
 <!-- /tableau -->
@@ -12697,7 +12697,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p210-t579 pages=210 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 6 | 7 | 7 |
 <!-- /tableau -->
@@ -12724,7 +12724,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p211-t182 pages=211 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
@@ -12746,7 +12746,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p211-t334 pages=211 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
@@ -12768,7 +12768,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p211-t495 pages=211 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -12795,7 +12795,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p212-t182 pages=212 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
@@ -12817,7 +12817,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p212-t351 pages=212 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 72 | 72 | 72 |
 <!-- /tableau -->
@@ -12839,7 +12839,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p212-t522 pages=212 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
@@ -12864,7 +12864,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p213-t182 pages=213 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
@@ -12895,7 +12895,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p214-t218 pages=214 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 1190 | 1207 | 1227 |
 <!-- /tableau -->
@@ -12919,7 +12919,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p214-t407 pages=214 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 13 | 14 | 14 |
 <!-- /tableau -->
@@ -12941,7 +12941,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p214-t578 pages=214 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 326 | 350 | 372 |
 <!-- /tableau -->
@@ -12972,7 +12972,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p215-t218 pages=215 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 2 | 1 |
 <!-- /tableau -->
@@ -12994,7 +12994,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p215-t389 pages=215 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 12 | 16 | 16 |
 <!-- /tableau -->
@@ -13016,7 +13016,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p215-t541 pages=215 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 13 | 11 | 10 |
 <!-- /tableau -->
@@ -13043,7 +13043,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p216-t181 pages=216 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | _ | _ |
 <!-- /tableau -->
@@ -13065,7 +13065,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p216-t334 pages=216 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
@@ -13087,7 +13087,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p216-t487 pages=216 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 63 | 64 | 66 |
 <!-- /tableau -->
@@ -13114,7 +13114,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p217-t181 pages=217 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
@@ -13136,7 +13136,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p217-t362 pages=217 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 45 | 36 | 31 |
 <!-- /tableau -->
@@ -13158,7 +13158,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p217-t524 pages=217 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 17 | 19 | 19 |
 <!-- /tableau -->
@@ -13185,7 +13185,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p218-t182 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | 6 | 6 |
 <!-- /tableau -->
@@ -13209,7 +13209,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p218-t371 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 238 | 248 | 258 |
 <!-- /tableau -->
@@ -13231,7 +13231,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p218-t542 pages=218 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 23 | 18 | 19 |
 <!-- /tableau -->
@@ -13258,7 +13258,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p219-t182 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 30 | 32 | 33 |
 <!-- /tableau -->
@@ -13280,7 +13280,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p219-t343 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 19 | 22 | 23 |
 <!-- /tableau -->
@@ -13302,7 +13302,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p219-t505 pages=219 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 321 | 646 | 517 |
 <!-- /tableau -->
@@ -13329,7 +13329,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p220-t182 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | 300 | 250 | 200 |
 <!-- /tableau -->
@@ -13351,7 +13351,7 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- tableau id=p220-t343 pages=220 -->
 - **Unité** : millions d'euros
 
-|  |  |  |
+| Résultat estimé pour 2006 | Chiffrage pour 2007 | Chiffrage pour 2008 |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
