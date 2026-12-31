@@ -1,12 +1,11 @@
 lieu	position	valeur	facteur	tags
-*	*			mission:cohesion-des-territoires
-p012-t652	*			edition:2018 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen unite:pourcentage
+p012-t652	*			edition:2018 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen unite:pourcentage
 p012-t652	7:2	18.8		exercice:2016 publication:plr statut:realisation
 p012-t652	7:3	19		exercice:2017 publication:plr statut:realisation
 p012-t652	7:4	18.5		exercice:2018 publication:plf statut:prevision
 p012-t652	7:5	18.9		exercice:2018 publication:plr statut:prevision
 p012-t652	7:7	18.4		exercice:2020 publication:plf statut:objectif
-p015-t286	*			budget:budget-general exercice:2018 unite:euro
+p015-t286	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p015-t286	*:1			grandeur:ae
 p015-t286	*:2			grandeur:cp
 p015-t286	33:*			etape:execution
@@ -14,7 +13,7 @@ p015-t286	32:1	18234838472
 p015-t286	32:2	18035006613		
 p015-t286	33:1	17716960789		
 p015-t286	33:2	17825968726		
-p016-t231	*			budget:budget-general unite:euro
+p016-t231	*			budget:budget-general mission:cohesion-des-territoires unite:euro
 p016-t231	*:2			exercice:2017 grandeur:ae maquette:2018
 p016-t231	*:3			exercice:2018 grandeur:ae
 p016-t231	*:4			exercice:2017 grandeur:cp maquette:2018
@@ -313,7 +312,7 @@ p016-t231	62:4	15036000
 p016-t231	62:5	15000000		
 p016-t231	63:3	14550000		
 p016-t231	63:5	14550000		
-p030-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
+p030-t255	*			budget:budget-general exercice:2018 grandeur:ae mission:cohesion-des-territoires unite:euro
 p030-t255	*:2			titre:t3
 p030-t255	*:3			titre:t6
 p030-t255	*:5			etape:lfi fonds-de-concours:inclus
@@ -351,7 +350,7 @@ p030-t255	6:5	1953693863
 p030-t255	10:2	7519390		
 p030-t255	10:3	2067694430		
 p030-t255	10:4	2075213820		
-p030-t488	*			budget:budget-general exercice:2018 grandeur:cp unite:euro
+p030-t488	*			budget:budget-general exercice:2018 grandeur:cp mission:cohesion-des-territoires unite:euro
 p030-t488	*:2			titre:t3
 p030-t488	*:3			titre:t6
 p030-t488	*:5			etape:lfi fonds-de-concours:inclus
@@ -389,7 +388,7 @@ p030-t488	6:5	1953693863
 p030-t488	10:2	31915958		
 p030-t488	10:3	2067556635		
 p030-t488	10:4	2099472593		
-p031-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 unite:euro
+p031-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 mission:cohesion-des-territoires unite:euro
 p031-t255	*:2			titre:t3
 p031-t255	*:3			titre:t6
 p031-t255	*:4			etape:lfi
@@ -427,7 +426,7 @@ p031-t255	6:5	1741679467		etape:lfi fonds-de-concours:inclus
 p031-t255	7:2	118823764		
 p031-t255	7:3	1952201694		
 p031-t255	7:5	2071025458		
-p031-t450	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 unite:euro
+p031-t450	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 mission:cohesion-des-territoires unite:euro
 p031-t450	*:2			titre:t3
 p031-t450	*:3			titre:t6
 p031-t450	*:4			etape:lfi
@@ -465,7 +464,7 @@ p031-t450	6:5	1741679467		etape:lfi fonds-de-concours:inclus
 p031-t450	7:2	10329020		
 p031-t450	7:3	1952710635		
 p031-t450	7:5	1963039655		
-p036-t224	*			budget:budget-general exercice:2018 unite:euro
+p036-t224	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p036-t224	*:3			grandeur:ae titre:hors-t2
 p036-t224	*:4			grandeur:ae
 p036-t224	*:6			grandeur:cp titre:hors-t2
@@ -510,13 +509,13 @@ p036-t224	9:3	2075213820
 p036-t224	9:4	2075213820		
 p036-t224	9:6	2099472593		
 p036-t224	9:7	2099472593		
-p055-t320	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen programme:p109 unite:pourcentage
+p055-t320	*			indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 unite:pourcentage
 p055-t320	7:2	18.8		edition:2018 exercice:2016 publication:plr statut:realisation
 p055-t320	7:3	19		edition:2018 exercice:2017 publication:plr statut:realisation
 p055-t320	7:4	18.5		edition:2018 exercice:2018 publication:plf statut:prevision
 p055-t320	7:5	18.9		edition:2019 exercice:2018 publication:plf statut:prevision
 p055-t320	7:7	18.4		edition:2018 exercice:2020 publication:plf statut:objectif
-p057-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
+p057-t255	*			budget:budget-general exercice:2018 grandeur:ae mission:cohesion-des-territoires unite:euro
 p057-t255	*:2			etape:execution titre:t3
 p057-t255	*:3			titre:t6
 p057-t255	*:5			etape:lfi fonds-de-concours:inclus
@@ -550,7 +549,7 @@ p057-t255	6:5	14256200000
 p057-t255	10:2	30000		
 p057-t255	10:3	14346180000		etape:execution
 p057-t255	10:4	14346210000		etape:execution
-p057-t488	*			budget:budget-general exercice:2018 grandeur:cp unite:euro
+p057-t488	*			budget:budget-general exercice:2018 grandeur:cp mission:cohesion-des-territoires unite:euro
 p057-t488	*:2			etape:execution titre:t3
 p057-t488	*:3			titre:t6
 p057-t488	*:5			etape:lfi fonds-de-concours:inclus
@@ -584,7 +583,7 @@ p057-t488	6:5	14256200000
 p057-t488	10:2	30000		
 p057-t488	10:3	14346186500		etape:execution
 p057-t488	10:4	14346216500		etape:execution
-p058-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 unite:euro
+p058-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 mission:cohesion-des-territoires unite:euro
 p058-t255	*:2			titre:t6
 p058-t255	0:*			action:p109-01 etape:lfi
 p058-t255	1:*			action:p109-01 etape:execution
@@ -610,7 +609,7 @@ p058-t255	6:2	15469442500
 p058-t255	6:3	15469442500		fonds-de-concours:inclus
 p058-t255	7:2	15514966160		
 p058-t255	7:3	15514966160		
-p058-t450	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 unite:euro
+p058-t450	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 mission:cohesion-des-territoires unite:euro
 p058-t450	*:2			titre:t6
 p058-t450	0:*			action:p109-01 etape:lfi
 p058-t450	1:*			action:p109-01 etape:execution
@@ -636,7 +635,7 @@ p058-t450	6:2	15469442500
 p058-t450	6:3	15469442500		fonds-de-concours:inclus
 p058-t450	7:2	15514959660		
 p058-t450	7:3	15514959660		
-p063-t224	*			budget:budget-general exercice:2018 unite:euro
+p063-t224	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p063-t224	*:3			grandeur:ae titre:hors-t2
 p063-t224	*:4			grandeur:ae
 p063-t224	*:6			grandeur:cp titre:hors-t2
@@ -681,35 +680,49 @@ p063-t224	9:3	14346210000
 p063-t224	9:4	14346210000		
 p063-t224	9:6	14346216500		
 p063-t224	9:7	14346216500		
-p080-t410	*			point-de-vue:citoyen programme:p135 unite:pourcentage
+p080-t410	*			mission:cohesion-des-territoires point-de-vue:citoyen programme:p135
 p080-t410	*:2			edition:2018 exercice:2016 publication:plr statut:realisation
 p080-t410	*:3			edition:2018 exercice:2017 publication:plr statut:realisation
 p080-t410	*:4			edition:2018 exercice:2018 publication:plf statut:prevision
 p080-t410	*:5			edition:2019 exercice:2018 publication:plf statut:prevision
 p080-t410	*:6			edition:2018 exercice:2018 publication:plr statut:realisation
 p080-t410	*:7			edition:2018 exercice:2020 publication:plf statut:objectif
-p080-t410	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
-p080-t410	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p080-t410	0:*			indicateur:nombre-de-communes-soumises-au-taux-de-20-pour-cent unite:nombre
+p080-t410	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent unite:pourcentage
+p080-t410	2:*			indicateur:nombre-de-communes-soumises-au-taux-de-25-pour-cent unite:nombre
+p080-t410	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent unite:pourcentage
+p080-t410	0:2	497		
+p080-t410	0:3	474		
+p080-t410	0:4	277		
+p080-t410	0:5	441		
+p080-t410	0:6	351		
+p080-t410	0:7	199		
 p080-t410	1:2	13.1		
 p080-t410	1:3	13.19		
 p080-t410	1:4	14.5		
 p080-t410	1:5	13.8		
 p080-t410	1:6	14.06		
 p080-t410	1:7	16.1		
+p080-t410	2:2	721		
+p080-t410	2:3	745		
+p080-t410	2:4	709		
+p080-t410	2:5	641		
+p080-t410	2:6	721		
+p080-t410	2:7	507		
 p080-t410	3:2	16.5		
 p080-t410	3:3	16.89		
 p080-t410	3:4	18.3		
 p080-t410	3:5	17.4		
 p080-t410	3:6	17.06		
 p080-t410	3:7	20.2		
-p083-t349	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 point-de-vue:citoyen programme:p135 unite:pourcentage
+p083-t349	*			indicateur:pourcentage-des-beneficiaires-du-ptz-a-revenus-modestes-tranche-1 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 unite:pourcentage
 p083-t349	0:2	45		edition:2018 exercice:2016 publication:plr statut:realisation
 p083-t349	0:3	43		edition:2018 exercice:2017 publication:plr statut:realisation
 p083-t349	0:4	45		edition:2018 exercice:2018 publication:plf statut:prevision
 p083-t349	0:5	45		edition:2019 exercice:2018 publication:plf statut:prevision
 p083-t349	0:6	43		edition:2018 exercice:2018 publication:plr statut:realisation
 p083-t349	0:7	45		edition:2018 exercice:2020 publication:plf statut:objectif
-p088-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
+p088-t255	*			budget:budget-general exercice:2018 grandeur:ae mission:cohesion-des-territoires unite:euro
 p088-t255	*:2			titre:t3
 p088-t255	*:3			titre:t5
 p088-t255	*:4			titre:t6
@@ -779,7 +792,7 @@ p088-t255	17:2	66909131
 p088-t255	17:3	2139432		
 p088-t255	17:4	624960500		
 p088-t255	17:5	694009063		
-p089-t256	*			budget:budget-general exercice:2018 grandeur:cp unite:euro
+p089-t256	*			budget:budget-general exercice:2018 grandeur:cp mission:cohesion-des-territoires unite:euro
 p089-t256	*:2			titre:t3
 p089-t256	*:3			titre:t5
 p089-t256	*:4			titre:t6
@@ -849,7 +862,7 @@ p089-t256	17:2	63142562
 p089-t256	17:3	2496251		
 p089-t256	17:4	619316248		
 p089-t256	17:5	684955061		
-p090-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 unite:euro
+p090-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 mission:cohesion-des-territoires unite:euro
 p090-t255	*:2			titre:t3
 p090-t255	*:3			titre:t5
 p090-t255	*:4			titre:t6
@@ -922,7 +935,7 @@ p090-t255	13:3	2292281		etape:execution
 p090-t255	13:4	472570133		etape:execution
 p090-t255	13:5	0		
 p090-t255	13:7	541142342		etape:execution
-p090-t520	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 unite:euro
+p090-t520	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 mission:cohesion-des-territoires unite:euro
 p090-t520	*:2			titre:t3
 p090-t520	*:3			titre:t5
 p090-t520	*:4			titre:t6
@@ -995,7 +1008,7 @@ p090-t520	13:3	2509227		etape:execution
 p090-t520	13:4	542649662		etape:execution
 p090-t520	13:5	149990		
 p090-t520	13:7	611331530		etape:execution
-p102-t224	*			budget:budget-general exercice:2018 unite:euro
+p102-t224	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p102-t224	*:3			grandeur:ae titre:hors-t2
 p102-t224	*:4			grandeur:ae
 p102-t224	*:6			grandeur:cp titre:hors-t2
@@ -1070,7 +1083,10 @@ p102-t224	16:3	694009063
 p102-t224	16:4	694009063		
 p102-t224	16:6	684955061		
 p102-t224	16:7	684955061		
-p156-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
+p143	*			administration:fonds-national-des-aides-a-la-pierre dispositif:prelevement-sru edition:2018 grandeur:recette poste:majoration publication:plr statut:realisation unite:euro
+p143	[28 353 082,47 €] reçus au titre de la majoration SRU	28353082.47		exercice:2018
+p143	contre [14,5 M€] en 2017	14500000	1000000	exercice:2017
+p156-t255	*			budget:budget-general exercice:2018 grandeur:ae mission:cohesion-des-territoires unite:euro
 p156-t255	*:2			titre:t2
 p156-t255	*:3			titre:t3
 p156-t255	*:4			etape:execution titre:t5
@@ -1120,7 +1136,7 @@ p156-t255	10:4	57521
 p156-t255	10:5	118197897		etape:execution
 p156-t255	10:6	300000		
 p156-t255	10:7	152174370		etape:execution
-p156-t482	*			budget:budget-general exercice:2018 grandeur:cp unite:euro
+p156-t482	*			budget:budget-general exercice:2018 grandeur:cp mission:cohesion-des-territoires unite:euro
 p156-t482	*:2			titre:t2
 p156-t482	*:3			titre:t3
 p156-t482	*:4			etape:execution titre:t5
@@ -1170,7 +1186,7 @@ p156-t482	10:4	57521
 p156-t482	10:5	206162361		etape:execution
 p156-t482	10:6	60000		
 p156-t482	10:7	240410516		etape:execution
-p157-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 unite:euro
+p157-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 mission:cohesion-des-territoires unite:euro
 p157-t255	*:2			titre:t2
 p157-t255	*:3			titre:t3
 p157-t255	*:4			etape:execution titre:t5
@@ -1217,7 +1233,7 @@ p157-t255	7:3	14024198		etape:execution
 p157-t255	7:4	81560		
 p157-t255	7:5	288613591		etape:execution
 p157-t255	7:7	322649136		etape:execution
-p157-t444	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 unite:euro
+p157-t444	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 mission:cohesion-des-territoires unite:euro
 p157-t444	*:2			titre:t2
 p157-t444	*:3			titre:t3
 p157-t444	*:4			etape:execution titre:t5
@@ -1264,7 +1280,7 @@ p157-t444	7:3	18590593		etape:execution
 p157-t444	7:4	103818		
 p157-t444	7:5	176323586		etape:execution
 p157-t444	7:7	214947784		etape:execution
-p165-t224	*			budget:budget-general exercice:2018 unite:euro
+p165-t224	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p165-t224	*:2			grandeur:ae titre:t2
 p165-t224	*:3			grandeur:ae titre:hors-t2
 p165-t224	*:4			grandeur:ae
@@ -1319,7 +1335,7 @@ p165-t224	9:4	152174370
 p165-t224	9:5	20163334		
 p165-t224	9:6	220247182		
 p165-t224	9:7	240410516		
-p204-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
+p204-t255	*			budget:budget-general exercice:2018 grandeur:ae mission:cohesion-des-territoires unite:euro
 p204-t255	*:2			titre:t3
 p204-t255	*:3			etape:execution titre:t5
 p204-t255	*:4			titre:t6
@@ -1378,7 +1394,7 @@ p204-t255	14:2	5906033		etape:execution
 p204-t255	14:3	100925		
 p204-t255	14:4	43184567		etape:execution
 p204-t255	14:5	49191525		etape:execution
-p204-t528	*			budget:budget-general exercice:2018 grandeur:cp unite:euro
+p204-t528	*			budget:budget-general exercice:2018 grandeur:cp mission:cohesion-des-territoires unite:euro
 p204-t528	*:2			titre:t3
 p204-t528	*:3			etape:execution titre:t5
 p204-t528	*:4			titre:t6
@@ -1437,7 +1453,7 @@ p204-t528	14:2	3854545		etape:execution
 p204-t528	14:3	152215		
 p204-t528	14:4	51709653		etape:execution
 p204-t528	14:5	55716413		etape:execution
-p205-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 unite:euro
+p205-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 mission:cohesion-des-territoires unite:euro
 p205-t255	*:2			titre:t3
 p205-t255	*:3			etape:execution titre:t5
 p205-t255	*:4			titre:t6
@@ -1486,7 +1502,7 @@ p205-t255	9:2	2223272		etape:execution
 p205-t255	9:3	104941		
 p205-t255	9:4	41008000		etape:execution
 p205-t255	9:6	43336213		etape:execution
-p205-t473	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 unite:euro
+p205-t473	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 mission:cohesion-des-territoires unite:euro
 p205-t473	*:2			titre:t3
 p205-t473	*:3			etape:execution titre:t5
 p205-t473	*:4			titre:t6
@@ -1535,7 +1551,7 @@ p205-t473	9:2	2222469		etape:execution
 p205-t473	9:3	53652		
 p205-t473	9:4	44847288		etape:execution
 p205-t473	9:6	47123409		etape:execution
-p209-t224	*			budget:budget-general exercice:2018 unite:euro
+p209-t224	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p209-t224	*:3			grandeur:ae titre:hors-t2
 p209-t224	*:4			grandeur:ae
 p209-t224	*:6			grandeur:cp titre:hors-t2
@@ -1600,7 +1616,7 @@ p209-t224	13:3	49191525
 p209-t224	13:4	49191525		
 p209-t224	13:6	55716413		
 p209-t224	13:7	55716413		
-p238-t255	*			budget:budget-general exercice:2018 grandeur:ae unite:euro
+p238-t255	*			budget:budget-general exercice:2018 grandeur:ae mission:cohesion-des-territoires unite:euro
 p238-t255	*:2			titre:t2
 p238-t255	*:3			titre:t3
 p238-t255	*:4			titre:t5
@@ -1662,7 +1678,7 @@ p238-t255	12:4	1219796
 p238-t255	12:5	363221673		
 p238-t255	12:6	2374522		
 p238-t255	12:7	400162011		
-p238-t509	*			budget:budget-general exercice:2018 grandeur:cp unite:euro
+p238-t509	*			budget:budget-general exercice:2018 grandeur:cp mission:cohesion-des-territoires unite:euro
 p238-t509	*:2			titre:t2
 p238-t509	*:3			titre:t3
 p238-t509	*:4			titre:t5
@@ -1724,7 +1740,7 @@ p238-t509	12:4	1216153
 p238-t509	12:5	363432069		
 p238-t509	12:6	2374522		
 p238-t509	12:7	399197643		
-p239-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 unite:euro
+p239-t255	*			budget:budget-general exercice:2017 grandeur:ae maquette:2018 mission:cohesion-des-territoires unite:euro
 p239-t255	*:2			titre:t2
 p239-t255	*:3			titre:t3
 p239-t255	*:4			titre:t5
@@ -1781,7 +1797,7 @@ p239-t255	8:4	652320		etape:execution
 p239-t255	8:5	330018881		etape:execution
 p239-t255	8:6	2581002		
 p239-t255	8:8	366396625		etape:execution
-p239-t473	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 unite:euro
+p239-t473	*			budget:budget-general exercice:2017 grandeur:cp maquette:2018 mission:cohesion-des-territoires unite:euro
 p239-t473	*:2			titre:t2
 p239-t473	*:3			titre:t3
 p239-t473	*:4			titre:t5
@@ -1838,7 +1854,7 @@ p239-t473	8:4	37074		etape:execution
 p239-t473	8:5	329417747		etape:execution
 p239-t473	8:6	2581002		
 p239-t473	8:8	368606248		etape:execution
-p246-t224	*			budget:budget-general exercice:2018 unite:euro
+p246-t224	*			budget:budget-general exercice:2018 mission:cohesion-des-territoires unite:euro
 p246-t224	*:2			grandeur:ae titre:t2
 p246-t224	*:3			grandeur:ae titre:hors-t2
 p246-t224	*:4			grandeur:ae

@@ -1,0 +1,5 @@
+lieu	position	valeur	facteur	tags
+p016	*			dispositif:loi-sru periode:2014-2016 statut:realisation unite:nombre
+p016	[269] communes ont été classées	269		grandeur:communes-carencees
+p016	[649] communes n’ont pas atteint	649		grandeur:communes-n-ayant-pas-atteint-leurs-objectifs
+p016	sur les [1 152] communes concernées	1152		grandeur:communes-soumises-au-bilan-triennal

@@ -1,0 +1,8 @@
+lieu	position	valeur	facteur	tags
+p002	*			statut:realisation
+p002	ce sont [121] communes qui sont exemptées	121		dispositif:loi-sru grandeur:communes-exemptees periode:2026-2028 unite:nombre
+p002	dont [1 276] sont déficitaires	1276		dispositif:loi-sru exercice:2024 grandeur:communes-sous-le-taux-legal unite:nombre
+p002	dont [68] millions issus des majorations	68000000	1000000	dispositif:prelevement-sru exercice:2024 grandeur:recette-nette poste:majoration unite:euro
+p002	finalement établi à [141] millions d’euros	141000000	1000000	dispositif:prelevement-sru exercice:2024 grandeur:recette-nette unite:euro
+p002	le prélèvement annuel sur les communes déficitaires représentait [240] millions d’euros	240000000	1000000	dispositif:prelevement-sru exercice:2024 grandeur:recette-brute unite:euro
+p002	on dénombre [2 196] communes	2196		dispositif:loi-sru exercice:2024 grandeur:communes-dans-le-champ unite:nombre

@@ -18,7 +18,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 158
+    imprime: "38,8 € reçus au titre de la majoration SRU"
+    correct: "38,8 M€ reçus au titre de la majoration SRU"
+    motif: "unité incomplète : le RAP 2023 (p. 148) rappelle 38,8 M€ en 2022"
 ---
 
 <!-- p. 1 -->

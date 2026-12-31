@@ -1,0 +1,229 @@
+lieu	position	valeur	facteur	tags
+*	*			dispositif:loi-sru
+p004	*			periode:2023-2025 unite:nombre
+p004	Les [1 100] communes soumises au bilan	1100		grandeur:communes-soumises-au-bilan-triennal statut:realisation
+p004	[379] ont respecté l’ensemble	379		grandeur:communes-ayant-atteint-leurs-objectifs statut:realisation
+p004	ont produit [148 728] logements	148728		grandeur:logements-sociaux-realises statut:realisation
+p004	pour un objectif de [184 507] logements	184507		edition:2026 grandeur:objectif-de-logements-sociaux publication:rapport statut:objectif
+p005-t048	*			statut:realisation unite:nombre
+p005-t048	*:1			grandeur:communes-soumises-au-bilan-triennal periode:2020-2022
+p005-t048	*:2			grandeur:communes-ayant-atteint-leurs-objectifs periode:2020-2022
+p005-t048	*:4			grandeur:communes-soumises-au-bilan-triennal periode:2023-2025
+p005-t048	*:5			grandeur:communes-ayant-atteint-leurs-objectifs periode:2023-2025
+p005-t048	0:*			territoire:auvergne-rhone-alpes
+p005-t048	1:*			territoire:bourgogne-franche-comte
+p005-t048	2:*			territoire:bretagne
+p005-t048	3:*			territoire:centre-val-de-loire
+p005-t048	4:*			territoire:corse
+p005-t048	5:*			territoire:grand-est
+p005-t048	6:*			territoire:guadeloupe
+p005-t048	7:*			territoire:guyane
+p005-t048	8:*			territoire:hauts-de-france
+p005-t048	9:*			territoire:la-reunion
+p005-t048	10:*			territoire:ile-de-france
+p005-t048	11:*			territoire:martinique
+p005-t048	12:*			territoire:normandie
+p005-t048	13:*			territoire:occitanie
+p005-t048	14:*			territoire:nouvelle-aquitaine
+p005-t048	15:*			territoire:pays-de-la-loire
+p005-t048	16:*			territoire:provence-alpes-cote-d-azur
+p005-t048	0:1	126		
+p005-t048	0:2	32		
+p005-t048	0:4	140		
+p005-t048	0:5	52		
+p005-t048	1:1	4		
+p005-t048	1:2	0		
+p005-t048	1:4	7		
+p005-t048	1:5	3		
+p005-t048	2:1	41		
+p005-t048	2:2	18		
+p005-t048	2:4	74		
+p005-t048	2:5	40		
+p005-t048	3:1	23		
+p005-t048	3:2	10		
+p005-t048	3:4	20		
+p005-t048	3:5	8		
+p005-t048	4:1	3		
+p005-t048	4:2	0		
+p005-t048	4:4	4		
+p005-t048	4:5	2		
+p005-t048	5:1	44		
+p005-t048	5:2	23		
+p005-t048	5:4	48		
+p005-t048	5:5	22		
+p005-t048	6:1	10		
+p005-t048	6:2	0		
+p005-t048	6:4	9		
+p005-t048	6:5	0		
+p005-t048	7:4	1		
+p005-t048	7:5	0		
+p005-t048	8:1	57		
+p005-t048	8:2	29		
+p005-t048	8:4	59		
+p005-t048	8:5	25		
+p005-t048	9:1	10		
+p005-t048	9:2	2		
+p005-t048	9:4	11		
+p005-t048	9:5	3		
+p005-t048	10:1	229		
+p005-t048	10:2	106		
+p005-t048	10:4	212		
+p005-t048	10:5	96		
+p005-t048	11:1	11		
+p005-t048	11:2	0		
+p005-t048	11:4	12		
+p005-t048	11:5	2		
+p005-t048	12:1	11		
+p005-t048	12:2	7		
+p005-t048	12:4	16		
+p005-t048	12:5	10		
+p005-t048	13:1	131		
+p005-t048	13:2	33		
+p005-t048	13:4	135		
+p005-t048	13:5	32		
+p005-t048	14:1	113		
+p005-t048	14:2	30		
+p005-t048	14:4	130		
+p005-t048	14:5	57		
+p005-t048	15:1	44		
+p005-t048	15:2	13		
+p005-t048	15:4	59		
+p005-t048	15:5	19		
+p005-t048	16:1	165		
+p005-t048	16:2	8		
+p005-t048	16:4	163		
+p005-t048	16:5	8		
+p006-t047	*:1			edition:2026 grandeur:objectif-de-logements-sociaux periode:2020-2022 publication:rapport statut:objectif unite:nombre
+p006-t047	*:2			grandeur:logements-sociaux-realises periode:2020-2022 statut:realisation unite:nombre
+p006-t047	*:3			grandeur:taux-de-realisation-de-l-objectif periode:2020-2022 statut:realisation unite:pourcentage
+p006-t047	*:4			edition:2026 grandeur:objectif-de-logements-sociaux periode:2023-2025 publication:rapport statut:objectif unite:nombre
+p006-t047	*:5			grandeur:logements-sociaux-realises periode:2023-2025 statut:realisation unite:nombre
+p006-t047	*:6			grandeur:taux-de-realisation-de-l-objectif periode:2023-2025 statut:realisation unite:pourcentage
+p006-t047	0:*			territoire:auvergne-rhone-alpes
+p006-t047	1:*			territoire:bourgogne-franche-comte
+p006-t047	2:*			territoire:bretagne
+p006-t047	3:*			territoire:centre-val-de-loire
+p006-t047	4:*			territoire:corse
+p006-t047	5:*			territoire:grand-est
+p006-t047	6:*			territoire:guadeloupe
+p006-t047	7:*			territoire:guyane
+p006-t047	8:*			territoire:hauts-de-france
+p006-t047	9:*			territoire:ile-de-france
+p006-t047	10:*			territoire:la-reunion
+p006-t047	11:*			territoire:martinique
+p006-t047	12:*			territoire:normandie
+p006-t047	13:*			territoire:nouvelle-aquitaine
+p006-t047	14:*			territoire:occitanie
+p006-t047	15:*			territoire:pays-de-la-loire
+p006-t047	16:*			territoire:provence-alpes-cote-d-azur
+p006-t047	0:1	24331		
+p006-t047	0:2	17191		
+p006-t047	0:3	71		
+p006-t047	0:4	15952		
+p006-t047	0:5	17150		
+p006-t047	0:6	108		
+p006-t047	1:1	314		
+p006-t047	1:2	264		
+p006-t047	1:3	84		
+p006-t047	1:4	297		
+p006-t047	1:5	470		
+p006-t047	1:6	158		
+p006-t047	2:1	3146		
+p006-t047	2:2	4534		
+p006-t047	2:3	144		
+p006-t047	2:4	5299		
+p006-t047	2:5	8270		
+p006-t047	2:6	156		
+p006-t047	3:1	2166		
+p006-t047	3:2	2230		
+p006-t047	3:3	103		
+p006-t047	3:4	1085		
+p006-t047	3:5	1444		
+p006-t047	3:6	133		
+p006-t047	4:1	1574		
+p006-t047	4:2	1018		
+p006-t047	4:3	65		
+p006-t047	4:4	828		
+p006-t047	4:5	538		
+p006-t047	4:6	65		
+p006-t047	5:1	5071		
+p006-t047	5:2	5096		
+p006-t047	5:3	100		
+p006-t047	5:4	3374		
+p006-t047	5:5	4435		
+p006-t047	5:6	131		
+p006-t047	6:1	3545		
+p006-t047	6:2	273		
+p006-t047	6:3	8		
+p006-t047	6:4	3142		
+p006-t047	6:5	582		
+p006-t047	6:6	19		
+p006-t047	7:4	84		
+p006-t047	7:5	68		
+p006-t047	7:6	81		
+p006-t047	8:1	5723		
+p006-t047	8:2	6051		
+p006-t047	8:3	106		
+p006-t047	8:4	3683		
+p006-t047	8:5	4617		
+p006-t047	8:6	125		
+p006-t047	9:1	71508		
+p006-t047	9:2	62377		
+p006-t047	9:3	87		
+p006-t047	9:4	49960		
+p006-t047	9:5	46933		
+p006-t047	9:6	94		
+p006-t047	10:1	5586		
+p006-t047	10:2	6131		
+p006-t047	10:3	110		
+p006-t047	10:4	4208		
+p006-t047	10:5	4822		
+p006-t047	10:6	115		
+p006-t047	11:1	3017		
+p006-t047	11:2	350		
+p006-t047	11:3	12		
+p006-t047	11:4	1775		
+p006-t047	11:5	839		
+p006-t047	11:6	47		
+p006-t047	12:1	648		
+p006-t047	12:2	1308		
+p006-t047	12:3	202		
+p006-t047	12:4	812		
+p006-t047	12:5	1271		
+p006-t047	12:6	157		
+p006-t047	13:1	26601		
+p006-t047	13:2	24943		
+p006-t047	13:3	94		
+p006-t047	13:4	17026		
+p006-t047	13:5	20569		
+p006-t047	13:6	121		
+p006-t047	14:1	27039		
+p006-t047	14:2	24744		
+p006-t047	14:3	92		
+p006-t047	14:4	17464		
+p006-t047	14:5	11541		
+p006-t047	14:6	66		
+p006-t047	15:1	10285		
+p006-t047	15:2	6575		
+p006-t047	15:3	64		
+p006-t047	15:4	7807		
+p006-t047	15:5	6376		
+p006-t047	15:6	82		
+p006-t047	16:1	85954		
+p006-t047	16:2	22566		
+p006-t047	16:3	26		
+p006-t047	16:4	51711		
+p006-t047	16:5	18803		
+p006-t047	16:6	36		
+p006-t047	17:1	276508		
+p006-t047	17:2	185651		
+p006-t047	17:3	67		
+p006-t047	17:4	184507		
+p006-t047	17:5	148728		
+p006-t047	17:6	81		
+p007	*			grandeur:communes-carencees statut:realisation unite:nombre
+p007	Ce sont finalement [340] communes	340		periode:2020-2022
+p007	mise en carence de [280] communes	280		periode:2017-2019
+p010	*			periode:2023-2025 statut:realisation unite:nombre
+p010	porteraient à [328] le nombre de communes	328		grandeur:communes-dont-la-carence-est-recommandee
+p010	prononcer la carence de [302] communes	302		grandeur:communes-proposees-a-la-carence

@@ -1,12 +1,11 @@
 lieu	position	valeur	facteur	tags
-*	*			mission:cohesion-des-territoires
-p015-t554	*			edition:2022 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen publication:plr unite:pourcentage
+p015-t554	*			edition:2022 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen publication:plr unite:pourcentage
 p015-t554	0:2	18.5		exercice:2020 statut:realisation
 p015-t554	0:3	20		exercice:2021 statut:realisation
 p015-t554	0:4	18.2		exercice:2022 statut:objectif
 p015-t554	0:5	19.3		exercice:2022 statut:realisation
 p015-t554	0:6	19.9		exercice:2023 statut:objectif
-p023-t306	*			budget:budget-general exercice:2022 unite:euro
+p023-t306	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p023-t306	*:1			grandeur:ae
 p023-t306	*:2			grandeur:cp
 p023-t306	32:*			etape:execution
@@ -14,7 +13,7 @@ p023-t306	31:1	18673192241
 p023-t306	31:2	18831865834		
 p023-t306	32:1	18279118471		
 p023-t306	32:2	17883999134		
-p024-t250	*			budget:budget-general unite:euro
+p024-t250	*			budget:budget-general mission:cohesion-des-territoires unite:euro
 p024-t250	*:2			exercice:2021 grandeur:ae maquette:2022
 p024-t250	*:3			exercice:2022 grandeur:ae
 p024-t250	*:4			exercice:2021 grandeur:cp maquette:2022
@@ -369,7 +368,7 @@ p024-t250	69:2	1219287
 p024-t250	69:3	1659161		
 p024-t250	69:4	1219224		
 p024-t250	69:5	1659224		
-p036-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
+p036-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
 p036-t263	*:2			titre:t3
 p036-t263	*:3			titre:t6
 p036-t263	*:5			etape:lfi fonds-de-concours:inclus
@@ -407,7 +406,7 @@ p036-t263	6:5	2785788444
 p036-t263	10:2	115265565		
 p036-t263	10:3	2861133670		
 p036-t263	10:4	2976399234		
-p036-t494	*			budget:budget-general exercice:2022 grandeur:cp unite:euro
+p036-t494	*			budget:budget-general exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
 p036-t494	*:2			titre:t3
 p036-t494	*:3			titre:t6
 p036-t494	*:5			etape:lfi fonds-de-concours:inclus
@@ -445,7 +444,7 @@ p036-t494	6:5	2677488444
 p036-t494	10:2	30007198		
 p036-t494	10:3	2855354991		
 p036-t494	10:4	2885362189		
-p037-t259	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 unite:euro
+p037-t259	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:cohesion-des-territoires unite:euro
 p037-t259	*:2			titre:t3
 p037-t259	*:3			titre:t6
 p037-t259	*:4			etape:lfi
@@ -474,7 +473,7 @@ p037-t259	4:5	9132657		etape:lfi fonds-de-concours:inclus
 p037-t259	5:2	6306406		
 p037-t259	5:3	11154793		
 p037-t259	5:5	17461199		
-p037-t450	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 unite:euro
+p037-t450	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:cohesion-des-territoires unite:euro
 p037-t450	*:2			titre:t3
 p037-t450	*:3			titre:t6
 p037-t450	*:4			etape:lfi
@@ -503,7 +502,7 @@ p037-t450	4:5	9132657		etape:lfi fonds-de-concours:inclus
 p037-t450	5:2	5528014		
 p037-t450	5:3	11166423		
 p037-t450	5:5	16694437		
-p042-t258	*			budget:budget-general exercice:2022 unite:euro
+p042-t258	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p042-t258	*:2			grandeur:ae programme:p177 titre:t2
 p042-t258	*:3			grandeur:ae titre:hors-t2
 p042-t258	*:4			grandeur:ae
@@ -554,13 +553,13 @@ p042-t258	9:4	2976399234		programme:p177
 p042-t258	9:5	0		
 p042-t258	9:6	2885362189		programme:p177
 p042-t258	9:7	2885362189		programme:p177
-p062-t348	*			edition:2022 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement point-de-vue:citoyen programme:p109 publication:plr unite:pourcentage
+p062-t348	*			edition:2022 indicateur:taux-d-effort-net-median-des-beneficiaires-d-aides-personnelles-au-logement mission:cohesion-des-territoires point-de-vue:citoyen programme:p109 publication:plr unite:pourcentage
 p062-t348	0:2	18.5		exercice:2020 statut:realisation
 p062-t348	0:3	20		exercice:2021 statut:realisation
 p062-t348	0:4	18.2		exercice:2022 statut:objectif
 p062-t348	0:5	19.3		exercice:2022 statut:realisation
 p062-t348	0:6	19.9		exercice:2023 statut:objectif
-p066-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
+p066-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
 p066-t263	*:2			titre:t3
 p066-t263	*:3			titre:t6
 p066-t263	*:5			etape:lfi fonds-de-concours:inclus
@@ -592,7 +591,7 @@ p066-t263	6:5	13079400000
 p066-t263	10:2	-371782		
 p066-t263	10:3	13078854499		
 p066-t263	10:4	13078482717		
-p066-t494	*			budget:budget-general exercice:2022 grandeur:cp unite:euro
+p066-t494	*			budget:budget-general exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
 p066-t494	*:2			titre:t3
 p066-t494	*:3			titre:t6
 p066-t494	*:5			etape:lfi fonds-de-concours:inclus
@@ -624,7 +623,7 @@ p066-t494	6:5	13079400000
 p066-t494	10:2	521129		
 p066-t494	10:3	13078854499		
 p066-t494	10:4	13079375628		
-p067-t189	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 unite:euro
+p067-t189	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:cohesion-des-territoires unite:euro
 p067-t189	*:3			titre:t6
 p067-t189	*:4			etape:lfi
 p067-t189	0:*			action:p109-01
@@ -647,7 +646,7 @@ p067-t189	4:3	1000000		etape:lfi
 p067-t189	4:4	1000000		
 p067-t189	4:5	1000000		etape:lfi fonds-de-concours:inclus
 p067-t189	5:5	0		action:p109-03 etape:execution
-p067-t380	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 unite:euro
+p067-t380	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:cohesion-des-territoires unite:euro
 p067-t380	*:3			titre:t6
 p067-t380	*:4			etape:lfi
 p067-t380	0:*			action:p109-01
@@ -670,7 +669,7 @@ p067-t380	4:3	1000000		etape:lfi
 p067-t380	4:4	1000000		
 p067-t380	4:5	1000000		etape:lfi fonds-de-concours:inclus
 p067-t380	5:5	0		action:p109-03 etape:execution
-p071-t258	*			budget:budget-general exercice:2022 unite:euro
+p071-t258	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p071-t258	*:2			grandeur:ae programme:p109 titre:t2
 p071-t258	*:3			grandeur:ae titre:hors-t2
 p071-t258	*:4			grandeur:ae
@@ -717,7 +716,13 @@ p071-t258	9:4	13078482717		programme:p109
 p071-t258	9:5	0		
 p071-t258	9:6	13079375628		programme:p109
 p071-t258	9:7	13079375628		programme:p109
-p091-t263	*			edition:2022 point-de-vue:citoyen programme:p135 publication:plr unite:pourcentage
+p091	*			edition:2022 publication:plr statut:realisation unite:nombre
+p091	([1 111] communes soumises en 2021)	1111		dispositif:loi-sru exercice:2021 grandeur:communes-soumises
+p091	(contre [305] en 2021)	305		exercice:2021 indicateur:nombre-de-communes-soumises-au-taux-de-20-pour-cent point-de-vue:citoyen programme:p135
+p091	25 % et [299] à un taux de 20 %	299		exercice:2022 indicateur:nombre-de-communes-soumises-au-taux-de-20-pour-cent point-de-vue:citoyen programme:p135
+p091	[806] sont soumises à un taux de 25 %	806		exercice:2022 indicateur:nombre-de-communes-soumises-au-taux-de-25-pour-cent point-de-vue:citoyen programme:p135
+p091	s’élève à [1 105], soit	1105		dispositif:loi-sru exercice:2022 grandeur:communes-soumises
+p091-t263	*			edition:2022 mission:cohesion-des-territoires point-de-vue:citoyen programme:p135 publication:plr unite:pourcentage
 p091-t263	*:2			exercice:2020 statut:realisation
 p091-t263	*:3			exercice:2021 statut:realisation
 p091-t263	*:4			exercice:2022 statut:objectif
@@ -735,7 +740,7 @@ p091-t263	1:3	17.73
 p091-t263	1:4	19.96		
 p091-t263	1:5	17.93		
 p091-t263	1:6	19.37		
-p100-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
+p100-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
 p100-t263	*:2			titre:t3
 p100-t263	*:3			titre:t5
 p100-t263	*:4			titre:t6
@@ -816,7 +821,7 @@ p100-t263	20:2	95827155
 p100-t263	20:3	3407031		
 p100-t263	20:4	862882055		
 p100-t263	20:5	962116242		
-p100-t602	*			budget:budget-general exercice:2022 grandeur:cp unite:euro
+p100-t602	*			budget:budget-general exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
 p100-t602	*:2			titre:t3
 p100-t602	*:3			action:p135-05 titre:t5
 p100-t602	*:4			titre:t6
@@ -886,7 +891,7 @@ p100-t602	14:5	0		etape:lfi
 p100-t602	14:6	0		
 p100-t602	15:4	73692790		
 p100-t602	15:5	73692790		
-p101-t410	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 unite:euro
+p101-t410	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:cohesion-des-territoires unite:euro
 p101-t410	*:2			titre:t3
 p101-t410	*:3			titre:t5
 p101-t410	*:4			titre:t6
@@ -960,7 +965,7 @@ p101-t410	14:6	0
 p101-t410	14:7	0		etape:lfi fonds-de-concours:inclus
 p101-t410	15:4	402236314		
 p101-t410	15:7	402236314		
-p102-t136	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 unite:euro
+p102-t136	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:cohesion-des-territoires unite:euro
 p102-t136	*:2			titre:t3
 p102-t136	*:3			titre:t5
 p102-t136	*:4			titre:t6
@@ -1032,7 +1037,7 @@ p102-t136	14:6	0
 p102-t136	14:7	0		etape:lfi fonds-de-concours:inclus
 p102-t136	15:4	19965574		
 p102-t136	15:7	19965574		
-p114-t258	*			budget:budget-general exercice:2022 unite:euro
+p114-t258	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p114-t258	*:2			grandeur:ae programme:p135 titre:t2
 p114-t258	*:3			grandeur:ae titre:hors-t2
 p114-t258	*:4			grandeur:ae
@@ -1129,7 +1134,12 @@ p114-t258	19:4	962116242		programme:p135
 p114-t258	19:5	0		
 p114-t258	19:6	891660746		programme:p135
 p114-t258	19:7	891660746		programme:p135
-p172-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
+p158	*			administration:fonds-national-des-aides-a-la-pierre dispositif:prelevement-sru edition:2022 grandeur:recette publication:plr statut:realisation unite:euro
+p158	([1 M€] en 2021)	1000000	1000000	exercice:2021 poste:hors-majoration
+p158	[38,8 M€] reçus au titre de la majoration SRU	38800000	1000000	exercice:2022 poste:majoration
+p158	[737,8 k€] issus des prélèvements SRU	737800	1000	exercice:2022 poste:hors-majoration
+p158	par rapport à 2021 ([35,5 M€])	35500000	1000000	exercice:2021 poste:majoration
+p172-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
 p172-t263	*:2			titre:t3
 p172-t263	*:3			titre:t6
 p172-t263	*:5			etape:lfi fonds-de-concours:inclus
@@ -1172,7 +1182,7 @@ p172-t263	8:5	282181164
 p172-t263	12:2	70848540		
 p172-t263	12:3	311689272		
 p172-t263	12:4	382537812		
-p172-t515	*			budget:budget-general exercice:2022 grandeur:cp unite:euro
+p172-t515	*			budget:budget-general exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
 p172-t515	*:2			titre:t3
 p172-t515	*:3			titre:t6
 p172-t515	*:5			etape:lfi fonds-de-concours:inclus
@@ -1216,7 +1226,7 @@ p172-t515	8:5	284936195
 p172-t515	12:2	71242967		
 p172-t515	12:3	266789298		
 p172-t515	12:4	338032265		
-p173-t259	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 unite:euro
+p173-t259	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:cohesion-des-territoires unite:euro
 p173-t259	*:2			titre:t3
 p173-t259	*:3			titre:t6
 p173-t259	*:5			etape:lfi
@@ -1252,7 +1262,7 @@ p173-t259	6:6	0		etape:lfi fonds-de-concours:inclus
 p173-t259	7:2	-3720		
 p173-t259	7:3	-2339194		
 p173-t259	7:6	-2342915		
-p173-t471	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 unite:euro
+p173-t471	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:cohesion-des-territoires unite:euro
 p173-t471	*:2			titre:t3
 p173-t471	*:3			titre:t6
 p173-t471	*:5			etape:lfi
@@ -1288,7 +1298,7 @@ p173-t471	6:5	22500000
 p173-t471	6:6	22500000		etape:lfi fonds-de-concours:inclus
 p173-t471	7:3	21778083		
 p173-t471	7:6	21778083		
-p182-t258	*			budget:budget-general exercice:2022 unite:euro
+p182-t258	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p182-t258	*:2			grandeur:ae programme:p112 titre:t2
 p182-t258	*:3			grandeur:ae titre:hors-t2
 p182-t258	*:4			grandeur:ae
@@ -1348,7 +1358,7 @@ p182-t258	11:4	382537812		programme:p112
 p182-t258	11:5	0		
 p182-t258	11:6	338032265		programme:p112
 p182-t258	11:7	338032265		programme:p112
-p222-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
+p222-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
 p222-t263	*:2			titre:t2
 p222-t263	*:3			titre:t3
 p222-t263	*:4			titre:t6
@@ -1398,7 +1408,7 @@ p222-t263	12:2	1361388
 p222-t263	12:3	32213797		
 p222-t263	12:4	517918879		
 p222-t263	12:5	551494064		
-p222-t515	*			budget:budget-general exercice:2022 grandeur:cp unite:euro
+p222-t515	*			budget:budget-general exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
 p222-t515	*:2			titre:t2
 p222-t515	*:3			titre:t3
 p222-t515	*:4			titre:t6
@@ -1448,7 +1458,7 @@ p222-t515	12:2	1361388
 p222-t515	12:3	32681078		
 p222-t515	12:4	517802256		
 p222-t515	12:5	551844722		
-p223-t259	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 unite:euro
+p223-t259	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:cohesion-des-territoires unite:euro
 p223-t259	*:2			action:p147-03 titre:t2
 p223-t259	*:3			titre:t3
 p223-t259	*:4			titre:t6
@@ -1487,7 +1497,7 @@ p223-t259	6:6	15000000
 p223-t259	6:7	15000000		etape:lfi fonds-de-concours:inclus
 p223-t259	7:4	14400000		
 p223-t259	7:7	14400000		
-p223-t471	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 unite:euro
+p223-t471	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:cohesion-des-territoires unite:euro
 p223-t471	*:2			action:p147-03 titre:t2
 p223-t471	*:3			titre:t3
 p223-t471	*:4			titre:t6
@@ -1526,7 +1536,7 @@ p223-t471	6:6	15000000
 p223-t471	6:7	15000000		etape:lfi fonds-de-concours:inclus
 p223-t471	7:4	14400000		
 p223-t471	7:7	14400000		
-p231-t258	*			budget:budget-general exercice:2022 unite:euro
+p231-t258	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p231-t258	*:2			grandeur:ae titre:t2
 p231-t258	*:3			grandeur:ae titre:hors-t2
 p231-t258	*:4			grandeur:ae
@@ -1589,7 +1599,7 @@ p231-t258	11:4	551494064
 p231-t258	11:5	1361388		
 p231-t258	11:6	550483334		
 p231-t258	11:7	551844722		
-p261-t263	*			budget:budget-general exercice:2022 grandeur:ae unite:euro
+p261-t263	*			budget:budget-general exercice:2022 grandeur:ae mission:cohesion-des-territoires unite:euro
 p261-t263	*:2			titre:t3
 p261-t263	*:3			titre:t5
 p261-t263	*:4			titre:t6
@@ -1665,7 +1675,7 @@ p261-t263	18:2	3641237
 p261-t263	18:3	152428952		
 p261-t263	18:4	172018214		
 p261-t263	18:5	328088403		
-p261-t580	*			budget:budget-general exercice:2022 grandeur:cp unite:euro
+p261-t580	*			budget:budget-general exercice:2022 grandeur:cp mission:cohesion-des-territoires unite:euro
 p261-t580	*:2			titre:t3
 p261-t580	*:3			titre:t5
 p261-t580	*:4			titre:t6
@@ -1735,7 +1745,7 @@ p261-t580	14:3	879372		etape:lfi
 p261-t580	14:4	87202764		etape:lfi
 p261-t580	14:5	92284223		etape:lfi
 p261-t580	14:6	176403530		
-p262-t360	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 unite:euro
+p262-t360	*			budget:budget-general exercice:2021 grandeur:ae maquette:2022 mission:cohesion-des-territoires unite:euro
 p262-t360	*:2			titre:t3
 p262-t360	*:3			titre:t5
 p262-t360	*:4			titre:t6
@@ -1801,7 +1811,7 @@ p262-t360	12:5	1270091
 p262-t360	12:6	1270091		etape:lfi fonds-de-concours:inclus
 p262-t360	13:4	1219287		
 p262-t360	13:6	1219287		
-p262-t636	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 unite:euro
+p262-t636	*			budget:budget-general exercice:2021 grandeur:cp maquette:2022 mission:cohesion-des-territoires unite:euro
 p262-t636	*:2			titre:t3
 p262-t636	*:3			titre:t5
 p262-t636	*:4			titre:t6
@@ -1868,7 +1878,7 @@ p262-t636	12:5	1270025
 p262-t636	12:6	1270025		etape:lfi fonds-de-concours:inclus
 p262-t636	13:4	1219224		
 p262-t636	13:6	1219224		
-p266-t258	*			budget:budget-general exercice:2022 unite:euro
+p266-t258	*			budget:budget-general exercice:2022 mission:cohesion-des-territoires unite:euro
 p266-t258	*:2			grandeur:ae programme:p162 titre:t2
 p266-t258	*:3			grandeur:ae titre:hors-t2
 p266-t258	*:4			grandeur:ae

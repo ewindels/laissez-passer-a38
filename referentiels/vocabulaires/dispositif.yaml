@@ -644,6 +644,10 @@ valeurs:
     nom: "Soutien à l'édition et au multimédia dans le spectacle vivant"
   carte-musique-jeunes:
     nom: "Carte musique Jeunes"
+  loi-sru:
+    nom: "Loi SRU, article 55"
+    alias: ["Article 55 de la loi SRU"]
+    # obligation de 20 % ou 25 % de logements sociaux dans certaines communes ; l'argent versé est `prelevement-sru`
   prelevement-sru:
     nom: "Prélèvement SRU"
     alias: ["Prélèvement au titre de l'article 55 de la loi SRU"]

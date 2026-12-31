@@ -311,21 +311,35 @@ p055-t224	3:2	13110051717
 p055-t224	3:3	13110051717		
 p055-t224	3:5	13110051717		
 p055-t224	3:6	13110051717		
-p076-t613	*			point-de-vue:citoyen programme:p135 publication:plf unite:pourcentage
+p076-t613	*			point-de-vue:citoyen programme:p135 publication:plf
 p076-t613	*:2			edition:2019 exercice:2016 statut:realisation
 p076-t613	*:3			edition:2019 exercice:2017 statut:realisation
 p076-t613	*:4			edition:2018 exercice:2018 statut:prevision
 p076-t613	*:5			edition:2019 exercice:2018 statut:prevision
 p076-t613	*:6			edition:2019 exercice:2019 statut:prevision
 p076-t613	*:7			edition:2019 exercice:2020 statut:objectif
-p076-t613	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent
-p076-t613	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent
+p076-t613	0:*			indicateur:nombre-de-communes-soumises-au-taux-de-20-pour-cent unite:nombre
+p076-t613	1:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-20-pour-cent unite:pourcentage
+p076-t613	2:*			indicateur:nombre-de-communes-soumises-au-taux-de-25-pour-cent unite:nombre
+p076-t613	3:*			indicateur:taux-de-logements-locatifs-sociaux-dans-les-communes-soumises-au-taux-de-25-pour-cent unite:pourcentage
+p076-t613	0:2	497		
+p076-t613	0:3	474		
+p076-t613	0:4	311		
+p076-t613	0:5	441		
+p076-t613	0:6	266		
+p076-t613	0:7	222		
 p076-t613	1:2	13.1		
 p076-t613	1:3	13.19		
 p076-t613	1:4	14.04		
 p076-t613	1:5	13.8		
 p076-t613	1:6	14.89		
 p076-t613	1:7	15.74		
+p076-t613	2:2	721		
+p076-t613	2:3	745		
+p076-t613	2:4	607		
+p076-t613	2:5	641		
+p076-t613	2:6	521		
+p076-t613	2:7	434		
 p076-t613	3:2	16.5		
 p076-t613	3:3	16.89		
 p076-t613	3:4	17.9		

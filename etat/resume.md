@@ -4,12 +4,12 @@
 
 ## Points
 
-- 579317 points dans 1125 documents ; 424000 valeurs distinctes, dont 110609 imprimées plus d'une fois.
+- 579771 points dans 1131 documents ; 424383 valeurs distinctes, dont 110665 imprimées plus d'une fois.
 - Documents lus sans aucun point : 0 ; en échec : 0.
 
 ## Anomalies
 
-130486 anomalies dans 3637 documents : 130483 à examiner, 3 venant de la source (`errata` sans `correct`).
+130488 anomalies dans 3638 documents : 130485 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -18,10 +18,10 @@
 | `cascade-de-niveaux` | 493 | 0 | 266 |
 | `cellules-indiscernables` | 59 | 0 | 31 |
 | `chevron-seul` | 15920 | 0 | 2158 |
-| `contradiction` | 140 | 3 | 137 |
+| `contradiction` | 141 | 3 | 139 |
 | `couverture-en-titres` | 2685 | 0 | 2685 |
 | `donnee-en-tete` | 221 | 0 | 36 |
-| `en-tete-repete` | 25962 | 0 | 2387 |
+| `en-tete-repete` | 25963 | 0 | 2388 |
 | `folio-en-entete` | 3000 | 0 | 3000 |
 | `legende-dans-en-tete` | 412 | 0 | 276 |
 | `masse-salariale-en-texte` | 43 | 0 | 23 |
