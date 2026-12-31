@@ -1086,9 +1086,11 @@ En 2019, l’ensemble des classes de CP et de CE1 situées en REP et REP + devra
 
 Le coût brut (hors redéploiements) du dédoublement des classes de CP et CE1 en REP et REP + est estimé à 500 millions d’euros.
 
-Calendrier du dédoublement des classes de CP et de CE1 en REP et REP +
+<!-- figure id=p028-f01 pages=28 -->
+- **Titre** : Calendrier du dédoublement des classes de CP et de CE1 en REP et REP +
 
-Source : ministère de l’éducation nationale
+- **Source** : ministère de l’éducation nationale
+<!-- /figure -->
 
 <!-- p. 29 -->
 <!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 29 - -->

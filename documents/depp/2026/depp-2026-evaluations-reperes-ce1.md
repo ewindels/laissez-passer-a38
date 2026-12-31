@@ -17,7 +17,11 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+  - page: 34
+    imprime: "L’écart le plus marqué concerne la compétence « comprendre des phrases entendues » (20,4 points)"
+    correct: "L’écart le plus marqué concerne la compétence « comprendre des mots entendus » (20,4 points)"
+    motif: "le tableau 12, p. 41, et la figure 9, p. 37, donnent 20,4 points pour « comprendre des mots entendus » et 14,8 pour « comprendre des phrases entendues »"
 ---
 
 <!-- p. 1 -->
@@ -275,7 +279,8 @@ Le tableau 1 résume l’ensemble des domaines évalués par le dispositif Repè
 |  | Mémoriser des temps de conjugaison |  |  |  |  |  |  |
 |  | Accorder le sujet et le verbe |  |  |  |  |  |  |
 
-- **Lecture** : la compétence « manipuler des syllabes » a été évaluée en début de CP en 2026. Source : DEPP, Repères CE1.
+- **Lecture** : la compétence « manipuler des syllabes » a été évaluée en début de CP en 2026.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -298,7 +303,8 @@ Le tableau 1 résume l’ensemble des domaines évalués par le dispositif Repè
 |  | Mémoriser des procédures |  |  |  |  |  |  |
 |  | Résoudre des problèmes |  |  |  |  |  |  |
 
-- **Lecture** : la compétence « dénombrer des collections » a été évaluée en début de CP, en début de CE1 et en début de CE2 en 2026. Source : DEPP, Repères CE1.
+- **Lecture** : la compétence « dénombrer des collections » a été évaluée en début de CP, en début de CE1 et en début de CE2 en 2026.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -341,7 +347,8 @@ Français CE1
 |  | Résoudre des problèmes | 6 |  |  | Néant |
 | › Espace et géométrie | Reproduire un assemblage | 8 |  |  | Suppression |
 
-- **Lecture** : la compétence « lire à voix haute des mots » a été évaluée sur 60 items en début de CE1 en 2025 et en début de CE1 en 2026. Source : DEPP, Repères CE1.
+- **Lecture** : la compétence « lire à voix haute des mots » a été évaluée sur 60 items en début de CE1 en 2025 et en début de CE1 en 2026.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -376,7 +383,8 @@ Notons qu’à partir de septembre 2019, ces expérimentations se font de façon
 | Privé | 28 | 872 |
 | Total | 203 | 6 706 |
 
-- **Lecture** : l’échantillon est composé de 137 écoles dans le secteur public hors éducation prioritaire. Source : DEPP, Repères CE1.
+- **Lecture** : l’échantillon est composé de 137 écoles dans le secteur public hors éducation prioritaire.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- tableau id=p016-t574 pages=16 -->
@@ -388,7 +396,8 @@ Notons qu’à partir de septembre 2019, ces expérimentations se font de façon
 | › Mathématiques |  | Compétence |
 | ›› 2 | Nombres, calcul et résolution de problèmes | Résoudre des problèmes |
 
-- **Lecture** : l’expérimentation en CE1 en 2026 évalue une compétence en français et une compétence en mathématiques. Source : DEPP, Repères CE1.
+- **Lecture** : l’expérimentation en CE1 en 2026 évalue une compétence en français et une compétence en mathématiques.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -521,7 +530,8 @@ Français CE1
 | Comprendre des phrases entendues | 15 |  |  | Néant | 9 | 12 |
 | Écrire des mots dictés | 12 |  |  | Néant | 3 | 6 |
 
-- **Lecture** : la compétence « lire à voix haute des mots » a été évaluée en début de CE1 en 2025 et en début de CE1 en 2026. Le seuil 1 correspond à 16 items réussis au maximum et il caractérise les élèves « à besoins ». Source : DEPP, Repères CE1.
+- **Lecture** : la compétence « lire à voix haute des mots » a été évaluée en début de CE1 en 2025 et en début de CE1 en 2026. Le seuil 1 correspond à 16 items réussis au maximum et il caractérise les élèves « à besoins ».
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -539,7 +549,8 @@ Français CE1
 | Mémoriser des procédures | 30 |  |  | Nouveauté | 8 | 17 |
 | Résoudre des problèmes | 6 |  |  | Néant | 2 | 4 |
 
-- **Lecture** : la compétence « dénombrer des collections » n’a pas été évaluée en début de CE1 en 2025 mais en début de CE1 en 2026. Le seuil 1 correspond à 3 items réussis au maximum et il caractérise les élèves « à besoins ». Source : DEPP, Repères CE1.
+- **Lecture** : la compétence « dénombrer des collections » n’a pas été évaluée en début de CE1 en 2025 mais en début de CE1 en 2026. Le seuil 1 correspond à 3 items réussis au maximum et il caractérise les élèves « à besoins ».
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -628,7 +639,10 @@ En 2026, les filles présentent de meilleures performances que les garçons en f
 | Comprendre des phrases entendues | 2,9 | 12,4 | 84,7 | 4,5 | 16,0 | 79,5 |
 | Écrire des mots dictés | 11,3 | 16,0 | 72,7 | 15,1 | 17,7 | 67,3 |
 
-- **Lecture** : en septembre 2026, 11,2 % des filles évaluées en début de CE1 sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « lire à voix haute des mots ». Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, 11,2 % des filles évaluées en début de CE1 sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « lire à voix haute des mots ».
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -650,7 +664,10 @@ En 2026, les garçons présentent de meilleures performances que les filles en m
 | Mémoriser des procédures | 25,0 | 42,2 | 32,7 | 20,2 | 32,9 | 46,9 |
 | Résoudre des problèmes | 18,5 | 35,7 | 45,8 | 16,8 | 31,9 | 51,3 |
 
-- **Lecture** : en septembre 2026, 20,0 % des filles évaluées en début de CE1 sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « dénombrer des collections ». Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, 20,0 % des filles évaluées en début de CE1 sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « dénombrer des collections ».
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -699,7 +716,10 @@ Lecture : en septembre 2026, dans la compétence « dénombrer des collections �
 | Placer un nombre sur une ligne graduée | 60,8 | 67,0 | -6,2 | -16 | 61,9 | 68,0 | -6,1 | -15 |
 | Résoudre des problèmes | 45,3 | 50,7 | -5,4 | -10 | 45,8 | 51,3 | -5,5 | -10 |
 
-- **Lecture** : en septembre 2026, en CE1, pour la compétence « lire à voix haute des mots », l'écart de taux de maîtrise satisfaisante entre filles et garçons est de 0,6 point en faveur des garçons. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de -2/100 (l'écart entre leurs scores moyens représente 2 % de leur écart-type combiné). Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en CE1, pour la compétence « lire à voix haute des mots », l'écart de taux de maîtrise satisfaisante entre filles et garçons est de 0,6 point en faveur des garçons. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de -2/100 (l'écart entre leurs scores moyens représente 2 % de leur écart-type combiné).
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -726,7 +746,10 @@ En 2026, les élèves scolarisés dans le secteur public hors EP présentent de 
 | Comprendre des phrases entendues | 2,6 | 12,8 | 84,6 | 8,3 | 21,8 | 69,8 | 13,1 | 26,3 | 60,5 | 1,2 | 9,1 | 89,7 |
 | Écrire des mots dictés | 12,5 | 16,8 | 70,7 | 18,1 | 17,9 | 64,1 | 23,3 | 17,9 | 58,8 | 8,0 | 15,6 | 76,4 |
 
-- **Lecture** : en septembre 2026, 11,0 % des élèves évalués en début de CE1 dans le secteur public hors éducation prioritaire sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « lire à voix haute des mots ». Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, 11,0 % des élèves évalués en début de CE1 dans le secteur public hors éducation prioritaire sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « lire à voix haute des mots ».
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -750,7 +773,10 @@ En 2026, les élèves scolarisés dans le secteur public hors EP présentent de 
 | Mémoriser des procédures | 21,6 | 37,5 | 40,9 | 28,7 | 37,1 | 34,2 | 34,3 | 35,2 | 30,6 | 17,1 | 38,6 | 44,3 |
 | Résoudre des problèmes | 16,1 | 33,0 | 50,9 | 26,0 | 39,0 | 35,0 | 31,8 | 39,3 | 29,0 | 11,4 | 30,5 | 58,1 |
 
-- **Lecture** : en septembre 2026, 17,2 % des élèves évalués en début de CE1 dans le secteur public hors éducation prioritaire sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « dénombrer des collections ». Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, 17,2 % des élèves évalués en début de CE1 dans le secteur public hors éducation prioritaire sont en-dessous du seuil 1 (groupe à besoins) dans la compétence « dénombrer des collections ».
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les écarts commentés peuvent différer de la différence des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -767,19 +793,67 @@ Entre 2025 et 2026, les écarts de performances entre élèves scolarisés dans 
 
 Entre 2025 et 2026, les écarts de performances entre élèves scolarisés dans le secteur public hors EP et ceux scolarisés en REP+ sont stables pour toutes les compétences, à l’exception de la compétence « écrire des syllabes dictées », pour laquelle l’écart augmente (+0,7 point).
 
-###### FIGURE 8 • Écarts de performances dans les compétences comparables en français entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en EP, depuis 2019 (en points de pourcentage)
+<!-- figure id=p036-f08 pages=36 -->
+- **Titre** : FIGURE 8 • Écarts de performances dans les compétences comparables en français entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en EP, depuis 2019 (en points de pourcentage)
 
-Lecture : en septembre 2026, en début de CE1, dans la compétence « lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en EP est de 11,5 points de pourcentage, contre 12,2 points en septembre 2025. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+| Compétences | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lire à voix haute des mots | 9,3 | 13,2 | 10,4 | 10,8 | 11,0 | 11,4 | 12,2 | 11,5 |
+| Lire à voix haute un texte |  |  |  | 11,1 | 11,1 | 11,0 | 11,8 | 11,2 |
+| Comprendre des phrases lues | 12,0 | 14,7 | 11,5 | 12,4 | 12,8 | 12,3 | 13,0 | 12,4 |
+| Comprendre un texte lu | 12,6 | 15,7 | 13,7 | 14,3 | 14,8 | 14,7 | 14,9 | 14,9 |
+| Écrire des syllabes dictées | 7,0 | 10,6 | 8,4 | 8,6 | 8,9 | 8,8 | 9,1 | 9,4 |
+| Comprendre des mots entendus | 25,1 | 26,4 | 25,3 | 25,2 | 26,2 | 25,7 | 24,8 | 24,6 |
+| Comprendre des phrases entendues | 18,6 | 18,9 | 18,5 | 18,8 | 19,0 | 18,8 | 18,7 | 18,5 |
+| Écrire des mots dictés | 8,1 | 11,5 | 9,0 | 8,9 | 8,7 | 8,4 | 8,8 | 8,7 |
+
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en début de CE1, dans la compétence « lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en EP est de 11,5 points de pourcentage, contre 12,2 points en septembre 2025.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
+<!-- /figure -->
 
 <!-- p. 37 -->
 
-###### FIGURE 9 • Écarts de performances dans les compétences comparables en français entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP, depuis 2019 (en points de pourcentage)
+<!-- figure id=p037-f09 pages=37 -->
+- **Titre** : FIGURE 9 • Écarts de performances dans les compétences comparables en français entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP, depuis 2019 (en points de pourcentage)
 
-Lecture : en septembre 2026, en début de CE1, dans la compétence «  lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP est de 8,1 points de pourcentage, contre 9,0 points en septembre 2025. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+| Compétences | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lire à voix haute des mots | 6,3 | 9,6 | 7,0 | 7,6 | 7,8 | 7,7 | 9,0 | 8,1 |
+| Lire à voix haute un texte |  |  |  | 8,0 | 8,0 | 7,6 | 8,9 | 8,1 |
+| Comprendre des phrases lues | 9,4 | 11,5 | 8,8 | 9,9 | 10,5 | 9,8 | 11,0 | 10,1 |
+| Comprendre un texte lu | 9,5 | 12,0 | 10,4 | 11,3 | 11,9 | 11,6 | 12,1 | 12,0 |
+| Écrire des syllabes dictées | 4,7 | 7,6 | 5,6 | 6,3 | 6,7 | 6,1 | 6,8 | 6,9 |
+| Comprendre des mots entendus | 20,6 | 21,5 | 20,8 | 20,8 | 21,9 | 21,5 | 20,6 | 20,4 |
+| Comprendre des phrases entendues | 14,8 | 15,1 | 14,8 | 15,1 | 15,2 | 15,0 | 15,2 | 14,8 |
+| Écrire des mots dictés | 5,8 | 8,5 | 6,3 | 6,8 | 6,6 | 6,1 | 6,8 | 6,6 |
 
-###### FIGURE 10 • Écarts de performances dans les compétences comparables en français entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP+, depuis 2019 (en points de pourcentage)
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en début de CE1, dans la compétence « lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP est de 8,1 points de pourcentage, contre 9,0 points en septembre 2025.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
+<!-- /figure -->
 
-Lecture : en septembre 2026, en début de CE1, dans la compétence « lire à voix haute des mots  », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP+ est de 16,7 points de pourcentage, contre 16,9 points en septembre 2025. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+<!-- figure id=p037-f10 pages=37 -->
+- **Titre** : FIGURE 10 • Écarts de performances dans les compétences comparables en français entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP+, depuis 2019 (en points de pourcentage)
+
+| Compétences | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Lire à voix haute des mots | 14,0 | 18,8 | 15,6 | 15,7 | 15,7 | 17,0 | 16,9 | 16,7 |
+| Lire à voix haute un texte |  |  |  | 16,0 | 15,7 | 16,1 | 16,3 | 16,0 |
+| Comprendre des phrases lues | 16,2 | 19,6 | 15,8 | 16,2 | 16,4 | 15,9 | 16,0 | 15,9 |
+| Comprendre un texte lu | 17,4 | 21,3 | 18,7 | 19,0 | 19,1 | 19,3 | 19,0 | 19,3 |
+| Écrire des syllabes dictées | 10,5 | 15,4 | 12,6 | 12,2 | 12,2 | 12,8 | 12,6 | 13,2 |
+| Comprendre des mots entendus | 32,3 | 34,0 | 32,3 | 32,0 | 32,7 | 32,1 | 31,1 | 31,0 |
+| Comprendre des phrases entendues | 24,5 | 24,7 | 24,4 | 24,5 | 24,7 | 24,4 | 23,9 | 24,1 |
+| Écrire des mots dictés | 11,8 | 16,1 | 13,2 | 12,2 | 11,9 | 12,0 | 12,0 | 11,9 |
+
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en début de CE1, dans la compétence « lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP+ est de 16,7 points de pourcentage, contre 16,9 points en septembre 2025.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
+<!-- /figure -->
 
 <!-- p. 38 -->
 
@@ -793,19 +867,64 @@ Entre 2025 et 2026, les écarts de performances entre élèves scolarisés dans 
 
 Entre 2025 et 2026, les écarts de performances entre élèves scolarisés dans le secteur public hors EP et ceux scolarisés en REP+ diminuent pour une compétence : « lire des nombres entiers » (-0,9 point). Ils augmentent pour la compétence « placer un nombre sur une ligne graduée » (+1,2 point) et sont stables pour les autres compétences comparables.
 
-###### FIGURE 11 • Écarts de performances dans les compétences comparables en mathématiques entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en EP, depuis 2019 (en points de pourcentage)
+<!-- figure id=p038-f11 pages=38 -->
+- **Titre** : FIGURE 11 • Écarts de performances dans les compétences comparables en mathématiques entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en EP, depuis 2019 (en points de pourcentage)
 
-Lecture : en septembre 2026, en début de CE1, dans la compétence « dénombrer des collections », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en EP est de 10,3 points de pourcentage. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+| Compétences | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dénombrer des collections |  |  |  |  |  |  |  | 10,3 |
+| Lire des nombres entiers | 8,3 | 12,3 | 8,0 | 8,2 | 8,6 | 8,2 | 8,8 | 7,8 |
+| Écrire des nombres entiers | 8,5 | 12,5 | 8,4 | 8,5 | 8,8 | 8,0 | 8,5 | 8,0 |
+| Placer un nombre sur une ligne graduée |  |  |  | 12,8 | 12,1 | 10,8 | 10,8 | 11,1 |
+| Mémoriser des faits numériques |  |  |  |  |  |  |  | 5,7 |
+| Mémoriser des procédures |  |  |  |  |  |  |  | 8,1 |
+| Résoudre des problèmes |  |  |  | 17,9 | 18,4 | 18,3 | 17,9 | 18,3 |
+
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en début de CE1, dans la compétence « dénombrer des collections », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en EP est de 10,3 points de pourcentage.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
+<!-- /figure -->
 
 <!-- p. 39 -->
 
-###### FIGURE 12 • Écarts de performances dans les compétences comparables en mathématiques entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP depuis 2019 (en points de pourcentage)
+<!-- figure id=p039-f12 pages=39 -->
+- **Titre** : FIGURE 12 • Écarts de performances dans les compétences comparables en mathématiques entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP depuis 2019 (en points de pourcentage)
 
-Lecture : en septembre 2026, en début de CE1, dans la compétence « dénombrer des collections », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP est de 8,2 points de pourcentage. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+| Compétences | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dénombrer des collections |  |  |  |  |  |  |  | 8,2 |
+| Lire des nombres entiers | 5,8 | 9,0 | 5,0 | 5,8 | 6,3 | 5,5 | 6,5 | 5,4 |
+| Écrire des nombres entiers | 6,1 | 9,3 | 5,5 | 6,1 | 6,4 | 5,7 | 6,3 | 5,8 |
+| Placer un nombre sur une ligne graduée |  |  |  | 10,9 | 10,2 | 9,1 | 9,4 | 9,2 |
+| Mémoriser des faits numériques |  |  |  |  |  |  |  | 5,1 |
+| Mémoriser des procédures |  |  |  |  |  |  |  | 6,7 |
+| Résoudre des problèmes |  |  |  | 15,2 | 15,9 | 15,7 | 15,5 | 15,9 |
 
-###### FIGURE 13 • Écarts de performances dans les compétences comparables en mathématiques entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP+, depuis 2019 (en points de pourcentage)
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en début de CE1, dans la compétence « dénombrer des collections », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP est de 8,2 points de pourcentage.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
+<!-- /figure -->
 
-Lecture : en septembre 2026, en début de CE1, dans la compétence « dénombrer des collections », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP+ est de 13,5 points de pourcentage. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+<!-- figure id=p039-f13 pages=39 -->
+- **Titre** : FIGURE 13 • Écarts de performances dans les compétences comparables en mathématiques entre élèves scolarisés dans le secteur public hors EP et élèves scolarisés en REP+, depuis 2019 (en points de pourcentage)
+
+| Compétences | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dénombrer des collections |  |  |  |  |  |  |  | 13,5 |
+| Lire des nombres entiers | 12,3 | 17,5 | 12,6 | 11,9 | 12,2 | 12,2 | 12,3 | 11,4 |
+| Écrire des nombres entiers | 12,3 | 17,5 | 12,8 | 12,1 | 12,3 | 11,6 | 11,7 | 11,4 |
+| Placer un nombre sur une ligne graduée |  |  |  | 15,6 | 15,1 | 13,2 | 12,8 | 14,0 |
+| Mémoriser des faits numériques |  |  |  |  |  |  |  | 6,7 |
+| Mémoriser des procédures |  |  |  |  |  |  |  | 10,3 |
+| Résoudre des problèmes |  |  |  | 22,0 | 22,2 | 22,2 | 21,6 | 21,9 |
+
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en début de CE1, dans la compétence « dénombrer des collections », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP+ est de 13,5 points de pourcentage.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
+<!-- /figure -->
 
 <!-- p. 40 -->
 
@@ -827,7 +946,10 @@ Lecture : en septembre 2026, en début de CE1, dans la compétence « dénombrer
 | Placer un nombre sur une ligne graduée | 65,1 | 54,3 | 10,8 | 28 | 66,2 | 55,1 | 11,1 | 29 |
 | Résoudre des problèmes | 50,1 | 32,2 | 17,9 | 43 | 50,9 | 32,6 | 18,3 | 44 |
 
-- **Lecture** : en septembre 2026, en CE1, pour la compétence « lire à voix haute des mots », l'écart de taux de maîtrise satisfaisante entre les élèves scolarisés dans le secteur public hors éducation prioritaire et ceux scolarisés en EP est de 11,5 points en faveur des élèves du secteur public hors éducation prioritaire. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de 27/100 (l'écart entre leurs scores moyens représente 27 % de leur écart-type combiné). Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence entre les écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Note : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en CE1, pour la compétence « lire à voix haute des mots », l'écart de taux de maîtrise satisfaisante entre les élèves scolarisés dans le secteur public hors éducation prioritaire et ceux scolarisés en EP est de 11,5 points en faveur des élèves du secteur public hors éducation prioritaire. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de 27/100 (l'écart entre leurs scores moyens représente 27 % de leur écart-type combiné).
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence entre les écarts des taux de maîtrise.
+- **Note** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -850,7 +972,10 @@ Lecture : en septembre 2026, en début de CE1, dans la compétence « dénombrer
 | Placer un nombre sur une ligne graduée | 65,1 | 55,7 | 9,4 | 25 | 66,2 | 57,0 | 9,2 | 24 |
 | Résoudre des problèmes | 50,1 | 34,6 | 15,5 | 36 | 50,9 | 35,0 | 15,9 | 37 |
 
-- **Lecture** : en septembre 2026, dans la compétence « lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP est de 8,1 points en faveur des élèves du secteur public hors éducation prioritaire. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de 20/100 (l'écart entre leurs scores moyens représente 20 % de leur écart-type combiné). Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, dans la compétence « lire à voix haute des mots », l’écart de performance entre les élèves scolarisés dans le secteur public hors EP et les élèves scolarisés en REP est de 8,1 points en faveur des élèves du secteur public hors éducation prioritaire. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de 20/100 (l'écart entre leurs scores moyens représente 20 % de leur écart-type combiné).
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence des écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -873,7 +998,10 @@ Lecture : en septembre 2026, en début de CE1, dans la compétence « dénombrer
 | Placer un nombre sur une ligne graduée | 65,1 | 52,3 | 12,8 | 34 | 66,2 | 52,3 | 14,0 | 37 |
 | Résoudre des problèmes | 50,1 | 28,5 | 21,6 | 54 | 50,9 | 29,0 | 21,9 | 55 |
 
-- **Lecture** : en septembre 2026, en CE1, pour la compétence « lire à voix haute des mots », l'écart de taux de maîtrise satisfaisante entre les élèves scolarisés dans le secteur public hors éducation prioritaire et ceux scolarisés en REP+ est de 16,7 points en faveur des élèves du secteur public hors éducation prioritaire. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de 39/100 (l'écart entre leurs scores moyens représente 39 % de leur écart-type combiné). Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence entre les écarts des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), public + privé sous contrat.
+- **Lecture** : en septembre 2026, en CE1, pour la compétence « lire à voix haute des mots », l'écart de taux de maîtrise satisfaisante entre les élèves scolarisés dans le secteur public hors éducation prioritaire et ceux scolarisés en REP+ est de 16,7 points en faveur des élèves du secteur public hors éducation prioritaire. L'écart de score standardisé entre ces deux groupes, ou D de Cohen, est de 39/100 (l'écart entre leurs scores moyens représente 39 % de leur écart-type combiné).
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (voir en annexe I l’analyse de l’évolution des résultats entre 2025 et 2026 hors académie de Toulouse) ; en raison des arrondis, les évolutions des écarts commentés peuvent différer de la différence entre les écarts des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -948,7 +1076,10 @@ En 2026, 95,4 % des enseignants de CE1 indiquent que l’information concernant 
 | Si oui, avez-vous eu connaissance des cahiers adaptés pour les élèves non-voyants ? | 55,4 | 52,1 |
 | Si oui, avez-vous eu connaissance des cahiers adaptés pour les élèves sourds et malentendants et vidéo en langue des signes française et langue française parlée complétée ? | 50,1 | 45,0 |
 
-- **Lecture** : en 2026, 95,4 % des enseignants répondants indiquent que l’information concernant l’évaluation leur est parvenue suffisamment tôt. Note : * enseignants qui ont répondu « très explicite » ou « assez explicite ». Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 95,4 % des enseignants répondants indiquent que l’information concernant l’évaluation leur est parvenue suffisamment tôt.
+- **Note** : * enseignants qui ont répondu « très explicite » ou « assez explicite ».
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -971,7 +1102,9 @@ Les quatre ressources les plus utilisées par les enseignants sont les cahiers e
 | Le texte collectif EvalAide rédigé par le Conseil scientifique de l’Éducation nationale | 53,3 | 53,9 |
 | Le guide pour l’accompagnement des élèves à besoins spécifiques | 63,9 | 63,5 |
 
-- **Lecture** : en 2026, 86,6 % des enseignants répondants indiquent que les cahiers et les guides en version PDF leur ont été très utiles ou assez utiles. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 86,6 % des enseignants répondants indiquent que les cahiers et les guides en version PDF leur ont été très utiles ou assez utiles.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -996,7 +1129,9 @@ En 2026, 83,6 % des enseignants déclarent avoir reçu tout le matériel nécess
 | Selon vous, dans votre classe, y-a-t-il des élèves qui ont besoin d’utiliser un cahier adapté pour la passation de ces évaluations ? | 35,5 | 37,1 |
 | Ces élèves ont-ils pu avoir accès à ces cahiers adaptés pour la passation de ces évaluations ? | 49,0 | 47,5 |
 
-- **Lecture** : en 2026, 83,6 % des enseignants répondants indiquent qu’ils ont reçu tout le matériel nécessaire à l’évaluation pour leur effectif de classe. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 83,6 % des enseignants répondants indiquent qu’ils ont reçu tout le matériel nécessaire à l’évaluation pour leur effectif de classe.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1033,7 +1168,10 @@ En 2026, la part d’enseignants convaincus par la pertinence des exercices prop
 | Mémoriser des procédures* | * | 88,3 |
 | Dénombrer des collections* | * | 95,2 |
 
-- **Lecture** : en 2026, 90,0 % des enseignants répondants indiquent que l’exercice « comprendre des mots entendus » leur paraît pertinent pour connaître les besoins des élèves en début de CE1. Note : * compétence ajoutée en 2026 pour assurer la cohérence avec les nouveaux programmes. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 90,0 % des enseignants répondants indiquent que l’exercice « comprendre des mots entendus » leur paraît pertinent pour connaître les besoins des élèves en début de CE1.
+- **Note** : * compétence ajoutée en 2026 pour assurer la cohérence avec les nouveaux programmes.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1050,7 +1188,8 @@ En 2026, près de 97 % des enseignants répondants jugent favorablement le conte
 | Partie « Français » du guide | 96,9 | 96,7 |
 | Partie « Mathématiques » du guide | 97,4 | 96,6 |
 
-- **Lecture** : en 2026, 96,7 % des enseignants répondants indiquent que la partie « Français » du guide enseignant leur a apporté suffisamment d’informations pour mener à bien les passations. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Lecture : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 96,7 % des enseignants répondants indiquent que la partie « Français » du guide enseignant leur a apporté suffisamment d’informations pour mener à bien les passations. Lecture : DEPP, Repères CE1.
 <!-- /tableau -->
 
 En 2026, 83,0 % des enseignants sont satisfaits de la durée des séquences de français et 79,2 % de la durée des séquences de mathématiques.
@@ -1063,7 +1202,9 @@ En 2026, 83,0 % des enseignants sont satisfaits de la durée des séquences de f
 | Séquences de français | 82,3 | 83,0 |
 | Séquences de mathématiques | 79,8 | 79,2 |
 
-- **Lecture** : en 2026, 83,0 % des enseignants répondants indiquent qu’ils sont tout à fait satisfaits ou plutôt satisfaits de la durée des séquences de français. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 83,0 % des enseignants répondants indiquent qu’ils sont tout à fait satisfaits ou plutôt satisfaits de la durée des séquences de français.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -1081,7 +1222,9 @@ En 2026, 79,8 % des enseignants déclarent avoir pu accéder aisément à leur e
 | Enseignants déclarant que l'accès au portail de saisie en termes de connexion est plutôt facile ou très facile | 84,2 | 81,2 |
 | Efficience des didacticiels | 89,6 | 87,1 |
 
-- **Lecture** : En 2026, 79,8 % des enseignants répondants indiquent qu’ils ont pu accéder aisément à leur espace classe sur le portail de saisie. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : En 2026, 79,8 % des enseignants répondants indiquent qu’ils ont pu accéder aisément à leur espace classe sur le portail de saisie.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 En 2026, 73,0 % des enseignants se sont connectés au portail de saisie entre 1 et 5 fois et 77,6 % des enseignants indiquent qu’ils ont passé moins de 20 minutes pour saisir les réponses d’un élève.
@@ -1100,7 +1243,9 @@ En 2026, 73,0 % des enseignants se sont connectés au portail de saisie entre 1 
 | › Entre 11 et 20 minutes | 57,5 | 60,6 |
 | › Plus de 20 minutes | 24,2 | 22,4 |
 
-- **Lecture** : en 2026, 73,0 % des enseignants répondants indiquent qu’ils se sont connectés au portail de saisie entre 1 et 5 fois. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 73,0 % des enseignants répondants indiquent qu’ils se sont connectés au portail de saisie entre 1 et 5 fois.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1122,7 +1267,9 @@ En 2026, les taux de satisfaction à l’égard de ces documents sont compris en
 | Le guide des scores vous paraît-il pertinent ? | 83,1 | 80,4 |
 | Les fiches descriptives à destination des parents vous paraissent-elles pertinentes ? | 82,5 | 78,4 |
 
-- **Lecture** : en 2026, 85,5% des enseignants répondants indiquent que le tableau des résultats détaillés est tout à fait pertinent ou plutôt pertinent. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 85,5% des enseignants répondants indiquent que le tableau des résultats détaillés est tout à fait pertinent ou plutôt pertinent.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 15,9 % des enseignants de CE1 répondants déclarent connaître les fiches de restitution à destination des enseignants téléchargeables depuis Archipel, et parmi eux, 89,1 % les trouvent intéressantes.
@@ -1135,7 +1282,9 @@ En 2026, les taux de satisfaction à l’égard de ces documents sont compris en
 | Connaissez-vous les fiches de restitution à destination des enseignants téléchargeables depuis Archipel ? | 18,2 | 15,9 |
 | Si oui, les trouvez-vous intéressantes ? | 92,6 | 89,1 |
 
-- **Lecture** : en 2026, 15,9 % des enseignants répondants déclarent connaître les fiches de restitution à destination des enseignants téléchargeables depuis Archipel. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 15,9 % des enseignants répondants déclarent connaître les fiches de restitution à destination des enseignants téléchargeables depuis Archipel.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -1156,7 +1305,9 @@ En 2026, 69,1 % des enseignants de CE1 estiment que cette évaluation leur a per
 | Cette évaluation vous a-t-elle permis de confirmer des difficultés ? | 92,2 | 92,0 |
 | Cette évaluation vous a-t-elle permis de disposer de repères pour mettre en place une réponse pédagogique ciblée auprès de vos élèves dès le début de l’année ? | 73,4 | 71,2 |
 
-- **Lecture** : en 2026, 79,1 % des enseignants répondants estiment que cette évaluation est susceptible d’avoir une influence sur leur pratique dans la mise en place de groupes de besoin. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 79,1 % des enseignants répondants estiment que cette évaluation est susceptible d’avoir une influence sur leur pratique dans la mise en place de groupes de besoin.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1176,7 +1327,9 @@ En 2026, la grande majorité des enseignants de CE1 indique avoir utilisé « so
 | Les résultats sont utilisés en conseil des maîtres. | 69,8 | 68,0 |
 | Les résultats sont utilisés en conseil d’école. | 47,2 | 46,9 |
 
-- **Lecture** : en 2026, 74,2 % des enseignants répondants déclarent avoir utilisé les évaluations « souvent » ou « très souvent » dans le but d’organiser les APC. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 74,2 % des enseignants répondants déclarent avoir utilisé les évaluations « souvent » ou « très souvent » dans le but d’organiser les APC.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1220,7 +1373,9 @@ Sauf indication contraire, les résultats sont calculés, pour chaque question, 
 | Si oui, avez-vous eu connaissance du cahier adapté pour les élèves non-voyants ? | 69,1 | 67,4 |
 | Si oui, avez-vous eu connaissance du cahier adapté pour les élèves sourds et malentendants ? | 60,1 | 58,5 |
 
-- **Lecture** : en 2026, 91,4 % des directeurs d’école répondants déclarent avoir reçu suffisamment tôt les courriers les informant de la passation. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 91,4 % des directeurs d’école répondants déclarent avoir reçu suffisamment tôt les courriers les informant de la passation.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1243,7 +1398,9 @@ Parmi eux, 98,3 % des directeurs déclarent que les enseignants qui ont command�
 | Votre école a-t-elle reçu tout le matériel nécessaire à l’évaluation ? | 71,7 | 72,5 |
 | Votre école a-t-elle reçu le matériel d’évaluation suffisamment tôt ? | 80,5 | 76,0 |
 
-- **Lecture** : en 2026, 39,8 % des directeurs d’école répondants déclarent que les enseignants de leur école ont commandé des cahiers adaptés. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 39,8 % des directeurs d’école répondants déclarent que les enseignants de leur école ont commandé des cahiers adaptés.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1264,7 +1421,10 @@ En 2026, 71,3 % des directeurs d’école déclarent avoir pu accéder aisément
 | Avez-vous visionné le tutoriel vidéo conçu pour vous accompagner dans l’utilisation du portail de saisie ? | 6,7 | 6,2 |
 | Si oui, cette vidéo vous a-t-elle semblé utile ? * | 92,0 | 84,7 |
 
-- **Lecture** : en 2026, 71,3 % des directeurs d’école répondants indiquent avoir pu accéder aisément à leur espace sur le portail de saisie et de restitution. Note : * directeurs qui ont répondu « oui, tout à fait » ou « oui, en partie ». Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 71,3 % des directeurs d’école répondants indiquent avoir pu accéder aisément à leur espace sur le portail de saisie et de restitution.
+- **Note** : * directeurs qui ont répondu « oui, tout à fait » ou « oui, en partie ».
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1280,7 +1440,9 @@ En 2026, 98,5 % des directeurs d’école déclarent exploiter les évaluations 
 | --- | --- | --- |
 | À quelle fréquence, en tant que directeur ou directrice, exploitez-vous ces évaluations au sein de votre école ? | 98,4 | 98,5 |
 
-- **Lecture** : en 2026, 98,5 % des directeurs d’école répondants indiquent qu’ils ont exploité « souvent », « parfois » ou « rarement » ces évaluations. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 98,5 % des directeurs d’école répondants indiquent qu’ils ont exploité « souvent », « parfois » ou « rarement » ces évaluations.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 En 2026, 75,6 % des directeurs d’école répondants indiquent avoir utilisé les évaluations pour alimenter la réflexion pédagogique au sein de l’équipe, 71,9 % dans le but d’organiser les APC et 69,4 % pour identifier des besoins pédagogiques prioritaires. Cibler une problématique en formation de proximité est l'objectif le moins visé par l’exploitation des évaluations (26,4 %).
@@ -1301,7 +1463,9 @@ En 2026, 75,6 % des directeurs d’école répondants indiquent avoir utilisé l
 | Cibler une problématique en formation de proximité | 17,7 | 26,4 |
 | Communiquer avec les parents sur une évaluation diagnostique partagée | 62,7 | 59,2 |
 
-- **Lecture** : en 2026, 71,9 % des directeurs d’école répondants indiquent avoir exploité les évaluations au sein de leur école dans l’objectif d’organiser les APC. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 71,9 % des directeurs d’école répondants indiquent avoir exploité les évaluations au sein de leur école dans l’objectif d’organiser les APC.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1316,7 +1480,9 @@ En 2026, 75,6 % des directeurs d’école répondants indiquent avoir utilisé l
 | L’exploitation de ces évaluations est à l’initiative de l’équipe de l’école. | 87,7 | 88,8 |
 | L’exploitation de ces évaluations est à l’initiative de l’équipe de circonscription. | 85,7 | 86,4 |
 
-- **Lecture** : en 2026, 88,8 % des directeurs d’école répondants indiquent que l’exploitation de ces évaluations se fait à l’initiative de l’équipe de l’école « souvent » ou « parfois ». Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 88,8 % des directeurs d’école répondants indiquent que l’exploitation de ces évaluations se fait à l’initiative de l’équipe de l’école « souvent » ou « parfois ».
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 ###### 6.2.4 Bilan
@@ -1331,7 +1497,9 @@ En 2026, 75,6 % des directeurs d’école répondants indiquent avoir utilisé l
 | La passation des évaluations à tous les niveaux du CP au CM2 vous paraît-elle facile à mettre en œuvre ? | 66,8 | 61,3 |
 | La passation des évaluations à tous les niveaux du CP au CM2 vous paraît-elle intéressante ? | 79,4 | 76,2 |
 
-- **Lecture** : en 2026, 61,3 % des directeurs d’école répondants déclarent que la passation des évaluations à tous les niveaux leur paraît facile à mettre en œuvre. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Sources : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 61,3 % des directeurs d’école répondants déclarent que la passation des évaluations à tous les niveaux leur paraît facile à mettre en œuvre.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1349,7 +1517,9 @@ Part des directeurs d’école ayant répondu « tout à fait d’accord » ou �
 | L’ajout de l’exercice « Mémoriser des faits numériques » en CE1 vous paraît-il pertinent ? | 93,0 |
 | L’ajout de l’exercice « Mémoriser des procédures » en CE1 vous paraît-il pertinent ? | 92,2 |
 
-- **Lecture** : en 2026, 95,3 % des directeurs d’école répondants déclarent que l’ajout de l’exercice « dénombrer des collections » en CE1 leur paraît pertinent. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 95,3 % des directeurs d’école répondants déclarent que l’ajout de l’exercice « dénombrer des collections » en CE1 leur paraît pertinent.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1394,7 +1564,10 @@ En 2026, 95,7 % des inspecteurs répondants indiquent avoir reçu les informatio
 | Les courriers vous informant de la passation vous sont-ils parvenus suffisamment tôt ? | 96,5 | 95,7 |
 | D’une manière générale, estimez-vous avoir été suffisamment informé(e) pour communiquer aux enseignants le lien de la page éduscol où se trouvent les différents documents (PDF des cahiers, cahiers adaptés, documents d’accompagnement des évaluations…) ? * | 96,7 | 94,9 |
 
-- **Lecture** : en 2026, 95,7 % des IEN répondants déclarent avoir reçu suffisamment tôt les courriers les informant de la passation. Note : * IEN qui ont répondu « tout à fait satisfait(e) » ou « plutôt satisfait(e) ». Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 95,7 % des IEN répondants déclarent avoir reçu suffisamment tôt les courriers les informant de la passation.
+- **Note** : * IEN qui ont répondu « tout à fait satisfait(e) » ou « plutôt satisfait(e) ».
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 88,4% des inspecteurs ayant répondu déclarent que les enseignants de leur circonscription ont commandé des cahiers adaptés. Le cahier adapté standard est le plus fréquemment commandé par les enseignants, suivi des cahiers adaptés pour les élèves non-voyants, puis de ceux destinés aux élèves sourds et malentendants (respectivement 99,3 %, 35,2 % et 23,1 %).
@@ -1413,7 +1586,9 @@ En 2026, 95,7 % des inspecteurs répondants indiquent avoir reçu les informatio
 | Votre circonscription a-t-elle reçu tout le matériel nécessaire à l’évaluation pour vos écoles ? | 70,6 | 73,4 |
 | Avez-vous reçu le matériel d’évaluation suffisamment tôt pour le mettre à disposition de vos écoles ? | 55,4 | 79,9 |
 
-- **Lecture** : en 2026, 88,4 % des IEN répondants déclarent que les enseignants de leur circonscription ont commandé des cahiers adaptés. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 88,4 % des IEN répondants déclarent que les enseignants de leur circonscription ont commandé des cahiers adaptés.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1447,7 +1622,10 @@ En français, par exemple, l’exercice « lire à voix haute un texte » recuei
 | › Mémoriser des procédures* | * | 96,6 |
 | › Dénombrer des collections* | * | 100,0 |
 
-- **Lecture** : en 2026, 98,0 % des IEN répondants indiquent que l’exercice « comprendre des mots entendus » leur paraît pertinent pour connaître les besoins des élèves. Note : * compétence ajoutée en 2026 pour assurer la cohérence avec les nouveaux programmes. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 98,0 % des IEN répondants indiquent que l’exercice « comprendre des mots entendus » leur paraît pertinent pour connaître les besoins des élèves.
+- **Note** : * compétence ajoutée en 2026 pour assurer la cohérence avec les nouveaux programmes.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1472,7 +1650,9 @@ En mathématiques, ce sont les exercices « mémoriser des faits numériques » 
 | Écrire des syllabes dictées EXERCICE 2 | 1,3 | Nature de la tâche que l’élève doit réaliser |
 | Écrire des mots dictés EXERCICE 10 | 1,7 | Moment de passation (début de CE1) |
 
-- **Lecture** : en 2026, 2,0 % des IEN répondants indiquent émettre des réserves sur l’exercice « comprendre des mots entendus ». Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 2,0 % des IEN répondants indiquent émettre des réserves sur l’exercice « comprendre des mots entendus ».
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -1490,7 +1670,9 @@ En mathématiques, ce sont les exercices « mémoriser des faits numériques » 
 | Mémoriser des procédures EXERCICES 8 et 16 | 3,4 | Moment de passation (début de CE1) |
 | Dénombrer des collections EXERCICE 7 | 0,0 | / |
 
-- **Lecture** : en 2026, 0,7 % des IEN répondants déclarent émettre des réserves sur l’exercice « lire des nombres entiers ». Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 0,7 % des IEN répondants déclarent émettre des réserves sur l’exercice « lire des nombres entiers ».
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 ###### 7.2.3 Portail et restitutions
@@ -1504,7 +1686,9 @@ En 2026, 73,0 % des inspecteurs de circonscription répondants déclarent ne pas
 | --- | --- | --- |
 | Accès aisé au portail de saisie et de restitution | 89,0 | 73,0 |
 
-- **Lecture** : en 2026, 73,0 % des IEN répondants indiquent avoir pu accéder aisément à leur espace sur le portail de saisie et de restitution. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 73,0 % des IEN répondants indiquent avoir pu accéder aisément à leur espace sur le portail de saisie et de restitution.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -1518,7 +1702,9 @@ Neuf inspecteurs répondants sur dix déclarent trouver intéressant le rapport 
 | --- | --- | --- |
 | Le rapport IEN téléchargeable depuis le portail de saisie et de restitution vous paraît-il intéressant ? | 84,1 | 91,6 |
 
-- **Lecture** : en 2026, 91,6 % des IEN répondants trouvent intéressant le rapport téléchargeable depuis le portail de saisie et de restitution. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 91,6 % des IEN répondants trouvent intéressant le rapport téléchargeable depuis le portail de saisie et de restitution.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -1547,7 +1733,10 @@ Les trois ressources les plus utilisées par les IEN dans le cadre d’un pilota
 | Les restitutions des résultats de la circonscription disponibles dans Archipel | *** | 42,2 |
 | Le rapport IEN téléchargeable depuis le portail de saisie et de restitution | *** | 12,3 |
 
-- **Lecture** : en 2026, 16,3 % des IEN répondants indiquent avoir utilisé le plus souvent dans le cadre du pilotage pédagogique les cahiers et guides en version PDF. Note : * parmi toutes les ressources proposées, il s’agissait de numéroter de 1 à 5 les ressources utilisées le plus souvent, 1 étant la ressource la plus utilisée ; ** les « versions adaptées des cahiers et des guides au format PDF » ne figurent pas parmi les ressources les plus utilisées par les IEN ayant répondu en 2025 ; *** ressources ajoutées au questionnaire IEN en 2026. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 16,3 % des IEN répondants indiquent avoir utilisé le plus souvent dans le cadre du pilotage pédagogique les cahiers et guides en version PDF.
+- **Note** : * parmi toutes les ressources proposées, il s’agissait de numéroter de 1 à 5 les ressources utilisées le plus souvent, 1 étant la ressource la plus utilisée ; ** les « versions adaptées des cahiers et des guides au format PDF » ne figurent pas parmi les ressources les plus utilisées par les IEN ayant répondu en 2025 ; *** ressources ajoutées au questionnaire IEN en 2026.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -1564,7 +1753,9 @@ Les données des évaluations Repères sont largement exploitées par la majorit
 | Cycles 1 - 2 – 3 | 82,7 | 88,6 |
 | Liaison école/collège | 85,5 | 92,0 |
 
-- **Lecture** : en 2026, 93,4 % des IEN répondants déclarent exploiter les données de cette évaluation dans les concertations inter-cycles (cycle 1 - cycle 2). Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 93,4 % des IEN répondants déclarent exploiter les données de cette évaluation dans les concertations inter-cycles (cycle 1 - cycle 2).
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 En 2026, 96,2 % des IEN répondants ont utilisé Archipel (ex APAE) pour consulter les résultats aux évaluations. Parmi eux, 97,7 % déclarent avoir consulté la restitution synthétique des résultats de leur circonscription sur Archipel, et 99,0 % d’entre eux la jugent intéressante.
@@ -1578,7 +1769,10 @@ En 2026, 96,2 % des IEN répondants ont utilisé Archipel (ex APAE) pour consult
 | Si oui, consultez-vous la restitution synthétique des résultats de votre circonscription sur Archipel ? | * | 97,7 |
 | Si oui, la trouvez-vous intéressante ? | * | 99,0 |
 
-- **Lecture** : en 2026, 96,2 % des IEN répondants se rendent sur Archipel pour consulter les résultats aux évaluations. Note : * question ajoutée en 2026. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 96,2 % des IEN répondants se rendent sur Archipel pour consulter les résultats aux évaluations.
+- **Note** : * question ajoutée en 2026.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -1600,7 +1794,9 @@ Dans leur grande majorité, les inspecteurs de circonscription estiment que ces 
 | Cette évaluation vous a-t-elle permis de déceler des besoins dans votre circonscription ? | 93,7 | 95,7 |
 | Cette évaluation vous a-t-elle permis de confirmer des besoins dans votre circonscription ? | 97,6 | 96,9 |
 
-- **Lecture** : en 2026, 96,1 % des IEN répondants pensent que ce dispositif d’évaluation est susceptible d’avoir une influence sur l’organisation de leurs plans de formation. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, évaluations Repères.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 96,1 % des IEN répondants pensent que ce dispositif d’évaluation est susceptible d’avoir une influence sur l’organisation de leurs plans de formation.
+- **Source** : DEPP, évaluations Repères.
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -1621,7 +1817,10 @@ En 2026, les compétences pour lesquelles, selon les IEN, les enseignants ont mo
 | Reconnaissance et écriture des nombres | ** |
 | Ligne graduée | 5,4 |
 
-- **Lecture** : en 2026, 36,8 % des IEN répondants indiquent que la lecture à voix haute est le champ pour lequel ils ont observé le plus grand nombre d’enseignants qui ont modifié leurs pratiques. Note : * parmi toutes les ressources proposées, il s’agissait de numéroter de 1 à 5 les ressources utilisées le plus souvent, 1 étant la ressource la plus utilisée ; ** la « reconnaissance et écriture des nombres » ne figure pas parmi les champs pour lesquels les enseignants ont le plus modifié leurs pratiques en 2026. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en 2026, 36,8 % des IEN répondants indiquent que la lecture à voix haute est le champ pour lequel ils ont observé le plus grand nombre d’enseignants qui ont modifié leurs pratiques.
+- **Note** : * parmi toutes les ressources proposées, il s’agissait de numéroter de 1 à 5 les ressources utilisées le plus souvent, 1 étant la ressource la plus utilisée ; ** la « reconnaissance et écriture des nombres » ne figure pas parmi les champs pour lesquels les enseignants ont le plus modifié leurs pratiques en 2026.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -1666,7 +1865,10 @@ Cette comparaison suggère que l’absence de l’académie de Toulouse pourrait
 | Placer un nombre sur une ligne graduée | 64,0 | 64,9 | 0,9 | 63,9 | 64,9 | 1,0 |
 | Résoudre des problèmes | 48,0 | 48,6 | 0,6 | 47,9 | 48,6 | 0,7 |
 
-- **Lecture** : en septembre 2026, 68,3 % des élèves de CE1 ont une maîtrise satisfaisante de la compétence « lire à voix haute des mots », soit 1,6 point de moins que l'ensemble des élèves de CE1 participants en septembre 2025. En excluant l’académie de Toulouse, la baisse par rapport à septembre 2025 est de 1,7 point. Note : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (champ complet) ; en raison des arrondis, les évolutions 2025-2026 peuvent différer de la différence des taux de maîtrise. Champ : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat. Source : DEPP, Repères CE1.
+- **Champ** : écoles du ministère de l’Éducation nationale, France (y compris Saint-Barthélemy et Saint-Martin), hors académie de Toulouse, public + privé sous contrat.
+- **Lecture** : en septembre 2026, 68,3 % des élèves de CE1 ont une maîtrise satisfaisante de la compétence « lire à voix haute des mots », soit 1,6 point de moins que l'ensemble des élèves de CE1 participants en septembre 2025. En excluant l’académie de Toulouse, la baisse par rapport à septembre 2025 est de 1,7 point.
+- **Note** : le taux de saisie pour l'académie de Toulouse est de 4,5 % en 2026 (champ complet) ; en raison des arrondis, les évolutions 2025-2026 peuvent différer de la différence des taux de maîtrise.
+- **Source** : DEPP, Repères CE1.
 <!-- /tableau -->
 
 <!-- p. 73 -->
