@@ -9,7 +9,7 @@
 
 ## Anomalies
 
-130492 anomalies dans 3640 documents : 130489 à examiner, 3 venant de la source (`errata` sans `correct`).
+130491 anomalies dans 3640 documents : 130488 à examiner, 3 venant de la source (`errata` sans `correct`).
 
 | Détecteur | À examiner | Venant de la source | Documents |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@
 | `montant-illisible` | 674 | 0 | 200 |
 | `nombres-isoles` | 9504 | 0 | 1337 |
 | `note-en-double-page` | 436 | 0 | 286 |
-| `pied-de-tableau-hors-bloc` | 752 | 0 | 562 |
+| `pied-de-tableau-hors-bloc` | 751 | 0 | 561 |
 | `plusieurs-montants` | 4968 | 0 | 1202 |
 | `rangee-coupee` | 991 | 0 | 513 |
 | `saut-niveau-titre` | 49835 | 0 | 3331 |
