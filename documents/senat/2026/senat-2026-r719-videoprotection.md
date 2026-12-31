@@ -371,9 +371,16 @@ Ce lien avec la politique de prévention de la délinquance est d’autant plus 
 <!-- p. 23 -->
 <!-- entete-page: - 23 - -->
 
-Évolution du montant des crédits votés du FIPD entre 2019 et 20 261
+<!-- figure id=p023-f01 pages=23 -->
+- **Titre** : Évolution du montant des crédits votés du FIPD entre 2019 et 2026 (1)
+- **Unité** : (en millions d’euros de crédits de paiement)
 
-(en millions d’euros de crédits de paiement)
+|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Vidéoprotection | 13,0 | 14,4 | 9,5 | 9,5 | 22,0 | 25,0 | 32,0 | 22,0 |
+| Programme S | 19,0 | 20,4 | 15,5 | 15,5 | 25,5 | 30,8 | 36,1 | 26,1 |
+| FIPD (à périmètre constant) | 70,4 | 69,3 | 65,4 | 69,4 | 84,4 | 87,4 | 94,4 | 74,2 |
+<!-- /figure -->
 
 (1) Pour l’année 2022, le montant total des crédits du FIPD correspond bien à celui voté pour l’action 10 en loi de finances initiale, en excluant les 10 millions d’euros du plan de relance qui ont bénéficié lors de l’exécution au FIPD et in fine au déploiement de la vidéoprotection. Source : commission des finances, d’après les données transmises par la direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier (DEPAFI).
 
@@ -638,11 +645,20 @@ néanmoins leur décrochage vis-à-vis de la trajectoire LOPMI
 
 Les crédits alloués au financement de la vidéoprotection ont cependant connu une diminution importante, de l’ordre du tiers, soit 10 millions d’euros, entre 2025 et 2026, au nom des efforts budgétaires. Ainsi, les AE et CP votés en 2025 ont été inférieurs de 27 % à la trajectoire LOPMI, et les AE et CP consommés cette même année l’ont été de près de 49 %. Ce décrochage est en voie d’accentuation en 2026, les crédits votés étant 60 % inférieurs à ceux prévu par la trajectoire LOPMI.
 
-Évolution des crédits de vidéoprotection
+<!-- figure id=p034-f01 pages=34 -->
+- **Titre** : Évolution des crédits de vidéoprotection
+- **Unité** : (en millions d’euros)
 
-(en millions d’euros)
+|  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| AE LFI | 13,0 | 9,0 | 9,5 | 9,5 | 22,0 | 25,0 | 32,0 | 22,0 |
+| AE consommés | 13,5 | 11,7 | 14,7 | 19,1 | 29,4 | 5,0 | 22,5 |  |
+| CP LFI | 13,0 | 14,4 | 9,5 | 9,5 |  | 25,0 | 32,0 | 22,0 |
+| CP consommés | 8,3 | 10,2 | 13,0 | 16,3 |  | 17,8 | 22,6 |  |
+| Trajectoire LOPMI |  |  |  |  |  | 33,0 | 43,9 | 54,9 |
 
-Source : commission des finances, d’après les données transmises par la DEPAFI.
+- **Source** : commission des finances, d’après les données transmises par la DEPAFI.
+<!-- /figure -->
 
 ## 2. Une levée des réticences initiales et une demande de financements importante
 

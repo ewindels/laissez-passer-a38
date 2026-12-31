@@ -23,25 +23,11 @@ errata: []
 
 <!-- p. 1 -->
 
-### Comité Interm
+### Comité Interministériel de Prévention de la Délinquance
 
-### inistériel de Prévention de la Délinquance
+# LA POLITIQUE DE PRÉVENTION DE LA DÉLINQUANCE EN 2014
 
-# LA POLITIQ
-
-# QUE DE PRÉVEN
-
-# NTION
-
-# DE LA DÉL
-
-# LINQUANCE EN
-
-# 2014
-
-# HUITIÈM
-
-# ME RAPPORT AU PARLEMENT
+# HUITIÈME RAPPORT AU PARLEMENT
 
 ### __________
 
@@ -209,9 +195,7 @@ La priorité majeure est d’éviter le basculement et l’enracinement des jeun
 Afin de mieux délimiter et structurer les interventions relevant de la prévention de la délinquance, la stratégie nationale, dont le levier financier est le Fonds interministériel de prévention de la délinquance (FIPD), retient trois programmes d’actions :
 
 - programme d’actions à l’intention des jeunes exposés à la délinquance,
-
 - programme d’actions pour améliorer la prévention des violences faites aux femmes, des violences intrafamiliales et l’aide aux victimes,
-
 - programme d’actions pour améliorer la tranquillité publique.
 
 Au cours du premier semestre 2014, la stratégie nationale a été pleinement déclinée au plan départemental par les Préfets, le principal enjeu résidant pour le second semestre dans l’élaboration de nouveaux plans locaux de prévention de la délinquance, intégrant les priorités nationales.
@@ -234,7 +218,7 @@ Au niveau départemental, selon l’article D.132-13 du code de la sécurité in
 
 Les Préfets ont adopté à la fin de l’année 2013 et au début de l’année 2014 de nouveaux plans départementaux s’inscrivant pleinement dans les orientations de la stratégie nationale. Une analyse approfondie a été établie dans le rapport au Parlement pour l’année 2013, dont il ressort les principaux éléments suivants :
 
--l’élaboration des plans départementaux a fait l’objet d’une large concertation, ce qui s’est en particulier traduit le plus souvent par une cosignature des plans par le préfet, le procureur de la République et le président du Conseil général ; - les priorités de la stratégie nationale ont bien été inscrites dans les plans départementaux, lesquels s’articulent autour des trois programmes d’actions, tout en tenant compte des spécificités territoriales ; - l’adoption de ces nouveaux plans départementaux a favorisé la réactivation de la gouvernance locale en matière de prévention de la délinquance.
+- l’élaboration des plans départementaux a fait l’objet d’une large concertation, ce qui s’est en particulier traduit le plus souvent par une cosignature des plans par le préfet, le procureur de la République et le président du Conseil général ; - les priorités de la stratégie nationale ont bien été inscrites dans les plans départementaux, lesquels s’articulent autour des trois programmes d’actions, tout en tenant compte des spécificités territoriales ; - l’adoption de ces nouveaux plans départementaux a favorisé la réactivation de la gouvernance locale en matière de prévention de la délinquance.
 
 # 1-2 - Les plans locaux de prévention de la délinquance
 
@@ -266,7 +250,7 @@ En outre, la dénomination actuelle donnée par la stratégie nationale 2013-201
 
 <!-- p. 11 -->
 
--soit de contrats locaux de sécurité (CLS), instaurés à partir de 1997 et revus en 2006 sous le nom de « CLS-nouvelle génération » ; - soit de « stratégies territoriales de sécurité et de prévention de la délinquance », formule recommandée par le plan national de prévention de la délinquance et d’aide aux victimes 2010-2012 car plus souple, opérationnelle et favorisant l’évaluation, cette nouvelle notion étant apparue comme plus adaptée à la responsabilité accrue des maires issue de la loi de 2007.
+- soit de contrats locaux de sécurité (CLS), instaurés à partir de 1997 et revus en 2006 sous le nom de « CLS-nouvelle génération » ; - soit de « stratégies territoriales de sécurité et de prévention de la délinquance », formule recommandée par le plan national de prévention de la délinquance et d’aide aux victimes 2010-2012 car plus souple, opérationnelle et favorisant l’évaluation, cette nouvelle notion étant apparue comme plus adaptée à la responsabilité accrue des maires issue de la loi de 2007.
 
 ## 1.2.1 - La mobilisation du partenariat
 
@@ -354,7 +338,7 @@ L’élaboration des plans locaux d’actions s’appuie d’une manière géné
 
 Si l’on trouve bien les trois programmes d’actions dans l’ensemble des plans locaux, les priorités ont été nécessairement adaptées aux contextes locaux afin de prendre en compte les spécificités géographiques et socio-économiques de chaque territoire. Il en ressort que les plans locaux ont été adaptés aux différents contextes locaux :
 
--des publics cibles : lutte contre les stationnements illégaux des gens du voyage, prévention des actes de malveillance à l’encontre des seniors, lutte contre la délinquance des mineurs étrangers, traitement des problématiques posées par le public en errance, lutte contre les campements et les squats non autorisés ; - des problématiques locales : l’insécurité routière et les faits de délinquance liés à l’alcool, troubles liés aux rassemblements festifs et à la consommation d’alcool et de stupéfiants sur l’espace public, lutte contre les cambriolages, lutte contre les tags et graffitis.
+- des publics cibles : lutte contre les stationnements illégaux des gens du voyage, prévention des actes de malveillance à l’encontre des seniors, lutte contre la délinquance des mineurs étrangers, traitement des problématiques posées par le public en errance, lutte contre les campements et les squats non autorisés ; - des problématiques locales : l’insécurité routière et les faits de délinquance liés à l’alcool, troubles liés aux rassemblements festifs et à la consommation d’alcool et de stupéfiants sur l’espace public, lutte contre les cambriolages, lutte contre les tags et graffitis.
 
 Au 31 décembre 2014, il s’avère que relativement peu de plans locaux ont été validés, ce qui s’explique d’une part, par la mise en place des nouvelles équipes municipales après les élections de 2014 et d’autre part, par le calendrier des nouveaux contrats de ville 2015-2020 qui doivent être adoptés d’ici la fin du premier semestre 2015. En effet, les plans locaux de prévention de la délinquance constituent l’un des volets de ces contrats. Enfin, il semble que de nombreux CLSPD soient encore inactifs.
 
@@ -376,7 +360,7 @@ En 2010, une charte déontologique type pour l’échange d’informations dans 
 
 C’est pourquoi, a été engagée, à compter de l’été 2013 après l’adoption de la stratégie nationale, une large concertation au niveau national.
 
--La deuxième raison tient à la priorité de la stratégie nationale 2013-2017 donnée à des approches de suivi individualisé en direction des jeunes les plus exposés à la délinquance. Dans ce contexte, la question de l’échange d’informations confidentielles apparaît tout à fait essentielle et comme une condition de réussite de la mise en œuvre de la stratégie nationale de prévention de la délinquance en particulier du programme d’actions à l’intention des jeunes exposés à la délinquance. Les apports de cette charte déontologique sont de trois ordres : - Le premier réside dans le caractère consensuel de cette charte grâce à la large concertation qui a présidé à ces travaux. En effet, il s’agissait au niveau national d’adopter une position commune entre l’ensemble des ministères membres du Comité interministériel de prévention de la délinquance.
+- La deuxième raison tient à la priorité de la stratégie nationale 2013-2017 donnée à des approches de suivi individualisé en direction des jeunes les plus exposés à la délinquance. Dans ce contexte, la question de l’échange d’informations confidentielles apparaît tout à fait essentielle et comme une condition de réussite de la mise en œuvre de la stratégie nationale de prévention de la délinquance en particulier du programme d’actions à l’intention des jeunes exposés à la délinquance. Les apports de cette charte déontologique sont de trois ordres : - Le premier réside dans le caractère consensuel de cette charte grâce à la large concertation qui a présidé à ces travaux. En effet, il s’agissait au niveau national d’adopter une position commune entre l’ensemble des ministères membres du Comité interministériel de prévention de la délinquance.
 
 Ont également été associés à l’élaboration de cette charte des acteurs de terrain et des réseaux associatifs, l’Association des Maires de France en particulier, les fédérations de prévention spécialisée, de la médiation sociale et le Conseil supérieur du travail social. - Le deuxième apport concerne le contenu même de la charte qui est une source de clarification juridique et donne des gages déontologiques.
 
@@ -396,7 +380,7 @@ L’article 8 de la loi du 5 mars 2007 relative à la prévention de la délinqu
 
 La notion de « faits et informations à caractère confidentiel » exclut les informations à caractère secret au sens de l’article 226-13 du code pénal. Elle correspond à deux types d’échanges possibles en fonction de l’objet du groupe de travail et des membres le composant :
 
--les faits et informations relatifs à l’ambiance locale, aux problématiques de terrain et à la mise en œuvre concrète d’actions partenariales correspondant à la thématique ou au territoire considéré ainsi qu’aux orientations décidées dans le cadre de la formation plénière ou restreinte du CLSPD ; - les informations portant sur des situations individuelles, personnelles ou familiales afin notamment de s’assurer qu’elles font l’objet d’une prise en charge appropriée (mais sans entrer dans le détail des suivis notamment sociaux et/ou éducatifs en cours). Concrètement, les acteurs de la prévention, au sein d’un groupe de travail et d’échange d’informations (article 1 de la loi du 5 mars 2007), peuvent évoquer le nom d’une famille, d’un mineur ou d’une personne, pour signaler sa situation particulière au regard du risque de délinquance, aux autres partenaires présents. Il peut s’agir ici de s’assurer qu’une prise en charge sociale ou éducative est en cours ou de proposer l’inscription du jeune concerné dans un parcours personnalisé de réinsertion sociale et professionnelle dans le cadre du programme d’actions destiné aux jeunes exposés à la délinquance. Ces échanges portent sur des situations individuelles, l’information confidentielle n’ayant en tout état de cause pas vocation à être diffusée en dehors du groupe.
+- les faits et informations relatifs à l’ambiance locale, aux problématiques de terrain et à la mise en œuvre concrète d’actions partenariales correspondant à la thématique ou au territoire considéré ainsi qu’aux orientations décidées dans le cadre de la formation plénière ou restreinte du CLSPD ; - les informations portant sur des situations individuelles, personnelles ou familiales afin notamment de s’assurer qu’elles font l’objet d’une prise en charge appropriée (mais sans entrer dans le détail des suivis notamment sociaux et/ou éducatifs en cours). Concrètement, les acteurs de la prévention, au sein d’un groupe de travail et d’échange d’informations (article 1 de la loi du 5 mars 2007), peuvent évoquer le nom d’une famille, d’un mineur ou d’une personne, pour signaler sa situation particulière au regard du risque de délinquance, aux autres partenaires présents. Il peut s’agir ici de s’assurer qu’une prise en charge sociale ou éducative est en cours ou de proposer l’inscription du jeune concerné dans un parcours personnalisé de réinsertion sociale et professionnelle dans le cadre du programme d’actions destiné aux jeunes exposés à la délinquance. Ces échanges portent sur des situations individuelles, l’information confidentielle n’ayant en tout état de cause pas vocation à être diffusée en dehors du groupe.
 
 En revanche, un partage d’informations plus précises sur une situation individuelle (éléments de l’histoire personnelle ou familiale, détails du travail social et éducatif en cours, des éléments sur les éventuelles procédures judiciaires mettant en cause l’intéressé, etc.) n’est pas possible à ce niveau et ne peut s’envisager que dans le cadre de l’article 8 de la loi du 5 mars 2007 (art. L.121-6-2 du code d’action sociale et des familles) ou au sein d’autres dispositifs distincts (notamment ceux du Conseil général en matière de protection de l’enfance ou de l’autorité judiciaire en matière de suivi des mineurs multiréitérants).
 
@@ -412,7 +396,7 @@ L’échange d’informations doit être respectueux des missions de chacun, des
 
 Le Conseil supérieur du travail social, qui s’est réuni en assemblée plénière le 17 juillet 2014, a rendu un avis favorable sur la charte déontologique type et sur le guide méthodologique en formulant un certain nombre de recommandations. Selon le Conseil supérieur du travail social, cette charte « est une garantie nationale qui respecte l’éthique et les responsabilités professionnelles des travailleurs sociaux ; il l’approuve ».
 
--Le troisième apport tient au caractère opérationnel de ces travaux ; il s’agissait concrètement de prévoir les modalités de mise en œuvre de cette charte. Ce travail a donné lieu non seulement à une charte déontologique type mais aussi à un guide et à une délibération de la Commission nationale de l’informatique et des libertés (CNIL).
+- Le troisième apport tient au caractère opérationnel de ces travaux ; il s’agissait concrètement de prévoir les modalités de mise en œuvre de cette charte. Ce travail a donné lieu non seulement à une charte déontologique type mais aussi à un guide et à une délibération de la Commission nationale de l’informatique et des libertés (CNIL).
 
 Alors que dans la précédente charte il était explicitement indiqué que l’échange ne pouvait en aucun cas servir de base à la création ou à l’alimentation de fichiers, il est prévu dans l’article 9 de la nouvelle charte la possibilité de constituer des traitements de données à caractère personnel permettant le suivi des actions en direction des personnes ou des familles.
 
@@ -507,11 +491,8 @@ Il met en exergue la nécessité d’adopter une approche décloisonnée mobilis
 Pour chacune des cinq grandes catégories de « victimes » retenues, la présentation s’articule autour de 4 axes principaux correspondant :
 
 - à la typologie des victimes ;
-
 - aux fondements juridiques, réglementaires et organisationnels ;
-
 - à la marche à suivre et aux actions conduites dans le cadre d’une chaîne de partenaires aux compétences complémentaires ;
-
 - aux outils complémentaires susceptibles d’être mis en place pour apporter les réponses les mieux adaptées.
 
 Ce guide comporte des fiches pratiques, des schémas permettant d’illustrer certaines procédures et démarches ainsi qu’un tableau de recensement des dispositifs d’aide aux victimes et d’accès au droit.
@@ -523,7 +504,6 @@ En outre, comme nous l’évoquons ultérieurement1, la thématique du prix de l
 De surcroît, dans le cadre des chantiers nationaux qui ont fait l’objet d’un approfondissement des problématiques de prévention de la délinquance, de lutte contre les violences et de l’aide aux victimes deux groupes de travail restreints sur les intervenants sociaux en commissariat et en gendarmerie ont été pilotés par le SG-CIPD.
 
 - Le premier a permis de publier en juin 2014 un guide de sensibilisation destiné à promouvoir le dispositif et à convaincre les collectivités territoriales à le cofinancer.
-
 - Le second, ayant pour objet d’harmoniser les indicateurs des bilans d’activité des ISCG transmis à la DGPN, la DGGN et la Préfecture de Police, se concrétise d’ores et déjà par l’adoption d’une seule et même grille de référence et un outil statistique à renseigner pour réaliser les bilans d’activité.
 
 En outre, le développement des intervenants sociaux en commissariat et en gendarmerie fait partie des priorités du programme d’actions en faveur des victimes et des personnes vulnérables de la stratégie nationale de prévention de la délinquance 2013-2017 adoptée le 4 juillet 2013 et mise en œuvre par le SG-CIPD.
@@ -567,11 +547,8 @@ Une seconde phase a comporté, autour de thèmes successivement abordés couvran
 En outre, à compter du mois de novembre 2014, un sous-groupe technique a été mis sur pied à la demande de l’administration pénitentiaire afin d’aborder plus spécifiquement, notamment dans la perspective de l’application des dispositions de la loi du 15 août 2014 qui traitent de ces questions (articles 30 et 31), l’accès aux dispositifs de droit commun des jeunes placés sous main de justice, détenus ou non, dans les domaines suivants :
 
 - l’enseignement, l’insertion professionnelle et la formation ;
-
 - la santé, notamment la santé mentale ;
-
 - les droits sociaux ;
-
 - l’hébergement et le logement. Dès la fin de l’année 2014, les premières conclusions issues de ces travaux ont inspiré la rédaction de la circulaire d’orientation des crédits FIPD 2015 dans sa partie consacrant la priorité donnée aux actions de prévention de la récidive. Sur leur fondement, une note de cadrage a été spécialement élaborée sur ce thème et annexée à la circulaire5.
 
 [^2]: 2 Le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche, le ministère de la justice, le ministère des affaires sociales, de la santé et des droits des femmes, le ministère du travail, de l’emploi et du dialogue social, le ministère de l’intérieur, le ministère de la ville, de la jeunesse et des sports et le ministère des outre-mer. 3 L’association française des magistrats de la jeunesse et de la famille et l’association nationale des juges de l’application des peines. 4 L’action des associations d’insertion dans l’accès à l’emploi des sortants de prison ; la réinsertion par le recours aux mesures d’aménagement de peine de type placement extérieur ; le rôle des collectivités locales dans la mise en réseau des acteurs contribuant à l’insertion socioprofessionnelle des personnes présentant des antécédents judiciaires ; le rôle des conseillers référents justice des missions locales ; l’expérimentation de la justice restaurative par le secteur associatif par recours à la médiation pénale à tous les stades de la procédure ; l’intervention des collectivités locales dans la réponse non pénale aux infractions de faible gravité commises par les mineurs et dans le développement des alternatives aux poursuites ; l’exécution des mesures alternatives par des mineurs au sein des forces de sécurité ; la situation des départements et collectivités des outre-mer ; la prise en charge des jeunes délinquants victimes de la traite des êtres humains.
@@ -583,25 +560,17 @@ Tout en étant accompagné du rappel des dispositions de l’article 38 de la lo
 Les conclusions précitées ont confirmé la nécessité de développer, en liaison étroite avec les services judiciaires lorsque les personnes sont placées sous main de justice, des actions devant prendre la forme de véritables programmes et comportant les dimensions suivantes :
 
 - après une phase d’évaluation de leurs besoins, permettre une prise en charge globale des jeunes exposés au risque de récidive en matière d’emploi, de formation, de logement, de santé, de relation familiale, d’accès aux droits sociaux… ;
-
 - comporter prioritairement une offre d’insertion sociale, professionnelle ou de formation, pouvant par exemple prendre la forme, pour les jeunes les plus en difficulté, d’ateliers ou de chantiers d’insertion ou, pour les jeunes volontaires, d’un engagement de service civique ou de dispositifs de la 2ème chance (école de la 2ème chance, EPIDe) ;
-
 - offrir, le cas échéant, des prises en charge spécifiques, notamment sur les terrains de la santé mentale ou du soutien à l’entourage familial, y compris pour les jeunes majeurs (aide à la parentalité, intervention éventuelle d’un thérapeute familial…) ;
-
 - s’appuyer sur un partenariat étendu permettant de répondre aux besoins identifiés ;
-
 - permettre un accompagnement renforcé par un référent de parcours, donnant lieu à des rendez-vous rapprochés, le tout à partir de l’évaluation des nécessités personnelles, indépendamment du risque supposé de passage à l’acte.
 
 Les actions doivent en outre être accompagnées :
 
 - d’un repérage des situations individuelles par des sources diversifiées pouvant contribuer à l’orientation vers les dispositifs de prise en charge, y compris vis-à-vis des personnes placées sous main de justice (prévention spécialisée, mission locale, service social, entourage familial…) ;
-
 - d’une intervention réactive, dès l’apparition du facteur de risque (sortie de prison), ou anticipant ce facteur (préparation à la sortie et aux mesures d’aménagements de peine) ;
-
 - en cas d’incarcération, d’un relais organisé entre le milieu fermé et le milieu ouvert ;
-
 - d’une relation étroite avec l’autorité judiciaire, afin de faciliter, si les conditions sont réunies, le traitement des obstacles juridiques à l’insertion (apurement des situations pénales…) ;
-
 - d’une levée des freins administratifs (aide à l’établissement des pièces d’identité, à l’ouverture des droits sociaux…) et d’un appui à l’accès au droit (intervention des points d’accès au droit pénitentiaires) ;
 
 [^5]: 5 Cf. Annexe
@@ -726,14 +695,10 @@ Les inspecteurs valident collégialement les rapports. Ils sont responsables de 
 
 Ainsi en 2014, la MPEPPD est intervenue sur :
 
--La gouvernance de la politique locale de la prévention de la délinquance à la demande du SG-CIPD. - L’évaluation de la prévention de la délinquance en Martinique, Guadeloupe, Guyane et dans la collectivité de Saint-Martin, rapport demandé par la ministre des Outre-mer. - Une étude sur les bénéficiaires dont l’utilité est apparue lors des missions précédentes et réalisée à l’initiative de la MPEPPD. Les rapports comportent un volet de propositions, par exemple :
-
--Rattacher à l’état-major de sécurité les cellules partenariales des ZSP et les comités opérationnels départementaux anti-fraude ; - Abroger la disposition créant le comité départemental de sécurité ; - Encourager les maires à se conformer au fonctionnement prévu par le code général des collectivités territoriales et le code général de la sécurité intérieure pour organiser leur CL(I)SPD et mettre en place leur dispositif de rappel à l’ordre ou de conseil des droits et devoirs des familles ; - Valoriser pour les communes de plus de 10 000 habitants la création de CLSPD sur la base de la seule formation restreinte ;
-
+- La gouvernance de la politique locale de la prévention de la délinquance à la demande du SG-CIPD. - L’évaluation de la prévention de la délinquance en Martinique, Guadeloupe, Guyane et dans la collectivité de Saint-Martin, rapport demandé par la ministre des Outre-mer. - Une étude sur les bénéficiaires dont l’utilité est apparue lors des missions précédentes et réalisée à l’initiative de la MPEPPD. Les rapports comportent un volet de propositions, par exemple :
+- Rattacher à l’état-major de sécurité les cellules partenariales des ZSP et les comités opérationnels départementaux anti-fraude ; - Abroger la disposition créant le comité départemental de sécurité ; - Encourager les maires à se conformer au fonctionnement prévu par le code général des collectivités territoriales et le code général de la sécurité intérieure pour organiser leur CL(I)SPD et mettre en place leur dispositif de rappel à l’ordre ou de conseil des droits et devoirs des familles ; - Valoriser pour les communes de plus de 10 000 habitants la création de CLSPD sur la base de la seule formation restreinte ;
 - Prendre des dispositions pour que l’ensemble des partenaires transmettent de façon régulière des bilans chiffrés ;
-
 - Créer un pôle de coordination de la prévention de la délinquance et de la politique de la ville auprès du préfet ;
-
 - Mieux intégrer les écoles dans le circuit de la prévention de la délinquance en associant les directeurs ; - Créer ou recréer au sein des parquets des cellules justice-ville présidées par le procureur de la République et animées par un magistrat dédié à cette tâche ; - Veiller à la bonne articulation entre CDPD, état-major de sécurité et cellule de coordination opérationnelle de sécurité intérieure ; - Élaborer, en Outre-mer, des plans d’action en matière de lutte contre les drogues et conduites addictives ; - Réunir plus régulièrement les instances de coordination compétentes en matière de lutte contre les fraudes pour amplifier les contrôles et la détection de ce type d’infraction et mettre en place à Saint-Martin un comité territorial anti-fraude. Les rapports sont mis en ligne sur le site du SG-CIPD et sur les sites des inspections générales membres de la MPEPPD.
 
 ## 1.7 – Audition parlementaire
@@ -790,7 +755,7 @@ La création d’une mission ministérielle en novembre 2012 témoigne de cette 
 
 En 2014, ce programme d’ensemble a privilégié les domaines d’actions suivants :
 
--la lutte contre le harcèlement scolaire et le cyber harcèlement, - la sécurisation des écoles et établissements scolaires, - la formation des personnels de l’éducation nationale aux problématiques de violence et de gestion de crise, - le climat scolaire, - les dispositifs spécifiques de l’éducation prioritaire, - la prévention et la lutte contre le décrochage.
+- la lutte contre le harcèlement scolaire et le cyber harcèlement, - la sécurisation des écoles et établissements scolaires, - la formation des personnels de l’éducation nationale aux problématiques de violence et de gestion de crise, - le climat scolaire, - les dispositifs spécifiques de l’éducation prioritaire, - la prévention et la lutte contre le décrochage.
 
 ## 2.2.1 - La lutte contre le harcèlement scolaire et le cyber harcèlement
 
@@ -1053,11 +1018,8 @@ Bien que la Protection de l’enfance relève principalement de la compétence d
 Le devenir des enfants placés, qui peuvent, devenus jeunes adultes, présenter des situations d’exclusion ou/et de conduites à risque, fait l’objet depuis 2013 d’une attention soutenue du ministère des affaires sociales, de la santé et des droits des femmes. Cette action se développe en :
 
 - Une évaluation de la gouvernance de la protection de l’enfance qui a fait l’objet d’une décision lors du comité interministériel à la modernisation de l’action publique (CIMAP) le 2 avril 2013. L’objectif est d’optimiser la qualité de la réponse coordonnée apportée aux besoins des enfants et de leur famille. Un rapport rendu en novembre 2014 permettra d’établir en 2015 un plan d’actions conjoint avec le ministère de la justice.
-
 - Une expérimentation, menée dans 7 départements (Paris, Essonne, Val-de-Marne, Meurthe-et-Moselle, Isère, Landes et Seine-Maritime), sur l’accompagnement vers l’autonomie des jeunes sortants de l’aide sociale à l’enfance (ASE) ou de mesures de protection judiciaire de la jeunesse ou de détention, bénéficie d’une prestation d'appui et devrait aboutir en 2015 à une série de propositions visant notamment le renforcement de l’accès aux dispositifs de droit commun dans les domaines de l’insertion, de la santé, de l’hébergement/logement… ainsi que le développement d’outils de coopération entre services de l’État et services des collectivités locales.
-
 - En lien avec l’expérimentation menée dans 7 départements, une revue de littérature nationale et internationale sur les parcours des jeunes sortants de l'ASE, ainsi qu'une analyse des pratiques exemplaires en matière de prise en charge et d'accompagnement de ces jeunes. Ces travaux, menés par l'ONED, ont été engagés via un questionnaire transmis à l'ensemble des départements, permettant un premier repérage en vue d'une analyse plus approfondie des dispositifs les plus innovants et/ou efficaces. En 2015, cette analyse permettra de nourrir le retour d’expérience des 7 départements expérimentateurs.
-
 - Une concertation avec les principaux acteurs de la Protection de l’enfance qui a été entamée fin 2014 par la secrétaire d’État chargée de la famille afin d’échanger sur les difficultés concrètes, de terrain, rencontrées dans l’application de la loi de 2007 sur la protection de l’enfance et nourrir le plan d’actions qui fera suite à l’évaluation menée par les inspections générales.
 
 <!-- p. 47 -->
@@ -1164,7 +1126,7 @@ La réactivation du comité interministériel de la jeunesse et l’adoption d�
 
 Les dispositifs et les structures mis en place à destination des jeunes et de leur insertion dans l’emploi sont définis selon l’éloignement des jeunes du marché du travail, leur parcours et leurs besoins spécifiques. Cette approche personnalisée se traduit par un ensemble de dispositifs organisés pour :
 
--le repérage des jeunes ; - leur inscription dans un parcours d’accompagnement ; - les solutions de sorties vers une expérience professionnelle ou une formation. Si l’État est compétent notamment en matière de politique de l’emploi, à travers les opérateurs que sont Pôle emploi et le réseau spécialisé des missions locales (également cofinancées par les collectivités territoriales et locales dont les régions), les régions sont compétentes en matière de formation professionnelle notamment de formation en alternance des jeunes (apprentissage), et interviennent également en matière de développement économique. Elles se sont vu confier la responsabilité de l’organisation du service public de l’orientation professionnelle. L’action sociale « jeunes » relève, elle, des départements.
+- le repérage des jeunes ; - leur inscription dans un parcours d’accompagnement ; - les solutions de sorties vers une expérience professionnelle ou une formation. Si l’État est compétent notamment en matière de politique de l’emploi, à travers les opérateurs que sont Pôle emploi et le réseau spécialisé des missions locales (également cofinancées par les collectivités territoriales et locales dont les régions), les régions sont compétentes en matière de formation professionnelle notamment de formation en alternance des jeunes (apprentissage), et interviennent également en matière de développement économique. Elles se sont vu confier la responsabilité de l’organisation du service public de l’orientation professionnelle. L’action sociale « jeunes » relève, elle, des départements.
 
 L’ensemble de l’action engagée en faveur de l’emploi des jeunes est reprise dans la réponse du gouvernement français à la commission européenne. « Le plan français de la Garantie Européenne pour la Jeunesse » structure l’offre française autour du repérage des jeunes, la prise en charge des jeunes et les solutions apportées.
 
@@ -1190,7 +1152,7 @@ En 2013, les missions locales11 ont été en contact avec 1,42 million de jeunes
 
 Les jeunes bénéficient d’un accompagnement personnalisé tout au long de leur parcours d’insertion sociale et professionnelle, avec des prestations individuelles ou collectives en matière :
 
--d’information sur leurs droits, les opportunités d’insertion et leur environnement social et économique ; - d’orientation et de suivi dans les dispositifs publics ; - de mise en relation avec les employeurs et de suivi dans les premières périodes d’emploi. L’accompagnement des missions locales se traduit par des temps d’entretien de « face à face », par des projets collectifs, du volontariat (service civique notamment) mais aussi par des situations d’emploi ou de formation de durée plus ou moins longue (journées de travail ponctuelles, emplois saisonniers, en intérim ou CDD) ou des formations de courte durée qui ne sont pas prises en compte dans les enquêtes européennes sur les jeunes NEETs.
+- d’information sur leurs droits, les opportunités d’insertion et leur environnement social et économique ; - d’orientation et de suivi dans les dispositifs publics ; - de mise en relation avec les employeurs et de suivi dans les premières périodes d’emploi. L’accompagnement des missions locales se traduit par des temps d’entretien de « face à face », par des projets collectifs, du volontariat (service civique notamment) mais aussi par des situations d’emploi ou de formation de durée plus ou moins longue (journées de travail ponctuelles, emplois saisonniers, en intérim ou CDD) ou des formations de courte durée qui ne sont pas prises en compte dans les enquêtes européennes sur les jeunes NEETs.
 
 Dans les Outre-mer, les missions locales sont particulièrement mobilisées. En effet, elles doivent accueillir un public jeune important avec des qualifications souvent inférieures à celles de la France hexagonale (60 à 75 % des jeunes ont un niveau inférieur à V dans les Outre-mer contre 40 % dans l’hexagone). De nouvelles perspectives : La convention cadre relative à l’intervention des missions locales au profit des publics pris en charge par le ministère de la justice
 
@@ -1229,9 +1191,7 @@ L’action en direction des jeunes met en jeu une pluralité d’acteurs et d’
  Pôle emploi : En sa qualité d’opérateur central du SPE, l’offre de service de Pôle emploi est « universelle » et s’adresse à tous les publics. En particulier, Pôle emploi est responsable de l’inscription des demandeurs d’emploi et le cas échéant, de leur indemnisation. Le réseau de Pôle emploi, qui s’étend sur tout le territoire métropolitain et dans les départements d’outre-mer, est composé de 902 agences de proximité et 146 agences de services spécialisées. Les jeunes inscrits à Pôle emploi bénéficient des trois modalités de suivi et d’accompagnement désormais proposées par les conseillers qui se différencient donc par l’intensité graduée et les modalités des contacts avec le demandeur d’emploi :
 
 - Suivi : pour les demandeurs les plus proches du marché de l’emploi et dont l’autonomie dans la recherche d’emploi est la plus grande, avec une supervision, par le conseiller référent, de la recherche d’emploi et de la transmission d’offres au demandeur ;
-
 - Accompagnement guidé : pour les demandeurs d’emploi qui nécessitent d’être appuyés par leur conseiller référent dans la recherche d’emploi, notamment à travers des contacts personnalisés ;
-
 - Accompagnement renforcé : pour ceux qui ont besoin d’être fortement accompagnés dans leur trajectoire de retour à l’emploi.
 
 Pôle-emploi a mis en place à compter de fin 2014 un « accompagnement intensif des jeunes » demandeurs d’emploi de moins de 26 ans (et jusqu’à 30 ans dans les quartiers de la politique de la ville) qui sont les plus éloignés du marché du travail ou en risque de chômage de longue durée. L’objectif de cet accompagnement est d’accélérer et sécuriser l’accès à l’emploi durable en s’appuyant sur un accompagnement intensif vers et dans l’emploi. Cet accompagnement se caractérise par des conseillers dédiés à l’accompagnement, une plus grande fréquence des entretiens et une série de mesures tout au long du parcours : « work first », immersion professionnelle, CDD, formation courte, transfert de compétences. Cet accompagnement pourra combiner accompagnement individuel et accompagnement collectif. 740 conseillers sont dédiés à cette nouvelle offre de service « jeunes » mise en œuvre dans toutes les régions, avec l’appui du FSE et de l’IEJ.
@@ -1301,7 +1261,6 @@ Les référents sûreté (RS), policiers et gendarmes spécialement formés aux 
 La police et la gendarmerie poursuivent le déploiement des référents sûreté sur l'ensemble du territoire national et comptaient à la fin de l'année 2014, 266 référents sûreté en zone police et 210 référents sûreté en zone gendarmerie. Des correspondants sûreté (CS) peuvent également être mobilisés en soutien des référents sûreté, et exercer, au sein des unités territoriales, une mission de proximité en matière de prévention technique de la malveillance en réalisant des consultations de sûreté :
 
 - en zone police, près de 717 correspondants sûreté sont actuellement en activité,
-
 - en zone gendarmerie, 1 386 correspondants sûreté ont été formés par les référents des groupements de gendarmerie départementale. 12 Données provisoires en cours de consolidation
 
 <!-- p. 61 -->
@@ -1309,7 +1268,6 @@ La police et la gendarmerie poursuivent le déploiement des référents sûreté
 Au cours de l'année 2014, l'activité des référents et des correspondants sûreté est la suivante :
 
 - en zone police, 104 audits de sûreté, 391 diagnostics, 3 685 consultations et 1 687 actions de sensibilisation ont été réalisées. Par ailleurs, conformément à la circulaire interministérielle du 23 septembre 2009 relative à la protection du milieu scolaire ainsi qu’au protocole d'accord du 15 février 2010, le partenariat avec l’éducation nationale est particulièrement développé. Dans ce cadre, 48 études de sûreté et de sécurité publique et 5 audits de sûreté ont été diligentés au bénéfice des établissements scolaires,
-
 - en zone gendarmerie, 167 audits de sûreté, 9 527 consultations de sûreté et 1 577 diagnostics (dont 629 diagnostics de vidéoprotection) ont été réalisés. De même, le réseau des RS et des CS a organisé 5 339 séances de sensibilisation (réunions, entretiens individualisés) au profit de plus de 60 000 personnes.
 
 ### 2.6.1.1.2 - Le dispositif de vidéoprotection
@@ -1347,9 +1305,7 @@ Ce dispositif se veut préventif mais également en cas d'aspersion de produit m
 Interlocuteurs privilégiés des chefs d’établissements, ils contribuent également :
 
 - à l’élaboration des diagnostics de sécurité partagée des établissements scolaires en lien avec le référent sûreté : au titre de l’année 2014, le nombre de diagnostics de sécurité s’élève à 2 849, - au recueil des signalements relatifs aux faits de violences au sein des établissements scolaires, ainsi que leur transmission aux unités compétentes pour traitement judiciaire, - à l’organisation des séances d’information et actions de prévention, ces interventions peuvent être proposées :
-
 - à l’initiative des correspondants police sécurité de l’école : à l’occasion, notamment, de la réunion de rentrée scolaire avec les chefs d’établissements, laquelle permet de faire un bilan de l’année scolaire écoulée et de rappeler les dispositifs existants au sein de la sécurité publique auxquels ils peuvent faire appel, - à la demande des chefs d’établissements : dans le cadre d’un projet pédagogique ou à la suite d’un incident dans ou aux abords de l’établissement scolaire pouvant avoir un retentissement important au sein de ce dernier.
-
 - à la mise en œuvre des actions spécifiques à la sécurité routière.
 
 <!-- p. 63 -->
@@ -1364,7 +1320,7 @@ En 2014, dans le ressort de compétence de la DGPN, 25 208 opérations de sécur
 
 Au sein de la gendarmerie nationale : En application des directives interministérielles, la gendarmerie a désigné 3 600 correspondants « gendarmerie sécurité de l'école », interlocuteurs privilégiés et directs de chaque chef d'établissement scolaire. Ces militaires ont notamment pour mission de :
 
--entretenir des relations fréquentes avec le chef d'établissement ou son correspondant prévention, - organiser des séances d'information sur la sécurité, le racket, les injures racistes ou sexistes, les violences, en s'appuyant, le cas échéant, sur l'expérience des BPDJ, - prévoir des actions de prévention et d'information sur les toxicomanies, avec le soutien des formateurs relais anti-drogues (FRAD), - mettre en œuvre des actions spécifiques à la sécurité routière, avec le concours des unités spécialisées, - intervenir dans le comité d'éducation à la santé et à la citoyenneté (CESC) à la demande du chef d'établissement, - contribuer à l'élaboration du diagnostic de sécurité par le chef d'établissement scolaire, en lien avec le référent sûreté. A ce titre en 2014, 2 267 diagnostics de sécurité ont été réalisés au profit des écoles primaires, des collèges et des lycées situés en zone gendarmerie.
+- entretenir des relations fréquentes avec le chef d'établissement ou son correspondant prévention, - organiser des séances d'information sur la sécurité, le racket, les injures racistes ou sexistes, les violences, en s'appuyant, le cas échéant, sur l'expérience des BPDJ, - prévoir des actions de prévention et d'information sur les toxicomanies, avec le soutien des formateurs relais anti-drogues (FRAD), - mettre en œuvre des actions spécifiques à la sécurité routière, avec le concours des unités spécialisées, - intervenir dans le comité d'éducation à la santé et à la citoyenneté (CESC) à la demande du chef d'établissement, - contribuer à l'élaboration du diagnostic de sécurité par le chef d'établissement scolaire, en lien avec le référent sûreté. A ce titre en 2014, 2 267 diagnostics de sécurité ont été réalisés au profit des écoles primaires, des collèges et des lycées situés en zone gendarmerie.
 
 Les 9 296 opérations de sécurisation et de prévention ont été réalisées au profit de 9 264 établissements scolaires situés en ZGN.
 
@@ -1387,11 +1343,8 @@ La DSPAP a réalisé 2 300 actions auprès de 59 405 élèves. Au sein de la gen
 En 2014, 47 298 actions, dont 126 004 dans le cadre du permis piétons, ont été menées au profit de 331 197 personnes.
 
 - La prévention de la toxicomanie et des conduites addictives
-
 - Les policiers formateurs anti-drogue de la police nationale Les 315 policiers formateurs anti-drogue (PFAD) de la police nationale (265 DGPN et 50 PP) ont une double mission :
-
 - réaliser des actions d’information auprès d’un public varié (jeunes, parents, enseignants, travailleurs médicaux et sociaux, entreprises etc...) visant à rappeler les dispositions de la loi, souligner les dangers et les effets des principales drogues consommées,
-
 - assurer la formation de leurs collègues aux techniques spécifiques de la lutte contre le trafic et la toxicomanie (perfectionnement aux pratiques professionnelles dans ce domaine, connaissance des évolutions en matière de législation et dans les pratiques liées au trafic et à la consommation des stupéfiants).
 
 En 2014, la DGPN (MILAD), en lien avec la DRCPN (INFPN) et sous l'impulsion de la Mission interministérielle de lutte contre les drogues et conduites addictives (MILDECA), a mis en place un colloque sur le thème du « développement des compétences psychosociales ». Ce colloque d’une durée de trois jours (du 12 au 14 novembre 2014) rassemblait un panel de policiers PFAD en poste dans des unités opérationnelles ou de formation afin d’échanger sur leurs pratiques professionnelles. Quelques FRAD ont également participé à cet événement.
@@ -1427,9 +1380,7 @@ Les personnels dirigeant, encadrant et animant les CLJ sont des policiers ou des
 Les CLJ poursuivent les objectifs suivants :
 
 - favoriser la mixité et la diversité sociale et culturelle pour aider à l’intégration,
-
 - contribuer à l’éducation, à l’insertion et à la structuration sociale des jeunes en difficultés,
-
 - développer les relations police/jeunes. Le respect de la règle y est développé au travers des exigences de la vie en groupe et des activités individuelles ou collectives. Les Centres de Loisirs des Jeunes sont ouverts à tous sans distinction de milieu ou d’origine sociale.
 
 À ce jour, on recense 21 CLJ permanents et 8 saisonniers actifs durant la période estivale. Au cours de la saison estivale 2014, 7 778 jeunes ont été inscrits dans ces structures et 9 opérations prévention été ont été mises en place au bénéfice de 4 674 jeunes.
@@ -1437,7 +1388,6 @@ Les CLJ poursuivent les objectifs suivants :
 Le dispositif Ville Vie Vacances développé en 2014 par la Préfecture de police a compté 3 000 jeunes inscrits dans les CLJ et centres parisiens :
 
 - pour Paris, 646 jeunes inscrits dans le cadre de 13 692 journées-jeunes - le CLJ des Hauts-de-Seine : + de 200 jeunes inscrits sur 4 400 journées-jeunes - le CLJ de Seine-Saint-Denis : + 600 jeunes inscrits sur 12 000 journées-jeunes - le CLJ du Val-de-Marne : 900 jeunes inscrits sur 4 189 journées-jeunes
-
 - Le Service civique Créé par la loi du 10 mars 2010, le service civique poursuit l’objectif de permettre à des jeunes de 18 à 25 ans de s’engager dans une démarche citoyenne et de donner de leur temps à la collectivité. Ces volontaires ont ainsi naturellement vocation à participer à l’action menée par les services de sécurité publique dans le champ de la prévention de la délinquance. Ce dispositif est mis en place depuis 2011 par la police et la gendarmerie nationales.
 
 Pour l’année 2014, on compte 131 contrats signés dont 38 en gendarmerie et 93 pour la police nationale.
@@ -1457,9 +1407,7 @@ Depuis juillet 2006, ce dispositif permet à des volontaires souhaitant exprimer
 Les missions des citoyens volontaires de la police nationale, au nombre de 533 fin 2014 s’articulent principalement autour des domaines suivants :
 
 - l’accueil du public et des victimes, - la participation à des opérations, ou les actions de sensibilisation à la sécurité routière, - la contribution aux actions de prévention en direction des mineurs, - l’entretien du lien police-population, - la médiation et la conciliation dans le cadre de conflits de voisinage ou de différends conjugaux en lien avec d’autres professionnels,
-
 - la participation aux actions de promotion de la police nationale, - la contribution à la formation des ADS et des cadets de la République pour des cours de remise à niveau, en lien avec les CDSF,
-
 - la réalisation d’actions de sensibilisation auprès de la population dans le cadre de la mise en place du dispositif de la participation citoyenne.
 
 ### 2.6.1.2.4 - Le dispositif de participation citoyenne
@@ -1468,7 +1416,7 @@ Le dispositif mis en place par la circulaire ministérielle du 22 juin 2011, a �
 
 Il s’agit ainsi :
 
--d’identifier les quartiers propices à la mise en place du dispositif, - de s’appuyer sur les élus locaux afin de promouvoir la participation citoyenne, - de désigner le ou les référents police chargés de l’animation du contact police-population dans les secteurs concernés et d’organiser le traitement des renseignements obtenus afin d’assurer les réponses policières adaptées aux demandes de sécurité, - de formaliser par une convention la mise en place du dispositif de la participation citoyenne. À ce jour, en zone police, 63 communes réparties sur 26 départements ont formalisé la mise en place du dispositif par la signature d’une convention et 11 communes ayant un projet de convention en cours ainsi qu’une dizaine de communes ayant un projet à l’étude.
+- d’identifier les quartiers propices à la mise en place du dispositif, - de s’appuyer sur les élus locaux afin de promouvoir la participation citoyenne, - de désigner le ou les référents police chargés de l’animation du contact police-population dans les secteurs concernés et d’organiser le traitement des renseignements obtenus afin d’assurer les réponses policières adaptées aux demandes de sécurité, - de formaliser par une convention la mise en place du dispositif de la participation citoyenne. À ce jour, en zone police, 63 communes réparties sur 26 départements ont formalisé la mise en place du dispositif par la signature d’une convention et 11 communes ayant un projet de convention en cours ainsi qu’une dizaine de communes ayant un projet à l’étude.
 
 Concernant la zone gendarmerie, ce sont plus de 1 400 communes qui ont développé le concept dans 69 départements (dans ce cadre, 1 175 protocoles ont déjà été signés).
 
@@ -1479,9 +1427,7 @@ Concernant la zone gendarmerie, ce sont plus de 1 400 communes qui ont développ
 L’opération « tranquillité seniors » (OTS) correspond à l’aspect opérationnel du plan d’action en faveur de la sécurité des personnes âgées, mis en œuvre à l’été 2010. Il consiste à organiser des actions de protection de proximité permettant notamment de :
 
 - renforcer la surveillance des territoires plus exposés aux cambriolages et aux agressions de personnes âgées,
-
 - bénéficier de mesures de protection particulières pouvant donner lieu à des contacts individualisés,
-
 - signaler les situations anormales d’isolement afin de prévenir tout acte délinquant ou l’aggravation des situations de fragilité.
 
 Sur la base d’un partenariat renforcé entre tous les acteurs locaux, les effectifs de police et de gendarmerie nationales développent les actions de proximité comme des campagnes d’information et de sensibilisation (presse locale, mise en circulation de dépliants, conseils de sécurité à leur intention tels que "garder le contact avec la vie de son quartier", avoir un téléphone "à portée de maison", séances d’information et de sensibilisation du public, prises de contact régulières avec ces personnes vulnérables…), et multiplient les patrouilles de surveillance dans les quartiers où demeurent les personnes âgées. Pour la police nationale, le dispositif des citoyens volontaires est impliqué dans ces actions de proximité.
@@ -1529,7 +1475,6 @@ Cette collaboration permet à l’intervention policière de ne plus être seule
 Afin d’intensifier la lutte contre les violences au sein de la cellule familiale touchant des publics particulièrement vulnérables (les femmes, les enfants et les personnes âgées), le dispositif des brigades et référents de protection de la famille a été créé et généralisé le 1er octobre 2009.
 
 - Au sein de la police nationale : Les agents affectés au sein de ces unités ont vocation à recueillir les plaintes des victimes de violences conjugales, et bénéficient de formations spécifiques relatives aux « Violences sur conjoint et ascendant et les violences sur mineurs » et ont aussi pour vocation d’initier et d’animer les actions de prévention et d’information liées à ce type de criminalité. Le rôle des brigades de protection de la famille est également de faire bénéficier les victimes du soutien nécessaire en les orientant vers une assistance adaptée à ce type de situations.
-
 - Au sein de la gendarmerie nationale : La Brigade de protection des familles (BPF) intervient en appui de l'action des Communautés de brigade (COB) et des Brigades territoriales autonomes (BTA), pour soutenir les enquêteurs, par son expertise dans le domaine des violences intrafamiliales (VIF) - conseil et formation des militaires des COB et des BTA ; renforcer les unités par le biais des référents VIF, lorsque des faits graves sont constatés ; développer le partenariat (constitution localement d’un véritable réseau opérationnel avec les différents partenaires et acteurs sociaux) ; accompagner les victimes et leurs proches (enfants témoins des faits...).
 
 Au 31 décembre 2014, on compte 71 brigades départementales de protection de la famille et 216 brigades locales de protection de la famille en zone police. En zone gendarmerie, chaque département compte une brigade de protection de la famille.
@@ -1569,7 +1514,6 @@ Le SG-CIPD s’est vu confier le pilotage de l’évaluation externe des ZSP. Ai
 Concernant le volet prévention de la délinquance, le prestataire retenu a mené :
 
 - une évaluation des conditions de mise en place et de gouvernance du volet prévention de la délinquance dans les ZSP mettant en évidence le caractère opérationnel de la cellule de coordination du partenariat, l’articulation avec la cellule de coordination opérationnelle des forces de sécurité intérieure et l’articulation et la coordination avec les instances de prévention de la délinquance (CLSPD, GLTD…), et le cas échéant, les instances de pilotage des CUCS (contrats urbains de cohésion sociale) et avec toute autre instance partenariale.
-
 - une évaluation qualitative et quantitative d’un échantillon d’actions de prévention conduites dans les 10 ZSP sélectionnées. L’évaluation a eu pour but d’apprécier la pertinence des actions choisies et leurs effets auprès, notamment, de leurs bénéficiaires, au regard des caractéristiques particulières de la délinquance et de la récidive dans les ZSP concernées.
 
 Le prestataire est parallèlement chargé d’élaborer un outil de suivi et d’évaluation local des ZSP qui permettra d’apprécier l’impact des actions mises en œuvre. Cet outil suppose un travail d’élaboration poussé afin de pouvoir s’adapter aux différentes ZSP. Son usage aura vocation à être généralisé à l’ensemble des ZSP. Après avoir présenté plusieurs options, le cabinet Pluricité doit présenter un outil d'évaluation locale.
@@ -1597,15 +1541,12 @@ Ce point d’appui a développé une expertise en matière de prévention situat
 Pour assurer sa fonction de centre de ressources, le Point d’appui national assure également chaque année la réalisation d’un certain nombre d’études :
 
 - a créé et gère un site internet qu’il alimente régulièrement par de nouvelles études ou publications,
-
 - a répondu aux demandes des DDT et assure gracieusement des interventions auprès de nombreux acteurs (ateliers séminaires colloques, ateliers : environ une quinzaine de journées par an),
-
 - a participé au programme de recherche européen COST qui comprend une action intitulée « Crime Prevention through Urban Design and Planning ». Cette action a pour objectif de rassembler et structurer un savoir sur la partie de la prévention situationnelle qui concerne l’aménagement urbain. Ce programme de 4 ans a commencé en 2013 et se finira en décembre 2016 (à raison d’une douzaine de réunions par an) avec pas mal de réalisations du point d’appui national au travers de sa participation à l’un des groupes de travail : contribution aux études de quartiers dans différentes villes : Barcelone, Amsterdam, Lödz, Budapest, contribution à la doctrine du futur rapport technique, bilan de la vidéo surveillance, bilan de la mise en œuvre du rapport technique produit par la précédente cession (AFNOR), bibliographie française,
 
 <!-- p. 74 -->
 
 - a préparé un séminaire de 2 jours COST-FFSU-Ministère pour l'automne 2015 à Lyon, en collaboration avec la Ville de Lyon et le Ministère de l'Intérieur,
-
 - a participé à l’atelier recherche du centre de recherche de l’école des officiers de la gendarmerie nationale.
 
 Le Point d’appui national assure également chaque année la réalisation d’un certain nombre d’études :
@@ -1705,13 +1646,9 @@ En 2014, la direction des sports a déployé, vers les services de l’État et 
 L’année 2014 a permis les avancées suivantes :
 
 - la réactualisation du guide juridique relatif à la prévention et la lutte contre les incivilités, les violences et les discriminations dans le sport. Piloté par le ministère chargé des sports, l’élaboration de ce guide a associé plus d’une quinzaine de structures (dont plusieurs ministères) ou personnalités qualifiées. La réactualisation a été achevée à l’automne 2014 pour une diffusion en février 2015. L’objectif de cette nouvelle version est double : - fournir à l’ensemble des acteurs du sport une information juridique claire, accessible et précise sur les comportements contraires aux valeurs du sport (définition et conséquences juridiques). Il s’agit aussi de sensibiliser chaque acteur sportif sur les conséquences juridiques de leurs éventuels comportements déviants ; - élargir la diffusion de l’outil vers les acteurs sportifs locaux.
-
 - la diffusion en mars 2014 d’un guide d’accompagnement pour la mise en place sur les territoires ou les fédérations d’outils d’observation et de recensement des comportements contraires aux valeurs du sport. Cet outil s’inscrit dans la continuité du projet pour le ministère et les acteurs du sport de disposer à terme d’un observatoire sur les comportements contraires aux valeurs du sport (afin de bénéficier de données fiables et objectives et ainsi de mieux cibler les actions de prévention).
-
 - la diffusion en octobre 2014 de deux guides méthodologiques destinés aux organismes de formation préparant aux diplômes du sport et de l’animation. Pilotés par le Pôle Ressources National « Sport, Éducation, Mixités, Citoyenneté », structure d’expertise placée sous la tutelle du ministère, ces guides s’inscrivent dans le cadre de travaux interministériels sur ces problématiques. Ces outils participent également à la volonté du ministère de sensibiliser les éducateurs sportifs et les animateurs déjà en fonction pour leur permettre de mieux répondre aux questionnements auxquels ils pourraient être confrontés :
-
--le premier guide concerne les comportements à caractère sexiste : « Métiers du sport et de l’animation : prévenir les conduites sexistes ». Cet outil présente différents éléments : définitions, aspects historiques, sociologiques et juridiques... Il propose ensuite des mises en situation concrètes, - le deuxième guide concerne les comportements racistes : « Prévention du racisme et de l’antisémitisme dans les formations aux métiers du sport et de l’animation ». Il s’inscrit dans la même logique.
-
+- le premier guide concerne les comportements à caractère sexiste : « Métiers du sport et de l’animation : prévenir les conduites sexistes ». Cet outil présente différents éléments : définitions, aspects historiques, sociologiques et juridiques... Il propose ensuite des mises en situation concrètes, - le deuxième guide concerne les comportements racistes : « Prévention du racisme et de l’antisémitisme dans les formations aux métiers du sport et de l’animation ». Il s’inscrit dans la même logique.
 - la diffusion en juin 2014 du troisième kit pédagogique de sensibilisation et de formation : « vers un sport sans violence ». Ce kit (composé d’un DVD et d’un guide d’accompagnement) a été piloté par le Pôle Ressources National « Sport, Éducation, Mixités, Citoyenneté » et traite de la problématique des incivilités et violences dans le sport (tricherie, impact des réseaux sociaux). Il complète celui de 2010 « Respect l’arbitre » et celui de 2012 « Différents mais tous pareils dans le sport » axé sur la lutte contre le racisme, l’homophobie et le sexisme dans le sport.
 
 <!-- p. 80 -->
@@ -1810,7 +1747,7 @@ La troisième priorité est le programme d’actions pour améliorer la tranquil
 
 Le FIPD a été doté en 2014 d’une enveloppe de 54,6 M € répartie comme suit :
 
--35,6 M € pour les actions de prévention sociale ; - 19 M € pour la vidéoprotection.
+- 35,6 M € pour les actions de prévention sociale ; - 19 M € pour la vidéoprotection.
 
 Comme en 2013, les départements dans lesquels il y a des zones de sécurité prioritaires ont perçu un abondement pour chacune des zones qui a été déterminé en fonction de leur population, pondérée par des caractéristiques en termes de délinquance.
 
@@ -1834,7 +1771,7 @@ Par rapport à 2013, la mobilisation du FIPD sur cette priorité augmente légè
 
 Ce programme à l’intention des jeunes se décline lui-même en plusieurs champs d’intervention :
 
--La prévention de la délinquance des jeunes
+- La prévention de la délinquance des jeunes
 
 Cet item regroupe principalement des actions de responsabilisation des parents, des actions en milieu scolaire (prévention des violences, lutte contre le décrochage scolaire, médiation scolaire), les actions de promotion de la citoyenneté et les autres actions de prévention en faveur des mineurs.
 
@@ -1846,11 +1783,11 @@ Il ressort en outre des programmations départementales que si certaines actions
 
 2014 marque véritablement la mise en œuvre des orientations inscrites dans la stratégie nationale de prévention de la délinquance 2013-2017 avec la recherche d’une approche individualisée (actions individuelles de remobilisation et d’insertion professionnelle, actions de lutte contre le décrochage scolaire, chantiers éducatifs, etc.).
 
--Les actions de prévention de la radicalisation La circulaire du 29 avril 2014 du ministre de l’intérieur sur la prévention de la radicalisation et l’accompagnement des familles demandait aux préfets de mettre en place une cellule de suivi et des actions d’accompagnement et de prévention à destination des jeunes concernés.
+- Les actions de prévention de la radicalisation La circulaire du 29 avril 2014 du ministre de l’intérieur sur la prévention de la radicalisation et l’accompagnement des familles demandait aux préfets de mettre en place une cellule de suivi et des actions d’accompagnement et de prévention à destination des jeunes concernés.
 
 Même si la circulaire d’orientation des crédits du FIPD du 28 janvier 2014 ne mentionnait pas le financement d’actions de prévention de la radicalisation, une quinzaine d’actions ont été financées en 2014 au niveau national et au niveau déconcentré pour un montant de 498 700 euros soit 1,4% de l’emploi des crédits du fonds (hors vidéoprotection).
 
--Les actions de prévention et de lutte contre la récidive
+- Les actions de prévention et de lutte contre la récidive
 
 En 2014, 4,7 M € ont été consacrés par le FIPD au financement de 601 actions de prévention de la récidive ce qui représente 13,4 % de l’emploi des crédits du fonds (hors vidéoprotection).
 
@@ -1866,7 +1803,7 @@ L’implication du Ministère de la justice (Parquet, Protection Judiciaire de l
 
 <!-- p. 86 -->
 
--Les actions de médiation visant à la tranquillité publique
+- Les actions de médiation visant à la tranquillité publique
 
 Le financement des actions de médiation visant à la tranquillité publique s’élève en 2014 à 4,7 M € soit 13,2 % de l’emploi des crédits du fonds (hors vidéoprotection), ce qui correspond principalement à des postes de médiateurs et correspondants de nuit ayant pour mission de prévenir les conflits dans les espaces publics, les espaces résidentiels, dans les transports. Sont également intégrées dans cette catégorie les actions visant à favoriser le dialogue entre la police et la population qui restent assez peu financées par le FIPD en 2014.
 
@@ -1888,7 +1825,7 @@ Cette hausse peut s’expliquer par la volonté de maintenir et d’augmenter le
 
 Ce soutien a bénéficié à différents types d’actions :
 
--Actions d’aide aux victimes
+- Actions d’aide aux victimes
 
 Elles ont bénéficié de plus de 3,6 M € des crédits du FIPD en 2014 soit 10,1 % du fonds. Les crédits dédiés à ces actions en 2014 ont légèrement augmenté (3,5 M € en 2013).
 
@@ -1896,11 +1833,11 @@ Ces actions d’aide aux victimes correspondent principalement aux permanences d
 
 <!-- p. 87 -->
 
--Intervenants sociaux en commissariat et en gendarmerie
+- Intervenants sociaux en commissariat et en gendarmerie
 
 Le développement des postes d’intervenants sociaux en commissariat et en gendarmerie constitue une priorité. La convention entre le Ministère de l’intérieur et le Ministère chargé de la ville du 27 septembre 2013 prévoyait d’ailleurs de doubler le nombre d’intervenants sociaux d’ici 2015. En 2014, le financement de ces postes s’élève à hauteur de 4,2 M € sur le FIPD soit 11,9 % du fonds, en très forte augmentation par rapport à 2013 (3 M €).
 
--Prévention et lutte contre les violences intrafamiliales et faites aux femmes
+- Prévention et lutte contre les violences intrafamiliales et faites aux femmes
 
 Ce champ d’intervention a bénéficié de plus de 5,2 M € de crédits du FIPD pour l’année 2014 soit 14,7 % du fonds (hors vidéo). Le montant des financements a augmenté par rapport à 2013 sur cette thématique de 13,5 % (4,5 M €).
 
@@ -1938,13 +1875,22 @@ Le nombre de projets En 2014, il a été constaté un nombre de projets en baiss
 
 La répartition des subventions Le nombre de projets et de caméras est en hausse pour un budget quasiment équivalent : Les crédits disponibles supérieurs de 2,77 % par rapport à 2013 ont permis d’aider :
 
--460 projets (contre 359 en 2013 - soit 28 % de projets en plus en 2014) - 5 557 nouvelles caméras (contre 3 809 en 2013 – soit 45 % de plus en 2014) - 181 caméras en renouvellement (218 en 2013) - 38 déports vers les services de police ou de gendarmerie (35 en 2013) - 41 études préalables à l’installation d’un dispositif (51 en 2013) - 39 centres de supervision urbains ou salles de visionnage aléatoire (31 en 2013 - soit 25 % de plus en 2014) En 2014, le FIPD a soutenu une majorité de projets de voie publique et une proportion plus importante de projets en zone de gendarmerie mais plus de caméras en zone de police :
+- 460 projets (contre 359 en 2013 - soit 28 % de projets en plus en 2014)
+- 5 557 nouvelles caméras (contre 3 809 en 2013 – soit 45 % de plus en 2014)
+- 181 caméras en renouvellement (218 en 2013)
+- 38 déports vers les services de police ou de gendarmerie (35 en 2013)
+- 41 études préalables à l’installation d’un dispositif (51 en 2013)
+- 39 centres de supervision urbains ou salles de visionnage aléatoire (31 en 2013 - soit 25 % de plus en 2014) En 2014, le FIPD a soutenu une majorité de projets de voie publique et une proportion plus importante de projets en zone de gendarmerie mais plus de caméras en zone de police :
 
 #### Les projets :
 
--437 ont concerné des projets portés par des collectivités (315 en 2013) dont 37 en ZSP (54 en 2013), 21 de ces projets étaient portés par des EPCI - 18 projets étaient portés par des bailleurs sociaux pour des résidences en ZSP - 2 projets ont concerné des établissements scolaires - 2 projets ont été portés par des centres hospitaliers (hôpital Louis Pasteur à Dôle et hôpital Delafontaine à Saint-Denis 93) - 1 projet a concerné un organisme de transport (il s’agit précisément d’un déport des images de l’aéroport de Lyon vers le CIC de LYON) - 204 intéressent la zone de police (186 en 2013) et 256 intéressent la zone de gendarmerie (173 en 2013) - 62 % des projets sont des extensions de dispositifs existants (ce pourcentage était de 48 % après un pic de 65 % en 2012) - 38 % des projets concernant des collectivités sont des projets pour des communes qui n’étaient pas équipées. On compte 28 nouvelles communes en zone de police et 138 en zone de gendarmerie. Les caméras :
-
--les 5 557 caméras nouvelles financées se répartissent en 4 262 caméras de voie publique (installées par des collectivités ou des EPCI, les 1 295 autres caméras financées correspondent à des implantations au sein de sites ouverts au public à la charge des collectivités en ZSP, à des caméras dans des résidences sociales en ZSP ou dans les établissements scolaires ou centres hospitaliers. - ces caméras sont plus nombreuses en zone de police qui en compte 3 101 (2 415 en 2013), soit 55,6 % des caméras financées, pour 2 456 en zone de gendarmerie (1 384 en 2013). - 53 de ces nouvelles caméras sont des caméras mobiles, en hausse très significative par rapport à 2013 où il en avait été financé 11. Les projets de moins de 20 000 €
+- 437 ont concerné des projets portés par des collectivités (315 en 2013) dont 37 en ZSP (54 en 2013), 21 de ces projets étaient portés par des EPCI
+- 18 projets étaient portés par des bailleurs sociaux pour des résidences en ZSP
+- 2 projets ont concerné des établissements scolaires
+- 2 projets ont été portés par des centres hospitaliers (hôpital Louis Pasteur à Dôle et hôpital Delafontaine à Saint-Denis 93)
+- 1 projet a concerné un organisme de transport (il s’agit précisément d’un déport des images de l’aéroport de Lyon vers le CIC de LYON)
+- 204 intéressent la zone de police (186 en 2013) et 256 intéressent la zone de gendarmerie (173 en 2013) - 62 % des projets sont des extensions de dispositifs existants (ce pourcentage était de 48 % après un pic de 65 % en 2012) - 38 % des projets concernant des collectivités sont des projets pour des communes qui n’étaient pas équipées. On compte 28 nouvelles communes en zone de police et 138 en zone de gendarmerie. Les caméras :
+- les 5 557 caméras nouvelles financées se répartissent en 4 262 caméras de voie publique (installées par des collectivités ou des EPCI, les 1 295 autres caméras financées correspondent à des implantations au sein de sites ouverts au public à la charge des collectivités en ZSP, à des caméras dans des résidences sociales en ZSP ou dans les établissements scolaires ou centres hospitaliers. - ces caméras sont plus nombreuses en zone de police qui en compte 3 101 (2 415 en 2013), soit 55,6 % des caméras financées, pour 2 456 en zone de gendarmerie (1 384 en 2013). - 53 de ces nouvelles caméras sont des caméras mobiles, en hausse très significative par rapport à 2013 où il en avait été financé 11. Les projets de moins de 20 000 €
 
 <!-- p. 90 -->
 
@@ -1954,11 +1900,9 @@ Finalement seuls 45 projets ont pu être identifiés pour un montant global de s
 
 Cette augmentation des projets et de caméras financées dans un contexte de quasi équivalence budgétaire trouve son explication dans plusieurs facteurs :
 
--La baisse du seuil d’intervention à 15 000 € par caméra qui a permis de limiter les aides aux projets coûteux au profit d’autres projets mais a également entrainé les porteurs de projets à négocier avec leurs prestataires afin de rester dans une fourchette de coût, à leur charge, acceptable.
-
--La forte proportion de projets en zone de gendarmerie (55,6 % des projets) où le coût moyen des installations est plus faible d’une part, en raison du type de réseau de transmission choisi au regard du contexte environnemental et d’autre part, parce qu’ils sont souvent des dispositifs exploités a posteriori sans visionnage direct et permanent par des opérateurs dédiés, faisant que généralement ces projets sont globalement réduits à la simple installation des caméras avec stockeur. Cette proportion a permis d’aider plus de projets d’un coût global modeste.
-
--Une baisse du coût moyen d’installation à la caméra tant en zone de police où il ressort à 10 945 € (13 810 € en 2013) que de gendarmerie (ZGN) où il s’est élevé à 7 104 € (8 646 € en 2013). Cette baisse du coût moyen peut trouver également son explication dans l’abaissement du seuil d’intervention évoqué supra. Plus de caméras en zone de police mais la confirmation d’une accélération d’un développement en zone rurale démontrant une adhésion au dispositif :
+- La baisse du seuil d’intervention à 15 000 € par caméra qui a permis de limiter les aides aux projets coûteux au profit d’autres projets mais a également entrainé les porteurs de projets à négocier avec leurs prestataires afin de rester dans une fourchette de coût, à leur charge, acceptable.
+- La forte proportion de projets en zone de gendarmerie (55,6 % des projets) où le coût moyen des installations est plus faible d’une part, en raison du type de réseau de transmission choisi au regard du contexte environnemental et d’autre part, parce qu’ils sont souvent des dispositifs exploités a posteriori sans visionnage direct et permanent par des opérateurs dédiés, faisant que généralement ces projets sont globalement réduits à la simple installation des caméras avec stockeur. Cette proportion a permis d’aider plus de projets d’un coût global modeste.
+- Une baisse du coût moyen d’installation à la caméra tant en zone de police où il ressort à 10 945 € (13 810 € en 2013) que de gendarmerie (ZGN) où il s’est élevé à 7 104 € (8 646 € en 2013). Cette baisse du coût moyen peut trouver également son explication dans l’abaissement du seuil d’intervention évoqué supra. Plus de caméras en zone de police mais la confirmation d’une accélération d’un développement en zone rurale démontrant une adhésion au dispositif :
 
 Si la zone police se voit doter de 3 101 nouvelles caméras, soit 55 % des caméras financées, c’est en zone de gendarmerie que le nombre de nouvelles communes équipées est le plus fort avec 138 nouvelles communes (soit 83 % des nouvelles communes équipées) contre 8 nouvelles communes en zone de police.
 
@@ -1969,13 +1913,9 @@ Ce phénomène, qui se confirme depuis 2012 s’explique aisément par le fait q
 La confirmation d’une implantation géographique généralisée : En termes de population (ne sont pas inclus ci-dessous les projets des groupements de communes) les 416 projets présentés par des communes se répartissent comme suit :
 
 - 11 projets étaient portés par des communes de plus de 100 000 habitants
-
 - 156 projets étaient portés par des communes de 10 001 à 99 999 habitants
-
 - 74 projets étaient portés par des communes de 5 001 à 10 000 habitants
-
 - 129 projets étaient portés par des communes de 1 001 à 5 000 habitants
-
 - 45 projets étaient portés par des communes de moins de 1 000 habitants (dont 16 projets intéressent des communes de moins de 200 habitants). Certains départements plus offensifs que d’autres : Il apparaît que plus de 53 % des projets financés ont été portés par 17 départements (dont 4 départements d’Île-de-France), les Alpes-Maritimes (10 projets), les Bouches-du-Rhône (13 projets), l’Eure (11 projets), le Gard (15 projets), l’Hérault (20 projets), la Moselle (15 projets), le Nord (18 projets), l’Oise (26 projets), le Pas-de-Calais (13 projets), le Rhône (11 projets), la Seine-et-Marne (15 projets), les Yvelines (13 projets), le Var (10 projets), le Vaucluse (13 projets), l’Essonne (16 projets), la Seine-Saint-Denis (16 projets) et le Val-de-Marne (12 projets).
 
 Avec seulement 13 projets, le département des Bouches-du-Rhône a été le plus doté avec une dotation totale de 2 751 371 € qui s’explique par le financement du projet d’extension de son dispositif porté par la commune de Marseille (1 801 786 M € pour 170 caméras en début d’année).
@@ -2040,11 +1980,11 @@ Le programme de formation (cf. annexe ci-jointe), qui a d’ailleurs été déli
 
 <!-- p. 94 -->
 
--Sciences Po Paris aborde les enjeux géopolitiques et sociologiques de l’Islam contemporain en particulier de l’histoire et de la géopolitique du djihad avec ses incidences en France.
+- Sciences Po Paris aborde les enjeux géopolitiques et sociologiques de l’Islam contemporain en particulier de l’histoire et de la géopolitique du djihad avec ses incidences en France.
 
  Le monde associatif :
 
--le Centre de prévention des dérives sectaires traite le processus de radicalisation. Le module proposé permet ainsi d’identifier et de comprendre les mécanismes qui amènent un jeune à basculer dans la radicalité et d’outiller les acteurs pour qu’ils puissent donner des conseils aux familles pour maintenir la communication avec le jeune en risque de radicalisation ou déjà radicalisé. - La Convention nationale des associations de protection de l’enfance (CNAPE) dont l’intervention permet de bien identifier le traitement des mineurs en danger.
+- le Centre de prévention des dérives sectaires traite le processus de radicalisation. Le module proposé permet ainsi d’identifier et de comprendre les mécanismes qui amènent un jeune à basculer dans la radicalité et d’outiller les acteurs pour qu’ils puissent donner des conseils aux familles pour maintenir la communication avec le jeune en risque de radicalisation ou déjà radicalisé. - La Convention nationale des associations de protection de l’enfance (CNAPE) dont l’intervention permet de bien identifier le traitement des mineurs en danger.
 
 ## 4-3 – L’appui aux Préfectures
 
@@ -2088,9 +2028,7 @@ SOMMAIRE DES ANNEXES Annexe I – Charte déontologique type pour l’échange d
 
 ### ANNEXE 1
 
-# Chantier national Le développement du partenariat dans le champ de la prévention de la
-
-# délinquance et l’échange d’informations
+# Chantier national Le développement du partenariat dans le champ de la prévention de la délinquance et l’échange d’informations
 
 ### Charte déontologique type pour l’échange d’informations dans le cadre des
 
@@ -2188,11 +2126,7 @@ Les échanges d’information sont réalisés dans le respect du droit existant,
 
 # ANNEXE 2 Conseil Supérieur du Travail Social
 
-### Avis sur l'échange d'informations et le partenariat
-
-### dans le cadre de la prévention de la délinquance
-
-### adopté en séance plénière du 17.07.2014
+### Avis sur l'échange d'informations et le partenariat dans le cadre de la prévention de la délinquance adopté en séance plénière du 17.07.2014
 
 ### Les questions posées au CSTS sur la mise en œuvre de la stratégie de prévention de la délinquance
 
@@ -2272,9 +2206,7 @@ sa gestion ;  Comment des institutions indépendantes du maire accepteront-elles
 
 conduisent à réordonnancer les missions de leurs agents afin qu'ils participent à ses travaux et accompagnent des « parcours » de jeunes en risque de délinquance ? 19
 
-### 2c/ La stratégie fait place à la prévention spécialisée mais la mise en œuvre,
-
-### peu encadrée, présente des risques
+### 2c/ La stratégie fait place à la prévention spécialisée mais la mise en œuvre, peu encadrée, présente des risques
 
  Parmi les différents acteurs de la stratégie nationale, le guide méthodologique a
 
@@ -2398,51 +2330,48 @@ Annexes : Lettre du Secrétaire général du CIPD, Charte-déontologique-type, G
 
 <!-- p. 136 -->
 
+ANNEXE 1
+
 <!-- tableau id=p136-t057 pages=136 -->
-| ANNEXE 1 | ANNEXE 1 | ANNEXE 1 |
-| --- | --- | --- |
-| Nomenclature du FIPD pour 2014-2017 |  |  |
-|  |  | Rubriques FIPD |
-|  | 1 | Programme d'actions à l'intention des jeunes exposés à |
-|  |  | la délinquance |
-|  | 1.1 | chantiers éducatifs |
-|  | 1.2 | actions de promotion de la citoyenneté |
-|  | 1.3 | actions en milieu scolaire et en direction des décrocheurs |
-|  | 1.4 | actions de responsabilisation des parents |
-|  | 1.5 | dialogue police-population |
-|  | 1.6 | médiation visant à la tranquillité publique |
-|  | 1.7 | postes de référents de parcours |
-|  | 1.8 | alternatives aux poursuites et à l'incarcération |
-|  | 1.9 | préparation et accompagnement des sorties de prison (dont points d'accès au droit en milieu pénitentiaire) |
-|  | 2 | Programme d'actions pour améliorer la prévention des |
-|  |  | violences faites aux femmes, des violences intrafamililales, et l'aide aux victimes |
-|  | 2.1 | intervenants sociaux en commissariat et en gendarmerie |
-|  | 2.2 | permanences d'aide aux victimes en commissariat et en gendarmerie |
-|  | 2.3 | actions d'aide aux victimes |
-|  | 2.4 | référents pour les femmes victimes de violences au sein du couple |
-|  | 2.5 | prévention et lutte contre les violences intrafamililales (dont téléphone grand danger) |
-|  | 2.6 | prévention et lutte contre les violences faites aux femmes (hors cadre intrafamilial) |
-|  | 2.7 | actions en direction des auteurs |
-|  | 3 | Programme d'actions pour améliorer la tranquillité |
-|  |  | publique |
-|  | 3.1 | études et diagnostics de sécurité |
-|  | 3.2 | aménagements de sécurité |
-|  | 3.3 | vidéoprotection : aide à l'installation ou à l'extension |
-|  | 3.4 | vidéoprotection : étude préalable |
-|  | 3.5 | vidéoprotection : raccordement |
-|  | 4 | Soutien et ingénierie de projets |
-|  | 4.1 | postes de coordonnateurs CLSPD |
-|  | 4.2 | soutien aux diagnostics, à l'évaluation et à l'animation |
-|  | 5 | Autres actions de prévention de la délinquance |
+- **Titre** : Nomenclature du FIPD pour 2014-2017
+
+| N° | Rubriques FIPD |
+| --- | --- |
+| 1 | Programme d'actions à l'intention des jeunes exposés à la délinquance |
+| 1.1 | chantiers éducatifs |
+| 1.2 | actions de promotion de la citoyenneté |
+| 1.3 | actions en milieu scolaire et en direction des décrocheurs |
+| 1.4 | actions de responsabilisation des parents |
+| 1.5 | dialogue police-population |
+| 1.6 | médiation visant à la tranquillité publique |
+| 1.7 | postes de référents de parcours |
+| 1.8 | alternatives aux poursuites et à l'incarcération |
+| 1.9 | préparation et accompagnement des sorties de prison (dont points d'accès au droit en milieu pénitentiaire) |
+| 2 | Programme d'actions pour améliorer la prévention des violences faites aux femmes, des violences intrafamililales, et l'aide aux victimes |
+| 2.1 | intervenants sociaux en commissariat et en gendarmerie |
+| 2.2 | permanences d'aide aux victimes en commissariat et en gendarmerie |
+| 2.3 | actions d'aide aux victimes |
+| 2.4 | référents pour les femmes victimes de violences au sein du couple |
+| 2.5 | prévention et lutte contre les violences intrafamililales (dont téléphone grand danger) |
+| 2.6 | prévention et lutte contre les violences faites aux femmes (hors cadre intrafamilial) |
+| 2.7 | actions en direction des auteurs |
+| 3 | Programme d'actions pour améliorer la tranquillité publique |
+| 3.1 | études et diagnostics de sécurité |
+| 3.2 | aménagements de sécurité |
+| 3.3 | vidéoprotection : aide à l'installation ou à l'extension |
+| 3.4 | vidéoprotection : étude préalable |
+| 3.5 | vidéoprotection : raccordement |
+| 4 | Soutien et ingénierie de projets |
+| 4.1 | postes de coordonnateurs CLSPD |
+| 4.2 | soutien aux diagnostics, à l'évaluation et à l'animation |
+| 5 | Autres actions de prévention de la délinquance |
 <!-- /tableau -->
 
 <!-- p. 137 -->
 
 ANNEXE 2 :
 
-### FICHE TECHNIQUE SUR L’EMPLOI DES CRÉDITS FIPD
-
-### (HORS VIDÉOPROTECTION) POUR 2014
+### FICHE TECHNIQUE SUR L’EMPLOI DES CRÉDITS FIPD (HORS VIDÉOPROTECTION) POUR 2014
 
 ### 1 – les porteurs de projets :
 
@@ -2476,11 +2405,7 @@ ANNEXE 3 :
 
 ### - Tout projet présentant individuellement un coût estimatif à minima de 20 000 €.
 
-### - Tous les projets, quels que soient leurs montants, dés lors qu’ils s’inscrivent dans le cadre d’une
-
-### intercommunalité. - Les projets, présentant un cout individuel inférieur à 20 000 €, dés lors qu’ils répondent à une
-
-### approche regroupant un ensemble de communes correspondant à un bassin de délinquance et à un maillage territorial rationnel. L’ensemble des projets identifiés dans cette logique devront être présentés concomitamment.
+### - Tous les projets, quels que soient leurs montants, dés lors qu’ils s’inscrivent dans le cadre d’une intercommunalité. - Les projets, présentant un cout individuel inférieur à 20 000 €, dés lors qu’ils répondent à une approche regroupant un ensemble de communes correspondant à un bassin de délinquance et à un maillage territorial rationnel. L’ensemble des projets identifiés dans cette logique devront être présentés concomitamment.
 
 Les préfets pourront décider d’instruire localement tout projet d’un coût inférieur à 20 000 € dés lors qu’il répond aux conditions d’éligibilité fixées par la présente circulaire. Les subventions décidées dans ce cadre seront financées sur l’enveloppe déléguée annuellement. Une information, aux fins de recensement, devra être adressée à la MDVP pour toute décision de ce type.
 
@@ -2492,23 +2417,17 @@ Les porteurs de projets concernés - les collectivités territoriales et les ét
 
 Les investissements éligibles Vous veillerez à ce que les implantations envisagées par les maîtres d’ouvrage s’intègrent dans un ensemble d’actions visant la lutte contre la délinquance et répondant à cet objectif clairement identifiable, par référence aux usages permis par la loi (en particulier la protection des lieux exposés à des risques d’agression, de vol ou de trafic de stupéfiants), validés par les responsables locaux de la sécurité publique (police ou gendarmerie) au cours de l’instruction. Sous ces réserves, les opérations suivantes sont éligibles au fonds :
 
--les études préalables - les projets d’installation de caméras sur la voie publique (création ou extension)
+- les études préalables - les projets d’installation de caméras sur la voie publique (création ou extension)
 
 <!-- p. 139 -->
 
--les remplacements ou aménagements et améliorations des systèmes de voie publique existants
-
--les projets visant à sécuriser certains équipements à la charge des collectivités locales ou des EPCI ouverts au public , précisément les centres culturels ou sportifs, terrains de sports municipaux, parkings non concédés et gratuits, à condition qu’ils s’agisse de sites situés dans une zone de sécurité prioritaire (ZSP) et que cette protection s’inscrive dans le cadre d’un projet dont l’objet principal est la sécurisation des abords du site
-
--les projets visant à sécuriser les établissements scolaires à la charge des communes pour les caméras extérieures et sous réserve d’un diagnostic de sécurité partagé préconisant cet équipement
-
--les projets d’équipement des EPLE pour lesquels un diagnostic de sécurité partagé préconise l’équipement en vidéoprotection
-
--les projets de création ou d’extension de centres de supervision urbains (CSU)
-
--les raccordements des centres de supervision aux services de police ou de gendarmerie territorialement compétents dés lors qu’ils concourent à la facilitation des opérations de police
-
--les projets relatifs à la sécurisation des parties communes des immeubles (halls, entrées, voies, parkings collectifs) portés par les bailleurs sociaux et les syndics de copropriété relatifs exclusivement à des logements situés en zones de sécurité prioritaire. Les taux de subvention
+- les remplacements ou aménagements et améliorations des systèmes de voie publique existants
+- les projets visant à sécuriser certains équipements à la charge des collectivités locales ou des EPCI ouverts au public , précisément les centres culturels ou sportifs, terrains de sports municipaux, parkings non concédés et gratuits, à condition qu’ils s’agisse de sites situés dans une zone de sécurité prioritaire (ZSP) et que cette protection s’inscrive dans le cadre d’un projet dont l’objet principal est la sécurisation des abords du site
+- les projets visant à sécuriser les établissements scolaires à la charge des communes pour les caméras extérieures et sous réserve d’un diagnostic de sécurité partagé préconisant cet équipement
+- les projets d’équipement des EPLE pour lesquels un diagnostic de sécurité partagé préconise l’équipement en vidéoprotection
+- les projets de création ou d’extension de centres de supervision urbains (CSU)
+- les raccordements des centres de supervision aux services de police ou de gendarmerie territorialement compétents dés lors qu’ils concourent à la facilitation des opérations de police
+- les projets relatifs à la sécurisation des parties communes des immeubles (halls, entrées, voies, parkings collectifs) portés par les bailleurs sociaux et les syndics de copropriété relatifs exclusivement à des logements situés en zones de sécurité prioritaire. Les taux de subvention
 
 Les taux de subvention accordés seront calculés au cas par cas, dans le cadre d’une fourchette de 20 à 40 %, au regard du caractère prioritaire du projet et de la capacité financière du porteur du projet après avis des directions générales de la police, de la gendarmerie ainsi que de la préfecture de police pour les zones qui les concernent.
 
@@ -2542,18 +2461,17 @@ Les modalités d’exécution financière des projets de vidéoprotection aidés
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : Évolution de l'emploi du FIPD entre 2013 et 2014
 
-|  | Rubriques FIPD | Rubriques FIPD | 2013 › Montants 2013 * | 2013 › % montant 2013 | Montants 2014 * | 2014 › Montants 2014 * | 2014 | 2014 › % montant › 2014 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Programme 1 | Prévention de la délinquance des jeunes |  | 11,6 | 21% | 10,9 |  | 19,7% |  |
-| › | Prévention de la récidive |  | 4,6 | 8% | 4,7 |  | 8,5% |  |
-| › | Médiation visant à la tranquillité publique |  | 4,5 | 8% | 4,7 |  | 8,5% |  |
-| › Programme 2 | Aide aux victimes, lutte contre les violences intrafamiliales et faites aux femmes |  | 11,1 | 20% |  | 13,0 |  | 23,5% |
-| › Programme 3 | Prévention situationnelle (hors vidéoprotection) |  | 0,1 | 0% | 0,8 |  | 1,4% |  |
-| › | Vidéoprotection (hors reports raccordements) |  | 20,2 | 37% | 19,9 |  | 36,0% |  |
-|  | Soutien et ingénierie de projets |  | 1,1 | 2% |  | 0,9 |  | 1,6% |
-|  |  |  | 1,8 | 3% | 0,4 |  | 0,7% |  |
-|  |  | Autres actions de prévention de la délinquance |  |  |  |  |  |  |
-|  | TOTAL |  | 55,00 | 100% |  | 55,3 |  | 100% |
+| Programme | Rubriques FIPD | 2013 › Montants 2013 * | 2013 › % montant 2013 | 2014 › Montants 2014 * | 2014 › % montant 2014 |
+| --- | --- | --- | --- | --- | --- |
+| Programme 1 | Prévention de la délinquance des jeunes | 11,6 | 21% | 10,9 | 19,7% |
+| Programme 1 | Prévention de la récidive | 4,6 | 8% | 4,7 | 8,5% |
+| Programme 1 | Médiation visant à la tranquillité publique | 4,5 | 8% | 4,7 | 8,5% |
+| Programme 2 | Aide aux victimes, lutte contre les violences intrafamiliales et faites aux femmes | 11,1 | 20% | 13,0 | 23,5% |
+| Programme 3 | Prévention situationnelle (hors vidéoprotection) | 0,1 | 0% | 0,8 | 1,4% |
+| Programme 3 | Vidéoprotection (hors reports raccordements) | 20,2 | 37% | 19,9 | 36,0% |
+|  | Soutien et ingénierie de projets | 1,1 | 2% | 0,9 | 1,6% |
+|  | Autres actions de prévention de la délinquance | 1,8 | 3% | 0,4 | 0,7% |
+|  | TOTAL | 55,00 | 100% | 55,3 | 100% |
 
 - **Note** : * montants engagés en millions d'euros
 <!-- /tableau -->
@@ -2603,13 +2521,9 @@ SECRETARIAT GENERAL DU COMITE INTERMINISTERIEL DE PREVENTION DE LA DELINQUANCE
 Plusieurs principes méthodologiques ont vocation à guider l’action publique en matière de prévention de la radicalisation :
 
 - caractère préventif de la réponse publique,
-
 - caractère ciblé de l’action en direction de publics identifiés,
-
 - approche pluridisciplinaire,
-
 - approche individualisée,
-
 - caractère expérimental.
 
 A partir de ces postulats méthodologiques et pour aider les préfectures au niveau territorial à traiter les situations, le SG-CIPD a établi une grille d’analyse, une typologie d’actions en fonction des situations des personnes concernées. Il ne s’agit pas de fiches de bonnes pratiques à ce stade mais plutôt de fiches repères d’expérimentation. Ces fiches sont perfectibles et seront enrichies au gré des remontées d’information et des expériences. Il appartient aux préfectures de s’en inspirer et de les expérimenter.
@@ -2663,18 +2577,14 @@ un groupe de jeunes venus d'horizons différents qui souhaitent échanger et viv
 d’envisager une insertion sociale et professionnelle durable qui peut supposer la participation à des actions caritatives et bénévoles notamment.
 
 - Partenaires impliqués, moyens humains mobilisés CPDSI (Centre de prévention des dérives sectaires liées à l’Islam), psychologues, psychiatres, associations spécialisées dans les dérives sectaires, éducateurs de prévention spécialisée, organisation non gouvernementale ou association humanitaire, aide sociale à l’enfance, ADFI (Association de défense des familles et de l’individu : lutte contre les dérives sectaires)
-
 - Coût/sources de financement
-
--FIPD - Collectivités territoriales
-
+- FIPD - Collectivités territoriales
 - Méthode d’évaluation/indicateurs L’évaluation de cette prise en charge se fera à la fois :
-
--Sur le plan quantitatif :
+- Sur le plan quantitatif :
 
 o nombre de situations d’endoctrinement traitées o nombre de jeunes désendoctrinées o nombre de séances de soutien et d’accompagnement psychologique o nombre de jeunes mineures inscrites dans un séjour éducatif o nombre de jeunes mineures participant à un chantier humanitaire
 
--Sur le plan qualitatif :
+- Sur le plan qualitatif :
 
 o prise de conscience de la jeune mineure o implication dans un projet à forte valeur éducative et citoyenne o réintégration dans la société
 
@@ -2693,7 +2603,6 @@ Prise en charge d’un mineur en situation d’échec et de fragilité
 devant faire l’objet d’une information préoccupante
 
 - Situation, contexte, public concerné Il s’agit souvent de jeunes qui présentent une certaine fragilité psychologique résultant d’une perte de repères ou d’une perte d’identité. Ces jeunes ont pu connaître un évènement tragique (décès d’un proche) ou situation familiale difficile ou bien encore des violences intrafamiliales les conduisant parfois à rechercher une « nouvelle famille ». Ils peuvent être également dans un parcours d’échec scolaire et social qu’ils vivent comme une injustice et ont souvent besoin de se voir reconnaître une place dans la société et un rôle qui peut se traduire par une volonté de « sauver le monde ». La plateforme téléphonique a été informée par un proche de l’intention du jeune de partir en Syrie pour participer au conflit. Sur le plan administratif, une opposition à sortie de territoire peut être demandée par les seuls titulaires de l’autorité parentale et décidée par le Préfet afin de protéger l’enfant mineur, en l’empêchant de gagner des zones de conflits, notamment sous l’influence de mouvements radicaux armés. Cette procédure trouve son fondement dans l’exercice de l’autorité parentale et l’interdiction pour l’enfant de quitter la maison familiale sans l’autorisation des père et mère (article 371-3 du code civil).
-
 - Mode de prise en charge et nature des actions mises en œuvre Après avoir saisi le procureur de la République, afin d’examiner si la situation, compte tenu notamment du degré d’urgence ne relève pas de l’intervention judiciaire, elle saisit la cellule de recueil des informations préoccupantes du conseil général pour une éventuelle prise en charge au titre de l’enfance en danger par le service de l’aide sociale à l’enfance. Cette prise en charge nécessitera d’être complétée par un accompagnement spécifique de la famille et du mineur au titre de la prévention de la radicalisation. Ce type de situations doit être pris en charge au niveau local dans le cadre de la cellule de suivi animée par les préfets de département (circulaire du 29 avril 2014). Cette cellule, composée d’acteurs de terrain (travailleurs sociaux, policiers ou gendarmes, éducateurs, psychologues, associations, éducation nationale, justice…), examine la situation du jeune.
 
 178
@@ -2702,29 +2611,23 @@ devant faire l’objet d’une information préoccupante
 
 Dans toutes les phases du parcours, l’un des principaux enjeux consiste à obtenir l’adhésion du jeune et des parents ou des personnes titulaires de l’autorité parentale d’où l’intérêt que la cellule de suivi désigne un référent de parcours (éducateur spécialisé, psychologue, etc.). Afin d’éviter de multiplier les interventions, il pourra s’agir d’un professionnel du service de l’aide sociale à l’enfance, si le président du Conseil général met en place une mesure d’aide dans un cadre administratif. Dans ce cas, il conviendra de veiller à ce que la prise en charge prenne bien en compte la spécificité liée à la prévention de la radicalisation. Les parents doivent être pleinement associés à toutes les phases du processus et doivent par ailleurs bénéficier d’un accompagnement psychologique spécifique. Il paraît utile à ce titre d’organiser régulièrement des séances psychologiques associant le jeune et ses parents. Les actions proposées peuvent être de plusieurs ordres et doivent s’inscrire dans un processus de remobilisation du jeune :
 
--préalablement, une prise en charge psychologique doit être envisagée En lien avec le référent de parcours et en vue de permettre l’adhésion du jeune aux actions proposées, une prise en charge psychologique voire thérapeutique du jeune par un professionnel formé ou sensibilisé au phénomène de radicalisation est indispensable. En effet, un travail d’accompagnement individuel et de libération de la parole apparaît nécessaire en s’appuyant par exemple sur les centres médico-psychopédagogiques (CMPP) qui accueillent des adolescents présentant des troubles psychiques et nécessitant un accompagnement ponctuel ou régulier ou les maisons des adolescents qui sont des lieux d’accueil gratuit, d’information, de prévention, de prise en charge médicale et de suivi ainsi que de recherche sur les difficultés rencontrées durant l’adolescence. En situation d’urgence, la cellule d’urgence médico-psychologique (CUMP) peut être mobilisée pour une prise en charge rapide du jeune.
-
--service civique dans le champ humanitaire C’est un engagement volontaire au service de l’intérêt général pour les jeunes âgés de 16 à 25 ans. Il leur permet de contribuer à des actions utiles, répondant aux besoins des populations, de découvrir, de rencontrer une autre culture, une autre société et revenir enrichi de cette expérience, de développer de nouvelles compétences mais également de mettre en exergue les valeurs de partage, de solidarité, de soutien et d’aide aux populations opprimées. Dans le cadre du service civique, ils bénéficient également d’une formation civique et citoyenne et d’un tutorat individualisé qui leur permettent de construire et d’être acteurs de leur projet d’avenir.
-
--Inscription dans un parcours d’insertion sociale et professionnelle A terme, en lien avec son référent de parcours, il s’agit d’inscrire le jeune dans un processus d’insertion sociale et professionnelle ce qui suppose d’engager une réflexion sur sa radicalisation et sur le sens qu’il souhaite donner à sa vie. L’objectif est de l’insérer dans une formation ou de l’aider à trouver un emploi.
+- préalablement, une prise en charge psychologique doit être envisagée En lien avec le référent de parcours et en vue de permettre l’adhésion du jeune aux actions proposées, une prise en charge psychologique voire thérapeutique du jeune par un professionnel formé ou sensibilisé au phénomène de radicalisation est indispensable. En effet, un travail d’accompagnement individuel et de libération de la parole apparaît nécessaire en s’appuyant par exemple sur les centres médico-psychopédagogiques (CMPP) qui accueillent des adolescents présentant des troubles psychiques et nécessitant un accompagnement ponctuel ou régulier ou les maisons des adolescents qui sont des lieux d’accueil gratuit, d’information, de prévention, de prise en charge médicale et de suivi ainsi que de recherche sur les difficultés rencontrées durant l’adolescence. En situation d’urgence, la cellule d’urgence médico-psychologique (CUMP) peut être mobilisée pour une prise en charge rapide du jeune.
+- service civique dans le champ humanitaire C’est un engagement volontaire au service de l’intérêt général pour les jeunes âgés de 16 à 25 ans. Il leur permet de contribuer à des actions utiles, répondant aux besoins des populations, de découvrir, de rencontrer une autre culture, une autre société et revenir enrichi de cette expérience, de développer de nouvelles compétences mais également de mettre en exergue les valeurs de partage, de solidarité, de soutien et d’aide aux populations opprimées. Dans le cadre du service civique, ils bénéficient également d’une formation civique et citoyenne et d’un tutorat individualisé qui leur permettent de construire et d’être acteurs de leur projet d’avenir.
+- Inscription dans un parcours d’insertion sociale et professionnelle A terme, en lien avec son référent de parcours, il s’agit d’inscrire le jeune dans un processus d’insertion sociale et professionnelle ce qui suppose d’engager une réflexion sur sa radicalisation et sur le sens qu’il souhaite donner à sa vie. L’objectif est de l’insérer dans une formation ou de l’aider à trouver un emploi.
 
 179
 
 <!-- p. 180 -->
 
 - Partenaires impliqués, moyens humains mobilisés Psychologues, associations, éducateurs de prévention spécialisée, organisation non gouvernementale ou association humanitaire, aide sociale à l’enfance
-
 - Coût/sources de financement
-
--FIPD - Agence du service civique - Collectivités territoriales
-
+- FIPD - Agence du service civique - Collectivités territoriales
 - Méthode d’évaluation/indicateurs L’évaluation de cette prise en charge se fera à la fois :
-
--Sur le plan quantitatif :
+- Sur le plan quantitatif :
 
 o nombre de situations prises en charge o nombre de jeunes faisant l’objet d’un soutien psychologique o nombre de réunions de groupes de parole o nombre de jeunes inscrits en service civique
 
--Sur le plan qualitatif :
+- Sur le plan qualitatif :
 
 o sortie du processus de radicalisation o prise de conscience du jeune o implication dans un projet à forte valeur éducative et citoyenne o réintégration dans la société
 
@@ -2747,7 +2650,6 @@ Prise en charge d’un jeune majeur inscrit dans un parcours délinquant,
 non placé sous main de justice
 
 - Situation, contexte, public concerné Il s’agit bien souvent de jeunes hommes âgés entre 18 et 30 ans, qui, sans être placés sous main de justice, ont commis un ou plusieurs délits (passant parfois d’une petite délinquance à l’adolescence à une délinquance plus organisée à l’âge adulte), et qui ont pu faire l’objet d’une ou plusieurs condamnations par la justice et le cas échéant d’une incarcération dans un ou plusieurs établissements pénitentiaires. Ils ont souvent pu connaître une situation familiale difficile et un parcours scolaire très chaotique. Lors de leur détention, ils ont pu avoir des contacts avec des groupes islamistes radicaux qui les ont amenés sur la voie de la radicalisation. La plateforme téléphonique a été informée par un proche de l’intention du jeune de partir en Syrie pour participer au conflit.
-
 - Mode de prise en charge et nature des actions mises en œuvre Il convient préalablement de vérifier si la situation relève d’une interdiction de sortie du territoire, telle que prévue par la loi du 13 novembre 2014 et dès son entrée en vigueur. Ce type de situations doit être pris en charge au niveau local dans le cadre de la cellule de suivi animée par les préfets de département (circulaire du 29 avril 2014). Cette cellule, composée d’acteurs de terrain (travailleurs sociaux, policiers ou gendarmes, éducateurs, psychologues, associations, éducation nationale, justice…), et pouvant s’appuyer notamment sur les compétences des conseils locaux de sécurité et de prévention de la délinquance (CLSPD), examine la situation du jeune. Dans toutes les phases du parcours, l’un des principaux enjeux est de réussir à obtenir l’adhésion du jeune d’où l’intérêt que la cellule de suivi désigne un référent de parcours (éducateur spécialisé, psychologue, représentants de cultes, etc.). En lien avec le référent de parcours et en vue de l’adhésion du jeune aux actions proposées, un travail sur le rapport à la loi, les interdits, dans le cadre d’un projet où ils ont une place apparaît nécessaire.
 
 182
@@ -2761,24 +2663,18 @@ Les actions proposées peuvent être de plusieurs ordres et doivent s’inscrire
 2- A court terme, participation à des actions à forte valeur pédagogique et encadrées qui permettent l’éloignement du jeune du milieu influent :
 
 - l’inscription dans un EPIDe (établissement public d’insertion de la défense destiné à accompagner des jeunes hommes et femmes dans la réussite de leur projet social et professionnel, grâce à un parcours adapté et individualisé d’une durée moyenne de 10 mois) : ce type d’établissement fonctionne selon un principe d’internat, repose sur une discipline et un règlement intérieur stricts ainsi que sur le port de tenues uniformes. Le rapport à la loi et le cadre sont donc au cœur du projet social et professionnel.
-
 - séjour éducatif : séjour de rupture encadré par des éducateurs qui permet aux jeunes dans un environnement nouveau et distinct de leur milieu de vie habituel de réapprendre la vie en collectivité avec des règles, des valeurs, d’entrer dans une phase de questionnement, de reprendre confiance en eux et de leur faire prendre conscience qu’ils ont un avenir et qu’ils en sont les principaux acteurs.
-
 - chantier éducatif : activité (entretien d’espaces verts, peinture de cage d’escaliers...) réalisée par des jeunes encadrés par des éducateurs ayant pour objectif la modification des comportements, la réduction des risques d’exclusion ou de marginalisation. Elle constitue un tremplin vers une insertion professionnelle (formation, apprentissage, emploi). Elle permet notamment au jeune de canaliser son énergie en expérience positive, donner une image positive de soi et apprendre le rapport à l’autorité. 3- A plus long terme, proposition d’un parcours de sortie de délinquance, de désistance par l’insertion professionnelle et par la construction ou reconstruction d’un entourage susceptible de le placer dans une situation plus confortable. En effet, à la suite de ces actions qui ont vocation à remobiliser le jeune concerné, il importe de leur proposer un parcours d’insertion professionnelle en s’appuyant sur ses appétences et prédispositions. En lien avec le référent de parcours et en mobilisant les acteurs du service public de l’emploi, il convient de l’inscrire dans une formation qualifiante ou de l’aider à trouver un emploi.
-
 - Partenaires impliqués, moyens humains mobilisés (ETP, fonctions) Travailleurs sociaux, éducateurs de prévention spécialisée, associations ou entreprises d’insertion professionnelle, missions locales, psychologue
-
 - Coût/sources de financement
-
--FIPD - Collectivités territoriales
+- FIPD - Collectivités territoriales
 
 183
 
 <!-- p. 184 -->
 
 - Méthode d’évaluation/indicateurs L’évaluation de cette prise en charge se fera à la fois :
-
--Sur le plan quantitatif :
+- Sur le plan quantitatif :
 
 o nombre de situations prises en charge o nombre et type d’actions proposées (EPIDe, chantier éducatif, séjour éducatif…)
 
@@ -2805,34 +2701,23 @@ SECRETARIAT GENERAL DU COMITE INTERMINISTERIEL DE PREVENTION DE LA DELINQUANCE
 Soutien des familles dont l’enfant est parti en zone de conflit
 
 - Situation, contexte, public concerné Confrontées aux phénomènes de radicalisation de leurs enfants, les familles n’ont souvent pas perçu les premiers signes et n’ont pu empêcher leur départ. En détresse, elles se sentent souvent désemparées et démunies face à ces situations et aux moyens à mettre en œuvre pour récupérer leurs enfants. La plateforme téléphonique a été saisie de ce signalement. L’enjeu est d’accompagner une famille en détresse.
-
 - Mode de prise en charge et nature des actions mises en œuvre Dès transmission par la plateforme téléphonique, la cellule dédiée auprès du préfet doit désigner un professionnel chargé de les recevoir afin de les écouter et d’évaluer avec elles les réponses les plus appropriées à la situation de leur enfant. Cette cellule, prévue par la circulaire du 29 avril 2014, est composée d’acteurs de terrain (travailleurs sociaux, policiers ou gendarmes, éducateurs, psychologues, associations, éducation nationale, justice…). Pour ce faire, il appartient à la cellule de suivi du Préfet de solliciter le réseau d’écoute, d’appui et d’accompagnement des parents (REAAP) du département. Il permet la mise en réseau d’actions visant à conforter, à travers le dialogue et l’échange, les compétences des parents et la mise en valeur de leurs capacités dans le respect et le soutien. Il est, par ailleurs, un cadre de partenariat entre les différentes institutions et associations intervenant dans le champ de la parentalité essentiel pour le développement de synergies et la mutualisation des pratiques, ainsi que des connaissances. Dans ce cadre, les actions proposées peuvent être de plusieurs ordres :
-
--accompagnement psychologique proposé aux parents Il peut être réalisé par un professionnel sensibilisé au phénomène de la radicalisation. Le psychologue propose un accompagnement et une prise en charge des familles sur la durée. Il évalue le degré d’évolution de la situation et adapte en fonction les solutions. Cet accompagnement et prise en charge s’effectuent sur la base de l’adhésion de la famille. Ce travail d’accompagnement peut utilement se poursuivre par un travail de renforcement de la communication au sein de la famille qui permettra notamment d’améliorer le dialogue entre les parents et les enfants sur leurs questionnements existentiels et leurs éventuelles difficultés.
+- accompagnement psychologique proposé aux parents Il peut être réalisé par un professionnel sensibilisé au phénomène de la radicalisation. Le psychologue propose un accompagnement et une prise en charge des familles sur la durée. Il évalue le degré d’évolution de la situation et adapte en fonction les solutions. Cet accompagnement et prise en charge s’effectuent sur la base de l’adhésion de la famille. Ce travail d’accompagnement peut utilement se poursuivre par un travail de renforcement de la communication au sein de la famille qui permettra notamment d’améliorer le dialogue entre les parents et les enfants sur leurs questionnements existentiels et leurs éventuelles difficultés.
 
 186
 
 <!-- p. 187 -->
 
--participation à des groupes de paroles entre parents ayant un enfant parti en zone de conflit ou en difficulté Cette action s’inscrit dans le prolongement de l’accompagnement psychologique. En effet, la libération de la parole passe aussi par l’échange et le dialogue avec des familles qui vivent la même situation, et se sentent démunies face à ce phénomène de radicalisation de leurs enfants. Ces groupes de parole permettent aux participants ainsi de partager leurs expériences, leurs vécus, leurs émotions mais aussi leurs difficultés.
-
--d’autres actions de soutien à la parentalité peuvent être envisagées : Ces actions peuvent prendre la forme de :
-
--rencontres participatives, animées par des professionnels qualifiés, proposant aux parents d’échanger autour des questions liées à l’adolescence (la compréhension des jeunes d’aujourd’hui, la gestion de conduites à risque, la violence…), - actions de thérapie familiale qui permettent de relancer un processus de reconstruction du lien familial.
-
+- participation à des groupes de paroles entre parents ayant un enfant parti en zone de conflit ou en difficulté Cette action s’inscrit dans le prolongement de l’accompagnement psychologique. En effet, la libération de la parole passe aussi par l’échange et le dialogue avec des familles qui vivent la même situation, et se sentent démunies face à ce phénomène de radicalisation de leurs enfants. Ces groupes de parole permettent aux participants ainsi de partager leurs expériences, leurs vécus, leurs émotions mais aussi leurs difficultés.
+- d’autres actions de soutien à la parentalité peuvent être envisagées : Ces actions peuvent prendre la forme de :
+- rencontres participatives, animées par des professionnels qualifiés, proposant aux parents d’échanger autour des questions liées à l’adolescence (la compréhension des jeunes d’aujourd’hui, la gestion de conduites à risque, la violence…), - actions de thérapie familiale qui permettent de relancer un processus de reconstruction du lien familial.
 - Partenaires impliqués, moyens humains mobilisés (ETP, fonctions)
-
--psychologue - professionnels de l’accueil et de l’écoute - travailleur social - intervenant social en commissariat et en gendarmerie - juriste - commune du lieu de résidence des parents - CAF - Conseil général - ADFI (Association de défense des familles et de l’individu : lutte contre les dérives sectaires)
-
+- psychologue - professionnels de l’accueil et de l’écoute - travailleur social - intervenant social en commissariat et en gendarmerie - juriste - commune du lieu de résidence des parents - CAF - Conseil général - ADFI (Association de défense des familles et de l’individu : lutte contre les dérives sectaires)
 - Coût/sources de financement
-
 - FIPD - Réseau d’écoute, d’appui et d’accompagnement des parents - Collectivités territoriales
-
 - Méthode d’évaluation/indicateurs L’évaluation de cette accompagnement et soutien à la famille se fera à la fois :
-
--Sur le plan quantitatif : o nombre de familles reçues o nombre de familles effectivement accompagnées et prises en charge o nature et type de prise en charge proposé o nombre de situations familiales améliorées
-
--Sur le plan qualitatif :
+- Sur le plan quantitatif : o nombre de familles reçues o nombre de familles effectivement accompagnées et prises en charge o nature et type de prise en charge proposé o nombre de situations familiales améliorées
+- Sur le plan qualitatif :
 
 o remise en confiance des familles o renforcement des capacités et forces des familles o renforcement des liens des parents avec les enfants
 
@@ -2849,17 +2734,11 @@ SECRETARIAT GENERAL DU COMITE INTERMINISTERIEL DE PREVENTION DE LA DELINQUANCE
 Action de prévention en direction d’une famille en partance pour une zone de conflit
 
 - Situation, contexte, public concerné Il s’agit de familles dont le père ou la mère présente des signes de radicalisation ou bien de familles entières qui émettent l’intention de partir en zone de conflit avec leurs enfants. La plateforme téléphonique a été saisie de ce signalement. L’enjeu est d’une part d’empêcher la famille et notamment les enfants de quitter le territoire national en prenant toutes les mesures nécessaires et d’autre part de proposer un accompagnement à la famille.
-
 - Mode de prise en charge et nature des actions mises en œuvre Ce type de situations donne lieu à plusieurs types de réponses :
-
--une réponse judiciaire sur le plan pénal S’agissant des parents, le Préfet, saisi par le centre national d’assistance et de prévention de la radicalisation (numéro vert) a vocation à consulter préalablement le procureur de la République. Le procureur de la République est ainsi mis en mesure d’apprécier si une enquête judiciaire doit être diligentée à l’encontre de la famille.
-
--une réponse administrative ou judiciaire sur le plan de la protection de l’enfance Dans une telle situation, la réponse sera le plus souvent de nature judiciaire. Le procureur de la République peut soit solliciter des renseignements complémentaires notamment auprès du Conseil général, soit, si le danger auquel est exposé le mineur lui paraît avéré, saisir directement le juge des enfants dans le cadre d’une procédure d’assistance éducative. En cas d’urgence, il peut aussi prendre une mesure immédiate de placement provisoire du ou des enfants mineurs au vu de la situation de danger, à charge pour lui de saisir le juge des enfants dans les huit jours. Une fois saisi, le juge des enfants procède à une audition des parents et du mineur capable de discernement, puis peut décider :
-
+- une réponse judiciaire sur le plan pénal S’agissant des parents, le Préfet, saisi par le centre national d’assistance et de prévention de la radicalisation (numéro vert) a vocation à consulter préalablement le procureur de la République. Le procureur de la République est ainsi mis en mesure d’apprécier si une enquête judiciaire doit être diligentée à l’encontre de la famille.
+- une réponse administrative ou judiciaire sur le plan de la protection de l’enfance Dans une telle situation, la réponse sera le plus souvent de nature judiciaire. Le procureur de la République peut soit solliciter des renseignements complémentaires notamment auprès du Conseil général, soit, si le danger auquel est exposé le mineur lui paraît avéré, saisir directement le juge des enfants dans le cadre d’une procédure d’assistance éducative. En cas d’urgence, il peut aussi prendre une mesure immédiate de placement provisoire du ou des enfants mineurs au vu de la situation de danger, à charge pour lui de saisir le juge des enfants dans les huit jours. Une fois saisi, le juge des enfants procède à une audition des parents et du mineur capable de discernement, puis peut décider :
 - d’une éventuelle mesure d’investigation ;
-
 - ou, s’il estime le danger établi, et en cherchant à obtenir l’adhésion des parents, ordonner un accompagnement par le Conseil général, une association habilitée ou la PJJ dans le cadre d’une mesure d’assistance éducative en milieu ouvert (AEMO) ;
-
 - voire décider le placement du mineur ou le prolongement d’une telle mesure auprès d’un autre membre de la famille, d’un tiers digne de confiance ou d’un établissement éducatif.
 
 188
@@ -2868,24 +2747,17 @@ Action de prévention en direction d’une famille en partance pour une zone de 
 
 Tout en étant modifiables à tout moment et renouvelables, ces mesures ne peuvent dépasser une durée de deux ans, et en toute hypothèse l’âge de la majorité. Au titre des prestations d’aide sociales, le président du Conseil général peut de son côté proposer la mise en place d’un accompagnement administratif, sous la forme d’une mesure d’aide à domicile prévue à l’article L.222-2 du code de l’action sociale et des familles. Mais cette intervention suppose la demande, ou au moins l’accord, de l’un au moins des deux parents.
 
--un accompagnement psychologique des enfants Il peut être réalisé par un professionnel sensibilisé au phénomène de la radicalisation. Le psychologue propose un accompagnement et une prise en charge des enfants sur la durée. Il évalue le degré d’évolution de la situation et adapte en fonction les solutions.
-
--un accompagnement de la famille sur le plan de la responsabilité parentale Pourront leur être proposées des actions de soutien à la parentalité dans le cadre des réseaux d’écoute, d’appui et d’accompagnement des parents (REAAP) mais également, dans le cadre des conseils des droits et devoirs des familles (CDDF) lorsqu’ils existent.
-
+- un accompagnement psychologique des enfants Il peut être réalisé par un professionnel sensibilisé au phénomène de la radicalisation. Le psychologue propose un accompagnement et une prise en charge des enfants sur la durée. Il évalue le degré d’évolution de la situation et adapte en fonction les solutions.
+- un accompagnement de la famille sur le plan de la responsabilité parentale Pourront leur être proposées des actions de soutien à la parentalité dans le cadre des réseaux d’écoute, d’appui et d’accompagnement des parents (REAAP) mais également, dans le cadre des conseils des droits et devoirs des familles (CDDF) lorsqu’ils existent.
 - Partenaires impliqués, moyens humains mobilisés - le procureur de la République - la Cellule de recueil des informations préoccupantes placée auprès du Conseil général - les services de l’aide sociale à l’enfance du Conseil général - la commune du lieu de résidence des parents - la CAF
-
 - Coût/sources de financement
-
--FIPD - Réseau d’écoute, d’appui et d’accompagnement des parents - Collectivités territoriales
-
+- FIPD - Réseau d’écoute, d’appui et d’accompagnement des parents - Collectivités territoriales
 - Méthode d’évaluation/indicateurs L’évaluation de cette accompagnement et soutien à la famille se fera à la fois :
-
--Sur le plan quantitatif : o nombre de familles reçues o nombre de familles effectivement accompagnées et prises en charge o nature et type de prise en charge proposée au titre de la protection de l’enfance et
+- Sur le plan quantitatif : o nombre de familles reçues o nombre de familles effectivement accompagnées et prises en charge o nature et type de prise en charge proposée au titre de la protection de l’enfance et
 
 de la responsabilité parentale
 
--Sur le plan qualitatif : o prise de conscience des familles de la gravité de leurs actes
-
+- Sur le plan qualitatif : o prise de conscience des familles de la gravité de leurs actes
 - Éventuelles difficultés rencontrées Ce type de prise en charge nécessite un suivi et un accompagnement dans la durée des familles afin de permettre leur prise de conscience de la gravité de leurs actes.
 
 189

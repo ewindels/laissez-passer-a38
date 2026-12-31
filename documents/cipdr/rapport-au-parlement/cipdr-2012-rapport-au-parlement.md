@@ -115,19 +115,12 @@ En application de l’article 2 du décret du 17 janvier 2006, le comité interm
 Le plan national de prévention de la délinquance et d’aides aux victimes adopté par le comité interministériel de prévention de la délinquance présidé par le Premier ministre le 2 octobre 2009 a fixé quatre orientations prioritaires :
 
 - prévenir plus efficacement les actes de malveillance dans les lieux de la vie quotidienne ;
-
 - mieux prévenir la délinquance des mineurs et responsabiliser les parents ;
-
 - rappeler les valeurs communes de la société et aider les victimes ;
-
 - dynamiser les partenariats locaux tels que la loi du 5 mars 2007 relative à la prévention de la délinquance les a organisés. La réalisation de ces orientations reposait sur quatre moyens d’action :
-
 - développer la prévention situationnelle et recourir prioritairement à la vidéoprotection ;
-
 - la coordination des acteurs locaux de prévention : le maire au centre du dispositif ;
-
 - améliorer le repérage des situations individuelles et familiales et les dispositifs de soutien aux parents pour mieux prévenir la délinquance des mineurs ;
-
 - mieux protéger les victimes des actes de délinquance et améliorer la prévention des violences intrafamiliales. D’une durée de trois ans et applicable à compter du 1er janvier 2010, ce premier plan, qui visait notamment à faciliter la mise en œuvre de la loi du 5 mars 2007, a constitué un cadre de référence qui comprenait cinquante mesures dont le bilan détaillé au 31 décembre 2012 est établi dans le présent document. Il a été décliné dans des plans départementaux qui n’ont pas toujours fait l’objet de concertations suffisantes entre les acteurs locaux. Ce plan a privilégié une approche situationnelle de la prévention de la délinquance en fixant comme première priorité le développement de la vidéoprotection. Le bilan du plan national montre un niveau d’exécution globalement satisfaisant des mesures préconisées, en particulier celles relevant du champ de la prévention situationnelle et de l’aide aux victimes.
 
 En revanche, ce plan a rencontré de nombreux obstacles et limites dans sa mise en œuvre qui tiennent notamment aux difficultés à instaurer un partenariat local opérationnel permettant de déboucher sur des actions concrètes en direction des publics les plus exposés à la délinquance.
@@ -161,9 +154,7 @@ Pour accompagner les services déconcentrés (direction départementale des terr
 département d’ici à la fin 2010. Le déploiement territorial des référents sûreté de la police et de la gendarmerie nationales a largement dépassé les objectifs assignés par le plan pour répondre aux demandes locales. Ainsi, le nombre total de référents sûreté s’élève à 346 (176 pour la police et 170 pour la gendarmerie, dont 40 à plein temps auprès des commandants de groupement). Par ailleurs, des correspondants sûreté ont été mis en place. 320 policiers, répartis dans 38 directions départementales de sécurité publique, réalisent des consultations de sûreté et sont également compétents pour effectuer des diagnostics de sûreté « nouvelle formule » (formalisation d’une consultation sous la forme d’un écrit sommaire). 335 gendarmes ont été formés par les référents des groupements et réalisent des consultations de sûreté. Il existe trois niveaux d’intervention des référents :
 
 - la consultation de sûreté, qui consiste à conseiller le public ou les professionnels dans le domaine des mesures passives de sécurité ;
-
 - le diagnostic de sûreté, qui s’adresse plus particulièrement aux acteurs publics (collectivités locales, établissements scolaires ou hospitaliers…) ;
-
 - l’évaluation des ESP, qui constitue la tâche principale des référents et consiste à rendre un avis technique sur l’analyse des risques dans le cadre de la sous-commission départementale de sécurité publique et des opérations de rénovation urbaine.
 
 <!-- p. 9 -->
@@ -198,9 +189,7 @@ bailleurs sociaux, de la mise en œuvre de systèmes de vidéoprotection, engage
 
 ## 1-1-3 : La sécurité dans les établissements scolaires
 
-## Mesure 7 - Sur la base des 1 881 diagnostics déjà réalisés, les diagnostics de sécurité
-
-## seront étendus à l’ensemble des 8 000 établissements publics d’enseignement (EPLE) avant la fin de l’année 2010.
+## Mesure 7 - Sur la base des 1 881 diagnostics déjà réalisés, les diagnostics de sécurité seront étendus à l’ensemble des 8 000 établissements publics d’enseignement (EPLE) avant la fin de l’année 2010.
 
 Deux circulaires conjointes du ministère de l’éducation nationale et ministère de l’intérieur (23 septembre 2009 et 15 février 2010) ont fixé le cadre et les objectifs à atteindre. Les diagnostics de sécurité ont été généralisés à l’ensemble des EPLE qui ont donné lieu à des préconisations majoritairement techniques (installation de clôtures, d’un système de vidéoprotection, …), humaines (notamment la formation des personnels), organisationnelles (portant principalement sur la surveillance aux abords de l’établissement et le contrôle des entrées).
 
@@ -214,13 +203,11 @@ l’article 14 de la loi du 5 mars 2007 lors de la construction de nouveaux éta
 
 <!-- p. 13 -->
 
-<!-- tableau id=p013-t071 pages=13 -->
-|  |
-| --- |
-| Mesure 10 - Former les personnels de direction, d’éducation et d’inspection, ainsi que les gestionnaires d’établissement, à la gestion de crise et à la sécurité. Le cahier des charges de cette formation est défini conjointement entre l’Ecole supérieure de l’Education nationale (ESEN) et l’Institut national des hautes études de sécurité (INHESJ). |
-| Depuis la constitution du partenariat ESEN-INHESJ en septembre 2009, différentes formations ont été organisées notamment pour les chefs d’établissement et les membres des équipes mobiles de sécurité. |
-| Mesure 11 - Achever le déploiement des référents « sécurité » (policiers ou gendarmes) désignés auprès de chaque chef d’établissement. |
-<!-- /tableau -->
+## Mesure 10 - Former les personnels de direction, d’éducation et d’inspection, ainsi que les gestionnaires d’établissement, à la gestion de crise et à la sécurité. Le cahier des charges de cette formation est défini conjointement entre l’Ecole supérieure de l’Education nationale (ESEN) et l’Institut national des hautes études de sécurité (INHESJ).
+
+Depuis la constitution du partenariat ESEN-INHESJ en septembre 2009, différentes formations ont été organisées notamment pour les chefs d’établissement et les membres des équipes mobiles de sécurité.
+
+## Mesure 11 - Achever le déploiement des référents « sécurité » (policiers ou gendarmes) désignés auprès de chaque chef d’établissement.
 
 En 2012, 4 275 correspondants sécurité-école (1 045 dans la police nationale et 3 230 dans la gendarmerie nationale) ont été désignés. Pour 53 établissements retenus parmi ceux les plus exposés aux phénomènes d’intrusion et de violences à leurs abords, il a été proposé de renforcer le rôle du correspondant sécurité-école et de mettre à sa disposition un bureau dans lequel il peut tenir des permanences. Dans cette situation, il prend l’appellation de référent « sécurité-école ».
 
@@ -234,13 +221,11 @@ seront signées entre chaque bailleur social et l’Etat avant le 31 décembre 2
 
 <!-- p. 14 -->
 
-<!-- tableau id=p014-t071 pages=14 -->
-|  |
-| --- |
-| Mesures 13 - Intégrer, dans les formations nécessaires à la validation des certificats d’aptitudes professionnelles de gardiens d’immeubles, un module de formation lié à la sécurité (repérer les situations à risques, désamorcer les conflits, etc.). |
-| L’arrêté du 23 février 2010 a redéfini la spécialité de CAP de gardien d’immeubles sans pour autant consacrer de développements particuliers aux questions de sécurité qui relèvent davantage de CAP spécifiques aux métiers de la sécurité. |
-| Mesures 14 - Mettre en place un soutien personnalisé aux gardiens d’immeubles, notamment à travers l’expérimentation d’équipes d’appui spécifiquement dédiées. |
-<!-- /tableau -->
+## Mesures 13 - Intégrer, dans les formations nécessaires à la validation des certificats d’aptitudes professionnelles de gardiens d’immeubles, un module de formation lié à la sécurité (repérer les situations à risques, désamorcer les conflits, etc.).
+
+L’arrêté du 23 février 2010 a redéfini la spécialité de CAP de gardien d’immeubles sans pour autant consacrer de développements particuliers aux questions de sécurité qui relèvent davantage de CAP spécifiques aux métiers de la sécurité.
+
+## Mesures 14 - Mettre en place un soutien personnalisé aux gardiens d’immeubles, notamment à travers l’expérimentation d’équipes d’appui spécifiquement dédiées.
 
 En octobre 2010, le Secrétaire d’Etat en charge du logement a préconisé cinq mesures de nature à revaloriser les conditions de travail des gardiens d’immeubles. Au nombre de ces mesures figure l’appropriation de nouvelles compétences, notamment en matière de gestion des conflits et de médiation. Des formations continues des gardiens d’immeubles ont été mises en place, notamment par les GRETA, qui prennent en considération ces nouvelles dimensions.
 
@@ -248,9 +233,7 @@ En octobre 2010, le Secrétaire d’Etat en charge du logement a préconisé cin
 
 Les trois mesures du plan dédiées à la sûreté dans les transports collectifs ont pour objet de protéger les voyageurs et les agents des opérateurs de transport, ainsi que le matériel et les infrastructures contre les actes de malveillance. Il s’agit également de lutter contre le sentiment d’insécurité et de mobiliser les partenariats locaux pour prévenir le plus en amont possible la délinquance. Il s’agit enfin de réduire durablement le nombre des fraudeurs.
 
-## Mesure 15 - Dans la perspective d’une généralisation avant le terme du présent plan,
-
-## l’objectif est de doubler le nombre de contrats locaux de sécurité ou de stratégies territoriales dédiés « transports » (actuellement au nombre de 30) d’ici à la fin de l’année 2010, particulièrement en milieu urbain.
+## Mesure 15 - Dans la perspective d’une généralisation avant le terme du présent plan, l’objectif est de doubler le nombre de contrats locaux de sécurité ou de stratégies territoriales dédiés « transports » (actuellement au nombre de 30) d’ici à la fin de l’année 2010, particulièrement en milieu urbain.
 
 Dès juillet 2011, l’objectif du doublement du nombre des contrats locaux de sécurité (CLS) ou de stratégies territoriales dédiés aux transports a été dépassé. Ainsi, parmi les 398 CLS recensés, 192 étaient identifiés transport dont 161 comportent un volet transport et 31 sont spécifiquement dédiés à cette thématique. Ce recensement ne paraît en outre pas exhaustif. En effet, l’implication de la SNCF, de la RATP et des autres opérateurs de transport urbain se renforce et la coopération des différents acteurs locaux concernés par la lutte contre l’insécurité contribue à la progression régulière de cette contractualisation.
 
@@ -258,9 +241,7 @@ Dès juillet 2011, l’objectif du doublement du nombre des contrats locaux de s
 
 L’Observatoire national des transports a entrepris le développement d’une base de données (ISIS) afin de recenser les CLS-T et les stratégies territoriales et d’assurer leur actualisation.
 
-## Mesure 16 - Un groupe de travail interministériel de lutte contre la fraude dans les
-
-## transports est mis en place et remettra ses conclusions à la fin du premier semestre 2010 pour des résultats sensibles dès le début 2012. Mesure 17 - Une modification du cadre juridique, permettant une meilleure applicabilité
+## Mesure 16 - Un groupe de travail interministériel de lutte contre la fraude dans les transports est mis en place et remettra ses conclusions à la fin du premier semestre 2010 pour des résultats sensibles dès le début 2012. Mesure 17 - Une modification du cadre juridique, permettant une meilleure applicabilité
 
 des règles régissant les prérogatives des agents employés par les opérateurs de transports leur permettant d’apporter une réponse immédiate aux situations mettant en cause la sécurité des voyageurs ou perturbant le trafic, sera réalisée. Les travaux aboutiront à des propositions concrètes au législateur à la fin du premier semestre 2010. L’Union des transports publics et ferroviaires (UTP) a identifié et produit des propositions sur six thèmes posant des problèmes d’application des textes aux transporteurs, qui nécessitent une harmonisation : l’assermentation et l'agrément des agents, le relevé d'identité du contrevenant, l'injonction et la contrainte à descendre du véhicule et l'interdiction d'accès, le délit de fraude d'habitude, le montant de l'indemnité forfaitaire, la cohérence des sanctions avec l'indemnité forfaitaire applicable. Un groupe de travail, associant les ministères et les professionnels du transport, piloté par l'Observatoire national de la délinquance dans les transports (ONDT) s’est réuni à plusieurs reprises et a formulé des préconisations. La réflexion engagée sur la lutte contre la fraude dans les transports s’est inscrite dans le cadre des travaux préparatoires à l’harmonisation des textes en matière de sûreté dans les transports publics de voyageurs. Par ailleurs, la circulaire du 2 avril 2012 relative aux modalités du concours apporté par les autorités organisatrices de transport collectif de voyageurs hors Ile-de-France a visé à organiser le recensement et la collecte de données sur les actes de délinquance commis dans l’ensemble des réseaux de transports en commun. Le bilan de ces mesures reste cependant très modeste au regard des attentes qu’elles avaient suscitées et qui sont toujours d’actualité.
 
@@ -280,9 +261,7 @@ L’opération tranquillité-vacances initialement réalisée pendant les seuls 
 
 <!-- p. 17 -->
 
-## Mesure 20 - Inscrire systématiquement dans le plan départemental une stratégie
-
-## territoriale spécifique aux zones de commerces et aux zones d’activités économiques identifiées.
+## Mesure 20 - Inscrire systématiquement dans le plan départemental une stratégie territoriale spécifique aux zones de commerces et aux zones d’activités économiques identifiées.
 
 Si certains plans départementaux ont inclus un volet « sécurité des zones de commerces et d’activité économique », établi en relation avec les professionnels et les organisations qui les représentent, cette inscription est loin d’avoir été systématique.
 
@@ -310,13 +289,11 @@ déontologique type pour le partage de l’information nominative dans le respec
 
 La LOPPSI 2 du 8 février 2011, dans son article 45, a complété l’article L.2211-5 du code général des collectivités territoriales (désormais article L.132-5 du code de la sécurité intérieure) en précisant que les modalités d’échange d’informations au sein des groupes de travail et d’échange d’informations à vocation territoriale ou thématique doivent être prévues par un règlement intérieur établi par le CLSPD, sur propositions des membres du groupe. Le SG-CIPD a élaboré et diffusé un règlement intérieur type, intégrant des dispositions relatives à l’échange d’informations au sein des CLSPD, qui est venu compléter les travaux menés en lien avec le CSTS sur la charte déontologique type. Ces documents ont été mis en ligne sur le site internet www.prevention-interieur.gouv.fr. Mais l’échange d’informations, en particulier nominatives, continue de poser des difficultés juridiques pointues souvent liées à des divergences d’interprétation des textes. L’attente d’une clarification juridique sur les conditions de cet échange d’informations est formulée par de nombreux acteurs de la prévention de la délinquance qui constatent à juste titre que c’est l’une des conditions de réussite des actions de prévention.
 
-<!-- tableau id=p019-t319 pages=19 -->
-|  |
-| --- |
-| Mesure 24 - Constituer, au plan national, une équipe pluridisciplinaire de soutien et d’appui aux maires : cette équipe intervient sur l’ensemble du territoire national pour conseiller les maires dans la mise en place du partage de l’information nominative dans le respect du secret professionnel. |
-| Les demandes de soutien, conseils et informations en provenance des maires et de leurs collaborateurs, notamment les coordonnateurs des CLSPD, sont traitées par le secrétariat général du CIPD qui fonctionne ainsi comme l’équipe pluridisciplinaire évoquée dans cette mesure. Cette équipe regroupe huit personnes issues des différents ministères membres du CIPD. |
-| Mesure 21 - Pour favoriser le partage des informations nominatives, systématiser la création de « groupes de travail et d’échange d’informations à vocation territoriale ou thématique » au sein des conseils locaux de sécurité et de prévention de la délinquance (CLSPD). |
-<!-- /tableau -->
+## Mesure 24 - Constituer, au plan national, une équipe pluridisciplinaire de soutien et d’appui aux maires : cette équipe intervient sur l’ensemble du territoire national pour conseiller les maires dans la mise en place du partage de l’information nominative dans le respect du secret professionnel.
+
+Les demandes de soutien, conseils et informations en provenance des maires et de leurs collaborateurs, notamment les coordonnateurs des CLSPD, sont traitées par le secrétariat général du CIPD qui fonctionne ainsi comme l’équipe pluridisciplinaire évoquée dans cette mesure. Cette équipe regroupe huit personnes issues des différents ministères membres du CIPD.
+
+## Mesure 21 - Pour favoriser le partage des informations nominatives, systématiser la création de « groupes de travail et d’échange d’informations à vocation territoriale ou thématique » au sein des conseils locaux de sécurité et de prévention de la délinquance (CLSPD).
 
 De nombreuses villes ont mis en place des groupes travail opérationnels et partenariaux permettant le suivi de situations individuelles. Ces dispositifs connaissent des organisations très différentes. Leur fonctionnement est fragilisé par la problématique de l’échange d’informations nominatives détaillée ci-dessus.
 
@@ -436,19 +413,15 @@ femmes victimes de violences au sein du couple. S’agissant des postes de « r�
 
 <!-- p. 29 -->
 
-## Mesure 46 - Prévoir systématiquement au sein des conseils départementaux de prévention
-
-## de la délinquance (CDPD) un groupe thématique dédié aux violences intrafamiliales et aux violences faites aux femmes. Mesure 47 - Systématiser, au sein des conseils locaux de sécurité et de prévention de la
+## Mesure 46 - Prévoir systématiquement au sein des conseils départementaux de prévention de la délinquance (CDPD) un groupe thématique dédié aux violences intrafamiliales et aux violences faites aux femmes. Mesure 47 - Systématiser, au sein des conseils locaux de sécurité et de prévention de la
 
 délinquance (CLSPD) les groupes de travail et d’échange d’informations nominatives relatifs aux violences intrafamiliales et aux violences faites aux femmes. Ces instances devront faire intervenir dans sa mise en œuvre les déléguées régionales et les chargées de missions départementales aux droits des femmes et à l’égalité, qui sont les personnes référentes sur ces projets. Les groupes thématiques dédiés aux violences intrafamiliales et aux violences faites aux femmes ont été largement développés au sein des conseils départementaux de prévention de la délinquance. 72 groupes restreints ont été recensés, lesquels sont animés par les équipes territoriales de la direction générale de la cohésion sociale et le service du droit des femmes et de l’égalité. Si de nombreux groupes de travail thématique relatifs aux violences intrafamiliales et aux violences faites aux femmes ont également été créés au sein des CLSPD, plus rares sont ceux ayant vocation à échanger des informations nominatives.
 
-<!-- tableau id=p029-t407 pages=29 -->
-|  |
-| --- |
-| Mesure 48 - Désignation par le Procureur de la République au sein de son Parquet d’un magistrat référent en matière de violences conjugales. |
-| L’objectif est atteint, chaque TGI étant doté d’un magistrat référent en matière de violences conjugales. 1-5 : L’évaluation de la politique de prévention de la délinquance |
-| Mesure 49 – Création d’une mission permanente, comportant notamment les représentants des inspections générales des ministères concernés et de personnalités qualifiées. Elle travaille en collaboration avec l’association des maires de France. |
-<!-- /tableau -->
+## Mesure 48 - Désignation par le Procureur de la République au sein de son Parquet d’un magistrat référent en matière de violences conjugales.
+
+L’objectif est atteint, chaque TGI étant doté d’un magistrat référent en matière de violences conjugales. 1-5 : L’évaluation de la politique de prévention de la délinquance
+
+## Mesure 49 – Création d’une mission permanente, comportant notamment les représentants des inspections générales des ministères concernés et de personnalités qualifiées. Elle travaille en collaboration avec l’association des maires de France.
 
 La « mission permanente d’évaluation de la politique de prévention de la délinquance » a été créée par la circulaire du Premier ministre du 23 avril 2010. Interministérielle, elle se compose de douze membres issus, à raison de deux par corps, des six inspections générales des ministères impliqués (inspection générale de l’administration, inspection générale des services judiciaires, inspection générale des affaires sociales, inspection générale de l’éducation nationale et inspection générale de l’administration de l’éducation nationale et de la recherche et conseil général de l’environnement et du développement durable). Son action est coordonnée par un inspecteur général de l’administration désigné par le Gouvernement. La mission a mené de façon continue ses travaux, en se réunissant chaque mois en formation plénière et en constituant des groupes de travail thématiques qui ont produit des rapports.
 
@@ -459,23 +432,16 @@ Après avoir élaboré un « Guide de l’évaluation des politiques locales de 
 La Mission a réalisé en 2011 les études thématiques suivantes :
 
 - L’intercommunalité : un atout pour la prévention de la délinquance, perspectives et prospectives, juin 2011 ;
-
 - La lutte contre l’absentéisme et le décrochage scolaires, octobre 2011 ;
-
 - Trois dispositifs de responsabilité parentale dans le cadre de la prévention de la délinquance, novembre 2011 ;
-
 - Implication de la police et de la gendarmerie dans la prévention de la délinquance, février 2012 ;
-
 - La prévention de la délinquance et la gestion du parc social de l'habitat, mai 2012 ;
-
 - Le rappel à l'ordre par le maire : impact de la légalisation d'une pratique ancienne, décembre 2012.
 
 Ces rapports élaborés par la Mission sont accessibles sur le site du SG-CIDP : www.prevention-delinquance.interieur.gouv.fr. Ils seront complétés progressivement par les travaux entrepris en  2012 en cours de finalisation ou de réalisation :
 
 - Les coordonnateurs de CLSPD, rapport qui procède à une analyse approfondie des conditions d’exercice de la mission de coordonnateur, qui n’était pas visée par une mesure spécifique du plan mais qui s’inscrit dans le champ plus vaste de la gouvernance.
-
 - La prévention dans les transports publics urbains, qui sera remis en février 2013
-
 - Le ressenti par les destinataires des actions de prévention, en cours de réalisation. 1-6 : La mise en œuvre du plan
 
 ## Mesure 50 - Il incombe au secrétaire général du comité interministériel de prévention de
@@ -487,9 +453,7 @@ la délinquance, en liaison avec les services concernés, d’assurer la coordin
 La mise en œuvre de ce plan a également été soutenue par le SG-CIPD grâce à la diffusion d’une documentation approfondie et à un appui adapté aux préfectures et aux collectivités locales. Pour faciliter la mise en œuvre des orientations du plan, plusieurs types d’outils ont été réalisés :
 
 - des outils généraux : livret de prévention du maire, rapport au Parlement sur la politique de prévention de la délinquance,
-
 - des outils spécifiques pour la mise en œuvre de dispositions de la loi et de mesures du plan national : protocole type de mise en œuvre de la procédure de rappel à l’ordre, guide pour la mise en place du conseil pour les droits et devoirs des familles, guide de la transaction, document sur le règlement intérieur du CLSPD et l’échange d’informations en son sein, document méthodologique sur les stratégies territoriales de sécurité et de prévention de la délinquance ;
-
 - des notices sur l’emploi du FIPD : intervenants sociaux en police et en gendarmerie, prévention de la récidive.
 
 La promotion des orientations du plan national a ainsi été largement développée avec la diffusion de nombreuses publications mais également grâce à la mise en place du nouveau site internet du SG-CIPD. Le site intitulé www.prevention-delinquance@interieur.gouv.fr mis en ligne à compter de septembre 2011, a en effet permis de mieux répondre aux besoins d’information et d’accompagnement des acteurs de la prévention de la délinquance en offrant un accès direct aux documents officiels, aux textes de référence en la matière, aux guides pratiques évoqués ci-dessus, ainsi qu’un espace interactif visant à répondre aux questions des internautes et un annuaire des acteurs locaux de la prévention de la délinquance. Enfin, le SG-CIPD a été appelé à participer fréquemment à des réunions départementales organisées par les Préfets (conseil départemental de prévention de la délinquance ou réunion du réseau des coordonnateurs CLSPD) afin d’apporter des éclairages sur les mesures du plan national.
@@ -505,17 +469,13 @@ L’inscription en loi de finances initiale des crédits qui constituent habitue
 Aux termes de la loi de finances initiale et du bilan des engagements de l’année 2011, le FIPD a été doté en 2012 de 51,7 M€ au total, provenant des sources de financement suivantes :
 
 - 35 M€ prélevés sur le produit des amendes de police de la circulation et destinés aux seules collectivités territoriales ou à leurs groupements ;
-
 - 15 M€ de source budgétaire interministérielle, inscrits pour la première fois en loi de finances initiale également ;
-
 - 1,7 M€ environ de reports de crédits non engagés en 2011.
 
 Compte tenu d’une régulation budgétaire de 6% portant sur les concours des ministères (- 900 000€), le montant total effectivement disponible a été de 50,8 M €. Cette dotation a été répartie comme suit :
 
 - 29,7 M€ dédiés au soutien de la vidéoprotection, et gérés de façon centralisée comme en 2011 ;
-
 - 20,75 M€ consacrés aux actions de prévention (hors vidéo) répartis comme en 2011, sur la base de la part de chaque département dans la délinquance globale (atteintes volontaires à l’intégrité physique et atteintes aux biens) ; sauf une réserve nationale limitée à 1 M€ environ, pour assurer le financement de projets nationaux et faire face à des imprévus, ce qui a permis la répartition dès le début de l’exercice de 19,7 M€ environ (contre 17,6 M€ en première délégation en avril 2011) ;
-
 - 0,35 M€ consacrés aux frais de gestion de l’Acsé.
 
 Les deux enveloppes ont été, comme par le passé, distinctes et non fongibles et ont été engagées séparément suivant des processus inchangés.
@@ -561,17 +521,13 @@ Le FIPD a financé en 2012 à hauteur de 1,1 M € des actions de soutien et d�
 Sur les 29,7 M€ prévus, l’enveloppe du FIPD consacrée à la vidéoprotection s’est élevée à 24,7 M€, compte tenu en particulier des retards des contributions des ministères pour alimenter le FIPD. Les crédits disponibles 2012 ont été attribués à 611 projets (589 en 2011) correspondant à l’installation de 6 570 nouvelles caméras (6 493 en 2011) dont 4 004 de pure voie publique (4 734 en 2011), 2 566 hors voie publique (intéressant comme détaillé ci-dessous tant les collectivités que d’autres opérateurs (1 759 en 2011) et le renouvellement de 53 caméras (112 en 2011). Ces projets dont 284 intéressent la zone de compétence de la police nationale (ZPN) et 327 la zone de compétence de gendarmerie nationale (ZGN) se déclinent selon la répartition suivante :
 
 - 524 des 611 projets financés en 2012 ont intéressé des collectivités (dont 36 regroupements de communes) et ont surtout concerné des extensions de dispositifs existants (345 projets) et dans une moindre mesure des nouveaux projets (179 projets dont 131 en ZGN et 48 en ZPN). 8 de ces projets ont concerné des zones de sécurité prioritaires définies en septembre et en fin d’année.
-
 - Parmi ces 524 projets intéressant les collectivités, outre les 4 004 caméras de pure voie publique ont été aidés :
-
 - 64 projets pour l’installation de 711 caméras ont concerné la protection d’équipements à la charge de ces collectivités (71 projets et 708 caméras en 2011).
-
 - 50 études préalables à une installation (financées dans certains cas en même temps que le projet d’installation transmis concomitamment) (53 en 2011) - 34 nouveaux centres de supervision, 16 en ZPN et 18 en ZGN. (46 en 2011 dont 22 en ZPN et 24 en ZGN) - 3 extensions ou mise à niveau de centre de supervision à l’occasion d’une extension d’un dispositif existant (donnée non collectée en 2011) - 58 nouveaux déports vers les services de police et de gendarmerie, dont 28 en zone police (3 relatifs à des déports vers les services de la Préfecture de Police - centre commercial Rosny 2- centre commercial les 4 temps et le CNIT de la Défense) et 30 en zone de gendarmerie.
 
 <!-- p. 35 -->
 
 - Les autres projets ont concerné :
-
 - 13 établissements scolaires pour l’installation de 83 caméras (7 en 2011 pour 43 caméras) - 68 bailleurs sociaux et 1 association pour l’installation de 1795 caméras dans des parties communes d’immeubles collectifs (47 en 2011 pour 1177 caméras) - 2 projets portés par la SNCF financés sur dérogation spéciale, dans la mesure où les dispositions relatives à l’emploi des crédits FIPD 2012 ne prévoyaient plus la possibilité de financer les entreprises de transport.
 
 Sur 460 projets spécifiques à des installations de dispositifs de voie publique, 39 % seulement correspondent à des communes nouvellement équipées (179 collectivités), tandis que les extensions de dispositifs existants atteignent 61 % (281 projets). Il apparait ensuite que 73 % de ces 179 communes nouvellement équipées se situent en zone de gendarmerie (131 nouvelles communes ZGN) contre 27 % de communes en zone police, soit 48. Enfin on constate que c’est en zone de police que le taux d’extension est le plus fort (73 % des projets de voie publique en ZPN sont des extensions) tandis qu’en zone de gendarmerie les extensions de dispositifs existants plafonnent à 52 %. En 2012, il a été possible d’aider plus de projets pour plus de caméras dans un contexte budgétaire réduit ; le coût moyen d’installation d’une caméra de voie publique en zone police est de 11 900 € tandis qu’en zone rurale il est de 7 715 €. Ce résultat de maîtrise des coûts résulte de plusieurs facteurs : une aide limitée concourant à une baisse des coûts et à une participation plus large, un développement plus fort en zone rurale, le subventionnement de projets concernant des systèmes en milieu fermé ou des équipements localisés à la charge des collectivités.
@@ -705,7 +661,6 @@ S’agissant du niveau infra-communal, il est apparu clairement dans tous les gr
 Les différents partenaires dans les groupes de travail ont réclamé de manière unanime un cadrage national sur la mise en œuvre de ce partenariat opérationnel de terrain à l’échelle du quartier.
 
 - des interventions privilégiant le suivi individualisé : Nombre d’actions restent insuffisamment ciblées sur les publics en risque de délinquance et de récidive et ne prennent pas suffisamment en compte les objectifs d’individualisation de la prise en charge. Si la dimension collective des actions est utile, l’approche individualisée doit être privilégiée. Il s’agit en particulier de développer des actions de socialisation et de remobilisation dans le cadre de la construction de parcours d’insertion personnalisés.
-
 - le FIPD comme levier financier de l’Etat : Le FIPD est apparu comme devant être le levier de l’Etat pour mettre en œuvre des actions ciblées de prévention de la délinquance, à l’instar de ce qui a été décidé pour 2013 dans la circulaire du 31 octobre 2012. Des programmes d’actions structurés ont vocation à mobiliser l’essentiel des moyens financiers.
 
 <!-- p. 44 -->
@@ -721,7 +676,6 @@ La nouvelle stratégie nationale de prévention de la délinquance s’inscrit e
 Le ministre de l’intérieur, par circulaire du 30 juillet 2012, a mis en place des zones de sécurité prioritaires. En 2012, 64 zones de sécurité prioritaires ont été créées en deux vagues (15 en août et 49 en novembre). Elles correspondant à des territoires ciblés dans lesquels les actes de délinquance ou d’incivilités sont structurellement enracinés. Conçus pour répondre aux problématiques locales, les dispositifs mis en place doivent faire l’objet d’un pilotage au niveau le plus fin. Deux structures locales de coordination opérationnelle ont ainsi été créées :
 
 - une cellule de coordination opérationnelle des forces de sécurité intérieure ;
-
 - une cellule de coordination opérationnelle du partenariat. Elle est chargée de conduire les actions de prévention de la délinquance en privilégiant une approche de traitement spécifique des situations individuelles. Les actions doivent viser en particulier à prévenir la récidive et à assurer un suivi individualisé des mineurs prédélinquants. Un rôle de suivi et d’appui a été confié au secrétariat général du comité interministériel de prévention de la délinquance dans le cadre de la mise en œuvre du volet prévention de la délinquance des zones de sécurité prioritaires.
 
 Le SG-CIPD pilote en outre un groupe de travail sur l’évaluation du volet prévention de la délinquance des ZSP qui est chargé à la fois de mener une évaluation nationale et de constituer un appui à l’évaluation locale des actions de prévention des ZSP. Une première réunion de ce groupe de travail qui comprend notamment des représentants des principaux ministères concernés et de la mission permanente d’évaluation de la politique de prévention de la délinquance, s’est tenue à la fin de l’année 2012 afin de présenter la démarche aux différents partenaires concernés en vue d’élaborer un cahier des charges pour recourir à un prestataire. 5-2 : Le champ scolaire 5-2-1 : la création de postes d’assistants chargés de prévention et de sécurité A la rentrée 2012, le ministre de l’éducation nationale a décidé l’affectation de 500 assistants chargés de prévention et de sécurité (APS) dans les établissements les plus exposés du second degré. Ces assistants exercent leurs missions sous l’autorité du chef d’établissement et font partie d’une équipe pluridisciplinaire de prévention rassemblant les compétences de différents personnels dans l’établissement (conseillers principaux d’éducation, personnels sociaux de santé, conseillers d’orientation psychologues…). Un contact privilégié est établi entre l’assistant charge de prévention et de sécurité et les membres des équipes mobiles de sécurité », notamment pour concourir à l’organisation d’une fonction de veille et d’anticipation des situations de violence et pour développer des actions qui contribuent au sentiment de sécurité dans les établissements scolaires.
@@ -733,41 +687,32 @@ Le SG-CIPD pilote en outre un groupe de travail sur l’évaluation du volet pr�
 Afin de renforcer la lutte contre le décrochage scolaire, le ministre de l’éducation nationale a lancé le 4 décembre 2012 le dispositif « Objectif formation-emploi pour les jeunes » qui comprend dix objectifs :
 
 - proposer des solutions de formation à 25 000 jeunes décrocheurs avant la fin de l’année scolaire en définissant des objectifs précis de réduction du décrochage scolaire avec chaque académie ;
-
 - renforcer le partenariat Etat-Régions sur la question du décrochage scolaire ;
 
 -organiser la lutte contre le décrochage scolaire à partir d’une mise en réseau d’établissements scolaires ;
 
 - mobiliser les places disponibles dans les lycées, et notamment en lycée professionnel sur des secteurs professionnels « en tension » afin d’offrir une solution qualifiante à chaque jeune et permettre leur insertion professionnelle ;
-
 - créer des structures adaptées quand cela est nécessaire pour les décrocheurs ;
-
 - identifier un référent « lutte contre le décrochage scolaire » dans les établissements les plus touchés par ce phénomène ;
 
 -proposer des solutions combinées « service civique-formation » à 5 000 jeunes en partenariat avec l’agence du service civique ;
 
 - conforter le maillage territorial des plates-formes d’appui et de suivi des décrocheurs et renforcer leur animation ;
-
 - repositionner, en concertation avec les personnels, le rôle de la mission générale d’insertion ;
 
 <!-- p. 46 -->
 
-- créer avec l’Onisep un outil numérique de géo-localisation des solutions favorisant la mise en réseau.
+- créer avec l’Onisep un outil numérique de géolocalisation des solutions favorisant la mise en réseau.
 
 ## 5-2-3 : la création de la délégation ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire
 
 La délégation ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire, qui a été installée en novembre 2012 par le ministre de l’éducation nationale, est composée de dix membres permanents et d’un comité scientifique d’une trentaine de membres. Six missions lui ont été confiées :
 
 - l’aide au repérage et à l’observation des phénomènes de violence en milieu scolaire ;
-
 - l’information par la réalisation de synthèses des connaissances scientifiques ;
-
 - le conseil pour diriger l’action publique, tant sur le plan des réponses préventives que des réponses pédagogiques, matérielles, réglementaires et juridiques apportées en cas d’incident ;
-
 - la formation initiale et continue des personnels ;
-
 - la coordination et le suivi des actions menées notamment par les équipes mobiles de sécurité et les assistants chargés de prévention et de sécurité, en lien avec les services de la direction générale de l’enseignement scolaire ;
-
 - le suivi et la prévention des agressions subies par les personnels.
 
 ## 5-3 : La prévention de la récidive
@@ -775,19 +720,14 @@ La délégation ministérielle chargée de la prévention et de la lutte contre 
 La garde des Sceaux, ministre de la justice a lancé en septembre 2012 les travaux de la conférence de consensus de prévention de la récidive. Elle a pour objectifs :
 
 - d’établir un état des lieux des connaissances en matière de prévention de la récidive tant en France qu’à l’étranger et d’effectuer un recensement des expériences et pratiques professionnelles prometteuses ;
-
 - de rechercher, à partir de ces éléments de connaissance, les organisations, les méthodes et les pratiques professionnelles les plus efficaces ;
-
 - d’objectiver les termes du débat sur la prévention de la récidive, de rechercher les moyens de les mettre à disposition du grand public, au-delà des seuls spécialistes, et de proposer les termes d’un consensus constructif sur les mesures à mettre en œuvre. La préparation de la conférence a été conduite par un comité d’organisation, réunissant des élus, des représentants français et étrangers issus des milieux universitaires et de la recherche, des magistrats, des professionnels pénitentiaires et de la sécurité publique, ainsi que des représentants d’institutions ou d’associations impliquées dans le champ de la prévention de la récidive. Ce comité a été chargé de :
-
 - procéder dans le cadre des travaux préparatoires à l’audition de toute organisation ou personnalité utile ; leurs contributions écrites ont été diffusées ;
 
 <!-- p. 47 -->
 
 - choisir les experts qui seront entendus lors de la conférence elle-même, rédiger les questions auxquelles ils devront répondre ;
-
 - délimiter les problématiques, les éléments de connaissance faisant consensus et les points de désaccord à dépasser ;
-
 - sélectionner le jury de consensus, indépendant, composé de personnes diverses issues de la société civile. Le jury de consensus, dont la liste des membres a été rendue publique le 18 décembre 2012, formulera des recommandations au ministre de la justice à l’issue de la conférence qui est prévue les 14 et 15 février 2013. Le secrétaire général du comité interministériel de prévention de la délinquance a apporté une contribution écrite et a été auditionné dans le cadre de ces travaux.
 
 ## 5-4 : Les violences intrafamiliales et les violences faites aux femmes
@@ -795,17 +735,11 @@ La garde des Sceaux, ministre de la justice a lancé en septembre 2012 les trava
 Un plan global pour la protection des femmes victimes de violences a été arrêté par le comité interministériel aux droits des femmes et à l’égalité entre les femmes et les hommes qui s’est réuni le 30 novembre 2012 sous la présidence du Premier ministre. Ce plan vise à permettre :
 
 - d’améliorer le premier accueil et de renforcer les protections ;
-
 - de prévenir les violences par la sensibilisation et l’éducation ;
-
 - de prendre en charge les auteurs et prévenir leu récidive ;
-
 - d’accompagner les victimes ;
-
 - de créer les conditions d’une généralisation du téléphone grand danger ;
-
 - de créer une mission interministérielle pour la protection des femmes contre les violences ;
-
 - de lutter contre les mariages forcés et la polygamie.
 
 ## 5-5 : La politique en faveur de la jeunesse

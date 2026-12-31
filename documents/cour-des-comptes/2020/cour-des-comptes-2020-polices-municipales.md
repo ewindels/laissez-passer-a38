@@ -1165,23 +1165,16 @@ Des communes bénéficient d’aides de l’État via le Fonds interministériel
 
 Le graphique qui suit dresse un état des sommes versées par l’État depuis 2016. En 2018, le versement le plus important a été fait à la ville de Nanterre (339 305 €).
 
-###### Graphique n° 5 : aides à l’installation de caméras de vidéoprotection au titre du FIPD (2016-2019)
+<!-- figure id=p068-t321 pages=68 -->
+- **Titre** : Graphique n° 5 : aides à l’installation de caméras de vidéoprotection au titre du FIPD (2016-2019)
+- **Unité** : Milliers
 
-15 736
-
-16 000 14 000 12 000 10 000 8 000 6 000 4 000 2 000 0
-
-<!-- tableau id=p068-t321 pages=68 -->
-|  |  |  |  |
-| --- | --- | --- | --- |
-|  |  |  | 10 706 |
-|  | 10 021 | 8 643 |  |
 | 2016 | 2017 | 2018 | 2019 |
-<!-- /tableau -->
+| --- | --- | --- | --- |
+| 15 736 | 10 021 | 8 643 | 10 706 |
 
-Milliers
-
-Source : Cour des comptes à partir de données communes et ministère de l’intérieur (Comité interministériel pour la prévention de la délinquance et de la radicalisation – CIPDR)
+- **Source** : Cour des comptes à partir de données communes et ministère de l’intérieur (Comité interministériel pour la prévention de la délinquance et de la radicalisation – CIPDR)
+<!-- /figure -->
 
 Dans de nombreuses communes, il n’y a pas de report automatique d’images vers les forces nationales qui, en tout état de cause, sont les principales bénéficiaires puisqu’elles sont plus légitimes que les polices municipales à interpeller en flagrance. A ce sujet, la maire de Marseille constate que ce sont « des outils sur lesquels s’appuie beaucoup la DDSP pour effectuer des missions de police, il est anormal que sa charge financière continue à peser uniquement sur la ville ». C’est pourquoi la Cour considère que tout soutien financier dans ce domaine devrait être conditionné à la possibilité d’un déport d’images.
 
