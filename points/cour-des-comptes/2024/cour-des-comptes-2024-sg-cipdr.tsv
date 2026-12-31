@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p052	*			budget:budget-general dispositif:fipd-videoprotection etape:execution grandeur:cp programme:p216 unite:euro
+p052	est passée de 60 % ([10,2 M€]) en 2020	10200000	1000000	exercice:2020
+p052	à 78 % ([16,3 M€] en 2022)	16300000	1000000	exercice:2022

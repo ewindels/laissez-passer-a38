@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p001	*			dispositif:fipd-videoprotection periode:2007-2017 statut:realisation
+p001	jusqu'au 31 décembre 2017, [215,398 M€] de crédits FIPD	215398000	1000000	grandeur:credits-consacres unite:euro
+p001	ont permis l'installation de [41 495] caméras	41495		grandeur:cameras-financees unite:nombre

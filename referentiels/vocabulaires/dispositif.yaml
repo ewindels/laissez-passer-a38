@@ -805,3 +805,14 @@ valeurs:
     nom: "Revalorisation du Smic"
     # ses bénéficiaires sont les salariés payés au-dessous du nouveau Smic la veille de son relèvement (Dares, enquêtes Acemo) ;
     # c'est la mesure usuelle des salariés rémunérés au Smic, que les statistiques ne comptent pas directement
+  fipd:
+    nom: "Fonds interministériel de prévention de la délinquance (FIPD)"
+    # créé en 2007, géré par l'Acsé jusqu'en 2015 ; programme 122 en 2016, programme 216 (action 10) depuis 2017
+  fipd-videoprotection:
+    nom: "Vidéoprotection financée par le FIPD"
+    # la seule part vidéoprotection du fonds ; depuis 2024, action 11 du programme 216 (gérée par la DEPSA)
+  fipd-hors-videoprotection:
+    nom: "FIPD, hors vidéoprotection"
+  fipd-programme-s:
+    nom: "Programme S (sécurisation) du FIPD"
+    # vidéoprotection de voie publique, sécurisation des établissements scolaires, équipement des polices municipales

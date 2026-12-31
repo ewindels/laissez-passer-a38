@@ -1,0 +1,25 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p084	Le FIPD a été doté en 2014 d’une enveloppe de [54,6 M €]	54600000	1000000	dispositif:fipd exercice:2014 grandeur:credits-consacres unite:euro
+p088	*			dispositif:fipd-videoprotection grandeur:credits-consacres unite:euro
+p088	(contre [19,7 M €] en 2013)	19700000	1000000	exercice:2013
+p088	élevés précisément à [20,241 M €]	20241000	1000000	exercice:2014
+p089	*			dispositif:fipd-videoprotection unite:nombre
+p089	460 projets (contre [359] en 2013	359		exercice:2013 grandeur:projets-finances
+p089	[181] caméras en renouvellement	181		exercice:2014 grandeur:cameras-renouvelees
+p089	[437] ont concerné des projets portés par des collectivités	437		exercice:2014 grandeur:projets-finances population:communes-et-epci
+p089	[460] projets (contre	460		exercice:2014 grandeur:projets-finances
+p089	[5 557] nouvelles caméras	5557		exercice:2014 grandeur:nouvelles-cameras-financees
+p089	en renouvellement ([218] en 2013)	218		exercice:2013 grandeur:cameras-renouvelees
+p089	nouvelles caméras (contre [3 809] en 2013	3809		exercice:2013 grandeur:nouvelles-cameras-financees
+p089	portés par des collectivités ([315] en 2013)	315		exercice:2013 grandeur:projets-finances population:communes-et-epci
+p089	se répartissent en [4 262] caméras de voie publique	4262		exercice:2014 grandeur:nouvelles-cameras-financees poste:voie-publique
+p143-t150	*			grandeur:montant-engage unite:euro
+p143-t150	*:2			exercice:2013
+p143-t150	*:4			exercice:2014
+p143-t150	5:*			dispositif:fipd-videoprotection
+p143-t150	8:*			dispositif:fipd
+p143-t150	5:2	20200000	1000000	
+p143-t150	5:4	19900000	1000000	
+p143-t150	8:2	55000000	1000000	
+p143-t150	8:4	55300000	1000000	

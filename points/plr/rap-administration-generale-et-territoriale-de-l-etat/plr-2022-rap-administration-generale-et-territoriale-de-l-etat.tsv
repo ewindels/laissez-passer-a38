@@ -1,0 +1,6 @@
+lieu	position	valeur	facteur	tags
+*	*			budget:budget-general etape:execution exercice:2022 programme:p216 unite:euro
+p174	*			dispositif:fipd
+p174	74,73 M€ d’AE et [75,30 M€] de CP	75300000	1000000	grandeur:cp
+p174	soit [74,73 M€] d’AE	74730000	1000000	grandeur:ae
+p175	soutien à la vidéoprotection ([19,09 M€])	19090000	1000000	dispositif:fipd-videoprotection grandeur:ae

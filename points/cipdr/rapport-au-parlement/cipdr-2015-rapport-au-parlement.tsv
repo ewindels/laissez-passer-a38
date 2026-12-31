@@ -1,0 +1,19 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p036	En 2015, le FIPD a contribué à financer à hauteur de [52,9 M €]	52900000	1000000	dispositif:fipd exercice:2015 grandeur:credits-consacres unite:euro
+p042	*			dispositif:fipd-videoprotection
+p042	366 projets (contre [460] en 2014)	460		exercice:2014 grandeur:projets-finances unite:nombre
+p042	[171] caméras en renouvellement	171		exercice:2015 grandeur:cameras-renouvelees unite:nombre
+p042	[366] projets (contre	366		exercice:2015 grandeur:projets-finances unite:nombre
+p042	[4 704] nouvelles caméras financées	4704		exercice:2015 grandeur:nouvelles-cameras-financees unite:nombre
+p042	en renouvellement ([181] en 2014)	181		exercice:2014 grandeur:cameras-renouvelees unite:nombre
+p042	nouvelles caméras financées ([5 557] en 2014	5557		exercice:2014 grandeur:nouvelles-cameras-financees unite:nombre
+p042	pour un montant de [18 194 578 €]	18194578		exercice:2015 grandeur:montant-des-subventions-accordees unite:euro
+p042	pour un montant de subventions de [18 128 458 €]	18128458		exercice:2015 grandeur:montant-des-subventions-accordees unite:euro
+p042	élevés précisément à [18 M €]	18000000	1000000	exercice:2015 grandeur:credits-consacres unite:euro
+p043	*			dispositif:fipd-videoprotection unite:nombre
+p043	Sur les [4 875] caméras financées au total en 2015	4875		exercice:2015 grandeur:cameras-financees
+p043	[3 938] caméras (soit 80 %)	3938		exercice:2015 grandeur:cameras-financees population:communes-et-epci
+p043	[341] projets portés par des collectivités	341		exercice:2015 grandeur:projets-finances population:communes-et-epci
+p043	portés par des collectivités ([437] en 2014)	437		exercice:2014 grandeur:projets-finances population:communes-et-epci
+p043	se répartissent en [3 821] caméras de voie publique	3821		exercice:2015 grandeur:nouvelles-cameras-financees poste:voie-publique

@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p138	*			budget:budget-general dispositif:fipd etape:execution exercice:2017 programme:p216 unite:euro
+p138	(98,6 %) et [72,9 M€] en CP	72900000	1000000	grandeur:cp
+p138	Sur ces crédits, [83,4 M€] en AE	83400000	1000000	grandeur:ae

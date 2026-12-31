@@ -1,0 +1,83 @@
+lieu	position	valeur	facteur	tags
+p008	[3 320] projets ont été financés	3320		dispositif:fipd-videoprotection grandeur:projets-finances periode:2019-2023 statut:realisation unite:nombre
+p023-f01	*			budget:budget-general etape:lfi grandeur:cp programme:p216 unite:euro
+p023-f01	*:1			exercice:2019
+p023-f01	*:2			exercice:2020
+p023-f01	*:3			exercice:2021
+p023-f01	*:4			exercice:2022
+p023-f01	*:5			exercice:2023
+p023-f01	*:6			exercice:2024
+p023-f01	*:7			exercice:2025
+p023-f01	*:8			exercice:2026
+p023-f01	0:*			dispositif:fipd-videoprotection
+p023-f01	1:*			dispositif:fipd-programme-s
+p023-f01	2:*			dispositif:fipd
+p023-f01	0:1	13000000	1000000	
+p023-f01	0:2	14400000	1000000	
+p023-f01	0:3	9500000	1000000	
+p023-f01	0:4	9500000	1000000	
+p023-f01	0:5	22000000	1000000	
+p023-f01	0:6	25000000	1000000	
+p023-f01	0:7	32000000	1000000	
+p023-f01	0:8	22000000	1000000	
+p023-f01	1:1	19000000	1000000	
+p023-f01	1:2	20400000	1000000	
+p023-f01	1:3	15500000	1000000	
+p023-f01	1:4	15500000	1000000	
+p023-f01	1:5	25500000	1000000	
+p023-f01	1:6	30800000	1000000	
+p023-f01	1:7	36100000	1000000	
+p023-f01	1:8	26100000	1000000	
+p023-f01	2:1	70400000	1000000	
+p023-f01	2:2	69300000	1000000	
+p023-f01	2:3	65400000	1000000	
+p023-f01	2:4	69400000	1000000	
+p023-f01	2:5	84400000	1000000	
+p023-f01	2:6	87400000	1000000	
+p023-f01	2:7	94400000	1000000	
+p023-f01	2:8	74200000	1000000	
+p032	*			budget:budget-general dispositif:fipd-videoprotection etape:lfi grandeur:cp programme:p216 unite:euro
+p032	passant de [12,99 millions d’euros] en AE comme en CP	12990000	1000000	exercice:2019
+p032	représente, dans la loi de finances initiale pour 2026, [21,96 millions d’euros]	21960000	1000000	exercice:2026
+p033	Ces crédits étant de [21,97 millions d’euros] en AE comme en CP en 2023	21970000	1000000	budget:budget-general dispositif:fipd-videoprotection etape:lfi exercice:2023 grandeur:cp programme:p216 unite:euro
+p034-f01	*			budget:budget-general dispositif:fipd-videoprotection programme:p216 unite:euro
+p034-f01	*:1			exercice:2019
+p034-f01	*:2			exercice:2020
+p034-f01	*:3			exercice:2021
+p034-f01	*:4			exercice:2022
+p034-f01	*:5			exercice:2023 grandeur:ae
+p034-f01	*:6			exercice:2024
+p034-f01	*:7			exercice:2025
+p034-f01	*:8			etape:lfi exercice:2026
+p034-f01	1:*			etape:execution
+p034-f01	2:*			grandeur:cp
+p034-f01	3:*			etape:execution grandeur:cp
+p034-f01	0:1	13000000	1000000	etape:lfi grandeur:ae
+p034-f01	0:2	9000000	1000000	etape:lfi grandeur:ae
+p034-f01	0:3	9500000	1000000	etape:lfi grandeur:ae
+p034-f01	0:4	9500000	1000000	etape:lfi grandeur:ae
+p034-f01	0:5	22000000	1000000	etape:lfi
+p034-f01	0:6	25000000	1000000	etape:lfi grandeur:ae
+p034-f01	0:7	32000000	1000000	etape:lfi grandeur:ae
+p034-f01	0:8	22000000	1000000	grandeur:ae
+p034-f01	1:1	13500000	1000000	grandeur:ae
+p034-f01	1:2	11700000	1000000	grandeur:ae
+p034-f01	1:3	14700000	1000000	grandeur:ae
+p034-f01	1:4	19100000	1000000	grandeur:ae
+p034-f01	1:5	29400000	1000000	
+p034-f01	1:6	5000000	1000000	grandeur:ae
+p034-f01	1:7	22500000	1000000	grandeur:ae
+p034-f01	2:1	13000000	1000000	etape:lfi
+p034-f01	2:2	14400000	1000000	etape:lfi
+p034-f01	2:3	9500000	1000000	etape:lfi
+p034-f01	2:4	9500000	1000000	etape:lfi
+p034-f01	2:6	25000000	1000000	etape:lfi
+p034-f01	2:7	32000000	1000000	etape:lfi
+p034-f01	2:8	22000000	1000000	
+p034-f01	3:1	8300000	1000000	
+p034-f01	3:2	10200000	1000000	
+p034-f01	3:3	13000000	1000000	
+p034-f01	3:4	16300000	1000000	
+p034-f01	3:6	17800000	1000000	
+p034-f01	3:7	22600000	1000000	
+p041	pour atteindre [31,96 millions d’euros] en AE comme en CP	31960000	1000000	budget:budget-general dispositif:fipd-videoprotection etape:lfi exercice:2025 grandeur:cp programme:p216 unite:euro

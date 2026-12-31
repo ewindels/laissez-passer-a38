@@ -1,0 +1,4 @@
+lieu	position	valeur	facteur	tags
+p159	*			budget:budget-general dispositif:fipd etape:execution exercice:2020 programme:p216 unite:euro
+p159	70,75 M€ d’AE et [64,45 M€] de CP	64450000	1000000	grandeur:cp
+p159	Les dépenses de l’action 10 « Fonds interministériel de prévention de la délinquance », soit [70,75 M€] d’AE	70750000	1000000	grandeur:ae

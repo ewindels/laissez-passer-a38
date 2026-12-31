@@ -1,5 +1,6 @@
 lieu	position	valeur	facteur	tags
-p130-t254	*			budget:budget-general exercice:2023 mission:administration-generale-et-territoriale-de-l-etat unite:euro
+*	*			budget:budget-general exercice:2023 unite:euro
+p130-t254	*			mission:administration-generale-et-territoriale-de-l-etat
 p130-t254	*:2			grandeur:ae titre:t2
 p130-t254	*:3			grandeur:ae titre:hors-t2
 p130-t254	*:4			grandeur:ae
@@ -116,3 +117,7 @@ p130-t254	21:4	1862529759
 p130-t254	21:5	804400125		
 p130-t254	21:6	1041465252		
 p130-t254	21:7	1845865377		
+p176	*			dispositif:fipd etape:execution programme:p216
+p176	83,45 M€ d’AE et [75,84 M€] de CP	75840000	1000000	grandeur:cp
+p176	soit [83,45 M€] d’AE	83450000	1000000	grandeur:ae
+p177	soutien à la vidéo-protection ([29,45 M€])	29450000	1000000	dispositif:fipd-videoprotection etape:execution grandeur:ae programme:p216

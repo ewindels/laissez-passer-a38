@@ -1,0 +1,16 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation
+p032	*			exercice:2012 grandeur:credits-consacres unite:euro
+p032	[20,75 M€] consacrés aux actions de prévention (hors vidéo)	20750000	1000000	dispositif:fipd-hors-videoprotection
+p032	effectivement disponible a été de [50,8 M €]	50800000	1000000	dispositif:fipd
+p034	*			dispositif:fipd-videoprotection
+p034	53 caméras ([112] en 2011)	112		exercice:2011 grandeur:cameras-renouvelees unite:nombre
+p034	611 projets ([589] en 2011)	589		exercice:2011 grandeur:projets-finances unite:nombre
+p034	[524] des 611 projets	524		exercice:2012 grandeur:projets-finances population:communes-et-epci unite:nombre
+p034	consacrée à la vidéoprotection s’est élevée à [24,7 M€]	24700000	1000000	exercice:2012 grandeur:credits-consacres unite:euro
+p034	de pure voie publique ([4 734] en 2011)	4734		exercice:2011 grandeur:nouvelles-cameras-financees poste:voie-publique unite:nombre
+p034	dont [4 004] de pure voie publique	4004		exercice:2012 grandeur:nouvelles-cameras-financees poste:voie-publique unite:nombre
+p034	le renouvellement de [53] caméras	53		exercice:2012 grandeur:cameras-renouvelees unite:nombre
+p034	l’installation de [6 570] nouvelles caméras	6570		exercice:2012 grandeur:nouvelles-cameras-financees unite:nombre
+p034	nouvelles caméras ([6 493] en 2011)	6493		exercice:2011 grandeur:nouvelles-cameras-financees unite:nombre
+p034	ont été attribués à [611] projets	611		exercice:2012 grandeur:projets-finances unite:nombre

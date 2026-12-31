@@ -639,3 +639,20 @@ valeurs:
     nom: "Part de femmes parmi les bénéficiaires"
   taux-de-revalorisation:
     nom: "Taux de revalorisation"
+  credits-consacres:
+    nom: "Crédits consacrés au dispositif (enveloppe de l'année mise à disposition)"
+    # une enveloppe hors du budget de l'État ou dont la source ne dit pas si elle est en AE ou en CP
+  montant-engage:
+    nom: "Montant engagé"
+    # par un fonds ou un opérateur ; les engagements du budget de l'État sont `ae` avec `etape: execution`
+  montant-des-subventions-accordees:
+    nom: "Montant des subventions accordées"
+  projets-finances:
+    nom: "Projets financés"
+  cameras-financees:
+    nom: "Caméras financées"
+    # nouvelles caméras et caméras renouvelées ensemble
+  nouvelles-cameras-financees:
+    nom: "Nouvelles caméras financées"
+  cameras-renouvelees:
+    nom: "Caméras financées en renouvellement"
