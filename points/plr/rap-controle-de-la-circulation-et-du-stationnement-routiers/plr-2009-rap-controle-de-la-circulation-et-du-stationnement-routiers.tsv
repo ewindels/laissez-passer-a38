@@ -1,0 +1,51 @@
+lieu	position	valeur	facteur	tags
+p035-t458	*			edition:2009 publication:plr statut:realisation unite:nombre
+p035-t458	*:1			dispositif:radars-fixes
+p035-t458	*:2			dispositif:radars-mobiles
+p035-t458	*:3			dispositif:radars-de-feu-rouge exercice:2009
+p035-t458	*:4			dispositif:controle-automatise
+p035-t458	1:*			exercice:2007 grandeur:radars
+p035-t458	2:*			calcul:variation exercice:2008 grandeur:radars
+p035-t458	3:*			exercice:2008 grandeur:radars
+p035-t458	4:*			calcul:variation grandeur:radars
+p035-t458	5:*			grandeur:radars
+p035-t458	7:*			calcul:moyenne-ponderee exercice:2007 grandeur:radars
+p035-t458	8:*			calcul:moyenne-ponderee exercice:2008 grandeur:radars
+p035-t458	9:*			calcul:moyenne-ponderee grandeur:radars
+p035-t458	11:*			grandeur:radars-commandes
+p035-t458	12:*			grandeur:radars-payes
+p035-t458	1:1	1137		
+p035-t458	1:2	721		
+p035-t458	1:4	1858		
+p035-t458	2:1	336		
+p035-t458	2:2	106		
+p035-t458	2:4	442		
+p035-t458	3:1	1473		
+p035-t458	3:2	827		
+p035-t458	3:4	2300		
+p035-t458	4:1	188		exercice:2009
+p035-t458	4:2	105		exercice:2009
+p035-t458	4:3	118		
+p035-t458	4:4	411		exercice:2009
+p035-t458	5:1	1661		exercice:2009
+p035-t458	5:2	932		exercice:2009
+p035-t458	5:3	118		
+p035-t458	5:4	2711		exercice:2009
+p035-t458	7:1	967		
+p035-t458	7:2	506		
+p035-t458	7:4	1473		
+p035-t458	8:1	1293		
+p035-t458	8:2	776		
+p035-t458	8:4	2069		
+p035-t458	9:1	1537		exercice:2009
+p035-t458	9:2	854		exercice:2009
+p035-t458	9:3	39		
+p035-t458	9:4	2430		exercice:2009
+p035-t458	11:1	222		exercice:2009
+p035-t458	11:2	101		exercice:2009
+p035-t458	11:3	256		
+p035-t458	11:4	579		exercice:2009
+p035-t458	12:1	286		exercice:2009
+p035-t458	12:2	100		exercice:2009
+p035-t458	12:3	95		
+p035-t458	12:4	481		exercice:2009

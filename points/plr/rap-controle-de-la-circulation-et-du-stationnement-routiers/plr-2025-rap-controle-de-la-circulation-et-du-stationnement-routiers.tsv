@@ -1,0 +1,34 @@
+lieu	position	valeur	facteur	tags
+p031-t181	*			edition:2025 grandeur:radars publication:plr statut:realisation unite:nombre
+p031-t181	*:1			exercice:2024
+p031-t181	*:2			exercice:2025
+p031-t181	0:*			dispositif:radars-fixes
+p031-t181	1:*			dispositif:radars-discriminants
+p031-t181	2:*			dispositif:radars-mobiles
+p031-t181	3:*			dispositif:radars-de-vitesse-moyenne
+p031-t181	4:*			dispositif:radars-de-feu-rouge
+p031-t181	5:*			dispositif:radars-de-passage-a-niveau
+p031-t181	6:*			dispositif:radars-autonomes
+p031-t181	7:*			dispositif:radars-tourelles-et-urbains
+p031-t181	8:*			dispositif:controle-automatise
+p031-t181	9:*			dispositif:radars-pedagogiques
+p031-t181	0:1	641		
+p031-t181	0:2	605		
+p031-t181	1:1	530		
+p031-t181	1:2	559		
+p031-t181	2:1	929		
+p031-t181	2:2	818		
+p031-t181	3:1	69		
+p031-t181	3:2	66		
+p031-t181	4:1	519		
+p031-t181	4:2	634		
+p031-t181	5:1	71		
+p031-t181	5:2	69		
+p031-t181	6:1	516		
+p031-t181	6:2	620		
+p031-t181	7:1	1468		
+p031-t181	7:2	1478		
+p031-t181	8:1	4868		
+p031-t181	8:2	4849		
+p031-t181	9:1	895		
+p031-t181	9:2	819		

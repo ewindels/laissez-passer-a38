@@ -1,0 +1,11 @@
+lieu	position	valeur	facteur	tags
+*	*			statut:realisation unite:nombre
+p007	*			exercice:2005 grandeur:radars
+p007	1003 radars ([690] fixes	690		dispositif:radars-fixes
+p007	690 fixes et [313] embarqués	313		dispositif:radars-mobiles
+p007	Le 31 décembre 2005, on dénombrait [1003] radars	1003		dispositif:controle-automatise
+p010	232 fixes et [168] embarqués	168		dispositif:radars-mobiles exercice:2004 grandeur:radars
+p010	En 2004, [1 465 530] infractions ayant fait l’objet d’un avis	1465530		dispositif:controle-automatise exercice:2004 grandeur:infractions infraction:exces-de-vitesse
+p010	En 2004, leur nombre était de [400] : 232 fixes	400		dispositif:controle-automatise exercice:2004 grandeur:radars
+p010	En 2005, [4 257 969], soit 3 fois plus	4257969		dispositif:controle-automatise exercice:2005 grandeur:infractions infraction:exces-de-vitesse
+p010	de 400 : [232] fixes et 168 embarqués	232		dispositif:radars-fixes exercice:2004 grandeur:radars

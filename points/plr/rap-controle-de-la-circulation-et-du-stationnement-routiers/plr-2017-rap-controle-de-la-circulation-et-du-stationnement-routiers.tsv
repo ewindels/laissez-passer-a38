@@ -1,0 +1,43 @@
+lieu	position	valeur	facteur	tags
+p030-t186	*			edition:2017 grandeur:radars publication:plr statut:realisation unite:nombre
+p030-t186	*:1			exercice:2016
+p030-t186	*:2			calcul:variation exercice:2017
+p030-t186	*:4			exercice:2017
+p030-t186	0:*			dispositif:radars-fixes
+p030-t186	1:*			dispositif:radars-discriminants
+p030-t186	2:*			dispositif:radars-mobiles
+p030-t186	3:*			dispositif:radars-de-vitesse-moyenne
+p030-t186	4:*			dispositif:radars-de-feu-rouge
+p030-t186	5:*			dispositif:radars-de-passage-a-niveau
+p030-t186	6:*			dispositif:radars-autonomes
+p030-t186	7:*			dispositif:controle-automatise
+p030-t186	8:*			dispositif:radars-pedagogiques
+p030-t186	0:1	2051		
+p030-t186	0:2	-50		
+p030-t186	0:4	2001		
+p030-t186	1:1	373		
+p030-t186	1:2	32		
+p030-t186	2:1	884		
+p030-t186	2:2	0		
+p030-t186	2:4	884		
+p030-t186	3:1	101		
+p030-t186	3:2	2		
+p030-t186	3:4	103		
+p030-t186	4:1	706		
+p030-t186	4:2	-6		
+p030-t186	4:4	700		
+p030-t186	5:1	80		
+p030-t186	5:2	-2		
+p030-t186	5:4	78		
+p030-t186	6:1	203		
+p030-t186	6:2	72		
+p030-t186	6:4	275		
+p030-t186	7:1	4398		
+p030-t186	7:2	48		
+p030-t186	7:4	4446		
+p030-t186	8:1	882		
+p030-t186	8:2	0		
+p030-t186	8:4	882		
+p030-t186	9:1	5280		
+p030-t186	9:2	48		
+p030-t186	9:4	5328		

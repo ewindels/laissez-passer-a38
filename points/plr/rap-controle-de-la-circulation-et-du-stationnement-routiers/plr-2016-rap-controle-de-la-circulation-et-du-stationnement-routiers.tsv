@@ -1,0 +1,44 @@
+lieu	position	valeur	facteur	tags
+p029-t190	*			edition:2016 grandeur:radars publication:plr statut:realisation unite:nombre
+p029-t190	*:1			exercice:2015
+p029-t190	*:2			calcul:variation exercice:2016
+p029-t190	*:4			exercice:2016
+p029-t190	0:*			dispositif:radars-fixes
+p029-t190	1:*			dispositif:radars-discriminants
+p029-t190	2:*			dispositif:radars-mobiles
+p029-t190	3:*			dispositif:radars-de-vitesse-moyenne
+p029-t190	4:*			dispositif:radars-de-feu-rouge
+p029-t190	5:*			dispositif:radars-de-passage-a-niveau
+p029-t190	6:*			dispositif:radars-autonomes
+p029-t190	7:*			dispositif:controle-automatise
+p029-t190	8:*			dispositif:radars-pedagogiques
+p029-t190	0:1	2180		
+p029-t190	0:2	-129		
+p029-t190	0:4	2051		
+p029-t190	1:1	239		
+p029-t190	1:2	134		
+p029-t190	1:4	373		
+p029-t190	2:1	787		
+p029-t190	2:2	97		
+p029-t190	2:4	884		
+p029-t190	3:1	100		
+p029-t190	3:2	1		
+p029-t190	3:4	101		
+p029-t190	4:1	712		
+p029-t190	4:2	-6		
+p029-t190	4:4	706		
+p029-t190	5:1	76		
+p029-t190	5:2	4		
+p029-t190	5:4	80		
+p029-t190	6:1	22		
+p029-t190	6:2	181		
+p029-t190	6:4	203		
+p029-t190	7:1	4116		
+p029-t190	7:2	282		
+p029-t190	7:4	4398		
+p029-t190	8:1	889		
+p029-t190	8:2	-7		
+p029-t190	8:4	882		
+p029-t190	9:1	5005		
+p029-t190	9:2	275		
+p029-t190	9:4	5280		

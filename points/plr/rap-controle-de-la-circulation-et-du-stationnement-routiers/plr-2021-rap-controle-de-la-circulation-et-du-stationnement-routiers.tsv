@@ -1,0 +1,47 @@
+lieu	position	valeur	facteur	tags
+p031-t188	*			edition:2021 grandeur:radars publication:plr statut:realisation unite:nombre
+p031-t188	*:1			exercice:2020
+p031-t188	*:2			calcul:variation exercice:2021
+p031-t188	*:3			exercice:2021
+p031-t188	0:*			dispositif:radars-fixes
+p031-t188	1:*			dispositif:radars-discriminants
+p031-t188	2:*			dispositif:radars-mobiles
+p031-t188	3:*			dispositif:radars-de-vitesse-moyenne
+p031-t188	4:*			dispositif:radars-de-feu-rouge
+p031-t188	5:*			dispositif:radars-de-passage-a-niveau
+p031-t188	6:*			dispositif:radars-autonomes
+p031-t188	7:*			dispositif:radars-tourelles
+p031-t188	8:*			dispositif:controle-automatise
+p031-t188	9:*			dispositif:radars-pedagogiques
+p031-t188	0:1	1045		
+p031-t188	0:2	-119		
+p031-t188	0:3	926		
+p031-t188	1:1	428		
+p031-t188	1:2	18		
+p031-t188	1:3	446		
+p031-t188	2:1	905		
+p031-t188	2:2	81		
+p031-t188	2:3	986		
+p031-t188	3:1	99		
+p031-t188	3:2	-2		
+p031-t188	3:3	97		
+p031-t188	4:1	628		
+p031-t188	4:2	-38		
+p031-t188	4:3	590		
+p031-t188	5:1	76		
+p031-t188	5:2	-5		
+p031-t188	5:3	71		
+p031-t188	6:1	249		
+p031-t188	6:2	59		
+p031-t188	6:3	308		
+p031-t188	7:1	794		
+p031-t188	7:2	204		
+p031-t188	7:3	998		
+p031-t188	8:1	4224		
+p031-t188	8:2	198		
+p031-t188	8:3	4422		
+p031-t188	9:1	881		
+p031-t188	9:3	881		
+p031-t188	10:1	5105		
+p031-t188	10:2	198		
+p031-t188	10:3	5303		

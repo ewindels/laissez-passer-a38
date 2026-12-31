@@ -26,3 +26,10 @@ valeurs:
     # programme 753
   dotation-a-l-antai:
     nom: "Dotation à l'ANTAI"
+  cas-controle-de-la-circulation:
+    nom: "Compte d'affectation spéciale Contrôle de la circulation et du stationnement routiers"
+    # et, avant 2011, « Contrôle et sanction automatisés des infractions au code de la route »
+  cas-controle-de-la-circulation-section-1:
+    nom: "Section 1 du compte (contrôle automatisé)"
+  cas-controle-de-la-circulation-section-2:
+    nom: "Section 2 du compte (circulation et stationnement routiers)"

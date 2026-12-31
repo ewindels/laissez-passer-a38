@@ -1,0 +1,51 @@
+lieu	position	valeur	facteur	tags
+*	*			edition:2014 publication:plr statut:realisation unite:nombre
+p034-t001	*			grandeur:radars
+p034-t001	*:1			exercice:2013
+p034-t001	*:2			exercice:2014
+p034-t001	*:4			exercice:2014
+p034-t001	0:*			dispositif:radars-fixes
+p034-t001	2:*			dispositif:radars-discriminants
+p034-t001	3:*			dispositif:radars-mobiles
+p034-t001	5:*			dispositif:radars-de-vitesse-moyenne
+p034-t001	6:*			dispositif:radars-de-feu-rouge
+p034-t001	7:*			dispositif:radars-de-passage-a-niveau
+p034-t001	8:*			dispositif:controle-automatise
+p034-t001	9:*			dispositif:radars-pedagogiques
+p034-t001	0:1	2203		
+p034-t001	0:2	-31		calcul:variation-par-depose-ou-remplacement
+p034-t001	0:4	2187		
+p034-t001	1:2	15		calcul:variation-par-deploiement dispositif:radars-fixes
+p034-t001	2:1	203		
+p034-t001	2:2	22		calcul:variation
+p034-t001	2:4	225		
+p034-t001	3:1	867		
+p034-t001	3:2	-127		calcul:variation-par-depose-ou-remplacement
+p034-t001	3:4	841		
+p034-t001	4:2	101		calcul:variation-par-deploiement dispositif:radars-mobiles
+p034-t001	5:1	67		
+p034-t001	5:2	32		calcul:variation
+p034-t001	5:4	99		
+p034-t001	6:1	712		
+p034-t001	6:2	0		calcul:variation
+p034-t001	6:4	712		
+p034-t001	7:1	45		
+p034-t001	7:2	13		calcul:variation
+p034-t001	7:4	58		
+p034-t001	8:1	4097		
+p034-t001	8:2	25		calcul:variation
+p034-t001	8:4	4122		
+p034-t001	9:1	1293		
+p034-t001	9:2	-404		calcul:variation
+p034-t001	9:4	889		
+p034-t001	10:1	5390		
+p034-t001	10:2	-379		calcul:variation
+p034-t001	10:4	5011		
+p034-t002	*			calcul:moyenne-ponderee exercice:2014 grandeur:radars-en-service
+p034-t002	0:2	2193		dispositif:radars-fixes
+p034-t002	1:2	209		dispositif:radars-discriminants
+p034-t002	2:2	889		dispositif:radars-mobiles
+p034-t002	3:2	63		dispositif:radars-de-vitesse-moyenne
+p034-t002	4:2	712		dispositif:radars-de-feu-rouge
+p034-t002	5:2	48		dispositif:radars-de-passage-a-niveau
+p034-t002	8:2	1636		dispositif:radars-pedagogiques

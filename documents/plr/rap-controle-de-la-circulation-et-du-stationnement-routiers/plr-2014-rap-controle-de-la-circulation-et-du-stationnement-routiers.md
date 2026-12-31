@@ -842,11 +842,42 @@ Les tableaux ci-après détaillent les différentes données par type de disposi
 
 Détail des évolutions du parc en 2014 :
 
+<!-- tableau id=p034-t001 pages=34 -->
+| Dispositif | Dispositifs fin 2013 | Mouvements | Commentaires | Dispositifs fin 2014 |
+| --- | --- | --- | --- | --- |
+| Fixe | 2 203 | -31 | Remplacement par discriminants | 2 187 |
+|  |  | 15 | Déploiement |  |
+| Discriminant | 203 | 22 | Déploiement | 225 |
+| Mobile et mobile-mobile | 867 | -127 | Ancienne génération déposés | 841 |
+|  |  | 101 | Nouvelle génération déployés |  |
+| Vitesse moyenne | 67 | 32 | Déploiement | 99 |
+| Feu rouge | 712 | 0 |  | 712 |
+| Passage à niveaux | 45 | 13 | Déploiement | 58 |
+| Total radars sanction | 4 097 | 25 |  | 4 122 |
+| Pédagogiques | 1 293 | -404 | Transfert aux collectivités locales ou dépose. | 889 |
+| Total radars | 5 390 | -379 |  | 5 011 |
+<!-- /tableau -->
+
 ### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 59,78 M€ en AE et 53,21 M€ en CP
 
 Compte tenu de la nature de la dépense, les ratios par type d’équipement se calculent par référence aux mandatements. Les dépenses (en CP) sont rapportées au nombre pondéré d’équipements en service en 2014 :
 
-(* nombre pondéré d’équipements en service).
+<!-- tableau id=p034-t002 pages=34 -->
+| Dispositif | Opération | Nombre* | Coût unitaire moyen (€) | Dépenses (en M€) |
+| --- | --- | --- | --- | --- |
+| Radars fixes | Maintenance et vandalisme | 2 193 | 14 233 | 31,21 |
+| Radars discriminants | Maintenance et vandalisme | 209 | 13 729 | 2,87 |
+| Radars mobiles et mobiles-mobiles | Maintenance et vandalisme | 889 | 7 326 | 6,51 |
+| Radars vitesse moyenne | Maintenance et vandalisme | 63 | 37 450 | 2,36 |
+| Radars feux rouges | Maintenance et vandalisme | 712 | 4 607 | 3,28 |
+| Radars passage à niveaux | Maintenance et vandalisme | 48 | 9 049 | 0,43 |
+| Téléphonie | Abonnement et consommation | 4 114 | 825 | 3,40 |
+| Sous total maintien en condition opérationnelle hors radars pédagogiques |  |  |  | 50,06 |
+| Radars pédagogiques | Maintenance et vandalisme | 1 636 | 1 924 | 3,15 |
+| Total du maintien en condition opérationnelle |  |  |  | 53,21 |
+
+- **Note** : (* nombre pondéré d’équipements en service).
+<!-- /tableau -->
 
 radars pédagogiques : le coût de maintenance comprend les dépenses générées par les opérations de dépose des équipements en amont de radars fixes et de repose d’une partie de ces équipements dans les zones dangereuses.
 

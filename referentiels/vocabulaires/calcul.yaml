@@ -41,3 +41,10 @@ valeurs:
     nom: "Variation par baisse de plafond"
   variation-par-hausse-de-plafond:
     nom: "Variation par hausse de plafond"
+  moyenne-ponderee:
+    nom: "Moyenne pondérée sur l'année"
+    # un équipement posé le 1er juillet compte pour 0,5
+  variation-par-depose-ou-remplacement:
+    nom: "Variation par dépose ou remplacement"
+  variation-par-deploiement:
+    nom: "Variation par déploiement"

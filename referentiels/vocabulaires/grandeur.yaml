@@ -728,3 +728,18 @@ valeurs:
   taux-d-acces-a-l-emploi-dans-les-6-mois-suivant-une-formation:
     nom: "Taux d'accès à l'emploi dans les six mois suivant une formation"
     # part des demandeurs d'emploi sortis de formation dans l'année qui accèdent à un emploi dans les six mois (France Travail)
+  radars-en-service:
+    nom: "Radars en service"
+    # installés et vérifiés, en état de relever des infractions ; `radars` compte tous les radars installés
+  radars-commandes:
+    nom: "Radars commandés"
+    # commandés dans l'année
+  radars-payes:
+    nom: "Radars payés"
+    # payés dans l'année
+  radars-mis-en-service:
+    nom: "Radars mis en service"
+    # mis en service dans l'année
+  prises-en-charge:
+    nom: "Créances prises en charge"
+    # ce que le comptable public doit recouvrer dans l'année

@@ -18,7 +18,13 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 35
+  tableau: p035-t387
+  cellule: [Nombre moyen de dispositifs en 2007, Total]
+  imprime: 1 463
+  correct: 1 473
+  motif: 'total faux : 967 + 506 = 1 473, que les RAP suivants impriment'
 ---
 
 <!-- p. 1 -->

@@ -1,0 +1,43 @@
+lieu	position	valeur	facteur	tags
+p033-t128	*			edition:2018 grandeur:radars publication:plr statut:realisation unite:nombre
+p033-t128	*:1			exercice:2017
+p033-t128	*:2			calcul:variation exercice:2018
+p033-t128	*:3			exercice:2018
+p033-t128	0:*			dispositif:radars-fixes
+p033-t128	1:*			dispositif:radars-discriminants
+p033-t128	2:*			dispositif:radars-mobiles
+p033-t128	3:*			dispositif:radars-de-vitesse-moyenne
+p033-t128	4:*			dispositif:radars-de-feu-rouge
+p033-t128	5:*			dispositif:radars-de-passage-a-niveau
+p033-t128	6:*			dispositif:radars-autonomes
+p033-t128	7:*			dispositif:controle-automatise
+p033-t128	8:*			dispositif:radars-pedagogiques
+p033-t128	0:1	2001		
+p033-t128	0:2	-12		
+p033-t128	0:3	1989		
+p033-t128	1:1	405		
+p033-t128	1:2	4		
+p033-t128	2:1	884		
+p033-t128	2:2	20		
+p033-t128	2:3	904		
+p033-t128	3:1	103		
+p033-t128	3:2	-2		
+p033-t128	3:3	101		
+p033-t128	4:1	700		
+p033-t128	4:2	-15		
+p033-t128	4:3	685		
+p033-t128	5:1	78		
+p033-t128	5:2	0		
+p033-t128	5:3	78		
+p033-t128	6:1	275		
+p033-t128	6:2	-13		
+p033-t128	6:3	262		
+p033-t128	7:1	4446		
+p033-t128	7:2	-18		
+p033-t128	7:3	4428		
+p033-t128	8:1	882		
+p033-t128	8:2	-1		
+p033-t128	8:3	881		
+p033-t128	9:1	5328		
+p033-t128	9:2	-19		
+p033-t128	9:3	5309		
